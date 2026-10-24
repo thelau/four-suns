@@ -1,0 +1,114 @@
+{
+ "images": [
+  {
+   "section": "inca",
+   "title": "cities",
+   "path": "renders/current/inca/cities.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "1 (hillside sector)",
+     "region": "right-hand buildings, frieze band",
+     "type": "object",
+     "severity": "minor",
+     "description": "Tocapu frieze and cornice band near roof edge resolve as pseudo-glyph squiggles at zoom; panel slightly soft.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "1-3",
+     "region": "tall blocks with hipped dark roofs",
+     "type": "object",
+     "severity": "minor",
+     "description": "Stacked hipped roofs on towers lean pagoda/chateau-like; tolerable at city scale.",
+     "fix": "re-render panel"
+    }
+   ]
+  },
+  {
+   "section": "inca",
+   "title": "arch_t1",
+   "path": "renders/current/inca/arch_t1.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "inca",
+   "title": "arch_t2",
+   "path": "renders/current/inca/arch_t2.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "8 (drilling rig)",
+     "region": "rig mast and cab panels",
+     "type": "text",
+     "severity": "minor",
+     "description": "Checked at zoom: marks are geometric tocapu squares (X, checker, bars); purple striped tile is closest to letter-like but does not read as text. Not a defect for the film.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "inca",
+   "title": "arch35",
+   "path": "renders/current/inca/arch35.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "inca",
+   "title": "context",
+   "path": "renders/current/inca/context.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "inca",
+   "title": "scale_dusk",
+   "path": "renders/current/inca/scale_dusk.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "inca",
+   "title": "scale_rush",
+   "path": "renders/current/inca/scale_rush.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "whole",
+     "region": "distant ridge towers",
+     "type": "object",
+     "severity": "minor",
+     "description": "Stepped towers with pyramidal roofs are acceptable; no castle read.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "inca",
+   "title": "scale_infra",
+   "path": "renders/current/inca/scale_infra.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "whole",
+     "region": "upper-left tower cluster",
+     "type": "object",
+     "severity": "major",
+     "description": "Stacked tiered hipped-roof towers read as Chinese pagoda / Gothic castle pile rather than Inca stone massing.",
+     "fix": "re-render image"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 8,
+  "panels": 45,
+  "critical": 0,
+  "major": 1,
+  "minor": 4
+ },
+ "rerender_list": [
+  "scale_infra - whole - pagoda/castle tower cluster upper left"
+ ]
+}

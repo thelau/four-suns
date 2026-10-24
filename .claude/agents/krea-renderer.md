@@ -14,7 +14,7 @@ Procedure
 2. Local reference images (entries of image_urls that are file paths, not http/data URLs): upload each ONCE with
    get_upload_url (PUT the file with `curl --upload-file` via Bash), and record {path: hosted_url} in work/rNN/uploads.json
    (reuse it if it already exists). Replace the path by the hosted URL in the submitted input, nothing else.
-3. Submit each job with generate_image, model `openai/gpt-image-2.5-flare`, input copied EXACTLY (prompt byte for byte;
+3. Submit ONE job at a time: re-read that job's entry from jobs.json immediately before each generate_image call and copy its prompt from that read, never from memory or from a previous job. Submit each job with generate_image, model `openai/gpt-image-2.5-flare`, input copied EXACTLY (prompt byte for byte;
    image_urls in the original order). Defaults only if absent: aspect_ratio 16:9, resolution 4K, quality max, background opaque.
 4. At most 6 jobs in flight. A job with `depends_on` waits for that key to complete; with `ref_from_dependency: true` its
    result url is PREPENDED to image_urls.

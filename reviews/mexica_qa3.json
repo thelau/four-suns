@@ -1,0 +1,87 @@
+{
+ "images": [
+  {
+   "section": "mexica",
+   "title": "cities",
+   "path": "renders/current/mexica/cities.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "mexica",
+   "title": "arch_t1",
+   "path": "renders/current/mexica/arch_t1.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "mexica",
+   "title": "arch_t2",
+   "path": "renders/current/mexica/arch_t2.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "6 (tower with foundation)",
+     "region": "right of tower, above parapet",
+     "type": "text",
+     "severity": "minor",
+     "description": "Red flag on a tall pole above the parapet, still present (native crop). Flags banned.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "mexica",
+   "title": "arch35",
+   "path": "renders/current/mexica/arch35.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "mexica",
+   "title": "context",
+   "path": "renders/current/mexica/context.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "mexica",
+   "title": "scale_dusk",
+   "path": "renders/current/mexica/scale_dusk.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "mexica",
+   "title": "scale_rush",
+   "path": "renders/current/mexica/scale_rush.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "single frame",
+     "region": "far right edge, mid-height (x~3700-3840,y~1230)",
+     "type": "text",
+     "severity": "major",
+     "description": "Frieze band on a building edge reads as pseudo-letters (looks like 'OF C...' plus script-like glyphs); on the dusk/rush frame at 4K it is legible-looking.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "mexica",
+   "title": "scale_infra",
+   "path": "renders/current/mexica/scale_infra.jpg",
+   "severity_max": "none",
+   "defects": []
+  }
+ ],
+ "stats": {
+  "images": 8,
+  "panels": 54,
+  "critical": 0,
+  "major": 1,
+  "minor": 1
+ },
+ "rerender_list": [],
+ "notes": "Changed panels checked at native seams: cities p1/p6, arch_t1 p7, arch_t2 p2/p4/p9, arch35 p1, context p8 all clean, seams and gutters invisible/even. Retouch only: arch_t2 p6 flag; scale_rush right-edge frieze glyphs."
+}

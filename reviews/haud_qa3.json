@@ -1,0 +1,106 @@
+{
+ "images": [
+  {
+   "section": "haudenosaunee",
+   "title": "cities",
+   "path": "renders/current/haudenosaunee/cities.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "5 (falls)",
+     "region": "mid-river rock islets",
+     "type": "object",
+     "severity": "minor",
+     "description": "Small rock islets at the falls; natural but read as lake islands if taken for Onondaga Lake (this is a river/falls panel).",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "haudenosaunee",
+   "title": "arch35",
+   "path": "renders/current/haudenosaunee/arch35.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "haudenosaunee",
+   "title": "arch_t2",
+   "path": "renders/current/haudenosaunee/arch_t2.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "9 (ferry/lake)",
+     "region": "right shore",
+     "type": "object",
+     "severity": "minor",
+     "description": "Wooded islet at right edge of lake; check against no-islands rule.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "haudenosaunee",
+   "title": "scale_dusk",
+   "path": "renders/current/haudenosaunee/scale_dusk.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "haudenosaunee",
+   "title": "scale_rush",
+   "path": "renders/current/haudenosaunee/scale_rush.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "whole",
+     "region": "lead tram front, destination window",
+     "type": "text",
+     "severity": "major",
+     "description": "Illegible glyph block (reads like route number) above windscreen of the foreground tram.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "whole",
+     "region": "lower right, street bin/stop panel",
+     "type": "text",
+     "severity": "minor",
+     "description": "Pseudo-script on small sign at the bin.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "haudenosaunee",
+   "title": "scale_infra",
+   "path": "renders/current/haudenosaunee/scale_infra.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "whole",
+     "region": "left locomotive train, tank wagons",
+     "type": "text",
+     "severity": "major",
+     "description": "Pseudo-lettering on tank wagons and loco flanks (white scribbles beside tree logos).",
+     "fix": "retouch"
+    },
+    {
+     "panel": "whole",
+     "region": "distant tram/rail yards",
+     "type": "object",
+     "severity": "minor",
+     "description": "Mild softness and smeared detail at far yard.",
+     "fix": "retouch"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 6,
+  "panels": 27,
+  "critical": 0,
+  "major": 2,
+  "minor": 4
+ },
+ "rerender_list": []
+}

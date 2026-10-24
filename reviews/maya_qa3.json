@@ -1,0 +1,144 @@
+{
+ "images": [
+  {
+   "section": "maya",
+   "title": "cities",
+   "path": "renders/current/maya/cities.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "5 (hillside city)",
+     "region": "whole panel",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Replaced panel is softer than neighbours (mild upscaling softness); seams and gutters clean.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "maya",
+   "title": "arch_t1",
+   "path": "renders/current/maya/arch_t1.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "4 (scribes)",
+     "region": "codex pages and boxes",
+     "type": "text",
+     "severity": "minor",
+     "description": "Replaced panel clean of letters; only faint pictogram marks on pause.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "maya",
+   "title": "arch_t2",
+   "path": "renders/current/maya/arch_t2.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "2 (airport)",
+     "region": "fuselage behind cockpit",
+     "type": "text",
+     "severity": "minor",
+     "description": "Turquoise bird livery emblem on airliner reads as an airline logo; no letters. Panel is 2035-era jet terminal (chronology only, not a QA defect).",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "maya",
+   "title": "arch35",
+   "path": "renders/current/maya/arch35.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "8 (cenote pump)",
+     "region": "gauge dial on pipework",
+     "type": "text",
+     "severity": "minor",
+     "description": "Instrument dial face shows tiny pseudo-numerals, illegible.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "maya",
+   "title": "everyday",
+   "path": "renders/current/maya/everyday.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "5 (surveyor)",
+     "region": "right chest reflective band",
+     "type": "text",
+     "severity": "minor",
+     "description": "Small logo-like glyph on jacket chest band; stadia rod has number-like tick marks.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "9 (ball player)",
+     "region": "both sneakers",
+     "type": "object",
+     "severity": "minor",
+     "description": "Faint three-stripe pattern on sneaker sides remains; sock and heel logos are gone.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "maya",
+   "title": "ward_t1",
+   "path": "renders/current/maya/ward_t1.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "maya",
+   "title": "ward_t2",
+   "path": "renders/current/maya/ward_t2.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "maya",
+   "title": "scale_dusk",
+   "path": "renders/current/maya/scale_dusk.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "maya",
+   "title": "scale_rush",
+   "path": "renders/current/maya/scale_rush.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "whole",
+     "region": "street meters right foreground",
+     "type": "text",
+     "severity": "minor",
+     "description": "Meter dials carry tiny illegible numerals.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "maya",
+   "title": "scale_infra",
+   "path": "renders/current/maya/scale_infra.jpg",
+   "severity_max": "none",
+   "defects": []
+  }
+ ],
+ "stats": {
+  "images": 10,
+  "panels": 0,
+  "critical": 0,
+  "major": 0,
+  "minor": 7
+ },
+ "rerender_list": []
+}

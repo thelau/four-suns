@@ -1,0 +1,65 @@
+{
+ "world": "maya",
+ "slots": {
+  "cities": {
+   "replaced": [
+    {
+     "key": "may_cities_p1",
+     "id": "4ba282ca-9f7a-4a78-bf9d-cb682ca700a4"
+    },
+    {
+     "key": "may_cities_p5",
+     "id": "e0b1f6f0-61b2-4ac3-8323-fb3d9521b043"
+    }
+   ],
+   "labels_changed": [],
+   "seams": "ok"
+  },
+  "arch35": {
+   "replaced": [
+    {
+     "key": "may_arch35_p7",
+     "id": "2e0b324c-9312-4fe5-83e5-31a22520b868"
+    },
+    {
+     "key": "may_arch35_p9",
+     "id": "62cea639-5300-419f-91b1-2a6236a8efd3"
+    }
+   ],
+   "labels_changed": [],
+   "seams": "ok"
+  },
+  "arch_t2": {
+   "replaced": [
+    {
+     "key": "may_arch_t2_p9",
+     "id": "1cac36ef-c2d5-4652-a48b-26b78acb6590"
+    }
+   ],
+   "labels_changed": [],
+   "seams": "ok",
+   "revert": "Orchestrator decision: p2 reverted to the original 1950s airport panel (from git LFS object of HEAD), label '1950s, airport' restored; may_arch_t2_p2 not used. p9 kept. Seam checked ok."
+  },
+  "arch_t1": {
+   "replaced": [
+    {
+     "key": "may_arch_t1_p4",
+     "id": "c4ab1d10-ae92-42a5-88d9-8d80ba5da0e7"
+    }
+   ],
+   "labels_changed": [],
+   "seams": "ok"
+  },
+  "scale": [
+   "scale_dusk.jpg",
+   "scale_rush.jpg",
+   "scale_infra.jpg"
+  ],
+  "retouch": {
+   "everyday": "p9 (ballplayer) logo-like marks on right sock, both heel tabs inpainted; NOT fixed: sneaker side three-stripe pattern on both shoes (large, would need re-render or manual paint). QA's 'panel 8' marks not visible; panel 8 is the K'iche' woman, nothing found.",
+   "ward_t2": "p7 (drought volunteer) cap-front mark removed. QA called it panel 7/8; cap is on p7.",
+   "ward_t1_ward_t2": "1px bright fringe on top/left/right edges of panels replaced by neighbouring pixel line; bottom fringe left (merges into gutter)."
+  },
+  "odd": "none in new panels (no letters or logos seen at 1600 px); not zoomed on every new panel. Chronology issue for arch_t2 p2 noted above."
+ }
+}

@@ -67,3 +67,7 @@ height. When the review lands, paste its "rule" here verbatim and into every can
 - Expert grading: "accuracy / evolution" letter grades (A … D). Verdicts: APPROVED, APPROVED WITH PATCH, NEEDS RE-RENDER.
 - Forensic QA severity: critical (unusable), major (an attentive viewer sees it), minor (only on pause/zoom).
 - Production-ready = A- or better on both axes, no critical or major QA defects.
+
+## Urban scale rule (25 Oct 2026, from reviews/urban_scale_r19.md)
+SCALE (every city prompt): state the population and make it visible: built fabric unbroken to the horizon and fading into haze, at least three depth layers and three infrastructure layers (transit, utilities, freight or water), rush-hour crowds; people under one fifth of frame height and never placed in front of the city view; never a lone building against empty land, water or sky. World-specific line: see <world>.rule.
+Per-world lines are in each docs/canon/<world>.md under "Scale rule". 3x2 city panels are ~1.19:1: render 4:3 and cover-crop with scripts/assemble.py.

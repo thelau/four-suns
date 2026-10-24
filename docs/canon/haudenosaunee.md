@@ -122,3 +122,6 @@ Grid captions are added in code (scripts/caption.py) from the label lists in can
 - Re-render prompts written after grading: `canon/haudenosaunee/grades_r14.json` → prompt_r15.
 - Single-panel prompts: `canon/haudenosaunee/panel_jobs*.json`; swaps and retouches: `canon/haudenosaunee/swaps.json`, `retouch.json`.
 - Earlier rounds (r10–r12) are in spec.json (prompts, prompts_r11, prompts_r12, prompts_canon) — history only, superseded by fixpass.json.
+
+## Scale rule (paste into every city or wide-view prompt; added 25 Oct 2026)
+SCALE: Onondaga is a confederacy capital capped at 3-5 storeys, so it reads large through extent, never height: dozens of parallel barrel-roofed longhouse rows repeat block after block to the horizon like furrows, ridge skylights in long lines, a tram and greenway in every east-west street, cross streets, rail yards, ports, power and heat lines, crowds at rush hour; people under one fifth of frame height and never in front of the city view; never a single row of halls, a village or a lone building in forest.

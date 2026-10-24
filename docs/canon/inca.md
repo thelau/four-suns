@@ -131,3 +131,6 @@ Grid captions are added in code (scripts/caption.py) from the label lists in can
 - Re-render prompts written after grading: `canon/inca/grades_r14.json` → prompt_r15.
 - Single-panel prompts: `canon/inca/panel_jobs*.json`; swaps and retouches: `canon/inca/swaps.json`, `retouch.json`.
 - Earlier rounds (r10–r12) are in spec.json (prompts, prompts_r11, prompts_r12, prompts_canon) — history only, superseded by fixpass.json.
+
+## Scale rule (paste into every city or wide-view prompt; added 25 Oct 2026)
+SCALE: Qosqo holds 4 million. The valley floor is filled wall to wall for its whole length with 6-20 storey stacked kancha towers on straight sightline avenues, carved terrace districts on the lesser hills, the city fading into haze down-valley; trams, gondola lines and rack railway visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a hill town, castle, village or a few towers in an empty valley.

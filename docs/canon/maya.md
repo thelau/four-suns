@@ -122,3 +122,6 @@ Grid captions are added in code (scripts/caption.py) from the label lists in can
 - Re-render prompts written after grading: `canon/maya/grades_r14.json` → prompt_r15.
 - Single-panel prompts: `canon/maya/panel_jobs*.json`; swaps and retouches: `canon/maya/swaps.json`, `retouch.json`.
 - Earlier rounds (r10–r12) are in spec.json (prompts, prompts_r11, prompts_r12, prompts_canon) — history only, superseded by fixpass.json.
+
+## Scale rule (paste into every city or wide-view prompt; added 25 Oct 2026)
+SCALE: Ichkaansiho' holds 6 million. Hundreds of 10-25 storey garden towers stand in clusters every few hundred metres to the flat horizon, fading into heat haze, each cluster ringed by 3-6 storey colonnaded blocks and linked by white sacbe viaducts; grey forest only between clusters; metro, tricycle taxis, water convoys and solar crests visible at once; people under one fifth of frame height and never in front of the city view; never a handful of towers in empty forest.

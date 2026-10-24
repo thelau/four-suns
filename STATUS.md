@@ -1,4 +1,4 @@
-# STATUS — 24 Oct 2026, 23:30 SGT (handover from the claude.ai session)
+# STATUS — 25 Oct 2026 (Claude Code; r19-r25 done)
 
 The Visual Bible is published as **version 12**. All four worlds sit at A- or better on almost every layer after the 19–24 Oct
 full review + fix pass. This file says exactly what is done, what is paused, and what to do next, in order.
@@ -20,28 +20,18 @@ full review + fix pass. This file says exactly what is done, what is paused, and
   scalp-like object, riveters' anatomy, lacrosse two sticks, hydrofoil foils, ferry pilot logo cap).
 - **Inca fresh QA (qa2)** done — findings NOT yet fixed (see 2b).
 
-## 2. In progress / paused (resume these first)
-a) **Fresh forensic QA (qa2) for Mexica and Maya** — interrupted twice by usage limits; no results file was written.
-   Re-run with the `image-qa` agent (Sonnet), one world at a time, on the images listed in reviews/qa2_manifest.json
-   ("mexica": 13 images, "maya": 12); paths point at renders/current/<world>/<slot>.jpg (full 4K, uncaptioned).
-   Output: reviews/<world>_qa2.json (same format as inca_qa2.json).
-b) **Inca qa2 fixes (open)**, from reviews/inca_qa2.json:
-   - (QA reviewed the r14 Krea originals renders/<id>.png; for arch_t1, arch_t2 and cities those ARE the current Bible
-     images, identical to renders/current/inca/<slot>.jpg.)
-   - Posterisation/colour banding: architecture timeline 1 panels 1–2, timeline 2 panels 1, 2, 7, 8, and the whole cities
-     grid. NOTE: these are straight r14 renders, not pastes; Claude's own look found the banding mild (crushed midtones,
-     over-sharpened). Re-render cities as a whole (it also needs the urban-scale fix) and the timeline panels as single
-     panels (prompts: write from canon/inca/fixpass.json jobs arch_t1/arch_t2 + labels).
-   - Architecture 2035 panel 5 (market hall): letter-like glyphs on a vendor's cap and chest → single-panel re-render or
-     tiny inpaint.
-c) **Urban-scale review** (Laurent, 24 Oct: "some of the cities don't feel large… not just the size but the urban aspect")
-   — the review agent was cut off before writing results. Re-run with the `urban-scale` agent on every city image
-   (anchor, cities, 2035 in context, 2035 by building type, 2035 panels of timeline 2, Mexica key frame). It scores
-   scale/urbanity/shot design, proposes 2–3 "scale shots" per world (high establishing dusk view, rush-hour street canyon,
-   infrastructure shot) and single-panel re-renders, and a scale rule for all future city prompts. Stated sizes:
-   Tenochtitlan ~30 M, Ichkaansiho' ~6 M, Qosqo ~4 M, Onondaga = capital of a confederacy but capped at 3–5 storeys.
-d) **Haudenosaunee qa2 minor nits** (optional): pseudo-letter balcony bands (arch35 panel 1), letter-like beaded frieze
-   (arch35 panel 5), wardrobe timeline 2 is softer than other sheets.
+## 2. Done in Claude Code, 25 Oct (r19-r25) — Bible is version 16
+- Mexica and Maya qa2 done (reviews/mexica_qa2.json, maya_qa2.json); urban-scale review done (reviews/urban_scale_r19.md/.json); scale rule added to docs/03-production-rules.md and every docs/canon/<world>.md.
+- Renders: r20 Haudenosaunee pilot, r21 scale round (9 scale shots + 19 panels), r22 QA-fix panels (12), r24 Inca infra v2, r25 Haudenosaunee infra v2. Assembled into renders/current/<world>/ (r23), QA3 on all four worlds (reviews/*_qa3.json), tiny retouches (originals in work/r25/orig*), Bible rebuilt with 3 scale-shot cards per world, published v14-v16.
+- Maya arch_t2 panel 2 stays the original 1950s airport (QA's mismatch note was wrong for a timeline).
+- Rendering route: krea-renderer agent + scripts/fetch_results.py (Krea MCP, workspace compute). Repo: private GitHub thelau/four-suns (Git LFS).
+
+## 2b. Still open (small)
+- Maya everyday panel 9: three-stripe sneakers (too big to inpaint; re-render that single panel or accept).
+- Haudenosaunee: bin sign in scale_rush not found by retouch; islets at falls (cities p5) and lake edge (arch_t2 p9); soft far yard fixed by v2 infra.
+- Mexica arch_t2 p6: faint streak where a flag was removed. Inca scale_infra v2 not formally QA'd. Maya cities p5 slightly soft.
+- Inca/Maya/Haud/Mexica: re-grade changed images with expert-panel (not run yet) and append the round to the Expert review doc tab (Docs connector not used: see docs/05-review-history.md).
+- Mexica arch_t1 panel 7 is now a 1780s Tlatelolco market hall (label changed).
 
 ## 3. Open decisions for Laurent (ask ONE at a time, in this order, each with a recommendation; none blocks §4)
 - Mexica universe map: split "Brazil and Southern Republics" into named states (map panel can propose).
@@ -49,24 +39,9 @@ d) **Haudenosaunee qa2 minor nits** (optional): pseudo-letter balcony bands (arc
 - (Later) which world becomes the pilot episode; real Indigenous advisers (planned, not started).
 
 ## 4. Next actions, in order
-1. Re-run Mexica qa2, then Maya qa2 (2a). Fix critical/major defects by single-panel re-render (krea-renderer agent + scripts/fetch_results.py +
-   scripts/assemble.py), not by large retouches.
-2. Run the urban-scale review (2c); render its scale shots and panel re-renders; add the scale rule to
-   docs/03-production-rules.md and to every canon file's world grammar.
-3. Fix Inca qa2 items (2b) together with the Inca cities scale re-render.
-4. Re-grade every changed image with the world's `expert-panel` agent (brief: reviews/briefs/GRADE_R14.md), then a final
-   `image-qa` pass on the changed images only.
-5. Rebuild + republish the Visual Bible (/bible), append a dated section to the doc's Expert review tab
-   (or docs/05-review-history.md), report to Laurent: grades, what is production-ready, what is still open.
-6. Then start the **must-haves** (docs/07-roadmap.md), in this order because later items depend on earlier ones:
-   a. Script & signage board per world, built IN CODE (glyph blocks / tocapu + quipu / Maya glyph blocks / wampum + clan
-      symbols), so text never comes from the renderer; wayfinding examples composited onto renders.
-   b. Traveller sheets for Inca, Maya, Haudenosaunee (Mexica's Ximena exists) + a crossing key frame per world.
-   c. The world centrepiece: Mexica — religion & calendar in 2035 (what replaced sacrifice); Inca — the Great Quipu
-      (AI ledger); Maya — the library of codices; Haudenosaunee — the Grand Council in session.
-   d. AI/devices/media grid per world (the central tension made visible); governance & law; religion & ritual calendar.
-   e. Should-haves: interiors, economy & money, rural life & ecology, foreigners & diversity, health, sport & music, defence.
-   f. Mexica "night anchor in layered architecture" (kit item still open).
+1. Expert re-grade of the changed images per world (expert-panel agent, brief reviews/briefs/GRADE_R14.md), then update grades text in the Bible.
+2. Close 2b items if wanted; ask Laurent the open map decisions (section 3), one at a time.
+3. Start the must-haves (docs/07-roadmap.md): a. script and signage boards in code; b. traveller sheets Inca/Maya/Haud + crossing key frames; c. world centrepieces; d. AI/devices grids, governance, religion.
 
 ## 5. Known small nits (accepted for now, fix opportunistically)
 Mexica: mosaic-bright facades and thin hip belts in the street grid; slightly ornate summit temple in vehicles.

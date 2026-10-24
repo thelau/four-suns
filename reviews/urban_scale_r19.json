@@ -1,0 +1,1359 @@
+{
+ "_meta": {
+  "round": "r19",
+  "date": "2026-10-25",
+  "reviewer": "urban-scale (urban planner + cinematographer)",
+  "method": "each image read once at 1280 px (work/r19/urban/), zooms only on suspects; scores 1-5",
+  "panel_aspect_note": "3x3 grid panels are 16:9; 3x2 cities panels are ~1.19:1, render 4:3 and cover-crop with scripts/assemble.py",
+  "root_cause": "previous city prompts asked for 'a few readable people on a terrace' and 'towers' without a count or extent, so the renderer produced onlookers in front of a handful of isolated towers; context and building-type grids are people-led by design, so their backgrounds read suburban",
+  "qa_findings_from_zooms": [
+   "haudenosaunee arch_t2 idx9: the gable band shows a beaded SKYSCRAPER SKYLINE, the retired 'skyline relief band' (canon violation) -> re-render",
+   "maya arch_t2 idx9: a diesel-style truck with pseudo-lettering on grille and plate (NO TEXT + no combustion trucks) -> re-render"
+  ],
+  "prompt_lengths": {
+   "mexica/mex_scale_dusk": 2772,
+   "mexica/mex_scale_rush": 2415,
+   "mexica/mex_scale_infra": 2395,
+   "mexica/cities1": 2737,
+   "mexica/cities6": 2493,
+   "mexica/arch_t29": 2439,
+   "mexica/context8": 2602,
+   "mexica/arch351": 2355,
+   "inca/inc_scale_dusk": 2645,
+   "inca/inc_scale_rush": 2408,
+   "inca/inc_scale_infra": 2419,
+   "inca/cities1": 2513,
+   "inca/cities2": 2398,
+   "inca/cities3": 2445,
+   "inca/arch_t29": 2478,
+   "inca/context2": 2414,
+   "maya/may_scale_dusk": 2540,
+   "maya/may_scale_rush": 2373,
+   "maya/may_scale_infra": 2394,
+   "maya/cities1": 2448,
+   "maya/cities5": 2433,
+   "maya/arch359": 2389,
+   "maya/arch357": 2319,
+   "maya/arch_t29": 2415,
+   "haudenosaunee/hau_scale_dusk": 2663,
+   "haudenosaunee/hau_scale_rush": 2490,
+   "haudenosaunee/hau_scale_infra": 2512,
+   "haudenosaunee/arch_t29": 2612,
+   "haudenosaunee/cities1": 2537,
+   "haudenosaunee/cities4": 2473,
+   "haudenosaunee/arch353": 2472,
+   "haudenosaunee/arch351": 2441
+  }
+ },
+ "mexica": {
+  "scores": [
+   {
+    "image": "anchor",
+    "idx": 1,
+    "label": "Tenochtitlan, 2035",
+    "scale": 3,
+    "urbanity": 4,
+    "shot": 3,
+    "note": "great canal-quay street life and transit layers, but only two rows of 10-15 storey stacks then mountains; reads ~2 M, not 30 M"
+   },
+   {
+    "image": "cities",
+    "idx": 1,
+    "label": "Tenochtitlan, capital",
+    "scale": 1,
+    "urbanity": 2,
+    "shot": 3,
+    "note": "WEAKEST: a dozen towers among water and cypress rows, precinct dominates; reads like a lagoon resort of 200k"
+   },
+   {
+    "image": "cities",
+    "idx": 2,
+    "label": "Acapolco, Pacific port",
+    "scale": 4,
+    "urbanity": 4,
+    "shot": 4,
+    "note": "convincing working port, hill fabric, cable car"
+   },
+   {
+    "image": "cities",
+    "idx": 3,
+    "label": "Cholollan, federated city",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 4,
+    "note": "campus town around the mound; acceptable for a secondary city"
+   },
+   {
+    "image": "cities",
+    "idx": 4,
+    "label": "Coatzacualco, Gulf industry",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 4,
+    "note": "industrial islands read well; no city fabric"
+   },
+   {
+    "image": "cities",
+    "idx": 5,
+    "label": "Zacatecco, northern silver city",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 3,
+    "note": "a handful of terraced houses; reads as a mining camp"
+   },
+   {
+    "image": "cities",
+    "idx": 6,
+    "label": "Tenochtitlan at night",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 2,
+    "note": "mid-rise skyline across water, two seated figures in foreground shrink it"
+   },
+   {
+    "image": "context",
+    "idx": 1,
+    "label": "Dawn chinampas",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "isolated towers in mist, people-led"
+   },
+   {
+    "image": "context",
+    "idx": 2,
+    "label": "Morning commute",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "elevated rail, cable cars, water-bus; towers spaced apart"
+   },
+   {
+    "image": "context",
+    "idx": 3,
+    "label": "Tlatelolco market",
+    "scale": 3,
+    "urbanity": 4,
+    "shot": 3,
+    "note": "dense, close-up"
+   },
+   {
+    "image": "context",
+    "idx": 4,
+    "label": "School run",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "park-and-tower suburb feel"
+   },
+   {
+    "image": "context",
+    "idx": 5,
+    "label": "Office terrace",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 2,
+    "note": "skyline behind seated group; towers thin and spaced"
+   },
+   {
+    "image": "context",
+    "idx": 6,
+    "label": "Rain on the causeway",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "good depth and crowd"
+   },
+   {
+    "image": "context",
+    "idx": 7,
+    "label": "Ballcourt",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 3,
+    "note": "empty stands, sparse towers"
+   },
+   {
+    "image": "context",
+    "idx": 8,
+    "label": "Templo Mayor plaza",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 1,
+    "note": "posed line-up in an empty plaza: zero city life at the heart of a 30 M capital"
+   },
+   {
+    "image": "context",
+    "idx": 9,
+    "label": "Night market",
+    "scale": 3,
+    "urbanity": 4,
+    "shot": 3,
+    "note": "good street life"
+   },
+   {
+    "image": "arch35",
+    "idx": 1,
+    "label": "2035, housing",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "one tower alone on the water, foreground man; sparse skyline"
+   },
+   {
+    "image": "arch35",
+    "idx": 2,
+    "label": "2035, workplace",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "interior, busy"
+   },
+   {
+    "image": "arch35",
+    "idx": 3,
+    "label": "2035, council",
+    "scale": 4,
+    "urbanity": 4,
+    "shot": 4,
+    "note": "big plaza crowd, towers behind: best civic scale"
+   },
+   {
+    "image": "arch35",
+    "idx": 4,
+    "label": "2035, household altar",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "interior; skyline through window"
+   },
+   {
+    "image": "arch35",
+    "idx": 5,
+    "label": "2035, market",
+    "scale": 3,
+    "urbanity": 4,
+    "shot": 3,
+    "note": "canal market, good"
+   },
+   {
+    "image": "arch35",
+    "idx": 6,
+    "label": "2035, telpochcalli school",
+    "scale": 2,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "enclosed"
+   },
+   {
+    "image": "arch35",
+    "idx": 7,
+    "label": "2035, transit hub",
+    "scale": 3,
+    "urbanity": 4,
+    "shot": 3,
+    "note": "water-bus, cable car, incline, crowd"
+   },
+   {
+    "image": "arch35",
+    "idx": 8,
+    "label": "2035, chinampas",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 3,
+    "note": "thin tower row on horizon"
+   },
+   {
+    "image": "arch35",
+    "idx": 9,
+    "label": "2035, night",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "wet quay, towers, crowd"
+   },
+   {
+    "image": "arch_t2",
+    "idx": 9,
+    "label": "2035, calpolli tower",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "one tower on a lake edge, generic slab towers and empty hills behind, two onlookers"
+   },
+   {
+    "image": "keyframe",
+    "idx": 1,
+    "label": "Arrival in the Templo Mayor plaza",
+    "scale": 3,
+    "urbanity": 4,
+    "shot": 3,
+    "note": "character-led by design; crowd and towers fine, but depth stops at the precinct"
+   }
+  ],
+  "scale_shots": [
+   {
+    "key": "mex_scale_dusk",
+    "label": "Tenochtitlan from Chapultepec at dusk",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/mexica/everyday.jpg",
+     "image 2 ornament sheet: canon/mexica/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['mexica'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Ornament: xicalcoliuhqui (stepped band ending in a round spiral hook), chevron and eye bands; never a Greek-key meander. WORLD: towers are residential stacks, never pyramids: talud base, shaft of porous red tezontle and lime stucco (never brick), tablero bands, bronze louvres, planted setbacks, roof gardens, no shrines on top, seismic base isolators. Stone-banked canals; chinampas are anchored mud beds staked with rows of tall upright ahuejote trees (never weeping willows). Solar electric water-buses, elevated rail, cable cars hung from visible towers, bicycles, cargo trikes; no private cars. Grackles, never pigeons. PEOPLE, small in frame: men short hair or small topknot, asymmetric wrap jackets, quilted vests; women hair in a high bun or two raised twists, never braids, cropped quilted turquoise or red-ochre jackets, cream wrap trousers or square-neck huipil tunics; workers in quilted indigo coveralls; 40% full canon, 40% mixed, 20% plain basics with one local piece, some Chinese and Andean residents. SCALE: Tenochtitlan holds 30 million. Continuous 6-12 storey tezontle-and-stucco blocks run unbroken to the horizon on every side but the open lake, with clusters of 20-40 storey residential stacks every kilometre, fading into haze; canals, causeways, elevated rail and cable-car lines all visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a lone tower against sky, water or park. SCENE: Blue hour, 300 m high from the Chapultepec hill terrace looking east, 50mm. The whole lake city spreads to the horizon: tens of thousands of lit windows in tezontle-red and turquoise blocks, dozens of tower clusters with planted setbacks, glowing canal grid, three elevated rail lines and cable-car lines on towers crossing the frame, causeway light ribbons; at the centre, small and distant, the walled Templo Mayor, the one sacred zone: one broad white platform with TWO parallel stairs, blue-and-white Tlaloc shrine left (north), red-and-white Huitzilopochtli shrine right (south), serpent wall, small round Ehecatl temple; beyond, the dark saline Texcoco lake behind a long lit stone dike; volcano silhouettes far right. No foreground people; a sliver of terrace planting bottom edge. NEVER: brick, pyramid towers, glass high-rises, empty land, Greek key, weeping willows."
+   },
+   {
+    "key": "mex_scale_rush",
+    "label": "Rush hour on the Tlatelolco grand canal",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/mexica/everyday.jpg",
+     "image 2 ornament sheet: canon/mexica/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['mexica'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Ornament: xicalcoliuhqui (stepped band ending in a round spiral hook), chevron and eye bands; never a Greek-key meander. WORLD: towers are residential stacks, never pyramids: talud base, shaft of porous red tezontle and lime stucco (never brick), tablero bands, bronze louvres, planted setbacks, roof gardens, no shrines on top, seismic base isolators. Stone-banked canals; chinampas are anchored mud beds staked with rows of tall upright ahuejote trees (never weeping willows). Solar electric water-buses, elevated rail, cable cars hung from visible towers, bicycles, cargo trikes; no private cars. Grackles, never pigeons. PEOPLE, small in frame: men short hair or small topknot, asymmetric wrap jackets, quilted vests; women hair in a high bun or two raised twists, never braids, cropped quilted turquoise or red-ochre jackets, cream wrap trousers or square-neck huipil tunics; workers in quilted indigo coveralls; 40% full canon, 40% mixed, 20% plain basics with one local piece, some Chinese and Andean residents. SCALE: Tenochtitlan holds 30 million. Continuous 6-12 storey tezontle-and-stucco blocks run unbroken to the horizon on every side but the open lake, with clusters of 20-40 storey residential stacks every kilometre, fading into haze; canals, causeways, elevated rail and cable-car lines all visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a lone tower against sky, water or park. SCENE: Weekday 8 am, 200mm long lens from a footbridge down a 1 km straight grand canal: water-buses nose to tail, cargo barges, quays packed with commuters, cyclists and cargo trikes on both banks, an elevated rail viaduct with a train above the left quay, cable cars overhead, continuous 10-30 storey stacks on both sides compressed into a canyon, ground-floor shops and stalls, ahuejote rows, morning haze closing the vista. Hundreds of people, all small. NEVER: empty quays, sparse towers, cars, pigeons, brick, Greek key."
+   },
+   {
+    "key": "mex_scale_infra",
+    "label": "Eastern dike, locks and causeway interchange",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/mexica/everyday.jpg",
+     "image 2 ornament sheet: canon/mexica/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['mexica'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Ornament: xicalcoliuhqui (stepped band ending in a round spiral hook), chevron and eye bands; never a Greek-key meander. WORLD: towers are residential stacks, never pyramids: talud base, shaft of porous red tezontle and lime stucco (never brick), tablero bands, bronze louvres, planted setbacks, roof gardens, no shrines on top, seismic base isolators. Stone-banked canals; chinampas are anchored mud beds staked with rows of tall upright ahuejote trees (never weeping willows). Solar electric water-buses, elevated rail, cable cars hung from visible towers, bicycles, cargo trikes; no private cars. Grackles, never pigeons. PEOPLE, small in frame: men short hair or small topknot, asymmetric wrap jackets, quilted vests; women hair in a high bun or two raised twists, never braids, cropped quilted turquoise or red-ochre jackets, cream wrap trousers or square-neck huipil tunics; workers in quilted indigo coveralls; 40% full canon, 40% mixed, 20% plain basics with one local piece, some Chinese and Andean residents. SCALE: Tenochtitlan holds 30 million. Continuous 6-12 storey tezontle-and-stucco blocks run unbroken to the horizon on every side but the open lake, with clusters of 20-40 storey residential stacks every kilometre, fading into haze; canals, causeways, elevated rail and cable-car lines all visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a lone tower against sky, water or park. SCENE: Golden hour aerial, 150 m, over the stone dike between saline Texcoco (right, open water) and the city (left): a lock with a tug and barge train, a talud-walled pumping station, a causeway carrying a maglev and a cycleway, a water-bus depot, spirulina ponds, solar canopies on the quays; behind, the city wall of tezontle stacks and tower clusters runs unbroken to the hazy horizon with cable-car lines. Tiny figures on the dike. NEVER: steel-truss Western bridges, cars, brick, pyramids, Greek key."
+   }
+  ],
+  "panel_rerenders": [
+   {
+    "grid_slot": "cities",
+    "idx": 1,
+    "aspect_ratio": "4:3",
+    "label": "Tenochtitlan, capital",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/mexica/everyday.jpg",
+     "image 2 ornament sheet: canon/mexica/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['mexica'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 4:3 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Single panel to be pasted into a grid: match its bright morning light and high aerial angle. Ornament: xicalcoliuhqui (stepped band ending in a round spiral hook), chevron and eye bands; never a Greek-key meander. WORLD: towers are residential stacks, never pyramids: talud base, shaft of porous red tezontle and lime stucco (never brick), tablero bands, bronze louvres, planted setbacks, roof gardens, no shrines on top, seismic base isolators. Stone-banked canals; chinampas are anchored mud beds staked with rows of tall upright ahuejote trees (never weeping willows). Solar electric water-buses, elevated rail, cable cars hung from visible towers, bicycles, cargo trikes; no private cars. Grackles, never pigeons. PEOPLE, small in frame: men short hair or small topknot, asymmetric wrap jackets, quilted vests; women hair in a high bun or two raised twists, never braids, cropped quilted turquoise or red-ochre jackets, cream wrap trousers or square-neck huipil tunics; workers in quilted indigo coveralls; 40% full canon, 40% mixed, 20% plain basics with one local piece, some Chinese and Andean residents. SCALE: Tenochtitlan holds 30 million. Continuous 6-12 storey tezontle-and-stucco blocks run unbroken to the horizon on every side but the open lake, with clusters of 20-40 storey residential stacks every kilometre, fading into haze; canals, causeways, elevated rail and cable-car lines all visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a lone tower against sky, water or park. SCENE: Bright midday aerial, 400 m, looking north-east over the city centre: the walled Templo Mayor, the one sacred zone: one broad white platform with TWO parallel stairs, blue-and-white Tlaloc shrine left (north), red-and-white Huitzilopochtli shrine right (south), serpent wall, small round Ehecatl temple in a walled precinct, occupying under a tenth of the frame; around it, unbroken tezontle-red, white and turquoise blocks with roof gardens, canals full of water-buses, elevated rail and cable-car lines, tower clusters on every side to the horizon in haze; a strip of open lake and the long stone dike only at the far right edge. No onlookers. NEVER: a dozen towers in water, empty lagoon, steep pyramids, glass high-rises, brick, weeping willows."
+   },
+   {
+    "grid_slot": "cities",
+    "idx": 6,
+    "aspect_ratio": "4:3",
+    "label": "Tenochtitlan at night",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/mexica/everyday.jpg",
+     "image 2 ornament sheet: canon/mexica/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['mexica'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 4:3 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Single panel to be pasted into a grid: match its rainy night palette and reflections. Ornament: xicalcoliuhqui (stepped band ending in a round spiral hook), chevron and eye bands; never a Greek-key meander. WORLD: towers are residential stacks, never pyramids: talud base, shaft of porous red tezontle and lime stucco (never brick), tablero bands, bronze louvres, planted setbacks, roof gardens, no shrines on top, seismic base isolators. Stone-banked canals; chinampas are anchored mud beds staked with rows of tall upright ahuejote trees (never weeping willows). Solar electric water-buses, elevated rail, cable cars hung from visible towers, bicycles, cargo trikes; no private cars. Grackles, never pigeons. PEOPLE, small in frame: men short hair or small topknot, asymmetric wrap jackets, quilted vests; women hair in a high bun or two raised twists, never braids, cropped quilted turquoise or red-ochre jackets, cream wrap trousers or square-neck huipil tunics; workers in quilted indigo coveralls; 40% full canon, 40% mixed, 20% plain basics with one local piece, some Chinese and Andean residents. A few night-out figures in black wrapped column dresses with turquoise eye-band collars. SCALE: Tenochtitlan holds 30 million. Continuous 6-12 storey tezontle-and-stucco blocks run unbroken to the horizon on every side but the open lake, with clusters of 20-40 storey residential stacks every kilometre, fading into haze; canals, causeways, elevated rail and cable-car lines all visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a lone tower against sky, water or park. SCENE: Rainy night, from a 20th-floor roof garden edge, 35mm: a wide canal avenue below with lit water-buses, an elevated train crossing, cable-car cabins glowing, endless lit tower clusters with tablero light bands receding into rain haze, one turquoise one-directional light line along the quay, crowds under clear rain capes on the quays far below. NEVER: seated foreground figures, sparse skyline, neon text, Greek key, brick."
+   },
+   {
+    "grid_slot": "arch_t2",
+    "idx": 9,
+    "aspect_ratio": "16:9",
+    "label": "2035, calpolli tower",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/mexica/everyday.jpg",
+     "image 2 ornament sheet: canon/mexica/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['mexica'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Single panel to be pasted into a grid: match its clear late-morning light of the timeline sheet. Ornament: xicalcoliuhqui (stepped band ending in a round spiral hook), chevron and eye bands; never a Greek-key meander. WORLD: towers are residential stacks, never pyramids: talud base, shaft of porous red tezontle and lime stucco (never brick), tablero bands, bronze louvres, planted setbacks, roof gardens, no shrines on top, seismic base isolators. Stone-banked canals; chinampas are anchored mud beds staked with rows of tall upright ahuejote trees (never weeping willows). Solar electric water-buses, elevated rail, cable cars hung from visible towers, bicycles, cargo trikes; no private cars. Grackles, never pigeons. PEOPLE, small in frame: men short hair or small topknot, asymmetric wrap jackets, quilted vests; women hair in a high bun or two raised twists, never braids, cropped quilted turquoise or red-ochre jackets, cream wrap trousers or square-neck huipil tunics; workers in quilted indigo coveralls; 40% full canon, 40% mixed, 20% plain basics with one local piece, some Chinese and Andean residents. SCALE: Tenochtitlan holds 30 million. Continuous 6-12 storey tezontle-and-stucco blocks run unbroken to the horizon on every side but the open lake, with clusters of 20-40 storey residential stacks every kilometre, fading into haze; canals, causeways, elevated rail and cable-car lines all visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a lone tower against sky, water or park. SCENE: One 30-storey calpolli residential stack as the hero, talud base on seismic isolators, tablero bands, bronze louvres, planted setbacks, seen from a canal bridge at 50mm; it stands within a continuous field of similar stacks and 8-storey blocks receding to the horizon, a water-bus below, cable car on its tower beside it, busy quay of small figures. NEVER: lone tower, generic glass or slab towers, empty hills, large foreground onlookers, brick."
+   },
+   {
+    "grid_slot": "context",
+    "idx": 8,
+    "aspect_ratio": "16:9",
+    "label": "Templo Mayor plaza",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/mexica/everyday.jpg",
+     "image 2 ornament sheet: canon/mexica/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['mexica'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Single panel to be pasted into a grid: match its bright noon light of the street grid. Ornament: xicalcoliuhqui (stepped band ending in a round spiral hook), chevron and eye bands; never a Greek-key meander. WORLD: towers are residential stacks, never pyramids: talud base, shaft of porous red tezontle and lime stucco (never brick), tablero bands, bronze louvres, planted setbacks, roof gardens, no shrines on top, seismic base isolators. Stone-banked canals; chinampas are anchored mud beds staked with rows of tall upright ahuejote trees (never weeping willows). Solar electric water-buses, elevated rail, cable cars hung from visible towers, bicycles, cargo trikes; no private cars. Grackles, never pigeons. PEOPLE, small in frame: men short hair or small topknot, asymmetric wrap jackets, quilted vests; women hair in a high bun or two raised twists, never braids, cropped quilted turquoise or red-ochre jackets, cream wrap trousers or square-neck huipil tunics; workers in quilted indigo coveralls; 40% full canon, 40% mixed, 20% plain basics with one local piece, some Chinese and Andean residents. SCALE: Tenochtitlan holds 30 million. Continuous 6-12 storey tezontle-and-stucco blocks run unbroken to the horizon on every side but the open lake, with clusters of 20-40 storey residential stacks every kilometre, fading into haze; canals, causeways, elevated rail and cable-car lines all visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a lone tower against sky, water or park. SCENE: Weekday noon in the great west plaza, 35mm from shoulder height: the walled Templo Mayor, the one sacred zone: one broad white platform with TWO parallel stairs, blue-and-white Tlaloc shrine left (north), red-and-white Huitzilopochtli shrine right (south), serpent wall, small round Ehecatl temple behind; the plaza teems with hundreds of small figures crossing, office workers, school groups, an elder with a clay ladle censer, vendors at the edges; residential stacks rise beyond the precinct wall on both sides; a cable car crosses far behind. NEVER: posed line-up, empty plaza, tower-top shrines, Greek key, braids."
+   },
+   {
+    "grid_slot": "arch35",
+    "idx": 1,
+    "aspect_ratio": "16:9",
+    "label": "2035, housing",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/mexica/everyday.jpg",
+     "image 2 ornament sheet: canon/mexica/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['mexica'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Single panel to be pasted into a grid: match its daylight of the building-type grid. Ornament: xicalcoliuhqui (stepped band ending in a round spiral hook), chevron and eye bands; never a Greek-key meander. WORLD: towers are residential stacks, never pyramids: talud base, shaft of porous red tezontle and lime stucco (never brick), tablero bands, bronze louvres, planted setbacks, roof gardens, no shrines on top, seismic base isolators. Stone-banked canals; chinampas are anchored mud beds staked with rows of tall upright ahuejote trees (never weeping willows). Solar electric water-buses, elevated rail, cable cars hung from visible towers, bicycles, cargo trikes; no private cars. Grackles, never pigeons. PEOPLE, small in frame: men short hair or small topknot, asymmetric wrap jackets, quilted vests; women hair in a high bun or two raised twists, never braids, cropped quilted turquoise or red-ochre jackets, cream wrap trousers or square-neck huipil tunics; workers in quilted indigo coveralls; 40% full canon, 40% mixed, 20% plain basics with one local piece, some Chinese and Andean residents. SCALE: Tenochtitlan holds 30 million. Continuous 6-12 storey tezontle-and-stucco blocks run unbroken to the horizon on every side but the open lake, with clusters of 20-40 storey residential stacks every kilometre, fading into haze; canals, causeways, elevated rail and cable-car lines all visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a lone tower against sky, water or park. SCENE: A residential calpolli block seen from a footbridge, 35mm: three 20-storey stacks on talud bases around a canal basin, laundry and planting on setbacks, a water-bus stop, cargo trikes, a dense quay of small residents, more stacks filling the background to the horizon, cable car overhead. NEVER: one isolated tower, large foreground person, sparse skyline, brick, Greek key."
+   }
+  ],
+  "rule": "SCALE: Tenochtitlan holds 30 million. Continuous 6-12 storey tezontle-and-stucco blocks run unbroken to the horizon on every side but the open lake, with clusters of 20-40 storey residential stacks every kilometre, fading into haze; canals, causeways, elevated rail and cable-car lines all visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a lone tower against sky, water or park."
+ },
+ "inca": {
+  "scores": [
+   {
+    "image": "anchor",
+    "idx": 1,
+    "label": "Qosqo, 2035",
+    "scale": 2,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "lively tram street, but 3-6 storey buildings, terraces and qollqa on the hills; reads as a 200k mountain town"
+   },
+   {
+    "image": "cities",
+    "idx": 1,
+    "label": "Qosqo, capital",
+    "scale": 2,
+    "urbanity": 1,
+    "shot": 2,
+    "note": "WEAKEST: medieval stone hill town with castle keeps; couple occupies a third of frame"
+   },
+   {
+    "image": "cities",
+    "idx": 2,
+    "label": "Kitu, northern capital",
+    "scale": 1,
+    "urbanity": 1,
+    "shot": 2,
+    "note": "castle ruins in jungle; no city"
+   },
+   {
+    "image": "cities",
+    "idx": 3,
+    "label": "Rimaq, Pacific megaport",
+    "scale": 1,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "adobe village with junk sails; a megaport needs cranes, ships, fabric"
+   },
+   {
+    "image": "cities",
+    "idx": 4,
+    "label": "Chukiwitu, Lake Titicaca",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "village of chullpa towers; onlookers"
+   },
+   {
+    "image": "cities",
+    "idx": 5,
+    "label": "Putuqsi, negotiated mine",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "mining town; two tunnellers foreground"
+   },
+   {
+    "image": "cities",
+    "idx": 6,
+    "label": "Qhapaq Ñan viaduct",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "good infrastructure piece"
+   },
+   {
+    "image": "context",
+    "idx": 1,
+    "label": "Morning tram",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "tram, bridge, street"
+   },
+   {
+    "image": "context",
+    "idx": 2,
+    "label": "Gondola",
+    "scale": 3,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "city below reads as castle keeps; woman foreground"
+   },
+   {
+    "image": "context",
+    "idx": 3,
+    "label": "Barter market",
+    "scale": 2,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "close-up"
+   },
+   {
+    "image": "context",
+    "idx": 4,
+    "label": "Terrace lunch",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "castle-like towers behind seated family"
+   },
+   {
+    "image": "context",
+    "idx": 5,
+    "label": "Courier",
+    "scale": 2,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "street depth OK"
+   },
+   {
+    "image": "context",
+    "idx": 6,
+    "label": "Storehouse",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 3,
+    "note": "village lane"
+   },
+   {
+    "image": "context",
+    "idx": 7,
+    "label": "School",
+    "scale": 1,
+    "urbanity": 2,
+    "shot": 1,
+    "note": "posed line of children"
+   },
+   {
+    "image": "context",
+    "idx": 8,
+    "label": "Dusk",
+    "scale": 2,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "plaza with crowd, low buildings"
+   },
+   {
+    "image": "context",
+    "idx": 9,
+    "label": "Cavern club",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "interior"
+   },
+   {
+    "image": "arch35",
+    "idx": 1,
+    "label": "Housing",
+    "scale": 3,
+    "urbanity": 2,
+    "shot": 3,
+    "note": "good tower, sparse city beyond"
+   },
+   {
+    "image": "arch35",
+    "idx": 2,
+    "label": "Workplace",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "terraced offices"
+   },
+   {
+    "image": "arch35",
+    "idx": 3,
+    "label": "Council",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "interior"
+   },
+   {
+    "image": "arch35",
+    "idx": 4,
+    "label": "Storehouse",
+    "scale": 2,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "logistics OK"
+   },
+   {
+    "image": "arch35",
+    "idx": 5,
+    "label": "Market",
+    "scale": 3,
+    "urbanity": 4,
+    "shot": 3,
+    "note": "busy hall"
+   },
+   {
+    "image": "arch35",
+    "idx": 6,
+    "label": "School",
+    "scale": 2,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "courtyard"
+   },
+   {
+    "image": "arch35",
+    "idx": 7,
+    "label": "Transit hub",
+    "scale": 3,
+    "urbanity": 4,
+    "shot": 3,
+    "note": "gondola + rail, city below"
+   },
+   {
+    "image": "arch35",
+    "idx": 8,
+    "label": "Ushnu",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "crowd and towers"
+   },
+   {
+    "image": "arch35",
+    "idx": 9,
+    "label": "Night",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "carved street"
+   },
+   {
+    "image": "arch_t2",
+    "idx": 9,
+    "label": "2035, stacked kancha towers",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 1,
+    "note": "three onlookers cover 40% of frame; four towers then empty valley"
+   }
+  ],
+  "scale_shots": [
+   {
+    "key": "inc_scale_dusk",
+    "label": "The Qosqo valley at dusk",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/inca/everyday.jpg",
+     "image 2 ornament sheet: canon/inca/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['inca'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels or tocapu squares. Ornament: tocapu are separate square cells, each a different motif, in bands of 6 to 8; never a meander or spiral. WORLD: guests of the mountain: snow peaks and ridgelines untouched; the city fills the valley floor, lesser hills carry terraces and carved districts. Towers: kancha compounds stacked 6 to 20 storeys, battered walls of polygonal pillowed andesite, trapezoidal doors and window heads, glass infill, terrace gardens, steep thatch-shaped roofs in matte bronze or dark metal. Lintels and corbels, never round arches; never gold roofs, clay tiles, domes, spires, crosses, castles or crenellations. Trams, gondolas on pylons, rack railway. PEOPLE, small in frame, Andean faces, varied ages: men in asymmetric charcoal, indigo or ochre wool wrap jackets with a tocapu chest band, tapered trousers; women in straight mid-calf anacu dresses with tocapu hem, lliclla pinned by one silver tupu, flat-folded head cloth, braids; couriers in cream knit tops with a chuspa; crews in navy workwear, soft caps; 55% heritage, 35% mixed, 10% basics with one local piece. SCALE: Qosqo holds 4 million. The valley floor is filled wall to wall for its whole length with 6-20 storey stacked kancha towers on straight sightline avenues, carved terrace districts on the lesser hills, the city fading into haze down-valley; trams, gondola lines and rack railway visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a hill town, castle, village or a few towers in an empty valley. SCENE: Blue hour from a carved terrace on a lesser hill above the north-west of the city, 40mm, looking south-east down the whole Huatanay valley: the valley floor packed wall to wall with thousands of lit kancha towers, straight sightline avenues of light radiating from the great Haukaypata plaza, the one sacred zone, the Qorikancha, matte bronze with one thin gold band, gondola lines on pylons, a rack railway climbing, lit terrace districts on the lesser hills, the city fading into evening haze 30 km away; above, snow peaks and ridgelines dark and untouched. No foreground people. NEVER: castles, crenellations, medieval town, domes, spires, gold roofs, Greek key."
+   },
+   {
+    "key": "inc_scale_rush",
+    "label": "Morning rush on a sightline avenue",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/inca/everyday.jpg",
+     "image 2 ornament sheet: canon/inca/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['inca'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels or tocapu squares. Ornament: tocapu are separate square cells, each a different motif, in bands of 6 to 8; never a meander or spiral. WORLD: guests of the mountain: snow peaks and ridgelines untouched; the city fills the valley floor, lesser hills carry terraces and carved districts. Towers: kancha compounds stacked 6 to 20 storeys, battered walls of polygonal pillowed andesite, trapezoidal doors and window heads, glass infill, terrace gardens, steep thatch-shaped roofs in matte bronze or dark metal. Lintels and corbels, never round arches; never gold roofs, clay tiles, domes, spires, crosses, castles or crenellations. Trams, gondolas on pylons, rack railway. PEOPLE, small in frame, Andean faces, varied ages: men in asymmetric charcoal, indigo or ochre wool wrap jackets with a tocapu chest band, tapered trousers; women in straight mid-calf anacu dresses with tocapu hem, lliclla pinned by one silver tupu, flat-folded head cloth, braids; couriers in cream knit tops with a chuspa; crews in navy workwear, soft caps; 55% heritage, 35% mixed, 10% basics with one local piece. SCALE: Qosqo holds 4 million. The valley floor is filled wall to wall for its whole length with 6-20 storey stacked kancha towers on straight sightline avenues, carved terrace districts on the lesser hills, the city fading into haze down-valley; trams, gondola lines and rack railway visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a hill town, castle, village or a few towers in an empty valley. SCENE: Weekday 8 am, 200mm from a footbridge down a straight sightline avenue: 12-20 storey kancha towers compressed into a canyon of pillowed andesite and trapezoidal windows, two trams, couriers, cyclists, hundreds of small commuters on wide pavements, ground-floor shops, gondola cabins crossing overhead, a snow peak closing the axis far away in haze. NEVER: empty street, low buildings, cars, round arches, brimmed hats, meanders."
+   },
+   {
+    "key": "inc_scale_infra",
+    "label": "Valley-mouth freight and storehouse interchange",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/inca/everyday.jpg",
+     "image 2 ornament sheet: canon/inca/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['inca'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels or tocapu squares. Ornament: tocapu are separate square cells, each a different motif, in bands of 6 to 8; never a meander or spiral. WORLD: guests of the mountain: snow peaks and ridgelines untouched; the city fills the valley floor, lesser hills carry terraces and carved districts. Towers: kancha compounds stacked 6 to 20 storeys, battered walls of polygonal pillowed andesite, trapezoidal doors and window heads, glass infill, terrace gardens, steep thatch-shaped roofs in matte bronze or dark metal. Lintels and corbels, never round arches; never gold roofs, clay tiles, domes, spires, crosses, castles or crenellations. Trams, gondolas on pylons, rack railway. PEOPLE, small in frame, Andean faces, varied ages: men in asymmetric charcoal, indigo or ochre wool wrap jackets with a tocapu chest band, tapered trousers; women in straight mid-calf anacu dresses with tocapu hem, lliclla pinned by one silver tupu, flat-folded head cloth, braids; couriers in cream knit tops with a chuspa; crews in navy workwear, soft caps; 55% heritage, 35% mixed, 10% basics with one local piece. SCALE: Qosqo holds 4 million. The valley floor is filled wall to wall for its whole length with 6-20 storey stacked kancha towers on straight sightline avenues, carved terrace districts on the lesser hills, the city fading into haze down-valley; trams, gondola lines and rack railway visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a hill town, castle, village or a few towers in an empty valley. SCENE: Late-afternoon aerial, 150 m, over the south-east valley mouth: a rail yard with electric freight trains, a cable freight line, rows of new qollqa storehouses with matte bronze roofs and automated loaders, stone-lined water channels, a substation in andesite, solar canopies on terraces; behind, the dense tower city fills the valley to the hazy horizon. Tiny workers. NEVER: gold roofs, clay tiles, cables on the snow peak, castles, text."
+   }
+  ],
+  "panel_rerenders": [
+   {
+    "grid_slot": "cities",
+    "idx": 1,
+    "aspect_ratio": "4:3",
+    "label": "Qosqo, capital",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/inca/everyday.jpg",
+     "image 2 ornament sheet: canon/inca/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['inca'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 4:3 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels or tocapu squares. Single panel to be pasted into a grid: match its morning light and aerial angle. Ornament: tocapu are separate square cells, each a different motif, in bands of 6 to 8; never a meander or spiral. WORLD: guests of the mountain: snow peaks and ridgelines untouched; the city fills the valley floor, lesser hills carry terraces and carved districts. Towers: kancha compounds stacked 6 to 20 storeys, battered walls of polygonal pillowed andesite, trapezoidal doors and window heads, glass infill, terrace gardens, steep thatch-shaped roofs in matte bronze or dark metal. Lintels and corbels, never round arches; never gold roofs, clay tiles, domes, spires, crosses, castles or crenellations. Trams, gondolas on pylons, rack railway. PEOPLE, small in frame, Andean faces, varied ages: men in asymmetric charcoal, indigo or ochre wool wrap jackets with a tocapu chest band, tapered trousers; women in straight mid-calf anacu dresses with tocapu hem, lliclla pinned by one silver tupu, flat-folded head cloth, braids; couriers in cream knit tops with a chuspa; crews in navy workwear, soft caps; 55% heritage, 35% mixed, 10% basics with one local piece. SCALE: Qosqo holds 4 million. The valley floor is filled wall to wall for its whole length with 6-20 storey stacked kancha towers on straight sightline avenues, carved terrace districts on the lesser hills, the city fading into haze down-valley; trams, gondola lines and rack railway visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a hill town, castle, village or a few towers in an empty valley. SCENE: High oblique aerial, 400 m, over the puma-shaped core with Saqsaywaman's zigzag walls as its head, the one sacred zone, the Qorikancha, matte bronze with one thin gold band small in the centre, then thousands of kancha towers filling the valley floor to the far end in haze, sightline avenues, gondola lines, terraces on lesser hills, untouched snow peaks above. No onlookers. NEVER: medieval hill town, castles, foreground couple, gold roofs, meanders."
+   },
+   {
+    "grid_slot": "cities",
+    "idx": 2,
+    "aspect_ratio": "4:3",
+    "label": "Kitu, northern capital",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/inca/everyday.jpg",
+     "image 2 ornament sheet: canon/inca/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['inca'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 4:3 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels or tocapu squares. Single panel to be pasted into a grid: match its morning light and aerial angle. Ornament: tocapu are separate square cells, each a different motif, in bands of 6 to 8; never a meander or spiral. WORLD: guests of the mountain: snow peaks and ridgelines untouched; the city fills the valley floor, lesser hills carry terraces and carved districts. Towers: kancha compounds stacked 6 to 20 storeys, battered walls of polygonal pillowed andesite, trapezoidal doors and window heads, glass infill, terrace gardens, steep thatch-shaped roofs in matte bronze or dark metal. Lintels and corbels, never round arches; never gold roofs, clay tiles, domes, spires, crosses, castles or crenellations. Trams, gondolas on pylons, rack railway. PEOPLE, small in frame, Andean faces, varied ages: men in asymmetric charcoal, indigo or ochre wool wrap jackets with a tocapu chest band, tapered trousers; women in straight mid-calf anacu dresses with tocapu hem, lliclla pinned by one silver tupu, flat-folded head cloth, braids; couriers in cream knit tops with a chuspa; crews in navy workwear, soft caps; 55% heritage, 35% mixed, 10% basics with one local piece. SCALE: Qosqo holds 4 million. The valley floor is filled wall to wall for its whole length with 6-20 storey stacked kancha towers on straight sightline avenues, carved terrace districts on the lesser hills, the city fading into haze down-valley; trams, gondola lines and rack railway visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a hill town, castle, village or a few towers in an empty valley. SCENE: High aerial over a long green equatorial volcanic valley: a dense city of kancha towers with Cañari stepped stonework runs north-south for kilometres, wet green terraces, a tram line, a gondola up a lesser hill, cloud on the volcano, untouched summit. No onlookers. NEVER: castle ruins, jungle wilderness, onlookers, gold roofs, meanders."
+   },
+   {
+    "grid_slot": "cities",
+    "idx": 3,
+    "aspect_ratio": "4:3",
+    "label": "Rimaq, Pacific megaport",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/inca/everyday.jpg",
+     "image 2 ornament sheet: canon/inca/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['inca'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 4:3 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels or tocapu squares. Single panel to be pasted into a grid: match its morning light and aerial angle. Ornament: tocapu are separate square cells, each a different motif, in bands of 6 to 8; never a meander or spiral. WORLD: guests of the mountain: snow peaks and ridgelines untouched; the city fills the valley floor, lesser hills carry terraces and carved districts. Towers: kancha compounds stacked 6 to 20 storeys, battered walls of polygonal pillowed andesite, trapezoidal doors and window heads, glass infill, terrace gardens, steep thatch-shaped roofs in matte bronze or dark metal. Lintels and corbels, never round arches; never gold roofs, clay tiles, domes, spires, crosses, castles or crenellations. Trams, gondolas on pylons, rack railway. PEOPLE, small in frame, Andean faces, varied ages: men in asymmetric charcoal, indigo or ochre wool wrap jackets with a tocapu chest band, tapered trousers; women in straight mid-calf anacu dresses with tocapu hem, lliclla pinned by one silver tupu, flat-folded head cloth, braids; couriers in cream knit tops with a chuspa; crews in navy workwear, soft caps; 55% heritage, 35% mixed, 10% basics with one local piece. SCALE: Qosqo holds 4 million. The valley floor is filled wall to wall for its whole length with 6-20 storey stacked kancha towers on straight sightline avenues, carved terrace districts on the lesser hills, the city fading into haze down-valley; trams, gondola lines and rack railway visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a hill town, castle, village or a few towers in an empty valley. SCENE: Aerial over a coastal desert plain below bluffs: a megaport with gantry cranes, container stacks and pentamaran freighters to scale, rail yards, then kilometres of stepped adobe and rammed-earth towers with Chimú friezes to the hazy horizon; a few junk-sail China traders among the freighters. Dock crews tiny. NEVER: village, sails only, large foreground crew, round arches, meanders."
+   },
+   {
+    "grid_slot": "arch_t2",
+    "idx": 9,
+    "aspect_ratio": "16:9",
+    "label": "2035, stacked kancha towers",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/inca/everyday.jpg",
+     "image 2 ornament sheet: canon/inca/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['inca'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels or tocapu squares. Single panel to be pasted into a grid: match its clear midday light of the timeline sheet. Ornament: tocapu are separate square cells, each a different motif, in bands of 6 to 8; never a meander or spiral. WORLD: guests of the mountain: snow peaks and ridgelines untouched; the city fills the valley floor, lesser hills carry terraces and carved districts. Towers: kancha compounds stacked 6 to 20 storeys, battered walls of polygonal pillowed andesite, trapezoidal doors and window heads, glass infill, terrace gardens, steep thatch-shaped roofs in matte bronze or dark metal. Lintels and corbels, never round arches; never gold roofs, clay tiles, domes, spires, crosses, castles or crenellations. Trams, gondolas on pylons, rack railway. PEOPLE, small in frame, Andean faces, varied ages: men in asymmetric charcoal, indigo or ochre wool wrap jackets with a tocapu chest band, tapered trousers; women in straight mid-calf anacu dresses with tocapu hem, lliclla pinned by one silver tupu, flat-folded head cloth, braids; couriers in cream knit tops with a chuspa; crews in navy workwear, soft caps; 55% heritage, 35% mixed, 10% basics with one local piece. SCALE: Qosqo holds 4 million. The valley floor is filled wall to wall for its whole length with 6-20 storey stacked kancha towers on straight sightline avenues, carved terrace districts on the lesser hills, the city fading into haze down-valley; trams, gondola lines and rack railway visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a hill town, castle, village or a few towers in an empty valley. SCENE: From a terrace on a lesser hill, 50mm: a district of 6-20 storey stacked kancha towers, battered andesite walls, terrace gardens and steep matte bronze roofs, repeating densely down the valley floor into haze, a tram avenue, gondola line, crowds in a plaza below as tiny figures; untouched peaks above. NEVER: foreground onlookers, four towers in an empty valley, tiered wedding-cake towers, gold, meanders."
+   },
+   {
+    "grid_slot": "context",
+    "idx": 2,
+    "aspect_ratio": "16:9",
+    "label": "Gondola",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/inca/everyday.jpg",
+     "image 2 ornament sheet: canon/inca/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['inca'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels or tocapu squares. Single panel to be pasted into a grid: match its morning light of the context grid. Ornament: tocapu are separate square cells, each a different motif, in bands of 6 to 8; never a meander or spiral. WORLD: guests of the mountain: snow peaks and ridgelines untouched; the city fills the valley floor, lesser hills carry terraces and carved districts. Towers: kancha compounds stacked 6 to 20 storeys, battered walls of polygonal pillowed andesite, trapezoidal doors and window heads, glass infill, terrace gardens, steep thatch-shaped roofs in matte bronze or dark metal. Lintels and corbels, never round arches; never gold roofs, clay tiles, domes, spires, crosses, castles or crenellations. Trams, gondolas on pylons, rack railway. PEOPLE, small in frame, Andean faces, varied ages: men in asymmetric charcoal, indigo or ochre wool wrap jackets with a tocapu chest band, tapered trousers; women in straight mid-calf anacu dresses with tocapu hem, lliclla pinned by one silver tupu, flat-folded head cloth, braids; couriers in cream knit tops with a chuspa; crews in navy workwear, soft caps; 55% heritage, 35% mixed, 10% basics with one local piece. SCALE: Qosqo holds 4 million. The valley floor is filled wall to wall for its whole length with 6-20 storey stacked kancha towers on straight sightline avenues, carved terrace districts on the lesser hills, the city fading into haze down-valley; trams, gondola lines and rack railway visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a hill town, castle, village or a few towers in an empty valley. SCENE: Inside a gondola cabin, a woman in an indigo anacu seen from behind at the left edge, under one fifth of the frame; through the glass the valley floor dense with stacked kancha towers and sightline avenues to the horizon, other cabins on the line, terraces on the lesser hills. NEVER: castle keeps, medieval town, crenellations, gold roofs, meanders."
+   }
+  ],
+  "grid_note": "cities: most panels fail scale and the grid also has banding (inca_qa2), so render idx 1-3 as single panels first; if idx 4-5 still look like villages next to them, re-render them with the same SCALE line (Chukiwitu: dense Aymara stone city on the lake; Putuqsi: dense mining city below the untouched red mountain). Anchor kept; inc_scale_dusk serves as the establishing image.",
+  "rule": "SCALE: Qosqo holds 4 million. The valley floor is filled wall to wall for its whole length with 6-20 storey stacked kancha towers on straight sightline avenues, carved terrace districts on the lesser hills, the city fading into haze down-valley; trams, gondola lines and rack railway visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a hill town, castle, village or a few towers in an empty valley."
+ },
+ "maya": {
+  "scores": [
+   {
+    "image": "anchor",
+    "idx": 1,
+    "label": "Ichkaansiho', a drought morning",
+    "scale": 2,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "excellent sacbe street life, cenote, metro; but five towers in open forest: reads as a resort, not 6 M"
+   },
+   {
+    "image": "cities",
+    "idx": 1,
+    "label": "Ichkaansiho', capital",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "WEAKEST capital: couple on terrace, scattered towers"
+   },
+   {
+    "image": "cities",
+    "idx": 2,
+    "label": "Kusamil, shrine and port",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "hydrofoil, cranes; onlookers"
+   },
+   {
+    "image": "cities",
+    "idx": 3,
+    "label": "Chichén, observatory city",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "tour group foreground"
+   },
+   {
+    "image": "cities",
+    "idx": 4,
+    "label": "Nojpetén, island city",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "family onlookers, low island"
+   },
+   {
+    "image": "cities",
+    "idx": 5,
+    "label": "Q'umarkaj, highland city",
+    "scale": 1,
+    "urbanity": 1,
+    "shot": 1,
+    "note": "WEAKEST: two women fill half the frame, a temple in forest, no city"
+   },
+   {
+    "image": "cities",
+    "idx": 6,
+    "label": "Sacbe at night",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "crowded lit sacbe with towers"
+   },
+   {
+    "image": "context",
+    "idx": 1,
+    "label": "Water queue",
+    "scale": 2,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "people-led"
+   },
+   {
+    "image": "context",
+    "idx": 2,
+    "label": "Sacbe train",
+    "scale": 2,
+    "urbanity": 3,
+    "shot": 4,
+    "note": "good shot, towers too few and too spaced"
+   },
+   {
+    "image": "context",
+    "idx": 3,
+    "label": "Hammock afternoon",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "people-led"
+   },
+   {
+    "image": "context",
+    "idx": 4,
+    "label": "Market",
+    "scale": 3,
+    "urbanity": 4,
+    "shot": 3,
+    "note": "busy colonnade"
+   },
+   {
+    "image": "context",
+    "idx": 5,
+    "label": "Library",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "interior"
+   },
+   {
+    "image": "context",
+    "idx": 6,
+    "label": "Dry cenote",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 3,
+    "note": "drought story, no city"
+   },
+   {
+    "image": "context",
+    "idx": 7,
+    "label": "Ballgame",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "stands half empty"
+   },
+   {
+    "image": "context",
+    "idx": 8,
+    "label": "Dusk",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "seated group, few towers"
+   },
+   {
+    "image": "context",
+    "idx": 9,
+    "label": "Night",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "three women on empty walk"
+   },
+   {
+    "image": "arch35",
+    "idx": 1,
+    "label": "2035, housing",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "woman foreground, three towers in forest"
+   },
+   {
+    "image": "arch35",
+    "idx": 2,
+    "label": "2035, workplace",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "colonnade"
+   },
+   {
+    "image": "arch35",
+    "idx": 3,
+    "label": "2035, League council",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "interior"
+   },
+   {
+    "image": "arch35",
+    "idx": 4,
+    "label": "2035, library",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "interior"
+   },
+   {
+    "image": "arch35",
+    "idx": 5,
+    "label": "2035, market",
+    "scale": 3,
+    "urbanity": 4,
+    "shot": 3,
+    "note": "busy"
+   },
+   {
+    "image": "arch35",
+    "idx": 6,
+    "label": "2035, school",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "courtyard"
+   },
+   {
+    "image": "arch35",
+    "idx": 7,
+    "label": "2035, transit",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 3,
+    "note": "metro over bare forest, six distant towers"
+   },
+   {
+    "image": "arch35",
+    "idx": 8,
+    "label": "2035, cenote",
+    "scale": 2,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "water meters, queue"
+   },
+   {
+    "image": "arch35",
+    "idx": 9,
+    "label": "2035, night",
+    "scale": 1,
+    "urbanity": 1,
+    "shot": 2,
+    "note": "WEAKEST: two figures on an empty walk, one lone tower in empty land"
+   },
+   {
+    "image": "arch_t2",
+    "idx": 9,
+    "label": "2035, garden towers",
+    "scale": 4,
+    "urbanity": 4,
+    "shot": 4,
+    "note": "best Maya urban canyon; but a diesel-style truck with pseudo-lettering (QA)"
+   }
+  ],
+  "scale_shots": [
+   {
+    "key": "may_scale_dusk",
+    "label": "Ichkaansiho' from a tower crest at dusk",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/maya/everyday.jpg",
+     "image 2 ornament sheet: canon/maya/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['maya'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Ornament: solid stepped triangles, Puuc lattice and colonnettes, woven-mat motif; never a Greek key. WORLD: pale limestone and lime stucco in soft turquoise Maya blue and achiote red, never cobalt; Puuc friezes; square pillars or plain round columns without capitals; corbel vaults, never Roman arches. Garden towers 10 to 25 storeys: stacked planted terraces with hammocks, frieze bands, lattice roof crests carrying solar panels. White raised sacbe viaducts carrying the electric sacbe metro. Flat plain to the horizon. Drought year: bare grey dry-season forest, cenotes metres down with wide pale rings, chultun lids, water meters. PEOPLE, small in frame: women in white square-neck ipil with turquoise, achiote or indigo embroidered yoke and hem, wide linen trousers or indigo wrap skirts; one in five K'iche' in red-purple brocade huipil and ikat corte; men in loose white embroidered shirts and wide white trousers; office staff in linen jackets; workers in white mesh heat capes; 55% heritage, 30% mixed, 15% basics with one local piece. SCALE: Ichkaansiho' holds 6 million. Hundreds of 10-25 storey garden towers stand in clusters every few hundred metres to the flat horizon, fading into heat haze, each cluster ringed by 3-6 storey colonnaded blocks and linked by white sacbe viaducts; grey forest only between clusters; metro, tricycle taxis, water convoys and solar crests visible at once; people under one fifth of frame height and never in front of the city view; never a handful of towers in empty forest. SCENE: Blue hour from the lattice crest of a 25-storey garden tower, 35mm, looking over the flat plain: hundreds of lit garden towers in clusters to the horizon, warm windows and hammock terraces, white sacbe viaducts as lit lines with metro trains, colonnaded blocks along each sacbe, grey drought forest only between clusters, pale cenote rings, the one sacred zone, a broad platform with a colonnaded hall and a small summit temple small in the middle distance, heat haze turning violet. No foreground people. NEVER: a handful of towers, hills, cobalt, Roman arches, Castillo clones, Greek key."
+   },
+   {
+    "key": "may_scale_rush",
+    "label": "Rush hour under the sacbe",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/maya/everyday.jpg",
+     "image 2 ornament sheet: canon/maya/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['maya'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Ornament: solid stepped triangles, Puuc lattice and colonnettes, woven-mat motif; never a Greek key. WORLD: pale limestone and lime stucco in soft turquoise Maya blue and achiote red, never cobalt; Puuc friezes; square pillars or plain round columns without capitals; corbel vaults, never Roman arches. Garden towers 10 to 25 storeys: stacked planted terraces with hammocks, frieze bands, lattice roof crests carrying solar panels. White raised sacbe viaducts carrying the electric sacbe metro. Flat plain to the horizon. Drought year: bare grey dry-season forest, cenotes metres down with wide pale rings, chultun lids, water meters. PEOPLE, small in frame: women in white square-neck ipil with turquoise, achiote or indigo embroidered yoke and hem, wide linen trousers or indigo wrap skirts; one in five K'iche' in red-purple brocade huipil and ikat corte; men in loose white embroidered shirts and wide white trousers; office staff in linen jackets; workers in white mesh heat capes; 55% heritage, 30% mixed, 15% basics with one local piece. SCALE: Ichkaansiho' holds 6 million. Hundreds of 10-25 storey garden towers stand in clusters every few hundred metres to the flat horizon, fading into heat haze, each cluster ringed by 3-6 storey colonnaded blocks and linked by white sacbe viaducts; grey forest only between clusters; metro, tricycle taxis, water convoys and solar crests visible at once; people under one fifth of frame height and never in front of the city view; never a handful of towers in empty forest. SCENE: Weekday 7 am before the heat, 200mm along a street canyon under a white sacbe viaduct with a metro train above: garden towers on both sides, ground-floor colonnades with stalls and cafés, tricycle taxis, cyclists, a water convoy, hundreds of small commuters in white ipil and heat capes, shade sails, water meters, haze closing the vista with more towers. NEVER: empty street, cars, trucks, Roman arches, cobalt, Greek key."
+   },
+   {
+    "key": "may_scale_infra",
+    "label": "Water in a drought: the coastal pipeline arrives",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/maya/everyday.jpg",
+     "image 2 ornament sheet: canon/maya/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['maya'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Ornament: solid stepped triangles, Puuc lattice and colonnettes, woven-mat motif; never a Greek key. WORLD: pale limestone and lime stucco in soft turquoise Maya blue and achiote red, never cobalt; Puuc friezes; square pillars or plain round columns without capitals; corbel vaults, never Roman arches. Garden towers 10 to 25 storeys: stacked planted terraces with hammocks, frieze bands, lattice roof crests carrying solar panels. White raised sacbe viaducts carrying the electric sacbe metro. Flat plain to the horizon. Drought year: bare grey dry-season forest, cenotes metres down with wide pale rings, chultun lids, water meters. PEOPLE, small in frame: women in white square-neck ipil with turquoise, achiote or indigo embroidered yoke and hem, wide linen trousers or indigo wrap skirts; one in five K'iche' in red-purple brocade huipil and ikat corte; men in loose white embroidered shirts and wide white trousers; office staff in linen jackets; workers in white mesh heat capes; 55% heritage, 30% mixed, 15% basics with one local piece. SCALE: Ichkaansiho' holds 6 million. Hundreds of 10-25 storey garden towers stand in clusters every few hundred metres to the flat horizon, fading into heat haze, each cluster ringed by 3-6 storey colonnaded blocks and linked by white sacbe viaducts; grey forest only between clusters; metro, tricycle taxis, water convoys and solar crests visible at once; people under one fifth of frame height and never in front of the city view; never a handful of towers in empty forest. SCENE: Late-afternoon aerial, 150 m: a water main and a sacbe viaduct run side by side from the coast into the city, a pumping station in pale limestone with Puuc frieze, rows of electric water-tank convoys, chultun cisterns, rain catchment roofs, solar crests, a metro depot; behind, tower clusters fill the flat plain to the hazy horizon over grey forest. Tiny workers in heat capes. NEVER: green rainforest, full cenotes, hills, cars, cobalt, text."
+   }
+  ],
+  "panel_rerenders": [
+   {
+    "grid_slot": "cities",
+    "idx": 1,
+    "aspect_ratio": "4:3",
+    "label": "Ichkaansiho', capital",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/maya/everyday.jpg",
+     "image 2 ornament sheet: canon/maya/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['maya'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 4:3 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Single panel to be pasted into a grid: match its warm morning light and aerial angle. Ornament: solid stepped triangles, Puuc lattice and colonnettes, woven-mat motif; never a Greek key. WORLD: pale limestone and lime stucco in soft turquoise Maya blue and achiote red, never cobalt; Puuc friezes; square pillars or plain round columns without capitals; corbel vaults, never Roman arches. Garden towers 10 to 25 storeys: stacked planted terraces with hammocks, frieze bands, lattice roof crests carrying solar panels. White raised sacbe viaducts carrying the electric sacbe metro. Flat plain to the horizon. Drought year: bare grey dry-season forest, cenotes metres down with wide pale rings, chultun lids, water meters. PEOPLE, small in frame: women in white square-neck ipil with turquoise, achiote or indigo embroidered yoke and hem, wide linen trousers or indigo wrap skirts; one in five K'iche' in red-purple brocade huipil and ikat corte; men in loose white embroidered shirts and wide white trousers; office staff in linen jackets; workers in white mesh heat capes; 55% heritage, 30% mixed, 15% basics with one local piece. SCALE: Ichkaansiho' holds 6 million. Hundreds of 10-25 storey garden towers stand in clusters every few hundred metres to the flat horizon, fading into heat haze, each cluster ringed by 3-6 storey colonnaded blocks and linked by white sacbe viaducts; grey forest only between clusters; metro, tricycle taxis, water convoys and solar crests visible at once; people under one fifth of frame height and never in front of the city view; never a handful of towers in empty forest. SCENE: High aerial, 400 m, morning: the one sacred zone, a broad platform with a colonnaded hall and a small summit temple at the centre of a white sacbe hub, tower clusters and colonnaded blocks filling the flat plain in every direction into heat haze, metro trains on the sacbes, pale cenote rings, grey forest between clusters. No onlookers. NEVER: couple on terrace, scattered towers, hills, Castillo clones, cobalt."
+   },
+   {
+    "grid_slot": "cities",
+    "idx": 5,
+    "aspect_ratio": "4:3",
+    "label": "Q'umarkaj, highland city",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/maya/everyday.jpg",
+     "image 2 ornament sheet: canon/maya/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['maya'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 4:3 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Single panel to be pasted into a grid: match its morning light and aerial angle. Ornament: solid stepped triangles, Puuc lattice and colonnettes, woven-mat motif; never a Greek key. WORLD: pale limestone and lime stucco in soft turquoise Maya blue and achiote red, never cobalt; Puuc friezes; square pillars or plain round columns without capitals; corbel vaults, never Roman arches. Garden towers 10 to 25 storeys: stacked planted terraces with hammocks, frieze bands, lattice roof crests carrying solar panels. White raised sacbe viaducts carrying the electric sacbe metro. Flat plain to the horizon. Drought year: bare grey dry-season forest, cenotes metres down with wide pale rings, chultun lids, water meters. PEOPLE, small in frame: women in white square-neck ipil with turquoise, achiote or indigo embroidered yoke and hem, wide linen trousers or indigo wrap skirts; one in five K'iche' in red-purple brocade huipil and ikat corte; men in loose white embroidered shirts and wide white trousers; office staff in linen jackets; workers in white mesh heat capes; 55% heritage, 30% mixed, 15% basics with one local piece. SCALE: Ichkaansiho' holds 6 million. Hundreds of 10-25 storey garden towers stand in clusters every few hundred metres to the flat horizon, fading into heat haze, each cluster ringed by 3-6 storey colonnaded blocks and linked by white sacbe viaducts; grey forest only between clusters; metro, tricycle taxis, water convoys and solar crests visible at once; people under one fifth of frame height and never in front of the city view; never a handful of towers in empty forest. SCENE: Aerial over a highland plateau cut by ravines, pine hills: a dense K'iche' city of 6-12 storey limestone and stucco blocks with red and turquoise friezes covers the plateau, the steep narrow Tohil temple as the one sacred zone at its centre, a highland bus line, terraced milpa beyond. Tiny figures in brocade huipils. NEVER: foreground women, temple in empty forest, Castillo clone, flat plain, cobalt."
+   },
+   {
+    "grid_slot": "arch35",
+    "idx": 9,
+    "aspect_ratio": "16:9",
+    "label": "2035, night",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/maya/everyday.jpg",
+     "image 2 ornament sheet: canon/maya/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['maya'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Single panel to be pasted into a grid: match its night palette of the building-type grid. Ornament: solid stepped triangles, Puuc lattice and colonnettes, woven-mat motif; never a Greek key. WORLD: pale limestone and lime stucco in soft turquoise Maya blue and achiote red, never cobalt; Puuc friezes; square pillars or plain round columns without capitals; corbel vaults, never Roman arches. Garden towers 10 to 25 storeys: stacked planted terraces with hammocks, frieze bands, lattice roof crests carrying solar panels. White raised sacbe viaducts carrying the electric sacbe metro. Flat plain to the horizon. Drought year: bare grey dry-season forest, cenotes metres down with wide pale rings, chultun lids, water meters. PEOPLE, small in frame: women in white square-neck ipil with turquoise, achiote or indigo embroidered yoke and hem, wide linen trousers or indigo wrap skirts; one in five K'iche' in red-purple brocade huipil and ikat corte; men in loose white embroidered shirts and wide white trousers; office staff in linen jackets; workers in white mesh heat capes; 55% heritage, 30% mixed, 15% basics with one local piece. A few night-out figures in short black ipil dresses with brocade yokes. SCALE: Ichkaansiho' holds 6 million. Hundreds of 10-25 storey garden towers stand in clusters every few hundred metres to the flat horizon, fading into heat haze, each cluster ringed by 3-6 storey colonnaded blocks and linked by white sacbe viaducts; grey forest only between clusters; metro, tricycle taxis, water convoys and solar crests visible at once; people under one fifth of frame height and never in front of the city view; never a handful of towers in empty forest. SCENE: Warm night, 35mm from a sacbe deck: a lit avenue of garden towers receding into the distance, lit terraces and hammocks, a metro train on the viaduct, night market under colonnades below, crowds as small figures. NEVER: empty walkway, lone tower, empty land, neon text, cobalt."
+   },
+   {
+    "grid_slot": "arch35",
+    "idx": 7,
+    "aspect_ratio": "16:9",
+    "label": "2035, transit",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/maya/everyday.jpg",
+     "image 2 ornament sheet: canon/maya/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['maya'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Single panel to be pasted into a grid: match its daylight of the building-type grid. Ornament: solid stepped triangles, Puuc lattice and colonnettes, woven-mat motif; never a Greek key. WORLD: pale limestone and lime stucco in soft turquoise Maya blue and achiote red, never cobalt; Puuc friezes; square pillars or plain round columns without capitals; corbel vaults, never Roman arches. Garden towers 10 to 25 storeys: stacked planted terraces with hammocks, frieze bands, lattice roof crests carrying solar panels. White raised sacbe viaducts carrying the electric sacbe metro. Flat plain to the horizon. Drought year: bare grey dry-season forest, cenotes metres down with wide pale rings, chultun lids, water meters. PEOPLE, small in frame: women in white square-neck ipil with turquoise, achiote or indigo embroidered yoke and hem, wide linen trousers or indigo wrap skirts; one in five K'iche' in red-purple brocade huipil and ikat corte; men in loose white embroidered shirts and wide white trousers; office staff in linen jackets; workers in white mesh heat capes; 55% heritage, 30% mixed, 15% basics with one local piece. SCALE: Ichkaansiho' holds 6 million. Hundreds of 10-25 storey garden towers stand in clusters every few hundred metres to the flat horizon, fading into heat haze, each cluster ringed by 3-6 storey colonnaded blocks and linked by white sacbe viaducts; grey forest only between clusters; metro, tricycle taxis, water convoys and solar crests visible at once; people under one fifth of frame height and never in front of the city view; never a handful of towers in empty forest. SCENE: A sacbe metro station on a white viaduct between tower clusters, 35mm: a train arriving, platforms full of small commuters, a second sacbe crossing behind, towers repeating to the horizon, tricycle taxis below. NEVER: train over empty forest, six distant towers, cobalt, Roman arches."
+   },
+   {
+    "grid_slot": "arch_t2",
+    "idx": 9,
+    "aspect_ratio": "16:9",
+    "label": "2035, garden towers",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/maya/everyday.jpg",
+     "image 2 ornament sheet: canon/maya/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['maya'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Single panel to be pasted into a grid: match its hard noon light of the timeline sheet. Ornament: solid stepped triangles, Puuc lattice and colonnettes, woven-mat motif; never a Greek key. WORLD: pale limestone and lime stucco in soft turquoise Maya blue and achiote red, never cobalt; Puuc friezes; square pillars or plain round columns without capitals; corbel vaults, never Roman arches. Garden towers 10 to 25 storeys: stacked planted terraces with hammocks, frieze bands, lattice roof crests carrying solar panels. White raised sacbe viaducts carrying the electric sacbe metro. Flat plain to the horizon. Drought year: bare grey dry-season forest, cenotes metres down with wide pale rings, chultun lids, water meters. PEOPLE, small in frame: women in white square-neck ipil with turquoise, achiote or indigo embroidered yoke and hem, wide linen trousers or indigo wrap skirts; one in five K'iche' in red-purple brocade huipil and ikat corte; men in loose white embroidered shirts and wide white trousers; office staff in linen jackets; workers in white mesh heat capes; 55% heritage, 30% mixed, 15% basics with one local piece. SCALE: Ichkaansiho' holds 6 million. Hundreds of 10-25 storey garden towers stand in clusters every few hundred metres to the flat horizon, fading into heat haze, each cluster ringed by 3-6 storey colonnaded blocks and linked by white sacbe viaducts; grey forest only between clusters; metro, tricycle taxis, water convoys and solar crests visible at once; people under one fifth of frame height and never in front of the city view; never a handful of towers in empty forest. SCENE: Keep the approved composition: a market street canyon between 20-storey garden towers with turquoise and red stepped triangle friezes, a pedestrian sacbe bridge across, stalls under shade sails, more towers receding in haze; traffic only electric tricycle taxis, cyclists and a small electric water cart. NEVER: trucks, diesel vehicles, plates, lettering, cobalt, Roman arches."
+   }
+  ],
+  "rule": "SCALE: Ichkaansiho' holds 6 million. Hundreds of 10-25 storey garden towers stand in clusters every few hundred metres to the flat horizon, fading into heat haze, each cluster ringed by 3-6 storey colonnaded blocks and linked by white sacbe viaducts; grey forest only between clusters; metro, tricycle taxis, water convoys and solar crests visible at once; people under one fifth of frame height and never in front of the city view; never a handful of towers in empty forest."
+ },
+ "haudenosaunee": {
+  "scores": [
+   {
+    "image": "anchor",
+    "idx": 1,
+    "label": "Onondaga, 2035",
+    "scale": 2,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "lovely street, tram, people; one row of halls then lake and forest: reads as a 20k town"
+   },
+   {
+    "image": "cities",
+    "idx": 1,
+    "label": "Onondaga, capital",
+    "scale": 2,
+    "urbanity": 3,
+    "shot": 2,
+    "note": "WEAKEST capital: couple foreground, one row of halls on the shore"
+   },
+   {
+    "image": "cities",
+    "idx": 2,
+    "label": "Tkaronto, treaty port",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "dock life, few ships"
+   },
+   {
+    "image": "cities",
+    "idx": 3,
+    "label": "Skahnéhtati, Eastern Door",
+    "scale": 2,
+    "urbanity": 3,
+    "shot": 2,
+    "note": "cyclists foreground, one row"
+   },
+   {
+    "image": "cities",
+    "idx": 4,
+    "label": "Ganondagan, Western Door",
+    "scale": 1,
+    "urbanity": 1,
+    "shot": 2,
+    "note": "farmers in corn, one hall: rural"
+   },
+   {
+    "image": "cities",
+    "idx": 5,
+    "label": "Onguiaahra, treaty city",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "two halls by the falls, onlookers"
+   },
+   {
+    "image": "cities",
+    "idx": 6,
+    "label": "The corridor at night",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "continuous street, trams"
+   },
+   {
+    "image": "context",
+    "idx": 1,
+    "label": "Tram",
+    "scale": 2,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "platform close-up"
+   },
+   {
+    "image": "context",
+    "idx": 2,
+    "label": "Ferry",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "people-led"
+   },
+   {
+    "image": "context",
+    "idx": 3,
+    "label": "Harvest",
+    "scale": 1,
+    "urbanity": 1,
+    "shot": 3,
+    "note": "rural"
+   },
+   {
+    "image": "context",
+    "idx": 4,
+    "label": "Ironworkers",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 3,
+    "note": "low roofs below read as a small town"
+   },
+   {
+    "image": "context",
+    "idx": 5,
+    "label": "Market hall",
+    "scale": 3,
+    "urbanity": 4,
+    "shot": 3,
+    "note": "busy"
+   },
+   {
+    "image": "context",
+    "idx": 6,
+    "label": "Lacrosse arena",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "full stands"
+   },
+   {
+    "image": "context",
+    "idx": 7,
+    "label": "School garden",
+    "scale": 1,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "people-led"
+   },
+   {
+    "image": "context",
+    "idx": 8,
+    "label": "Pine grove",
+    "scale": 1,
+    "urbanity": 1,
+    "shot": 2,
+    "note": "forest only"
+   },
+   {
+    "image": "context",
+    "idx": 9,
+    "label": "Winter street",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "two women, empty street"
+   },
+   {
+    "image": "arch35",
+    "idx": 1,
+    "label": "2035, Housing",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "woman and child foreground, one row on a lake shore"
+   },
+   {
+    "image": "arch35",
+    "idx": 2,
+    "label": "2035, Workplace",
+    "scale": 2,
+    "urbanity": 3,
+    "shot": 2,
+    "note": "three figures foreground"
+   },
+   {
+    "image": "arch35",
+    "idx": 3,
+    "label": "2035, Grand Council",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "one hall in a field, seated foreground group"
+   },
+   {
+    "image": "arch35",
+    "idx": 4,
+    "label": "2035, Clan house",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "entrance close-up"
+   },
+   {
+    "image": "arch35",
+    "idx": 5,
+    "label": "2035, Market",
+    "scale": 3,
+    "urbanity": 4,
+    "shot": 3,
+    "note": "busy hall"
+   },
+   {
+    "image": "arch35",
+    "idx": 6,
+    "label": "2035, School",
+    "scale": 2,
+    "urbanity": 2,
+    "shot": 2,
+    "note": "garden close-up"
+   },
+   {
+    "image": "arch35",
+    "idx": 7,
+    "label": "2035, Transit",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "tram and ferry interchange"
+   },
+   {
+    "image": "arch35",
+    "idx": 8,
+    "label": "2035, White pine grove",
+    "scale": 1,
+    "urbanity": 1,
+    "shot": 2,
+    "note": "forest only (by design)"
+   },
+   {
+    "image": "arch35",
+    "idx": 9,
+    "label": "2035, Night",
+    "scale": 3,
+    "urbanity": 3,
+    "shot": 3,
+    "note": "continuous lit waterfront"
+   },
+   {
+    "image": "arch_t2",
+    "idx": 9,
+    "label": "2035, Onondaga",
+    "scale": 1,
+    "urbanity": 2,
+    "shot": 1,
+    "note": "WEAKEST: two big onlookers, one hall, lake; gable band is a beaded skyscraper SKYLINE (retired motif)"
+   }
+  ],
+  "scale_shots": [
+   {
+    "key": "hau_scale_dusk",
+    "label": "Onondaga from the timber lookout at dusk",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/haudenosaunee/everyday.jpg",
+     "image 2 ornament sheet: canon/haudenosaunee/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['haudenosaunee'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are blank glowing panels, wampum plaques or clan-animal pictograms. Ornament: purple-and-white wampum rows, linked diamonds, hexagons, Hiawatha-belt geometry; never a Greek key, never a skyline. WORLD 2035: long narrow longhouse blocks only 3 to 5 storeys under continuous rounded barrel roofs of dark elm-bark-textured shingle, smoke-hole skylights along the ridge, timber-louvred gable ends with a wampum band, mass timber, stone, glass, deck galleries; every roof a barrel vault, never pitched, hipped or flat; east-west streets with tram and greenway; one grove of old white pines per city; bridges concrete or glulam; forest-green and oxblood liveries with a white-pine emblem; small Onondaga Lake with a close far shore, no islands. PEOPLE, small in frame: women in charcoal jackets with a navy beaded placket or floral-beaded tunics over ribbon-hemmed skirts, low bun or braids; men in asymmetric charcoal wrap jackets with a woven border; youth in olive or black quilted bombers with floral beadwork; elders in black velvet beaded overdresses; tan moccasin boots; 45% heritage, 40% mixed, 15% basics with one beaded piece. SCALE: Onondaga is a confederacy capital capped at 3-5 storeys, so it reads large through extent, never height: dozens of parallel barrel-roofed longhouse rows repeat block after block to the horizon like furrows, ridge skylights in long lines, a tram and greenway in every east-west street, cross streets, rail yards, ports, power and heat lines, crowds at rush hour; people under one fifth of frame height and never in front of the city view; never a single row of halls, a village or a lone building in forest. SCENE: October blue hour from the top of the one slender open-lattice timber lookout, 35mm, looking along the city: dozens of parallel barrel roofs repeat row after row to the horizon like ploughed furrows, ridge skylights glowing in long dotted lines, lit tram streets between every row, cross streets, the Grand Council longhouse beside the one old white-pine grove, the small lake with its close far shore on one side, rail yards and a ferry port at the lake end, autumn trees in the greenways, haze. No foreground people. NEVER: pitched or flat roofs, towers, skyline, islands, a single row of halls, flags, Greek key."
+   },
+   {
+    "key": "hau_scale_rush",
+    "label": "Rush hour on the east-west spine",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/haudenosaunee/everyday.jpg",
+     "image 2 ornament sheet: canon/haudenosaunee/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['haudenosaunee'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are blank glowing panels, wampum plaques or clan-animal pictograms. Ornament: purple-and-white wampum rows, linked diamonds, hexagons, Hiawatha-belt geometry; never a Greek key, never a skyline. WORLD 2035: long narrow longhouse blocks only 3 to 5 storeys under continuous rounded barrel roofs of dark elm-bark-textured shingle, smoke-hole skylights along the ridge, timber-louvred gable ends with a wampum band, mass timber, stone, glass, deck galleries; every roof a barrel vault, never pitched, hipped or flat; east-west streets with tram and greenway; one grove of old white pines per city; bridges concrete or glulam; forest-green and oxblood liveries with a white-pine emblem; small Onondaga Lake with a close far shore, no islands. PEOPLE, small in frame: women in charcoal jackets with a navy beaded placket or floral-beaded tunics over ribbon-hemmed skirts, low bun or braids; men in asymmetric charcoal wrap jackets with a woven border; youth in olive or black quilted bombers with floral beadwork; elders in black velvet beaded overdresses; tan moccasin boots; 45% heritage, 40% mixed, 15% basics with one beaded piece. SCALE: Onondaga is a confederacy capital capped at 3-5 storeys, so it reads large through extent, never height: dozens of parallel barrel-roofed longhouse rows repeat block after block to the horizon like furrows, ridge skylights in long lines, a tram and greenway in every east-west street, cross streets, rail yards, ports, power and heat lines, crowds at rush hour; people under one fifth of frame height and never in front of the city view; never a single row of halls, a village or a lone building in forest. SCENE: Weekday 8 am, 200mm down a 2 km straight east-west street: continuous 4-5 storey longhouse blocks on both sides with deck galleries and ground-floor shops, barrel roofs stacking into the distance, three forest-green trams in sequence, a greenway with cyclists, hundreds of small commuters in charcoal jackets and olive bombers, autumn trees, morning mist. NEVER: empty street, cars, height above five storeys, pitched roofs, flags, Greek key."
+   },
+   {
+    "key": "hau_scale_infra",
+    "label": "The lake-end port and rail yard",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/haudenosaunee/everyday.jpg",
+     "image 2 ornament sheet: canon/haudenosaunee/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['haudenosaunee'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are blank glowing panels, wampum plaques or clan-animal pictograms. Ornament: purple-and-white wampum rows, linked diamonds, hexagons, Hiawatha-belt geometry; never a Greek key, never a skyline. WORLD 2035: long narrow longhouse blocks only 3 to 5 storeys under continuous rounded barrel roofs of dark elm-bark-textured shingle, smoke-hole skylights along the ridge, timber-louvred gable ends with a wampum band, mass timber, stone, glass, deck galleries; every roof a barrel vault, never pitched, hipped or flat; east-west streets with tram and greenway; one grove of old white pines per city; bridges concrete or glulam; forest-green and oxblood liveries with a white-pine emblem; small Onondaga Lake with a close far shore, no islands. PEOPLE, small in frame: women in charcoal jackets with a navy beaded placket or floral-beaded tunics over ribbon-hemmed skirts, low bun or braids; men in asymmetric charcoal wrap jackets with a woven border; youth in olive or black quilted bombers with floral beadwork; elders in black velvet beaded overdresses; tan moccasin boots; 45% heritage, 40% mixed, 15% basics with one beaded piece. SCALE: Onondaga is a confederacy capital capped at 3-5 storeys, so it reads large through extent, never height: dozens of parallel barrel-roofed longhouse rows repeat block after block to the horizon like furrows, ridge skylights in long lines, a tram and greenway in every east-west street, cross streets, rail yards, ports, power and heat lines, crowds at rush hour; people under one fifth of frame height and never in front of the city view; never a single row of halls, a village or a lone building in forest. SCENE: Late-afternoon aerial, 150 m, over the lake end of the city: an electric freight rail yard under barrel-roofed glulam sheds, a concrete box-girder viaduct, a ferry terminal with forest-green and oxblood electric ferries, a district-heat plant with a barrel roof, power lines, solar on long roofs, loading cranes; behind, longhouse rows repeat to the hazy horizon. Tiny workers in tan jackets. NEVER: steel trusses, pitched roofs, skyscrapers, flags, islands, text."
+   }
+  ],
+  "panel_rerenders": [
+   {
+    "grid_slot": "arch_t2",
+    "idx": 9,
+    "aspect_ratio": "16:9",
+    "label": "2035, Onondaga",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/haudenosaunee/everyday.jpg",
+     "image 2 ornament sheet: canon/haudenosaunee/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['haudenosaunee'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are blank glowing panels, wampum plaques or clan-animal pictograms. Single panel to be pasted into a grid: match its clear autumn light of the timeline sheet. Ornament: purple-and-white wampum rows, linked diamonds, hexagons, Hiawatha-belt geometry; never a Greek key, never a skyline. WORLD 2035: long narrow longhouse blocks only 3 to 5 storeys under continuous rounded barrel roofs of dark elm-bark-textured shingle, smoke-hole skylights along the ridge, timber-louvred gable ends with a wampum band, mass timber, stone, glass, deck galleries; every roof a barrel vault, never pitched, hipped or flat; east-west streets with tram and greenway; one grove of old white pines per city; bridges concrete or glulam; forest-green and oxblood liveries with a white-pine emblem; small Onondaga Lake with a close far shore, no islands. PEOPLE, small in frame: women in charcoal jackets with a navy beaded placket or floral-beaded tunics over ribbon-hemmed skirts, low bun or braids; men in asymmetric charcoal wrap jackets with a woven border; youth in olive or black quilted bombers with floral beadwork; elders in black velvet beaded overdresses; tan moccasin boots; 45% heritage, 40% mixed, 15% basics with one beaded piece. SCALE: Onondaga is a confederacy capital capped at 3-5 storeys, so it reads large through extent, never height: dozens of parallel barrel-roofed longhouse rows repeat block after block to the horizon like furrows, ridge skylights in long lines, a tram and greenway in every east-west street, cross streets, rail yards, ports, power and heat lines, crowds at rush hour; people under one fifth of frame height and never in front of the city view; never a single row of halls, a village or a lone building in forest. SCENE: High view from a hillside above the lake shore, 50mm: the linear city, barrel-roofed longhouse rows running parallel along the shore and inland for kilometres, the Grand Council longhouse beside the one old white-pine grove small in the middle, trams on the streets, a ferry on the small lake, autumn colour; gable bands are purple-and-white wampum rows only. Small figures only. NEVER: foreground onlookers, skyline or building motifs on bands, single hall, pitched roofs."
+   },
+   {
+    "grid_slot": "cities",
+    "idx": 1,
+    "aspect_ratio": "4:3",
+    "label": "Onondaga, capital",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/haudenosaunee/everyday.jpg",
+     "image 2 ornament sheet: canon/haudenosaunee/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['haudenosaunee'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 4:3 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are blank glowing panels, wampum plaques or clan-animal pictograms. Single panel to be pasted into a grid: match its autumn morning light and aerial angle. Ornament: purple-and-white wampum rows, linked diamonds, hexagons, Hiawatha-belt geometry; never a Greek key, never a skyline. WORLD 2035: long narrow longhouse blocks only 3 to 5 storeys under continuous rounded barrel roofs of dark elm-bark-textured shingle, smoke-hole skylights along the ridge, timber-louvred gable ends with a wampum band, mass timber, stone, glass, deck galleries; every roof a barrel vault, never pitched, hipped or flat; east-west streets with tram and greenway; one grove of old white pines per city; bridges concrete or glulam; forest-green and oxblood liveries with a white-pine emblem; small Onondaga Lake with a close far shore, no islands. PEOPLE, small in frame: women in charcoal jackets with a navy beaded placket or floral-beaded tunics over ribbon-hemmed skirts, low bun or braids; men in asymmetric charcoal wrap jackets with a woven border; youth in olive or black quilted bombers with floral beadwork; elders in black velvet beaded overdresses; tan moccasin boots; 45% heritage, 40% mixed, 15% basics with one beaded piece. SCALE: Onondaga is a confederacy capital capped at 3-5 storeys, so it reads large through extent, never height: dozens of parallel barrel-roofed longhouse rows repeat block after block to the horizon like furrows, ridge skylights in long lines, a tram and greenway in every east-west street, cross streets, rail yards, ports, power and heat lines, crowds at rush hour; people under one fifth of frame height and never in front of the city view; never a single row of halls, a village or a lone building in forest. SCENE: Aerial, 300 m, autumn morning: the longhouse city filling the land beside the small lake, many parallel barrel-roof rows with ridge skylights, tram streets and greenways between, the Grand Council longhouse beside the one old white-pine grove, the timber lookout, a ferry port, rows repeating to the hazy horizon. No onlookers. NEVER: foreground couple, one row of halls, islands, pitched roofs, flags."
+   },
+   {
+    "grid_slot": "cities",
+    "idx": 4,
+    "aspect_ratio": "4:3",
+    "label": "Ganondagan, Western Door",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/haudenosaunee/everyday.jpg",
+     "image 2 ornament sheet: canon/haudenosaunee/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['haudenosaunee'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 4:3 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are blank glowing panels, wampum plaques or clan-animal pictograms. Single panel to be pasted into a grid: match its autumn light and aerial angle. Ornament: purple-and-white wampum rows, linked diamonds, hexagons, Hiawatha-belt geometry; never a Greek key, never a skyline. WORLD 2035: long narrow longhouse blocks only 3 to 5 storeys under continuous rounded barrel roofs of dark elm-bark-textured shingle, smoke-hole skylights along the ridge, timber-louvred gable ends with a wampum band, mass timber, stone, glass, deck galleries; every roof a barrel vault, never pitched, hipped or flat; east-west streets with tram and greenway; one grove of old white pines per city; bridges concrete or glulam; forest-green and oxblood liveries with a white-pine emblem; small Onondaga Lake with a close far shore, no islands. PEOPLE, small in frame: women in charcoal jackets with a navy beaded placket or floral-beaded tunics over ribbon-hemmed skirts, low bun or braids; men in asymmetric charcoal wrap jackets with a woven border; youth in olive or black quilted bombers with floral beadwork; elders in black velvet beaded overdresses; tan moccasin boots; 45% heritage, 40% mixed, 15% basics with one beaded piece. SCALE: Onondaga is a confederacy capital capped at 3-5 storeys, so it reads large through extent, never height: dozens of parallel barrel-roofed longhouse rows repeat block after block to the horizon like furrows, ridge skylights in long lines, a tram and greenway in every east-west street, cross streets, rail yards, ports, power and heat lines, crowds at rush hour; people under one fifth of frame height and never in front of the city view; never a single row of halls, a village or a lone building in forest. SCENE: Aerial over the Western Door city: dense barrel-roofed longhouse rows on the hill and along a light-rail line, a granary hall by white pines, Three Sisters fields as knee-high hills only at the edge, a market street busy with small figures, rows repeating to the horizon. NEVER: foreground farmers, rural scene, single hall, pitched roofs, flags."
+   },
+   {
+    "grid_slot": "arch35",
+    "idx": 3,
+    "aspect_ratio": "16:9",
+    "label": "2035, Grand Council",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/haudenosaunee/everyday.jpg",
+     "image 2 ornament sheet: canon/haudenosaunee/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['haudenosaunee'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are blank glowing panels, wampum plaques or clan-animal pictograms. Single panel to be pasted into a grid: match its dusk light of the building-type grid. Ornament: purple-and-white wampum rows, linked diamonds, hexagons, Hiawatha-belt geometry; never a Greek key, never a skyline. WORLD 2035: long narrow longhouse blocks only 3 to 5 storeys under continuous rounded barrel roofs of dark elm-bark-textured shingle, smoke-hole skylights along the ridge, timber-louvred gable ends with a wampum band, mass timber, stone, glass, deck galleries; every roof a barrel vault, never pitched, hipped or flat; east-west streets with tram and greenway; one grove of old white pines per city; bridges concrete or glulam; forest-green and oxblood liveries with a white-pine emblem; small Onondaga Lake with a close far shore, no islands. PEOPLE, small in frame: women in charcoal jackets with a navy beaded placket or floral-beaded tunics over ribbon-hemmed skirts, low bun or braids; men in asymmetric charcoal wrap jackets with a woven border; youth in olive or black quilted bombers with floral beadwork; elders in black velvet beaded overdresses; tan moccasin boots; 45% heritage, 40% mixed, 15% basics with one beaded piece. SCALE: Onondaga is a confederacy capital capped at 3-5 storeys, so it reads large through extent, never height: dozens of parallel barrel-roofed longhouse rows repeat block after block to the horizon like furrows, ridge skylights in long lines, a tram and greenway in every east-west street, cross streets, rail yards, ports, power and heat lines, crowds at rush hour; people under one fifth of frame height and never in front of the city view; never a single row of halls, a village or a lone building in forest. SCENE: 35mm from across the council ground: the long Grand Council longhouse with a Hiawatha-belt band on its gable, a large crowd of small figures gathering on the ground, longhouse rows and a tram street behind on both sides, the pine grove at one end. NEVER: seated foreground group, building alone in a field, flags, banners, pitched roofs."
+   },
+   {
+    "grid_slot": "arch35",
+    "idx": 1,
+    "aspect_ratio": "16:9",
+    "label": "2035, Housing",
+    "refs": [
+     "image 1 wardrobe sheet: renders/current/haudenosaunee/everyday.jpg",
+     "image 2 ornament sheet: canon/haudenosaunee/ornament_ref.png (hosted: prompts/ornament_ref_urls.json['haudenosaunee'])"
+    ],
+    "prompt": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are blank glowing panels, wampum plaques or clan-animal pictograms. Single panel to be pasted into a grid: match its daylight of the building-type grid. Ornament: purple-and-white wampum rows, linked diamonds, hexagons, Hiawatha-belt geometry; never a Greek key, never a skyline. WORLD 2035: long narrow longhouse blocks only 3 to 5 storeys under continuous rounded barrel roofs of dark elm-bark-textured shingle, smoke-hole skylights along the ridge, timber-louvred gable ends with a wampum band, mass timber, stone, glass, deck galleries; every roof a barrel vault, never pitched, hipped or flat; east-west streets with tram and greenway; one grove of old white pines per city; bridges concrete or glulam; forest-green and oxblood liveries with a white-pine emblem; small Onondaga Lake with a close far shore, no islands. PEOPLE, small in frame: women in charcoal jackets with a navy beaded placket or floral-beaded tunics over ribbon-hemmed skirts, low bun or braids; men in asymmetric charcoal wrap jackets with a woven border; youth in olive or black quilted bombers with floral beadwork; elders in black velvet beaded overdresses; tan moccasin boots; 45% heritage, 40% mixed, 15% basics with one beaded piece. SCALE: Onondaga is a confederacy capital capped at 3-5 storeys, so it reads large through extent, never height: dozens of parallel barrel-roofed longhouse rows repeat block after block to the horizon like furrows, ridge skylights in long lines, a tram and greenway in every east-west street, cross streets, rail yards, ports, power and heat lines, crowds at rush hour; people under one fifth of frame height and never in front of the city view; never a single row of halls, a village or a lone building in forest. SCENE: 35mm from a deck gallery: a courtyard between three parallel 5-storey longhouse housing blocks, galleries with planters, children playing and residents as small figures, more barrel-roof rows receding behind, tram at the end. NEVER: large foreground people, one row on a lake shore, pitched roofs, Greek key."
+   }
+  ],
+  "rule": "SCALE: Onondaga is a confederacy capital capped at 3-5 storeys, so it reads large through extent, never height: dozens of parallel barrel-roofed longhouse rows repeat block after block to the horizon like furrows, ridge skylights in long lines, a tram and greenway in every east-west street, cross streets, rail yards, ports, power and heat lines, crowds at rush hour; people under one fifth of frame height and never in front of the city view; never a single row of halls, a village or a lone building in forest."
+ },
+ "_universal_rule": "SCALE (every city prompt): state the population and make it visible: built fabric unbroken to the horizon and fading into haze, at least three depth layers and three infrastructure layers (transit, utilities, freight or water), rush-hour crowds; people under one fifth of frame height and never placed in front of the city view; never a lone building against empty land, water or sky. World-specific line: see <world>.rule."
+}

@@ -125,3 +125,6 @@ Grid captions are added in code (scripts/caption.py) from the label lists in can
 - Re-render prompts written after grading: `canon/mexica/grades_r14.json` → prompt_r15.
 - Single-panel prompts: `canon/mexica/panel_jobs*.json`; swaps and retouches: `canon/mexica/swaps.json`, `retouch.json`.
 - Earlier rounds (r10–r12) are in spec.json (prompts, prompts_r11, prompts_r12, prompts_canon) — history only, superseded by fixpass.json.
+
+## Scale rule (paste into every city or wide-view prompt; added 25 Oct 2026)
+SCALE: Tenochtitlan holds 30 million. Continuous 6-12 storey tezontle-and-stucco blocks run unbroken to the horizon on every side but the open lake, with clusters of 20-40 storey residential stacks every kilometre, fading into haze; canals, causeways, elevated rail and cable-car lines all visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a lone tower against sky, water or park.
