@@ -87,6 +87,9 @@ section{display:grid;gap:14px}
 .p-glyph{background:radial-gradient(circle at 50% 50%,#EFE6D4 0 22%,transparent 23%) 0 0/40px 40px,linear-gradient(var(--a),var(--a))}
 .p-wampum{background:repeating-linear-gradient(90deg,var(--a) 0 18px,#EFE6D4 18px 30px,var(--a) 30px 36px,#EFE6D4 36px 54px)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+#lb{position:fixed;inset:0;background:rgba(10,8,6,.94);display:none;z-index:99;align-items:center;justify-content:center;flex-direction:column;gap:10px;padding:12px}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:calc(100vh - 56px);object-fit:contain}
+#lb small{color:#cfc6b8;font:13px/1.3 "IBM Plex Mono",monospace}#lb button{position:absolute;top:10px;right:14px;font-size:28px;background:none;border:0;color:#fff;cursor:pointer}
 </style>
 
 <div class="wrap">
@@ -101,7 +104,7 @@ section{display:grid;gap:14px}
   <nav class="tabs" role="tablist" aria-label="Worlds" id="tabs"></nav>
   <div id="panels"></div>
 
-  <p class="note">Every image is a compressed preview embedded in this page. Tap any image to open the full-resolution render in Krea.</p>
+  <p class="note">Every image is a compressed preview embedded in this page. Tap any image to view the full-resolution render.</p>
 </div>
 
 <script>
@@ -113,7 +116,7 @@ function card(w,[t,sub,url,thumb]){
   if(!url) return `<div class="card pending"><div class="tile">Rendering</div><div class="body"><b>${esc(t)}</b><small>${esc(sub)}</small></div></div>`;
   const src=D.thumbs[url];
   const img=src?`<img loading="lazy" src="${src}" alt="${esc(w.name+' '+t)} grid">`:`<span class="pat ${pat[w.pattern]}"></span><span class="lbl">${esc(t)}</span>`;
-  return `<div class="card"><a class="tile" href="${esc(url)}" target="_blank" rel="noopener" aria-label="Open ${esc(t)} render">${img}<span class="open">Open &#8599;</span></a><div class="body"><b>${esc(t)}</b><small>${esc(sub)}</small><a href="${esc(url)}" target="_blank" rel="noopener">Open full render &#8599;</a></div></div>`;
+  return `<div class="card"><a class="tile" href="#" data-full="${esc(url)}" data-thumb="${src?"1":""}" aria-label="Open ${esc(t)} render">${img}<span class="open">Open &#8599;</span></a><div class="body"><b>${esc(t)}</b><small>${esc(sub)}</small><a href="#" data-full="${esc(url)}" data-thumb="${src?"1":""}">Open full render &#8599;</a></div></div>`;
 }
 const ov=document.getElementById("overview"),tabs=document.getElementById("tabs"),panels=document.getElementById("panels");
 D.worlds.forEach(w=>{
@@ -150,4 +153,16 @@ function show(id,focus){
 }
 document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b) show(b.dataset.go,true);});
 const h=(location.hash||"").slice(1);show(IDS.includes(h)?h:"mexica",false);
+
+const lb=document.createElement("div");lb.id="lb";lb.innerHTML='<button aria-label="Close">&times;</button><img alt=""><small></small>';document.body.appendChild(lb);
+const lbi=lb.querySelector("img"),lbs=lb.querySelector("small");
+document.addEventListener("click",e=>{
+  const a=e.target.closest("a[data-full]");
+  if(a){e.preventDefault();const u=a.dataset.full;const t=a.closest(".card").querySelector("img");
+    lbs.textContent="Loading full resolution…";lbi.onload=()=>{lbs.textContent="Tap anywhere to close"};
+    lbi.onerror=()=>{if(t){lbi.onerror=null;lbi.src=t.src;lbs.textContent="Full resolution is not available here; showing the preview. Tap to close"}};
+    lbi.src=u;lb.classList.add("on");return}
+  if(lb.classList.contains("on")){lb.classList.remove("on");lbi.removeAttribute("src")}
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")lb.classList.remove("on")});
 </script>

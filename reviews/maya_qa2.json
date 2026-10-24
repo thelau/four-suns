@@ -1,0 +1,160 @@
+{
+ "images": [
+  {
+   "section": "maya",
+   "title": "anchor",
+   "path": "renders/current/maya/anchor.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "maya",
+   "title": "arch_t1",
+   "path": "renders/current/maya/arch_t1.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "4 (scribes)",
+     "region": "painted codex pages and boxes",
+     "type": "text",
+     "severity": "minor",
+     "description": "Codex pages carry glyph-like pictograms that read as pseudo-script on pause; no legible letters.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "maya",
+   "title": "arch_t2",
+   "path": "renders/current/maya/arch_t2.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "2 (airport)",
+     "region": "whole panel",
+     "type": "object",
+     "severity": "minor",
+     "description": "Four-engine propeller airliner and fedora/period dress read as 1950s; style mismatch with neighbouring 2035-tech panels (metro, solar).",
+     "fix": "re-render panel"
+    }
+   ]
+  },
+  {
+   "section": "maya",
+   "title": "arch35",
+   "path": "renders/current/maya/arch35.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "maya",
+   "title": "ward_t1",
+   "path": "renders/current/maya/ward_t1.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "grid",
+     "region": "bottom edge of panels 4-6",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Thin white sliver of gutter bleeds into the bottom edge of the middle-row panels.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "maya",
+   "title": "ward_t2",
+   "path": "renders/current/maya/ward_t2.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "7/8 (cap, surveyor)",
+     "region": "cap front",
+     "type": "text",
+     "severity": "minor",
+     "description": "Tiny pseudo-text mark on the cap front.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "grid",
+     "region": "top edges panels 4-6",
+     "type": "grid",
+     "severity": "minor",
+     "description": "White hairline along panel edges.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "maya",
+   "title": "everyday",
+   "path": "renders/current/maya/everyday.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "9 (ball player)",
+     "region": "white sock, left ankle",
+     "type": "text",
+     "severity": "major",
+     "description": "Swoosh-like brand logo on sock and sneaker side; logos are banned.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "8 (surveyor)",
+     "region": "jacket chest, cap, stadia rod",
+     "type": "text",
+     "severity": "minor",
+     "description": "Small logo/glyph on chest and cap; stadia rod carries number-like marks.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "maya",
+   "title": "occasions",
+   "path": "renders/current/maya/occasions.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "maya",
+   "title": "context",
+   "path": "renders/current/maya/context.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "maya",
+   "title": "cities",
+   "path": "renders/current/maya/cities.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "maya",
+   "title": "vehicles",
+   "path": "renders/current/maya/vehicles.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "maya",
+   "title": "food",
+   "path": "renders/current/maya/food.jpg",
+   "severity_max": "none",
+   "defects": []
+  }
+ ],
+ "stats": {
+  "images": 12,
+  "panels": 97,
+  "critical": 0,
+  "major": 1,
+  "minor": 6
+ },
+ "rerender_list": [
+  "arch_t2 - panel 2 (airport) - 1950s propeller airliner/dress mismatch (optional)",
+  "everyday - panel 9 - brand swoosh on sock (retouch only)"
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "images": [
+  {
+   "section": "mexica",
+   "title": "anchor",
+   "path": "renders/current/mexica/anchor.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "mexica",
+   "title": "arch_t1",
+   "path": "renders/current/mexica/arch_t1.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "1 (twin temple) / 7 (twin temple)",
+     "region": "whole panels",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Panels 1 and 7 show the same twin-temple pyramid subject twice (different renders), reads as a duplicated panel in the grid.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "grid",
+     "region": "row heights",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Row heights slightly uneven (708/709/713 px) but gutters clean; no bleeding.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "mexica",
+   "title": "arch_t2",
+   "path": "renders/current/mexica/arch_t2.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "6 (tower with foundation)",
+     "region": "right of tower, above rooftops",
+     "type": "text",
+     "severity": "minor",
+     "description": "Small red flag on a pole beside the tower; renders must be flag-free.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "2 (civic tower)",
+     "region": "whole panel",
+     "type": "object",
+     "severity": "minor",
+     "description": "Upscaling softness and over-sharpened edges; crowd at mid distance is smeared.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "4 (terraced waterfront)",
+     "region": "distant terraces, right",
+     "type": "object",
+     "severity": "minor",
+     "description": "Distant building rows turn into repeated blocks with muddy detail.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "grid",
+     "region": "row heights",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Rows uneven (749/686/714 px).",
+     "fix": "re-render image"
+    }
+   ]
+  },
+  {
+   "section": "mexica",
+   "title": "arch35",
+   "path": "renders/current/mexica/arch35.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "1 (tower and boat)",
+     "region": "left foreground man",
+     "type": "scale",
+     "severity": "minor",
+     "description": "Man looks pasted against the tower; hard edge and lighting mismatch with background, scale of tower vs man ambiguous.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (jetty platform)",
+     "region": "right billboard on skyline",
+     "type": "text",
+     "severity": "minor",
+     "description": "Small billboard-like panel on mid-distance building may carry pseudo-glyphs; unreadable at 1280 px.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "grid",
+     "region": "row heights",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Rows uneven (742/702/693 px).",
+     "fix": "re-render image"
+    }
+   ]
+  },
+  {
+   "section": "mexica",
+   "title": "ward_t1",
+   "path": "renders/current/mexica/ward_t1.jpg",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "mexica",
+   "title": "ward_t2",
+   "path": "renders/current/mexica/ward_t2.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "3 (feather collar woman)",
+     "region": "feet",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Feet hidden by hem and floor shadow merge; hem edge fuzzy.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "mexica",
+   "title": "everyday",
+   "path": "renders/current/mexica/everyday.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "3 (student with tote)",
+     "region": "socks/leggings",
+     "type": "object",
+     "severity": "minor",
+     "description": "Printed sock bands do not align with legs (floating cuff blocks).",
+     "fix": "retouch"
+    },
+    {
+     "panel": "5 (boatman with pole)",
+     "region": "boat bow, right edge",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Boat is cropped by the panel edge and rests on two black blocks; reads as a prop and not a vessel.",
+     "fix": "re-render panel"
+    }
+   ]
+  },
+  {
+   "section": "mexica",
+   "title": "occasions",
+   "path": "renders/current/mexica/occasions.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "6 (ball player)",
+     "region": "hands and knee",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Right hand fingers slightly fused on the ball; knee pad edge blends into leg.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "5 (red dress woman)",
+     "region": "skirt hem pattern",
+     "type": "object",
+     "severity": "minor",
+     "description": "Hem band pattern breaks and smears at the front fold.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "mexica",
+   "title": "context",
+   "path": "renders/current/mexica/context.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "1 (couple at night market)",
+     "region": "right edge cooks",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Background cook faces soft and smeared; clone-like faces in the crowd behind.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "4 (market hall)",
+     "region": "signage on pillars",
+     "type": "text",
+     "severity": "minor",
+     "description": "Boards and plaques on stalls near top may hold unreadable marks.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "mexica",
+   "title": "cities",
+   "path": "renders/current/mexica/cities.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "2 (harbour)",
+     "region": "lead container ship hull",
+     "type": "text",
+     "severity": "major",
+     "description": "Ship hull carries pseudo-script lettering (white glyph string) and the container sides show tiny marks; renders must be text-free.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (pyramid campus)",
+     "region": "low-left building facade",
+     "type": "text",
+     "severity": "minor",
+     "description": "Building front shows a thin sign line with unreadable marks.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "1 (lake centre)",
+     "region": "whole panel",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Row 1 is much taller (976 px) than rows 2-3 (599/563 px), so the grid has unequal panels and the wide panels are cropped; check caption crop.",
+     "fix": "re-render image"
+    },
+    {
+     "panel": "1 (lake centre)",
+     "region": "foreground bird",
+     "type": "scale",
+     "severity": "minor",
+     "description": "Oversized crow in the top-left reads out of scale with the city; fine as foreground, but its wing edges are soft.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "mexica",
+   "title": "vehicles",
+   "path": "renders/current/mexica/vehicles.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "8 (cable car)",
+     "region": "right pylon base",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Right pylon carries cables that do not meet its crossarm; the line passes in front of the top instead of attaching.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (serpent train)",
+     "region": "rear cars",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Track under the serpent train ends in a plain line along the causeway with no second rail visible in front of the head; wheels not visible.",
+     "fix": "re-render panel"
+    }
+   ]
+  },
+  {
+   "section": "mexica",
+   "title": "food",
+   "path": "renders/current/mexica/food.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "5 (tricycle cart)",
+     "region": "cart rear wheel",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Cart rear wheel is small and misaligned with the cart base; bicycle front wheel spokes merge.",
+     "fix": "re-render panel"
+    }
+   ]
+  },
+  {
+   "section": "mexica",
+   "title": "keyframe",
+   "path": "renders/current/mexica/keyframe.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "1",
+     "region": "woman's lanyard badge",
+     "type": "text",
+     "severity": "minor",
+     "description": "Orange lanyard holds a dark badge with a tiny mark; check that no letters appear.",
+     "fix": "retouch"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 13,
+  "panels": 98,
+  "critical": 0,
+  "major": 1,
+  "minor": 23
+ },
+ "rerender_list": [
+  "cities \u2014 panel 2 (harbour) \u2014 pseudo-script lettering on the lead container ship hull",
+  "arch_t1 \u2014 panel 7 \u2014 duplicates the twin-temple subject of panel 1",
+  "cities \u2014 whole image \u2014 uneven row heights 976/599/563 px",
+  "arch_t2 \u2014 panels 2 and 4 \u2014 upscaling softness (minor)"
+ ]
+}
