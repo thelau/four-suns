@@ -1,0 +1,409 @@
+{
+ "world": "maya",
+ "note": "image keys are 'section: title' because titles repeat across sections",
+ "findings": [
+  {
+   "image": "arch: 2035 by building type",
+   "panel": "9 (2035, Night)",
+   "category": "text",
+   "severity": "blocker",
+   "location": "right foreground stone sign",
+   "fix": "inpaint region",
+   "note": "legible Latin text 'Ichkaansiho' B'axal' plus pseudo-seal glyph block rendered on the sign"
+  },
+  {
+   "image": "arch: Timeline, part 1",
+   "panel": "8 (1870s, Sacbe station)",
+   "category": "physics",
+   "severity": "major",
+   "location": "foreground track running across platform edge, lower centre-left",
+   "fix": "inpaint region",
+   "note": "rail track lies on top of the stone platform/steps and terminates abruptly at a step edge instead of continuing to the train's rails"
+  },
+  {
+   "image": "arch: Timeline, part 1",
+   "panel": "9 (1900s, Chicle trading house)",
+   "category": "design",
+   "severity": "major",
+   "location": "centre-right mule cart",
+   "fix": "inpaint region",
+   "note": "cart has no coherent hitch to the mule; a second animal's legs appear under the cart bed; wheels/axles of two carts fuse"
+  },
+  {
+   "image": "arch: Timeline, part 2",
+   "panel": "2 (1950s, Airport)",
+   "category": "design",
+   "severity": "major",
+   "location": "right side under DC-3 nose",
+   "fix": "inpaint region",
+   "note": "vintage car/pickup interpenetrates the airliner: propeller blade passes through the car and car sits under the engine nacelle"
+  },
+  {
+   "image": "arch: Timeline, part 2",
+   "panel": "9 (2035, Garden towers)",
+   "category": "physics",
+   "severity": "major",
+   "location": "skybridge centre and right",
+   "fix": "inpaint region",
+   "note": "pedestrians stand/walk on the outer ledge outside the bridge parapet; walkway and parapet geometry is inconsistent"
+  },
+  {
+   "image": "arch: 2035 by building type",
+   "panel": "4 (2035, Library)",
+   "category": "text",
+   "severity": "major",
+   "location": "right wall display screens",
+   "fix": "inpaint region",
+   "note": "screens show pseudo-text paragraphs and UI lettering"
+  },
+  {
+   "image": "arch: 2035 by building type",
+   "panel": "8 (2035, Cenote)",
+   "category": "anatomy",
+   "severity": "major",
+   "location": "right steps, seated bathers",
+   "fix": "inpaint region",
+   "note": "seated bathers have malformed torsos/chests and twisted legs; bodies blend into each other"
+  },
+  {
+   "image": "ward: Timeline, part 1",
+   "panel": "footer (prompt/notes strip)",
+   "category": "text",
+   "severity": "major",
+   "location": "bottom notes strip, second line",
+   "fix": "re-render image",
+   "note": "generated typography glitch 'ex lio|ncloth, |' with stray bar; strip reproduces the prompt's NEVER list in a published plate"
+  },
+  {
+   "image": "ward: Timeline, part 2",
+   "panel": "7 (2027, Drought volunteer) caption",
+   "category": "text",
+   "severity": "major",
+   "location": "panel caption under bottom-left panel",
+   "fix": "re-render image",
+   "note": "in-image caption typo 'DROUGHT VOLUNTTER' (caption is baked into the generated plate, not code)"
+  },
+  {
+   "image": "ward: Timeline, part 2",
+   "panel": "5 (1990s, Club night)",
+   "category": "design",
+   "severity": "major",
+   "location": "background crowd behind subject",
+   "fix": "re-render panel",
+   "note": "background dancers are semi-transparent ghost silhouettes composited over the studio backdrop; floor plane inconsistent"
+  },
+  {
+   "image": "ward: 2035 in context",
+   "panel": "9 (Night)",
+   "category": "anatomy",
+   "severity": "major",
+   "location": "two women at left",
+   "fix": "inpaint region",
+   "note": "near-identical clone faces, hair and huipils on the two women walking side by side"
+  },
+  {
+   "image": "ward: 2035 in context",
+   "panel": "7 (Ballgame)",
+   "category": "anatomy",
+   "severity": "major",
+   "location": "seated spectators behind both players",
+   "fix": "inpaint region",
+   "note": "background spectator faces smeared/melted and duplicated"
+  },
+  {
+   "image": "world: City anchor",
+   "panel": "single",
+   "category": "design",
+   "severity": "minor",
+   "location": "left water taps (women filling jerry cans)",
+   "fix": "accept",
+   "note": "tap spouts and blue valve assembly slightly mismatched/duplicated; jerry can stack merges with counter edge"
+  },
+  {
+   "image": "arch: Timeline, part 1",
+   "panel": "6 (1720s, Ballcourt)",
+   "category": "anatomy",
+   "severity": "minor",
+   "location": "right bench spectators",
+   "fix": "accept",
+   "note": "two seated figures merge into one torso at zoom"
+  },
+  {
+   "image": "arch: Timeline, part 2",
+   "panel": "6 (2012, Long Count plaza)",
+   "category": "text",
+   "severity": "minor",
+   "location": "right building banners",
+   "fix": "accept",
+   "note": "banners carry pseudo-glyph marks"
+  },
+  {
+   "image": "arch: 2035 by building type",
+   "panel": "7 (2035, Transit)",
+   "category": "design",
+   "severity": "minor",
+   "location": "train roof and livery",
+   "fix": "accept",
+   "note": "roof equipment melts into a solar panel shape; livery has pseudo-lettering"
+  },
+  {
+   "image": "ward: Timeline, part 1",
+   "panel": "1 (1530s, Lord of a province)",
+   "category": "design",
+   "severity": "minor",
+   "location": "between legs below loincloth",
+   "fix": "accept",
+   "note": "green fabric flap and red body paint read as an incoherent garment layer"
+  },
+  {
+   "image": "ward: Timeline, part 1",
+   "panel": "7 (1820s, Ballplayer)",
+   "category": "design",
+   "severity": "minor",
+   "location": "hip yoke and loincloth",
+   "fix": "accept",
+   "note": "yoke sits low and loincloth is ambiguous at normal size"
+  },
+  {
+   "image": "ward: Timeline, part 2",
+   "panel": "footer (prompt/notes strip)",
+   "category": "caption",
+   "severity": "minor",
+   "location": "bottom notes strip",
+   "fix": "crop",
+   "note": "second line faded/clipped; notes strip exposes prompt text"
+  },
+  {
+   "image": "ward: Timeline, part 2",
+   "panel": "3 (1950s, League airline crew)",
+   "category": "text",
+   "severity": "minor",
+   "location": "hat badge",
+   "fix": "accept",
+   "note": "pseudo-letter logo on cap"
+  },
+  {
+   "image": "ward: 2035, everyday",
+   "panel": "5 (water engineer)",
+   "category": "caption",
+   "severity": "minor",
+   "location": "caption box over levelling rod base",
+   "fix": "accept",
+   "note": "code caption overlaps the rod's foot"
+  },
+  {
+   "image": "ward: 2035, everyday",
+   "panel": "5 (water engineer)",
+   "category": "text",
+   "severity": "minor",
+   "location": "levelling rod graduations",
+   "fix": "accept",
+   "note": "rod numerals are pseudo-digits at zoom"
+  },
+  {
+   "image": "ward: 2035, occasions",
+   "panel": "7 (elder at ceremony)",
+   "category": "caption",
+   "severity": "minor",
+   "location": "caption box over huipil hem",
+   "fix": "accept",
+   "note": "code caption covers lower hem embroidery"
+  },
+  {
+   "image": "ward: 2035, occasions",
+   "panel": "8 (child at festival)",
+   "category": "design",
+   "severity": "minor",
+   "location": "rattle in child's right hand",
+   "fix": "accept",
+   "note": "gourd rattle held by handle passing through the fist at an odd angle"
+  },
+  {
+   "image": "ward: 2035 in context",
+   "panel": "4 (Dry cenote)",
+   "category": "caption",
+   "severity": "minor",
+   "location": "whole panel vs caption",
+   "fix": "accept",
+   "note": "caption says 'Dry cenote' but the cenote shows deep blue water; only the high-water stain reads as drought"
+  },
+  {
+   "image": "life: Cities",
+   "panel": "2 (Kusamil, shrine and port)",
+   "category": "physics",
+   "severity": "minor",
+   "location": "mid-ground pier blocks",
+   "fix": "accept",
+   "note": "concrete pier blocks appear to float without visible piles"
+  },
+  {
+   "image": "life: World map",
+   "panel": "map",
+   "category": "text",
+   "severity": "minor",
+   "location": "London/Amsterdam labels and Atlantic route end",
+   "fix": "accept",
+   "note": "route line passes through London marker and crowds the EUROPE label"
+  },
+  {
+   "image": "life: World map",
+   "panel": "map",
+   "category": "text",
+   "severity": "minor",
+   "location": "main map Maya League box",
+   "fix": "accept",
+   "note": "'MAYA LEAGUE' in-box label is illegible at normal size"
+  },
+  {
+   "image": "life: Vehicles",
+   "panel": "8 (Festival canoe)",
+   "category": "physics",
+   "severity": "minor",
+   "location": "standing crew paddles",
+   "fix": "accept",
+   "note": "long paddles end on deck instead of reaching water"
+  },
+  {
+   "image": "life: Vehicles",
+   "panel": "6 (Ocean proa)",
+   "category": "design",
+   "severity": "minor",
+   "location": "mast base and foils",
+   "fix": "accept",
+   "note": "mast step does not sit on the hull; foil struts inconsistent"
+  },
+  {
+   "image": "life: Vehicles",
+   "panel": "2 (Kusamil hydrofoil)",
+   "category": "physics",
+   "severity": "minor",
+   "location": "forward foils",
+   "fix": "accept",
+   "note": "three forward struts with inconsistent foil contact; one appears to stand on the surface"
+  },
+  {
+   "image": "life: Food",
+   "panel": "7 (Drought kitchen)",
+   "category": "text",
+   "severity": "minor",
+   "location": "water meter dial",
+   "fix": "accept",
+   "note": "dial shows pseudo-numerals"
+  },
+  {
+   "image": "life: Food",
+   "panel": "2 (Tamal counter)",
+   "category": "text",
+   "severity": "minor",
+   "location": "payment terminal screen",
+   "fix": "accept",
+   "note": "tiny pseudo-text on screen"
+  },
+  {
+   "image": "life: Map detail yucatan",
+   "panel": "map",
+   "category": "text",
+   "severity": "minor",
+   "location": "'MAYA LEAGUE' and 'CHACTEMAL' labels",
+   "fix": "accept",
+   "note": "labels sit across internal dashed boundaries; CHACTEMAL touches coastline"
+  }
+ ],
+ "summary_by_image": {
+  "world: City anchor": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 1,
+   "verdict": "clean"
+  },
+  "arch: Timeline, part 1": {
+   "blockers": 0,
+   "majors": 2,
+   "minors": 1,
+   "verdict": "fix"
+  },
+  "arch: Timeline, part 2": {
+   "blockers": 0,
+   "majors": 2,
+   "minors": 1,
+   "verdict": "fix"
+  },
+  "arch: 2035 by building type": {
+   "blockers": 1,
+   "majors": 2,
+   "minors": 1,
+   "verdict": "fix"
+  },
+  "ward: Timeline, part 1": {
+   "blockers": 0,
+   "majors": 1,
+   "minors": 2,
+   "verdict": "re-render"
+  },
+  "ward: Timeline, part 2": {
+   "blockers": 0,
+   "majors": 2,
+   "minors": 2,
+   "verdict": "re-render"
+  },
+  "ward: 2035, everyday": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 2,
+   "verdict": "clean"
+  },
+  "ward: 2035, occasions": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 2,
+   "verdict": "clean"
+  },
+  "ward: 2035 in context": {
+   "blockers": 0,
+   "majors": 2,
+   "minors": 1,
+   "verdict": "fix"
+  },
+  "life: Cities": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 1,
+   "verdict": "clean"
+  },
+  "life: World map": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 2,
+   "verdict": "clean"
+  },
+  "life: Vehicles": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 3,
+   "verdict": "clean"
+  },
+  "life: Food": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 2,
+   "verdict": "clean"
+  },
+  "life: Map americas": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 0,
+   "verdict": "clean"
+  },
+  "life: Map detail yucatan": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 1,
+   "verdict": "clean"
+  }
+ },
+ "totals": {
+  "blockers": 1,
+  "majors": 11,
+  "minors": 22
+ }
+}

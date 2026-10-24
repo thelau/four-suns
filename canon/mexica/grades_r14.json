@@ -1,0 +1,200 @@
+{
+ "mex_everyday": {
+  "grade": "A / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "All hems now xicalcoliuhqui hooks, chevrons and eye bands; no Greek key and nothing letter-like.",
+   "Boat bow now on a cradle with a shadow.",
+   "Elder two raised twists, ballplayer leather yoke kept."
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "mex_occasions": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Bouquet replaced by marigold garland and flower staff; mantle tie kept.",
+   "Ballplayer barefoot in leather yoke and loin wrap; no shoulder pads.",
+   "Censer correct: coals and smoke in the bowl at the far end.",
+   "New Fire mantle uses xicalcoliuhqui. Nit: eagle crest reads as generic black feathers."
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "mex_ward_t1": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "1520s noble and married woman now geometric bands; floral cross-stitch gone.",
+   "1760s robe is tilmatli over a silk xicolli, not a kimono.",
+   "Fringe and hair horns consistent; no braids."
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "mex_ward_t2": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Hair lineage now reads: nape knot 1880s, topknot from 1900s on; no hanging braids.",
+   "1950s diplomat now a standing-collar wrap jacket that leads to the 2035 office look.",
+   "Greek key gone throughout."
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "mex_anchor": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Tezontle texture replaces brick; rows of upright ahuejotes; grackles; cable car on pylons.",
+   "Dense crowd with bikes, cargo trike, delivery robot and foreign tourists.",
+   "Templo Mayor distant, blue left, red right, on one platform; stairs too small to read at this scale (acceptable).",
+   "Nit: a grackle perched on a bicycle handlebar."
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "mex_street": {
+  "grade": "B / A-",
+  "verdict": "NEEDS RE-RENDER",
+  "better_than_old": false,
+  "notes": [
+   "Fixed: ornament, ahuejotes, Templo Mayor two stairs (panel 8).",
+   "Regression vs r12: skylines in panels 1, 2, 4, 5, 6, 9 are plain concrete high-rises instead of the tower kit.",
+   "Panel 8: red shrine carries a heraldic double eagle, which reads as a coat of arms.",
+   "Panel 7: ballcourt walls nearly vertical.",
+   "Keep r12 street as interim until r15 renders."
+  ],
+  "patch": null,
+  "prompt_r15": "Hyper-realistic documentary photography plate: one image, 3x3 grid of nine equal panels, equal rows and columns, even thin white gutters, no captions. Natural light, true colour, ARRI Alexa 35 look. A day in Tenochtitlan 2035, dawn to night, people in the foreground. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Ornament: xicalcoliuhqui (a stepped band ending in a round spiral hook), chevron and eye bands; never a Greek-key meander. WORLD: towers are residential stacks, never pyramids: talud base, shaft of porous red tezontle and lime stucco (never brick), tablero bands, bronze louvres, planted setbacks, roof gardens, no shrines on top. Stone-banked canals; chinampas are anchored mud beds staked with rows of tall, narrow, upright ahuejote trees (never weeping willows, never floating). Solar electric water-buses, elevated rail, cable cars hung from visible towers, bicycles, cargo trikes; no private cars. Great-tailed grackles, never pigeons. PEOPLE: men with short hair or a small topknot in asymmetric wrap jackets and quilted vests; women with a high bun or two raised twists, never braids, in cropped quilted jackets, wrap trousers or square-neck huipil tunics; workers in quilted coveralls; mix 40% full canon, 40% mixed, 20% plain basics with one local piece, and some foreign residents. Keep the casting and compositions. EVERY background skyline, in every panel, is the tower kit: residential stacks of porous red tezontle and turquoise stucco on talud bases with tablero bands, bronze louvres and planted setbacks, never plain concrete or glass high-rises. PANELS in order: 1 Dawn, Xochimilco chinampas: farmers on anchored mud beds staked with upright ahuejotes, mist. 2 Tlatelolco quay, commuters board a water-bus. 3 Tlatelolco market hall: amaranth, chillies, squash blossoms. 4 Cuepopan canal: a father walks a girl to school under ahuejotes. 5 Tlacopan office terrace. 6 Iztapalapa causeway, rain, clear rubber capes. 7 Ballcourt: I-shaped alley court whose side walls slope back at 45 degrees like a ramp, a stone ring set upright high on each wall, barefoot players in leather hip yokes. 8 Templo Mayor plaza: elders in robes with red and black xicalcoliuhqui facings stand before the walled Templo Mayor, the one sacred zone: one broad white platform with TWO parallel stairs, blue-and-white Tlaloc shrine on the left (north), red-and-white Huitzilopochtli shrine on the right (south), a serpent wall (coatepantli) around it; both stairs fully visible; shrine faces painted in plain bands, no eagle or heraldic emblems. 9 Night, Moyotlan canal market, steaming stalls, warm light bands; couples in occasion dress (cream wrap coats, black column dress with turquoise eye-band collar). NEVER: plain high-rises, heraldic eagles, Greek-key meander, weeping willows, braids, churches."
+ },
+ "mex_arch35": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": true,
+  "notes": [
+   "Glass box, tower shrine, Chinese and neon signs all gone; chinampas anchored with ahuejotes; telpochcalli and household altar added.",
+   "Housing panel tower is vertical, not pyramidal.",
+   "Panel 3 council hall is a stepped pyramid with a summit hall, which could read as a second temple."
+  ],
+  "patch": {
+   "action": "caption",
+   "detail": "Caption panel 3 '2035, council hall (civic, not a temple)'; if a retouch is affordable, flatten the stepped profile."
+  },
+  "prompt_r15": null
+ },
+ "mex_cities": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Templo Mayor: one platform, two stairs, blue left, red right, round Ehecatl temple facing it, open lake and dike.",
+   "Cholula now the broad low grassy mound with a round thatched temple.",
+   "Solar roofs on the ore train; tower kit in Acapolco and at night; wet terrace."
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "mex_vehicles": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Waterbus is one coherent catamaran; cable car on anchored towers replaces the hydrofoil; incline moved to the wooded hill.",
+   "Carrier has wing sails, deckhouse solar and a funnel.",
+   "Acalli: Templo Mayor with two stairs, correct colours.",
+   "Ornament is dense on every livery but correct."
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "mex_food": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Blue and yellow maize tortillas eaten by hand; amaranth, chia, turkey, tamales on the market.",
+   "Interiors vary (tezontle, stucco, carved wood, palm shade).",
+   "Pulque house now elders only.",
+   "Nits: canal delivery loads into a van-like door; the noodle bowl shows broth, noodles not legible."
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "mex_arch_t1": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Templo Mayor panels 1 and 7: blue left, red right, two stairs; no spire.",
+   "Merchant house now stucco friezes with porcelain jars.",
+   "Xiuhcoatl gate heads and local livery on the locomotive.",
+   "Nits: pumping station still brick on a stone base; one or two braids in the 1715 crowd."
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "mex_arch_t2": {
+  "grade": "B+ / A-",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "1950s and 1975 crowds in decade dress; 1975 date sign is two reeds.",
+   "1990s and 2035 towers are vertical shafts on stepped bases.",
+   "Nit: 2027 reshell drawn as a round drum, which the Templo Mayor never was; 1900s HQ in brick."
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "mex_keyframe": {
+  "grade": "B+ / A-",
+  "verdict": "NEEDS RE-RENDER",
+  "better_than_old": true,
+  "notes": [
+   "Fixed: no Chinese text, the cable car hangs on pylons, grackles, the crowd is from the wardrobe sheet, and Ximena's legs are natural.",
+   "Templo Mayor reads as two separate pyramids, and the red shrine carries a heraldic bird pair; in the hero story frame this is a canon break.",
+   "16:9 instead of 2:1 is fine: the Bible shows 16:9, and a 2:1 crop is possible from 3840x2160 without losing Ximena or the temple."
+  ],
+  "patch": null,
+  "prompt_r15": "Hyper-realistic cinematic film still, one single 16:9 frame, no caption. 19 September 2035, seconds after an earthquake, the Templo Mayor plaza in Tenochtitlan, low camera at paving level, warm late-morning light through drifting dust. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels. Ornament: xicalcoliuhqui (a stepped band ending in a round spiral hook), chevron and eye bands; never a Greek-key meander. WORLD: towers are residential stacks, never pyramids: talud base, shaft of porous red tezontle and lime stucco (never brick), tablero bands, bronze louvres, planted setbacks, roof gardens, no shrines on top. Stone-banked canals; chinampas are anchored mud beds staked with rows of tall, narrow, upright ahuejote trees (never weeping willows, never floating). Solar electric water-buses, elevated rail, cable cars hung from visible towers, bicycles, cargo trikes; no private cars. Great-tailed grackles, never pigeons. HERO: Ximena, a Mexican conservator from our world, about 38, wavy shoulder-length dark brown hair, tortoiseshell glasses, olive field jacket over a grey hoodie, black jeans, white trainers, black backpack, phone on an orange lanyard; she kneels on one knee with the other foot planted, natural leg proportions, one hand on cracked paving, looking up in disbelief. She is the only person in our-world clothes. AROUND HER: about 30 Mexica of 2035 dressed from the wardrobe sheet (quilted jackets, wrap coats, huipil tunics, two raised hair twists, topknots) crouching and steadying each other; nobody injured. BACKGROUND, centred behind her: the walled Templo Mayor, the one sacred zone: one broad white platform with TWO parallel stairs, blue-and-white Tlaloc shrine on the left (north), red-and-white Huitzilopochtli shrine on the right (south), a serpent wall (coatepantli) around it, intact, clearly ONE building: a single platform carrying both small shrines side by side, each shrine plain painted bands without emblems or birds, two parallel stairs rising side by side to them; residential stacks of red tezontle and turquoise stucco with planted setbacks; a cable car stopped on its cable between two visible towers; the city's early-warning system pulses as plain amber light bands along the precinct wall, no writing; great-tailed grackles burst into the air. NEVER: two separate pyramids, heraldic eagles, Chinese characters, any text, pigeons, pyramid towers, floating gondolas, braids, Greek-key meander."
+ },
+ "mex_street_r15": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Chosen over r12 and r14; no panel swap needed.",
+   "Skylines in every panel are now stacked towers with setbacks and gardens; no plain concrete high-rises (r14's regression is fixed).",
+   "Panel 8: one platform, two parallel stairs, blue Tlaloc left, red Huitzilopochtli right, plain painted bands, no heraldic eagle.",
+   "Panel 7: walls slope back, rings set upright high on the walls, barefoot players.",
+   "Ornament from the ornament sheet throughout; ahuejotes; no braids, churches or text.",
+   "Nits: tower facades are bright mosaic patchwork rather than matte tezontle; the ballplayers' hip gear is a thin belt and kilt rather than a thick U-yoke."
+  ],
+  "patch": null,
+  "prompt_r15": null,
+  "render": "renders/d84d4a6c-2f44-48a4-9d38-a16db8d177e0.png"
+ },
+ "mex_keyframe_r15": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Templo Mayor centred behind Ximena as ONE platform with two parallel stairs, blue left, red right, plain bands, no emblems.",
+   "Cable car hangs between visible towers; grackles; no text; plain amber warning bands.",
+   "Ximena matches her traveller sheet (glasses, olive jacket, hoodie, phone on orange lanyard); natural kneeling pose and hands.",
+   "Crowd dressed from the wardrobe sheet, topknots and buns, no braids.",
+   "16:9 is fine; a 2:1 crop of 3840x2160 still keeps Ximena and both shrines.",
+   "Nit: the towers on the left show some brick-like texture."
+  ],
+  "patch": null,
+  "prompt_r15": null,
+  "render": "renders/175761c4-1bef-4501-b114-0f3d28c12d52.png"
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "inc_ward_t1": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Meander gone: every border is separate tocapu squares.",
+   "Aksu now sleeveless and pinned at both shoulders, unku sleeveless without collar or clasp, narrow wrapped leggings, quilted tunnel master with chullo and a single intact hammer, engineer hem in tocapu.",
+   "Text-free; no defects found."
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "inc_ward_t2": {
+  "grade": "B+ / A-",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "All meanders replaced by tocapu squares; 1930s gown is now flat and straight with gold tupu; 2012 celebrant has llautu, no crown; 2035 street matches the everyday sheet.",
+   "Nit: 1950s envoy still reads as a camel overcoat with a shirt collar and a fringed scarf rather than a wrap coat with a knotted yacolla."
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "inc_ward_context": {
+  "grade": "A- / A",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": true,
+  "notes": [
+   "Tocapu livery, Hatun Rumiyoq stone, qollqa row, cavern club and the dusk Qorikancha are all correct; people match canon.",
+   "School children now have different faces and heights (clone defect fixed), though they still share one outfit.",
+   "Panel 1: a Roman round-arch stone bridge is still visible behind the tram (banned)."
+  ],
+  "patch": {
+   "action": "retouch",
+   "panel": 1,
+   "detail": "Panel 1 (top-left, approx x 1020-1280, y 250-470 at native res): repaint the round-arch bridge as a flat lintel span on trapezoidal stone piers."
+  },
+  "prompt_r15": null
+ },
+ "inc_arch_t1": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Dense kancha grid on the Huatanay with Saqsaywaman above; no towers or spires; gold seen only inside the Qorikancha court; railway now on one clean track and re-dated 1860s; captions removed.",
+   "Nit (historian): men in panels 2, 6 and 7 wear striped poncho-like mantles, a colonial-era garment; acceptable at this scale but do not propagate."
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "inc_arch_t2": {
+  "grade": "B+ / A-",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Copper gable, clay tiles, Christian cross and diesel excavators all fixed: dark-metal roofs, chakana on the hospital, wire-saw machines in tocapu livery.",
+   "Cable bridge now anchored on two ashlar towers beside the Q'eswachaka; no ghost deck.",
+   "Nit: panel 9 towers are still slightly tiered (wedding-cake) rather than battered kancha stacks, but read far less pagoda than before."
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "inc_arch_2035": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "No Chinese or Latin characters; banners are plain tocapu squares. No gold roofs; barn roofs replaced by steep bronze roofs; terrace offices kept; market has cargo trikes and drones; ushnu moved to a plaza.",
+   "The stepped ushnu platform is historically correct, not a pyramid."
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "inc_cities": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Regional differentiation achieved: Saqsaywaman head over Qosqo, green equatorial Kitu, adobe Chimú-style Rimaq on a desert coast, Aymara chullpas and totora at Chukiwitu, a dense Putuqsi with a trapezoidal mine mouth.",
+   "Nit: some Kitu towers have hipped pyramidal caps."
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "inc_vehicles": {
+  "grade": "B+ / A-",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": true,
+  "notes": [
+   "Tocapu liveries everywhere, visible rack rail on a lintel viaduct, five-hull freighter in Pacific swell off desert bluffs, hydrofoil on foils, concentric-square drone pad, larger airship, totora prows.",
+   "Panel 2 (gondola) STILL shows a large gold-banded pyramid temple in the city below: the third time this panel fails.",
+   "Nit: rack-railway hillside houses are gabled timber chalets."
+  ],
+  "patch": {
+   "action": "retouch",
+   "panel": 2,
+   "detail": "Panel 2 (top-middle, native x 1280-2560, y 0-720): inpaint the central pyramid (approx x 1950-2280, y 190-420) and its gold bands into a long low battered ashlar hall with a steep thatch-shaped matte bronze roof (anchor Qorikancha). If inpainting fails, re-render only this panel with the prompt below."
+  },
+  "prompt_r15": "Single 16:9 hyper-real documentary photograph, no text. Inside a gondola cabin with a band of separate tocapu squares, a woman in an indigo lliclla pinned with a round silver tupu and a folded head cloth looks out over Qosqo in its valley. Below: dense stacked kancha towers of battered grey andesite with trapezoidal windows, terrace gardens and steep thatch-shaped matte bronze roofs, all similar in height; the only sacred building is a long low curved ashlar hall with a dark bronze roof. Untouched snow peaks behind. NEVER: pyramids, gold, domes, spires, pagodas, text."
+ },
+ "inc_food": {
+  "grade": "A- / A",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": true,
+  "notes": [
+   "Coca bales in the qollqa and a k'intu at the family meal; barefoot chuño trampling in a chullo; market has only tubers, maize and grains; urpu carried on the back by rope and chicha served from a small jug into paired qiru (best urpu yet); tiny Orestias heap; wok clean.",
+   "Panel 9: the griller again wears a tunneller's lamp helmet.",
+   "Panel 2 background towers have tall dark roofs, borderline pyramidal but matte, acceptable."
+  ],
+  "patch": {
+   "action": "panel swap",
+   "panel": 9,
+   "detail": "Replace panel 9 (bottom-right, native x 2560-3840, y 1440-2160) with panel 9 of renders/inc_food_r12p.png (llama skewers, griller in canon dress)."
+  },
+  "prompt_r15": null
+ }
+}

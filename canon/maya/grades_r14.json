@@ -1,0 +1,193 @@
+{
+ "may_ward_every": {
+  "grade": "A / A-",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Turquoise Maya blue replaces cobalt; achiote red, maize yellow and indigo on four looks",
+   "No Greek key, no lace; stepped triangles throughout",
+   "Office linen jacket, teen look, jade, dark rubber ball all fixed; no logos on hip yoke or staff",
+   "Nit: heat cape mesh is large-hole and edges read slightly crochet; next canon pass say 'technical knit mesh with small even holes'"
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "may_ward_occ": {
+  "grade": "A / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Plumeria garland replaces bouquet; groom in green quetzal-style collar with jade",
+   "Councillor: painted-border mantle, jade pectoral, plaited headband (no striped mantle, no feathers)",
+   "Night out now a black ipil with square neck and brocade yoke, stepped-triangle hem",
+   "Consistent with the new everyday sheet in palette and faces"
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "may_ward_ctx": {
+  "grade": "A- / A",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": true,
+  "notes": [
+   "Square pillars with stepped mosaic, no pseudo-text on dispensers, corbel library, dry cenote with pump pipe, palm hats at the ballgame, garden towers on dusk skyline",
+   "Panel 9: three women share face, dress cut and pose (clone risk, QA flagged the same panel before)",
+   "Panel 1: elder's hooded shawl reads as crochet lace"
+  ],
+  "patch": {
+   "action": "retouch",
+   "detail": "Panel 9 (bottom right): inpaint the left and right women with different faces, hair (one short bob, one low bun) and a white ipil on one; Panel 1 (top left): inpaint the elder's shawl as a plain white woven cloth."
+  },
+  "prompt_r15": null
+ },
+ "may_anchor": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Street level, turquoise and red banded square pillars, stepped mosaic, no text",
+   "Capital's own sacred zone (broad platform with colonnaded hall and summit temple), no Castillo clone",
+   "Cenote metres down with wide pale rings, bare dry forest, flat horizon",
+   "Office worker in linen jacket, teen, K'iche' woman, engineer, varied faces; no clones found",
+   "Nit: water in the cenote is still bright turquoise; acceptable"
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "may_cities": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "No cobalt, no Greek key, no feathers; flat horizon and low cenote in Ichkaansiho'",
+   "Kusamil small Ix Chel shrines and foil hydrofoil; Nojpetén dense island with stepped-corbel bridge openings; Q'umarkaj steep narrow Tohil temple",
+   "Nits: night-panel lit towers read slightly pagoda-like; one plain slab tower on the Kusamil horizon; elder at Kusamil in a crochet-looking shawl"
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "may_vehicles": {
+  "grade": "A- / A",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": true,
+  "notes": [
+   "Livery now turquoise and red stepped triangles, varied by vehicle; Greek key gone",
+   "Hydrofoil shows horizontal foils; festival canoe pods under the waterline with crew hands free; proa has one hull and one outrigger with cargo; metro has roof pantograph and distinct nose",
+   "Panel 9: galley-length canoe with awning and mangroves is right, but paddlers wear straw cowboy hats, bandanas and modern white shirts (period dress wrong)",
+   "Panel 5: tanker hose pours into an open cenote, which reads as dumping water; acceptable but weak"
+  ],
+  "patch": {
+   "action": "panel swap",
+   "detail": "Panel 9 (bottom right): swap in panel 9 of renders/may_vehicles_r12p.png (period loincloths and mantles, mangrove only). Alternative retouch: inpaint the hats off and repaint shirts as bare torsos with white cotton mantles."
+  },
+  "prompt_r15": null
+ },
+ "may_food": {
+  "grade": "A- / A",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": true,
+  "notes": [
+   "Pib stones rest on the ground with dark leaves; no floating stones",
+   "Beekeeper bare-handed with cotton head cloth; cacao poured into a painted gourd; no bananas, no Talavera, stepped friezes only",
+   "Panel 1: second cook wears a crochet-lace hooded shawl (banned lace)"
+  ],
+  "patch": {
+   "action": "retouch",
+   "detail": "Panel 1 (top left), right figure: inpaint the lace shawl as a plain white mesh heat cape or a knotted white cotton cloth."
+  },
+  "prompt_r15": null
+ },
+ "may_arch35": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Dry grey forest, school cistern and cenote low with wide rings, rationed gate, pump and meter",
+   "Library is now a monumental corbel-vaulted hall with chests, conservators and image-only screens",
+   "Workplace frieze is Puuc stepped mosaic; plain night pylon with no text",
+   "Nit: distant towers in panels 1 and 7 read as plain slabs; minor"
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "may_arch_tl1": {
+  "grade": "B+ / A-",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": true,
+  "notes": [
+   "Buildings now living, painted and busy; Postclassic colonnaded hall, palm-mat sails, screenfolds with jaguar covers, new painted monster-mouth facade with glazed windows, rails continue past the platform, chicle blocks",
+   "Panel 3 (1600s vaulted palace): round barrel arches, a banned Roman-arch form; must be a corbel vault",
+   "Panel 1 round columns carry small cushion capitals; borderline, acceptable"
+  ],
+  "patch": {
+   "action": "panel swap",
+   "detail": "Panel 3 (top right): swap in panel 3 of the old Timeline part 1 (renders/049da336-6f23-4a0c-a12c-4dca048d58d8.png), cropped above its baked caption strip; it is a painted corbel-vaulted gallery in use."
+  },
+  "prompt_r15": null
+ },
+ "may_arch_tl2": {
+  "grade": "B+ / A-",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "No baked captions; 1990s train boxy and older; 2012 banners plain; 2027 high water as pre-drought; 2030 tank a third full with tide line; 2035 dense street-level garden towers",
+   "Nits: 1930s tower still reads as a stepped ziggurat more than a roof-comb tower; 2030 elder in a crochet-like shawl"
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "may_ward_tl1": {
+  "grade": "B+ / A",
+  "verdict": "SUPERSEDED by may_ward_tl1_r15",
+  "better_than_old": true,
+  "notes": [
+   "Costume fixes all land: halach winik with green quetzal framework headdress and jade, brocaded noblewoman without florals, painter with pot on a stool, stepped-triangle court mantle, merchant with jade, fret bag and cacao purse",
+   "Layout break: rendered as 4x2 (eight panels) instead of 3x3; the 1850s K'iche' highland delegate is missing, so the old labels do not fit"
+  ],
+  "patch": {
+   "action": "retouch",
+   "detail": "Caption in code as a 4x2 grid with the 8 labels in notes order: 1530s, lord of a province; 1530s, noblewoman; 1580s, sea trader; 1650s, silk ipil; 1700s, codex painter; 1760s, court mantle; 1820s, ballplayer; 1880s, sea merchant. The K'iche' look is missing from the timeline until the prompt_r15 re-render runs."
+  },
+  "prompt_r15": "Hyper-real studio wardrobe sheet: EXACTLY nine panels in three rows of three (3x3), equal size, thin white gutters, no captions. Each panel: one person, full body head to toe, standing, plain mid-grey seamless backdrop, soft even light, 85mm, Yucatec and K'iche' Maya faces, real woven and embroidered cotton. Wardrobe of the never-conquered Maya League from the 1530s to the 1880s. Reference image is the ornament sheet: every border and brocade uses only its motifs and colours. Blue is soft turquoise Maya blue, never cobalt or Delft blue. Every fret is a row of solid stepped triangles, never a Greek-key meander. NO TEXT RULE: no letters, numbers or glyph strings; codex pages show painted figures only. PANELS: 1 1530s lord of a province: a halach winik in a white cotton mantle with a painted border, jade collar and ear spools, a tall framework headdress of green quetzal plumes with a carved animal head, brocaded loincloth ends, sandals, no body paint. 2 1530s noblewoman: a brocaded huipil with geometric and animal motifs in red, turquoise and yellow over a wrap skirt, jade beads, hair bound with ribbon. 3 1580s sea trader: quilted cotton armour vest, loincloth, a long paddle, a bag of cacao pods. 4 1650s silk ipil: a woman in a trade-silk and cotton huipil brocaded with birds over a wrap skirt. 5 1700s codex painter: a man in a cotton mantle with a folded screenfold codex under his arm and a brush in his hand; a shell paint pot rests on a low stool beside him. 6 1760s court mantle: a man in a white mantle with a border of solid stepped triangles, jade collar. 7 1820s ballplayer: hip yoke, knee pad, dark rubber ball. 8 1850s highland delegate: a K'iche' woman in a brocade huipil and ikat corte. 9 1880s sea merchant: white cotton tunic and trousers, jade pendant, woven bag with a stepped-triangle band, a cacao-bean purse, palm hat. NEVER: blue feather crests, body paint, square-neck cross-stitch florals, roses, lace, Greek key. Layout check: nine people in a 3x3 grid; the K'iche' delegate is panel 8, bottom centre."
+ },
+ "may_ward_tl2": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "No roses, no Greek key, no sheath dress: 1950s crew in turquoise ipil tunic with flats; 2012 Bak'tun in brocaded bird-and-maize ipil; 1990s tank top with stepped band",
+   "VOLUNTTER typo gone (no baked captions); 2027 volunteer has mesh cape and stepped band",
+   "Nit: heat capes read slightly crochet (same as the everyday sheet)"
+  ],
+  "patch": null,
+  "prompt_r15": null
+ },
+ "may_ward_tl1_r15": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "chosen_over": "may_ward_tl1 (r14)",
+  "image": "renders/6e7f1aea-1b30-4c40-9027-a0bee8adb800.png",
+  "rows": 3,
+  "cols": 3,
+  "labels": [
+   "1530s, lord of a province",
+   "1530s, noblewoman",
+   "1580s, sea trader",
+   "1650s, silk ipil",
+   "1700s, codex painter",
+   "1760s, court mantle",
+   "1820s, ballplayer",
+   "1850s, highland delegate (K'iche')",
+   "1880s, sea merchant"
+  ],
+  "notes": [
+   "Correct 3x3 layout; the K'iche' delegate is back in panel 8 (brocade huipil, dark ikat corte, hair ribbon)",
+   "Keeps every r14 fix: quetzal framework headdress with carved head, brocaded noblewoman without florals, paint pot resting on a stool, stepped-triangle court mantle, merchant with jade, fret bag and cacao purse",
+   "No Greek key, no lace, no text; palette matches the ornament sheet",
+   "Nit: the K'iche' delegate's jade collar is close to the noblewoman's; acceptable"
+  ],
+  "patch": null,
+  "prompt_r15": null
+ }
+}

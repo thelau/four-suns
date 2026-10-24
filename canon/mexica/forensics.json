@@ -1,0 +1,278 @@
+{
+ "world": "mexica",
+ "note": "image keys are 'section: title' because titles repeat across sections; City anchor is section world",
+ "findings": [
+  {
+   "image": "City anchor",
+   "panel": "single",
+   "category": "physics",
+   "severity": "major",
+   "location": "centre: docked waterbus hull sits flush on the paved quay with no water line visible beneath it; reads as a tram on land",
+   "fix": "inpaint region"
+  },
+  {
+   "image": "City anchor",
+   "panel": "single",
+   "category": "design",
+   "severity": "minor",
+   "location": "waterbus side band pseudo step-fret reads like letter shapes ('CEEACE')",
+   "fix": "accept"
+  },
+  {
+   "image": "arch: 2035 by building type",
+   "panel": "2035, Transit hub",
+   "category": "text",
+   "severity": "blocker",
+   "location": "upper-left signboard carries legible Chinese characters (特諾奇蒂特蘭) under the glyph",
+   "fix": "inpaint region"
+  },
+  {
+   "image": "arch: 2035 by building type",
+   "panel": "2035, Night",
+   "category": "text",
+   "severity": "blocker",
+   "location": "right neon sign carries the same legible Chinese characters; left sign and background neon show garbled pseudo-CJK",
+   "fix": "inpaint region"
+  },
+  {
+   "image": "arch: 2035 by building type",
+   "panel": "2035, Market",
+   "category": "text",
+   "severity": "minor",
+   "location": "hanging banners filled with pseudo-glyph script",
+   "fix": "accept"
+  },
+  {
+   "image": "arch: 2035 by building type",
+   "panel": "2035, School",
+   "category": "text",
+   "severity": "minor",
+   "location": "pseudo-script strip along the water channel edge, front centre",
+   "fix": "accept"
+  },
+  {
+   "image": "arch: 2035 by building type",
+   "panel": "2035, Housing",
+   "category": "design",
+   "severity": "minor",
+   "location": "incline track merges into facade texture near top of tower",
+   "fix": "accept"
+  },
+  {
+   "image": "arch: Timeline, part 2",
+   "panel": "1900s, Oil company HQ",
+   "category": "text",
+   "severity": "minor",
+   "location": "base frieze step-fret degrades into letter-like shapes",
+   "fix": "accept"
+  },
+  {
+   "image": "arch: Timeline, part 2",
+   "panel": "1975, New Fire hall",
+   "category": "text",
+   "severity": "minor",
+   "location": "red wall friezes read as pseudo-script",
+   "fix": "accept"
+  },
+  {
+   "image": "arch: Timeline, part 2",
+   "panel": "2035, Calpolli tower",
+   "category": "design",
+   "severity": "minor",
+   "location": "incline cars stacked/merged along the rail on the right face",
+   "fix": "accept"
+  },
+  {
+   "image": "arch: Timeline, part 1",
+   "panel": "1767, Templo Mayor enlarged",
+   "category": "design",
+   "severity": "minor",
+   "location": "left foreground feathered figure trailing an undefined rope/cloth object toward a pole",
+   "fix": "accept"
+  },
+  {
+   "image": "ward: Timeline, part 2",
+   "panel": "footer",
+   "category": "caption",
+   "severity": "major",
+   "location": "bottom caption: 'conquered' renders with a broken glyph ('conque·ed') and line wraps an orphan 'natural hacked sandals.' to the right edge",
+   "fix": "re-render image"
+  },
+  {
+   "image": "ward: Timeline, part 1",
+   "panel": "all panels",
+   "category": "caption",
+   "severity": "minor",
+   "location": "captions use inconsistent double spaces after the comma (e.g. '1520s,  NOBLE' vs '1650s, SILK TRADE')",
+   "fix": "accept"
+  },
+  {
+   "image": "ward: 2035, everyday",
+   "panel": "2035, canal worker",
+   "category": "caption",
+   "severity": "minor",
+   "location": "caption box overlaps the base of the worker's pole",
+   "fix": "crop"
+  },
+  {
+   "image": "ward: 2035, everyday",
+   "panel": "2035, canal worker",
+   "category": "design",
+   "severity": "minor",
+   "location": "boat prop hull floats in the studio with no support or floor contact",
+   "fix": "accept"
+  },
+  {
+   "image": "ward: 2035, occasions",
+   "panel": "2035, elder at ceremony",
+   "category": "caption",
+   "severity": "minor",
+   "location": "caption box covers part of the elder's skirt hem and left foot",
+   "fix": "crop"
+  },
+  {
+   "image": "ward: 2035, occasions",
+   "panel": "2035, ballgame match",
+   "category": "caption",
+   "severity": "minor",
+   "location": "caption box covers the player's right foot/sandal",
+   "fix": "crop"
+  },
+  {
+   "image": "ward: 2035, occasions",
+   "panel": "2035, ballgame match",
+   "category": "text",
+   "severity": "minor",
+   "location": "small logo mark on the left leg of the shorts",
+   "fix": "inpaint region"
+  },
+  {
+   "image": "life: Vehicles",
+   "panel": "Lake hydrofoil",
+   "category": "physics",
+   "severity": "major",
+   "location": "hull stands on four leg-like struts ending at the water surface; no submerged foils, reads as a table on stilts",
+   "fix": "re-render panel"
+  },
+  {
+   "image": "life: Vehicles",
+   "panel": "Tug and barge train",
+   "category": "text",
+   "severity": "minor",
+   "location": "pseudo-lettering on cabin roof edge and hull band",
+   "fix": "accept"
+  },
+  {
+   "image": "life: Cities",
+   "panel": "Tenochtitlan at night",
+   "category": "physics",
+   "severity": "minor",
+   "location": "heavy rain streaks while terrace plants and seated diners stay dry at the open edge",
+   "fix": "accept"
+  },
+  {
+   "image": "life: Cities",
+   "panel": "Tenochtitlan, capital",
+   "category": "caption",
+   "severity": "minor",
+   "location": "caption box cuts across the lower-left woman on the terrace",
+   "fix": "accept"
+  },
+  {
+   "image": "life: World map",
+   "panel": "Mesoamerica cluster",
+   "category": "design",
+   "severity": "minor",
+   "location": "TENOCHTITLAN label sits over the hatched federated-member area, ACAPOLCO label abuts MAYA LEAGUE; tiny vertical MANILA label hard to read",
+   "fix": "accept"
+  },
+  {
+   "image": "life: Map americas",
+   "panel": "Mesoamerica cluster",
+   "category": "design",
+   "severity": "minor",
+   "location": "PUREPECHA and TLAXCALLAN micro-labels overlap hatching under the TENOCHTITLAN label and are illegible at normal size",
+   "fix": "accept"
+  }
+ ],
+ "summary_by_image": {
+  "City anchor": {
+   "blockers": 0,
+   "majors": 1,
+   "minors": 1,
+   "verdict": "fix"
+  },
+  "arch: Timeline, part 1": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 1,
+   "verdict": "clean"
+  },
+  "arch: Timeline, part 2": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 3,
+   "verdict": "clean"
+  },
+  "arch: 2035 by building type": {
+   "blockers": 2,
+   "majors": 0,
+   "minors": 3,
+   "verdict": "fix"
+  },
+  "ward: Timeline, part 1": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 1,
+   "verdict": "clean"
+  },
+  "ward: Timeline, part 2": {
+   "blockers": 0,
+   "majors": 1,
+   "minors": 0,
+   "verdict": "fix"
+  },
+  "ward: 2035, everyday": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 2,
+   "verdict": "clean"
+  },
+  "ward: 2035, occasions": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 3,
+   "verdict": "clean"
+  },
+  "life: Cities": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 2,
+   "verdict": "clean"
+  },
+  "life: World map": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 1,
+   "verdict": "clean"
+  },
+  "life: Vehicles": {
+   "blockers": 0,
+   "majors": 1,
+   "minors": 1,
+   "verdict": "fix"
+  },
+  "life: Food": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 0,
+   "verdict": "clean"
+  },
+  "life: Map americas": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 1,
+   "verdict": "clean"
+  }
+ }
+}

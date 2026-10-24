@@ -1,0 +1,196 @@
+{
+ "images": [
+  {
+   "section": "inca",
+   "title": "arch_t1",
+   "path": "renders/fb33c1bb-0284-4ab3-b995-f28c07913dfa.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (canal street)",
+     "region": "whole panel",
+     "type": "grid",
+     "severity": "major",
+     "description": "Heavy colour quantisation / posterisation (GIF-like banding and dithering in sky, skin and stone) that does not match the clean native panels beside it; reads as a pasted-in low-bit render.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (llama caravan)",
+     "region": "whole panel, esp. sky",
+     "type": "grid",
+     "severity": "major",
+     "description": "Heavy colour quantisation / posterisation (GIF-like banding and dithering in sky, skin and stone) that does not match the clean native panels beside it; reads as a pasted-in low-bit render.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 (steam train)",
+     "region": "track bed on terrace wall",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Track runs along the top of a narrow terrace wall with almost no ballast shoulder; locomotive overhangs the wall edge.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "grid",
+     "region": "row heights",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Row heights uneven (810/638/681 px) so row 1 panels are visibly taller than rows 2-3.",
+     "fix": "re-render image"
+    }
+   ]
+  },
+  {
+   "section": "inca",
+   "title": "arch_t2",
+   "path": "renders/db5c5218-7db0-4cf7-a54d-1bd528fc8bf9.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (hydro dam)",
+     "region": "whole panel",
+     "type": "grid",
+     "severity": "major",
+     "description": "Heavy colour quantisation / posterisation (GIF-like banding and dithering in sky, skin and stone) that does not match the clean native panels beside it; reads as a pasted-in low-bit render.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (tunnel portal)",
+     "region": "whole panel",
+     "type": "grid",
+     "severity": "major",
+     "description": "Heavy colour quantisation / posterisation (GIF-like banding and dithering in sky, skin and stone) that does not match the clean native panels beside it; reads as a pasted-in low-bit render.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (Inti Raymi rite)",
+     "region": "whole panel",
+     "type": "grid",
+     "severity": "major",
+     "description": "Heavy colour quantisation / posterisation (GIF-like banding and dithering in sky, skin and stone) that does not match the clean native panels beside it; reads as a pasted-in low-bit render.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 (cranes + water wall)",
+     "region": "whole panel",
+     "type": "grid",
+     "severity": "major",
+     "description": "Heavy colour quantisation / posterisation (GIF-like banding and dithering in sky, skin and stone) that does not match the clean native panels beside it; reads as a pasted-in low-bit render.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "4 (hospital courtyard)",
+     "region": "lower-left boy's hoodie",
+     "type": "text",
+     "severity": "minor",
+     "description": "Pseudo-lettering printed across the boy's chest.",
+     "fix": "inpaint"
+    }
+   ]
+  },
+  {
+   "section": "inca",
+   "title": "arch35",
+   "path": "renders/1b146225-7380-4337-970e-be5ba84cac0d.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "5 (market hall)",
+     "region": "right uniformed vendor cap and chest",
+     "type": "text",
+     "severity": "major",
+     "description": "Letter-like glyphs (reversed S / 'SIIS' shapes) on cap band and chest read as pseudo-text/logo.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "4 (warehouse)",
+     "region": "left porter's chest patch",
+     "type": "text",
+     "severity": "minor",
+     "description": "Badge pattern resolves as pseudo-letters.",
+     "fix": "inpaint"
+    }
+   ]
+  },
+  {
+   "section": "inca",
+   "title": "ward_t1",
+   "path": "renders/be755276-71e4-49e2-9f40-ec2d70c40e58.png",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "inca",
+   "title": "ward_t2",
+   "path": "renders/f38486ec-2f93-4722-b678-c62840cd01ed.png",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "grid",
+     "region": "row 1/2 gutter",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Row 1/2 gutter only ~3-4 px vs ~10 px elsewhere.",
+     "fix": "re-render image"
+    }
+   ]
+  },
+  {
+   "section": "inca",
+   "title": "context",
+   "path": "renders/inc_ward_context_r16.png",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "inca",
+   "title": "cities",
+   "path": "renders/74efedff-d235-4748-87bd-501100501785.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1-6 (all panels)",
+     "region": "whole image",
+     "type": "grid",
+     "severity": "major",
+     "description": "Entire image is posterised/dithered (palette-reduced): banded skies, speckled foliage and skin; unacceptable on a big screen.",
+     "fix": "re-render image"
+    },
+    {
+     "panel": "6 (canyon viaduct)",
+     "region": "rope bridge meets right pier",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Q'eswachaka rope bridge anchors into the base of the viaduct pier mid-gorge rather than to the canyon wall.",
+     "fix": "inpaint"
+    }
+   ]
+  },
+  {
+   "section": "inca",
+   "title": "vehicles",
+   "path": "renders/inc_vehicles_r16.png",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "inca",
+   "title": "food",
+   "path": "renders/inc_food_r16.png",
+   "severity_max": "none",
+   "defects": []
+  }
+ ],
+ "stats": {
+  "images": 9,
+  "panels": 78,
+  "critical": 0,
+  "major": 8,
+  "minor": 6
+ },
+ "rerender_list": [
+  "arch_t1 \u2014 panels 1, 2 \u2014 posterised pasted panels",
+  "arch_t2 \u2014 panels 1, 2, 7, 8 \u2014 posterised pasted panels",
+  "cities \u2014 all 6 \u2014 whole image posterised"
+ ]
+}

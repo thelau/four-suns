@@ -1,0 +1,636 @@
+{
+ "world": "maya",
+ "findings": [
+  {
+   "expert": "Fashion and costume specialist",
+   "image": "Wardrobe: Timeline, part 2",
+   "panel": "2012, Bak'tun celebration",
+   "severity": "blocker",
+   "issue": "Full colonial Yucatecan terno: tiered machine-lace underskirt, rose-and-carnation cross-stitch, flower crown of roses. This is exactly the colonial derivation the canon removed, and it sits on the most symbolic date of the world (13.0.0.0.0).",
+   "fix": "Re-render as a densely embroidered multicolour calendar-day ipil (birds, plumeria, maize, stepped frets) over a plain underskirt with a woven blue openwork hem; plumeria or squash blossom in the hair; no lace, no roses."
+  },
+  {
+   "expert": "Fashion and costume specialist",
+   "image": "Wardrobe: Timeline, part 2",
+   "panel": "1930s, evening",
+   "severity": "major",
+   "issue": "Hem is a clear Greek-key meander under a band of colonial roses; contradicts the stepped-fret rule enforced everywhere else.",
+   "fix": "Replace with a solid Puuc stepped-fret (triangular step) border and native flowers; keep the long white ipil silhouette."
+  },
+  {
+   "expert": "Fashion and costume specialist",
+   "image": "Wardrobe: Timeline, part 2",
+   "panel": "1990s, club night",
+   "severity": "major",
+   "issue": "Black sleeveless top carries a Greek-key meander across the chest and at the hem; it is the ancestor of the night-out look and so reintroduces the meander the 2035 sheet removed.",
+   "fix": "Use the 2035 night-out vocabulary: black cotton with a Maya-blue border of solid stepped triangles."
+  },
+  {
+   "expert": "Fashion and costume specialist",
+   "image": "Wardrobe: Timeline, part 2",
+   "panel": "2035, heat wear",
+   "severity": "major",
+   "issue": "Crochet-lace shawl knotted over a white hooded veil: reads as a pilgrim/nun and as colonial lace, and it is the visible source of the hooded white veils that keep appearing in grids (Chichén guide, water engineer in the street grid).",
+   "fix": "Match the canon everyday 'heat' look: white open-mesh heat cape with hood as technical knit (not lace), worn over ipil or shirt; or swap the panel for the everyday sheet's heat look."
+  },
+  {
+   "expert": "Fashion and costume specialist",
+   "image": "Wardrobe: Timeline, part 2",
+   "panel": "1950s, League airline crew",
+   "severity": "major",
+   "issue": "Western sheath dress, pillbox cap, court heels: a Pan Am uniform with an embroidered yoke. It contradicts the stated 2035 crew lineage (Maya-blue ipil tunic over wide trousers) and leaves no visible root for it.",
+   "fix": "Make it a 1950s tailored Maya-blue ipil tunic, knee length, white embroidered square yoke, slim trousers or straight skirt, flat or low block shoes, woven ribbon in a low bun; a small woven cap is acceptable."
+  },
+  {
+   "expert": "Fashion and costume specialist",
+   "image": "Wardrobe: Timeline, part 2",
+   "panel": "2027, drought volunteer",
+   "severity": "minor",
+   "issue": "Caption typo 'VOLUNTTEER'; the panel is also the only one on location while the rest of both timeline sheets are studio.",
+   "fix": "Fix caption text in the compositor; optionally re-render on the grey studio backdrop for consistency."
+  },
+  {
+   "expert": "Fashion and costume specialist",
+   "image": "City anchor",
+   "panel": "whole",
+   "severity": "major",
+   "issue": "Both women at the water taps wear eyelet machine-lace underskirts; the elder's hem is colonial rose/carnation cross-stitch. The anchor is the most-viewed frame and still carries the two motifs the canon banned.",
+   "fix": "Inpaint the two underskirts to plain white with a narrow woven blue hem band and the elder's hem to plumeria-and-bird embroidery (match the everyday sheet 'elder')."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "image": "City anchor",
+   "panel": "whole",
+   "severity": "minor",
+   "issue": "Blue tiled band on the water wall reads as a pseudo-inscription, breaking the NO TEXT rule; the background cenote is wide and fairly full for a drought year; taps run freely with no visible metering queue.",
+   "fix": "Turn the band into a non-letter stepped fret; drop the cenote level to expose pale limestone rings; show a meter display and a short queue."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "image": "2035 in context",
+   "panel": "Water queue",
+   "severity": "major",
+   "issue": "Pillars carry large blue pseudo-glyph/pseudo-Latin letter blocks (legible as 'B.EY', 'EEE'), a NO TEXT violation that propagates through any grid using this sheet as reference. The water engineer wears the banned white lace hood.",
+   "fix": "Replace letter blocks with stepped frets or plain colour banding; dress the engineer in the canon reflective field jacket and sun hood."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "image": "2035 by building type",
+   "panel": "2035, night",
+   "severity": "major",
+   "issue": "Stone gate carries a red glyph block and legible Latin text 'Ichkaansiho' B'axal'. Text rule violation, and it pre-empts an unresolved world decision: which script the League uses in public.",
+   "fix": "Remove all lettering; leave a plain lit panel until the script/signage kit decides glyph-only vs glyph-plus-Latin."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "image": "2035 by building type",
+   "panel": "2035, cenote",
+   "severity": "major",
+   "issue": "Brimming turquoise cenote with swimmers in a drought year; canon_issues flagged this for CANON_arch35 and it is still in the published grid.",
+   "fix": "Low water, exposed pale limestone rings, a closed swimming ladder, a level gauge; or reframe as a rationed bathing hour with few people."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "image": "Cities",
+   "panel": "Ichkaansiho', capital",
+   "severity": "major",
+   "issue": "Capital is drawn on a large open body of water with limestone cliffs and hills behind. Mérida sits on a flat karst plain with no surface water or relief; this is the wrong landform for the capital and undermines the drought story.",
+   "fix": "Flat horizon, dry forest canopy between towers, water only in a cenote or a covered reservoir; no hills."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "image": "Cities",
+   "panel": "Nojpetén, island city",
+   "severity": "major",
+   "issue": "Waterfront arcade still has round Roman arches (open for three rounds), and the island pyramid is a near copy of Chichén's Castillo, so two cities share one monument.",
+   "fix": "Square piers with inverted-V stepped corbel openings; make the Itza temple a Petén-style steep temple-pyramid with roof comb (Tikal lineage), not a radial Castillo."
+  },
+  {
+   "expert": "Fashion and costume specialist",
+   "image": "Cities",
+   "panel": "Sacbe at night",
+   "severity": "major",
+   "issue": "The black night-out dress hem is a Greek-key meander, contradicting the approved occasions sheet (solid stepped triangles).",
+   "fix": "Inpaint the hem to the occasions-sheet border of solid Maya-blue stepped triangles."
+  },
+  {
+   "expert": "Fashion and costume specialist",
+   "image": "Cities",
+   "panel": "Chichén, observatory city",
+   "severity": "minor",
+   "issue": "Visitor in a white lace hooded veil (banned silhouette); Kusamil panel women in eyelet-lace underskirts and floral cross-stitch hems.",
+   "fix": "Swap to the heat cape or a woven sun hat; plain underskirts with a woven blue hem band."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "image": "Architecture: Timeline, part 1",
+   "panel": "1870s, sacbe station",
+   "severity": "minor",
+   "issue": "Platform colonnade of round columns with capitals reads as Greek Revival; world rule is square pillars and corbel vaults (Puuc colonnettes are small, not structural columns).",
+   "fix": "Square banded piers with a Puuc frieze and a corbel-vaulted waiting hall; keep the imported steam locomotive."
+  },
+  {
+   "expert": "Transportation engineer",
+   "image": "Architecture: Timeline, part 1",
+   "panel": "1580s, sea port",
+   "severity": "minor",
+   "issue": "Boats are European plank-built rowing/sail boats; in the 1580s the League's sea trade would still be dugout trading canoes, with sails a plausible borrowing but on dugout hulls.",
+   "fix": "Large dugout trading canoes with palm-mat or cotton sails, one Spanish-built captured pinnace at most."
+  },
+  {
+   "expert": "Historian (Maya, Yucatec and highland)",
+   "image": "Architecture: Timeline, part 2",
+   "panel": "1930s, League deco tower",
+   "severity": "minor",
+   "issue": "Reads as an American Art Deco skyscraper (Rockefeller lineage). Ironically US 'Maya Revival' deco borrowed from the Maya; the League's own version should read as Puuc mass, not Manhattan setbacks.",
+   "fix": "Broad stepped mass with roof-comb crest, Puuc mosaic frieze bands and a monster-mouth entrance; fewer vertical fins."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "image": "Architecture: Timeline, part 2",
+   "panel": "2035, garden towers",
+   "severity": "minor",
+   "issue": "Towers read as 6-8 storey boxes with no stacked planted terraces or hammocks, weaker than the anchor's 10-25 storey garden towers.",
+   "fix": "Re-render to the anchor's tower type: stepped planted terraces, frieze bands, solar lattice crests."
+  },
+  {
+   "expert": "Transportation engineer",
+   "image": "Vehicles",
+   "panel": "1500s root: trading canoe",
+   "severity": "major",
+   "issue": "2035 skyline and pyramid tower behind a 1500s canoe (open fix).",
+   "fix": "Mangrove coast with a Tulum-style shrine on a low cliff and nothing modern."
+  },
+  {
+   "expert": "Transportation engineer",
+   "image": "Vehicles",
+   "panel": "Water convoy",
+   "severity": "minor",
+   "issue": "Conventional diesel tanker truck in a 2035 solar/electric world; engineers in hard hats rather than the canon reflective field jackets.",
+   "fix": "Battery-electric tanker with solar roof and a meter dispenser; crew in reflective field jackets and sun hoods."
+  },
+  {
+   "expert": "Transportation engineer",
+   "image": "Vehicles",
+   "panel": "Sacbe metro",
+   "severity": "minor",
+   "issue": "Livery fret is a square hook that reads as repeated Latin letters ('E', 'F') at close range; same band on the viaduct.",
+   "fix": "Use solid stepped triangles or Puuc step-fret blocks in the livery kit."
+  },
+  {
+   "expert": "Transportation engineer",
+   "image": "Vehicles",
+   "panel": "Ocean proa",
+   "severity": "minor",
+   "issue": "An outrigger proa is Austronesian, not a Maya root; with no explanation it reads as borrowed Pacific technology.",
+   "fix": "Either rename 'foiling trading canoe' and give it a dugout-derived central hull, or caption it as a Pacific-trade borrowing via the Soconusco route."
+  },
+  {
+   "expert": "Food anthropologist",
+   "image": "Food",
+   "panel": "Kusamil catch",
+   "severity": "minor",
+   "issue": "Full turquoise canal behind the grill in a drought year; background towers still lean to tiered gopurams.",
+   "fix": "Show the open sea or a low lagoon; garden towers with lattice crests."
+  },
+  {
+   "expert": "Food anthropologist",
+   "image": "Food",
+   "panel": "Drought kitchen",
+   "severity": "minor",
+   "issue": "Prominent Greek-key tile band on the wall behind the cook (also on Cacao café pillars and Tamal counter fascia).",
+   "fix": "Stepped fret or plain Maya-blue banding."
+  },
+  {
+   "expert": "Food anthropologist",
+   "image": "Food",
+   "panel": "Night market",
+   "severity": "minor",
+   "issue": "Market-goers in full feather headdresses: ceremonial regalia used as casual wear cheapens the occasion code.",
+   "fix": "Feathered headbands only on councillors or at ceremonies; night-market crowd in night-out and everyday looks."
+  },
+  {
+   "expert": "Fashion and costume specialist",
+   "image": "Wardrobe: 2035, everyday",
+   "panel": "2035, ballgame",
+   "severity": "minor",
+   "issue": "Ball is a bright blue toy ball (open nit); the hip yoke is right.",
+   "fix": "Dark solid rubber ball, about head size."
+  },
+  {
+   "expert": "Historian (Maya, Yucatec and highland)",
+   "image": "World map",
+   "panel": "whole",
+   "severity": "major",
+   "issue": "North America is painted 'Indigenous nations' with only a coastal English strip and a St Lawrence New France. That is the Haudenosaunee universe's logic; nothing in a failed Yucatán conquest stops English or French expansion. Brazil 'Portuguese' and 'Spanish South America' as one empire in 2035 are a 1700 snapshot, not a 2035 map.",
+   "fix": "Redraw with the global_map below: Anglo North America and successor republics, New Spain as a successor state, independent South American republics."
+  },
+  {
+   "expert": "Historian (Maya, Yucatec and highland)",
+   "image": "Map detail yucatan",
+   "panel": "whole",
+   "severity": "minor",
+   "issue": "Highland Chiapas (Tzotzil and Tzeltal Maya) and Copán/Ch'orti' country are outside the League while the K'iche' highlands are inside, with no rationale on the map.",
+   "fix": "Either include highland Chiapas as a member or label it as New Spain's 'Chiapa' with a disputed-border hatch; caption the Ch'orti' as a minority across the border."
+  }
+ ],
+ "world_logic": [
+  {
+   "expert": "Historian (Maya, Yucatec and highland)",
+   "issue": "The turn says the Yucatán conquest fails, but Alvarado took the K'iche' capital Q'umarkaj in 1524 and Iximche' in 1524-27, before Montejo's 1527-46 campaigns. As written, the highland members were already conquered, and Q'umarkaj burned.",
+   "recommendation": "Widen the turn to one event chain: Alvarado is killed at Xelajú/El Pinal in 1524 (Tecun Uman survives), so the highlands hold, Montejo's later invasions meet a forewarned lowland, and Nojpetén (which in our world held out until 1697) is never taken. Keep it one divergence: the 1524 battle."
+  },
+  {
+   "expert": "Historian (Maya, Yucatec and highland)",
+   "issue": "'The Maya League' has no institutional root. The real precedent is the League of Mayapán (c.1200-1441), whose collapse into 16-18 rival kuchkabalob is exactly the 'remembered collapse' of the core idea.",
+   "recommendation": "Frame the League as the second Mayapán: a 1540s defensive confederacy of kuchkabalob, with a rotating joint council (multepal) and halach winik heads of member states. The libraries remember Mayapán's fall in 1441 and the Classic collapse; that is the drought tension's history."
+  },
+  {
+   "expert": "Historian (Maya, Yucatec and highland)",
+   "issue": "Lowland Yucatec and highland K'iche'/Kaqchikel are different languages and were enemies (Kaqchikel broke from K'iche' c.1470s). The bible treats 'Maya' as one people and the highlands as a 20% wardrobe share.",
+   "recommendation": "Make the League explicitly plurilingual (Yucatec, Itza, Ch'ol, Q'eqchi', K'iche', Kaqchikel, Mam, Tz'utujil) with a lingua franca question (Yucatec in the lowlands, K'iche' in the highlands, Spanish for New Spain trade). Give the K'iche'-Kaqchikel rivalry one story beat."
+  },
+  {
+   "expert": "Historian (Maya, Yucatec and highland)",
+   "issue": "Epidemics still arrive from New Spain in the 1520s; the League survives a 50-80% population crash, and Old World crops, animals, iron and Christianity reach it by trade. The bible's 'never European' line is absolutist and contradicts its own images (horses, steam trains, Constellation-era airliners).",
+   "recommendation": "State the rule as 'adopted, never imposed': Old World things arrive on Maya terms (horses, citrus, pigs, iron, steam, a small Christian minority), while dress, script, calendar and architecture grow from Maya roots."
+  },
+  {
+   "expert": "Historian (Maya, Yucatec and highland)",
+   "issue": "Script is undecided: the glyph script survives (no Landa book-burning in 1562), yet the only public text in the images is Latin alphabet with ALMG-style apostrophe orthography, which is a colonial-to-modern invention.",
+   "recommendation": "Decide: glyph syllabary for civic and sacred text, plus a League-designed Latin transliteration for trade and keyboards (as Japanese mixes scripts). Build the script board before any more signage."
+  },
+  {
+   "expert": "Futurist / geopolitical strategist",
+   "issue": "The League sits on the Campeche Sound (Cantarell, one of the largest oilfields of the 20th century) and the Chicxulub ring of cenotes. The bible has no energy history: it would have been a petro-state from c.1976, which matters for a 2035 solar/drought story.",
+   "recommendation": "Write the oil arc: Cantarell discovered by League engineers in the 1970s; oil money built the 1990s transit halls and garden towers; by 2035 the field is depleted, the League is going solar and desalination, and the drought hits a state whose oil cushion is gone."
+  },
+  {
+   "expert": "Futurist / geopolitical strategist",
+   "issue": "Capital of 6 million on an aquifer-only karst plain (our Mérida is c.1.3M) with no river; saline intrusion and contamination of the shallow aquifer are the real risk, and the images show water as abundant (full cenotes, canals, lakes).",
+   "recommendation": "Either cut the capital to c.3M or give it a water system: coastal solar desalination at the port, an aquifer-recharge authority, chultun cisterns on every roof, metered taps. Water should be visibly scarce in every 2035 frame."
+  },
+  {
+   "expert": "Futurist / geopolitical strategist",
+   "issue": "The AI is only named in the tension ('can remembering a collapse prevent the next one?'); there is no system, no name, no institution.",
+   "recommendation": "Define a League AI trained on the unburned codices and 500 years of rain and harvest records, run by the library-priests (aj k'in / ajq'ij day-keepers) and the council, issuing drought prophecy-forecasts in Long Count terms. The conflict: its model says the cities must shrink, as Mayapán did."
+  },
+  {
+   "expert": "Futurist / geopolitical strategist",
+   "issue": "Geopolitical posture is undefined. A Caribbean Indigenous state flanking New Spain from 1524 would be courted by Spain's enemies; the existing routes to London and Amsterdam imply that alliance but the bible never states it.",
+   "recommendation": "Write it: logwood, chicle and henequen alliance with England and the Dutch from the 1600s (as with the Miskito in our world), a League refuge for maroons and Garifuna, a long cold border with New Spain, and Pacific trade with China via a Soconusco port once the Manila galleon monopoly ends."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "issue": "'Exactly one sacred zone per city' conflicts with real Maya urbanism (Chichén alone has several ceremonial groups; Kusamil is a whole shrine island) and with the 1650s library/1700s monster-mouth timeline.",
+   "recommendation": "Restate as 'one principal sacred zone per city with a protected sightline'; secondary shrines are allowed at cenotes and crossroads."
+  },
+  {
+   "expert": "Food anthropologist",
+   "issue": "The drought has no food consequence in the images: markets are abundant, meals plentiful.",
+   "recommendation": "Show drought food: ramón (breadnut) flour as the historic famine food revived, chaya, rationed maize, imported grain from New Spain or China as a political dependency, milpa fallow and burn bans."
+  },
+  {
+   "expert": "Transportation engineer",
+   "issue": "An airline crew exists in the wardrobe canon from the 1950s to 2035 but no aircraft, airport or 2035 aviation appear after the 1950s panel.",
+   "recommendation": "Add a 2035 aviation panel: electric short-haul between member capitals and long-haul to London and Canton, with an airport on the corbel-arcade terminal type."
+  }
+ ],
+ "missing": [
+  {
+   "priority": "P1",
+   "item": "The AI system made visible",
+   "why": "It is the film's tension; without a name, interface and setting it cannot be filmed.",
+   "deliverable": "AI system sheet: name, interface (glyph UI in the library), the people who run it, three key frames"
+  },
+  {
+   "priority": "P1",
+   "item": "Water and drought system",
+   "why": "The drought is the plot engine and the images keep contradicting it; the crew needs one reference for scarcity.",
+   "deliverable": "Water infrastructure diagram plus 6-panel grid: aquifer and ring of cenotes, desal plant, roof chultun, meter UI, rationing queue, dry milpa"
+  },
+  {
+   "priority": "P1",
+   "item": "Script board and signage kit",
+   "why": "Kit item at 0; text keeps leaking into renders because there is no approved alternative.",
+   "deliverable": "Glyph-block script board, transliteration rule, signage kit (wayfinding, transit, shopfront, water meter)"
+  },
+  {
+   "priority": "P1",
+   "item": "Governance and institutions",
+   "why": "'League' implies councils, rotations, rival member states; story scenes need a council chamber, officials and a decision process.",
+   "deliverable": "Governance sheet: multepal council, member-state heads, the library-priesthood, courts; council chamber interior"
+  },
+  {
+   "priority": "P1",
+   "item": "Traveller sheet",
+   "why": "Kit item at 0; the Yucatec woman from our Mérida is the audience's eyes and needs four views plus her crossing at El Castillo.",
+   "deliverable": "Traveller sheet (four views) and the equinox arrival key frame"
+  },
+  {
+   "priority": "P1",
+   "item": "Regional map",
+   "why": "Seven member states and 5 bible cities are only dashed lines in an inset; story geography (capital to Nojpetén to highlands) is unreadable.",
+   "deliverable": "Regional map per regional_map spec"
+  },
+  {
+   "priority": "P2",
+   "item": "Religion and ritual in 2035",
+   "why": "A drought year means Ch'a' Chaak rain ceremonies and day-keepers; it is the emotional counterweight to the AI.",
+   "deliverable": "Ritual grid: Ch'a' Chaak altar, cenote offering, day-keeper reading, Long Count calendar day, Ix Chel pilgrimage at Kusamil"
+  },
+  {
+   "priority": "P2",
+   "item": "The libraries (codex archive)",
+   "why": "The core idea is 'the libraries remember'; one library panel per grid is not enough to stage scenes.",
+   "deliverable": "Interiors grid: great archive, reading room, restoration lab, digitisation, codex shelving, a codex of the Mayapán collapse"
+  },
+  {
+   "priority": "P2",
+   "item": "Rural and countryside",
+   "why": "Every image is urban or monumental; drought hits milpa farmers, beekeepers and chicle and henequen workers first.",
+   "deliverable": "Countryside grid: milpa village, solar-roofed farm co-op, henequen field, Petén forest, highland terraces, rural water stop"
+  },
+  {
+   "priority": "P2",
+   "item": "Currency and economy",
+   "why": "Oil decline, the trade alliances and drought prices need physical money and work to show on screen.",
+   "deliverable": "Currency sheet (notes and digital wallet UI, a cacao and jade heritage motif) plus an economy one-pager"
+  },
+  {
+   "priority": "P3",
+   "item": "Everyday objects and devices, UI language",
+   "why": "Phones, payment terminals and meters already appear generic; props must be designed.",
+   "deliverable": "Objects sheet: phone, payment terminal, water meter, transit card, household altar, gourd and ceramic ware"
+  },
+  {
+   "priority": "P3",
+   "item": "Seasons, weather and night anchor",
+   "why": "The whole bible is dry-season daylight; the story needs the break of the rains (or the hurricane) and a true night anchor.",
+   "deliverable": "Season pair (dry vs first rain) and a street-level night anchor in Ichkaansiho'"
+  }
+ ],
+ "global_map": [
+  {
+   "region": "Mesoamerica",
+   "polity_name": "The Maya League",
+   "status": "Indigenous confederacy (sovereign since 1524)",
+   "rationale": "The divergence: Alvarado and Montejo fail; a refounded Mayapán-style league of kuchkabalob and highland kingdoms."
+  },
+  {
+   "region": "Mesoamerica",
+   "polity_name": "New Spain (Estados de Nueva España)",
+   "status": "successor state, federal republic",
+   "rationale": "Mexico was still conquered in 1521, so New Spain exists; it gains independence in the 1820s like ours but keeps the name. Smaller than our Mexico if the US war still happens. Uncertain: name and 1840s borders."
+  },
+  {
+   "region": "Central America",
+   "polity_name": "United Provinces of Central America",
+   "status": "federal republic",
+   "rationale": "Honduras, El Salvador (Cuzcatlán), Nicaragua and Costa Rica without Guatemala, the province whose dominance broke our federation in 1838, so it plausibly stays united. Uncertain."
+  },
+  {
+   "region": "Caribbean",
+   "polity_name": "Republic of Cuba",
+   "status": "republic",
+   "rationale": "Spanish until the late 19th century as in ours; League-Spanish rivalry makes Cuba Spain's main garrison. The map's 'Spanish Cuba' should become a 2035 successor republic; uncertain whether independence came in 1898 or later."
+  },
+  {
+   "region": "Caribbean",
+   "polity_name": "Haiti",
+   "status": "republic",
+   "rationale": "The 1804 revolution comes from Saint-Domingue's plantation economy, untouched by the divergence."
+  },
+  {
+   "region": "Caribbean",
+   "polity_name": "British and Dutch Caribbean states (Jamaica, Trinidad, Curaçao, Garifuna coast)",
+   "status": "successor states / Commonwealth realms",
+   "rationale": "England and the Netherlands still take Spanish islands; League alliance makes the western Caribbean an Anglo-Dutch-Maya trade sea. The current map wrongly paints all islands Spanish."
+  },
+  {
+   "region": "North America",
+   "polity_name": "United States",
+   "status": "federal republic",
+   "rationale": "The English colonies and revolution are untouched by a Yucatán divergence; westward expansion happens. Possible difference: a Maya League precedent strengthens Indigenous treaty claims. The current all-Indigenous North America is copied from the Haudenosaunee universe and should go."
+  },
+  {
+   "region": "North America",
+   "polity_name": "Canada",
+   "status": "federal dominion / Commonwealth realm",
+   "rationale": "New France falls to Britain in 1763 as in ours; no reason for it to survive."
+  },
+  {
+   "region": "South America",
+   "polity_name": "Gran Colombia successor republics (Colombia, Venezuela, Ecuador)",
+   "status": "republics",
+   "rationale": "Napoleonic-era independence wars are not affected by the divergence. Showing a single 'Spanish South America' in 2035 is implausible."
+  },
+  {
+   "region": "South America",
+   "polity_name": "Peru, Bolivia, Chile, Argentina, Paraguay, Uruguay",
+   "status": "republics",
+   "rationale": "The Inca were conquered in this universe; Potosí silver flows as in ours, so the Andean colonial order and its 1820s successor states follow."
+  },
+  {
+   "region": "South America",
+   "polity_name": "Brazil",
+   "status": "federal republic",
+   "rationale": "Portuguese colony, then empire (1822), then republic (1889); unaffected. 'Brazil (Portuguese)' in 2035 should be relabelled."
+  },
+  {
+   "region": "Europe",
+   "polity_name": "Kingdom of Spain",
+   "status": "constitutional monarchy",
+   "rationale": "Silver flood unchanged (Mexico and Peru still conquered) so Habsburg Spain develops much as in ours, with one permanent Caribbean wound: a hostile Indigenous state on New Spain's flank."
+  },
+  {
+   "region": "Europe",
+   "polity_name": "United Kingdom",
+   "status": "constitutional monarchy",
+   "rationale": "Gains a long-standing ally and logwood, chicle and henequen partner in the League; London is the League's Atlantic terminus."
+  },
+  {
+   "region": "Europe",
+   "polity_name": "Kingdom of the Netherlands",
+   "status": "constitutional monarchy",
+   "rationale": "Dutch privateers and traders are the League's earliest European partners against Spain (Amsterdam route)."
+  },
+  {
+   "region": "Europe",
+   "polity_name": "France and a Central European federation (Germany)",
+   "status": "republics",
+   "rationale": "Too far from the divergence to reason specific changes; show familiar but unlabelled borders. Flag as high uncertainty, do not invent."
+  },
+  {
+   "region": "Europe / Asia",
+   "polity_name": "Russia",
+   "status": "federal state",
+   "rationale": "Unaffected by a Caribbean divergence; keep as context."
+  },
+  {
+   "region": "Middle East",
+   "polity_name": "Turkey, Iran and the Gulf oil states",
+   "status": "republics and monarchies",
+   "rationale": "Unaffected, but in 2035 they are the League's oil-cartel peers: League oil from Campeche Sound made it an OPEC-like producer from the 1970s."
+  },
+  {
+   "region": "Africa",
+   "polity_name": "West and Central African states (Nigeria, Ghana, Congo)",
+   "status": "post-colonial republics",
+   "rationale": "The Atlantic slave trade still happens; the League's difference is as a maroon refuge, so a Garifuna and Afro-Maya population with links to West Africa is plausible. Borders as in ours; uncertainty low-to-medium."
+  },
+  {
+   "region": "Africa",
+   "polity_name": "Ethiopia and South Africa",
+   "status": "republics",
+   "rationale": "Unaffected; context only."
+  },
+  {
+   "region": "South Asia",
+   "polity_name": "India",
+   "status": "federal republic",
+   "rationale": "British Raj and independence unaffected by the divergence."
+  },
+  {
+   "region": "East Asia",
+   "polity_name": "China",
+   "status": "unified state (regime uncertain)",
+   "rationale": "Ming and Qing silver economy unchanged because Spanish-American silver still flows. The League's Pacific trade runs to Canton. Leave the government type unnamed."
+  },
+  {
+   "region": "East Asia",
+   "polity_name": "Japan",
+   "status": "constitutional monarchy",
+   "rationale": "Unaffected; possible League trade partner for 20th-century technology (rail, solar)."
+  },
+  {
+   "region": "Southeast Asia",
+   "polity_name": "Philippines",
+   "status": "republic",
+   "rationale": "Still Spanish via the Acapulco galleon; the League's Soconusco-Canton route competes with it after the galleon monopoly ends in 1815."
+  },
+  {
+   "region": "Southeast Asia",
+   "polity_name": "Indonesia",
+   "status": "republic",
+   "rationale": "Dutch East Indies successor, unaffected."
+  },
+  {
+   "region": "Oceania",
+   "polity_name": "Australia and Aotearoa New Zealand",
+   "status": "Commonwealth realms",
+   "rationale": "British settlement from 1788 unaffected; context only."
+  }
+ ],
+ "regional_map": {
+  "title": "THE MAYA LEAGUE, 2035 · REGIONAL",
+  "extent": {
+   "lon0": -94.0,
+   "lon1": -86.0,
+   "lat0": 13.5,
+   "lat1": 22.0,
+   "note": "Tighter than the current detail view (-98 to -85) so the League fills the frame; keep the existing MAYA_POLY western edge (Grijalva, foot of the Chiapas highlands, Tacaná, Suchiate)."
+  },
+  "internal_divisions": [
+   {
+    "map_code_name": "Ichkaansiho'",
+    "real_name": "Ichkaansiho' (in Ceh Pech / Chakan)",
+    "note": "Capital district; northwest plain and Puuc hills."
+   },
+   {
+    "map_code_name": "Chichén",
+    "real_name": "Kupul (seat Chichén; historic seat Saki')",
+    "note": "Chichén was a pilgrimage ruin by 1500; show it as a re-founded observatory city within Kupul."
+   },
+   {
+    "map_code_name": "Kusamil",
+    "real_name": "Ekab and Kusamil",
+    "note": "Northeast coast plus the Ix Chel shrine island; Xaman Ha ferry port."
+   },
+   {
+    "map_code_name": "Chactemal",
+    "real_name": "Chactemal and Waymil",
+    "note": "Bacalar lagoon, Belize coast, Caribbean port."
+   },
+   {
+    "map_code_name": "Nojpetén",
+    "real_name": "Itza (Nojpetén) with Acalan and Ch'ol lowlands",
+    "note": "Petén, Campeche south, lowland Chiapas; label Lakandon and Ch'ol country inside it."
+   },
+   {
+    "map_code_name": "Q'umarkaj",
+    "real_name": "K'iche' (with Mam and Tezulutlán Q'eqchi')",
+    "note": "Western highlands and Soconusco coast; Tezulutlán (the 'land of war' that resisted conquest), never 'Verapaz'."
+   },
+   {
+    "map_code_name": "Iximche'",
+    "real_name": "Kaqchikel (with Tz'utujil of Atitlán)",
+    "note": "Central highlands; rival of K'iche'."
+   }
+  ],
+  "capital": {
+   "name": "Ichkaansiho'",
+   "lon": -89.62,
+   "lat": 20.97
+  },
+  "bible_cities": [
+   {
+    "name": "Ichkaansiho'",
+    "lon": -89.62,
+    "lat": 20.97
+   },
+   {
+    "name": "Kusamil",
+    "lon": -86.92,
+    "lat": 20.42
+   },
+   {
+    "name": "Chichén",
+    "lon": -88.57,
+    "lat": 20.68
+   },
+   {
+    "name": "Nojpetén",
+    "lon": -89.89,
+    "lat": 16.93
+   },
+   {
+    "name": "Q'umarkaj",
+    "lon": -91.17,
+    "lat": 15.02
+   }
+  ],
+  "secondary_places": "Chactemal (-88.3, 18.5) and Iximche' (-90.99, 14.74) as in the map code; add port Siho'/Progreso coast (-89.66, 21.28), Xaman Ha ferry (-87.07, 20.63), Pacific port at Soconusco (about -92.25, 14.7), heritage site Kobá (-87.73, 20.49).",
+  "routes": [
+   "Sacbe metro trunk: port - Ichkaansiho' - Chichén - Xaman Ha (hydrofoil to Kusamil)",
+   "North-south spine: Ichkaansiho' - Nojpetén - Q'umarkaj - Iximche' (sacbe rail lowland, electric highland bus)",
+   "Coastal line: Chactemal - Kusamil coast",
+   "Heritage sacbe Kobá - Yaxuná (100 km), drawn as a dotted white line",
+   "Water: desalination pipeline from the north coast to Ichkaansiho'; aquifer recharge zone on the ring of cenotes",
+   "Sea routes: existing Caribbean and Atlantic (blue) from Kusamil, Pacific (gold) from Soconusco",
+   "Offshore oil: Cantarell field in Campeche Sound (about -92.2, 19.4), shown as depleted platforms"
+  ],
+  "neighbours": [
+   "New Spain (west: Tabasco west of the Grijalva, highland Chiapas, Oaxaca)",
+   "Honduras / United Provinces of Central America (southeast; decide one name; the code currently labels HONDURAS as New Spain)",
+   "Cuzcatlán / El Salvador (south)",
+   "Republic of Cuba across the Yucatán Channel",
+   "British and Dutch Caribbean shipping lanes"
+  ],
+  "physical_features": [
+   "Ring of cenotes (Chicxulub) around Ichkaansiho': key to the drought story",
+   "Puuc hills (the only relief in the north)",
+   "Laguna de Términos",
+   "Bacalar lagoon",
+   "Lake Petén Itzá with the Nojpetén island",
+   "Usumacinta and Grijalva rivers",
+   "Río Motagua",
+   "Lake Atitlán and Lake Izabal",
+   "Sierra de los Cuchumatanes",
+   "Volcanic chain: Tacaná, Tajumulco, Atitlán, Fuego, Agua",
+   "Mesoamerican barrier reef off Kusamil and Chactemal",
+   "Petén forest (dry-season grey hatch in 2035)"
+  ],
+  "consistency_notes": "Reuse CITY_STATE_LINES from map3_maya.py, relabelled with the real names. Drop dot_only_views for the five bible cities. Change the legend so 'Spanish Empire' becomes 'New Spain and successor states'. Do not draw the Haudenosaunee-style Indigenous North America on the world view."
+ }
+}

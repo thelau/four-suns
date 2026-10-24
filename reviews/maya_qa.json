@@ -1,0 +1,350 @@
+{
+ "images": [
+  {
+   "section": "world",
+   "title": "City anchor",
+   "path": "renders/ad9a45fc-0ac3-437e-8bb0-f67421a275f6.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (single frame)",
+     "region": "centre, two women in cropped ipils with indigo wraps",
+     "type": "anatomy",
+     "severity": "major",
+     "description": "Two adjacent women are near-identical clones: same face, hair, earrings, embroidery and wrap knot, walking in lockstep.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "1 (single frame)",
+     "region": "left wall behind water taps",
+     "type": "text",
+     "severity": "minor",
+     "description": "Blue tile band reads as pseudo-script glyph lettering.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "Superseded anchor",
+   "path": "renders/17f21b05-1c2f-4dfe-9f6a-e64e6cc2bea3.png",
+   "severity_max": "critical",
+   "defects": [
+    {
+     "panel": "1 (single frame)",
+     "region": "upper-left signboard",
+     "type": "text",
+     "severity": "critical",
+     "description": "Legible sign: 'Ichkaansiho'', 'Ciudad de los jardines • Consejo de la Liga Maya' plus glyph row. Renders must be text-free (image is superseded, do not reuse).",
+     "fix": "re-render image"
+    },
+    {
+     "panel": "1 (single frame)",
+     "region": "cenote plaza mid-ground",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Distant crowd figures smeared/ghosted (semi-transparent bodies near the steps).",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "arch",
+   "title": "Timeline, part 1",
+   "path": "renders/049da336-6f23-4a0c-a12c-4dca048d58d8.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "8 (1870s, Sacbe station)",
+     "region": "foreground track",
+     "type": "physics",
+     "severity": "major",
+     "description": "Rails run into the platform and stop dead at the stone steps; the locomotive's track ends in masonry with no buffer or continuation.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "4 (1650s, Codex library)",
+     "region": "shelved codices",
+     "type": "text",
+     "severity": "minor",
+     "description": "Codex pages carry dense pseudo-glyph lettering (in-world, but reads as AI script on zoom).",
+     "fix": "retouch"
+    },
+    {
+     "panel": "all",
+     "region": "caption strip under each row",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Baked caption text sits inside gutters; acceptable only if these are code captions, otherwise text in render.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "arch",
+   "title": "Timeline, part 2",
+   "path": "renders/14e26b19-6601-451f-bcf5-2e4e99259a64.png",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "6 (2012, Long Count Plaza)",
+     "region": "blue banners on right building",
+     "type": "text",
+     "severity": "minor",
+     "description": "Banners carry pseudo-glyph emblems; stelae glyph blocks read as noise on zoom.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "2 (1950s, Airport)",
+     "region": "frieze above colonnade",
+     "type": "text",
+     "severity": "minor",
+     "description": "Painted frieze reads as scrambled pseudo-script.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "arch",
+   "title": "2035 by building type",
+   "path": "renders/5433e058-ddfe-40dd-be3e-95d80527e452.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "9 (2035, Night)",
+     "region": "right stone pylon",
+     "type": "text",
+     "severity": "major",
+     "description": "Large red seal in Chinese-like pseudo-characters plus legible 'Ichkaansiho' B'axal' lettering on the pylon.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "4 (2035, Library)",
+     "region": "wall screens and charts",
+     "type": "text",
+     "severity": "minor",
+     "description": "Screens and wall charts show pseudo-text blocks.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "ward",
+   "title": "Timeline, part 1",
+   "path": "renders/e75a0cd0-8d3c-48c3-8fb9-f58c7b9a2a41-crop.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "5 (1700s, Codex painter)",
+     "region": "right hand with paint pot",
+     "type": "object",
+     "severity": "major",
+     "description": "Paint pot hangs in mid-air from a thin stick wedged between fingers; brush and pot handle merge; no plausible grip.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "5 (1700s, Codex painter)",
+     "region": "codex under left arm",
+     "type": "text",
+     "severity": "minor",
+     "description": "Codex face covered in pseudo-glyph lettering.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "ward",
+   "title": "Timeline, part 2",
+   "path": "renders/af5e7947-5475-4520-b9e0-f3938e6dcaf7-crop.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "7 (2027, Drought volunteer)",
+     "region": "caption",
+     "type": "text",
+     "severity": "major",
+     "description": "Baked caption misspelled 'DROUGHT VOLUNTTER' with a malformed double-T glyph.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "5 (1990s, Club night)",
+     "region": "tank-top print",
+     "type": "text",
+     "severity": "minor",
+     "description": "Shirt and hem pattern contain pseudo-letter forms.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "3 (1950s, League airline crew)",
+     "region": "cap badge",
+     "type": "text",
+     "severity": "minor",
+     "description": "Badge reads as a generic logo/emblem.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "ward",
+   "title": "2035, everyday",
+   "path": "renders/b13cb655-fa58-4e9c-821d-22efb8b33257.png",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "5 (field worker with levelling staff)",
+     "region": "hat front and chest pocket",
+     "type": "text",
+     "severity": "minor",
+     "description": "Small logo marks on hat and pocket; staff graduations read as numerals.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "9 (ballplayer)",
+     "region": "black hip guard",
+     "type": "text",
+     "severity": "minor",
+     "description": "Sports-brand style logos on the modern hip pad.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "ward",
+   "title": "2035, occasions",
+   "path": "renders/d08a0128-4dde-4bab-a577-59080cfee3f2.png",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "ward",
+   "title": "2035 in context",
+   "path": "renders/102f6908-3e43-4e12-b9fc-872349a92b65.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "9 (night walkway)",
+     "region": "two women left",
+     "type": "anatomy",
+     "severity": "major",
+     "description": "Two women are clones: same face, braid, black-embroidered ipil and pose.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "1 (water queue)",
+     "region": "blue dispensers right",
+     "type": "text",
+     "severity": "minor",
+     "description": "Dispenser units carry text stickers/labels.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "2 (monorail)",
+     "region": "tower frieze and viaduct parapet",
+     "type": "text",
+     "severity": "minor",
+     "description": "Frieze and parapet patterns read as scrambled pseudo-letters.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (cenote)",
+     "region": "thin vertical line into cenote",
+     "type": "physics",
+     "severity": "minor",
+     "description": "A rope/cable drops from the rim into the water with no visible anchor or purpose.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "life",
+   "title": "Cities",
+   "path": "renders/f72bfd05-f1cc-441c-a9fa-362773390f72.png",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "life",
+   "title": "Vehicles",
+   "path": "renders/c5a3222a-0cba-4678-ad64-5f857c049e1c.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "8 (ceremonial electric boat)",
+     "region": "hull side pods",
+     "type": "physics",
+     "severity": "major",
+     "description": "Thruster pods mounted on the hull side sit above the waterline; crew hold poles that do not reach the water: no plausible propulsion yet boat is moving.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (foiling sail craft)",
+     "region": "foils",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Single visible hull flying on two vertical struts and a rudder with no visible lifting foil; reads as stilts.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "2 (hydrofoil ferry)",
+     "region": "struts",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Struts end in water without visible horizontal foil wings.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "3 (rotor-sail freighter)",
+     "region": "sails and hull band",
+     "type": "text",
+     "severity": "minor",
+     "description": "Fret pattern on sails/hull reads as scrambled letters.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "life",
+   "title": "Food",
+   "path": "renders/eb0dc062-1eea-46e3-87ca-356985e4735f.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (pib earth oven)",
+     "region": "pole and stones",
+     "type": "physics",
+     "severity": "major",
+     "description": "Cluster of hot stones hovers on the end of the wooden pole above the pit, fused to it; nothing holds them.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "2 (tamal stall)",
+     "region": "payment terminal",
+     "type": "text",
+     "severity": "minor",
+     "description": "Terminal screen shows logo and text.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "7 (cook with water meter)",
+     "region": "gauge dial",
+     "type": "text",
+     "severity": "minor",
+     "description": "Meter dial has numerals and labels.",
+     "fix": "retouch"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 13,
+  "panels": 98,
+  "critical": 1,
+  "major": 8,
+  "minor": 20
+ },
+ "rerender_list": [
+  "Superseded anchor (world) — 1 (single frame) — Legible sign: 'Ichkaansiho'', 'Ciudad de los jardines • Consejo de la Liga Maya' plus glyph row. Renders must be text-free (image is superseded, do not reuse).",
+  "Timeline, part 1 (arch) — 8 (1870s, Sacbe station) — Rails run into the platform and stop dead at the stone steps; the locomotive's track ends in masonry with no buffer or continuation.",
+  "Vehicles (life) — 8 (ceremonial electric boat) — Thruster pods mounted on the hull side sit above the waterline; crew hold poles that do not reach the water: no plausible propulsion yet boat is moving."
+ ]
+}

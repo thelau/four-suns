@@ -1,0 +1,614 @@
+{
+ "world": "haud",
+ "findings": [
+  {
+   "expert": "Urban planner",
+   "image": "2035 by building type",
+   "panel": "2035, clan house / market / school / transit / night",
+   "issue": "Printed lettering on five panels ('Onondaga People of the Hills', 'Onayoteh Food Community Strength', 'Tsiionkwarihò:te Learning Together', 'Onayoteh Onondaga' station board, 'Skanonh The Long Road'). It breaks the world's no-text rule, and 'Onayoteh' is the Oneida nation's name, put up in the Onondaga capital.",
+   "severity": "blocker",
+   "fix": "Re-render the grid with plain glowing panels and clan emblems only. Brief it as: no letters, no numerals, no captions."
+  },
+  {
+   "expert": "Historian",
+   "image": "Timeline, part 2 (architecture)",
+   "panel": "2027, Seventh Generation Chamber, interior",
+   "issue": "The screen reads 'AI SYSTEM UNDER REVIEW' over a stock glowing-brain graphic. One figure sits on a raised seat at the head of the fire, which makes the Grand Council look like a throne room. People wear plaid blankets that are off canon.",
+   "severity": "blocker",
+   "fix": "Remove the text and the brain graphic. Show the AI as wampum-like strings of light or a lit string of beads. Seat the council the real way: Elder Brothers (Mohawk, Seneca) on one side of the fire, Younger Brothers (Oneida, Cayuga) on the other, Onondaga firekeepers between them, and no one presiding on a dais. Dress them from the occasion block (juror charcoal coats, beaded collars)."
+  },
+  {
+   "expert": "Urban planner",
+   "image": "Timeline, part 2 (architecture)",
+   "panel": "2035, Onondaga",
+   "issue": "The aerial view shows 6-7 storey flat-roofed blocks in brick with green roofs. This contradicts the canon of 3-5 storey continuous barrel roofs with smoke-hole skylights, and the anchor itself.",
+   "severity": "major",
+   "fix": "Re-render the aerial as parallel east-west longhouse blocks, 3-5 storeys, with dark shingle barrel roofs and a lit ridge line, the pine grove left unbuilt, and Three Sisters mounds between the blocks."
+  },
+  {
+   "expert": "Urban planner",
+   "image": "2035 by building type",
+   "panel": "2035, workplace / grand council",
+   "issue": "Each panel has a timber lattice tower taller than the pines (the canon issue says at most one slender lookout per view). The workplace tower dominates the frame.",
+   "severity": "major",
+   "fix": "Cut the towers to at most one slender lookout, below the canopy of the old white pines, or remove them."
+  },
+  {
+   "expert": "Fashion specialist",
+   "image": "2035 by building type",
+   "panel": "2035, clan house / market / school / white pine grove",
+   "issue": "The crowds are mostly generic: navy parkas, plain puffers, school backpacks and hoodies. No beaded plackets, ribbon skirts or wrap jackets, which breaks the 45/40/15 crowd mix.",
+   "severity": "major",
+   "fix": "Re-render the people from the people block: elders in velvet, women in placket jackets with ribbon skirts, children in red-ribbon quilted tunics."
+  },
+  {
+   "expert": "Fashion specialist",
+   "image": "Timeline, part 2 (wardrobe)",
+   "panel": "2030, lake ferry pilot",
+   "issue": "The superseded ferry-pilot look is still published here: a navy technical parka, a baseball cap with a logo patch and hi-vis strips. The canon everyday sheet has already replaced it.",
+   "severity": "major",
+   "fix": "Swap this tile for the canon look: a quilted navy wrap-front jacket with a beaded border and a beaded-band knit cap."
+  },
+  {
+   "expert": "Fashion specialist",
+   "image": "Timeline, part 2 (wardrobe)",
+   "panel": "2027, seventh generation juror",
+   "issue": "The juror wears a gold turtle badge on the chest. The occasion block says jurors wear no badge, and the wardrobe NEVER list bans sheriff-style stars.",
+   "severity": "minor",
+   "fix": "Remove the badge and add the plain beaded collar."
+  },
+  {
+   "expert": "Historian",
+   "image": "Timeline, part 1 (architecture)",
+   "panel": "1870s railway hall / 1900s steel bridge / 1800s canal lock",
+   "issue": "Everyone from 1800 to 1900 still wears 1600s buckskin and breechcloths. The ironworkers on the 1900s bridge are bare-chested in breechcloths. This contradicts the bible's own wardrobe timeline (1880s bridge builder in a quilted geometric jacket, 1800s moosehair-embroidered dresses) and real 18th-19th century Haudenosaunee dress (trade cloth, calico shirts, silver brooches).",
+   "severity": "major",
+   "fix": "Dress each architecture panel from the matching ward-timeline tile. 1870s: calico shirts, wool leggings, trade-silver brooches. 1900s ironworkers: the quilted work jacket from the 1880s bridge builder."
+  },
+  {
+   "expert": "Urban planner",
+   "image": "Timeline, part 1 (architecture)",
+   "panel": "1800s canal lock / 1900s steel bridge",
+   "issue": "The canal is a Victorian dressed-stone lock (the Erie Canal look) and the bridge is a black riveted European truss. The vehicles audit flagged both, the vehicles grid fixed them, and this timeline was never updated.",
+   "severity": "minor",
+   "fix": "Keep these panels as honest period history if the timeline needs them, but give the canal lock a timber crib and the bridge a timber-and-iron form in the longhouse grammar. Otherwise state in the bible that this was the one 'borrowed iron' era."
+  },
+  {
+   "expert": "Fashion specialist",
+   "image": "City anchor",
+   "panel": "whole",
+   "issue": "Two young women in the centre are identical: the same face, jacket, placket and boots. The same twin artefact appears in 'Harvest table' (two identical men) and in 'First snow' (two near-identical women).",
+   "severity": "major",
+   "fix": "Re-render or inpaint so that one of each pair has a different face, age and look from the canon (for example, a mixed look with a ribbon skirt over trousers)."
+  },
+  {
+   "expert": "Urban planner",
+   "image": "2035 in context",
+   "panel": "Skywalkers",
+   "issue": "The skywalkers' view shows a large lake full of wooded islands (the Thousand Islands). Onondaga Lake is small (about 7.6 x 1.6 km) and has no islands. 'Lake fish' and 'Wild strawberries' repeat the islet lake.",
+   "severity": "major",
+   "fix": "Lock Onondaga Lake geography: small, narrow, no islands, close far shore, as the approved Cities panel shows. If islands are wanted, caption the panel as Lake Ontario or the St Lawrence."
+  },
+  {
+   "expert": "Urban planner",
+   "image": "Cities",
+   "panel": "Tkaronto, treaty port",
+   "issue": "Scattered offshore islets again (the known nit). The real Toronto Islands are one sandbar crescent sheltering the harbour.",
+   "severity": "minor",
+   "fix": "Show a single low sandbar crescent with a lagoon and the port behind it."
+  },
+  {
+   "expert": "Fashion specialist",
+   "image": "Cities",
+   "panel": "Ganondagan, Western Door",
+   "issue": "Farmers wear hard hats in vegetable fields (the known nit).",
+   "severity": "minor",
+   "fix": "Replace with beaded-band knit caps or bare heads, and quilted tan jackets without harness."
+  },
+  {
+   "expert": "Transportation engineer",
+   "image": "Vehicles",
+   "panel": "Portage hydrofoil",
+   "issue": "The hydrofoil is foil-borne over rock-strewn rapids. Foils need deep, obstacle-free water. A strike at speed would wreck the struts, and 'portage' means going around rapids, not over them.",
+   "severity": "major",
+   "fix": "Put the hydrofoil on open water (Lake Ontario, Tkaronto to Onguiaahra), or make the portage a hull lifted on a short funicular or rail incline around the falls."
+  },
+  {
+   "expert": "Transportation engineer",
+   "image": "Vehicles",
+   "panel": "Ironworkers' crane",
+   "issue": "No crane is visible. A large glulam beam hangs from a chain beside two workers standing on rusty I-beams, and the background is a generic hip-roofed townscape.",
+   "severity": "minor",
+   "fix": "Show a slim electric tower crane with the pine emblem and a CLT or glulam frame in progress, set against barrel-roofed blocks."
+  },
+  {
+   "expert": "Fashion specialist",
+   "image": "Everyday / in context",
+   "panel": "2035, lacrosse / Lacrosse",
+   "issue": "The lacrosse men wear long loose hair, against the canon of short hair for men. The box-lacrosse jerseys carry a 'C' letter.",
+   "severity": "minor",
+   "fix": "Give them short hair or a single tied scalp lock, and keep the Tree of Peace graphic with no letters."
+  },
+  {
+   "expert": "Futurist",
+   "image": "World map",
+   "panel": "whole",
+   "issue": "Outside the Americas the whole world is drawn with today's Natural Earth borders in grey, labelled only EUROPE, AFRICA, INDIA, RUSSIA, AUSTRALIA. Only China is coloured. The colonies are still labelled 'ENGLISH COLONIES', 'NEW FRANCE' and 'NEW SPAIN' in 2035, although the panel fix asked for successor states.",
+   "severity": "major",
+   "fix": "Apply the global_map polity list below: relabel the colonies as successor states and colour Britain, France, Spain, Russia, Mughal/British India's successor, Japan, the Ottoman successors and the Dutch East Indies successor. Keep modern borders only where the divergence plausibly leaves them."
+  },
+  {
+   "expert": "Historian",
+   "image": "Map detail great lakes",
+   "panel": "whole",
+   "issue": "The Confederacy is one undivided polygon. The five nations, their council roles (Eastern and Western Door, firekeepers) and the Petun (Tionontati), which the panel asked for, are missing.",
+   "severity": "minor",
+   "fix": "Add nation sub-boundaries and the Petun west of the Wendat, following the regional_map spec."
+  },
+  {
+   "expert": "Food anthropologist",
+   "image": "Food",
+   "panel": "Wild strawberries",
+   "issue": "The berries are cultivated-size and heaped. The background is a big islet lake again. Wild strawberries (Fragaria virginiana) are pea-sized and grow low in meadow grass.",
+   "severity": "minor",
+   "fix": "Use small berries in birch-bark or wooden bowls, a low meadow with no islet lake, and keep the strawberry drink pitchers, which are correct."
+  }
+ ],
+ "world_logic": [
+  {
+   "expert": "Historian",
+   "issue": "The divergence has no mechanism. Why do the 1600s epidemics skip the Northeast while Mexico and Peru still fall to disease and Spain? The answer changes everything downstream (New England, Wendat, Neutral, Erie all survive on the map).",
+   "recommendation": "State the canonical cause: no 1616-19 coastal epidemic, so Plymouth and Massachusetts stay small. Smallpox reaches the interior only after 1720, once variolation (taught through the Jesuits and the Dutch) is known, and the 1730s-50s outbreaks are survivable. Write it on the World bible page."
+  },
+  {
+   "expert": "Historian",
+   "issue": "Why colonies stayed coastal for 400 years is asserted, not shown. In our world the 1613 Two Row Wampum (Kaswentha) with the Dutch and the Covenant Chain with England defined the relationship.",
+   "recommendation": "Make the Two Row Wampum the founding treaty of this universe: two vessels, one river, never steering the other's. It explains the coastal colonies, the treaty ports (Tkaronto, Onguiaahra) and the AI-review ethic. It should appear on screen as the key diplomatic object."
+  },
+  {
+   "expert": "Historian",
+   "issue": "Five or Six Nations? The Tuscarora joined in 1722 after the Tuscarora War with Carolina colonists. The occasion block still encodes a Tuscarora gustoweh.",
+   "recommendation": "Decide. Recommended: the Tuscarora still come north (the Carolina tidewater colony still pushes inland at the coastal plain), so this is Six Nations from 1722. Otherwise drop the Tuscarora rule from canon."
+  },
+  {
+   "expert": "Historian",
+   "issue": "Religion in 2035 is undefined. The Longhouse religion of Handsome Lake (Gaiwiio, 1799) was a response to post-Revolution collapse and reservation life, so it may never arise here. The images show no ceremony at all.",
+   "recommendation": "Canon: the older ceremonial cycle (Midwinter, Maple, Planting, Strawberry, Green Corn, Harvest) and the Thanksgiving Address (Ohenten Kariwatekwen) open every council, including AI reviews. Never depict medicine (False Face / Husk Face) masks: the Haudenosaunee Grand Council forbids their reproduction, and that rule should apply in this film too."
+  },
+  {
+   "expert": "Historian",
+   "issue": "Matrilineal clans are the core social unit, but the city grammar does not encode them. 'Clan house' appears once with a turtle.",
+   "recommendation": "Each longhouse block belongs to a clan, recorded through the clan mothers, with its emblem small on the gable (Turtle, Wolf, Bear; the Seneca and Onondaga also have Deer, Snipe, Heron, Hawk, Beaver, Eel). Residence follows the mother's line, so households move into the wife's block. This gives the story a real social texture."
+  },
+  {
+   "expert": "Futurist",
+   "issue": "There is no United States in this world, so who leads 2035 technology and AI? The Confederacy's own power base is not defined.",
+   "recommendation": "Niagara (Onguiaahra) hydropower is cheap and clean, so the Confederacy hosts compute, and its seventh-generation review becomes the de facto global AI standard (a regulatory superpower, like the EU but older). China, India and a European bloc are the compute and model makers who must pass the review. That is where the story's tension sits."
+  },
+  {
+   "expert": "Futurist",
+   "issue": "The capital has no population or scale, while the other worlds give numbers (30M, 4M, 6M).",
+   "recommendation": "Pre-contact population was about 20-25k. With no epidemics or Beaver Wars and 400 years of growth at agrarian then modern rates, the Confederacy is about 9-12M in 2035 (uncertain) and the Onondaga linear city about 1.2M along about 40 km of corridor. Publish the numbers."
+  },
+  {
+   "expert": "Urban planner",
+   "issue": "Skywalkers (Mohawk ironworkers) are a core motif and the traveller's profession, but a 3-5 storey city gives them little to build.",
+   "recommendation": "Canon: Confederacy skywalkers build bridges, Niagara works and lakers at home, and contract abroad to the tall coastal cities of the Atlantic Commonwealth and Laurentia. That mirrors our New York and gives the traveller a professional twin. Show one coastal skyline across the border in a far shot."
+  },
+  {
+   "expert": "Urban planner",
+   "issue": "Height rules are implied (3-5 storeys, pines untouched) but never written down.",
+   "recommendation": "Write the rule: nothing taller than the old white pines of the city grove (about 45 m), and the Tree of Peace sightline from the council house kept open. Lookout towers are the only exception, one per district."
+  },
+  {
+   "expert": "Transportation engineer",
+   "issue": "The corridor rail and the canal need a real route logic.",
+   "recommendation": "Follow the historic Iroquois Trail and water level route: Mohawk valley, the Oneida Carry at Deowainsta (Rome), Oneida Lake, the Oswego and Seneca rivers, the Finger Lakes, the Genesee, then the Niagara portage. Canals use the Mohawk and Oneida Lake level route, not a Victorian Erie Canal."
+  },
+  {
+   "expert": "Food anthropologist",
+   "issue": "The 2035 food system shows only pre-contact foods. 400 years of trade with no conquest would have adopted trade crops, as the Seneca did in our world (Sullivan's 1779 campaign burned their peach and apple orchards).",
+   "recommendation": "Add surviving Seneca and Cayuga orchards (apples, peaches) and some pigs, wheat and tea from the China route. Make American ginseng the Confederacy's luxury export to Canton: Lafitau identified it near Mohawk country in 1716, and it ties the China trade route on the map to the food grid."
+  },
+  {
+   "expert": "Fashion specialist",
+   "issue": "The source of materials for 2035 dress is unspecified (wool, velvet, glass beads, trade silver were all European or colonial imports).",
+   "recommendation": "Canon: Confederacy wool and flax mills since the 1800s, glass seed beads made locally since the 1900s, silver from Atlantic trade. Beadwork is a domestic industry and export, the 'Haudenosaunee raised beadwork' that the Niagara tourist trade made famous in our world."
+  }
+ ],
+ "missing": [
+  {
+   "priority": "P1",
+   "item": "Traveller sheet",
+   "why": "The Mohawk ironworker who crosses at the 2024 eclipse is the audience's eyes. Kit status is 0, and his look must contrast with the skywalker canon.",
+   "deliverable": "traveller sheet (four views, our-world NYC ironworker kit) and an arrival key frame on an Onondaga-side bridge under construction"
+  },
+  {
+   "priority": "P1",
+   "item": "The AI system made visible",
+   "why": "The tension is the seventh-generation review. Right now the only AI image is a stock brain on a screen with text.",
+   "deliverable": "the AI system made visible: one interface language (lit wampum strings / bead-row patterns), a review in session, a household device, and the outcome object (a belt recording a decision)"
+  },
+  {
+   "priority": "P1",
+   "item": "Governance and institutions",
+   "why": "Clan mothers, the 50 Hoyaneh titles, the Elder and Younger Brother seating, the firekeepers and the Tadodaho drive every council scene, and they are only implied.",
+   "deliverable": "governance / institutions board: council seating diagram, Grand Council hall, a clan-mother nomination, treaty court at Tkaronto"
+  },
+  {
+   "priority": "P1",
+   "item": "Script board (wampum and signage)",
+   "why": "The no-text rule needs a replacement visual language for wayfinding, or the AI keeps inventing English signs. Kit status is 0.",
+   "deliverable": "signage kit: clan emblems, nation marks, wampum-row pictographs for transit, market and school; a decision on whether a syllabary exists (recommended: no, keep it pictographic)"
+  },
+  {
+   "priority": "P1",
+   "item": "World bible page",
+   "why": "Kit status is 0. The mechanism of the divergence, the Two Row founding treaty, population and Five or Six Nations all need one authoritative page.",
+   "deliverable": "world bible document"
+  },
+  {
+   "priority": "P2",
+   "item": "Regional map",
+   "why": "The map shows one green blob. The story moves between the Eastern and Western Doors, Onondaga and the two treaty cities.",
+   "deliverable": "regional map (spec in regional_map)"
+  },
+  {
+   "priority": "P2",
+   "item": "Religion and ritual in 2035",
+   "why": "The Thanksgiving Address opening every AI review is a strong scene. Midwinter and Green Corn define the calendar.",
+   "deliverable": "religion and ritual in 2035 grid (no medicine masks), with a ceremonial calendar strip"
+  },
+  {
+   "priority": "P2",
+   "item": "Interiors grid",
+   "why": "Only one interior (the chamber) exists. A matrilineal longhouse apartment, a council hall, a school and a factory are needed for drama.",
+   "deliverable": "interiors grid"
+  },
+  {
+   "priority": "P2",
+   "item": "Night anchor",
+   "why": "The kit tracks night anchors for other worlds. The corridor at night is a city panel, not an anchor.",
+   "deliverable": "night anchor on the longhouse spine during Midwinter"
+  },
+  {
+   "priority": "P2",
+   "item": "Global map rework",
+   "why": "The current world map shows today's Old World borders, which undercuts the premise that the whole planet is different.",
+   "deliverable": "global map (polities in global_map)"
+  },
+  {
+   "priority": "P3",
+   "item": "Rural / countryside and the hunting territories",
+   "why": "The Three Sisters fields, sugar bushes, orchards and the Adirondack hunting grounds show the land that consensus protects.",
+   "deliverable": "rural / countryside grid across four seasons"
+  },
+  {
+   "priority": "P3",
+   "item": "Currency / economy",
+   "why": "Wampum is diplomatic, not money. A film needs to show how people pay, what is exported (hydropower, ginseng, beadwork, skywalker labour) and who is poor.",
+   "deliverable": "currency / economy board"
+  }
+ ],
+ "global_map": [
+  {
+   "region": "Northeast North America",
+   "polity_name": "Haudenosaunee Confederacy (Six Nations)",
+   "status": "Indigenous confederacy, sovereign",
+   "rationale": "No 1600s epidemics and no Beaver Wars driven by population loss. The Great Law holds and the Two Row treaty fences the colonies to the coast."
+  },
+  {
+   "region": "Northeast North America",
+   "polity_name": "Neutral (Attiwandaron) Confederacy, Wendat Confederacy, Erie, Wenro, Petun",
+   "status": "Indigenous nations, sovereign",
+   "rationale": "In our world they were destroyed in the 1640s-50s by epidemic-driven mourning wars. Without the epidemics they survive and are bound to the Confederacy by treaty."
+  },
+  {
+   "region": "Northeast North America",
+   "polity_name": "Susquehannock, Lenape, Mahican",
+   "status": "Indigenous nations, sovereign",
+   "rationale": "They survive behind the coastal fringe, each with treaty ports to the colonies. Uncertain: Lenape lands are squeezed hardest by the Delaware Bay colony."
+  },
+  {
+   "region": "Atlantic seaboard",
+   "polity_name": "Atlantic Commonwealth",
+   "status": "successor state, republic (former English coastal colonies)",
+   "rationale": "The English colonies stay a narrow coastal and tidewater strip. They separate from Britain later and less violently (uncertain, about 1820-1860), with no frontier to fight over."
+  },
+  {
+   "region": "St Lawrence",
+   "polity_name": "Laurentia (Republic of the St Lawrence)",
+   "status": "successor state, francophone republic",
+   "rationale": "New France stays a river corridor from Québec to Montréal, trading furs through Confederacy middlemen. It becomes independent after France's own upheavals (uncertain timing)."
+  },
+  {
+   "region": "Great Lakes upper / Shield",
+   "polity_name": "Anishinaabe nations (Council of Three Fires)",
+   "status": "Indigenous confederacy, sovereign",
+   "rationale": "With no epidemics and no French-backed westward push they keep the upper lakes. The Tkaronto treaty port partner."
+  },
+  {
+   "region": "Southeast North America",
+   "polity_name": "Muscogee Confederacy, Cherokee, Chickasaw, Choctaw",
+   "status": "Indigenous nations, sovereign",
+   "rationale": "There is no westward Anglo frontier or removal. Spanish Florida and the Carolina tidewater remain coastal. Uncertain: the Southeast did suffer 1500s Spanish-borne epidemics before the divergence."
+  },
+  {
+   "region": "Great Plains",
+   "polity_name": "Lakota (Oceti Sakowin), Comanche, Pawnee, Cree and Plains nations",
+   "status": "Indigenous nations, sovereign",
+   "rationale": "Horses still spread north from New Spain after 1680. The interior is never surveyed or sold."
+  },
+  {
+   "region": "Hudson Bay / Arctic",
+   "polity_name": "Cree, Inuit nations; Hudson's Bay coastal posts",
+   "status": "Indigenous nations with a British chartered coastal concession",
+   "rationale": "The Hudson's Bay Company remains coastal trading posts only, consistent with 'colonies stayed coastal'."
+  },
+  {
+   "region": "Pacific Northwest / Alaska",
+   "polity_name": "Russian America (Alaska coast) and Northwest Coast nations",
+   "status": "Russian colony then successor republic (uncertain); Indigenous nations",
+   "rationale": "Russian expansion after 1741 is independent of the divergence. Without the US purchase of 1867 it stays Russian or becomes a small independent coastal state."
+  },
+  {
+   "region": "Mexico / Central America",
+   "polity_name": "Mexico (successor to New Spain)",
+   "status": "successor state, republic",
+   "rationale": "The divergence does not touch the 1521 conquest. Independence comes about 1821 if Napoleonic Spain still falls (uncertain). Without US expansion it keeps Texas and California to the Pacific."
+  },
+  {
+   "region": "Caribbean",
+   "polity_name": "British, French, Spanish and Dutch Caribbean successor states; Haiti",
+   "status": "mixed: successor states and remaining overseas territories",
+   "rationale": "The sugar and slave economy is unchanged in its origins. Haiti's 1804 revolution depends on the French Revolution happening (uncertain)."
+  },
+  {
+   "region": "South America",
+   "polity_name": "Gran Colombia, Peru, Río de la Plata (Argentina), Chile successor republics",
+   "status": "successor states, republics",
+   "rationale": "Spanish conquest and the silver flood are as in our world, and independence comes about 1810-1825."
+  },
+  {
+   "region": "South America",
+   "polity_name": "Brazil",
+   "status": "successor state (empire then republic)",
+   "rationale": "Portuguese Brazil is unaffected by the divergence."
+  },
+  {
+   "region": "Western Europe",
+   "polity_name": "United Kingdom",
+   "status": "constitutional monarchy, reduced Atlantic empire",
+   "rationale": "With no continental North America to settle, emigration and trade turn to India, Africa and later Australia. It is weaker in the 19th century without American grain and cotton (cotton comes from India and Egypt)."
+  },
+  {
+   "region": "Western Europe",
+   "polity_name": "France",
+   "status": "republic (uncertain path)",
+   "rationale": "No Ohio Valley, so no Seven Years' War trigger in America in 1754 and no costly support for an American Revolution. The 1789 fiscal crisis may come later or not at all. Flag as high uncertainty."
+  },
+  {
+   "region": "Western Europe",
+   "polity_name": "Spain",
+   "status": "constitutional monarchy",
+   "rationale": "American silver still flows from the 1520s-30s conquests, so Habsburg and Bourbon Spain is close to our history."
+  },
+  {
+   "region": "Western Europe",
+   "polity_name": "Netherlands",
+   "status": "constitutional monarchy",
+   "rationale": "New Netherland is absorbed into the English coast (1664) as in our world. The Dutch keep the East Indies trade (Amsterdam route on the map)."
+  },
+  {
+   "region": "Central / Eastern Europe",
+   "polity_name": "German states (federal empire then republic), Austria-Hungary successors, Poland",
+   "status": "successor states (uncertain)",
+   "rationale": "There is no US entry into the World Wars, so their outcome and the borders after 1918 and 1945 are uncertain. Do not draw today's EU borders as fact."
+  },
+  {
+   "region": "Eastern Europe / North Asia",
+   "polity_name": "Russian Federation (successor to the Russian Empire)",
+   "status": "federal state",
+   "rationale": "Siberian expansion is independent of the divergence. Its role in the 20th century is uncertain without a US counterweight."
+  },
+  {
+   "region": "Middle East",
+   "polity_name": "Ottoman successor states (Turkey, Arab states, Persia/Iran)",
+   "status": "successor states",
+   "rationale": "Ottoman decline continues. Oil-era influence is held by Britain, Russia and later China and India, not the US."
+  },
+  {
+   "region": "Africa",
+   "polity_name": "Post-colonial African successor states; Ethiopia",
+   "status": "successor states (republics); Ethiopia an ancient empire turned republic",
+   "rationale": "The Scramble for Africa of the 1880s is plausible, perhaps more intense as Britain compensates for a small American empire. Independence wave in the mid-1900s."
+  },
+  {
+   "region": "South Asia",
+   "polity_name": "Republic of India (successor to the British Raj); Pakistan/Bengal uncertain",
+   "status": "successor state, federal republic",
+   "rationale": "Britain leans harder on India, which supplies the cotton that the American South gives in our world. Partition is uncertain."
+  },
+  {
+   "region": "East Asia",
+   "polity_name": "China (Qing successor republic)",
+   "status": "state, a 2035 superpower",
+   "rationale": "Spanish silver still reaches Ming and Qing China via Manila. In 2035 it is the leading compute power and buys Confederacy ginseng through Canton (the CHINA TRADE route)."
+  },
+  {
+   "region": "East Asia",
+   "polity_name": "Japan",
+   "status": "constitutional monarchy",
+   "rationale": "Perry's 1853 US opening never happens, so opening comes later through Britain or Russia (uncertain)."
+  },
+  {
+   "region": "Southeast Asia",
+   "polity_name": "Philippines (successor to Spanish Philippines)",
+   "status": "successor state, republic",
+   "rationale": "With no Spanish-American War of 1898, it becomes independent from Spain directly (uncertain date)."
+  },
+  {
+   "region": "Southeast Asia",
+   "polity_name": "Indonesia (Dutch East Indies successor), Siam",
+   "status": "successor state; kingdom",
+   "rationale": "Dutch colonial history is largely unchanged. Siam stays independent."
+  },
+  {
+   "region": "Oceania",
+   "polity_name": "Australia",
+   "status": "British dominion, settled later (uncertain)",
+   "rationale": "Britain began transporting convicts to Australia in 1788 because it had lost the American colonies. Here the coastal colonies stay British longer, so settlement may start decades later and smaller, and Aboriginal nations hold more land in 2035. Flag as uncertain."
+  },
+  {
+   "region": "Oceania",
+   "polity_name": "Aotearoa New Zealand, Hawaiian Kingdom",
+   "status": "British dominion; independent kingdom",
+   "rationale": "With no US annexation of 1898, the Hawaiian Kingdom plausibly survives as a constitutional monarchy."
+  }
+ ],
+ "regional_map": {
+  "title": "THE LONGHOUSE CONFEDERACY, 2035",
+  "extent": {
+   "lon0": -84.8,
+   "lon1": -66.0,
+   "lat0": 37.3,
+   "lat1": 47.5,
+   "note": "Same frame as the existing detail view ('x' in map4_haudenosaunee.py), so the regional map can reuse HAUD_P and every neighbour polygon. Add an inset at about -78.2 to -73.8 W, 42.2 to 43.7 N for the corridor."
+  },
+  "internal_divisions": [
+   {
+    "name": "Kanien'kehá:ka (Mohawk), Keepers of the Eastern Door",
+    "extent": "east of about 74.95 W to the Schoharie Creek / Cohoes boundary (MAH_W_H), north up Lake Champlain's west shore (H_EAST) to the Chateauguay",
+    "council_role": "Elder Brothers"
+   },
+   {
+    "name": "Onʌyota'a:ká (Oneida)",
+    "extent": "about 74.95 to 75.95 W: Oneida Lake south shore, the Oneida Carry",
+    "council_role": "Younger Brothers"
+   },
+   {
+    "name": "Onöñda'gega' (Onondaga), Firekeepers",
+    "extent": "about 75.95 to 76.45 W: Onondaga Lake, Onondaga Creek valley",
+    "council_role": "Firekeepers, central fire, Tadodaho"
+   },
+   {
+    "name": "Gayogo̱hó:nǫ' (Cayuga)",
+    "extent": "about 76.45 to 76.9 W: Cayuga and Owasco lakes",
+    "council_role": "Younger Brothers"
+   },
+   {
+    "name": "Onödowá'ga:' (Seneca), Keepers of the Western Door",
+    "extent": "about 76.9 W to SEN_W (about 77.95-78.05 W): Seneca, Canandaigua and Keuka lakes, the Genesee",
+    "council_role": "Elder Brothers"
+   },
+   {
+    "name": "Skarù:ręʔ (Tuscarora), adopted 1722",
+    "extent": "pending the Five-or-Six decision: a small district between the Oneida and Onondaga (historically sheltered by the Oneida)",
+    "council_role": "sits with the Younger Brothers, no Grand Council titles of its own"
+   },
+   {
+    "name": "2035 treaty zone",
+    "extent": "the existing ALLIED_P polygon, upper Allegheny",
+    "council_role": "shared administration with the Erie, Susquehannock and Whittlesey neighbours"
+   }
+  ],
+  "capital": {
+   "name": "ONOÑDA'GEGÁ' (Onondaga)",
+   "lon": -76.15,
+   "lat": 43.0,
+   "note": "Draw as a linear city symbol about 40 km along the corridor, east-west, centred on the south shore of Onondaga Lake. Mark the Grand Council house and the white pine grove."
+  },
+  "cities": [
+   {
+    "name": "Onondaga",
+    "role": "capital, central fire",
+    "lon": -76.15,
+    "lat": 43.0
+   },
+   {
+    "name": "Skahnéhtati",
+    "role": "Eastern Door, Mohawk river city",
+    "lon": -73.94,
+    "lat": 42.81
+   },
+   {
+    "name": "Ganondagan",
+    "role": "Western Door, Seneca hill town (never burned in 1687 here)",
+    "lon": -77.413,
+    "lat": 42.961
+   },
+   {
+    "name": "Tkaronto",
+    "role": "shared treaty port (Haudenosaunee, Anishinaabe, Wendat enclave)",
+    "lon": -79.38,
+    "lat": 43.65
+   },
+   {
+    "name": "Onguiaahra",
+    "role": "Neutral-Haudenosaunee treaty city at the falls, hydropower",
+    "lon": -79.07,
+    "lat": 43.08
+   }
+  ],
+  "routes": [
+   {
+    "name": "Corridor rail (the Iroquois Trail)",
+    "path": "Skahnéhtati, Mohawk valley, Deowainsta (Oneida Carry, about -75.45, 43.21), Oneida Lake south shore, Onondaga, Cayuga, Seneca lakes north ends, Ganondagan, Genesee, Onguiaahra",
+    "style": "solid line, Confederacy green-dark"
+   },
+   {
+    "name": "Level water route / canal",
+    "path": "Mohawk River, Wood Creek, Oneida Lake, Oneida and Oswego rivers to Swęgé' (Oswego) on Lake Ontario",
+    "style": "blue dashed"
+   },
+   {
+    "name": "Lake Ontario laker lanes",
+    "path": "Swęgé' to Tkaronto to Onguiaahra (Niagara mouth), and Swęgé' down the St Lawrence past Kahnawà:ke to Laurentia",
+    "style": "blue dotted"
+   },
+   {
+    "name": "Niagara portage",
+    "path": "the incline and portage around Onguiaahra falls, Lake Ontario to Lake Erie",
+    "style": "short bold segment"
+   },
+   {
+    "name": "Lake Champlain / Hudson treaty road",
+    "path": "Eastern Door south-east to the Mahican and the Atlantic Commonwealth coast",
+    "style": "thin grey"
+   },
+   {
+    "name": "Atlantic trade (existing ATL route)",
+    "path": "keep as drawn: Tkaronto, St Lawrence, Atlantic",
+    "style": "existing"
+   }
+  ],
+  "neighbours": [
+   "Neutral Confederacy",
+   "Wendat",
+   "Petun (Tionontati) - ADD west of Wendat about 80.2-80.6 W, 44.3-44.6 N",
+   "Wenro",
+   "Erie",
+   "Whittlesey peoples (uncertain)",
+   "Susquehannock",
+   "Lenape",
+   "Mahican",
+   "Anishinaabe nations",
+   "Atlantic Commonwealth (relabel ENGLISH COLONIES)",
+   "Laurentia (relabel NEW FRANCE)"
+  ],
+  "physical_features": [
+   "Lakes Ontario, Erie and Champlain",
+   "Oneida Lake",
+   "Onondaga Lake (small, no islands)",
+   "Finger Lakes (Skaneateles, Owasco, Cayuga, Seneca, Keuka, Canandaigua)",
+   "Niagara Falls and gorge, Niagara Escarpment",
+   "St Lawrence River and the Thousand Islands",
+   "Mohawk, Genesee, Oswego, Susquehanna (upper), Allegheny and Hudson rivers",
+   "Adirondacks (shared hunting grounds, Mohawk and Oneida)",
+   "Catskills / Helderberg escarpment (eastern edge)",
+   "Allegheny Plateau (south)",
+   "Old-growth white pine groves (one symbol per city)"
+  ],
+  "labels_note": "Use self-names with English glosses below, as the existing city label does. No other text-heavy elements. Keep the existing palette (HAUD, ALLIED, the neighbour colours), and shade the nation subdivisions as tints of HAUD separated by white hairlines."
+ }
+}

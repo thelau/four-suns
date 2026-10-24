@@ -1,0 +1,133 @@
+# Inca — Tawantinsuyu (canon, status 24 Oct 2026)
+
+This file is the single source of truth for this world. Prompts must be built from the blocks below. If you change canon, change it HERE and in canon/inca/spec.json, and log it in docs/02-decisions-log.md.
+
+## Identity
+
+- **Turning point (the ONLY divergence from our history in this universe):** 1532: Atahualpa refuses to meet Pizarro at Cajamarca.
+- **Core idea:** Mountains are sacred ancestors: people live as their guests. The snow peaks are never touched, lesser hills are carved only after an offering, and the cut stone comes back as terraces.
+- **Capital in 2035:** Qosqo (Cusco), 4 million, in its valley: courtyard-compound towers on sightline avenues, carved districts in the lesser hills
+- **Central tension (the episode's question; must become visible):** The Great Quipu, the AI ledger, wants to count everything inside the mountain.
+- **Other cities:** Qosqo, Kitu, Rimaq, Chukiwitu, Putuqsi
+- **Traveller (from our world):** A tour guide from our Cusco, who walks tourists past the church built on the Inca sun temple
+- **Crossing:** Dawn on the June solstice, during Inti Raymi
+- **Accent colour in the Bible:** #C27A1E
+
+## 2035 dress code (people_block — paste into EVERY 2035 prompt)
+
+PEOPLE (Andean faces, varied ages, no twins): men short-haired in asymmetric wrap jackets of charcoal, indigo or ochre wool with a cord toggle at one shoulder and a chest band of tocapu squares, tapered trousers, trainers; a knitted chullo in cold or rural settings, never brimmed hats. Women in straight mid-calf anacu dresses (indigo, maroon, black) with a tocapu hem, a lliclla pinned by one round silver tupu, a flat-folded head cloth, braids, flats or boots. Elders: deep red dress, patterned lliclla. Children: ochre wrap tops, tapered trousers, knit leg warmers. Workers: storehouse keepers in indigo tunics with quipu cords; couriers in cream knit tops with a chuspa; crews in navy workwear with tocapu bands and soft caps; lamp helmets only for tunnellers. CROWD MIX: 55% heritage dress, 35% mixed, 10% global basics always with a tupu, chuspa or tocapu band.
+
+## Occasion dress (occasion_block — only for festive, ceremonial, night-out, formal panels)
+
+OCCASIONS ONLY: men in a long black wrap tunic-coat with a tocapu yoke and a red yacolla knotted on one shoulder (never a poncho); Inti Raymi celebrants in a red tapestry uncu with a tocapu waistband, gold sun-disc pectoral, woven llautu headband (no crown; the red mascaypacha fringe belongs only to the Sapa Inca), sandals, staff; ayllu elders in long grey wool robes with woven sashes and earspools. Women in straight floor-length anacu gowns in purple, black or cream with a tocapu hem and a lliclla pinned by twin gold or silver tupu. Brides in red-and-cream cumbi anacu, twin silver tupu, a flat-folded cream head cloth, one sprig of red kantuta; grooms in a cream tunic-coat, red yacolla, wrapped trousers and sandals. Night out: black knit tunic-dresses with metallic tocapu squares, short capes, boots.
+
+## World grammar (world_block — architecture, materials, signage, street furniture)
+
+WORLD: the Inca are guests of the mountain: peaks and ridgelines untouched; cities fill valley floors, lesser hills carry terraces and carved districts. Towers: kancha compounds stacked 6 to 20 storeys, battered walls of polygonal pillowed andesite, trapezoidal doors and window heads, glass infill, terrace gardens, steep thatch-shaped roofs in matte bronze or dark metal. Lintels and corbels, never round arches. Never gold roofs, clay tiles, pyramids, pagodas, domes, spires or crosses; the chakana is the only emblem. Heritage qollqa keep straw thatch, new qollqa have matte bronze roofs. One sacred zone per city, matte bronze with one thin gold band; ushnu in a plaza. Coast: adobe and rammed earth; Titicaca: Aymara stone and totora. Signs: plain glowing panels or tocapu squares. NO TEXT RULE: no letters, numbers, characters, logos or flags.
+
+## Tocapu rule
+
+Tocapu are separate square cells, each a different motif, in bands of 6 to 8; never a Greek-key meander or spiral.
+
+## Ornament
+
+Tocapu: SEPARATE square cells, each a different geometric motif, in bands of 6-8; black-and-white checkerboard (uncu) motif; palette red, wine, ochre-gold (matte), brown, black, cream, navy, green, purple. NEVER a continuous meander.
+
+The code-drawn reference sheet is `canon/inca/ornament_ref.png` (hosted copy: see prompts/ornament_ref_urls.json). Attach it to EVERY render as a reference image, together with the everyday wardrobe sheet. Prompt sentence used: "Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours."
+
+## Canon changes made by the expert panels (binding)
+
+- World: matte bronze never gold; gold only as one thin band on the single sacred zone (historic Qorikancha inner-wall plating allowed in pre-1900 panels).
+- World: no clay tile and no round arches anywhere; lintels, corbels and trapezoids only.
+- World: tower typology fixed to the city anchor (stacked kancha compounds, battered walls, steep thatch-shaped bronze roofs); stepped wedding-cake, pyramid, pagoda, hipped/flared caps, domes and spires banned.
+- World: masonry is polygonal pillowed andesite with sunken joints, not a grid of square tiles; trapezoidal window heads at least on lower floors.
+- World: qollqa rule: heritage rows keep straw thatch, new 2035 qollqa get matte bronze roofs.
+- World: ushnu stands in a plaza (as in Haukaypata) or on a lesser hill, never on a ridgeline.
+- World: no crosses of any kind; the stepped chakana is the only emblem (1950s hospital).
+- World: regional architecture: coast (Rimaq) in adobe and rammed earth with Chimú-derived friezes; Titicaca (Chukiwitu) Aymara stone, chullpa towers, totora; Kitu equatorial, wetter and greener, Cañari heritage.
+- Ornament: tocapu are separate motif squares (ornament_ref.png); every Greek-key or spiral meander is a defect. Black-and-white checkerboard uncu reserved for honour/military dress.
+- People: city crews wear soft caps or go bareheaded; lamp helmets only for tunnellers and miners.
+- People: knitted chullo with ear flaps added for cold and rural looks; brimmed, bowler or Spanish hats never.
+- People: crowds must show varied faces, ages and builds; no clone pairs.
+- Occasions: wedding uses one kantuta sprig (no bouquet), a flat-folded ñañaca (no wimple or veil), groom in wrapped trousers and sandals (no suit trousers or oxfords).
+- Occasions: Inti Raymi celebrants wear a llautu headband, no crown; the red mascaypacha fringe and qorikenke feathers belong only to the Sapa Inca.
+- Historic dress: the aksu/anacu is a sleeveless wrapped rectangle pinned at both shoulders with tupus and belted with a chumpi; the unku is sleeveless and knee-length (no mandarin collar or frog clasps); first trousers are narrow wrapped leggings or knee trousers, not balloon pantaloons.
+- Timeline: the first mountain railway is the 1860s, not the 1800s.
+- Food: no tomatoes, apples, limes or bell peppers; ají amarillo or rocoto only; the urpu is carried on the back by a rope through its two low handles and chicha is served from a small jug into a pair of qiru; coca leaf appears (storehouse bales, k'intu).
+- Captions: all captions are drawn in code; every render is text-free, timelines included.
+
+## Canon issues found in earlier canon sheets (do NOT reintroduce)
+
+- Occasions sheet, WEDDING: white Western-style lace gown, white veil and a rose bouquet; only the red lliclla and twin tupu are Andean. Do not propagate: bride wears red-and-cream cumbi anacu, twin silver tupu, folded cream head cloth, a sprig of kantuta.
+- Occasions sheet, FORMAL: the red mantle over the black tunic reads as a poncho/cape; propagate only as a yacolla knotted on one shoulder.
+- Occasions sheet, EVENING: strapless corseted satin ball gown with a train is a Western silhouette; keep only the tocapu hem and twin tupu, on a straight anacu-cut gown.
+- Occasions sheet, ENVOY TO CHINA: the camel wrap robe with a side frog-clasp reads as Chinese/Japanese, not Andean; acceptable only for a diplomat, never for crowds.
+- Occasions sheet: the 'INIGHT OUT' caption typo must be corrected to 'NIGHT OUT' in code.
+- Everyday sheet is sound and is the canon; only the storehouse keeper wears a tunic (with trousers), so tunic-and-mantle must not spread to ordinary men.
+- Street grid (CANON_street): Latin-letter 'QOSQO' sign and Chinese characters on the school wall break the NO TEXT RULE; red Spanish clay-tile roofs and real colonial Cusco behind the courier and terrace lunch; a man in a Western suit at the train; courier in an archaic tunic and sandals; the round storehouses keep real straw thatch. Do not propagate.
+- Architecture sheet (CANON_arch35): gold-clad roofs on HOUSING and TRANSIT HUB and the gold pyramid in the anchor violate 'no gold buildings' (matte bronze only); vertical banners with Chinese characters violate the NO TEXT RULE; COUNCIL and MARKET roofs read as rusty pitched barn roofs.
+- Current anchor: gold pyramid temple and gilded roofs, Chinese-character banners, a ridge-top antenna compound on the right hill, a construction crane, and pagoda/Mesoamerican-like stepped towers. Wardrobe in it is close to canon and can be kept.
+- Everyday sheet: the office man's chest band (and others) is a running Greek-key/spiral meander, not tocapu; this has propagated into every r10 grid. Tocapu are separate squares each with its own motif.
+
+## Current Visual Bible images (what is approved now)
+
+| Slot | Source | Notes |
+|---|---|---|
+| City anchor | Krea `ef95a8b2-d488-456f-820d-3bd5cf785f51` | |
+| Architecture timeline part 1 | Krea `fb33c1bb-0284-4ab3-b995-f28c07913dfa` | |
+| Architecture timeline part 2 | Krea `db5c5218-7db0-4cf7-a54d-1bd528fc8bf9` | |
+| Architecture 2035 by building type | Krea `1b146225-7380-4337-970e-be5ba84cac0d` | |
+| Wardrobe timeline part 1 | Krea `be755276-71e4-49e2-9f40-ec2d70c40e58` | |
+| Wardrobe timeline part 2 | Krea `f38486ec-2f93-4722-b678-c62840cd01ed` | |
+| Wardrobe 2035 everyday (MASTER REFERENCE) | Krea `a44add20-da70-4697-9f75-9ff3272e9498` | |
+| Wardrobe 2035 occasions | Krea `156ad42c-0221-4a26-af85-24bc038ff1d1` | |
+| 2035 in context (street grid) | composite `renders/current/inca/context.jpg` | |
+| Cities | Krea `74efedff-d235-4748-87bd-501100501785` | |
+| Vehicles | composite `renders/current/inca/vehicles.jpg` | |
+| Food | composite `renders/current/inca/food.jpg` | |
+
+Grid captions are added in code (scripts/caption.py) from the label lists in canon/inca/fixpass.json, bible/caption_spec_*.json and canon/inca/spec.json (labels, labels_canon).
+
+## Grades now (accuracy / evolution)
+
+- **Anchor: A / A** — Qorikancha a long ashlar hall under a steep bronze roof, colour-square banners, 30+ people from canon.
+- **Architecture: A- / A** — No Chinese or Latin text, no gold roofs, no clay tile or crosses; timelines re-rendered.
+- **Wardrobe: A- / A** — Tocapu is now separate motif squares everywhere; Andean wedding, envoy and honour uniform.
+- **Cities: A- / A** — Regions now differ: green Kitu, adobe Chimú-style Rimaq, Aymara chullpas at Chukiwitu.
+- **Maps: A- / A-** — Pacific-centred; North America colonised as Alleghania and Rupert's Land; regional Andes map added.
+- **Vehicles: A- / A-** — Tocapu liveries, visible rack rail, five-hull freighter; gondola panel re-rendered without the gold pyramid.
+- **Food: A- / A** — Coca in the storehouse, barefoot chuño trampling, no tomatoes; night grill restored.
+
+## Open fixes and nits
+
+- Nits: the 1950s envoy still reads as a Western overcoat; slightly tiered 2035 towers in architecture part 2.
+
+## Still to make (expert panel, prioritised)
+
+- **[must] The Great Quipu (AI ledger) — the world's central tension** — The tension line is 'the Great Quipu wants to count everything inside the mountain', yet no image shows the Great Quipu, its hardware, its operators or its interface. Without it there is no story engine. *Make:* 3x3 grid: Great Quipu data hall (knotted-cord light sculpture over server racks in a carved hall), quipucamayoc operators, the cord-based UI on devices, a sensor survey crew at a mountain's foot, the council debating it, a protest offering
+- **[must] Traveller sheet and crossing key frame** — The Inca traveller has no images at all, while Mexica has two. The Cusco tour guide crossing at Inti Raymi dawn is the episode's opening. *Make:* Traveller turnaround (four views, our-world Cusco guide clothes, lanyard, umbrella) plus a 16:9 key frame of the Inti Raymi dawn crossing at Saqsaywaman, with the church-on-Qorikancha seen in our world vs this one
+- **[must] Script and signage system (tocapu and quipu)** — The NO TEXT rule is enforced in every frame, but the world has never been shown how it does write. The kit lists the script board at 0, and the meander drift happened because there was no tocapu reference. *Make:* Script board: 24 tocapu motif squares as an alphabet or ideogram set, a quipu colour/knot key, and how they appear on wayfinding panels, screens, packaging and livery
+- **[must] Religion and ritual: huacas, ancestors and the ceque lines** — 'Mountains are sacred ancestors' is the core belief, but we see only one offering. Mallqui ancestor mummies consulted in 2035, the 41 ceque lines radiating from Qorikancha that structure the city, apu offerings and the solar calendar make the faith visible. *Make:* 3x3 grid: Qorikancha interior, an ayllu visiting a mallqui, a ceque-line marker in a street, a despacho offering to an apu, Qoyllur Rit'i glacier pilgrimage (glacier untouched), a solstice ushnu, coca k'intu, a birth or naming rite, a funeral
+- **[must] Governance and law: Sapa Inca, ayllu councils, mit'a** — Who rules in 2035? Is there a Sapa Inca, a constitutional monarchy, or panaca houses? How do the mit'a labour draft and the storehouse economy work as a modern state? The council panel is a single shed shot. *Make:* 3x3 grid: Sapa Inca audience (or its 2035 equivalent), an ayllu assembly, a mit'a work-turn roster, the court of law, a quipu census office, a provincial governor (tokrikoq), suyu delegates, a public broadcast, the treaty room with Mapuche/Amazon envoys
+- **[should] Economy without money; storehouse credit** — The historical Inca state ran without coinage. That is the most radical idea available here and the films only hint at it ('barter market'). *Make:* 3x2 grid: a household drawing a storehouse allotment, a labour-credit cord device, a foreign trader exchanging at Rimaq, an export silver/lithium warehouse, a state-run restaurant, the payment gesture at a stall
+- **[must] Energy, mining and the 'negotiated mountain'** — The world's ethic (never touch the peaks) collides with 2035 needs: copper, lithium (the Atacama and Uyuni flats are inside the borders), hydro and altiplano solar. This is the visual counterpart of the Great Quipu tension. *Make:* 3x3 grid: a lithium salar with offering cairns, an altiplano solar field, a hydro gorge, the Putuqsi mine mouth ritual, a copper refinery in a valley, a mountain-consent ceremony, a glacier-melt monitoring station, wind on the puna, a wire-saw quarry
+- **[must] Regional and class diversity: four suyus, foreigners** — Every city and outfit is currently highland Qosqo. The empire was a multi-ethnic federation, and Rimaq would be full of Chinese, Polynesian and Amazonian traders. *Make:* 3x3 wardrobe: Chimú-descended coast, Aymara altiplano, Kitu north, Mapuche border, Amazonian Antisuyu migrant, a Chinese merchant in Rimaq, Inca nobility (orejones with ear spools), a rural herder, a teenager
+- **[should] Rural life: herding, terraces, water** — The food sheet touches on farming, but the alpaca and llama herding economy, terrace farming at scale, Tipón-style water channels, and puna villages are what make the Andes feel real. *Make:* 3x3 grid: alpaca herd with a herder, terrace planting with chakitaqlla foot-plough (motor-assisted), a Moray-type crop lab, Tipón water channels, a waru waru raised field on the altiplano, potato seed bank, shearing, a village festival, a rural school
+- **[should] Interiors: home, office, Qorikancha** — Every key story scene happens indoors, yet only the 1650s archive is an interior. Kancha courtyard homes, offices and temple interiors are needed for staging. *Make:* 3x3 grid: kancha courtyard home, kitchen with a q'oncha clay stove, bedroom niches, terrace office, a storehouse-ministry desk, the Qorikancha inner court, a school classroom, a hospital ward, the cavern club bar
+- **[could] Health and medicine** — Inca surgery (trepanation), coca, and the altitude make medicine distinctive; the 1950s hospital is one shot with a wrong cross. *Make:* 3x2 grid: hospital ward, neurosurgery heir to trepanation, a herbal pharmacy (coca, muña), altitude clinic, a midwife, an epidemic-memory monument
+- **[should] Music, sport and leisure** — Sound and play define a culture for viewers: panpipe ensembles, pututu conch signals, harawi song, and Inca-era ball and running games. *Make:* 3x3 grid: siku panpipe band, a 2035 electronic act with quena, a stadium for chasqui relay racing, a puna marathon, a family game of pichca dice, a dance of the ayllu, a recording studio, a radio host, a night procession with pututu
+- **[could] Defence and the military** — An empire that repelled Pizarro and neighbours the Mapuche must have a military. The checkerboard uniform appears only as a costume. *Make:* 3x2 grid: a Saqsaywaman-type fortress as a defence ministry, a border post with the Mapuche, a coast guard foiler, a drone-defence unit, an honour guard, a veterans' ceremony
+- **[should] Media, devices and communication** — The tablet in the storehouse keeper's hand is the only device shown. What phones, screens and broadcast look like under a no-text world is unsolved. *Make:* 3x2 grid: phone UI in tocapu/quipu glyphs (no letters), a news broadcast, a chasqui-network relay tower, a public screen, a classroom device, a cord-knotted wearable
+- **[should] Night aerial and city scale** — Nothing yet proves the 4-million figure or the puma-shaped plan. A single aerial view would. *Make:* A 16:9 aerial of the Qosqo valley at dusk: puma-shaped core, Saqsaywaman head, carved districts in lesser hills, untouched lit-up glaciers above, transit lines glowing
+
+## Maps
+
+- Global: `bible/maps/inca_map.jpg` (source maps/src, output maps/out/inca_map.png). Regional: `bible/maps/inca_regional.jpg`.
+- Map grade: A- / A-.
+
+## Where the latest prompts are
+
+- Fix-pass prompts (24 Oct round r14) per slot: `canon/inca/fixpass.json` → jobs[].prompt (exact inputs as sent: prompts/r14_fixpass_jobs.json).
+- Re-render prompts written after grading: `canon/inca/grades_r14.json` → prompt_r15.
+- Single-panel prompts: `canon/inca/panel_jobs*.json`; swaps and retouches: `canon/inca/swaps.json`, `retouch.json`.
+- Earlier rounds (r10–r12) are in spec.json (prompts, prompts_r11, prompts_r12, prompts_canon) — history only, superseded by fixpass.json.

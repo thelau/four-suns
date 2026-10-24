@@ -1,0 +1,256 @@
+{
+ "images": [
+  {
+   "section": "arch",
+   "title": "arch_t1",
+   "path": "renders/hau_arch_tl1_r16.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "2 (palisade gate runner)",
+     "region": "runner's trailing right hand, viewer-left",
+     "type": "object",
+     "severity": "major",
+     "description": "Runner grips a dark shaggy hank of hair-like material; at film scale it reads as a scalp trophy. Ambiguous object, not any identifiable tool or message item.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "9 (bridge riveters)",
+     "region": "mid-ground worker at girder, head and hands",
+     "type": "anatomy",
+     "severity": "major",
+     "description": "Ghost duplicate white cap sits behind the worker's dark cap (double head/hat), and the hands at the rivet point dissolve into 3-4 fused gloved lumps.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (bridge riveters)",
+     "region": "top of near girder, left and centre",
+     "type": "object",
+     "severity": "major",
+     "description": "Melted brown lump objects perch on the girder flange (one at lower-left, one further up), reading as squatting creatures or molten bags; no identifiable tools.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "6 (wharf longhouses)",
+     "region": "long canoe hull near stern, right",
+     "type": "text",
+     "severity": "minor",
+     "description": "Hull decoration resolves into a pseudo-word near the stern on zoom.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "8 (railway longhouse station)",
+     "region": "row of ceiling lamps in vault",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Stacked disc lamps hang with no visible suspension and read as a floating column rather than a receding row.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "grid",
+     "region": "row heights / gutters",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Row heights uneven (701/709/718 px); column gutters 22-23 px versus row gutters 15-17 px. Panels 1-3 and 6 are visibly softer (upscaled) than 4/5/7, so the pasted panels show a sharpness mismatch side by side.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "arch",
+   "title": "arch_t2",
+   "path": "renders/hau_arch_tl2_r16.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "2 (lacrosse arena)",
+     "region": "centre player in white jersey",
+     "type": "object",
+     "severity": "major",
+     "description": "Player holds two lacrosse sticks, one in each hand: a second stick head sits at hip height beside the shaft he is carrying.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "9 (lakeside promenade, tram)",
+     "region": "background figures left of tram",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Several mid-ground pedestrians dissolve into ghostly, helmeted, partly transparent blobs.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "9 (lakeside promenade, tram)",
+     "region": "tram underside",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Tram sits on a grass verge with no visible rails or wheels.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (ferry pier longhouse)",
+     "region": "ferry upper fascia",
+     "type": "text",
+     "severity": "minor",
+     "description": "Faint letter-like strokes along the cabin fascia (pseudo vessel name).",
+     "fix": "retouch"
+    },
+    {
+     "panel": "grid",
+     "region": "row heights",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Top row is 743 px tall versus 688/702 px for rows 2/3 (different panel aspect ratios), so the grid looks uneven; gutters are 14-18 px. Panel 6 has a 1 px white line on its left edge.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "arch",
+   "title": "arch35",
+   "path": "renders/hau_arch_2035_r16.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (cliffside terraces)",
+     "region": "balcony fronts of terraced building, centre",
+     "type": "text",
+     "severity": "major",
+     "description": "Balcony parapet bands render as rows of white pseudo-letters on dark panels, which read clearly as signage text.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "5 (market hall)",
+     "region": "wall beadwork band, upper left",
+     "type": "text",
+     "severity": "major",
+     "description": "The beaded frieze along the hall resolves into a run of letter-like glyphs (reads like 'RPDMOID...') rather than a geometric motif.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "2 (civic plaza)",
+     "region": "tram destination display, right",
+     "type": "text",
+     "severity": "minor",
+     "description": "Tram headsign shows pseudo-text.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "9 (night waterfront)",
+     "region": "tram side LED strips, right",
+     "type": "text",
+     "severity": "minor",
+     "description": "Tram side displays carry pseudo-text glyphs.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (school garden)",
+     "region": "two girls, centre-right",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "The two girls have near-identical faces, braids and outfits (clone look), unless they are meant to be twins.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "ward",
+   "title": "ward_t2",
+   "path": "renders/hau_ward_t2_r16.png",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "grid",
+     "region": "row 1 vs rows 2-3",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Row 1 panels are 636 px tall versus 612-614 px of image in rows 2-3, so the caption strips sit at uneven spacing. Panel 4 has a 3 px white band along its top edge.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "all panels",
+     "region": "whole image",
+     "type": "object",
+     "severity": "minor",
+     "description": "The entire sheet is markedly softer than the other images (Laplacian sharpness about 5 versus 20-35) and looks upscaled, with fine embroidery smeared on zoom.",
+     "fix": "re-render image"
+    },
+    {
+     "panel": "2,4 / 5,7",
+     "region": "faces",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "The panel 2 and 4 women share very similar faces, as do the panel 5 and 7 men; the cast reads as repeated on side-by-side viewing.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "5 (1990s, Bomber)",
+     "region": "sneakers",
+     "type": "object",
+     "severity": "minor",
+     "description": "The white sneakers are smeared, with no defined sole or laces.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "life",
+   "title": "cities",
+   "path": "renders/hau_cities_r16.png",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "2 (port with lakers)",
+     "region": "centre freighter bow",
+     "type": "text",
+     "severity": "minor",
+     "description": "Pseudo vessel name ('J.E.V.E'-like) painted on hull.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "3 (viaduct and cyclists)",
+     "region": "both foreground bikes, lower frame",
+     "type": "object",
+     "severity": "minor",
+     "description": "Cranks and pedals are missing or unclear; the riders' feet float at mismatched heights beside the frames.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "6 (night tram street)",
+     "region": "left tram headsign",
+     "type": "text",
+     "severity": "minor",
+     "description": "Headsign shows pseudo-letters.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "1 / 4",
+     "region": "longhouse beadwork bands",
+     "type": "text",
+     "severity": "minor",
+     "description": "Beadwork friezes on distant buildings drift toward blocky letter-like glyphs on zoom.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "1 (waterfront promenade)",
+     "region": "mid/background pedestrians",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Background walkers are mushy and partially melted. Panels 1 and 4 also show over-sharpening halos.",
+     "fix": "retouch"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 5,
+  "panels": 42,
+  "critical": 0,
+  "major": 6,
+  "minor": 19
+ },
+ "rerender_list": [
+  "arch_t1 \u2014 panel 9 \u2014 double cap on riveter, fused hands, melted lumps on girder (inpaint may suffice)",
+  "ward_t2 \u2014 whole sheet \u2014 soft/upscaled versus other plates (optional, low priority)"
+ ],
+ "notes": "Excluded per instruction: vehicles panel 5, ward_t2 panel 8 (2030 Lake Ferry Pilot). Panel seams and gutters checked numerically; there is no gutter bleed or overlap, only uneven row heights noted above."
+}

@@ -1,0 +1,309 @@
+{
+ "images": [
+  {
+   "section": "world",
+   "title": "City anchor",
+   "path": "renders/54a9d4a7-d2ac-4522-9003-7665af8093ad.png",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "single",
+     "region": "lower-centre paving by tram door",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Patch of paving rendered as rippled water-like glossy stripes between platform edge and bollards; reads as a texture glitch at full res.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "single",
+     "region": "tram side panel",
+     "type": "text",
+     "severity": "minor",
+     "description": "Fret band on tram side resolves into letter-like glyphs (pseudo 'EEEE' shapes) at zoom.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "Superseded anchor",
+   "path": "renders/cac9a68b-1b7e-415b-9af3-52cb4b5d4a66.png",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "single",
+     "region": "sky, cable-car line",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Gondola cable enters frame from a building edge on the left and ends in open sky on the right with no visible tower or anchorage.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "single",
+     "region": "building banners (left and right)",
+     "type": "text",
+     "severity": "minor",
+     "description": "Banners carry logo-like pictograms (flower, cactus, gondola icon) that read as branding/wayfinding signage.",
+     "fix": "inpaint"
+    }
+   ]
+  },
+  {
+   "section": "arch",
+   "title": "Timeline, part 1",
+   "path": "renders/d911c641-84fc-4792-bdfe-2da09a6d9110.png",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "arch",
+   "title": "Timeline, part 2",
+   "path": "renders/d7c8a3da-2654-4410-831f-ed45b449d9d9.png",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "9 (2035, Calpolli Tower)",
+     "region": "upper right, gondola line",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Cable-car cable runs off the panel edge from the tower top with no support visible; gondolas hang mid-air near the gutter.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "arch",
+   "title": "2035 by building type",
+   "path": "renders/74eb1c6a-d763-40e8-b258-08471a3fb197.png",
+   "severity_max": "critical",
+   "defects": [
+    {
+     "panel": "7 (Transit hub)",
+     "region": "upper-left sign",
+     "type": "text",
+     "severity": "critical",
+     "description": "Large sign carries legible Chinese characters ('特諾奇蒂特蘭', i.e. Tenochtitlan in Chinese) under the glyph.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "9 (Night)",
+     "region": "upper-right neon sign and left neon sign",
+     "type": "text",
+     "severity": "critical",
+     "description": "Same Chinese-character Tenochtitlan sign on the right; left sign carries pseudo-CJK and pseudo-Latin text; several smaller neon signs throughout have letter-like scribbles.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (Market)",
+     "region": "hanging banners",
+     "type": "text",
+     "severity": "minor",
+     "description": "Vertical banners contain glyph strings that read as pseudo-script at zoom.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "grid",
+     "region": "column gutters",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Columns are unequal (approx. 1156 / 1349 / 1299 px wide), so the left column is visibly narrower than the others.",
+     "fix": "re-render image"
+    }
+   ]
+  },
+  {
+   "section": "ward",
+   "title": "Timeline, part 1",
+   "path": "renders/7f570fc3-69ed-4b8e-9505-065b05630bed.png",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "ward",
+   "title": "Timeline, part 2",
+   "path": "renders/d11db5c5-b85b-48f9-b96f-d750cfc37926-crop.png",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "ward",
+   "title": "2035, everyday",
+   "path": "renders/5f5a9ccc-f895-47eb-a653-22467b85c686.png",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "5 (canal worker)",
+     "region": "right half",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Turquoise boat hull sits on the dry studio floor and is cropped hard by the gutter, so it reads as a stray prop rather than part of the costume.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "8 (red work suit)",
+     "region": "chest band",
+     "type": "text",
+     "severity": "minor",
+     "description": "Reflective chest band pattern reads as blocky pseudo-letters.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "grid",
+     "region": "row gutters",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Row heights and gutters are uneven (top row ~743 px, 10 px gutter vs 4 px gutter between rows 2 and 3).",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "ward",
+   "title": "2035, occasions",
+   "path": "renders/317f0dc3-b60c-4690-94ba-0a2c67340085.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "7 (elder with censer)",
+     "region": "left hand, censer",
+     "type": "object",
+     "severity": "major",
+     "description": "Censer is built wrong: smoke rises from the top of the handle she grips, while the bowl hangs empty at the bottom end of the handle.",
+     "fix": "inpaint"
+    }
+   ]
+  },
+  {
+   "section": "life",
+   "title": "Cities",
+   "path": "renders/582448c5-5d24-41b0-9da7-4f6d9c54ba55.png",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "2 (Acapolco)",
+     "region": "bay, ships",
+     "type": "object",
+     "severity": "minor",
+     "description": "Two cargo ships carry tall slab rotor-sails that read as apartment blocks standing on deck.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (night, rain)",
+     "region": "terrace",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Heavy rain over the city, but the open terrace floor and seated figures under a partial pergola stay fully dry with no wet reflections.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "life",
+   "title": "Vehicles",
+   "path": "renders/24ec8d5e-4fcc-401b-bc32-17941f084ecc.png",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (canal ferry)",
+     "region": "left hulls",
+     "type": "object",
+     "severity": "major",
+     "description": "Ferry has three disconnected hull fragments; the leftmost hull floats separately from the deck and bow, so the vessel's structure is incoherent.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 (hydrofoil)",
+     "region": "struts at waterline",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Hydrofoil struts end at the water surface with no foils visible or implied below; spray is only at the mid strut and the hull's reflection is missing.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (flower barge)",
+     "region": "tug cabin roof",
+     "type": "text",
+     "severity": "minor",
+     "description": "Small pseudo-text marks on the roof edge and hull side.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "life",
+   "title": "Food",
+   "path": "renders/5e0f7a2d-1a40-478d-8dbe-38f49e774561.png",
+   "severity_max": "none",
+   "defects": []
+  },
+  {
+   "section": "traveller",
+   "title": "Traveller sheet — Ximena, four views",
+   "path": "renders/575ae169-b306-4de8-be54-5776c8ddee8d.png",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "2 (profile)",
+     "region": "chest",
+     "type": "object",
+     "severity": "minor",
+     "description": "The phone on the lanyard, prominent in the front view, is missing from the profile view (continuity).",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "traveller",
+   "title": "Key frame — Arrival in the Templo Mayor plaza",
+   "path": "renders/87f4f504-bbc6-42f2-b720-9dd2c7e3fe82.png",
+   "severity_max": "critical",
+   "defects": [
+    {
+     "panel": "single",
+     "region": "upper-left red sign on pillar",
+     "type": "text",
+     "severity": "critical",
+     "description": "Sign carries legible Chinese characters '地震預警' ('earthquake warning').",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "single",
+     "region": "upper-right gondola",
+     "type": "physics",
+     "severity": "major",
+     "description": "The large gondola hangs in open sky, detached from the cable line that runs across the frame further left.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "single",
+     "region": "Ximena's legs",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Kneeling pose: the extended right leg runs from under the bent knee to a shoe far right, which makes the leg read too long.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "single",
+     "region": "background banners",
+     "type": "text",
+     "severity": "minor",
+     "description": "Pseudo-glyph banners on the pyramids read as logo/branding at zoom.",
+     "fix": "retouch"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 14,
+  "panels": 94,
+  "critical": 3,
+  "major": 3,
+  "minor": 17
+ },
+ "rerender_list": [
+  "2035 by building type — panels 7 (Transit hub) and 9 (Night) — Chinese-character 'Tenochtitlan' signs and neon pseudo-text; inpaint 7, re-render 9",
+  "Key frame (Ximena arrival) — whole frame — Chinese 'earthquake warning' sign plus a floating gondola; already flagged for re-render",
+  "Vehicles — panel 1 (canal ferry) — incoherent, detached hulls",
+  "2035, occasions — panel 7 (elder) — upside-down censer with smoke coming from the handle (inpaint may be enough)"
+ ]
+}

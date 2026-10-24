@@ -1,0 +1,117 @@
+{
+ "images": [
+  {
+   "section": "ward",
+   "title": "Timeline, part 1",
+   "path": "renders/4bb9c6df-b76f-4689-9d0c-7ab51d9fa4a5-crop.png",
+   "defects": [
+    {
+     "panel": "5 (1700s, Envoy)",
+     "region": "coat hem and sleeve-cuff embroidery bands",
+     "type": "text",
+     "severity": "minor",
+     "description": "Embroidered borders resolve into glyph-like pseudo-script strokes rather than a coherent repeated motif; reads as writing on zoom.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "6 (1760s, Council Speaker)",
+     "region": "coat front facings, hem and cuff bands",
+     "type": "text",
+     "severity": "minor",
+     "description": "Border embroidery degrades into rune/letter-like squiggles; pattern does not repeat consistently.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "6 (1760s, Council Speaker)",
+     "region": "lower coat, viewer-left",
+     "type": "object",
+     "severity": "minor",
+     "description": "Coat hem asymmetric: viewer-left panel falls to ankle while front hem stops at knee, with leggings/breechcloth layers stacking illogically between.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "7 (1800s, Moosehair Embroidery)",
+     "region": "lower legs between dress hem and garters",
+     "type": "object",
+     "severity": "minor",
+     "description": "Leggings render semi-translucent with dark blotchy patches, as if two garments fused; reads as smudge on zoom.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "9 (1880s, Bridge Builder)",
+     "region": "jacket hem band",
+     "type": "text",
+     "severity": "minor",
+     "description": "Patchwork hem band breaks into letter-like shapes (reads roughly as 'DAY' at right of zipper); broken repeat.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "9 (1880s, Bridge Builder)",
+     "region": "tool in right glove",
+     "type": "object",
+     "severity": "minor",
+     "description": "Hand tool is an indeterminate iron bar ending in a melted socket/clamp shape; glove grip on the bar is vague.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "3 (1580s, Council Runner)",
+     "region": "thighs",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Bare thighs have a waxy orange sheen inconsistent with torso skin tone, reading like skin-tone tights.",
+     "fix": "retouch"
+    }
+   ],
+   "severity_max": "minor"
+  },
+  {
+   "section": "ward",
+   "title": "Timeline, part 2",
+   "path": "renders/46db52d3-f800-456d-8156-8ab190d5a7a3-crop.png",
+   "defects": [
+    {
+     "panel": "5 (1990s, Bomber)",
+     "region": "white sneakers, outer sides",
+     "type": "text",
+     "severity": "major",
+     "description": "Black/red swoosh mark on both sneakers reads as a Nike logo; real brand mark visible even at grid size.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "8 (2030, Lake Ferry Pilot)",
+     "region": "left-chest light-blue badge",
+     "type": "text",
+     "severity": "minor",
+     "description": "Name/ID badge carries a strip of illegible pseudo-text under the emblem.",
+     "fix": "inpaint"
+    },
+    {
+     "panel": "3 (1950s, Skywalker)",
+     "region": "right gloved hand / spud wrench",
+     "type": "object",
+     "severity": "minor",
+     "description": "Wrench handle continues up past the glove into the tool-pouch area; grip and handle end are ambiguous.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "grid",
+     "region": "outer border and caption strips",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Unlike part 1, panels touch the image edge on top/left/right (no outer margin) and caption strips vary in height (36 to 57px), so caption baselines are slightly uneven; part 1 and part 2 will not sit as a matched pair.",
+     "fix": "retouch"
+    }
+   ],
+   "severity_max": "major"
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 1,
+  "minor": 10
+ },
+ "rerender_list": [],
+ "notes": "Baked caption text checked on all 18 labels: spelling correct, no typos. Swoosh logo (part 2, panel 5) fixable by inpaint; no panel requires re-render."
+}

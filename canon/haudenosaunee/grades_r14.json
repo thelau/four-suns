@@ -1,0 +1,116 @@
+{
+ "hau_arch_2035": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": true,
+  "notes": [
+   "Fixed: all five readable signs gone (blank plaques, turtle pictogram); Oneida name removed; no banner; workplace tower gone; every crowd cast from the everyday sheet with the crowd mix; wampum diamond bands on gables; green-oxblood ferry.",
+   "New problem: panel 3 Grand Council has a pitched gable roof, the worst possible place to break the barrel grammar.",
+   "Panel 6 school: Three Sisters drawn as 2 m grassy berms again, not knee-high hills.",
+   "No hand, face or text defects found at native resolution."
+  ],
+  "patch": {
+   "panel_3": {
+    "action": "panel re-render and composite",
+    "region_px": [
+     2560,
+     0,
+     3840,
+     720
+    ],
+    "prompt": "One single 16:9 photograph, hyper-real documentary photography, ARRI Alexa 35 look, true colour, eye level, October dusk, to be composited as one grid panel. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere. The Grand Council longhouse of Onondaga in 2035: a long low hall under ONE continuous rounded barrel-vault roof of dark elm-bark-textured shingle that curves down to the eaves on both sides, smoke-hole vents along the ridge, a timber-louvred curved gable end carrying a purple-and-white Hiawatha-belt wampum band (four hollow squares linked to a central tree), glass ground floor, on a stone plaza with stepped stone seating; small Onondaga Lake and low wooded hills behind. Foreground: a council circle on the stone steps, clan mothers in black velvet floral-beaded overdresses over ribbon skirts and tan moccasin boots, chiefs in charcoal asymmetric wrap jackets with woven border bands, a woman in a charcoal jacket with a navy beaded sun-moon-stars placket; real faces, natural hands. NEVER: pitched, gable, A-frame or hipped roofs, banners, towers, words.",
+    "fallback": "panel swap from cbf2ac7f panel 3 (barrel-roofed council hall) after retouching out the right-edge tree banner and the lattice tower"
+   },
+   "panel_6": {
+    "action": "retouch",
+    "region_px": [
+     3140,
+     990,
+     3840,
+     1180
+    ],
+    "detail": "repaint the two green berms as rows of knee-high Three Sisters hills a pace apart with corn stubble, bean vines and squash"
+   }
+  },
+  "prompt_r15": null
+ },
+ "hau_cities": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": true,
+  "notes": [
+   "Fixed: Tkaronto harbour now one long curved sandbar spit; Ganondagan and Onguiaahra halls barrel-roofed; one hall carries the red-ochre Neutral band; farmers bare-headed; concrete rail bridge kept; wampum bands everywhere, no Greek key, no lettering.",
+   "New problem: panel 2 shows our-world Toronto skyline with the CN Tower on the horizon (a forbidden item dropped from the NEVER line in the fix-pass prompt).",
+   "Nit: panel 4 hills read as conical volcanic cones; Seneca country is rolling drumlins."
+  ],
+  "patch": {
+   "panel_2": {
+    "action": "retouch",
+    "region_px": [
+     1280,
+     70,
+     2560,
+     250
+    ],
+    "detail": "remove the skyline and CN Tower; continue open lake to a low flat wooded far shore under the same sky"
+   }
+  },
+  "prompt_r15": null
+ },
+ "hau_arch_tl2": {
+  "grade": "A- / A",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": true,
+  "notes": [
+   "Fixed: AI review now a glowing wampum wall of linked figures with the speaker holding wampum strings, no screen text or brain graphic; 1930s tower is a smoke-hole chimney with clan-animal medallions; no flags; lookout tower without flag; Hiawatha band and roots on the 1980s archive; skywalkers in tan jackets and beaded caps.",
+   "Panel 9 (2035 Onondaga) still drifts: several blocks have hipped/pitched roofs and the lake has islands under mountains (Adirondack look), contradicting the canon it was meant to fix.",
+   "Panel 6: small pseudo-text nameplate on the ferry bow."
+  ],
+  "patch": {
+   "panel_9": {
+    "action": "panel swap",
+    "source": "renders/018c7913-e4bd-4451-b904-7958a955595c.png panel 1 (Onondaga aerial, region 0,0,1280,1080 scaled to 1280x720 crop centred)",
+    "target_region_px": [
+     2560,
+     1440,
+     3840,
+     2160
+    ]
+   },
+   "panel_6": {
+    "action": "retouch",
+    "region_px": [
+     3330,
+     1210,
+     3420,
+     1250
+    ],
+    "detail": "paint out bow nameplate lettering to plain green hull"
+   }
+  },
+  "prompt_r15": null
+ },
+ "hau_arch_tl1": {
+  "grade": "B+ / A-",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": true,
+  "notes": [
+   "Fixed: canal lock house and port warehouses barrel-roofed; timber lock gates with beadwork ironwork; 1870s station is a timber barrel hall with a green-and-red locomotive; 1900s ironworkers in canvas shirts, caps and beaded cuffs on a steel arch; 1700s envoys in stroud coats with silver armbands holding a wampum belt before Dutch-style ships and canoes in two lanes.",
+   "Panel 4 (1650s Grand Council) still has a Plains-style feather fan headdress on the central standing figure, a 1600s buckskin crowd instead of 1650s trade cloth, and two lamp-like wall lights.",
+   "Nits: panel 2 runner has a long braid not a scalp lock; panel 5 belt is a diamond belt rather than the Two Row."
+  ],
+  "patch": {
+   "panel_4": {
+    "action": "panel re-render and composite",
+    "region_px": [
+     0,
+     720,
+     1280,
+     1440
+    ],
+    "prompt": "One single 16:9 photograph, hyper-real documentary photography, ARRI Alexa 35 look, firelight only, to be composited as one grid panel. Reference image 1 is the ornament sheet: every pattern, border and livery uses only these motifs and colours; do not copy its layout. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere. 1650s, the Grand Council at Onondaga, interior of a long elm-bark longhouse under a bent-pole barrel vault, smoke rising through a roof smoke hole, a narrow purple-and-white wampum band along the walls. Seating follows the Great Law: Onondaga firekeepers seated at the central fire; the Elder Brothers (Mohawk, Seneca) on benches on one side, the Younger Brothers (Oneida, Cayuga) facing them across the fire; clan mothers seated behind the chiefs. Dress of the 1650s: red and blue wool stroud skirts and matchcoats, linen trade shirts, trade-blanket wraps, silver brooches, deerskin leggings and moccasins; chiefs wear gustoweh, fitted caps with a soft-feather crown and nation-correct eagle feathers (Mohawk three upright, Seneca one upright, Onondaga one up and one down, Oneida two up one down, Cayuga one angled); a speaker holds a string of wampum. Varied faces and ages, no clones. NEVER: Plains war bonnets or feather fans, fringed buckskin costumes, lamps or electric light, words."
+   }
+  },
+  "prompt_r15": null
+ }
+}

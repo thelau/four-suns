@@ -1,0 +1,124 @@
+# Maya — The Maya League (canon, status 24 Oct 2026)
+
+This file is the single source of truth for this world. Prompts must be built from the blocks below. If you change canon, change it HERE and in canon/maya/spec.json, and log it in docs/02-decisions-log.md.
+
+## Identity
+
+- **Turning point (the ONLY divergence from our history in this universe):** The conquest of the Yucatán fails; the kingdoms never fall.
+- **Core idea:** Time and books: the libraries were never burned, so they remember their own collapse.
+- **Capital in 2035:** Ichkaansiho (the Maya name for Mérida), 6 million, a garden city in forest
+- **Central tension (the episode's question; must become visible):** A new drought: can remembering a collapse prevent the next one?
+- **Other cities:** Ichkaansiho', Kusamil, Chichén, Nojpetén, Q'umarkaj
+- **Traveller (from our world):** A Yucatec Maya woman from our Mérida, whose language people there understand
+- **Crossing:** The spring equinox, as the serpent shadow descends El Castillo
+- **Accent colour in the Bible:** #2E8C86
+
+## 2035 dress code (people_block — paste into EVERY 2035 prompt)
+
+PEOPLE: Women wear the white cotton ipil with a square neckline and embroidered yoke and hem in soft turquoise Maya blue, achiote red, indigo or maize yellow (plumeria, birds, maize, solid stepped triangles), over a plain white underskirt with a woven hem band, wide linen trousers, or as a short top with an indigo wrap skirt and trainers. One woman in five is highland K'iche' in a red-purple brocade huipil, ikat corte skirt and woven belt. Men wear loose white shirts with embroidered bands or a white cloth knotted across the chest, wide white trousers with a woven side stripe, sandals or trainers. Office staff add a linen jacket; teenagers mix ipil tops or embroidered shirts with jeans; jade and fine brocade mark wealth. Workers: white mesh heat capes or reflective field jackets. Elders: long ipil with deep flower hems, coral beads. Children: small embroidered tops, shorts. Women's hair long, low bun or one braid; men's short; no feathers in daily wear. CROWD MIX: 55% full heritage dress, 30% mixed, 15% global basics always with one local piece.
+
+## Occasion dress (occasion_block — only for festive, ceremonial, night-out, formal panels)
+
+OCCASIONS: men in long white tied mantles with painted borders and jade pectorals; green quetzal-feather collars only for office holders and grooms; women in floor-length white ipil gowns with brocade yoke and hem, plumeria in the hair; weddings carry plumeria garlands, never bouquets; calendar days in densely embroidered multicolour ipiles; night out in short black ipil dresses with a square neck, brocade yoke and a hem of solid turquoise stepped triangles, platform sandals, men in black embroidered shirts; councillors in a white mantle with a painted border, jade pectoral and plaited headband. League airline crew: turquoise tailored ipil tunics with white embroidered yoke over wide trousers. Highland guests in ceremonial brocade huipiles and ikat cortes.
+
+## World grammar (world_block — architecture, materials, signage, street furniture)
+
+WORLD: Pale limestone and lime stucco painted soft turquoise Maya blue and achiote red, never cobalt tile; Puuc mosaic friezes of solid stepped triangles, lattice and colonnettes; square pillars or plain round Postclassic columns without capitals; corbel vaults and stepped triangular corbel arches only, never Roman arches. Garden towers of 10 to 25 storeys: stacked terraces with hammocks and planting, frieze bands, lattice roof crests carrying solar panels. White raised sacbe viaducts. Northern Yucatán is a flat plain to the horizon. Drought: bare grey dry-season forest, cenotes metres down with wide pale limestone rings, chultun lids, water meters. Each city has exactly one sacred zone of its own form. Heritage lives in rules, proportion and ornament on 2035 density: nothing reads as a 1500s ruin or as generic Western.
+
+## Ornament
+
+Solid stepped triangles, Puuc stepped fret, lattice, colonnettes, woven-mat (pop) motif; Maya blue is a soft TURQUOISE, never cobalt/Delft; achiote red, maize yellow, indigo. NEVER Greek key, lace or colonial roses.
+
+The code-drawn reference sheet is `canon/maya/ornament_ref.png` (hosted copy: see prompts/ornament_ref_urls.json). Attach it to EVERY render as a reference image, together with the everyday wardrobe sheet. Prompt sentence used: "Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours."
+
+## Canon changes made by the expert panels (binding)
+
+- Maya blue is a soft turquoise azure (about #4FA9BC); cobalt, royal and Delft blue are banned everywhere; achiote red, indigo and maize yellow share the palette.
+- Ornament: every fret is a row of solid stepped triangles; Greek-key meanders banned; ornament_ref.png is attached to every render.
+- Columns: plain round Postclassic columns are allowed; classical capitals and Roman arches are banned; corbel and stepped corbel arches only.
+- Drought everywhere in 2035: cenotes metres down with wide pale rings, bare grey dry-season forest; 2027 may show high water as pre-drought.
+- Northern Yucatán horizon is flat; hills only at Puuc, Petén lake shore and the K'iche' highlands.
+- Each city has its own sacred zone: Ichkaansiho' a broad platform with colonnaded hall and small summit temple; Kusamil the Ix Chel shrines; Chichén the Castillo and Caracol; Nojpetén dense island temples; Q'umarkaj the steep narrow Tohil temple. No Castillo clones.
+- Feathers only for office holders, grooms and ritual, in green quetzal tones with jade; never as street or night wear.
+- Wedding: plumeria garland, no bouquet. Councillor: white mantle with painted border, jade pectoral, plaited headband (no striped mantle, no feather headdress).
+- Night out: black ipil dress with square neck and brocade yoke, not a generic mini dress.
+- Shoulder cloth is a knotted backstrap-woven cloth, never a draped rebozo stole.
+- Underskirts plain with a woven hem band; lace, crochet and eyelet banned; roses and carnations banned.
+- Class and youth: office staff in linen jackets, teenagers mixing ipil tops with jeans, jade and fine brocade as wealth markers.
+- Food: Melipona are stingless, so keepers work bare-handed; no banana leaves or bananas; chaya or avocado leaves for the pib; cacao in gourds or red-slip cups, never Talavera.
+- Vehicles: liveries in turquoise and red stepped triangles, varied by operator; electric drive visible; the 1502-type trading canoe is galley-length with about 25 paddlers and a palm awning.
+- Text: no Spanish or glyph signage in renders; scripts and signs are made in code; pseudo-glyph strings on friezes are banned.
+- Superseded anchor retired from the Bible.
+
+## Canon issues found in earlier canon sheets (do NOT reintroduce)
+
+- Floral cross-stitch with roses and carnations (wedding bouquet, calendar day, elder hem) and the machine-lace petticoat are colonial-era derivations; keep the white ipil silhouette but render motifs as native flowers (plumeria, squash blossom), birds and frets, and the underskirt as an openwork woven hem, not lace.
+- Night out: the black dress border is a Greek-key meander; use a Puuc stepped fret instead.
+- Airline crew is a Western blue sheath with court shoes; replace with a Maya-blue tailored ipil tunic with white embroidered yoke over wide trousers and flat shoes.
+- Wedding: tiered white-lace terno with rose crown and rose bouquet drifts to colonial Mexican bridal; use woven tiers and plumeria.
+- Indigo shoulder stole in the street grid reads as a colonial rebozo; describe it as a backstrap-woven shoulder cloth worn knotted or over one shoulder.
+- CANON_street water queue has round columns with capitals and both street and arch grids carry legible Spanish and glyph text on signs; do not propagate either.
+- CANON_arch35 cenote is full and turquoise with swimmers, which contradicts the 2035 drought year; show low water and exposed limestone rings.
+- Everyone in the canon grids is in white; real crowds need the highland K'iche' share and the mixed/global share in the crowd mix.
+
+## Current Visual Bible images (what is approved now)
+
+| Slot | Source | Notes |
+|---|---|---|
+| City anchor | Krea `7f301093-1012-477b-a536-53ea7e2ed037` | |
+| Architecture timeline part 1 | composite `renders/current/maya/arch_t1.jpg` | |
+| Architecture timeline part 2 | Krea `7268bfba-5de3-4623-9188-63a67f6e8901` | |
+| Architecture 2035 by building type | Krea `b52c46b4-6e6a-45f9-a934-33e92338db7f` | |
+| Wardrobe timeline part 1 | Krea `6e7f1aea-1b30-4c40-9027-a0bee8adb800` | |
+| Wardrobe timeline part 2 | Krea `4fa217a3-662b-4835-8ab7-704d5dbfd80b` | |
+| Wardrobe 2035 everyday (MASTER REFERENCE) | Krea `ba333ec5-801c-4edb-9c3c-b071375a33ca` | |
+| Wardrobe 2035 occasions | Krea `ed72053f-7ed1-4558-9172-0a856a0b85e1` | |
+| 2035 in context (street grid) | composite `renders/current/maya/context.jpg` | |
+| Cities | Krea `97961941-9c16-46b4-ba14-78ae92a42d95` | |
+| Vehicles | composite `renders/current/maya/vehicles.jpg` | |
+| Food | composite `renders/current/maya/food.jpg` | |
+
+Grid captions are added in code (scripts/caption.py) from the label lists in canon/maya/fixpass.json, bible/caption_spec_*.json and canon/maya/spec.json (labels, labels_canon).
+
+## Grades now (accuracy / evolution)
+
+- **Anchor: A- / A** — Street level, turquoise and red banded pillars, the capital's own sacred zone, low cenote, no text.
+- **Architecture: A- / A-** — Drought now consistent (low cenotes, dry forest); the library is a monumental corbel hall; timelines are living painted buildings.
+- **Wardrobe: A / A** — Turquoise Maya blue replaces cobalt; no lace, roses or Greek key; K'iche' highland looks throughout.
+- **Cities: A- / A-** — Flat horizon, low cenote, Nojpetén corbel arches only.
+- **Maps: A- / A** — North America colonised as Columbia and Upper Canada, with Québec; regional League map restyled.
+- **Vehicles: A- / A** — Stepped-triangle liveries, hydrofoil on foils, festival canoe pods under the waterline.
+- **Food: A- / A** — Earth-pit pib, horizontal log hives, cacao in painted gourds, no bananas.
+
+## Open fixes and nits
+
+- Nits: heat capes still slightly crochet-like; dark solid rubber ball in the everyday sheet.
+
+## Still to make (expert panel, prioritised)
+
+- **[must] The library and the codices (core of the world)** — The world's premise is 'the libraries were never burned', yet only one context panel shows a codex; the viewer must see the memory system that the drought story depends on *Make:* 3x3 grid: Maní central library hall, screenfold conservation lab, Chilam Balam k'atun prophecy reading, scribe school, AI codex-reading terminal, home altar codex, collapse chronicle archive, public calendar wall, night reading room
+- **[must] Script and signage system** — Glyphs are the visual identity of the world, and renders keep inventing pseudo-text; the art department needs one approved logosyllabic block system for code-added captions, wayfinding and devices *Make:* Script board: glyph block grammar, numerals (bar-and-dot), calendar day signs, wayfinding pictograms, device UI, currency marks, vehicle emblems — built in code, not rendered
+- **[must] AI, media and devices** — The tension asks whether remembering a collapse can prevent the next one; nothing shows the AI or data system that does the remembering and forecasting *Make:* 3x3 grid: phones and wearables, k'atun-forecast AI in a council room, water-ledger dashboard, newsroom, data centre cooled by cenote water, schoolroom tablet, street screen, drone survey, family video call
+- **[must] Religion and the ritual calendar in 2035** — The arrival is on the equinox serpent shadow; viewers need to see how the 260-day tzolk'in, the haab' and the Wayeb' shape the city's week, and what a rain ceremony (ch'a chaak) looks like in a drought *Make:* 3x3 grid: ch'a chaak rain ceremony, equinox crowd at Chichén, Wayeb' closed-shop days, day-keeper (aj k'iin) consultation, home altar, Ix Chel pilgrimage at Kusamil, cenote offering, k'atun-ending stela raising, funeral
+- **[must] Traveller sheet and arrival key frame** — The Maya traveller (a Yucatec woman from our Mérida) has no images; the film's point of view is missing *Make:* Traveller four-view sheet in our-world Mérida dress, plus arrival key frame at the Chichén equinox in the League's 2035
+- **[should] Governance and law** — 'League' implies a confederation of provinces with a council; we see one council hall but not how decisions, courts or the drought rationing are enforced *Make:* 3x3 grid: League council (multepal) session, provincial halach winik, water court, batab town hall, election or acclamation, police, border post with New Spain, embassy, protest
+- **[should] Economy, money and work** — Cacao beans and cotton cloth were currency; a 2035 League economy (oil/gas from Tabasco, honey, salt, tourism, desalination, data) needs to be visible *Make:* 3x3 grid: cacao-sign currency and payment, Celestún salt works, desalination plant, Tabasco gas field, honey cooperative, office floor, port container terminal, chicle/henequen heritage factory, tourism desk
+- **[should] Rural life, milpa and drought ecology** — The drought is the story; we see water queues but not the failing milpa, the forest, the aquifer or the farmers *Make:* 3x3 grid: burned milpa with failed maize, solar irrigation, aguada drying out, forest fire, aquifer monitoring well, seed bank, village solar, ramón-nut harvest, dust storm over the plain
+- **[should] Interiors: home, office, temple** — Most shots in a film are interiors; there is one hammock terrace and one home meal *Make:* 3x3 grid: apartment with hammock hooks and altar, kitchen with comal and water meter, bedroom, office, temple interior, clinic, classroom, bar, metro carriage
+- **[could] Health and medicine** — A drought brings heat illness and water-borne disease; the Maya healer (h-men) tradition beside modern medicine is a strong visual *Make:* 2x3 grid: hospital ward, heat-stroke station, h-men consultation, pharmacy, herbal garden, ambulance
+- **[should] Foreigners, migrants and diversity** — Every crowd is Maya; a trading power would have Spanish-speaking neighbours, Chinese traders, Caribbean workers and tourists, and the traveller must notice what is foreign *Make:* 3x3 grid: New Spain border crossing, Chinese trading house, Caribbean dockworkers, tourists at Chichén, mixed-family wedding, language classroom, diplomats, migrant workers' canteen, airport arrivals
+- **[could] Sport, music and nightlife** — The ballgame is shown once; music (tunkul drum, conch, turtle shell, modern electronic) and nightlife are absent *Make:* 3x3 grid: professional ballgame stadium, street pick-up ballgame, club night, live band with tunkul and synths, festival dance, cinema, gaming café, swimming at the coast, night market concert
+- **[could] Defence and security** — The League's survival was military; a viewer will ask who keeps New Spain out in 2035 *Make:* 2x3 grid: coast guard foil boat, border watchtower, drill hall, heritage cotton armour in a museum, drone patrol, cyber-defence room
+- **[should] Key story locations: aquifer and data centre** — The climax of a drought story needs places: the cenote network underground and where the forecasting machine lives *Make:* 2x3 grid: underground cenote pumping gallery, cave divers measuring the aquifer, data centre, council crisis room, reservoir at its lowest, rain at last
+
+## Maps
+
+- Global: `bible/maps/maya_map.jpg` (source maps/src, output maps/out/maya_map.png). Regional: `bible/maps/maya_regional.jpg`.
+- Map grade: A- / A.
+
+## Where the latest prompts are
+
+- Fix-pass prompts (24 Oct round r14) per slot: `canon/maya/fixpass.json` → jobs[].prompt (exact inputs as sent: prompts/r14_fixpass_jobs.json).
+- Re-render prompts written after grading: `canon/maya/grades_r14.json` → prompt_r15.
+- Single-panel prompts: `canon/maya/panel_jobs*.json`; swaps and retouches: `canon/maya/swaps.json`, `retouch.json`.
+- Earlier rounds (r10–r12) are in spec.json (prompts, prompts_r11, prompts_r12, prompts_canon) — history only, superseded by fixpass.json.

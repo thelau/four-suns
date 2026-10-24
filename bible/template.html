@@ -1,0 +1,153 @@
+<title>Four Suns Visual Bible</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a production bible. Overview of four universes, then one panel per world: facts, world references, architecture, wardrobe, kit status. */
+:root{
+  --bg:#F2ECE2; --surface:#FBF8F2; --fg:#221D18; --muted:#6C6257; --rule:#DCD0BE; --chip:#EDE4D6;
+  --display:"Alegreya",Georgia,serif; --body:"Alegreya Sans","Gill Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --ok:#2F7D5B; --todo:#A8661C;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171411;--surface:#211D19;--fg:#EEE6DA;--muted:#A79B8C;--rule:#3A332C;--chip:#2C2621;--ok:#6CC59B;--todo:#E3A65A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#171411;--surface:#211D19;--fg:#EEE6DA;--muted:#A79B8C;--rule:#3A332C;--chip:#2C2621;--ok:#6CC59B;--todo:#E3A65A;color-scheme:dark}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.55 var(--body)}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:16px;padding-block:36px 80px;display:grid;gap:36px}
+header{display:grid;gap:10px;max-width:70ch}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h1{font:700 clamp(36px,6vw,60px)/1 var(--display);margin:0;text-wrap:balance}
+h2{font:700 26px/1.2 var(--display);margin:0;text-wrap:balance}
+h3{font:700 19px/1.25 var(--display);margin:0}
+p{margin:0}
+.lede{color:var(--muted);font-size:18px}
+.overview{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.ov{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:16px;display:grid;gap:8px;border-top:5px solid var(--a);cursor:pointer;text-align:left;font:inherit;color:inherit}
+.ov:hover,.ov:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.ov small{font:500 11px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ov p{font-size:15px;line-height:1.45}
+nav.tabs{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding-block:10px;z-index:2;border-bottom:1px solid var(--rule)}
+nav.tabs button{font:600 15px/1 var(--body);padding:10px 16px;border-radius:99px;border:1.5px solid var(--rule);background:var(--surface);color:var(--fg);cursor:pointer}
+nav.tabs button[aria-selected="true"]{background:var(--a);border-color:var(--a);color:#fff}
+nav.tabs button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.panel{display:grid;gap:32px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.fact{background:var(--surface);padding:14px 16px;display:grid;gap:4px;min-width:0}
+.fact dt{font:500 11px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.fact dd{margin:0;font-size:16px}
+.fact.wide{grid-column:1/-1}
+.fact.half{grid-column:span 2}
+@media (max-width:460px){.fact.half{grid-column:auto}}
+.dress{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--a);border-radius:6px;padding:12px 16px;font-size:15px;max-width:90ch}
+.dress b{display:block;font:500 11px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.trav{display:grid;gap:14px;background:var(--surface);border:1px solid var(--rule);border-top:5px solid var(--a);border-radius:8px;padding:16px}
+.trav dl{margin:0;display:grid;gap:10px}
+.trav dt{font:500 11px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.trav dd{margin:2px 0 0;font-size:16px}
+@media (max-width:820px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:460px){.facts{grid-template-columns:1fr}}
+.fact.wide dd{font:500 20px/1.35 var(--display)}
+section{display:grid;gap:14px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.sec-head span{font:500 12px/1 var(--mono);color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--rule);border-radius:8px;overflow:hidden;display:grid;grid-template-rows:auto 1fr;min-width:0}
+.tile{aspect-ratio:16/9;max-width:100%;position:relative;background:var(--chip);display:block}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.tile .pat{position:absolute;inset:0;opacity:.22}
+.tile .lbl{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:16px;font:700 20px/1.2 var(--display);color:var(--fg)}
+.tile .open{position:absolute;right:10px;bottom:10px;font:500 12px/1 var(--mono);background:rgba(20,17,14,.82);color:#F4EDE2;padding:7px 10px;border-radius:6px}
+.body{padding:12px 14px;display:grid;gap:4px;align-content:start}
+.body b{font:700 16px/1.25 var(--display)}
+.body small{color:var(--muted);font-size:14px}
+.body a{color:var(--fg);font:500 13px/1.3 var(--mono);text-underline-offset:3px;margin-top:4px}
+.pending .tile{display:grid;place-items:center;font:500 13px/1 var(--mono);color:var(--muted)}
+.kit{display:flex;flex-wrap:wrap;gap:8px}
+.kit span{font:500 13px/1 var(--mono);padding:8px 10px;border-radius:6px;border:1.5px solid currentColor}
+.kit .y{color:var(--ok)} .kit .n{color:var(--todo)}
+.rev{margin:0;padding:0;list-style:none;display:grid;gap:8px;max-width:80ch}
+.rev li{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--ok);border-radius:6px;padding:10px 14px;font-size:15px}
+.rev li.fix{border-left-color:var(--todo)}
+.rev b{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-right:8px;color:var(--muted)}
+.note{color:var(--muted);font-size:15px;max-width:75ch}
+.grades{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.grade{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:12px 14px;display:grid;gap:6px}
+.grade .g{font:700 28px/1 var(--display);color:var(--a)}
+.grade b{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.grade p{margin:0;font-size:14px}
+.miss{margin:0;padding:0;list-style:none;display:grid;gap:8px;max-width:90ch}
+.miss li{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:10px 14px;font-size:15px;display:grid;gap:2px}
+.miss li b{font:700 16px/1.3 var(--display)}
+.miss li small{color:var(--muted);font-size:14px}
+.pri{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:4px 7px;border-radius:5px;border:1.5px solid currentColor;justify-self:start;margin-bottom:4px}
+.pri.must{color:var(--todo)} .pri.should{color:var(--muted)} .pri.could{color:var(--muted);opacity:.7}
+.fixes{margin:0;padding-left:20px;display:grid;gap:6px;max-width:80ch;font-size:15px}
+/* patterns per world, drawn from each culture's own geometry */
+.p-steps{background:repeating-linear-gradient(0deg,transparent 0 14px,rgba(0,0,0,.08) 14px 16px),linear-gradient(135deg,var(--a) 0 25%,#D99A2B 25% 50%,#2E8C86 50% 75%,#1B1714 75%);background-size:auto,64px 64px}
+.p-tocapu{background:conic-gradient(var(--a) 0 25%,#1B1714 0 50%,#EFE6D4 0 75%,#9C2F22 0) 0 0/36px 36px}
+.p-glyph{background:radial-gradient(circle at 50% 50%,#EFE6D4 0 22%,transparent 23%) 0 0/40px 40px,linear-gradient(var(--a),var(--a))}
+.p-wampum{background:repeating-linear-gradient(90deg,var(--a) 0 18px,#EFE6D4 18px 30px,var(--a) 30px 36px,#EFE6D4 36px 54px)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">Production bible · rendered on GPT Image 2.5</span>
+    <h1>Four Suns</h1>
+    <p class="lede">Four parallel universes, each with a civilisation that was never conquered, seen in 2035 through the eyes of a traveller from our world. Every reference image for architecture and wardrobe, world by world.</p>
+  </header>
+
+  <div class="overview" id="overview"></div>
+
+  <nav class="tabs" role="tablist" aria-label="Worlds" id="tabs"></nav>
+  <div id="panels"></div>
+
+  <p class="note">Every image is a compressed preview embedded in this page. Tap any image to open the full-resolution render in Krea.</p>
+</div>
+
+<script>
+const D=/*DATA*/null;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pat={steps:"p-steps",tocapu:"p-tocapu",glyph:"p-glyph",wampum:"p-wampum"};
+function card(w,[t,sub,url,thumb]){
+  w=Object.assign({name:w.world},w);
+  if(!url) return `<div class="card pending"><div class="tile">Rendering</div><div class="body"><b>${esc(t)}</b><small>${esc(sub)}</small></div></div>`;
+  const src=D.thumbs[url];
+  const img=src?`<img loading="lazy" src="${src}" alt="${esc(w.name+' '+t)} grid">`:`<span class="pat ${pat[w.pattern]}"></span><span class="lbl">${esc(t)}</span>`;
+  return `<div class="card"><a class="tile" href="${esc(url)}" target="_blank" rel="noopener" aria-label="Open ${esc(t)} render">${img}<span class="open">Open &#8599;</span></a><div class="body"><b>${esc(t)}</b><small>${esc(sub)}</small><a href="${esc(url)}" target="_blank" rel="noopener">Open full render &#8599;</a></div></div>`;
+}
+const ov=document.getElementById("overview"),tabs=document.getElementById("tabs"),panels=document.getElementById("panels");
+D.worlds.forEach(w=>{
+  ov.insertAdjacentHTML("beforeend",`<button class="ov" style="--a:${w.accent}" data-go="${w.id}"><small>${esc(w.universe)}</small><h3>${esc(w.name)}</h3><p>${esc(w.core)}</p></button>`);
+  tabs.insertAdjacentHTML("beforeend",`<button role="tab" id="t-${w.id}" aria-controls="p-${w.id}" style="--a:${w.accent}" data-go="${w.id}">${esc(w.name)}</button>`);
+  const done=w.kit.filter(k=>k[1]).length;
+  panels.insertAdjacentHTML("beforeend",`<div class="panel" role="tabpanel" id="p-${w.id}" aria-labelledby="t-${w.id}" style="--a:${w.accent}" hidden>
+    <dl class="facts">
+      <div class="fact wide"><dt>Core idea</dt><dd>${esc(w.core)}</dd></div>
+      <div class="fact half"><dt>Turning point</dt><dd>${esc(w.turn)}</dd></div>
+      <div class="fact half"><dt>Capital in 2035</dt><dd>${esc(w.capital)}</dd></div>
+      <div class="fact wide"><dt>Central tension</dt><dd>${esc(w.tension)}</dd></div>
+    </dl>
+    <section><div class="sec-head"><h2>World references</h2><span>${w.world.length} images</span></div><div class="cards">${w.world.map(x=>card(w,x)).join("")}</div></section>
+    <section><div class="sec-head"><h2>Architecture</h2><span>Evolution, then 2035</span></div><div class="cards">${w.arch.map(x=>card(w,x)).join("")}</div></section>
+    <section><div class="sec-head"><h2>Wardrobe</h2><span>Evolution, then 2035 in studio and in context</span></div><p class="dress"><b>2035 dress code, written into every 2035 prompt</b>${esc(w.people)}</p><div class="cards">${w.ward.map(x=>card(w,x)).join("")}</div></section>
+    ${w.life?`<section><div class="sec-head"><h2>Cities, vehicles and food</h2><span>Fix pass after the full review, 23 October</span></div><div class="cards">${w.life.map(x=>card(w,x)).join("")}</div></section>`:""}
+    ${w.panel?`<section><div class="sec-head"><h2>Expert panel</h2><span>Accuracy / evolution, after the full review, 23 October</span></div><div class="grades">${w.panel.grades.map(([k,g,r])=>`<div class="grade"><b>${esc(k)}</b><span class="g">${esc(g)}</span><p>${esc(r)}</p></div>`).join("")}</div><ol class="fixes">${w.panel.fixes.map(f=>`<li>${esc(f)}</li>`).join("")}</ol></section>`:""}
+    ${w.missing?`<section><div class="sec-head"><h2>Still to make</h2><span>What the panel says a viewer still needs to see, ${w.missing.filter(m=>m[0]==='must').length} must-haves</span></div><ul class="miss">${w.missing.map(([p,a,why])=>`<li><span class="pri ${p}">${esc(p)}</span><b>${esc(a)}</b>${why?`<small>${esc(why)}</small>`:""}</li>`).join("")}</ul></section>`:""}
+    <section><div class="sec-head"><h2>Review notes</h2><span>Full review, 23 October</span></div><ul class="rev">${w.review.map(r=>`<li class="${r[0]}"><b>${r[0]==='good'?'Works':'Drifted'}</b> ${esc(r[1])}</li>`).join("")}</ul></section>
+    <section><div class="sec-head"><h2>Kit status</h2><span>${done} of ${w.kit.length} done</span></div><div class="kit">${w.kit.map(([k,v])=>`<span class="${v?"y":"n"}">${v?"&#10003;":"&#9675;"} ${esc(k)}</span>`).join("")}</div></section>
+  </div>`);
+});
+tabs.insertAdjacentHTML("beforeend",`<button role="tab" id="t-travellers" aria-controls="p-travellers" style="--a:#5A5048" data-go="travellers">Travellers</button>`);
+panels.insertAdjacentHTML("beforeend",`<div class="panel" role="tabpanel" id="p-travellers" aria-labelledby="t-travellers" style="--a:#5A5048" hidden>
+  <section><div class="sec-head"><h2>Travellers</h2><span>One person from our world per universe</span></div>
+  ${D.travellers.map(t=>`<div class="trav" style="--a:${t.accent}"><h3>${esc(t.world)}</h3><dl><div><dt>The traveller</dt><dd>${esc(t.who)}</dd></div><div><dt>The crossing</dt><dd>${esc(t.crossing)}</dd></div></dl>${t.images.length?`<div class="cards">${t.images.map(x=>card(t,x)).join("")}</div>`:`<p class="note">Traveller sheet still to make.</p>`}</div>`).join("")}
+  </section></div>`);
+const IDS=D.worlds.map(w=>w.id).concat("travellers");
+function show(id,focus){
+  IDS.forEach(i=>{const on=i===id;document.getElementById("p-"+i).hidden=!on;const b=document.getElementById("t-"+i);b.setAttribute("aria-selected",on);b.tabIndex=on?0:-1;});
+  if(focus) document.getElementById("t-"+id).scrollIntoView({block:"nearest"});
+  try{history.replaceState(null,"","#"+id)}catch(e){}
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b) show(b.dataset.go,true);});
+const h=(location.hash||"").slice(1);show(IDS.includes(h)?h:"mexica",false);
+</script>

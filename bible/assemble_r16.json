@@ -1,0 +1,301 @@
+[
+ {
+  "out": "renders/inc_vehicles_r16.png",
+  "base": "renders/2f9e9366-7727-4474-8d9e-994c32862363.png",
+  "rows": 3,
+  "cols": 3,
+  "ops": [
+   {
+    "op": "insert",
+    "src": "renders/460a8c46-aa7c-4fab-8497-30c3e51c92bf.png",
+    "idx": 1
+   }
+  ]
+ },
+ {
+  "out": "renders/inc_ward_context_r16.png",
+  "base": "renders/26f12d2a-64fe-406c-a631-4410bda3537a.png",
+  "rows": 3,
+  "cols": 3,
+  "ops": [
+   {
+    "op": "insert",
+    "src": "renders/7095104f-67f0-403f-b05f-2560a59b852a.png",
+    "idx": 0
+   }
+  ]
+ },
+ {
+  "out": "renders/inc_food_r16.png",
+  "base": "renders/4d1a57bb-ba61-4082-b783-9cbac74850f4.png",
+  "rows": 3,
+  "cols": 3,
+  "ops": [
+   {
+    "op": "swap",
+    "src": "renders/inc_food_r12p.png",
+    "idx": 8,
+    "src_rows": 3,
+    "src_cols": 3,
+    "src_idx": 8
+   }
+  ]
+ },
+ {
+  "out": "renders/may_ward_ctx_r16.png",
+  "base": "renders/d1db3d42-f44d-436a-b4e0-571e21f2880a.png",
+  "rows": 3,
+  "cols": 3,
+  "ops": [
+   {
+    "op": "insert",
+    "src": "renders/0abbf9a8-25e5-47cc-9c56-63cae80d2e38.png",
+    "idx": 8
+   },
+   {
+    "op": "insert",
+    "src": "renders/e032de90-25b7-4338-8e97-d1cfc6ec4fc8.png",
+    "idx": 0
+   }
+  ]
+ },
+ {
+  "out": "renders/may_food_r16.png",
+  "base": "renders/5fc7be27-d892-4665-81cf-ed3acde1008c.png",
+  "rows": 3,
+  "cols": 3,
+  "ops": [
+   {
+    "op": "insert",
+    "src": "renders/3fd96273-df4f-4f3f-8619-11e5619f9c6b.png",
+    "idx": 0
+   }
+  ]
+ },
+ {
+  "out": "renders/may_vehicles_r16.png",
+  "base": "renders/2a68baa2-b139-47c3-ab33-fad753968346.png",
+  "rows": 3,
+  "cols": 3,
+  "ops": [
+   {
+    "op": "swap",
+    "src": "renders/may_vehicles_r12p.png",
+    "idx": 8,
+    "src_rows": 3,
+    "src_cols": 3,
+    "src_idx": 8
+   }
+  ]
+ },
+ {
+  "out": "renders/may_arch_tl1_r16.png",
+  "base": "renders/8566ea2a-0ec3-4235-93d5-d8bd1ca206be.png",
+  "rows": 3,
+  "cols": 3,
+  "ops": [
+   {
+    "op": "swap",
+    "src": "renders/049da336-6f23-4a0c-a12c-4dca048d58d8.png",
+    "idx": 2,
+    "src_rows": 3,
+    "src_cols": 3,
+    "src_idx": 2,
+    "src_trim_bottom": 0.08
+   }
+  ]
+ },
+ {
+  "out": "renders/hau_arch_2035_r16.png",
+  "base": "renders/6c3dcc60-ce22-40c7-bf16-be58f0a17cb0.png",
+  "rows": 3,
+  "cols": 3,
+  "ops": [
+   {
+    "op": "insert",
+    "src": "renders/555c83f0-0495-4805-87e3-84168a05a20b.png",
+    "idx": 2
+   },
+   {
+    "op": "insert",
+    "src": "renders/620c7327-bf2d-443e-bd36-00f6bce1366e.png",
+    "idx": 5
+   }
+  ]
+ },
+ {
+  "out": "renders/hau_arch_tl1_r16.png",
+  "base": "renders/7cbb8e97-cb3d-41f5-8870-171758ae4eb6.png",
+  "rows": 3,
+  "cols": 3,
+  "ops": [
+   {
+    "op": "insert",
+    "src": "renders/26edd0c0-ff5c-41ca-9eb2-b0bd17f37e1f.png",
+    "idx": 3
+   }
+  ]
+ },
+ {
+  "out": "renders/hau_cities_r16.png",
+  "base": "renders/5efa4912-dba7-4613-b396-1e203e8d4da5.png",
+  "rows": 2,
+  "cols": 3,
+  "ops": [
+   {
+    "op": "insert",
+    "src": "renders/2bf19819-8663-468c-832c-713da56c2d30.png",
+    "idx": 1
+   }
+  ]
+ },
+ {
+  "out": "renders/hau_arch_tl2_r16.png",
+  "base": "renders/a927bc8d-62bd-4c22-a143-a0a442ce4e30.png",
+  "rows": 3,
+  "cols": 3,
+  "ops": [
+   {
+    "op": "swap",
+    "src": "renders/018c7913-e4bd-4451-b904-7958a955595c.png",
+    "idx": 8,
+    "src_rows": 2,
+    "src_cols": 3,
+    "src_idx": 0
+   },
+   {
+    "op": "inpaint",
+    "box": [
+     3328,
+     1220,
+     3396,
+     1245
+    ]
+   },
+   {
+    "op": "inpaint",
+    "box": [
+     3456,
+     1236,
+     3474,
+     1256
+    ]
+   }
+  ]
+ },
+ {
+  "out": "renders/hau_ward_t1_r16.png",
+  "base": "renders/4bb9c6df-b76f-4689-9d0c-7ab51d9fa4a5-crop.png",
+  "rows": 3,
+  "cols": 3,
+  "ops": [
+   {
+    "op": "inpaint",
+    "box": [
+     1805,
+     990,
+     1885,
+     1050
+    ]
+   },
+   {
+    "op": "inpaint",
+    "box": [
+     1935,
+     910,
+     2000,
+     980
+    ]
+   },
+   {
+    "op": "inpaint",
+    "box": [
+     1860,
+     1070,
+     2035,
+     1125
+    ]
+   },
+   {
+    "op": "inpaint",
+    "box": [
+     3140,
+     820,
+     3220,
+     1120
+    ]
+   },
+   {
+    "op": "inpaint",
+    "box": [
+     3060,
+     995,
+     3120,
+     1045
+    ]
+   },
+   {
+    "op": "inpaint",
+    "box": [
+     3210,
+     915,
+     3265,
+     980
+    ]
+   },
+   {
+    "op": "inpaint",
+    "box": [
+     3085,
+     1100,
+     3265,
+     1230
+    ]
+   },
+   {
+    "op": "inpaint",
+    "box": [
+     3108,
+     1620,
+     3268,
+     1650
+    ]
+   }
+  ]
+ },
+ {
+  "out": "renders/hau_ward_t2_r16.png",
+  "base": "renders/46db52d3-f800-456d-8156-8ab190d5a7a3-crop.png",
+  "rows": 3,
+  "cols": 3,
+  "ops": [
+   {
+    "op": "swap",
+    "src": "renders/d3404067-8fa4-40d6-8fab-4c73f79f8dc4.png",
+    "idx": 7,
+    "src_rows": 3,
+    "src_cols": 3,
+    "src_idx": 7,
+    "keep_caption": true
+   },
+   {
+    "op": "inpaint",
+    "box": [
+     1840,
+     1228,
+     1878,
+     1262
+    ]
+   },
+   {
+    "op": "inpaint",
+    "box": [
+     1946,
+     1228,
+     1976,
+     1264
+    ]
+   }
+  ]
+ }
+]

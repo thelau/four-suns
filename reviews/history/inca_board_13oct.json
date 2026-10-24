@@ -1,0 +1,662 @@
+{
+ "world": "inca",
+ "universe": "Tawantinsuyu",
+ "findings": [
+  {
+   "expert": "Urban planner / architect",
+   "image": "2035 by place type",
+   "panel": "HOUSING, COUNCIL, SCHOOL, TRANSIT HUB, NIGHT",
+   "issue": "Still the uncorrected r10 sheet: gold-clad roofs on HOUSING and TRANSIT HUB, banners and a glowing sign with Chinese characters on COUNCIL, SCHOOL, TRANSIT HUB and NIGHT (NO TEXT breach and wrong cultural signal), rusty corrugated barn roofs on COUNCIL and MARKET. This is the only 2035 architecture reference in the bible and it contradicts the approved anchor.",
+   "severity": "blocker",
+   "fix": "Re-render with the r11 world block (no gold, no script, steep thatch-shaped matte bronze roofs); until then pull it from the published bible or mark it superseded."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "image": "Timeline, part 2 (architecture)",
+   "panel": "2035, STACKED KANCHA TOWERS",
+   "issue": "The end-state of the architecture timeline is a set of wedding-cake ziggurats in red-brown brick with copper hip caps and solar panels, sitting on a high rocky ridge. It reads as pagoda or Mesoamerican, contradicts the anchor's battered grey ashlar with steep thatch-shaped roofs, and breaks 'nothing built on ridgelines'.",
+   "severity": "major",
+   "fix": "Replace with a valley-floor kancha tower cluster matching the anchor: grey inward-leaning ashlar, trapezoidal openings, steep dark-bronze roofs, terraces, peaks untouched behind."
+  },
+  {
+   "expert": "Fashion and costume specialist",
+   "image": "Timeline, part 1 and part 2 (wardrobe)",
+   "panel": "1800s WRAP TROUSERS, 1880s RAILWAY ENGINEER, 1930s EVENING, 1950s ENVOY, 1970s KNITWEAR, 1990s CAVERN CLUB, 2012 INTI RAYMI, 2030 QUIPU DATA KEEPER, 2035 STREET",
+   "issue": "The tocapu fix only reached the 2035 sheets. Every post-1800 timeline look still carries the running Greek-key or spiral meander (1970s knitwear is all meander). The timelines now disagree with the approved canon on the single most identifiable motif.",
+   "severity": "major",
+   "fix": "Re-render both wardrobe timelines with the r11 tocapu definition (separate squares, each a different stepped or diamond motif). The 1530s nobleman and 1760s court unku are correct and are the reference."
+  },
+  {
+   "expert": "Food anthropologist",
+   "image": "Food",
+   "panel": "Tuber market",
+   "issue": "Red round apples or tomatoes in the potato basket; gold-clad pyramid roofs and a church-spire bell tower in the background (top left).",
+   "severity": "major",
+   "fix": "Swap the panel: potatoes, oca, ulluco, mashua, maize, quinoa only; background kancha towers with dark bronze roofs. The r12 prompt is ready."
+  },
+  {
+   "expert": "Food anthropologist",
+   "image": "Food",
+   "panel": "Chicha house",
+   "issue": "Fourth miss on the urpu: a globular jug with a short neck, lifted by the body. An Inca urpu (aryballos) has a pointed base, an egg-shaped body, a long narrow neck with a flared lip, and two low strap handles; it is tipped with a rope through the handles.",
+   "severity": "major",
+   "fix": "Composite a real-proportion urpu into the panel, or draw it as a reference insert, rather than another blind rerender."
+  },
+  {
+   "expert": "Food anthropologist",
+   "image": "Food",
+   "panel": "Lake fish",
+   "issue": "Large trout-shaped fish again. Trout reached Titicaca in the 1940s from North America; in this world the lake fish are small Orestias (ispi, carachi).",
+   "severity": "major",
+   "fix": "A heap of finger-length golden fried ispi; carachi as the larger option, never trout or salmon forms."
+  },
+  {
+   "expert": "Food anthropologist",
+   "image": "Food",
+   "panel": "whole",
+   "issue": "No cuy (guinea pig), no coca, no ch'arki (llama jerky). These are the core Andean festive meat, the social and ritual leaf, and the storehouse protein. Their absence makes the grid read like a fusion menu.",
+   "severity": "major",
+   "fix": "Give the night-street or home-meal panel cuy chactado or roast cuy, put a coca-leaf exchange (k'intu) at the chicha house, and add ch'arki to the storehouse niches."
+  },
+  {
+   "expert": "Historian (Andean/Inca)",
+   "image": "Timeline, part 1 (architecture)",
+   "panel": "1840s, TUNNEL PORTAL",
+   "issue": "The roadside shrine holds a painted doll-like figure with flowers and candles: it reads as a Catholic saint or Virgin shrine, a colonial-era form that should not exist here.",
+   "severity": "major",
+   "fix": "Replace with a huaca: an uncarved standing stone (wanka) or an apacheta cairn, with coca, chicha and a small textile bundle as offerings."
+  },
+  {
+   "expert": "Historian (Andean/Inca)",
+   "image": "Timeline, part 2 (architecture)",
+   "panel": "1950s, HOSPITAL",
+   "issue": "A Greek cross is carved over the hospital door. The Red Cross emblem comes from Geneva in 1864 and Christian iconography; it is also a symbol, which breaks the NO TEXT spirit.",
+   "severity": "minor",
+   "fix": "Remove it. Mark healing with a niche of medicinal plants or a plain lit panel; the hampikamayuq tradition needs no cross."
+  },
+  {
+   "expert": "Historian (Andean/Inca)",
+   "image": "Timeline, part 2 (architecture)",
+   "panel": "2012, INTI RAYMI PLAZA",
+   "issue": "The gold standards are cross-topped, like processional crosses in a Corpus Christi procession.",
+   "severity": "minor",
+   "fix": "Use sun-disc or feather-crested staffs (champi or tupayauri) and textile banners."
+  },
+  {
+   "expert": "Historian (Andean/Inca)",
+   "image": "Timeline, part 1 (architecture)",
+   "panel": "BEFORE 1532, QOSQO",
+   "issue": "The gold-sheathed building has a two-storey tower with a pyramidal roof and a finial, plus a small spire behind (left). This is a Spanish colonial or European silhouette. Pre-1532 Qosqo was single-storey kancha with steep thatch; the gold was bands on the Qorikancha wall.",
+   "severity": "minor",
+   "fix": "Keep the thatch and ashlar, delete the tower and spire, and limit gold to one band on the curved Qorikancha wall."
+  },
+  {
+   "expert": "Fashion and costume specialist",
+   "image": "2035, occasions",
+   "panel": "2035, child at festival",
+   "issue": "A feather headband with two upright feathers reads as the Plains 'Indian' stereotype. Andean children would wear a llautu or a knitted ch'ullu-free headband.",
+   "severity": "major",
+   "fix": "Use a plain woven llautu and a small sun-disc; no upright feathers."
+  },
+  {
+   "expert": "Historian (Andean/Inca)",
+   "image": "2035, occasions",
+   "panel": "2035, Inti Raymi; 2035, elder at ceremony",
+   "issue": "The Inti Raymi celebrant wears a feather crest that reads as Sapa Inca regalia, worn by an ordinary participant. The elder woman wears large gold earspools, which were the mark of male Inca nobles (orejones), never of women.",
+   "severity": "minor",
+   "fix": "Celebrant: llautu with a small feather tuft, no mascaypacha fringe. Elder woman: a silver tupu and a patterned lliclla; earspools only on male council elders."
+  },
+  {
+   "expert": "Fashion and costume specialist",
+   "image": "2035, occasions",
+   "panel": "2035, wedding",
+   "issue": "The bride's tight white head cloth reads as a nun's wimple or a Western veil, and the kantuta is still a held bouquet.",
+   "severity": "minor",
+   "fix": "Use a folded cream ñañaqa head cloth laid flat on the head, and a single kantuta sprig tucked at the tupu."
+  },
+  {
+   "expert": "Fashion and costume specialist",
+   "image": "City anchor",
+   "panel": "Storehouse keeper with tablet (right of centre)",
+   "issue": "This figure has long braided hair and an ambiguous gender. Read as male, it breaks the 'men short hair' rule that all the other images follow.",
+   "severity": "minor",
+   "fix": "Make this person clearly a woman (as on the everyday sheet), or give him short hair."
+  },
+  {
+   "expert": "Fashion and costume specialist",
+   "image": "City anchor",
+   "panel": "Two schoolboys (centre left)",
+   "issue": "The two schoolboys are identical twins, with the same face, pose and outfit. That is a generation artefact a film audience will notice.",
+   "severity": "minor",
+   "fix": "Vary one child: a girl with braids, or a different height and colour of wrap top."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "image": "Cities",
+   "panel": "Rimaq, Pacific megaport",
+   "issue": "Gothic spires show in the fog behind the bluff. The 'megaport' is a few stone jetties with no cranes and no container or bulk yard. The cliffs are lush and green, but the Lima coast is hyper-arid desert with garúa (the fog is right; the greenery is wrong).",
+   "severity": "major",
+   "fix": "Show a Callao-scale harbour (automated bulk and container berths, breakwaters), Pachacamac-style adobe huacas, ochre desert bluffs with lomas vegetation only where the fog lies, and no spires."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "image": "Vehicles",
+   "panel": "Rack railway",
+   "issue": "The backdrop is Alpine or European gabled houses with chimneys and a hacienda-like long building on the slope. The livery is a Greek-key fret.",
+   "severity": "minor",
+   "fix": "Replace the backdrop with terraces and kancha compounds with bronze roofs, and use a tocapu-square livery."
+  },
+  {
+   "expert": "Transportation engineer",
+   "image": "Vehicles",
+   "panel": "Rack railway",
+   "issue": "No rack is visible. It is an ordinary adhesion EMU on a level arched viaduct, so the label does not match the engineering.",
+   "severity": "minor",
+   "fix": "Show a steep grade (more than 7 percent) with a visible central rack rail and a cog bogie, or relabel the panel 'mountain railway'."
+  },
+  {
+   "expert": "Transportation engineer",
+   "image": "Vehicles",
+   "panel": "Pentamaran freighter",
+   "issue": "An ocean-going wing-sail freighter is shown against snow peaks, which reads as Lake Titicaca. Titicaca is landlocked at 3,810 m, and the Pacific freighters belong at Rimaq or Arica.",
+   "severity": "minor",
+   "fix": "Re-set it on the Pacific with the garúa coast or the desert headlands of Atacama behind."
+  },
+  {
+   "expert": "Transportation engineer",
+   "image": "Vehicles",
+   "panel": "High airship",
+   "issue": "A rigid airship at Andean altitude loses about a third of its lift (air density at 3,400 m is about 70 percent of sea level), and Qosqo's valley winds are gusty. No ballast or water-recovery gear is visible.",
+   "severity": "minor",
+   "fix": "Keep it, but base it at a mid-altitude depot or show a larger hull with a hybrid lifting body, and note in the bible text that it is a heavy-lift freight craft, not a passenger liner."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "image": "2035 in context",
+   "panel": "Barter market, Courier, Terrace lunch, Gondola",
+   "issue": "Bronze pyramid roofs with gold bands still appear in the backgrounds, and in Gondola a pyramidal bronze pavilion sits on top of Saqsaywaman's terraces.",
+   "severity": "minor",
+   "fix": "Leave the published grid as is (APPROVED), but do not use these panels as references. Never put a roof on Saqsaywaman, which is the ritual fortress-huaca."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "image": "2035 in context",
+   "panel": "Dusk, Cavern club",
+   "issue": "Lamps and wall panels carry square key-fret glyphs that read as script.",
+   "severity": "minor",
+   "fix": "Fix in compositing: replace them with stacked plain coloured squares."
+  },
+  {
+   "expert": "Food anthropologist",
+   "image": "Food",
+   "panel": "Night street",
+   "issue": "The background towers are lit pyramidal stacks with spires.",
+   "severity": "minor",
+   "fix": "Rerender the background only, using kancha towers with steep roofs."
+  },
+  {
+   "expert": "Historian (Andean/Inca)",
+   "image": "World map / Map americas",
+   "panel": "Tawantinsuyu fill",
+   "issue": "The fill uses all of Ecuador minus Galápagos, so the Ecuadorian Amazon (Sucumbíos, Napo, Orellana, Pastaza, Morona Santiago, Zamora Chinchipe) is shown as Tawantinsuyu, while the Peruvian Amazon is carved out. The Esmeraldas coast was also never under Inca control.",
+   "severity": "minor",
+   "fix": "In map2_inca.py, subtract those Ecuadorian provinces (G.st('ECU', ...)) from taw and add them to amazon, keeping the frontier consistent along the montaña."
+  },
+  {
+   "expert": "Historian (Andean/Inca)",
+   "image": "World map / Map americas",
+   "panel": "City labels",
+   "issue": "The map spells P'UTUQSI with an ejective apostrophe, but the cities grid and build.py spell it Putuqsi. Qosqo (Cusco municipal spelling) also sits next to the three-vowel spellings Kitu, Rimaq and Putuqsi.",
+   "severity": "minor",
+   "fix": "Pick one orthography. Recommended: the official three-vowel Southern Quechua spelling, P'utuqsi everywhere, keeping Qosqo as the one established exception. Apply it across the map, captions and bible."
+  }
+ ],
+ "world_logic": [
+  {
+   "expert": "Historian (Andean/Inca)",
+   "issue": "The divergence lands in the middle of the Inca civil war. In 1532 Atahualpa's Quito generals had just captured Huáscar and were purging Cusco's royal kin groups (panaqa). The bible has a 'northern capital' Kitu but never says how the Cusco/Quito split was healed.",
+   "recommendation": "Make it canon: Atahualpa spares Huáscar's line and the empire takes a dual-capital settlement, with Qosqo as the ritual and ancestral seat and Kitu as the northern executive. This gives the 2035 politics a built-in north/south rivalry and explains why the map marks both cities as capitals."
+  },
+  {
+   "expert": "Historian (Andean/Inca)",
+   "issue": "Smallpox reached the Andes about 1524-28 (it killed Huayna Capac). Refusing Pizarro does not stop later waves of measles, typhus and influenza through trade. Nothing in the timelines shows a demographic collapse or the response to it.",
+   "recommendation": "Add a 1540s-1600s 'great sickness' beat: tampu quarantine stations on the Qhapaq Ñan, storehouse-fed relief (the qollqa system is the plausible reason the state survives), and a population trough followed by recovery. This is also the origin story of the Great Quipu's census obsession."
+  },
+  {
+   "expert": "Historian (Andean/Inca)",
+   "issue": "State religion in 2035 is undefined. What happened to the mummy cult (royal mallqui owning estates), capacocha child sacrifice, the Sapa Inca's divinity and Christian missionaries? The 1840s shrine image suggests Catholic presence by accident.",
+   "recommendation": "Decide: the mallqui become a constitutional institution (estates as trusts, mummies in a public ancestor hall); capacocha was abolished in a named reform (for example in the 1600s); Christianity is a small foreign-quarter faith at Rimaq. Apus and huacas stay civic religion, and carving a lesser hill requires a public offering (this matches the core idea)."
+  },
+  {
+   "expert": "Historian (Andean/Inca)",
+   "issue": "Tawantinsuyu was a multi-ethnic conquest state: Chimú, Cañari and Chachapoya resented Cusco, Aymara-speaking Lupaqa and Qolla held the altiplano, and Mochica and Puquina were spoken alongside Quechua. Every 2035 image shows one Cusco-Quechua look, including in Chukiwitu (Aymara Lupaqa country) and Rimaq (Yunga coast).",
+   "recommendation": "Add a 'peoples of the four suyu' rule: regional dress accents (coastal cotton and Chimú-style featherwork at Rimaq, Aymara bowler-free headwear and aguayo at Chukiwitu, Cañari dress at Kitu) and two or three official languages. Mitmaq resettlement explains mixed cities."
+  },
+  {
+   "expert": "Futurist / geopolitical strategist",
+   "issue": "There is no technology-transfer path. Steam locomotives in the 1800s, firearms and steel need a source, but Spain is the enemy and nothing in the bible names a partner.",
+   "recommendation": "Make the Inca the silver power that Spain's rivals court: Dutch and English traders (from about the 1590s) trade arms, shipwrights and later engineers for silver from Porco/Potosí, and Ming/Qing China comes in later across the Pacific. One bible paragraph plus a 'foreign quarter at Rimaq' image would settle it."
+  },
+  {
+   "expert": "Futurist / geopolitical strategist",
+   "issue": "The Pacific route runs Rimaq -> Spanish Manila -> Canton. An Inca state at war or cold peace with Spain would not route its silver through a Spanish entrepôt, and Manila itself depended on American silver that Spain now has less of.",
+   "recommendation": "Route Rimaq directly to Canton or Yuegang (Zhangzhou) with a Ryukyu or Marianas waypoint, and keep Spanish Manila as a rival. Or drop Spanish Philippines from the map and flag uncertainty. Update the PAC waypoints in map2_inca.py."
+  },
+  {
+   "expert": "Futurist / geopolitical strategist",
+   "issue": "North America is drawn as almost wholly Indigenous with a thin English coastal strip and a sliver of New France. That is the Haudenosaunee universe's premise copied over. In the Inca universe, English and French colonisation of North America and the epidemics that drove it are unaffected by Cajamarca.",
+   "recommendation": "Redraw North America as in our world's broad outline: an Anglo-American successor federation, a French/British-derived Canada, New Spain's north. Show at most stronger Indigenous holdouts (for example the Plains and the Southwest) as an uncertain variant."
+  },
+  {
+   "expert": "Futurist / geopolitical strategist",
+   "issue": "The map's 2035 key calls New Spain, New Granada and Brazil 'European colonies'. Two centuries of Atlantic revolutions would still happen, and an independent Indigenous great power next door makes Creole independence more likely, not less.",
+   "recommendation": "Relabel them as successor states that keep the colonial names (Kingdom/Republic of New Spain, New Granada, Brazil), and change the legend to 'Former European colonies, independent'."
+  },
+  {
+   "expert": "Futurist / geopolitical strategist",
+   "issue": "The bible ignores the resource that dominates 2035. The Uyuni, Atacama and Hombre Muerto lithium salt flats and the Atacama copper belt (Chuquicamata, Escondida) all lie inside Qullasuyu. Tawantinsuyu would be the world's lithium and copper superpower.",
+   "recommendation": "Tie this to the tension: the Great Quipu wants to count everything inside the mountain because the battery economy wants it mined. Putuqsi's 'negotiated mine' becomes the model for lithium brine deals. Add a salt-flat image to the cities or countryside set."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "issue": "Qosqo at 4 million is implausible in the narrow Huatanay valley (about 30 km long, mostly under 4 km wide) when ridges and the peaks are off-limits. Meanwhile the coast, where water, port and flat land are, has no population figure.",
+   "recommendation": "Set Qosqo at about 1.2-1.8 million (ritual and governmental capital, dense kancha towers) and make Rimaq the largest city (about 9-12 million, port and industry), with Kitu around 3 million. State the numbers in the bible."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "issue": "One architecture rule (steep thatch-shaped roofs, ashlar) is applied to every city, including the rainless coast where Inca and Chimú building was adobe with flat roofs, and the humid Kitu basin.",
+   "recommendation": "Write a three-climate rule. Sierra: ashlar and steep roofs. Coast: adobe and rammed-earth towers with flat roof terraces and shade cloth, huaca platforms. Montaña/north: timber screens with deep eaves. Same kancha courtyard logic in all three."
+  },
+  {
+   "expert": "Transportation engineer",
+   "issue": "Horses, mules, cattle and sheep are absent from every image. An independent Andes trading with the Dutch and English from the 1590s would adopt mules for freight and sheep for wool, as Andeans did in our world.",
+   "recommendation": "Decide explicitly. Either mules and sheep were adopted (show a few in the countryside), or the state banned Old World pack animals to protect llama herds and the Qhapaq Ñan's stair-built roads. The second fits the 'guests of the mountain' ethos and explains why cable freight and rack rail came early."
+  },
+  {
+   "expert": "Food anthropologist",
+   "issue": "The food rule bans tomatoes and apples outright. In a five-century trading world some Old World foods would be naturalised (broad beans, barley, chicken, onions, garlic and limes are near-universal in Andean kitchens), and wild tomato is itself Andean.",
+   "recommendation": "Publish a 'trade foods' list: allowed but Inca-named and minor (barley, broad beans, chicken, onions, garlic, citrus). Forbidden as anachronistic colonial staples: wheat bread, beef, pork sausage, apples. Keep the camera on native crops, cuy, llama, Orestias and coca."
+  },
+  {
+   "expert": "Food anthropologist",
+   "issue": "The 'barter market' is unexplained. The Inca state economy ran on labour tax (mit'a) and redistribution from storehouses, with local barter (catu) but no coinage. 2035 needs a stated money system for the Great Quipu story to make sense.",
+   "recommendation": "Make the 2035 economy a labour-and-storehouse ledger: households hold mit'a-hour credits on the Great Quipu, the storehouses act as a public bank, and barter survives as a cultural market. This is the AI tension made concrete (the ledger counts everything)."
+  }
+ ],
+ "missing": [
+  {
+   "priority": "P1",
+   "item": "The Great Quipu made visible",
+   "why": "It is the story's antagonist and tension, and no image shows it. The film needs to know what the AI looks like (cords of light? stone archive halls? a sound?), where it lives, and how people meet it every day.",
+   "deliverable": "'The AI system made visible' grid: archive hall, home interface, mine census drones, a quipucamayoc operator, a protest against counting the mountain, the ledger view on a device."
+  },
+  {
+   "priority": "P1",
+   "item": "Traveller sheet and crossing key frame",
+   "why": "The traveller (a Cusco tour guide from our world who works at the church built on the Qorikancha) is the audience's eyes. The kit marks it 0 and travellers images are empty for Inca. The crossing at Inti Raymi dawn is the film's hinge shot.",
+   "deliverable": "Traveller sheet (four views in our-world 2035 guide clothes) plus a key frame: Santo Domingo dissolves into the bronze-roofed Qorikancha at solstice dawn."
+  },
+  {
+   "priority": "P1",
+   "item": "Governance and institutions",
+   "why": "Who rules in 2035: a Sapa Inca? a Coya? ayllu councils? the mummy estates? the Kitu/Qosqo dual seat? Every scene with an official, a council or a vote depends on this.",
+   "deliverable": "Governance sheet: org diagram plus a six-panel grid (council chamber, ancestor hall with mallqui, provincial tocricoc inspector, a mit'a assignment office, the Kitu executive, a court)."
+  },
+  {
+   "priority": "P1",
+   "item": "Script board: tocapu and quipu as the visual language",
+   "why": "The NO TEXT rule needs a positive replacement, otherwise every screen, sign and ticket is blank or drifts into Chinese characters (which has already happened). The kit lists it at 0.",
+   "deliverable": "Signage kit and UI language: a tocapu square lexicon (city, water, exit, danger, storehouse), quipu-cord colour coding, transit signs, a phone UI, a banknote-free payment screen."
+  },
+  {
+   "priority": "P1",
+   "item": "Religion and ritual in 2035",
+   "why": "'Guests of the mountain' is a religious premise, and the core rule (offering before carving) is only shown once, in a 2027 panel. Audiences need to see how sacred the apus are today.",
+   "deliverable": "Ritual grid: despacho offering before a tunnel bore, apacheta on a highway pass, the ancestor hall, Qoyllur Rit'i-style glacier pilgrimage (no ice taken), a household huaca niche, Inti Raymi in 2035."
+  },
+  {
+   "priority": "P2",
+   "item": "Regional map of Tawantinsuyu",
+   "why": "The world map shows the polity, but the film needs the internal geography: suyus, the five bible cities, the Qhapaq Ñan, lithium flats, the frontiers with the Amazon nations and the Mapuche.",
+   "deliverable": "Regional map (spec in regional_map), rendered with the existing maps/src pipeline."
+  },
+  {
+   "priority": "P2",
+   "item": "Peoples of the four suyu",
+   "why": "The empire is multi-ethnic. Without regional variety every city looks like Cusco and Chukiwitu and Rimaq lose their identity.",
+   "deliverable": "Wardrobe variant sheet: coastal Yunga, Aymara altiplano, Cañari north, Amazonian trade partner, with the same canon cuts and regional accents."
+  },
+  {
+   "priority": "P2",
+   "item": "Rural and countryside",
+   "why": "Most Andean life is ayllu villages, puna herding, terraces and waru-waru fields. The bible is city-heavy, and chuño and llama caravans are only glimpsed.",
+   "deliverable": "Countryside grid: a terraced ayllu village, alpaca herders on the puna, waru-waru raised fields at Titicaca, a lithium salt flat, a tampu way station, a cloud-forest coca terrace."
+  },
+  {
+   "priority": "P2",
+   "item": "Interiors grid",
+   "why": "Most dramatic scenes happen indoors, and the bible has only the 1650s quipu archive and a cavern club.",
+   "deliverable": "Interiors grid: a kancha family home, an office in a tower, a classroom, a storehouse bank hall, a tram interior, a ministry corridor, a hospital, a mine control room, a chicha house."
+  },
+  {
+   "priority": "P2",
+   "item": "Currency, economy and everyday objects",
+   "why": "The mit'a-credit economy is the Great Quipu's lever. Props departments need to know what people carry (chuspa, phone, cord tokens?) and how they pay.",
+   "deliverable": "Everyday objects sheet: devices, payment gesture or object, the storehouse ration card, a qiru cup, tools, a child's toy, keys and locks."
+  },
+  {
+   "priority": "P3",
+   "item": "Night anchor",
+   "why": "The single anchor is morning. The film needs a lit-city reference that stays on-rule (no gold, no script) for the night scenes and the cavern club.",
+   "deliverable": "Night anchor: the Qorikancha avenue at night, with lit kancha towers, tram, colour-square panels and the qollqa rows glowing on the hill."
+  },
+  {
+   "priority": "P3",
+   "item": "Seasons, weather and El Niño",
+   "why": "The Andes have a sharp wet/dry cycle (rain December-March, frost at Inti Raymi in June), and El Niño hits the coast hard. These set the mood and the stakes for a story set over a solstice.",
+   "deliverable": "Seasons strip: June frost dawn, February rain over terraces, garúa coast, El Niño flood at Rimaq, a glacier retreat image."
+  }
+ ],
+ "global_map": [
+  {
+   "region": "Andes / western South America",
+   "polity_name": "Tawantinsuyu",
+   "status": "Indigenous empire, now a federal monarchy with council government (uncertain form)",
+   "rationale": "Atahualpa refuses Pizarro in 1532 and survives the civil war. It keeps the 1532 extent from the Ancasmayo to the Maule, never takes the Amazon, and becomes the hemisphere's silver, copper and lithium power."
+  },
+  {
+   "region": "Northern South America",
+   "polity_name": "New Granada",
+   "status": "Successor state (independent since ~1810s-20s)",
+   "rationale": "Spain still conquers the Caribbean coast and the Muisca from Santa Marta and Venezuela (1530s), independently of Peru. With no Viceroyalty of Peru it becomes Spain's main South American holding."
+  },
+  {
+   "region": "Mexico, Central America, Caribbean",
+   "polity_name": "New Spain",
+   "status": "Successor state (independent kingdom or republic since ~1820s); some Caribbean islands still Spanish, British, French or Dutch",
+   "rationale": "Cortés wins in 1521 in this universe. Zacatecas and Guanajuato silver become Spain's whole American silver base. Independence likely comes earlier, encouraged by the Inca example."
+  },
+  {
+   "region": "Atlantic South America",
+   "polity_name": "Brazil",
+   "status": "Successor state (Portuguese-founded, independent since ~1820s)",
+   "rationale": "Portuguese Brazil is unaffected by Cajamarca. Without Spanish Peru there is no Spanish Río de la Plata (Buenos Aires was founded to reach Peruvian silver), so Brazil absorbs the Banda Oriental (Uruguay)."
+  },
+  {
+   "region": "Amazon basin and Chaco",
+   "polity_name": "Amazon Nations (confederated)",
+   "status": "Indigenous nations, with a Tawantinsuyu trade and protectorate belt (uncertain)",
+   "rationale": "There is no Spanish Andean base to launch Amazon entradas, and the Inca never ruled the lowlands. Guaraní Paraguay stays outside Spanish rule. Epidemics still hit them through trade, but there is no conquest."
+  },
+  {
+   "region": "Southern Cone",
+   "polity_name": "Southern Nations (Wallmapu and Puelmapu)",
+   "status": "Indigenous nations",
+   "rationale": "The Mapuche held the Spanish at the Biobío in our world. Here there is no Spanish Chile (it was launched from Peru), so Mapuche and Tehuelche polities hold south of the Maule against both the Inca and Europeans."
+  },
+  {
+   "region": "Eastern North America",
+   "polity_name": "Anglo-American federation (United States successor)",
+   "status": "Successor state (republic)",
+   "rationale": "English colonisation from 1607 and the epidemics behind it are unaffected by Peru. Uncertain: its westward reach may be smaller if New Spain holds the north. Note: the current map wrongly shows Indigenous North America (see world_logic)."
+  },
+  {
+   "region": "Northern North America",
+   "polity_name": "Canada (French-British successor)",
+   "status": "Successor state (federation)",
+   "rationale": "New France and later British North America develop as in our world. The divergence has no strong effect this far north."
+  },
+  {
+   "region": "North American interior and Southwest",
+   "polity_name": "Plains and Pueblo nations",
+   "status": "Indigenous nations or autonomous territories (low confidence)",
+   "rationale": "This is a possible variant only. A weaker Spanish Crown means fewer northern entradas and slower New Mexico missions, so some interior nations may survive with treaty sovereignty. Flag it as speculative."
+  },
+  {
+   "region": "Iberia",
+   "polity_name": "Kingdom of Spain",
+   "status": "Kingdom (constitutional monarchy)",
+   "rationale": "With no Potosí, Habsburg Spain gets roughly 40-60 percent less American silver from 1550 to 1650. Philip II cannot fund wars on every front: the Dutch revolt succeeds sooner, the Armada is smaller or never sails, and Spain's hegemony fades by about 1600 instead of about 1650."
+  },
+  {
+   "region": "Iberia",
+   "polity_name": "Kingdom of Portugal",
+   "status": "Kingdom/republic",
+   "rationale": "Portugal keeps its Asian and Brazilian empire. The Iberian Union (1580) may still happen by succession, but a poorer Spain makes the 1640 secession easier (uncertain)."
+  },
+  {
+   "region": "Low Countries",
+   "polity_name": "Dutch Republic / Netherlands",
+   "status": "Republic or monarchy",
+   "rationale": "It wins independence earlier and becomes the Inca's first European trading partner (arms and ships for silver), which strengthens Dutch Atlantic and Pacific trade."
+  },
+  {
+   "region": "Britain",
+   "polity_name": "United Kingdom",
+   "status": "Monarchy",
+   "rationale": "Rises much as in our world. An early silver-trade treaty with Tawantinsuyu is a likely source of Inca engineers and rail in the 1800s."
+  },
+  {
+   "region": "Western and Central Europe",
+   "polity_name": "France; German Confederation/Germany; Austria",
+   "status": "States as in our world (broadly)",
+   "rationale": "Less silver inflation softens the 16th-century price revolution, but the European state system still forms. Confidence is moderate."
+  },
+  {
+   "region": "Eastern Europe / North Asia",
+   "polity_name": "Russia",
+   "status": "Federation (successor of the empire)",
+   "rationale": "Unaffected by Andean silver in any decisive way. Russian expansion into Siberia proceeds."
+  },
+  {
+   "region": "Middle East / Anatolia",
+   "polity_name": "Ottoman successor states (Turkey and Arab states)",
+   "status": "Successor states",
+   "rationale": "Less American silver means milder Ottoman inflation in the 1580s-1600s, so the empire may decline more slowly (uncertain). Assume it still fragments after a 20th-century world war."
+  },
+  {
+   "region": "Middle East",
+   "polity_name": "Iran (Persia)",
+   "status": "State",
+   "rationale": "Little direct effect from the divergence."
+  },
+  {
+   "region": "Africa",
+   "polity_name": "African successor states (post-colonial); Ethiopia continuous",
+   "status": "Independent states",
+   "rationale": "The Atlantic slave trade is driven mostly by Brazil and the Caribbean, so it still happens. Without Spanish Peru the demand for enslaved Africans on the Pacific coast is absent. 19th-century European partition still occurs, and independence comes in the mid-20th century. Borders may differ (low confidence)."
+  },
+  {
+   "region": "South Asia",
+   "polity_name": "India",
+   "status": "Republic (successor of Mughal and British India)",
+   "rationale": "The Mughal economy still absorbs silver through European trade (Mexican and Japanese silver, plus Inca silver via the Dutch). British rule and independence are broadly kept."
+  },
+  {
+   "region": "East Asia",
+   "polity_name": "China (Qing successor)",
+   "status": "Successor state; form uncertain (republic or constitutional monarchy)",
+   "rationale": "The Ming lose the Spanish Manila silver stream, but Japanese silver and direct Inca trade across the Pacific replace much of it. Qing conquest likely still happens. China becomes Tawantinsuyu's main Pacific partner (1950s envoy look)."
+  },
+  {
+   "region": "East Asia",
+   "polity_name": "Japan",
+   "status": "Monarchy (constitutional)",
+   "rationale": "Japanese silver is worth more to China without Spanish American silver, so the Tokugawa economy is stronger early. Meiji-style modernisation is plausible. Confidence is moderate."
+  },
+  {
+   "region": "East Asia",
+   "polity_name": "Korea",
+   "status": "State",
+   "rationale": "Broadly unaffected. Partition after a 20th-century war is uncertain."
+  },
+  {
+   "region": "Southeast Asia",
+   "polity_name": "Philippines (Spanish-founded successor)",
+   "status": "Successor state",
+   "rationale": "Legazpi sails from New Spain in 1565 regardless, but the Manila galleon is thinner with Mexican silver alone. Spanish Manila is a rival port on the Inca's Pacific route. Independent by 2035."
+  },
+  {
+   "region": "Southeast Asia",
+   "polity_name": "Indonesia (Dutch East Indies successor)",
+   "status": "Republic",
+   "rationale": "A stronger, earlier Dutch Republic consolidates the Indies sooner. Independence follows in the 20th century."
+  },
+  {
+   "region": "Mainland Southeast Asia",
+   "polity_name": "Siam, Vietnam and neighbours",
+   "status": "States",
+   "rationale": "Little direct effect."
+  },
+  {
+   "region": "Oceania",
+   "polity_name": "Australia",
+   "status": "Federation (British-founded)",
+   "rationale": "British settlement from 1788 is unaffected."
+  },
+  {
+   "region": "Eastern Pacific",
+   "polity_name": "Rapa Nui and the eastern Polynesian islands under a Tawantinsuyu compact",
+   "status": "Protectorate or associated islands (speculative)",
+   "rationale": "Sweet potato already linked Polynesia and South America before 1500, and Tupac Yupanqui's legendary Pacific voyage gives a hook. An Inca Pacific navy from the 1600s would claim Rapa Nui and perhaps the Galápagos (the map currently excludes the Galápagos)."
+  }
+ ],
+ "regional_map": {
+  "title": "TAWANTINSUYU, 2035 · THE FOUR SUYU",
+  "code_notes": "Build as a third view of map2_inca.py (e.g. view 'r') reusing the same taw, amazon, new_granada, mapuche and brazil geometries, the GOLD palette, the dashed suyu lines and the city dicts. Fix the Ecuadorian Amazon subtraction first so the regional and world maps agree.",
+  "extent": {
+   "lon_min": -82.5,
+   "lon_max": -61.5,
+   "lat_min": -37.0,
+   "lat_max": 2.5,
+   "note": "Equirectangular at the same scale logic as the Americas detail; portrait framing, about 21 x 39.5 degrees."
+  },
+  "internal_divisions": [
+   {
+    "name": "Chinchaysuyu",
+    "extent": "North-west: from Qosqo through Apurímac, Ayacucho, central Peru, the coast north of about Nazca, and Ecuador to the Ancasmayo (about 1 N)",
+    "note": "The largest and most populous suyu. It holds Kitu and Rimaq."
+   },
+   {
+    "name": "Antisuyu",
+    "extent": "North-east: the eastern slopes and cloud forest from Qosqo towards the montaña (Paucartambo, Vilcabamba)",
+    "note": "The smallest. It borders the Amazon Nations and holds the coca terraces."
+   },
+   {
+    "name": "Qullasuyu",
+    "extent": "South-east: Titicaca basin, the Bolivian altiplano, NW Argentina, and Chile from Atacama to the Maule",
+    "note": "The largest by area. It holds Chukiwitu, Putuqsi, the salt flats and the copper belt."
+   },
+   {
+    "name": "Kuntisuyu",
+    "extent": "South-west: from Qosqo to the Pacific between about Nazca and Ilo (Arequipa)",
+    "note": "A narrow wedge to the coast."
+   }
+  ],
+  "dividing_lines": "Use the four existing dashed lines that radiate from Qosqo in map2_inca.py, extended to the outer frontier. Qosqo sits at the hub (Tawantinsuyu means 'four parts together').",
+  "cities": [
+   {
+    "name": "Qosqo",
+    "lon": -71.97,
+    "lat": -13.53,
+    "role": "Capital (ritual and ancestral seat); hub of the four suyu",
+    "marker": "capital"
+   },
+   {
+    "name": "Kitu",
+    "lon": -78.47,
+    "lat": -0.18,
+    "role": "Northern capital (executive seat, Atahualpa's city)",
+    "marker": "capital"
+   },
+   {
+    "name": "Rimaq",
+    "lon": -77.04,
+    "lat": -12.05,
+    "role": "Pacific megaport, largest city",
+    "marker": "city"
+   },
+   {
+    "name": "Chukiwitu",
+    "lon": -69.45,
+    "lat": -16.2,
+    "role": "Lake Titicaca city (Lupaqa/Aymara country)",
+    "marker": "city"
+   },
+   {
+    "name": "Putuqsi",
+    "lon": -65.75,
+    "lat": -19.58,
+    "role": "Negotiated silver mine city under Sumaq Urqu (Cerro Rico)",
+    "marker": "city",
+    "note": "Unify the spelling with the map label (P'utuqsi or Putuqsi)."
+   },
+   {
+    "name": "Tumipampa (optional secondary)",
+    "lon": -79.0,
+    "lat": -2.9,
+    "role": "Northern royal city (Cuenca)",
+    "marker": "minor"
+   },
+   {
+    "name": "Qhapaq Ñan viaduct site (Q'eswachaka)",
+    "lon": -71.4,
+    "lat": -14.38,
+    "role": "Bible location: rope bridge under the modern viaduct",
+    "marker": "point of interest"
+   }
+  ],
+  "routes_infrastructure": [
+   "Qhapaq Ñan sierra trunk: Kitu - Tumipampa - Cajamarca - Huánuco Pampa - Xauxa - Vilcas - Qosqo - Chukiwitu - Putuqsi - NW Argentina - Maule (the solid gold line is the high-speed or rack rail spine)",
+   "Qhapaq Ñan coastal trunk: Tumbes - Chan Chan - Pachacamac/Rimaq - Nazca - Arica - Atacama (dashed)",
+   "Transverse links: Rimaq-Xauxa (the central railway), Qosqo-Kuntisuyu-Arequipa coast, Chukiwitu-Arica",
+   "Pacific ports: Rimaq (main), Tumbes, Arica, Antofagasta; Pacific route arrow leaving Rimaq westward (same as world map)",
+   "Titicaca solar ferry lines (Chukiwitu - Island of the Sun - Tiwanaku shore)",
+   "Gondola and cable-freight icons only at Qosqo and Putuqsi (do not draw lines on peaks)",
+   "Lithium/salt-flat and copper symbols: Uyuni, Atacama, Chuquicamata"
+  ],
+  "neighbours": [
+   {
+    "name": "New Granada",
+    "side": "north of the Ancasmayo"
+   },
+   {
+    "name": "Amazon Nations",
+    "side": "east of the montaña and along the whole eastern frontier"
+   },
+   {
+    "name": "Southern Nations (Wallmapu and Puelmapu)",
+    "side": "south of the Maule and the Atuel/Salado line"
+   },
+   {
+    "name": "Brazil",
+    "side": "far east, inset arrow only"
+   },
+   {
+    "name": "Pacific Ocean",
+    "side": "west, with Galápagos and Rapa Nui as insets if the global_map compact is adopted"
+   }
+  ],
+  "physical_features": [
+   "The Andean cordillera as hillshade, with named sacred apus marked as untouchable (white triangles, no lines across them): Chimborazo, Cotopaxi, Huascarán, Salkantay, Ausangate, Illimani, Sajama, Llullaillaco",
+   "Lake Titicaca and Lake Poopó",
+   "Rivers: Urubamba/Vilcanota (the sacred valley), Apurímac, Mantaro, Marañón, Huallaga, Santa, Maule, Biobío (the edge of the south)",
+   "Atacama Desert and the coastal desert strip (shaded ochre)",
+   "Altiplano and puna (lighter tone)",
+   "Salt flats: Uyuni, Atacama, Coipasa",
+   "Montaña and cloud-forest belt (green hatch, the same AMAZ_HC family)",
+   "Humboldt Current and garúa coast (blue arrow offshore)"
+  ],
+  "legend": [
+   "Tawantinsuyu (GOLD)",
+   "Suyu boundary (dashed #7a6420)",
+   "Qhapaq Ñan sierra and coastal trunks",
+   "Rail/ropeway",
+   "Sacred apu (never built on)",
+   "Port",
+   "Lithium / copper",
+   "Neighbouring polities in the world-map palette"
+  ],
+  "no_text_note": "Map labels are allowed (production reference, as on the existing maps). Do not render this map inside any in-world image."
+ }
+}

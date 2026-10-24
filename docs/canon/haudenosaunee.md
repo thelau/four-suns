@@ -1,0 +1,124 @@
+# Haudenosaunee — The Longhouse Confederacy (canon, status 24 Oct 2026)
+
+This file is the single source of truth for this world. Prompts must be built from the blocks below. If you change canon, change it HERE and in canon/haudenosaunee/spec.json, and log it in docs/02-decisions-log.md.
+
+## Identity
+
+- **Turning point (the ONLY divergence from our history in this universe):** The epidemics of the 1600s never come; colonies stay coastal.
+- **Core idea:** The Great Law of Peace: consensus councils, clan mothers who choose the chiefs, seven generations ahead.
+- **Capital in 2035:** Onondaga, the council fire: a linear longhouse city on Onondaga Lake. Tkaronto is a shared treaty port.
+- **Central tension (the episode's question; must become visible):** Every AI must pass a seventh-generation review. Can slow consensus survive exponential change?
+- **Other cities:** Onondaga, Tkaronto, Skahnéhtati, Onguiaahra, Ganondagan
+- **Traveller (from our world):** A Mohawk ironworker from our New York, where Mohawk crews built the skyscrapers
+- **Crossing:** The real eclipse of 8 April 2024: he enters totality in our 2024 and arrives in their 2035
+- **Accent colour in the Bible:** #5B3A7A
+
+## 2035 dress code (people_block — paste into EVERY 2035 prompt)
+
+PEOPLE 2035: Haudenosaunee people. Women: charcoal wool jackets with a navy beaded placket of sun, moon and stars, or dark tunics with raised floral beadwork, over ribbon-hemmed calico skirts or slim trousers; low bun or braids. Men: asymmetric charcoal wrap jackets with a woven border band, dark trousers, short hair. Youth: quilted olive or black bombers with floral beadwork, cargo trousers, trainers. Elders: black velvet floral-beaded overdresses, ribbon skirts. Children: quilted tunics with red ribbon bands over leggings. Workers on work sites only: quilted tan jackets, harness, beaded-band hard hats, rubber boots. Footwear: tan moccasin boots with beaded vamps. Palette: charcoal, black, navy, olive, oxblood, cream, bright beads. CROWD MIX: 45% heritage-cut dress, 40% mixed (a beaded or ribbon piece over modern clothes), 15% plain basics always with one beaded piece.
+
+## Occasion dress (occasion_block — only for festive, ceremonial, night-out, formal panels)
+
+OCCASIONS 2035: men in knee-length black wool frock coats with wide raised floral bead and quill bands, gustoweh (fitted cap, beaded headband, silver band, soft-feather crown; Mohawk three upright eagle feathers, Oneida two up one down, Onondaga one up one down, Cayuga one angled, Seneca one upright), beaded moccasins; women in long midnight-blue overdresses beaded with sky-world stars and the Tree of Peace over ribbon skirts and leggings, silver brooches; Strawberry season: red calico overdresses with black ribbon bands over white skirts; wedding: cream wool overdress with raised white beadwork over a cream skirt and leggings, the bride holding a marriage-bread basket; night out: short black beaded overdresses, platform boots, braids; jurors and council staff: plain charcoal long coats, beaded collar, small silver brooch, no badge.
+
+## World grammar (world_block — architecture, materials, signage, street furniture)
+
+WORLD 2035: long narrow longhouse blocks only 3 to 5 storeys under continuous rounded barrel roofs of dark elm-bark-textured shingle, smoke-hole skylights along the ridge, timber-louvred gable ends carrying a purple-and-white wampum band, mass timber, stone, glass, deck galleries; every roof is a barrel vault, never pitched, hipped or flat; east-west streets with tram and greenway; Three Sisters as knee-high hills a pace apart; one grove of old white pines per city; bridges concrete or glulam; signs are blank glowing panels, wampum plaques or clan-animal pictograms; vessels show electric drives, composite hulls, sensors, forest-green and oxblood livery with a white-pine emblem.
+
+## Ornament
+
+Wampum: purple-and-white shell-bead rows, Hiawatha-belt geometry, Two Row belt, hand-in-hand figures, linked diamonds, hexagons; raised floral beadwork on velvet as simple shapes. Grand Council / Two Row appear ONLY as bands, never as text, flags or banners.
+
+The code-drawn reference sheet is `canon/haudenosaunee/ornament_ref.png` (hosted copy: see prompts/ornament_ref_urls.json). Attach it to EVERY render as a reference image, together with the everyday wardrobe sheet. Prompt sentence used: "Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours."
+
+## Canon changes made by the expert panels (binding)
+
+- Ornament: the 'beaded skyline relief band' is retired everywhere (it rendered as a European spire-and-castle skyline). The one band is wampum-derived: purple and white shell-bead rows, linked diamonds, hexagons, hand-in-hand figures, Hiawatha-belt geometry (four hollow squares joined by a line to a central tree). Floral raised beadwork stays for clothing. Never Greek key, never skylines. Source: sync/haudenosaunee/ornament_ref.png.
+- Grand Council and Two Row Wampum enter the canon only as ornament: the Hiawatha-belt band (five nations linked) on council buildings and formal coats; the Two Row band (two parallel purple lanes on white) on treaty-port buildings, Tkaronto and Onguiaahra liveries. Never as text, captions, flags or banners.
+- Roof grammar is absolute in every period after 1530: barrel or bent-pole vaults only, including warehouses, ports, granaries, stations, treaty halls and backdrops; no pitched, hipped or flat roofs, no red-brick towns.
+- Three Sisters are knee-high hills a pace apart (corn, bean vines, squash leaves; October stubble with dried husks), never lawn berms or rows.
+- Towers: one slender open-lattice timber lookout per city at most (the 2030 'first timber tower' is Onondaga's one), never above about 1.5x the pines, never with a flag.
+- Bridges: concrete box-girder or glulam viaducts in 2035; historic spans are stone or steel arches, never black through-trusses.
+- Gustoweh: fitted cap, beaded headband, silver band and soft-feather crown; feather count by nation (Mohawk 3 up, Oneida 2 up 1 down, Onondaga 1 up 1 down, Cayuga 1 angled, Seneca 1 up). Five Nations only: the Tuscarora are not shown until the map decides whether they joined.
+- Grand Council seating: firelight only in historic panels; Onondaga firekeepers at the centre, Elder Brothers (Mohawk, Seneca) on one side of the fire, Younger Brothers (Oneida, Cayuga) on the other, clan mothers present.
+- Historic dress follows the wardrobe timeline: pre-1600 skins with porcupine quill and moosehair work, men in breechcloth, leggings, robes and scalp locks; from the 1650s red and blue stroud, linen shirts, silver brooches and blanket matchcoats; 1800s floral beadwork; 1880s-1900s ironworkers in canvas work shirts, braces, caps and short hair with a beaded cuff or sash. No fringed buckskin or Plains headdress after 1650, no breechcloth on steel.
+- Wedding: the bride carries a marriage-bread basket; jurors wear a small silver brooch, never a star badge.
+- Worker gear (harness, hard hats) appears only on work sites, never on farmers, shoppers or diners.
+- Geography: Onondaga Lake has no islands; Tkaronto harbour is closed by one long curved sandbar spit; Onguiaahra shows one Neutral (Attawandaron) hall beside a Haudenosaunee one; Niagara intake buildings follow the timber barrel grammar.
+- Vessels: hydrofoils foil only on open deep water; ferries everywhere wear the forest-green and oxblood pine-emblem livery.
+- Signage: blank glowing panels, wampum plaques or clan-animal pictograms (turtle, wolf, bear, deer, eel, beaver, heron, hawk, snipe); any code caption must use the name of the correct nation (no Oneida 'Onayoteh' in Onondaga).
+- Superseded anchor (ff2f7b58) retired: archive only, never a reference.
+
+## Canon issues found in earlier canon sheets (do NOT reintroduce)
+
+- CANON_street: lake ferry, morning rail, corn harvest and school garden crowds wear generic jeans, hoodies, plain puffers and baseball caps (the review flag); do not propagate.
+- CANON_street and CANON_arch35: printed English/Mohawk signs ('Maple Syrup', 'Squash', 'Beanen' typo, 'Onondaga', 'Onayoteh', 'Skanonh'), quoted captions and a station sign with text; every grid must be text-free.
+- CANON_street skywalkers: backdrop of suburban red-roofed houses, not the longhouse grammar.
+- CANON_look_every ferry pilot: generic navy fleece, logo patch, baseball cap, cargo pants; replace with a quilted navy wrap-front jacket with a beaded border band and a beaded-band knit cap.
+- CANON_look_every lacrosse: jersey shows the number 12; keep the Tree of Peace graphic and wooden stick, drop numerals.
+- CANON_look_every office man: narrow crested 'mohawk' cut reads as costume stereotype; use short hair as the default for men.
+- CANON_look_occ wedding: white high-collar dress drifts toward a Western/Edwardian bridal gown; keep it an overdress over skirt and leggings with raised beadwork. Evening gown and night-out minidress lean Western in silhouette; acceptable only as occasion wear.
+- CANON_look_occ gustoweh: feather count encodes nation (Mohawk 3 up, Oneida 2 up 1 down, Onondaga 1 up 1 down, Cayuga 1 angled, Seneca 1 up, Tuscarora none); never mix within one person or default to a war bonnet.
+- CANON_arch35 and anchor: timber lattice towers far taller than the pines and too numerous; keep at most one slender lookout per view.
+
+## Current Visual Bible images (what is approved now)
+
+| Slot | Source | Notes |
+|---|---|---|
+| City anchor | Krea `77ad91a1-961d-48aa-bdde-ed832d2e4288` | |
+| Architecture timeline part 1 | composite `renders/current/haudenosaunee/arch_t1.jpg` | |
+| Architecture timeline part 2 | composite `renders/current/haudenosaunee/arch_t2.jpg` | |
+| Architecture 2035 by building type | composite `renders/current/haudenosaunee/arch35.jpg` | |
+| Wardrobe timeline part 1 | composite `renders/current/haudenosaunee/ward_t1.jpg` | |
+| Wardrobe timeline part 2 | composite `renders/current/haudenosaunee/ward_t2.jpg` | |
+| Wardrobe 2035 everyday (MASTER REFERENCE) | Krea `d3404067-8fa4-40d6-8fab-4c73f79f8dc4` | |
+| Wardrobe 2035 occasions | Krea `ce8f849d-ca82-482f-8e5e-ccc5b8c7b6f5` | |
+| 2035 in context (street grid) | Krea `934005fe-2551-43c4-873e-c60e40056551` | |
+| Cities | composite `renders/current/haudenosaunee/cities.jpg` | |
+| Vehicles | composite `renders/current/haudenosaunee/vehicles.jpg` | |
+| Food | Krea `842a2fe8-f745-4516-bca4-3821c4488b50` | |
+
+Grid captions are added in code (scripts/caption.py) from the label lists in canon/haudenosaunee/fixpass.json, bible/caption_spec_*.json and canon/haudenosaunee/spec.json (labels, labels_canon).
+
+## Grades now (accuracy / evolution)
+
+- **Anchor: A- / A-** — Clan mother velvet, celestial placket coats, ribbon tunics, skywalker; no text.
+- **Architecture: A- / A** — No signs, flags or wrong-nation names; barrel roofs; the 1870s station and 1900s bridge recast; the AI review is a wampum wall.
+- **Wardrobe: A / A** — Everyday and occasions as approved; trainer swoosh removed from the timeline.
+- **Cities: A- / A-** — Tkaronto a single sandbar spit with no Toronto skyline; barrel-roofed halls at Ganondagan and Onguiaahra.
+- **Maps: A- / A** — Successor states named (New England, Québec); the Petun added; regional map restyled.
+- **Vehicles: A / A** — Pine emblem only, no lettering; the portage hydrofoil now rides on real T-foils.
+- **Food: A / A-** — Tiny wild strawberries, cornbread with beans inside, ribbonwork textiles.
+
+## Open fixes and nits
+
+- Map: decide on fur-trade posts on the Pacific coast and Hudson Bay.
+- Nits: pseudo-letter balcony bands and beadwork frieze in two 2035 building-type panels; slightly soft wardrobe timeline 2.
+
+## Still to make (expert panel, prioritised)
+
+- **[must] Grand Council in session, 2035** — The tension is AI under seventh-generation review; the viewer must see how consensus works: Onondaga firekeepers, Elder and Younger Brothers across the fire, clan mothers who raise and depose chiefs *Make:* 3x3 grid: council fire session, clan mothers' caucus, wampum reading, condolence ceremony, AI testimony, public gallery, youth council, vote by consensus passing the issue across the fire, the deposition of a chief
+- **[must] Script and signage system (wampum and syllabary)** — Kit lists it as 0; every grid needs a text-free sign language and captions need a script; wampum as data and record is the culture's own information technology *Make:* Script board: wampum row grammar, a 2035 digital wampum display, clan symbols (turtle, wolf, bear, deer, eel, beaver, heron, hawk, snipe) as wayfinding, a syllabary sample for code captions
+- **[must] Traveller (Mohawk ironworker from our New York) and his crossing** — He is the viewer's eyes; the kit has no traveller sheet and no key frame of the 2024 eclipse crossing *Make:* Traveller sheet in four views (our-world 2024 ironworker gear) plus key frames: totality on a New York beam, arrival over Onondaga, first contact with a clan mother
+- **[must] AI and devices in daily life** — The core question is AI under seventh-generation review; we have one screen with stock text and nothing else *Make:* 3x3 grid: home assistant object, phone/tablet form, AI review lab, data longhouse (server hall), classroom AI, a rejected AI being 'buried' or shelved, wampum-backed ledgers, media wall in a council house, an elder consulting an AI
+- **[must] Religion and ritual calendar** — The Longhouse religion (Gaiwiio of Handsome Lake would not exist without the 1790s collapse; decide what replaces it), the Thanksgiving Address, Midwinter, Green Corn, Strawberry, False Face and Husk Face societies — the sacred zone is only a pine grove so far *Make:* 3x3 grid of the ceremonial year: Midwinter, Maple, Planting, Strawberry, Green Corn, Harvest, Thanksgiving Address at a 2035 event, a condolence, the pine grove at dawn (masks only shown respectfully or not at all)
+- **[should] Interiors: home, office, clan longhouse apartment** — A matrilineal clan longhouse household is the core social unit; we only have one kitchen *Make:* 3x3 grid: extended-family apartment along a shared corridor, grandmother's room, kitchen hearth, office floor, AI lab, clinic, school classroom, council-house interior, bedroom of a teenager
+- **[should] Economy and money** — What pays for a 10-million-person confederacy: ginseng, timber, rail, hydro at Onguiaahra, ironwork, AI review services; and what is money (wampum?) *Make:* 3x3 grid: hydro station, ginseng farm, timber mill (mass-timber factory), port customs at Tkaronto, a payment gesture, market exchange, ironwork contractors abroad, a bank/treasury longhouse, a clan mother allocating land
+- **[should] Foreigners and diversity** — Tkaronto is a shared treaty port; the Bible shows only Haudenosaunee faces *Make:* 3x3 grid: Wendat, Anishinaabe, Lenape and Dutch/English traders at Tkaronto, Chinese ginseng buyers, adopted citizens, a mixed family, an embassy
+- **[should] Defence and law** — The Great Law is a peace constitution; is there an army, a war chief, border guards, police, prisons *Make:* 3x2 grid: border at the Eastern Door, war chief's honour guard, peacekeepers, a restorative justice circle, a seventh-generation court, a drone watch post
+- **[should] Rural life and Three Sisters farming at scale** — Women controlled the fields; show 2035 farming as matrilineal and mechanised *Make:* 3x3 grid: women-led cooperative, Three Sisters fields with small robots, flint-corn drying braids, seed bank, harvest with machines, orchards, hunting, fishing weirs, winter storage
+- **[could] Sound and music** — Social dance songs, water drum, horn rattles and their 2035 club versions set the soundtrack *Make:* 3x2 grid: social dance, water drum maker, night club, youth studio, lacrosse crowd, school choir
+- **[could] Health and education** — No-epidemic world: what does medicine look like; how do children learn the Great Law *Make:* 3x2 grid: clinic, herbal pharmacy, university longhouse, language-immersion school, sports training, elders teaching
+
+## Maps
+
+- Global: `bible/maps/haudenosaunee_map.jpg` (source maps/src, output maps/out/haudenosaunee_map.png). Regional: `bible/maps/haudenosaunee_regional.jpg`.
+- Map grade: A- / A.
+- Open recommendation: Decide whether Russian, Spanish or British posts reached the Pacific coast and Hudson Bay by 2035.
+
+## Where the latest prompts are
+
+- Fix-pass prompts (24 Oct round r14) per slot: `canon/haudenosaunee/fixpass.json` → jobs[].prompt (exact inputs as sent: prompts/r14_fixpass_jobs.json).
+- Re-render prompts written after grading: `canon/haudenosaunee/grades_r14.json` → prompt_r15.
+- Single-panel prompts: `canon/haudenosaunee/panel_jobs*.json`; swaps and retouches: `canon/haudenosaunee/swaps.json`, `retouch.json`.
+- Earlier rounds (r10–r12) are in spec.json (prompts, prompts_r11, prompts_r12, prompts_canon) — history only, superseded by fixpass.json.

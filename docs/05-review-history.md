@@ -1,0 +1,53 @@
+# Review history
+
+Rounds r1–r18 ran in the claude.ai session (Oct 2026). Image ids per round: renders/manifest.json → rounds.
+
+| When | Round(s) | What happened |
+|---|---|---|
+| early Oct | r1–r2 | World anchors, architecture and wardrobe timelines (two grids each, 'Timeline part 1/2'), first expert reviews per civilisation; 2035 everyday/occasions sheets and 'in context' street grids (r3). |
+| ~8–10 Oct | r4–r6 | Cities, vehicles, food per world; maps moved to code after AI-drawn maps graded D; naval and urban panels after Laurent noticed unevolved boats/ports. |
+| 12 Oct | r7–r9 | Text-free method + code captions; evolution rule; joint accuracy/evolution grades (round 5). Bible v8–v9. |
+| 13 Oct | r10–r13 | Continuity pass: people_block per world, wardrobe sheet as reference, canon sheets corrected; Bible v10 with identical tabs + Travellers tab. |
+| 19–23 Oct | review2 | Multidisciplinary panels + forensic QA on every panel of every Bible image (QA: 6 critical, 24 major, 84 minor). Maps panel: global + regional maps, logic fixes. |
+| 23 Oct | r14–r16 | Fix pass: code-drawn ornament sheets; 38 fix renders, 3 full re-renders, 9 single-panel re-renders, swaps/retouches assembled in code. Bible v11. |
+| 24 Oct | r17–r18 | Map names decided (Maynila etc.); fresh QA (qa2) for Haudenosaunee + Inca; 5 Haudenosaunee panels re-rendered; Bible v12. Mexica/Maya qa2 and the urban-scale review paused by usage limits. |
+
+## Grades now (accuracy / evolution), Bible v12
+
+### Mexica
+- Anchor: **A- / A** — Tezontle towers, upright ahuejotes, grackles, the two-stair Templo Mayor and a dense canon crowd.
+- Architecture: **A- / A-** — Building types re-rendered: no glass box, no tower shrine, no Chinese or neon signs; timelines fixed (shrine sides, no spire).
+- Wardrobe: **A / A** — Everyday and occasions now use the real xicalcoliuhqui fret; no Greek key, no braids, no bouquet, no shoulder pads.
+- Cities: **A- / A** — One platform, two stairs, blue left, red right; Cholula a broad low mound with its round Ehecatl temple.
+- Maps: **B+ / A-** — Global and regional; Free Caribbean, Tlaxcallan fixed; Manila is now the Sultanate of Maynila (no Spanish Philippines without New Spain).
+- Vehicles: **A- / A** — Coherent waterbus catamaran, cable car on towers, wing-sail Silver Route carrier, clean 1520s acalli.
+- Food: **A- / A** — Blue and yellow maize tortillas, amaranth, chia, turkey; varied interiors.
+
+### Inca
+- Anchor: **A / A** — Qorikancha a long ashlar hall under a steep bronze roof, colour-square banners, 30+ people from canon.
+- Architecture: **A- / A** — No Chinese or Latin text, no gold roofs, no clay tile or crosses; timelines re-rendered.
+- Wardrobe: **A- / A** — Tocapu is now separate motif squares everywhere; Andean wedding, envoy and honour uniform.
+- Cities: **A- / A** — Regions now differ: green Kitu, adobe Chimú-style Rimaq, Aymara chullpas at Chukiwitu.
+- Maps: **A- / A-** — Pacific-centred; North America colonised as Alleghania and Rupert's Land; regional Andes map added.
+- Vehicles: **A- / A-** — Tocapu liveries, visible rack rail, five-hull freighter; gondola panel re-rendered without the gold pyramid.
+- Food: **A- / A** — Coca in the storehouse, barefoot chuño trampling, no tomatoes; night grill restored.
+
+### Maya
+- Anchor: **A- / A** — Street level, turquoise and red banded pillars, the capital's own sacred zone, low cenote, no text.
+- Architecture: **A- / A-** — Drought now consistent (low cenotes, dry forest); the library is a monumental corbel hall; timelines are living painted buildings.
+- Wardrobe: **A / A** — Turquoise Maya blue replaces cobalt; no lace, roses or Greek key; K'iche' highland looks throughout.
+- Cities: **A- / A-** — Flat horizon, low cenote, Nojpetén corbel arches only.
+- Maps: **A- / A** — North America colonised as Columbia and Upper Canada, with Québec; regional League map restyled.
+- Vehicles: **A- / A** — Stepped-triangle liveries, hydrofoil on foils, festival canoe pods under the waterline.
+- Food: **A- / A** — Earth-pit pib, horizontal log hives, cacao in painted gourds, no bananas.
+
+### Haudenosaunee
+- Anchor: **A- / A-** — Clan mother velvet, celestial placket coats, ribbon tunics, skywalker; no text.
+- Architecture: **A- / A** — No signs, flags or wrong-nation names; barrel roofs; the 1870s station and 1900s bridge recast; the AI review is a wampum wall.
+- Wardrobe: **A / A** — Everyday and occasions as approved; trainer swoosh removed from the timeline.
+- Cities: **A- / A-** — Tkaronto a single sandbar spit with no Toronto skyline; barrel-roofed halls at Ganondagan and Onguiaahra.
+- Maps: **A- / A** — Successor states named (New England, Québec); the Petun added; regional map restyled.
+- Vehicles: **A / A** — Pine emblem only, no lettering; the portage hydrofoil now rides on real T-foils.
+- Food: **A / A-** — Tiny wild strawberries, cornbread with beans inside, ribbonwork textiles.
+
+Doc sections with the same content were appended to the Claude Docs 'Expert review' tab on 13, 23 and 24 Oct.

@@ -1,0 +1,614 @@
+{
+ "world": "mexica",
+ "universe": "Cemanahuac",
+ "findings": [
+  {
+   "expert": "Urban planner / architect",
+   "image": "2035 by building type",
+   "panel": "Housing, Workplace, Transit hub, Chinampas, Night",
+   "issue": "The published 2035 architecture grid still has pyramid-shaped towers across every skyline, a glass-box workplace, a summit shrine on a tower, and Chinese-character neon signs at the transit hub and at night. It breaks four world_block rules, and this is the grid production will copy from.",
+   "severity": "blocker",
+   "fix": "Re-render the full grid from the approved anchor: talud-base residential stacks with vertical shafts and tablero bands; workplace in tezontle and bronze louvres; move the shrine to the one sacred precinct; plain glowing panels or a one-directional fret, no characters."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "image": "Timeline, part 2",
+   "panel": "1990s, Steel tower / 2035, Calpolli tower",
+   "issue": "Both end-of-timeline towers are stepped ziggurats (pyramid massing). The timeline then argues that 2035 housing is pyramidal, which contradicts the world rule 'towers are residential stacks, never pyramids' and the anchor.",
+   "severity": "major",
+   "fix": "Redraw 2035 Calpolli tower as a talud base, a straight shaft, tablero bands and two or three planted setbacks. The 1990s steel tower can step, but it needs a vertical shaft over its seismic isolators."
+  },
+  {
+   "expert": "Historian (Nahua/Mexica)",
+   "image": "Timeline, part 1",
+   "panel": "Before 1520, Templo Mayor / 1767, Templo Mayor enlarged",
+   "issue": "The shrines are reversed: red Huitzilopochtli is on the left and blue Tlaloc on the right. The temple faced west, so a viewer in front of it sees Tlaloc (blue) on the north/left and Huitzilopochtli (red) on the south/right. The anchor, cities and acalli panels have it right, so the timeline contradicts the rest of the bible.",
+   "severity": "major",
+   "fix": "Swap the shrine colours in both panels (blue left, red right), with twin parallel stairways."
+  },
+  {
+   "expert": "Historian (Nahua/Mexica)",
+   "image": "City anchor",
+   "panel": "whole (Templo Mayor, background)",
+   "issue": "One central stair ends in the gap between two free-standing shrine towers, and a second stepped pyramid sits in front. The real Templo Mayor had two parallel stairways divided by a central balustrade, each climbing to its own shrine, on one platform.",
+   "severity": "minor",
+   "fix": "The spec wording 'one shared double stair' is ambiguous. Change it to 'two parallel stairways side by side, one to each shrine, divided by a balustrade' and remove the foreground pyramid. Fix it on the next anchor pass."
+  },
+  {
+   "expert": "Fashion and costume",
+   "image": "City anchor",
+   "panel": "whole (water-bus livery)",
+   "issue": "The white fret on the water-bus side reads as Latin letters (like 'EREЯC'), a soft break of the NO TEXT rule on the bible's hero frame. The same pseudo-letters show on the Serpent incline and Lake hydrofoil liveries.",
+   "severity": "minor",
+   "fix": "For vehicle liveries, use a continuous stepped xicalcoliuhqui band with closed hooks, never isolated rectilinear units."
+  },
+  {
+   "expert": "Fashion and costume",
+   "image": "Timeline, part 2",
+   "panel": "1880s merchant, 1950s diplomat, 1930s Federation elegance, 2012 office",
+   "issue": "Men and women wear long single braids over the shoulder. The canon bans long hanging braids as a colonial and modern Mexican trope, and Mexica men did not braid (commoners wore a fringe cut, warriors the temillotl lock). Wardrobe history and 2035 canon disagree.",
+   "severity": "major",
+   "fix": "Men: shoulder-length cut with a fringe, or a tied temillotl topknot, moving to the short crop and topknot by 1950. Women: the two raised twists (the married woman's hair horns), or a high bun."
+  },
+  {
+   "expert": "Fashion and costume",
+   "image": "Timeline, part 2",
+   "panel": "caption strip",
+   "issue": "The caption text says 'foreign influence only from China and Japan, never Europe'. It also has typos ('conque ed', 'natural hacked sandals'). The claim contradicts the 1860s iron-and-glass railway terminus, the oil-company HQ and the steam locomotive in the architecture timeline. Europe can't be absent from a world with English and Dutch colonies on the Atlantic coast.",
+   "severity": "major",
+   "fix": "Change it to: 'dress evolved from its own roots; Asian trade shaped silk and lacquer, European industry only materials (rubber processing, dyes, machinery), never cut'. Fix the typos."
+  },
+  {
+   "expert": "Fashion and costume",
+   "image": "Timeline, part 1",
+   "panel": "1520s, Married woman",
+   "issue": "A floral cross-stitch blouse-huipil, belted, over a striped skirt reads as a 20th-century Mexican folk blouse. Cross-stitch flowers are a European-introduced technique, and Mexica women wore the huipil loose over the cueitl wrap skirt, without a belt.",
+   "severity": "minor",
+   "fix": "Use a loose, unbelted huipil with woven geometric bands (brocade, not cross-stitch) over a cueitl tied at the waist."
+  },
+  {
+   "expert": "Fashion and costume",
+   "image": "Timeline, part 1",
+   "panel": "1520s Noble; 1580s Plated quilt",
+   "issue": "The sandals are chunky platform soles. Mexica cactli were flat fibre or leather soles with a raised heel guard and ankle ties, and the 2035 platform sandal only works if history shows it arriving later.",
+   "severity": "minor",
+   "fix": "Give 1520s-1700s flat cactli with heel guards. Let platform soles enter around 1990 (club night) as a fashion turn."
+  },
+  {
+   "expert": "Fashion and costume",
+   "image": "2035, everyday / 2035, occasions / Timeline, part 2",
+   "panel": "Elder hem, New Fire mantle, 1975 New Fire, 1930s Federation elegance",
+   "issue": "The fret motif drifts between the Mexica stepped fret (xicalcoliuhqui: a step block that ends in a hook) and a plain Greek-key meander (continuous square spiral). Several hems are pure Greek key, the same drift the Inca board had to purge.",
+   "severity": "major",
+   "fix": "Write one motif spec into people_block: 'stepped fret = three-step staircase ending in a square hook, never a continuous meander'. Add a motif strip to the glyph board and use it as a reference image."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "image": "Cities",
+   "panel": "Tenochtitlan, capital / Tenochtitlan at night / Acapolco",
+   "issue": "The skylines are generic concrete and glass high-rises with no talud base, tablero bands or tezontle. The panel grade already calls this a nit, but it is the city most people will see.",
+   "severity": "minor",
+   "fix": "Re-render the backgrounds only, with the anchor's red tezontle and turquoise stucco stacks and planted setbacks."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "image": "2035 by building type",
+   "panel": "School, Summit shrine, Market",
+   "issue": "Crowds wear hoodies, anoraks and parkas with no local piece, the exact anchor drift that has been fixed everywhere else.",
+   "severity": "major",
+   "fix": "Re-render with the people_block and the wardrobe sheets as references (40/40/20 crowd mix)."
+  },
+  {
+   "expert": "Transportation engineer",
+   "image": "Vehicles",
+   "panel": "Lake hydrofoil",
+   "issue": "The struts show no foils, so it reads as a boat on stilts. The basin lakes (Texcoco, Xochimilco, Chalco) are 1-3 m deep, too shallow for a surface-piercing hydrofoil at speed, especially off a dredged channel.",
+   "severity": "major",
+   "fix": "Either place it on a dredged deep channel or the Chapala/Pátzcuaro lakes and show the foils, or replace it with a shallow-draft electric air-cushion or planing shuttle, which fits marsh lakes."
+  },
+  {
+   "expert": "Transportation engineer",
+   "image": "Vehicles",
+   "panel": "Causeway maglev",
+   "issue": "The maglev runs on a dry-stone masonry causeway set straight into the lakebed. Lake-bed clay subsides 10-40 cm a year in our Mexico City, and maglev guideways need millimetre tolerances.",
+   "severity": "minor",
+   "fix": "Keep the stone causeway as a heritage face, but put the guideway on a slender concrete viaduct with pile foundations and visible seismic bearings, rising beside or above the old dike."
+  },
+  {
+   "expert": "Transportation engineer",
+   "image": "Vehicles",
+   "panel": "Vertical bus",
+   "issue": "A full-size rigid bus climbing a helical ramp inside a building has no clear engineering reason and duplicates the inclines. The audit 'drift' (London double-decker) was fixed, but the concept stays weak.",
+   "severity": "minor",
+   "fix": "Replace it with an inclined elevator or a rack-rail people-mover up the tower's seismic core, or cut the panel and add an autonomous canal freight drone."
+  },
+  {
+   "expert": "Transportation engineer",
+   "image": "Vehicles",
+   "panel": "Temple incline",
+   "issue": "A funicular car sits at the foot of the temple stair and climbs the sacred pyramid, which conflicts with the 'exactly one sacred zone' rule and with any plausible ritual sense: the stair is the ritual.",
+   "severity": "major",
+   "fix": "Move the incline to Cholollan's hill flank or a residential tower, and keep sacred stairs on foot."
+  },
+  {
+   "expert": "Food anthropologist",
+   "image": "Food",
+   "panel": "Chocolate bar",
+   "issue": "Chocolate is poured from height correctly, but it lands in a painted ceramic cup with a pitcher. Mexica cacahuatl was poured between vessels to raise foam and drunk from a lacquered gourd (xicalli) (the wooden molinillo is a colonial addition).",
+   "severity": "minor",
+   "fix": "Serve it in a red-lacquered xicalli on a ring stand, with a foam head visible."
+  },
+  {
+   "expert": "Food anthropologist",
+   "image": "Food",
+   "panel": "whole",
+   "issue": "The grid has no amaranth (huauhtli), no turkey (huexolotl) or Mesoamerican dog, and no Old World livestock decision. In our world amaranth was suppressed by the Spanish as an idol food, so its survival here is the biggest food signature this world has.",
+   "severity": "major",
+   "fix": "Add an amaranth panel (tzoalli dough, popped-amaranth bars, a field of red huauhtli on a chinampa) and a turkey or pit-roast panel, and decide whether chickens and pigs arrived through the China trade."
+  },
+  {
+   "expert": "Food anthropologist",
+   "image": "2035 by building type",
+   "panel": "Chinampas",
+   "issue": "A farmer wears a wide straw sombrero, a Spanish-derived hat, and the crowd wears global workwear.",
+   "severity": "minor",
+   "fix": "Bare head or a quilted hood, a woven palm sun-shade cape or a broad cotton head cloth; quilted indigo coveralls."
+  },
+  {
+   "expert": "Fashion and costume",
+   "image": "2035, occasions",
+   "panel": "2035, wedding",
+   "issue": "The bride holds a round Western bouquet (already flagged as a nit). The tied tilmatli knot is authentic (the marriage rite tied the couple's mantles together), so the bouquet undercuts the best detail on the sheet.",
+   "severity": "minor",
+   "fix": "Replace the bouquet with a flower collar (xochicozcatl) or a hand-held flower shield (chimalxochitl); keep the knot."
+  },
+  {
+   "expert": "Historian (Nahua/Mexica)",
+   "image": "Cities",
+   "panel": "Zacatecco, silver city",
+   "issue": "'Zacatecco' is coined. The silver district lay in Zacateco and Chichimec country, outside the 1520 empire, so the Federation must have pushed north to reach it. The panel is fine, but the bible needs the date and terms of that conquest or treaty.",
+   "severity": "minor",
+   "fix": "Keep the name as a Nahuatl-style coinage (from zacatl). Add a timeline line: 'c.1590s, northern silver opened by treaty with the Zacateco and Guachichil', which also explains the Allied Nations belt."
+  }
+ ],
+ "world_logic": [
+  {
+   "expert": "Historian (Nahua/Mexica)",
+   "issue": "Religion in 2035 is unstated. The world's core (Fifth Sun, New Fire every 52 years in 1715/1767/1975/2027) is well dated, but the bible never says what became of human sacrifice, the tlamacazqui priesthood and tonalpohualli day-keeping. That is the elephant in every temple shot.",
+   "recommendation": "Write a canon line: sacrifice ended by reform (say the 1663 or 1715 New Fire), replaced by autosacrifice (thorn-blood offerings), quail and paper/rubber offerings; the priesthood survives as a state calendar college. Note that 2035 is the year 10 Acatl, eight years into the current 52-year bundle (New Fire 2027 = 2 Acatl)."
+  },
+  {
+   "expert": "Historian (Nahua/Mexica)",
+   "issue": "Governance: 'Mexica Federation' erases the Triple Alliance (Excan Tlatoloyan: Tenochtitlan, Tetzcoco, Tlacopan) and the altepetl/calpolli structure that the 'Calpolli tower' already implies. No huey tlatoani, cihuacoatl or council appear anywhere.",
+   "recommendation": "Define the institutions: the Huey Tlatoani as head of state, the Cihuacoatl as head of government, a Tlatocan council of altepetl delegates, and calpolli as neighbourhood units that own tower blocks. Make Tetzcoco the federal knowledge/legal capital and Tlacopan a co-capital."
+  },
+  {
+   "expert": "Food anthropologist",
+   "issue": "Disease timing. 'Smallpox arrives late' carries the whole population story (a 30-million capital), but late is not never. Without a date and a response, the world's demography is unanchored.",
+   "recommendation": "Canon: smallpox reaches the basin in the 1550s-60s as a smaller wave; variolation is learned via the Pacific/China trade by about 1700. That keeps the Federation at roughly 180-220 million in 2035 and justifies a 30M basin."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "issue": "Water and land. A 30-million lake city needs about 90 m3/s of water, and lake-bed clay subsides when aquifers are pumped. Every image shows full lakes, but nothing shows where the water comes from or how the dikes (1720s flood dike) evolved.",
+   "recommendation": "Make hydraulics the civic religion of infrastructure: the Nezahualcoyotl dike line, managed fresh and saline basins, rain capture on every roof garden, aqueducts from the Cutzamala/Lerma. Show one water authority and one reservoir in the bible."
+  },
+  {
+   "expert": "Futurist / geopolitics",
+   "issue": "The AI tension ('Is AI the end of the Fifth Sun?') has no system, no institution and no visual. The other worlds name their AI (the Great Quipu, seventh-generation review); the Mexica world doesn't.",
+   "recommendation": "Name it, for example a tonalpohualli-trained forecasting system that the calendar college runs for earthquake prediction: Nahui Ollin means 4-Movement, so prediction is the sacred duty. The fear: if the machine predicts the final earthquake, the Sun ends on schedule."
+  },
+  {
+   "expert": "Futurist / geopolitics",
+   "issue": "Atlantic access and the Spanish. With Cortés dead in 1520, Spain still holds Cuba, Hispaniola and the Darién/Panamá (founded 1519). The map gives Panama to the Mexica and the islands to a 'Free Caribbean' without explaining either.",
+   "recommendation": "Timeline items: the Mexica reach the Isthmus by trade-war in the 1600s; the Caribbean islands are Spanish then Anglo-Dutch sugar colonies until 19th-century Afro-Caribbean revolutions create the 'Caribbean republics'. Rename 'Free Caribbean' to that."
+  },
+  {
+   "expert": "Transportation engineer",
+   "issue": "Pacific seamanship. The Silver Route Acapolco-Manila needs deep-water ships and the Kuroshio return route (Urdaneta, 1565, in our world), and no Mexica navy appears in any timeline.",
+   "recommendation": "Add a vehicles/timeline beat: Spanish wrecks and captured carracks in the 1520s-40s plus Chinese and Japanese shipwrights; first Mexica Pacific crossing about 1610; and a Japanese embassy (a Hasekura analogue) reverse-engineered into a Mexica-Japanese shipbuilding tradition, which explains the kimono-like cuts in the 1760s court robe."
+  },
+  {
+   "expert": "Fashion and costume",
+   "issue": "The occasion and night dress leans on lacquered rubber (olli) consistently, which is excellent, but rubber's industrial history (vulcanization) is never placed.",
+   "recommendation": "Make Mexica vulcanization a world fact (Mesoamericans already mixed latex with morning-glory juice). It makes rubber the Federation's 19th-century export, and the 1900s rubber worker and clear rain capes follow from it."
+  },
+  {
+   "expert": "Urban planner / architect",
+   "issue": "'Exactly one sacred zone per city' clashes with Mexica practice: every altepetl and calpolli had its own teocalli, and the anchor shows a sacred precinct while vehicles shows a temple with an incline.",
+   "recommendation": "Refine the rule: one walled great precinct (teopan) per city that may hold stepped temples, plus small calpolli shrines at ground level only (courtyard altars, never on towers)."
+  },
+  {
+   "expert": "Food anthropologist",
+   "issue": "Old World foods are undecided. Noodles are in, but there is no ruling on wheat, sugar, citrus, pigs, chickens or cattle, which shapes every market and kitchen shot.",
+   "recommendation": "Ruling: chickens, pigs, rice, citrus and sugar arrive via the Pacific (1600s); cattle and wheat stay marginal; maize-beans-squash-chili-amaranth-chia remain the base. Write it into the food block."
+  }
+ ],
+ "missing": [
+  {
+   "priority": "P1",
+   "item": "Religion and ritual in 2035",
+   "why": "The tension is cosmological (the end of the Fifth Sun). Without a canonical post-sacrifice practice, every temple and New Fire scene is a guess, and the most sensitive point in the film is undefined.",
+   "deliverable": "Ritual grid: the 2027 New Fire on Huixachtlan (Cerro de la Estrella), day-keeper consultation, a thorn-offering, a quail offering, a calendar college, a household altar."
+  },
+  {
+   "priority": "P1",
+   "item": "The AI system made visible",
+   "why": "The logline is 'Is AI the end of the Fifth Sun?' and there is no machine, interface or institution to point a camera at.",
+   "deliverable": "AI sheet: the earthquake-forecast system, its building in the sacred precinct, its UI in day-sign glyphs, and its keepers' dress."
+  },
+  {
+   "priority": "P1",
+   "item": "Signage kit and script",
+   "why": "The NO TEXT rule makes a literate 200-million-person state mute on screen. The glyph board exists, but there is no applied system for streets, transit and screens.",
+   "deliverable": "Signage kit: logographic place glyphs (Codex Mendoza style) plus a syllabic Nahuatl script for wayfinding, the transit map style and a numerals (vigesimal dots and flags) display."
+  },
+  {
+   "priority": "P1",
+   "item": "Night anchor",
+   "why": "The kit lists 'Night anchor in layered architecture' as missing, and the only night images (old anchor, architecture grid) carry neon Chinese-character signs.",
+   "deliverable": "One 16:9 night anchor: canal, residential stacks, one-directional fret light lines, occasion dress."
+  },
+  {
+   "priority": "P1",
+   "item": "Regional map",
+   "why": "The world map can't show the Triple Alliance, the federated members or the five bible cities in relation to the basin, the lakes and the volcanoes.",
+   "deliverable": "A Cemanahuac regional map (spec below)."
+  },
+  {
+   "priority": "P2",
+   "item": "Governance and institutions",
+   "why": "The film needs a Tlatocan council, a Huey Tlatoani and a calpolli ward to stage politics and the traveller's arrival.",
+   "deliverable": "Institutions sheet: council chamber interior, an official's dress, an emblem (tenochtli cactus without the flag), the org chart."
+  },
+  {
+   "priority": "P2",
+   "item": "Interiors grid",
+   "why": "Every image is exterior or studio. Characters live inside calpolli towers, offices and schools.",
+   "deliverable": "Interiors 3x3: calpolli flat, communal kitchen, office, telpochcalli school, calmecac lecture hall, clinic, pulque house, bathhouse (temazcalli), council chamber."
+  },
+  {
+   "priority": "P2",
+   "item": "Everyday objects, devices and UI language",
+   "why": "Phones, money, tickets and tablets are in every hand and undefined (the seismic engineer's tablet is a generic slab).",
+   "deliverable": "Objects sheet: phone and wearable, earthquake alert device, transit token, household metate and comal, the UI glyph style."
+  },
+  {
+   "priority": "P2",
+   "item": "Currency and economy",
+   "why": "Cacao beans and quachtli cotton cloths were money; the silver economy and the Silver Route need an on-screen form.",
+   "deliverable": "Currency sheet: notes and coins with day-sign denominations, a cacao-bean token heritage, and the market-hall economy."
+  },
+  {
+   "priority": "P2",
+   "item": "Traveller key frame re-render",
+   "why": "Ximena's arrival frame is still the pre-continuity version, and her earthquake crossing is the film's central image.",
+   "deliverable": "Arrival key frame: the 19 September 2035 quake in the Templo Mayor plaza, with canon crowd and twin stairs."
+  },
+  {
+   "priority": "P3",
+   "item": "Rural and countryside, northern frontier",
+   "why": "Everything is the basin. The Federation spans California to Panama, and silver, maize and rubber come from somewhere.",
+   "deliverable": "Countryside grid: milpa terraces, a maguey estate, a Huasteca rubber grove, a northern silver town, an Allied Nations treaty town, a Soconusco cacao farm."
+  },
+  {
+   "priority": "P3",
+   "item": "Seasons and weather",
+   "why": "The earthquake and rain gods (Tlaloc) drive the plot, but every image is a clear dry-season day.",
+   "deliverable": "Seasons strip: rainy-season afternoon storm, dry-season dust, volcanic ash fall from Popocatepetl, an earthquake-drill morning."
+  }
+ ],
+ "global_map": [
+  {
+   "region": "Mesoamerica / North America",
+   "polity_name": "Mexica Federation (Excan Tlatoloyan)",
+   "status": "Indigenous federal empire",
+   "rationale": "Cortés dies at Otumba and smallpox arrives late, so the Triple Alliance keeps its population and absorbs Spanish tech. It expands north to the silver deserts and south to the Isthmus over 500 years. Uncertain: the reach to California, Texas and Panama is generous; a 1700s frontier at the Rio Grande and Nicaragua is the safer read."
+  },
+  {
+   "region": "Michoacán",
+   "polity_name": "Purépecha (Irechequa Tzintzuntzan)",
+   "status": "federated member, never conquered",
+   "rationale": "The Purépecha were never beaten by the Mexica, and without Spanish conquest they join by treaty, keeping their own language and metallurgy."
+  },
+  {
+   "region": "Tlaxcala",
+   "polity_name": "Tlaxcallan",
+   "status": "federated member, never conquered",
+   "rationale": "Cortés's ally loses its Spanish patron at Otumba and has to negotiate entry. A permanent rival inside the federation."
+  },
+  {
+   "region": "Yucatán, Guatemala, Chiapas",
+   "polity_name": "Maya League",
+   "status": "autonomous member state",
+   "rationale": "Without New Spain no one conquers the Yucatán. The Maya keep autonomy under Mexica trade dominance. (A separate film universe has its own Maya League; here it is junior.)"
+  },
+  {
+   "region": "Great Plains, Great Basin, California north",
+   "polity_name": "Allied Nations",
+   "status": "Indigenous nations in alliance",
+   "rationale": "The silver frontier needs treaty partners. Horses spread from captured Spanish stock as in our world, but no Spanish missions."
+  },
+  {
+   "region": "Southeast North America",
+   "polity_name": "Southeastern Nations (Muscogee, Cherokee, Choctaw confederacies)",
+   "status": "Indigenous nations",
+   "rationale": "No de Soto-style entradas from New Spain and later epidemics, so the Mississippian successors survive behind the Appalachians."
+  },
+  {
+   "region": "Atlantic seaboard",
+   "polity_name": "Atlantic Republic",
+   "status": "settler successor state",
+   "rationale": "English and Dutch colonization is barely touched by events in Mexico. The colonies stay hemmed in by Indigenous nations and break from Britain as a coastal republic. Capital New York."
+  },
+  {
+   "region": "St Lawrence and Maritimes",
+   "polity_name": "British North",
+   "status": "crown dominion",
+   "rationale": "Royalist and French-Canadian remnant on the St Lawrence and the Maritimes."
+  },
+  {
+   "region": "Canadian Shield, Great Lakes, Pacific Northwest",
+   "polity_name": "Northern Confederacies",
+   "status": "Indigenous nations",
+   "rationale": "Thin settler pressure (no Spanish-funded continental race) leaves the interior to Indigenous confederacies, fur-trade partners of the British."
+  },
+  {
+   "region": "Alaska",
+   "polity_name": "Russian America (successor Alaska)",
+   "status": "uncertain: Russian colony or independent",
+   "rationale": "Russian expansion owes nothing to Mexico. Flagged: either still Russian or a Tlingit-Russian successor state."
+  },
+  {
+   "region": "Caribbean",
+   "polity_name": "Caribbean Republics",
+   "status": "Afro-Caribbean successor states",
+   "rationale": "Spain keeps the islands as sugar colonies (it already held them by 1511), later contested by the English, Dutch and French. Slave revolts in the 1800s produce independent republics. Rename from 'Free Caribbean'."
+  },
+  {
+   "region": "Andes",
+   "polity_name": "Tawantinsuyu",
+   "status": "Indigenous empire",
+   "rationale": "Same divergence: smallpox arriving late means Huayna Capac doesn't die in 1528, there is no Huascar-Atahualpa civil war, and Pizarro (without Cortés's precedent or Crown backing) fails. This is a consequence, not a second divergence; state it in the bible."
+  },
+  {
+   "region": "Brazil and Río de la Plata",
+   "polity_name": "Brazil (Portuguese successor empire) and the Plata republics",
+   "status": "successor states",
+   "rationale": "Portugal's claim (1500) is untouched. A Spanish-poor Crown never builds Buenos Aires, so the Plata goes to Portuguese and Dutch settlers. Uncertain borders."
+  },
+  {
+   "region": "Iberia",
+   "polity_name": "Kingdom of Spain (and a separate Portugal)",
+   "status": "minor monarchy",
+   "rationale": "Without American silver, Habsburg Spain can't fund Italy, Flanders or the Armada. Charles V's empire splits early, no Iberian Union in 1580, and Spain becomes a second-rank Mediterranean power."
+  },
+  {
+   "region": "Low Countries",
+   "polity_name": "United Provinces (Netherlands and Flanders)",
+   "status": "republic",
+   "rationale": "An underfunded Spanish army loses the Dutch Revolt early and whole. A larger Netherlands becomes the leading Atlantic and Asian trader."
+  },
+  {
+   "region": "Western Europe",
+   "polity_name": "France; United Kingdom",
+   "status": "republic (France), constitutional monarchy (UK)",
+   "rationale": "The two dominant European powers. Britain's empire is smaller (no Raj, see India) but its industry is early. Their 20th-century wars are broadly kept but differently aligned. Uncertain."
+  },
+  {
+   "region": "Central Europe",
+   "polity_name": "Danubian Federation (Habsburg successor)",
+   "status": "federal republic",
+   "rationale": "Austrian Habsburgs without Spanish money hold less; the Ottomans push further in the 1500s-1600s, and a later Danubian federation succeeds both."
+  },
+  {
+   "region": "Eastern Europe / North Asia",
+   "polity_name": "Russian Federation",
+   "status": "federal state",
+   "rationale": "Largely independent of the divergence. Flagged as uncertain in detail."
+  },
+  {
+   "region": "Middle East / Balkans",
+   "polity_name": "Ottoman successor commonwealth (Turkey and Arab states)",
+   "status": "federation of successor states",
+   "rationale": "A weaker Spain and no silver price revolution leave the Ottomans stronger in the Mediterranean for longer. Partitioned more gently in the 20th century. Iran stays a separate state."
+  },
+  {
+   "region": "Africa (west)",
+   "polity_name": "Sahel and Guinea Coast states (Sokoto successor federation, Asante, Oyo successors)",
+   "status": "independent states, some former colonies",
+   "rationale": "Atlantic slave demand is lower (no mainland Spanish America, only Brazil and the Caribbean), and the Scramble is weaker without a British India model. Uncertain but plausibly less colonised."
+  },
+  {
+   "region": "Africa (east and south)",
+   "polity_name": "Ethiopia; Cape Republic; Kongo-Angola (Portuguese successor)",
+   "status": "empire / settler republic / successor state",
+   "rationale": "Ethiopia survives as in our world. The Dutch Cape is still founded (1652, VOC Asia trade). Portugal's Angola persists because Brazil needs labour."
+  },
+  {
+   "region": "South Asia",
+   "polity_name": "Mughal successor states (Maratha Confederacy, Bengal, Hyderabad)",
+   "status": "independent states",
+   "rationale": "The East India Company paid for Indian goods with American silver. With far less of it, the EIC never reaches territorial rule, and India stays a set of successor states. A key flagged uncertainty."
+  },
+  {
+   "region": "East Asia",
+   "polity_name": "China (Qing successor republic)",
+   "status": "republic",
+   "rationale": "Ming fiscal reform still relies on silver, but slower inflows (Japanese plus later Mexica silver) blunt the 1640s silver crisis. Qing conquest still likely (Manchu rise, Little Ice Age). Draw borders without Xinjiang and Tibet as firmly held: a weaker Qing treasury. Uncertain."
+  },
+  {
+   "region": "Japan",
+   "polity_name": "Japan",
+   "status": "constitutional empire",
+   "rationale": "Japanese silver becomes China's main supply, so Japan is richer and less isolationist. An early Pacific partner of the Mexica (shipbuilding, the court-robe influence)."
+  },
+  {
+   "region": "Korea",
+   "polity_name": "Korea",
+   "status": "unified state",
+   "rationale": "No reason for our 20th-century division. Flagged."
+  },
+  {
+   "region": "Southeast Asia (Philippines)",
+   "polity_name": "Luzon Sultanate / Maynila trade republic",
+   "status": "independent state",
+   "rationale": "Legazpi sailed from New Spain in 1565, so no New Spain means no Spanish Philippines. Manila is a Tagalog-Bruneian port the Mexica Silver Route trades into."
+  },
+  {
+   "region": "Southeast Asia (mainland and islands)",
+   "polity_name": "Siam, Dai Viet, Mataram/Java successor, Aceh",
+   "status": "independent kingdoms and republics",
+   "rationale": "The VOC, also silver-starved, holds trading posts but not the archipelago. Indonesia never unifies."
+  },
+  {
+   "region": "Oceania (Australia)",
+   "polity_name": "Dutch-British coastal colonies with Aboriginal nations in the interior",
+   "status": "settler successor states plus Indigenous nations",
+   "rationale": "The Atlantic Republic still breaks from Britain, so the convict-colony motive survives, but a smaller British empire settles later and only on the coasts. Uncertain."
+  },
+  {
+   "region": "Oceania (Pacific)",
+   "polity_name": "Kingdom of Hawaiʻi; Aotearoa (Māori-led)",
+   "status": "Indigenous kingdom / Indigenous-led state",
+   "rationale": "Hawaiʻi lies near the Silver Route and gains Mexica and Japanese partners against annexation. Aotearoa sees light settler pressure. Flagged."
+  }
+ ],
+ "regional_map": {
+  "title": "CEMANAHUAC, THE MEXICA FEDERATION CORE, 2035",
+  "extent": {
+   "lon": [
+    -106.0,
+    -86.0
+   ],
+   "lat": [
+    13.5,
+    24.5
+   ],
+   "note": "Zacatecas (22.8 N) to the Isthmus and Soconusco; inset of the Basin of Mexico at -99.6..-98.6, 19.0..19.9. Same Natural Earth stack and JADE palette as map1_mexica.py (mapkit.poly, river_path for the Lerma and Balsas)."
+  },
+  "internal_divisions": [
+   {
+    "name": "Tenochtitlan-Tlatelolco",
+    "type": "federal capital district (Mexica altepetl)"
+   },
+   {
+    "name": "Tetzcoco (Acolhuacan)",
+    "type": "Triple Alliance co-capital, east shore"
+   },
+   {
+    "name": "Tlacopan (Tepanecapan)",
+    "type": "Triple Alliance co-capital, west shore"
+   },
+   {
+    "name": "Purépecha (Irechequa)",
+    "type": "federated member, never conquered; reuse PUREPECHA_POLY"
+   },
+   {
+    "name": "Tlaxcallan",
+    "type": "federated member, never conquered; reuse TLAX_POLY"
+   },
+   {
+    "name": "Cuauhnahuac, Huaxtepec, Tepeyacac, Coayxtlahuacan, Tochtepec, Cuetlaxtlan, Tochpan, Xilotepec, Tepequacuilco, Cihuatlan, Xoconochco",
+    "type": "provinces named after the Codex Mendoza tributary provinces; boundaries hand-drawn on rivers and ranges"
+   },
+   {
+    "name": "Mixteca and Zapoteca (Ñuu Savi, Zaachila)",
+    "type": "autonomous member region, Oaxaca"
+   },
+   {
+    "name": "Maya League",
+    "type": "autonomous neighbour-member to the east; reuse the maya geometry"
+   },
+   {
+    "name": "Northern Silver Provinces (Zacateco-Guachichil treaty lands)",
+    "type": "post-1590s frontier provinces"
+   }
+  ],
+  "capital": {
+   "name": "Tenochtitlan",
+   "lon": -99.13,
+   "lat": 19.43
+  },
+  "cities": [
+   {
+    "name": "Tenochtitlan",
+    "lon": -99.13,
+    "lat": 19.43,
+    "role": "capital, 30M lake city"
+   },
+   {
+    "name": "Acapolco",
+    "lon": -99.89,
+    "lat": 16.85,
+    "role": "Pacific port, Silver Route terminus"
+   },
+   {
+    "name": "Cholollan",
+    "lon": -98.3,
+    "lat": 19.06,
+    "role": "university and pilgrimage city"
+   },
+   {
+    "name": "Coatzacualco",
+    "lon": -94.43,
+    "lat": 18.15,
+    "role": "Gulf industry, refinery and LNG"
+   },
+   {
+    "name": "Zacatecco",
+    "lon": -102.57,
+    "lat": 22.77,
+    "role": "silver city"
+   }
+  ],
+  "secondary_labels": [
+   {
+    "name": "Tetzcoco",
+    "lon": -98.88,
+    "lat": 19.51
+   },
+   {
+    "name": "Tlacopan",
+    "lon": -99.19,
+    "lat": 19.46
+   },
+   {
+    "name": "Tzintzuntzan",
+    "lon": -101.58,
+    "lat": 19.63
+   },
+   {
+    "name": "Tlaxcallan",
+    "lon": -98.24,
+    "lat": 19.32
+   },
+   {
+    "name": "Huixachtlan (New Fire hill)",
+    "lon": -99.09,
+    "lat": 19.34
+   }
+  ],
+  "routes": [
+   "Silver Road: Zacatecco - Tenochtitlan rail and highway (via the Bajío)",
+   "Pacific line: Tenochtitlan - Cuauhnahuac - Acapolco (rail plus the Silver Route sea lane, continued off-map west)",
+   "Isthmus corridor: Coatzacualco - Gulf to Pacific rail (Tehuantepec)",
+   "Gulf line: Tenochtitlan - Cholollan - Cuetlaxtlan coast",
+   "Basin inset: the four causeways (Tepeyacac, Iztapalapan, Tlacopan, the Nezahualcoyotl dike), the maglev, canal water-bus trunk lines"
+  ],
+  "neighbours": [
+   "Allied Nations (north, beyond the Gila and Red rivers)",
+   "Maya League (east)",
+   "Gulf of Mexico / Atlantic",
+   "Pacific Ocean"
+  ],
+  "physical_features": [
+   "Basin of Mexico lakes: Texcoco (saline), Xochimilco and Chalco (fresh), Zumpango, Xaltocan",
+   "Popocatepetl, Iztaccihuatl, Citlaltepetl (Pico de Orizaba), Matlalcueye (La Malinche), Nevado de Toluca",
+   "Sierra Madre Occidental, Oriental and del Sur; the Trans-Mexican Volcanic Belt",
+   "Lerma, Balsas, Pánuco, Papaloapan and Coatzacoalcos rivers; Lake Chapala, Lake Pátzcuaro",
+   "Isthmus of Tehuantepec",
+   "Seismic fault lines (Cocos subduction trench offshore) as a thin hatched line: the world's core is earthquakes"
+  ],
+  "notes": "Nahuatl names everywhere. No modern state lines; borders on rivers and watersheds as in map1. Add a small 52-year calendar-round compass rose (year signs Acatl/Tecpatl/Calli/Tochtli at the cardinal points: east, north, west, south)."
+ }
+}

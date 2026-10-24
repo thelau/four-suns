@@ -1,0 +1,102 @@
+{
+ "mexica": {
+  "grade": "B+ / A-",
+  "issues": [
+   "No regional map (only global + Americas).",
+   "Bahamas, Turks and Caicos, Cayman and Trinidad left grey next to the Free Caribbean.",
+   "Tlaxcallan polygon reached 18.98 N and swallowed Cholollan and Puebla (historically separate altepetl).",
+   "China (yellow #e3b93c) and Tawantinsuyu (gold #c9a23a) are hard to tell apart on the same map; the Inca map uses vermilion for China instead.",
+   "Manila: in this universe Spain never reaches the Pacific through Mexico (Legazpi sailed from New Spain in 1565), yet the Silver Route ends at a Manila with no stated owner.",
+   "Brazil and Southern Republics drawn as one undivided block with no internal borders."
+  ],
+  "fixed": [
+   "Built mexica_map_regional.png: Valley of Mexico and neighbours, with Tenochtitlan, Acapolco, Cholollan, Coatzacualco and Zacatecco; rail corridors (north silver line to Zacatecco, east line to Coatzacualco via Cholollan, Tehuantepec isthmus link, south line to Acapolco); Silver Route and Gulf Route; ports marked; scale bar.",
+   "Added a matching 'Detail · Central Mexico' inset to the global map, in the Pacific so it clears the Silver Route.",
+   "Free Caribbean now includes the Bahamas, Turks and Caicos, Cayman and Trinidad.",
+   "Tlaxcallan's southern edge pulled to ~19.15 N so Cholollan sits outside it.",
+   "China drawn in one colour (vermilion #c8452c, white label) on all four maps. Also resolves the yellow-China vs gold-Tawantinsuyu clash.",
+   "Applied (director): the Philippines become the SULTANATE OF MAYNILA and the city is labelled MAYNILA. Legazpi sailed from New Spain, so with Cortés dead there is no Spanish Philippines; the Brunei-linked rajahnate of Maynila and the Sulu sultanate grow into one Islamic maritime state, the Asian terminus of the Silver Route between China and Cemanahuac."
+  ],
+  "recommendations": [
+   {
+    "change": "Split 'Brazil and Southern Republics' into named states (Portuguese-speaking Brazil, Spanish-speaking republics, etc.).",
+    "reasoning": "Pizarro's failure is agreed for this universe, but Spain and Portugal still colonise the Atlantic side of South America; by 2035 these would be several independent states, not one bloc.",
+    "impact": "Global map only; no change to Mexica territory."
+   }
+  ]
+ },
+ "inca": {
+  "grade": "A- / A-",
+  "issues": [
+   "No regional map.",
+   "Global map centred on Greenwich, so the Pacific route to China (the agreed major partner) is split across the map edge; the Mexica map is Pacific-centred.",
+   "City spelled P'UTUQSI; the bible uses Putuqsi.",
+   "Chukiwitu dot at 69.45 W 16.2 S (that is Juli); Chucuito is at 69.89 W 15.89 S on the Titicaca shore.",
+   "All of North America shown as 'Indigenous nations' with only 1600s-style English and New France strips, although in this universe only Pizarro failed.",
+   "In 2035, New Spain, New Granada and 'Brazil (Portuguese)' are still shown as colonies.",
+   "China is vermilion here but yellow on the other three maps."
+  ],
+  "fixed": [
+   "Built inca_map_regional.png: the Andes from Kitu to the Maule, with Qosqo, Kitu, Rimaq, Chukiwitu and Putuqsi; suyu boundaries; a Qhapaq Nan rail spine Kitu-Qosqo-Chukiwitu-Putuqsi-Mendoza-Santiago plus a Rimaq branch; Rimaq as port; Pacific Route; scale bar.",
+   "Global map re-centred on 150 W like the Mexica map, so the China partnership reads as one continuous route.",
+   "Added a portrait 'Detail · The Andes' inset to the global map.",
+   "P'UTUQSI renamed PUTUQSI.",
+   "Chukiwitu moved to its true position.",
+   "Kuntisuyu label re-fitted on the Americas view and kept out of the small inset.",
+   "Applied (director decision): North America colonised. 2035 successor states: Mexico (holding the Spanish south-west: California, Nevada, Utah, Arizona, New Mexico, Texas), Columbia (English-speaking republic), Northern Dominion (English-speaking federation), Québec (French-speaking). Indigenous self-rule kept only where the logic supports it: Alaska, the territories north of the 60th parallel, Nunavik and Labrador ('Indigenous nations of the North').",
+   "Applied: the remaining colonies relabelled as successor states: Mexico (ex-New Spain), New Granada (as a republic), Brazil, Philippines. Successor-state borders drawn; legend reads 'Successor states of colonies'.",
+   "China drawn in one colour (vermilion #c8452c, white label) on all four maps.",
+   "Applied (director): 'Columbia' renamed ALLEGHANIA (Washington Irving's 1839 proposed name for the US; a Spain without Potosí silver lets the English push over the Alleghenies early). 'Northern Dominion' renamed RUPERT'S LAND (the 1670 Hudson's Bay charter lands, the core of the northern federation)."
+  ],
+  "recommendations": []
+ },
+ "maya": {
+  "grade": "A- / A",
+  "issues": [
+   "The Yucatán detail had no corridors (rail, ports), and its legend listed items not shown on it (China, Indigenous nations).",
+   "Guyana, Suriname and French Guiana coloured as 'Spanish South America'.",
+   "Pacific Trade started at an arbitrary point off Champerico instead of a port served by the highlands.",
+   "In 2035: 'New Spain', 'Spanish Cuba', 'Spanish South America', 'Brazil (Portuguese)', 'English colonies' and 'New France' are all still shown as colonies.",
+   "All of North America shown as 'Indigenous nations', although only the Yucatán conquest failed.",
+   "Detail file named _detail_yucatan, not _regional."
+  ],
+  "fixed": [
+   "Regional map rebuilt as maya_map_regional.png: rail corridors (Ichkaansiho'-Chichén-Kusamil ferry, a spine Ichkaansiho'-Nojpetén-Q'umarkaj-Iximche' to the Pacific, Chichén-Chactemal-Nojpetén); Ichkaansiho', Kusamil and Chactemal marked as ports; route labels; a dedicated regional legend; scale bar.",
+   "The Guianas are now shown as non-Spanish European colonies.",
+   "Pacific Trade now leaves from the Pacific rail terminus below Iximche'.",
+   "Route labels kept out of the world-map inset.",
+   "Applied (director decision): North America colonised, the same as the Inca world, with distinct names for butterfly effects: Mexico (with the Spanish south-west), American Republic, Northern Commonwealth, Québec, and Indigenous nations of the North (Alaska, north of 60, Nunavik, Labrador).",
+   "Applied: colonies relabelled as successor states: Mexico, Cuba, Spanish-speaking republics (with country borders), Brazil; the Guianas sit under 'Other successor states'. Legend updated on the global and regional maps.",
+   "China drawn in one colour (vermilion #c8452c, white label) on all four maps.",
+   "Applied (director): 'American Republic' renamed COLUMBIA (the 18th-century name for British America; this world's North America is closest to ours, but without the south-west it is not the exact USA). 'Northern Commonwealth' renamed UPPER CANADA (the 1791 English-speaking loyalist province, separate from French Lower Canada, which matches the separate Québec here)."
+  ],
+  "recommendations": []
+ },
+ "haudenosaunee": {
+  "grade": "A- / A",
+  "issues": [
+   "Pending polish: colonies still labelled as colonies in 2035, and the Petun missing.",
+   "Skahnéhtati label floated about 1.2 degrees west of its dot, near Onondaga.",
+   "Legend text overflowed the key box (Whittlesey row).",
+   "No rail or port corridors on the detail map; file named _detail_great_lakes.",
+   "The Pacific coast and the far north are all 'Other Indigenous nations', with no Russian, Spanish or British Pacific presence (defensible if the no-epidemic premise is continent-wide)."
+  ],
+  "fixed": [
+   "Successor states applied: Seaboard Republic (ex-English strip), Québec (ex-New France), Mexico (ex-New Spain), Spanish-speaking republics, Brazil. Their mutual country borders are now drawn, and the legend reads 'Successor states of colonies'.",
+   "Added the Petun (Tionontati) on the Blue Mountains south-west of Nottawasaga Bay, next to the larger Wendat, with a label and legend swatch.",
+   "Skahnéhtati label placed beside its dot.",
+   "Built haudenosaunee_map_regional.png with a longhouse rail line from Onguiaahra through Ganondagan, Onondaga and Skahnéhtati (Western Door to Eastern Door), an Onondaga-lake port spur, Hudson and Champlain corridors, Tkaronto marked as port, the Atlantic trade route, and a scale bar.",
+   "Legend widths now adapt to their content, and rows with many swatches use narrow swatches.",
+   "China drawn in one colour (vermilion #c8452c, white label) on all four maps.",
+   "Applied (director): 'Seaboard Republic' renamed NEW ENGLAND. Precedent: the 1686 Dominion of New England already united the coastal English colonies; with the colonists boxed onto the coast, that union endures."
+  ],
+  "recommendations": [
+   {
+    "change": "Decide whether Russian, Spanish or British posts reached the Pacific coast and Hudson Bay by 2035.",
+    "reasoning": "Without epidemics, Indigenous nations resist far better, but fur-trade posts (Hudson's Bay from 1670, Russian America from the 1740s) are independent of disease.",
+    "impact": "Small coloured enclaves on the global map."
+   }
+  ]
+ },
+ "_note": "All placeholder names resolved. Names are distinct across the four worlds."
+}

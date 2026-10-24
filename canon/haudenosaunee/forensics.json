@@ -1,0 +1,282 @@
+{
+ "world": "haudenosaunee",
+ "note": "Duplicate titles disambiguated by section prefix (Arch/Ward/Life).",
+ "defects": [
+  {
+   "image": "Ward: Timeline, part 1",
+   "panel": "footer",
+   "category": "text",
+   "severity": "blocker",
+   "location": "bottom strip below grid: model-rendered prompt notes ('WORLD: ... ROOTS: ... Wampum is NEVER worn...') with glyph glitches ('geometric‹skydome', mixed font sizes)",
+   "fix": "crop"
+  },
+  {
+   "image": "Ward: Timeline, part 2",
+   "panel": "footer",
+   "category": "text",
+   "severity": "blocker",
+   "location": "bottom strip below grid: model-rendered prompt notes incl. negative-prompt list ('NEVER: Plains fringe, war bonnets...'), garbled 'the gustowe cuffd', 'nevercolonised'",
+   "fix": "crop"
+  },
+  {
+   "image": "Arch: 2035 by building type",
+   "panel": "2035, clan house",
+   "category": "text",
+   "severity": "blocker",
+   "location": "entrance lintel sign 'Onondaga / People of the Hills'",
+   "fix": "inpaint region"
+  },
+  {
+   "image": "Arch: 2035 by building type",
+   "panel": "2035, market",
+   "category": "text",
+   "severity": "blocker",
+   "location": "hanging sign top-left 'Onayoteh / Food · Community · Strength'",
+   "fix": "inpaint region"
+  },
+  {
+   "image": "Arch: 2035 by building type",
+   "panel": "2035, school",
+   "category": "text",
+   "severity": "blocker",
+   "location": "facade sign 'Tsionkwarihò:te / Learning Together'",
+   "fix": "inpaint region"
+  },
+  {
+   "image": "Arch: 2035 by building type",
+   "panel": "2035, transit",
+   "category": "text",
+   "severity": "blocker",
+   "location": "platform sign 'Onayoteh / Onondaga' (also wrong nation name for Onondaga station)",
+   "fix": "inpaint region"
+  },
+  {
+   "image": "Arch: 2035 by building type",
+   "panel": "2035, night",
+   "category": "text",
+   "severity": "blocker",
+   "location": "right-side wayfinding sign 'Skanonh / The Long Road'",
+   "fix": "inpaint region"
+  },
+  {
+   "image": "Arch: Timeline, part 2",
+   "panel": "2027, seventh generation chamber, interior",
+   "category": "text",
+   "severity": "blocker",
+   "location": "central screen reads 'AI SYSTEM UNDER REVIEW' plus UI pseudo-text on side screens",
+   "fix": "inpaint region"
+  },
+  {
+   "image": "City anchor",
+   "panel": "single",
+   "category": "anatomy",
+   "severity": "major",
+   "location": "centre-left: two young women walking side by side with identical faces, hair and outfits (clones)",
+   "fix": "inpaint region"
+  },
+  {
+   "image": "Ward: 2035 in context",
+   "panel": "First snow",
+   "category": "anatomy",
+   "severity": "major",
+   "location": "two women with near-identical faces, buns and matching moccasins (clone pair)",
+   "fix": "re-render panel"
+  },
+  {
+   "image": "Life: Food",
+   "panel": "Harvest table",
+   "category": "anatomy",
+   "severity": "major",
+   "location": "two men centre with identical faces, haircut and jackets (clones)",
+   "fix": "inpaint region"
+  },
+  {
+   "image": "Ward: 2035 in context",
+   "panel": "Lacrosse",
+   "category": "text",
+   "severity": "major",
+   "location": "jersey shoulder numbers/letters ('3', 'C') and shorts lettering on both foreground players",
+   "fix": "inpaint region"
+  },
+  {
+   "image": "Life: Vehicles",
+   "panel": "Portage hydrofoil",
+   "category": "physics",
+   "severity": "major",
+   "location": "hydrofoil standing on tall struts in shallow rocky rapids; struts read as legs planted in rock-strewn water, not foiling",
+   "fix": "accept"
+  },
+  {
+   "image": "Arch: Timeline, part 1",
+   "panel": "1900s, steel bridge",
+   "category": "design",
+   "severity": "minor",
+   "location": "truss members merge incoherently at mid-span; worker lower right sits inside a girder",
+   "fix": "accept"
+  },
+  {
+   "image": "Arch: Timeline, part 2",
+   "panel": "1950s, lacrosse arena",
+   "category": "design",
+   "severity": "minor",
+   "location": "left roof shell continues beyond the arch rib as a separate skin; roof/arch junction inconsistent",
+   "fix": "accept"
+  },
+  {
+   "image": "Life: Cities",
+   "panel": "Onguiaahra, treaty city",
+   "category": "anatomy",
+   "severity": "minor",
+   "location": "mid-ground crowd faces rendered as dark blurred/masked smudges",
+   "fix": "accept"
+  },
+  {
+   "image": "Ward: 2035, occasions",
+   "panel": "2035, seventh generation juror",
+   "category": "caption",
+   "severity": "minor",
+   "location": "caption box covers the subject's feet",
+   "fix": "crop"
+  },
+  {
+   "image": "Ward: 2035, occasions",
+   "panel": "2035, longhouse architect",
+   "category": "caption",
+   "severity": "minor",
+   "location": "caption box clips subject's left foot",
+   "fix": "crop"
+  },
+  {
+   "image": "Ward: 2035, occasions",
+   "panel": "2035, strawberry season",
+   "category": "caption",
+   "severity": "minor",
+   "location": "caption box abuts/covers moccasins",
+   "fix": "crop"
+  },
+  {
+   "image": "City anchor",
+   "panel": "single",
+   "category": "text",
+   "severity": "minor",
+   "location": "rubber boot of ironworker at stall carries a small pseudo-logo label",
+   "fix": "inpaint region"
+  },
+  {
+   "image": "Life: Vehicles",
+   "panel": "Corridor rail",
+   "category": "text",
+   "severity": "minor",
+   "location": "platform signage above doors shows illegible pseudo-text",
+   "fix": "inpaint region"
+  },
+  {
+   "image": "Life: World map",
+   "panel": "Great Lakes inset",
+   "category": "text",
+   "severity": "minor",
+   "location": "inset labels crowded: 'ONONDA'GEGA' collides with capital marker; Tkaronto label tiny",
+   "fix": "accept"
+  },
+  {
+   "image": "Life: Map detail great lakes",
+   "panel": "map",
+   "category": "text",
+   "severity": "minor",
+   "location": "'KEEPERS OF THE WESTERN DOOR' vertical label crammed; Neutral/Onguiaahra labels stacked tightly; trade route line crosses 'HAUDENOSAUNEE' title",
+   "fix": "accept"
+  }
+ ],
+ "summary_by_image": {
+  "City anchor": {
+   "blockers": 0,
+   "majors": 1,
+   "minors": 1,
+   "verdict": "fix"
+  },
+  "Arch: Timeline, part 1": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 1,
+   "verdict": "clean"
+  },
+  "Arch: Timeline, part 2": {
+   "blockers": 1,
+   "majors": 0,
+   "minors": 1,
+   "verdict": "fix"
+  },
+  "Arch: 2035 by building type": {
+   "blockers": 5,
+   "majors": 0,
+   "minors": 0,
+   "verdict": "fix"
+  },
+  "Ward: Timeline, part 1": {
+   "blockers": 1,
+   "majors": 0,
+   "minors": 0,
+   "verdict": "fix"
+  },
+  "Ward: Timeline, part 2": {
+   "blockers": 1,
+   "majors": 0,
+   "minors": 0,
+   "verdict": "fix"
+  },
+  "Ward: 2035, everyday": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 0,
+   "verdict": "clean"
+  },
+  "Ward: 2035, occasions": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 3,
+   "verdict": "clean"
+  },
+  "Ward: 2035 in context": {
+   "blockers": 0,
+   "majors": 2,
+   "minors": 0,
+   "verdict": "fix"
+  },
+  "Life: Cities": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 1,
+   "verdict": "clean"
+  },
+  "Life: World map": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 1,
+   "verdict": "clean"
+  },
+  "Life: Vehicles": {
+   "blockers": 0,
+   "majors": 1,
+   "minors": 1,
+   "verdict": "fix"
+  },
+  "Life: Food": {
+   "blockers": 0,
+   "majors": 1,
+   "minors": 0,
+   "verdict": "fix"
+  },
+  "Life: Map americas": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 0,
+   "verdict": "clean"
+  },
+  "Life: Map detail great lakes": {
+   "blockers": 0,
+   "majors": 0,
+   "minors": 1,
+   "verdict": "clean"
+  }
+ }
+}

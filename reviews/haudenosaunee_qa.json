@@ -1,0 +1,252 @@
+{
+  "images": [
+    {
+      "section": "world",
+      "title": "City anchor",
+      "path": "renders/77ad91a1-961d-48aa-bdde-ed832d2e4288.png",
+      "severity_max": "none",
+      "defects": [],
+      "status": "reviewed",
+      "note": "Inspected as two half-frames at 50% scale."
+    },
+    {
+      "section": "world",
+      "title": "Superseded anchor",
+      "path": "renders/ff2f7b58-2aed-4a42-9318-a616850210c5.png",
+      "severity_max": "critical",
+      "defects": [
+        {
+          "panel": "1 (single frame)",
+          "region": "lower-left long-house facade",
+          "type": "text",
+          "severity": "critical",
+          "description": "Legible signage 'Onondaga' plus pseudo-Chinese characters on the facade; renders must be text-free.",
+          "fix": "inpaint"
+        }
+      ],
+      "status": "partial",
+      "note": "Only the left half was inspected; right half not reviewed."
+    },
+    {
+      "section": "arch",
+      "title": "Timeline, part 1",
+      "path": "renders/937bc0fa-5651-44df-a621-8f0393789c12.png",
+      "severity_max": null,
+      "status": "not_reviewed",
+      "defects": [],
+      "note": "Image reads failed during the session (media removed); not inspected. Needs QA pass."
+    },
+    {
+      "section": "arch",
+      "title": "Timeline, part 2",
+      "path": "renders/71196c6e-a19a-47d8-b169-f3665b0c5f4e.png",
+      "severity_max": null,
+      "status": "not_reviewed",
+      "defects": [],
+      "note": "Image reads failed during the session (media removed); not inspected. Needs QA pass."
+    },
+    {
+      "section": "arch",
+      "title": "2035 by building type",
+      "path": "renders/cbf2ac7f-7eca-401e-8a7c-37d00d620832.png",
+      "severity_max": null,
+      "status": "not_reviewed",
+      "defects": [],
+      "note": "Image reads failed during the session (media removed); not inspected. Needs QA pass."
+    },
+    {
+      "section": "ward",
+      "title": "Timeline, part 1",
+      "path": "renders/4bb9c6df-b76f-4689-9d0c-7ab51d9fa4a5-crop.png",
+      "severity_max": null,
+      "status": "not_reviewed",
+      "defects": [],
+      "note": "Image reads failed during the session (media removed); not inspected. Needs QA pass."
+    },
+    {
+      "section": "ward",
+      "title": "Timeline, part 2",
+      "path": "renders/46db52d3-f800-456d-8156-8ab190d5a7a3-crop.png",
+      "severity_max": null,
+      "status": "not_reviewed",
+      "defects": [],
+      "note": "Image reads failed during the session (media removed); not inspected. Needs QA pass."
+    },
+    {
+      "section": "ward",
+      "title": "2035, everyday",
+      "path": "renders/d3404067-8fa4-40d6-8fab-4c73f79f8dc4.png",
+      "severity_max": "minor",
+      "defects": [
+        {
+          "panel": "3 (bomber jacket)",
+          "region": "feet",
+          "type": "text",
+          "severity": "minor",
+          "description": "Sneakers carry a recognisable brand-style 'N' logo.",
+          "fix": "retouch"
+        },
+        {
+          "panel": "5 (ironworker)",
+          "region": "left side, lanyard",
+          "type": "physics",
+          "severity": "minor",
+          "description": "Fall-arrest lanyard dangles to the beam with the hook resting loose, not anchored to anything.",
+          "fix": "inpaint"
+        },
+        {
+          "panel": "8 (dock worker)",
+          "region": "boots",
+          "type": "text",
+          "severity": "minor",
+          "description": "Small brand lettering on both rubber boots.",
+          "fix": "retouch"
+        },
+        {
+          "panel": "9 (lacrosse kit)",
+          "region": "gloves and shorts",
+          "type": "text",
+          "severity": "minor",
+          "description": "Pseudo-brand lettering on the left glove cuff and a '9'-like numeral on the shorts.",
+          "fix": "retouch"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "section": "ward",
+      "title": "2035, occasions",
+      "path": "renders/ce8f849d-ca82-482f-8e5e-ccc5b8c7b6f5.png",
+      "severity_max": "minor",
+      "defects": [
+        {
+          "panel": "9 (longhouse model coat)",
+          "region": "coat hem band",
+          "type": "text",
+          "severity": "minor",
+          "description": "Thin band under the skyline motif reads as scribbled pseudo-script.",
+          "fix": "retouch"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "section": "ward",
+      "title": "2035 in context",
+      "path": "renders/934005fe-2551-43c4-873e-c60e40056551.png",
+      "severity_max": "major",
+      "defects": [
+        {
+          "panel": "6 (lacrosse game)",
+          "region": "both foreground players, sleeves and shorts",
+          "type": "text",
+          "severity": "major",
+          "description": "Letter/number glyphs ('Z', 'C', '2') on jersey sleeves and shorts, clearly visible at panel size.",
+          "fix": "inpaint"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "section": "life",
+      "title": "Cities",
+      "path": "renders/018c7913-e4bd-4451-b904-7958a955595c.png",
+      "severity_max": "minor",
+      "defects": [
+        {
+          "panel": "2 (Tkaronto, waterfront)",
+          "region": "left moored vessel hull",
+          "type": "text",
+          "severity": "minor",
+          "description": "Small pseudo-text nameplate on the hull.",
+          "fix": "retouch"
+        },
+        {
+          "panel": "6 (night tram street)",
+          "region": "right walker's backpack",
+          "type": "text",
+          "severity": "minor",
+          "description": "Logo-like lettering on the backpack patch.",
+          "fix": "retouch"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "section": "life",
+      "title": "Vehicles",
+      "path": "renders/3d200c08-2258-4a5b-8b64-a913ffcd1c31.png",
+      "severity_max": "major",
+      "defects": [
+        {
+          "panel": "1 (tram platform)",
+          "region": "upper-left hanging sign",
+          "type": "text",
+          "severity": "major",
+          "description": "Illuminated station sign carries legible pseudo-text.",
+          "fix": "inpaint"
+        },
+        {
+          "panel": "5 (hydrofoil)",
+          "region": "struts below the hull",
+          "type": "physics",
+          "severity": "major",
+          "description": "Hull is lifted on four bare vertical struts with no visible foils, running through shallow rocky rapids; reads as a vessel on stilts rather than a hydrofoil.",
+          "fix": "re-render panel"
+        },
+        {
+          "panel": "7 (freight viaduct)",
+          "region": "locomotive nose",
+          "type": "text",
+          "severity": "minor",
+          "description": "Small headcode/number lettering on the cab front.",
+          "fix": "retouch"
+        },
+        {
+          "panel": "9 (bark canoe, historic root)",
+          "region": "paddlers",
+          "type": "physics",
+          "severity": "minor",
+          "description": "All four paddlers stroke on the same (right) side, which would turn the canoe.",
+          "fix": "re-render panel"
+        },
+        {
+          "panel": "9 (bark canoe, historic root)",
+          "region": "paddlers",
+          "type": "anatomy",
+          "severity": "minor",
+          "description": "Four paddlers are near-clones: identical braid, garment, posture and head angle.",
+          "fix": "re-render panel"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "section": "life",
+      "title": "Food",
+      "path": "renders/842a2fe8-f745-4516-bca4-3821c4488b50.png",
+      "severity_max": "none",
+      "defects": [],
+      "status": "reviewed"
+    }
+  ],
+  "stats": {
+    "images": 8,
+    "panels": 53,
+    "critical": 1,
+    "major": 3,
+    "minor": 10
+  },
+  "rerender_list": [
+    "Vehicles — panel 5 (hydrofoil) — bare struts with no foils, running through rocky rapids",
+    "Vehicles — panel 9 (bark canoe) — all paddlers on one side and clone-like paddlers (optional, minor)"
+  ],
+  "unreviewed": [
+    "arch / Timeline, part 1",
+    "arch / Timeline, part 2",
+    "arch / 2035 by building type",
+    "ward / Timeline, part 1",
+    "ward / Timeline, part 2",
+    "world / Superseded anchor (right half)"
+  ]
+}
