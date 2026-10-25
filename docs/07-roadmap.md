@@ -8,7 +8,7 @@ Source: the 19–23 Oct multidisciplinary panels (reviews/<world>_panel.json →
    Mexica glyph blocks (place/day signs; a 2026-era glyph board render exists but must be rebuilt in code), Inca tocapu + quipu key,
    Maya logosyllabic glyph blocks, Haudenosaunee wampum rows + clan symbols. Include wayfinding, device UI, packaging examples,
    with the second language line (Chinese / Chinese / Spanish / English) smaller and never alone.
-2. **Traveller sheet + crossing key frame** — Ximena exists (Mexica); make the other three, four views each, our-world clothes.
+2. ~~Traveller sheet + crossing key frame~~ — **CANCELLED for now (25 Oct, Laurent):** travellers from our world are dropped. Replaced by tourists and visitors who belong to each world (see 10-city-atlas-plan.md).
 3. **The central tension made visible: AI, devices, media.**
 4. **Religion and the ritual calendar in 2035.**
 5. **Governance and law.**

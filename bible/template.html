@@ -96,7 +96,7 @@ section{display:grid;gap:14px}
   <header>
     <span class="eyebrow">Production bible · rendered on GPT Image 2.5</span>
     <h1>Four Suns</h1>
-    <p class="lede">Four parallel universes, each with a civilisation that was never conquered, seen in 2035 through the eyes of a traveller from our world. Every reference image for architecture and wardrobe, world by world.</p>
+    <p class="lede">Four parallel universes, each with a civilisation that was never conquered, seen in 2035. A visual encyclopedia of each world: cities, people, buildings, transport, institutions and everyday life.</p>
   </header>
 
   <div class="overview" id="overview"></div>
@@ -140,12 +140,7 @@ D.worlds.forEach(w=>{
     <section><div class="sec-head"><h2>Kit status</h2><span>${done} of ${w.kit.length} done</span></div><div class="kit">${w.kit.map(([k,v])=>`<span class="${v?"y":"n"}">${v?"&#10003;":"&#9675;"} ${esc(k)}</span>`).join("")}</div></section>
   </div>`);
 });
-tabs.insertAdjacentHTML("beforeend",`<button role="tab" id="t-travellers" aria-controls="p-travellers" style="--a:#5A5048" data-go="travellers">Travellers</button>`);
-panels.insertAdjacentHTML("beforeend",`<div class="panel" role="tabpanel" id="p-travellers" aria-labelledby="t-travellers" style="--a:#5A5048" hidden>
-  <section><div class="sec-head"><h2>Travellers</h2><span>One person from our world per universe</span></div>
-  ${D.travellers.map(t=>`<div class="trav" style="--a:${t.accent}"><h3>${esc(t.world)}</h3><dl><div><dt>The traveller</dt><dd>${esc(t.who)}</dd></div><div><dt>The crossing</dt><dd>${esc(t.crossing)}</dd></div></dl>${t.images.length?`<div class="cards">${t.images.map(x=>card(t,x)).join("")}</div>`:`<p class="note">Traveller sheet still to make.</p>`}</div>`).join("")}
-  </section></div>`);
-const IDS=D.worlds.map(w=>w.id).concat("travellers");
+const IDS=D.worlds.map(w=>w.id);
 function show(id,focus){
   IDS.forEach(i=>{const on=i===id;document.getElementById("p-"+i).hidden=!on;const b=document.getElementById("t-"+i);b.setAttribute("aria-selected",on);b.tabIndex=on?0:-1;});
   if(focus) document.getElementById("t-"+id).scrollIntoView({block:"nearest"});
