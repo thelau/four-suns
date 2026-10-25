@@ -1,0 +1,119 @@
+{
+ "images": [
+  {
+   "section": "Architecture timeline 2",
+   "title": "arch_t2",
+   "path": "renders/current/inca/arch_t2.jpg",
+   "severity_max": "major",
+   "panel_verdicts": {
+    "1": "pass (minor gondola)",
+    "2": "pass",
+    "3": "FAIL",
+    "4": "pass (minor)",
+    "5": "pass (minor)",
+    "6": "FAIL",
+    "7": "pass (minor)",
+    "8": "pass",
+    "9": "pass"
+   },
+   "notes": "Panels 1 and 2 re-renders are clean: period tunics, anacu, wrapped leggings and sandals, 1930s car correct, no 2035 wardrobe, no text. Gutters even; the panel 3 left edge has a thin white strip, which is normal gutter.",
+   "defects": [
+    {
+     "panel": "3 (1950s, hospital)",
+     "region": "centre-left man in blue jumpsuit, approx x10-350,y390-720 of 1280 panel crop",
+     "type": "object",
+     "severity": "major",
+     "description": "Chest band, cuffs and chullo carry a continuous Greek-key meander (tocapu rule violation); blue zip jumpsuit with backpack and chullo reads as 2035 wardrobe, not 1950s",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (1950s, hospital)",
+     "region": "roofs, top half",
+     "type": "object",
+     "severity": "minor",
+     "description": "Bronze roofs are hipped with flared eaves, close to the banned hipped/flared caps",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (1990s, cable bridge)",
+     "region": "left boy x110-210,y400-610 and man x210-330,y350-670",
+     "type": "object",
+     "severity": "major",
+     "description": "Boy wears a hooded top, shorts and trainers, and the man wears shorts. This is Western-casual, not era-plausible Inca-universe dress. The man's chullo band is meander-like",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (1990s, cable bridge)",
+     "region": "right child x445-525,y505-690",
+     "type": "object",
+     "severity": "minor",
+     "description": "Ochre hooded top reads as a hoodie",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "4 (1960s, kancha housing)",
+     "region": "child x255-380,y500-690; woman's hands x200-250,y570-620",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Child's ochre hooded jacket and jeans-like trousers are modern. Woman's hands holding the weaving are soft and mushy",
+     "fix": "retouch"
+    },
+    {
+     "panel": "5 (1980s, concert hall)",
+     "region": "musicians x100-1200,y415-560",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Heavy orchestra of near-identical black-clad players with smeared hands and instruments at 4K. Few native motifs on the players",
+     "fix": "retouch"
+    },
+    {
+     "panel": "7 (2012, Inti Raymi plaza)",
+     "region": "litter bearers x380-1230,y330-680",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Bearers are near-clone faces and poses, and the rear row is merged. Not period-wrong",
+     "fix": "retouch"
+    },
+    {
+     "panel": "1 (1900s, gorge power station)",
+     "region": "top right gondola x1200-1250,y70-150",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Cable gondola in a 1900s panel is a questionable anachronism; otherwise the dress is period-correct",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "Context",
+   "title": "context panel 4 (Gondola) and 6 (Qollqa storehouse street)",
+   "path": "renders/current/inca/context.jpg",
+   "severity_max": "minor",
+   "panel_verdicts": {
+    "4": "pass",
+    "6": "pass (minor)"
+   },
+   "defects": [
+    {
+     "panel": "6 (storehouse street)",
+     "region": "far right skyline x1210-1235,y245-285",
+     "type": "object",
+     "severity": "minor",
+     "description": "Distant bell-tower with spire, a European church silhouette, in the city haze",
+     "fix": "retouch"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 11,
+  "critical": 0,
+  "major": 2,
+  "minor": 8
+ },
+ "rerender_list": [
+  "arch_t2 - panel 3 (1950s hospital) - meander and 2035 jumpsuit",
+  "arch_t2 - panel 6 (1990s cable bridge) - hoodie, shorts and trainers"
+ ]
+}

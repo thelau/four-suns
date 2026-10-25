@@ -1,0 +1,58 @@
+{
+ "world": "maya",
+ "round": "r33",
+ "panels": [
+  {
+   "image": "arch35",
+   "panel": 1,
+   "verdict": "pass",
+   "defects": [
+    {
+     "severity": "minor",
+     "xy": [
+      690,
+      437
+     ],
+     "note": "tiny red cloth on rooftop reads like a pennant; likely laundry; optional retouch"
+    }
+   ],
+   "notes": "dry grey forest, no pool/cenote water, no text, woman with watering can anatomy OK, gutters clean"
+  },
+  {
+   "image": "arch_t2",
+   "panel": 1,
+   "verdict": "fail",
+   "defects": [
+    {
+     "severity": "major",
+     "xy": [
+      [
+       378,
+       360
+      ],
+      [
+       220,
+       345
+      ]
+     ],
+     "note": "two small Latin crosses on roofline of left colonnade; reads as Christian/Spanish, off canon. Re-render panel or retouch (tiny marks)"
+    }
+   ],
+   "notes": "no banners/flags; no text; tram, people, tower OK"
+  },
+  {
+   "image": "context",
+   "panel": 9,
+   "verdict": "pass",
+   "defects": [],
+   "notes": "three women distinct (age, dress, hair), hands/feet OK, no text"
+  },
+  {
+   "image": "everyday",
+   "panel": 9,
+   "verdict": "pass",
+   "defects": [],
+   "notes": "plain white sneakers, no marks, hands on ball OK"
+  }
+ ]
+}

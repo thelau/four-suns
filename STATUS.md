@@ -1,4 +1,4 @@
-# STATUS — 25 Oct 2026 (Claude Code; r19-r34 done, Bible v22)
+# STATUS — 25 Oct 2026 (Claude Code; r19-r37 done, Bible v23)
 
 The Visual Bible is published as **version 12**. All four worlds sit at A- or better on almost every layer after the 19–24 Oct
 full review + fix pass. This file says exactly what is done, what is paused, and what to do next, in order.
@@ -78,3 +78,9 @@ Haudenosaunee: wardrobe timeline 1 has letter-like squiggles on three cuffs/hems
 ## 2d. Minor items closed (r33-r34, Bible v22)
 Re-rendered as single frames and pasted: Maya arch_t2 p1 (no banners), Maya context p9 (distinct women), Maya everyday p9 (plain footwear), Inca arch_t2 p1/p2 (period clothes), Mexica arch_t2 p6 (no smoke), Haud scale_rush (no banners, no tram text; r34). Looked at by Claude, no image-qa run yet on these.
 Still open: Amazon/Guarani map border is a straight line; Inca arch_t2 later panels not checked for clothing; optional forensic QA of r30-r34 renders.
+
+## 2e. QA5 pass, all three leftovers closed (Bible v23)
+- Amazon/Guarani and Muisca/Carib/Amazon borders now follow real geography (hand-built watershed lines); overlap QC 0.
+- image-qa on every r30-r37 render (reviews/*_qa5.json). Fixed: Maya 1930s panel had two Latin crosses on the colonnade (r35, re-rendered); Inca 1950s hospital and 1990s cable bridge had 2035 clothes and a Greek-key meander (r36/r37); Inca context p6 spire removed. Mexica dusk, Mexica 1985 panel, Haud rush hour, Maya drought tower, context p9, everyday p9 pass.
+- Whole Inca timeline 2 checked for era clothing: pass.
+- Grade text updated. Nothing known is open except accepted minors (stray wires in Haud rush, soft hands in a few Inca panels).

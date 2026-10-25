@@ -168,13 +168,31 @@ free_carib = unary_union([G.c(c) for c in ('CUB', 'HTI', 'DOM', 'JAM', 'PRI', 'B
 _sa = south_america_all().difference(taw).difference(GALAPAGOS)
 brazil_s = _sa.intersection(unary_union([G.c('BRA'), G.c('URY')])).intersection(BRAZIL_COAST)
 _rest = _sa.difference(brazil_s)
-muisca = _rest.intersection(unary_union([G.c('COL'), G.c('VEN').intersection(box(-75, 0, -67.5, 13))])).intersection(
-    unary_union([box(-80, -5, -72.0, 13), box(-72.0, 3.0, -67.0, 13)]))
+# Muisca Union: Colombian Andes, Caribbean plain and Llanos, west Venezuela. East edge follows the Andean foothills,
+# the Guaviare, then the Orinoco (Puerto Carreno bend, Apure confluence) and the edge of the Guarico llanos to the coast.
+MUISCA_POLY = Polygon([(-82, -6), (-76.4, -6), (-76.4, 1.45)] +
+                      sm([(-76.4, 1.45), (-75.3, 1.2), (-74.5, 1.9), (-73.6, 2.6), (-72.9, 3.3), (-72.0, 3.9),
+                          (-70.3, 3.95), (-68.6, 3.75), (-67.75, 4.3), (-67.5, 5.4), (-67.45, 6.2), (-67.2, 6.9),
+                          (-66.6, 7.5), (-66.2, 7.9), (-66.35, 8.8), (-66.55, 9.6), (-66.5, 10.3), (-66.5, 11.5)], 2)[1:] +
+                      [(-82, 11.5)])
+muisca = _rest.intersection(unary_union([G.c('COL'), G.c('VEN')])).intersection(MUISCA_POLY.buffer(0))
 carib = _rest.intersection(unary_union([G.c('VEN'), G.c('GUY'), G.c('SUR'), FR_GUIANA])).difference(muisca)
 mapuche_s = _rest.intersection(unary_union([G.c('CHL'), G.c('ARG'), G.c('FLK')])).intersection(SOUTH_POLY)
 _rest2 = _rest.difference(unary_union([muisca, carib, mapuche_s]))
-guarani = _rest2.intersection(box(-75, -60, -30, -16.5))
+# Guarani / Amazon divide: the Paraguay-Parana basin against the Amazon basin. From the Andean foothills of the Chaco
+# (Chiquitania), north of the Pantanal (Cuiaba rim), up the Serra dos Parecis / Mato Grosso plateau edge, across the
+# Araguaia-Paranaiba divide of Goias to the Brasil coast polygon.
+GUARANI_N = sm([(-66.0, -19.0), (-63.0, -19.2), (-61.0, -18.0), (-59.0, -17.6), (-57.8, -16.9), (-57.0, -16.4),
+                (-56.2, -15.4), (-55.0, -15.0), (-53.6, -15.7), (-52.4, -16.3), (-51.0, -16.9), (-49.6, -16.4),
+                (-48.2, -15.9), (-46.0, -16.1), (-42.0, -16.3)], 2)
+GUARANI_POLY = Polygon(GUARANI_N + [(-42.0, -60), (-75, -60), (-75, -19.0)]).buffer(0)
+guarani = _rest2.intersection(GUARANI_POLY)
 amazon_s = _rest2.difference(guarani)
+
+def _polys(g):
+    from shapely.ops import unary_union as _u
+    return _u([q for q in getattr(g, 'geoms', [g]) if q.geom_type in ('Polygon', 'MultiPolygon')])
+muisca, carib, guarani, amazon_s = [_polys(g) for g in (muisca, carib, guarani, amazon_s)]
 
 regions = [
     dict(key='mexica', geom=mexica, fc=JADE),
