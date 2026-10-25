@@ -1,0 +1,94 @@
+{
+ "images": [
+  {
+   "section": "maya lea",
+   "title": "may_lea_health",
+   "path": "work/r110/may_lea_health.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "3 (An h-men's consultation)",
+     "region": "lower centre shelf, x~1265-1330,y~310-330 of row",
+     "type": "object",
+     "severity": "major",
+     "description": "Black rounded slab reads as a smartphone/tablet; canon: no tablets, only plain glowing palm panel",
+     "fix": "retouch or re-render panel"
+    },
+    {
+     "panel": "6 (Vaccination day)",
+     "region": "left, flower bed and queue",
+     "type": "object",
+     "severity": "minor",
+     "description": "Lush green foliage and white plumeria in a drought year; skin-patch action is indistinct but acceptable",
+     "fix": "re-render panel optional"
+    },
+    {
+     "panel": "1 (A heat post)",
+     "region": "centre-right ambulance",
+     "type": "object",
+     "severity": "minor",
+     "description": "Three-wheeler is plausible; no cross, no text seen; roof lights only",
+     "fix": "none"
+    }
+   ]
+  },
+  {
+   "section": "maya lea",
+   "title": "may_lea_rural",
+   "path": "work/r110/may_lea_rural.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "2 (House garden and meliponary)",
+     "region": "centre/right foliage",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Dense green leafy shrubs, lusher than drought canon",
+     "fix": "re-render panel optional"
+    },
+    {
+     "panel": "3 (Henequen rope walk)",
+     "region": "right, agave",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Blue-green healthy agave fine; trees right mildly green",
+     "fix": "none"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 1,
+  "minor": 3
+ },
+ "rerender_list": [
+  "may_lea_health - panel 3 - phone-like slab on shelf (or retouch)"
+ ],
+ "panel_verdicts": {
+  "health": {
+   "1": "pass",
+   "2": "pass",
+   "3": "fail (phone)",
+   "4": "pass",
+   "5": "pass",
+   "6": "pass (minor lush green)",
+   "7": "pass",
+   "8": "pass",
+   "9": "pass"
+  },
+  "rural": {
+   "1": "pass",
+   "2": "pass",
+   "3": "pass",
+   "4": "pass",
+   "5": "pass",
+   "6": "pass",
+   "7": "pass",
+   "8": "pass",
+   "9": "pass"
+  }
+ }
+}

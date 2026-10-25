@@ -1,0 +1,95 @@
+{
+ "images": [
+  {
+   "section": "Inca ch8",
+   "title": "inc_lea_health",
+   "path": "work/r109/inc_lea_health.jpg",
+   "severity_max": "none",
+   "defects": [
+    {
+     "panel": "2 (Neurosurgery)",
+     "region": "surgeon headband, belts",
+     "type": "object",
+     "severity": "minor",
+     "description": "Gold-coloured geometric bands on caps/belts, small cells, no meander; brass robot arm acceptable. No blood. Pass.",
+     "fix": "none"
+    }
+   ]
+  },
+  {
+   "section": "Inca ch10",
+   "title": "inc_lea_rural",
+   "path": "work/r109/inc_lea_rural.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (Alpaca herd)",
+     "region": "lower-left dog, orig approx x230-420,y560-690",
+     "type": "object",
+     "severity": "major",
+     "description": "Black-white-tan border collie, a European herding breed; Old World dogs forbidden.",
+     "fix": "re-render panel (Andean dog, or remove)"
+    },
+    {
+     "panel": "8 (Herd-marking festival)",
+     "region": "background buildings, orig approx x1700-2300,y1560-1700",
+     "type": "object",
+     "severity": "major",
+     "description": "Left building has a clearly pitched gable roof with solar panels; right has sloped sheet roof. Canon: flat/very low dark-bronze roofs.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (Terrace sowing)",
+     "region": "centre farmer",
+     "type": "object",
+     "severity": "minor",
+     "description": "Tool is a motorised walk-behind tiller, not a chakitaqlla; confirm brief intends motor-assisted sowing, otherwise chakitaqlla is absent.",
+     "fix": "re-render panel if chakitaqlla required"
+    },
+    {
+     "panel": "9 (Puna school)",
+     "region": "roof",
+     "type": "object",
+     "severity": "minor",
+     "description": "Roof reads as pitched timber with solar panel strip, slope slight; borderline.",
+     "fix": "check/optional"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 2,
+  "minor": 3
+ },
+ "rerender_list": [
+  "inc_lea_rural - panel 1 - border collie",
+  "inc_lea_rural - panel 8 - pitched roofs"
+ ],
+ "panel_pass": {
+  "inc_lea_health": {
+   "1": "pass",
+   "2": "pass",
+   "3": "pass",
+   "4": "pass",
+   "5": "pass",
+   "6": "pass",
+   "7": "pass",
+   "8": "pass",
+   "9": "pass"
+  },
+  "inc_lea_rural": {
+   "1": "fail",
+   "2": "pass",
+   "3": "pass",
+   "4": "pass",
+   "5": "pass",
+   "6": "pass",
+   "7": "pass",
+   "8": "fail",
+   "9": "pass"
+  }
+ }
+}

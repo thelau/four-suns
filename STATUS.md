@@ -109,3 +109,11 @@ IMPORTANT FIX: the approved Haudenosaunee everyday wardrobe sheet itself contain
 Prompt lessons per world are in docs/08-prompt-lessons.md.
 Remaining roadmap: health, rural/farming, foreigners/diversity, defence, sport/music, props; traveller sheets (deferred by Laurent: worlds first); world centrepiece key frames.
 Needs human review before filming: all invented institutions and names (consultants), Chinese/Spanish lines on the script boards, Haud sacred-boundary check.
+
+## 2j. Encyclopedia round (25-26 Oct 2026) -- state
+Laurent's brief: Bible = image-led visual encyclopedia (Wikipedia section list only), more city views, seasons, tourists, QA everything, travellers cancelled.
+DONE: transport sweep + fixes (all four worlds); Haud tree-print fixes + corrected wardrobe sheet; atlas chapters 1-7 per world installed (28 grids): from above, districts, people, day and night, inside the transport, seasons, tourists (canon/<world>/atlas_ch1-4.md, atlas_ch5-7.md, atlas_factboard.md); arch/ward timeline file collision fixed (scripts/bible_set_image.py); hi-res click-through for every card.
+IN PROGRESS: leftover grids per world (health and education, rural life, defence, sport/music/objects; work/r108 Mexica, r109 Inca, r110 Maya, r112 Haud; prose canon/<world>/leftovers.md): rendered, QA in progress, fixes then install via work/atlas_apply.py; code-drawn city fact boards (scripts/script_boards/factboard_<world>.py).
+NEW BUILD: bible/template_enc.html, bible/build_enc.py, bible/enc_sections.json (encyclopedia), scripts/package_encyclopedia.py -> bible/pub/ (index.html 135 KB, thumbs, full at 2880px q82; batches in bible/pub/publish_batches.json). NOT YET PUBLISHED: publish pub/index.html with batch 1, then the other batches to the same url. Add cards via bible_set_image.py then rerun package_encyclopedia.py.
+Tools made: work/single_from_grid.py (single-frame job from a grid prompt), work/paste_back.py, work/apply_fixes.py, work/atlas_apply.py (assemble + caption + Bible card), work/prep_grids.py, work/sheet_fixes.py.
+Lessons: docs/08-prompt-lessons.md (animals, instruments, visitors, tower kit, wires).
