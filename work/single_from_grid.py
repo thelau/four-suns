@@ -19,7 +19,7 @@ head=re.sub(r'(Wide panels?|Panels?) [\d, ]+(are| is) wide[^.]*\.\s*','',head)
 head=re.sub(r'Wide panels [\d, ]+:[^.]*\.\s*','',head)
 J=[]
 for k,s in json.load(open(spec)).items():
-    t=panels[s['panel']]
+    t=s['scene'] if 'scene' in s else panels[s['panel']]
     for a,b in s.get('replace',[]): assert a in t,(k,a); t=t.replace(a,b)
     j=copy.deepcopy(g); j['key']=k
     j['input']['prompt']=head+'SCENE: '+t+' '+s.get('extra','')+' '+tail

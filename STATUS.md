@@ -1,4 +1,4 @@
-# STATUS — 25 Oct 2026 (Claude Code; r19-r37 done, script boards built, Bible v26)
+# STATUS — 25 Oct 2026 (Claude Code; r19-r37 done, script boards built, Bible v27)
 
 The Visual Bible is published as **version 12**. All four worlds sit at A- or better on almost every layer after the 19–24 Oct
 full review + fix pass. This file says exactly what is done, what is paused, and what to do next, in order.
@@ -102,3 +102,10 @@ QA rounds: 2-3 per grid; reviews/*_qa8_relgov.json then *_qa9_relgov.json. Final
 Overrides: none this round (QA's Mexica court and embassy flags were fixed by re-render).
 To verify with advisers before filming: all Nahuatl/Quechua/Maya/Haudenosaunee names for invented offices, Mexica calendar drift dates, Wayeb' dates, Haud clan lists and sacred-boundary check, Inca 1533 treaty framing.
 Remaining roadmap: world centrepieces (Grand Council hall is partly covered; Great Quipu hall covered; Maya library covered), economy/money, interiors, health, rural, foreigners, military, sport/music, props; traveller sheets (deferred by Laurent: worlds first).
+
+## 2i. Economy and interiors DONE (Bible v27); Haud wardrobe sheet corrected
+Two grids per world (72 more panels): canon/<world>/economy_interiors.md. Mexica: cacao counts, cloth carries, silver keeps; Inca: no coin, the labour day in knots, four limits; Maya: kakaw plus a free 50-litre water ration per wristband, water draw-rights traded by open cry; Haud: wampum is record not money, money is the tally, no stock exchange. Interiors are andesite/limestone/tezontle/timber, never generic Western.
+IMPORTANT FIX: the approved Haudenosaunee everyday wardrobe sheet itself contained a pine emblem + skyline band (ferry pilot) and a Tree-of-Peace jersey, which leaked tree prints onto garments in 8+ panels. Panels 8 and 9 were re-rendered (no tree, no scene print) and the corrected sheet is the reference for all new Haud renders: hosted URL in renders/manifest.json references.hau_everyday_sheet_v2. Earlier Haud grids (AI, religion, governance) were QA'd and fixed panel by panel but were rendered with the old sheet; a spot re-check of any remaining tree prints is advisable if you reuse them in the film.
+Prompt lessons per world are in docs/08-prompt-lessons.md.
+Remaining roadmap: health, rural/farming, foreigners/diversity, defence, sport/music, props; traveller sheets (deferred by Laurent: worlds first); world centrepiece key frames.
+Needs human review before filming: all invented institutions and names (consultants), Chinese/Spanish lines on the script boards, Haud sacred-boundary check.

@@ -1,0 +1,109 @@
+{
+ "images": [
+  {
+   "section": "inca",
+   "title": "Economy without money",
+   "path": "work/r64/inc_eco_grid.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "6 (Qollqa terraces)",
+     "region": "distant city, panel x~1020-1260,y~230-330 (grid x~3590-3830,y~955-1055)",
+     "type": "structure",
+     "severity": "major",
+     "description": "Hazy city has Gothic/church-style spires, twin-tower facades and a basilica-like block (colonial Cusco look); violates no-spires rule. Qollqa rows are now rectangular and thatched (fixed); city extends to haze (fixed).",
+     "fix": "re-render panel (add 'no spires, no church towers, flat-roofed low Inca-grid city')"
+    },
+    {
+     "panel": "1 (Storehouse allotment)",
+     "region": "counter plate x~505-670,y~535-565",
+     "type": "object",
+     "severity": "minor",
+     "description": "Ingot gone, parcels have blank tags, woman's hand on a flat brass-yellow plate; bracelet at wrist nearly touching. Plate tint a bit gold; acceptable.",
+     "fix": "none"
+    },
+    {
+     "panel": "2 (Labour cord)",
+     "region": "frame",
+     "type": "object",
+     "severity": "minor",
+     "description": "Brass-yellow frame, acceptable tint. Hand fine.",
+     "fix": "none"
+    },
+    {
+     "panel": "3 (Ayni)",
+     "region": "left wall pipe x~60-165,y~320-365",
+     "type": "object",
+     "severity": "minor",
+     "description": "Brass pipe in niche, harmless.",
+     "fix": "none"
+    },
+    {
+     "panel": "9 (Port)",
+     "region": "whole panel",
+     "type": "pass",
+     "severity": "none",
+     "description": "Wing-sail freighters correct, tags blank, no glyphs, silver ingots not gold.",
+     "fix": "none"
+    }
+   ],
+   "panels_pass": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9
+   ],
+   "panels_fail": [
+    6
+   ]
+  },
+  {
+   "section": "inca",
+   "title": "Interiors",
+   "path": "work/r64/inc_int_grid.jpg",
+   "severity_max": "none",
+   "defects": [
+    {
+     "panel": "6 (Qorikancha)",
+     "region": "gold band y~385-395",
+     "type": "pass",
+     "severity": "none",
+     "description": "Gold only a thin band, sun disc slightly brass tint (accepted). No spires.",
+     "fix": "none"
+    },
+    {
+     "panel": "4 (Model room)",
+     "region": "window opening",
+     "type": "pass",
+     "severity": "none",
+     "description": "Open view, no glass wall or steel mullions; hands and model fine.",
+     "fix": "none"
+    },
+    {
+     "panel": "9 (Feast)",
+     "region": "LED strips",
+     "type": "pass",
+     "severity": "none",
+     "description": "Only warm amber light strips, no coloured neon.",
+     "fix": "none"
+    }
+   ],
+   "panels_pass": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "panels_fail": []
+  }
+ ]
+}

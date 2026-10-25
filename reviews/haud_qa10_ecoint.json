@@ -1,0 +1,154 @@
+{
+ "images": [
+  {
+   "section": "Economy",
+   "title": "hau_eco_grid",
+   "path": "work/r63/hau_eco_grid.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (Paying side by side)",
+     "region": "sacks right x960-1270,y340-620",
+     "type": "object",
+     "severity": "minor",
+     "description": "Turtle clan emblems stamped on burlap sacks: acceptable as maker/clan marks on commodity sacks (not clothing); keep, optional.",
+     "fix": "keep"
+    },
+    {
+     "panel": "5 (Turbine hall)",
+     "region": "turbine casing x320-345,y400-425 (plus faint marks ~x565,y445)",
+     "type": "text",
+     "severity": "major",
+     "description": "Legible white CJK-like glyph painted on generator casing; pseudo-script.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "4 (Mass-timber works)",
+     "region": "control boxes x430-500,y40-80",
+     "type": "text",
+     "severity": "minor",
+     "description": "Tiny pseudo-text stickers/labels on electrical cabinets.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (Carrying-place freight toll)",
+     "region": "locomotive nose x1035-1075,y650-715",
+     "type": "object",
+     "severity": "minor",
+     "description": "Pine emblem on vehicle: acceptable per canon. No text seen; containers clean.",
+     "fix": "keep"
+    }
+   ]
+  },
+  {
+   "section": "Interiors",
+   "title": "hau_int_grid",
+   "path": "work/r63/hau_int_grid.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (hearth line)",
+     "region": "plaques x95-180,y70-170 and repeated down both walls",
+     "type": "object",
+     "severity": "major",
+     "description": "Many deer-head with full antlers plaques; read as hunting trophy/regalia, antlers banned as clan symbol.",
+     "fix": "re-render panel (swap for non-antler clan animal: turtle/bear/wolf/heron/hawk)"
+    },
+    {
+     "panel": "1 (hearth line)",
+     "region": "hearth boxes x430-950,y380-680",
+     "type": "object",
+     "severity": "major",
+     "description": "Raised stone boxes with glass-sheet enclosures and flames read as a modern gas fireplace / glass-fronted fire feature, not a longhouse hearth.",
+     "fix": "re-render panel (open flat stone hearth, no glass)"
+    },
+    {
+     "panel": "3 (Two families)",
+     "region": "plaques x110-165,y135-200 and x1200-1250,y110-175",
+     "type": "object",
+     "severity": "major",
+     "description": "Antler deer plaques again.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 (Immersion class)",
+     "region": "boy centre-left shirt x330-430,y290-390",
+     "type": "object",
+     "severity": "major",
+     "description": "White pine tree and crescent moon printed on child's shirt: pine emblem on clothing is forbidden.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (House council)",
+     "region": "plaque x580-665,y10-80",
+     "type": "object",
+     "severity": "major",
+     "description": "Large prominent antlered stag head over council space; reads as sacred/chief regalia or trophy. Also glass fire guard around hearth x465-780,y455-580 reads as modern.",
+     "fix": "re-render panel (non-antler plaque, no glass guard)"
+    },
+    {
+     "panel": "6 (Cooperative office)",
+     "region": "window wall x500-1230,y10-370",
+     "type": "object",
+     "severity": "minor",
+     "description": "Floor-to-ceiling glass wall reads modern; canon marks glazing as small windows; acceptable only if framed in timber (it is).",
+     "fix": "keep or re-render if strict"
+    },
+    {
+     "panel": "7 (Clinic)",
+     "region": "monitor x590-680,y305-390",
+     "type": "object",
+     "severity": "minor",
+     "description": "CRT-like boxy monitor reads dated; screen shows blank noise, no text.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "2 (Grandmother)",
+     "region": "wall plaque none",
+     "type": "object",
+     "severity": "minor",
+     "description": "No antlers; beadwork bands fine.",
+     "fix": "keep"
+    }
+   ]
+  }
+ ],
+ "panel_verdicts": {
+  "eco": {
+   "1": "pass (minor)",
+   "2": "pass",
+   "3": "pass",
+   "4": "pass (minor)",
+   "5": "fail: glyph, retouch",
+   "6": "pass",
+   "7": "pass",
+   "8": "pass",
+   "9": "pass"
+  },
+  "int": {
+   "1": "fail",
+   "2": "pass",
+   "3": "fail",
+   "4": "pass",
+   "5": "pass",
+   "6": "pass (minor)",
+   "7": "pass (minor)",
+   "8": "fail",
+   "9": "fail"
+  }
+ },
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 6,
+  "minor": 6
+ },
+ "rerender_list": [
+  "int grid panel 1: antler plaques + glass hearth boxes",
+  "int panel 3: antler plaques",
+  "int panel 8: pine/moon print on child's shirt",
+  "int panel 9: antler plaque + glass fire guard",
+  "eco panel 5: retouch glyph on turbine"
+ ]
+}

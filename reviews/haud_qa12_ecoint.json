@@ -1,0 +1,8 @@
+{"world":"haud","round":"r72","files":["work/r72/hau_eco_grid.jpg","work/r72/hau_int_grid.jpg"],
+"panels":{
+"eco5":{"verdict":"pass","notes":"All chests/sleeves zoomed: beaded plackets with sun/moon/stars, florals only. Turbine casings carry beaded bands only, no glyphs. No masks, antlers or text."},
+"int1":{"verdict":"fail","severity":"major","defects":[{"what":"conifer/pine tree embroidered on chest of standing woman at right, beneath crescent moon (anomalous tree print)","panel_xy":[1198,270],"grid_xy":[1198,270],"fix":"re-render panel 1"}],"other":"turtle plaques ok, open hearth ok"},
+"int3":{"verdict":"fail","severity":"major","defects":[{"what":"small pine tree on chest of seated man in blue jacket with cap, plus a hem band showing a landscape/figure scene print","panel_xy":[1043,297],"grid_xy":[2323,297],"fix":"re-render panel 3"}],"other":"open hearth with pot ok"},
+"int9":{"verdict":"pass","notes":"All chests zoomed; sun/moon/stars plaquet, florals, no trees. Turtle plaque, open fire, no masks."},
+"int2":{"verdict":"pass"},"int4":{"verdict":"pass"},"int5":{"verdict":"pass"},"int6":{"verdict":"pass"},"int7":{"verdict":"pass"},"int8":{"verdict":"pass"}},
+"summary":{"fail":["int1","int3"],"pass":["eco5","int9","int2","int4","int5","int6","int7","int8"]}}

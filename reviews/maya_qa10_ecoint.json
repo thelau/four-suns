@@ -1,0 +1,177 @@
+{
+ "images": [
+  {
+   "section": "Economy",
+   "title": "Maya economy grid r62",
+   "path": "work/r62/may_eco_grid.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (Paying in kakaw)",
+     "region": "centre: payer's open hand (x~830-960,y~470-520)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Pour from gourd lands in a tray held by the elder, not toward the payer's hand; the payer's hand is empty and wristband is clean (no text). Pay-disc is a plain glowing pedestal, no text. Acceptable.",
+     "fix": "retouch or accept"
+    },
+    {
+     "panel": "2 (Draw-rights exchange)",
+     "region": "three raised-hand figures, x~1780-2400,y~1000-1250",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Raised-hand signs read OK (no board text); woman's two-finger sign slightly waxy. No text on walls. PASS.",
+     "fix": "accept"
+    },
+    {
+     "panel": "3 (North-coast salt)",
+     "region": "centre vehicle x~2000-2350,y~1430-1570 (grid 3840: panel 3 x 2560-3840)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Salt truck reads as a retro microvan (windscreen, bumper, car-like cab) contrary to the no-cab/no-private-car lesson; livery band is solid stepped triangles. Flamingos acceptable. Worker rakes fine.",
+     "fix": "accept or re-render panel"
+    },
+    {
+     "panel": "4 (Weavers' cooperative)",
+     "region": "whole panel",
+     "type": "object",
+     "severity": "none",
+     "description": "No defects found; looms plausible, faces varied.",
+     "fix": "none"
+    },
+    {
+     "panel": "5 (Night shift)",
+     "region": "skyline right, x~1900-2560,y~900-1420 (panel 5 = x1280-2560,y720-1440)",
+     "type": "scale",
+     "severity": "major",
+     "description": "Towers are 30+ storey slab apartment blocks with gridded lit windows and nearly flat sides; they read as generic Asian/Western residential skyscrapers with a lattice cap pasted on, not stacked garden terraces with hammocks and planting. Also slightly too many viaducts at night and a hilly dark horizon. No text.",
+     "fix": "re-render panel (terraced garden towers, stepped terraces, planting)"
+    },
+    {
+     "panel": "6 (Henequen cooperative)",
+     "region": "whole panel",
+     "type": "drought",
+     "severity": "none",
+     "description": "Dry, flat, grey-olive; agave and sisal drying correct. Truck is boxy with cab and tyres but pale with stepped-triangle band; minor. Scattered green shrubs left (x~3000-3100, y~1190) minor.",
+     "fix": "accept"
+    },
+    {
+     "panel": "7 (Cacao levy)",
+     "region": "trees upper half",
+     "type": "drought",
+     "severity": "minor",
+     "description": "Canopy reads yellowing and thinning with leaf litter: passes drought. Some green moss on trunks and fresh green in far background.",
+     "fix": "accept"
+    },
+    {
+     "panel": "8 (Visitor water wristbands)",
+     "region": "handshake x~1700-1860,y~1790-1830",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Hands meeting at wrist: fingers soft and partly merged, wristband on tourist cord pattern clean. Tourists' shirt, sunglasses and straw bag carry no text. Cotton bands no text. PASS with note.",
+     "fix": "retouch or accept"
+    },
+    {
+     "panel": "9 (Kusamil free port)",
+     "region": "whole panel (panel 9 = x2560-3840,y1440-2160)",
+     "type": "object",
+     "severity": "major",
+     "description": "Standard ISO corrugated containers, gantry cranes and a conventional hull with two wing-sails: reads as a generic Western container port with a Maya paint job; the wing-sails help but the ship is a diesel-style hull with funnel-less bridge. No towers in background (flat, good). No text.",
+     "fix": "re-render panel (low pale composite hulls, sailing cargo vessel, stacked bale pods, fewer ISO boxes)"
+    }
+   ]
+  },
+  {
+   "section": "Interiors",
+   "title": "Maya interiors grid r62",
+   "path": "work/r62/may_int_grid.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (Tower flat)",
+     "region": "window view x~500-900,y~85-330",
+     "type": "drought",
+     "severity": "major",
+     "description": "Distant blue ridge on the horizon and green trees: not dry and FLAT. Tower itself is canon-like with lattice crest. Stepped triangle frieze solid, no fret.",
+     "fix": "re-render panel or retouch horizon flat"
+    },
+    {
+     "panel": "2 (Hammock room night)",
+     "region": "window x~420-860,y~70-350",
+     "type": "drought",
+     "severity": "major",
+     "description": "Hills visible behind tower; green trees in the view. Sleepers' hands fine, no text. Hands of sleeping children slightly mushy (x~380-560,y~480-510).",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Kitchen)",
+     "region": "window x~245-540,y~0-290 (panel 3 offset x2560)",
+     "type": "drought",
+     "severity": "major",
+     "description": "Mountain range clearly on the horizon, green trees outside. Comal and metate hands fine. Hand pump fine.",
+     "fix": "re-render panel (flat dry plain)"
+    },
+    {
+     "panel": "4 (Trading-house office)",
+     "region": "right wall x~3560-3640,y~135-400 of panel 4 (x0,y720)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Gold board is blank with an ornament edge: no text. Plain codex pages. Plain dry flat view: PASS.",
+     "fix": "none"
+    },
+    {
+     "panel": "5 (Temple hall)",
+     "region": "whole panel",
+     "type": "object",
+     "severity": "none",
+     "description": "No text; stepped frieze solid; no crosses. Flower offering and incense fine. Dry window. PASS.",
+     "fix": "none"
+    },
+    {
+     "panel": "6 (Night reading room)",
+     "region": "tilted codex pages x~2640-3000,y~1120-1220",
+     "type": "object",
+     "severity": "minor",
+     "description": "Screenfold pages blank with red frames (good) but tilted leaves read as lecterns; tower view dusk, blue horizon haze only. Shelf box labels are patterned, no letters.",
+     "fix": "accept"
+    },
+    {
+     "panel": "7 (Heat clinic)",
+     "region": "IV drip and head cloth x~800-1700,y~1500-1700",
+     "type": "object",
+     "severity": "minor",
+     "description": "No plus signs; IV drip is modern medical, acceptable. Nurse's hand on head cloth slightly fused (x~1100-1160,y~1590-1650).",
+     "fix": "accept or retouch"
+    },
+    {
+     "panel": "8 (Classroom beans)",
+     "region": "window x~2560-2740,y~1440-1600; faces",
+     "type": "drought",
+     "severity": "major",
+     "description": "Green trees and blue mountains in the window view (not flat, not dry). Children's faces varied; the teacher's hands on table acceptable. Wall board blank.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Market hall dawn)",
+     "region": "view out x~2560-3840,y~1600-1800 (panel 9 = x2560)",
+     "type": "drought",
+     "severity": "major",
+     "description": "Lush green tree canopy and a blue ridge behind the market, contradicting drought and flat plain; produce very green leafy vegetables in the stalls (acceptable as irrigated). No text.",
+     "fix": "re-render panel or retouch trees to dry"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 7,
+  "minor": 8
+ },
+ "rerender_list": [
+  "Maya economy r62 panel 5 - towers read as generic slab skyscrapers",
+  "Maya economy r62 panel 9 - generic container port",
+  "Maya interiors r62 panels 1,2,3,8,9 - windows show mountains/green, not dry flat plain",
+  "Maya economy r62 panel 3 - van-like salt truck (optional)"
+ ]
+}

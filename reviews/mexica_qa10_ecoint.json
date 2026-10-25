@@ -1,0 +1,300 @@
+{
+ "images": [
+  {
+   "section": "mexica economy/interiors",
+   "title": "Mexica economy grid",
+   "path": "work/r60/mex_eco_grid.jpg",
+   "severity_max": "critical",
+   "defects": [
+    {
+     "panel": "1 (Tlatelolco market day)",
+     "region": "whole frame",
+     "type": "scale",
+     "severity": "major",
+     "description": "Reads as a large city to the horizon, but market is a few hundred people under awnings; no 30M density at mid-distance, and the tezontle terraces upper right are plain brick-like with wood slats (acceptable). Foreground dock figures small and sparse; city is mid-rise sprawl with a few glass-white blocks at x~420-480,y~165-190.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "1",
+     "region": "lower left x0-400,y500-700",
+     "type": "object",
+     "severity": "minor",
+     "description": "Boats loaded with blue tarps/produce are soft and smeared; hulls merge with cargo.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "2 (Paying in cacao)",
+     "region": "right woman huipil x1000-1276,y300-640 (panel coords)",
+     "type": "object",
+     "severity": "major",
+     "description": "Square key-fret/spiral G-shaped motifs and stepped red bands on shoulder and hem read as Greek-key meander, not xicalcoliuhqui.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2",
+     "region": "gloved hands x500-700,y450-560",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Flour-caked gloves read as crusty mittens; fingers partly fused, no clear glove cuff. Hands are 5-fingered but shapeless.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2",
+     "region": "left woman sleeve/collar trims x90-300,y200-540",
+     "type": "object",
+     "severity": "minor",
+     "description": "Trim has letter-like glyph blobs (small G/B-like marks) on cuffs and collar.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Wage day)",
+     "region": "ships x220-410,y60-250 and x580-800,y90-340",
+     "type": "physics",
+     "severity": "major",
+     "description": "Two wooden masted square-sail ships with rope rigging read as 1500s galleons; canon requires 2035 wing-sail carriers. Also tall dark tower top-centre looks like glass.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3",
+     "region": "hand-over x520-740,y420-500",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Three hands and cloth meet; hand-given cloth reads, one man's hand slightly fused with cloth corner.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "3",
+     "region": "mid right x1030-1280,y40-340",
+     "type": "object",
+     "severity": "minor",
+     "description": "Tower facade is glazed with continuous glass ribbon windows, not solid tezontle with tablero; cranes are generic Western.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "4 (Pochteca house)",
+     "region": "centre woman x640-760,y400-470",
+     "type": "object",
+     "severity": "major",
+     "description": "Black slate tablet/screen in woman's hands is a Western tablet; blank, no text.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "4",
+     "region": "silver bars bottom x855-1025,y620-712",
+     "type": "object",
+     "severity": "minor",
+     "description": "Silver ingots read as clean metallic boxes; fine. Men in bottom left have heavy near-identical faces (left two men similar).",
+     "fix": "retouch"
+    },
+    {
+     "panel": "5 (Pochteca exchange)",
+     "region": "whole",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Anatomy ok; raised hands x350-400,y300-390 and 700-750,y350-420 acceptable. Crowd on steps small, repeated faces and a masked figure x1115,y240 and x290,y330 (face masks, Western). No text. Turquoise/red blocks fine.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "5",
+     "region": "stage edge",
+     "type": "object",
+     "severity": "minor",
+     "description": "Black staff stick x680-700,y70-470 is straight modern pole; fine.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (Silver Route office, Acapolco)",
+     "region": "ships x350-550,y150-290 and x750-850,y150-290",
+     "type": "physics",
+     "severity": "major",
+     "description": "Wooden square/lateen-sail ships with masts, 1500s look; canon wants 2035 wing-sail carriers. Mountains and harbour read Mediterranean.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6",
+     "region": "table front x270-1135,y625-690",
+     "type": "object",
+     "severity": "critical",
+     "description": "Row of square key-fret/meander blocks along the whole table apron: unmistakable Greek-key/square fret.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6",
+     "region": "right man x890-1020,y380-470",
+     "type": "object",
+     "severity": "minor",
+     "description": "Loupe held with silver bars; fingers messy; centre man's grey mandarin-collar jacket is Chinese Western kit not in people_block.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (Tribute hall, Tlacopan)",
+     "region": "long cloth x510-1115,y370-630",
+     "type": "text",
+     "severity": "major",
+     "description": "Cloth border and ruling contain tiny glyph-like marks and letter-ish pictograms; paper in priest's hand x705-790,y200-225 blank. Blindfold on standing man is odd.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7",
+     "region": "painting x1090-1195,y200-345",
+     "type": "object",
+     "severity": "minor",
+     "description": "Framed picture held by woman is a Western framed painting, flat feather motif; legible-free.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "8 (Loan reading)",
+     "region": "bench carvings x0-420 and table x610-1190,y560-700",
+     "type": "object",
+     "severity": "major",
+     "description": "Carved key-fret/stepped meander blocks on bench and table apron read as square Greek key; huipil hem on elder has stepped G spirals.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8",
+     "region": "black plate and rod x720-810,y535-565 and x800-840,y135-465",
+     "type": "object",
+     "severity": "minor",
+     "description": "Black rod through frame behind elder is a floating pole; plate fine.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "9 (Amanteca boutique)",
+     "region": "right man x850-1230",
+     "type": "object",
+     "severity": "minor",
+     "description": "Black round obsidian mirror fine; fingers on collar slightly merged. Window glass panel behind (x650-860,y330-400) is plain Western glass rail.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "mexica economy/interiors",
+   "title": "Mexica interiors grid",
+   "path": "work/r60/mex_int_grid.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (Tower flat)",
+     "region": "weaving woman x840-1000,y120-380",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Weaver seated on stone drum; loom hands partly hidden; ok. Right man's hands x1040-1150,y440-520 hold black disc, fingers merged.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "1",
+     "region": "window x270-1000,y60-340",
+     "type": "scale",
+     "severity": "minor",
+     "description": "View is a lit lake city with mountains; skyline small glass-white boxes at x560-700,y250-290, not talud-tablero tezontle.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Temazcal)",
+     "region": "right hand x570-640,y355-430 and left hand x430-560",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Left hand under ladle handle is cupped and wrinkled, fingers partly merged; ladle held by two hands unnaturally; steam physics ok. Wall trim x880-1270,y420-500 is stepped hook band (ok).",
+     "fix": "retouch"
+    },
+    {
+     "panel": "4",
+     "region": "right post x1030-1080,y0-570",
+     "type": "object",
+     "severity": "minor",
+     "description": "Vertical band mixes spirals and steps, near key-fret curl but reads xicalcoliuhqui; borderline.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "5 (Office floor)",
+     "region": "tower model x500-820,y165-520",
+     "type": "object",
+     "severity": "major",
+     "description": "Model tower reads as Western skyscraper with grid windows and cream stone, base isolator coils are ok; desktop is glass-topped tables (Western glass). Frieze at top x200-1170,y70-140 has curl spirals, borderline.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5",
+     "region": "table front x0-1270,y570-690",
+     "type": "object",
+     "severity": "major",
+     "description": "Wave/curl spiral carving along table is repeated scroll, borderline Greek-key wave; reflected people mirrored in glass top plausible.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (Chocolate house)",
+     "region": "pouring hand x340-430,y150-200 and foam stream x400-430,y170-390",
+     "type": "physics",
+     "severity": "major",
+     "description": "Chocolate stream is a rigid brown rod from jug to pot with no foam or splash; hand on jug fused with rim. Table glass top x260-900,y530-600 Western glass.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6",
+     "region": "left window x10-150,y0-300",
+     "type": "object",
+     "severity": "minor",
+     "description": "Window has tiled blue-grey squares like glass wall; plus 20-ish repeated clone faces none.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "8 (Ehecatl interior)",
+     "region": "plaque x1185-1250,y235-330",
+     "type": "text",
+     "severity": "major",
+     "description": "Wall plaque with dense glyph-like carved marks reads as pseudo-script.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Calpolli hospital ward)",
+     "region": "curtains x60-310,y250-500",
+     "type": "object",
+     "severity": "minor",
+     "description": "Curtain bands stepped black-red ok. Bed frames are Western hospital style, acceptable. Patient in background x920-1110,y250-300 anatomy slightly merged with bed.",
+     "fix": "retouch"
+    }
+   ]
+  }
+ ],
+ "per_panel_verdict": {
+  "eco": {
+   "1": "fail",
+   "2": "fail",
+   "3": "fail",
+   "4": "fail(minor-major tablet)",
+   "5": "pass-minor",
+   "6": "fail",
+   "7": "fail",
+   "8": "fail",
+   "9": "pass-minor"
+  },
+  "int": {
+   "1": "pass-minor",
+   "2": "pass",
+   "3": "pass-minor",
+   "4": "pass",
+   "5": "fail",
+   "6": "fail",
+   "7": "pass",
+   "8": "fail",
+   "9": "pass-minor"
+  }
+ },
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 1,
+  "major": 11,
+  "minor": 18
+ },
+ "rerender_list": [
+  "eco grid panel 6 - square key-fret table apron (critical), wooden sailing ships",
+  "eco grid panels 3 and 6 - 1500s square-sail ships, replace with 2035 wing-sail carriers",
+  "eco grid panels 2, 8 - Greek-key/spiral fret on huipil, bench, table",
+  "eco grid panel 1 - city does not read 30M",
+  "int grid panel 8 - pseudo-glyph plaque",
+  "int grid panel 6 - rod-like chocolate pour, no foam",
+  "int grid panel 5 - Western glass desks, skyscraper model"
+ ]
+}

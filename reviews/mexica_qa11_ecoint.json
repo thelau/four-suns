@@ -1,0 +1,132 @@
+{
+ "images": [
+  {
+   "section": "mexica economy",
+   "title": "Mexica economy grid (r66)",
+   "path": "work/r66/mex_eco_grid.jpg",
+   "severity_max": "minor",
+   "panel_status": {
+    "1": "pass",
+    "2": "pass (minor ornament)",
+    "3": "pass",
+    "4": "pass",
+    "5": "pass",
+    "6": "pass (minor)",
+    "7": "pass",
+    "8": "pass",
+    "9": "pass"
+   },
+   "checks": {
+    "eco1_30M_city": "pass",
+    "eco3_6_wingsail_ships": "pass",
+    "ornament": "xicalcoliuhqui reads on eco 3,6,7,8; weaker on eco 2 stall apron",
+    "eco4_no_tablet": "pass",
+    "text_flags_gore": "none",
+    "gutters": "clean"
+   },
+   "defects": [
+    {
+     "panel": "2 (Paying in cacao)",
+     "region": "stall front apron x520-1100,y520-716 (panel coords 1280w)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Stall apron band is plain red stepped zigzag with teal dots; no round spiral hook, reads as stepped fret rather than xicalcoliuhqui. Canopy top band (x850-1280,y0-80) carries the hook correctly.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Silver bars)",
+     "region": "right man x690-1000,y250-450",
+     "type": "object",
+     "severity": "minor",
+     "description": "Man wears a mandarin-collar jacket with knot-button frog closures, a generic Chinese garment off the Mexica wardrobe.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Wage day)",
+     "region": "table cloth x0-550,y520-724",
+     "type": "object",
+     "severity": "minor",
+     "description": "Red steps end in teal/black round spirals; reads xicalcoliuhqui, though some units are squared G hooks and the black triangle band is a generic zigzag. Acceptable.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (Silver bars)",
+     "region": "apron x90-670,y520-690",
+     "type": "object",
+     "severity": "minor",
+     "description": "Stepped band ends in round black/red spiral hooks; reads canon xicalcoliuhqui, not Greek meander. Acceptable.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "4 (Pochteca house)",
+     "region": "x720-810,y480-620",
+     "type": "object",
+     "severity": "minor",
+     "description": "Oval framed black obsidian mirror on a stand and an ocelot-print folio (x860-940,y265-370). No tablet or glass slab; acceptable.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "mexica interiors",
+   "title": "Mexica interiors grid (r66)",
+   "path": "work/r66/mex_int_grid.jpg",
+   "severity_max": "minor",
+   "panel_status": {
+    "1": "pass",
+    "2": "pass",
+    "3": "pass (minor)",
+    "4": "pass (minor)",
+    "5": "pass",
+    "6": "pass",
+    "7": "pass",
+    "8": "pass",
+    "9": "pass (minor)"
+   },
+   "checks": {
+    "int5_no_glass_tables": "pass",
+    "int6_chocolate_foam": "pass",
+    "int8_no_plaque": "pass",
+    "text_flags_gore": "none",
+    "gutters": "clean"
+   },
+   "defects": [
+    {
+     "panel": "3 (Temazcal)",
+     "region": "hands x400-640,y330-440",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Ladle hand plus a second hand held up clenched and slightly fused; ambiguous.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "4 (Child room)",
+     "region": "wall frieze x0-670,y100-180",
+     "type": "object",
+     "severity": "minor",
+     "description": "Stepped band with square black blocks, no round hook; reads plain stepped fret.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "9 (Clinic)",
+     "region": "left curtain band x60-250,y270-360",
+     "type": "object",
+     "severity": "minor",
+     "description": "Black stepped key units without round hook, reads square key-fret.",
+     "fix": "retouch"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 0,
+  "minor": 8
+ },
+ "rerender_list": [
+  "Optional: eco 2 stall apron lacks spiral hook (minor)",
+  "Optional: eco 6 frog-button mandarin jacket (minor)"
+ ]
+}

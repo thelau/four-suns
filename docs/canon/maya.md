@@ -67,6 +67,7 @@ Board `canon/maya/script_board.png` (3840x2160), inventory and rules `canon/maya
 - Superseded anchor retired from the Bible.
 - Memory system (25 Oct, library and AI panel): the paired leaf (ledger rule): every AI output is a cream leaf (remembered k'atun) beside a turquoise leaf (today's measured ledger), and prophecy is spoken only by a human day-keeper; the AI has no body, face or hologram; devices are matte cream e-paper leaves hinged in jade-green casings; codex pages are blank cream gesso with thin red frames in jaguar-spotted wooden covers; data halls ring a cenote and cool on saline water below the halocline, never the fresh lens. Full rules in "Memory system: library, codices and AI" below; reasoning in canon/maya/ai_tension.md.
 - Religion, calendar and governance (25 Oct, religion and governance panel): calendar religion without Christian residue (no crosses, candles or saints); no sacrifice, blood or skulls; no-sink rule at cenotes (offerings at the rim only); Wayeb' 23-27 March 2035 is a five-day civic closure; tun-ending stelae are bound in white cloth (k'altun), plain in renders; the dead are cremated and kept in an urn niche under the home altar; every level of power sits on a woven mat; League water court, Aquifer Commission, tun-renewed water accord on a screenfold, kakaw treasury reserve; Chichén holds the K'atun 13 Ajaw seat (provisional). Full rules in "Religion, calendar and governance" below; reasoning in canon/maya/religion_governance.md.
+- Economy, money, work and interiors (25 Oct, economy and interiors panel): kakaw and pati plus pik = 8,000 kakaw; wristband payment on a blank stone reader, no notes or coins, real cacao beans as small change under 20 kakaw; two-purse rule (kakaw and a non-saleable ha' water ration of 50 l a day); draw rights traded only by open cry with bar-and-dot hand signals; heat hours (no outdoor work 11:00-16:00, dawn and evening shifts, night building); drought cooperatives; Kusamil free port; interiors in limestone, chukum floors, corbel rooms and Mayapán pillar halls, hammocks, mats and k'anche' stools, never Western furniture. Full rules in "Economy, work and interiors" below; reasoning in canon/maya/economy_interiors.md.
 
 ## Memory system: library, codices and AI (library and AI panel, 25 Oct 2026)
 
@@ -142,6 +143,50 @@ days before the Wayeb'. (Classic 0-based haab', as on the script board; a Yucate
 - Open (flagged): Q'umarkaj was taken by Alvarado in 1524, before the divergence; proposed lore is that the highland
   revolts later succeed with the League behind them and the highland kingdoms join as members.
 
+## Economy, work and interiors (economy and interiors panel, 25 Oct 2026)
+
+Reasoning, panel list and status of every item (ATTESTED / EVOLVED / INVENTED): `canon/maya/economy_interiors.md`.
+Jobs: `work/r62/jobs.json` (`may_eco_grid`, `may_int_grid`), captions `work/r62/caption.json`. Not rendered.
+
+**Money (binding):**
+- Units: kakaw; pati = 400 kakaw; pik = 8,000 kakaw (20 pati; number word attested, money use INVENTED). Working price
+  anchors (INVENTED, 1 pati about US$10): tamal 40 kakaw, street meal half a pati, flat rent about 30 pati a month,
+  median wage about 120 pati a month.
+- Payment (INVENTED): tap of the woven wristband or folded phone on a small round stone reader with a blank glowing face;
+  no banknotes, coins or card terminals. Bean change (EVOLVED): real cacao beans are legal tender under 20 kakaw at
+  markets, withdrawn and replaced yearly by the bean house; vendors squeeze a bean to test it.
+- Two-purse rule (INVENTED): every wristband holds kakaw and ha' (the water ration in litres, indigo ground). The
+  household ration (50 l per person per day in 2035) is free and cannot be sold; it may be shared in a household or a
+  drought cooperative or returned to the Chaak share; use above it is billed in kakaw on a steep tiered tariff.
+- Draw-rights exchange (INVENTED): only cities, hotels, mills and desalination operators trade water, against
+  desalination capacity, in a pillar hall round a sunken square in the capital's civic district. Open-cry rule: every
+  water trade is called aloud, never machine-matched; hand signals are bar-and-dot (flat hand five, finger one). The AI
+  posts the paired leaf and never trades.
+- Treasury: bean house as in Governance; weavers' cooperatives sell plain white pati cloth to the reserve; a drought cuts
+  the bean levy. Gas royalties from Campeche Sound pay for desalination (INVENTED; not rendered, reads generic).
+
+**Work (binding, INVENTED on attested roots):**
+- Heat hours: when the maize heat leaf shows (heat index above about 40 °C), no outdoor work 11:00 to 16:00; dawn shift
+  05:00-11:00, evening shift 17:00-22:00; building sites and ports work nights; markets at dawn and dusk; schools
+  06:30-12:00; every workplace has a hammock room; evaporative coolers banned in the drought.
+- Drought cooperatives: families whose milpa failed pool water ration and seed and take paid shifts in henequen, salt,
+  ramón and building, paid from the League drought fund (desalination levy and gas royalties).
+- Industries in sight: north-coast salt (Emal, Las Coloradas, Celestún; a drought winner), henequen as a smallholder
+  fibre industry (no haciendas; cordage, hammocks, cord seals, composite hulls), Chontalpa cacao, cotton weaving
+  cooperatives, Kusamil free port with wing-sail cargo ships (maize imported in the drought, partly from Columbia),
+  tourism with visitor ha' wristbands at Chichén.
+- Workers: white mesh heat capes or reflective jackets, bare heads or cloth headbands (head protection design open).
+  No shrines in offices, shops or ports (Ek Chuah is honoured at the home altar or in the sacred zone).
+
+**Interiors (binding):** pale limestone and lime stucco, turquoise or red dado bands, polished cream chukum floors;
+stepped corbel vaults for rooms and narrow halls (about 3-4 m span), Mayapán flat beam roofs on banded square pillars for
+wide halls (precast in 2035); Puuc lattice screens and clerestories; hammock hooks in every room (the hammock came by the
+Caribbean trade through Kusamil, EVOLVED); woven mats, k'anche' stools, woven-seat and stone benches, long stone tables,
+wall niches, lidded baskets; a water meter by every door, a lidded cistern with hand pump and grey-water jars in the
+kitchen; cream leaves for devices; the home altar on the east wall; the only temple interior is the colonnaded hall of the
+city's one sacred zone; drought: bare dry potted shrubs only. Never sofas, armchairs, swivel chairs, monitors, laptops,
+TVs, bound books, candles, crosses, houseplants, pools or running taps.
+
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
 
 - Floral cross-stitch with roses and carnations (wedding bouquet, calendar day, elder hem) and the machine-lace petticoat are colonial-era derivations; keep the white ipil silhouette but render motifs as native flowers (plumeria, squash blossom), birds and frets, and the underskirt as an openwork woven hem, not lace.
@@ -194,9 +239,9 @@ Grid captions are added in code (scripts/caption.py) from the label lists in can
 - **[must] Religion and the ritual calendar in 2035** — The arrival is on the equinox serpent shadow; viewers need to see how the 260-day tzolk'in, the haab' and the Wayeb' shape the city's week, and what a rain ceremony (ch'a chaak) looks like in a drought *Make:* 3x3 grid: ch'a chaak rain ceremony, equinox crowd at Chichén, Wayeb' closed-shop days, day-keeper (aj k'iin) consultation, home altar, Ix Chel pilgrimage at Kusamil, cenote offering, k'atun-ending stela raising, funeral — JOB WRITTEN 25 Oct: work/r49/jobs.json (may_rel_grid), not rendered
 - **[must] Traveller sheet and arrival key frame** — The Maya traveller (a Yucatec woman from our Mérida) has no images; the film's point of view is missing *Make:* Traveller four-view sheet in our-world Mérida dress, plus arrival key frame at the Chichén equinox in the League's 2035
 - **[should] Governance and law** — 'League' implies a confederation of provinces with a council; we see one council hall but not how decisions, courts or the drought rationing are enforced *Make:* 3x3 grid: League council (multepal) session, provincial halach winik, water court, batab town hall, election or acclamation, police, border post with New Spain, embassy, protest — JOB WRITTEN 25 Oct: work/r49/jobs.json (may_gov_grid; border post moved to Foreigners/Defence), not rendered
-- **[should] Economy, money and work** — Cacao beans and cotton cloth were currency; a 2035 League economy (oil/gas from Tabasco, honey, salt, tourism, desalination, data) needs to be visible *Make:* 3x3 grid: cacao-sign currency and payment, Celestún salt works, desalination plant, Tabasco gas field, honey cooperative, office floor, port container terminal, chicle/henequen heritage factory, tourism desk
+- **[should] Economy, money and work** — Cacao beans and cotton cloth were currency; a 2035 League economy (oil/gas from Tabasco, honey, salt, tourism, desalination, data) needs to be visible *Make:* 3x3 grid: cacao-sign currency and payment, Celestún salt works, desalination plant, Tabasco gas field, honey cooperative, office floor, port container terminal, chicle/henequen heritage factory, tourism desk — JOB WRITTEN 25 Oct: work/r62/jobs.json (may_eco_grid; gas field kept as fact, office moved to Interiors), not rendered
 - **[should] Rural life, milpa and drought ecology** — The drought is the story; we see water queues but not the failing milpa, the forest, the aquifer or the farmers *Make:* 3x3 grid: burned milpa with failed maize, solar irrigation, aguada drying out, forest fire, aquifer monitoring well, seed bank, village solar, ramón-nut harvest, dust storm over the plain
-- **[should] Interiors: home, office, temple** — Most shots in a film are interiors; there is one hammock terrace and one home meal *Make:* 3x3 grid: apartment with hammock hooks and altar, kitchen with comal and water meter, bedroom, office, temple interior, clinic, classroom, bar, metro carriage
+- **[should] Interiors: home, office, temple** — Most shots in a film are interiors; there is one hammock terrace and one home meal *Make:* 3x3 grid: apartment with hammock hooks and altar, kitchen with comal and water meter, bedroom, office, temple interior, clinic, classroom, bar, metro carriage — JOB WRITTEN 25 Oct: work/r62/jobs.json (may_int_grid; adds library reading room, market hall, temple hall; bar and metro moved), not rendered
 - **[could] Health and medicine** — A drought brings heat illness and water-borne disease; the Maya healer (h-men) tradition beside modern medicine is a strong visual *Make:* 2x3 grid: hospital ward, heat-stroke station, h-men consultation, pharmacy, herbal garden, ambulance
 - **[should] Foreigners, migrants and diversity** — Every crowd is Maya; a trading power would have Spanish-speaking neighbours, Chinese traders, Caribbean workers and tourists, and the traveller must notice what is foreign *Make:* 3x3 grid: New Spain border crossing, Chinese trading house, Caribbean dockworkers, tourists at Chichén, mixed-family wedding, language classroom, diplomats, migrant workers' canteen, airport arrivals
 - **[could] Sport, music and nightlife** — The ballgame is shown once; music (tunkul drum, conch, turtle shell, modern electronic) and nightlife are absent *Make:* 3x3 grid: professional ballgame stadium, street pick-up ballgame, club night, live band with tunkul and synths, festival dance, cinema, gaming café, swimming at the coast, night market concert

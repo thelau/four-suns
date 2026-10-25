@@ -1,0 +1,149 @@
+{
+ "images": [
+  {
+   "section": "Economy",
+   "title": "Maya economy grid r65",
+   "path": "work/r65/may_eco_grid.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "3 (North-coast salt)",
+     "region": "centre vehicle grid x~2000-2350,y~300-410 (panel x1280-2560)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Salt vehicle reads as a retro microvan with windscreen and car cab; no text.",
+     "fix": "accept or re-render panel"
+    },
+    {
+     "panel": "6 (Henequen cooperative)",
+     "region": "truck grid x~3300-3800,y~1000-1160 (panel x2560.. y720..)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Boxy truck with cab, wheels and tyres; scattered green shrubs left of centre; drought otherwise correct.",
+     "fix": "accept"
+    },
+    {
+     "panel": "9 (Kusamil free port)",
+     "region": "background towers, panel x~395-480 y~58-215 and x~597-660 y~135-280 (grid x~2955-3220,y~1500-1720)",
+     "type": "scale",
+     "severity": "major",
+     "description": "Towers are slab apartment blocks with gridded windows and only a thin planting ledge; lattice crests are present but no stacked terraces/hammocks; read as generic residential skyscrapers. Distant coast is hilly, not flat.",
+     "fix": "re-render panel (terraced garden towers, stepped terraces)"
+    }
+   ],
+   "panel_results": [
+    {
+     "panel": "1 (Kakaw payment)",
+     "pass": true
+    },
+    {
+     "panel": "2 (Draw-rights)",
+     "pass": true
+    },
+    {
+     "panel": "3 (Salt)",
+     "pass": true
+    },
+    {
+     "panel": "4 (Weavers)",
+     "pass": true
+    },
+    {
+     "panel": "5 (Night shift)",
+     "pass": true
+    },
+    {
+     "panel": "6 (Henequen)",
+     "pass": true
+    },
+    {
+     "panel": "7 (Cacao levy)",
+     "pass": true
+    },
+    {
+     "panel": "8 (Visitor wristbands)",
+     "pass": true
+    },
+    {
+     "panel": "9 (Free port)",
+     "pass": false
+    }
+   ],
+   "notes": "Eco 5 PASS: terraced garden towers with lattice crests, planting, stepped frieze; no slabs. Eco 9 wing-sail vessel PASS (three sails, hull, mooring); towers FAIL. No text, crosses, Greek key, flags or clones found."
+  },
+  {
+   "section": "Interiors",
+   "title": "Maya interiors grid r65",
+   "path": "work/r65/may_int_grid.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "2 (Night hammock room)",
+     "region": "window view panel x~685-835,y~190-355 (grid x~1965-2115,y~190-355)",
+     "type": "physics",
+     "severity": "major",
+     "description": "Window shows a blue ridge of hills/mountains and green tree canopy behind the tower, violating the flat dry plain; the view is also a rectangular pasted inset that cuts the lattice bars (visible seam, bars clipped at x~690 and x~835).",
+     "fix": "re-render panel (flat dry plain through the lattice)"
+    },
+    {
+     "panel": "4 (Codex copy desk)",
+     "region": "window view panel x~600-800,y~300-330 (grid x~620-700,y~1030-1050)",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Very faint low ridge/haze band on the horizon right of the tower; reads mostly as haze, plain otherwise flat and dry.",
+     "fix": "accept"
+    }
+   ],
+   "panel_results": [
+    {
+     "panel": "1 (Family portrait)",
+     "pass": true
+    },
+    {
+     "panel": "2 (Night hammocks)",
+     "pass": false
+    },
+    {
+     "panel": "3 (Kitchen)",
+     "pass": true
+    },
+    {
+     "panel": "4 (Codex copy desk)",
+     "pass": true
+    },
+    {
+     "panel": "5 (Home altar)",
+     "pass": true
+    },
+    {
+     "panel": "6 (Reading hall)",
+     "pass": true
+    },
+    {
+     "panel": "7 (Heat-stroke care)",
+     "pass": true
+    },
+    {
+     "panel": "8 (School)",
+     "pass": true
+    },
+    {
+     "panel": "9 (Market terrace)",
+     "pass": true
+    }
+   ],
+   "notes": "Windows int 1,3,8,9 show flat dry plain: PASS. Int 4 passes with faint haze ridge. Int 2 FAIL. No text, crosses, Greek key or flags."
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 2,
+  "minor": 3
+ },
+ "rerender_list": [
+  "Maya eco grid - panel 9 - background slab towers, not terraced garden towers",
+  "Maya int grid - panel 2 - window shows ridge and green trees, pasted-inset seam"
+ ]
+}

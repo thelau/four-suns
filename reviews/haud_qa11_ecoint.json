@@ -1,0 +1,120 @@
+{
+ "images": [
+  {
+   "section": "Economy",
+   "title": "hau_eco_grid",
+   "path": "work/r71/hau_eco_grid.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "5 (Turbine hall)",
+     "region": "girl right x1165-1264,y340-440 (panel px)",
+     "type": "object",
+     "severity": "major",
+     "description": "Girl's navy tee carries a printed white-pine tree with crescent moon: actual pine emblem on clothing.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (Turbine hall)",
+     "region": "man far left x20-110,y255-330",
+     "type": "object",
+     "severity": "major",
+     "description": "Navy sweater has white pine emblem on chest and tree-band hem.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (Turbine hall)",
+     "region": "casing x320-345,y400-425",
+     "type": "text",
+     "severity": "none",
+     "description": "Glyph on turbine casing is gone; casing clean. Navy placket sun/crescent on woman is canon beadwork.",
+     "fix": "keep"
+    },
+    {
+     "panel": "4 (Mass-timber works)",
+     "region": "control boxes x430-500,y30-70",
+     "type": "text",
+     "severity": "minor",
+     "description": "Small QR/label-like stickers on cabinets, illegible.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "9 (Ironworkers)",
+     "region": "background skyline x0-1260,y90-640",
+     "type": "scale",
+     "severity": "major",
+     "description": "Dense skyscraper skyline well above 3-5 storey cap (reads as our New York; confirm intent, else wrong world).",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Carrying-place freight toll)",
+     "region": "locomotive nose x1030-1070,y640-700",
+     "type": "object",
+     "severity": "none",
+     "description": "Pine emblem on locomotive: canon vehicle livery, not clothing.",
+     "fix": "keep"
+    },
+    {
+     "panel": "1 (Paying)",
+     "region": "sacks x950-1264,y345-620",
+     "type": "object",
+     "severity": "minor",
+     "description": "Turtle marks on sacks, acceptable.",
+     "fix": "keep"
+    }
+   ]
+  },
+  {
+   "section": "Interiors",
+   "title": "hau_int_grid",
+   "path": "work/r71/hau_int_grid.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (hearth line)",
+     "region": "man right of centre x890-960,y280-420",
+     "type": "object",
+     "severity": "major",
+     "description": "Navy jacket with white pine emblem on chest and tree-band hem.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (cauldron hall)",
+     "region": "young man left x115-225,y215-350",
+     "type": "object",
+     "severity": "major",
+     "description": "Navy sweater with white pine emblem.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (storytelling hearth)",
+     "region": "man right x1060-1130,y335-420",
+     "type": "object",
+     "severity": "major",
+     "description": "Navy hoodie with white pine and crescent print.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "1/3/9",
+     "region": "turtle plaques",
+     "type": "object",
+     "severity": "none",
+     "description": "Plaques are plain turtles, no antlers/horns. Hearths open, no glass. Panel 8 clothing clean: no pine/moon/animal print.",
+     "fix": "keep"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 6,
+  "minor": 1
+ },
+ "rerender_list": [
+  "eco \u2014 5 \u2014 pine emblem on girl's tee and man's sweater",
+  "eco \u2014 9 \u2014 skyscraper skyline breaks 3-5 storey cap",
+  "int \u2014 1,3,9 \u2014 pine emblem on navy sweaters/jackets"
+ ]
+}

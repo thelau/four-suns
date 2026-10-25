@@ -1,0 +1,13 @@
+{"image":"work/r74/hau_int_grid.jpg","grid":"3x3, panel 1280x720, panel origin = ((n-1)%3*1280,(n-1)//3*720); coords below are panel-local px",
+"verdict":"FAIL on panel 6 only (re-render panel 6); others pass",
+"panels":{
+"1":{"result":"pass","notes":"Woman bodice sun/moon/star beadwork, man jacket and elder florals all canon; turtle plaques ok; hearths open fire; no feathers/masks/text."},
+"2":{"result":"pass","notes":"Elder velvet floral beadwork ok; wall bead panels geometric/floral; no text. Minor: hand/needle area fine."},
+"3":{"result":"pass","notes":"Star/moon/sun bib, elder florals, jacket florals all canon; turtle plaques ok; open stone hearth; no feathers."},
+"4":{"result":"pass","severity":"minor","notes":"Quilted olive coat has stray bright speckle dots (paint-splatter look) at about x560-740,y200-700; florals fine. Optional retouch only."},
+"5":{"result":"pass","severity":"minor","notes":"Hanging jacket same speckle noise (x140-370,y380-690); lacrosse stick ok; tablet screen glow has no text."},
+"6":{"result":"fail","severity":"major","notes":"Man (x215-470,y200-520): diagonal chest band and cuff trim (approx x280-390,y330-510 and cuff x285-320,y470-520) are cream with dark brown blotches that read as leopard/animal print rather than beadwork. Fix: re-render panel 6 with geometric beadwork on the band. Rest of panel clean: woman star/sun/moon bib, florals, baby carrier ok."},
+"7":{"result":"pass","severity":"minor","notes":"Seated woman jacket (x830-1040,y240-470) has speckle dots; blanket and clothing show dusty noise; CRT screen blank. No antlers/feathers/text."},
+"8":{"result":"pass","notes":"Chest panels floral/geometric; wall beadwork panels ok; children's quilted dresses fine; no clones."},
+"9":{"result":"pass","notes":"Man sash and cuff trim is geometric (ok, unlike panel 6); cradleboard geometric; turtle plaque ok; open hearth; no feathers/masks."}},
+"global":"No tree/pine/conifer, landscape print, antlers, glass-enclosed hearth, feathers, masks, condolence strings on people, or pseudo-text found. Gutters clean (white strips at left/bottom edges of panels only). Weak clone risk none."}

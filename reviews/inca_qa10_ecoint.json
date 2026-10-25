@@ -1,0 +1,178 @@
+{
+ "images": [
+  {
+   "section": "inca",
+   "title": "Economy without money",
+   "path": "work/r61/inc_eco_grid.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (Storehouse allotment)",
+     "region": "bottom centre counter, x~370-560,y~615-670 of panel",
+     "type": "object",
+     "severity": "major",
+     "description": "Yellow gold-coloured ingot bar on the counter reads as a gold bar; canon is matte bronze bar, no gold. Also no wrist/bracelet-to-bar touch is shown (woman's hand just rests beside it).",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "1 (Storehouse allotment)",
+     "region": "left shelves parcels, x0-520,y0-440",
+     "type": "text",
+     "severity": "minor",
+     "description": "Brown paper parcels with blank tags: tags clean, no legible text. Coin-like silver disc brooch on woman's chest reads as a coin.",
+     "fix": "none/retouch"
+    },
+    {
+     "panel": "2 (Labour-credit cord)",
+     "region": "slab frame and beads",
+     "type": "object",
+     "severity": "minor",
+     "description": "Slab frame and bead colours are yellow brass, nearer gold than matte bronze; tag on parcel blank (ok). Anatomy fine.",
+     "fix": "retouch colour"
+    },
+    {
+     "panel": "3 (Ayni work day)",
+     "region": "centre hands",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Wrist touch reads well; three background plasterers are small and slightly mushy but pass. Brass tap/pipe in wall niche is odd but harmless.",
+     "fix": "none"
+    },
+    {
+     "panel": "4 (Paying at a stall)",
+     "region": "centre hands",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Payment shown as fingertip handover of potatoes, not wrist-to-wrist bracelet press. Crowd faces behind small and blurry, acceptable.",
+     "fix": "none"
+    },
+    {
+     "panel": "5 (State dining hall)",
+     "region": "whole panel",
+     "type": "scale",
+     "severity": "minor",
+     "description": "Crowd convincing, about 200 people, no clones obvious. Trapezoid doors correct. Right-hand staff wear Western black lace-up boots; dispenser bars fine.",
+     "fix": "none"
+    },
+    {
+     "panel": "6 (Qollqa district)",
+     "region": "left and centre, huts x0-880,y230-680",
+     "type": "scale",
+     "severity": "major",
+     "description": "Round conical-thatch huts plus bronze conical roofs, in a loose cluster with trees, read as a generic African/Highland village more than rows of qollqa on a terraced hillside. Roofs are conical (steepish), not flat or low. Qosqo to the haze reads well (4M scale OK, stepped towers present). Carriers are boxy tram wagons, acceptable.",
+     "fix": "re-render panel (rectangular and round qollqa in straight terrace rows, low flat roofs)"
+    },
+    {
+     "panel": "7 (Vertical archipelago freight)",
+     "region": "right wagons",
+     "type": "object",
+     "severity": "minor",
+     "description": "Riveted wooden freight wagons with hand-painted yellow tags read 1900s rolling stock, no post-1980 tech; llamas and clothing fine.",
+     "fix": "re-render panel if time"
+    }
+   ]
+  },
+  {
+   "section": "inca",
+   "title": "Interiors",
+   "path": "work/r61/inc_int_grid.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "9 (Export silver and lithium)",
+     "region": "right window, x~1000-1220,y~200-400 of panel",
+     "type": "physics",
+     "severity": "major",
+     "description": "Two wooden square-sail junks with hulls, ropes and masts read 1500s/Chinese junk, not 2035 wing-sail freighters. Also gold-yellow tags on lithium bags carry glyph-like marks (pseudo letters) at x~80-170,y~350-420 and x~340,y~310.",
+     "fix": "re-render panel (wing-sail steel hulls, blank tags)"
+    },
+    {
+     "panel": "1 (Kancha courtyard home)",
+     "region": "whole panel",
+     "type": "object",
+     "severity": "minor",
+     "description": "Good: trapezoid doors, no round arches, tocapu as separate cells. Frieze cells are plain. Loom pole lashed. Hands fine.",
+     "fix": "none"
+    },
+    {
+     "panel": "2 (Kitchen)",
+     "region": "whole panel",
+     "type": "object",
+     "severity": "minor",
+     "description": "Cuy pen with wire mesh; stoves glow red, fine. Cord bar brass rail (yellow). No defects of note.",
+     "fix": "none"
+    },
+    {
+     "panel": "3 (Sleeping room)",
+     "region": "woman right",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Hands clasped read OK. Brass curtain rod yellowish. Pass.",
+     "fix": "none"
+    },
+    {
+     "panel": "4 (Terrace office)",
+     "region": "right and top: floor-to-ceiling glass wall with steel mullions",
+     "type": "object",
+     "severity": "major",
+     "description": "Western glass-curtain wall with thin steel mullions and recessed ceiling spot light; violates canon (glass only in trapezoid frames).",
+     "fix": "re-render panel (stone piers with trapezoid windows)"
+    },
+    {
+     "panel": "5 (Storehouse ministry desk)",
+     "region": "bottom front counter",
+     "type": "object",
+     "severity": "minor",
+     "description": "Counter frieze of tocapu-like cells with striped blocks, no letters; fine. Keeper hand and cord good.",
+     "fix": "none"
+    },
+    {
+     "panel": "6 (Qorikancha inner court)",
+     "region": "wall band y~390 full width and right wall",
+     "type": "object",
+     "severity": "minor",
+     "description": "One thin gold band, correct; sun disc reads bronze-brass with a gold tinge. Court is trapezoid-opening ashlar, not a cloister; no arches. Band also continues on right wall (still one band). Pass.",
+     "fix": "none/retouch"
+    },
+    {
+     "panel": "7 (Classroom)",
+     "region": "whole panel",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Yupana boards clean, no letters. Child hands ok. Pass.",
+     "fix": "none"
+    },
+    {
+     "panel": "8 (Hospital ward)",
+     "region": "left foreground and stands",
+     "type": "object",
+     "severity": "minor",
+     "description": "No cross, no emblem. Brass IV stands and oxygen units fine. Patient mask ok. Pass.",
+     "fix": "none"
+    },
+    {
+     "panel": "9 (Cavern club bar)",
+     "region": "ceiling",
+     "type": "object",
+     "severity": "minor",
+     "description": "Multi-colour neon strips (pink, blue, orange) read Western nightclub, canon wants thin glowing cord lines; pour into two cups is fine, no bottles or labels. Pale glass in dancer's hand.",
+     "fix": "retouch or re-render panel with soft cream cord lines"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 4,
+  "minor": 14
+ },
+ "rerender_list": [
+  "Eco 1: gold ingot",
+  "Eco 6: qollqa roofs/huts",
+  "Eco 9: wooden sailing ships and tags",
+  "Int 4: glass curtain wall",
+  "Int 9 optional: neon"
+ ]
+}

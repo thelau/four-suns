@@ -111,6 +111,54 @@ thanks has just been held and Planting is next (story fact for the director).
   call "Whittlesey" (never that name on screen; their self-name and dress are not invented), on four benches in a square
   round one fire.
 
+## Economy, money and interiors (economy and interiors panel, 25 Oct 2026)
+
+Reasoning, panel list and the status of every item (ATTESTED / EVOLVED / INVENTED): `canon/haudenosaunee/economy_interiors.md`.
+Jobs: `work/r63/jobs.json` (`hau_eco_grid`, `hau_int_grid`), captions `work/r63/caption.json`. Not rendered.
+
+**Money (binding):**
+- Wampum is record, never price (INVENTED rule on ATTESTED history: coastal colonists made wampum money and it collapsed
+  in the 1650s-1661). Belts record laws, treaties and export contracts with foreign states; beads never pay for goods.
+  The record house buys quahog and whelk shell from coastal bead makers with foreign money.
+- Unit (INVENTED): the **tally** (production English name). It is digital only, with no notes or coins, shown as
+  bead-string numerals. It is issued by the tally house at Onondaga (keepers named by clan mothers, the yearly issue set
+  by the Grand Council). The ledger records and decides nothing. Nation savings houses lend only what they hold.
+  Anchors (1 tally ≈ US$1): corn soup 8, a corn-flour bag 12, a pound of dried ginseng about 600, a median wage about
+  4,500 a month, a hearth share about 250 a month. Clan-house apartments are rent-free; trams are free to citizens.
+- Payment (INVENTED): **side by side**. Two devices lie flat with parallel edges, not touching, and the white
+  light-bead strand runs along both. It is not called "Two Row".
+- Two-row money rule (INVENTED): foreign money never circulates inside, and tallies are never held abroad. They meet
+  only at the treaty-port exchange desks. Foreigners carry a guest slab in an undyed, unbeaded pouch, and their phones
+  are sealed. The rate is a managed band (FEC, CUC and SGD precedents).
+- No debt outlives a generation (loans run 25 years at most; debts are not inherited). There are no mortgages, no shares
+  sold to outsiders and no stock exchange. Firms are member cooperatives or public works.
+- Revenue (canon refined): tolls, hydro, review fees, ginseng, timber and ironwork are the **foreign-money earnings**.
+  The domestic budget comes from the **land share** (every enterprise pays the clan house that holds its land), the
+  **cooperative share** of surplus, and the surpluses of public works (rail, power, ports, ledger). There is still no
+  tax on persons, and much welfare is paid in kind inside the clan.
+- Clan mothers allot land each spring as renewable use rights, never sold, with boundaries marked by oxblood stakes
+  (INVENTED). Maker marks are the cooperative's clan plaque silhouette. Export contracts are treaties: woven as belts
+  in the record house, while the foreign side keeps its own paper.
+- Industries: woods-grown ginseng (to China since the 1700s), seventh-generation forestry and mass timber, Onguiaahra
+  hydro (diversion capped at about a third of the river, so the falls stay free), Carrying-Place freight tolls, and
+  Mohawk ironwork cooperatives abroad (the coast builds high, the Confederacy builds long).
+
+**Interiors (binding):**
+- One floor of a block = one matrilineage's house. A central aisle about 4 m wide has 4-8 stone hearths on the centre
+  line, **one hearth per two families** whose compartments face each other across it (ATTESTED). Compartments are two
+  or three rooms behind elm-bark sliding screens. The store room and wet cores sit at the house ends. The ground floor
+  is the civic hearth hall.
+- Hearth: a low square stone hearth with a small sealed flame behind a low glass guard and a slim flue up into the ridge
+  skylight (the canon smoke holes); cooking on an induction ring set flush in the stone. Never a Western woodstove,
+  mantel or range hood.
+- Built-in two-tier sleeping platforms; glulam ribs, grey elm bark, timber, stone, black-ash baskets, corn braids from the
+  ribs, a tall wooden corn mortar, cradleboards, a rigid clan plaque by each door. Elm and black ash survive through a
+  1930s customs forest quarantine plus resistant elm lines (INVENTED butterfly note).
+- Matrilocal residence by custom; a man keeps his mother's clan. Infants in cradleboards at work (INVENTED norm).
+  Midwife clinic dress: a navy wrap tunic with a beaded collar, no emblem, no cross.
+- Never: sofas, armchairs, headboard beds, wardrobes, TVs, monitors, laptops, swivel chairs, posters, dreamcatchers,
+  masks, rattles, cords in hands, crosses, feathers indoors.
+
 ## Canon changes made by the expert panels (binding)
 
 - Ornament: the 'beaded skyline relief band' is retired everywhere (it rendered as a European spire-and-castle skyline). The one band is wampum-derived: purple and white shell-bead rows, linked diamonds, hexagons, hand-in-hand figures, Hiawatha-belt geometry (four hollow squares joined by a line to a central tree). Floral raised beadwork stays for clothing. Never Greek key, never skylines. Source: sync/haudenosaunee/ornament_ref.png.
@@ -129,9 +177,11 @@ thanks has just been held and Planting is next (story fact for the director).
 - Signage: blank glowing panels, wampum plaques or clan-animal pictograms (turtle, wolf, bear, deer, eel, beaver, heron, hawk, snipe); any code caption must use the name of the correct nation (no Oneida 'Onayoteh' in Onondaga).
 - Superseded anchor (ff2f7b58) retired: archive only, never a reference.
 - White-pine emblem (25 Oct): only on vehicle and vessel liveries and as one small rigid gable plaque or pictogram sign panel; never on hanging cloth banners, pennants or pole flags, which read as Western civic heraldry.
+- **Wardrobe sheet correction (25 Oct, QA):** the original everyday sheet put a pine emblem and a skyline hem band on the ferry pilot's jacket and a Tree-of-Peace print on the lacrosse jersey. That broke the pine rule and leaked onto garments across every later render. Canon now: NO tree, pine or scene print on any garment or bag, ever; the pilot's jacket has a plain beaded diamond border band; the lacrosse jersey has a single small white crescent moon at the chest and beaded diamond hems. Sheet panels 8 and 9 were re-rendered and the corrected sheet is the new reference.
 - Script and signage (25 Oct): wampum pictogram signs (24, 13x13 beads, one cell = one word), clan symbols as WHO-only plaques, bead-string numerals, English line smaller and never alone; no syllabary; Hiawatha and Two Row never as sign cells. Full rules: section 'Script and signage' and canon/haudenosaunee/script_spec.json.
 - AI and the Grand Council (25 Oct): the AI is a record, not a voice (no body, face or seat at the fire; a keeper reads its findings); working state = a row of white light-beads along the screen edge; devices are dark glass with elm backs and a beaded edge; review = seven-segment bead wall, the verdict woven in real shell beads; data halls at Onguiaahra on hydro and river cooling; condolence, chief deposition and masks never shown. Full rules: section 'AI, the seventh-generation review and the Grand Council' and canon/haudenosaunee/ai_tension.md.
 - Religion, calendar and governance (25 Oct, religion and governance panel): no Handsome Lake, so the older thanksgiving cycle continues, with women farming and no prophet passage in the Address; one sacred zone = the pine grove and its one-storey bark ceremonial longhouse; only public scenes (arrivals, sap, planting, strawberry drink, soup, braiding, the Address, recitations); never masks, society rites, condolence, strings, antlers or real belts. Governance: the fifty titles unchanged; clan mothers' choice shown, never the raising; children's bench (faces yet to come); peacemaker courts; wampum record house; Two Row renewal on Tkaronto harbour; treaty ports and portage tolls, no personal tax; citizenship by clan adoption; Treaty Zone joint council (no 'Whittlesey' on screen). Full rules: section 'Religion, calendar and governance' and canon/haudenosaunee/religion_governance.md.
+- Economy, money and interiors (25 Oct, economy and interiors panel): wampum is record, never price; the tally (digital, bead-string numerals, tally house at Onondaga, ledger records only); side-by-side payment; two-row money rule at the treaty-port exchange desks with guest slabs; no debt beyond 25 years, no shares to outsiders, no stock exchange; revenue refined (tolls, hydro, review fees, ginseng, timber and ironwork = foreign earnings; land share, cooperative share and public works = budget; still no tax on persons); clan mothers allot land with oxblood stakes; export contracts woven as belts. Interiors: one floor = one house, one hearth per two families on the centre line, flue to the ridge skylight, two-tier platforms, elm-bark screens, house-end store rooms, civic hearth hall; never Western furniture or woodstoves. Full rules: section 'Economy, money and interiors' and canon/haudenosaunee/economy_interiors.md.
 
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
 
