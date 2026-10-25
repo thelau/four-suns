@@ -1,0 +1,105 @@
+{
+ "world": "maya",
+ "score": 6.5,
+ "issues": [
+  {
+   "image": "scale_dusk",
+   "belief_issue": "Skyline of lit generic glass/concrete residential towers with rooftop pergolas, wooded flat field, catenary masts; reads as Mexico City/Singapore, not terraced garden towers",
+   "severity": "high",
+   "why_a_sceptic_would_doubt_it": "Sceptic sees a generic Asian-Latin metropolis; the Maya identity is only the woman's dress",
+   "fix": "Replace background with terraced stepped garden towers (frieze bands, hammocks, stepped-triangle cornice), drought-brown forest, flat horizon, a viaduct on pillars with no overhead wire."
+  },
+  {
+   "image": "scale_rush",
+   "belief_issue": "Distant skyline of slab high-rises and spires behind the viaduct, overhead catenary, glass bus shelter with blank cyan ad panel, two white-clad foreground figures plus several near-white",
+   "severity": "high",
+   "why_a_sceptic_would_doubt_it": "Pylons and slab towers read as a generic modern city; blank panel looks like an unfinished billboard",
+   "fix": "Distant towers = terraced garden towers only; replace blank panel with a water-lamp column and a guild-band notice; add at least half of crowd in indigo, brown, red ikat, work overalls."
+  },
+  {
+   "image": "atlas_above panel 4 / atlas_above panel 1 (satellite)",
+   "belief_issue": "Hazy glass-skyscraper cluster in distance; satellite tile looks like real Google imagery and does not show 6M city",
+   "severity": "medium",
+   "why_a_sceptic_would_doubt_it": "Foreign skyline; photoreal map tile unlike the rest",
+   "fix": "Reshoot with terraced towers in haze; replace tile with the code-drawn map."
+  },
+  {
+   "image": "digital_1 panels 2 and 8",
+   "belief_issue": "Distant tower reads as a South Indian gopuram/shikhara, not a Maya garden tower",
+   "severity": "medium",
+   "why_a_sceptic_would_doubt_it": "Wrong civilisation silhouette",
+   "fix": "Prompt: stepped terraced garden tower with corbel-triangle frieze, no curved spire."
+  },
+  {
+   "image": "digital_1 panel 9",
+   "belief_issue": "Driver's cab with steering wheel and gauge in woven dash; canon bans private cars",
+   "severity": "low",
+   "why_a_sceptic_would_doubt_it": "Vehicle type unexplained; fine if public coach",
+   "fix": "Make it a coach driver with uniform and public-service band, pillar viaduct visible."
+  },
+  {
+   "image": "digital_2 panels 4,7",
+   "belief_issue": "Carved baroque wooden mirror frames and a Western dressing-table scene",
+   "severity": "medium",
+   "why_a_sceptic_would_doubt_it": "Spanish colonial furniture in a never-conquered world",
+   "fix": "Replace with stucco-framed polished obsidian/pyrite mirror in Maya stepped-frame, stone bench."
+  },
+  {
+   "image": "digital_1/digital_2 devices",
+   "belief_issue": "Devices are mostly folded e-paper leaves, wristband with jade bead, with a few phone-like items (atlas_leisure flat-lay shows a Samsung-style foldable phone; economy panel shows a tablet in anchor)",
+   "severity": "medium",
+   "why_a_sceptic_would_doubt_it": "Generic smartphone survives in some frames",
+   "fix": "Remove glass slab phones everywhere (anchor tablet, atlas_leisure, atlas_defence); keep leaf/wristband."
+  },
+  {
+   "image": "display_1 / display_2",
+   "belief_issue": "Advertising is red-circle stencil brand marks on crates (hexagon/mountain), bird-in-circle storefront emblems and blank screens; water lamps appear only as red-capped towers in display_2 panel 7",
+   "severity": "medium",
+   "why_a_sceptic_would_doubt_it": "Reads as logos/branding, i.e. Western commerce, and conflicts with no-logo rule",
+   "fix": "Use guild bands (coloured cornice stripes), seal stamps in glyph-like pictograms, water-level lamps; no circular badge logos."
+  },
+  {
+   "image": "atlas_health, atlas_defence, atlas_rural, atlas_leisure, governance, interiors, economy, ai",
+   "belief_issue": "Crowds and groups almost uniformly white cotton with turquoise yoke; around 70-85% white in many panels",
+   "severity": "high",
+   "why_a_sceptic_would_doubt_it": "Uniformity reads as costume party / cult, no class or region",
+   "fix": "Cap white at half of any group: add K'iche' ikat, indigo workwear, red huipil, brown labourers, hi-vis overalls, Caribbean headwraps, Chinese-descended and Mexican migrants per canon."
+  },
+  {
+   "image": "atlas_defence panel 3",
+   "belief_issue": "Barrel vault with round arch ceiling in hammock shelter",
+   "severity": "medium",
+   "why_a_sceptic_would_doubt_it": "Round arch banned in League buildings",
+   "fix": "Corbel-vault stepped-triangle ceiling."
+  },
+  {
+   "image": "atlas_rural panel 8 (baobab-like tree)",
+   "belief_issue": "Large trunk with baobab-style form in a Yucatan drought setting",
+   "severity": "low",
+   "why_a_sceptic_would_doubt_it": "Wrong flora",
+   "fix": "Use ceiba or chechem/ramon tree."
+  },
+  {
+   "image": "atlas_transport / vehicles",
+   "belief_issue": "Viaduct, rails, trains, hydrofoil, wing-sail mostly believable; atlas_transport panel 3 has narrow-gauge-looking street with catenary and overhead wires while canon pillars/viaduct only; vehicles cargo ship is generic container ship with Flettner rotors; scale_infra rails on viaduct are plain grey",
+   "severity": "low",
+   "why_a_sceptic_would_doubt_it": "Few tells; some masts and wires inconsistent between viaduct images",
+   "fix": "Standardise: pillar viaduct with stepped-triangle fascia, pantograph masts of same design."
+  },
+  {
+   "image": "cities vs anchor vs scale_*",
+   "belief_issue": "Anchor and atlas_above show terraced garden towers on flat horizon with drought palette; scale_rush/scale_dusk/atlas_daynight use modern-looking lit residential towers, green forest; palette greener than 53% drought",
+   "severity": "high",
+   "why_a_sceptic_would_doubt_it": "Newest renders drift from older anchor language",
+   "fix": "Re-render scale_dusk and scale_rush, regrade daynight/seasons to brown drought forest."
+  },
+  {
+   "image": "var_may_var_A-J",
+   "belief_issue": "Wardrobe character sheets are on grey studio background; about 55-60% of the 60 figures white or near-white",
+   "severity": "medium",
+   "why_a_sceptic_would_doubt_it": "Sheets show dress variety better than scenes do; scenes ignore it",
+   "fix": "Sample scenes from non-white figures in sheet."
+  }
+ ],
+ "verdict": "See handback"
+}

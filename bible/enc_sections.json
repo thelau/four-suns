@@ -151,6 +151,12 @@
    "textual": false
   },
   {
+   "id": "digital",
+   "title": "Digital life and devices",
+   "groups": [],
+   "textual": false
+  },
+  {
    "id": "tourism",
    "title": "Tourism and visitors",
    "groups": [],
@@ -169,6 +175,12 @@
    "section": "infobox",
    "group": "",
    "kind": "factboard"
+  },
+  {
+   "match": "^digital:|digital life",
+   "section": "digital",
+   "group": "",
+   "kind": "digital"
   },
   {
    "match": "^display:|public display",
@@ -3105,6 +3117,11 @@
    "display",
    "display",
    "Advertising, civic and religious display (text-free)"
+  ],
+  [
+   "digital",
+   "digital",
+   "Screens, devices and media in daily life"
   ]
  ],
  "intro": {
@@ -3286,7 +3303,8 @@
     "rural": "Tenochtitlan's 30 million people eat from the whole Federation. The chinampas of the southern lakes grow greens and flowers; most staple food comes from beyond them. The farming system is the one that existed in 1519, scaled up: milpa maize with beans and squash, amaranth and chia, maguey for sap and fibre, turkeys, and tribute crops from the hot lands.",
     "defence": "The Mexica eagle and jaguar orders were military societies of distinguished warriors. In 2035 both are commanded by the Huey Tlatoani, and the member nations hold a veto on war. The eagle order became the civil defence and rescue corps, because the Federation's greatest enemy is the ground itself.",
     "leisure": "The ballgame never stopped. Ulama, the hip game played with a solid rubber ball, is still played in our world in Sinaloa. In Cemanahuac it fills stadiums.",
-    "display": "Tenochtitlan in 2035 is full of messages, but none is written. A Tlatelolco trader would recognise the logic: you know what a stall sells by the colour band on its awning and the shape of the pile, you know the price by the small tray of cacao beans, and you know the goods are honest because the market judge's clay seal is on them. The state talks in a calm, plural voice, through painted calpolli walls renewed every twenty days, through Ollin colours on every panel in a quake drill, through the jade bead on a child's wrist."
+    "display": "Tenochtitlan in 2035 is full of messages, but none is written. A Tlatelolco trader would recognise the logic: you know what a stall sells by the colour band on its awning and the shape of the pile, you know the price by the small tray of cacao beans, and you know the goods are honest because the market judge's clay seal is on them. The state talks in a calm, plural voice, through painted calpolli walls renewed every twenty days, through Ollin colours on every panel in a quake drill, through the jade bead on a child's wrist.",
+    "digital": "Digital life is as dense as ours but takes Mexica forms: the palm mirror in place of the phone, the screenfold for the tablet, woven cloth screens at home and trapezoid panels flush in tower walls. The machine counts and a person reads, so public screens target a place and an hour and never a face."
    },
    "group_leads": {
     "city|From above and afar": "Tenochtitlan is the capital of the Excan Tlatoloyan, the Mexica Federation, and with about 30 million people it is the largest city in its world. It lies at 2,240 metres on the floor of the Basin of Mexico, a closed highland valley ringed by volcanic ranges.",
@@ -3797,7 +3815,8 @@
     "rural": "Of Tawantinsuyu's people, many still live and work outside the cities, and every urban ayllu keeps farms on several floors of the mountains, from the high puna to the warm valleys, linked by freight rail. This is the \"vertical archipelago\" of the Andes: wool and freeze-dried potatoes come down from the heights, maize, coca and fruit come up. The herds are camelids: alpacas for fibre and llamas for loads and meat.",
     "defence": "In 1532 Atahualpa had just won a civil war with a large and experienced army, and his refusal to meet Pizarro at Cajamarca is the turning point of this world. How the empire then held off the Spanish belongs to the timeline chapters. This chapter shows the forces of 2035.",
     "leisure": "Andean music is played in groups, and the commonest sound in the streets of Qosqo is the siku, the panpipe that one player cannot play alone: its notes are split between two players who answer each other. Strings came to the Andes with the Spanish in our world, so here the instruments are still panpipes, notched flutes, drums and the conch, now joined by electronics. Sport follows the roads.",
-    "display": "Tawantinsuyu has no money, no brands and no advertising agencies, yet its 2035 streets are not blank. Display exists to coordinate reciprocity: makers are known by cord tags and one woven cell, markets by cloth and the yapa, the state by coloured cords, hung cumbi, painted work-murals, criers and conch calls. Nothing urges a private purchase, no leader's portrait is on a wall, and the sacred is held to one precinct, the Qorikancha, with only a huaca stone, a ceque stud line and an ancestor-room door in ordinary streets."
+    "display": "Tawantinsuyu has no money, no brands and no advertising agencies, yet its 2035 streets are not blank. Display exists to coordinate reciprocity: makers are known by cord tags and one woven cell, markets by cloth and the yapa, the state by coloured cords, hung cumbi, painted work-murals, criers and conch calls. Nothing urges a private purchase, no leader's portrait is on a wall, and the sacred is held to one precinct, the Qorikancha, with only a huaca stone, a ceque stud line and an ancestor-room door in ordinary streets.",
+    "digital": "Devices are near-universal and bright, in Andean forms: the fold-cloth phone with its tocapu border, cord bracelets, earspool earbuds, the llauto headband, and cumbi light-walls in plazas. The same cord shows to everyone at a place, with no personalised feed."
    },
    "group_leads": {
     "city|From above and afar": "Qosqo, \"the navel\", is the capital of Tawantinsuyu and home to about 4 million people. It fills the floor of the Huatanay valley in the southern Andes, a narrow trough that runs about 30 kilometres from the hill of Saqsaywaman in the north-west to the gateway wall of Rumiqolqa in the south-east.",
@@ -4251,7 +4270,8 @@
     "rural": "Outside the cities, the League is a land of villages on a flat limestone plain, each built round a cenote or a cistern, a plaza and a great ceiba. The milpa, the maize field shared with beans and squash, is still the centre of rural life and of the calendar. It is cut from the forest, burned, sown with a planting stick and left to the forest again after a few years.",
     "defence": "The League began as a defensive alliance. In the 1540s the northern kingdoms stopped the Montejo campaign and held the revolt of 1546, and the League still follows the doctrine that won then: hold the land, the water and the forest, and make conquest cost more than it gains. In 2035 it borders Mexico along the Grijalva river and the foot of the Chiapas highlands, in peace.",
     "leisure": "The heat hours set the rhythm of leisure in the League. Matches, concerts and festivals happen in the evening, and the night is the busiest time of the week. The ballgame, pitz, is both a rite and a sport.",
-    "display": "The League talks to its people all day, but almost never in writing. A six-million city with a cacao levy, a water ration and a calendar that sets the week carries its notices, marks and warnings in things, colours, pictures and voices: water lamps, guild-band cloth, market-day rings and painted walls."
+    "display": "The League talks to its people all day, but almost never in writing. A six-million city with a cacao levy, a water ration and a calendar that sets the week carries its notices, marks and warnings in things, colours, pictures and voices: water lamps, guild-band cloth, market-day rings and painted walls.",
+    "digital": "About half of any crowd holds or wears a device, in native forms: the e-paper screenfold in a woven pouch, wristband and jade ear-spool, pop-mat home screens and limestone water-table dashboards. Outdoors screens stay matte and picture-only; devices fold shut during the Wayeb'."
    },
    "group_leads": {
     "city|From above and afar": "Ichkaansiho', \"five hills\", is the capital of the Maya League. About 6 million people live there in 2035.",
@@ -4779,7 +4799,8 @@
     "rural": "The fields belong to the women. In our seventeenth century, observers described Haudenosaunee women working their fields together under a matron they had chosen. That form never ended here, because the men were never pushed onto the land and no Handsome Lake reform shifted farming to them.",
     "defence": "The Great Law of Peace is a constitution for ending war between nations. The Confederacy has never kept a standing army: in the old order warriors were volunteers led by war captains, and in 2035 there is no army at all. Its security rests on the Two Row principle with New England and Qu\u00e9bec, on its neighbours' dependence on its carrying places and hydro power, and on a civil defence in which every adult serves.",
     "leisure": "Winter is long in Onondaga, with about 290 cm of lake-effect snow and six weeks of ice on the lake, and much of the city's play happens on snow and ice. Snow snake and snowshoeing are old Haudenosaunee winter skills. Ice fishing and skating fill the lake and the creek.",
-    "display": "Onondaga does have advertising and public messaging; it simply does not shout. The Confederacy informs and vouches, it does not persuade. A message is made like a wampum row: a short line of beaded cells in the city's purple-and-white code, carried by something people already trust: a clan house plaque, a cooperative's colour band, a market warden's white bead slat, a reader who speaks from the hearth-hall step."
+    "display": "Onondaga does have advertising and public messaging; it simply does not shout. The Confederacy informs and vouches, it does not persuade. A message is made like a wampum row: a short line of beaded cells in the city's purple-and-white code, carried by something people already trust: a clan house plaque, a cooperative's colour band, a market warden's white bead slat, a reader who speaks from the hearth-hall step.",
+    "digital": "Devices are near-universal from about age eight, in Haudenosaunee forms: the oval palm-stone in a beaded pouch, scroll-panels rolled in black ash, arch-topped public panels set in elm. Everyone sees the same picture, with no feed, no autoplay and no personalisation; loud partner screens stay behind the bead-dot line at the treaty ports."
    },
    "group_leads": {
     "city|From above and afar": "Onondaga is the capital of the Haudenosaunee Confederacy and the seat of its council fire. Since before the Great Law, the Onondaga have been the firekeepers, at the centre of the five nations' figurative longhouse.",
