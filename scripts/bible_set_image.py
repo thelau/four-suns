@@ -35,6 +35,7 @@ if __name__ == "__main__":
     url = opt("--url")
     if not url:
         slug = re.sub(r"[^a-z0-9]+", "_", title.lower()).strip("_")
+        if section in ("arch", "ward") and slug.startswith("timeline"): slug = section + "_" + slug  # arch and ward timelines must not share a file
         url = f"full/{world}_{slug}.jpg"; (B / "full").mkdir(exist_ok=True)
         Image.open(image).convert("RGB").save(B / url, quality=88)
     T = json.load(open(B / "thumbs_all.json"))

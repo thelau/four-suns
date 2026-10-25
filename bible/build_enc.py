@@ -1,0 +1,121 @@
+"""Build the image-led encyclopedia from the SAME data as the Visual Bible.
+
+  cd bible && python3 -I build_enc.py thumbs_all.json template_enc.html enc_sections.json four-suns-encyclopedia.html
+
+Data: worlds=json.loads('...') is read live from build.py (so bible_set_image.py updates show up here after a rebuild).
+Placement: enc_sections.json (cards list per world, then regex `rules`, then a default) decides which section each card
+goes to. New cards that match no rule land in "The city / More views".
+"""
+import json, sys, re, os, io, base64
+HERE = os.path.dirname(os.path.abspath(__file__))
+thumbs_f, tpl_f, sec_f, out_f = sys.argv[1:5]
+P = lambda f: f if os.path.isabs(f) else os.path.join(HERE, f)
+
+# --- same data as build.py -------------------------------------------------
+src = open(P("build.py")).read().split("\n")
+line = [x for x in src if x.startswith("worlds=json.loads(")][0]
+W = json.loads(eval(line[len("worlds=json.loads("):-1]))
+T = json.load(open(P(thumbs_f)))
+E = json.load(open(P(sec_f)))
+
+folder = {"mexica": "mexica", "inca": "inca", "maya": "maya", "haud": "haudenosaunee"}
+ROOT = os.path.dirname(HERE)
+SEC = {s["id"]: s for s in E["sections"]}
+extra_thumbs = {}
+
+
+def thumb_from_file(path):
+    from PIL import Image
+    im = Image.open(path).convert("RGB"); im.thumbnail((1024, 1024))
+    b = io.BytesIO(); im.save(b, "JPEG", quality=70)
+    return "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
+
+
+def classify(wid, src_sec, title, explicit):
+    key = f"{src_sec}:{title}".lower()
+    for c in explicit:
+        if c["src"] == src_sec and c["title"] == title:
+            return c["section"], c["group"], c["kind"], c.get("caption"), c.get("labels")
+    for r in E["rules"]:
+        if re.search(r["match"], key):
+            return r["section"], r["group"], r["kind"], None, None
+    return "city", "More views", "other", None, None
+
+
+def build_world(w):
+    wid = w["id"]; ec = E["worlds"][wid]; explicit = ec["cards"]
+    ward_urls = {c[2] for c in w["ward"] if c[2]}
+    secs = {}  # id -> {group -> [fig]}
+    infobox = {"map": None, "factboard": None, "hero": None}
+    seen = set(); pending = []; kinds_present = set()
+    for src_sec in ("world", "arch", "ward", "life"):
+        for c in w.get(src_sec) or []:
+            title, sub, url = c[0], c[1], c[2]
+            section, group, kind, cap, labels = classify(wid, src_sec, title, explicit)
+            if not url:
+                pending.append(title); continue
+            tkey = url
+            # Known data fault: arch and wardrobe timelines can share one file. Use the architecture render from renders/current.
+            if src_sec == "arch" and url in ward_urls and kind in ("arch_t1", "arch_t2"):
+                n = kind[-1]
+                fp = os.path.join(ROOT, "renders", "current", folder[wid], f"arch_t{n}_captioned.jpg")
+                if os.path.exists(fp):
+                    rel = f"full/{wid}_enc_arch_t{n}.jpg"
+                    if not os.path.exists(P(rel)):
+                        from PIL import Image
+                        Image.open(fp).convert("RGB").save(P(rel), quality=88)
+                    url = rel; tkey = f"enc:{wid}:arch_t{n}"
+                    if tkey not in extra_thumbs: extra_thumbs[tkey] = thumb_from_file(fp)
+            if url in seen: continue
+            seen.add(url); kinds_present.add(kind)
+            if labels is None: labels = E["labels"].get(f"{wid}|{kind}")
+            fig = dict(title=title, caption=cap or sub, url=url, tk=tkey, labels=labels or [], kind=kind)
+            if kind == "factboard": infobox["factboard"] = fig; continue
+            if kind == "worldmap": infobox["map"] = fig
+            if kind == "anchor": infobox["hero"] = fig
+            secs.setdefault(section, {}).setdefault(group, []).append(fig)
+    out_secs = []; present = set()
+    for s in E["sections"]:
+        sid = s["id"]; groups = secs.get(sid, {})
+        if not groups and not s.get("textual"): continue
+        order = [g for g in s["groups"] if g in groups] + [g for g in groups if g not in s["groups"]]
+        gl = []
+        for g in order:
+            figs = groups[g]
+            row = all(f["kind"] in E["row_kinds"] for f in figs) and len(figs) > 1
+            gl.append(dict(name=g, lead=ec["group_leads"].get(f"{sid}|{g}", ""), figs=figs, row=row))
+        present.add(sid)
+        tm = [d for (sec, kind, d) in E["wanted"] if sec == sid and kind not in kinds_present]
+        out_secs.append(dict(id=sid, title=s["title"], lead=ec["leads"].get(sid, ""), groups=gl, to_make=tm, textual=bool(s.get("textual"))))
+    # gaps in sections that have no images at all
+    gaps = []
+    for (sec, kind, d) in E["wanted"]:
+        if kind in kinds_present or kind == "divergence": continue
+        if sec in present: continue
+        gaps.append(d)
+    for t in pending: gaps.append(f"{t} (rendering)")
+    gaps = list(dict.fromkeys(gaps))
+    ib = [[k, v] for k, v in ec["infobox"].items()]
+    ib.append(["Central question", w["tension"]])
+    year = re.match(r"(\d{4})", w["turn"])
+    return dict(id=wid, name=w["name"], universe=w["universe"], accent=w["accent"], pattern=w["pattern"], turn=w["turn"],
+                capital=w["capital"], core=w["core"], tension=w["tension"], lead=ec["lead"], infobox=ib, ibx=infobox,
+                year=year.group(1) if year else "", sections=out_secs, gaps=gaps, people=w.get("people", ""),
+                notes=ec["canon_notes"], grades=(w.get("panel") or {}).get("grades", []), fixes=(w.get("panel") or {}).get("fixes", []),
+                review=w.get("review", []), missing=w.get("missing", []), kit=w.get("kit", []),
+                short=ec["infobox"]["Capital"] + ", " + ec["infobox"]["Population"].replace(" (capital)", "").replace("About", "about"))
+
+
+worlds = [build_world(w) for w in W]
+used = set()
+for w in worlds:
+    for s in w["sections"]:
+        for g in s["groups"]:
+            for f in g["figs"]:
+                used.add(f["tk"])
+thumbs = {k: v for k, v in T.items() if k in used}
+thumbs.update({k: v for k, v in extra_thumbs.items() if k in used})
+data = dict(worlds=worlds, thumbs=thumbs, intro=E["intro"], glossary=E["glossary"], canon_general=E["canon_general"])
+html = open(P(tpl_f)).read().replace("/*DATA*/null", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
+open(P(out_f), "w").write(html)
+print("ok", len(html) // 1024, "KB", {w["id"]: [s["id"] for s in w["sections"]] for w in worlds})

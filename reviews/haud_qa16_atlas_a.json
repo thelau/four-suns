@@ -1,0 +1,152 @@
+{
+ "images": [
+  {
+   "section": "Atlas ch5-7",
+   "title": "hau_atl_transport",
+   "path": "work/r103/hau_atl_transport.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "2 (Lake ferry cabin)",
+     "region": "wall plaque between windows, x~430-480 y~120-200",
+     "type": "object",
+     "severity": "major",
+     "description": "White conifer/pine-tree emblem on wooden pillar; tree motif banned",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (Lake ferry cabin)",
+     "region": "right monitor/console x~1100-1240 y~300-420",
+     "type": "text",
+     "severity": "minor",
+     "description": "Chart screens carry tiny pseudo-labels",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Bridge of an electric laker)",
+     "region": "bottom-right radar screen x~985-1040 y~620-640",
+     "type": "text",
+     "severity": "minor",
+     "description": "Brand-like pseudo-logo/lettering on bezel and tiny text on screen",
+     "fix": "retouch"
+    },
+    {
+     "panel": "4 (Canal barge wheelhouse)",
+     "region": "cabin panel below window, x~810-860 y~440-510",
+     "type": "object",
+     "severity": "major",
+     "description": "White conifer emblem on wooden panel",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (Portage hydrofoil)",
+     "region": "hull side x~295-335 y~370-420",
+     "type": "object",
+     "severity": "major",
+     "description": "White conifer emblem on hull; also craft carriage geometry: rails below hull converge/merge oddly into girders, no visible foils, hull seems to float on tangled gantry; water jets from hull while on rails",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Western Rows station)",
+     "region": "vault x~265,630,995 y~190-240",
+     "type": "object",
+     "severity": "major",
+     "description": "Three white conifer emblems on vault ribs; headsign/nose of train has pseudo-text and small logo (x~880 y~445)",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Western Rows station)",
+     "region": "overhead wires x~420-880 y~300-420",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Catenary wires tangle and cross in the arch opening, not one clean wire per line",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (Freight locomotive cab)",
+     "region": "windscreen upper right x~1020-1260 y~60-200",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Overhead wires cross and web irregularly; rails fine, continue to horizon",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "1 (Corridor rail)",
+     "region": "overhead wires x~810-900 y~20-300",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Wires cross diagonally over poles instead of running parallel one per line",
+     "fix": "re-render panel"
+    }
+   ]
+  },
+  {
+   "section": "Atlas ch5-7",
+   "title": "hau_atl_seasons",
+   "path": "work/r103/hau_atl_seasons.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "6 (July lake)",
+     "region": "ferry wheelhouse x~590-680 y~165-185",
+     "type": "text",
+     "severity": "major",
+     "description": "Legible-looking numerals (e.g. 73) on wheelhouse side, plus white diamond on hull (diamond ok)",
+     "fix": "retouch"
+    },
+    {
+     "panel": "7 (Late August Green Corn soup)",
+     "region": "man behind pot x~600-670 y~320-360",
+     "type": "object",
+     "severity": "minor",
+     "description": "Dark peaked cap/headwrap reads as brimmed cap; steam merges into his torso",
+     "fix": "retouch"
+    },
+    {
+     "panel": "9 (November first snow)",
+     "region": "bus at stop x~490-650 y~295-330",
+     "type": "text",
+     "severity": "minor",
+     "description": "Destination board on bus is blurred pseudo-text",
+     "fix": "retouch"
+    }
+   ]
+  }
+ ],
+ "panel_status": {
+  "hau_atl_transport": {
+   "1": "pass (minor wires)",
+   "2": "fail",
+   "3": "pass (minor text)",
+   "4": "fail",
+   "5": "fail",
+   "6": "pass",
+   "7": "pass (minor wires)",
+   "8": "pass",
+   "9": "fail"
+  },
+  "hau_atl_seasons": {
+   "1": "pass",
+   "2": "pass",
+   "3": "pass",
+   "4": "pass",
+   "5": "pass",
+   "6": "fail (numerals)",
+   "7": "pass (minor cap)",
+   "8": "pass",
+   "9": "pass (minor board)"
+  }
+ },
+ "notes": "Clothing clean: no tree/animal medallions on garments; only sun/moon/star/floral beadwork. Seasons match labels. No flags. No brimmed hats except S7 minor.",
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 6,
+  "minor": 8
+ },
+ "rerender_list": [
+  "hau_atl_transport panels 2,4,5,9 - conifer emblem (5 also rail/hull geometry)",
+  "hau_atl_seasons panel 6 - ferry numerals (retouch ok)"
+ ]
+}

@@ -30,66 +30,64 @@ CH = {}
 # ---------- Chapter 5: Inside the transport
 CH["hau_atl_transport"] = dict(
     title="Atlas 5: Inside the transport",
-    topic="inside its transport, early October",
+    topic="inside its transport, October",
     blocks=CLOTH + "TEXT: " + TEXT + WORLD + PEOPLE +
-    "LINES: every track runs on both ways to a station or the horizon; electric tracks carry overhead wires hung from poles in continuous spans; "
-    "no vehicle or track merges into a wall or pillar. Interiors: glulam ribs, elm, charcoal wool seats with a diamond band. "
-    "Only 3, 4, 7 are close-ups; other panels show many distinct passengers. ",
+    "LINES: every track runs on both ways to a station or the horizon, overhead wires on poles in continuous spans; nothing merges into a wall. "
+    "Interiors: glulam ribs, elm, charcoal wool seats. Only 3, 4, 7 are close-ups. ",
     panels=[
-        "Corridor rail carriage at a platform, from inside: open doors onto a platform under a timber barrel canopy, the track running on ahead to the horizon; an elder in black velvet, a man of fifty, a student with a lacrosse stick, a young mother with a cradleboard.",
-        "Lake ferry cabin: elm benches facing tall windows, the pilot in a navy quilted wrap jacket and beaded knit cap at the forward helm, a girl and her grandmother at the glass; outside the small lake, low rows along the shore, the next timber pier.",
-        "Close: bridge of an electric laker on Lake Ontario: a woman captain of fifty and a young mate in navy quilted jackets at a console of plain glowing panels; ahead a long forest-green deck with two tall white rotor cylinders, open water to the horizon.",
-        "Close: canal barge wheelhouse in a concrete-and-timber lock: a skipper of forty at the helm, her son at a fold-down elm table; ahead covered holds and the lock gates opening on a straight canal running to the horizon.",
-        "Portage hydrofoil cabin: rows of passengers by big curved windows; the vessel rides in its cradle on a marine railway up a wooded escarpment beside a white-water gorge, the rails climbing ahead to an upper basin and running down behind to the river.",
-        "Winter shuttle cabin in falling snow: passengers in olive quilted parkas and beaded knit caps, skis in a rack, a boy wiping the fogged window; outside a groomed snow lane runs between marker poles past snowy rows to a lit shelter ahead.",
-        "Close: freight loco cab: a woman driver of thirty-five and a grey-haired instructor in navy quilted jackets; through the windscreen double track runs straight over a concrete viaduct, catenary poles and wires receding to the horizon, autumn forest.",
-        "Tram interior: seated and standing passengers of every age, hand straps, elm floor; through the front glass the rails and the overhead wire on poles run down a tram street of blocks to the next stop, another tram far off.",
-        "Western Rows station, wide: a long barrel-vaulted glulam through-station, both ends open, four tracks under catenary, a forest-green train at one platform, crowds; the tracks leave both open ends and run into the distance.",
+        'Rail carriage at a platform, inside: open doors, the track running on to the horizon; an elder, a student, a mother with a cradleboard.',
+        'Lake ferry cabin: elm benches at tall windows, a pilot in navy quilted jacket and knit cap at the helm; outside the lake, shore rows, a pier.',
+        'Close: electric laker bridge: a woman captain and a young mate at glowing consoles; ahead a long green deck, two white rotor cylinders, open lake.',
+        'Close: barge wheelhouse in a concrete lock: a woman skipper, her son at an elm table; ahead gates open on a straight canal to the horizon.',
+        'Hydrofoil cabin, full: the vessel rides a cradle on a marine railway up a wooded escarpment by a gorge, rails climbing ahead and down behind.',
+        'Tracked winter shuttle cabin in snow: riders in parkas, skis racked; a groomed lane runs between marker poles past snowy rows to a lit shelter.',
+        'Close: freight loco cab, a woman driver and an older instructor; ahead double track on a concrete viaduct, catenary wires to the horizon.',
+        'Tram interior: riders of every age, hand straps; ahead through the glass rails and overhead wire on poles run down a street to the next stop.',
+        'Western Rows station, wide: a glulam barrel vault open at both ends, four tracks under wires, a green train, crowds; tracks run out both ends.',
     ],
-    never="tracks or trains ending in walls or in the air, tangled wires, airline seats, subway tiles, neon, hi-vis vests, brimmed hats, " + NEV + ", feathers")
+    never="trains in walls, wires ending in air, airline seats, neon, hi-vis, brimmed hats, feathers, " + NEV)
 
 # ---------- Chapter 6: Seasons
 CH["hau_atl_seasons"] = dict(
     title="Atlas 6: Seasons",
-    topic="its four seasons, January to November, everyday public life only, no ceremony",
+    topic="its seasons, January to November, no ceremony",
     blocks=CLOTH + "TEXT: " + TEXT + WORLD + PEOPLE +
-    "WINTER DRESS: olive or navy quilted parkas with floral beadwork, beaded-band knit caps, mittens; SUMMER: ribbon shirts, light calico skirts. "
-    "SAME PLACES: 1, 3, 4, 5, 7, 9 one Onondaga Creek greenway: the free creek, a glulam footbridge, a cooperative Three Sisters plot of knee-high hills "
-    "a pace apart, a row of four-storey blocks behind; 2 and 8 one maple sugar bush where the last row ends. " + SCALE + "No close-ups. ",
+    "WINTER: olive or navy quilted parkas, beaded knit caps; SUMMER: ribbon shirts, calico skirts. "
+    "SAME PLACES: 1, 3, 4, 5, 7, 9 one creek greenway: a glulam footbridge, a Three Sisters plot of knee-high hills a pace apart, blocks behind; "
+    "2, 8 one maple sugar bush where the last row ends. " + SCALE + "No close-ups. ",
     panels=[
-        "January, deep cold: deep snow on the greenway, the creek frozen at its edges under the footbridge, snow along the barrel roofs, steam from heat vents; skiers and walkers in parkas, low sun, hard blue sky.",
-        "March sap run: old snow, bare maples linked by blue sap tubing running tree to tree down to a barrel-roofed timber sugarhouse pouring steam from its ridge vent; workers on snowshoes check the lines; the last row behind.",
-        "April thaw: the creek brown and high under the footbridge, grey snowbanks melting, muddy paths, bare trees with red maple flowers, the plot bare dark soil; walkers in rubber boots.",
-        "May planting: women of every age hoe round soil hills a pace apart on the plot and drop corn seed; a small low forest-green field robot; pale new leaves on the trees.",
-        "June strawberries: on the sunny creek-bank meadow children and grandmothers kneel picking tiny wild strawberries into black-ash baskets; young corn and bean shoots on the plot.",
-        "July high summer at a public lake quay: swimmers in plain dark swimwear step from timber stairs into the clear lake, families on the grass, a forest-green ferry passing, thunderheads over the far-shore rows.",
-        "Late August, Green Corn: corn taller than people on the plot, bean vines, broad squash leaves; the households of the row eat corn soup at long timber tables on the greenway, kettles on a low stone hearth; everyday dress.",
-        "October: the sugar bush blazing red and orange behind the last row, its deck galleries hung with white, red and blue flint-corn braids; women braid husks at long tables; corn stubble in the field.",
-        "November first snow: a thin snow on the barrel roofs and on the plot's stubble hills with dried husks, last yellow leaves, the creek dark under a grey sky, people in parkas walking to a tram stop.",
+        'January: deep snow, the creek frozen at its edges under the footbridge, snow on the roofs, steam from vents; skiers and walkers, low sun.',
+        'March sap run: old snow, bare maples linked by blue tubing down to a barrel-roofed sugarhouse steaming at its ridge; workers on snowshoes.',
+        'April thaw: the creek brown and high, melting snowbanks, muddy paths, bare trees with red maple flowers, a bare plot.',
+        'May planting: women of every age hoe round soil hills on the plot and drop corn seed; a small low green field robot; pale new leaves.',
+        'June: children and grandmothers kneel on the sunny creek bank picking tiny wild strawberries into black-ash baskets; young corn.',
+        'July at a public lake quay: swimmers in plain dark swimwear on timber stairs into the clear lake, families on grass, a green ferry.',
+        'Late August: corn taller than people, beans, squash; households eat corn soup at long tables on the greenway, kettles on a stone hearth.',
+        'October: the sugar bush blazing red and orange behind the last row, its galleries hung with corn braids; women braid husks at tables.',
+        'November: thin first snow on the roofs and stubble hills, last yellow leaves, the dark creek, grey sky, people in parkas at a tram stop.',
     ],
-    never="ceremonial dancing, rattles, tobacco, feathers, palm trees, " + NEV)
+    never="dancing, rattles, tobacco, feathers, " + NEV)
 
 # ---------- Chapter 7: Tourists and visitors
 CH["hau_atl_tourists"] = dict(
     title="Atlas 7: Tourists and visitors",
-    topic="visitors from its nations and neighbours, early October",
+    topic="its visitors from this world, October",
     blocks=CLOTH + "TEXT: " + TEXT + WORLD + PEOPLE +
-    "VISITORS, each group distinct, all of this world: Quebec and New England families in plain grey, navy or camel wool coats, bare-headed, undyed pouches; "
-    "Abenaki with white-and-blue double-curve beadwork at cuffs and collar; Mahican in dark wool coats with rows of small silver brooches; "
-    "Anishinaabe with floral-beaded shoulder bags; Chinese buyers in grey high-collar jackets. Guides wear a red finger-woven sash over one shoulder. "
-    "Feathered caps on men only: only the grandfather in 2. Only 4 and 5 are close-ups. " + SCALE,
+    "VISITORS, distinct: Quebec and New England people in plain wool coats, bare-headed, undyed pouches; Abenaki with "
+    "double-curve beadwork at cuffs; Mahican with rows of small silver brooches; Anishinaabe with floral-beaded shoulder bags; "
+    "Chinese in grey high-collar jackets. Guides wear a red finger-woven sash. Feathered caps on men only. Only 4, 5 are close-ups. " + SCALE,
     panels=[
-        "Lake End arrival hall: a long glulam barrel hall, both ends open, a forest-green train at a platform, tracks running out of both ends; a New England family with luggage greeted by an Onondaga host, Abenaki students, a Mohawk family.",
-        "Council ground edge, wide: visitors stand quietly behind a low stone kerb at the empty mown ground; a Mohawk grandfather in a fitted cap with three upright feathers, his granddaughter, a Seneca couple; the long low Grand Council hall and the dark pine grove beyond.",
-        "Lake ferry upper deck: a Quebec family and an Anishinaabe couple at the rail; low waterfront rows fill the shore edge to edge, one slender timber lookout; the wake behind.",
-        "Close, market stall: an Abenaki woman tries a beaded bag, a Mahican man tastes maple sugar candy, an Onondaga stallholder; two devices lie side by side on the counter; maple sugar cakes, beadwork.",
-        "Close, clan guesthouse floor: an elder host serves corn soup in wooden bowls at a low stone hearth to a Quebec couple and their teenage son; elm-bark screens, corn braids on the ribs.",
-        "Guide and group on the timber lookout's top deck: a young guide points over barrel-roof rows repeating to the horizon and the small lake; Mahican, Anishinaabe and New England visitors at the rail.",
-        "Record house exterior: a long low stone-and-timber barrel hall with a wampum band on its gable; two Chinese buyers and their Onondaga contract keeper on the steps; a Cayuga school group on the lawn.",
-        "Onondaga Creek greenway in autumn colour, wide: visiting families on cargo trikes and bicycles, an Anishinaabe family, Oneida grandparents walking; rows on both sides.",
-        "Lacrosse match, wide: timber stands packed with home fans and visiting Seneca and Mohawk fans; young men play with wooden sticks on a grass field; rows behind.",
+        'Arrival hall, Lake End: a glulam vault open at both ends, tracks out both ends; a New England family with bags met by a host.',
+        'Council ground edge, wide: visitors behind a low kerb, a Mohawk grandfather in a cap with three upright feathers; the council hall, the pines.',
+        'Ferry deck: a Quebec family and an Anishinaabe couple at the rail; low rows fill the shore, one timber lookout.',
+        'Close, market stall: an Abenaki woman tries a beaded bag, a Mahican man tastes maple sugar; two devices lie side by side.',
+        'Close, guesthouse: an elder host serves corn soup at a low stone hearth to a Quebec couple and their teenage son.',
+        'A guide and her group on the timber lookout: rows repeat to the horizon round the small lake; Mahican and New England visitors.',
+        'Record house: a long low stone-and-timber barrel hall with a wampum band; two Chinese buyers and a keeper on its steps.',
+        'Creek greenway in autumn, wide: visiting families on cargo trikes and bicycles, Oneida elders walking.',
+        'Lacrosse match, wide: timber stands full of home and visiting Seneca fans; young men with wooden sticks on grass.',
     ],
-    never="visitors from our world, cameras, selfie sticks, raised flags or umbrellas, feathers on women, suits and ties, brimmed or baseball caps, hoodies, " + NEV)
+    never="visitors from our world, raised flags, umbrellas, feathers on women, suits, brimmed caps, hoodies, " + NEV)
 
 LABELS = {
     "hau_atl_transport": ["Corridor rail: carriage and platform", "Lake ferry cabin", "Bridge of an electric laker",

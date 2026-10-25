@@ -185,6 +185,7 @@ Jobs: `work/r63/jobs.json` (`hau_eco_grid`, `hau_int_grid`), captions `work/r63/
 - Religion, calendar and governance (25 Oct, religion and governance panel): no Handsome Lake, so the older thanksgiving cycle continues, with women farming and no prophet passage in the Address; one sacred zone = the pine grove and its one-storey bark ceremonial longhouse; only public scenes (arrivals, sap, planting, strawberry drink, soup, braiding, the Address, recitations); never masks, society rites, condolence, strings, antlers or real belts. Governance: the fifty titles unchanged; clan mothers' choice shown, never the raising; children's bench (faces yet to come); peacemaker courts; wampum record house; Two Row renewal on Tkaronto harbour; treaty ports and portage tolls, no personal tax; citizenship by clan adoption; Treaty Zone joint council (no 'Whittlesey' on screen). Full rules: section 'Religion, calendar and governance' and canon/haudenosaunee/religion_governance.md.
 - City atlas, chapters 1-4 (25 Oct, atlas panel): Onondaga holds 1.6 million (council district 1.72 million on 1,250 km²) on 180 km² built-up, 8,900/km², a 32 km band along the east-west corridor laid out as one longhouse (Western Rows, the council fire at the lake's south-east end, Eastern Rows); 10 census districts with fixed figures; Lake End interchange is the main hub; the Salt Springs treaty quarter on the east shore is the business district and the only place in Onondaga where foreigners reside (envoy and contract households, about 6,000) [INVENTED on ATTESTED roots: the salt springs, Sainte-Marie de Gannentaha 1656-58]; Onondaga Creek runs free and the lake was never polluted; the Confederacy keeps standard time all year; adoption by clan mothers is the path for neighbours and coastal-born spouses (clan exogamy kept); lacrosse shown as a men's game; demography, languages, clans, mode shares, climate and elevation as on the fact board [INVENTED]. Full rules in 'City atlas, chapters 1-4' below; data in canon/haudenosaunee/atlas_factboard.md; prose in canon/haudenosaunee/atlas_ch1-4.md.
 - Economy, money and interiors (25 Oct, economy and interiors panel): wampum is record, never price; the tally (digital, bead-string numerals, tally house at Onondaga, ledger records only); side-by-side payment; two-row money rule at the treaty-port exchange desks with guest slabs; no debt beyond 25 years, no shares to outsiders, no stock exchange; revenue refined (tolls, hydro, review fees, ginseng, timber and ironwork = foreign earnings; land share, cooperative share and public works = budget; still no tax on persons); clan mothers allot land with oxblood stakes; export contracts woven as belts. Interiors: one floor = one house, one hearth per two families on the centre line, flue to the ridge skylight, two-tier platforms, elm-bark screens, house-end store rooms, civic hearth hall; never Western furniture or woodstoves. Full rules: section 'Economy, money and interiors' and canon/haudenosaunee/economy_interiors.md.
+- City atlas, chapters 5-7 (25 Oct, atlas panel): transport crews wear the ferry pilot's navy quilted wrap jacket (no hard hats in cabs); the corridor line is about 330 km Skahnéhtati-Ganondagan with 14 stations inside Onondaga (through stations: glulam barrel vault open at both ends), city-band rail trips free to citizens like the trams; trams and corridor rail run under overhead wire; lakers carry rotor sails; the Oswego-Seneca canal (seven locks) is worked by family-run electric barges with battery swaps at the locks; the Onguiaahra portage is a marine railway on which the hydrofoil rides a cradle (foils only on open deep water, canon kept); winter shuttles run December-March on groomed greenway lanes between heated shelters. Seasonal dress: winter quilted parkas and beaded-band knit caps, summer ribbon shirts and calico skirts. Visitors: about 2.5 million visitor nights a year (80 % Confederacy citizens); foreign guest-slab visitors may stay up to 30 days in registered clan guesthouses but never reside (residence rule unchanged); guides wear a red finger-woven sash and carry no flag or umbrella; visitors keep to the council ground's kerb and never enter the grove; visiting men may wear the gustoweh on public business at the council fire (one per grid, men only); inter-nation lacrosse. All INVENTED on ATTESTED roots. Full rules in 'City atlas, chapters 5-7' below; prose in canon/haudenosaunee/atlas_ch5-7.md.
 
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
 
@@ -304,3 +305,37 @@ CORRECTED everyday sheet (manifest references.hau_everyday_sheet_v2) + ornament 
 - **In renders:** no gustoweh or feathers in the atlas grids; work-site dress only at the works; the grove is the only sacred zone and the
   Grand Council hall stands outside it; no Hiawatha or Two Row band used as a label on the board.
 
+## City atlas, chapters 5-7 (atlas panel, 25 Oct 2026)
+
+Prose (encyclopedia entries): `canon/haudenosaunee/atlas_ch5-7.md`. Jobs: `work/r103/jobs.json` (`hau_atl_transport`,
+`hau_atl_seasons`, `hau_atl_tourists`), captions `work/r103/caption.json`, generator `work/r103/build_jobs.py`. Refs: the
+CORRECTED everyday sheet (manifest references.hau_everyday_sheet_v2) + ornament sheet. Not rendered. Tags: [A] attested, **[INVENTED]**.
+
+- **Prompt clauses (every Haudenosaunee prompt from now on):** the clothing clause ("no tree, pine, conifer or fir shape and no landscape
+  or skyline scene print on any garment or bag; plackets carry only small round sun discs, crescent moons and five-point stars in plain bead
+  dots; sweaters plain dark wool with beaded diamond hems; no turtle or animal medallions on clothing; plaques show a plain turtle never
+  antlers") and the text clause ("ferry, tram and ship hulls plain solid colour with only a small rigid white-pine plaque; gantry signboards,
+  destination boards and windscreen headers plain dark glass or solid colour with no letters or numerals"), after QA found pseudo-script on
+  ferry hulls, a tram destination board and a gantry board, and a turtle medallion on a chest in r89.
+- **Transport [INVENTED]:** corridor line about 330 km, Skahnéhtati to Ganondagan, 14 stations inside the city (Western Rows is the
+  type: glulam barrel vault open at both ends over four tracks, tram stop at the side door); city-band trips free to citizens like the trams;
+  overhead wire on poles for trams and rail; carriages and cabins of glulam ribs, elm and charcoal wool, with cradleboard bays. Ferry: Lake End
+  to the north shore and outlet in about 15 minutes. Lakers: battery-electric with two rotor sails [A technology], Tkaronto to the Oswego
+  mouth. Barges: the Oswego-Seneca route [A], seven locks [A, our Oswego Canal 1828], family-run, often a woman skipper, battery swap at the
+  locks. Portage hydrofoil: rides a wheeled cradle on a marine railway about 100 m up the Niagara escarpment at Onguiaahra [A precedent: Big
+  Chute 1917/1978]; foils only on open deep water (canon kept). Winter shuttles: December-March on groomed greenway lanes between heated
+  shelters, skis racked. Freight locomotives: crews train in pairs. Crews wear the ferry pilot's navy quilted wrap jacket, bare head or a
+  beaded-band knit cap; no hard hats in cabs.
+- **Seasons [A climate, INVENTED scenes]:** the same places through the year (one Onondaga Creek greenway with footbridge, Three Sisters
+  plot and blocks; one sugar bush at the city's edge; a lake quay in July). Public everyday life only: snow and skis (January), sap tubing
+  and a steaming sugarhouse (March), the thaw (April), women planting hills (May), wild-strawberry picking (June), swimming in the clean lake
+  (July), corn soup at long tables on the greenway (late August), braids on the galleries in the sugar bush's colours (October), first
+  snow on the stubble hills (November). Ceremonies stay in the religion grid. Seasonal dress: winter olive or navy quilted parkas and
+  beaded-band knit caps; summer ribbon shirts [A] and light calico skirts.
+- **Visitors [INVENTED on A hospitality]:** about 2.5 million visitor nights a year: 80 % citizens of the other four nations, about 12 %
+  neighbouring nations (Abenaki, Mahican, Anishinaabe, Wendat, Lenape), the rest Québec, New England and overseas (Chinese buyers among
+  them). Foreign visitors enter at a treaty port or the Eastern Door with a guest slab and may stay up to 30 days in registered clan
+  guesthouses; they never reside (the Salt Springs rule stands). A guest is fed before anything else is said [A custom]. Guides are named by
+  clan houses and wear a red finger-woven sash [A craft], with no flag or umbrella. Visitors keep to the council ground's kerb, see the
+  record house from outside, and never enter the grove. Visiting men may wear the gustoweh on public business at the council fire (feather
+  code by nation, canon); never on women. Inter-nation lacrosse fills timber stands on the greenway fields. No visitors from our world.

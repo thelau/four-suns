@@ -1,0 +1,98 @@
+{
+ "images": [
+  {
+   "section": "Atlas ch5-7 tourists",
+   "title": "hau_atl_tourists",
+   "path": "work/r103/hau_atl_tourists.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "2 (At the council ground's edge)",
+     "region": "left queue, second woman from left, native panel coords ~(60-190,360-560)",
+     "type": "object",
+     "severity": "major",
+     "description": "Wears blue denim jeans: our-world garment",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (At the council ground's edge)",
+     "region": "left queue, background faces ~(100-300,330-400)",
+     "type": "anatomy",
+     "severity": "major",
+     "description": "Faces of 3-4 background people have smeared pale/blue patches reading as masks or face paint; one helmet-like pale head at ~(215,330); small-scale clone/melt",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (At the council ground's edge)",
+     "region": "man at right ~(850-1030,90-680)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Gustoweh is on a man, plain headband with 3 upright feathers; no condolence/sacred regalia, but reads pan-Indian rather than gustoweh; hands dark and smudged",
+     "fix": "re-render panel (optional)"
+    },
+    {
+     "panel": "3 (On the lake ferry)",
+     "region": "bulkhead plate bottom right ~(945-1020,625-705)",
+     "type": "object",
+     "severity": "major",
+     "description": "Metal plaque embossed with a pine/conifer tree emblem (banned tree motif)",
+     "fix": "retouch (paint out plate)"
+    },
+    {
+     "panel": "7 (The record house from outside)",
+     "region": "stone wall ~(645-710,315-430)",
+     "type": "object",
+     "severity": "major",
+     "description": "Carved plaque with white conifer/fir tree emblem on the wall",
+     "fix": "retouch (remove plaque) or re-render panel"
+    },
+    {
+     "panel": "9 (Visiting fans at a lacrosse match)",
+     "region": "right player ~(1165-1190,255-290)",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Dark face covering/gaiter at the mouth reads as a mask; hem pattern shows pseudo-glyph blobs; spectators are mushy at zoom",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (A clan guesthouse)",
+     "region": "woman at front-left ~(40-330,240-640)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Hooded coat with hood draped on shoulders reads close to a hoodie",
+     "fix": "re-render panel (optional)"
+    },
+    {
+     "panel": "8 (Visitors on the greenway)",
+     "region": "left cargo bike ~(85-340,205-625)",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Cargo trike rear wheel/axle geometry slightly muddled; no other issue. Transport goes both ways (OK)",
+     "fix": "none"
+    }
+   ],
+   "panel_verdicts": {
+    "1": "pass",
+    "2": "fail",
+    "3": "fail",
+    "4": "pass (tablet screens abstract, no text)",
+    "5": "pass (minor hood)",
+    "6": "pass (lookout is a plain wooden deck, spire in distance)",
+    "7": "fail",
+    "8": "pass",
+    "9": "pass-minor"
+   }
+  }
+ ],
+ "stats": {
+  "images": 1,
+  "panels": 9,
+  "critical": 0,
+  "major": 4,
+  "minor": 4
+ },
+ "rerender_list": [
+  "hau_atl_tourists - panel 2 - jeans, masklike background faces",
+  "hau_atl_tourists - panels 3 and 7 - conifer plaques (retouch possible)"
+ ]
+}
