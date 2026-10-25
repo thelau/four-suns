@@ -1,4 +1,4 @@
-# STATUS — 25 Oct 2026 (Claude Code; r19-r32 done, Bible v21)
+# STATUS — 25 Oct 2026 (Claude Code; r19-r34 done, Bible v22)
 
 The Visual Bible is published as **version 12**. All four worlds sit at A- or better on almost every layer after the 19–24 Oct
 full review + fix pass. This file says exactly what is done, what is paused, and what to do next, in order.
@@ -74,3 +74,7 @@ Haudenosaunee: wardrobe timeline 1 has letter-like squiggles on three cuffs/hems
 - Grade text refreshed from reviews/*_grades_r25.json plus qa4. Notes marked "not yet checked" mean the r30-r32 re-renders have no QA yet.
 - Still open (minor): Mexica arch_t2 p6 smoke streak; Maya arch_t2 p1 banners, context p9 clones, everyday p9 sneaker stripes; Inca 1900s/1930s 2035 clothes; Haud tram windscreen mark; Amazon/Guarani border at 16.5S is a straight line.
 - Maps need shapely/matplotlib/pillow (venv); cache maps/cache/geo.pkl rebuilt.
+
+## 2d. Minor items closed (r33-r34, Bible v22)
+Re-rendered as single frames and pasted: Maya arch_t2 p1 (no banners), Maya context p9 (distinct women), Maya everyday p9 (plain footwear), Inca arch_t2 p1/p2 (period clothes), Mexica arch_t2 p6 (no smoke), Haud scale_rush (no banners, no tram text; r34). Looked at by Claude, no image-qa run yet on these.
+Still open: Amazon/Guarani map border is a straight line; Inca arch_t2 later panels not checked for clothing; optional forensic QA of r30-r34 renders.
