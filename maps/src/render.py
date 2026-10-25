@@ -370,8 +370,16 @@ def area_cands(ax, lon, lat, rot, radius_px, step=4):
 PORT_C = '#2b5276'
 
 
-def draw_dot(ax, lon, lat, cap, port=False):
+POST_C = '#7a4a24'
+
+
+def draw_dot(ax, lon, lat, cap, port=False, post=False):
     ppd = ax._ppd
+    if post:  # fur-trade post: brown diamond
+        s = 8.5 / ppd
+        ax.add_patch(plt.Polygon([(lon - s, lat), (lon, lat + s), (lon + s, lat), (lon, lat - s)], fc=POST_C, ec='white',
+                             lw=0.7, zorder=9))
+        return
     if port and not cap:  # port: navy square
         s = 4.2 / ppd
         ax.add_patch(Rectangle((lon - s, lat - s), 2 * s, 2 * s, fc=PORT_C, ec='white', lw=0.7, zorder=9))
@@ -437,7 +445,7 @@ def draw_content(fig, ax, G, spec, view, qc, tol, detail=False, ppds=None, block
         p = getpos(c['pos'], view, ppds)
         if p is None and view not in c.get('dot_only_views', ()):
             continue
-        draw_dot(ax, c['lon'], c['lat'], c.get('cap'), port=c.get('port') and view in ('x',))
+        draw_dot(ax, c['lon'], c['lat'], c.get('cap'), port=c.get('port') and view in ('x',), post=c.get('post'))
         P.add_dot(c['lon'], c['lat'], c['label'], r=9 if c.get('cap') else 6)
         qc.dots.append((ax, c['lon'], c['lat'], c['label']))
         if p is not None:
@@ -586,6 +594,10 @@ def legend(oax, x, y, items, size=8.2, wid=820):
                 sx += 40
             elif s[0] == 'port':
                 oax.add_patch(Rectangle((sx + 11, yy - 6), 12, 12, fc=PORT_C, ec='white', lw=0.7, zorder=21))
+                sx += 40
+            elif s[0] == 'post':
+                oax.add_patch(plt.Polygon([(sx + 9, yy), (sx + 17, yy + 9), (sx + 25, yy), (sx + 17, yy - 9)], fc=POST_C,
+                                          ec='white', lw=0.7, zorder=21))
                 sx += 40
         oax.text(x + pad + off, yy, spaced(label.upper()), fontsize=size, color='#2e3338', va='center', zorder=21)
         yy -= rowh

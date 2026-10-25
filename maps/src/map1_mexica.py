@@ -162,7 +162,19 @@ taw = unary_union([
 ])
 free_carib = unary_union([G.c(c) for c in ('CUB', 'HTI', 'DOM', 'JAM', 'PRI', 'BHS', 'TCA', 'CYM', 'TTO') if _has(c)] +
                          [G.land.intersection(LESSER_ANTILLES_BOX)])
-brazil_s = south_america_all().difference(taw).difference(GALAPAGOS)
+# South America outside Tawantinsuyu. Cortes dies, Spain never builds an American empire; Portugal (Cabral, 1500)
+# keeps only a thin Atlantic-coast state, without Spanish silver or an interior to grow into. Everything else is
+# Indigenous: Muisca, Carib and Guarani confederations, the Amazon nations and the Mapuche of the south.
+_sa = south_america_all().difference(taw).difference(GALAPAGOS)
+brazil_s = _sa.intersection(unary_union([G.c('BRA'), G.c('URY')])).intersection(BRAZIL_COAST)
+_rest = _sa.difference(brazil_s)
+muisca = _rest.intersection(unary_union([G.c('COL'), G.c('VEN').intersection(box(-75, 0, -67.5, 13))])).intersection(
+    unary_union([box(-80, -5, -72.0, 13), box(-72.0, 3.0, -67.0, 13)]))
+carib = _rest.intersection(unary_union([G.c('VEN'), G.c('GUY'), G.c('SUR'), FR_GUIANA])).difference(muisca)
+mapuche_s = _rest.intersection(unary_union([G.c('CHL'), G.c('ARG'), G.c('FLK')])).intersection(SOUTH_POLY)
+_rest2 = _rest.difference(unary_union([muisca, carib, mapuche_s]))
+guarani = _rest2.intersection(box(-75, -60, -30, -16.5))
+amazon_s = _rest2.difference(guarani)
 
 regions = [
     dict(key='mexica', geom=mexica, fc=JADE),
@@ -177,6 +189,11 @@ regions = [
     dict(key='taw', geom=taw, fc=GOLD),
     dict(key='carib', geom=free_carib, fc=LTEAL),
     dict(key='brazil', geom=brazil_s, fc=OLIVE),
+    dict(key='muisca', geom=muisca, fc='#e6d9a0'),
+    dict(key='carib', geom=carib, fc='#c9bf8f'),
+    dict(key='guarani', geom=guarani, fc='#d9c9a8'),
+    dict(key='amazon', geom=amazon_s, fc='#d5e3c6', hatch='\\\\\\\\', hc='#7fa36c'),
+    dict(key='mapuche', geom=mapuche_s, fc='#b08a6a'),
     dict(key='china', geom=china(), fc=CHINA),
     # no Legazpi (he sailed from New Spain), so no Spanish Philippines: the Maynila rajahnate and the Sulu sultanate
     # grow into one Islamic maritime state trading with China and Cemanahuac
@@ -210,7 +227,14 @@ labels = [
     dict(text='TAWANTINSUYU', region='taw', style='state', pos={'w': (-71.5, -19.0, 5.2, [-62, -58, -66, -54, 0], 'thin', 70, 4.0)}),
     dict(text='FREE\nCARIBBEAN', style='region', color='#2c6b62', ls=1.0, kind='sea',
          pos={'w': (-70.0, 16.4, 3.4, 0, 'none', 30, 3.0), 'a': (-70.0, 16.2, 5.4, 0, 'hair', 40, 4.4)}),
-    dict(text='BRAZIL AND\nSOUTHERN REPUBLICS', region='brazil', style='region', pos={'w': (-51.5, -9.5, 5.5)}),
+    dict(text='AMAZON\nCONFEDERACIES', region='amazon', style='state', color='#2f4a25', halo=(1.8, '#d5e3c6'),
+         pos={'w': (-62.5, -7.5, 4.6, [0, -15, 15], 'thin', 50, 3.6)}),
+    dict(text='BRASIL', region='brazil', style='region', color='#5a3a2a',
+         pos={'w': (-41.0, -12.0, 3.0, [60, 70, 50, 80], 'none', 40, 2.2)}),
+    dict(text='MUISCA\nUNION', region='muisca', style='region', pos={'w': (-73.0, 5.2, 2.6, 0, 'none', 30, 2.0)}),
+    dict(text='CARIB\nLEAGUE', region='carib', style='region', pos={'w': (-62.5, 5.0, 2.8, 0, 'none', 30, 2.2)}),
+    dict(text='GUARANI\nCONFEDERATION', region='guarani', style='region', pos={'w': (-58.5, -26.5, 3.4, 0, 'none', 40, 2.6)}),
+    dict(text='WALLMAPU', region='mapuche', style='state', color='#ffffff', pos={'w': (-69.0, -43.0, 4.2, [-80, -90, 80], 'thin', 60, 3.0)}),
     dict(text='SULTANATE OF\nMAYNILA', region='maynila', style='region', hull=(116, 4.5, 127, 19.5), kind='land',
          pos={'w': (122.6, 11.0, 3.2, 0, 'none', 40, 2.8)}),
     dict(text='CHINA', region='china', style='state', color='#ffffff', pos={'w': (102.5, 33.5, 7.5)}),
@@ -251,9 +275,11 @@ legend = [
     ('Federated members (never conquered)', [('hatch', JADE, '#a9d6c2', '\\\\\\\\\\\\')]),
     ('Allied nations (Indigenous)', [('hatch', ALLY_FC, ALLY_HC, '////')]),
     ('Independent nations', [('fill', SAGE), ('fill', LSAGE), ('fill', GOLD), ('fill', LTEAL), ('fill', MAYNILA_FC)]),
+    ('South American nations', [('fill', '#e6d9a0'), ('fill', '#c9bf8f'), ('fill', '#d9c9a8'), ('hatch', '#d5e3c6', '#7fa36c', '\\\\\\\\'), ('fill', '#b08a6a')]),
+    ('Brasil (Portuguese-speaking coast)', [('fill', OLIVE)]),
     ('Atlantic Republic and British North', [('fill', ATL), ('fill', BRIT)]),
     ('China', [('fill', CHINA)]),
-    ('Other states', [('fill', '#cfc9bf'), ('fill', OLIVE)]),
+    ('Other states', [('fill', '#cfc9bf')]),
     ('Silver route', [('line', GOLD)]),
 ]
 legend_x = [

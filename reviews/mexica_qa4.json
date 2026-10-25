@@ -1,0 +1,16 @@
+{"images":[
+{"section":"Cities","title":"Mexica cities (3x2, r26 re-render p1, p6)","path":"renders/current/mexica/cities.jpg","severity_max":"minor","defects":[
+{"panel":"1 (Templo Mayor aerial)","region":"centre, x1000-1700 y420-720 (native)","type":"object","severity":"minor","description":"PASS on canon: one stepped pyramid, two parallel stairs, blue Tlaloc and red Huitzilopochtli shrines on one summit, round low Ehecatl temple, no dome. Tiny pseudo-marks on shrine lintel bands only visible at zoom.","fix":"retouch (optional)"},
+{"panel":"6 (night canal)","region":"left pier and right tower bands, x1920-3840 y1620-2160","type":"object","severity":"minor","description":"PASS. Ornament bands are repeating motifs, no letters; deck of the rail viaduct merges into building at far left. Gutters even, no seam to neighbours.","fix":"none"},
+{"panel":"2-5","region":"whole","type":"object","severity":"minor","description":"Not changed in r26; no text or anatomy faults seen at 1280 px.","fix":"none"}]},
+{"section":"Scale","title":"Mexica scale dusk view","path":"renders/current/mexica/scale_dusk.jpg","severity_max":"major","defects":[
+{"panel":"single","region":"Templo Mayor, x1380-2540 y680-1100","type":"object","severity":"major","description":"Violates canon: two separate pyramids (blue left, red right) each with its own stair, plus a domed rotunda in the centre. Not one pyramid, and a dome is present.","fix":"re-render image (or re-render the precinct with the r26 massing)"},
+{"panel":"single","region":"red shrine top band, approx x2220-2300 y805-830; blue shrine top panel approx x1660-1700 y760-785","type":"text","severity":"major","description":"Letter/number-like pseudo-script on the red shrine frieze (reads like characters); smaller glyph marks on blue shrine.","fix":"re-render image (inpaint previously smeared)"}]},
+{"section":"Scale","title":"Mexica scale infrastructure","path":"renders/current/mexica/scale_infra.jpg","severity_max":"none","defects":[]},
+{"section":"Scale","title":"Mexica scale rush hour","path":"renders/current/mexica/scale_rush.jpg","severity_max":"none","defects":[{"panel":"single","region":"banners x600-1000 y800-1400, x3300-3700","type":"text","severity":"minor","description":"Banners show a spiral-moon glyph only, no letters; acceptable. Earlier text mark not found at 1280 px.","fix":"none"}]},
+{"section":"Architecture","title":"Mexica arch timeline 2","path":"renders/current/mexica/arch_t2.jpg","severity_max":"minor","defects":[
+{"panel":"6 (tower)","region":"x3510 y1140-1210 native","type":"object","severity":"minor","description":"Faint grey vertical smoke-like streak against the mountains right of the tower.","fix":"retouch"},
+{"panel":"5 (fire shrine)","region":"central plaque","type":"text","severity":"minor","description":"Plaque shows two red plant pictograms; not letters.","fix":"none"}]}
+],
+"stats":{"images":5,"panels":10,"critical":0,"major":2,"minor":5},
+"rerender_list":["Mexica scale dusk view - whole image - two pyramids plus dome in the Templo Mayor and pseudo-text on shrine band"]}

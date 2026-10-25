@@ -1,4 +1,4 @@
-# STATUS — 25 Oct 2026 (Claude Code; r19-r29 done, Bible v20)
+# STATUS — 25 Oct 2026 (Claude Code; r19-r32 done, Bible v21)
 
 The Visual Bible is published as **version 12**. All four worlds sit at A- or better on almost every layer after the 19–24 Oct
 full review + fix pass. This file says exactly what is done, what is paused, and what to do next, in order.
@@ -66,3 +66,11 @@ Haudenosaunee: wardrobe timeline 1 has letter-like squiggles on three cuffs/hems
   `scripts/krea_render.py` / KREA_API_TOKEN draw a separate API balance — never use them (docs/06-cost-and-tools.md).
 - Visual Bible artifact: https://claude.ai/artifact/7JHkSgwNJEtGvPZkzMFvcL (private to Laurent).
 - Doc: Claude Docs project 2c714825-4e53-4f20-adf9-d5e89aaed6d8, Expert review body node e9896e19-c185.
+
+
+## 2c. QA4 and map pass (25 Oct 2026, Bible v21)
+- image-qa on r26-r29 panels, all four worlds (reviews/*_qa4.json). Fixed: Mexica scale_dusk re-rendered (r30, one pyramid, no dome); Inca context p4/p6 re-rendered (r31, flat/Andean roofs); Maya arch35 p1 re-rendered (r32, drought canon, no pool). Haudenosaunee passed.
+- Maps: Mexica "Brazil and Southern Republics" split into Brasil, Amazon Confederacies, Muisca Union, Carib League, Guarani Confederation, Wallmapu. Haudenosaunee regional map gains 6 fur-trade posts and the colonial contact line (names logged in docs/02-decisions-log.md; Laurent can veto).
+- Grade text refreshed from reviews/*_grades_r25.json plus qa4. Notes marked "not yet checked" mean the r30-r32 re-renders have no QA yet.
+- Still open (minor): Mexica arch_t2 p6 smoke streak; Maya arch_t2 p1 banners, context p9 clones, everyday p9 sneaker stripes; Inca 1900s/1930s 2035 clothes; Haud tram windscreen mark; Amazon/Guarani border at 16.5S is a straight line.
+- Maps need shapely/matplotlib/pillow (venv); cache maps/cache/geo.pkl rebuilt.

@@ -1,0 +1,63 @@
+{
+ "images": [
+  {
+   "section": "Cities",
+   "title": "haud_cities panel 3 (Skahnehtati, Eastern Door)",
+   "path": "bible/full/haud_cities.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "3",
+     "region": "left edge x0-10,y340-410 (panel coords) bridge pier at gutter",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Dark vertical bridge-pier fragment cut by the panel edge; reads as a crop, not a defect",
+     "fix": "none"
+    }
+   ],
+   "notes": "PASS. Barrel roofs, 3-5 storeys, extent to horizon, trams and barge carry pine emblem only on vehicles, no text, no crowd in front."
+  },
+  {
+   "section": "Cities",
+   "title": "haud_cities panel 5 (Onguiaahra, treaty city)",
+   "path": "bible/full/haud_cities.jpg",
+   "severity_max": "none",
+   "defects": [],
+   "notes": "PASS. Falls, bridge, tram, ferry plausible; barrel-roof halls 3-4 storeys; no text; people tiny."
+  },
+  {
+   "section": "Scale",
+   "title": "haud_scale_rush_hour",
+   "path": "bible/full/haud_scale_rush_hour.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "single",
+     "region": "tram in mid street, windscreen top ~(2660,850) of 3840x2160",
+     "type": "text",
+     "severity": "minor",
+     "description": "Tiny destination display shows 2 letter-like glyphs (~12px at 4K) and a roof-pod mark",
+     "fix": "retouch"
+    },
+    {
+     "panel": "single",
+     "region": "bottom foreground, y>1700",
+     "type": "scale",
+     "severity": "minor",
+     "description": "Foreground walkers reach ~20-25% of frame height, slightly above the one-fifth rule, but they stand in the street, not in front of the city view",
+     "fix": "none unless strict"
+    }
+   ],
+   "notes": "PASS with minor. Pine emblem only on tram fronts; wampum bands on rigid facades and bridge, no banners. Hands, bikes, crowd varied, no clones."
+  }
+ ],
+ "stats": {
+  "images": 3,
+  "panels": 3,
+  "critical": 0,
+  "major": 0,
+  "minor": 3
+ },
+ "rerender_list": [],
+ "not_checked": "cities panels 1,2,4,6 and other haud images unchanged since qa3"
+}

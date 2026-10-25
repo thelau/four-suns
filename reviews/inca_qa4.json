@@ -1,0 +1,104 @@
+{
+ "images": [
+  {
+   "section": "Cities",
+   "title": "Inca cities (r27 p3 Rimaq)",
+   "path": "renders/current/inca/cities.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "3 (Rimaq)",
+     "region": "upper left, x~330-470 y~90-150 of panel (1280 wide)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Distant haze skyline has a few slim glass-tower silhouettes; acceptable as far fringe. Junk-style sails accepted (China trade).",
+     "fix": "none needed"
+    }
+   ]
+  },
+  {
+   "section": "Architecture",
+   "title": "Inca timeline part 2 (r27 p7 Inti Raymi litter)",
+   "path": "renders/current/inca/arch_t2.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "7 (Inti Raymi litter)",
+     "region": "litter bearers, x~380-1000 y~320-640",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Bearers have similar faces and near-identical stride; hands on poles OK, no extra limbs, litter carried by men in red tunics, flat stone and thatch background, no text.",
+     "fix": "accept"
+    },
+    {
+     "panel": "7",
+     "region": "left foreground x~0-250 y~330-630",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Elder man left of woman has cropped legs/boots partly merged with ground shadow; only on zoom.",
+     "fix": "accept"
+    }
+   ]
+  },
+  {
+   "section": "Context",
+   "title": "Inca 2035 in context (r27 p4 terrace meal)",
+   "path": "renders/current/inca/context.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "4 (terrace meal)",
+     "region": "background city, x~540-640 y~140-250 and x~1150-1215 y~365-420",
+     "type": "object",
+     "severity": "major",
+     "description": "Several city towers wear steep pyramidal hipped roofs (dark brown) that read as European/Alpine tower caps; canon allows only the highland thatch-shaped bronze roof with Inca proportions. Also very generic glass-tower sprawl at right.",
+     "fix": "re-render panel with flat or low thatch-profile bronze roofs"
+    },
+    {
+     "panel": "4",
+     "region": "hands/pitcher x~520-560 y~420-470",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Pouring hand and jug fine; no text.",
+     "fix": "none"
+    }
+   ]
+  },
+  {
+   "section": "Context",
+   "title": "Inca 2035 in context (r27 p6 storehouse)",
+   "path": "renders/current/inca/context.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "6 (storehouse)",
+     "region": "hillside towers, x~330-1120 y~85-380",
+     "type": "object",
+     "severity": "major",
+     "description": "About 10 stacked towers have steep four-sided hipped roofs on square keep-like blocks: reads as Alpine/medieval castle town, against canon (no Western pitched-roof towers). Roof angle is much steeper than the thatch beside it.",
+     "fix": "re-render panel (towers with terraced courtyard-compound profile, thatch-shaped bronze roof at Inca pitch)"
+    },
+    {
+     "panel": "6",
+     "region": "truck x~940-1250 y~510-700",
+     "type": "object",
+     "severity": "minor",
+     "description": "Truck deck livery tocapu fine, wheel/contact plausible; no text.",
+     "fix": "none"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 4,
+  "panels": 4,
+  "critical": 0,
+  "major": 2,
+  "minor": 5
+ },
+ "rerender_list": [
+  "Inca context p4 - city background towers with steep European-style hipped roofs",
+  "Inca context p6 - hillside hip-roofed keep-like towers read as Alpine castle town"
+ ],
+ "notes": "Panels checked: cities p3, arch_t2 p7, context p4 and p6. Gutters even, no text found, no seam artefacts. Crops in work/r30/qa/inca/."
+}

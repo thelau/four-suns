@@ -245,6 +245,13 @@ cities = [
     dict(label='TKARONTO,\nSHARED TREATY PORT', lon=-79.38, lat=43.65, port=True, pos={'x': ('tl', 7.0), 'd': ('t', 3.4)}, dot_only_views=DV),
     dict(label='ONGUIAAHRA,\nNEUTRAL–HAUDENOSAUNEE\nTREATY CITY', lon=-79.07, lat=43.08, pos={'x': ('bl', 6.2), 'd': None},
          dot_only_views=DV + ('d',)),
+    # Fur-trade posts at the edge of the coastal colonies: Indigenous nations hold the interior and bring the furs
+    dict(label='TADOUSSAC', lon=-69.72, lat=48.15, post=True, pos={'x': ('l', 6.0)}),
+    dict(label='TROIS-RIVIÈRES', lon=-72.54, lat=46.34, post=True, pos={'x': ('r', 6.0)}),
+    dict(label='MONTRÉAL', lon=-73.55, lat=45.51, post=True, pos={'x': ('tr', 6.0)}),
+    dict(label='ESOPUS', lon=-74.02, lat=41.93, post=True, pos={'x': ('l', 6.0)}),
+    dict(label='CUSHNOC', lon=-69.78, lat=44.31, post=True, pos={'x': ('r', 6.0)}),
+    dict(label='SUSQUEHANNA FLATS', lon=-76.07, lat=39.55, post=True, pos={'x': ('tl', 6.0)}),
     dict(label='LONDON', lon=-0.12, lat=51.5, pos={'w': ('tl', 4.0)}),
     dict(label='AMSTERDAM', lon=4.9, lat=52.37, pos={'w': ('tr', 4.0)}),
     dict(label='CANTON', lon=113.3, lat=23.1, pos={'w': ('tl', 4.2)}),
@@ -287,6 +294,8 @@ legend_x = [l for l in legend if l[0] not in ('China', 'Other states', 'Trade ro
     ('Capital · city · port', [('cap',), ('dot',), ('port',)]),
     ('2035 rail corridor', [('rail',)]),
     ('Atlantic trade', [('line', '#3f6f9a')]),
+    ('Fur-trade post', [('post',)]),
+    ('Colonial contact line', [('dash', '#1d2f45')]),
 ]
 O_ = (-76.15, 43.0)
 rails = [  # the longhouse line, Western Door to Eastern Door, plus the lake, Hudson and Champlain corridors
@@ -303,7 +312,17 @@ spec = dict(title='HAUDENOSAUNEE WORLD, 2035', subtitle='ALTERNATE-HISTORY POLIT
             subtitle_a='THE AMERICAS · DETAIL', regions=regions, labels=labels, cities=cities, routes=routes,
             legend=legend, legend_w=960, detail=detail, legend_x=legend_x, rails=rails,
             # invisible copy of the Tkaronto outline: city labels keep clear of the enclave (and QC checks it)
-            dashed_lines=[dict(xy=list(max(getattr(tkaronto, 'geoms', [tkaronto]), key=lambda q: q.area).exterior.coords),
+            dashed_lines=[
+                # colonial contact line: inland edge of the English and French coastal settlements
+                dict(xy=[(-70.8, 42.95), (-71.5, 42.75), (-72.25, 42.45), (-72.6, 41.95), (-73.1, 41.55), (-73.55, 41.25),
+                         (-73.9, 41.05), (-74.03, 40.88), (-74.12, 40.64), (-74.32, 40.42), (-74.45, 40.0), (-74.65, 39.55),
+                         (-74.95, 39.05), (-75.35, 38.95), (-75.65, 38.75), (-76.2, 38.95), (-76.65, 39.05), (-76.8, 38.7),
+                         (-77.2, 38.35), (-77.5, 37.55), (-77.2, 37.1), (-76.9, 36.55)], color='#1d2f45', lw=1.1,
+                     dash=(4, 2.5), smooth=1, detail_only=True),
+                dict(xy=[(-74.45, 45.25), (-74.0, 45.85), (-73.3, 46.25), (-72.3, 46.75), (-71.4, 47.15), (-70.4, 47.65),
+                         (-69.6, 48.35), (-68.6, 48.95), (-67.0, 49.4)], color='#24303d', lw=1.1, dash=(4, 2.5), smooth=1,
+                     detail_only=True),
+                dict(xy=list(max(getattr(tkaronto, 'geoms', [tkaronto]), key=lambda q: q.area).exterior.coords),
                                lw=0, obstacle=('x',), detail_only=True)])
 
 if __name__ == '__main__':
