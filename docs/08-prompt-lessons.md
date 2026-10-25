@@ -35,3 +35,11 @@ Source: reviews/*_qa4..qa7 and the AI-grid rounds r38-r46. Put these in every ne
 - Maya: window views must be a FLAT dry plain (no ridge, hills, mountains, sea, green trees); towers are terraced garden towers of 10-25 storeys, never glass slabs; free-port panels need wing-sail ships and low limestone buildings only.
 - Inca: round conical-thatch huts read as an African village (qollqa are long rectangular stone storehouses with gabled thatch or dark-metal roofs in rows); church-tower spires creep into hazy city backgrounds (ban them explicitly); no glass walls or steel mullions; neon strips read as a Western club (use warm cord lines and bronze lamps); silver ingots must stay grey, wooden sailing ships read 1500s.
 - Process: build single-frame fix prompts with work/single_from_grid.py (supports a full 'scene' override); never reuse the grid wording "3x3 grid" in a single-frame job. A 4K download cut off by a backgrounded fetch leaves a truncated PNG in renders/full: delete it and fetch again.
+
+## Added during the atlas round (26 Oct 2026): canon animals and kit
+- OLD WORLD ANIMALS never arrived in the Mexica, Inca and Maya worlds: no horses, cattle, sheep, pigs, chickens or European dog breeds (a horse-drawn wagon appeared on an Inca bridge). Allowed: llama, alpaca, vicuña, guinea pig, turkey, Muscovy duck, Mexican and Andean dogs, bees. Haudenosaunee: colonies stayed coastal; draft animals are not shown; dogs fine.
+- Instruments: Mexica huehuetl, teponaztli, conch, flutes; Inca siku, quena, pututu, drums only (no string or brass); Maya marimba is imported (African origin via Caribbean trade) and conch, drums, flutes; Haudenosaunee water drum, rattles used publicly, fiddle (post-contact) and voices.
+- Tablets/laptops/monitors never appear: palm slabs and mirrors as plain glowing panels only.
+- Visitors: regional dress of their own world; no jeans, backpacks, hoodies, logo caps, camera straps, wheeled suitcases (use woven bundles, baskets, cloth-covered carts).
+- Distant skylines must be the world's tower kit (state it as colour and form, not only as a ban); a plain 'no glass towers' ban is not enough.
+- One cable per gondola line; one contact wire per tram line; trains need rails visible both ways.

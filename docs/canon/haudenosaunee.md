@@ -187,6 +187,8 @@ Jobs: `work/r63/jobs.json` (`hau_eco_grid`, `hau_int_grid`), captions `work/r63/
 - Economy, money and interiors (25 Oct, economy and interiors panel): wampum is record, never price; the tally (digital, bead-string numerals, tally house at Onondaga, ledger records only); side-by-side payment; two-row money rule at the treaty-port exchange desks with guest slabs; no debt beyond 25 years, no shares to outsiders, no stock exchange; revenue refined (tolls, hydro, review fees, ginseng, timber and ironwork = foreign earnings; land share, cooperative share and public works = budget; still no tax on persons); clan mothers allot land with oxblood stakes; export contracts woven as belts. Interiors: one floor = one house, one hearth per two families on the centre line, flue to the ridge skylight, two-tier platforms, elm-bark screens, house-end store rooms, civic hearth hall; never Western furniture or woodstoves. Full rules: section 'Economy, money and interiors' and canon/haudenosaunee/economy_interiors.md.
 - City atlas, chapters 5-7 (25 Oct, atlas panel): transport crews wear the ferry pilot's navy quilted wrap jacket (no hard hats in cabs); the corridor line is about 330 km Skahnéhtati-Ganondagan with 14 stations inside Onondaga (through stations: glulam barrel vault open at both ends), city-band rail trips free to citizens like the trams; trams and corridor rail run under overhead wire; lakers carry rotor sails; the Oswego-Seneca canal (seven locks) is worked by family-run electric barges with battery swaps at the locks; the Onguiaahra portage is a marine railway on which the hydrofoil rides a cradle (foils only on open deep water, canon kept); winter shuttles run December-March on groomed greenway lanes between heated shelters. Seasonal dress: winter quilted parkas and beaded-band knit caps, summer ribbon shirts and calico skirts. Visitors: about 2.5 million visitor nights a year (80 % Confederacy citizens); foreign guest-slab visitors may stay up to 30 days in registered clan guesthouses but never reside (residence rule unchanged); guides wear a red finger-woven sash and carry no flag or umbrella; visitors keep to the council ground's kerb and never enter the grove; visiting men may wear the gustoweh on public business at the council fire (one per grid, men only); inter-nation lacrosse. All INVENTED on ATTESTED roots. Full rules in 'City atlas, chapters 5-7' below; prose in canon/haudenosaunee/atlas_ch5-7.md.
 
+- City atlas, chapters 8-11, the remaining roadmap grids (25 Oct, leftovers panel): health and education (clan clinics in the clan-house plan, garden pharmacies beside standard drugs, a relative at every hospital bed, language houses for adopted families because the five languages were never endangered, yearly vaccination day by skin patch, elders' day houses paired with children's houses, the seventh-generation bench lesson, clinic trams); rural (women's cooperatives under a chosen field matron, hills never rows at scale, membrane concentrators in sugarhouses, inland honeybees plus native squash-bee blocks, cooperative seed houses where seed is never sold, orchards never cut in 1779, Onguiaahra greenhouses on data-hall heat, farm markets at rail halts); defence and law (no army, an armed reserve under the Grand Council that is never shown, unarmed runners named by clan mothers in a white finger-woven sash with purple diamonds, runners' houses with no cells, restitution work, no prisons, civil-defence drills, ice-storm and flood crews, lake rescue); leisure (indoor box lacrosse as the Confederacy's own winter game, the fiddle via the Quebec trade, afternoon family socials, social music only in public studios, ice fishing, snowshoes, snow snake, winter markets; a citizen's tally pouch is undyed hide WITH a clan bead edge). All INVENTED on ATTESTED roots. Full rules in 'City atlas, chapters 8-11' below; prose in canon/haudenosaunee/leftovers.md.
+
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
 
 - CANON_street: lake ferry, morning rail, corn harvest and school garden crowds wear generic jeans, hoodies, plain puffers and baseball caps (the review flag); do not propagate.
@@ -339,3 +341,48 @@ CORRECTED everyday sheet (manifest references.hau_everyday_sheet_v2) + ornament 
   clan houses and wear a red finger-woven sash [A craft], with no flag or umbrella. Visitors keep to the council ground's kerb, see the
   record house from outside, and never enter the grove. Visiting men may wear the gustoweh on public business at the council fire (feather
   code by nation, canon); never on women. Inter-nation lacrosse fills timber stands on the greenway fields. No visitors from our world.
+
+## City atlas, chapters 8-11: health, rural life, defence and law, sport and leisure (leftovers panel, 25 Oct 2026)
+
+Prose (encyclopedia entries): `canon/haudenosaunee/leftovers.md`. Jobs: `work/r112/jobs.json` (`hau_lea_health`, `hau_lea_rural`,
+`hau_lea_defence`, `hau_lea_leisure`), captions `work/r112/caption.json`, generator `work/r112/build_jobs.py`. Refs: the CORRECTED
+everyday sheet (manifest references.hau_everyday_sheet_v2) + ornament sheet. Not rendered. Tags: [A] attested, **[INVENTED]**.
+
+- **Prompt clauses (every Haudenosaunee prompt from now on, verbatim):** "CLOTHING RULE: no tree, pine, conifer or fir shape and no
+  scene print on any garment or bag; no turtle or animal medallions on clothing; plackets carry only small round sun discs, crescent
+  moons and five-point stars in plain bead dots; sweaters plain dark wool with beaded diamond hems. EMBLEM RULE: the white-pine emblem
+  appears only as one small rigid plaque on the OUTSIDE body of a vehicle; no tree emblem on walls, vaults, interiors, signs or
+  garments; plaques show a plain turtle never antlers. NO TEXT: hulls, boards, screens and windscreens plain dark glass or solid
+  colour." In renders this is stricter than the script canon (no pine on rigid sign panels); composited signs may still use W01.
+- **Health [INVENTED on A roots]:** no 1600s epidemics; smallpox reaches the carrying places in the 1720s and is met by variolation
+  (Boston 1721 [A]) and a treaty-port quarantine kept into the 1900s; vaccination after 1800 becomes a clan-house duty (yearly
+  vaccination day in the hearth hall, skin patches). Care is public and free to citizens. Clinics follow the clan-house plan (paired
+  rooms off a central aisle); midwife births with the mother's mother present; the South Hill general hospital beside the
+  university, with a relative from the clan at every bed; district garden pharmacies dispense plant remedies [A pharmacopoeia]
+  beside standard drugs; the medicine societies are separate and never shown; elders' day houses are paired with children's houses;
+  weekly clinic trams on the edge rows. Care dress: navy wrap tunic with a beaded collar; no cross or plus sign anywhere.
+- **Education [INVENTED]:** every school teaches in its nation's language, English second; immersion survives in language houses
+  for coastal-born spouses and adoptees (oral, no script); the seventh-generation lesson (two benches across a small hearth, the
+  youngest on a front bench) on the "faces yet beneath the surface of the ground" charge [A, Parker 1916]; the House of Learning
+  breeds the resistant elm lines.
+- **Rural [INVENTED on A roots]:** women's cooperatives work under a field matron chosen by the members [A form: Lafitau 1724, Parker
+  1910]; men work as hired hands, decisions stay with the women; 420 km² of fields in the council district (fact board); hills never
+  rows; robots weed and scout, women pick and judge; sugarhouses with membrane concentrators [A technology]; honeybees spread inland
+  from the 1620s coast, with native squash-bee nesting blocks [A ecology]; cooperative seed houses, seed exchanged and never sold;
+  apple and peach orchards of the 1700s never cut (Sullivan-Clinton 1779 [A] does not happen); Onguiaahra greenhouses on data-hall
+  heat; farm markets at corridor rail halts.
+- **Defence and law [INVENTED]:** no standing army (warriors were volunteers in the old order [A]); a small reserve trained in arms
+  under the Grand Council, called only by consensus, never shown (provisional, story lever). Order is kept by **runners**, unarmed
+  peacekeepers named by clan mothers, women and men, in charcoal quilted wrap jackets with a white finger-woven sash with purple
+  diamonds over one shoulder (guides keep the red sash); no badges, uniforms, weapons or restraints. Each district has a runners'
+  house (hearth hall, no cells); runners settle on the spot or refer to the peacemaker courts; restitution in labour is done in
+  public view; no prisons, exile to a treaty port the extreme (canon). Every adult serves in civil defence; each block drills against
+  lake-effect blizzards every winter; ice-storm crews on the corridor, flood crews with demountable barriers on Onondaga Creek, lake
+  rescue at Lake End (crews in oxblood quilted jackets on site only). The Treaty Zone border post on the upper Allegheny has no gate.
+- **Sport, music and objects [INVENTED on A roots]:** box lacrosse as the Confederacy's own indoor winter game in timber rinks (our
+  1931 Canadian origin does not apply), shown as a men's game; the fiddle via the Québec trade; water drum and social songs in public;
+  afternoon family socials in the hearth halls; public studios record social music only, never ceremonial songs; ice fishing from
+  sled shelters, bent-ash snowshoes, snow snake on greenway tracks [A game]; winter markets with maple on snow. A citizen's tally
+  pouch is undyed hide WITH a clan bead edge (guest slabs: undyed and unbeaded, canon).
+- **In renders:** no gustoweh or feathers in these grids; no masks, rattles, antlers, condolence strings, tobacco, regalia or society
+  rites; no weapons, flags or uniforms.

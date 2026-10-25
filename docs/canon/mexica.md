@@ -57,6 +57,7 @@ The code-drawn reference sheet is `canon/mexica/ornament_ref.png` (hosted copy: 
 - Economy, money and interiors (25 Oct, economy and interiors panel): "cacao counts, cloth carries, silver keeps": prices in digital cacao paid from the palm mirror over a cacao-brown ceramic pay-disc; cash is woven cotton cloth notes (red border 20, black border 400 = quachtli) under the cloth right [INVENTED]; silver is the treasury reserve and settles the Silver Route; the pohua rule forbids machine credit scores and machine-set prices (loans, tax assessments and the exchange close are read by a person) [INVENTED]; no mortgages (calpolli land); interiors are earthquake-born (wall niches, low fixed furniture, quake bags), floor-and-mat culture, no television, work mirrors inlaid flat in tables. Full rules in "Economy, money and interiors" below; reasoning in canon/mexica/economy_interiors.md.
 - City atlas, chapters 1-4 (25 Oct, atlas panel): 12 census districts with fixed populations, areas and densities (30 million on 2,000 km² built-up, 15,000/km²; capital district 5,200 km² with lake and forest); Nonoalco interchange is the main hub; a Tetzcoco causeway crosses Lake Texcoco with the trunk rail [INVENTED]; no informal settlements (migrants are enrolled in a calpolli and housed); wealth shows as gardens, not height; demography, languages, mode shares and lake levels as on the fact board [INVENTED]. Full rules in "City atlas" below; data in canon/mexica/atlas_factboard.md; prose in canon/mexica/atlas_ch1-4.md.
 - City atlas, chapters 5-7 (25 Oct, atlas panel): causeway trams on the three 1519 causeways, stop-charged, no overhead wires; vertical buses on spiral ramps because lifts stop in a quake; cable-car stations on tower setbacks; Silver Route passengers board at Acapolco (about three weeks to Maynila) [INVENTED]; the seasons are tonalco (dry, Nov-May) and xopan (rains, late May-mid Oct) [A]; Toxcatl now falls in January and remembers the May 1520 massacre, its flute player walks free [rite INVENTED]; the yearly Izcalli fire is drilled in every calpolli hall [A→2035]; spring marigolds for the drifted feasts of the dead are irrigated [INVENTED]; visitors lodge in calpolli guest houses (coacalli [A]), guides carry a short turquoise-disc staff, guests are welcomed with flower garlands [A]; the Cholollan mound has an open pilgrim path and never had a church [INVENTED]. Full rules in "City atlas, chapters 5-7" below; prose in canon/mexica/atlas_ch5-7.md.
+- Atlas chapters 8-11, the leftover grids (25 Oct, leftovers panel): smallpox arrived in 1558 and about one in eight died in the Valley; the sick were nursed on Tepetzinco island; variolation came from China in the 1640s and vaccine by the Gulf Route in the 1800s; every child is vaccinated in a public rite and gets a jade-bead wrist cord; every hospital has a water gate and an isolation court; ambulance boats are white with a pale jade band and a green lamp; doctors wear cream wrap coats with a turquoise collar band [INVENTED]. Schools: telpochcalli for all children to 15, secular district calmecac from 15 to 18 by examination [INVENTED]. The eagle order is the civil defence and rescue corps and the jaguar order a small army; every citizen serves one year at 18; no flags, so colour guards carry feather-mosaic discs [INVENTED]. No cattle, horses or sheep in farm scenes; turkeys are the meat animal; field workers go bare-headed or in a head cloth [INVENTED]. Paddled racing canoes are allowed as sport only; packaging is plant fibre, husk, paper or clay [INVENTED]. Full rules in "Atlas chapters 8-11" below; prose in canon/mexica/leftovers.md.
 
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
 
@@ -200,13 +201,13 @@ Grid captions are added in code (scripts/caption.py) from the label lists in can
 - **[should] Economy and money** — Cacao beans and quachtli cloth were currency; the pochteca merchant class ran trade. How people pay in 2035 is a strong world-building beat. *Make:* 3x3 grid: pochteca trading house, digital cacao wallet at a stall, Tlatelolco-style mega-market, stock exchange, Silver Route port office, tribute/tax office, bank interior, wage day, luxury featherwork boutique — JOB WRITTEN 25 Oct: work/r60/jobs.json (mex_eco_grid), not rendered
 - **[should] Interiors (home, office, temple)** — Dialogue scenes happen indoors; the Bible has almost none. *Make:* 3x3 grid: calpolli tower flat living room, kitchen with metate and induction comal, temazcal bathroom, child's room, office floor, council chamber, school classroom, temple interior, hospital ward — JOB WRITTEN 25 Oct: work/r60/jobs.json (mex_int_grid; council chamber swapped for a chocolate house), not rendered
 - **[should] Lake, water and ecology** — A surviving lake city at 2,240 m with 30 million people must show where its water comes from and how it handles floods, subsidence and the volcanoes. *Make:* 3x3 grid: open lake with saline/fresh dike, aqueduct from Chapultepec successor, water treatment chinampas, axolotl reserve, Popocatepetl monitoring, flood gate in a storm, geothermal plant, reforested hills, migratory birds
-- **[should] Health and medicine** — The turning point is an epidemic arriving late; the memory of plague and the ticitl healer tradition should shape 2035 medicine. *Make:* Row of 3-6: hospital, vaccination rite (the survival story), temazcal clinic, herbal pharmacy, ambulance canoe, epidemic memorial
-- **[should] Rural life and farming beyond chinampas** — Only chinampas and spirulina are shown; the federation feeds 30 million in the capital alone. *Make:* 3x3 grid: milpa with drones, maguey plantation, amaranth harvest, cacao in the Soconusco, cochineal farm, turkey farm, terraced highland village, agri-AI field station, rural market day
+- **[should] Health and medicine** — The turning point is an epidemic arriving late; the memory of plague and the ticitl healer tradition should shape 2035 medicine. *Make:* Row of 3-6: hospital, vaccination rite (the survival story), temazcal clinic, herbal pharmacy, ambulance canoe, epidemic memorial — JOB WRITTEN 25 Oct: work/r108/jobs.json (mex_lea_health, with education), not rendered
+- **[should] Rural life and farming beyond chinampas** — Only chinampas and spirulina are shown; the federation feeds 30 million in the capital alone. *Make:* 3x3 grid: milpa with drones, maguey plantation, amaranth harvest, cacao in the Soconusco, cochineal farm, turkey farm, terraced highland village, agri-AI field station, rural market day — JOB WRITTEN 25 Oct: work/r108/jobs.json (mex_lea_rural), not rendered
 - **[should] Foreigners and diversity** — A Silver Route world implies a large Chinese quarter, British North and Atlantic Republic traders, Andean and Maya residents and Tlaxcaltec rivals. *Make:* Studio sheet of 9: Chinese-Mexica family, Atlantic Republic diplomat, Tlaxcaltec officer, Purépecha student, Maya merchant, Andean tourist, Otomi farmer, migrant worker, mixed-heritage teen
-- **[should] Military and defence** — The eagle and jaguar orders defined Mexica society; what are they in 2035: army, civil defence, earthquake rescue? *Make:* Row of 6: eagle-order earthquake rescue team, jaguar-order soldier, parade, naval patrol on the lake, cyber unit, veterans' house (cuauhcalli)
-- **[could] Sport and leisure** — Ulama and patolli are instantly recognisable cultural signatures; the court has been drawn wrong before. *Make:* Row of 6: I-shaped ulama stadium match, fans, patolli e-sports hall, volador pole show, canoe racing, park picnic at Chapultepec
-- **[could] Music, nightlife and sound** — The huehuetl/teponaztli drums, conch and flute give the film a sound palette; nightlife is only one panel. *Make:* Row of 6: concert with teponaztli electronics, club with rubber-clad kids, cuicacalli (house of song) school, street band, karaoke flower-song bar, record shop
-- **[could] Everyday props and objects** — The art department needs hero props: phone, cup, wallet, transit card, keys, packaging, tools. *Make:* Flat-lay 3x3: phone and case, chocolate gourd cup, cacao wallet, transit token, kitchen metate, obsidian knife, school bag, lip plug and ear spools, packaging
+- **[should] Military and defence** — The eagle and jaguar orders defined Mexica society; what are they in 2035: army, civil defence, earthquake rescue? *Make:* Row of 6: eagle-order earthquake rescue team, jaguar-order soldier, parade, naval patrol on the lake, cyber unit, veterans' house (cuauhcalli) — JOB WRITTEN 25 Oct: work/r108/jobs.json (mex_lea_defence), not rendered
+- **[could] Sport and leisure** — Ulama and patolli are instantly recognisable cultural signatures; the court has been drawn wrong before. *Make:* Row of 6: I-shaped ulama stadium match, fans, patolli e-sports hall, volador pole show, canoe racing, park picnic at Chapultepec — JOB WRITTEN 25 Oct: work/r108/jobs.json (mex_lea_leisure, with music and objects), not rendered
+- **[could] Music, nightlife and sound** — The huehuetl/teponaztli drums, conch and flute give the film a sound palette; nightlife is only one panel. *Make:* Row of 6: concert with teponaztli electronics, club with rubber-clad kids, cuicacalli (house of song) school, street band, karaoke flower-song bar, record shop — PARTLY COVERED 25 Oct: concert panel in mex_lea_leisure; club, cuicacalli school, street band, karaoke bar and record shop still to make
+- **[could] Everyday props and objects** — The art department needs hero props: phone, cup, wallet, transit card, keys, packaging, tools. *Make:* Flat-lay 3x3: phone and case, chocolate gourd cup, cacao wallet, transit token, kitchen metate, obsidian knife, school bag, lip plug and ear spools, packaging — PARTLY COVERED 25 Oct: three flat-lay panels in mex_lea_leisure (knife, cup, wallet; mirrors and packaging; school bag); transit token, keys, lip plug and ear spools still to make
 
 ## Maps
 
@@ -292,3 +293,54 @@ Prose (encyclopedia entries): `canon/mexica/atlas_ch5-7.md`. Jobs: `work/r90/job
   [A], with an open terraced pilgrim path and no church on top. Chinampas are working farms: visitors buy seedling blocks (chapines [A]) and ride
   the farmers' flat electric barges; no painted pleasure boats with arches. Featherwork stalls sell feather-mosaic discs and brooches, never
   headdresses. Visitors photograph with palm mirrors; no phones, cameras, selfie sticks, sombreros or ponchos.
+
+## Atlas chapters 8-11: health and education, rural life, defence, sport and objects (leftovers panel, 25 Oct 2026)
+
+Prose (encyclopedia entries): `canon/mexica/leftovers.md`. Jobs: `work/r108/jobs.json` (`mex_lea_health`, `mex_lea_rural`,
+`mex_lea_defence`, `mex_lea_leisure`), captions `work/r108/caption.json`, generator `work/r108/build_jobs.py`. Not rendered.
+Tags: [A] attested, **[INVENTED]**.
+
+- **The late smallpox [INVENTED, within the board's 1550s-60s range]:** it arrived in 1558 on a Gulf trading ship; the Huey
+  Tlatoani closed the causeways; the sick were nursed on Tepetzinco island [A island, hot springs] by survivors; about one in
+  eight died in the Valley. Variolation by insufflation came from Chinese physicians on the Silver Route in the 1640s [technique A];
+  vaccine came by the Gulf Route in the 1800s (Balmis 1803-06 is our world's parallel [A]). Life expectancy 80 (fact board).
+- **Health [INVENTED unless marked]:** every large hospital stands on a canal with a covered water gate and an isolation court
+  (single rooms opening to the air); ambulance boats are narrow electric composite craft, white with a pale jade band and a
+  green lamp; doctors wear cream wrap coats with a turquoise collar band, nurses and medics pale jade (nurses canon); the clinic
+  sign is a green herb sprig on a round plaque, never a cross or plus mark (canon). Twice-yearly vaccination days at calpolli
+  children's clinics: an elder tells the Tepetzinco story and each child gets a cotton cord with one jade bead. Births in
+  hospitals or temazcal birth clinics run by midwives (ticitl [A]; postpartum temazcal [A]); low vaults, never domes. Herbal
+  pharmacies succeed the Tlatelolco herb sellers [A]; every remedy is laboratory-tested. Pohua rule in medicine: the AI counts
+  scans and doses, a named physician gives the diagnosis. The Tepetzinco epidemic memorial is a civic terrace (a wall of plain
+  clay discs), not a second sacred zone.
+- **Education [INVENTED structure, A names]:** the telpochcalli is every child's calpolli school to 15 (lessons in the morning,
+  calpolli work, quake drill and first aid from 12 in the afternoon); district calmecac from 15 to 18 by examination, secular,
+  teaching the painted script, law, calendar arithmetic, horizon astronomy and the sciences, with the attested dawn discipline;
+  the precinct calmecac stays the priests' college (canon). Vaccine research leads at the federal university on the Pedregal.
+- **Rural [INVENTED unless marked]:** the 1519 system scaled up: milpa [A] (Toluca valley the largest maize basin), maguey on the
+  Apan and Mezquital plains worked by Otomi farmers [A] for pulque (elders only, canon), cord, paper and plant-fibre composites;
+  amaranth a staple, harvested in December; cacao from Xoconochco [A tribute] under shade trees; cochineal from the Mixteca
+  [A] exported on the Silver Route; turkeys the meat animal; maguey-edged terraces (metepantli [A]) in Tlaxcallan; five-day
+  markets [A] (Otompan shown). No hacienda, no ranching: cattle, horses and sheep do not appear in farm scenes. Field machines are
+  low, pale, cabless and electric; drones count and never spray; district agri-stations keep maize seed banks in clay jars, and
+  the planting day is agreed by an agronomist and an elder day-reader (pohua rule). Field workers are bare-headed or wear a folded
+  cotton head cloth, never straw or brimmed hats; Otomi women wear the quechquemitl [A].
+- **Defence [INVENTED unless marked]:** both orders [A] are commanded by the Huey Tlatoani (canon); members hold the war veto
+  (canon). The eagle order is the civil defence and rescue corps: red-ochre quilted suits, plain reflective stripes, smooth
+  brimless red helmets; parade dress per occasion_block. The jaguar order is a small professional army on the coasts and mountain
+  frontiers: quilted armour vests (from the ichcahuipilli [A]) in an ochre and dark-brown broken pattern, brimless helmets.
+  Year of service at 18 in either order or the hospitals. The lake flotilla guards the dike, its sluices and the AI halls in
+  composite catamarans with one rigid wing sail and electric drive (no hydrofoils, canon). Twice-yearly ash drills at the foot of
+  Popocatepetl. The seismic and network watch room sits in the dike: the quake warning is automatic, the duty officer reads the
+  damage assessment aloud. District cuauhcalli veterans' houses follow the House of the Eagles benches [A] and are civic halls
+  with no shrine. No flags: colour guards carry staffs topped with round feather-mosaic discs. The 19 September 1985 earthquake
+  [A] struck this world too (geology unchanged), which is why towers stand on base isolators; calpolli quake wardens inspect them
+  yearly.
+- **Sport, music and objects [INVENTED unless marked]:** ulama [A] in I-shaped stadium courts with a league of calpolli and city
+  clubs; fans use gourd rattles and conches, never flags or scarves; patolli [A] in licensed halls with legal stake limits; volador
+  [A] in Chapoltepec on feast days in quilted bird suits (never the modern Papantla costume); canoe racing on the Xochimilco
+  racing canal: paddled boats are allowed as sport only, every working boat stays electric (evolution rule); concerts pair
+  teponaztli and huehuetl [A] with electronics on carved consoles; cuicacalli [A] are the music schools. Everyday kit: obsidian
+  kitchen knife, gourd cup, quilted cloth-note wallet, palm mirrors on cords, packaging of amate, maize husk or clay (one-use
+  plastics banned), a quilted school satchel with a cacao counting tray, a blank screenfold notebook, brush and ink cake, rain cape,
+  a dark palm mirror and a clay quake whistle.

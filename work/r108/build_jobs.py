@@ -46,7 +46,7 @@ p2=[
 "Market day, Otompan, wide: a five-day market in a town square, rows of cream awnings, piles of maize, chillies, nopales, turkeys in baskets; people pay with cord mirrors over round pay-discs; cargo trikes; a train at the halt.",
 ]
 pr2=(head("The Mexica Federation 2035, rural life and farming beyond the chinampas")+
- "WORLD: low flat-roofed houses of tezontle and lime stucco in red ochre, cream or turquoise, talud bases, solar roofs; electric rail halts, cargo trikes, low pale rounded field machines with no cab, no tracks, no emblem; no cars or trucks. "+ORN+
+ "WORLD: low flat-roofed houses of tezontle and lime stucco in red ochre, cream or turquoise, talud bases, solar roofs; electric rail halts, cargo trikes, low pale rounded field machines with no cab, no caterpillar tracks, no emblem; no cars or trucks. "+ORN+
  "PEOPLE: farmers bare-headed or in a folded cotton head cloth; men short hair or small topknot, quilted vests or indigo coveralls; women high bun or two raised twists, never braids, huipils, Otomi women in quechquemitl capes; elders cream huipils, ear spools; Tlaxcaltecs in red-and-white bordered mantles; all ages, every face different. "
  "Close-ups only 5 and 8. PANELS in order: "+" ".join(f"{i+1} {t}" for i,t in enumerate(p2))+
  " NEVER: text, tractors with cabs, pickups, red barns, wheat, cattle, horses, sheep, white turkeys, straw or brimmed hats, sombreros, ponchos, churches, Greek key, braids.")
@@ -61,7 +61,7 @@ p3=[
 "Watch room: a talud-walled hall; operators in charcoal wrap jackets at carved tables with inlaid black obsidian mirrors; plain glowing turquoise and red wall panels; a carved relief model of the Valley.",
 "Cuauhcalli veterans' house: long low stucco benches carved with red and blue hook bands; elderly veterans drink pulque from clay cups, talking with a young rescuer holding atole.",
 "Parade, wide: before a long talud-tablero palace, eagle-order officers in red quilted coats with eagle-feather crests march in blocks; colour guards carry tall staffs topped with round feather-mosaic discs; drummers; dense crowds.",
-"Rescue school: cadets of varied ages in red-ochre quilted suits crawl into and shore up a mock collapsed block; an instructor watches; a low pale tracked robot carries a lamp.",
+"Rescue school: cadets of varied ages in red-ochre quilted suits crawl into and shore up a mock collapsed block; an instructor watches; a low pale rounded robot carries a lamp.",
 "Isolator gallery: in a low basement under a tower, quake wardens in indigo coveralls with lamps inspect rows of large round rubber-and-steel base isolators.",
 ]
 pr3=(head("Tenochtitlan and the Federation 2035, defence and civil protection")+WORLD+ORN+PEOPLE+
@@ -77,7 +77,7 @@ p4=[
 "Patolli hall: players kneel on mats at low tables over X-shaped patolli tracks of squares, throwing five marked beans; spectators on tiers.",
 "Volador, Chapoltepec, wide: four flyers in cream-and-red quilted bird suits spin down on ropes from a tall slender pole, a flute-and-drum player on the top frame; a crowd under old ahuehuete cypresses.",
 "Canoe racing, Xochimilco, wide: four sleek composite racing canoes, turquoise and red, kneeling crews paddling in time on a long straight canal lined with upright ahuejotes and spectators.",
-"Night concert: on an open-air stage a woman beats a carved teponaztli slit drum, a man a tall huehuetl, beside a musician at a carved console with inlaid black mirrors; coloured light, a dancing crowd.",
+"Night concert: on an open-air stage a woman beats a carved teponaztli slit drum, a man a tall huehuetl, beside a musician at a carved console with inlaid black mirrors; coloured light, dancers.",
 "Flat-lay on a reed mat: an obsidian knife in a carved wooden sheath, a painted gourd cup on a ring stand, a quilted cotton wallet with two folded cloth notes, red-bordered and black-bordered.",
 "Flat-lay on cream stucco: three palm mirrors of black obsidian glass in ceramic or wood rims on woven cords, one shimmering smoke-grey; an amate box tied with maguey twine, a maize-husk parcel, a stoppered clay jar.",
 "Flat-lay on turquoise tiles: an open child's cream quilted satchel, turquoise chevron trim; a tray of cacao beans, a blank screenfold notebook, a brush and ink cake, a clay whistle, a folded clear rain cape, a dark palm mirror.",

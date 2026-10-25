@@ -165,6 +165,51 @@ Tags: [A] attested, **[INVENTED]**.
   separate square cells, never letter-like marks", because small bands rendered as pseudo-text. The world_block above still
   says "steep thatch-shaped roofs" and should be reconciled by the canon owner.
 
+## Atlas chapters 8-11: health, rural life, defence, leisure (atlas panel, 25 Oct 2026)
+
+Prose (encyclopedia entries): `canon/inca/leftovers.md`. Jobs: `work/r109/jobs.json` (`inc_lea_health`, `inc_lea_rural`,
+`inc_lea_defence`, `inc_lea_leisure`), captions `work/r109/caption.json`, generator `work/r109/build_jobs.py`. Not rendered.
+Tags: [A] attested, **[INVENTED]**. Runa Simi names of invented institutions are left to a Quechua consultant.
+
+- **Health [INVENTED on A]:** care is in the floor allotment and free to guests too; no cross or plus mark anywhere, no wall
+  emblem in clinics; nurses and pharmacists in plain pale green wrap tunics; families stay at the bedside on mats [A].
+  Neurosurgery is presented as heir to Andean trepanation [A, Inca-era survival ~75-83 %] with a tumi-shaped ceremonial
+  scalpel; renders show a draped head, never blood or a wound. State pharmacies sell coca, muña and cinchona bark beside
+  modern drugs, many run by Kallawaya-descended herbalists [A healers]. Altitude clinic with oxygen beside the Karmenqa
+  terminus. Most births in ayllu birth houses, upright with a rope [A practice], midwife with a Pinard horn.
+  **Memorial of the epidemics:** a long andesite wall hung with cream cords (cream = people), one per province and
+  epidemic, knotted with the dead counted by the census keepers; smallpox c. 1525-27 [A, before the divergence] and later
+  epidemics through trade with the northern colonies (dates to the timeline team).
+- **Schooling [INVENTED on A]:** every ayllu runs a primary yachay wasi (sky kancha court with a school garden); teaching in
+  Runa Simi, Chinese from 12; universal cord literacy (teenagers tie and read khipu, after Garcilaso's four-year royal
+  curriculum [A]); the Yachaywasi university tests polygonal andesite walls on a shake table (Inca walls stood in the 1650
+  and 1950 Cusco earthquakes [A]) and sets the tower building rules.
+- **Rural [INVENTED on A]:** herds are camelids; renders show no sheep, cattle or horses (Old World livestock arrived late
+  and stays rare in the highlands); no tractors on terraces; household ear tassels [A]; motor-assisted chakitaqlla for
+  maize sowing in the Willkamayu (Aug-Sep); Moray crop station seen from the bowl floor (bronze sensor posts, cord tags);
+  Tipón water keeper with bronze sluices, turns tied on a navy cord; waru waru never abandoned [A fields]; regional potato
+  seed banks in hillside qollqa (~4,000 native varieties [A]); annual shearing, fibre sorted by natural colour [A];
+  herd-marking festival with ear tassels and chicha, no animal killed, on its own moon; one-room puna schools with palm
+  slabs and an electric school coach.
+- **Defence [INVENTED]:** a small defence-only professional force, a coast guard and a drone-defence corps; treaty
+  neighbours (Southern Nations, Amazon Nations); peacetime work is mostly civil protection; the year-long mit'a turn at 18
+  may be served in the forces or civil protection. Service dress: charcoal wool wrap jacket, red shoulder cord (red =
+  labour and defence), tapered trousers, boots, dark soft cap; no flags, medals, badges with marks or weapons on show.
+  Honour guard (a mit'a turn): black-and-white checkerboard uncu with red yoke [A], llautu, bronze star-headed mace [A].
+  Defence House on a low spur above Wanchaq behind three zigzag walls (echo of Saqsaywaman [A]); planning on clay relief
+  models [A practice]; hydrofoil coast guard at Rimaq guarding the Humboldt fishery to 200 nm [A claim, 1947/1952];
+  joint Inca-Mapuche post on the Maule bridge; drone defence chiefly catches unlicensed survey drones over the apu (ties to
+  the Great Quipu tension); veterans' day at Haukaypata in Aya Marcay, the November moon of the dead [A], with red service
+  cords; mountain rescue only below the snow line (climbing helmets allowed for rescue teams only); earthquake drills twice
+  a year, the pututu as the signal, wardens count residents by a cord roll.
+- **Sport, music, objects [INVENTED on A]:** instruments are panpipes (ira and arka [A]), quena, drums, conch and
+  electronics; no strings or brass (strings came with the Spanish in our world). National sport: the chasqui relay with a
+  knotted-cord baton (stadium in Larapa, city league; a four-quarters race on the royal roads); dry-season marathon over
+  La Raya pass (4,335 m [A]) on the Qhapaq Ñan; pichca at home with a five-sided die; ayllu dances (taki [A]) in occasion
+  dress; wool-lined studios with bronze faders, no computer screens; Runa Simi radio, news opened by the pututu.
+  Everyday kit: bracelet (pays wrist to wrist), **cord key** with a bronze tag (opens the household door), chuspa with coca,
+  woven shoulder school bag (never a backpack), palm slab, silver tupu; no wallet, keys or coin.
+
 ## Canon changes made by the expert panels (binding)
 
 - World: matte bronze never gold; gold only as one thin band on the single sacred zone (historic Qorikancha inner-wall plating allowed in pre-1900 panels).
@@ -192,6 +237,7 @@ Tags: [A] attested, **[INVENTED]**.
 - Economy and interiors: no coin or cash; credit, not money, counted in labour days (floor allotment by right, full allotment on completed mit'a, day credit for trade work, ayni in kind); four limits (no interest, squared at Aymoray above ~90 days, not for land, homes, staples or hiring, citizens only); wrist-to-wrist bracelet payment, buyer presses the bead; wine-red guest cord for foreigners; silver-weight clearing with China; qollqa districts on lesser hills; free state dining halls; sky kancha interiors with low furniture, niches, stone pegs, q'oncha on electric elements; no office or Western home kit; nurses in pale green, no emblem in wards. (25 Oct, economy and interiors panel; canon/inca/economy_interiors.md)
 - City atlas, chapters 1-4: 12 districts in the four suyu with fixed populations, areas and densities (4 million on 160 km² built-up, 25,000/km²; capital district 900 km²); Wanchaq interchange is the main hub with four trunk lines in suyu colours; the navy line crosses the NW rim by rack beside the Qhapaq Ñan; nothing built above the 3,750 m terrace line, no light on any apu; the puma core keeps its 1532 heights; status = floor space and garden, never height; Spanish-free public life (Spanish only as a home language of Mexican and New Granadan residents); demography, languages, mode shares, climate by moon and elevations as on the fact board [INVENTED]. (25 Oct, atlas panel; canon/inca/atlas_ch1-4.md, canon/inca/atlas_factboard.md)
 - City atlas, chapters 5-7: transit in the floor allotment, suyu line colours, lines tunnel under passes and stations stay below the 3,750 m line; rack rim halt, qollqa ropeways, chasqui relay halls with drone last leg, Titicaca catamarans, airships that never overfly a snow peak, stop-charged trams without wires; two seasons (ch'irau, puquy) with Qoyllur Rit'i dated by the June Pleiades, Pukllay at the Hatun Puquy full moon, glacier water keepers, Tipón farmed by its ayllu; tourism by allotment, ayllu guest houses with muña tea, guides with a knotted cord staff, the Qorikancha seen only from its maize garden, Moray crop station, Rimaq sea holidays, a Pisaq rack tour line, visitors from Mexico, New Granada, Brazil, the Philippines, Polynesia and China [INVENTED]. (25 Oct, atlas panel; canon/inca/atlas_ch5-7.md)
+- Atlas chapters 8-11 (health, rural, defence, leisure): no cross or plus mark in any clinic, staff in pale green; trepanation-heir neurosurgery shown without blood; state herbal pharmacies (coca, muña, cinchona); ayllu birth houses (upright birth); epidemic memorial of cream cords; ayllu schools in sky kancha courts and universal cord literacy; camelid herds only in renders (no sheep, cattle or horses), no tractors, motor-assisted chakitaqlla, regional potato seed banks, herd-marking without killing; defence-only forces in charcoal wool with a red shoulder cord, checkerboard honour guard with bronze star-headed maces, no flags, medals or weapons on show, climbing helmets for rescue teams only, rescue only below the snow line, joint Maule border post; no string or brass instruments, chasqui relay as the national sport, cord key for doors [INVENTED]. (25 Oct, atlas panel; canon/inca/leftovers.md)
 
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
 

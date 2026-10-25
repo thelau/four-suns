@@ -8,7 +8,11 @@ goes to. New cards that match no rule land in "The city / More views".
 """
 import json, sys, re, os, io, base64
 HERE = os.path.dirname(os.path.abspath(__file__))
-thumbs_f, tpl_f, sec_f, out_f = sys.argv[1:5]
+ARGS = sys.argv[1:]
+EXT = None  # --external-thumbs DIR: reference thumbnails as files (DIR/<slug>.jpg, 960 px, q72) instead of base64
+if "--external-thumbs" in ARGS:
+    i = ARGS.index("--external-thumbs"); EXT = os.path.abspath(ARGS[i + 1]); del ARGS[i:i + 2]
+thumbs_f, tpl_f, sec_f, out_f = ARGS[:4]
 P = lambda f: f if os.path.isabs(f) else os.path.join(HERE, f)
 
 # --- same data as build.py -------------------------------------------------
@@ -22,6 +26,7 @@ folder = {"mexica": "mexica", "inca": "inca", "maya": "maya", "haud": "haudenosa
 ROOT = os.path.dirname(HERE)
 SEC = {s["id"]: s for s in E["sections"]}
 extra_thumbs = {}
+extra_src = {}
 
 
 def thumb_from_file(path):
@@ -65,6 +70,7 @@ def build_world(w):
                         from PIL import Image
                         Image.open(fp).convert("RGB").save(P(rel), quality=88)
                     url = rel; tkey = f"enc:{wid}:arch_t{n}"
+                    extra_src[tkey] = P(rel)
                     if tkey not in extra_thumbs: extra_thumbs[tkey] = thumb_from_file(fp)
             if url in seen: continue
             seen.add(url); kinds_present.add(kind)
@@ -115,7 +121,28 @@ for w in worlds:
                 used.add(f["tk"])
 thumbs = {k: v for k, v in T.items() if k in used}
 thumbs.update({k: v for k, v in extra_thumbs.items() if k in used})
+if EXT:
+    from PIL import Image
+    os.makedirs(EXT, exist_ok=True); ext_rel = os.path.relpath(EXT, os.path.dirname(P(out_f)))
+    slugs = {}
+    for k in list(thumbs):
+        slug = re.sub(r"[^a-z0-9]+", "_", os.path.splitext(k)[0].lower()).strip("_")
+        assert slug not in slugs, slug
+        slugs[slug] = k
+        dst = os.path.join(EXT, slug + ".jpg")
+        src_p = extra_src.get(k) or P(k)
+        if not os.path.exists(src_p):  # fall back to the embedded base64 thumbnail
+            if not os.path.exists(dst):
+                open(dst, "wb").write(base64.b64decode(thumbs[k].split(",", 1)[1]))
+        elif not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src_p):
+            im = Image.open(src_p).convert("RGB")
+            if im.width > 960: im = im.resize((960, round(im.height * 960 / im.width)), Image.LANCZOS)
+            im.save(dst, "JPEG", quality=72, optimize=True)
+        thumbs[k] = f"{ext_rel}/{slug}.jpg"
 data = dict(worlds=worlds, thumbs=thumbs, intro=E["intro"], glossary=E["glossary"], canon_general=E["canon_general"])
 html = open(P(tpl_f)).read().replace("/*DATA*/null", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
 open(P(out_f), "w").write(html)
+if EXT:
+    urls = sorted({f["url"] for w in worlds for s in w["sections"] for g in s["groups"] for f in g["figs"]})
+    json.dump(dict(full=urls, thumbs=sorted(thumbs.values())), open(P(out_f) + ".assets.json", "w"), indent=1)
 print("ok", len(html) // 1024, "KB", {w["id"]: [s["id"] for s in w["sections"]] for w in worlds})
