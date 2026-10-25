@@ -18,8 +18,8 @@ still sits at Onondaga, and the whole film needs its consent before shooting.
 ## 1. The two arguments
 
 **Religion (ceremony scholar + historian).** The Longhouse religion of our world carries the Gaiwiio, the "Good Message" of
-the Seneca prophet Handsome Lake. His visions began in June 1799 at Cornplanter's town on the Allegheny, and they answered
-a collapse: land loss, reservations, alcohol and broken families. None of that happens in this universe (no epidemics, the
+the Seneca prophet Handsome Lake. His visions began in June 1799 at Cornplanter's town on the Allegheny, and they came
+amid a collapse: land loss, reservations, alcohol and broken families. None of that happens in this universe (no epidemics, the
 colonies stay coastal), so **there is no Handsome Lake and no Gaiwiio.** That is the decision that settles the roadmap
 question. What replaces it is not a new church. It is the older thanksgiving cycle he inherited and reshaped, which simply
 continues unreformed. The calendar follows the moon and the food (Midwinter, Maple, Planting, Strawberry, Green Corn,
@@ -59,14 +59,19 @@ tension is the same as in the AI grid: a law made to be slow, governing a world 
    canon. Production calls it "the Longhouse way", and the name in each language is left to consultants. The Four Sacred
    Ceremonies (Feather Dance, Drum/Thanksgiving Dance, Personal Chant, Bowl Game) exist, are older than Handsome Lake and
    take place inside the longhouse. They are **never staged**.
+   *Simulated adviser review (25 Oct):* the subtraction is a background premise, never a statement in the film. No
+   in-world caption, line or scene names, depicts or judges Handsome Lake or the Gaiwiio, which Longhouse people in our
+   world hold as a sacred message and not as a reaction to events; the film shows only what continues. Bible reasoning
+   text may name him.
 2. **One sacred zone = the grove and its longhouse** (EVOLVED). Each city's one old white-pine grove (canon, W22 GROVE: no
    devices beyond) holds a single one-storey ceremonial longhouse. It is grey elm bark and timber under a rounded bark
    roof, with a door at each end and two fires (two smoke holes), and it is rebuilt in the old form. As the one sacred zone
    it is the evolution rule's only exception, like the living Templo Mayor. Everything around it is 2035. Neighbourhood
    ceremonies use the ground-floor hearth halls of clan-house blocks, which are civic rooms and not temples, so the
    one-sacred-zone rule holds in a city of millions.
-3. **Shown, because public:** people arriving with kettles (Midwinter, exterior only), the sugar bush and the first sap,
-   women planting, the strawberry drink shared with everyone, corn soup and the outdoor feast, braiding corn, the
+3. **Shown, because public:** people arriving with kettles (Midwinter, exterior only, seen from outside the grove: both
+   doors closed, figures small and from behind, no interior), the sugar bush and the first sap, women planting, a
+   hospitality strawberry drink shared with everyone after the ceremony (decision 7), corn soup and the outdoor feast, braiding corn, the
    Thanksgiving Address (schools and public gatherings open with it today), and a Great Law recitation (held publicly over
    many days in our world).
 4. **Never shown (binding):** medicine masks of any kind (False Face and Husk Face societies exist in-world and are never
@@ -78,15 +83,20 @@ tension is the same as in the AI grid: a law made to be slow, governing a world 
 5. **Etiquette 2035 (INVENTED):** devices go face-down in a basket during the Address. A working AI (white light-beads)
    never runs at a ceremony, and devices are not carried into the grove.
 6. **The Address before the works (INVENTED form on an ATTESTED practice):** any public work (a dam restart, a bridge, a
-   rail line, a data hall) is opened by the Thanksgiving Address spoken on site, with crews bareheaded. It is the faith's
+   rail line, a data hall) is opened by the Thanksgiving Address spoken on site by a speaker the clan mothers name, with crews standing
+   bareheaded and quiet (no bow, no tobacco) (simulated adviser review, 25 Oct). It is the faith's
    visible hand on 2035 infrastructure.
-7. **Strawberry drink in public (INVENTED form):** during the Strawberry ceremony week, women's societies serve the drink
-   (crushed wild berries, water, a little maple) from wooden pails on the greenways to anyone passing, commuters included.
+7. **Strawberry drink in public (INVENTED form, revised by the simulated adviser review, 25 Oct):** the ceremonial drink
+   is passed inside the longhouse with its words and is never shown. In the days after the ceremony, women's cooperatives
+   (not the medicine or ceremonial societies) serve a hospitality strawberry drink (crushed wild berries, water, a little
+   maple) from wooden pails on the greenways to anyone passing, commuters included, as strawberry drink is served at
+   community socials and gatherings in our world.
    Root: the strawberry as the medicine berry and the drink shared at the ceremony (script board sign STRAWBERRY uses the
    same source).
 8. **Recitation (EVOLVED):** the reciter speaks from memory over many days. In our world the belts are laid out as
-   mnemonics; in 2035 they lie on a low table **under a plain cream cloth** whenever the hall is broadcast (INVENTED
-   protocol), so no real belt is ever on camera.
+   mnemonics; in 2035 recitations are never broadcast or recorded in-world (INVENTED rule, after our-world recitations
+   that bar recording); when outsiders are present the belts stay with the keepers out of sight, and the reciter stands
+   by a bare low table **under a plain cream cloth with nothing on it** (simulated adviser review, 25 Oct), so no real belt is ever on camera.
 9. **Christianity (INVENTED, not shown):** Jesuits reached Onondaga and the Mohawk in the 1650s as in our world, but with
    no epidemics to discredit the healers the missions failed. A small guest-faith community lives in the treaty ports and
    worships in house halls: no spires, and no crosses in renders.
@@ -95,15 +105,15 @@ tension is the same as in the AI grid: a law made to be slow, governing a world 
 
 | # | Caption | Staging | Status and reasoning |
 |---|---|---|---|
-| 1 | Midwinter, grove longhouse | Dawn, deep snow, huge old white pines; one-storey bark longhouse, door at each end, smoke from two smoke holes; families walk in with lidded soup kettles | ATTESTED (Midwinter, the longhouse) / EVOLVED (the grove as the sacred zone). Exterior only: the new year begins, and we see who comes, not what happens |
+| 1 | Midwinter, grove longhouse | Dawn, deep snow, huge old white pines; one-storey bark longhouse, door at each end, smoke from two smoke holes; families, small and from behind at the grove's edge, walk toward it with lidded soup kettles; both doors closed | ATTESTED (Midwinter, the longhouse) / EVOLVED (the grove as the sacred zone). Exterior only, no interior: the new year begins, and we see who comes, not what happens. The Bible panel shows an open lit door: re-render (adviser review) |
 | 2 | Maple thanks, first sap | March, old snow; blue sap tubing tree to tree to a barrel-roofed sugarhouse steaming at the ridge; an elder gives children first sap in wooden cups | ATTESTED (Maple ceremony, the first sap drunk). Tubing is a post-1960 technology (evolution rule); no tobacco shown |
 | 3 | Planting, the women's seed | May; bare earth hills a pace apart; a clan mother hands out soaked seed corn; women plant | ATTESTED (women's planting, soaked seed) / EVOLVED (no men take over the fields: no Quaker shift in this universe) |
-| 4 | Strawberry drink, greenway | June; women in red calico overdresses with black ribbon bands over white skirts ladle drink from wooden pails for a queue of commuters; a tram; rows to the horizon | INVENTED public form on an ATTESTED ceremony; occasion_block Strawberry dress; wide (scale rule) |
+| 4 | Strawberry drink, greenway | June; women in red calico overdresses with black ribbon bands over white skirts ladle drink from wooden pails for a queue of commuters; a tram; rows to the horizon | INVENTED public hospitality form after an ATTESTED ceremony (the ceremonial drink is never shown); occasion_block Strawberry dress; wide (scale rule) |
 | 5 | Green Corn feast | Late-summer evening by a longhouse block; kettles of corn soup over outdoor fires; families in ceremony dress at long tables | ATTESTED (Green Corn, corn soup). The rites inside are not shown, only the meal outside |
 | 6 | Harvest, braided corn | October; deck galleries of a 4-storey block hung with hundreds of flint-corn braids (white, red, blue); women braid at long tables below | ATTESTED (husk braids, drying) / EVOLVED (galleries as drying racks); wide (scale rule) |
 | 7 | Thanksgiving Address, school | Timber classroom, morning; children in a circle, eyes lowered; a girl of ten speaks, hands open; devices face-down in a basket | ATTESTED (immersion schools open the day with it today) + INVENTED device etiquette |
-| 8 | Great Law recitation, day 4 | Barrel-vaulted hall; hundreds on benches; an old man in frock coat and gustoweh speaks from memory, empty-handed, by a table under plain cream cloth; a child asleep on a lap | EVOLVED: multi-day public recitations are attested; the covered belts are an INVENTED broadcast protocol |
-| 9 | Address before the turbines | Onguiaahra hydro intake; an elder woman speaks, palm open to the river; a work crew in tan quilted jackets and harnesses bows, hard hats in hand; falls mist | INVENTED (opening a public work with the Address); worker gear is correct on a work site |
+| 8 | Great Law recitation, day 4 | Barrel-vaulted hall; hundreds on benches; an old man in frock coat and gustoweh speaks from memory, empty-handed, by a bare table under plain cream cloth with nothing on it; a child asleep on a lap | EVOLVED: multi-day public recitations are attested; no in-world broadcast and nothing on the table (adviser review). The Bible panel shows strand-like objects on the cloth: re-render |
+| 9 | Address before the turbines | Onguiaahra hydro intake; an elder woman speaks, palm open to the river; a work crew in tan quilted jackets and harnesses stands quiet, eyes lowered, hard hats in hand; falls mist | INVENTED (opening a public work with the Address); worker gear is correct on a work site |
 
 Dropped from the roadmap list, with reasons: "a condolence" (never shown, see section 3.4) and "the pine grove at dawn"
 (merged into panel 1). Planting stays because it carries the women-farm consequence.
@@ -112,7 +122,8 @@ Dropped from the roadmap list, with reasons: "a condolence" (never shown, see se
 
 1. **Grand Council (ATTESTED structure; the 2035 setting EVOLVED):** the fifty titles and the order of passing are
    unchanged. The Tadodaho (Onondaga) chairs as head firekeeper. The hall is civic, outside the grove: daylit, with a small
-   fire in a stone hearth, and broadcast (AI canon). Seat counts are caption facts only; a render cannot count fifty.
+   fire in a stone hearth, and broadcast (AI canon) for its political sessions only; the opening and closing words, any
+   condolence and any matter the firekeepers close are never broadcast (simulated adviser review, 25 Oct). Seat counts are caption facts only; a render cannot count fifty.
 2. **Clan mothers (ATTESTED):** a clan mother chooses the chief from the men of the lineage that holds the title, with her
    clan's women. She may warn him three times and then remove him. The new chief is raised at the Condolence Council,
    which is never shown, and so are the antlers. The grid shows **the choice**: the clan-house hearth room, her hand on his
@@ -122,11 +133,15 @@ Dropped from the roadmap list, with reasons: "a condolence" (never shown, see se
    ground." In 2035 the front bench of every council gallery is reserved for children. Chiefs turn to them when they
    speak to a matter's long effects. The phrase "seventh generation" itself is carried by later oral tradition (see
    ai_tension.md); the seven-segment review belt is the institutional form, and the children's bench is the human one.
-4. **Peacemaker courts (INVENTED on an ATTESTED root):** in the 17th century, killings and injuries were settled clan to
+   The bench is a custom of the public gallery, not a change to the council's own seating: speakers still address the
+   fire, and the bench sits where a speaker facing across the fire sees it (simulated adviser review, 25 Oct).
+4. **Peacemaker courts (INVENTED institution on an ATTESTED root; the term itself is ATTESTED in our world's Seneca Nation
+   Peacemakers' Court, from the 19th century):** in the 17th century, killings and injuries were settled clan to
    clan with condolence gifts, never by a state jailer. 2035 courts are circles in clan-house timber rooms with two
    peacemakers named by the clan mothers (staff dress: charcoal long coat, beaded collar, small silver brooch). Remedies
    are restitution (goods, labour, care), a public apology and, at the extreme, exile to a treaty port (provisional). Never
-   robes, gavels, a raised bench or a dock. Police and prisons belong to the later Defence grid.
+   robes, gavels, a raised bench or a dock. Police and prisons belong to the later Defence grid. Always lower-case
+   "peacemaker", never "the Peacemaker", the title of the Great Law's founder (simulated adviser review, 25 Oct).
 5. **Wampum law (ATTESTED role, INVENTED archive):** the Onondaga are the keepers of the wampum. Every 2035 law and treaty
    is woven as a new belt (the AI grid's loom) and kept flat in elm drawers in a stone-and-timber record house at Onondaga,
    climate-controlled and handled in white gloves. The new belts use plain diamond-and-line rows. Historic belts are
@@ -152,7 +167,8 @@ Dropped from the roadmap list, with reasons: "a condolence" (never shown, see se
     in our world).** Only a clan mother can adopt. Children follow the mother's clan, so a foreign-born mother's children
     have no clan until she is adopted, which is the believable immigration knot. The 2035 token (INVENTED) is a beaded
     device pouch in the clan's beadwork, and the device's home position becomes the clan plaque (AI canon). The Tuscarora
-    are not shown until the map decision.
+    are not shown until the map decision. The adoption itself, with the name given at the longhouse, is never shown
+   (naming is on the never-shown list); the grid shows the civic welcome that follows (simulated adviser review, 25 Oct).
 11. **The 2035 Treaty Zone (map canon; institution INVENTED):** the upper Allegheny is administered jointly by the
     Confederacy, the Erie, the Susquehannock and the people our archaeologists call "Whittlesey". That name comes from a
     19th-century Ohio antiquarian and would never be used in-world; their own name, language and dress are unknown and
@@ -166,12 +182,12 @@ Dropped from the roadmap list, with reasons: "a condolence" (never shown, see se
 |---|---|---|---|
 | 1 | Grand Council, across the fire | High view down into the barrel-vaulted hall; small stone-hearth fire; chiefs on two facing sides, firekeepers' bench at the end, clan mothers behind, public gallery | ATTESTED seating and order; the overhead angle deliberately differs from the AI grid's panel 1 so the two grids don't repeat |
 | 2 | A clan mother names a chief | Hearth room; old clan mother standing, hand on a seated bare-headed man's shoulder; women in a half circle, one speaking | ATTESTED power; shows the choice, never the raising or the deposition |
-| 3 | Faces yet to come | Council gallery; a front bench of children faces the fire; a chief turns to them, palm open | INVENTED bench on the ATTESTED "faces yet beneath the ground" charge: the seventh-generation principle as a seat |
+| 3 | Faces yet to come | Council gallery; a front bench of children faces the fire; a chief speaking across the fire has them in his line of sight, palm open | INVENTED bench on the ATTESTED "faces yet beneath the ground" charge: the seventh-generation principle as a seat |
 | 4 | Peacemaker court | Timber room; two families face each other; two peacemakers; blankets and a corn basket on a mat; a young man stands, head bowed | INVENTED court on ATTESTED clan-to-clan restitution; no condolence strings, the gifts are goods |
 | 5 | Wampum record house | Stone-and-timber archive; a keeper in white gloves lays a new wide diamond belt flat in an elm drawer | ATTESTED keepership / INVENTED archive and new belt |
 | 6 | Two Row renewal, Tkaronto | Harbour closed by one curved sandbar spit; green-and-oxblood ferry and plain grey foreign ship side by side, never touching; crowds on the spit; no towers | INVENTED renewal on the ATTESTED principle and the 2013 campaign; wide; canon Tkaronto geography (no Toronto skyline) |
 | 7 | Portage tolls, Onguiaahra | Grey cargo ship in a concrete canal lock; customs staff check a device on the lock wall; Haudenosaunee and Neutral halls; falls mist far off | INVENTED tolls on the ATTESTED Seneca portage; treaty port, customs and taxation in one frame; wide |
-| 8 | Adopted into a clan | Clan hall with a rigid wolf plaque; newcomer family (East Asian woman, fair-haired man, child) in plain foreign coats receive beaded pouches from a clan mother; women embrace them | ATTESTED adoption / INVENTED token; foreign dress shows who is foreign |
+| 8 | Adopted into a clan | Clan hall with a rigid wolf plaque; newcomer family (East Asian woman, fair-haired man, child) in plain foreign coats receive beaded pouches from a clan mother; women embrace them | ATTESTED adoption / INVENTED token; the naming is never shown, this is the welcome after it; foreign dress shows who is foreign |
 | 9 | Treaty Zone council, Allegheny | Autumn hardwood hills; open-sided barrel-roofed pavilion by the river; four delegations on four benches in a square round a fire; a woman speaks | INVENTED joint council (map canon zone) |
 
 ## 7. Discipline notes
@@ -219,3 +235,6 @@ drawn as a multi-storey block or with a pitched roof; the seed-planting field sh
 The faith's name in each language; whether any of the nine scenes is still too close to ceremony (especially rel 1 and
 rel 5); the Midwinter date rule (new moon or Pleiades); whether a children's bench offends council protocol; the self-name
 and presence of the "Whittlesey" people; peacemaker titles; clan lists per nation (script board).
+
+Simulated adviser review (25 Oct 2026): verdicts per item, the changes made and the short parked list are in
+`docs/11-simulated-review-haud.md`. It does not replace the real advisers named above.

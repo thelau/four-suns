@@ -1,0 +1,243 @@
+{
+ "round": "qa18",
+ "world": "mexica",
+ "panels": [
+  {
+   "file": "atlas_health.jpg",
+   "panel": 5,
+   "verdict": "FAIL",
+   "severity": "major",
+   "issues": [
+    {
+     "what": "glowing cyan blank wall screen (monitor)",
+     "xy": [
+      520,
+      160,
+      710,
+      245
+     ]
+    }
+   ],
+   "fix": "retouch/re-render panel without screen; replace with plain wall"
+  },
+  {
+   "file": "atlas_rural.jpg",
+   "panel": 8,
+   "verdict": "FAIL",
+   "severity": "major",
+   "issues": [
+    {
+     "what": "large glowing white blank panel on wall reads as monitor/screen",
+     "xy": [
+      972,
+      85,
+      1075,
+      305
+     ]
+    },
+    {
+     "what": "man far left wears shoulder straps (backpack)",
+     "xy": [
+      80,
+      350,
+      115,
+      430
+     ]
+    }
+   ],
+   "fix": "re-render panel: plain wall/hanging, no straps"
+  },
+  {
+   "file": "atlas_defence.jpg",
+   "panel": 2,
+   "verdict": "FAIL",
+   "severity": "major",
+   "issues": [
+    {
+     "what": "backpack straps and pack on traveller",
+     "xy": [
+      420,
+      235,
+      660,
+      590
+     ]
+    }
+   ],
+   "fix": "re-render panel without backpack; shoulder cloth/satchel-free"
+  },
+  {
+   "file": "atlas_defence.jpg",
+   "panel": 4,
+   "verdict": "FAIL",
+   "severity": "major",
+   "issues": [
+    {
+     "what": "two stacked sub-scenes (train / plaza) - check panel layout; blank light-blue wall screen",
+     "xy": [
+      108,
+      520,
+      265,
+      605
+     ]
+    },
+    {
+     "what": "carry bags/duffel and tote bags read as luggage, camo soldier pixel-camo (ok)",
+     "xy": [
+      595,
+      315,
+      650,
+      400
+     ]
+    }
+   ],
+   "fix": "re-render panel; remove screen, use woven bundles only"
+  },
+  {
+   "file": "atlas_defence.jpg",
+   "panel": 5,
+   "verdict": "FAIL",
+   "severity": "major",
+   "issues": [
+    {
+     "what": "two big monitors (cyan, red) on wall",
+     "xy": [
+      8,
+      118,
+      410,
+      260
+     ]
+    },
+    {
+     "what": "guard holds long pole/staff, rifle-like ambiguity",
+     "xy": [
+      930,
+      175,
+      945,
+      350
+     ]
+    }
+   ],
+   "fix": "re-render panel without screens; replace staff with clear spear/atlatl-free hand"
+  },
+  {
+   "file": "atlas_defence.jpg",
+   "panel": 7,
+   "verdict": "FAIL",
+   "severity": "major",
+   "issues": [
+    {
+     "what": "drummer strikes wheeled barrel drums with sticks, reads as marching snare drums, not huehuetl/teponaztli",
+     "xy": [
+      150,
+      440,
+      250,
+      650
+     ]
+    },
+    {
+     "what": "drums on wheeled carts x2 more",
+     "xy": [
+      440,
+      515,
+      690,
+      620
+     ]
+    },
+    {
+     "what": "blue glowing screens on walls",
+     "xy": [
+      15,
+      235,
+      145,
+      305
+     ]
+    }
+   ],
+   "fix": "re-render panel: huehuetl on legs hand-played or conch/flute only; remove screens"
+  },
+  {
+   "file": "atlas_defence.jpg",
+   "panel": 8,
+   "verdict": "FAIL",
+   "severity": "minor",
+   "issues": [
+    {
+     "what": "tiny robot logo/face emblem on robot flank",
+     "xy": [
+      1190,
+      485,
+      1215,
+      510
+     ]
+    }
+   ],
+   "fix": "retouch: paint over logo with plain robot body"
+  },
+  {
+   "file": "atlas_leisure.jpg",
+   "panel": 2,
+   "verdict": "PASS",
+   "severity": "note",
+   "issues": [
+    {
+     "what": "far skyline has thin glass-like towers, minor; conch/rattles ok; ball players fine"
+    }
+   ],
+   "fix": "none"
+  },
+  {
+   "file": "atlas_leisure.jpg",
+   "panel": 3,
+   "verdict": "FAIL",
+   "severity": "minor",
+   "issues": [
+    {
+     "what": "glowing blank white panel top right reads as screen",
+     "xy": [
+      1048,
+      88,
+      1280,
+      205
+     ]
+    },
+    {
+     "what": "thin spire in left skyline",
+     "xy": [
+      105,
+      100,
+      120,
+      160
+     ]
+    }
+   ],
+   "fix": "retouch screen to wall relief; spire tiny - retouch"
+  },
+  {
+   "file": "atlas_leisure.jpg",
+   "panel": 6,
+   "verdict": "FAIL",
+   "severity": "major",
+   "issues": [
+    {
+     "what": "right-hand instrument is a synth/DJ console with rows of knobs, not allowed instrument",
+     "xy": [
+      908,
+      380,
+      1130,
+      565
+     ]
+    },
+    {
+     "what": "cyan glowing screen behind",
+     "xy": [
+      910,
+      245,
+      1090,
+      380
+     ]
+    }
+   ],
+   "fix": "re-render panel with teponaztli/huehuetl only; no console, no screen"
+  }
+ ]
+}

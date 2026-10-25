@@ -84,10 +84,10 @@ Note: the calmecac curriculum (codices, calendar, astronomy, law) and its strict
 Mesoamerican horizon astronomy; secular district calmecac open by examination are INVENTED (the priest college is canon).
 
 ### 9. Vaccine laboratory, Coyohuacan
-The federal university on the Pedregal lava field leads vaccine research, a priority since the epidemic. Its instruments
+The federal university on the Xitle lava field leads vaccine research, a priority since the epidemic. Its instruments
 are housed in cream ceramic with black obsidian-glass faces, the material of every screen in the Federation. Windows look
 onto gardens planted in the black lava.
-Note: the Pedregal is ATTESTED; the university is canon (INVENTED); obsidian-glass instruments follow the AI and devices
+Note: the Xitle lava field (our Pedregal) is ATTESTED; the university is canon (INVENTED); obsidian-glass instruments follow the AI and devices
 canon (INVENTED).
 
 ---

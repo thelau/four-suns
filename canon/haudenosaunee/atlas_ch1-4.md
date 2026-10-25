@@ -257,8 +257,8 @@ piers.
 Note: the sunrise time is computed; the ferry service is INVENTED.
 
 ### 3. 7:40 School morning
-Every school day opens with the Thanksgiving Address, the words that thank, in order, the people, the earth, the waters,
-the plants, the animals, the winds, the sun, moon and stars, and the Creator. While it is spoken, the children's devices
+Every school day opens with the Thanksgiving Address, the words that give thanks to, among others, the people, the
+earth, the waters, the plants, the animals, the winds, the thunderers, the sun, moon and stars, and the Creator. While it is spoken, the children's devices
 lie face-down in a basket.
 Note: the Address in schools is ATTESTED; the devices rule is INVENTED (canon religion).
 
@@ -268,7 +268,7 @@ soup, and cornbread with beans baked inside, from wooden bowls.
 Note: corn soup and bean bread are ATTESTED foods; the hearth hall is canon (INVENTED).
 
 ### 5. 15:30 Lacrosse practice
-Lacrosse is a Haudenosaunee game, and a gift to the Creator. After school, boys and young men practise with wooden sticks
+Lacrosse is a Haudenosaunee game, the Creator's Game, played for the Creator's enjoyment. After school, boys and young men practise with wooden sticks
 on the fields along the greenways, while grandmothers watch from the bank.
 Note: lacrosse as a Haudenosaunee men's game is ATTESTED (women's lacrosse is debated in the communities, so the panel shows men).
 

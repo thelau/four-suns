@@ -115,7 +115,7 @@ are left to consultants.
 |---|---|---|---|
 | Lake End interchange, weekday passengers | 400,000 | About 1 in 10 of the city's 4.2 million daily trips passes the main hub. | INVENTED |
 | Corridor trains at the evening peak | every 4 minutes each way | A regional and intercity trunk line like an S-Bahn trunk; it is the panel 6 rush in chapter 4. | INVENTED |
-| University students | 45,000 | 6 % of the Confederacy's 20-29 age group studies in its capital. | INVENTED |
+| University students | 45,000 | About 17 % of the city's own 20-29 band (about 259,000) and about 2.8 % of the Confederacy's 20-29 group (about 1.6 M) study at South Hill. | INVENTED |
 
 ### D. Age and life (tile C)
 

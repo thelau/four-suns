@@ -51,7 +51,8 @@ Note: midwife-led birth and the cradleboard are ATTESTED; the clinic plan and dr
 
 ### 2. Herbal garden pharmacy
 Each district pharmacy keeps a garden of the plants it dispenses, among them bee balm, boneset and yarrow. Herbalists
-trained at the university prepare remedies in plain cream packets, next to standard drugs. The pharmacy is a public
+trained at the university prepare remedies in plain cream packets, next to standard drugs, using only plants and preparations that
+the knowledge-holders have released for public use. The pharmacy is a public
 service, separate from the medicine societies.
 Note: the Haudenosaunee pharmacopoeia of several hundred plants is ATTESTED; the public garden pharmacy is INVENTED.
 
@@ -220,7 +221,7 @@ Note: INVENTED.
 
 Winter is long in Onondaga, with about 290 cm of lake-effect snow and six weeks of ice on the lake, and much of the
 city's play happens on snow and ice. Snow snake and snowshoeing are old Haudenosaunee winter skills. Ice fishing and
-skating fill the lake and the creek. Lacrosse, the Haudenosaunee game given to the Creator, moves indoors for the
+skating fill the lake and the creek. Lacrosse, the Creator's Game, moves indoors for the
 winter as box lacrosse, played in timber rinks. Music is public when it is social: the water drum and the social songs,
 and the fiddle, which came in with the Québec trade, play in the hearth halls and on the galleries. Families dance
 the social dances on weekend afternoons. Ceremonial songs and dances stay with the Longhouse way. Public recording

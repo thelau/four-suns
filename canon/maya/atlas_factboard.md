@@ -191,7 +191,7 @@ research figure) — the League's AI and day-keepers are reading exactly this ma
 | 8 | Mol | 15 Aug-3 Sep | 36 | 24 | 51 | 94 | `1d / 3b1d` ; `1d / 4d` ; `2d / 2b1d` |
 | 9 | Ch'en | 4 Sep-23 Sep | 35 | 24 | 84 | 112 | `1d / 3b` ; `1d / 4d` ; `4d / 4d` |
 | 10 | Yax | 24 Sep-13 Oct | 34 | 23 | 56 | 83 | `1d / 2b4d` ; `1d / 3d` ; `2d / 3b1d` |
-| 11 | Sak' | 14 Oct-2 Nov | 33 | 22 | 38 | 64 | `1d / 2b3d` ; `1d / 2d` ; `1d / 3b3d` |
+| 11 | Sak | 14 Oct-2 Nov | 33 | 22 | 38 | 64 | `1d / 2b3d` ; `1d / 2d` ; `1d / 3b3d` |
 | 12 | Keh | 3 Nov-22 Nov | 31 | 21 | 16 | 27 | `1d / 2b1d` ; `1d / 1d` ; `3b1d` |
 | 13 | Mak | 23 Nov-12 Dec | 31 | 20 | 16 | 24 | `1d / 2b1d` ; `1d / sh` ; `3b1d` |
 | 14 | K'ank'in | 13 Dec-1 Jan | 30 | 19 | 15 | 21 | `1d / 2b` ; `3b4d` ; `3b` |
@@ -221,7 +221,7 @@ research figure) — the League's AI and day-keepers are reading exactly this ma
 | Summit temple roof | `1d / 2b` | 30 m | One small temple on a 9 m stepped base on the platform; nothing in the core may stand taller within 500 m. | INVENTED |
 | Sacbe viaduct deck | `2b2d` | 12 m above the street | Clears the 3-6 storey blocks' lower floors and the bus roads below. | INVENTED |
 | Tallest tower crest | `1b / sh` | about 100 m above the plain | 25 storeys (the canon cap) at about 3.7 m plus a 7 m lattice crest; the tallest stand in Chuburná. | canon / INVENTED (height) |
-| Ground at the Tecoh edge | `1d / sh` | about 20 m | 30 km south of T'Hó on the rising plain. | ATTESTED approx. |
+| Ground at the Tecoh edge | `1d / sh` | about 16.5 m | 30 km south of T'Hó on the rising plain (1 m per 4 km above T'Hó's 9 m). | ATTESTED approx. |
 | Ring of Cenotes, radius | `4d / 1b` | about 85 km from Chicxulub | The arc of sinkholes over the buried rim of the Chicxulub crater (about 180 km wide); it passes about 40 km south-east of T'Hó at Homún and Cuzamá. | ATTESTED approx. |
 | Puuc ridge (Sierrita de Ticul), crest | `1b2d / 2b` | about 150 m | The only hills of the north, about 90 km south; the dry-plain views never show them. | ATTESTED approx. |
 | Water table at T'Hó, long-term mean | `1b2d / sh` | 140 cm above sea level | The freshwater lens stands only a metre or two above the sea this far inland (ATTESTED order of magnitude); the mean is the League ledger's. | INVENTED (value) |

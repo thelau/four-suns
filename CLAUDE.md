@@ -60,6 +60,10 @@ Goal: **hyper-realistic, consistent, slop-free visual world-building** ("the who
    Single frames for anchors and key frames. Fix a bad panel by rendering ONE panel as its own image and pasting it in code
    (`scripts/assemble.py`), not by retouching anything larger than a tiny mark.
 
+## QA experts (added 25 Oct)
+Every image gets domain experts (transport, built environment, material culture, nature, photo realism) plus the world-expert
+for its world, who adjudicates. Roster and protocol: docs/12-expert-roster-and-qa-protocol.md.
+
 ## Cost rules (why this matters: the claude.ai session burned Laurent's limits)
 Read docs/06-cost-and-tools.md. In short: render through the Krea MCP (OAuth, workspace compute) with the `krea-renderer` agent (Haiku courier) and
 download with `scripts/fetch_results.py` (no model). NEVER use `scripts/krea_render.py` / `KREA_API_TOKEN` (separate API balance); image QA uses the `image-qa` agent (Sonnet) at ~1280 px per panel, zooming only on suspects; spawn

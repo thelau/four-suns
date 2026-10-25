@@ -1,0 +1,39 @@
+#!/usr/bin/env python3
+import json,re,os,subprocess,sys
+from PIL import Image
+os.chdir('/Users/laurentthevenet/Documents/four-suns')
+cfg=[('mexica','mexica','work/r120m2'),('inca','inca','work/r120i'),('maya','maya','work/r120m'),('haud','haudenosaunee','work/r120h')]
+NAMES={'inca_var_youth':'youth and street','inca_var_work':'workers and occupations','inca_var_suyu':'the four Suyu and provinces','inca_var_status':'status, offices and clergy','inca_var_weather':'weather and altitude','inca_var_visitors':'visitors from trading partners'}
+only=[a for a in sys.argv[1:] if a!='--replace']; REPL='--replace' in sys.argv
+import glob
+fix={}
+for f in glob.glob('work/r127_*/results.json'):
+    for r in json.load(open(f)):
+        if r.get('url'): fix[r['key']]=r
+I=lambda u:re.search(r'/([0-9a-f-]{36})-image',u).group(1)
+for wid,folder,d in cfg:
+    if only and wid not in only: continue
+    jobs=json.load(open(d+'/jobs.json')); res={r['key']:r for r in json.load(open(d+'/results.json'))}
+    for n,j in enumerate(jobs,1):
+        k=j['key']; png=f"renders/full/{I(res[k]['url'])}.png"
+        if not os.path.exists(png): print('missing',k); continue
+        out=f'renders/current/{folder}/var_{k}.jpg'; cap=out.replace('.jpg','_captioned.jpg')
+        Image.open(png).convert('RGB').save(out,quality=92)
+        ops=[]
+        for pn in range(1,10):
+            fk=f'v_{k}_{pn}'
+            if fk in fix:
+                fp=f"renders/full/{I(fix[fk]['url'])}.png"
+                if os.path.exists(fp): ops.append({"op":"insert","src":fp,"idx":pn-1})
+        if ops:
+            json.dump([{"out":out,"base":out,"rows":3,"cols":3,"ops":ops}],open(f'work/atlas/asm_var_{k}.json','w'))
+            subprocess.check_call([sys.executable,'scripts/assemble.py',f'work/atlas/asm_var_{k}.json'],stdout=subprocess.DEVNULL)
+        labels=[(l[:34]+'…' if len(l)>35 else l) for l in j['labels']]
+        json.dump({k:{"src":out,"dst":cap,"rows":3,"cols":3,"labels":labels}},open(f'work/atlas/cap_var_{k}.json','w'))
+        subprocess.check_call([sys.executable,'scripts/caption.py',f'work/atlas/cap_var_{k}.json'],stdout=subprocess.DEVNULL)
+        t=j.get('title') or f'Variation sheet {n}'
+        t=t.split(':',1)[1].strip() if t.startswith('Wardrobe variation:') else t
+        t=NAMES.get(k,t)
+        title='Variation: '+t[:60]
+        r=subprocess.run([sys.executable,'scripts/bible_set_image.py',wid,'ward',title,cap,'--sub','Studio variation sheet, nine personas']+([] if REPL else ['--add']),capture_output=True,text=True)
+        print(k,r.stdout.strip()[-80:],r.stderr.strip()[-120:])

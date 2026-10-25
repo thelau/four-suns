@@ -1,0 +1,311 @@
+{
+ "world": "maya",
+ "date": "2026-10-25",
+ "panels": [
+  {
+   "panel": "vehicles p1",
+   "finding": "loose wires, no masts",
+   "ruling": "ACCEPT",
+   "in_world_reason": "One wire per track on masts is canon (ch.5-7).",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "atlas_daynight p4",
+   "finding": "rail hidden, crowd ahead of nose",
+   "ruling": "ADAPT",
+   "in_world_reason": "Platform 1.1 m above rail, gate line with door openings, tactile strip; passengers queue behind.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "atlas_transport p3",
+   "finding": "street rails",
+   "ruling": "ACCEPT",
+   "in_world_reason": "No trams in canon.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "vehicles p9",
+   "finding": "raw dugout",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Evolution rule: composite hull, pods, awning.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "vehicles p5, p6",
+   "finding": "hose direction; outrigger no tech",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Pump into tank; outboard and solar awning.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "atlas_above 1-9",
+   "finding": "pyramid clones, slabs, orange, miniature",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Single tower kit; drone-photograph rules; drought palette.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "atlas_transport p8",
+   "finding": "festival canoe no pods or wake",
+   "ruling": "REJECT",
+   "in_world_reason": "Pods sit under the waterline and are canon; low priority. Wake added when atlas_transport is next touched."
+  },
+  {
+   "panel": "atlas_transport p7 / vehicles p7,p8",
+   "finding": "cyan sea and pine forest",
+   "ruling": "REJECT",
+   "in_world_reason": "p7 is the K'iche' highland coach where pine is legitimate; vehicles 7 (bus) and 8 (festival boat) pass transport and palette checks."
+  },
+  {
+   "panel": "food backgrounds 3,5,6,7,9",
+   "finding": "solid turquoise towers",
+   "ruling": "ADAPT",
+   "in_world_reason": "Foregrounds are good; no re-render. Rule added: any background tower is the canon kit. Swap by composite only if Laurent wants."
+  },
+  {
+   "panel": "scale_infra, atlas_above p2-p5 viaduct entries",
+   "finding": "transport PASS",
+   "ruling": "REJECT (no change)",
+   "in_world_reason": "Pass, but atlas_above is re-rendered for the tower kit."
+  }
+ ],
+ "canon_files": [
+  "docs/canon/maya.md (last section)",
+  "docs/08-prompt-lessons.md",
+  "docs/02-decisions-log.md"
+ ],
+ "rerender": [
+  {
+   "image": "atlas_above",
+   "panel": 1,
+   "scene": "Sentinel-2 style true-colour satellite image of the northern Yucatan plain in dry season, slightly hazy, desaturated olive, ochre and grey, natural 10 m pixel texture and faint sensor banding, no mosaic. A straight north coast with a pale milky green-grey lagoon and a few pale pink salt pans. The city is an irregular fractal pattern of pale grey clusters strung along straight viaduct and road lines, forest patches of varied tone between, one white sacbe running north-south, a broken arc of unequal sinkholes, some dry, curving round the south. Thin cloud shadow in one corner. No text.",
+   "reason": "Mosaic texture, over-saturated lagoon, ruler-straight tartan city, even sinkhole dots",
+   "ruling": "ACCEPT",
+   "words": 97
+  },
+  {
+   "image": "atlas_above",
+   "panel": 2,
+   "scene": "Documentary drone photograph at 120 m looking east at dawn, 35 mm, f/4, film grain, thin haze. Foreground: two garden towers of different heights with laundry, water tanks and dry potted shrubs on the terraces. Mid-distance: irregular clusters along a curved white viaduct with a train on its deck. Far towers pale blue-grey and low contrast, low sun behind haze, restrained warm light. Towers are slender terraced garden towers of 10 to 25 storeys with setbacks, hammock terraces, a vertical core, a lattice solar crest, a colonnaded podium, cream stucco with turquoise and achiote bands; no pyramids, no slabs.",
+   "reason": "Cloned pyramids on horizon, pink wash, miniature optics",
+   "ruling": "ACCEPT",
+   "words": 99
+  },
+  {
+   "image": "atlas_above",
+   "panel": 3,
+   "scene": "Documentary drone photograph at 200 m looking west at late dusk, 50 mm, f/5.6, ISO 800 grain. Sky blue-grey overhead with only a thin pale amber band at the horizon, flat dry plain, dust haze, a white viaduct with a few dim irregular lamps and a lit train, warm light in only some windows, several dark districts under the water rota. Towers are slender terraced garden towers of 10 to 25 storeys with setbacks, hammock terraces, a vertical core, a lattice solar crest, a colonnaded podium, cream stucco with turquoise and achiote bands; no pyramids, no slabs.",
+   "reason": "Saturated orange slab towers, smeared detail (worst panel)",
+   "ruling": "ACCEPT",
+   "words": 97
+  },
+  {
+   "image": "atlas_above",
+   "panel": 4,
+   "scene": "Documentary drone photograph at skyline height on a garden-tower terrace, asymmetric framing, 35 mm, grain, depth haze. Hammocks, a solar strip, water tank, laundry line and dry olive and grey potted shrubs, a few dead, in the foreground; one tower close on the right, others of different heights receding left into haze above a white viaduct and train. Towers are slender terraced garden towers of 10 to 25 storeys with setbacks, hammock terraces, a vertical core, a lattice solar crest, a colonnaded podium, cream stucco with turquoise and achiote bands; no pyramids, no slabs.",
+   "reason": "Closest to photographic but lush pots and mirrored V composition",
+   "ruling": "ACCEPT",
+   "words": 94
+  },
+  {
+   "image": "atlas_above",
+   "panel": 5,
+   "scene": "Documentary drone photograph at 120 m approaching from the east. A white viaduct sits in the left third with a train on its deck, two visible rails and one contact wire on masts; beside it a gently curving causeway road with a bunched convoy of three tankers, a gap, buses of different wear and livery, tricycle taxis, a dust plume. Two irregular sinkholes with dark water far down inside wide pale limestone rings and rubble. Towers of mixed height fade into haze. Slender terraced garden towers, no pyramids, no slabs. Film grain, olive and straw palette.",
+   "reason": "Mirrored pyramids, cloned vehicles, turquoise pool cenotes",
+   "ruling": "ACCEPT",
+   "words": 96
+  },
+  {
+   "image": "atlas_above",
+   "panel": 6,
+   "scene": "Documentary 400 mm telephoto photograph from the dry plain toward the city 15 km away, strong compression, overlapping garden towers of different heights and plan, fading to blue-grey haze with a heat shimmer layer at the ground. Sharp burnt stubble and cracked soil in the foreground with shallow depth of field, a dry sinkhole ring in the mid-ground, a viaduct line with a tiny train. Towers are terraced with lattice solar crests, colonnaded podiums, no pyramids, no slabs. Film grain.",
+   "reason": "Tiled pyramid horizon, no telephoto compression",
+   "ruling": "ACCEPT",
+   "words": 80
+  },
+  {
+   "image": "atlas_above",
+   "panel": 7,
+   "scene": "Documentary night photograph from a garden-tower roof, ISO 3200 grain, bloom around lights, deep blue residual sky. Foreground roof with a laundry line, water tank, cables, a hammock and a dust-stained solar panel. Beyond, a white viaduct with a lit train and dim irregular lamps, patchy lit terraces, dark districts between. Towers are slender terraced garden towers of 10 to 25 storeys with setbacks, hammock terraces, a vertical core, a lattice solar crest, a colonnaded podium, cream stucco with turquoise and achiote bands; no pyramids, no slabs.",
+   "reason": "Generic slab night plate, noiseless blacks, clean roof",
+   "ruling": "ACCEPT",
+   "words": 87
+  },
+  {
+   "image": "atlas_above",
+   "panel": 8,
+   "scene": "Documentary drone photograph at 250 m of the city's one sacred zone: a broad limestone platform with a colonnaded hall, a small summit temple and a ballcourt. On the plaza, visitors in groups, shade sails, a queue at a water station, food carts, a worn path, uneven sun-bleached stucco and tree shadows. Surrounding streets irregular with 3 to 6 storey blocks, laundry, cisterns and dishes; a few garden towers beyond, none overtopping the temple. Haze, film grain.",
+   "reason": "Museum-model plaza, evenly scattered people",
+   "ruling": "ACCEPT",
+   "words": 77
+  },
+  {
+   "image": "atlas_above",
+   "panel": 9,
+   "scene": "Documentary drone photograph at 120 m, noon, of the Itzimna interchange: a long low limestone hall with open ends, two white viaducts entering it at both ends with rails visible, trains on the decks, overhead wires on masts. Bus court with buses of varied livery and wear, uneven tricycle ranks, crowds at the platform edge. Dust-stained walls, an irregular cenote edge with rubble apron. Towers are slender terraced garden towers of 10 to 25 storeys with setbacks, hammock terraces, a vertical core, a lattice solar crest, a colonnaded podium, cream stucco with turquoise and achiote bands; no pyramids, no slabs.",
+   "reason": "Cloned bus court and towers; rails not visible entering hall",
+   "ruling": "ACCEPT",
+   "words": 100
+  },
+  {
+   "image": "atlas_daynight",
+   "panel": 4,
+   "scene": "Elevated metro station at dawn, ground-level documentary photograph along the platform. A white train with turquoise and red stepped-triangle bands is stopped at a platform 1.1 m above the rails; both steel rails and the gap show along its full length, a contact wire on slim masts above. People wear white ipil, wide trousers and indigo skirts, some mesh heat capes, queued behind a yellow tactile strip and turquoise lattice gate line, none ahead of the nose. On the next viaduct a second train runs centred on its deck. Flat dry plain and garden towers behind, haze, film grain.",
+   "reason": "FAIL: rail hidden, crowd ahead of nose",
+   "ruling": "ACCEPT",
+   "words": 99
+  },
+  {
+   "image": "atlas_daynight",
+   "panel": 7,
+   "scene": "Documentary photograph at blue hour from a viaduct station looking over Chuburna. Garden towers of 14 to 25 storeys stand in irregular clusters, each with stacked hammock terraces lit in only some windows, a lattice solar crest and a colonnaded podium; no slabs, no glass. A white train on a viaduct with rails and wire, dim irregular turquoise lamps, dark districts, dust haze, film grain.",
+   "reason": "Dubai-like slab silhouettes, over-lit",
+   "ruling": "ACCEPT",
+   "words": 65
+  },
+  {
+   "image": "atlas_daynight",
+   "panel": 8,
+   "scene": "Documentary photograph at night from a street in Chuburna, looking up at a garden tower of about 20 storeys: setbacks with hammock terraces, a vertical core, lattice crest with solar panels, colonnaded podium with warm lamps and tricycle taxis below. Only some terrace windows are lit, laundry hangs on the ledges, a viaduct and lit train pass beyond. Haze, grain, bloom, no glass facade, no text.",
+   "reason": "Slab high-rise, uniform window grid",
+   "ruling": "ACCEPT",
+   "words": 66
+  },
+  {
+   "image": "atlas_transport",
+   "panel": 3,
+   "scene": "Documentary photograph from the seat of a tricycle taxi in a pedestrian street of the old core: plain paved limestone with no rails of any kind, colonnaded shopfronts, red-banded shutters, people in white ipil and shirts walking and cycling. Ahead and to the right, a white viaduct with a train centred on its deck, two rails visible and one contact wire on slim masts. Dry potted shrubs, haze, film grain.",
+   "reason": "Leftover street rails with no tram",
+   "ruling": "ACCEPT",
+   "words": 70
+  },
+  {
+   "image": "atlas_transport",
+   "panel": 9,
+   "scene": "Documentary night photograph of an elevated metro platform. A lit white train with turquoise and red stepped-triangle bands is stopped, doors open, platform 1.1 m above both steel rails which show along its full length with the gap; contact wire on slim masts meets the pantograph. People wear white ipil, wide trousers and indigo skirts, some mesh heat capes, queued behind a yellow tactile strip and turquoise lattice gate line, none ahead of the nose. Warm lamps in a colonnaded hall, film grain.",
+   "reason": "Rail hidden along the car, no mast or pantograph",
+   "ruling": "ACCEPT",
+   "words": 83
+  },
+  {
+   "image": "atlas_transport",
+   "panel": 5,
+   "scene": "Interior of the solar hydrofoil cabin during a crossing from Pole to Kusamil: woven-seat rows, passengers in white ipil and shirts with woven bundles, windows showing a milky pale green-grey sea under a hazy straw-coloured sky and a low dry island, no Caribbean cyan. Foil strut visible outside, soft daylight, film grain, no text. Natural lens, ordinary working clutter, sun-bleached paint, slightly uneven composition, olive, grey and straw tones, soft turquoise and achiote only as paint accents, nothing glossy or brand-new, no flags, no letters.",
+   "reason": "Stock cyan sea",
+   "ruling": "ACCEPT",
+   "words": 85
+  },
+  {
+   "image": "atlas_transport",
+   "panel": 6,
+   "scene": "Deck of a coastal wing-sail coaster: two rigid wing sails integrated in the hull, solar deck, bales of henequen cordage and salt sacks, crew in white mesh heat capes, wake trailing astern on a milky pale green-grey sea, a low white causeway and dry grey coast behind, hazy sky, film grain, no text. Natural lens, ordinary working clutter, sun-bleached paint, slightly uneven composition, olive, grey and straw tones, soft turquoise and achiote only as paint accents, nothing glossy or brand-new, no flags, no letters.",
+   "reason": "Stock cyan sea",
+   "ruling": "ACCEPT",
+   "words": 84
+  },
+  {
+   "image": "vehicles",
+   "panel": 1,
+   "scene": "Documentary photograph of the Sakbih metro on an elevated viaduct. A white train with turquoise and red stepped-triangle bands runs centred on the deck, two steel rails and a low parapet visible, one straight contact wire on slim white masts meeting the raised pantograph. Flat dry plain and a garden tower beyond, haze, film grain, no text. Natural lens, ordinary working clutter, sun-bleached paint, slightly uneven composition, olive, grey and straw tones, soft turquoise and achiote only as paint accents, nothing glossy or brand-new, no flags, no letters.",
+   "reason": "FAIL: loose wires, no masts",
+   "ruling": "ACCEPT",
+   "words": 88
+  },
+  {
+   "image": "vehicles",
+   "panel": 2,
+   "scene": "Documentary photograph of the Pole-Kusamil solar hydrofoil running on two struts and foils, hull clear of the water, spray and wake behind, solar roof, white hull with turquoise and red stepped-triangle band. Milky pale green-grey sea, hazy straw sky, low dry coast far behind. Film grain, no text. Natural lens, ordinary working clutter, sun-bleached paint, slightly uneven composition, olive, grey and straw tones, soft turquoise and achiote only as paint accents, nothing glossy or brand-new, no flags, no letters.",
+   "reason": "Cyan Caribbean sea",
+   "ruling": "ACCEPT",
+   "words": 79
+  },
+  {
+   "image": "vehicles",
+   "panel": 3,
+   "scene": "Documentary photograph of a wing-sail cargo ship with two tall rigid white wing sails and stacked containers, white hull with a red stepped-triangle band, wake astern, on a milky pale green-grey sea under hazy sky, a low dry coastline and a salt pan far behind. Film grain, no text. Natural lens, ordinary working clutter, sun-bleached paint, slightly uneven composition, olive, grey and straw tones, soft turquoise and achiote only as paint accents, nothing glossy or brand-new, no flags, no letters.",
+   "reason": "Cyan sea",
+   "ruling": "ACCEPT",
+   "words": 80
+  },
+  {
+   "image": "vehicles",
+   "panel": 5,
+   "scene": "Documentary photograph of a white water tanker beside a cenote at dawn. A hard pipe runs from a solar pump at the cenote rim into the tank; the dark water sits metres down inside a wide pale limestone ring. Beside the truck, women and men in white ipil and shirts fill red-slip jugs from a metered tap wall. Dry grey forest, dust, film grain, no text.",
+   "reason": "QUESTION: hose direction contradicted scene",
+   "ruling": "ACCEPT",
+   "words": 66
+  },
+  {
+   "image": "vehicles",
+   "panel": 6,
+   "scene": "Documentary photograph of a trading outrigger boat under way on a milky grey-green sea: a battened sail, an electric outboard motor at the stern, a solar awning over the cargo of cordage and salt, two outrigger floats, crew in white shirts and mesh heat capes, wake behind, dry coast far away, haze and film grain, no text. Natural lens, ordinary working clutter, sun-bleached paint, slightly uneven composition, olive, grey and straw tones, soft turquoise and achiote only as paint accents, nothing glossy or brand-new, no flags, no letters.",
+   "reason": "Needs post-1980 technology (evolution rule)",
+   "ruling": "ACCEPT",
+   "words": 88
+  },
+  {
+   "image": "vehicles",
+   "panel": 9,
+   "scene": "Documentary photograph of a heritage festival canoe: a long white composite hull with a carved up-curved prow, electric pods under the waterline with a faint bow wave, a woven-pattern solar awning, crew standing in white mantles with painted borders and jade pectorals, plumeria garlands. Calm milky grey-green water near a dry shore, haze, film grain, no text. Natural lens, ordinary working clutter, sun-bleached paint, slightly uneven composition, olive, grey and straw tones, soft turquoise and achiote only as paint accents, nothing glossy or brand-new, no flags, no letters.",
+   "reason": "Raw dugout with bare-chested paddlers breaks 2035 vessel rule",
+   "ruling": "ACCEPT",
+   "words": 88
+  },
+  {
+   "image": "scale_dusk",
+   "panel": 1,
+   "scene": "Documentary photograph at dusk from a viaduct station over a city of garden towers to the flat horizon. Sky cool blue grading to a thin pale amber band, no orange saturation. Towers of 10 to 25 storeys with terraces of dry potted shrubs, lattice solar crests and colonnaded podiums, warm lamps in only some windows, a lit train on its viaduct with rails and wire, dust haze, bare grey forest, a few people on the platform behind a lattice gate, film grain.",
+   "reason": "Lush palms, HDR glow, slab towers",
+   "ruling": "ACCEPT",
+   "words": 82
+  },
+  {
+   "image": "scale_rush",
+   "panel": 1,
+   "scene": "Documentary photograph of the morning rush on a street in the old core: crowds in white ipil and shirts, tricycle taxis and buses, colonnaded podiums. Above the street an elevated viaduct carries a train centred on its deck, with one straight contact wire on slim masts and a pantograph; rails visible at the station end. Garden towers of different heights beyond, haze, film grain, no text.",
+   "reason": "Add contact wire and pantograph",
+   "ruling": "ACCEPT",
+   "words": 66
+  },
+  {
+   "image": "atlas_districts",
+   "panel": 5,
+   "scene": "Documentary drone photograph at 120 m of Chicxulub harbour: a long pier, a desalination works with low limestone halls and solar roofs, salt pans, a wing-sail coaster at the quay. Milky pale green-grey water, hazy straw sky. Inland, garden towers of mixed heights, terraced with lattice crests; no pyramids. Tricycles and tanker convoy on a causeway, film grain, no text.",
+   "reason": "Pyramid clones, tropical sea",
+   "ruling": "ACCEPT",
+   "words": 60
+  },
+  {
+   "image": "atlas_districts",
+   "panel": 6,
+   "scene": "Documentary drone photograph at 120 m of an inner district: irregular streets of 3 to 6 storey colonnaded blocks with cisterns, laundry and dishes, and garden towers of different heights and plan rising in uneven clusters, terraced with dry shrubs and lattice solar crests. A white viaduct with a train and rails crosses the frame. Queue at a water tap wall, haze, film grain, no pyramids, no text.",
+   "reason": "Pyramid clones",
+   "ruling": "ACCEPT",
+   "words": 68
+  },
+  {
+   "image": "cities",
+   "panel": 1,
+   "scene": "Documentary drone photograph of Ichkaansiho' from the north at 150 m: garden towers of 10 to 25 storeys in uneven clusters to the flat horizon, terraced with hammocks, dry shrubs and lattice solar crests, linked by white viaducts with trains. In the old core exactly one broad limestone platform with a colonnaded hall and small summit temple. Dry grey forest between clusters, haze, film grain, no pyramids, no text.",
+   "reason": "Pyramid-tower family",
+   "ruling": "ACCEPT",
+   "words": 69
+  },
+  {
+   "image": "cities",
+   "panel": 3,
+   "scene": "Documentary photograph of the Maya city of Chichen at the equinox: one sacred zone only, the stuccoed and painted Castillo in turquoise and red bands beside the Caracol observatory and the sacbe, visitors in groups behind low stone rims. Beyond, a long open-sided arrival hall on a white viaduct with a train; no second temple, no towers. Dry grey forest, haze, film grain, no text.",
+   "reason": "Castillo clone beside a second temple",
+   "ruling": "ACCEPT",
+   "words": 65
+  },
+  {
+   "image": "arch35",
+   "panel": 9,
+   "scene": "Documentary photograph of a cenote park in a middle-income district: a dry irregular cenote with dark water metres down inside a wide pale limestone ring and rubble apron, a metered tap wall with a queue, shaded colonnade, dry olive shrubs. No pools, no swimmers. A garden tower with terraces and lattice crest rises beyond, haze, film grain, no text. Natural lens, ordinary working clutter, sun-bleached paint, slightly uneven composition, olive, grey and straw tones, soft turquoise and achiote only as paint accents, nothing glossy or brand-new, no flags, no letters.",
+   "reason": "Clean turquoise pools in the city",
+   "ruling": "ACCEPT",
+   "words": 90
+  }
+ ]
+}

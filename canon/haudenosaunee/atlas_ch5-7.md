@@ -135,8 +135,8 @@ Note: Three Sisters planting by women is ATTESTED; the field robots are canon (I
 
 ### 5. June: wild strawberries
 The first fruit of the year is the wild strawberry, which ripens in June on sunny banks and meadows. Children and
-grandmothers pick the tiny berries into black-ash baskets. The Strawberry ceremony gives thanks for them, and its drink is
-served on the greenways.
+grandmothers pick the tiny berries into black-ash baskets. The Strawberry ceremony gives thanks for them inside the longhouse,
+and in the days after it a strawberry drink is served on the greenways.
 Note: the wild strawberry and the Strawberry ceremony are ATTESTED; the public drink is canon (INVENTED); the picking scene is INVENTED.
 
 ### 6. July: high summer at the lake
@@ -182,7 +182,7 @@ Note: INVENTED (canon guest slabs and sealed devices).
 
 ### 2. At the council ground's edge
 The council ground is open to everyone, but visitors keep to the low stone kerb at its edge and enter only when invited.
-Some men from other nations wear the gustoweh when they come to the council fire on public business. Its feathers show
+Some men from the other Confederacy nations wear the gustoweh when they come to the council fire on public business. Its feathers show
 the nation: three upright for the Mohawk. The pine grove behind the Grand Council hall is the city's one sacred zone and
 is not visited.
 Note: the gustoweh and its feather code are ATTESTED; the visitors' kerb is INVENTED.

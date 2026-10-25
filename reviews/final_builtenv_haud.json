@@ -1,0 +1,10 @@
+[
+{"file":"atlas_seasons.jpg","verdict":"FAIL","severity":"major","bbox":[813,10,835,58],"issue":"Steel lattice water tower (top-middle panel) breaks 'solid-clad timber lookout only'.","fix":"Replace with one square solid-clad timber lookout."},
+{"file":"atlas_seasons.jpg","verdict":"FAIL","severity":"major","bbox":[858,262,1088,358],"issue":"Red-brick barrel halls and brick tower read as generic industrial, not elm-bark longhouse blocks.","fix":"Re-render with dark elm-bark cladding and one timber lookout."},
+{"file":"atlas_districts.jpg","verdict":"FAIL","severity":"major","bbox":[115,256,422,397],"issue":"Steep gabled shingle-roof houses instead of barrel-vault elm-bark blocks.","fix":"Re-render the street with barrel-vault roofs only."},
+{"file":"cities.jpg","verdict":"FAIL","severity":"major","bbox":[266,557,285,669],"issue":"Purple pennant banners on poles in the lower-left aerial, and a second set at about x 368-381.","fix":"Remove all banners and use bare lamp poles."},
+{"file":"scale_dusk.jpg","verdict":"FAIL","severity":"major","bbox":[826,435,1280,576],"issue":"Overhead wires are multiple and crossing, not one wire per track.","fix":"Draw one catenary wire per track."},
+{"file":"scale_dusk.jpg","verdict":"FAIL","severity":"major","bbox":[0,147,1280,198],"issue":"Far horizon fabric shows gabled Western rooflines, spires and chimneys, not barrel vaults.","fix":"Make the far fabric barrel-vault blocks."},
+{"file":"scale_dusk.jpg","verdict":"QUESTION","severity":"major","bbox":[992,339,1280,576],"issue":"Right-hand blocks show about 6-7 window rows, over the 3-5 storey cap.","fix":"Cap at 5 rows of windows."},
+{"file":"atlas_above, atlas_daynight, atlas_transport, vehicles","verdict":"PASS","severity":"none","bbox":[],"issue":"No major violations. Minor only: the daynight lookouts read slightly like chimneys, and some trams carry a turtle plaque rather than the white pine."}
+]

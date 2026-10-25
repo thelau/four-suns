@@ -93,7 +93,7 @@ up to 30,000,000 people and 2,000 km².
 | 5 | Tepeyacac-Ecatepec | 5,200,000 | 1 feather-pouch, 12 flag-pouches, 10 pouches | 255 | 12 flags, 15 dots | 20,400 | 2 pouches, 11 feathers | The working tower belt on the northern shore, where most 1950s-2000s migrants were housed in 20-30 storey stacks. |
 | 6 | Cuauhtitlan and the northern plain | 3,500,000 | 1 feather-pouch, 1 flag-pouch, 17 pouches, 10 feathers | 360 | 18 flags | 9,700 | 1 pouch, 4 feathers, 5 flags | The newest ring: tower clusters along rail lines with fields between, so density is half the core's. |
 | 7 | Chapoltepec and the western hills | 1,500,000 | 9 flag-pouches, 7 pouches, 10 feathers | 140 | 7 flags | 10,700 | 1 pouch, 6 feathers, 15 flags | The wealthiest district: low terraced blocks with deep gardens. In the Mexica city wealth shows as space and gardens, not height. The spring park is counted outside the built-up area. |
-| 8 | Coyohuacan | 2,600,000 | 16 flag-pouches, 5 pouches | 150 | 7 flags, 10 dots | 17,300 | 2 pouches, 3 feathers, 5 flags | The university quarter on the Pedregal lava field, with large college courts among dense housing. |
+| 8 | Coyohuacan | 2,600,000 | 16 flag-pouches, 5 pouches | 150 | 7 flags, 10 dots | 17,300 | 2 pouches, 3 feathers, 5 flags | The university quarter on the Xitle lava field, with large college courts among dense housing. |
 | 9 | Iztapalapa-Huixachtlan | 3,800,000 | 1 feather-pouch, 3 flag-pouches, 15 pouches | 180 | 9 flags | 21,100 | 2 pouches, 12 feathers, 15 flags | Middle-income towers on the peninsula between the two lakes, round the protected New Fire hill. |
 | 10 | Xochimilco-Chalco | 1,600,000 | 10 flag-pouches | 180 | 9 flags | 8,900 | 1 pouch, 2 feathers, 5 flags | The lake towns of the chinampa south; building is capped to protect the beds, so it is the least dense. |
 | 11 | Tetzcoco and the eastern shore | 2,400,000 | 15 flag-pouches | 210 | 10 flags, 10 dots | 11,400 | 1 pouch, 8 feathers, 10 flags | Alliance seat of the high court and codex archive, joined to the Island by the lake causeway; a garden city since Nezahualcoyotl (ATTESTED gardens). |
@@ -201,8 +201,8 @@ rain raised 6 % (lake-breeze storms), all INVENTED adjustments.
 
 | Figure | In-world | Reader line | Justification | Tag |
 |---|---|---|---|---|
-| Rain in the year | 2 feathers, 1 flag, 17 dots | 837 mm | Sum of the columns: a monsoon climate, with 4 mm in the driest veintena and over 110 mm in the wettest. | INVENTED (basis ATTESTED) |
-| Rainy season | veintenas 12-18 (dots) | late May to mid-October | Teotleco to Izcalli bring 81 % of the rain (676 of 837 mm), mostly as afternoon storms (the "afternoon downpour" panel, chapter 4). | INVENTED (pattern ATTESTED) |
+| Rain in the year | 2 feathers, 1 flag, 19 dots | 839 mm | Sum of the columns: a monsoon climate, with 4 mm in the driest veintena and over 110 mm in the wettest. | INVENTED (basis ATTESTED) |
+| Rainy season | veintenas 12-18 (dots) | late May to mid-October | Teotleco to Izcalli bring 81 % of the rain (676 of 839 mm), mostly as afternoon storms (the "afternoon downpour" panel, chapter 4). | INVENTED (pattern ATTESTED) |
 | Frost nights at the city edge | 6 dots | about 6 a year | The coldest nights fall in Huey Tozoztli and Toxcatl (late December and January) on the foothills and northern plain. The Island has none, because the lake holds the heat. The volcano summits freeze every night. | INVENTED |
 | Hottest veintena | 1 flag, 7 dots | 27 °C | Tlaxochimaco to Ochpaniztli (April-May), before the rains, as in our world. | ATTESTED pattern |
 

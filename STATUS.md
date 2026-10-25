@@ -125,3 +125,8 @@ All leftover grids (health/education, rural, defence, sport/music/objects) QA'd 
 (viewed by Claude only). Open: Inca defence panel 3 hull strip may still read as flags; Haud defence/leisure minor retouches;
 atlas_factboard.md inconsistencies (Mexica rain 837 vs 839; Haud students 45,000; Maya Tecoh 20 vs 16.5 m); fact boards use DejaVu font;
 Maya seasons panel 2 equinox shadow unclear. Review by Laurent next.
+
+## 2l. Expert-QA round, aerials, variation sheets, display (25 Oct 2026, late)
+Done: expert roster (.claude/agents: transport-systems-qa, built-environment-qa, material-culture-qa, nature-environment-qa, photo-realism-qa, world-expert-<world>); all four atlas_above grids and transport panels re-rendered; round-2 rulings (reviews/ruling2_*.json) rendered and installed; 24 wardrobe variation sheets + panel fixes; 8 public-display grids (work/r122); simulated adviser reviews (docs/11-*).
+Tools: work/build_rerender.py (ruling -> jobs), work/install_world.py (install any world's re-renders), work/grid_patch.py, work/install_var.py, work/install_display.py.
+Known residual: final built-env QA (reviews/final_builtenv_*.json) still flags distant-skyline and roof drifts in a few panels; Maya QA's far-background mast/arch notes were not chased; Haud seasons/districts/cities notes (lattice tower, gabled houses, pennants) not yet re-rendered.

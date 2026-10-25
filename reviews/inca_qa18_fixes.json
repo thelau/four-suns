@@ -1,0 +1,98 @@
+[
+ {
+  "file": "atlas_rural",
+  "panel": 1,
+  "verdict": "PASS",
+  "severity": "minor",
+  "coords": "dog centre-bottom reads as generic mutt, acceptable; grazing alpacas slightly sheep-like at 520,120-780,330 (panel px)",
+  "fix": "none; optional watch"
+ },
+ {
+  "file": "atlas_rural",
+  "panel": 8,
+  "verdict": "PASS",
+  "severity": "none",
+  "coords": "",
+  "fix": "none"
+ },
+ {
+  "file": "atlas_defence",
+  "panel": 1,
+  "verdict": "PASS",
+  "severity": "none",
+  "coords": "",
+  "fix": "none"
+ },
+ {
+  "file": "atlas_defence",
+  "panel": 2,
+  "verdict": "PASS",
+  "severity": "none",
+  "coords": "",
+  "fix": "none"
+ },
+ {
+  "file": "atlas_defence",
+  "panel": 3,
+  "verdict": "FAIL",
+  "severity": "critical",
+  "coords": "hull strip x445-955,y345-455 (panel px): ~10 adjacent distinct rectangular cells (chequer, stripes, bicolour, diamonds) read as maritime signal flags",
+  "fix": "re-render panel: ONE or two large cells max, spaced, tone-on-tone/inset in hull, no row of varied colour blocks"
+ },
+ {
+  "file": "atlas_defence",
+  "panel": 4,
+  "verdict": "PASS",
+  "severity": "none",
+  "coords": "",
+  "fix": "none"
+ },
+ {
+  "file": "atlas_defence",
+  "panel": 5,
+  "verdict": "PASS",
+  "severity": "minor",
+  "coords": "tocapu strip on dome base x640-1170,y505-570 is a continuous row of cells, borderline",
+  "fix": "accept or re-render if strict"
+ },
+ {
+  "file": "atlas_defence",
+  "panel": 9,
+  "verdict": "PASS",
+  "severity": "minor",
+  "coords": "cell rows on facade y95-175 are a continuous row of small cells, borderline; crowd ok",
+  "fix": "accept"
+ },
+ {
+  "file": "atlas_leisure",
+  "panel": 3,
+  "verdict": "FAIL",
+  "severity": "major",
+  "coords": "vertical banners on poles at x75-130,y30-110; x305-360,y90-200; x600-880 mid; plus far banners; read as flags/banners",
+  "fix": "re-render panel without poles/banners; put cells on walls only"
+ },
+ {
+  "file": "atlas_leisure",
+  "panel": 6,
+  "verdict": "PASS",
+  "severity": "none",
+  "coords": "",
+  "fix": "none"
+ },
+ {
+  "file": "atlas_leisure",
+  "panel": 8,
+  "verdict": "PASS",
+  "severity": "minor",
+  "coords": "thin spire/minaret tower at window x1105-1125,y150-190; amber slab lamps x100-265,y130-270 and desk x780-1100,y640-700 read slab-like",
+  "fix": "retouch spire; lamps tolerable or re-render if strict"
+ },
+ {
+  "file": "atlas_leisure",
+  "panel": 8,
+  "verdict": "PASS",
+  "severity": "minor",
+  "coords": "see note: ok; dancers/siku/drum fine; skirts fringe plausible",
+  "fix": "none"
+ }
+]

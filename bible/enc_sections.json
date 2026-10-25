@@ -48,6 +48,12 @@
    "textual": false
   },
   {
+   "id": "display",
+   "title": "Public display and commerce",
+   "groups": [],
+   "textual": false
+  },
+  {
    "id": "religion",
    "title": "Religion and calendar",
    "groups": [],
@@ -97,7 +103,8 @@
     "Timeline, part 2",
     "Everyday, 2035",
     "Occasions, 2035",
-    "In context, 2035"
+    "In context, 2035",
+    "Variations by region, age, trade and season"
    ],
    "textual": false
   },
@@ -162,6 +169,18 @@
    "section": "infobox",
    "group": "",
    "kind": "factboard"
+  },
+  {
+   "match": "^display:|public display",
+   "section": "display",
+   "group": "",
+   "kind": "display"
+  },
+  {
+   "match": "^variation:|wardrobe variation",
+   "section": "dress",
+   "group": "Variations by region, age, trade and season",
+   "kind": "ward_var"
   },
   {
    "match": "atlas: ?health",
@@ -3081,6 +3100,11 @@
    "leisure",
    "leisure",
    "Sport, music and leisure"
+  ],
+  [
+   "display",
+   "display",
+   "Advertising, civic and religious display (text-free)"
   ]
  ],
  "intro": {
@@ -3261,13 +3285,15 @@
     "health": "In our world, smallpox reached the Valley of Mexico in 1520 with the Narv\u00e1ez expedition and killed a large part of the population within months. In Cemanahuac it arrived about forty years later, on a Gulf trading ship in 1558. By then the Mexica had heard from Maya and Caribbean traders what the disease had done to the islands.",
     "rural": "Tenochtitlan's 30 million people eat from the whole Federation. The chinampas of the southern lakes grow greens and flowers; most staple food comes from beyond them. The farming system is the one that existed in 1519, scaled up: milpa maize with beans and squash, amaranth and chia, maguey for sap and fibre, turkeys, and tribute crops from the hot lands.",
     "defence": "The Mexica eagle and jaguar orders were military societies of distinguished warriors. In 2035 both are commanded by the Huey Tlatoani, and the member nations hold a veto on war. The eagle order became the civil defence and rescue corps, because the Federation's greatest enemy is the ground itself.",
-    "leisure": "The ballgame never stopped. Ulama, the hip game played with a solid rubber ball, is still played in our world in Sinaloa. In Cemanahuac it fills stadiums."
+    "leisure": "The ballgame never stopped. Ulama, the hip game played with a solid rubber ball, is still played in our world in Sinaloa. In Cemanahuac it fills stadiums.",
+    "display": "Tenochtitlan in 2035 is full of messages, but none is written. A Tlatelolco trader would recognise the logic: you know what a stall sells by the colour band on its awning and the shape of the pile, you know the price by the small tray of cacao beans, and you know the goods are honest because the market judge's clay seal is on them. The state talks in a calm, plural voice, through painted calpolli walls renewed every twenty days, through Ollin colours on every panel in a quake drill, through the jade bead on a child's wrist."
    },
    "group_leads": {
     "city|From above and afar": "Tenochtitlan is the capital of the Excan Tlatoloyan, the Mexica Federation, and with about 30 million people it is the largest city in its world. It lies at 2,240 metres on the floor of the Basin of Mexico, a closed highland valley ringed by volcanic ranges.",
     "city|Districts": "Tenochtitlan is divided into twelve census districts and about 3,000 calpolli, neighbourhood communities of 5,000 to 20,000 people that hold their land in common.",
     "city|Day and night": "These plates follow a single working day, Wednesday 5 September 2035. In the city's count it is 3 Acatl, the last day of the veintena Atemoztli, and so a wage day: wages are paid on the last day of every twenty-day veintena.",
-    "transport|Inside the transport": "Tenochtitlan has no private cars. Its 57 million daily trips are made on foot (30 %), by rail (26 %), by bicycle (16 %), by water-bus (13 %), by hired trike or water-taxi (6 %), by cable car (5 %) and by lake ferry or tower incline (4 %)."
+    "transport|Inside the transport": "Tenochtitlan has no private cars. Its 57 million daily trips are made on foot (30 %), by rail (26 %), by bicycle (16 %), by water-bus (13 %), by hired trike or water-taxi (6 %), by cable car (5 %) and by lake ferry or tower incline (4 %).",
+    "dress|Variations by region, age, trade and season": "A strong core with four dials: colour, ornament dose, cut drift and wear. People differ by calpolli, class, age, trade, season, confederate nation and trading partner, and the worlds never converge on one global look."
    },
    "cards": [
     {
@@ -3770,13 +3796,15 @@
     "health": "Health care and schooling are part of the floor allotment: every person in Tawantinsuyu, citizen or guest, is treated without charge, and every child has a place in an ayllu school within ten minutes' walk of home. Life expectancy in Qosqo is 79 years. Two things shape medicine here.",
     "rural": "Of Tawantinsuyu's people, many still live and work outside the cities, and every urban ayllu keeps farms on several floors of the mountains, from the high puna to the warm valleys, linked by freight rail. This is the \"vertical archipelago\" of the Andes: wool and freeze-dried potatoes come down from the heights, maize, coca and fruit come up. The herds are camelids: alpacas for fibre and llamas for loads and meat.",
     "defence": "In 1532 Atahualpa had just won a civil war with a large and experienced army, and his refusal to meet Pizarro at Cajamarca is the turning point of this world. How the empire then held off the Spanish belongs to the timeline chapters. This chapter shows the forces of 2035.",
-    "leisure": "Andean music is played in groups, and the commonest sound in the streets of Qosqo is the siku, the panpipe that one player cannot play alone: its notes are split between two players who answer each other. Strings came to the Andes with the Spanish in our world, so here the instruments are still panpipes, notched flutes, drums and the conch, now joined by electronics. Sport follows the roads."
+    "leisure": "Andean music is played in groups, and the commonest sound in the streets of Qosqo is the siku, the panpipe that one player cannot play alone: its notes are split between two players who answer each other. Strings came to the Andes with the Spanish in our world, so here the instruments are still panpipes, notched flutes, drums and the conch, now joined by electronics. Sport follows the roads.",
+    "display": "Tawantinsuyu has no money, no brands and no advertising agencies, yet its 2035 streets are not blank. Display exists to coordinate reciprocity: makers are known by cord tags and one woven cell, markets by cloth and the yapa, the state by coloured cords, hung cumbi, painted work-murals, criers and conch calls. Nothing urges a private purchase, no leader's portrait is on a wall, and the sacred is held to one precinct, the Qorikancha, with only a huaca stone, a ceque stud line and an ancestor-room door in ordinary streets."
    },
    "group_leads": {
     "city|From above and afar": "Qosqo, \"the navel\", is the capital of Tawantinsuyu and home to about 4 million people. It fills the floor of the Huatanay valley in the southern Andes, a narrow trough that runs about 30 kilometres from the hill of Saqsaywaman in the north-west to the gateway wall of Rumiqolqa in the south-east.",
     "city|Districts": "Qosqo is divided into twelve districts, grouped into the four quarters, or suyu, that meet at Haukaypata, as the city of 1532 was. Because the valley runs south-east, Qullasuyu, the down-valley quarter, holds almost half the people.",
     "city|Day and night": "These plates follow one day in August 2035, in the moon the Inca call Chakra Yapuy, \"the ploughing of the fields\", in the middle of the dry season. At 3,400 metres the air is thin and clear.",
-    "transport|Inside the transport": "Qosqo has no private cars. Of every 1,000 trips, 350 are made on foot, 260 by tram, 120 on the valley rail line, 90 by gondola, 70 by bicycle, 50 by state coach, 30 by hired trike and 30 by rack railway and inclines."
+    "transport|Inside the transport": "Qosqo has no private cars. Of every 1,000 trips, 350 are made on foot, 260 by tram, 120 on the valley rail line, 90 by gondola, 70 by bicycle, 50 by state coach, 30 by hired trike and 30 by rack railway and inclines.",
+    "dress|Variations by region, age, trade and season": "The more centralised the state, the more variation is readable at a glance: province headgear, band colour and office dress rather than free fashion. Foreign influence stays small and strongest in the port."
    },
    "cards": [
     {
@@ -4222,13 +4250,15 @@
     "health": "The League's medicine has two roots that were never separated. One is a public health service of clinics and hospitals, built round the two threats of a drought year: heat and bad water. The other is the healing knowledge kept by the h-men and the midwives, which in this world was never driven underground, because no Inquisition reached the Yucat\u00e1n and the healers' books, such as the incantations of the Ritual of the Bacabs, survive in their own libraries.",
     "rural": "Outside the cities, the League is a land of villages on a flat limestone plain, each built round a cenote or a cistern, a plaza and a great ceiba. The milpa, the maize field shared with beans and squash, is still the centre of rural life and of the calendar. It is cut from the forest, burned, sown with a planting stick and left to the forest again after a few years.",
     "defence": "The League began as a defensive alliance. In the 1540s the northern kingdoms stopped the Montejo campaign and held the revolt of 1546, and the League still follows the doctrine that won then: hold the land, the water and the forest, and make conquest cost more than it gains. In 2035 it borders Mexico along the Grijalva river and the foot of the Chiapas highlands, in peace.",
-    "leisure": "The heat hours set the rhythm of leisure in the League. Matches, concerts and festivals happen in the evening, and the night is the busiest time of the week. The ballgame, pitz, is both a rite and a sport."
+    "leisure": "The heat hours set the rhythm of leisure in the League. Matches, concerts and festivals happen in the evening, and the night is the busiest time of the week. The ballgame, pitz, is both a rite and a sport.",
+    "display": "The League talks to its people all day, but almost never in writing. A six-million city with a cacao levy, a water ration and a calendar that sets the week carries its notices, marks and warnings in things, colours, pictures and voices: water lamps, guild-band cloth, market-day rings and painted walls."
    },
    "group_leads": {
     "city|From above and afar": "Ichkaansiho', \"five hills\", is the capital of the Maya League. About 6 million people live there in 2035.",
     "city|Districts": "The city is divided into twelve census districts. Their names are real place names of the M\u00e9rida area, and their populations and areas are given on the fact board.",
     "city|Day and night": "Wednesday 16 May 2035 is 13.1.2.13.1 in the Long Count, 8 Imix 9 Sip. It falls in the hottest weeks of a drought year, six weeks before the late first rains (1 July).",
-    "transport|Inside the transport": "The League moves people without private cars. In the capital, three trips in ten go by the sacbe metro, seven elevated lines of about 240 km on white viaducts, and regional trains share the same decks out to Chich\u00e9n, Man\u00ed and the coast."
+    "transport|Inside the transport": "The League moves people without private cars. In the capital, three trips in ten go by the sacbe metro, seven elevated lines of about 240 km on white viaducts, and regional trains share the same decks out to Chich\u00e9n, Man\u00ed and the coast.",
+    "dress|Variations by region, age, trade and season": "A federation of kingdoms: high variation around a hard core, by kingdom and language group, office, trade and heat season. White is only the Yucatec ground; the League also wears red, black, indigo, purple and brown."
    },
    "cards": [
     {
@@ -4748,12 +4778,14 @@
     "health": "The epidemics that emptied the Haudenosaunee towns in our seventeenth century never came, so the Confederacy entered its long contact with the coast at full strength. When smallpox finally reached the carrying places in the 1720s, the Confederacy took up variolation, which Boston had begun in 1721, and the treaty ports held a quarantine that lasted into the twentieth century. Vaccination arrived soon after 1800 and became a civic duty kept by the clan houses.",
     "rural": "The fields belong to the women. In our seventeenth century, observers described Haudenosaunee women working their fields together under a matron they had chosen. That form never ended here, because the men were never pushed onto the land and no Handsome Lake reform shifted farming to them.",
     "defence": "The Great Law of Peace is a constitution for ending war between nations. The Confederacy has never kept a standing army: in the old order warriors were volunteers led by war captains, and in 2035 there is no army at all. Its security rests on the Two Row principle with New England and Qu\u00e9bec, on its neighbours' dependence on its carrying places and hydro power, and on a civil defence in which every adult serves.",
-    "leisure": "Winter is long in Onondaga, with about 290 cm of lake-effect snow and six weeks of ice on the lake, and much of the city's play happens on snow and ice. Snow snake and snowshoeing are old Haudenosaunee winter skills. Ice fishing and skating fill the lake and the creek."
+    "leisure": "Winter is long in Onondaga, with about 290 cm of lake-effect snow and six weeks of ice on the lake, and much of the city's play happens on snow and ice. Snow snake and snowshoeing are old Haudenosaunee winter skills. Ice fishing and skating fill the lake and the creek.",
+    "display": "Onondaga does have advertising and public messaging; it simply does not shout. The Confederacy informs and vouches, it does not persuade. A message is made like a wampum row: a short line of beaded cells in the city's purple-and-white code, carried by something people already trust: a clan house plaque, a cooperative's colour band, a market warden's white bead slat, a reader who speaks from the hearth-hall step."
    },
    "group_leads": {
     "city|From above and afar": "Onondaga is the capital of the Haudenosaunee Confederacy and the seat of its council fire. Since before the Great Law, the Onondaga have been the firekeepers, at the centre of the five nations' figurative longhouse.",
     "city|Districts": "Onondaga is divided into ten census districts, arranged like the parts of one longhouse. The council fire sits at its centre, at the south-east end of the lake.",
-    "city|Day and night": "One ordinary spring weekday: Tuesday 8 May 2035, the day after the new moon that opens the Planting season. The Confederacy keeps standard time all year, so in May the sun rises before five and sets soon after seven."
+    "city|Day and night": "One ordinary spring weekday: Tuesday 8 May 2035, the day after the new moon that opens the Planting season. The Confederacy keeps standard time all year, so in May the sun rises before five and sets soon after seven.",
+    "dress|Variations by region, age, trade and season": "Six nations with their own trims, clan-house threads and four seasons of dress. Outside influence stays small and local, strongest at the treaty ports; nothing becomes a uniform."
    },
    "cards": [
     {

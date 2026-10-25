@@ -43,3 +43,86 @@ Source: reviews/*_qa4..qa7 and the AI-grid rounds r38-r46. Put these in every ne
 - Visitors: regional dress of their own world; no jeans, backpacks, hoodies, logo caps, camera straps, wheeled suitcases (use woven bundles, baskets, cloth-covered carts).
 - Distant skylines must be the world's tower kit (state it as colour and form, not only as a ban); a plain 'no glass towers' ban is not enough.
 - One cable per gondola line; one contact wire per tram line; trains need rails visible both ways.
+
+## Mexica transport and aerials (ruling 25 Oct 2026)
+- A rail vehicle must stand ON a visible guideway for its full length. State: beam width, rails or skirts, piers, platform edge with jade line, passengers behind it, nothing in front of the nose. For interiors state what the window shows (beam centred ahead, cycleway on a separate strip, lake both sides) and the camera height above the beam. Never use "train at platform" alone; a platform-level train hides its track.
+- Maglev is straddle-type: the car wraps a beam; show the beam end at nose and tail. A conventional rail on sleepers in a trench reads as 1900s rail, ban it for the maglev.
+- Aerials that read as AI miniatures: golden sunset in every frame, identical stepped pyramids, hero symmetry, everything in focus, spotless, sparse people. Fix with off-axis documentary drone photos, haze, grain, clutter, uneven crowds, mixed weather and hours, shaft towers (talud base, vertical shaft, planted setbacks), not stepped pyramids. Write the single frame without grid wording.
+
+## Added after the Maya transport and photo-realism audit (25 Oct 2026)
+- Maya rail: a train must stand ON a deck with two steel rails visible along its whole length, one straight contact wire per track on slim masts meeting the pantograph. Platform: edge cut back, tactile strip, gap, lattice gate, passengers BEHIND the strip, nobody ahead of the nose. No rails in streets. Say all of this as a scene sentence; "no flying train" alone does not work.
+- Maya tower: state the kit as form and colour: "slender terraced garden tower, 10 to 25 storeys, stacked hammock terraces, vertical core, lattice solar crest, colonnaded podium, cream stucco with turquoise and achiote bands; no pyramid, no slab". Models clone one pyramid across a horizon; ask for 3 heights and irregular spacing.
+- Maya 2035 vessels: never raw dugout or bare-chested paddlers; white composite hull, electric pods, solar awning, canon dress.
+- Aerials read as AI because of miniature optics: specify drone height, lens, haze that desaturates with distance, film grain, clutter, uneven crowds, asymmetric framing; ban saturated orange dusk, turquoise pools and tilt-shift. Satellite plates: Sentinel-2 look, desaturated, irregular fractal city, unequal sinkholes.
+- Maya palette: sea milky grey-green, pines only in highlands, dry bare pots, cenote water dark and far down.
+- One scene per single-frame job, 60-120 words, no grid wording.
+
+## Added after the Inca transport and aerial QA (25 Oct 2026)
+- Vehicles must sit ON a visible track: say "centred on its visible pair of rails, rack rail between them, the same rails continuing into the portal". Platforms: "raised platform with a bronze edge strip and a gap, passengers behind the strip, nobody in front of any train nose". Gondolas: "cabin hangs vertically beneath its single cable". Cyclists never share tram rails.
+- Aerials look AI when empty of people and made of identical towers: use "documentary drone photograph at 120 m, off-axis, haze, grain, clutter, uneven crowds", one thin tocapu band on a few towers, tower kit as form and colour.
+- Inca roofs: flat or very low bronze only; the word "thatch-shaped" and "steep" are banned from prompts. Tocapu bands: 6-8 separate cells, never stripes or tricolour (they read as flags).
+
+## Haudenosaunee transport and aerial ruling (25 Oct 2026)
+- Say it as a sentence: "tram stands on its visible pair of steel rails with bogies showing, one contact wire on slim glulam poles overhead, raised platform with a bead-dot edge strip, passengers a metre behind the strip, empty rails ahead of the nose". "Train at platform" alone hides the track.
+- Viaduct trains: two rails visible under the train, poles between track and parapet. Marine railway: hull seated in cradle arms, foils folded up, wide-gauge rails to the top.
+- Roofs: "dark elm-bark shingle in uneven courses, solar strips on flanks only". Words "glazed", "solar glass", "green metal roof" make blue or coloured sheet roofs.
+- No banners: "no banners, flags or pennants on poles; white pine only as a small rigid plaque on a vehicle exterior". Lookout: "one slender square timber lookout, never a lattice mast, only one in frame".
+- Aerials: drone 120 m, off-axis, haze, grain, clutter, uneven crowd clusters in mixed dress, vessels of different size and livery, thin bead lines not roof tiles. Satellite plate: Sentinel-2 natural colour, 25 % saturation, ragged fields, no grid, small lake.
+
+- **Haudenosaunee uniform (25 Oct, r120):** the people_block alone makes every figure a charcoal jacket with a purple bead placket and an olive bomber. Always paste canon/haudenosaunee/spec.json variation_block after people_block, name each group's nation, age, trade or season, cap charcoal at 1 in 5, placket and bomber once per frame, and attach the closest variation sheet as reference 1.
+
+## 25 Oct 2026 (wardrobe variation, all worlds; Mexica first)
+Everyone-in-one-uniform comes from one palette, one trim dose and one cut family. Fix: keep the core (silhouette, materials, ornament grammar) and set per person a colour, an ornament dose (0-3), a cut drift and wear; add the world's variation_block after people_block. Tie variation to centralisation (Mexica strong core, small drift; youth fastest, clergy/officials slowest). Confederate members and foreign residents wear their OWN dress with their own motifs (not the world's ornament sheet) plus one local piece; influence is one detail on 2-10% of local garments, never a global look. When the everyday sheet is reference 1, say "copy ONLY studio style, not the nine people", or the model clones them.
+
+- **Maya uniform (25 Oct, r120):** the people_block says "white ipil" so every crowd is white and turquoise with one K'iche' fifth. Always paste canon/maya/spec.json variation_block after people_block, name each person's kingdom, language, age and trade, cap white-and-turquoise at 1 in 3, and attach the nearest variation sheet as reference 1 (the everyday sheet is itself too white).
+
+## 25 Oct 2026 (Inca, wardrobe variation)
+One people_block with one cut per sex makes every crowd a uniform; the 55/35/10 mix only changes how much heritage. Paste the world's variation_block after people_block for any shot with 3 or more people: list garment cuts and head treatments to mix, province markers, band placement (not on everyone), a wider palette, and keep foreigners in their own dress. Tie variation to centralisation: regulated worlds vary by province and office, not by free fashion. Sheets that use the everyday sheet as a reference must say "take only plate style, do not copy garments" or the uniform returns.
+
+## Inca public display and commerce (25 Oct 2026)
+- No advertising, brands, prices, leader portraits or flags in Inca renders. Say what appears: "cord rack on a bronze bar, glowing plain panel with a picture, long flat cumbi hanging from a bronze rail with ONE large tocapu cell on a quarter-colour field, flat folk-painted mural of work with a border of separate tocapu cells, shop-front band in two ayllu colours, cloth over market stalls, cord tags on goods". "Banner" and "poster" are banned words (flags, text); use "cloth hanging" and "painted panel".
+- Cloth hangings must hang flat from a bronze rail along the top edge; never on a pole, never rippling, never tricolour; ask for ONE large cell, not a stripe band.
+- Screens show pictures, motion and knotted-cord numerals; no faces except the Sapa Inca's address. Crowd scenes: criers on a stone block, couriers with a short conch, never a megaphone with a logo.
+- Streets get only: ceque studs, a huaca stone with coca and a small cairn, an ancestor-room door with one cell. No sun disc on towers, no god statues, no shrines in streets.
+- Reuse the display_block from docs/canon/inca.md. Sound (pututu, siku, quena) is a story beat; you cannot render it, so show the instrument and the listening faces.
+
+## Haudenosaunee public display (25 Oct 2026)
+- A world with no messaging looks dead. Paste canon display_block into any street, market, quay, tram-stop or port panel and name ONE carrier per panel (door-board with hung corn braid, elm reading board with bead tokens, plain glowing panel with one photograph, rigid clan plaque, painted gable diamond band, vehicle hatch in colour thread).
+- Never "billboard", "advertising", "sign", "poster", "banner", "logo", "storefront" or "brand": the renderer answers with Latin type and Western shopfronts. Say what the object is made of and what hangs on it. A sign is a hung sample, not a board with words.
+- Civic warnings: white-on-red cell, wave or door pictogram, amber lamp on a pole, runner with white diamond sash; no portraits of leaders, no slogans.
+- Ceremony: show the Address only wide and from outside, crowd standing, a basket of devices, shutters closed; never masks, belts or strings, never religion used to sell.
+- Port: foreign screens bright but pictures only, ban words and flags, one bead-dot line in the paving at the threshold; the inland side stays quiet elm.
+
+## 25 Oct 2026 (public display, Mexica first)
+Cities without any messaging read as stage sets. Do not add billboards or text: say what carries the message and have it text-free. Paste the world's display_block into street, market, stop and tower-base prompts. Mexica rules: trade shown by awning band colour and mounded goods, price as a tray of real cacao beans, maker's pictogram on pots, wraps and trikes, a freshly painted flat-colour calpolli wall as the civic noticeboard, plain glowing panels with one slow painted image (no faces), no flags or pole banners, no leader portraits, no shrines outside the one precinct. Ad and message targeting is per place and hour, never per person (pohua rule). Same method for other worlds: find the attested sign system (quipu/tocapu, glyphs, wampum, belts), the payer and the voice, and render pictures, colours, goods and sound.
+
+## 25 Oct 2026 (public display and advertising, Maya first; apply to every world)
+2035 cities with no commercial or civic messaging read as film sets. Design the world's messaging system from its own values, then make it legible without text: colour codes (Maya water lamps jade, maize, red), repeating cycles (five-day market ring), things (bean dish as price, cord grade on a basket, stamped place seal), pictures (one painted picture per shop, mural walls), cloth (lintel strips, awnings), voices (crier, drum) and plain cream panels carrying a picture or blank. Ban the Western set explicitly in the NEVER line: billboards, neon, video walls, brand logos, banners, leader portraits. Say where it stops (viaducts, tower facades, the sacred zone edge) or the renderer fills every wall. Paste the world's display_block after the variation_block; close-ups of one device (lamp, post, seal) work better than wide shots, and glyph versions of seals and day signs are composited in code.
+
+## Inca round 2 (25 Oct 2026, roofs, platforms, viaducts)
+- The renderer defaults to pitched tile roofs, church spires, slab housing and cypress whenever a prompt says "town", "houses" or "hall". Always state the tower kit as form and colour ("battered fitted grey-pink andesite, trapezoid windows, flat roof garden or flat matte bronze lid with a parapet") and add "every roof is flat; no peaked roof, no spire, no chimney" in positive terms. Name tall slim towers as "flat-capped stair cores".
+- Housing: say "stepped courts of battered andesite with ochre plaster bands", never "apartment blocks" or "terraced houses".
+- Trains: put the platform in the sentence ("raised stone platform with bronze edge strip; rails visible under the whole train; nobody on the track bed"). Trams: "terracotta-red paved tram lane with grooved rails and low andesite kerb, no overhead wire".
+- Viaducts: "flat lintel beams on corbelled andesite piers, parapet and walkway; no round arch".
+- Ban flags in positive form: "bare bronze mast tip". No fire in plazas.
+
+## Maya round 2 (25 Oct 2026, far skyline and horizon)
+- Describe the BACKGROUND with the same tower kit as the foreground: "every tower, near or far, is a slender terraced garden tower, cream stucco with turquoise and achiote bands, lattice solar crest, fading in haze". Otherwise the model adds a generic glass skyline.
+- Say "dead-flat straight horizon, no hills" and "sun-bleached straw, olive and grey, no lush green, no ivy" in every frame; haze plus height otherwise becomes mountains and vertical forests.
+- Pyramids appear from stepped setbacks and lattice crests: ask for "straight shafts" and state the single sacred platform only in frames that are about it. Do not use "temple" for anything else.
+- Water: "cenote water dark, far below a pale ring"; "sea milky pale green-grey, opaque". Rail: "both rails visible along the full train, masts 40 m apart, plain white tanker with no marks".
+
+## Mexica round 2 (25 Oct 2026, skylines, rails, night)
+- State the tower kit as form and colour for EVERY visible tower, including the distant haze ("square-plan straight red shaft, talud base, planted setbacks, flat roof garden"). Without it the model fills the far view with grey glass, balcony slabs or stepped red pyramids; stepped red forms on water read as a second sacred zone, so name them "straight shafts" and never use "pyramid", "temple" or "stepped" for towers.
+- Say "no cranes, no chimneys, no lattice masts" in positive terms ("clean flat roof gardens").
+- Trains: "wheels on twin steel rails flush in the slab directly beneath the car; the platform floor is plain polished stone with one jade line; nobody on the track". Night: add "wet stone, lit louvres on red shaft towers across the water".
+- Window views: "the beam runs centred below the window, guide rail in the middle".
+
+## Haudenosaunee round 2 (25 Oct 2026, lookouts, roofs, beads, emblems)
+- The renderer turns "lookout", "tower" or "mast" into X-braced steel lattice. Write "one slender square solid-clad timber lookout with a small cab, no diagonal bracing, the only tower in view"; never mention lattice, mast, pole banner or beacon even to ban them if avoidable.
+- "Pavilion", "hut", "village" and "autumn/winter" pull pitched, hipped or barn roofs and red/green/blue-grey paint. Repeat in each scene: "every roof, even small ones, is a rounded barrel vault of dark matte elm-bark shingle; gable ends plain timber". Describe season only through leaves, snow and light.
+- State scale positively: "three to five storeys, eaves far above the walkers' heads", otherwise blocks collapse to sheds.
+- Bead ornament: "thin bead line at the gable edge only". "Purple and white beadwork" alone becomes huge friezes and fairy-light arches.
+- Trams: put platform, rails and wire in the sentence ("two bright rails with bogies, empty rail ahead, passengers behind a bead-dot edge, one wire per track, pantograph touching it"). Emblem: "small rigid white pine plaque, no other emblem" (the model adds turtles and stars). No poles with boards: "no banners".
+- Satellite plates must be written as orbital imagery with no people; otherwise the model gives a portrait.
+- Never paste panels into a grid at a different cell size; re-paste with equal cells via scripts/assemble.py.

@@ -1,0 +1,197 @@
+[
+ {
+  "panel": "atlas_daynight p4",
+  "line": "viaduct station, EMU at platform",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Two rails, turquoise lattice gate, yellow strip, passengers behind gate, catenary on masts all present. Near rail is hidden by the gate along most of the train; both rails clearly visible only under the nose.",
+  "bbox": [
+   0,
+   245,
+   428,
+   475
+  ],
+  "correct": "Rails visible along the train length through the gate.",
+  "fix": "Optional: re-render panel with a lower camera so both rails show beyond the gate."
+ },
+ {
+  "panel": "atlas_daynight p7",
+  "line": "viaduct platform at dusk",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "issue": "Train and rails plausible and passengers sit behind the parapet. Several wire lines cross the sky with masts only far left, and none are visible above the train; rails are hidden by the deck edge for most of the train.",
+  "bbox": [
+   0,
+   480,
+   428,
+   720
+  ],
+  "correct": "One wire per track on white masts every ~40 m, over the train.",
+  "fix": "re-render panel: dusk platform, one straight contact wire per track on white masts above the train, both rails visible beside the platform edge."
+ },
+ {
+  "panel": "atlas_daynight p9",
+  "line": "night viaduct, tankers",
+  "verdict": "FAIL",
+  "severity": "major",
+  "issue": "The electric train on the viaduct has no contact wire or masts and no rails visible. A tanker has red scribble on its tank (text-like).",
+  "bbox": [
+   856,
+   480,
+   1280,
+   720
+  ],
+  "correct": "Viaduct with two rails and one wire per track on white masts.",
+  "fix": "re-render panel: night viaduct with white catenary masts every 40 m, one wire per track, two rails visible, plain white tanker with no marks."
+ },
+ {
+  "panel": "atlas_daynight p1-3,5,6,8",
+  "line": "no transport",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "The distant viaduct in p3 shows a train with a plausible deck and no street rails. Nothing else in these panels is a vehicle problem.",
+  "bbox": [
+   856,
+   0,
+   1280,
+   235
+  ],
+  "correct": "-",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_transport p9",
+  "line": "underground/elevated station platform",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Platform edge about 1.1 m above rails, yellow strip, lattice gate, passengers behind, two rails along the train, pantograph under a wire. Door alignment fine. Minor: the gate stops short of the doors.",
+  "bbox": [
+   856,
+   480,
+   1280,
+   720
+  ],
+  "correct": "-",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_transport p3,5,6",
+  "line": "street scenes",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "No street rails or trams seen. Viaduct in p3 is distant and fine.",
+  "bbox": [
+   856,
+   0,
+   1280,
+   235
+  ],
+  "correct": "-",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_transport p7,8",
+  "line": "coach and festival boat",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Highland bus on mountain road is plausible (pine allowed). Festival canoe is a composite hull with a canopy, but pods are not visible and there is no wake (previously accepted as low priority).",
+  "bbox": [
+   428,
+   480,
+   856,
+   720
+  ],
+  "correct": "Hull with pods and wake.",
+  "fix": "Fix when next touched."
+ },
+ {
+  "panel": "vehicles p1",
+  "line": "EMU on viaduct",
+  "verdict": "FAIL",
+  "severity": "major",
+  "issue": "Wire, white masts, and pantograph are correct. The deck edge hides the rails along the full train, and only the far track is visible at the nose. The masts here are about 10 m apart, which is too close to match the ~40 m rule.",
+  "bbox": [
+   0,
+   0,
+   428,
+   235
+  ],
+  "correct": "Two rails visible along the whole train.",
+  "fix": "re-render panel: raised camera on the viaduct, both rails visible beside the full train length, one straight wire per track, masts about 40 m apart."
+ },
+ {
+  "panel": "vehicles p2,3,4,5,6,8,9",
+  "line": "road and water vehicles",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Hydrofoil with struts, container ship with tall wing-sails, solar rickshaw, tank at cenote, outrigger with outboard and solar awning, festival boat with pods, canoe with outboard rail. All composite hulls, none raw dugouts. p9 pods are under the waterline.",
+  "bbox": [
+   428,
+   0,
+   1280,
+   720
+  ],
+  "correct": "-",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above p5",
+  "line": "viaduct above road",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Viaduct deck with train, masts and wire plausible and continuing to the horizon. Rails are mostly hidden by the parapet, which is acceptable from this distance.",
+  "bbox": [
+   428,
+   245,
+   856,
+   480
+  ],
+  "correct": "-",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above p9",
+  "line": "bus station with viaducts",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Viaducts enter the station building through openings and continue out. Masts and wires are present. Buses and tuk-tuks are plausible in scale.",
+  "bbox": [
+   856,
+   490,
+   1280,
+   720
+  ],
+  "correct": "-",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above p2,3,4,6",
+  "line": "distant viaduct",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Viaducts are continuous with piers and decks and run to the horizon. Wires are not resolved at this scale.",
+  "bbox": [
+   428,
+   0,
+   1280,
+   480
+  ],
+  "correct": "-",
+  "fix": "none"
+ },
+ {
+  "panel": "scale_rush",
+  "line": "street with viaduct, tuk-tuks, bus",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "issue": "The train sits on the viaduct with masts and a wire, and there is no street track. The deck parapet hides the rails. Wires cross over two sets of masts, so a track count of one is unclear.",
+  "bbox": [
+   300,
+   60,
+   1280,
+   280
+  ],
+  "correct": "One wire per track on masts, rails visible.",
+  "fix": "Accept; or re-render the scene with a lower parapet and one wire."
+ }
+]

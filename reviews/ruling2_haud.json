@@ -1,0 +1,237 @@
+{
+ "world": "haudenosaunee",
+ "date": "2026-10-25",
+ "round": 2,
+ "rulings": [
+  {
+   "panel": "atlas_above P3,P7,P9; atlas_daynight P2,P5,P7; cities P1; scale_dusk",
+   "finding": "X-braced lattice lookouts",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Canon: one lashed-glulam timber lookout; steel lattice reads as pylon/Western.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "atlas_above P4,P7,P8; atlas_districts P1,P4; atlas_daynight P2; cities P2,P3",
+   "finding": "Pitched/hipped/planar roofs",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Every roof incl. pavilions and huts is a barrel vault of elm-bark; the Longhouse form is the identity.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "atlas_seasons P1,P4,P6,P7,P9",
+   "finding": "Coloured/blue-grey metal barn roofs, gambrels",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Roof is bark shingle; season changes snow and leaves, never roof paint.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "cities P4,P1",
+   "finding": "Pole banners",
+   "ruling": "ACCEPT",
+   "in_world_reason": "No flags/banners canon.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "scale_dusk; atlas_seasons P3; atlas_districts P5; atlas_above P3; cities P6",
+   "finding": "Oversized bead bands",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Beadwork is a thin line (Hiawatha/Two Row) not a frieze; only at gable ends, fascia edge, platform strip.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "atlas_above P3; scale_dusk",
+   "finding": "Wrong scale (1.5-2 storeys)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Extent+density but 3-5 storeys: eaves must clear walkers by several storeys.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "atlas_above P1",
+   "finding": "Portrait instead of satellite plate",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Brief mismatch.",
+   "canon_rule_added": false
+  },
+  {
+   "panel": "atlas_above P4,P5,P7,P8; atlas_districts P1,P5; cities P6",
+   "finding": "Crowds on rails, rails/wire invisible",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Existing rail rule; restated per scene.",
+   "canon_rule_added": false
+  },
+  {
+   "panel": "vehicles P7",
+   "finding": "Floating pantograph, single wire for two tracks, thin parapet",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Physics: no contact, no power.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "atlas_daynight P1,P6,P9; vehicles P1",
+   "finding": "Turtle emblem and yellow tactile strip",
+   "ruling": "ADAPT",
+   "in_world_reason": "Turtle clan plaque is for people only; vehicles carry the pine plaque. Strip is purple-and-white bead dots. Only daynight P1 is re-rendered; others are regrade or fixed at next pass.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "cities seam",
+   "finding": "P4/P6 pasted at wrong size",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Assembly defect: re-paste after re-render with equal cells (scripts/assemble.py).",
+   "canon_rule_added": false
+  },
+  {
+   "panel": "atlas_above P6; atlas_districts P2; vehicles P8,P9; atlas_seasons P5,P9; cities P2; atlas_above P2",
+   "finding": "Minor / QUESTION items (bead width on hull, worker under beam, far reddish roofs, bin pine symbol, snow rails)",
+   "ruling": "ADAPT",
+   "in_world_reason": "Not major: deferred; fixed by the shared roof/bead/emblem rules at next pass. cities P2 and atlas_seasons P3 dropped from re-render for the 24 cap and folded into cities P1/P3 and seasons P1/P4 rules.",
+   "canon_rule_added": false
+  }
+ ],
+ "rerender": [
+  {
+   "image": "atlas_above",
+   "panel": "P1",
+   "scene": "Sentinel-2 style natural-colour satellite view from orbit of a long narrow band of dark barrel-vault longhouse roofs running along the shore of a small elongated lake in a green Finger Lakes landscape, thin straight rail lines and a pale canal beside the band, farm fields in muted strips, patches of autumn forest, a few small cloud shadows, flat low horizon edge of the tile, no people, no vehicles, no text, no flags.",
+   "reason": "Panel was a portrait with a floating vehicle; the brief calls for the satellite plate."
+  },
+  {
+   "image": "atlas_above",
+   "panel": "P3",
+   "scene": "Documentary drone photograph at 120 m, slightly off-axis, light haze, of a dense street of barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs; eaves stand clearly above the walkers' heads at every storey, ground-floor porches small, wall bands only thin lines. One slender square solid-clad timber lookout with a small cab, no diagonal bracing, the only tower in view stands in a small park. Uneven crowds, bicycles on side paths, parked cargo trikes, grain.",
+   "reason": "Lattice lookout, 1.5-2 storey scale and oversized bead bands."
+  },
+  {
+   "image": "atlas_above",
+   "panel": "P4",
+   "scene": "Rooftop view down a tram street in a longhouse city: barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs, gable ends rounded arches. In the centre a green low-floor tram on two bright steel rails with bogies visible, one contact wire per track on slim glulam poles, pantograph touching it, empty rail ahead of the nose, passengers a metre behind a platform edge of purple-and-white bead dots, in a fenced grass strip; cyclists and walkers only on flanking paths behind a kerb. The wire runs straight along the track axis. Documentary drone photo, haze.",
+   "reason": "Pitched gables, crowd/cyclists on rails, diagonal wire."
+  },
+  {
+   "image": "atlas_above",
+   "panel": "P5",
+   "scene": "Documentary drone photograph of a five-car green corridor train on a two-track pale concrete viaduct with plain square piers, low solid concrete parapet, both tracks showing two bright steel rails, slim glulam poles on the deck edge with bracket arms carrying one contact wire per track, pantograph on the lead car touching the wire. Beside the viaduct dark elm-bark barrel-vault longhouse blocks of three to five storeys, a flat low horizon, no banners, no emblems on the piers, small white pine plaque on the carriage only.",
+   "reason": "No wire, no parapet, second track missing, turtle on pier."
+  },
+  {
+   "image": "atlas_above",
+   "panel": "P7",
+   "scene": "Ferry terminal seen from 40 m up: a wide barrel-vaulted station hall of dark elm-bark shingle with rounded ends and timber-framed wall, raised pale concrete platform with an edge strip of two rows of purple-and-white bead dots, two green trams on two pairs of clearly visible steel rails with bogies, an empty rail strip ahead of each nose, passengers a metre behind the strip, one contact wire per track on slim glulam poles. At the dock One slender square solid-clad timber lookout with a small cab, no diagonal bracing, the only tower in view. Barrel-roofed longhouse blocks beyond.",
+   "reason": "Lattice lookout plus hipped roof, tram colours, crowd on track."
+  },
+  {
+   "image": "atlas_above",
+   "panel": "P8",
+   "scene": "Grand Council square seen from a rooftop: one long barrel-vault council hall with rounded ends of dark elm-bark shingle, around it barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs, every gable a rounded arch. A single green tram on twin visible rails on ballast with slab edges ends at a raised platform with a bead-dot edge; walkers stay on the paved square a carriage length from the rails; the tram carries a small rigid white pine plaque. Live trees only, no poles besides slim glulam wire poles.",
+   "reason": "Pitched longhouses, walkers on rails, star plaque, snag."
+  },
+  {
+   "image": "atlas_above",
+   "panel": "P9",
+   "scene": "Night drone photograph of a longhouse city: barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs, windows warm amber, lit streets. One slender square solid-clad timber lookout with a small cab, no diagonal bracing, the only tower in view, softly lit at the cab only. A green two-track concrete viaduct with low solid parapet crosses the frame and ends at a lit portal at the left, both tracks railed, a train with raised pantograph under the wire. Flat low horizon.",
+   "reason": "Unlit X-braced lattice lookout; viaduct ends without portal."
+  },
+  {
+   "image": "atlas_daynight",
+   "panel": "P2",
+   "scene": "Late-afternoon street scene in a longhouse city: barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs, including any small pavilion, which also has a rounded barrel roof of elm-bark shingle with no peak. One slender square solid-clad timber lookout with a small cab, no diagonal bracing, the only tower in view rises behind. Market stalls with plain cream cloth awnings, people in layered wool jackets with small bead plackets, cargo bicycles, a green tram on rails with a wire in the distance.",
+   "reason": "Lattice lookout, blue-grey pitched and hipped pavilions."
+  },
+  {
+   "image": "atlas_daynight",
+   "panel": "P5",
+   "scene": "Wide dawn view over a longhouse city roofscape: barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs, extending flat to the horizon in haze. In the middle distance One slender square solid-clad timber lookout with a small cab, no diagonal bracing, the only tower in view. Smoke-free air, solar strips glinting on roof flanks, green trams on a distant rail line with wire poles, walkers and cyclists on a boulevard in the foreground, no pylons or masts.",
+   "reason": "Distant X-braced lookout."
+  },
+  {
+   "image": "atlas_daynight",
+   "panel": "P7",
+   "scene": "Dusk over a lake-side longhouse city: barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs with lit windows, the lake reflecting a violet sky. One slender square solid-clad timber lookout with a small cab, no diagonal bracing, the only tower in view, a warm lamp in the cab only, standing among trees. A green tram on rails with a wire crosses a street, passengers a metre behind a bead-dot platform strip, residents in wool jackets walking home, flat low horizon.",
+   "reason": "Steel-like lattice lookout at dusk."
+  },
+  {
+   "image": "atlas_districts",
+   "panel": "P1",
+   "scene": "Civic plaza at a ceremonial lodge: the small ceremonial hall has a long low rounded barrel roof of dark elm-bark shingle with rounded ends, no peak, no gable triangle. Around the plaza barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs. A green tram on twin visible rails with a wire stands at the plaza edge, an empty rail strip ahead, people behind a bead-dot platform strip, full-length figures with feet on the ground, no pole structures.",
+   "reason": "A-frame pitched hut, tram without visible rails, floating boots."
+  },
+  {
+   "image": "atlas_districts",
+   "panel": "P4",
+   "scene": "Residential street in a longhouse city: on both sides barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs, each with a clearly curved barrel profile and shingle courses. Ground floors with small porches, upper galleries of timber with thin bead-line fascia, pots of squash and corn, children and elders, cargo bicycle, trees. No free-standing poles with cross-arms, no masts; street lamps are low timber posts with a small round lantern.",
+   "reason": "Planar mono-pitch roof and cross-arm pole reading as a mast."
+  },
+  {
+   "image": "atlas_districts",
+   "panel": "P5",
+   "scene": "Lake pier and promenade: a timber and concrete pier with a plain solid balustrade, a thin single bead-dot line at the edge only. A tram line runs on separate twin rails along a fenced strip with wire poles, walkers and diners kept on the promenade. One slender square solid-clad timber lookout with a small cab, no diagonal bracing, the only tower in view stands at the pier head. Beyond, barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs along the shore, ferries moored, soft evening light.",
+   "reason": "Oversized bead band; people on rail reservation."
+  },
+  {
+   "image": "atlas_seasons",
+   "panel": "P1",
+   "scene": "Summer in a longhouse city: barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs, each block also reading three to five storeys with galleries, gable ends in the same dark elm-bark as the roof with only a thin purple line, no red, green or oxblood paint, no fences or barn forms. Squash and bean gardens between blocks, children, green tram on rails with a wire, hazy flat horizon.",
+   "reason": "Barn-like painted gable ends, two storeys."
+  },
+  {
+   "image": "atlas_seasons",
+   "panel": "P4",
+   "scene": "Autumn, red and gold maples, in a longhouse city: barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs; the roofs are matte dark brown-grey elm-bark shingle, not glossy, not blue-grey metal. Gable ends are plain timber with a thin bead line. Harvest baskets of corn on porches, people in wool jackets and scarves, a green tram on rails with a wire, drone view slightly off-axis with haze.",
+   "reason": "Blue-grey glossy metal roofs and red/green gables."
+  },
+  {
+   "image": "atlas_seasons",
+   "panel": "P6",
+   "scene": "Autumn lakeshore ferry landing in a longhouse city: red-brown timber walls under barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs, shingle roofs dark elm-bark, rounded barrel profile, no gambrel, no dormers, narrow ridge skylights only. A green catamaran ferry at a pier, ferry wheelhouse with a short stout mast of timber, passengers behind a bead-dot edge strip, flat horizon, people in wool coats.",
+   "reason": "Gambrel barn roofs, thin pole wheelhouse mast."
+  },
+  {
+   "image": "atlas_seasons",
+   "panel": "P7",
+   "scene": "Winter in a longhouse city after fresh snow: barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs, shingle roofs dark elm-bark showing through the snow, solar strips dark, snow lying on the barrel curves, gable ends plain weathered timber with a thin bead line, no red or green paint, no arched barn windows. Cleared tram rails visible and dark with a wire above, a green tram, people in long wool coats and hats, smoke from no chimney.",
+   "reason": "Blue-grey steel roofs, barn gable ends."
+  },
+  {
+   "image": "scale_dusk",
+   "panel": "single",
+   "scene": "Dusk panorama from the one square timber lookout looking down on a vast longhouse city: barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs, extending to a flat horizon, lit windows, roofs three to five storeys with eaves far above the street. Many green low-floor trams on separate pairs of rails, one contact wire per track on glulam poles, pantographs raised, visible switches at junctions, streets full of walkers, no pylons, no lattice, no fairy-light bead outlines, thin bead lines only.",
+   "reason": "Lattice pylons, fairy-light bead arches, heritage streetcars, low storeys."
+  },
+  {
+   "image": "cities",
+   "panel": "P1",
+   "scene": "Park in a longhouse city with One slender square solid-clad timber lookout with a small cab, no diagonal bracing, the only tower in view; around the park barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs, no industrial stacks, no flat roofs, no depots. Paths, sycamore trees, families on benches, walkers in layered wool jackets, bicycles, a green tram on rails with a wire along the edge, no banners, no poles with boards.",
+   "reason": "Lattice lookout, pole banners, stacks and flat boxes."
+  },
+  {
+   "image": "cities",
+   "panel": "P3",
+   "scene": "Lakeshore across the water at golden hour: both banks lined with barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs, the far bank also dark barrel vaults with rounded gable arches, no pitched gabled houses, no flat-roofed depots. Two bridges, each continuing into streets at both ends, green trams on rails with wires, ferries on the lake, trees, flat low horizon.",
+   "reason": "Western gabled terraces and flat depots; dead-end bridge."
+  },
+  {
+   "image": "cities",
+   "panel": "P4",
+   "scene": "Evening street in a longhouse city with barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs. Street lighting is low timber lamp posts with a round lantern; no banners, boards, pennants or flags on any pole. A green tram on twin rails with a wire, passengers behind a bead-dot platform strip, small rigid white pine plaque on the tram side only, residents in wool jackets walking and talking, warm shop windows.",
+   "reason": "Purple pole banners with pine symbol."
+  },
+  {
+   "image": "cities",
+   "panel": "P6",
+   "scene": "Evening plaza in a longhouse city: shopfronts under the eaves of barrel-roofed longhouse blocks of three to five storeys, every roof a rounded vault of dark elm-bark shingle, thin bead lines at gable ends only, no banners, no pitched, hipped, flat or metal roofs, with a single thin purple-and-white bead line at the fascia, plain cream awnings, no wide floral or diamond frieze. A green tram on twin visible rails with a wire stops with clear empty rails ahead of the nose; passengers wait behind a bead-dot platform strip. Warm lantern light, diners, children.",
+   "reason": "Huge bead frieze, no visible rails."
+  },
+  {
+   "image": "vehicles",
+   "panel": "P7",
+   "scene": "A green electric freight locomotive with mixed wagons on a two-track pale concrete viaduct with a low solid concrete parapet, both tracks showing two bright steel rails, glulam poles on the deck edge with bracket arms and one contact wire per track, the pantograph raised so its head touches the contact wire, a small rigid white pine plaque on the loco side, no turtle or other emblem, barrel-roofed longhouse blocks far below, daylight, documentary photograph.",
+   "reason": "Floating pantograph, one wire for two tracks, thin handrail parapet, turtle on side."
+  },
+  {
+   "image": "atlas_daynight",
+   "panel": "P1",
+   "scene": "Night platform and train: a green corridor train on twin rails with bogies and ballast, a raised pale concrete platform whose edge strip is two rows of purple-and-white bead dots, passengers a metre behind it, slim glulam poles with bracket arms and one contact wire per track, pantograph at the wire, a small rigid white pine plaque on the carriage side and no other emblem, dark elm-bark barrel-vault longhouse blocks behind with warm windows.",
+   "reason": "Yellow platform strip and turtle emblem to correct."
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "world": "maya",
+ "date": "2026-10-25",
+ "scope": "all 2035 images in renders/current/maya (uncaptioned 4K), viewed at ~1600 px; atlas_above cropped per panel at 1280x720 and 1000x600 native",
+ "headline": "atlas_above reads as AI mainly because of ONE architectural drift plus miniature-model optics, not because of global grade. The ground-level people grids sit in a natural documentary register; the aerials do not.",
+ "measured": {
+  "note": "Pillow stats at 1280x720 (no numpy). Grid means are alike (sat 18-33, contrast 50-60, micro-contrast 10-14); atlas_above whole-grid mean (sat 25.6, ctr 51.6, hf 12.7) is inside the world range. The difference is per panel.",
+  "atlas_above_panels": {
+   "3": "sat 42.5, warm cast R-B 62 (world 15-30), micro-contrast 7.2 (lowest): saturated orange, smeared detail",
+   "2": "warm cast 38, micro-contrast 9.8",
+   "7": "sat 36, 2.5% crushed blacks, flat 'night plate' look",
+   "1": "contrast 37, micro-contrast 13 is crosshatch texture, not terrain",
+   "4,5,8,9": "within world range (4 is the most photographic panel)"
+  },
+  "world_outliers": {
+   "scale_dusk": "sat 38.9, contrast 42, lush palms and flowering shrubs",
+   "arch_t1": "sat 37",
+   "vehicles": "cool cast -23 (cyan sea, pine forest)"
+  }
+ },
+ "world_canon_tower": "Anchor, scale_infra, scale_rush, arch35 panel 1/7, context 2/3, economy 5: SLENDER terraced garden tower (10-25 storeys), rectangular or rounded plan, stacked hammock terraces, vertical service spine, lattice-and-solar crest, 3-6 storey colonnaded podium; silhouette is a tower with setbacks, NOT a pyramid.",
+ "tower_drift_families": [
+  {
+   "family": "A ziggurat pyramid clones (stepped pyramids 8-12 tiers, wide base, pointed top)",
+   "where": [
+    "atlas_above 2,5,6,9",
+    "atlas_districts 5 (harbour) and 6",
+    "atlas_tourists 1 background",
+    "cities 1 and 3",
+    "atlas_seasons 2 (temple, legitimate)"
+   ],
+   "problem": "Hundreds of near-identical pyramids on a regular lattice read as hundreds of temples (breaks 'one sacred zone' and 'nothing is a second temple'), and as a Sim-city / concept-art tile. Not the anchor tower."
+  },
+  {
+   "family": "B generic slab or chimney high-rise (glass-like grid windows, 30+ storeys)",
+   "where": [
+    "atlas_above 3,7",
+    "atlas_daynight 7,8",
+    "atlas_districts 3 (ok, terraced)",
+    "scale_dusk (partly)",
+    "economy 5"
+   ],
+   "problem": "Reads as Dubai or Shenzhen; tall 40-storey slabs break the 10-25 storey rule; multicolour mosaic facade is noise."
+  },
+  {
+   "family": "C solid painted turquoise tower (flat colour, little planting)",
+   "where": [
+    "food 3,5,6,7,8,9 backgrounds",
+    "atlas_leisure backgrounds"
+   ],
+   "problem": "Too clean and toy-like; ok at small size but a third silhouette."
+  }
+ ],
+ "atlas_above_panels": [
+  {
+   "n": 1,
+   "label": "The northern plain from orbit",
+   "verdict": "drift",
+   "why": "It is a crisp 'Google Earth' mosaic with a crosshatch tile texture across the whole plain, the turquoise lagoon and pink salt pans at the top are the most saturated pixels in the world, and the sinkhole arc is a perfectly even string of dark dots (reads as drawn, not as ring-of-cenotes). The city is a tidy tartan of identical rectangles with a ruler-straight cross.",
+   "fix": "Real Sentinel-2 look: slightly hazy, desaturated olive and ochre, sensor banding, true 10 m pixels not mosaic; cluster shapes irregular and fractal along roads, forest patches of varied tone; cenotes of unequal size, a few dry; lagoon pale milky green not tropical teal; add a thin cloud shadow."
+  },
+  {
+   "n": 2,
+   "label": "Aerial dawn",
+   "verdict": "drift",
+   "why": "Foreground towers are fine but the 25+ pyramids on the horizon are one asset pasted at regular spacing, same size ratio, same rotation; every pyramid is lit identically by a sun that sits in front of them. Perspective is a tilt-shift miniature: everything from 100 m to 10 km is equally sharp and equally saturated. Haze is a uniform pink wash, not distance-dependent. Viaduct, train and pier banding perfect and identical.",
+   "fix": "Replace pyramids by canon slender terraced towers of 3 different heights and plan shapes, irregular spacing; drone at 120 m, 35 mm equivalent, f/4, focus on foreground terrace, horizon softened by haze that desaturates and lifts blacks with distance; sun low behind haze, long shadows; add clutter: laundry and water tanks on terraces, solar panel strings, dust on piers, patched stucco, a stray tricycle."
+  },
+  {
+   "n": 3,
+   "label": "Aerial dusk over the western plain",
+   "verdict": "drift (worst panel)",
+   "why": "Orange sky and orange towers (R-B +62), saturation 42, micro-contrast lowest in the grid: facades are a mosaic of tiny coloured rectangles with no readable terrace, window or hammock; towers are rectangular slabs with crenellated crowns, 30+ storeys, i.e. family B; viaduct lamps are a perfect string. Gaussian smearing in the haze looks like upscaling.",
+   "fix": "Dusk with a neutral-cool sky gradient (blue 6500 K overhead, thin orange band at horizon), towers in canon terraced form with planting ledges and warm window pools only on some floors; shoot at 200 m, 50 mm telephoto, f/5.6; add film grain ISO 800, lift blacks, protect highlights; fewer lit windows (water rota and heat-hour power saving)."
+  },
+  {
+   "n": 4,
+   "label": "At skyline height",
+   "verdict": "in sync (closest to photographic)",
+   "why": "Ground-truth look: terraces with hammocks, potted shrubs, solar roof, depth haze. Minor: plants are too lush for a drought year (all pots green), and the two foreground towers are mirror-like in framing (symmetrical V of towers).",
+   "fix": "Dry olive and grey potted shrubs, a few dead pots, frame asymmetrically; keep as the style reference for the other eight."
+  },
+  {
+   "n": 5,
+   "label": "Approach by sacbe and road",
+   "verdict": "drift",
+   "why": "Perfect one-point perspective down a ruler-straight viaduct and road with exactly mirrored pyramid rows; vehicles are tiny identical white buses and tricycles at equal spacing (copy-paste); lamp posts at equal intervals; both cenotes are neat circles with turquoise water (reads as swimming pools), while canon says water metres down in pale rings.",
+   "fix": "Offset the viaduct to the left third, road curving slightly, mixed vehicle sizes and liveries, bunched convoy of 3 tankers then a gap; cenotes irregular, water dark and far down with a wide pale limestone ring and a rubble apron; add roadside dust plume and heat shimmer; replace pyramids by canon towers."
+  },
+  {
+   "n": 6,
+   "label": "Skyline from the dry plain",
+   "verdict": "drift",
+   "why": "The only panel with real foreground (burnt stubble) but the horizon band is a tiled field of identical pyramids, each with the same fringe of banding; telephoto compression is absent because each pyramid has the same apparent size at 15 km as at 3 km; clone-stamp pattern obvious. Shimmer is rendered as a blur band, not as heat distortion.",
+   "fix": "True 400 mm look: towers stacked and overlapping, different sizes, silhouettes blue-grey in haze with lifted blacks, foreground stubble at full sharpness with shallow focus separation; thick shimmer layer at ground; clusters grouped around viaduct, not on a grid."
+  },
+  {
+   "n": 7,
+   "label": "Night skyline",
+   "verdict": "drift",
+   "why": "Reads as a generic night city plate: slab high-rises with uniform yellow window grids, noiseless blacks (2.5% clipped), a perfectly smooth cyan line of lamps. Foreground roof has too much clean pottery and a pristine solar panel.",
+   "fix": "High ISO night photography: grain, bloom around lights, patchy lit windows, dark neighbourhoods (rota), blue-hour residual in the sky, turquoise lamps dimmer and irregular, sodium-warm streets; keep the roof but add a laundry line, water tank, cables."
+  },
+  {
+   "n": 8,
+   "label": "The sacred zone from the air",
+   "verdict": "drift (moderate)",
+   "why": "Architecture matches canon (one platform, colonnade, small temple, ballcourt) and is the most believable composition, but the plaza is a perfect rectangle with white figures scattered at regular spacing, the colonnade frieze is uniform, and the surrounding city is pasted low-rise squares with no street pattern. Reads as a museum model.",
+   "fix": "Add visitors in groups, shade sails, a queue at a water station, food carts, shadows from tree crowns, uneven stucco and sun-bleached paint, a worn path across the plaza, dust; surround with 3-6 storey blocks with laundry, cisterns, parabolic dishes."
+  },
+  {
+   "n": 9,
+   "label": "Itzimna interchange from above",
+   "verdict": "drift (mild)",
+   "why": "Good reading of the hall and viaducts; but towers beyond are family A clones, and the bus court is a row of identical white buses with identical shade sails in primary colours; the cenote at bottom right has a perfect cliff face.",
+   "fix": "Varied livery wear, cargo, queues, tuk-tuk ranks irregularly parked, crowd density at platform edges; towers from canon; add overhead wires, signal boxes, graffiti-free but dust-stained walls."
+  }
+ ],
+ "grid_wide_findings": {
+  "photographic_look": "Ground grids (people, interiors, economy, rural, governance, health) sit in the same register: soft natural light, plausible depth of field, mild saturation. They are more convincing because people and objects carry varied wear. The aerials lack any of that: uniform sharpness, uniform saturation, no atmospheric perspective, no film grain, no lens artefacts.",
+  "colour_grade": "World default is warm daylight (R-B about 15-30). Outliers: atlas_above 3 (+62), 2 (+38), scale_dusk (sat 39, over-lush), vehicles and atlas_transport (cool cyan seas and pine forests, R-B -23 and -3) which look like stock travel photography against the dry ochre world; occasions/ward sheets are studio.",
+  "over_clean": "Common to every grid: no grime, no cables, no laundry, no dust on white stucco, no sun-bleaching. Strongest in atlas_above, vehicles, scale_infra, arch35.",
+  "repeats": [
+   "pyramid clones (atlas_above 2,5,6,9; atlas_districts 5,6; cities 1)",
+   "identical white buses and tricycles on road (atlas_above 5, 9; scale_infra)",
+   "uniform scattered white dots as people (atlas_above 8, 9; scale_infra)",
+   "same teal-red banding on every pier"
+  ],
+  "drought_palette_violations": [
+   "scale_dusk: lush palms, bougainvillea, green forest, turquoise water bodies",
+   "atlas_above 4: lush pots",
+   "atlas_districts 5 harbour: tropical turquoise sea (acceptable at Chicxulub only if milky)",
+   "vehicles 1,2,3,5,7,8 and atlas_transport: Caribbean-saturated sea and green pine forests (pines only legitimate in K'iche' highlands)",
+   "arch35 panel 9 and scale_infra: pools of clean turquoise water in the city (water-treatment tanks are fine; free pools are banned)"
+  ],
+  "architecture_kit": "Colonnades, banded pillars, stepped-triangle friezes, lattice and solar crests are consistent everywhere. The tower silhouette is not (families A/B/C above). Also: atlas_districts 5 shows Chicxulub pier with a sailing coaster ok; context/economy ok.",
+  "people_dress": "Consistent with people_block in nearly every grid; white ipil + indigo skirts + K'iche' red-purple brocade at roughly canon mix. Drift: vehicles 9 shows bare-chested loincloth paddlers in a dug-out (banned 1500s read, contradicts 'vessels show 2 post-1980 technologies'); vehicles 4 on road is fine. atlas_tourists foreigners correct. Few panels show mesh heat capes.",
+  "vehicles": "Trains, hydrofoil, wing-sail: ok. vehicles 9 dugout canoe is drift. atlas_above vehicles are too small and identical to read.",
+  "lighting": "Ground grids: believable. Aerial 3 and 7: HDR-like glow. scale_dusk: hyper HDR. interiors/economy: good god-ray and soft window light, the most photographic."
+ },
+ "prompt_fixes_for_atlas_above": {
+  "global_add": "Documentary drone photography, DJI Inspire 3 / Zenmuse X9 look, 35 mm equivalent at 120 m unless stated, f/4 to f/5.6, ISO 200-800 with visible fine film grain, natural dynamic range with lifted shadows and protected highlights, true atmospheric perspective: contrast, saturation and sharpness fall with distance, soft blue-grey haze and dust; no tilt-shift, no miniature effect, no HDR halo, no oversaturated orange; slightly desaturated sun-bleached palette, olive, grey, straw, cream limestone; lived-in clutter on every terrace: laundry, water tanks, pipes, cables, solar strings, dust on piers, patched and sun-bleached stucco, uneven paint, stained roofs; varied tower heights (10, 14, 18, 22, 25 storeys), irregular spacing following roads, clusters of different sizes; vehicles bunched and different sizes, people in groups and queues, not evenly spaced; all water far below in dark pale-ringed cenotes.",
+  "tower_sentence_replace": "TOWER (canon, use everywhere): slender garden tower of 10 to 25 storeys with stepped hammock terraces on two or three sides, a vertical service core, lattice roof crest with solar panels, 3-6 storey colonnaded podium; never a pyramid, never a slab or glass tower, never a ziggurat with a pointed top.",
+  "never_add": "NEVER: pyramids except the single sacred platform, repeated identical towers, evenly spaced vehicles or people, symmetric mirrored composition, tilt-shift, saturated orange sky, turquoise swimming pools, lush palms, glossy white plastic surfaces.",
+  "panel_prompts": {
+   "1": "Panel 1: Sentinel-2 style true-colour satellite image of the northern Yucatan plain in dry season, slightly hazy, desaturated olive, ochre and grey, natural 10 m pixel texture and faint sensor banding, no mosaic or crosshatch texture. A thin straight north coast with a pale milky-green lagoon and a few rectangular pale pink salt pans. The city is an irregular fractal pattern of pale grey clusters following straight viaduct and road lines, forest patches of varied tone between, one white sacbe running north-south; a broken arc of sinkholes of different sizes, some dry, curving round the south from coast to coast. Thin cloud shadow in one corner.",
+   "2": "Panel 2: aerial dawn at 120 m looking east, 35 mm, f/4, slight haze, film grain. Foreground: two canon garden towers with laundry and water tanks on terraces. Mid-distance: tower clusters of different heights and spacing along a curved viaduct with a white train. Horizon: low sun behind thin haze, far towers pale blue-grey and low contrast, not identical. Warm but restrained light, no pink wash.",
+   "3": "Panel 3: aerial late dusk at 200 m looking west, 50 mm telephoto, ISO 800 grain. Neutral blue sky overhead grading to a thin orange band at the horizon, flat plain, canon terraced towers (10-25 storeys, not slabs) with warm light in only some windows and terraces, viaduct lamps dim and irregular, dust haze, dark rota districts. No saturated orange.",
+   "5": "Panel 5: approach from the east at 120 m, viaduct on the left third with a white train banded turquoise and red, a straight road beside it curving slightly, mixed traffic bunched in convoys: three tankers, then a gap, buses of different liveries, tricycle taxis, cargo tricycles; dust plume; irregular sinkholes with dark water far down inside wide pale rings; canon towers of mixed heights on the horizon softened by haze.",
+   "6": "Panel 6: 400 mm telephoto from the dry plain at 15 km, strong compression, overlapping canon towers of different sizes fading into blue-grey haze, heat shimmer layer at ground level, sharp burnt stubble and cracked soil in the foreground with shallow depth of field, a dry sinkhole ring mid-ground.",
+   "7": "Panel 7: night from a tower roof, ISO 3200 grain, bloom around lights, patchy lit windows, dark districts between, dim irregular turquoise viaduct lamps with a lit train, residual deep-blue sky; foreground roof with laundry line, water tank, cables, hammock, dust-stained solar panel.",
+   "8": "Panel 8: sacred zone at 250 m, same plan as before, but plaza with groups of visitors, shade sails, a queue at a water station, food carts, a worn path, uneven stucco, sun-bleached paint; surrounding 3-6 storey blocks with laundry, cisterns and dishes, street pattern irregular.",
+   "9": "Panel 9: interchange at noon from 120 m, same hall, buses of varied livery and wear, irregular tricycle ranks, crowds at platform edges, overhead wires, dust-stained walls, canon towers of mixed heights beyond; cenote edge irregular with rubble apron."
+  }
+ },
+ "ranked_rerender_list": [
+  {
+   "rank": 1,
+   "image": "atlas_above (panels 3, 2, 5, 6)",
+   "why": "Pyramid-clone family A and orange slab family B break canon and read as AI at first glance; rerender as 3 single-panel jobs (2/3, 5/6, 7/9) pasted via scripts/assemble.py, then 1 and 8"
+  },
+  {
+   "rank": 2,
+   "image": "atlas_above panels 1, 7, 8, 9",
+   "why": "Satellite mosaic texture, noiseless night, empty perfect plaza"
+  },
+  {
+   "rank": 3,
+   "image": "scale_dusk",
+   "why": "Lush palms and flowers contradict the drought; hyper HDR; slab towers; the world's most AI-looking single frame after atlas_above"
+  },
+  {
+   "rank": 4,
+   "image": "atlas_districts panels 5 and 6 (and 3 minor)",
+   "why": "Pyramid towers in the horizon, tropical sea"
+  },
+  {
+   "rank": 5,
+   "image": "cities panels 1 and 3",
+   "why": "pyramid-tower family, and a Castillo clone at panel 3 beside a second temple (conflicts with 'no Castillo clones' and 'one sacred zone' unless it is Chichen)"
+  },
+  {
+   "rank": 6,
+   "image": "vehicles panel 9",
+   "why": "Dug-out canoe with bare-chested paddlers breaks the 2035 evolution rule"
+  },
+  {
+   "rank": 7,
+   "image": "vehicles panels 1,2,3,5,7 and atlas_transport panels 5,6,7",
+   "why": "Caribbean-stock cyan sea and pine forest, over-clean; ground them in the ochre lowland (pines only in the K'iche' highlands)"
+  },
+  {
+   "rank": 8,
+   "image": "atlas_daynight panels 7 and 8",
+   "why": "High-rise slab silhouettes, over-lit; reads Dubai"
+  },
+  {
+   "rank": 9,
+   "image": "food panels 3,5,6,7,9 (backgrounds)",
+   "why": "Solid turquoise towers are a third tower type; the foreground is good, consider only a background swap"
+  },
+  {
+   "rank": 10,
+   "image": "arch35 panel 9; scale_infra",
+   "why": "clean turquoise pools; people-dot spacing; acceptable but over-clean"
+  },
+  {
+   "rank": "keep",
+   "image": "anchor, scale_rush, interiors, economy, governance, religion, atlas_people, atlas_rural, atlas_health, atlas_leisure, ai, context",
+   "why": "photographic register and canon tower; use these and atlas_above 4 as the style target"
+  }
+ ],
+ "suggested_global_prompt_footer": "STYLE (add to every Maya wide, aerial or skyline prompt): documentary photograph, 35 mm lens, natural dynamic range, fine film grain, atmospheric perspective with haze, desaturated sun-bleached palette (olive, grey, straw, cream limestone, soft turquoise and achiote accents), lived-in clutter and weathering, varied tower heights and spacing, groups not evenly spaced people and vehicles, canon slender terraced garden towers only (no pyramids, slabs or glass), dry drought vegetation, no tilt-shift, no HDR halo, no saturated orange, no turquoise pools.",
+ "caveats": "Visual review only; the Pillow statistics are coarse. Not checked: ward/arch timelines (studio sheets), occasions and everyday sheets (white-background studio sheets, out of scope for photographic comparison). Fixes are prompts, nothing was rendered."
+}

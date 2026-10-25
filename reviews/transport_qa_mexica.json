@@ -1,0 +1,402 @@
+[
+ {
+  "image": "atlas_transport",
+  "panel": "1 Causeway maglev interior",
+  "vehicle": "maglev, lake causeway",
+  "verdict": "FAIL",
+  "severity": "major",
+  "problem": "The window shows two parallel road/causeway strips with trees and no visible guideway or beam under or beside the car; the 'maglev' cannot be tied to any guideway, and the view is level with the strips so the car seems to float beside them.",
+  "bbox": [
+   150,
+   60,
+   430,
+   260
+  ],
+  "correct": "Window shows the car's own concrete guideway beam running ahead to the horizon with the cycleway on a separate parallel strip.",
+  "fix": "re-render panel: interior of a maglev car on the lake causeway, forward window showing the elevated guideway beam centred ahead on piers, cycleway alongside, lake both sides."
+ },
+ {
+  "image": "atlas_transport",
+  "panel": "2 Elevated rail platform",
+  "vehicle": "maglev/rail train at platform",
+  "verdict": "FAIL",
+  "severity": "major",
+  "problem": "Train body sits level with the platform edge but only a thin single rail line is visible, running out of frame on the platform side; no guideway or second rail under the train's length. The nose looks to overhang the parapet. Passengers (incl. uniformed guard and backpacker) stand directly beside and in front of the nose line, level with the cab, with no edge line or gap.",
+  "bbox": [
+   460,
+   320,
+   1000,
+   520
+  ],
+  "correct": "Train sits centred on a clearly visible twin-rail or beam track along its whole length, platform edge with tactile line, passengers waiting behind it.",
+  "fix": "re-render panel: elevated station platform, train aligned on a visible guideway for its full length, platform edge line, passengers well behind the edge, boarding at doors."
+ },
+ {
+  "image": "atlas_transport",
+  "panel": "3 Cable-car interior",
+  "vehicle": "gondola cabin",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Cabin hangs from a single cable with pylons and other cabins on the same line; plausible. Pylon top holds a station, ok.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "",
+  "fix": "re-render panel: "
+ },
+ {
+  "image": "atlas_transport",
+  "panel": "4 Water-bus deck",
+  "vehicle": "water bus",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Hull and wake plausible; crew member stands at the forward rail looking out, acceptable.",
+  "bbox": [
+   300,
+   230,
+   520,
+   450
+  ],
+  "correct": "",
+  "fix": "re-render panel: "
+ },
+ {
+  "image": "atlas_transport",
+  "panel": "5 Maglev cab forward view",
+  "vehicle": "guideway seen from vehicle",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "Ahead track is a ladder of two steel rails on sleepers in a narrow trench, seen from high and above it, which reads as conventional rail and not a maglev beam; the vehicle window looks down onto the track rather than along it. It ends at a station, so continuity is fine.",
+  "bbox": [
+   260,
+   140,
+   640,
+   640
+  ],
+  "correct": "Beam or slab with centre guideway and no sleepers, seen along the line of travel.",
+  "fix": "re-render panel: forward window of a maglev cab showing a smooth concrete guideway beam with a central guide rail running to a station gate."
+ },
+ {
+  "image": "atlas_transport",
+  "panel": "6 Vertical bus interior",
+  "vehicle": "spiral-ramp bus",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Window shows spiral ramps and a train at the bottom; consistent with canon. Bus not seen outside.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "",
+  "fix": "re-render panel: "
+ },
+ {
+  "image": "atlas_transport",
+  "panel": "7 Cargo trike and robot",
+  "vehicle": "trike, delivery robot",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "A lattice gantry spans the path at far right with no purpose visible (looks like a catenary portal over a path with no rail below).",
+  "bbox": [
+   900,
+   60,
+   1180,
+   200
+  ],
+  "correct": "Gantry is a cable-car station or a rail portal with rails below.",
+  "fix": "re-render panel: remove the empty gantry or place it over a rail line."
+ },
+ {
+  "image": "atlas_transport",
+  "panel": "8 Terminal hall, ferry",
+  "vehicle": "wing-sail ferry",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "Two tall flat sail panels stand behind a cruise-ship-like white hull, not visibly stepped into the deck (no mast bases or rigging).",
+  "bbox": [
+   1050,
+   730,
+   1180,
+   850
+  ],
+  "correct": "Rigid sails on visible rotating bases in the deck.",
+  "fix": "re-render panel: show the sail bases and rotating mounts on the deck."
+ },
+ {
+  "image": "atlas_transport",
+  "panel": "9 Night causeway tram",
+  "vehicle": "tram",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "Tram sits on three or four fanning flush rails, ok. Door side: the visible flank is away from the platform, so doors cannot open onto it; platform edge has no gap marking. Rails in the foreground converge towards a stub at right with no switch visible.",
+  "bbox": [
+   610,
+   330,
+   900,
+   560
+  ],
+  "correct": "Tram stopped with its door side to the platform, single double-track pair visible.",
+  "fix": "re-render panel: tram halted with its doors on the platform side, one pair of flush rails per track."
+ },
+ {
+  "image": "vehicles",
+  "panel": "1 Water-bus",
+  "vehicle": "solar catamaran",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Hulls, wake and roof plausible.",
+  "bbox": [
+   40,
+   130,
+   590,
+   330
+  ],
+  "correct": "",
+  "fix": "re-render panel: "
+ },
+ {
+  "image": "vehicles",
+  "panel": "2 Serpent incline",
+  "vehicle": "funicular on stair",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "Car body overhangs the rail edge on the right beyond the stair parapet and its rails vanish into a portal; only one pair is visible, no passing loop; people walk on stairs close to the track without barrier on the stair side.",
+  "bbox": [
+   840,
+   70,
+   1050,
+   230
+  ],
+  "correct": "Car centred on twin rails, stepped floor, barrier between stair and track.",
+  "fix": "re-render panel: funicular centred on twin rails with a visible rack or cable slot and a guard rail beside the stair."
+ },
+ {
+  "image": "vehicles",
+  "panel": "3 Viaduct incline",
+  "vehicle": "funicular on slope",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "Car is wider than the narrow guideway slab below it, so the body hangs past both edges; rails barely visible; the viaduct is on slope with no passing loop.",
+  "bbox": [
+   1430,
+   140,
+   1590,
+   280
+  ],
+  "correct": "Guideway as wide as the car with rails visible and a passing loop mid-line.",
+  "fix": "re-render panel: incline car centred on a guideway of matching width with visible rails."
+ },
+ {
+  "image": "vehicles",
+  "panel": "4 Spiral bus",
+  "vehicle": "ramp bus",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Bus on spiral ramp, plausible; lamps only.",
+  "bbox": [
+   120,
+   460,
+   470,
+   630
+  ],
+  "correct": "",
+  "fix": "re-render panel: "
+ },
+ {
+  "image": "vehicles",
+  "panel": "5 Quetzal maglev at station",
+  "vehicle": "maglev",
+  "verdict": "FAIL",
+  "severity": "major",
+  "problem": "Train body overhangs the platform and the beam: near the nose the body sits left of and above the beam, whose width is a fraction of the train's, and the lower body disappears behind a wall, so the train reads as floating beside its guideway. Along the platform no guideway or rail is visible under the cars. Two women stand on the structure right beside the nose, within the guideway envelope.",
+  "bbox": [
+   190,
+   260,
+   1100,
+   610
+  ],
+  "correct": "Train straddles or sits on a beam as wide as the vehicle, centred, guideway visible along the full platform, passengers behind the platform edge.",
+  "fix": "re-render panel: maglev stopped at a platform, body centred on a visible guideway beam of matching width, platform edge line, passengers behind it, beam continuing straight over the lake."
+ },
+ {
+  "image": "vehicles",
+  "panel": "6 Cargo barge pusher",
+  "vehicle": "push boat and chinampa barge",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Plausible; floating beds on a barge.",
+  "bbox": [
+   1350,
+   490,
+   1600,
+   700
+  ],
+  "correct": "",
+  "fix": "re-render panel: "
+ },
+ {
+  "image": "vehicles",
+  "panel": "7 Silver Route carrier",
+  "vehicle": "wing-sail cargo ship",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Rigid sails on a hull with deckhouse; sails stand on deck, plausible.",
+  "bbox": [
+   50,
+   740,
+   570,
+   1000
+  ],
+  "correct": "",
+  "fix": "re-render panel: "
+ },
+ {
+  "image": "vehicles",
+  "panel": "8 Cable car",
+  "vehicle": "gondola",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Cabin hangs from one cable by a grip; second line spans tower to tower cleanly.",
+  "bbox": [
+   700,
+   720,
+   1250,
+   1010
+  ],
+  "correct": "",
+  "fix": "re-render panel: "
+ },
+ {
+  "image": "vehicles",
+  "panel": "9 Acalli",
+  "vehicle": "dugout with pole",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "A paddled raw dugout. Canon forbids it as the 2035 vessel; ok only as a heritage vessel. Hull and pole physically fine.",
+  "bbox": [
+   1340,
+   770,
+   1700,
+   1010
+  ],
+  "correct": "Heritage craft, labelled so.",
+  "fix": "re-render panel: keep as heritage craft."
+ },
+ {
+  "image": "scale_infra",
+  "panel": "single frame",
+  "vehicle": "viaduct, cable car, lock, water buses, tug",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Viaduct continues to the horizon; cable car line on pylons with cabins hanging; tug in lock plausible. The train on the viaduct at left is small and partly hidden.",
+  "bbox": [
+   0,
+   230,
+   900,
+   520
+  ],
+  "correct": "",
+  "fix": "re-render panel: "
+ },
+ {
+  "image": "scale_rush",
+  "panel": "single frame",
+  "vehicle": "viaduct train, cable car, water buses, barges",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Train sits on the deck and the viaduct runs on to a bridge, ok; several cable lines cross at pylons far away, acceptable; tail car stops short in front of a building at the left.",
+  "bbox": [
+   0,
+   210,
+   740,
+   390
+  ],
+  "correct": "",
+  "fix": "re-render panel: "
+ },
+ {
+  "image": "atlas_above",
+  "panel": "2 Causeway viaduct",
+  "vehicle": "viaduct train",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Train on beam, continues to horizon and into a station.",
+  "bbox": [
+   1020,
+   230,
+   1280,
+   290
+  ],
+  "correct": "",
+  "fix": "re-render panel: "
+ },
+ {
+  "image": "atlas_above",
+  "panel": "3 Lake causeway maglev",
+  "vehicle": "maglev on guideway",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Train sits on top of the beam, centred, with beam continuing to the island; cycleway separate. Best example of correct alignment.",
+  "bbox": [
+   250,
+   330,
+   720,
+   490
+  ],
+  "correct": "",
+  "fix": "re-render panel: "
+ },
+ {
+  "image": "atlas_above",
+  "panel": "6 Hub station",
+  "vehicle": "viaduct, station",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Several lines merge at a roofed station; trains on viaducts with rails visible; the lines cross over without junction detail.",
+  "bbox": [
+   1280,
+   540,
+   1920,
+   740
+  ],
+  "correct": "",
+  "fix": "re-render panel: "
+ },
+ {
+  "image": "atlas_above",
+  "panel": "1,4,5,7,8,9",
+  "vehicle": "viaducts, cable lines",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Viaducts continuous with a train on the deck; cable lines are single loops pylon to pylon.",
+  "bbox": [
+   0,
+   0,
+   1920,
+   1080
+  ],
+  "correct": "",
+  "fix": "re-render panel: "
+ },
+ {
+  "image": "atlas_daynight",
+  "panel": "1,3,6,8,9",
+  "vehicle": "night viaduct, water-bus, cable car, station",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Elevated train, cable cabins and water-bus at jetty are plausible. In panel 6 a crowded stairway climbs to the platform and the train sits at the top.",
+  "bbox": [
+   1280,
+   360,
+   1920,
+   720
+  ],
+  "correct": "",
+  "fix": "re-render panel: "
+ }
+]

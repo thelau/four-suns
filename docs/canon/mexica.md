@@ -233,7 +233,7 @@ captions `work/r80/caption.json`. Not rendered. Tags: [A] attested, **[INVENTED]
 
 - **Districts [names A, figures INVENTED]:** 1 the Island (the four campan and the precinct) 2.1 M; 2 Tlatelolco 0.7 M; 3 Tlacopan 2.4 M;
   4 Azcapotzalco 3.2 M (freight port); 5 Tepeyacac-Ecatepec 5.2 M (working tower belt); 6 Cuauhtitlan 3.5 M (edge); 7 Chapoltepec 1.5 M
-  (wealthiest, low terraces); 8 Coyohuacan 2.6 M (university on the Pedregal lava); 9 Iztapalapa-Huixachtlan 3.8 M (middle-income waterfront);
+  (wealthiest, low terraces); 8 Coyohuacan 2.6 M (university on the Xitle lava field, our world's Pedregal); 9 Iztapalapa-Huixachtlan 3.8 M (middle-income waterfront);
   10 Xochimilco-Chalco 1.6 M (chinampa lake towns, height cap); 11 Tetzcoco 2.4 M; 12 Tlalpan-Ajusco 1.0 M. Totals: 30 M, 2,000 km² built-up,
   15,000/km²; the capital district is 5,200 km² (lake 1,050, chinampas 420, water forest 1,400, farmland 280, dike works 50).
 - **Urban rules [INVENTED]:** no informal settlements (calpolli land cannot be sold or squatted; migrants are enrolled and housed);
@@ -253,7 +253,7 @@ captions `work/r80/caption.json`. Not rendered. Tags: [A] attested, **[INVENTED]
   families in mixed dress, the quarter marked only by red lacquered gateways.
 - **Lake and height [INVENTED levels, A geography]:** city datum 2,240 m; Lake Texcoco mean 2,236 m (seasonal swing 80 cm);
   Xochimilco-Chalco 2,239 m; city canals 2,238 m; dike crest 2,242 m; subsidence at most 2 cm a year (our Mexico City: up to ~40 cm).
-- **Climate [basis A, adjustments INVENTED]:** about 837 mm of rain a year, 81 % from late May to mid-October; highs 22-27 °C, lows 7-13 °C;
+- **Climate [basis A, adjustments INVENTED]:** about 839 mm of rain a year, 81 % from late May to mid-October; highs 22-27 °C, lows 7-13 °C;
   about 6 frost nights a year at the edges, none on the Island. The board charts it by the 18 veintenas of 10 Acatl.
 - **Numerals on the fact board (proposed script extension, pending the script historian):** flag-pouch = 160,000 and feather-pouch =
   3,200,000 (from the attested Nahuatl number words); shares are counted "of every 400"; no zero, no fractions. Arabic digits appear only
@@ -276,9 +276,9 @@ Prose (encyclopedia entries): `canon/mexica/atlas_ch5-7.md`. Jobs: `work/r90/job
   stop, no overhead wires. Silver Route passengers board at the Acapolco port hall; about three weeks to Maynila. Aviation is not in canon
   and is not shown.
 - **Seasons [A climate, INVENTED adjustments as on the fact board]:** tonalco (dry, November-May: cold clear dawns, then April-May heat
-  near 27 °C and haze) and xopan (rains, late May-mid October, afternoon storms with hail, 81 % of 837 mm). Frost about 6 nights a year at the
+  near 27 °C and haze) and xopan (rains, late May-mid October, afternoon storms with hail, 81 % of 839 mm). Frost about 6 nights a year at the
   edges (Chalco chinampas, northern plain), none on the Island; volcano snow is crisp in the dry cold, hidden in the rains, fresh at their end.
-  Lake Texcoco lowest in May (tequesquite crust [A]), highest in October (about 80 cm higher), held by the dike's sluices and pumps.
+  Lake Texcoco lowest in May (tequixquitl salt crust [A]), highest in October (about 80 cm higher), held by the dike's sluices and pumps.
 - **Feasts against the seasons (canon drift):** Toxcatl falls about 9-28 January 2035 (in 1519, May): popped-maize garlands and clay flutes [A];
   **[INVENTED]** a young flute player chosen for the year breaks his flutes at the stair foot and walks free; Toxcatl also remembers the
   precinct massacre of May 1520 [A, before the divergence]. Ochpaniztli falls in the May heat; Atemoztli in the wettest weeks; Izcalli
@@ -290,7 +290,7 @@ Prose (encyclopedia entries): `canon/mexica/atlas_ch5-7.md`. Jobs: `work/r90/job
   palace coacalli [A], with an elder host and a quake bag by every door. Licensed guides carry a short staff topped with a turquoise disc
   (never a raised flag or umbrella). Guests are welcomed with flower garlands [A, 1519]. Visitors offer at the Templo Mayor stair foot and may
   enter only the Ehecatl temple (canon). Cholollan: the Tlachihualtepetl, largest pyramid by volume [A], a pilgrimage centre since before 1519
-  [A], with an open terraced pilgrim path and no church on top. Chinampas are working farms: visitors buy seedling blocks (chapines [A]) and ride
+  [A], with an open terraced pilgrim path and no church on top. Chinampas are working farms: visitors buy seedling blocks [A; our world's Spanish word chapines is not used in-world] and ride
   the farmers' flat electric barges; no painted pleasure boats with arches. Featherwork stalls sell feather-mosaic discs and brooches, never
   headdresses. Visitors photograph with palm mirrors; no phones, cameras, selfie sticks, sombreros or ponchos.
 
@@ -316,7 +316,7 @@ Tags: [A] attested, **[INVENTED]**.
 - **Education [INVENTED structure, A names]:** the telpochcalli is every child's calpolli school to 15 (lessons in the morning,
   calpolli work, quake drill and first aid from 12 in the afternoon); district calmecac from 15 to 18 by examination, secular,
   teaching the painted script, law, calendar arithmetic, horizon astronomy and the sciences, with the attested dawn discipline;
-  the precinct calmecac stays the priests' college (canon). Vaccine research leads at the federal university on the Pedregal.
+  the precinct calmecac stays the priests' college (canon). Vaccine research leads at the federal university on the Xitle lava field.
 - **Rural [INVENTED unless marked]:** the 1519 system scaled up: milpa [A] (Toluca valley the largest maize basin), maguey on the
   Apan and Mezquital plains worked by Otomi farmers [A] for pulque (elders only, canon), cord, paper and plant-fibre composites;
   amaranth a staple, harvested in December; cacao from Xoconochco [A tribute] under shade trees; cochineal from the Mixteca
@@ -344,3 +344,106 @@ Tags: [A] attested, **[INVENTED]**.
   kitchen knife, gourd cup, quilted cloth-note wallet, palm mirrors on cords, packaging of amate, maize husk or clay (one-use
   plastics banned), a quilted school satchel with a cacao counting tray, a blank screenfold notebook, brush and ink cake, rain cape,
   a dark palm mirror and a clay quake whistle.
+
+## Maglev and elevated rail: build rules (ruling 25 Oct 2026, Mexica keeper)
+- **Guideway form [INVENTED]:** post-and-lintel, never arches. Paired square tezontle-clad piers every ~40 m carry a flat concrete beam, a shallow box girder about 3 m wide with a raised inverted-U lip and a flat centre running surface. The maglev is a straddle-type train: its skirts wrap the beam, so body width is about 1.3 x beam width, with the beam clearly visible at the nose, tail and through the skirt gap. Trunk rail (lines 1-4) is the same beam carrying twin steel rails flush in a slab, with side walkway and low parapet. Xicalcoliuhqui band on the parapet face only, never on the running surface.
+- **Station and platform edge:** side platforms 4.5 m wide, a jade floor line 1 m from the edge, a waist-high glass-free bronze-and-composite screen with sliding doors that match the train doors; passengers wait behind the jade line, none in front of the nose or beside the cab. Roof is a flat tezontle slab with a planted top and a clerestory. Stairs and ramps rise from the street; quake assembly points marked in jade.
+- **Causeway layout, Tetzcoco crossing:** a stone-faced dike carries, left to right, the cycleway and walkway strip, a ditch of planted ahuejote, then a raised twin-track maglev beam on piers standing in the lake, stone dike and saline Texcoco to the east, with water-bus lanes alongside. The beam stays centred in any window view and runs ahead to the horizon with a station at the Island end. From a car window the beam edge, the piers and the cycleway are always seen below and to one side.
+- **Aerial photography rule:** the "From above and afar" series is shot as documentary drone photographs 120 m off-axis, not as a hero postcard: flat hazy light, aerial perspective, grain, uneven crowds, laundry and roof clutter, solar panels, repairs, dust and mixed ages of stucco. Towers are talud base plus VERTICAL shaft with setbacks of planted terraces, never a wedding-cake pyramid. Not every tower alike: vary height, width, tone (red ochre, white, turquoise, weathered).
+
+## Wardrobe variation system, 25 Oct (wardrobe variation panel; Laurent: "everyone wears the same uniform")
+
+Tags: [A] attested, [A->2035] attested and adapted, **[INVENTED]**. Jobs: `work/r120/mexica_sheet_jobs.json` (6 variation sheets, not rendered). Add-on prompt text: `variation_block` in `canon/mexica/spec.json`.
+
+**Diagnosis (everyday, occasions, atlas_people, atlas_tourists).** (1) One palette: everyone is cream, charcoal, indigo or one red-ochre/turquoise, so the only difference between a clerk, a grandmother, a pilgrim and a stallholder is a hem. (2) One ornament dose: every garment carries the same full-width trim at the same places (yoke, cuff, hem), same density, same red-black-turquoise, so decoration never signals class, region or taste. (3) One cut family: the asymmetric wrap jacket, the huipil and the quilted jacket are the only three shapes; no layering, no hybrid, no cut that is clearly a calpolli, trade or youth choice. (4) One body and age: 25-35 year-olds with the same bun/topknot, near-identical grooming, no teens, no middle age, no body types. (5) No season: Tititl rain and April heat and January cold all read the same. (6) Foreigners are costumes: tourists show a hijab, a tocapu stripe, a cap, then are dressed in Mexica trim, so influence reads as a label, not as exchange. (7) The 2035 crowd has no fashion and no counter-fashion: no youth cut, no revival, no sceptics, no subculture.
+
+**The strong core (never varies; this is what keeps it Mexica, as the dominant German and Japanese influence in The Man in the High Castle leaves variation but a clear dominant look).** Mexica culture is the most centralised of the four (one federation, one calendar, a state kit, a Huey Tlatoani), so the core is strong and variation is mostly within it.
+1. **Silhouette rules:** wrap fronts (jackets, trousers, skirts) or square-neck huipil/xicolli tunics; standing or flat collars, never lapels, ties, buttoned shirts with tails; wide straight trousers or wrap skirts; cropped quilted jackets over long lower halves; no jeans, hoodies with front pocket, baseball caps, brimmed hats, ponchos, sombreros, kimono-like robes with obi.
+2. **Materials:** cotton (hand-woven and mill), maguey fibre, rabbit-hair and feather-down quilt fill [A], amate-paper composites, natural rubber (clear, black, lacquered red), cochineal, indigo, tezontle-red clay dyes, jade, turquoise, copper, bronze, obsidian; no wool of sheep (no sheep), no leather jackets (deerskin/turkey only as small pieces), no denim, no nylon-looking shell fabrics that read Western; synthetics only as plain technical fabric in earth colours.
+3. **Ornament grammar:** xicalcoliuhqui (stepped band ending in a round spiral hook), chevron band, eye/disc band, step-triangle, only from the ornament sheet; banned: Greek key, any letter-like mark. DOSE is the variable (see below), grammar is not.
+4. **Hair/face:** men clipped sides with small topknot or crop, clean-shaven or a short chin line; women high bun or two raised twists, never hanging braids; ear spools and lip plugs [A] as the signature accessory; no hats; head cloths for work.
+5. **Feet:** chunky trainers or thick-soled strap sandals; boots for rain and work.
+
+**The dials (use per persona, see the conservatism table).** Every persona gets a value on each dial, written into the prompt:
+- **Ornament dose:** 0 plain (one hem band only), 1 light (collar and cuff), 2 full (yoke, cuff, hem, as the current sheets), 3 rich (full plus second band and jade/feather-mosaic pieces). Class/office, age and occasion set it; wealth shows as quality and dose, never as a different cut, because the 1819 sumptuary law was lifted except the Huey Tlatoani's turquoise and the eagle crest.
+- **Colour:** base cream, charcoal, indigo, red-ochre, turquoise are the core; accent colours by axis below. At most 2 accents per garment.
+- **Cut drift:** 0 canonical cut; 1 one changed element (length, sleeve, collar); 2 re-proportioned (oversized, cropped, asymmetric hem); 3 hybrid with outside influence.
+- **Wear:** pressed new to patched and repaired; uneven fades, mended quilting, mixed ages in one outfit.
+
+**Axes of variation (garment-level).**
+1. **Calpolli [A->2035, details INVENTED]:** about 3,000 calpolli in the capital. Each has a colour pair shown only as a hem or sash stripe and as the cord on the shoulder jade brooch: e.g. Tlatelolco indigo-and-ochre, Chapoltepec cream-and-green, Tepeyacac red-and-black, Xochimilco turquoise-and-white. A neighbour group reads as "the same street" by that small repeat; never full-body uniform. Calpolli quilting pattern (diamond, chevron-quilt, lozenge-in-lozenge) also differs by tower.
+2. **Class and office:** pochteca: plain dark indigo wraps, dose 0, best cloth, slim black staff [A]. Councillors and officials: cream with red facings, dose 2 on collar only. Wealthy Chapoltepec: dose 1 with fine hand-woven cloth, jade, feather-mosaic brooch (no headdress), unhurried cut. Working belt (Tepeyacac): dose 2-3 on cheap cloth, repaired, brighter dye. Huey Tlatoani and eagle crest stay the only forbidden-to-copy pieces.
+3. **Age:** children: cream quilted jackets, bright trim, dose 3, school satchel; teens: fast fashion (below); 20-40: canonical core with trade drift; 40-60: conservative, longer jackets, darker, dose 1-2; elders 65+: long cream huipil or long wrap coat, red skirt, ear spools, hair pinned up, dose 2, little drift; pulque houses show only elders.
+4. **Youth fashion cycle [INVENTED]:** fashion turns on the year-bearer: each of the four bearers (Acatl, Tecpatl, Calli, Tochtli) sets a trend colour and a cut for its year, and a 13-year tlalpilli revival rule brings back the cut of 13, 26, 39 years ago. 2035 is 10 Acatl: trend accent reed-green/turquoise, oversized cropped quilted jacket (an ichcahuipilli shape), asymmetric hem, huipil worn over cycling shorts, lacquered-rubber trims, resin lip plugs, ear spools as plugs, shaved hair lines with the topknot, matching calpolli club vests; a 13-year revival of an earlier cut (collar-length hair tied at the nape, the 1880s-1930s men's style, as a retro choice) for some teens. Streetwear stays Mexica because it uses wrap fronts, quilting and xicalcoliuhqui, never logos or lettering.
+5. **Occupation:** farmer (chinampa): bare head or folded head cloth, wrap trousers, rubber boots, indigo quilted coverall; mason: tezontle-dust grey coveralls with red knee patches, plain helmet; porter and trike carrier: sleeveless quilted vest with strap, short trousers; featherworker (amanteca): cream smock, tiny feather scraps, magnifier loupe; cook/chocolate maker: apron wrap with eye-band hem, head cloth; nurse: pale jade wrap tunic [canon]; doctor: cream coat, turquoise collar [canon]; tlacuilo: ink-stained cream tunic and brush case; weaver: backstrap-loom cord at hip; dike and sluice engineer: red-ochre suit with reflective stripes; rescue eagle order: red-ochre quilted suit [canon].
+6. **Season and weather:** tonalco (Nov-May) cold dawns: rabbit-hair-lined mantle knotted at one shoulder (tilmatli [A]), quilted layers, woven scarf, closed shoes; April-May heat: sleeveless or short-sleeve huipil, folded head cloth, linen-light cotton, sandals; xopan rains: clear natural-rubber cape, waxed maguey-fibre hooded mantle, rubber boots, hail: rigid hood and a woven-reed rain visor (never a brimmed hat); volcano ash: face cloth and goggles; frost at Chalco: layered quilt, mitten-less wrapped hands; Izcalli night: clay lamp and warm mantle.
+7. **Urban versus chinampa/rural:** urban: trend-aware, clean, quilted jackets, trainers; chinampa: waterproof, practical, boots, head cloths, patched quilting, indigo coveralls; Otomi highland farmer: quechquemitl, maguey-fibre cloth, earthy undyed tones.
+8. **Region, confederate members [A->2035, details INVENTED]:** they are members, not conquered, and keep their own dress as living culture; their dose and colour are their own.
+   - **Tlaxcalteca:** red-and-white bordered mantles [A]; men hair tied at the crown with a red cord; women's huipil with red-white stepped bands; strongest, most conservative non-Mexica style, shown in the Tlatocan.
+   - **Purepecha:** dark indigo or near-black wraps, copper ear and lip ornaments, a wide red wrapped sash, women's hair wound as a crown (no hanging braids), their own stepped-diamond lattice band (not the ornament sheet).
+   - **Mixtec-Zapotec (Oaxacan 5%):** pale huipil and quechquemitl with cochineal-red rhomb and step-triangle bands woven on the backstrap loom, bright stripes in women's sash; men in white tunic and wrap trousers with a striped cloth shoulder bag; their lattice bands are NOT the fret.
+   - **Huastec / Gulf:** white cotton, women's quechquemitl in black-white figured weave, hair wound in a rope-and-yarn crown; men in loose white trousers, short tunic and a woven fibre headband.
+   - **Maya borderlands (Xoconochco, Chiapas):** ipil with embroidered yoke and hair in a low bun, men in white tunic with a red head cloth; ordinarily crossed by trade and marriage.
+   - **Zacatecco (northern, 1600s expansion):** miners and mule-less caravaners in thick quilted trousers, deerskin trim, dust cloth over the mouth; the frontier is practical, drab and layered.
+9. **Religion and day-sign:** birth-sign colour is shown by a wrist cord (east red, north black, west white, south blue [A directions]) beside the vaccination jade-bead cord; the nextlahualli strip is carried in a small amate pouch; priests as canon (black xicolli, turquoise or red band); tonalpouhqui elders in a cream mantle with a seed-pouch and a bundle of red beans; no household altar items on the body; marigold garlands only in the feast windows.
+10. **Subcultures [INVENTED]:** (a) ulama fans: calpolli-club quilted vests and gourd rattles, never scarves; (b) cuicacalli youth: flower-song poets in layered huipil with a flute case; (c) dark-mirror sceptics: undyed or black clothing, a black disc pendant, no ornament, plain cord; (d) plain-rich minimalists (pochteca children): dose 0 in perfect cloth; (e) rubber-night clubbers: lacquered red and black rubber, quilted skirts, lip plugs (occasion_block territory); (f) tonalco revivalists: collar-length tied hair and 1950s cuts; (g) couriers and cyclists: cropped quilt jackets, rubber knee wraps.
+11. **Trading partner influence (strength as share of Mexica garments showing it, and how it shows).** Influence enters the Mexica kit only as one adopted detail; foreign residents keep their own dress with one local piece (the people_block rule).
+    - **China (Silver Route, 5.5% home language; strongest, about 10% of Mexica garments):** frog-toggle closures and knotted buttons on quilted jackets, silk-lined cuffs, mandarin-placket collars on youth jackets, jade discs; residents in silk jacket, stand collar, wide trousers, cloth shoes; the quarter marked by red lacquered gateways only.
+    - **Tawantinsuyu (Andean, 2%; medium, about 5%):** tocapu squares as bag and sash panels (never as Mexica ornament), alpaca-like (vicuna) scarves, wrap jackets, women's hair under a folded cloth; no ponchos.
+    - **Atlantic Republic and British North (1.5% English; light, about 2%):** tailored dark coats, field vests, outer pocket layers on Mexica jackets; residents in plain Western coats plus one local piece.
+    - **Maynila (Tagalog-Malay 1.5%; light, about 2%):** the patterned sarong border, the headscarf and long tunic, the brimless cap; borrowed as sash cloths and scarves.
+    - **Maya League (2.5%; medium, about 4%):** embroidered ipil yoke, white tunic, red head cloth; borrowed as a yoke pattern in non-Mexica-owned bands.
+    - The crowd never converges: foreign look stays 5-15 % of faces in the capital and nearly 0 % in rural valleys.
+
+**Conservatism table (dial per persona; 0 frozen, 3 fast).**
+| Persona | Conservatism | Variation drivers |
+|---|---|---|
+| Huey Tlatoani, Cihuacoatl, judges, priests, eagle/jaguar orders | 0.1 | state kit, small personal choices |
+| Elders 65+, tonalpouhque | 0.2 | age, calpolli, ear spool, wear |
+| Pochteca, officials, market judges | 0.3 | plain cloth, quality, one stripe |
+| Tlaxcalteca, Purepecha, confederate nationals | 0.2 | own tradition kept |
+| Workers, farmers, rescue | 0.5 | trade kit, wear, season |
+| Adults 20-50 urban | 1.5 | trade drift, calpolli, season |
+| Teens and youth | 3 | year-bearer cycle, subcultures, partner detail |
+| Foreign residents | 1 | own dress plus one local piece |
+
+**Crowd rule (replaces 40/40/20 for new crowd prompts).** 25% canonical full dress, 30% core with personal drift (dose, colour, calpolli stripe), 15% youth/subculture, 10% occupation kit, 8% confederate nationals (visible differences), 7% foreign residents with one local piece, 5% in season gear (cape, mantle, head cloth). Never three adjacent people in the same colour and dose; vary age, height, build and wear; at least one person in plain 0-dose cloth per group.
+
+**Do not** repeat the same trim on every body; do not make confederate dress a costume (it is a living tradition, drawn with its own motifs and not the ornament sheet's fret); do not let foreign dress become "Mexica with one stripe".
+
+## Public display and commercial communication system (25 Oct 2026; Laurent: "no advertising or public messaging anywhere")
+
+Prose and captions: `canon/mexica/display.md`. Jobs: `work/r122/mexica_display_jobs.json` (`mex_disp_commerce`, `mex_disp_civic`), captions `work/r122/caption.json`. Not rendered. Tags: [A] attested, [A→2035], **[INVENTED]**. Comparison set: real Tlatelolco tianguis (Cortés, Sahagún: goods in rows by trade, judges, cacao as small change), the tribute rolls (Codex Mendoza: painted pictograms with dot counts), Soviet and Chinese posters (pictures plus slogans, state-paid, one voice), Japanese shotengai (covered arcades, noren shop curtains, paper lanterns, shop-mark pictograms, loud calling).
+
+**One grammar:** messages are pictures, colours, goods, voices and smells, never words. Every message is addressed to a place and an hour, never to a person: the machine counts footfall, stock and time; a person reads (the pohua rule). No personalised targeting, no tracking for sale; calpolli data-commons consent forbids it **[INVENTED]**. So 2035 Tenochtitlan has advertising like Tlatelolco had it (display, calling, quality marks), not like feeds.
+
+1. **Commerce (tianguis economy).**
+   - Trade by colour **[INVENTED]**: stall awnings are undyed cotton with one band: ochre food, cochineal red cloth and featherwork, jade herbs and medicine, cream clay, stone and copper, indigo-black books and devices. Stalls stand in rows by trade as at Tlatelolco [A]. The goods are the sign: tall mounded pyramids, fanned cloth lengths, hung rows of chiles.
+   - Maker's mark **[INVENTED]**: each workshop or house has one pictogram (feather, jaguar paw, a gourd, a spiral hook), stamped on amate wrapping, fired into pots, woven into cloth selvedge, painted on a trike. It is the brand equivalent; it names no one and carries no slogan. Quality is vouched by the market judge's clay seal on a red wax tab or a stamped cord [A→2035: calibrated balances and judges are canon]; no star ratings, no scores (machine scores are unlawful).
+   - Prices without numerals: a small tray of real cacao beans beside the goods (the price is the beans) [A→2035; render-safe]. In composites the money mark plus dots can be added later. Payment: round cream pay-disc glowing cacao brown (existing canon); cloth right unchanged.
+   - Guilds: pochteca keep the humility rule: dark indigo wraps, a slim black staff leaned at the lintel as the house sign, no frontage sign. Craft quarters (Amantlan feather, Tzintzuntzan copper) show their craft by materials in the window, not signs.
+   - Arcades (shotengai analogue): calpolli shopping streets under tower podiums, split cloth curtains at shop doors dyed with the shop pictogram, round amate-paper lamps, round cream shop plaques with a colour glyph (existing canon).
+   - Voices, sound, scent **[INVENTED, from attested criers]**: pregoneros with hand drums and shell trumpets (each market has its own call), copal and cacao foam poured from a height (chocolate houses are scent advertising), comal smoke. Loudness is regulated by the calpolli council; none after dusk.
+   - Vehicles: cargo trikes and boats carry the maker's pictogram and a trade colour stripe, never a wrap or slogan; bundles are tied with stamped clay-seal cords.
+   - Screens: plain glowing panels at tower podiums and stops, showing one slow painted image on a loop (ripening maize, steam over a pot, a loom). No faces, no avatars, no motion graphics. The stallkeeper sets the image; the panel cannot see who walks by.
+2. **State and civic messaging.**
+   - Voice: the calpolli, not a leader. The Huey Tlatoani has no portrait or statue on any wall **[INVENTED]**; the office is shown only by the turquoise diadem pictogram and the eagle emblem on gateways and official vehicles; no flags. Tone: calm, instructive, elder-voiced, plural (we-do), like Codex Mendoza instructions to youth. This is the difference from Soviet and Chinese posters: no hero figure and no slogan banner, but the same dependence on a repeated picture.
+   - Payers: calpolli budget (tequitl share) for walls and notices; federal tribute for quake, health and census campaigns. No private paid political messaging, no paid political posters; ballot jars carry the candidate's pictogram.
+   - The veintena wall **[INVENTED]**: each calpolli keeps one long stucco wall in its square, repainted by its tlacuilo every veintena (20 days) with flat-colour figures: vaccination bead, hand-washing, herb sprig, quake bag, notices of the next market day. It is the newspaper. Painted-record rule: the wall is the original.
+   - Campaigns: quake drill (Ollin colours red and turquoise two-fold, jade assembly plazas, marshals in red-ochre vests); blood donation (nextlahualli: one red drop on cream amate pictogram plus the sealed bag; pavilions at quays); vaccination (jade bead cord); census (screenfold, palm mirror, ochre fingertip mark; round door tile in the household's calpolli colours as address **[INVENTED]**).
+   - Wayfinding and warning frames unchanged (script_spec.json). Embassies show their nation only by their gateway.
+   - Protest: seated, round black discs, drums and conches; no banners or placards (existing canon).
+3. **Religion in public.** Decided: no corner day-sign shrines. The Templo Mayor is the one sacred zone, and the public sees religion as sound (conches at dawn, noon, dusk and midnight), copal smoke, the offering at the stair foot, wrist cords, household niches seen through open doors, and marigold garlands and flower arches only in feast windows. Calpolli halls have no shrine. A small day-sign plaque may mark a birth-day cord or a clinic herb sign, never a cult object in the street.
+4. **AI-era media.** Screens ("mirrors") show plain glowing images; the AI's speech is a smoke-grey shimmer; the UI (dots, day sign, speech scroll, Ollin) is composited later. The AI counts (footfall, stock, queue, alerts); it may not read a person or target. Day-sign booths are the scandal; an ad that read your mood would be the next one. Reception: shrugged at the stalls, resisted by tonalpouhque, Tlaxcallan members and the dark-mirror sceptics.
+5. **Where it appears:** tianguis and arcades (awning bands, maker's marks, criers, bean trays); transit stops (line colour disc, footprint trail, black directional panel; no ads inside stations beyond one plain image panel); tower podiums (the veintena wall, plain loop panel, shop plaques); canal quays (blood pavilion, criers, chocolate-house foam); cargo trikes and boats (livery pictogram); clothing (calpolli colour pair at hem and sash only; no logos, no print on garments); ships (hull colour band and maker's pictogram only).
+
+**display_block (paste into any street, market, stop or tower-base prompt, text-free):**
+DISPLAY (Mexica 2035): no ads, billboards, flags, pole banners or lettering. Messages are pictures: undyed awnings with one trade band (ochre food, red cloth, jade herbs, cream clay), mounded goods, a tray of real cacao beans as the price, round cream plaques with one colour pictogram, short split cloth curtains and round amate-paper lamps in shop arcades, a long stucco calpolli wall freshly painted in flat-colour figures, plain glowing panels showing one slow painted image (maize, steam), Ollin red-and-turquoise on every panel in a drill, a black staff at a guild door, vehicles with one pictogram and a colour stripe. No leader portraits, no faces on screens, no shrines outside the one precinct.
+
+**Consequences:** transit colours stay reserved for the line discs (awning bands never copy a line colour on a transit-stop frame); the wardrobe takes no logos; the economy section needs no change.
+
+## Skyline, rail-bed and window-view rules (25 Oct, ruling round 2) [INVENTED]
+- **Every tower at every distance is the tower kit**: square-plan straight shaft, red tezontle and lime stucco in red ochre with white and turquoise bands, talud base, few deep planted setbacks, flat roof garden. Never grey or glass, never a round or tiered wedding-cake stack, never a stepped silhouette (any stepped red silhouette on the water or horizon reads as a second sacred zone). Only the Templo Mayor is stepped, and only in frames about it. No cranes, no chimneys or lattice masts on the skyline; no balcony slabs.
+- **Rail bed**: the vehicle always stands ON its rails or beam. Rails run flush in the slab directly under the car, in a narrow gap beside the platform; the platform floor itself carries no rail, groove or strip except the jade line.
+- **Window views**: a view from inside a straddle car looks down onto the beam centred under the window line, with the beam lip and guide rail visible; a view from a trunk-rail car shows the rail ahead centred. A beam at the edge of frame means the viewer is on a different line and must show a second beam or cycleway.
+- **Night light**: lit towers at night are red shaft towers with glowing louvres, never glowing pyramids.

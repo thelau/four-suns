@@ -1,0 +1,291 @@
+{
+ "world": "inca",
+ "date": "2026-10-25",
+ "findings": [
+  {
+   "panel": "vehicles P1",
+   "vehicle_line": "Viaduct rack train (brown/red, 3 cars)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "issue": "About 6 people stand on the ballasted track bed alongside and in front of the car doors, between the near running rail and the handrail. There is no walkway or platform and the train is on the same level. The viaduct deck is also too narrow for rails plus walkway, and no rack rail is visible. Rails, wheels, bogies and handrails are otherwise fine. The round spandrel arches are for the world-expert (no true arches in canon).",
+   "bbox": [
+    100,
+    95,
+    300,
+    150
+   ],
+   "correct_version": "Passengers stand on a raised stone walkway with a bronze edge strip, behind a handrail, at least 1 m from the rail head; the deck shows two rails plus a toothed rack rail.",
+   "fix": "re-render panel: A brown and red three-car rack train on rails and a visible toothed centre rack rail crossing a stone viaduct. The deck has a raised walkway with a handrail on one side. People stand on the walkway behind a bronze edge strip. Nobody is on the track bed."
+  },
+  {
+   "panel": "vehicles P2",
+   "vehicle_line": "Monocable gondola cabin + station tower",
+   "verdict": "PASS",
+   "severity": "minor",
+   "issue": "Cabin hangs vertically from a grip under the cable. Tower head shows a sheave battery. Cable spans cleanly.",
+   "bbox": [
+    428,
+    0,
+    640,
+    240
+   ],
+   "correct_version": "-",
+   "fix": "-"
+  },
+  {
+   "panel": "vehicles P3",
+   "vehicle_line": "Cargo gondola cabin and stone tower",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "issue": "Hanging crate carrier is plausible (twin grips, vertical hang). The cable runs into the top of a stone tower with no visible sheave or station housing, so it is unclear whether this is a pylon or a station.",
+   "bbox": [
+    640,
+    0,
+    1280,
+    240
+   ],
+   "correct_version": "Show a sheave wheel or a pylon cross-arm at the tower top.",
+   "fix": "re-render panel: the cargo carrier hangs from a monocable that passes over a visible sheave wheel on the stone tower head."
+  },
+  {
+   "panel": "scale_rush",
+   "vehicle_line": "Red inclined rack train on viaduct",
+   "verdict": "QUESTION",
+   "severity": "major",
+   "issue": "Train is centred on visible rails on the viaduct and enters a trapezoid portal with lintel. The viaduct arches are round although canon says lintels or corbels, never arches. The deck has no walkway or rack rail, and its flat top at the near end is hard to read as an incline. This is a canon call for the world-expert; the physics works.",
+   "bbox": [
+    627,
+    147,
+    1171,
+    286
+   ],
+   "correct_version": "Viaduct with corbelled or lintelled openings, a toothed rack rail between the running rails and a narrow walkway.",
+   "fix": "re-render panel if round arches are rejected: A red train on two rails and a toothed rack rail on a stone viaduct with corbelled trapezoid openings climbs into a trapezoid portal with a lintel."
+  },
+  {
+   "panel": "scale_rush",
+   "vehicle_line": "Foreground red tram, one wire?",
+   "verdict": "FAIL",
+   "severity": "major",
+   "issue": "Tram rails are embedded in the plaza paving with no different-coloured tram lane. A cyclist rides immediately beside the nose, ahead of the rail line, and pedestrians stand on or near the rails at left. No contact wire is visible above the tram, although the roof carries a pantograph-style housing. Wireless is allowed but unclear.",
+   "bbox": [
+    600,
+    395,
+    1025,
+    582
+   ],
+   "correct_version": "Tram lane in a different paving colour with a kerb or low andesite wall; cyclists in their own green lane; a single contact wire visible, or clearly wireless.",
+   "fix": "re-render panel: A red tram runs on grooved rails in a lane paved in a distinct dark-red colour, with one contact wire overhead. Cyclists ride in a separate green lane behind a low andesite wall. Pedestrians stay on the pavement."
+  },
+  {
+   "panel": "scale_rush",
+   "vehicle_line": "Gondola line (4 cabins, 2 towers)",
+   "verdict": "PASS",
+   "severity": "minor",
+   "issue": "Cabins hang vertically, spacing is uneven, the cable sags between towers and there are no crossings. Sheaves are not visible at this scale.",
+   "bbox": [
+    290,
+    20,
+    820,
+    200
+   ],
+   "correct_version": "-",
+   "fix": "-"
+  },
+  {
+   "panel": "atlas_transport P1",
+   "vehicle_line": "Blue rack train at halt, incline and portal",
+   "verdict": "PASS",
+   "severity": "minor",
+   "issue": "Train sits on two rails with ballast. Raised platform edge with bronze strip and handrail; woman and worker stand behind it. The incline with rack rail leads to a trapezoid portal. The rack rail is not visible under the train itself (only on the incline), which is acceptable at a halt.",
+   "bbox": [
+    0,
+    0,
+    428,
+    240
+   ],
+   "correct_version": "Rack rail also visible between the running rails at the halt.",
+   "fix": "optional: show the toothed rack rail between the rails under the train."
+  },
+  {
+   "panel": "atlas_transport P9",
+   "vehicle_line": "Terminal hall with 4 trains",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "issue": "Green and blue trains are clearly centred on visible rails with raised platforms, bronze strips and no one in front of the noses. The red and yellow trains at far left and right have no visible rails and stand at the end of the platforms. They read as on platform level. The composition is rigidly symmetrical.",
+   "bbox": [
+    934,
+    585,
+    1199,
+    647
+   ],
+   "correct_version": "All four trains on visible tracks with platform edges alongside.",
+   "fix": "re-render panel: all four trains stand on their own visible rails beside raised platforms with a bronze edge strip, passengers behind the strip."
+  },
+  {
+   "panel": "atlas_above P5",
+   "vehicle_line": "Two blue trains, portal, cyclists on a separate path",
+   "verdict": "PASS",
+   "severity": "minor",
+   "issue": "Train at the portal is centred on rails with a rack rail, and the portal is trapezoid with a lintel. The second train is on its own cut with a retaining wall and cyclists on a separate path. The rack rail is faint on the second track.",
+   "bbox": [
+    428,
+    240,
+    856,
+    480
+   ],
+   "correct_version": "-",
+   "fix": "-"
+  },
+  {
+   "panel": "atlas_above P9",
+   "vehicle_line": "Yellow and red trains along street-side platform of the station",
+   "verdict": "FAIL",
+   "severity": "major",
+   "issue": "Yellow and red trains at the foot of the station have no raised platform and no visible rails. Pedestrians, carts and bicycles stand at ground level against the carriage sides. The upper platform side (green and blue trains) is fine.",
+   "bbox": [
+    895,
+    610,
+    1190,
+    720
+   ],
+   "correct_version": "Every train on visible rails beside a raised platform with edge strip; a barrier or fence between the street and the train.",
+   "fix": "re-render panel: all trains in the station stand on visible rails beside raised platforms with a bronze edge strip. The street side is fenced off by a low andesite wall and passengers stay on the platform."
+  },
+  {
+   "panel": "atlas_above P2",
+   "vehicle_line": "Tram in market plaza + monocable gondola",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "issue": "Tram has rails at the front but no contact wire. Pedestrians are close to the rails among market stalls. Gondola cabins hang from the cable with uneven spacing, which is correct.",
+   "bbox": [
+    693,
+    177,
+    770,
+    227
+   ],
+   "correct_version": "Tram lane in a distinct paving colour, a visible wire, kerbed from the stalls.",
+   "fix": "re-render panel: the tram runs in a paved lane in a distinct dark colour, separated from the market stalls by a low andesite wall."
+  },
+  {
+   "panel": "atlas_above P3",
+   "vehicle_line": "Night tram on wet street + gondola",
+   "verdict": "PASS",
+   "severity": "minor",
+   "issue": "Tram is on grooved rails. Cabin hangs from a grip under the cable, with a sheave battery on the tower. Both are plausible.",
+   "bbox": [
+    856,
+    0,
+    1280,
+    240
+   ],
+   "correct_version": "-",
+   "fix": "-"
+  },
+  {
+   "panel": "atlas_above P4",
+   "vehicle_line": "Boulevard tram, green cycle lane, gondola tower",
+   "verdict": "PASS",
+   "severity": "minor",
+   "issue": "Tram rails are visible and run to the horizon. The cyclist lane is separate. Cabins are hung from a single cable.",
+   "bbox": [
+    0,
+    240,
+    428,
+    480
+   ],
+   "correct_version": "-",
+   "fix": "-"
+  },
+  {
+   "panel": "atlas_above P6",
+   "vehicle_line": "Hillside view, gondola, far train",
+   "verdict": "PASS",
+   "severity": "minor",
+   "issue": "Far train at the lower right is blurred but on a continuous line. The gondola cable sags with uneven spacing.",
+   "bbox": [
+    856,
+    240,
+    1280,
+    480
+   ],
+   "correct_version": "-",
+   "fix": "-"
+  },
+  {
+   "panel": "atlas_districts P2",
+   "vehicle_line": "Tram with pantograph, green lane",
+   "verdict": "PASS",
+   "severity": "minor",
+   "issue": "Pantograph, wire and rails are visible. The cyclist lane is separated by a kerb.",
+   "bbox": [
+    428,
+    0,
+    856,
+    240
+   ],
+   "correct_version": "-",
+   "fix": "-"
+  },
+  {
+   "panel": "atlas_districts P4",
+   "vehicle_line": "Freight depot and rail yard with gondola",
+   "verdict": "PASS",
+   "severity": "minor",
+   "issue": "Freight wagons stand under a canopy at platform level. Multi-track yard continues to the horizon. Gondola cabins hang from one cable.",
+   "bbox": [
+    0,
+    240,
+    428,
+    480
+   ],
+   "correct_version": "-",
+   "fix": "-"
+  },
+  {
+   "panel": "atlas_districts P6",
+   "vehicle_line": "Yellow tram, workers, cyclist",
+   "verdict": "QUESTION",
+   "severity": "major",
+   "issue": "Rails at lower right run over the same green paving as the cycle lane. The cyclist is directly ahead of the tram nose in what looks like the same carriageway.",
+   "bbox": [
+    1190,
+    360,
+    1280,
+    440
+   ],
+   "correct_version": "Cycle lane and tram lane separated by a kerb or a planter strip.",
+   "fix": "re-render panel: the tram lane is paved in a distinct colour and a planter strip separates it from the green cycle lane."
+  },
+  {
+   "panel": "atlas_districts P7",
+   "vehicle_line": "Market street, tram, cyclist",
+   "verdict": "PASS",
+   "severity": "minor",
+   "issue": "Cycle lane is separated from the tram rails by a kerb and a planter strip. Rails are visible. Cyclist is not on the rails.",
+   "bbox": [
+    0,
+    480,
+    428,
+    720
+   ],
+   "correct_version": "-",
+   "fix": "-"
+  },
+  {
+   "panel": "atlas_districts P9",
+   "vehicle_line": "Tram at shelter with wire, cycle lane",
+   "verdict": "PASS",
+   "severity": "minor",
+   "issue": "Pantograph, wire pole, a yellow kerb strip and a planted separator are shown. Rails are visible along the tram.",
+   "bbox": [
+    856,
+    480,
+    1280,
+    720
+   ],
+   "correct_version": "-",
+   "fix": "-"
+  }
+ ]
+}

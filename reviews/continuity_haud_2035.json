@@ -1,0 +1,319 @@
+{
+ "date": "2026-10-25",
+ "world": "haudenosaunee",
+ "scope": "all 2035 images in renders/current/haudenosaunee/ (visual review at ~1280-1600 px, zoomed crops on atlas_above panels; crude PIL stats: saturation, luminance spread, high-frequency detail, flat-area noise)",
+ "method_note": "Grid panels are ~1270x720 px of a 3840x2160 sheet, so grids carry 1/3 the pixels of single frames (anchor, scale_*). Stats are only supporting evidence; findings below are from looking.",
+ "baseline_look": {
+  "images": [
+   "anchor",
+   "scale_rush",
+   "scale_infra",
+   "atlas_districts",
+   "atlas_tourists",
+   "atlas_people",
+   "cities (p2,p4)",
+   "everyday"
+  ],
+  "description": "Street-level documentary look: late-afternoon low sun, warm-but-not-orange cast, moderate saturation (about 22-26 % mean HSV), mixed sharpness with real depth of field and atmospheric haze, wet pavement, planting clutter, people at varied scale and pose (walking, talking, carrying bags), mixed dress per people_block, bead bands as modest trim, one slender timber lookout, trams forest-green with white-pine emblem."
+ },
+ "atlas_above": {
+  "overall": "Fault line is the chapter's aerial register: it reads as a rendered model rather than a photographed place. Common causes: (1) every aerial is a locked-off, hero-centred, near-symmetrical composition with no foreground object, no lens artefact, no haze gradient; (2) crisp, uniform focus from foreground to horizon (no DoF, no atmospheric perspective except p2/p3 distance), a miniature/tilt-shift look in p2, p3, p5; (3) block repetition is mechanical: identical blocks at identical spacing and orientation with no weathering, no repairs, no clutter, no cars/boats/laundry/solar-array variation; (4) steam plumes, ferries and trams repeat with identical livery, identical size and spacing; (5) light is generic golden/blue-hour polish with clipped sparkle (p3 water, p9 lights), saturation up to 43-44 % in p1 and p9 versus about 22-25 % in the street scenes; (6) the pale slate roofs read as one smooth plastic skin (no shingle courses visible from above in p1, p2, p3, p8).",
+  "stats_note": "Mean saturation p1 43, p9 44, p7 28, others 19-24 (street baseline 22-26). Flat-area noise p1 0.05 and p9 0.75 (almost no sensor grain, vs 3-6 in the single street frames), p5 1.1.",
+  "panels": [
+   {
+    "n": 1,
+    "label": "Onondaga Lake and the corridor from orbit",
+    "verdict": "drift",
+    "severity": "high",
+    "reasons": [
+     "Reads as a CG mosaic, not a satellite scene: forest and fields painted as orange-green noise at uniform saturation 43 %, flat navy lake with no depth/turbidity gradient or sun-glint, no cloud shadow, haze or cirrus; ground sampling distance inconsistent (individual tree crowns visible while the 32 km city is only ~6 cm wide).",
+     "City band is a ruler-straight comb of blocks in a regular grid with perfectly uniform cross-streets; no creek, no ragged edge, no industrial/rail yard clutter, no field-pattern response to the band.",
+     "Rail lines straight and doubled, no stations; no second lake context beyond one blue blob (Oneida Lake is meant to be NE).",
+     "Not clearly the small 7.6 x 1.6 km Onondaga Lake: the water body is huge relative to the city."
+    ],
+    "fix": "Re-render as a real Sentinel-2/Landsat-style natural-colour tile: muted desaturated greens and ochres (sat about 25 %), thin cirrus and a few cloud shadows, slight haze on the water edge, silty green-brown shallows along the shore, visible creek lines, ragged field mosaic, sensor softness and 10 m pixel structure (no individual trees), a small lake (city band 32 km long shown across the whole frame, lake 1.6 km wide), stations as small bright nodes, no neat grid."
+   },
+   {
+    "n": 2,
+    "label": "Winter: snow on the rows",
+    "verdict": "drift",
+    "severity": "high",
+    "reasons": [
+     "Tilt-shift miniature look: whole frame in sharp focus, oblique-from-nowhere angle, very regular rows with identical block length, spacing and snow coverage.",
+     "Roof skin reads as blue glazed solar glass over the whole barrel (greenhouse look), not dark elm-bark shingle with solar strips on the flanks; ridge skylights barely visible.",
+     "Cloned steam plumes (three near-identical clouds); no wind drift; no snow-plough tracks, no tram paths cleared, no chimney/stack types.",
+     "Lighting cool and flat; all roofs equally dusted, no lake-effect streaking, no exposed slate/shingle where snow slid, no dirty shoulders."
+    ],
+    "fix": "'Documentary drone photo at 120 m altitude, 35 mm-equivalent lens, overcast lake-effect light, snow shed unevenly from the barrel vaults with bare dark shingle on lower flanks and snow in the gutters between rows, snow-plough tracks and a cleared tram street, steam plumes of different heights drifting with the wind, hazy snow squall on the far rows, slight film grain, soft focus fall-off at the horizon.'"
+   },
+   {
+    "n": 3,
+    "label": "Summer: the greenways in leaf",
+    "verdict": "drift",
+    "severity": "medium-high",
+    "reasons": [
+     "Extremely regular repeated blocks to the horizon; Three Sisters plots reduced to a few tidy coloured rectangles that look like a board-game tile set rather than knee-high hills a pace apart.",
+     "Water highlight and warm backlight clipped (sparkle blown), the trees are one saturated green mass with no species or seasonal variation.",
+     "Tower is a steel lattice mast (different from the timber lookout in p6/p7 and from the street scenes).",
+     "Lake is on the left, the city centre lake position inconsistent with p1/p9."
+    ],
+    "fix": "Add haze layer, ordinary mid-day hard light rather than gold hour, varied canopy (maple, elm, white pine, gaps), visible hill rows of corn/beans/squash at real scale, bicycle tracks on greenways, drying sheds, solar-array differences, a timber lookout (not lattice), lens vignette."
+   },
+   {
+    "n": 4,
+    "label": "At roof height",
+    "verdict": "drift",
+    "severity": "high",
+    "reasons": [
+     "One-point perspective, hyper-symmetric: centred tram street, two matching facades, matching ornament bands; reads as a render hero shot.",
+     "Bead-band ornament oversized (diamond band about 1.5 m tall repeated as perfect cloisonne tiles), too crisp and too clean versus the modest trim in street scenes.",
+     "Roofs are smooth, vast, unweathered barrel surfaces with large clean glazed rectangles; no vents, ridge caps, skylight frames of different sizes, birds, moss, drain gutters.",
+     "Street almost empty (two trams, no people, no vehicles, no bikes) - violates street-life/density rule; trees identical.",
+     "Tower at far right again a lattice mast."
+    ],
+    "fix": "Rotate the camera 20-30 degrees off the axis; add foreground clutter (chimney/vent, a gutter, a person on a roof gallery), 20-40 tiny walkers and bicycles on the tram street, parked cargo bikes, mixed tree sizes, shingle courses visible (dark elm bark, uneven), solar strips only on the flanks, soft haze toward the far rows, slight chromatic aberration and grain."
+   },
+   {
+    "n": 5,
+    "label": "Approach by corridor rail",
+    "verdict": "drift",
+    "severity": "high",
+    "reasons": [
+     "TWO lookout towers (one tiny at left-centre, one mid-right): breaks the one-lookout canon.",
+     "Both towers are lattice masts, not the timber lookout.",
+     "Viaduct, train and tree masses are pin-sharp and miniature-looking; city on the far plain is a flat grey wedge with no visible streets or depth, reads as a backdrop; the long train is truncated into a clean uniform ribbon.",
+     "Train livery and bead band legible at distance as if photographed at 40 m, inconsistent with lens distance.",
+     "Wetland detail mushy (typical smeared AI foliage)."
+    ],
+    "fix": "Remove the second tower; a telephoto 85-135 mm view from a hill with compression and haze, train slightly motion-blurred, creek floodplain with real marsh edge and reeds, city on the horizon as a ragged band with tram-street lights and steam; keep a single timber lookout."
+   },
+   {
+    "n": 6,
+    "label": "From the lake ferry",
+    "verdict": "drift",
+    "severity": "medium-high",
+    "reasons": [
+     "Hero-centred ferry on a flat horizontal axis, mirror-clean waterline with a tidy wake; second hull merges oddly into the first (catamaran geometry unclear, ghost cabin behind), small invention/anatomy slop.",
+     "Back row of identical blocks with the same bead band repeated at the same height, no people on the pier/galleries, no boats, no buoys, no gulls.",
+     "Tree line a single dark flat conifer band; lookout is timber here (correct) but sits on a hill behind a monolithic forest - the shoreline looks like a theme-park diorama.",
+     "Bead band on the hull much larger/more perfect than the vehicles sheet."
+    ],
+    "fix": "Shoot from a moving ferry deck 3 m above the water with rail or a partial railing in frame, ferry off-centre and three-quarter, clear catamaran twin hulls, passengers on deck, deckhands, kayaks and one small cargo barge, wake and chop, real DoF (waterfront softly blurred), reflections broken by waves."
+   },
+   {
+    "n": 7,
+    "label": "Lake End interchange from above",
+    "verdict": "drift",
+    "severity": "high (worst panel for 'AI')",
+    "reasons": [
+     "Hundreds of tiny near-identical people in the same stance and in the same dark-with-red-hem outfit, evenly distributed along the platforms like a texture; no clumps, no queues, no bags/pushchairs, no staff vests.",
+     "Eight maroon rectangular banners on poles around the plaza and station (reads as flags/banners; canon bans banners, only rigid clan plaques allowed).",
+     "Four ferries of identical livery and size, symmetrical dock layout, vessels nearly clone-copies of each other.",
+     "Mooring bollards perfect rows; large rail apron perfectly clean.",
+     "Two trams side by side, left/right, a symmetrical composition; same warm backlight on every surface (HDR-like fill, no shadow side).",
+     "Pine grove at upper left is a regular comb of bare white poles with a bead band: looks like an art installation, not the sacred pine grove (that is the council ground in panel 8)."
+    ],
+    "fix": "Replace banners with rigid clan-plaque panels or remove; vary the crowd (clusters, groups with luggage, children, workers in tan jackets, people in blue work coats), add a few bicycles and cargo bikes, varied ferries (one cargo barge, one smaller water-taxi, different liveries or just different sizes), a sun-stripe/lens flare, partial shadow from the hall roof, slight haze; keep single timber lookout."
+   },
+   {
+    "n": 8,
+    "label": "The pine grove and the council ground",
+    "verdict": "drift",
+    "severity": "medium",
+    "reasons": [
+     "Grove is a dense rectangle of identical pines; no age spread, no old gnarled crowns; reads as a plantation. Council ground plaza has a symmetric mandala/medallion; the Grand Council hall is an oval/stadium form with a flat-topped clerestory (canon says long, low, barrel-vaulted hall), and the ceremonial longhouse appears pitched/hipped rather than rounded bark roof.",
+     "The surrounding blocks are cloned rectangles with identical solar rectangles; no weathering, no human presence beyond a few specks; no tram line except one strip.",
+     "Colour is uniform muted green: low contrast, plastic texture on roofs."
+    ],
+    "fix": "Old white pines of different heights, with broken crowns and a few dead snags, one clearing, path lines; hall as a long single barrel vault with rounded ends, ridge skylights and bark shingle (no clerestory), ceremonial longhouse with rounded bark roof and gable doors; add crowd clusters on the council ground, varied block lengths, orientation and rooftop sensors, side light with long shadows."
+   },
+   {
+    "n": 9,
+    "label": "Night skyline from the southern hills",
+    "verdict": "drift",
+    "severity": "high",
+    "reasons": [
+     "Saturation 44 % and tiny luminance spread: HDR 'fairy light' glow, evenly distributed amber dots, no light-pollution gradient, no sodium/LED variety.",
+     "Almost zero grain at night (flat noise 0.75) whereas real night photos at this scale show visible noise; sky is a flat navy gradient with no stars or cloud texture.",
+     "Ridge-skylight lines are perfect strings of beads at equal spacing; river-like lit tram streets are all the same colour; one lit train on a viaduct, stage lighting.",
+     "The foreground pine band is an unlit black mass without sky-glow rim lighting; lattice mast again."
+    ],
+    "fix": "Long-exposure look with visible noise, cooler/warmer mixed lighting (white tram streets, warm skylights, a few blue-white industrial lights), sky-glow rim on the foreground trees, haze over the lake, a few unlit blocks and lit/unlit variation, steam plumes lit from below, brighter stars/clouds; keep timber lookout (unlit except a red tip is NOT allowed: no beacons canon)."
+   }
+  ]
+ },
+ "cross_world_findings": [
+  {
+   "topic": "Lookout tower (one max)",
+   "severity": "high",
+   "detail": "Chapter 1 shows a steel lattice mast in p2, p3, p4, p9, two towers in p5, a timber lookout with cabin in p6/p7. atlas_districts and atlas_tourists use a timber lookout with a small box cabin; scale_dusk is shot FROM a timber lookout; cities p1 timber, p3. One design is needed (square timber four-leg lookout with a small cab, 6-8 storeys of lashed glulam) and never more than one in view. Fix in every aerial prompt: 'one slender square timber lookout, never a lattice or steel pylon, only one in the frame'."
+  },
+  {
+   "topic": "Roof grammar",
+   "severity": "medium",
+   "detail": "Barrel vaults dominate. Exceptions: atlas_districts p1 (council hall with PITCHED gabled shingle roofs and a gable), atlas_above p8 (hipped ceremonial longhouse, stadium-oval hall), atlas_above p2 (roofs read glazed blue). In atlas_seasons panels the barrel roofs are green/oxblood metal-looking rather than dark elm-bark shingle (p2, p3, p5). Densities vary: street scenes show 4-5 storeys, rural scenes 2-3, fine."
+  },
+  {
+   "topic": "Banners/flags",
+   "severity": "medium",
+   "detail": "Maroon or purple rectangular banners on poles appear in atlas_above p7 (8+), scale_dusk (green white-pine banners on every block), cities p4/p6 (purple pole banners), atlas_districts. Canon: signs are rigid plaques and blank glowing panels; Grand Council / Two Row appear only as bands, never banners. Replace with rigid plaques."
+  },
+  {
+   "topic": "Ornament scale",
+   "severity": "medium",
+   "detail": "Bead bands are modest trim at street level but become huge cloisonne tile bands in aerials (atlas_above p4, scale_dusk foreground, scale_infra). Aerials should show them as thin lines at gable ends, hull sides and gallery fascia, not as the dominant motif."
+  },
+  {
+   "topic": "Colour grade and light",
+   "severity": "medium",
+   "detail": "Street frames (anchor, scale_rush, atlas_districts) sit at 22-26 % saturation, low-sun cast, haze and wet pavement. Atlas_above p1, p9, scale_dusk, interiors (46 %), atlas_daynight (36 %), arch35 (33 %) and food (33 %) are 30-46 %: a stronger orange/teal polish. Interiors and night panels are over-warm tungsten; anchor is the reference grade."
+  },
+  {
+   "topic": "Grain, lens, DoF",
+   "severity": "medium",
+   "detail": "Single frames (anchor, scale_*) have natural flat-area noise 4-6 and plausible DoF; atlas_above p1 (0.05), p9 (0.75), p5 (1.1) are glass-smooth, i.e. no sensor grain; atlas_people/health/food are somewhat smoother (hf_mean 6.8-7.0) and read waxy on faces. Grid panels are inevitably 1/3 pixel count: use ONE-PANEL renders for the key aerials."
+  },
+  {
+   "topic": "People and crowds",
+   "severity": "high for aerials",
+   "detail": "Street-level people are consistent with people_block (charcoal wraps, beaded plackets, bombers, ribbon skirts, moccasin boots) and good in anchor/scale_rush/atlas_people. Aerial crowds (atlas_above p7, atlas_districts p3, cities p1, scale_infra workers, scale_dusk) become uniform dark dot textures; scale_infra workers are identical yellow dots. Seasons p5 and p8 are consistent. A few faces repeat across panels (same 50-year-old woman and girl in atlas_tourists, atlas_seasons, ai, atlas_people)."
+  },
+  {
+   "topic": "Vehicles",
+   "severity": "medium",
+   "detail": "Trams, ferries, trains consistent forest green / oxblood with white-pine emblem across anchor, vehicles, scale_*, atlas_transport. Drift: atlas_above p6 catamaran geometry (merged hulls), vehicles p9 (birch-bark canoe with four paddlers in a 2035 vehicles sheet violates the 'never paddles as the 2035 vessel' rule unless labelled heritage), vehicles p3 lakers with Flettner rotors OK. Hub ferries in p7 are four identical clones."
+  },
+  {
+   "topic": "Density/scale",
+   "severity": "low-medium",
+   "detail": "Extent to horizon is good (scale_dusk, scale_infra, above p2, p3, p9). The weakness is texture, not scale: the repeating block lacks variation (length, bay width, roof shape sub-variants such as cross vaults at junctions, solar and skylight patterns). Impossible density patterns: above p2/p3 identical blocks at identical spacing with no cross streets, no market streets, no yards; p9 lit rows too uniform."
+  },
+  {
+   "topic": "Timeline-1/historical frames",
+   "severity": "info",
+   "detail": "arch_t1/t2, ward_t1/t2 and religion/governance sheets use different, painterly/period look (not 2035) by design; not audited for 2035 sync."
+  }
+ ],
+ "fix_recipe_aerials": {
+  "prefix": "Documentary aerial photograph taken from a drone at 120 m, 28 mm full-frame lens, ISO 400, shot on a real camera (Sony A7R), natural haze gradient, uneven overcast-to-sun light, slight film grain, real depth of field, slight vignette, not a render, not a miniature. Camera is 20-30 degrees off the street axis, no hero symmetry.",
+  "add": [
+   "weathered dark elm-bark shingle with visible courses, patches of moss, repair patches, vent pipes, mixed solar strips (flanks only)",
+   "irregular blocks: different lengths, cross-vault junction roofs, courtyards, laundry on galleries, bicycles, cargo bikes, delivery carts, small boats, parked autonomous farm robots",
+   "people as small varied clusters in the people_block dress (charcoal wraps, olive bombers, ribbon skirts) with children, elders and workers in tan jackets; no uniform dots",
+   "one slender square timber lookout only",
+   "atmospheric perspective: distant rows lose contrast and go blue-grey",
+   "street scenes at the same saturation as anchor.jpg (natural, 22-26 %)"
+  ],
+  "remove": [
+   "steel lattice mast / second tower",
+   "pole banners and flags (use rigid plaques)",
+   "oversized bead-band tiles on roofs",
+   "symmetrical one-point framing, HDR glow, clipped sparkle, tilt-shift look",
+   "stadium-oval hall, pitched or hipped roofs, glazed-looking roofs",
+   "identical vessel clones and identical crowd clones"
+  ],
+  "render_as": "One panel per image (4K) for panels 1,2,4,7,9 and then paste with scripts/assemble.py; the other panels can stay in a 3x2 grid."
+ },
+ "rerender_ranking": [
+  {
+   "rank": 1,
+   "image": "atlas_above p7 Lake End interchange",
+   "why": "worst crowd/vessel/banner clones; flagship hub shot",
+   "how": "single 4K frame, rules above"
+  },
+  {
+   "rank": 2,
+   "image": "atlas_above p1 orbit",
+   "why": "most AI-looking (over-smooth, over-saturated, fake grid)",
+   "how": "single frame, Sentinel look; or replace by code-drawn real map composite"
+  },
+  {
+   "rank": 3,
+   "image": "atlas_above p9 night skyline",
+   "why": "HDR glow, uniform dots, no grain",
+   "how": "single frame, noise, mixed colour, sky glow"
+  },
+  {
+   "rank": 4,
+   "image": "atlas_above p2 winter",
+   "why": "miniature, glazed roofs, cloned steam",
+   "how": "single frame"
+  },
+  {
+   "rank": 5,
+   "image": "atlas_above p4 roof height",
+   "why": "symmetric, empty, huge ornament",
+   "how": "single frame"
+  },
+  {
+   "rank": 6,
+   "image": "atlas_above p5 rail approach",
+   "why": "two towers, lattice, smeared wetland",
+   "how": "single frame"
+  },
+  {
+   "rank": 7,
+   "image": "atlas_above p3 summer",
+   "why": "lattice mast, board-game plots, clipped glints",
+   "how": "single frame"
+  },
+  {
+   "rank": 8,
+   "image": "atlas_above p6 ferry",
+   "why": "catamaran geometry, diorama",
+   "how": "single frame"
+  },
+  {
+   "rank": 9,
+   "image": "atlas_above p8 grove and council ground",
+   "why": "stadium hall, hipped longhouse, plantation grove (canon)",
+   "how": "single frame"
+  },
+  {
+   "rank": 10,
+   "image": "scale_dusk",
+   "why": "sat 43 %, green banners on every block, huge foreground ornament band, lattice-free but uniform glowing ridge strings",
+   "how": "regrade, remove banners"
+  },
+  {
+   "rank": 11,
+   "image": "atlas_districts p1 council ground",
+   "why": "pitched gabled roof (canon: barrel only); different tower",
+   "how": "single panel"
+  },
+  {
+   "rank": 12,
+   "image": "vehicles p9",
+   "why": "bark canoe in a 2035 vehicles sheet",
+   "how": "swap in a 2035 canoe-lineage vessel (composite hull) or caption as heritage"
+  },
+  {
+   "rank": 13,
+   "image": "scale_infra",
+   "why": "tilt-shift workers, identical yellow dots, ornament oversized, one lookout-free but gantry looks like CG",
+   "how": "optional regrade"
+  },
+  {
+   "rank": 14,
+   "image": "cities p4 and p6 / atlas_daynight p1",
+   "why": "banners on poles, over-saturated night lights",
+   "how": "optional single-panel fix"
+  },
+  {
+   "rank": 15,
+   "image": "atlas_seasons p2, p3, p5",
+   "why": "barrel roofs rendered as green/oxblood sheet metal, not elm-bark shingle",
+   "how": "optional single panel"
+  }
+ ],
+ "keep_as_reference": [
+  "anchor",
+  "scale_rush",
+  "atlas_districts (except p1)",
+  "atlas_people",
+  "atlas_tourists",
+  "everyday",
+  "atlas_rural (people panels)"
+ ],
+ "confidence": "Visual review of all listed images at 1280-1600 px plus 1:1 crops of atlas_above p7. Not done: pixel-level zoom of every panel in sheets other than atlas_above, no face-by-face anatomy QA."
+}

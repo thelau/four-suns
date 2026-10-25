@@ -1,0 +1,532 @@
+{
+ "date": "2026-10-25",
+ "world": "mexica",
+ "scope": "all 2035 images in renders/current/mexica/ (31 images; viewed at ~1600 px, atlas_above also cropped at native 1280 px), plus pixel statistics (mean saturation, 1st/99th percentile luminance, Laplacian noise, sharpness uniformity) per panel; stats are indicative only.",
+ "verdict": "Laurent is right. atlas_above is the least photographic Mexica 2035 image, and the cause is not only 'AI look' but a different design language: ziggurat-silhouette towers repeated in clone tiers, mirror-flat water, saturated golden/neon grades, no people or clutter, and two opposite artefact families (over-smooth and over-sharpened). Several other atlas grids share the stepped-tower drift.",
+ "baseline": {
+  "what_good_looks_like": [
+   "anchor.jpg, scale_rush.jpg, scale_infra.jpg, scale_dusk.jpg: eye-level or oblique long-lens views, dense irregular crowds with varied dress, clutter (awnings, bikes, grackles, rails, bollards), rectilinear 6-12 storey tezontle blocks with tablero bands and planted setbacks, 20-40 storey slabs far away in haze, boats and trams of different sizes, real water texture, restrained mean saturation 0.25-0.30 (dusk 0.37), 1st-99th percentile luminance ~10-243.",
+   "cities.jpg p1/p2/p6 and arch35.jpg p1/p2/p3 are acceptable middle ground (some symmetry and pastel clean surfaces but anchored by people and real infrastructure).",
+   "everyday.jpg / occasions.jpg / ward_*.jpg are grey studio sheets (saturation 0.04-0.07, no grain): they are reference sheets, not a photographic comparison; clothing and ornament are the reference."
+  ],
+  "stats_means": {
+   "anchor": {
+    "sat": 0.25,
+    "noise": 12,
+    "sharp": 39.8
+   },
+   "scale_rush": {
+    "sat": 0.25,
+    "noise": 17,
+    "sharp": 44.5
+   },
+   "scale_infra": {
+    "sat": 0.3,
+    "noise": 18,
+    "sharp": 43.5
+   },
+   "scale_dusk": {
+    "sat": 0.37,
+    "noise": 10,
+    "sharp": 32.4
+   },
+   "atlas_above": {
+    "sat": 0.31,
+    "noise": 18.3,
+    "sharp": 46.9,
+    "p1": 15.4,
+    "p99": 231.7
+   },
+   "atlas_districts": {
+    "sat": 0.27,
+    "noise": 21.7,
+    "sharp": 52.0,
+    "clip_hi_pct": 1.1
+   },
+   "cities": {
+    "sat": 0.3,
+    "noise": 20.3,
+    "sharp": 49.9
+   }
+  }
+ },
+ "atlas_above_common_defects": [
+  "Two artefact families inside one grid. Over-smooth/plastic: panels 2, 3, 7 (noise 12-14, no grain, perfectly smooth sky gradients, mirror water). Over-sharpened/crunchy/upscaled: panels 1, 4, 5, 6, 8 (noise 19-25, halo edges, painterly mosaic detail). The rest of the world sits at noise 10-12 with natural micro-contrast.",
+  "Rows are not equal: panel heights are 784 / 698 / 663 px at 1277-1278 px width (aspect 1.63, 1.83, 1.93), so the grid reads as three different cameras and crops. All other Mexica 3x3 grids are even.",
+  "Towers read as stepped ziggurats/wedding cakes (talud at every tier, planted ledge at every step, tapering crown) repeated in near-identical clones in tiers (panel 3 left cluster, panels 2, 7, 8, 9). Canon: talud base, VERTICAL shaft, tablero bands, 'never pyramids'. Anchor and scale shots show rectilinear stacks; atlas_above shows pyramids.",
+  "Colour grade: teal-orange golden hour, glowing rims, pink-orange (panels 2, 7, 8), cyan neon tubes (9). Mean saturation 0.47-0.48 in panels 8 and 9 vs 0.25-0.30 for anchor/scale shots. White balance warm everywhere; no neutral midday or overcast reference.",
+  "No people at street scale, no clutter, no laundry/aerials/tanks, no weathering. The only humans are 6 identical cyclists (3), ~25 pinhead people (4), sparse plaza dots (5). Boats are identical teal-white copies, evenly spaced, no wakes.",
+  "Symmetry and one-point perspective: panels 3, 6, 8 are near-perfectly composed with axial viaducts and mirrored reflections; light is always sunny-soft, no real shadows, no overcast option.",
+  "Ornament is used as continuous friezes on every viaduct, wall and pier (panels 3, 5, 6, 7): over-clean and over-decorated, reads as a theme park. Anchor/scale shots use ornament on awnings, banners and single bands only."
+ ],
+ "atlas_above_panels": [
+  {
+   "n": 1,
+   "label": "The Valley of Mexico from orbit",
+   "status": "drift",
+   "why": "Soft painterly blur on the city fabric, bluish line artefacts on the road grid, uniform pink cast, perfectly rectangular chinampa grid and a Photoshop-like volcano cut-out with fluffy cloud. Reads as a texture-synthesised map, not a satellite photo. Plausible composition (dike, causeway, volcanoes) but the colour of lake and city are flat.",
+   "fix": "Ask for Sentinel-2 style true colour with cloud shadows, valley haze, terrain texture, irregular block sizes; remove straight artefact lines; irregular chinampa pattern; one real cloud bank."
+  },
+  {
+   "n": 2,
+   "label": "Dawn over the volcanoes",
+   "status": "drift",
+   "why": "Over-smooth. Towers are stepped ziggurats, near-identical, in repeating tiers; sun and cloud grade is teal-orange; cable-car pylons are obelisks with spiral crowns (identical every 200 m); mirror water; no people, no roof clutter; very strong central perspective. Volcano silhouette correct (Iztaccihuatl and smoking Popo).",
+   "fix": "Telephoto 200 mm compression, soft layered mist, mixed block heights with only some stacks, desaturated gold-grey dawn, roof clutter foreground, remove ziggurat taper."
+  },
+  {
+   "n": 3,
+   "label": "Approach: the Tetzcoco causeway",
+   "status": "drift (worst)",
+   "why": "Perfect axial symmetry; mirror-flat water with copy-pasted reflections; three cloned stepped tower clusters left; the train is a generic maglev bullet; 6 near-identical cyclists lined up; identical teal water-buses at equal spacing; viaduct ornament as continuous ribbon. Highest 'render' impression of the nine.",
+   "fix": "Low boat-height view, 35 mm, chop and wakes, overcast, off-centre causeway, barges, irregular skyline in cloud, ornament as one narrow band."
+  },
+  {
+   "n": 4,
+   "label": "At skyline height",
+   "status": "drift (different technology)",
+   "why": "Strongest texture mismatch: heavy upscaling/oversharpening (tile coefficient of variation 0.26 = uniform sharpness; noise 23), facades are random colour-patch mosaics with garbled stucco blobs and roundel 'faces' (pseudo-glyph risk against NO TEXT), brick-red/teal checkerboard rather than tezontle and stucco; 25-30 identical stick people on one terrace; top strip of a satellite image leaked into the panel in the raw grid (check the pasted version). Fully off-canon facade kit.",
+   "fix": "Regular plain window grids with louvres, tezontle streaked, stucco chipped, roof clutter, people in canon dress at varied scale, 24 mm drone at 120 m with haze and grain."
+  },
+  {
+   "n": 5,
+   "label": "The sacred zone from the air",
+   "status": "partial drift",
+   "why": "Templo Mayor massing is right (one pyramid, two stairs, two shrines, serpent wall). Drift: the round Ehecatl temple has a flat grey dome (canon: conical roof, never domed); the city around is a field of other stepped pyramids that compete with the one sacred zone; cypress rows identical; precinct wall carries a loud saturated frieze; plaza people tiny uniform dots; HDR clarity.",
+   "fix": "Conical Ehecatl roof, plain rectilinear blocks around the precinct, subdued ornament, queues and clusters on the plaza, midday haze."
+  },
+  {
+   "n": 6,
+   "label": "Nonoalco interchange from above",
+   "status": "mostly in sync, grade drift",
+   "why": "Concept correct (low hall, louvres, three viaducts, basin, cable-car). Very clean and symmetric, three identical train sets, ornament friezes on hall and viaducts, ground-level people tiny and few, noise 25 and sharp 58.7 (highest in the world), identical boats, no weathering, no forecourt activity.",
+   "fix": "Add clutter, trikes, queues, mixed boats, weathered concrete, hard noon shadows, keep ornament to one narrow band."
+  },
+  {
+   "n": 7,
+   "label": "The city from Lake Texcoco",
+   "status": "drift",
+   "why": "Pink-orange glow (prompt said late afternoon), mirror reflections, cloned stepped towers, identical obelisk pylons, viaduct frieze continuous; dike halls are plausible with solar roofs; water has no chop. Heavy foreground ferry fragment is a nice photographic cue and should stay.",
+   "fix": "Overcast-bright, haze, rippled water, wake, gulls, mixed skyline."
+  },
+  {
+   "n": 8,
+   "label": "Dusk over the Xochimilco chinampas",
+   "status": "drift",
+   "why": "Highest saturation of the grid (0.47), pure orange sunset, glowing rims; ziggurat towers repeated; boats identical and floating in line; chinampa beds look like a green striped carpet with identical trees in rows (staked ahuejotes correct but too regular); no farm structures.",
+   "fix": "Blue hour rather than sunset, mist, irregular beds, farm sheds with lights, working barges."
+  },
+  {
+   "n": 9,
+   "label": "Night skyline from the northern hills",
+   "status": "drift",
+   "why": "Neon-cyan edges on canals and viaducts, saturated indigo, windows uniformly warm and evenly lit; it reads as concept art. Light lines are one-directional (canon ok) but too glossy/CGI. Foreground bush is a good photographic cue.",
+   "fix": "Long-exposure, few real bloom sources, soft turquoise light lines, irregular windows, haze layers."
+  }
+ ],
+ "other_images": [
+  {
+   "label": "anchor.jpg",
+   "status": "in sync (reference)",
+   "note": "Photographic look is the standard to match. Minor: foreground grackles are slightly oversized, a few tourist-type clothes (hat, rucksacks) are acceptable foreign residents."
+  },
+  {
+   "label": "keyframe.jpg",
+   "status": "in sync, slightly soft",
+   "note": "Traveller frame; noise 4, soft/over-smooth skin, heavy lens bokeh and many identical grackles; towers on the left are multicolour tile patchwork (mosaic-bright nit already noted). Acceptable as a hero frame."
+  },
+  {
+   "label": "scale_rush.jpg",
+   "status": "in sync with caveats",
+   "note": "Best urban density. Background has generic glass-and-concrete tall slabs (Western skyline) beyond the tezontle blocks; cable cars fine; ornament is limited to banners and viaduct bands."
+  },
+  {
+   "label": "scale_infra.jpg",
+   "status": "in sync",
+   "note": "Very good: lock, dike, barges, solar water-bus; ornament bold on lock wall only."
+  },
+  {
+   "label": "scale_dusk.jpg",
+   "status": "in sync",
+   "note": "Best photographic grade (blue-hour, grain, real dynamic range). Use as the grade target for panels 8-9 of atlas_above. Templo Mayor shown correct."
+  },
+  {
+   "label": "cities.jpg",
+   "status": "in sync mostly",
+   "note": "p1/p2 Templo Mayor with two stairs; p3 Acapolco port, p4 Cholollan, p5 refinery, p6 Zacatecco tunnel/rail, p7 night city all photographic. P7 night is closest to atlas_above panel 9 (a lot of noise 20) and is the correct visual target."
+  },
+  {
+   "label": "context.jpg",
+   "status": "drift (towers)",
+   "note": "People and street scenes are good, but every skyline is a column of colour-patch mosaic towers (rainbow Minecraft pixel facades, p1-p7); needs rectilinear tezontle shafts with a plain colour field. Ballcourt p7 is fine."
+  },
+  {
+   "label": "arch35.jpg",
+   "status": "in sync",
+   "note": "Good. P1 aerial is clean and slightly symmetrical but with people and infrastructure."
+  },
+  {
+   "label": "vehicles.jpg",
+   "status": "in sync",
+   "note": "Clean marketing-like but acceptable; p9 raw log canoe with a man in a 1500s loincloth is the 1520s acalli (labelled; not 2035)."
+  },
+  {
+   "label": "ai.jpg",
+   "status": "in sync",
+   "note": "Good consistency; panel 6 shows kids with black mirrors; no robot faces."
+  },
+  {
+   "label": "food.jpg",
+   "status": "in sync",
+   "note": "Photographic, good; towers in background are mosaic-bright but small."
+  },
+  {
+   "label": "economy.jpg",
+   "status": "in sync, minor",
+   "note": "Strong ornament, but p1 and p8 show multi-colour stepped towers beyond; the stripe frieze on every table (p2-p9) is high density."
+  },
+  {
+   "label": "interiors.jpg",
+   "status": "in sync, high saturation",
+   "note": "Mean saturation 0.46 (highest in world), every wall has an ornament band; true to canon (stucco colours) but over-saturated and symmetrical; add dust and wear."
+  },
+  {
+   "label": "governance.jpg / religion.jpg",
+   "status": "in sync",
+   "note": "Religion p1/p2/p3/p8: pyramid and two shrines correct; p9 Ehecatl temple correct (conical)."
+  },
+  {
+   "label": "atlas_districts.jpg",
+   "status": "in sync, a few",
+   "note": "Best of the atlas: photographic street scenes, many people; noise 21.7 and sharpness 52 suggest oversharpening; clip_hi 1.1% (white awnings). P2 and P9 contain stepped ziggurat blocks."
+  },
+  {
+   "label": "atlas_people.jpg",
+   "status": "in sync",
+   "note": "Portrait grid; dress consistent; faces are too homogeneous for 'foreign residents' but fine."
+  },
+  {
+   "label": "atlas_daynight.jpg",
+   "status": "mostly in sync",
+   "note": "Good life scenes; p1/p3 wide city is clean; p9 robot fine."
+  },
+  {
+   "label": "atlas_transport.jpg",
+   "status": "drift (interiors too clean)",
+   "note": "All nine are interior or edge views through huge panoramic windows with perfect city views; stepped towers seen from the cabins (p1, p7, p9) look like toy models; people are seated like catalog models."
+  },
+  {
+   "label": "atlas_seasons.jpg",
+   "status": "drift partial",
+   "note": "P4 and P7 show tall stepped-pyramid towers and teal/blue tower tops; p5 rain scene is the most photographic. Otherwise good."
+  },
+  {
+   "label": "atlas_tourists.jpg",
+   "status": "drift",
+   "note": "P1, P2, P4, P6, P9 show a skyline of stepped red-white ziggurat towers with pyramid silhouettes, easily confused with the sacred zone; p3 Cholollan good; p9 boat has an arch-style prow."
+  },
+  {
+   "label": "atlas_health.jpg",
+   "status": "in sync, bright",
+   "note": "Nice and clean, but p3 (vaccination) wall colour block saturates; p8 sunrise grade strong."
+  },
+  {
+   "label": "atlas_rural.jpg",
+   "status": "in sync",
+   "note": "Photographic; p1 drone ovoid shapes; p3 has a flat white tractor-like pod; fine."
+  },
+  {
+   "label": "atlas_defence.jpg",
+   "status": "in sync",
+   "note": "Photographic rescue scenes; p1/p3 background pyramid-like towers."
+  },
+  {
+   "label": "atlas_leisure.jpg",
+   "status": "drift partial",
+   "note": "P1/P2/P3/P6 stepped ziggurat skyline; p7-p9 flat-lays good."
+  },
+  {
+   "label": "everyday/occasions/ward_t1/ward_t2",
+   "status": "reference sheets",
+   "note": "Studio sheets, not comparable; they follow canon."
+  }
+ ],
+ "world_wide_patterns": [
+  "Stepped-ziggurat tower silhouette appears in atlas_above (2,3,5,7,8,9), atlas_tourists (1,2,4,6,9), atlas_leisure (1,2,3,6), atlas_seasons (4,7), atlas_transport (1,7,9), atlas_districts (2,9), atlas_defence (background), economy (1,8), cities p2. The anchor/scale shots do not have it.",
+  "Colour-patch mosaic facades (random teal/red/cream cells) appear in context.jpg p1-p7, keyframe, atlas_above p4.",
+  "Sunset/golden-hour grade at 0.45+ saturation is overused (atlas_above 2,7,8, atlas_leisure p3, atlas_seasons p1, atlas_defence p3).",
+  "Uniform, repeated boats and cyclists (atlas_above 2,3,6,7,8; scale_dusk lightly)."
+ ],
+ "ranked_rerenders": [
+  {
+   "rank": 1,
+   "image": "atlas_above p3",
+   "reason": "most render-like, strongest clone/mirror/symmetry",
+   "fix": "job mex_atl_above_p3"
+  },
+  {
+   "rank": 2,
+   "image": "atlas_above p4",
+   "reason": "different texture, mosaic facades, pseudo-glyph blobs, uniform sharpness",
+   "fix": "job mex_atl_above_p4"
+  },
+  {
+   "rank": 3,
+   "image": "atlas_above p2",
+   "reason": "ziggurat clones and smooth",
+   "fix": "job mex_atl_above_p2"
+  },
+  {
+   "rank": 4,
+   "image": "atlas_above p8",
+   "reason": "0.47 saturation sunset, identical boats",
+   "fix": "job mex_atl_above_p8"
+  },
+  {
+   "rank": 5,
+   "image": "atlas_above p9",
+   "reason": "neon CGI",
+   "fix": "job mex_atl_above_p9"
+  },
+  {
+   "rank": 6,
+   "image": "atlas_above p7",
+   "reason": "pink grade, mirror water, cloned towers",
+   "fix": "job mex_atl_above_p7"
+  },
+  {
+   "rank": 7,
+   "image": "atlas_above p5",
+   "reason": "Ehecatl dome and pyramid field around the one sacred zone",
+   "fix": "job mex_atl_above_p5"
+  },
+  {
+   "rank": 8,
+   "image": "atlas_above p6",
+   "reason": "over-sharpened (noise 25), clean",
+   "fix": "job mex_atl_above_p6"
+  },
+  {
+   "rank": 9,
+   "image": "atlas_above p1",
+   "reason": "painterly satellite with artefacts",
+   "fix": "job mex_atl_above_p1"
+  },
+  {
+   "rank": 10,
+   "image": "atlas_tourists p1, p2, p4, p6, p9",
+   "reason": "ziggurat skyline competes with Templo Mayor; reuse 'rectilinear stacks' fragment",
+   "fix": "re-render those five as single frames"
+  },
+  {
+   "rank": 11,
+   "image": "context p1-p7 skylines",
+   "reason": "rainbow mosaic tower facades",
+   "fix": "single-frame re-renders of the 3 worst (p1, p2, p6) with plain tezontle shafts"
+  },
+  {
+   "rank": 12,
+   "image": "atlas_leisure p1, p2, p3, p6",
+   "reason": "stepped tower skyline",
+   "fix": "single frames"
+  },
+  {
+   "rank": 13,
+   "image": "atlas_transport p1, p7, p9",
+   "reason": "toy-like skylines through cabin windows",
+   "fix": "change window view to rectilinear stacks"
+  },
+  {
+   "rank": 14,
+   "image": "atlas_seasons p4, p7",
+   "reason": "stepped tower",
+   "fix": "single frames"
+  },
+  {
+   "rank": 15,
+   "image": "atlas_districts p2, p9",
+   "reason": "stepped blocks (minor)",
+   "fix": "optional"
+  }
+ ],
+ "prompt_level_fixes": {
+  "remove": [
+   "ARRI Alexa 35 look (the model reads it as cinematic glow)",
+   "'millions of warm windows', 'glowing', 'light lines' without limits (produces neon tubes)",
+   "'planted setbacks, roof gardens' repeated in every tower (produces ziggurat ledges)",
+   "'clusters of 20-40 storey stacks every kilometre' as a repeated count (produces cloned tiers)",
+   "continuous friezes and 'ornament' near every large surface",
+   "golden hour / dusk / orange sky in panels 2, 7, 8"
+  ],
+  "add": [
+   "documentary photograph shot on a full-frame camera, real lens, real depth of field, visible fine grain, muted true-to-life colour, neutral white balance, no HDR halo, no oversharpening",
+   "name focal length and height per panel (e.g. 200 mm at 600 m; 24 mm at 120 m; 35 mm at 12 m)",
+   "weather and light variety: overcast, haze, hard noon, blue hour (not every panel sunset)",
+   "varied block sizes: 6-12 storey blocks dominant, 20-40 storey stacks irregular; 'no two towers alike, no mirrored or copy-pasted blocks, not symmetrical, horizon slightly off level'",
+   "rooftop clutter: laundry, water tanks, solar panels, aerials, awnings, plants in odd pots, scaffolds; weathered tezontle and chipped stucco",
+   "people and boats irregular: different sizes, pose, clusters and queues, some blurred; boats with wakes and different liveries; ripples and uneven reflections",
+   "'never a stepped ziggurat or wedding-cake silhouette; towers are straight vertical shafts on a talud base'"
+  ],
+  "grid_level": [
+   "render atlas grids at equal row heights (generate panels as single 16:9 frames and paste with scripts/assemble.py: the three rows here are 784/698/663 px)",
+   "use the same 'photographic look' sentence in every world prompt (below) so grain, grade and weathering are the same in all atlas chapters",
+   "pre-check with a simple saturation and noise metric: mean saturation over 0.35 or noise median over 20 flags oversharpened/neon frames"
+  ],
+  "photographic_look_sentence": "Documentary photograph, not a render: shot on a full-frame camera, real lens and real depth of field, visible fine sensor grain, natural uneven daylight with some blown sky and some deep shadow, muted true-to-life colour (low saturation, slightly warm neutral white balance, no teal-orange grade, no glow, no HDR halo, no oversharpening), real atmospheric haze. Surfaces weathered and patched, rooftop clutter, no two towers alike, no mirrored or copy-pasted blocks, no perfect symmetry, people and boats irregular and varied."
+ },
+ "krea_render_batch_atlas_above_single_panels": [
+  {
+   "key": "mex_atl_above_p1",
+   "single_from_grid": "mex_atl_above",
+   "panel": 1,
+   "label": "The Valley of Mexico from orbit",
+   "input": {
+    "prompt": "Single 16:9 frame. Straight-down true-colour satellite image of the Valley of Mexico in the dry season, Sentinel-2 style: natural muted colour, visible cloud shadows, haze in the mountain valleys, real terrain texture (no painterly blur, no blue line artefacts). The city is a dense mosaic of mixed block sizes in red-grey with green courtyards and tree-lined canals, filling the west and north and fading into foothills; olive-green saline Lake Texcoco east behind one straight dike with a thin causeway; fresh lake with a fine chinampa grid south; snow-capped Iztaccihuatl and smoking Popocatepetl south-east, some cloud. Slightly off-axis, no map labels. Documentary photograph, not a render: shot on a full-frame camera, real lens and real depth of field (foreground slightly soft or hazy, focus on the subject), visible fine sensor grain, natural uneven daylight with some blown sky and some deep shadow, muted true-to-life colour (low saturation, slightly warm neutral white balance, no teal-orange grade, no glow, no HDR halo, no oversharpening), real atmospheric haze that bleeds colour at distance. Surfaces are weathered: tezontle stained by rain streaks, lime stucco chipped and patched, bronze louvres dulled, moss and dust on ledges, mismatched plants, laundry, awnings, water tanks, solar panels and aerials on roofs, small repairs and uneven paint. Buildings are different from one another in height, width, colour and wear; no two towers alike, no mirrored or copy-pasted blocks, no perfectly symmetrical composition, camera slightly off-axis, horizon not exactly level. Towers are rectilinear residential slabs and stacks: a plain talud base, tall vertical shaft of porous red tezontle and lime stucco with banded tablero courses, planted setbacks only occasionally, flat roofs; never a stepped ziggurat or wedding-cake silhouette, never tiled mosaic or colour-patch windows. People, boats and cyclists are scattered unevenly and irregularly, never in rows, each different in size, pose and clothing, some in motion blur. Water has wakes, ripples, litter-free but busy traffic and uneven reflections. No text, numbers, glyphs, logos or flags; signs are plain glowing panels. Ornament only xicalcoliuhqui with round spiral hook, chevron and eye bands from reference image 2, used sparingly as accent bands, not as a continuous frieze on everything. Reference image 1 is the wardrobe sheet: dress any people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern uses only these motifs and colours. NEVER: cars, weeping willows, glass towers, brick, pyramids other than the Templo Mayor, Greek key, map labels.",
+    "aspect_ratio": "16:9",
+    "resolution": "4K",
+    "quality": "max",
+    "background": "opaque",
+    "image_urls": [
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/30fa30e0-821e-49e0-b376-2aa9244e76c5-image.png",
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/1792732610501-ce2aab81-2620-4dc2-bf6b-5f030ff7f213-ornament_ref.png"
+    ]
+   }
+  },
+  {
+   "key": "mex_atl_above_p2",
+   "single_from_grid": "mex_atl_above",
+   "panel": 2,
+   "label": "Dawn over the volcanoes",
+   "input": {
+    "prompt": "Single 16:9 frame. Dawn from a helicopter at 600 m looking south-east, long telephoto 200 mm compressing the city: sun low beside snowy Iztaccihuatl and smoking Popocatepetl, soft layered mist, backlit haze. Endless dense blocks of 6-12 storeys with irregular 25-40 storey stacks scattered here and there, a canal and a rail viaduct crossing at an angle, one cable-car line on towers receding. Foreground softly out of focus roof clutter. Colours muted, pale gold and grey-blue, no saturated sunset. Documentary photograph, not a render: shot on a full-frame camera, real lens and real depth of field (foreground slightly soft or hazy, focus on the subject), visible fine sensor grain, natural uneven daylight with some blown sky and some deep shadow, muted true-to-life colour (low saturation, slightly warm neutral white balance, no teal-orange grade, no glow, no HDR halo, no oversharpening), real atmospheric haze that bleeds colour at distance. Surfaces are weathered: tezontle stained by rain streaks, lime stucco chipped and patched, bronze louvres dulled, moss and dust on ledges, mismatched plants, laundry, awnings, water tanks, solar panels and aerials on roofs, small repairs and uneven paint. Buildings are different from one another in height, width, colour and wear; no two towers alike, no mirrored or copy-pasted blocks, no perfectly symmetrical composition, camera slightly off-axis, horizon not exactly level. Towers are rectilinear residential slabs and stacks: a plain talud base, tall vertical shaft of porous red tezontle and lime stucco with banded tablero courses, planted setbacks only occasionally, flat roofs; never a stepped ziggurat or wedding-cake silhouette, never tiled mosaic or colour-patch windows. People, boats and cyclists are scattered unevenly and irregularly, never in rows, each different in size, pose and clothing, some in motion blur. Water has wakes, ripples, litter-free but busy traffic and uneven reflections. No text, numbers, glyphs, logos or flags; signs are plain glowing panels. Ornament only xicalcoliuhqui with round spiral hook, chevron and eye bands from reference image 2, used sparingly as accent bands, not as a continuous frieze on everything. Reference image 1 is the wardrobe sheet: dress any people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern uses only these motifs and colours. NEVER: cars, weeping willows, glass towers, brick, pyramids other than the Templo Mayor, Greek key, map labels.",
+    "aspect_ratio": "16:9",
+    "resolution": "4K",
+    "quality": "max",
+    "background": "opaque",
+    "image_urls": [
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/30fa30e0-821e-49e0-b376-2aa9244e76c5-image.png",
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/1792732610501-ce2aab81-2620-4dc2-bf6b-5f030ff7f213-ornament_ref.png"
+    ]
+   }
+  },
+  {
+   "key": "mex_atl_above_p3",
+   "single_from_grid": "mex_atl_above",
+   "panel": 3,
+   "label": "Approach: the Tetzcoco causeway",
+   "input": {
+    "prompt": "Single 16:9 frame. Approach low over Lake Texcoco looking west from a boat-height 12 m, 35 mm lens: a straight causeway with a rail viaduct, a white serpent-nosed train and a cycleway running off-centre, crossing open grey-blue water with chop and wakes, a few working barges and one water-bus, reed beds irregular. Beyond, the city is a long irregular skyline in haze, towers of different heights and widths, not repeated, partly lost in low cloud. Overcast soft light, rippled water with uneven reflections, grain. Documentary photograph, not a render: shot on a full-frame camera, real lens and real depth of field (foreground slightly soft or hazy, focus on the subject), visible fine sensor grain, natural uneven daylight with some blown sky and some deep shadow, muted true-to-life colour (low saturation, slightly warm neutral white balance, no teal-orange grade, no glow, no HDR halo, no oversharpening), real atmospheric haze that bleeds colour at distance. Surfaces are weathered: tezontle stained by rain streaks, lime stucco chipped and patched, bronze louvres dulled, moss and dust on ledges, mismatched plants, laundry, awnings, water tanks, solar panels and aerials on roofs, small repairs and uneven paint. Buildings are different from one another in height, width, colour and wear; no two towers alike, no mirrored or copy-pasted blocks, no perfectly symmetrical composition, camera slightly off-axis, horizon not exactly level. Towers are rectilinear residential slabs and stacks: a plain talud base, tall vertical shaft of porous red tezontle and lime stucco with banded tablero courses, planted setbacks only occasionally, flat roofs; never a stepped ziggurat or wedding-cake silhouette, never tiled mosaic or colour-patch windows. People, boats and cyclists are scattered unevenly and irregularly, never in rows, each different in size, pose and clothing, some in motion blur. Water has wakes, ripples, litter-free but busy traffic and uneven reflections. No text, numbers, glyphs, logos or flags; signs are plain glowing panels. Ornament only xicalcoliuhqui with round spiral hook, chevron and eye bands from reference image 2, used sparingly as accent bands, not as a continuous frieze on everything. Reference image 1 is the wardrobe sheet: dress any people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern uses only these motifs and colours. NEVER: cars, weeping willows, glass towers, brick, pyramids other than the Templo Mayor, Greek key, map labels.",
+    "aspect_ratio": "16:9",
+    "resolution": "4K",
+    "quality": "max",
+    "background": "opaque",
+    "image_urls": [
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/30fa30e0-821e-49e0-b376-2aa9244e76c5-image.png",
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/1792732610501-ce2aab81-2620-4dc2-bf6b-5f030ff7f213-ornament_ref.png"
+    ]
+   }
+  },
+  {
+   "key": "mex_atl_above_p4",
+   "single_from_grid": "mex_atl_above",
+   "panel": 4,
+   "label": "At skyline height",
+   "input": {
+    "prompt": "Single 16:9 frame. Drone at 120 m between 30-40 storey stacks, 24 mm lens, slight haze and film grain: setback terraces with real roof clutter (laundry lines, water tanks, solar panels, awnings, potted plants, bicycles, stored crates), 15-25 small people at different distances in canon dress, some in shade, some on benches; one cable-car line from tower to tower; a canal far below with working barges. Tezontle walls streaked and patched, plain window openings in regular grids with louvres, no mosaic or colour-patch facades, no roundel faces. Documentary photograph, not a render: shot on a full-frame camera, real lens and real depth of field (foreground slightly soft or hazy, focus on the subject), visible fine sensor grain, natural uneven daylight with some blown sky and some deep shadow, muted true-to-life colour (low saturation, slightly warm neutral white balance, no teal-orange grade, no glow, no HDR halo, no oversharpening), real atmospheric haze that bleeds colour at distance. Surfaces are weathered: tezontle stained by rain streaks, lime stucco chipped and patched, bronze louvres dulled, moss and dust on ledges, mismatched plants, laundry, awnings, water tanks, solar panels and aerials on roofs, small repairs and uneven paint. Buildings are different from one another in height, width, colour and wear; no two towers alike, no mirrored or copy-pasted blocks, no perfectly symmetrical composition, camera slightly off-axis, horizon not exactly level. Towers are rectilinear residential slabs and stacks: a plain talud base, tall vertical shaft of porous red tezontle and lime stucco with banded tablero courses, planted setbacks only occasionally, flat roofs; never a stepped ziggurat or wedding-cake silhouette, never tiled mosaic or colour-patch windows. People, boats and cyclists are scattered unevenly and irregularly, never in rows, each different in size, pose and clothing, some in motion blur. Water has wakes, ripples, litter-free but busy traffic and uneven reflections. No text, numbers, glyphs, logos or flags; signs are plain glowing panels. Ornament only xicalcoliuhqui with round spiral hook, chevron and eye bands from reference image 2, used sparingly as accent bands, not as a continuous frieze on everything. Reference image 1 is the wardrobe sheet: dress any people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern uses only these motifs and colours. NEVER: cars, weeping willows, glass towers, brick, pyramids other than the Templo Mayor, Greek key, map labels.",
+    "aspect_ratio": "16:9",
+    "resolution": "4K",
+    "quality": "max",
+    "background": "opaque",
+    "image_urls": [
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/30fa30e0-821e-49e0-b376-2aa9244e76c5-image.png",
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/1792732610501-ce2aab81-2620-4dc2-bf6b-5f030ff7f213-ornament_ref.png"
+    ]
+   }
+  },
+  {
+   "key": "mex_atl_above_p5",
+   "single_from_grid": "mex_atl_above",
+   "panel": 5,
+   "label": "The sacred zone from the air",
+   "input": {
+    "prompt": "Single 16:9 frame. From the west at 250 m, late morning, 50 mm lens, light haze: the walled Templo Mayor precinct, ONE stepped pyramid with TWO parallel stairs to two small shrine houses on one summit, blue-white Tlaloc left, red-white Huitzilopochtli right, serpent wall, a small low round Ehecatl temple with a conical thatch-like roof (no dome) facing it; plaza with scattered small figures in clusters and queues, some canopies. All around it plain 6-12 storey blocks and 20-35 storey rectilinear stacks (no other stepped pyramids), canals and a rail viaduct, ornament limited to the precinct wall. Muted colour, shadows from the south, some pavement wear. Documentary photograph, not a render: shot on a full-frame camera, real lens and real depth of field (foreground slightly soft or hazy, focus on the subject), visible fine sensor grain, natural uneven daylight with some blown sky and some deep shadow, muted true-to-life colour (low saturation, slightly warm neutral white balance, no teal-orange grade, no glow, no HDR halo, no oversharpening), real atmospheric haze that bleeds colour at distance. Surfaces are weathered: tezontle stained by rain streaks, lime stucco chipped and patched, bronze louvres dulled, moss and dust on ledges, mismatched plants, laundry, awnings, water tanks, solar panels and aerials on roofs, small repairs and uneven paint. Buildings are different from one another in height, width, colour and wear; no two towers alike, no mirrored or copy-pasted blocks, no perfectly symmetrical composition, camera slightly off-axis, horizon not exactly level. Towers are rectilinear residential slabs and stacks: a plain talud base, tall vertical shaft of porous red tezontle and lime stucco with banded tablero courses, planted setbacks only occasionally, flat roofs; never a stepped ziggurat or wedding-cake silhouette, never tiled mosaic or colour-patch windows. People, boats and cyclists are scattered unevenly and irregularly, never in rows, each different in size, pose and clothing, some in motion blur. Water has wakes, ripples, litter-free but busy traffic and uneven reflections. No text, numbers, glyphs, logos or flags; signs are plain glowing panels. Ornament only xicalcoliuhqui with round spiral hook, chevron and eye bands from reference image 2, used sparingly as accent bands, not as a continuous frieze on everything. Reference image 1 is the wardrobe sheet: dress any people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern uses only these motifs and colours. NEVER: cars, weeping willows, glass towers, brick, pyramids other than the Templo Mayor, Greek key, map labels.",
+    "aspect_ratio": "16:9",
+    "resolution": "4K",
+    "quality": "max",
+    "background": "opaque",
+    "image_urls": [
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/30fa30e0-821e-49e0-b376-2aa9244e76c5-image.png",
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/1792732610501-ce2aab81-2620-4dc2-bf6b-5f030ff7f213-ornament_ref.png"
+    ]
+   }
+  },
+  {
+   "key": "mex_atl_above_p6",
+   "single_from_grid": "mex_atl_above",
+   "panel": 6,
+   "label": "Nonoalco interchange from above",
+   "input": {
+    "prompt": "Single 16:9 frame. Main interchange from above at noon, drone 180 m, 28 mm, hard flat noon light, slight haze: a long low weathered tezontle hall with louvred roof partly covered by solar panels and roof garden, three rail viaducts curving in from different frame edges at different heights, a water-bus basin with piers and a busy mix of boats, a cable-car line ending on a tower beside the hall, forecourt with cargo trikes, scattered people and queues, plain unadorned concrete-and-tezontle viaduct piers with a single narrow ornament band. Streaks, patches, no symmetry. Documentary photograph, not a render: shot on a full-frame camera, real lens and real depth of field (foreground slightly soft or hazy, focus on the subject), visible fine sensor grain, natural uneven daylight with some blown sky and some deep shadow, muted true-to-life colour (low saturation, slightly warm neutral white balance, no teal-orange grade, no glow, no HDR halo, no oversharpening), real atmospheric haze that bleeds colour at distance. Surfaces are weathered: tezontle stained by rain streaks, lime stucco chipped and patched, bronze louvres dulled, moss and dust on ledges, mismatched plants, laundry, awnings, water tanks, solar panels and aerials on roofs, small repairs and uneven paint. Buildings are different from one another in height, width, colour and wear; no two towers alike, no mirrored or copy-pasted blocks, no perfectly symmetrical composition, camera slightly off-axis, horizon not exactly level. Towers are rectilinear residential slabs and stacks: a plain talud base, tall vertical shaft of porous red tezontle and lime stucco with banded tablero courses, planted setbacks only occasionally, flat roofs; never a stepped ziggurat or wedding-cake silhouette, never tiled mosaic or colour-patch windows. People, boats and cyclists are scattered unevenly and irregularly, never in rows, each different in size, pose and clothing, some in motion blur. Water has wakes, ripples, litter-free but busy traffic and uneven reflections. No text, numbers, glyphs, logos or flags; signs are plain glowing panels. Ornament only xicalcoliuhqui with round spiral hook, chevron and eye bands from reference image 2, used sparingly as accent bands, not as a continuous frieze on everything. Reference image 1 is the wardrobe sheet: dress any people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern uses only these motifs and colours. NEVER: cars, weeping willows, glass towers, brick, pyramids other than the Templo Mayor, Greek key, map labels.",
+    "aspect_ratio": "16:9",
+    "resolution": "4K",
+    "quality": "max",
+    "background": "opaque",
+    "image_urls": [
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/30fa30e0-821e-49e0-b376-2aa9244e76c5-image.png",
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/1792732610501-ce2aab81-2620-4dc2-bf6b-5f030ff7f213-ornament_ref.png"
+    ]
+   }
+  },
+  {
+   "key": "mex_atl_above_p7",
+   "single_from_grid": "mex_atl_above",
+   "panel": 7,
+   "label": "The city from Lake Texcoco",
+   "input": {
+    "prompt": "Single 16:9 frame. Late afternoon from a ferry rail on Lake Texcoco looking west, 35 mm, overcast-bright light with haze: a long low stone dike with talud-walled solar-roofed halls, pipes and sluices, the city running edge to edge behind, mixed heights, no repeated towers. Ripples and wake, a gull or two, a bit of foreground ferry rail out of focus, neutral palette, no pink-orange glow. Documentary photograph, not a render: shot on a full-frame camera, real lens and real depth of field (foreground slightly soft or hazy, focus on the subject), visible fine sensor grain, natural uneven daylight with some blown sky and some deep shadow, muted true-to-life colour (low saturation, slightly warm neutral white balance, no teal-orange grade, no glow, no HDR halo, no oversharpening), real atmospheric haze that bleeds colour at distance. Surfaces are weathered: tezontle stained by rain streaks, lime stucco chipped and patched, bronze louvres dulled, moss and dust on ledges, mismatched plants, laundry, awnings, water tanks, solar panels and aerials on roofs, small repairs and uneven paint. Buildings are different from one another in height, width, colour and wear; no two towers alike, no mirrored or copy-pasted blocks, no perfectly symmetrical composition, camera slightly off-axis, horizon not exactly level. Towers are rectilinear residential slabs and stacks: a plain talud base, tall vertical shaft of porous red tezontle and lime stucco with banded tablero courses, planted setbacks only occasionally, flat roofs; never a stepped ziggurat or wedding-cake silhouette, never tiled mosaic or colour-patch windows. People, boats and cyclists are scattered unevenly and irregularly, never in rows, each different in size, pose and clothing, some in motion blur. Water has wakes, ripples, litter-free but busy traffic and uneven reflections. No text, numbers, glyphs, logos or flags; signs are plain glowing panels. Ornament only xicalcoliuhqui with round spiral hook, chevron and eye bands from reference image 2, used sparingly as accent bands, not as a continuous frieze on everything. Reference image 1 is the wardrobe sheet: dress any people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern uses only these motifs and colours. NEVER: cars, weeping willows, glass towers, brick, pyramids other than the Templo Mayor, Greek key, map labels.",
+    "aspect_ratio": "16:9",
+    "resolution": "4K",
+    "quality": "max",
+    "background": "opaque",
+    "image_urls": [
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/30fa30e0-821e-49e0-b376-2aa9244e76c5-image.png",
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/1792732610501-ce2aab81-2620-4dc2-bf6b-5f030ff7f213-ornament_ref.png"
+    ]
+   }
+  },
+  {
+   "key": "mex_atl_above_p8",
+   "single_from_grid": "mex_atl_above",
+   "panel": 8,
+   "label": "Dusk over the Xochimilco chinampas",
+   "input": {
+    "prompt": "Single 16:9 frame. Dusk at 300 m over Xochimilco looking north, blue hour not sunset, 35 mm, grain: chinampa beds and canals in front, staked with narrow upright ahuejote rows, working punts and electric barges, small lit farm sheds; the lit city running to the horizon, windows warm and irregular (some dark), cable cars faint, low mist on the water. Muted dusk blue and amber, dynamic range with real dark areas. Documentary photograph, not a render: shot on a full-frame camera, real lens and real depth of field (foreground slightly soft or hazy, focus on the subject), visible fine sensor grain, natural uneven daylight with some blown sky and some deep shadow, muted true-to-life colour (low saturation, slightly warm neutral white balance, no teal-orange grade, no glow, no HDR halo, no oversharpening), real atmospheric haze that bleeds colour at distance. Surfaces are weathered: tezontle stained by rain streaks, lime stucco chipped and patched, bronze louvres dulled, moss and dust on ledges, mismatched plants, laundry, awnings, water tanks, solar panels and aerials on roofs, small repairs and uneven paint. Buildings are different from one another in height, width, colour and wear; no two towers alike, no mirrored or copy-pasted blocks, no perfectly symmetrical composition, camera slightly off-axis, horizon not exactly level. Towers are rectilinear residential slabs and stacks: a plain talud base, tall vertical shaft of porous red tezontle and lime stucco with banded tablero courses, planted setbacks only occasionally, flat roofs; never a stepped ziggurat or wedding-cake silhouette, never tiled mosaic or colour-patch windows. People, boats and cyclists are scattered unevenly and irregularly, never in rows, each different in size, pose and clothing, some in motion blur. Water has wakes, ripples, litter-free but busy traffic and uneven reflections. No text, numbers, glyphs, logos or flags; signs are plain glowing panels. Ornament only xicalcoliuhqui with round spiral hook, chevron and eye bands from reference image 2, used sparingly as accent bands, not as a continuous frieze on everything. Reference image 1 is the wardrobe sheet: dress any people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern uses only these motifs and colours. NEVER: cars, weeping willows, glass towers, brick, pyramids other than the Templo Mayor, Greek key, map labels.",
+    "aspect_ratio": "16:9",
+    "resolution": "4K",
+    "quality": "max",
+    "background": "opaque",
+    "image_urls": [
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/30fa30e0-821e-49e0-b376-2aa9244e76c5-image.png",
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/1792732610501-ce2aab81-2620-4dc2-bf6b-5f030ff7f213-ornament_ref.png"
+    ]
+   }
+  },
+  {
+   "key": "mex_atl_above_p9",
+   "single_from_grid": "mex_atl_above",
+   "panel": 9,
+   "label": "Night skyline from the north",
+   "input": {
+    "prompt": "Single 16:9 frame. Night from the northern hills, long exposure 85 mm handheld-style, slight noise and bloom only from real lamps: millions of warm irregular windows to the horizon, uneven street light, soft turquoise light lines on canals and viaducts running in one direction only, a few glowing cable-car cabins, foreground silhouetted shrubs soft, haze layers. Not neon, not CGI cyan tubes. Documentary photograph, not a render: shot on a full-frame camera, real lens and real depth of field (foreground slightly soft or hazy, focus on the subject), visible fine sensor grain, natural uneven daylight with some blown sky and some deep shadow, muted true-to-life colour (low saturation, slightly warm neutral white balance, no teal-orange grade, no glow, no HDR halo, no oversharpening), real atmospheric haze that bleeds colour at distance. Surfaces are weathered: tezontle stained by rain streaks, lime stucco chipped and patched, bronze louvres dulled, moss and dust on ledges, mismatched plants, laundry, awnings, water tanks, solar panels and aerials on roofs, small repairs and uneven paint. Buildings are different from one another in height, width, colour and wear; no two towers alike, no mirrored or copy-pasted blocks, no perfectly symmetrical composition, camera slightly off-axis, horizon not exactly level. Towers are rectilinear residential slabs and stacks: a plain talud base, tall vertical shaft of porous red tezontle and lime stucco with banded tablero courses, planted setbacks only occasionally, flat roofs; never a stepped ziggurat or wedding-cake silhouette, never tiled mosaic or colour-patch windows. People, boats and cyclists are scattered unevenly and irregularly, never in rows, each different in size, pose and clothing, some in motion blur. Water has wakes, ripples, litter-free but busy traffic and uneven reflections. No text, numbers, glyphs, logos or flags; signs are plain glowing panels. Ornament only xicalcoliuhqui with round spiral hook, chevron and eye bands from reference image 2, used sparingly as accent bands, not as a continuous frieze on everything. Reference image 1 is the wardrobe sheet: dress any people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern uses only these motifs and colours. NEVER: cars, weeping willows, glass towers, brick, pyramids other than the Templo Mayor, Greek key, map labels.",
+    "aspect_ratio": "16:9",
+    "resolution": "4K",
+    "quality": "max",
+    "background": "opaque",
+    "image_urls": [
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/30fa30e0-821e-49e0-b376-2aa9244e76c5-image.png",
+     "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/1792732610501-ce2aab81-2620-4dc2-bf6b-5f030ff7f213-ornament_ref.png"
+    ]
+   }
+  }
+ ]
+}

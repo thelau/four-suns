@@ -1,0 +1,197 @@
+[
+ {
+  "panel": "atlas_above 1",
+  "vehicle_line": "none (satellite plate)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "No transport visible; a dike line crosses the lake faintly.",
+  "bbox": [
+   300,
+   60,
+   660,
+   250
+  ],
+  "correct": "n/a",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_above 2",
+  "vehicle_line": "straddle maglev + canal ferry + beam",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Train sits on beam, beam runs both ways to horizon, piers single not paired, foreground beam shows twin rails on one lane only (trunk-rail look) while train reads as maglev; ferry plausible, wake ok.",
+  "bbox": [
+   670,
+   70,
+   1335,
+   330
+  ],
+  "correct": "Paired tezontle piers every 40 m, one consistent beam type (maglev or twin rail).",
+  "fix": "Accept; optionally re-render with paired piers."
+ },
+ {
+  "panel": "atlas_above 3",
+  "vehicle_line": "maglev causeway + water buses",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Train straddles beam centred on piers, beam continues to both edges, cycleway and ahuejote strip right, wakes trail correctly. Piers single not paired.",
+  "bbox": [
+   1335,
+   100,
+   2000,
+   330
+  ],
+  "correct": "Same, paired piers.",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_above 4",
+  "vehicle_line": "gondola",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Cabins hang from one cable, towers evenly spaced, no crossing; only distant.",
+  "bbox": [
+   430,
+   420,
+   570,
+   470
+  ],
+  "correct": "ok",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_above 5",
+  "vehicle_line": "none (plaza, background elevated line)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Distant beam crossing behind towers continues both ways, no vehicle detail.",
+  "bbox": [
+   665,
+   470,
+   1300,
+   500
+  ],
+  "correct": "ok",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_above 6",
+  "vehicle_line": "interchange station, 3 trains, gondola terminal, ferry pontoons",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Trains on beams with rails visible entering/leaving deck; gondola terminal tower with one cable run to the right, cabins hanging; ferries moored to pontoons with canopies. Gondola has no leftward span (terminal, acceptable). Little visible rail under the station deck.",
+  "bbox": [
+   1335,
+   480,
+   2000,
+   775
+  ],
+  "correct": "Beams visibly continue through the station.",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_above 7",
+  "vehicle_line": "maglev on beam, ferry at stop, gondola",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Train on beam centred, continues right behind building and left to edge; ferry at quay with gangway; gondola cable with tower plausible. Piers single.",
+  "bbox": [
+   0,
+   780,
+   665,
+   1125
+  ],
+  "correct": "ok",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_above 8",
+  "vehicle_line": "maglev over chinampas",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Train atop beam, beam continues both sides; piers spaced ~80 m or more, wider than the 40 m rule; fascia band on face ok; trajineras on water fine.",
+  "bbox": [
+   665,
+   850,
+   1190,
+   900
+  ],
+  "correct": "Piers every ~40 m, paired.",
+  "fix": "Optional."
+ },
+ {
+  "panel": "atlas_above 9",
+  "vehicle_line": "night maglev, gondola, ferry",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Train on beam with lit windows, beam continues both ways; cable with hanging cabins and towers, no crossings; ferry lit, stop on right quay with canopy.",
+  "bbox": [
+   1335,
+   780,
+   2000,
+   1125
+  ],
+  "correct": "ok",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_transport 1",
+  "vehicle_line": "maglev interior forward view",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Beam runs ahead to horizon station, pier and edge visible; but the beam sits on the left with pier beside it, car not straddling visibly (skirts not shown). Cycleway with cyclists right, dike ok.",
+  "bbox": [
+   170,
+   150,
+   1130,
+   470
+  ],
+  "correct": "Beam centred with skirt visible.",
+  "fix": "QUESTION for world-expert only: is a left-offset view acceptable."
+ },
+ {
+  "panel": "atlas_transport 2",
+  "vehicle_line": "trunk rail station, train at platform",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Train sits on twin rails with beam edge and parapet visible at nose, jade line on platform, passengers behind line, screen doors on train side. Doors/screen only for the nearer part; no catenary or third rail visible (power source unseen).",
+  "bbox": [
+   665,
+   0,
+   1335,
+   370
+  ],
+  "correct": "Add a third-rail or overhead hint.",
+  "fix": "Optional."
+ },
+ {
+  "panel": "atlas_transport 5",
+  "vehicle_line": "cab view along beam to station",
+  "verdict": "PASS",
+  "severity": "minor",
+  "issue": "Smooth beam with centre guide, parapet lips, paired piers flank beam, station above; beam centred; ahead ends into station deck at plausible level. Guide rail looks like a single chrome tube (acceptable maglev reaction rail).",
+  "bbox": [
+   370,
+   260,
+   860,
+   655
+  ],
+  "correct": "ok",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_transport 9",
+  "vehicle_line": "tram/train boarding at night",
+  "verdict": "FAIL",
+  "severity": "major",
+  "issue": "A rail strip appears in the platform floor about 2 m from the train side at the bottom (around x 1910-1930,y 1450 in 1280-scale of panel), no rail visible under the train, so rail and wheels disagree; the train sill sits right on the platform edge. Passengers are behind the line, doors align.",
+  "bbox": [
+   1335,
+   1300,
+   1990,
+   1125
+  ],
+  "correct": "Rails pair flush in the slab directly beneath the train body, nothing in the platform floor.",
+  "fix": "re-render panel: night wet platform, white-teal tram stopped with door open at a low platform, twin flush rails visible under the car in a narrow gap, jade line between rail and passengers, no rail in the platform floor."
+ }
+]

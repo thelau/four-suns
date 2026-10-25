@@ -1,0 +1,296 @@
+[
+ {
+  "image": "atlas_above",
+  "panel": "P2",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   442,
+   83,
+   851,
+   147
+  ],
+  "issue": "Viaduct train with no contact wire or masts every ~40 m.",
+  "fix": "Add slim masts and one straight wire over the track."
+ },
+ {
+  "image": "atlas_above",
+  "panel": "P3",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   998,
+   96,
+   1280,
+   186
+  ],
+  "issue": "Night viaduct has no visible masts or wire.",
+  "fix": "Add masts every ~40 m with a single wire."
+ },
+ {
+  "image": "atlas_above",
+  "panel": "P4",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   0,
+   307,
+   237,
+   480
+  ],
+  "issue": "Viaduct lacks masts; far skyline is generic non-terraced mid-rise blocks.",
+  "fix": "Add masts and replace far blocks with terraced garden towers."
+ },
+ {
+  "image": "atlas_above",
+  "panel": "P5",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   512,
+   307,
+   800,
+   410
+  ],
+  "issue": "Round Roman arches on viaduct; deck reads as open canal, no rails or masts.",
+  "fix": "Use square piers or stepped corbel openings and a rail deck with masts."
+ },
+ {
+  "image": "atlas_above",
+  "panel": "P6",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   1075,
+   307,
+   1280,
+   384
+  ],
+  "issue": "Round-arch viaduct, banned.",
+  "fix": "Redraw as square piers or corbel arches."
+ },
+ {
+  "image": "atlas_above",
+  "panel": "P9",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   857,
+   545,
+   1280,
+   580
+  ],
+  "issue": "Lush green trees break dry palette; far mid-rise blocks not terraced.",
+  "fix": "Recolour to grey-straw dry forest; make far towers terraced."
+ },
+ {
+  "image": "atlas_daynight",
+  "panel": "P5",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   427,
+   247,
+   851,
+   477
+  ],
+  "issue": "Colonial Western facades with rolled shutters and regular window rows; far blocks non-terraced.",
+  "fix": "Replace with Puuc-fronted colonnades and terraced towers."
+ },
+ {
+  "image": "atlas_daynight",
+  "panel": "P8",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   429,
+   493,
+   538,
+   614
+  ],
+  "issue": "Lush green palms in drought; tower is boxy, not terraced.",
+  "fix": "Use bare dry trees and a terraced garden tower."
+ },
+ {
+  "image": "atlas_transport",
+  "panel": "P3",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   856,
+   0,
+   1280,
+   211
+  ],
+  "issue": "Classical columns with capitals, Western balconies, lamp posts and round-arch viaduct.",
+  "fix": "Use plain Postclassic columns and corbel/square-pier viaduct."
+ },
+ {
+  "image": "atlas_transport",
+  "panel": "P9",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   857,
+   493,
+   1280,
+   720
+  ],
+  "issue": "Underground station with tracks below platform; no tunnels (aquifer 8 m).",
+  "fix": "Make it an elevated viaduct station."
+ },
+ {
+  "image": "atlas_districts",
+  "panel": "P3",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   857,
+   0,
+   1280,
+   246
+  ],
+  "issue": "Rectilinear slab mid-rises, not terraced garden towers.",
+  "fix": "Re-render as stepped terraced towers with planting."
+ },
+ {
+  "image": "atlas_districts",
+  "panel": "P5-6",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   576,
+   253,
+   1090,
+   333
+  ],
+  "issue": "Hilly harbour skyline of generic blocks; round-arch viaduct.",
+  "fix": "Flatten the horizon, terraced towers only, square-pier viaduct."
+ },
+ {
+  "image": "cities",
+  "panel": "P4",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   851,
+   349,
+   1120,
+   410
+  ],
+  "issue": "Segmental round arches on canal bridge.",
+  "fix": "Use stepped corbel arches."
+ },
+ {
+  "image": "cities",
+  "panel": "P4",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   806,
+   275,
+   1024,
+   333
+  ],
+  "issue": "Slender spire-like towers are not terraced.",
+  "fix": "Replace with stepped terraced garden towers."
+ },
+ {
+  "image": "scale_rush",
+  "panel": "bg",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   403,
+   275,
+   499,
+   397
+  ],
+  "issue": "Generic glass skyscrapers at far skyline.",
+  "fix": "Replace with terraced garden towers."
+ },
+ {
+  "image": "scale_rush",
+  "panel": "vehicles",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   858,
+   410,
+   1280,
+   614
+  ],
+  "issue": "Cobalt blue auto-rickshaw liveries, banned.",
+  "fix": "Recolour to soft turquoise and red."
+ },
+ {
+  "image": "scale_dusk",
+  "panel": "mid",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   653,
+   224,
+   1011,
+   448
+  ],
+  "issue": "Boxy glazed towers with grid windows, not terraced.",
+  "fix": "Re-render as stepped terraced towers."
+ },
+ {
+  "image": "vehicles",
+  "panel": "P1",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   19,
+   26,
+   384,
+   64
+  ],
+  "issue": "Wide stepped mounds on horizon read as hills or extra pyramids.",
+  "fix": "Replace with slim terraced garden towers on a flat plain."
+ },
+ {
+  "image": "arch35",
+  "panel": "P1",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   0,
+   64,
+   423,
+   128
+  ],
+  "issue": "Lush green canopy in drought; glass skyline on horizon.",
+  "fix": "Dry grey forest and terraced far towers."
+ },
+ {
+  "image": "arch35",
+  "panel": "P4",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   0,
+   365,
+   410,
+   422
+  ],
+  "issue": "Floating holo-panes and Western bound book, banned.",
+  "fix": "Cream e-paper leaves and a gesso screenfold."
+ },
+ {
+  "image": "arch35",
+  "panel": "P8",
+  "verdict": "FAIL",
+  "severity": "major",
+  "bbox": [
+   427,
+   672,
+   851,
+   720
+  ],
+  "issue": "Cenote water bright turquoise, not dark.",
+  "fix": "Make water dark, far down, with a pale ring."
+ }
+]

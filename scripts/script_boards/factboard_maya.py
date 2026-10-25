@@ -647,7 +647,7 @@ def panel_g(c, x, y, w, h):
     Yp = lambda m: bot - (bot - top) * m / 160.0
     c.rect(ax0, top - 6, ax0 + aw, bot, fill=mix(PANEL, TURQ, 0.12))
     c.poly([(X(-4), Yp(0)), (X(0), Yp(0)), (X(0), bot), (X(-4), bot)], fill=mix(PANEL, TURQ, 0.55))
-    gp = [(0, 0), (3, 3), (35, 9), (65, 20), (95, 34), (110, 62), (122, 118), (130, 150)]
+    gp = [(0, 0), (3, 3), (35, 9), (65, 16.5), (95, 34), (110, 62), (122, 118), (130, 150)]
     ground = [(X(a_), Yp(b_)) for a_, b_ in gp]
     c.poly(ground + [(X(130), bot), (X(0), bot)], fill=mix(PANEL, (110, 150, 90), 0.55), outline=INK, w=3)
     for km, m in ((20, 96), (23, 100), (26, 84), (29, 92)):
@@ -660,7 +660,7 @@ def panel_g(c, x, y, w, h):
     c.halo_text(ax0 + 6, Yp(0) - 34, 'sea', 28, False, INDIGO, PANEL, 'lm', 4)
     yy = bot + 14
     c.text(x + 28, yy, 'Coast 35 km north of the plaza, Puuc 90 km south', 28, False, INK)
-    c.text(x + 28, yy + 38, 'Temple roof 30 m  ·  Tecoh edge about 20 m', 28, False, INK)
+    c.text(x + 28, yy + 38, 'Temple roof 30 m  ·  Tecoh edge about 16.5 m', 28, False, INK)
     yy += 92
     c.line([(x + 28, yy - 12), (x + w - 28, yy - 12)], GRID, 2, curve=False)
     c.text(x + 28, yy, 'THE LENS BELOW THE PLAZA (not to scale)', 28, True, INK)

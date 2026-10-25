@@ -111,11 +111,11 @@ the chinampas and is unloaded at the canal edge behind the stalls.
 Note: rows by trade are ATTESTED (Cortes, Bernal Diaz); the 2035 street market is INVENTED.
 
 ### 4. University quarter: Coyohuacan
-The federal university and its colleges occupy the Pedregal, a field of black lava left by the ancient eruption of
+The federal university and its colleges occupy the Xitle lava field (our world's Pedregal), a field of black lava left by the ancient eruption of
 Xitle. Their four- to eight-storey colonnaded halls are set round planted courts, among gardens of native lava-rock
 plants. Students from every member nation study here, which helps make people in their twenties the largest age band in
 the city.
-Note: the Pedregal lava field is ATTESTED; the university and its history are INVENTED.
+Note: the Xitle lava field is ATTESTED ("Pedregal" is our world's Spanish name, not used in-world); the university and its history are INVENTED.
 
 ### 5. Freight port: Azcapotzalco
 Azcapotzalco, the old Tepanec capital, is the city's freight port. In a city without trucks, about seven-tenths of all

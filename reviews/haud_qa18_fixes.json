@@ -1,0 +1,86 @@
+{
+ "round": "qa18",
+ "world": "haudenosaunee",
+ "panels": [
+  {
+   "file": "atlas_health.jpg",
+   "panel": 9,
+   "verdict": "PASS",
+   "severity": "none",
+   "notes": "Turtle plaque is on outside of tram (allowed); one tower; one wire; hands ok.",
+   "fix": ""
+  },
+  {
+   "file": "atlas_rural.jpg",
+   "panel": 9,
+   "verdict": "PASS",
+   "severity": "none",
+   "notes": "Turtle plaque on tram nose outside only; one tower; one wire; robot carts ok.",
+   "fix": ""
+  },
+  {
+   "file": "atlas_defence.jpg",
+   "panel": 1,
+   "verdict": "PASS",
+   "severity": "minor",
+   "notes": "Kiosk band is flowers/diamonds, no emblem; helmet is hard hat not brimmed cap; elder's wrapped left hand slightly odd.",
+   "fix": "optional none"
+  },
+  {
+   "file": "atlas_defence.jpg",
+   "panel": 2,
+   "verdict": "PASS",
+   "severity": "minor",
+   "notes": "Two wire lines meet at pole near tram (approx x 250-450,y 60-300 of panel at 1280w); borderline vs one-wire rule; tree on wire plausible.",
+   "fix": "retouch one wire if strict"
+  },
+  {
+   "file": "atlas_defence.jpg",
+   "panel": 4,
+   "verdict": "PASS",
+   "severity": "none",
+   "notes": "Rescue ok, hands clasp ok, one tower, one wire, bead diamonds on hull outside.",
+   "fix": ""
+  },
+  {
+   "file": "atlas_defence.jpg",
+   "panel": 6,
+   "verdict": "PASS",
+   "severity": "none",
+   "notes": "One tower, one wire, stretcher ok.",
+   "fix": ""
+  },
+  {
+   "file": "atlas_leisure.jpg",
+   "panel": 2,
+   "verdict": "PASS",
+   "severity": "none",
+   "notes": "Fiddle and water drum ok; one tower; single wire with trolley pole.",
+   "fix": ""
+  },
+  {
+   "file": "atlas_leisure.jpg",
+   "panel": 4,
+   "verdict": "FAIL",
+   "severity": "major",
+   "notes": "Brimmed hat (fedora style) on man in dark coat at approx x1085,y285 of 1280w panel (right-centre background pair). Panel also bleeds into next row at bottom edge (check crop).",
+   "fix": "retouch hat to bare head or beanie (small mark)"
+  },
+  {
+   "file": "atlas_leisure.jpg",
+   "panel": 7,
+   "verdict": "FAIL",
+   "severity": "major",
+   "notes": "Tablet/phone-like black screen in beaded pouch on table bottom-centre-left (approx x600,y600); studio mixing desk and mics not in permitted instrument list; turtle medallion at right edge x1250,y305 on red/green wall (probably tram side, ambiguous).",
+   "fix": "re-render panel without tablet/mixer; confirm turtle is on vehicle exterior"
+  },
+  {
+   "file": "atlas_leisure.jpg",
+   "panel": 8,
+   "verdict": "FAIL",
+   "severity": "minor",
+   "notes": "Man holds a small frame/hand drum (approx x420,y440), not water drum/rattle; otherwise clean, one tower, wires ok.",
+   "fix": "retouch to rattle or re-render if strict"
+  }
+ ]
+}

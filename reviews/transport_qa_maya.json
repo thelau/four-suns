@@ -1,0 +1,407 @@
+[
+ {
+  "panel": "atlas_daynight p4",
+  "vehicle": "Metro at station platform (left train)",
+  "verdict": "FAIL",
+  "severity": "major",
+  "problem": "Track is almost invisible along the whole train; the car sits on the platform floor with only a sliver of rail at the nose, and a dense crowd streams right up to the nose and across the yellow edge strip.",
+  "bbox": [
+   85,
+   140,
+   520,
+   330
+  ],
+  "correct": "Platform edge with tactile strip, visible gap and two rails along the full car length; crowd held back behind the strip, none ahead of the nose.",
+  "fix": "re-render panel: elevated sacbe platform, metro stopped with two clear steel rails and a gap visible along its full length, passengers behind the yellow edge strip, nobody in front of the nose"
+ },
+ {
+  "panel": "atlas_daynight p4",
+  "vehicle": "Metro on adjacent viaduct (right train)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Rails and deck visible, train aligned on deck; cars slightly wide relative to deck but acceptable.",
+  "bbox": [
+   1000,
+   240,
+   1270,
+   360
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_transport p9",
+  "vehicle": "Metro at night platform",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "Train aligned and rails visible only at the nose; platform floor hides the rail along the car length; two overhead wires hint at catenary but no mast/pantograph visible. Passengers board behind edge, fine.",
+  "bbox": [
+   780,
+   130,
+   1000,
+   680
+  ],
+  "correct": "Platform edge showing rail and gap along the car.",
+  "fix": "optional: re-render with the platform edge cut back so both rails run visibly along the train"
+ },
+ {
+  "panel": "atlas_transport p1",
+  "vehicle": "Metro interior",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Doors, benches, hand loops plausible; window shows a parallel viaduct and train consistent with exterior grids.",
+  "bbox": [
+   0,
+   0,
+   660,
+   400
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_transport p3",
+  "vehicle": "Tricycle POV with viaduct train and rails in street",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "Two thin rails run through the pedestrian street with no tram, no wire and no stop; reads as a leftover tram track. Viaduct train and its wire on poles are fine.",
+  "bbox": [
+   1340,
+   380,
+   2000,
+   760
+  ],
+  "correct": "Either no street rails (canon has no trams) or a tram with one wire.",
+  "fix": "re-render panel without street rails; viaduct and train unchanged"
+ },
+ {
+  "panel": "atlas_transport p4",
+  "vehicle": "Tanker convoy from cab",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Trucks on a road beside the viaduct, catenary masts along the viaduct; consistent.",
+  "bbox": [
+   0,
+   400,
+   660,
+   770
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_transport p5",
+  "vehicle": "Hydrofoil ferry interior",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Windows show open sea and island; consistent with the foil craft.",
+  "bbox": [
+   670,
+   400,
+   1330,
+   770
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_transport p6",
+  "vehicle": "Coaster deck, two rigid sails",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Rig integrated into hull, solar deck, wake trails astern; causeway in the background.",
+  "bbox": [
+   1340,
+   400,
+   2000,
+   770
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_transport p7",
+  "vehicle": "K'iche' highland electric coach",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Plausible coach, road on switchback with guardrail on the cliff side.",
+  "bbox": [
+   0,
+   770,
+   660,
+   1125
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_transport p8",
+  "vehicle": "Festival canoe",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "Pods are not visible and no wake; hull floats on glass-calm water with standing crowd under a flower roof on thin posts (stability and propulsion unclear).",
+  "bbox": [
+   670,
+   770,
+   1330,
+   1125
+  ],
+  "correct": "Low solar-electric canoe with visible pods or a wake.",
+  "fix": "optional: add a faint bow wave and electric pods under the waterline"
+ },
+ {
+  "panel": "vehicles p1",
+  "vehicle": "Metro on viaduct",
+  "verdict": "FAIL",
+  "severity": "major",
+  "problem": "Pantograph is raised but the contact wire appears only as two loose wires at the left edge, nothing reaches the pantograph, no masts; two wires for one track. Train rides on rails, body slightly overhangs near deck edge.",
+  "bbox": [
+   0,
+   40,
+   665,
+   260
+  ],
+  "correct": "One straight contact wire on slim masts meeting the raised pantograph; train centred on the deck.",
+  "fix": "re-render panel: metro on viaduct with one straight contact wire on masts above the track meeting the pantograph, rails and deck visible under the wheels"
+ },
+ {
+  "panel": "vehicles p2",
+  "vehicle": "Solar hydrofoil",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Hull clear of the water on two struts and foils, spray and wake correct.",
+  "bbox": [
+   670,
+   70,
+   1330,
+   370
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ },
+ {
+  "panel": "vehicles p3",
+  "vehicle": "Wing-sail cargo ship",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Two rigid sails, containers, wake plausible.",
+  "bbox": [
+   1340,
+   0,
+   2000,
+   370
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ },
+ {
+  "panel": "vehicles p4",
+  "vehicle": "Tricycle taxi",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Single front wheel, steering visible.",
+  "bbox": [
+   0,
+   380,
+   665,
+   745
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ },
+ {
+  "panel": "vehicles p5",
+  "vehicle": "Water tanker at cenote",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "Hose appears to pour water into the cenote while people hold jugs, so flow direction contradicts the scene (fill or draw?).",
+  "bbox": [
+   670,
+   380,
+   1330,
+   745
+  ],
+  "correct": "Hose draws from the well into the tank, or pumped water fills jugs.",
+  "fix": "re-render panel: hose from cenote pump into tank, people filling jugs from a tap"
+ },
+ {
+  "panel": "vehicles p6",
+  "vehicle": "Trading outrigger sail boat",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "Floats and sail plausible, but no visible post-1980 tech (solar, motor) so evolution rule is weak.",
+  "bbox": [
+   1340,
+   380,
+   2000,
+   745
+  ],
+  "correct": "Sail with solar panel and outboard electric motor.",
+  "fix": "add solar awning and electric outboard"
+ },
+ {
+  "panel": "vehicles p7",
+  "vehicle": "Electric bus boarding",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Door aligned, people at the door, bus on road.",
+  "bbox": [
+   0,
+   750,
+   665,
+   1125
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ },
+ {
+  "panel": "vehicles p8",
+  "vehicle": "Solar festival boat",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Hull plausible, pods glow under the waterline.",
+  "bbox": [
+   670,
+   750,
+   1330,
+   1125
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ },
+ {
+  "panel": "vehicles p9",
+  "vehicle": "Paddled dugout",
+  "verdict": "QUESTION",
+  "severity": "major",
+  "problem": "Raw log canoe with paddles as a 2035 vessel breaks the evolution rule (no post-1980 tech visible); canon says the 1502-type canoe is galley-length with 25 paddlers.",
+  "bbox": [
+   1340,
+   750,
+   2000,
+   1125
+  ],
+  "correct": "Heritage canoe hull with a motor, solar awning, or 25 paddlers (historic-festival only).",
+  "fix": "re-render panel or swap for a festival galley with visible electric pod"
+ },
+ {
+  "panel": "scale_rush",
+  "vehicle": "Elevated metro on bridge deck",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "Train rides on a deck with parapet; rails invisible from street and no pantograph or contact wire, unlike vehicles grid. Deck continues into buildings both sides, acceptable.",
+  "bbox": [
+   130,
+   45,
+   500,
+   120
+  ],
+  "correct": "Pantograph and wire visible or a note that stock varies; rail hidden by parapet is acceptable.",
+  "fix": "optional: add one contact wire on slim masts"
+ },
+ {
+  "panel": "scale_infra",
+  "vehicle": "Aerial viaduct, metro and tanker convoy",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Viaduct continuous both ways, train centred on deck, tankers on road; no wire visible but tolerable at that distance.",
+  "bbox": [
+   0,
+   300,
+   1400,
+   730
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_above p2",
+  "vehicle": "Viaduct metro at dusk",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Continuous viaduct to horizon, train centred.",
+  "bbox": [
+   860,
+   230,
+   1200,
+   300
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_above p3",
+  "vehicle": "Viaduct metro at night",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Lit train continuous on viaduct.",
+  "bbox": [
+   1480,
+   230,
+   1900,
+   330
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_above p4",
+  "vehicle": "Terrace view metro",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Distant train on viaduct, fine.",
+  "bbox": [
+   260,
+   610,
+   480,
+   630
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_above p5",
+  "vehicle": "Metro and busway viaduct",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Train hugs the near deck edge and is centred on its own guideway; parallel bus road continuous to horizon.",
+  "bbox": [
+   670,
+   600,
+   1150,
+   740
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ },
+ {
+  "panel": "atlas_above p9",
+  "vehicle": "Itzimna interchange",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "Lower-left train disappears behind a plinth wall and two viaducts end at the station roof edge; track inside the hall not visible; viaduct counts uncertain.",
+  "bbox": [
+   1340,
+   765,
+   2000,
+   1125
+  ],
+  "correct": "All viaducts enter the hall at both ends with rails visible.",
+  "fix": "optional: re-render with two lines clearly passing through the open concourse"
+ },
+ {
+  "panel": "atlas_daynight p9",
+  "vehicle": "Night viaduct with tankers",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Train on deck, tankers on road below; consistent.",
+  "bbox": [
+   1340,
+   860,
+   2000,
+   1125
+  ],
+  "correct": "As shown.",
+  "fix": ""
+ }
+]

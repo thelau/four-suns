@@ -48,7 +48,9 @@ Wayeb'. On her fourth day the city closes for five days.
 
 Convention note (epigrapher): these use the Classic 0-based haab' as on the script board. Postclassic Yucatec sources
 (Landa) count the year from a different year-bearer set (K'an, Muluk, Ix, Kawak). If the consultant moves the League to
-the Yucatec convention, the Wayeb' moves by one day. Nothing in the renders depends on it.
+the Yucatec convention on the same GMT 584283 day count, the year starts on 13 Ix (30 March 2035) and the Wayeb' moves
+two days later, to 25-29 March (corrected 25 Oct by the simulated review: it was "one day"). Nothing in the renders
+depends on it.
 
 ## 3. Religion grid (`may_rel_grid`), row-major = caption order
 

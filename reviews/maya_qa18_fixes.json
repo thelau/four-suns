@@ -1,0 +1,92 @@
+[
+ {
+  "grid": "atlas_health",
+  "panel": 3,
+  "verdict": "PASS",
+  "severity": "none",
+  "notes": "Hands clasped OK, marimba/conch/drum/flute only, no text, dry hills.",
+  "coords": null,
+  "fix": null
+ },
+ {
+  "grid": "atlas_defence",
+  "panel": 4,
+  "verdict": "FAIL",
+  "severity": "major",
+  "notes": "Central woman holds a jade disc to her ear: reads as a phone call.",
+  "coords": "panel px (655,270), approx native x655 y990, 60x60",
+  "fix": "Re-render panel, hand lowered or holding a cord/obsidian mirror, not at ear; or retouch disc away and lower hand if tiny-mark policy allows (not tiny: re-render)"
+ },
+ {
+  "grid": "atlas_defence",
+  "panel": 7,
+  "verdict": "PASS",
+  "severity": "minor",
+  "notes": "Wing sail integrated on deck, no flags, no text; grey porthole disc on hull is plain. Dry olive vegetation.",
+  "coords": null,
+  "fix": null
+ },
+ {
+  "grid": "atlas_leisure",
+  "panel": 1,
+  "verdict": "PASS",
+  "severity": "none",
+  "notes": "Ballcourt dry, no text, barefoot players, instruments valid.",
+  "coords": null,
+  "fix": null
+ },
+ {
+  "grid": "atlas_leisure",
+  "panel": 3,
+  "verdict": "PASS",
+  "severity": "none",
+  "notes": "Marimba with gourds, conch, drum, turtle shell, flute. No hats/text.",
+  "coords": null,
+  "fix": null
+ },
+ {
+  "grid": "atlas_leisure",
+  "panel": 4,
+  "verdict": "PASS",
+  "severity": "none",
+  "notes": "Parade, valid instruments, hands fine.",
+  "coords": null,
+  "fix": null
+ },
+ {
+  "grid": "atlas_leisure",
+  "panel": 5,
+  "verdict": "PASS",
+  "severity": "minor",
+  "notes": "Hammock pattern ok; grandfather body merges softly into hammock cloth.",
+  "coords": null,
+  "fix": null
+ },
+ {
+  "grid": "atlas_leisure",
+  "panel": 6,
+  "verdict": "PASS",
+  "severity": "none",
+  "notes": "Marimba, flute, conch, drum, ceramic jug fine; no logos.",
+  "coords": null,
+  "fix": null
+ },
+ {
+  "grid": "atlas_leisure",
+  "panel": 7,
+  "verdict": "PASS",
+  "severity": "minor",
+  "notes": "Seed game with small stepped wooden blocks; not chess pieces. Hands fine.",
+  "coords": null,
+  "fix": null
+ },
+ {
+  "grid": "atlas_seasons",
+  "panel": 2,
+  "verdict": "FAIL",
+  "severity": "major",
+  "notes": "Serpent shadow: YES, a clear sawtooth shadow descends the stair toward the serpent-head carving (reads as undulating serpent). But 4-5 brimmed straw hats in front crowd break the no-brims rule.",
+  "coords": "hats at panel px (170,490),(885,550),(1070,550),(825,535),(1050,545); native x1280+ same, y0+ same",
+  "fix": "Re-render panel with all heads bare / headbands; keep the stair shadow (ideally tapering body, snake-like)"
+ }
+]

@@ -124,6 +124,16 @@ for w in worlds:
 thumbs = {k: v for k, v in T.items() if k in used}
 thumbs.update({k: v for k, v in extra_thumbs.items() if k in used})
 if EXT:
+    # inline tiles use the full-resolution files (lazy-loaded): 960 px thumbnails looked pixelated on retina screens
+    tk2url = {}
+    for w in worlds:
+        for s in w["sections"]:
+            for g in s["groups"]:
+                for f in g["figs"]: tk2url[f["tk"]] = f["url"]
+        for f in (w.get("ibx") or {}).values():
+            if f: tk2url[f["tk"]] = f["url"]
+    thumbs = {k: tk2url[k] for k in thumbs}
+elif False:
     from PIL import Image
     os.makedirs(EXT, exist_ok=True); ext_rel = os.path.relpath(EXT, os.path.dirname(P(out_f)))
     slugs = {}
@@ -147,5 +157,5 @@ open(P(out_f), "w").write(html)
 if EXT:
     urls = sorted({f["url"] for w in worlds for s in w["sections"] for g in s["groups"] for f in g["figs"]}
                   | {f["url"] for w in worlds for f in (w.get("ibx") or {}).values() if f})
-    json.dump(dict(full=urls, thumbs=sorted(thumbs.values())), open(P(out_f) + ".assets.json", "w"), indent=1)
+    json.dump(dict(full=urls, thumbs=[]), open(P(out_f) + ".assets.json", "w"), indent=1)
 print("ok", len(html) // 1024, "KB", {w["id"]: [s["id"] for s in w["sections"]] for w in worlds})

@@ -109,10 +109,10 @@ Note: Toxcatl, the popped-maize garlands, the flutes broken on the temple steps 
 
 ### 3. May heat: the lake at its lowest
 By May, after six dry months, Lake Texcoco stands at its lowest. The water lies several steps below the dark high-water
-stain on the dike stairs, and the saline shore whitens with a crust of tequesquite, the lake salt gathered here since
+stain on the dike stairs, and the saline shore whitens with a crust of tequixquitl, the lake salt gathered here since
 before 1519. These are the hottest weeks of the year, with highs near 27 °C, and dust and haze hang over the towers. The
 sweeping feast of Ochpaniztli falls in this season.
-Note: tequesquite gathering and the April-May heat are ATTESTED; the regulated lake levels are INVENTED (fact board).
+Note: tequixquitl gathering (tequesquite in our Mexican Spanish) and the April-May heat are ATTESTED; the regulated lake levels are INVENTED (fact board).
 
 ### 4. First rains
 The rains usually break in late May or early June with a single heavy storm. The first big drops darken the dust on the
@@ -177,7 +177,7 @@ Note: the precinct plan is ATTESTED; the priests-only stair and the one-zone rul
 In the chinampa belt, visitors walk the beds with the farmers and buy seedlings to take home. The seedlings grow in small
 cut blocks of lake mud, as they have for centuries. The farms are working farms, and the visitors' boats are the farmers'
 flat electric barges, not painted pleasure boats.
-Note: chinampa seedbed blocks (chapines) are ATTESTED; the farm visits are INVENTED.
+Note: chinampa seedbed blocks are ATTESTED (our world's Spanish word chapines is not used in-world); the farm visits are INVENTED.
 
 ### 3. Pilgrims at Cholollan
 The Tlachihualtepetl at Cholollan is the largest pyramid in the world by volume: a vast, low, partly earth-covered mound

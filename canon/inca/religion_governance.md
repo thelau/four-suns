@@ -65,8 +65,8 @@ Economy grid).
 each ayllu quipucamayoc carries the physical cords to Qosqo, and tukuyrikuq auditors compare them knot by knot with
 the Great Quipu's sums. Where they differ, **the wool prevails**: the machine is the copy, the cord is the original.
 
-**Treaties.** The neighbours are the Southern Nations (Mapuche; the Maule frontier was never crossed [attested c.
-1480s]) and the Amazon Nations (maps/src/map2_inca.py). A treaty is one shared cord on which each party ties its own
+**Treaties.** The neighbours are the Southern Nations (Mapuche; the Maule frontier was never crossed [Garcilaso's line, c.
+1480s; archaeology places the Inca limit nearer the Maipo-Cachapoal]) and the Amazon Nations (maps/src/map2_inca.py). A treaty is one shared cord on which each party ties its own
 knots, because Tawantinsuyu may not knot for another people (knot-giver rule) [invented], and fine cumbi cloth is
 exchanged as the gift (cloth diplomacy [attested]). The Sapa Inca's assent follows.
 

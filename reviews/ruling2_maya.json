@@ -1,0 +1,212 @@
+{
+ "world": "maya",
+ "date": "2026-10-25",
+ "round": 2,
+ "rulings": [
+  {
+   "panel": "atlas_above p2,p5,p6; atlas_daynight p7; arch35 p7",
+   "finding": "Generic glass skylines",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Canon bans glass/slab; the renderer fills 'distant city' with generic high-rises unless the far skyline is also described in kit form.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "atlas_above p6,p7; cities p4,p5; atlas_daynight p7",
+   "finding": "Mountains/hills on horizon",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Northern Yucatan is dead flat; hills only at Puuc, Peten, highlands. Haze + 'tall' triggers ridges. Cities p5 hillside also wrong.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "cities p3,p4; atlas_above p5,p8; atlas_daynight p3,p6",
+   "finding": "Pyramids / second sacred zone",
+   "ruling": "ACCEPT",
+   "in_world_reason": "One T'Ho platform only; distant stepped towers and lattice masses read as pyramids. Vehicles p8 island: ADAPT to one low platform (Kusamil-style shrine allowed only if not in the capital; render as modest).",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "scale_rush p1; atlas_districts p3",
+   "finding": "Ivy vertical-forest towers",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Drought year; planting is dry potted shrubs on terraces, facades are stucco.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "atlas_districts p7; cities p2; atlas_above p9",
+   "finding": "Saturated blue cenote/sea",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Cenote water dark metres down; sea milky grey-green. atlas_above p9 only a minor tint: fix next touch, not re-rendered.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "atlas_daynight p9",
+   "finding": "Night train no wire/masts/rails; tanker scribble",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Sakbih rail rule; no text rule (blank white tanker).",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "vehicles p1",
+   "finding": "Hidden rails, masts 10 m apart",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Rails visible along full train, masts ~40 m.",
+   "canon_rule_added": true
+  },
+  {
+   "panel": "atlas_daynight p4,p7; scale_rush transport; atlas_above p5",
+   "finding": "Rails partly hidden by parapet",
+   "ruling": "ADAPT",
+   "in_world_reason": "Acceptable at distance; only close frames re-rendered (vehicles p1, daynight p7, p9).",
+   "canon_rule_added": false
+  },
+  {
+   "panel": "vehicles p7; scale_dusk; atlas_above p1,p3,p4,p9; arch35 p1,p9; cities p1,p6 minor",
+   "finding": "Minor palette/crest questions",
+   "ruling": "REJECT",
+   "in_world_reason": "Pine bus is highland (ruled). Others are minor; the new far-skyline rule covers them in later touches. Cities p6 re-rendered for solid turquoise.",
+   "canon_rule_added": false
+  }
+ ],
+ "rerender": [
+  {
+   "image": "atlas_above",
+   "panel": "p2",
+   "scene": "Documentary drone photograph at 120 m, 35 mm, of a white sacbe viaduct on piers carrying a turquoise-and-red banded train beside a foreground terraced garden tower with a colonnaded podium. Every tower, near or far, is a slender terraced garden tower of cream limestone stucco with turquoise and achiote bands, stacked hammock terraces with dry potted shrubs, a vertical core and a lattice solar crest; the far skyline is the same towers fading into heat haze. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green. A dry riverbed with pale limestone banks, no glass, no slabs.",
+   "reason": "Generic glass skyline behind kit towers; lush riverside.",
+   "words": 112
+  },
+  {
+   "image": "atlas_above",
+   "panel": "p5",
+   "scene": "Drone photograph at 120 m over a white viaduct above a raised sacbe road with water tankers, and a cenote whose dark water lies far down inside a wide pale limestone ring. Every tower, near or far, is a slender terraced garden tower of cream limestone stucco with turquoise and achiote bands, stacked hammock terraces with dry potted shrubs, a vertical core and a lattice solar crest; the far skyline is the same towers fading into heat haze. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green. No pyramid or temple anywhere; no glass towers.",
+   "reason": "Glass skyline plus two pyramid forms on horizon.",
+   "words": 111
+  },
+  {
+   "image": "atlas_above",
+   "panel": "p6",
+   "scene": "Drone photograph at 120 m of a cluster of terraced garden towers with colonnaded blocks around them, straw-dry foreground fields and a white viaduct running to the horizon. Every tower, near or far, is a slender terraced garden tower of cream limestone stucco with turquoise and achiote bands, stacked hammock terraces with dry potted shrubs, a vertical core and a lattice solar crest; the far skyline is the same towers fading into heat haze. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green. Hazy air, no mountains, no blue glass.",
+   "reason": "Glass slabs and mountains.",
+   "words": 106
+  },
+  {
+   "image": "atlas_above",
+   "panel": "p7",
+   "scene": "Dusk drone photograph at 120 m, cool blue sky with a thin pale amber band, of terraced garden towers lit warm in their terraces beside a water tank on stilts and a white viaduct. Every tower, near or far, is a slender terraced garden tower of cream limestone stucco with turquoise and achiote bands, stacked hammock terraces with dry potted shrubs, a vertical core and a lattice solar crest; the far skyline is the same towers fading into heat haze. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green. Nothing rises on the horizon but towers in haze.",
+   "reason": "Hills at night plus lit glass high-rises.",
+   "words": 114
+  },
+  {
+   "image": "atlas_above",
+   "panel": "p8",
+   "scene": "Drone photograph at 120 m of a broad plaza with one wide low sacred platform bearing a colonnaded hall and a small summit temple, the only pyramid-like form in view. Around it stand terraced garden towers and 4-storey colonnaded blocks. Every tower, near or far, is a slender terraced garden tower of cream limestone stucco with turquoise and achiote bands, stacked hammock terraces with dry potted shrubs, a vertical core and a lattice solar crest; the far skyline is the same towers fading into heat haze. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green. No second platform, no stepped pyramid, no observatory dome.",
+   "reason": "Second sacred zone.",
+   "words": 120
+  },
+  {
+   "image": "atlas_daynight",
+   "panel": "p3",
+   "scene": "Daytime drone view of a white viaduct crossing dry plain toward a skyline of slender terraced garden towers. Every tower, near or far, is a slender terraced garden tower of cream limestone stucco with turquoise and achiote bands, stacked hammock terraces with dry potted shrubs, a vertical core and a lattice solar crest; the far skyline is the same towers fading into heat haze. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green. No pyramid, no temple forms, no ziggurat.",
+   "reason": "Pyramid-temple forms in background.",
+   "words": 96
+  },
+  {
+   "image": "atlas_daynight",
+   "panel": "p6",
+   "scene": "Street-level late afternoon in a colonnaded market street, shopkeepers in embroidered white ipil, awnings and hammocks, and at the far end of the street one terraced garden tower. Every tower, near or far, is a slender terraced garden tower of cream limestone stucco with turquoise and achiote bands, stacked hammock terraces with dry potted shrubs, a vertical core and a lattice solar crest; the far skyline is the same towers fading into heat haze. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green. No pyramid, no lattice-covered stepped mass anywhere.",
+   "reason": "Distant stepped pyramid with lattice.",
+   "words": 106
+  },
+  {
+   "image": "atlas_daynight",
+   "panel": "p7",
+   "scene": "Dusk view from a viaduct platform with a turquoise lattice gate and a train at the doors, both rails visible, one straight contact wire on slim white masts every 40 m. Beyond, terraced towers glow. Every tower is a slender terraced garden tower of cream limestone stucco with turquoise and achiote bands, stacked hammock terraces with dry potted shrubs, a vertical core and a lattice solar crest; the far skyline fades into haze. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green. Cool blue sky, thin pale amber band, no glass skyline, no mountains.",
+   "reason": "Glass skyline and mountains; wires without masts.",
+   "words": 110
+  },
+  {
+   "image": "atlas_daynight",
+   "panel": "p9",
+   "scene": "Night view of a white viaduct deck: an electric train in turquoise and red bands, both steel rails visible along its full length, a 1 m parapet, one straight contact wire per track on white masts every 40 m meeting the pantograph. Below on a raised road a plain white water tanker with no marks at all. Terraced garden towers glow softly beyond. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green.",
+   "reason": "Night train without wire/masts or visible rails; scribble on tanker.",
+   "words": 88
+  },
+  {
+   "image": "scale_rush",
+   "panel": "p1",
+   "scene": "Morning rush hour under a white viaduct: a banded train on top with two visible rails and wire on masts every 40 m, a bus and tuk-tuks below, Every tower is a slender terraced garden tower of cream limestone stucco with turquoise and achiote bands, stacked hammock terraces with dry potted shrubs, a vertical core and a lattice solar crest; the far skyline fades into haze. Facades are dry cream stucco, planting only sparse potted grey-green shrubs, no ivy, no vertical forest. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green.",
+   "reason": "Ivy vertical-forest towers.",
+   "words": 107
+  },
+  {
+   "image": "atlas_districts",
+   "panel": "p3",
+   "scene": "A dense residential district seen from a street: terraced garden towers of 12 to 18 storeys with a colonnaded podium, cream stucco with turquoise and achiote bands, balconies holding hammocks and a few dry potted shrubs, nothing climbing the facades, trees sparse and grey-green. Lattice solar crests on top. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green.",
+   "reason": "Ivy and lush trees on towers.",
+   "words": 74
+  },
+  {
+   "image": "atlas_districts",
+   "panel": "p7",
+   "scene": "A cenote on the flat plain: a wide irregular pale limestone ring with rubble apron, stone steps descending, and dark still water many metres down in shadow, not turquoise. Water tanker at a pump beside it, metered tap wall, villagers in white ipil. Far behind, every tower, near or far, is a slender terraced garden tower of cream limestone stucco with turquoise and achiote bands, stacked hammock terraces with dry potted shrubs, a vertical core and a lattice solar crest; the far skyline is the same towers fading into heat haze. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green.",
+   "reason": "Saturated blue cenote close to rim; pyramid-like towers.",
+   "words": 116
+  },
+  {
+   "image": "cities",
+   "panel": "p2",
+   "scene": "A working harbour at the edge of the flat plain: port gantry cranes, a hydrofoil ferry on struts, a jetty. The sea is milky pale green-grey, opaque and calm, never cyan. Salt pans glint beyond. Every tower, near or far, is a slender terraced garden tower of cream limestone stucco with turquoise and achiote bands, stacked hammock terraces with dry potted shrubs, a vertical core and a lattice solar crest; the far skyline is the same towers fading into heat haze. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green. No hills.",
+   "reason": "Cyan sea and hills.",
+   "words": 108
+  },
+  {
+   "image": "cities",
+   "panel": "p3",
+   "scene": "A district beside the one sacred platform: a broad low limestone platform with a colonnaded hall and a small summit temple, the only pyramid-like form in the city,. All other buildings are terraced garden towers and colonnaded blocks. Every tower is a slender terraced garden tower of cream limestone stucco with turquoise and achiote bands, stacked hammock terraces with dry potted shrubs, a vertical core and a lattice solar crest; the far skyline fades into haze. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green. No second pyramid, no dome.",
+   "reason": "Chichen-style pyramid plus dome.",
+   "words": 106
+  },
+  {
+   "image": "cities",
+   "panel": "p4",
+   "scene": "A canal bridge with corbelled stepped-triangle arches over milky pale green-grey water, boats with solar awnings, colonnaded embankments. No pyramid, observatory or dome anywhere. Every tower, near or far, is a slender terraced garden tower of cream limestone stucco with turquoise and achiote bands, stacked hammock terraces with dry potted shrubs, a vertical core and a lattice solar crest; the far skyline is the same towers fading into heat haze. A white viaduct crosses behind. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green.",
+   "reason": "Second sacred zone; saturated water.",
+   "words": 100
+  },
+  {
+   "image": "cities",
+   "panel": "p5",
+   "scene": "Dense low-rise district of 3 to 6 storey colonnaded blocks with flat roof gardens of dry shrubs and tight streets running straight across completely flat ground to a flat horizon, with terraced garden towers rising in clusters in the haze. Every tower, near or far, is a slender terraced garden tower of cream limestone stucco with turquoise and achiote bands, stacked hammock terraces with dry potted shrubs, a vertical core and a lattice solar crest; the far skyline is the same towers fading into heat haze. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green. No slope, no hillside.",
+   "reason": "Hillside, mountains.",
+   "words": 115
+  },
+  {
+   "image": "cities",
+   "panel": "p6",
+   "scene": "Night view of terraced garden towers: cream stucco shafts with turquoise and achiote bands lit softly, warm light from terrace hammocks, lattice solar crests, straight shafts, no pointed or stepped-pyramid tops, turquoise only in thin bands. Colonnaded podiums glow below. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green.",
+   "reason": "Solid turquoise towers, pyramid-like crests.",
+   "words": 65
+  },
+  {
+   "image": "arch35",
+   "panel": "p7",
+   "scene": "Wide view from a colonnaded terrace of a slender terraced garden tower with stacked hammock terraces and a lattice crest, straight vertical shafts not a wedding-cake. Every tower, near or far, is a slender terraced garden tower of cream limestone stucco with turquoise and achiote bands, stacked hammock terraces with dry potted shrubs, a vertical core and a lattice solar crest; the far skyline is the same towers fading into heat haze. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green. No glass, no slab, no pyramid.",
+   "reason": "Wedding-cake tower and glass skyline.",
+   "words": 103
+  },
+  {
+   "image": "vehicles",
+   "panel": "p1",
+   "scene": "Documentary photograph from a raised vantage on a white viaduct: an electric train in turquoise and red stepped-triangle bands on a continuous deck with a 1 m parapet, both steel rails clearly visible alongside the full train length, one straight contact wire per track on slim white masts roughly 40 m apart, a raised pantograph. Dry flat plain behind and distant terraced garden towers in haze. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green.",
+   "reason": "Rails hidden; masts 10 m apart.",
+   "words": 91
+  },
+  {
+   "image": "vehicles",
+   "panel": "p8",
+   "scene": "A small island temple platform in a milky pale green-grey lagoon, one broad low colonnaded hall with a modest summit temple and a jetty with a composite white boat carrying a solar awning. The horizon is a dead-flat straight line with no hills; the land is sun-bleached straw, olive and grey with bare dry forest, no lush green. No second building mass, no Caribbean cyan.",
+   "reason": "Cyan sea; pyramid-temple island.",
+   "words": 65
+  }
+ ]
+}

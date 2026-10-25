@@ -1,0 +1,227 @@
+[
+ {
+  "panel": "atlas_above p7",
+  "line": "Ferry-terminal trams (red tram in shed, blue-grey tram at platform)",
+  "verdict": "FAIL",
+  "severity": "major",
+  "problem": "Crowd still sits where the track should be: people stand directly in front of the red tram nose and along the blue tram nose, and no rail heads or bogies are legible under either tram, so the vehicles read as sitting on the concourse. Wire fan from single pole is untidy (several wires per pole, no clear one-per-track).",
+  "bbox": [
+   112,
+   585,
+   407,
+   720
+  ],
+  "correct": "Each tram stands on two bright rails in a clear grass or slab track strip with bogies visible, passengers behind a bead-dot edge strip on the raised platform, at least a carriage width of empty rail ahead of each nose.",
+  "fix": "re-render panel: terminal station seen from 40 m up, raised pale platform with purple-and-white bead-dot strip, two trams on clearly visible twin steel rails with bogies, empty rail strip ahead of each nose, passengers a metre behind the strip, one contact wire per track on slim glulam poles"
+ },
+ {
+  "panel": "atlas_above p5",
+  "line": "Corridor train on viaduct",
+  "verdict": "FAIL",
+  "severity": "major",
+  "problem": "No contact wire anywhere: tall glulam poles stand beside the line with no bracket arms or wire, and the roof gear shows no pantograph in contact. Deck edge has no parapet; the second track is not visible (only one railed track seen). A turtle relief appears on the right pier.",
+  "bbox": [
+   427,
+   340,
+   853,
+   480
+  ],
+  "correct": "Two railed tracks on a slab deck with low solid parapet; one contact wire per track hung from bracket arms on the poles; pantograph raised to the wire; piers plain concrete.",
+  "fix": "re-render panel: five-car green train on a two-track pale concrete viaduct, low solid parapet, glulam poles on the deck edge with bracket arms and a contact wire reaching a raised pantograph, plain piers"
+ },
+ {
+  "panel": "atlas_above p4",
+  "line": "Street tram corridor",
+  "verdict": "FAIL",
+  "severity": "major",
+  "problem": "Pedestrians walk in the tram's own lane ahead of the nose and two cyclists ride between the rails of the adjacent track; cyclists and walkers share tram rails. A diagonal wire seems to run from a pole to the right gable instead of along the track.",
+  "bbox": [
+   190,
+   395,
+   300,
+   475
+  ],
+  "correct": "Tram reservation is a separate rail strip with a clear empty length ahead of the nose; cyclists and walkers on a flanking path behind a kerb or planted edge; wire only along the track.",
+  "fix": "re-render panel: rooftop view of a tram street, tram on twin rails in a fenced grass strip, empty strip ahead of it, cyclists and walkers on the side paths only, wire straight along the track on poles"
+ },
+ {
+  "panel": "atlas_above p2",
+  "line": "Winter tram, snow street",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "Rails are barely visible under snow and the wire is hair-thin; a cargo cyclist rides close to the rail line in front of the tram. No pantograph visible on roof; possible but unproven.",
+  "bbox": [
+   620,
+   165,
+   725,
+   230
+  ],
+  "correct": "Rails kept clear and dark in the snow, pantograph raised to wire, cyclists on the verge.",
+  "fix": "fix if re-rendering: snow-ploughed rails clearly visible with bogies, wire and raised pantograph, cyclists on the verge path"
+ },
+ {
+  "panel": "atlas_above p8",
+  "line": "Plaza tram on council-ground rail",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "Tram and rails continuous with pole and wire, but two walkers stand on the rails about one carriage length ahead of the nose; clear strip is borderline. Rails in bare dirt, no ballast or slab edge.",
+  "bbox": [
+   660,
+   630,
+   770,
+   680
+  ],
+  "correct": "At least one carriage width of empty rail ahead, with ballast or slab bed.",
+  "fix": "re-render only if the set is redone: keep walkers off the rail strip ahead of the tram"
+ },
+ {
+  "panel": "atlas_above p9",
+  "line": "Night viaduct train",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "Small in frame; only one railed track clearly read, left end of viaduct disappears behind a barrel-vault roof, parapet and wire not legible.",
+  "bbox": [
+   1136,
+   615,
+   1263,
+   660
+  ],
+  "correct": "Viaduct continues to a portal or the horizon in both directions with both tracks railed.",
+  "fix": "low priority: add a visible portal or continuation at the left end"
+ },
+ {
+  "panel": "atlas_above p6",
+  "line": "Catamaran ferry",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Hull, wake and rig plausible at overview; not cropped further.",
+  "bbox": [
+   853,
+   240,
+   1280,
+   480
+  ],
+  "correct": "-",
+  "fix": "-"
+ },
+ {
+  "panel": "atlas_daynight p1",
+  "line": "Night platform and train",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Train on twin rails with bogies, ballast, platform, wire on poles, passengers well back. Edge strip is plain pale yellow tactile, not the purple-and-white bead-dot ruling. Turtle emblem on the carriage side (ruling says pine plaque only).",
+  "bbox": [
+   220,
+   120,
+   317,
+   235
+  ],
+  "correct": "Raised platform with purple-and-white bead-dot strip; pine plaque on carriage.",
+  "fix": "if re-rendered: bead-dot edge strip, pine plaque"
+ },
+ {
+  "panel": "atlas_daynight p6",
+  "line": "Platform, boarding",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Boarding flow plausible; train on rails; far platform with second tram fine. Strip is yellow rather than bead dots; elder at right stands within about 30 cm of the far platform edge beside the live track. Turtle on carriage.",
+  "bbox": [
+   1163,
+   307,
+   1213,
+   457
+  ],
+  "correct": "Elder one metre behind the edge strip; bead-dot strip.",
+  "fix": "re-render only if reworked: move elder back, bead-dot strip"
+ },
+ {
+  "panel": "atlas_daynight p9",
+  "line": "Rain night tram stop",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Tram on twin visible rails, pantograph under a bracket-arm wire, platform raised with bead-dot edge, people well behind. Turtle on tram nose.",
+  "bbox": [
+   853,
+   480,
+   1280,
+   720
+  ],
+  "correct": "-",
+  "fix": "-"
+ },
+ {
+  "panel": "atlas_transport p5",
+  "line": "Marine railway cradle",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Hydrofoil sits in two padded cradle arms with foils folded up, double wide-gauge rail continues to a winch house with a wire along the top; walkway with rails separate. One worker at left walks right beside the rail edge with no guard, borderline.",
+  "bbox": [
+   492,
+   360,
+   530,
+   460
+  ],
+  "correct": "Workers on the railed walkway only.",
+  "fix": "low priority: move left walker onto the railed walkway"
+ },
+ {
+  "panel": "vehicles p1",
+  "line": "Tram at stop",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Tram on twin rails with ballast, pantograph at the wire, poles and bracket arms, passengers behind the strip. Strip is yellow tactile, not bead dots; turtle on tram nose.",
+  "bbox": [
+   100,
+   145,
+   293,
+   237
+  ],
+  "correct": "Bead-dot edge strip; pine plaque.",
+  "fix": "if re-rendered: bead-dot strip, pine plaque"
+ },
+ {
+  "panel": "vehicles p7",
+  "line": "Electric freight loco on viaduct",
+  "verdict": "FAIL",
+  "severity": "major",
+  "problem": "Pantograph head floats about 50 px below the contact wire, so no contact; only one wire visible although two tracks exist; parapet is a thin handrail, not a low solid parapet; turtle on loco side.",
+  "bbox": [
+   317,
+   535,
+   347,
+   570
+  ],
+  "correct": "Pantograph raised so its head touches the wire; one wire per track; low solid parapet.",
+  "fix": "re-render panel: green electric loco and mixed wagons on a two-track pale concrete viaduct with low solid parapet, pantograph head touching the contact wire from a glulam pole bracket, rails visible on both tracks"
+ },
+ {
+  "panel": "vehicles p5",
+  "line": "Hydrofoil bus, foilborne",
+  "verdict": "PASS",
+  "severity": "minor",
+  "problem": "Foils down and in water while underway, spray trails behind, slipway rails with sleepers run into water. Fine.",
+  "bbox": [
+   427,
+   240,
+   853,
+   480
+  ],
+  "correct": "-",
+  "fix": "-"
+ },
+ {
+  "panel": "scale_dusk",
+  "line": "City tram network from lookout",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "problem": "Trams are on rails with poles, but wire is a dense tangle: several wires cross the tracks diagonally to the buildings on the right, more than one per track, and no pantographs are visible on the roofs. Track convergence shows no turnouts.",
+  "bbox": [
+   799,
+   363,
+   1280,
+   571
+  ],
+  "correct": "One wire per track on poles with bracket arms, pantographs on roofs, turnouts where tracks join.",
+  "fix": "re-render panel: dusk tram network from lookout, each track with a single wire along poles, pantographs raised, visible switches at junctions"
+ }
+]

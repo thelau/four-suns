@@ -52,7 +52,8 @@ principle, not as a quotation.
    The halls follow the barrel grammar and the 3-5 storey cap: never a glass box, a tower or a pitched shed.
 7. **The trusted job: land and weather.** A public weather and land hall models the lake, the rivers, the forests, maple
    sap runs, ice and harvests over decades. It is the AI that everyone uses, and it is itself under review.
-8. **Council is public.** Every word at the fire is broadcast. Community media is a long, low glowing panel set into a
+8. **Council is public.** Every word of its political sessions is broadcast; the opening and closing words, any
+   condolence and any matter the firekeepers close are not (simulated adviser review, 25 Oct). Community media is a long, low glowing panel set into a
    longhouse gable, never a billboard tower, with crowds pausing at the tram stops.
 9. **Farm AI.** Three Sisters hills stay knee-high and a pace apart, tended by women-led cooperatives. The machines are
    low four-wheeled solar field robots with soft gripper arms in forest-green and oxblood shells, with no cab and no boom.
