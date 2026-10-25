@@ -1,0 +1,117 @@
+{
+ "images": [
+  {
+   "section": "Mexica lea",
+   "title": "mex_lea_health",
+   "path": "work/r108/mex_lea_health.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "5 Herbal pharmacy",
+     "region": "counter front, bottom right (~x600-1200,y650-710 of 1280x720 panel)",
+     "type": "ornament",
+     "severity": "major",
+     "description": "Counter relief is a square Greek-key / key-fret meander, not xicalcoliuhqui hooks",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 Telpochcalli",
+     "region": "boy on mat right (~1040,370)",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Seated boy/second figure behind seated man is a merged blob, ambiguous limbs",
+     "fix": "retouch or re-render panel"
+    },
+    {
+     "panel": "9 Vaccine laboratory",
+     "region": "microscopes (~380,480; 870,400; 1210,380)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Microscopes have large black/clear glass spheres, odd non-functional optics",
+     "fix": "retouch"
+    },
+    {
+     "panel": "1 Hospital water gate",
+     "region": "frieze band",
+     "type": "ornament",
+     "severity": "minor",
+     "description": "Frieze hooks are small/regular but acceptable; watch for key-like repeat",
+     "fix": "none"
+    }
+   ],
+   "panel_pass": {
+    "1": "pass",
+    "2": "pass",
+    "3": "pass",
+    "4": "pass",
+    "5": "FAIL",
+    "6": "pass",
+    "7": "pass (minor)",
+    "8": "pass",
+    "9": "pass (minor)"
+   }
+  },
+  {
+   "section": "Mexica lea",
+   "title": "mex_lea_rural",
+   "path": "work/r108/mex_lea_rural.jpg",
+   "severity_max": "critical",
+   "defects": [
+    {
+     "panel": "8 Agri-station seed bank",
+     "region": "teacher's hands (~525,425)",
+     "type": "object",
+     "severity": "critical",
+     "description": "Glowing tablet held by teacher: tablets banned",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 Agri-station seed bank",
+     "region": "wall screens (~1160,245; 165,270; 20,245)",
+     "type": "object",
+     "severity": "major",
+     "description": "Large flat glowing screens read as monitors/tablet-like",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 Agri-station seed bank",
+     "region": "top frieze (y30-110)",
+     "type": "ornament",
+     "severity": "major",
+     "description": "Stepped square fret bands alternate with spirals; reads as step-fret/Greek-key, not xicalcoliuhqui hooks",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 Market day",
+     "region": "left hand exchange (~405,455)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Payment disc held in hand looks like a CD/silver disc",
+     "fix": "retouch"
+    }
+   ],
+   "panel_pass": {
+    "1": "pass",
+    "2": "pass",
+    "3": "pass",
+    "4": "pass",
+    "5": "pass",
+    "6": "pass",
+    "7": "pass",
+    "8": "FAIL",
+    "9": "pass (minor)"
+   }
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 1,
+  "major": 3,
+  "minor": 4
+ },
+ "rerender_list": [
+  "mex_lea_health - panel 5 - Greek-key counter relief",
+  "mex_lea_rural - panel 8 - tablet, screens, step-fret frieze"
+ ]
+}

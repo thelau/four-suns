@@ -1,0 +1,178 @@
+{
+ "images": [
+  {
+   "section": "Maya defence",
+   "title": "may_lea_defence",
+   "path": "work/r110/may_lea_defence.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "2 (Water guards on night patrol)",
+     "region": "whole",
+     "type": "object",
+     "severity": "minor",
+     "description": "Passes. Two guards, three-wheel utility bike, elevated viaduct continuous; no flags, no weapons.",
+     "fix": "none"
+    },
+    {
+     "panel": "4 (Night watch room)",
+     "region": "table, left/right edge (x~0-240,y~520-555 and x~1095-1270 of 1280 panel)",
+     "type": "object",
+     "severity": "major",
+     "description": "Rectangular flat tablets/monitors lie on the table with bright white screens; canon says no tablets, only plain glowing panels.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "4 (Night watch room)",
+     "region": "right man, cap",
+     "type": "object",
+     "severity": "minor",
+     "description": "Western naval officer cap with gold badge and epaulettes; reads generic Western navy.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Veterans' house)",
+     "region": "niche coat (x~745-945,y~20-300)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Hanging quilted coat is button-front with collar and vertical channel quilting; reads close to a European gambeson/jacket. Vests worn by men are acceptable.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (Coast-guard wing-sail cutter)",
+     "region": "hull and badge (x~380-440,y~370-395)",
+     "type": "object",
+     "severity": "major",
+     "description": "Hull is a conventional 1990s fishing/patrol trawler with a tall flat rigid wing sail bolted on; a hexagonal teal badge on the rail carries a glyph reading as a '4'. Wing sail needs integrated foils/low composite hull.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "1 (League border post)",
+     "region": "whole",
+     "type": "text",
+     "severity": "minor",
+     "description": "Passes: no flags, no weapons, stepped triangles solid. Coach buses are generic Western; image soft.",
+     "fix": "none"
+    },
+    {
+     "panel": "3 (Hurricane shelter)",
+     "region": "whole",
+     "type": "object",
+     "severity": "minor",
+     "description": "Passes: no text; vaulted hall OK. Walls slightly soft.",
+     "fix": "none"
+    },
+    {
+     "panel": "5 (Unarmed guards at the water court)",
+     "region": "whole",
+     "type": "object",
+     "severity": "minor",
+     "description": "Passes: no weapons, no flags. Guards small, sound.",
+     "fix": "none"
+    },
+    {
+     "panel": "8,9",
+     "region": "whole",
+     "type": "object",
+     "severity": "minor",
+     "description": "Pass: no flags/weapons/animals/text. Dry court ok.",
+     "fix": "none"
+    }
+   ]
+  },
+  {
+   "section": "Maya leisure",
+   "title": "may_lea_leisure",
+   "path": "work/r110/may_lea_leisure.jpg",
+   "severity_max": "critical",
+   "defects": [
+    {
+     "panel": "1 (ballgame)",
+     "region": "players, court",
+     "type": "object",
+     "severity": "major",
+     "description": "Two stone rings and dark solid ball OK, no crosses. But players wear modern sports kit: white trainers, wristbands, small white logo-like mark on the near player's sleeve (x~175,y~270), and none wears the canon belt/yoke. Stadium floodlights and slanted benches read as modern football.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (Fans)",
+     "region": "upper crowd",
+     "type": "object",
+     "severity": "minor",
+     "description": "No flags; waved cloths are knotted cloths with floral embroidery, OK. Pass; background fans near-cloned and soft.",
+     "fix": "none"
+    },
+    {
+     "panel": "3 (Marimba and conch)",
+     "region": "right musician (x~1075-1230,y~280-620)",
+     "type": "object",
+     "severity": "critical",
+     "description": "Right player works a white table-like electronic keyboard/vibraphone on a stand: not an allowed instrument. Also marimba: robes of four players merge into marimba legs, the lower cloth stack looks like folded stairs (x~90-520,y~480-600).",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "4 (Festival drums)",
+     "region": "left trio (x~0-350,y~60-330)",
+     "type": "object",
+     "severity": "major",
+     "description": "Long straight wooden horns read as alphorns/brass-like trumpets; not conch/flute. Garden-tower terraces carry lush green trees (drought canon, green and sky blue). Drums fine.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (Hammock evening)",
+     "region": "horizon (y~190-230)",
+     "type": "physics",
+     "severity": "major",
+     "description": "Blue mountain ridge on horizon; canon is a flat plain. Hands fine; hammock cords plausible.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Night-out courtyard)",
+     "region": "left woman's black blouse (x~190-260,y~485-500 of panel; ~430-500,y~485)",
+     "type": "text",
+     "severity": "critical",
+     "description": "Chest embroidery is pseudo-text: letter-like glyph row 'EA=oGACAHG'.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (Bul)",
+     "region": "pawns (x~270-340,y~550-680 and x~1045-1265,y~490-590)",
+     "type": "object",
+     "severity": "major",
+     "description": "Turned wooden pawns read as Western chess pieces. Hands acceptable.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 (Everyday objects)",
+     "region": "phone (x~415-805,y~55-325)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Tri-fold phone shows a Samsung-style camera bump; rest fine, no text.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "9 (Kusamil canoes)",
+     "region": "canoe row, background",
+     "type": "object",
+     "severity": "minor",
+     "description": "Pass: dugouts with solid stepped triangles, conch OK; a few near-cloned crowd faces at distance.",
+     "fix": "none"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 2,
+  "major": 6,
+  "minor": 3
+ },
+ "rerender_list": [
+  "leisure — panel 3 — electronic keyboard instrument, robes merge into marimba",
+  "leisure — panel 6 — pseudo-text embroidery",
+  "leisure — panels 1,4,5,7 — sports kit/logo, horns and green trees, mountains, chess pawns",
+  "defence — panels 4,7 — tablets/naval cap; trawler hull, badge '4'",
+  "defence — panel 6 — optional, quilted coat"
+ ]
+}

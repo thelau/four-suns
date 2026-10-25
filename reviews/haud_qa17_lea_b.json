@@ -1,0 +1,135 @@
+{
+ "round": "r112",
+ "reviewer": "image-qa b",
+ "coords": "1280x720 panel space; panels row-major 3x3",
+ "hau_lea_defence": [
+  {
+   "panel": 1,
+   "verdict": "fail",
+   "severity": "major",
+   "defects": "Turtle plaque on kiosk wall (130-205,245-320): turtle emblem not allowed (pine only, vehicles only). Re-render panel.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": 2,
+   "verdict": "fail",
+   "severity": "major",
+   "defects": "Overhead: several crossarms and 4-6 wires per pole (430-1000,0-480) instead of one contact wire per line; train has no pantograph.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": 3,
+   "verdict": "pass",
+   "severity": "none",
+   "defects": "Flood barrier, workers fine; distant barrier row ok.",
+   "fix": ""
+  },
+  {
+   "panel": 4,
+   "verdict": "fail",
+   "severity": "major",
+   "defects": "Turtle plaque on boat hull (140-265,425-545): turtle emblem forbidden on vessels (pine only). Hands/ramp ok.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": 5,
+   "verdict": "pass",
+   "severity": "none",
+   "defects": "Bead diamonds correct; sun/moon plackets only.",
+   "fix": ""
+  },
+  {
+   "panel": 6,
+   "verdict": "fail",
+   "severity": "major",
+   "defects": "Tram frieze (960-1280,230-250) is pseudo-script glyphs, not bead diamonds; red glyph sign on far barn (595-640,140-155) reads as text; blank tram with no wire/pantograph; cluttered crowd.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": 7,
+   "verdict": "pass",
+   "severity": "minor",
+   "defects": "Red floral mark on cargo-bike crate (610-650,415-470) is ornament, ok; tiny signs in far background unreadable. Cargo trikes plausible.",
+   "fix": ""
+  },
+  {
+   "panel": 8,
+   "verdict": "pass",
+   "severity": "none",
+   "defects": "Floral embroidery only; one hammer; fine.",
+   "fix": ""
+  },
+  {
+   "panel": 9,
+   "verdict": "pass",
+   "severity": "none",
+   "defects": "Hall interior ok, bead-diamond frieze.",
+   "fix": ""
+  }
+ ],
+ "hau_lea_leisure": [
+  {
+   "panel": 1,
+   "verdict": "pass",
+   "severity": "minor",
+   "defects": "Lacrosse fine; one stick head slightly soft (760,555).",
+   "fix": ""
+  },
+  {
+   "panel": 2,
+   "verdict": "fail",
+   "severity": "major",
+   "defects": "Hand drum is a skin frame drum with beater (760-880,480-570), not a water drum; instrument rule breach. Violin ok.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": 3,
+   "verdict": "pass",
+   "severity": "none",
+   "defects": "Children and hands read fine; no clones.",
+   "fix": ""
+  },
+  {
+   "panel": 4,
+   "verdict": "fail",
+   "severity": "minor",
+   "defects": "Girl's left sleeve patch (865-890,365-395) is a bird/animal emblem on garment. Also shanty sled has tiny wheel runners (minor).",
+   "fix": "retouch"
+  },
+  {
+   "panel": 5,
+   "verdict": "pass",
+   "severity": "none",
+   "defects": "Snowshoes, sled fine.",
+   "fix": ""
+  },
+  {
+   "panel": 6,
+   "verdict": "pass",
+   "severity": "none",
+   "defects": "One slide; hall fine; no emblem.",
+   "fix": ""
+  },
+  {
+   "panel": 7,
+   "verdict": "fail",
+   "severity": "minor",
+   "defects": "Headphone ear cup carries pseudo-logo text (320-360,170-185) on woman's headphones.",
+   "fix": "retouch"
+  },
+  {
+   "panel": 8,
+   "verdict": "fail",
+   "severity": "major",
+   "defects": "Tablet in left bag (90-260,120-245): tablets forbidden; odd chrome pistol-shaped object top right (865-1095,75-235) not identifiable.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": 9,
+   "verdict": "pass",
+   "severity": "none",
+   "defects": "One lookout (1065,130); pines ok; skaters fine.",
+   "fix": ""
+  }
+ ]
+}

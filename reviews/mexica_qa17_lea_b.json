@@ -1,0 +1,173 @@
+{
+ "world": "mexica",
+ "round": "r108",
+ "images": {
+  "mex_lea_defence": [
+   {
+    "panel": 1,
+    "verdict": "pass",
+    "severity": "minor",
+    "defects": [
+     "Pole tool tip lower-left (x~330-400,y~340-710 of 1280 panel) is a plain probe, ok"
+    ],
+    "fix": ""
+   },
+   {
+    "panel": 2,
+    "verdict": "fail",
+    "severity": "critical",
+    "defects": [
+     "Modern black assault rifle held at chest, bottom-centre (x~300-570,y~510-714 in 1280 panel; 4K ~x890-1710,y~1530-2140 within panel)"
+    ],
+    "fix": "re-render panel, no weapon (hands empty or holding a radio)"
+   },
+   {
+    "panel": 3,
+    "verdict": "pass",
+    "severity": "minor",
+    "defects": [
+     "Catamaran hulls slightly inconsistent (cabin spans gap awkwardly); wing sail present, no sailing ship"
+    ],
+    "fix": ""
+   },
+   {
+    "panel": 4,
+    "verdict": "fail",
+    "severity": "major",
+    "defects": [
+     "Wide-brim straw cowboy hat at far left (x~125-210,y~485-535); visible backpacks and rolling/leather suitcases (x~230-440,y~520-690); lattice/spire tower on skyline left (x~200-220,y~270-350)"
+    ],
+    "fix": "re-render panel: bare heads/headbands, woven bundles, no spire"
+   },
+   {
+    "panel": 5,
+    "verdict": "fail",
+    "severity": "major",
+    "defects": [
+     "Handheld tablet slabs with glowing screens (x~320-460,y~560-640 and x~850-1010,y~590-650) read as modern tablets; wooden chairs Western-ish"
+    ],
+    "fix": "re-render panel: palm slabs as plain glowing panels, cord devices"
+   },
+   {
+    "panel": 6,
+    "verdict": "pass",
+    "severity": "minor",
+    "defects": [
+     "Faces/hands ok; no text; no cross"
+    ],
+    "fix": ""
+   },
+   {
+    "panel": 7,
+    "verdict": "fail",
+    "severity": "major",
+    "defects": [
+     "Marching drums with metal tension rims and snare-like build (x~800-1090,y~530-610) read Western band, not huehuetl/teponaztli; no flags, feather discs ok; plain parade"
+    ],
+    "fix": "re-render panel: tall huehuetl on straps, conch, flutes"
+   },
+   {
+    "panel": 8,
+    "verdict": "pass",
+    "severity": "minor",
+    "defects": [
+     "Robot has small face/O glyph logo on side (x~1200-1215,y~490-505 in panel); remove by retouch"
+    ],
+    "fix": "retouch tiny mark"
+   },
+   {
+    "panel": 9,
+    "verdict": "pass",
+    "severity": "none",
+    "defects": [
+     "Isolators plausible; crouching figure boots Western but acceptable"
+    ],
+    "fix": ""
+   }
+  ],
+  "mex_lea_leisure": [
+   {
+    "panel": 1,
+    "verdict": "pass",
+    "severity": "minor",
+    "defects": [
+     "Ball dark stone-like (x~905-1005,y~580-680), rings on sloped wall, no football cues; court I-shape not clearly shown"
+    ],
+    "fix": ""
+   },
+   {
+    "panel": 2,
+    "verdict": "fail",
+    "severity": "major",
+    "defects": [
+     "Square key-fret/Greek-key motif on grandmother's huipil chest (x~860-1130,y~520-650)",
+     "Conch, rattles ok; faces fine"
+    ],
+    "fix": "re-render panel, xicalcoliuhqui hook band only"
+   },
+   {
+    "panel": 3,
+    "verdict": "fail",
+    "severity": "major",
+    "defects": [
+     "Square key-fret motifs on woman's huipil chest (x~760-870,y~265-350); patolli board is a diagonal X plus vertical arm on mat (x~200-1180,y~540-714), reads as star/X not Christian cross (acceptable)"
+    ],
+    "fix": "re-render panel with hook ornament; keep board shape"
+   },
+   {
+    "panel": 4,
+    "verdict": "pass",
+    "severity": "minor",
+    "defects": [
+     "Volador: four fliers, ropes plausible, flutist+drum on top; no defects found at zoom"
+    ],
+    "fix": ""
+   },
+   {
+    "panel": 5,
+    "verdict": "pass",
+    "severity": "minor",
+    "defects": [
+     "Paddled sport canoes with bright modern hulls; paddler counts uneven; some bleed at crowd"
+    ],
+    "fix": ""
+   },
+   {
+    "panel": 6,
+    "verdict": "fail",
+    "severity": "major",
+    "defects": [
+     "Right instrument (x~870-1280,y~480-714) is a keyboard/marimba-like box with black discs and electronics, not a teponaztli; left drums ok"
+    ],
+    "fix": "re-render panel: teponaztli slit drum with pad controller"
+   },
+   {
+    "panel": 7,
+    "verdict": "pass",
+    "severity": "none",
+    "defects": [
+     "Flat-lay objects plausible, no text"
+    ],
+    "fix": ""
+   },
+   {
+    "panel": 8,
+    "verdict": "pass",
+    "severity": "none",
+    "defects": [
+     "Mirrors, bundle, jar plausible, no text"
+    ],
+    "fix": ""
+   },
+   {
+    "panel": 9,
+    "verdict": "pass",
+    "severity": "minor",
+    "defects": [
+     "Clear plastic bag with ornament hem plausible; no text; bag straps slightly tangled"
+    ],
+    "fix": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "images": [
+  {
+   "section": "Defence",
+   "title": "inc_lea_defence",
+   "path": "work/r109/inc_lea_defence.jpg",
+   "severity_max": "critical",
+   "defects": [
+    {
+     "panel": "4 (Maule border post)",
+     "region": "right bridge deck x850-1060,y265-390",
+     "type": "object",
+     "severity": "critical",
+     "description": "Horse-drawn covered wagon (two draught horses, one more horse left at x700-760) on bridge; horses do not exist in this world",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "4 (Maule border post)",
+     "region": "left guard x330-430,y315-440",
+     "type": "object",
+     "severity": "minor",
+     "description": "Guard and inspector wear peaked/kepi-like caps; document handover paper is blank, hands plausible",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "1 (Defence House, Wanchaq)",
+     "region": "skyline x550-1250,y150-420",
+     "type": "scale",
+     "severity": "major",
+     "description": "Dozens of square grey high-rise slab towers, glass-like, uniform; city reads generic modern; tower tops flat but too many tall blocks vs stated cap",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (relief-map room)",
+     "region": "three standing officers x120-190,y210; x1130,y195; x500,y160",
+     "type": "object",
+     "severity": "major",
+     "description": "Peaked flat caps with short brims on 3 officers read as Western military kepis/service caps; others wear brimless bands",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Coast-guard foiler)",
+     "region": "hull side x220-770,y440-500",
+     "type": "object",
+     "severity": "major",
+     "description": "Hull panel strip of coloured rectangles reads as signal flags row; sailors in brimmed navy caps; plausible foils though",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (Drone-defence unit)",
+     "region": "hands x340-420,y400-500; x570-640,y375-410",
+     "type": "object",
+     "severity": "major",
+     "description": "Two tablet-like slabs held (screen-device look) as flagged; sailors in berets with badge; drone and dome OK",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Checkerboard honour guard)",
+     "region": "maces x250-370,y120-700",
+     "type": "object",
+     "severity": "minor",
+     "description": "Maces are spiked morning-star shapes; ceremonial bronze, acceptable but spikes read as weapons; five similar faces (mild clones). No flags",
+     "fix": "retouch or accept"
+    },
+    {
+     "panel": "9 (Earthquake drill)",
+     "region": "lead woman tunic x330-560,y340-600",
+     "type": "text",
+     "severity": "critical",
+     "description": "Greek-key meander bands on hem, collar and sleeve (rectangular spiral), also on kneeling woman; pseudo-script-like cells",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Earthquake drill)",
+     "region": "buildings",
+     "type": "object",
+     "severity": "minor",
+     "description": "Tower facades with pseudo-windows OK; crowd far-field soft mush",
+     "fix": "none"
+    },
+    {
+     "panel": "8 (Mountain rescue)",
+     "region": "whole",
+     "type": "object",
+     "severity": "minor",
+     "description": "Climbers in modern red jackets, helmets: plausible; no defects found",
+     "fix": "none"
+    },
+    {
+     "panel": "7 (Veterans' day)",
+     "region": "left man cap x390-510,y235-330",
+     "type": "object",
+     "severity": "minor",
+     "description": "Beret with band acceptable; hands on cords OK",
+     "fix": "none"
+    }
+   ]
+  },
+  {
+   "section": "Leisure",
+   "title": "inc_lea_leisure",
+   "path": "work/r109/inc_lea_leisure.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "3 (Chasqui relay stadium)",
+     "region": "left stands x0-250,y140-400; right x1130-1250,y270-340",
+     "type": "object",
+     "severity": "major",
+     "description": "Spectators wear brimmed hats (felt wide-brim, bowler/fedora style, red-and-orange) reads as Bolivian/Western",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "4 (Puna marathon)",
+     "region": "family at left x130-480,y250-640",
+     "type": "object",
+     "severity": "major",
+     "description": "Man, woman and three children wear brimmed felt hats (bowler, fedora, straw-brim); llama is native and acceptable",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Ayllu dance)",
+     "region": "dancer right foreground x960-1160,y440-510",
+     "type": "object",
+     "severity": "major",
+     "description": "Dancer holds a flat grey blade-shaped object across waist reading as a sword/machete; also pennant-like banner top-right x1180-1271,y20-100",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Ayllu dance)",
+     "region": "crowd x680-700,y265",
+     "type": "object",
+     "severity": "minor",
+     "description": "Red brimmed hat on middle dancer",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 (Runa Simi radio)",
+     "region": "window skyline x1020-1160,y225-300",
+     "type": "object",
+     "severity": "major",
+     "description": "Tower with pointed spire/needle top, church-like, among lit towers",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Everyday objects)",
+     "region": "coin x120-155,y490-530; tags x480-520,y290-330",
+     "type": "text",
+     "severity": "minor",
+     "description": "Small angular glyph marks on tag, coin and slab read as pseudo-glyphs; slab reads as smartphone",
+     "fix": "retouch"
+    },
+    {
+     "panel": "5 (Pichca at home)",
+     "region": "die centre",
+     "type": "object",
+     "severity": "minor",
+     "description": "Cubic die with pips (Western die) among beans",
+     "fix": "retouch"
+    },
+    {
+     "panel": "1,2,7 (Siku band, Night act, Studio)",
+     "region": "-",
+     "type": "object",
+     "severity": "minor",
+     "description": "Instruments siku, quena, drums only; no strings/brass; studio mic and console ok; no defects",
+     "fix": "none"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 2,
+  "major": 8,
+  "minor": 9
+ },
+ "rerender_list": [
+  "defence - 4 (horses)",
+  "defence - 9 (Greek key)",
+  "defence - 1 (towers)",
+  "defence - 2 (kepis)",
+  "defence - 5 (tablets)",
+  "defence - 3 (flag-strip hull)",
+  "leisure - 3, 4 (brimmed hats)",
+  "leisure - 6 (blade)",
+  "leisure - 8 (spire)"
+ ]
+}
