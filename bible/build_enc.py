@@ -119,6 +119,8 @@ for w in worlds:
         for g in s["groups"]:
             for f in g["figs"]:
                 used.add(f["tk"])
+    for f in (w.get("ibx") or {}).values():
+        if f: used.add(f["tk"])
 thumbs = {k: v for k, v in T.items() if k in used}
 thumbs.update({k: v for k, v in extra_thumbs.items() if k in used})
 if EXT:
@@ -143,6 +145,7 @@ data = dict(worlds=worlds, thumbs=thumbs, intro=E["intro"], glossary=E["glossary
 html = open(P(tpl_f)).read().replace("/*DATA*/null", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
 open(P(out_f), "w").write(html)
 if EXT:
-    urls = sorted({f["url"] for w in worlds for s in w["sections"] for g in s["groups"] for f in g["figs"]})
+    urls = sorted({f["url"] for w in worlds for s in w["sections"] for g in s["groups"] for f in g["figs"]}
+                  | {f["url"] for w in worlds for f in (w.get("ibx") or {}).values() if f})
     json.dump(dict(full=urls, thumbs=sorted(thumbs.values())), open(P(out_f) + ".assets.json", "w"), indent=1)
 print("ok", len(html) // 1024, "KB", {w["id"]: [s["id"] for s in w["sections"]] for w in worlds})

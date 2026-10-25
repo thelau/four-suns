@@ -108,6 +108,30 @@
    "textual": false
   },
   {
+   "id": "health",
+   "title": "Health and education",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "rural",
+   "title": "Rural life and farming",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "defence",
+   "title": "Defence and civil protection",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "leisure",
+   "title": "Sport, music and leisure",
+   "groups": [],
+   "textual": false
+  },
+  {
    "id": "interiors",
    "title": "Interiors",
    "groups": [],
@@ -138,6 +162,30 @@
    "section": "infobox",
    "group": "",
    "kind": "factboard"
+  },
+  {
+   "match": "atlas: ?health",
+   "section": "health",
+   "group": "",
+   "kind": "health"
+  },
+  {
+   "match": "atlas: ?rural",
+   "section": "rural",
+   "group": "",
+   "kind": "rural"
+  },
+  {
+   "match": "atlas: ?defence",
+   "section": "defence",
+   "group": "",
+   "kind": "defence"
+  },
+  {
+   "match": "atlas: ?sport",
+   "section": "leisure",
+   "group": "",
+   "kind": "leisure"
   },
   {
    "match": "^world:",
@@ -373,12 +421,12 @@
    "Rimaq, Pacific megaport",
    "Chukiwitu, Lake Titicaca",
    "Putuqsi, negotiated mine",
-   "Qhapaq Ñan viaduct"
+   "Qhapaq \u00d1an viaduct"
   ],
   "inca|food": [
    "Storehouse hall",
    "Pachamanca",
-   "Chuño in the open air",
+   "Chu\u00f1o in the open air",
    "Tuber market",
    "Chicha house",
    "Quinoa noodles",
@@ -433,8 +481,8 @@
   "maya|cities": [
    "Ichkaansiho', capital",
    "Kusamil, shrine and port",
-   "Chichén, observatory city",
-   "Nojpetén, island city",
+   "Chich\u00e9n, observatory city",
+   "Nojpet\u00e9n, island city",
    "Q'umarkaj, highland city",
    "Sacbe at night"
   ],
@@ -442,7 +490,7 @@
    "Pib oven",
    "Tamal counter",
    "Melipona honey",
-   "Cacao café",
+   "Cacao caf\u00e9",
    "Market",
    "Kusamil catch",
    "Drought kitchen",
@@ -496,7 +544,7 @@
   "haud|cities": [
    "Onondaga, capital",
    "Tkaronto, treaty port",
-   "Skahnéhtati, Eastern Door",
+   "Skahn\u00e9htati, Eastern Door",
    "Ganondagan, Western Door",
    "Onguiaahra, treaty city",
    "The corridor at night"
@@ -821,7 +869,7 @@
    "Salar consent ceremony"
   ],
   "maya|ai": [
-   "Maní central library",
+   "Man\u00ed central library",
    "Collapse chronicle lab",
    "Scribe school",
    "K'atun forecast in council",
@@ -909,7 +957,7 @@
    "Weaving the verdict"
   ],
   "maya|ai_p1": [
-   "Maní central library",
+   "Man\u00ed central library",
    "Collapse chronicle lab",
    "Scribe school",
    "K'atun forecast in council",
@@ -920,7 +968,7 @@
    "Public calendar wall"
   ],
   "maya|ai_p2": [
-   "Maní central library",
+   "Man\u00ed central library",
    "Collapse chronicle lab",
    "Scribe school",
    "K'atun forecast in council",
@@ -931,7 +979,7 @@
    "Public calendar wall"
   ],
   "maya|ai_p3": [
-   "Maní central library",
+   "Man\u00ed central library",
    "Collapse chronicle lab",
    "Scribe school",
    "K'atun forecast in council",
@@ -942,7 +990,7 @@
    "Public calendar wall"
   ],
   "maya|ai_p4": [
-   "Maní central library",
+   "Man\u00ed central library",
    "Collapse chronicle lab",
    "Scribe school",
    "K'atun forecast in council",
@@ -953,7 +1001,7 @@
    "Public calendar wall"
   ],
   "maya|ai_p6": [
-   "Maní central library",
+   "Man\u00ed central library",
    "Collapse chronicle lab",
    "Scribe school",
    "K'atun forecast in council",
@@ -964,7 +1012,7 @@
    "Public calendar wall"
   ],
   "maya|ai_p8": [
-   "Maní central library",
+   "Man\u00ed central library",
    "Collapse chronicle lab",
    "Scribe school",
    "K'atun forecast in council",
@@ -1019,7 +1067,7 @@
    "Public address"
   ],
   "maya|religion": [
-   "Equinox serpent, Chichén",
+   "Equinox serpent, Chich\u00e9n",
    "Ch'a Chaak, failed milpa",
    "Sacred Cenote offering",
    "Day-keeper consultation",
@@ -1063,7 +1111,7 @@
    "Treaty Zone council, Allegheny"
   ],
   "maya|rel_p1": [
-   "Equinox serpent, Chichén",
+   "Equinox serpent, Chich\u00e9n",
    "Ch'a Chaak, failed milpa",
    "Sacred Cenote offering",
    "Day-keeper consultation",
@@ -1074,7 +1122,7 @@
    "Funeral at the home altar"
   ],
   "maya|rel_p3": [
-   "Equinox serpent, Chichén",
+   "Equinox serpent, Chich\u00e9n",
    "Ch'a Chaak, failed milpa",
    "Sacred Cenote offering",
    "Day-keeper consultation",
@@ -1085,7 +1133,7 @@
    "Funeral at the home altar"
   ],
   "maya|rel_p5": [
-   "Equinox serpent, Chichén",
+   "Equinox serpent, Chich\u00e9n",
    "Ch'a Chaak, failed milpa",
    "Sacred Cenote offering",
    "Day-keeper consultation",
@@ -1096,7 +1144,7 @@
    "Funeral at the home altar"
   ],
   "maya|rel_p6": [
-   "Equinox serpent, Chichén",
+   "Equinox serpent, Chich\u00e9n",
    "Ch'a Chaak, failed milpa",
    "Sacred Cenote offering",
    "Day-keeper consultation",
@@ -1863,22 +1911,22 @@
    "Skyline from the dry plain",
    "Night skyline",
    "The sacred zone from the air",
-   "Itzimná interchange from above"
+   "Itzimn\u00e1 interchange from above"
   ],
   "maya|atlas_districts": [
-   "Old core: T'Hó",
+   "Old core: T'H\u00f3",
    "Market district: K'iwik",
-   "Business district: Chuburná",
+   "Business district: Chuburn\u00e1",
    "University quarter: Cholul",
    "Harbour and water works: Chicxulub",
-   "Low-income towers: Kanasín",
+   "Low-income towers: Kanas\u00edn",
    "Middle-income towers and cenote park: Caucel",
-   "High-income garden courts: Temozón",
+   "High-income garden courts: Temoz\u00f3n",
    "The dry edge: Tecoh"
   ],
   "maya|atlas_people": [
-   "Dawn shift: Kanasín",
-   "Trading-house family: Chuburná",
+   "Dawn shift: Kanas\u00edn",
+   "Trading-house family: Chuburn\u00e1",
    "Four generations",
    "Students: Cholul",
    "K'iche' family from Q'umarkaj",
@@ -2175,7 +2223,7 @@
   ],
   "maya|atlas_transport": [
    "Sacbe metro carriage at a platform",
-   "Itzimná interchange concourse",
+   "Itzimn\u00e1 interchange concourse",
    "Tricycle taxi",
    "Water convoy tanker cab",
    "Kusamil hydrofoil cabin",
@@ -2196,15 +2244,15 @@
    "November: harvest of the dry milpa"
   ],
   "maya|atlas_tourists": [
-   "Visitors at Chichén: the Caracol and the Castillo",
+   "Visitors at Chich\u00e9n: the Caracol and the Castillo",
    "The Ix Chel shrine, Kusamil",
    "The Kusamil ferry quay",
    "A cenote park on the Ring",
    "A courtyard guesthouse",
-   "A guide and her group, T'Hó",
+   "A guide and her group, T'H\u00f3",
    "Textile and honey stalls",
-   "Arrival hall, Chichén",
-   "Tour hammock-boat, Celestún"
+   "Arrival hall, Chich\u00e9n",
+   "Tour hammock-boat, Celest\u00fan"
   ],
   "inca|fix_above_p2": [
    "The Qosqo valley from orbit",
@@ -2446,7 +2494,7 @@
    "Skyline from the dry plain",
    "Night skyline",
    "The sacred zone from the air",
-   "Itzimná interchange from above"
+   "Itzimn\u00e1 interchange from above"
   ],
   "maya|fix_above_p5": [
    "The northern plain from orbit",
@@ -2457,7 +2505,7 @@
    "Skyline from the dry plain",
    "Night skyline",
    "The sacred zone from the air",
-   "Itzimná interchange from above"
+   "Itzimn\u00e1 interchange from above"
   ],
   "maya|fix_above_p6": [
    "The northern plain from orbit",
@@ -2468,7 +2516,7 @@
    "Skyline from the dry plain",
    "Night skyline",
    "The sacred zone from the air",
-   "Itzimná interchange from above"
+   "Itzimn\u00e1 interchange from above"
   ],
   "maya|fix_above_p9": [
    "The northern plain from orbit",
@@ -2479,33 +2527,33 @@
    "Skyline from the dry plain",
    "Night skyline",
    "The sacred zone from the air",
-   "Itzimná interchange from above"
+   "Itzimn\u00e1 interchange from above"
   ],
   "maya|fix_districts_p6": [
-   "Old core: T'Hó",
+   "Old core: T'H\u00f3",
    "Market district: K'iwik",
-   "Business district: Chuburná",
+   "Business district: Chuburn\u00e1",
    "University quarter: Cholul",
    "Harbour and water works: Chicxulub",
-   "Low-income towers: Kanasín",
+   "Low-income towers: Kanas\u00edn",
    "Middle-income towers and cenote park: Caucel",
-   "High-income garden courts: Temozón",
+   "High-income garden courts: Temoz\u00f3n",
    "The dry edge: Tecoh"
   ],
   "maya|fix_districts_p5": [
-   "Old core: T'Hó",
+   "Old core: T'H\u00f3",
    "Market district: K'iwik",
-   "Business district: Chuburná",
+   "Business district: Chuburn\u00e1",
    "University quarter: Cholul",
    "Harbour and water works: Chicxulub",
-   "Low-income towers: Kanasín",
+   "Low-income towers: Kanas\u00edn",
    "Middle-income towers and cenote park: Caucel",
-   "High-income garden courts: Temozón",
+   "High-income garden courts: Temoz\u00f3n",
    "The dry edge: Tecoh"
   ],
   "maya|fix_people_p7": [
-   "Dawn shift: Kanasín",
-   "Trading-house family: Chuburná",
+   "Dawn shift: Kanas\u00edn",
+   "Trading-house family: Chuburn\u00e1",
    "Four generations",
    "Students: Cholul",
    "K'iche' family from Q'umarkaj",
@@ -2669,48 +2717,48 @@
    "Tour boat on the Island canals"
   ],
   "maya|fix_tourists_p3": [
-   "Visitors at Chichén: the Caracol and the Castillo",
+   "Visitors at Chich\u00e9n: the Caracol and the Castillo",
    "The Ix Chel shrine, Kusamil",
    "The Kusamil ferry quay",
    "A cenote park on the Ring",
    "A courtyard guesthouse",
-   "A guide and her group, T'Hó",
+   "A guide and her group, T'H\u00f3",
    "Textile and honey stalls",
-   "Arrival hall, Chichén",
-   "Tour hammock-boat, Celestún"
+   "Arrival hall, Chich\u00e9n",
+   "Tour hammock-boat, Celest\u00fan"
   ],
   "maya|fix_tourists_p8": [
-   "Visitors at Chichén: the Caracol and the Castillo",
+   "Visitors at Chich\u00e9n: the Caracol and the Castillo",
    "The Ix Chel shrine, Kusamil",
    "The Kusamil ferry quay",
    "A cenote park on the Ring",
    "A courtyard guesthouse",
-   "A guide and her group, T'Hó",
+   "A guide and her group, T'H\u00f3",
    "Textile and honey stalls",
-   "Arrival hall, Chichén",
-   "Tour hammock-boat, Celestún"
+   "Arrival hall, Chich\u00e9n",
+   "Tour hammock-boat, Celest\u00fan"
   ],
   "maya|fix_tourists_p9": [
-   "Visitors at Chichén: the Caracol and the Castillo",
+   "Visitors at Chich\u00e9n: the Caracol and the Castillo",
    "The Ix Chel shrine, Kusamil",
    "The Kusamil ferry quay",
    "A cenote park on the Ring",
    "A courtyard guesthouse",
-   "A guide and her group, T'Hó",
+   "A guide and her group, T'H\u00f3",
    "Textile and honey stalls",
-   "Arrival hall, Chichén",
-   "Tour hammock-boat, Celestún"
+   "Arrival hall, Chich\u00e9n",
+   "Tour hammock-boat, Celest\u00fan"
   ],
   "maya|fix_tourists_p6": [
-   "Visitors at Chichén: the Caracol and the Castillo",
+   "Visitors at Chich\u00e9n: the Caracol and the Castillo",
    "The Ix Chel shrine, Kusamil",
    "The Kusamil ferry quay",
    "A cenote park on the Ring",
    "A courtyard guesthouse",
-   "A guide and her group, T'Hó",
+   "A guide and her group, T'H\u00f3",
    "Textile and honey stalls",
-   "Arrival hall, Chichén",
-   "Tour hammock-boat, Celestún"
+   "Arrival hall, Chich\u00e9n",
+   "Tour hammock-boat, Celest\u00fan"
   ],
   "maya|fix_seasons_p2": [
    "January: the cool norte",
@@ -2747,7 +2795,7 @@
   ],
   "maya|fix_transport_p9": [
    "Sacbe metro carriage at a platform",
-   "Itzimná interchange concourse",
+   "Itzimn\u00e1 interchange concourse",
    "Tricycle taxi",
    "Water convoy tanker cab",
    "Kusamil hydrofoil cabin",
@@ -2758,7 +2806,7 @@
   ],
   "maya|fix_transport_p1": [
    "Sacbe metro carriage at a platform",
-   "Itzimná interchange concourse",
+   "Itzimn\u00e1 interchange concourse",
    "Tricycle taxi",
    "Water convoy tanker cab",
    "Kusamil hydrofoil cabin",
@@ -2769,7 +2817,7 @@
   ],
   "maya|fix_transport_p3": [
    "Sacbe metro carriage at a platform",
-   "Itzimná interchange concourse",
+   "Itzimn\u00e1 interchange concourse",
    "Tricycle taxi",
    "Water convoy tanker cab",
    "Kusamil hydrofoil cabin",
@@ -3013,6 +3061,26 @@
    "economy",
    "economy",
    "Economy"
+  ],
+  [
+   "health",
+   "health",
+   "Health and education"
+  ],
+  [
+   "rural",
+   "rural",
+   "Rural life and farming"
+  ],
+  [
+   "defence",
+   "defence",
+   "Defence and civil protection"
+  ],
+  [
+   "leisure",
+   "leisure",
+   "Sport, music and leisure"
   ]
  ],
  "intro": {
@@ -3162,10 +3230,10 @@
  },
  "worlds": {
   "mexica": {
-   "lead": "Cemanahuac is the world in which Cortés dies at Otumba in 1520 and smallpox arrives late, so the Mexica are never conquered. In 2035 its capital Tenochtitlan is a lake city of about 30 million people, built around movement because the Fifth Sun is said to end in an earthquake.",
+   "lead": "Cemanahuac is the world in which Cort\u00e9s dies at Otumba in 1520 and smallpox arrives late, so the Mexica are never conquered. In 2035 its capital Tenochtitlan is a lake city of about 30 million people, built around movement because the Fifth Sun is said to end in an earthquake.",
    "infobox": {
     "Universe": "Cemanahuac",
-    "Divergence": "1520: Cortés dies at Otumba; smallpox arrives late",
+    "Divergence": "1520: Cort\u00e9s dies at Otumba; smallpox arrives late",
     "Capital": "Tenochtitlan",
     "Population": "About 30 million (capital)",
     "Climate": "Highland tropical, 2,240 m; dry Nov to May, rains to mid-Oct, 837 mm a year",
@@ -3174,7 +3242,7 @@
    },
    "leads": {
     "overview": "Tenochtitlan lies at 2,240 m on the floor of the Basin of Mexico, with canals, stepped towers of red tezontle and no private cars. Exactly one sacred zone stands at its centre: the walled precinct of the Templo Mayor.",
-    "history": "In 1520 Cortés dies at Otumba and smallpox arrives late. The Triple Alliance survives, the lakes are never drained, and the city grows around open water. After a 1663 reform the Mexica hold that the Sun is fed by the living, not the dead.",
+    "history": "In 1520 Cort\u00e9s dies at Otumba and smallpox arrives late. The Triple Alliance survives, the lakes are never drained, and the city grows around open water. After a 1663 reform the Mexica hold that the Sun is fed by the living, not the dead.",
     "geography": "A closed highland basin ringed by volcanoes. The saline Lake Texcoco survives behind a stone dike, and the fresh Xochimilco-Chalco lake behind a belt of chinampa farms.",
     "government": "A federation led by a Huey Tlatoani with a council, where land is held by calpolli and cannot be sold. The pohua rule applies throughout: the machine counts, a person reads.",
     "economy": "Cacao counts, cloth carries, silver keeps. Prices are counted in cacao, cash is carried as quachtli cotton cloth, and the treasury keeps silver from the Silver Route.",
@@ -3189,7 +3257,11 @@
     "society": "About 30 million people live in Tenochtitlan. Their median age is 37 and their life expectancy 80, and there are 96 men for every 100 women.",
     "climate": "The Valley of Mexico lies at 2,240 metres in the tropics, so its seasons are of rain and dryness rather than of summer and winter. Nahuatl names two: tonalco, the time of sun, and xopan, the green time.",
     "tourism": "Most of the city's visitors come from inside its own world. Families come from the Federation's other cities, such as Zacatecco in the north, Acapolco on the Pacific and Cholollan, and from the member nations, Tlaxcallan and the Purepecha.",
-    "city": "Tenochtitlan seen from orbit to street level, by district, by hour and at its true scale."
+    "city": "Tenochtitlan seen from orbit to street level, by district, by hour and at its true scale.",
+    "health": "In our world, smallpox reached the Valley of Mexico in 1520 with the Narv\u00e1ez expedition and killed a large part of the population within months. In Cemanahuac it arrived about forty years later, on a Gulf trading ship in 1558. By then the Mexica had heard from Maya and Caribbean traders what the disease had done to the islands.",
+    "rural": "Tenochtitlan's 30 million people eat from the whole Federation. The chinampas of the southern lakes grow greens and flowers; most staple food comes from beyond them. The farming system is the one that existed in 1519, scaled up: milpa maize with beans and squash, amaranth and chia, maguey for sap and fibre, turkeys, and tribute crops from the hot lands.",
+    "defence": "The Mexica eagle and jaguar orders were military societies of distinguished warriors. In 2035 both are commanded by the Huey Tlatoani, and the member nations hold a veto on war. The eagle order became the civil defence and rescue corps, because the Federation's greatest enemy is the ground itself.",
+    "leisure": "The ballgame never stopped. Ulama, the hip game played with a solid rubber ball, is still played in our world in Sinaloa. In Cemanahuac it fills stadiums."
    },
    "group_leads": {
     "city|From above and afar": "Tenochtitlan is the capital of the Excan Tlatoloyan, the Mexica Federation, and with about 30 million people it is the largest city in its world. It lies at 2,240 metres on the floor of the Basin of Mexico, a closed highland valley ringed by volcanic ranges.",
@@ -3687,14 +3759,18 @@
     "language": "Two systems from real Inca practice: tocapu squares as ideograms in a closed set of 24, and the quipu for numbers and ledgers. No Latin letters or Arabic digits exist in this world.",
     "architecture": "Kancha courtyard compounds stack into towers on sight-line avenues. Lesser hills are carved only after an offering, and the cut stone comes back as terraces.",
     "dress": "One written dress code dresses every person: asymmetric wrap jackets with a chest band of tocapu squares, anacu dresses with a lliclla pinned by a silver tupu, and knitted chullos in the cold. A separate set covers occasions.",
-    "food": "Storehouse hall, pachamanca earth oven, freeze-dried chuño, tuber markets, chicha houses and lake fish: highland food follows the harvest and the storehouse.",
+    "food": "Storehouse hall, pachamanca earth oven, freeze-dried chu\u00f1o, tuber markets, chicha houses and lake fish: highland food follows the harvest and the storehouse.",
     "interiors": "The kancha home, the terrace office and the Qorikancha court share one interior grammar.",
     "technology": "The Great Quipu, the AI ledger, wants to count everything inside the mountain. Its rule is the knot-giver rule: it may only sum knots that a person ties.",
     "transport": "There are no private cars. Four trunk lines meet at Wanchaq, each in the colour of its quarter; transit is part of the floor allotment, so no one pays a fare.",
     "society": "Qosqo has about 4 million people. Its median age is 36, and men and women are nearly equal in number.",
-    "climate": "Qosqo lies in the tropics at 3,400 metres. It has no summer and winter in the European sense: days are mild all year, with highs of 20 to 22 °C, and what changes is the rain and the cold of the nights.",
+    "climate": "Qosqo lies in the tropics at 3,400 metres. It has no summer and winter in the European sense: days are mild all year, with highs of 20 to 22 \u00b0C, and what changes is the rain and the cold of the nights.",
     "tourism": "Travel inside Tawantinsuyu is part of the full allotment, so most visitors to Qosqo are the country's own citizens. They come from the coast, the altiplano, the northern highlands of Kitu and the Amazon edge, often on a school or ayllu journey to \"the navel\".",
-    "city": "Qosqo (Cusco) seen from orbit to street level, by district, by hour and at its true scale."
+    "city": "Qosqo (Cusco) seen from orbit to street level, by district, by hour and at its true scale.",
+    "health": "Health care and schooling are part of the floor allotment: every person in Tawantinsuyu, citizen or guest, is treated without charge, and every child has a place in an ayllu school within ten minutes' walk of home. Life expectancy in Qosqo is 79 years. Two things shape medicine here.",
+    "rural": "Of Tawantinsuyu's people, many still live and work outside the cities, and every urban ayllu keeps farms on several floors of the mountains, from the high puna to the warm valleys, linked by freight rail. This is the \"vertical archipelago\" of the Andes: wool and freeze-dried potatoes come down from the heights, maize, coca and fruit come up. The herds are camelids: alpacas for fibre and llamas for loads and meat.",
+    "defence": "In 1532 Atahualpa had just won a civil war with a large and experienced army, and his refusal to meet Pizarro at Cajamarca is the turning point of this world. How the empire then held off the Spanish belongs to the timeline chapters. This chapter shows the forces of 2035.",
+    "leisure": "Andean music is played in groups, and the commonest sound in the streets of Qosqo is the siku, the panpipe that one player cannot play alone: its notes are split between two players who answer each other. Strings came to the Andes with the Spanish in our world, so here the instruments are still panpipes, notched flutes, drums and the conch, now joined by electronics. Sport follows the roads."
    },
    "group_leads": {
     "city|From above and afar": "Qosqo, \"the navel\", is the capital of Tawantinsuyu and home to about 4 million people. It fills the floor of the Huatanay valley in the southern Andes, a narrow trough that runs about 30 kilometres from the hill of Saqsaywaman in the north-west to the gateway wall of Rumiqolqa in the south-east.",
@@ -3839,7 +3915,7 @@
       "Rimaq, Pacific megaport",
       "Chukiwitu, Lake Titicaca",
       "Putuqsi, negotiated mine",
-      "Qhapaq Ñan viaduct"
+      "Qhapaq \u00d1an viaduct"
      ]
     },
     {
@@ -3889,7 +3965,7 @@
      "labels": [
       "Storehouse hall",
       "Pachamanca",
-      "Chuño in the open air",
+      "Chu\u00f1o in the open air",
       "Tuber market",
       "Chicha house",
       "Quinoa noodles",
@@ -4115,11 +4191,11 @@
    }
   },
   "maya": {
-   "lead": "The Maya League is the world in which the conquest of Yucatán fails and the kingdoms never fall. In 2035 its capital Ichkaansiho' is a garden city in forest of about 6 million people, in a drought year, with libraries that were never burned.",
+   "lead": "The Maya League is the world in which the conquest of Yucat\u00e1n fails and the kingdoms never fall. In 2035 its capital Ichkaansiho' is a garden city in forest of about 6 million people, in a drought year, with libraries that were never burned.",
    "infobox": {
     "Universe": "The Maya League",
-    "Divergence": "The conquest of the Yucatán fails; the kingdoms never fall",
-    "Capital": "Ichkaansiho' (Mérida)",
+    "Divergence": "The conquest of the Yucat\u00e1n fails; the kingdoms never fall",
+    "Capital": "Ichkaansiho' (M\u00e9rida)",
     "Population": "About 6 million (capital)",
     "Climate": "Tropical lowland; dry Nov to May, rains Jun to Oct; 2035 is a drought year",
     "Script": "Ts'iib (logosyllabic)",
@@ -4127,8 +4203,8 @@
    },
    "leads": {
     "overview": "Ichkaansiho', 'five hills', is a garden city: clusters of terraced towers of 10 to 25 storeys stand in forest, on a flat limestone plain with a sacred platform at its core.",
-    "history": "The conquest of Yucatán fails and the kingdoms never fall. In our world Diego de Landa burned the Xiu books at Maní in 1562; here nothing burned, so the libraries remember their own collapse.",
-    "geography": "About 9 m above the sea on the dead-flat limestone plain of northern Yucatán, 35 km from the coast. The plain has no rivers; all water lies underground and is reached through cenotes.",
+    "history": "The conquest of Yucat\u00e1n fails and the kingdoms never fall. In our world Diego de Landa burned the Xiu books at Man\u00ed in 1562; here nothing burned, so the libraries remember their own collapse.",
+    "geography": "About 9 m above the sea on the dead-flat limestone plain of northern Yucat\u00e1n, 35 km from the coast. The plain has no rivers; all water lies underground and is reached through cenotes.",
     "government": "A league of kingdoms with Postclassic offices such as the halach winik and the multepal council. In a drought year the water court and the draw-rights exchange sit at the centre of law.",
     "economy": "Cacao beans are small change and cotton mantles the large unit, as at contact. With no encomienda or hacienda, the League keeps salt, honey, cloth and canoe trade, and in the drought year a water ration.",
     "religion": "A calendar religion runs the civic week: the 260-day tzolk'in names every day, and the 365-day haab' ends in the five closed days of the Wayeb'. In a drought year its work is rain.",
@@ -4137,18 +4213,22 @@
     "dress": "One written dress code dresses every person: the white cotton ipil with an embroidered yoke and hem in Maya blue, achiote red, indigo or maize yellow, and wide linen trousers. One woman in five wears highland K'iche' brocade.",
     "food": "A pib earth oven, tamal counters, melipona honey, cacao cafes and Kusamil catch; in the drought year, the drought kitchen.",
     "interiors": "The tower flat, the hammock room, the heat clinic and the market hall share one interior grammar.",
-    "technology": "The central tension is a new drought: can remembering a collapse prevent the next one? The library at Maní keeps the chronicle and the prophecy together, and the AI is tied to the water ledger.",
+    "technology": "The central tension is a new drought: can remembering a collapse prevent the next one? The library at Man\u00ed keeps the chronicle and the prophecy together, and the AI is tied to the water ledger.",
     "transport": "The League moves people without private cars. Three trips in ten go by the sacbe metro, seven elevated lines of about 240 km; no line runs underground, to protect the water.",
     "society": "Ichkaansiho' is a Yucatec city with a large highland minority. Half of its people speak Yucatec Maya at home, and almost everyone speaks it.",
-    "climate": "Northern Yucatán has two seasons. The dry season runs from November to May and ends in the hottest weeks of the year.",
+    "climate": "Northern Yucat\u00e1n has two seasons. The dry season runs from November to May and ends in the hottest weeks of the year.",
     "tourism": "Travel inside the League is old. Pilgrims crossed to the island of Ix Chel and traders walked the sacbeob centuries before the 2035 trains.",
-    "city": "Ichkaansiho' (Mérida) seen from orbit to street level, by district, by hour and at its true scale."
+    "city": "Ichkaansiho' (M\u00e9rida) seen from orbit to street level, by district, by hour and at its true scale.",
+    "health": "The League's medicine has two roots that were never separated. One is a public health service of clinics and hospitals, built round the two threats of a drought year: heat and bad water. The other is the healing knowledge kept by the h-men and the midwives, which in this world was never driven underground, because no Inquisition reached the Yucat\u00e1n and the healers' books, such as the incantations of the Ritual of the Bacabs, survive in their own libraries.",
+    "rural": "Outside the cities, the League is a land of villages on a flat limestone plain, each built round a cenote or a cistern, a plaza and a great ceiba. The milpa, the maize field shared with beans and squash, is still the centre of rural life and of the calendar. It is cut from the forest, burned, sown with a planting stick and left to the forest again after a few years.",
+    "defence": "The League began as a defensive alliance. In the 1540s the northern kingdoms stopped the Montejo campaign and held the revolt of 1546, and the League still follows the doctrine that won then: hold the land, the water and the forest, and make conquest cost more than it gains. In 2035 it borders Mexico along the Grijalva river and the foot of the Chiapas highlands, in peace.",
+    "leisure": "The heat hours set the rhythm of leisure in the League. Matches, concerts and festivals happen in the evening, and the night is the busiest time of the week. The ballgame, pitz, is both a rite and a sport."
    },
    "group_leads": {
     "city|From above and afar": "Ichkaansiho', \"five hills\", is the capital of the Maya League. About 6 million people live there in 2035.",
-    "city|Districts": "The city is divided into twelve census districts. Their names are real place names of the Mérida area, and their populations and areas are given on the fact board.",
+    "city|Districts": "The city is divided into twelve census districts. Their names are real place names of the M\u00e9rida area, and their populations and areas are given on the fact board.",
     "city|Day and night": "Wednesday 16 May 2035 is 13.1.2.13.1 in the Long Count, 8 Imix 9 Sip. It falls in the hottest weeks of a drought year, six weeks before the late first rains (1 July).",
-    "transport|Inside the transport": "The League moves people without private cars. In the capital, three trips in ten go by the sacbe metro, seven elevated lines of about 240 km on white viaducts, and regional trains share the same decks out to Chichén, Maní and the coast."
+    "transport|Inside the transport": "The League moves people without private cars. In the capital, three trips in ten go by the sacbe metro, seven elevated lines of about 240 km on white viaducts, and regional trains share the same decks out to Chich\u00e9n, Man\u00ed and the coast."
    },
    "cards": [
     {
@@ -4299,12 +4379,12 @@
      "section": "geography",
      "group": "Cities of the country",
      "kind": "cities",
-     "caption": "Ichkaansiho', Kusamil, Chichén, Nojpetén, Q'umarkaj",
+     "caption": "Ichkaansiho', Kusamil, Chich\u00e9n, Nojpet\u00e9n, Q'umarkaj",
      "labels": [
       "Ichkaansiho', capital",
       "Kusamil, shrine and port",
-      "Chichén, observatory city",
-      "Nojpetén, island city",
+      "Chich\u00e9n, observatory city",
+      "Nojpet\u00e9n, island city",
       "Q'umarkaj, highland city",
       "Sacbe at night"
      ]
@@ -4357,7 +4437,7 @@
       "Pib oven",
       "Tamal counter",
       "Melipona honey",
-      "Cacao café",
+      "Cacao caf\u00e9",
       "Market",
       "Kusamil catch",
       "Drought kitchen",
@@ -4409,7 +4489,7 @@
      "kind": "ai",
      "caption": "The library and the water ledger",
      "labels": [
-      "Maní central library",
+      "Man\u00ed central library",
       "Collapse chronicle lab",
       "Scribe school",
       "K'atun forecast in council",
@@ -4428,7 +4508,7 @@
      "kind": "religion",
      "caption": "Equinox, drought rain rites, Wayeb', the home altar",
      "labels": [
-      "Equinox serpent, Chichén",
+      "Equinox serpent, Chich\u00e9n",
       "Ch'a Chaak, failed milpa",
       "Sacred Cenote offering",
       "Day-keeper consultation",
@@ -4512,7 +4592,7 @@
       "Skyline from the dry plain",
       "Night skyline",
       "The sacred zone from the air",
-      "Itzimná interchange from above"
+      "Itzimn\u00e1 interchange from above"
      ]
     },
     {
@@ -4523,14 +4603,14 @@
      "kind": "atlas_districts",
      "caption": "Old core, markets, business, university, harbour, towers",
      "labels": [
-      "Old core: T'Hó",
+      "Old core: T'H\u00f3",
       "Market district: K'iwik",
-      "Business district: Chuburná",
+      "Business district: Chuburn\u00e1",
       "University quarter: Cholul",
       "Harbour and water works: Chicxulub",
-      "Low-income towers: Kanasín",
+      "Low-income towers: Kanas\u00edn",
       "Middle-income towers and cenote park: Caucel",
-      "High-income garden courts: Temozón",
+      "High-income garden courts: Temoz\u00f3n",
       "The dry edge: Tecoh"
      ]
     },
@@ -4542,8 +4622,8 @@
      "kind": "atlas_people",
      "caption": "Demographics by neighbourhood, class and origin",
      "labels": [
-      "Dawn shift: Kanasín",
-      "Trading-house family: Chuburná",
+      "Dawn shift: Kanas\u00edn",
+      "Trading-house family: Chuburn\u00e1",
       "Four generations",
       "Students: Cholul",
       "K'iche' family from Q'umarkaj",
@@ -4581,7 +4661,7 @@
      "caption": "Sacbe metro, concourse, taxi, tanker, hydrofoil, coaster, coach, canoe, night train",
      "labels": [
       "Sacbe metro carriage at a platform",
-      "Itzimná interchange concourse",
+      "Itzimn\u00e1 interchange concourse",
       "Tricycle taxi",
       "Water convoy tanker cab",
       "Kusamil hydrofoil cabin",
@@ -4616,17 +4696,17 @@
      "section": "tourism",
      "group": "",
      "kind": "atlas_tourists",
-     "caption": "Chichén, Kusamil, the cenote park, T'Hó and the arrival hall",
+     "caption": "Chich\u00e9n, Kusamil, the cenote park, T'H\u00f3 and the arrival hall",
      "labels": [
-      "Visitors at Chichén: the Caracol and the Castillo",
+      "Visitors at Chich\u00e9n: the Caracol and the Castillo",
       "The Ix Chel shrine, Kusamil",
       "The Kusamil ferry quay",
       "A cenote park on the Ring",
       "A courtyard guesthouse",
-      "A guide and her group, T'Hó",
+      "A guide and her group, T'H\u00f3",
       "Textile and honey stalls",
-      "Arrival hall, Chichén",
-      "Tour hammock-boat, Celestún"
+      "Arrival hall, Chich\u00e9n",
+      "Tour hammock-boat, Celest\u00fan"
      ]
     }
    ],
@@ -4664,7 +4744,11 @@
     "technology": "Every AI must pass a seventh-generation review before it may run, and the record of the review is a belt. The AI is a record, not a voice, and has no clan.",
     "transport": "Corridor rail, lake ferries, electric lakers, canal barges and winter shuttles tie the long city together; the ironworkers' crane is the historic root.",
     "society": "Onondaga has 1.6 million people, and almost all of them are citizens of the Confederacy. Citizenship comes through a mother's clan or through adoption by a clan mother.",
-    "city": "Onondaga, the council fire seen from orbit to street level, by district, by hour and at its true scale."
+    "city": "Onondaga, the council fire seen from orbit to street level, by district, by hour and at its true scale.",
+    "health": "The epidemics that emptied the Haudenosaunee towns in our seventeenth century never came, so the Confederacy entered its long contact with the coast at full strength. When smallpox finally reached the carrying places in the 1720s, the Confederacy took up variolation, which Boston had begun in 1721, and the treaty ports held a quarantine that lasted into the twentieth century. Vaccination arrived soon after 1800 and became a civic duty kept by the clan houses.",
+    "rural": "The fields belong to the women. In our seventeenth century, observers described Haudenosaunee women working their fields together under a matron they had chosen. That form never ended here, because the men were never pushed onto the land and no Handsome Lake reform shifted farming to them.",
+    "defence": "The Great Law of Peace is a constitution for ending war between nations. The Confederacy has never kept a standing army: in the old order warriors were volunteers led by war captains, and in 2035 there is no army at all. Its security rests on the Two Row principle with New England and Qu\u00e9bec, on its neighbours' dependence on its carrying places and hydro power, and on a civil defence in which every adult serves.",
+    "leisure": "Winter is long in Onondaga, with about 290 cm of lake-effect snow and six weeks of ice on the lake, and much of the city's play happens on snow and ice. Snow snake and snowshoeing are old Haudenosaunee winter skills. Ice fishing and skating fill the lake and the creek."
    },
    "group_leads": {
     "city|From above and afar": "Onondaga is the capital of the Haudenosaunee Confederacy and the seat of its council fire. Since before the Great Law, the Onondaga have been the firekeepers, at the centre of the five nations' figurative longhouse.",
@@ -4810,11 +4894,11 @@
      "section": "geography",
      "group": "Cities of the country",
      "kind": "cities",
-     "caption": "Onondaga, Tkaronto, Skahnéhtati, Onguiaahra, Ganondagan",
+     "caption": "Onondaga, Tkaronto, Skahn\u00e9htati, Onguiaahra, Ganondagan",
      "labels": [
       "Onondaga, capital",
       "Tkaronto, treaty port",
-      "Skahnéhtati, Eastern Door",
+      "Skahn\u00e9htati, Eastern Door",
       "Ganondagan, Western Door",
       "Onguiaahra, treaty city",
       "The corridor at night"

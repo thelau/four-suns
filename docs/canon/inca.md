@@ -23,7 +23,7 @@ OCCASIONS ONLY: men in a long black wrap tunic-coat with a tocapu yoke and a red
 
 ## World grammar (world_block — architecture, materials, signage, street furniture)
 
-WORLD: the Inca are guests of the mountain: peaks and ridgelines untouched; cities fill valley floors, lesser hills carry terraces and carved districts. Towers: kancha compounds stacked 6 to 20 storeys, battered walls of polygonal pillowed andesite, trapezoidal doors and window heads, glass infill, terrace gardens, steep thatch-shaped roofs in matte bronze or dark metal. Lintels and corbels, never round arches. Never gold roofs, clay tiles, pyramids, pagodas, domes, spires or crosses; the chakana is the only emblem. Heritage qollqa keep straw thatch, new qollqa have matte bronze roofs. One sacred zone per city, matte bronze with one thin gold band; ushnu in a plaza. Coast: adobe and rammed earth; Titicaca: Aymara stone and totora. Signs: plain glowing panels or tocapu squares. NO TEXT RULE: no letters, numbers, characters, logos or flags.
+WORLD: the Inca are guests of the mountain: peaks and ridgelines untouched; cities fill valley floors, lesser hills carry terraces and carved districts. Towers: kancha compounds stacked 6 to 20 storeys, battered walls of polygonal pillowed andesite, trapezoidal doors and window heads, glass infill, terrace gardens, flat roof gardens or very low thatch-shaped roofs in matte bronze or dark metal (never steep, hipped or tiled). Lintels and corbels, never round arches. Never gold roofs, clay tiles, pyramids, pagodas, domes, spires or crosses; the chakana is the only emblem. Heritage qollqa keep straw thatch, new qollqa have matte bronze roofs. One sacred zone per city, matte bronze with one thin gold band; ushnu in a plaza. Coast: adobe and rammed earth; Titicaca: Aymara stone and totora. Signs: plain glowing panels or tocapu squares. NO TEXT RULE: no letters, numbers, characters, logos or flags.
 
 ## Tocapu rule
 
@@ -214,7 +214,7 @@ Tags: [A] attested, **[INVENTED]**. Runa Simi names of invented institutions are
 
 - World: matte bronze never gold; gold only as one thin band on the single sacred zone (historic Qorikancha inner-wall plating allowed in pre-1900 panels).
 - World: no clay tile and no round arches anywhere; lintels, corbels and trapezoids only.
-- World: tower typology fixed to the city anchor (stacked kancha compounds, battered walls, steep thatch-shaped bronze roofs); stepped wedding-cake, pyramid, pagoda, hipped/flared caps, domes and spires banned.
+- World: tower typology fixed to the city anchor (stacked kancha compounds, battered walls, flat roof gardens or very low thatch-shaped bronze roofs); stepped wedding-cake, pyramid, pagoda, hipped/flared caps, domes and spires banned.
 - World: masonry is polygonal pillowed andesite with sunken joints, not a grid of square tiles; trapezoidal window heads at least on lower floors.
 - World: qollqa rule: heritage rows keep straw thatch, new 2035 qollqa get matte bronze roofs.
 - World: ushnu stands in a plaza (as in Haukaypata) or on a lesser hill, never on a ridgeline.

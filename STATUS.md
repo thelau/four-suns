@@ -117,3 +117,11 @@ IN PROGRESS: leftover grids per world (health and education, rural life, defence
 NEW BUILD: bible/template_enc.html, bible/build_enc.py, bible/enc_sections.json (encyclopedia), scripts/package_encyclopedia.py -> bible/pub/ (index.html 135 KB, thumbs, full at 2880px q82; batches in bible/pub/publish_batches.json). NOT YET PUBLISHED: publish pub/index.html with batch 1, then the other batches to the same url. Add cards via bible_set_image.py then rerun package_encyclopedia.py.
 Tools made: work/single_from_grid.py (single-frame job from a grid prompt), work/paste_back.py, work/apply_fixes.py, work/atlas_apply.py (assemble + caption + Bible card), work/prep_grids.py, work/sheet_fixes.py.
 Lessons: docs/08-prompt-lessons.md (animals, instruments, visitors, tower kit, wires).
+
+## 2k. Encyclopedia published (25 Oct 2026, v36)
+Artifact https://claude.ai/artifact/7JHkSgwNJEtGvPZkzMFvcL is now the image-led encyclopedia (bible/pub, built by scripts/package_encyclopedia.py).
+All leftover grids (health/education, rural, defence, sport/music/objects) QA'd (reviews/*_qa17_lea_*.json), 40 panels re-rendered
+(work/r113-r115), installed as cards; four code-drawn city fact boards in the infobox. Not yet re-QA'd: the r113-r115 re-renders
+(viewed by Claude only). Open: Inca defence panel 3 hull strip may still read as flags; Haud defence/leisure minor retouches;
+atlas_factboard.md inconsistencies (Mexica rain 837 vs 839; Haud students 45,000; Maya Tecoh 20 vs 16.5 m); fact boards use DejaVu font;
+Maya seasons panel 2 equinox shadow unclear. Review by Laurent next.
