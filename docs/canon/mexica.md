@@ -55,6 +55,8 @@ The code-drawn reference sheet is `canon/mexica/ornament_ref.png` (hosted copy: 
 - AI, devices and media (25 Oct, AI panel): the AI has no body or face (never a humanoid robot, avatar or hologram); its sign is the tezcatl, the obsidian mirror, with a smoke-grey shimmer in the glass when it speaks; the pohua rule (AI may count, only a human tonalpouhqui may read); federal AI in lake-cooled halls in the Texcoco dike. Full rules in "AI, devices and media" below; reasoning in canon/mexica/ai_tension.md.
 - Religion, calendar, governance and law (25 Oct, religion and governance panel): human sacrifice ended at the New Fire of 1663 [INVENTED], replaced by the nextlahualli blood offering (blood to the hospital bank, one drop on amate paper burned to the Sun, at each return of one's birth day-sign); the count is never leap-corrected, so the veintenas drift and the rain rites follow the season [INVENTED]; only priests climb the Templo Mayor stairs; priests' dress is now canon; the Federation is the Excan Tlatoloyan with a Huey Tlatoani elected for 13 years, a Cihuacoatl as head of government, the Tlatocan, calpolli councils with clay-bead ballots, tecalli courts with an 80-day right and a painted-record rule [INVENTED parts marked]. Full rules in "Religion, calendar, governance and law" below; reasoning in canon/mexica/religion_governance.md.
 - Economy, money and interiors (25 Oct, economy and interiors panel): "cacao counts, cloth carries, silver keeps": prices in digital cacao paid from the palm mirror over a cacao-brown ceramic pay-disc; cash is woven cotton cloth notes (red border 20, black border 400 = quachtli) under the cloth right [INVENTED]; silver is the treasury reserve and settles the Silver Route; the pohua rule forbids machine credit scores and machine-set prices (loans, tax assessments and the exchange close are read by a person) [INVENTED]; no mortgages (calpolli land); interiors are earthquake-born (wall niches, low fixed furniture, quake bags), floor-and-mat culture, no television, work mirrors inlaid flat in tables. Full rules in "Economy, money and interiors" below; reasoning in canon/mexica/economy_interiors.md.
+- City atlas, chapters 1-4 (25 Oct, atlas panel): 12 census districts with fixed populations, areas and densities (30 million on 2,000 km² built-up, 15,000/km²; capital district 5,200 km² with lake and forest); Nonoalco interchange is the main hub; a Tetzcoco causeway crosses Lake Texcoco with the trunk rail [INVENTED]; no informal settlements (migrants are enrolled in a calpolli and housed); wealth shows as gardens, not height; demography, languages, mode shares and lake levels as on the fact board [INVENTED]. Full rules in "City atlas" below; data in canon/mexica/atlas_factboard.md; prose in canon/mexica/atlas_ch1-4.md.
+- City atlas, chapters 5-7 (25 Oct, atlas panel): causeway trams on the three 1519 causeways, stop-charged, no overhead wires; vertical buses on spiral ramps because lifts stop in a quake; cable-car stations on tower setbacks; Silver Route passengers board at Acapolco (about three weeks to Maynila) [INVENTED]; the seasons are tonalco (dry, Nov-May) and xopan (rains, late May-mid Oct) [A]; Toxcatl now falls in January and remembers the May 1520 massacre, its flute player walks free [rite INVENTED]; the yearly Izcalli fire is drilled in every calpolli hall [A→2035]; spring marigolds for the drifted feasts of the dead are irrigated [INVENTED]; visitors lodge in calpolli guest houses (coacalli [A]), guides carry a short turquoise-disc staff, guests are welcomed with flower garlands [A]; the Cholollan mound has an open pilgrim path and never had a church [INVENTED]. Full rules in "City atlas, chapters 5-7" below; prose in canon/mexica/atlas_ch5-7.md.
 
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
 
@@ -221,3 +223,72 @@ Grid captions are added in code (scripts/caption.py) from the label lists in can
 
 ## Scale rule (paste into every city or wide-view prompt; added 25 Oct 2026)
 SCALE: Tenochtitlan holds 30 million. Continuous 6-12 storey tezontle-and-stucco blocks run unbroken to the horizon on every side but the open lake, with clusters of 20-40 storey residential stacks every kilometre, fading into haze; canals, causeways, elevated rail and cable-car lines all visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a lone tower against sky, water or park.
+
+## City atlas, chapters 1-4 (atlas panel, 25 Oct 2026)
+
+Prose (encyclopedia entries): `canon/mexica/atlas_ch1-4.md`. Fact board data: `canon/mexica/atlas_factboard.md` (code-drawn,
+never rendered). Jobs: `work/r80/jobs.json` (`mex_atl_above`, `mex_atl_districts`, `mex_atl_people`, `mex_atl_daynight`),
+captions `work/r80/caption.json`. Not rendered. Tags: [A] attested, **[INVENTED]**.
+
+- **Districts [names A, figures INVENTED]:** 1 the Island (the four campan and the precinct) 2.1 M; 2 Tlatelolco 0.7 M; 3 Tlacopan 2.4 M;
+  4 Azcapotzalco 3.2 M (freight port); 5 Tepeyacac-Ecatepec 5.2 M (working tower belt); 6 Cuauhtitlan 3.5 M (edge); 7 Chapoltepec 1.5 M
+  (wealthiest, low terraces); 8 Coyohuacan 2.6 M (university on the Pedregal lava); 9 Iztapalapa-Huixachtlan 3.8 M (middle-income waterfront);
+  10 Xochimilco-Chalco 1.6 M (chinampa lake towns, height cap); 11 Tetzcoco 2.4 M; 12 Tlalpan-Ajusco 1.0 M. Totals: 30 M, 2,000 km² built-up,
+  15,000/km²; the capital district is 5,200 km² (lake 1,050, chinampas 420, water forest 1,400, farmland 280, dike works 50).
+- **Urban rules [INVENTED]:** no informal settlements (calpolli land cannot be sold or squatted; migrants are enrolled and housed);
+  wealth = space and gardens, never height; the merchant towers of Tlatelolco are the plainest in the city (pochteca humility [A]);
+  farmland and water forest inside the district cannot be built on, so growth goes up and along rail; no arches anywhere
+  (post-and-lintel [A]).
+- **Transport [INVENTED]:** Nonoalco interchange (by Tlatelolco) is the main hub: three trunk rail lines, a water-bus basin and a cable-car
+  terminus, no road forecourt. A causeway across Lake Texcoco joins the Island to Tetzcoco with the trunk rail and a cycleway.
+  Trips: walking 30 %, rail 26 %, bicycle 16 %, water-bus 13 %, hired trike and water-taxi 6 %, cable car 5 %, other 4 %; 57 M trips a day;
+  70 % of freight by barge.
+- **People [INVENTED]:** median age 37, life expectancy 80, 1.6 children per woman, 96 men per 100 women. Home languages: Nahuatl 67 %,
+  Otomi-Mazahua 6 %, Chinese 5.5 %, Oaxacan 5 %, Purepecha 3.5 %, Gulf 2.5 %, Maya 2.5 %, Quechua-Aymara 2 %, Tagalog-Malay 1.5 %,
+  English 1.5 %, others 3 %. Render dress for residents from the map's nations: Purepecha dark indigo with copper ear ornaments;
+  Tlaxcaltec red-and-white bordered mantles; Maya ipil with an embroidered yoke and hair in a low bun; Andean wrap jackets with separate
+  tocapu squares, women's hair under a folded cloth (so no braids appear in Mexica crowds); Atlantic Republic plain Western coats plus one
+  local piece; Maynila headscarf and long tunic over a woven-border sarong, men in a collarless tunic and a brimless cap; Chinese-Mexica
+  families in mixed dress, the quarter marked only by red lacquered gateways.
+- **Lake and height [INVENTED levels, A geography]:** city datum 2,240 m; Lake Texcoco mean 2,236 m (seasonal swing 80 cm);
+  Xochimilco-Chalco 2,239 m; city canals 2,238 m; dike crest 2,242 m; subsidence at most 2 cm a year (our Mexico City: up to ~40 cm).
+- **Climate [basis A, adjustments INVENTED]:** about 837 mm of rain a year, 81 % from late May to mid-October; highs 22-27 °C, lows 7-13 °C;
+  about 6 frost nights a year at the edges, none on the Island. The board charts it by the 18 veintenas of 10 Acatl.
+- **Numerals on the fact board (proposed script extension, pending the script historian):** flag-pouch = 160,000 and feather-pouch =
+  3,200,000 (from the attested Nahuatl number words); shares are counted "of every 400"; no zero, no fractions. Arabic digits appear only
+  in the small out-of-world reader line.
+- **Day chapter date:** Wednesday 5 Sep 2035 = 3 Acatl, the last day of Atemoztli (a wage day), in the rainy season; sunrise about 6:20,
+  sunset about 18:50 (UTC-6).
+
+## City atlas, chapters 5-7 (atlas panel, 25 Oct 2026)
+
+Prose (encyclopedia entries): `canon/mexica/atlas_ch5-7.md`. Jobs: `work/r90/jobs.json` (`mex_atl_transport`, `mex_atl_seasons`,
+`mex_atl_tourists`), captions `work/r90/caption.json`, generator `work/r90/build_jobs.py`. Not rendered. Tags: [A] attested, **[INVENTED]**.
+
+- **Transport interiors [INVENTED unless marked]:** every vehicle battery-electric with a composite body, a plain front with lamps only,
+  quilted benches, dark carved wood and bronze rails; no text on screens or liveries. The Tetzcoco causeway maglev crosses the lake in about
+  eight minutes. Viaducts are post-and-lintel (piers and flat beams, never arches [A]). Platforms carry jade floor lines to the quake assembly
+  points; line liveries follow the script-board colours. Cable cars are one cable loop per line with stations in tower setbacks. Serpent
+  inclines are stepped-floor funiculars on tower flanks, never on a temple stair (canon). Vertical buses climb spiral ramps in the atria of
+  the largest stacks (lifts stop in a quake; the ramp is the walking route down). Cargo trikes belong to calpolli carrying cooperatives.
+  Causeway trams run day and night on the Tlacopan, Tepeyacac and Iztapalapa causeways [A], rails flush in the paving, recharged at each
+  stop, no overhead wires. Silver Route passengers board at the Acapolco port hall; about three weeks to Maynila. Aviation is not in canon
+  and is not shown.
+- **Seasons [A climate, INVENTED adjustments as on the fact board]:** tonalco (dry, November-May: cold clear dawns, then April-May heat
+  near 27 °C and haze) and xopan (rains, late May-mid October, afternoon storms with hail, 81 % of 837 mm). Frost about 6 nights a year at the
+  edges (Chalco chinampas, northern plain), none on the Island; volcano snow is crisp in the dry cold, hidden in the rains, fresh at their end.
+  Lake Texcoco lowest in May (tequesquite crust [A]), highest in October (about 80 cm higher), held by the dike's sluices and pumps.
+- **Feasts against the seasons (canon drift):** Toxcatl falls about 9-28 January 2035 (in 1519, May): popped-maize garlands and clay flutes [A];
+  **[INVENTED]** a young flute player chosen for the year breaks his flutes at the stair foot and walks free; Toxcatl also remembers the
+  precinct massacre of May 1520 [A, before the divergence]. Ochpaniztli falls in the May heat; Atemoztli in the wettest weeks; Izcalli
+  (26 Sep-15 Oct) keeps its midnight fire-drilling [A], **[INVENTED]** in every calpolli hall courtyard, families carrying the flame home in
+  clay lamps, tamales of amaranth greens [A]; the nemontemi (16-20 Oct) end the year (canon shutdown). Marigolds bloom naturally in
+  September-October [A]; the spring crop for the drifted feasts of the dead is irrigated **[INVENTED]**.
+- **Visitors [INVENTED unless marked]:** domestic visitors (other Federation cities, Tlaxcallan, the Purepecha) outnumber foreign ones (Maya
+  League, Tawantinsuyu, Atlantic Republic, Maynila, China); nobody from our world. Calpolli guest houses round a courtyard, successors of the
+  palace coacalli [A], with an elder host and a quake bag by every door. Licensed guides carry a short staff topped with a turquoise disc
+  (never a raised flag or umbrella). Guests are welcomed with flower garlands [A, 1519]. Visitors offer at the Templo Mayor stair foot and may
+  enter only the Ehecatl temple (canon). Cholollan: the Tlachihualtepetl, largest pyramid by volume [A], a pilgrimage centre since before 1519
+  [A], with an open terraced pilgrim path and no church on top. Chinampas are working farms: visitors buy seedling blocks (chapines [A]) and ride
+  the farmers' flat electric barges; no painted pleasure boats with arches. Featherwork stalls sell feather-mosaic discs and brooches, never
+  headdresses. Visitors photograph with palm mirrors; no phones, cameras, selfie sticks, sombreros or ponchos.

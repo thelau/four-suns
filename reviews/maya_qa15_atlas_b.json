@@ -1,0 +1,91 @@
+{
+ "image": "work/r95/may_atl_tourists.jpg",
+ "world": "maya",
+ "panels": {
+  "1": "pass (minor)",
+  "2": "pass",
+  "3": "fail (major, background faces)",
+  "4": "pass",
+  "5": "pass",
+  "6": "pass (minor sign)",
+  "7": "pass",
+  "8": "fail (major, couple and child)",
+  "9": "fail (major, shirt text)"
+ },
+ "checks": {
+  "our_world_visitors": "none found: no caps, logos, camera straps, Hawaiian shirts, hoodies",
+  "rebozo": "striped shawls on non-Maya visitors in 1,4,5; none on Maya staff; madras head ties in 2,3,7 on Caribbean visitors",
+  "drought": "dry scrub in 2 and 4; no pools; cenote water only in 4; no glass towers visible",
+  "transport": "train in 8 continues both ways; hydrofoil in 3 has foils; hammock-boat solar roof, no text, no flags"
+ },
+ "defects": [
+  {
+   "panel": "3 (Kusamil ferry quay)",
+   "region": "disembarking group, local x500-640 y300-440 (global 3060-3200,300-440)",
+   "type": "anatomy",
+   "severity": "major",
+   "description": "Background faces of the people on the ferry ramp are smeared, dark-masked with scribbled eye marks; bag and body of far-left figure melt into the railing.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": "6 (guide and group)",
+   "region": "guide pole sign, global ~2705-2795,825-915",
+   "type": "object",
+   "severity": "minor",
+   "description": "Blank turquoise square on a pole reads as a flag/standard; surface has scribble-texture. Not legible text.",
+   "fix": "retouch or accept (confirm it is a tour paddle, not a flag)"
+  },
+  {
+   "panel": "8 (Arrival hall)",
+   "region": "embracing couple, global ~1540-1800,1710-1910",
+   "type": "anatomy",
+   "severity": "major",
+   "description": "Woman at right of the embrace has a dark smeared face and fused hair/hand with the man; her hand and the second woman bag merge; faces of the pair look melted.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": "8 (Arrival hall)",
+   "region": "small child beside luggage, global ~2090-2240,1835-1960",
+   "type": "anatomy",
+   "severity": "major",
+   "description": "Child face is a brown smudge with glasses-like blotch and cap shape; torso and shorts merge with the adult bag and cart wheel; proportions off.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": "9 (hammock-boat)",
+   "region": "helmsman shirt, global ~3620-3640,1827-1863",
+   "type": "text",
+   "severity": "major",
+   "description": "Print on the white shirt chest reads as pseudo-lettering (letter-like blue strokes) - violates NO TEXT rule.",
+   "fix": "re-render panel (or retouch to plain shirt/Maya embroidery)"
+  },
+  {
+   "panel": "1 (Chichen)",
+   "region": "Castillo, global ~900-1260,145-310",
+   "type": "object",
+   "severity": "minor",
+   "description": "Castillo has roughly nine terraces with a single stair; painted bands are noisy and soft, no fret or cross found; background figures small and mushy.",
+   "fix": "accept"
+  },
+  {
+   "panel": "5 (guesthouse)",
+   "region": "all",
+   "type": "object",
+   "severity": "minor",
+   "description": "Hands, jug and cups verified clean; no clones. Rebozo-like striped shawl on the seated visitor and on panel 1/4 visitors is acceptable only for foreigners; confirm they are not Maya.",
+   "fix": "accept"
+  }
+ ],
+ "stats": {
+  "images": 1,
+  "panels": 9,
+  "critical": 0,
+  "major": 4,
+  "minor": 3
+ },
+ "rerender_list": [
+  "may_atl_tourists - panel 3 - smeared background faces",
+  "may_atl_tourists - panel 8 - couple and child melted faces",
+  "may_atl_tourists - panel 9 - pseudo-text on shirt"
+ ]
+}

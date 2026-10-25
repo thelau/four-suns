@@ -1,0 +1,94 @@
+{
+ "images": [
+  {
+   "section": "Atlas ch1-4",
+   "title": "hau_atl_people",
+   "path": "work/r89/hau_atl_people.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (A clan house at its door)",
+     "region": "wall above door, x~535-665,y~0-115",
+     "type": "object",
+     "severity": "minor",
+     "description": "Large beaded turtle disc fixed on the longhouse wall: animal emblem on a building, not a garment. Clan turtle is arguably canon but flag for Laurent; garments clean.",
+     "fix": "retouch or accept"
+    },
+    {
+     "panel": "1 (A clan house at its door)",
+     "region": "two small girls x~550-640 and x~930-1030",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Two girls in near-identical dress, similar faces; hands clasped read fine. Siblings plausible.",
+     "fix": "accept"
+    },
+    {
+     "panel": "8 (Chinese ginseng buyers)",
+     "region": "Onondaga woman chest, x~960-1030,y~420-500 of panel (~native 8.0k offset col2,row2: 2560+960,1440+420)",
+     "type": "object",
+     "severity": "major",
+     "description": "Beaded turtle medallion hung on her chest (animal motif on worn garment area). Violates no-animal rule if read as garment print; it is a pendant but prominent.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (Morning tram stop)",
+     "region": "crowd",
+     "type": "object",
+     "severity": "minor",
+     "description": "Dense queue faces soft but no clones or text; one green screen blank. Tram continues both ways.",
+     "fix": "none"
+    }
+   ]
+  },
+  {
+   "section": "Atlas ch1-4",
+   "title": "hau_atl_daynight",
+   "path": "work/r89/hau_atl_daynight.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "3 (7:40 School morning)",
+     "region": "foreground bottom centre, basket x~480-680,y~635-700",
+     "type": "object",
+     "severity": "minor",
+     "description": "Basket of black coal/charcoal on school ground is odd and unexplained prop (hearth fire kit?).",
+     "fix": "accept or re-render panel"
+    },
+    {
+     "panel": "2 (4:50 Sunrise on the lake)",
+     "region": "skyline pines x~1020-1080,y~130-180",
+     "type": "object",
+     "severity": "minor",
+     "description": "Pine silhouettes on far shore and tall rattan-like pylon tower; background landscape not garment, acceptable.",
+     "fix": "none"
+    },
+    {
+     "panel": "6 (17:10 Evening rush, Lake End)",
+     "region": "sky",
+     "type": "object",
+     "severity": "minor",
+     "description": "Sky is already blue-hour/dusk, slightly late for 17:10 in autumn; acceptable.",
+     "fix": "accept"
+    },
+    {
+     "panel": "1 (3:50 Pre-dawn at the market dock)",
+     "region": "upper right roof edge",
+     "type": "text",
+     "severity": "minor",
+     "description": "Glowing roof-edge ornament band reads as pseudo-letters at distance (zoom shows lights/diamonds, not script).",
+     "fix": "accept"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 1,
+  "minor": 7
+ },
+ "rerender_list": [
+  "hau_atl_people - panel 8 - turtle medallion on chest (optional if pendant allowed)"
+ ]
+}

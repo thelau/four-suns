@@ -1,0 +1,138 @@
+{
+ "images": [
+  {
+   "section": "Atlas ch5-7",
+   "title": "mex_atl_tourists",
+   "path": "work/r90/mex_atl_tourists.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (Visitors at the Templo Mayor)",
+     "region": "whole pyramid, x~430-870 y~150-560 of 1270x829 panel",
+     "type": "object",
+     "severity": "major",
+     "description": "THREE stairs (broad centre plus a narrow stair left and right) instead of the two canon stairs; centre stair carries priests and a kneeling pair, side stairs empty",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "1",
+     "region": "shrine tops x~420-540 and x~740-860, y~15-140",
+     "type": "text",
+     "severity": "minor",
+     "description": "Frieze bands on both shrines show pseudo-glyph blobs that read as letters at zoom; round Ehecatl temple is thatched, small and off to the right (acceptable)",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (Chinampa visit, Xochimilco)",
+     "region": "left centre man in dark jacket, tie and collar x~400-540 y~230-500",
+     "type": "object",
+     "severity": "major",
+     "description": "Western business suit, shirt and tie: reads as our-world tourist kit",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2",
+     "region": "towers on skyline, upper right",
+     "type": "object",
+     "severity": "major",
+     "description": "Towers are multicolour teal/red/white stacked terraces, not talud-tablero red tezontle only",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2",
+     "region": "tour boat right x~900-1250 y~240-450",
+     "type": "object",
+     "severity": "minor",
+     "description": "Modern canopy motor boat, not a trajinera; no text seen",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Pilgrims at Cholollan)",
+     "region": "mound x~110-1060 y~20-450",
+     "type": "scale",
+     "severity": "minor",
+     "description": "Mound is a tiered terraced hill with a staircase and small round hut; broad and low enough, passes. Thin white strip at far left edge (x<12) is the gutter bleed",
+     "fix": "retouch"
+    },
+    {
+     "panel": "4 (Arriving at Acapolco)",
+     "region": "ship upper left and centre, x~60-760 y~0-250",
+     "type": "physics",
+     "severity": "major",
+     "description": "Ship carries large soft rectangular/square-rig canvas sails on masts, not wing-sail carrier rigs; brief forbids square-sail ships",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "4",
+     "region": "bow x~840-890 y~260-300",
+     "type": "object",
+     "severity": "minor",
+     "description": "Unidentifiable white and black object (cow-like) on the bow",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (A calpolli guest house)",
+     "region": "whole",
+     "type": "object",
+     "severity": "minor",
+     "description": "Passes: faces and hands clean, no text, xicalcoliuhqui frieze correct. Minor: slightly mottled stains on white garments",
+     "fix": "none"
+    },
+    {
+     "panel": "6 (A guide and her group, Tlatelolco)",
+     "region": "right man x~980-1250 y~130-640",
+     "type": "object",
+     "severity": "major",
+     "description": "Grey zip work jacket with chest pockets and dark trousers reads as modern Western/generic casual wear, not a nation of the map",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6",
+     "region": "background towers and stalls",
+     "type": "object",
+     "severity": "minor",
+     "description": "Distant tower is multicolour teal/red band cladding, not red tezontle only; no legible text on stalls",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (Featherwork stalls, Amantlan)",
+     "region": "whole close-up",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Passes at zoom: hands (woman holding disc) five fingers each, faces distinct, no clones. Right-hand woman in grey jacket is Western-looking but acceptable",
+     "fix": "none"
+    },
+    {
+     "panel": "8 (Arrival hall, Nonoalco)",
+     "region": "train x~390-1170 y~80-340; rails right",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Train and rails continue both ways and converge correctly; eye-roundel nose is ornament not text. Moustached man with glasses at x~380-470 y~240-290 reads as a Western face",
+     "fix": "retouch"
+    },
+    {
+     "panel": "9 (Tour boat on the Island canals)",
+     "region": "boat x~230-1270 y~90-654",
+     "type": "object",
+     "severity": "major",
+     "description": "Modern chrome-pole canopy launch with vinyl seats, not a trajinera; towers on left are teal/red multicolour terraces",
+     "fix": "re-render panel"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 1,
+  "panels": 9,
+  "critical": 0,
+  "major": 6,
+  "minor": 8
+ },
+ "rerender_list": [
+  "mex_atl_tourists - panel 1 - three stairs",
+  "panel 4 - square-rig sails",
+  "panel 2 - suit and tie, multicolour towers",
+  "panel 6 - Western grey jacket",
+  "panel 9 - modern canopy launch not trajinera"
+ ]
+}

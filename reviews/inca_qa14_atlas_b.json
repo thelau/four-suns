@@ -1,0 +1,168 @@
+{
+ "images": [
+  {
+   "section": "Atlas ch.4 people",
+   "title": "inc_atl_people",
+   "path": "work/r86/inc_atl_people.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "3 (Four generations)",
+     "region": "woman right, hands on baby bundle (x~830-1000,y~460-590 of 1280 panel)",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Overlapping hands/forearms on the blanket slightly ambiguous, baby hands hidden. Otherwise pass.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "4 (Students: Mapuche and Kitu classmates)",
+     "region": "whole panel",
+     "type": "object",
+     "severity": "minor",
+     "description": "All three read as the same generic Andean-Qosqo dress; Mapuche (silver trarilonko/trapelacucha) and Kitu identity not distinct. Hands/faces clean. Also three near-identical long-braid hairstyles.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Aymara traders)",
+     "region": "man's chullo (x~840-1000,y~40-300)",
+     "type": "text",
+     "severity": "major",
+     "description": "Chullo band pattern reads as letterforms/pseudo-script, and the small chest-band glyph at x~900-980,y~400-450 likewise; Aymara identity only via chullo and aguayo-style shawl (acceptable, not stereotyped).",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 (Visitors: China and the Philippines)",
+     "region": "right man hands (x~850-980,y~400-480)",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Gesturing hands have slightly fused fingers on the left hand. Barong tagalog, glasses, jackets recognisable not stereotyped. No clothing text.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "9 (Retired elders at dice)",
+     "region": "man's chullo (x~740-920,y~60-340)",
+     "type": "text",
+     "severity": "major",
+     "description": "Chullo band reads as Latin-like letters ('FAC'-style glyph strip), pseudo-text. Dice and hands OK.",
+     "fix": "re-render panel"
+    }
+   ],
+   "panel_status": {
+    "1 (Shift change at Qayra)": "pass",
+    "2 (A royal-descent family)": "pass",
+    "3 (Four generations)": "pass",
+    "4 (Students: Mapuche and Kitu classmates)": "pass",
+    "5 (A coastal family from Rimaq)": "pass",
+    "6 (Aymara traders)": "fail",
+    "7 (Amazonian families in Larapa)": "pass",
+    "8 (Visitors: China and the Philippines)": "pass",
+    "9 (Retired elders at dice)": "fail"
+   }
+  },
+  {
+   "section": "Atlas ch.4 day-night",
+   "title": "inc_atl_daynight",
+   "path": "work/r86/inc_atl_daynight.jpg",
+   "severity_max": "critical",
+   "defects": [
+    {
+     "panel": "1 (4:45 Pre-dawn freight)",
+     "region": "tunic chest/sleeve bands (x~100-410,y~400-520) and hooded neck on lead worker",
+     "type": "text",
+     "severity": "major",
+     "description": "Workers' tocapu bands are a run of letter-like glyphs (read as 'BAIAKI/DEVEL'), not separate squares. Skyline top centre (x~540-800,y~0-130) has steep hipped/pyramidal slate caps and a spire-like top. Gondola lines at upper right are 3-4 cables per line.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (6:15 Dawn: k'intu to the apu)",
+     "region": "upper left tower (x~0-350,y~0-110) and lower right (x~970-1270,y~520-620); city centre spire (x~520-550,y~340-400)",
+     "type": "physics",
+     "severity": "major",
+     "description": "Pitched/hipped roofs and spire-like caps on distant towers and foreground right houses (steep thatched hips). Held coca leaves float above the fingertips, not gripped (x~420-520,y~190-280). Frost and dawn sun correct.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (7:40 Sweeping the ceque line)",
+     "region": "tower top centre (x~610-710,y~25-60) and right (x~920-1040)",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Hipped slate caps on two distant towers. Brooms/hands fine. Bands read as small glyphs on right sweeper (x~1000-1030,y~330-350), minor.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "4 (12:45 Midday on the terrace)",
+     "region": "left man (x~0-330,y~180-470); top towers",
+     "type": "object",
+     "severity": "major",
+     "description": "Man at left wears a hooded sweatshirt (hoodie) with a letter-like glyph band on the chest (x~90-240,y~380-440), against people_block. Tower tops have steep conical thatch hips (x~270-520,y~0-70) and hipped slate cap at x~1080-1160,y~140-160.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (15:30 Afternoon looms, dry wind)",
+     "region": "distant towers (x~1040-1250,y~140-260)",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Distant towers have hipped/pagoda caps. Weavers, warp lines, hands pass.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (17:45 Evening rush: the gondola)",
+     "region": "cable lines upper right (x~540-1280,y~80-560)",
+     "type": "physics",
+     "severity": "major",
+     "description": "Too many cables: 3-4 parallel lines per span with a second set crossing the first; lines fan and merge near the first pylon (x~600-700,y~90-230) and end in air at right edge (x~1260,y~520). Crowd density at left-foreground is fine, faces small.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (18:20 Dusk on the Huatanay)",
+     "region": "roofs across the skyline (x~0-300,y~70-250; x~1040-1270,y~30-330)",
+     "type": "physics",
+     "severity": "major",
+     "description": "Many steeply hipped pagoda-like towers and tent-shaped roofs, not flat/low thatch. Seated crowd near-clone silhouettes (x~160-760,y~500-640). Bridge fine.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 (22:00 Night out: chicha street)",
+     "region": "three pan-pipe players (x~700-1000,y~190-420)",
+     "type": "object",
+     "severity": "critical",
+     "description": "All three wear brimmed felt hats (derby/bowler style), banned Western hats; dark hooded jacket on right player. Lighting is warm bronze lamps, no neon: pass. Band on grill cook is glyph-like, minor.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (2:30 Late night, frost)",
+     "region": "skyline left and right (x~120-270,y~100-260; x~920-1280,y~100-190); watchmen bands",
+     "type": "physics",
+     "severity": "major",
+     "description": "Steeply hipped slate roofs on towers (left, upper right) read as European/pagoda. Frost glint on paving present but faint; tram has no overhead pickup yet the pole carries wires, rail ends fine. Watchmen chest bands are glyph strings (x~120-190,y~430-445; x~1040-1110,y~425-440).",
+     "fix": "re-render panel"
+    }
+   ],
+   "panel_status": {
+    "1 (4:45 Pre-dawn freight)": "fail",
+    "2 (6:15 Dawn: k'intu to the apu)": "fail",
+    "3 (7:40 Sweeping the ceque line)": "pass",
+    "4 (12:45 Midday on the terrace)": "fail",
+    "5 (15:30 Afternoon looms, dry wind)": "pass",
+    "6 (17:45 Evening rush: the gondola)": "fail",
+    "7 (18:20 Dusk on the Huatanay)": "fail",
+    "8 (22:00 Night out: chicha street)": "fail",
+    "9 (2:30 Late night, frost)": "fail"
+   }
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 1,
+  "major": 8,
+  "minor": 5
+ },
+ "rerender_list": [
+  "people \u2014 6, 9 (chullo pseudo-script)",
+  "people \u2014 4 (Mapuche/Kitu not distinct)",
+  "daynight \u2014 8 (brimmed hats)",
+  "daynight \u2014 1,2,4,7,9 (hipped roofs, glyph bands, hoodie)",
+  "daynight \u2014 6 (cable count)"
+ ]
+}

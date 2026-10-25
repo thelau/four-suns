@@ -1,0 +1,207 @@
+{
+ "images": [
+  {
+   "section": "atlas ch1",
+   "title": "mex_atl_above",
+   "path": "work/r80/mex_atl_above.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "2 (Dawn over the volcanoes)",
+     "region": "distant skyline x500-1280,y320-700",
+     "type": "object",
+     "severity": "major",
+     "description": "Far city reads as generic slab/glass towers in haze, no talud-tablero stepping; only near foreground blocks are tezontle",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Tetzcoco causeway)",
+     "region": "skyline across lake y210-320",
+     "type": "object",
+     "severity": "major",
+     "description": "Skyline reads as generic modern city of rectangular slabs without setbacks/planting. Maglev and causeway otherwise continue to both ends (pass).",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (sacred zone)",
+     "region": "round Ehecatl temple lower right x790-995,y460-660",
+     "type": "object",
+     "severity": "major",
+     "description": "Round temple has a domed thatched cap; brief says no dome, reads as dome. One pyramid/two stairs/blue left red right correct (pass).",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (sacred zone)",
+     "region": "walls x0-520,y395-520 and right",
+     "type": "object",
+     "severity": "minor",
+     "description": "Wall ornament mixes square stepped red blocks with spirals and small pseudo-glyph rows along wall tops; hook band not clean",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Nonoalco interchange)",
+     "region": "left viaduct x0-390,y275-390",
+     "type": "physics",
+     "severity": "major",
+     "description": "Left viaduct carries two overlapping trains (stacked/doubled) and terminates flush against the station facade with no portal",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Nonoalco interchange)",
+     "region": "right viaduct entering station underside x935-1000,y400-440",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Track goes under the station slab behind pillars with no portal; also station roof reads as flat corrugated shed",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (city from Lake Texcoco)",
+     "region": "warehouse bands x290-1025,y340-390",
+     "type": "text",
+     "severity": "major",
+     "description": "Warehouse frieze reads as lettering/pseudo-script (rows of glyph-like cartouches); distant skyline generic slabs",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 (Dusk over Xochimilco)",
+     "region": "skyline x0-1270,y220-310",
+     "type": "object",
+     "severity": "major",
+     "description": "Skyline of lit generic glass-style towers, no talud-tablero stacks; cable and cabins are clean (pass)",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Night skyline from the north)",
+     "region": "upper right cables x1160-1274,y0-110",
+     "type": "physics",
+     "severity": "major",
+     "description": "Two cables cross at top right; the lit cabin hangs from a separate cable from the long diagonal one, which runs off-frame without cabins (crossing/tangled line)",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Night skyline from the north)",
+     "region": "whole skyline y180-560",
+     "type": "object",
+     "severity": "major",
+     "description": "Night city reads as generic glass skyscraper metropolis, not tezontle stacks",
+     "fix": "re-render panel"
+    }
+   ]
+  },
+  {
+   "section": "atlas ch1",
+   "title": "mex_atl_districts",
+   "path": "work/r80/mex_atl_districts.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "2 (Business district Tlatelolco)",
+     "region": "three big towers x150-990,y0-480",
+     "type": "object",
+     "severity": "major",
+     "description": "Towers are slab blocks wrapped in wood-slat louvres with a mural band at the top; no talud-tablero stepping or planted setbacks, read as brutalist glass-free but not Mexica stacks; far towers right are glass",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (Business district Tlatelolco)",
+     "region": "elevated line x745-1274,y270-440",
+     "type": "physics",
+     "severity": "major",
+     "description": "Viaduct left end runs into the base of the central tower (no station or portal); two cables end behind tower top at left x600 mid-air",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Market streets)",
+     "region": "viaduct x780-1274,y160-330",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Viaduct left end vanishes behind trees/building with no station; single cable ends in mid-air at x225,y150 (continues off right, fades left)",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Market streets)",
+     "region": "skyline x960-1210,y250-330",
+     "type": "object",
+     "severity": "minor",
+     "description": "Far towers are pale glass-like slabs",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (Freight port Azcapotzalco)",
+     "region": "skyline x0-1270,y80-230",
+     "type": "object",
+     "severity": "major",
+     "description": "Distant skyline of white/grey glass-curtain towers (generic Asian port city); no Mexica stacking. Rails run to horizon (pass)",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Working tower belt Ecatepec)",
+     "region": "planter bands x180-300,y190-215 and x350-450,y430",
+     "type": "text",
+     "severity": "minor",
+     "description": "Glyph-like marks on planters read as pseudo-script",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (City edge Cuauhtitlan)",
+     "region": "viaduct left end x415-510,y280-470",
+     "type": "physics",
+     "severity": "major",
+     "description": "Elevated train line starts abruptly at the face of the tower block: viaduct end butts into the building, train emerges from the wall; no station",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (City edge Cuauhtitlan)",
+     "region": "cable x280-880,y60-260",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Cable line passes tower mast to horizon, clean; mast at left top overlaps tower roof",
+     "fix": "retouch"
+    },
+    {
+     "panel": "4 (University Coyohuacan)",
+     "region": "left students and figure x575-640,y345-470",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Standing student in centre has a round black helmet-like hat; spirals on the frieze are hooks (pass)",
+     "fix": "retouch"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 12,
+  "minor": 7
+ },
+ "rerender_list": [
+  "above - 2,3,5,6,7,8,9 - skyline generic/dome/viaduct dead end/cable crossing/glyph band",
+  "districts - 2,5,9 (and 3 lightly) - non-Mexica towers, viaducts ending in buildings"
+ ],
+ "pass_fail": {
+  "above": {
+   "1": "pass",
+   "2": "fail",
+   "3": "fail",
+   "4": "pass",
+   "5": "fail",
+   "6": "fail",
+   "7": "fail",
+   "8": "fail",
+   "9": "fail"
+  },
+  "districts": {
+   "1": "pass",
+   "2": "fail",
+   "3": "pass (minor)",
+   "4": "pass",
+   "5": "fail",
+   "6": "pass (minor)",
+   "7": "pass",
+   "8": "pass",
+   "9": "fail"
+  }
+ }
+}

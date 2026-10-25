@@ -1,5 +1,5 @@
 import json,re,sys
-R='/Users/laurentthevenet/Documents/four-suns/'
+R="/Users/laurentthevenet/Documents/four-suns/"
 URLS=["https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/30fa30e0-821e-49e0-b376-2aa9244e76c5-image.png",
 "https://app-uploads.krea.ai/abe41024-3231-495a-9044-e48d99c94a02/1792732610501-ce2aab81-2620-4dc2-bf6b-5f030ff7f213-ornament_ref.png"]
 def head(topic):
@@ -86,7 +86,7 @@ p4=[
 pr4=(head("one rainy-season day, pre-dawn to late night")+WORLD+ORN+TRANS+PEOPLE_S+SCALE+
  "PANELS in order: "+" ".join(f"{i+1} {t}" for i,t in enumerate(p4))+
  " NEVER: neon, umbrellas, cars, pyramids, glass towers, brick, brimmed hats, pigeons, Greek key, braids.")
-L4=["5:00 Pre-dawn barges","7:15 Dawn on the roof garden","8:00 School run","13:30 Midday meal","16:30 Afternoon downpour","18:30 Evening rush","19:45 Dusk","22:30 Night out","2:30 Late night"]
+L4=["4:30 Pre-dawn barges","6:20 Dawn on the roof garden","7:45 School run","13:30 Midday meal","16:30 Afternoon downpour","18:00 Evening rush","19:00 Dusk","22:30 Night out","2:30 Late night"]
 jobs.append(("mex_atl_daynight","Atlas 4: Day and night",L4,pr4))
 
 out=[];cap={}

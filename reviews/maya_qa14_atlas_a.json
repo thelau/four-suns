@@ -1,0 +1,184 @@
+{
+ "images": [
+  {
+   "title": "may_atl_above",
+   "path": "work/r87/may_atl_above.jpg",
+   "defects": [
+    {
+     "panel": "2 (Aerial dawn)",
+     "region": "distant skyline x0-1280,y190-340 of panel",
+     "type": "object",
+     "severity": "major",
+     "description": "Distant towers are tall slab/glass-curtain-like blocks, no visible stepped terraces; reads generic. Foreground towers are terraced and OK.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2",
+     "region": "foreground x250-430,y380-560 and x770-900,y380-560",
+     "type": "object",
+     "severity": "minor",
+     "description": "Towers are 20+ storey near-vertical shafts with only slight setbacks; planting sparse.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2",
+     "region": "skyline background trains x0-1280,y280-420",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Far viaducts are ghost-like with pier rhythm collapsing in haze; deck continuity unreadable.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Aerial dusk)",
+     "region": "far skyline x0-1280,y190-320",
+     "type": "object",
+     "severity": "minor",
+     "description": "Distant towers read as plain high-rises, slab-like; only near ones terraced.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (Approach)",
+     "region": "skyline x590-1280,y160-230",
+     "type": "object",
+     "severity": "major",
+     "description": "Skyline is plain rectangular condo/glass blocks, no terracing; also vegetation is green-grey scrub, not dry olive-straw.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5",
+     "region": "road lower right x1030-1150,y560-720",
+     "type": "object",
+     "severity": "minor",
+     "description": "Bus and cart vehicles tiny and simplified; people on road are dot clones. Viaduct continuous both ways: OK.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (Skyline from dry plain)",
+     "region": "whole skyline x10-1280,y170-340",
+     "type": "object",
+     "severity": "critical",
+     "description": "Skyline is generic coastal high-rise city: uniform rectangular towers with window grids, no terraces, no turquoise/red bands or planted setbacks, only tiny roof lattice. Does not read Maya.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6",
+     "region": "foreground field y570-720",
+     "type": "object",
+     "severity": "minor",
+     "description": "Dead maize is correct drought; but mid plain is green-grey tree canopy, not straw plain.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (Night)",
+     "region": "far towers x350-1000,y130-260",
+     "type": "object",
+     "severity": "minor",
+     "description": "Mid/far lit towers reads as generic lit high-rises; near towers acceptable. Rail deck continuous.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Itzimna interchange)",
+     "region": "x0-340,y190-540 and x880-1280",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Elevated decks run into station facade at x~340 and x~930 with trains ending flush against walls (merge); several rail levels end in wall rather than platforms.",
+     "fix": "re-render panel"
+    }
+   ],
+   "notes": "No text, flags, crosses, cable cars, tunnels, or fret ornament found. Panel 1 pink salt pans and cenote ring dots plausible. Panel 1 shows lagoon (blue) at coast only.",
+   "severity_max": "critical",
+   "panel_status": {
+    "1": "pass",
+    "2": "fail",
+    "3": "minor",
+    "4": "pass",
+    "5": "minor",
+    "6": "fail",
+    "7": "minor",
+    "8": "pass",
+    "9": "pass"
+   }
+  },
+  {
+   "title": "may_atl_districts",
+   "path": "work/r87/may_atl_districts.jpg",
+   "defects": [
+    {
+     "panel": "5 (Harbour)",
+     "region": "ship x890-1110,y130-320",
+     "type": "object",
+     "severity": "minor",
+     "description": "Two-mast sailing vessel stern merges with the pier and hull/rig detail is mushy; hull has no visible propulsion beyond sails (Evolution rule needs 2 post-1980 techs; superstructure present).",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Kanasin)",
+     "region": "towers x420-1280,y40-1020 of zoom, right half of panel",
+     "type": "object",
+     "severity": "major",
+     "description": "Low-income towers are straight 25+ storey slabs with only roof lattice; no stepped setbacks; far towers repeat as clones; balcony detail turns to mush (dark blob 'people').",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6",
+     "region": "left base x0-390,y110-580",
+     "type": "object",
+     "severity": "minor",
+     "description": "Water standpipes and meters are distorted clusters with merged pipes.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6",
+     "region": "pedestrians right x1140-1280,y550-590",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Crowd at base of towers is tiny identical dots; carts have wheels OK.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "8 (Temozon)",
+     "region": "far towers x520-720,y130-280",
+     "type": "object",
+     "severity": "minor",
+     "description": "Distant towers small but terraced; foliage in garden is lush green (not drought canon) though irrigated court.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "9 (Tecoh)",
+     "region": "viaduct x170-920,y190-400",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Viaduct continuous to horizon on piers; fine. Left tower cropped at panel edge. Water in cenote and cooling tanks acceptable.",
+     "fix": "retouch"
+    }
+   ],
+   "notes": "No text, flags, crosses, cable cars or fret found. Panel 4 tree bare in dry canon. Panel 7 cenote is intended. Faces/hands pass at 1280px.",
+   "severity_max": "major",
+   "panel_status": {
+    "1": "pass",
+    "2": "pass",
+    "3": "pass",
+    "4": "pass",
+    "5": "minor",
+    "6": "fail",
+    "7": "pass",
+    "8": "minor",
+    "9": "pass"
+   }
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 1,
+  "major": 3,
+  "minor": 12
+ },
+ "rerender_list": [
+  "may_atl_above - panel 6 - generic high-rise skyline (critical)",
+  "may_atl_above - panels 2, 5 - distant towers slab/glass, not terraced",
+  "may_atl_districts - panel 6 - slab towers, clones",
+  "may_atl_above - panel 9 - trains/decks end flush in station walls (optional)",
+  "may_atl_districts - panel 5 - ship stern merges with pier (optional)"
+ ]
+}

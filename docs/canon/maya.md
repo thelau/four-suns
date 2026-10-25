@@ -68,6 +68,8 @@ Board `canon/maya/script_board.png` (3840x2160), inventory and rules `canon/maya
 - Memory system (25 Oct, library and AI panel): the paired leaf (ledger rule): every AI output is a cream leaf (remembered k'atun) beside a turquoise leaf (today's measured ledger), and prophecy is spoken only by a human day-keeper; the AI has no body, face or hologram; devices are matte cream e-paper leaves hinged in jade-green casings; codex pages are blank cream gesso with thin red frames in jaguar-spotted wooden covers; data halls ring a cenote and cool on saline water below the halocline, never the fresh lens. Full rules in "Memory system: library, codices and AI" below; reasoning in canon/maya/ai_tension.md.
 - Religion, calendar and governance (25 Oct, religion and governance panel): calendar religion without Christian residue (no crosses, candles or saints); no sacrifice, blood or skulls; no-sink rule at cenotes (offerings at the rim only); Wayeb' 23-27 March 2035 is a five-day civic closure; tun-ending stelae are bound in white cloth (k'altun), plain in renders; the dead are cremated and kept in an urn niche under the home altar; every level of power sits on a woven mat; League water court, Aquifer Commission, tun-renewed water accord on a screenfold, kakaw treasury reserve; Chichén holds the K'atun 13 Ajaw seat (provisional). Full rules in "Religion, calendar and governance" below; reasoning in canon/maya/religion_governance.md.
 - Economy, money, work and interiors (25 Oct, economy and interiors panel): kakaw and pati plus pik = 8,000 kakaw; wristband payment on a blank stone reader, no notes or coins, real cacao beans as small change under 20 kakaw; two-purse rule (kakaw and a non-saleable ha' water ration of 50 l a day); draw rights traded only by open cry with bar-and-dot hand signals; heat hours (no outdoor work 11:00-16:00, dawn and evening shifts, night building); drought cooperatives; Kusamil free port; interiors in limestone, chukum floors, corbel rooms and Mayapán pillar halls, hammocks, mats and k'anche' stools, never Western furniture. Full rules in "Economy, work and interiors" below; reasoning in canon/maya/economy_interiors.md.
+- City atlas, chapters 1-4 (25 Oct, atlas panel): 12 census districts with fixed figures (6 million on a 1,000 km² footprint, 6,000/km²; 640 km² built land; capital district 2,600 km²); T'Hó is the old core with the one sacred zone and the civic district; Itzimná interchange is the main hub; all rail is elevated on sacbe viaducts, no tunnels (aquifer 8 m down); the capital reaches the sea at Chicxulub (pier, desalination, wastewater works, salt); heat-hours rush 10:15-11:00 as a third daily peak; mains pressure rota in the outer districts (pre-dawn water queues); League time UTC-6; foreign dress markers (guayabera, rebozo, madras head tie) only on foreigners; demography, languages, mode shares, climate of the year 11 Eb' and the lens figures as on the fact board [INVENTED]. Full rules in "City atlas" below; data in canon/maya/atlas_factboard.md; prose in canon/maya/atlas_ch1-4.md.
+- City atlas, chapters 5-7 (25 Oct, atlas panel): one straight contact wire per track over every viaduct (as on the vehicles grid), no tunnels or cable cars anywhere in the lowlands; the viaducts stop at the K'iche' highlands, which electric coaches serve; Pole-Kusamil solar hydrofoil (about 20 km); a yearly festival-canoe crossing to Kusamil; seasons fixed on the 2035 calendar (norte, equinox, Wayeb', April burn, May heat peak, failed June rains, first soaking rain 1 July, a September storm in Ch'en, doubled-stalk harvest) with the forest dry all year except first shoots after 1 July; visitors only from this world's map (Mexico, Columbia, Brazil, the Caribbean, a few Chinese) plus K'iche' and Kusamil travellers; guides carry a short staff with a plain woven-mat square; no swimming in any cenote; Chichén arrival hall on the viaduct [INVENTED]. Full rules in "City atlas, chapters 5-7" below; prose in canon/maya/atlas_ch5-7.md.
 
 ## Memory system: library, codices and AI (library and AI panel, 25 Oct 2026)
 
@@ -186,6 +188,76 @@ wall niches, lidded baskets; a water meter by every door, a lidded cistern with 
 kitchen; cream leaves for devices; the home altar on the east wall; the only temple interior is the colonnaded hall of the
 city's one sacred zone; drought: bare dry potted shrubs only. Never sofas, armchairs, swivel chairs, monitors, laptops,
 TVs, bound books, candles, crosses, houseplants, pools or running taps.
+
+
+## City atlas, chapters 1-4 (atlas panel, 25 Oct 2026)
+
+Prose (encyclopedia entries): `canon/maya/atlas_ch1-4.md`. Fact board data: `canon/maya/atlas_factboard.md` (code-drawn,
+never rendered; generator `work/r87/build_factboard.py`). Jobs: `work/r87/jobs.json` (`may_atl_above`, `may_atl_districts`,
+`may_atl_people`, `may_atl_daynight`), captions `work/r87/caption.json`, generator `work/r87/build_jobs.py`. Not rendered.
+Tags: [A] attested, **[INVENTED]**.
+
+- **Districts [names A (real Mérida-area toponyms), figures INVENTED]:** 1 T'Hó 0.30 M (old core, sacred zone, civic district:
+  League hall, water court, draw-rights exchange); 2 K'iwik 0.24 M (markets); 3 Chuburná 0.42 M (business, the tallest towers);
+  4 Itzimná 0.60 M (main interchange); 5 Cholul 0.45 M (university); 6 Temozón 0.30 M (high income, 10-14 storey garden courts);
+  7 Caucel 0.90 M (middle income round cenote parks); 8 Kanasín 1.05 M (low income, densest); 9 Umán 0.62 M (industry);
+  10 Tecoh 0.38 M (dry edge, data halls); 11 Komchén-Dzibilchaltún 0.40 M (north corridor); 12 Chicxulub 0.34 M (harbour,
+  desalination, wastewater works, salt). Totals 6,000,000 on 1,000 km² (6,000/km²); built land 640 km²; about 6,400 garden
+  towers in about 820 clusters; capital district 2,600 km².
+- **Urban rules [INVENTED]:** the garden-city rule (36 % of the footprint stays forest or cenote park; every cluster faces one);
+  wealth = courts, shade and private cisterns, never height; no informal settlements (drought cooperatives house rural
+  migrants); the sacred platform (summit temple roof about 30 m) is not overtopped within 500 m; nothing in the city is a
+  second temple.
+- **Transport [INVENTED; reason A]:** sacbe metro of 7 elevated lines (about 240 km) plus regional trains on the same viaducts;
+  no tunnels anywhere, because the aquifer is 8 m below the street; Itzimná interchange is a long low limestone hall where three
+  viaducts pass through; no cable cars in this flat city; trip shares walk 25 %, metro 30 %, bus 14 %, cycle 14 %, tricycle 9 %,
+  regional 4 %, other 4 %, private car none; three daily peaks (dawn 05:00-06:30, heat-hours rush 10:15-11:00, second morning
+  16:00-17:30).
+- **Day [INVENTED]:** League time UTC-6; on 16 May 2035 (13.1.2.13.1, 8 Imix 9 Sip) sunrise 5:20, sunset 18:28; the outer
+  districts get mains pressure only before dawn and in the evening (drought rota), hence the pre-dawn queues at metered tap
+  walls; first soaking rain of 2035 on 1 Jul (2 Manik' 15 Sek), five weeks late.
+- **People [INVENTED on A roots]:** home languages Yucatec 50 %, Spanish 14 %, K'iche' 13 %, other Mayan 15 %, Caribbean
+  creoles 3 %, Cantonese 2 %, others 3 %; median age 33. Highland K'iche' men (elders) may wear the short black wool jacket with red
+  embroidery and a red head cloth [A, Chichicastenango area]. Kusamil islanders: indigo borders and red shell beads. Foreign
+  markers, ONLY on foreigners: guayabera and striped rebozo (Mexicans), madras head tie (Caribbean); Maya characters never
+  wear a rebozo (canon shoulder-cloth rule stands). Visitors this year: Columbian grain traders (maize imports via Kusamil)
+  and Brazilian holidaymakers; vary partner nations, never default to Chinese.
+- **Climate and water [INVENTED on A normals and physics]:** the year 11 Eb' brings 507 mm of rain against a 953 mm normal
+  (53 %, matching the Terminal Classic drought reconstructions); hottest day 44 °C on 23 May 2035; heat leaf on 118 days. Water
+  table at T'Hó 140 cm above sea level on average, 80 cm at the 2035 low (the pale ring in every cenote); lens about 56 m deep
+  on average, about 32 m at the low (Ghyben-Herzberg 40:1). City draw cap 780,000 m³ a day, 58 % from the lens, 42 %
+  desalinated at Chicxulub.
+- **For advisers:** district signs (only the Ichkaansiho' emblem exists), the new unit signs (WINIK, WITZ, speech scroll,
+  footprints, bicycle/bus/tricycle pictograms), the K'iche' men's dress, the Kusamil islander style, and the lens figures.
+
+
+## City atlas, chapters 5-7 (atlas panel, 25 Oct 2026)
+
+Prose (encyclopedia entries): `canon/maya/atlas_ch5-7.md`. Jobs: `work/r95/jobs.json` (`may_atl_transport`, `may_atl_seasons`,
+`may_atl_tourists`), captions `work/r95/caption.json`, generator `work/r95/build_jobs.py`. Not rendered. Tags: [A] attested, **[INVENTED]**.
+
+- **Transport [INVENTED; reasons A]:** every viaduct is one continuous deck with one straight contact wire per track on slim masts
+  (matches the pantograph on the vehicles grid); no tunnels or cable cars in the lowlands; carriages have woven-seat side benches and
+  henequen hand loops; the Itzimná concourse is open at both ends; about 2,400 tanker runs a day in pre-dawn convoys; the viaducts stop
+  at the K'iche' highlands (gradients), which electric coaches serve up to Q'umarkaj (about 2,000 m); Pole-Kusamil solar hydrofoil
+  (about 20 km; Pole as the Cozumel port is A); coastal wing-sail coasters (two rigid sails, solar deck, electric auxiliary) carry
+  henequen cordage and salt; the festival canoe (white carbon hull, electric pods, plumeria-garlanded solar canopy, crew standing in
+  white mantles, quetzal collar only on the office holder) makes a yearly League crossing to Kusamil.
+- **Seasons, calendar year 2035 [A normals; 2035 values INVENTED, fact board]:** January norte (grey sky, north wind, dust, about
+  18 °C at dawn, shoulder cloths and light jackets); equinox 20 Mar (3 K'an 17 Kumk'u); Wayeb' 23-27 Mar on the old-core street
+  (red shutters); April burn of the milpa under drought fire crews; May heat peak, white sky, hottest day 44 °C on 23 May; June rains
+  fail, seed lies in ash; first soaking rain 1 Jul (2 Manik' 15 Sek), the water rises only centimetres; a tropical storm south of the
+  city in Ch'en (84 mm, wettest month); November harvest of doubled stalks [A practice]. Vegetation stays dry olive, grey and straw in
+  every 2035 image; first green shoots only after 1 July. Recurring places: one old-core street, one milpa at the Tecoh edge, one
+  cenote park.
+- **Visitors [INVENTED]:** only people of this world: Mexicans (guayabera, striped rebozo), Columbians (pale suits), Brazilians
+  (bright summer clothes), Caribbeans (madras head tie), a few Chinese (plain jackets), K'iche' and Kusamil islanders; foreign markers
+  never on Maya characters; guides carry a short staff topped by a small plain woven-mat square, never a flag or umbrella; family
+  courtyard guesthouses serve saka' in gourds; visitor wristbands draw a visitor ration; no swimming in any cenote (no-sink rule);
+  Kusamil shrines are watched from a low stone rim, only pilgrims go further; Chichén has a long open-sided arrival hall on the
+  viaduct outside its sacred zone; the Caracol is a working observatory; Celestún hammock-boats (electric, solar canopy) among the
+  flamingos.
+- **For advisers:** the Pole-Kusamil route and festival crossing, the guide's staff, the Caracol as observatory, K'iche' men's dress.
 
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
 

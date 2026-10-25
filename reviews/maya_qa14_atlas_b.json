@@ -1,0 +1,114 @@
+{
+ "images": [
+  {
+   "section": "Maya atlas ch.2 people",
+   "title": "may_atl_people",
+   "path": "work/r87/may_atl_people.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "7 (Caribbean dockworkers)",
+     "region": "woman centre, jacket chest pocket (~x560-720,y400-500 in panel; native 1280px panel)",
+     "type": "text",
+     "severity": "major",
+     "description": "Pseudo-lettering patch on hi-vis jacket pocket, 4-5 glyph-like blocks.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "1 (Dawn shift)",
+     "region": "background workers, left hooded man (~x30-120,y120-200) and cap on man centre (~x830,y230)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Dark baseball-style cap on a worker (Western hat on a Maya person); hood/cap clutter.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Visitors)",
+     "region": "centre hands (~x290-790,y440-560)",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Tangle of 6+ hands and bracelets, fingers merge at the clasp; passable at film distance.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (Mexican residents)",
+     "region": "background left (~x0-200,y150-350)",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Grandmother wears striped shawl (rebozo) - allowed here because she is Mexican visitor; confirm label. Bare trees OK.",
+     "fix": "none"
+    }
+   ]
+  },
+  {
+   "section": "Maya atlas ch.3 day/night",
+   "title": "may_atl_daynight",
+   "path": "work/r87/may_atl_daynight.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (4:30 Pre-dawn water queue)",
+     "region": "tanker tank side (~x950-1010,y430-470)",
+     "type": "text",
+     "severity": "minor",
+     "description": "Red zigzag marks on tank read as pseudo-lettering. Sky is deep blue, acceptable for pre-dawn.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (6:15 School run)",
+     "region": "left background (~x0-300,y0-560)",
+     "type": "physics",
+     "severity": "major",
+     "description": "Lush full green leafy trees beyond rail; violates drought canon (bare grey forest).",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "4 (10:40 Heat-hours rush)",
+     "region": "foreground hooded caped women (~x180-1030,y450-700)",
+     "type": "anatomy",
+     "severity": "major",
+     "description": "Four near-identical hooded women with same face, pose and mesh cape across foreground; clone faces, plus melted background crowd (brown blobs ~x500,y90). Rails/trains continuous, dry plain correct.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (16:15 The second morning)",
+     "region": "right trees (~x1040-1280,y30-400) and boy left (~x780-930,y400-560)",
+     "type": "physics",
+     "severity": "major",
+     "description": "Lush green avenue trees in a drought year; also stray object/limb behind left boy's leg near ball.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 (21:30 Night out)",
+     "region": "floor (all lower half) and background palms (~x20-700,y60-300)",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Wet-looking reflective floor and lush palms contradict drought; dancers' hands ok, outfits match occasion_block.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (1:30 Late night)",
+     "region": "tankers' tanks (~x610-690,y520-570; ~x420-480,y430-450)",
+     "type": "text",
+     "severity": "minor",
+     "description": "Red pseudo-lettering band on tanker sides.",
+     "fix": "retouch"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 4,
+  "minor": 6
+ },
+ "rerender_list": [
+  "may_atl_people - panel 7 - pseudo-text patch on jacket",
+  "may_atl_daynight - panel 3 - lush green trees",
+  "may_atl_daynight - panel 4 - cloned hooded women",
+  "may_atl_daynight - panel 6 - lush green trees, stray limb"
+ ],
+ "notes": "No rebozo, guayabera, madras on Maya people (panel 6 rebozo/guayabera on Mexicans, panel 7 madras on Caribbean, panel 9 visitors: all foreign, allowed). No flags or crosses found. Towers terraced, rail continuous, no cable cars. Panel 6 in people: grandmother shawl is rebozo on foreign visitor, ok."
+}

@@ -1,0 +1,262 @@
+{
+ "images": [
+  {
+   "title": "hau_atl_above",
+   "path": "work/r89/hau_atl_above.jpg",
+   "severity_max": "major",
+   "panels": [
+    {
+     "panel": 1,
+     "label": "orbit",
+     "result": "pass",
+     "defects": []
+    },
+    {
+     "panel": 2,
+     "label": "winter",
+     "result": "pass",
+     "defects": [
+      {
+       "panel": "2 (Winter)",
+       "region": "(640,420) small turret",
+       "type": "object",
+       "severity": "minor",
+       "description": "Small square timber turret near centre reads as a second tower besides the lookout at (1160,135); low, likely tolerable",
+       "fix": "none/retouch"
+      }
+     ]
+    },
+    {
+     "panel": 3,
+     "label": "summer",
+     "result": "pass",
+     "defects": []
+    },
+    {
+     "panel": 4,
+     "label": "roof height",
+     "result": "pass",
+     "defects": []
+    },
+    {
+     "panel": 5,
+     "label": "rail",
+     "result": "pass",
+     "defects": [
+      {
+       "panel": "5 (Approach by corridor rail)",
+       "region": "(483,168) distant spire",
+       "type": "object",
+       "severity": "minor",
+       "description": "Second thin spire on skyline besides the lookout at (912,150): two towers in one view",
+       "fix": "retouch"
+      }
+     ]
+    },
+    {
+     "panel": 6,
+     "label": "ferry",
+     "result": "pass",
+     "defects": []
+    },
+    {
+     "panel": 7,
+     "label": "interchange",
+     "result": "fail",
+     "defects": [
+      {
+       "panel": "7 (Lake End interchange)",
+       "region": "left ferry hull (~230-300,630-650) and right ferry hull (~950-1010,620-650)",
+       "type": "text",
+       "severity": "major",
+       "description": "Pseudo-script lettering along both ferry hull sides; also muddled superstructure on both ferries",
+       "fix": "re-render panel"
+      }
+     ]
+    },
+    {
+     "panel": 8,
+     "label": "grove",
+     "result": "pass",
+     "defects": []
+    },
+    {
+     "panel": 9,
+     "label": "night",
+     "result": "pass",
+     "defects": []
+    }
+   ],
+   "defects": [
+    {
+     "panel": "2 (Winter)",
+     "region": "(640,420) small turret",
+     "type": "object",
+     "severity": "minor",
+     "description": "Small square timber turret near centre reads as a second tower besides the lookout at (1160,135); low, likely tolerable",
+     "fix": "none/retouch"
+    },
+    {
+     "panel": "5 (Approach by corridor rail)",
+     "region": "(483,168) distant spire",
+     "type": "object",
+     "severity": "minor",
+     "description": "Second thin spire on skyline besides the lookout at (912,150): two towers in one view",
+     "fix": "retouch"
+    },
+    {
+     "panel": "7 (Lake End interchange)",
+     "region": "left ferry hull (~230-300,630-650) and right ferry hull (~950-1010,620-650)",
+     "type": "text",
+     "severity": "major",
+     "description": "Pseudo-script lettering along both ferry hull sides; also muddled superstructure on both ferries",
+     "fix": "re-render panel"
+    }
+   ]
+  },
+  {
+   "title": "hau_atl_districts",
+   "path": "work/r89/hau_atl_districts.jpg",
+   "severity_max": "major",
+   "panels": [
+    {
+     "panel": 1,
+     "label": "council",
+     "result": "pass",
+     "defects": []
+    },
+    {
+     "panel": 2,
+     "label": "Salt Springs",
+     "result": "fail",
+     "defects": [
+      {
+       "panel": "2 (Salt Springs)",
+       "region": "tram front sign (~830,452)",
+       "type": "text",
+       "severity": "major",
+       "description": "Tram destination board carries legible-looking letters ('ED...')",
+       "fix": "retouch"
+      }
+     ]
+    },
+    {
+     "panel": 3,
+     "label": "clan rows",
+     "result": "pass",
+     "defects": []
+    },
+    {
+     "panel": 4,
+     "label": "university",
+     "result": "pass",
+     "defects": []
+    },
+    {
+     "panel": 5,
+     "label": "harbour",
+     "result": "fail",
+     "defects": [
+      {
+       "panel": "5 (Harbour ferry)",
+       "region": "green ferry hull (~785-830,545-565) and cabin front (~1004,486)",
+       "type": "text",
+       "severity": "major",
+       "description": "Pseudo-script on hull side and letters above windscreen; second ferry has a hull plate",
+       "fix": "re-render panel"
+      }
+     ]
+    },
+    {
+     "panel": 6,
+     "label": "works",
+     "result": "fail",
+     "defects": [
+      {
+       "panel": "6 (Mass-timber works)",
+       "region": "gantry crane (~620-655,212-232 black board; ~972-995,207-220 plate; ~735,248 stencil)",
+       "type": "text",
+       "severity": "major",
+       "description": "Signboard with lettering and stencilled text on gantry",
+       "fix": "re-render panel"
+      }
+     ]
+    },
+    {
+     "panel": 7,
+     "label": "market",
+     "result": "pass",
+     "defects": []
+    },
+    {
+     "panel": 8,
+     "label": "creek",
+     "result": "fail",
+     "defects": [
+      {
+       "panel": "8 (Onondaga Creek)",
+       "region": "left clan-house roof (~180,220 and ~375,220 in panel)",
+       "type": "text",
+       "severity": "major",
+       "description": "Large letters 'R' and 'A' like marks on barrel roofs",
+       "fix": "retouch"
+      }
+     ]
+    },
+    {
+     "panel": 9,
+     "label": "edge",
+     "result": "pass",
+     "defects": []
+    }
+   ],
+   "defects": [
+    {
+     "panel": "2 (Salt Springs)",
+     "region": "tram front sign (~830,452)",
+     "type": "text",
+     "severity": "major",
+     "description": "Tram destination board carries legible-looking letters ('ED...')",
+     "fix": "retouch"
+    },
+    {
+     "panel": "5 (Harbour ferry)",
+     "region": "green ferry hull (~785-830,545-565) and cabin front (~1004,486)",
+     "type": "text",
+     "severity": "major",
+     "description": "Pseudo-script on hull side and letters above windscreen; second ferry has a hull plate",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Mass-timber works)",
+     "region": "gantry crane (~620-655,212-232 black board; ~972-995,207-220 plate; ~735,248 stencil)",
+     "type": "text",
+     "severity": "major",
+     "description": "Signboard with lettering and stencilled text on gantry",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 (Onondaga Creek)",
+     "region": "left clan-house roof (~180,220 and ~375,220 in panel)",
+     "type": "text",
+     "severity": "major",
+     "description": "Large letters 'R' and 'A' like marks on barrel roofs",
+     "fix": "retouch"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 5,
+  "minor": 2
+ },
+ "notes": "No trees/pine prints on garments, no masks/antlers, no flags, no skyscrapers; storeys 3-5. Districts grid rows uneven (panels 4-9 show strip of row above at top).",
+ "rerender_list": [
+  "hau_atl_above - panel 7 - hull script",
+  "hau_atl_districts - panels 5,6 - text",
+  "hau_atl_districts - panels 2,8 - text retouch"
+ ]
+}

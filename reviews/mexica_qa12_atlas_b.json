@@ -1,0 +1,145 @@
+{
+ "world": "mexica",
+ "round": "r80 atlas b",
+ "images": [
+  {
+   "section": "Atlas",
+   "title": "mex_atl_people",
+   "path": "work/r80/mex_atl_people.jpg",
+   "severity_max": "major",
+   "panels": {
+    "1": "pass",
+    "2": "minor",
+    "3": "fail",
+    "4": "pass",
+    "5": "pass",
+    "6": "minor",
+    "7": "pass",
+    "8": "pass(minor)",
+    "9": "fail"
+   },
+   "defects": [
+    {
+     "panel": "3 (Four generations)",
+     "region": "grandmother huipil yoke, x~2560+100..560,y~290..640 of crop; full image approx (2670-3100, 300-560)",
+     "type": "object",
+     "severity": "major",
+     "description": "Yoke and sleeve ornament is blocky stepped red key-fret / meander forms, not the xicalcoliuhqui hook band; reads Greek-key-like.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Chinese-Mexica family)",
+     "region": "background teal plaques behind father, approx x 3060-3340, y 1480-1700 (full image)",
+     "type": "text",
+     "severity": "major",
+     "description": "Teal wall panels carry gold pseudo-Chinese glyph characters (not legible but glyph-like); NO TEXT rule.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Chinese-Mexica family)",
+     "region": "whole panel",
+     "type": "object",
+     "severity": "minor",
+     "description": "Ornament on daughter jacket band is mildly square-stepped; Chinese reading rests on red palace door and father/mother faces, borderline stereotype but acceptable.",
+     "fix": "none"
+    },
+    {
+     "panel": "6 (Tlaxcaltec family)",
+     "region": "whole panel",
+     "type": "object",
+     "severity": "minor",
+     "description": "Family wears pure Mexica canon dress with no Tlaxcaltec distinction; not recognisable as Tlaxcallan. Stepped red/white striped walls are the only cue. Also five generation-mixed members, feet cluster at x~2660-2760,y~1180 slightly cluttered.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (Quiet wealth)",
+     "region": "three men holding vertical dark poles, approx (1330-1330+1000,520-1070)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Dark rods held vertically read as rifles/staves; purpose unclear and undesirable weapon read. Fine otherwise.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 (Atlantic Republic and Maynila)",
+     "region": "figures",
+     "type": "object",
+     "severity": "minor",
+     "description": "Maynila couple shown with hijab and songkok-style cap: recognisable but leans on one stereotype; Atlantic couple in grey/navy Western-looking jacket, backpacks (allowed foreign). Blank white sign panel right is clean, no text.",
+     "fix": "none"
+    }
+   ]
+  },
+  {
+   "section": "Atlas",
+   "title": "mex_atl_daynight",
+   "path": "work/r80/mex_atl_daynight.jpg",
+   "severity_max": "major",
+   "panels": {
+    "1": "pass",
+    "2": "pass",
+    "3": "pass",
+    "4": "pass",
+    "5": "pass",
+    "6": "pass(minor)",
+    "7": "pass",
+    "8": "fail-conditional (no rain)",
+    "9": "pass(minor)"
+   },
+   "defects": [
+    {
+     "panel": "8 (22:30 Night out)",
+     "region": "sky/plaza",
+     "type": "physics",
+     "severity": "major",
+     "description": "No visible rain: wet pavement reflections only; if label implies rainy night, add rain streaks; otherwise ok.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 (22:30 Night out)",
+     "region": "two seated elders centre, approx (1900-2100, 1650-1900)",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Middle elder men faces slightly smeared/soft, mouth and eyes waxy; the two men are near twins.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (18:00 Evening rush)",
+     "region": "left stair/canopy junction approx (2900-3500,1100-1230)",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Stair flight merges into low canopy; crowd at distance dissolves into clone-like noise; transport lines otherwise terminate at pylons and viaducts.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (2:30 Late night)",
+     "region": "two guards, vests and trousers bands",
+     "type": "object",
+     "severity": "minor",
+     "description": "Eye-band ornament renders as ring glyphs with text-like squares; woman holds two poles, one passing close behind her head; otherwise clean.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "5 (16:30 Afternoon downpour)",
+     "region": "whole",
+     "type": "none",
+     "severity": "none",
+     "description": "Rain clearly shown (streaks, ponchos, wet deck). Pass.",
+     "fix": "none"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 3,
+  "minor": 8
+ },
+ "rerender_list": [
+  "mex_atl_people - panel 3 - key-fret ornament",
+  "mex_atl_people - panel 9 - pseudo-Chinese glyphs on wall",
+  "mex_atl_daynight - panel 8 - no visible rain (if rain intended)",
+  "mex_atl_people - panel 6 - not recognisably Tlaxcaltec (optional)"
+ ]
+}

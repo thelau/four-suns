@@ -6,7 +6,7 @@ This file is the single source of truth for this world. Prompts must be built fr
 
 - **Turning point (the ONLY divergence from our history in this universe):** The epidemics of the 1600s never come; colonies stay coastal.
 - **Core idea:** The Great Law of Peace: consensus councils, clan mothers who choose the chiefs, seven generations ahead.
-- **Capital in 2035:** Onondaga, the council fire: a linear longhouse city on Onondaga Lake. Tkaronto is a shared treaty port.
+- **Capital in 2035:** Onondaga, the council fire: a linear longhouse city on Onondaga Lake, 1.6 million people on 180 km² along 32 km of the east-west corridor (atlas, 25 Oct). Tkaronto is a shared treaty port.
 - **Central tension (the episode's question; must become visible):** Every AI must pass a seventh-generation review. Can slow consensus survive exponential change?
 - **Other cities:** Onondaga, Tkaronto, Skahnéhtati, Onguiaahra, Ganondagan
 - **Traveller (from our world):** A Mohawk ironworker from our New York, where Mohawk crews built the skyscrapers
@@ -102,7 +102,9 @@ thanks has just been held and Planting is next (story fact for the director).
 - Two Row: the principle is stated, never the disputed 1613 paper. It is inherited by New England and Québec. Annual Two Row
   renewal on Tkaronto harbour (INVENTED, after the 2013 campaign): a Confederacy ferry and a plain grey foreign ship side
   by side, never touching, with no flags.
-- Treaty ports: foreigners trade and reside only at Tkaronto and Onguiaahra, the two carrying places. Customs seal
+- Treaty ports: foreigners trade and reside only at Tkaronto and Onguiaahra, the two carrying places (refined by the atlas
+  panel, 25 Oct: at Onondaga, envoy and export-contract households alone may reside in the Salt Springs treaty quarter, see
+  'City atlas'). Customs seal
   unreviewed devices. Revenue comes from portage and port tolls, hydro exports and review fees; there is no tax on persons,
   and land is clan-held and never sold (INVENTED).
 - Citizenship = adoption by a clan mother; children follow the mother's clan. The 2035 token is a beaded device pouch in
@@ -181,6 +183,7 @@ Jobs: `work/r63/jobs.json` (`hau_eco_grid`, `hau_int_grid`), captions `work/r63/
 - Script and signage (25 Oct): wampum pictogram signs (24, 13x13 beads, one cell = one word), clan symbols as WHO-only plaques, bead-string numerals, English line smaller and never alone; no syllabary; Hiawatha and Two Row never as sign cells. Full rules: section 'Script and signage' and canon/haudenosaunee/script_spec.json.
 - AI and the Grand Council (25 Oct): the AI is a record, not a voice (no body, face or seat at the fire; a keeper reads its findings); working state = a row of white light-beads along the screen edge; devices are dark glass with elm backs and a beaded edge; review = seven-segment bead wall, the verdict woven in real shell beads; data halls at Onguiaahra on hydro and river cooling; condolence, chief deposition and masks never shown. Full rules: section 'AI, the seventh-generation review and the Grand Council' and canon/haudenosaunee/ai_tension.md.
 - Religion, calendar and governance (25 Oct, religion and governance panel): no Handsome Lake, so the older thanksgiving cycle continues, with women farming and no prophet passage in the Address; one sacred zone = the pine grove and its one-storey bark ceremonial longhouse; only public scenes (arrivals, sap, planting, strawberry drink, soup, braiding, the Address, recitations); never masks, society rites, condolence, strings, antlers or real belts. Governance: the fifty titles unchanged; clan mothers' choice shown, never the raising; children's bench (faces yet to come); peacemaker courts; wampum record house; Two Row renewal on Tkaronto harbour; treaty ports and portage tolls, no personal tax; citizenship by clan adoption; Treaty Zone joint council (no 'Whittlesey' on screen). Full rules: section 'Religion, calendar and governance' and canon/haudenosaunee/religion_governance.md.
+- City atlas, chapters 1-4 (25 Oct, atlas panel): Onondaga holds 1.6 million (council district 1.72 million on 1,250 km²) on 180 km² built-up, 8,900/km², a 32 km band along the east-west corridor laid out as one longhouse (Western Rows, the council fire at the lake's south-east end, Eastern Rows); 10 census districts with fixed figures; Lake End interchange is the main hub; the Salt Springs treaty quarter on the east shore is the business district and the only place in Onondaga where foreigners reside (envoy and contract households, about 6,000) [INVENTED on ATTESTED roots: the salt springs, Sainte-Marie de Gannentaha 1656-58]; Onondaga Creek runs free and the lake was never polluted; the Confederacy keeps standard time all year; adoption by clan mothers is the path for neighbours and coastal-born spouses (clan exogamy kept); lacrosse shown as a men's game; demography, languages, clans, mode shares, climate and elevation as on the fact board [INVENTED]. Full rules in 'City atlas, chapters 1-4' below; data in canon/haudenosaunee/atlas_factboard.md; prose in canon/haudenosaunee/atlas_ch1-4.md.
 - Economy, money and interiors (25 Oct, economy and interiors panel): wampum is record, never price; the tally (digital, bead-string numerals, tally house at Onondaga, ledger records only); side-by-side payment; two-row money rule at the treaty-port exchange desks with guest slabs; no debt beyond 25 years, no shares to outsiders, no stock exchange; revenue refined (tolls, hydro, review fees, ginseng, timber and ironwork = foreign earnings; land share, cooperative share and public works = budget; still no tax on persons); clan mothers allot land with oxblood stakes; export contracts woven as belts. Interiors: one floor = one house, one hearth per two families on the centre line, flue to the ridge skylight, two-tier platforms, elm-bark screens, house-end store rooms, civic hearth hall; never Western furniture or woodstoves. Full rules: section 'Economy, money and interiors' and canon/haudenosaunee/economy_interiors.md.
 
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
@@ -259,3 +262,45 @@ Grid captions are added in code (scripts/caption.py) from the label lists in can
 
 ## Scale rule (paste into every city or wide-view prompt; added 25 Oct 2026)
 SCALE: Onondaga is a confederacy capital capped at 3-5 storeys, so it reads large through extent, never height: dozens of parallel barrel-roofed longhouse rows repeat block after block to the horizon like furrows, ridge skylights in long lines, a tram and greenway in every east-west street, cross streets, rail yards, ports, power and heat lines, crowds at rush hour; people under one fifth of frame height and never in front of the city view; never a single row of halls, a village or a lone building in forest.
+
+## City atlas, chapters 1-4 (atlas panel, 25 Oct 2026)
+
+Prose (encyclopedia entries): `canon/haudenosaunee/atlas_ch1-4.md`. Fact board data: `canon/haudenosaunee/atlas_factboard.md`
+(code-drawn in bead-string numerals, never rendered). Jobs: `work/r89/jobs.json` (`hau_atl_above`, `hau_atl_districts`,
+`hau_atl_people`, `hau_atl_daynight`), captions `work/r89/caption.json`, generator `work/r89/build_jobs.py`. Refs: the
+CORRECTED everyday sheet (manifest references.hau_everyday_sheet_v2) + ornament sheet. Not rendered. Tags: [A] attested, **[INVENTED]**.
+
+- **Size and form [INVENTED]:** 1.6 million in the city, 1.72 million in the council district (1,250 km²: city 180, lake 12, fields 420,
+  forest and sugar bush 560, wetland 60, corridor 18). The city is a band 32 km long and 4-7 km wide along the east-west corridor
+  (rail, tram, greenway, power and heat from Skahnéhtati to Ganondagan) and reads as one longhouse: Western Rows and Eastern Rows are
+  its ends and the council fire is its centre at the south-east end of the lake. Density 8,900/km² built-up (residential FAR about 1.2,
+  about 40 m² per person, about 60 people per clan-house floor; 26,000 clan houses in 6,500 blocks). Lake 7.6 x 1.6 km, 11.9 km² [A].
+- **Districts [INVENTED]:** 1 Council Fire 60k (council ground, Grand Council hall, record house, tally house, the grove); 2 Lake End 110k
+  (harbour, ferries, the main interchange, about 400,000 passengers a weekday); 3 Salt Springs treaty quarter 90k (business district on the
+  east shore: cooperative head offices, the third exchange desk, envoy houses, about 6,000 foreign residents); 4 Long Market 140k (covered
+  market street); 5 South Hill 120k (the university, 45,000 students; production name "the House of Learning"); 6 Eastern Rows 330k;
+  7 Creek Valley Rows 220k; 8 Western Rows 300k; 9 West Shore Works 80k (mass timber, freight yards, heat plant); 10 Outlet Rows 150k.
+- **Urban rules [INVENTED]:** no property market, luxury district or slum (clan land is never sold), so districts differ by use, not
+  income; the city ends abruptly at cooperative land allotted by the clan mothers; Onondaga Creek runs free as the one north-south
+  greenway and park; no soda-ash works ever polluted the lake (our Solvay works did from 1884 [A]); the whole shore is public.
+- **Treaty quarter (canon refined, not reversed):** foreigners trade and reside at Tkaronto and Onguiaahra; at Onondaga only envoy
+  households (of the neighbouring nations and the coastal states) and export-contract households (whose contracts are woven at the record
+  house, canon) may live, in the Salt Springs quarter, with guest slabs; foreign money stays at its exchange desk. Roots [A]: the salt
+  springs (Le Moyne, 1654), Sainte-Marie de Gannentaha (1656-58), and foreign embassies at Onondaga councils.
+- **People [INVENTED on A customs]:** nation of the mother 45 % Onondaga, 12.5 % Mohawk, 12.5 % Seneca, 11 % Oneida, 10 % Cayuga, 6 %
+  adopted from neighbouring nations, 2.6 % adopted from the coastal states, 0.4 % foreign residents. Adoption by a clan mother [A]; an
+  adopted husband enters a clan other than his wife's (clan exogamy [A]). Median age 36, life expectancy 82, fertility 1.8. Home
+  language: Onondaga 43 %, Mohawk 12.5 %, Seneca 12 %, Oneida 10.5 %, Cayuga 9.5 %, English 4 %, French 2 %, other Indigenous 5.5 %,
+  Chinese and others 1 %. Neighbours' dress is never invented beyond attested markers: Abenaki double-curve beadwork, Mahican trade-silver
+  brooches, the Anishinaabe bandolier-style bag; coastal-state households in plain foreign coats with undyed guest pouches.
+- **Movement [INVENTED]:** walking 31 %, tram 28 %, bicycle and cargo trike 19 %, corridor rail 9 %, on-call electric vans 7 %, ferry 3 %,
+  winter tracked shuttles and skis 3 % (about 10 % in January); 4.2 million trips a day; freight 70 % rail, 20 % water, 10 % last-km trikes.
+- **Time and the day [INVENTED]:** the Confederacy keeps standard time all year (no daylight saving). Chapter 4 is Tuesday 8 May 2035,
+  the day after the Planting new moon: sunrise 4:49, sunset 19:13 (computed). The evening rush peaks at 17:10 at Lake End; corridor trains
+  run every 4 minutes each way at the peak. Lacrosse is shown as a men's game [A]; the night out is a public social dance to the water
+  drum [A], never a ceremonial dance.
+- **Climate [A basis, INVENTED adjustment]:** Syracuse 1991-2020 normals +0.6 °C, snow -10 %: January 0 / -8 °C, July 29 / 17 °C,
+  994 mm precipitation, 292 cm snow (lake effect), frost-free about 165 days, lake ice about 6 weeks in most winters.
+- **In renders:** no gustoweh or feathers in the atlas grids; work-site dress only at the works; the grove is the only sacred zone and the
+  Grand Council hall stands outside it; no Hiawatha or Two Row band used as a label on the board.
+

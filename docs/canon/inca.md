@@ -92,6 +92,79 @@ Reasoning and panel lists: `canon/inca/economy_interiors.md`. Jobs: `work/r61/jo
 - **Foreign trade (invented on the attested Chincha merchants):** Rimaq trade houses issue the wine-red guest cord against goods or yuan, valid in the trade quarter, ports, lodging and transit and settled on exit (the FEC model). State export houses sell silver, lithium (bounded consent), copper, alpaca fibre, quinoa and chuño to China through a bilateral clearing account in **silver by weight**; silver never circulates as coin at home. Every pallet has a real cord tag (ochre metals, wine transit).
 - **Interiors:** the tower unit is the **sky kancha** (stacked kancha canon made explicit): a stone court open to the sky ringed by four to six one-room houses, one entrance from the core, every door facing the court, no corridors. Andesite lower courses, clay plaster in red or ochre bands, trapezoidal doors, windows and niches, flat lintels, rope-lashed beams, stone pegs, woven mats. Furniture is low (tiana stools, built-in benches, low tables, mats); cloth is stored folded in niches. Kitchen: clay q'oncha on electric elements (no flame), batan grinding stone, cuy pen, cord-reader niche. Sleeping: stone platform with alpaca fleeces, no bed frame or wardrobe. Offices: benches, clay relief models (after Garcilaso's clay model of Cusco), palm slabs, light cords only. Classrooms use the yupana counting board and cords. Wards: low beds, bronze drip stands, oxygen, family on a mat, nurses in pale green wrap tunics (invented), no emblem. Cavern club: carved chamber, single-block andesite bar, chicha in qiru, no bottles. The Qorikancha inner court (the one sacred zone) is a fitted-ashlar court ringed by chambers, with a matte bronze sun disc and ONE thin gold band; no other interior has a shrine. Never sofas, office chairs, desks, monitors, laptops, kitchen cabinets, bed frames or chandeliers.
 
+## City atlas, chapters 1-4 (atlas panel, 25 Oct 2026)
+
+Prose (encyclopedia entries): `canon/inca/atlas_ch1-4.md`. Fact board data: `canon/inca/atlas_factboard.md` (code-drawn,
+never rendered). Jobs: `work/r86/jobs.json` (`inc_atl_above`, `inc_atl_districts`, `inc_atl_people`, `inc_atl_daynight`),
+captions `work/r86/caption.json`, generator `work/r86/build_jobs.py`. Not rendered. Tags: [A] attested, **[INVENTED]**.
+
+- **Geography [A]:** Qosqo fills the Huatanay valley, about 30 km NW-SE from Saqsaywaman (3,701 m) to the Rumiqolqa gate
+  (3,100 m) and Huacarpay lake (3,030 m); datum Haukaypata 3,399 m (canon 3,400). Anta plain to the NW, the Willkamayu
+  (Sacred Valley) to the north; Ausangate on the SE horizon, Salkantay to the NW; Pachatusan and Wanakawri on the rim.
+- **Districts [names A, figures INVENTED]:** 12 districts in the four suyu: 1 Hanan and Hurin Qosqo (puma core, 1532 height cap)
+  90,000; 2 Saqsaywaman-Qolqampata (panaca terraces, highest status) 110,000; 3 Toqokachi (Yachaywasi university) 220,000;
+  4 Karmenqa (rack-railway terminus) 300,000; 5 Kayaukachi-Chakillchaka 330,000; 6 Wanchaq (state houses, main interchange)
+  260,000; 7 Rimaqpampa and the Huatanay channel (market, middle-income waterfront) 330,000; 8 Larapa (working towers, densest,
+  38,750/km²) 620,000; 9 Qayra (rail yards, qollqa terraces) 330,000; 10 Huancaro-Ch'oqo 400,000; 11 Tipon-Saylla 480,000;
+  12 Huacarpay-Rumiqolqa (edge) 530,000. Totals 4,000,000 on 160 km² built-up = 25,000/km²; capital district 900 km²
+  (protected apu slopes 440, farmland 230, parks and wetland 40, works 30). About 1,600 urban ayllu.
+- **Urban rules [INVENTED]:** no building above the 3,750 m terrace line or on any ridgeline; no light on any apu at night;
+  the puma core keeps its 1532 heights; homes are allotted, so no property market or informal settlement; status shows as
+  floor space and garden (22 m² a person in Larapa, 60 in Qolqampata), never height; ayllu farmland cannot be built on.
+- **Transport [INVENTED]:** Wanchaq interchange joins the four trunk lines in suyu colours (navy, green, red, ochre); the
+  valley rail line (32 km, 18 stations) and 140 km of trams run the floor; 9 gondola lines (42 km) climb to the terrace
+  districts; the navy Chinchaysuyu line crosses the NW rim on a rack beside the Qhapaq Nan [A] road; state electric
+  coaches, no private cars. Trip shares per 1,000: walk 350, tram 260, valley rail 120, gondola 90, cycle 70, coach 50,
+  hired trike 30, rack and inclines 30.
+- **People [INVENTED on A dress]:** median age 36, life expectancy 79, fertility 1.7, 96 men per 100 women. Home languages per
+  1,000: Runa Simi 820, Aymara 55, Kichwa 30, Chinese 25, Amazonian 22, Muchik 15 (survives here), Spanish 8, Mapudungun 8,
+  Philippine 5, others 12. **Qosqo is Spanish-free in public life**: Spanish is never on signs or in schools, only the home
+  language of residents from Mexico and New Granada. Regional dress: Mapuche kupam, trapelakucha, trarilonko; Kichwa men's
+  single long braid; coastal undyed native cotton and red mullu; Aymara awayu and tasselled braids, ear-flap chullo (no
+  bowler or pollera); Asháninka cushma with achiote lines; Chinese and Filipino (barong) visitors with the wine-red guest
+  cord; panaca nobles with large earspools.
+- **Day and night [INVENTED]:** dry-season August (moon Chakra Yapuy [A]): frost at dawn, harsh noon sun (UV 14), dusty
+  afternoon wind; the evening rush is the gondola rush to the terrace districts; street lamps dimmed after midnight so the
+  Mayu (Milky Way) and the dark-cloud llama Yacana [A] can be seen; unarmed ayllu night wardens in navy with hand lamps.
+- **Fact board numerals [INVENTED convention on A words]:** knot numerals with an open-ring zero; figures of 100,000 or more
+  are drawn as a count of hunu (10,000) with a black hunu tag; shares are counted per waranqa (1,000); no fractions or
+  negatives (sub-zero values tied verso). Climate by moon (Guaman Poma's names) from Cusco normals +0.6 °C highs, +1.0 °C lows.
+
+## City atlas, chapters 5-7 (atlas panel, 25 Oct 2026)
+
+Prose (encyclopedia entries): `canon/inca/atlas_ch5-7.md`. Jobs: `work/r94/jobs.json` (`inc_atl_transport`,
+`inc_atl_seasons`, `inc_atl_tourists`), captions `work/r94/caption.json`, generator `work/r94/build_jobs.py`. Not rendered.
+Tags: [A] attested, **[INVENTED]**.
+
+- **Transport [INVENTED on A technology]:** transit is part of the floor allotment (no fares; foreigners ride on the guest
+  cord); line colours navy Chinchaysuyu, green Antisuyu, red Qullasuyu, ochre Kuntisuyu; lines tunnel under passes and
+  ridgelines, stations stay below the 3,750 m terrace line, a gondola line ends at a terrace station and never reaches a ridge.
+  The navy rack line has a mid-slope rim halt with stepped carriages; freight ropeways lift staples from Qayra to the qollqa
+  (150 per 1,000 tonnes); chasqui relay halls hand parcels runner to runner, drones fly the last leg to the terraces from
+  stone pads; Titicaca solar catamarans at Chukiwitu (Lupaqa chullpa towers [A] above the town); high airships moor at
+  stone masts outside the cities and never fly directly over a snow peak (thin air = less lift [A]); Rimaq port hall issues
+  the guest cord; trams are stop-charged with no overhead wires (keeps the views of the apu clear) and run all night about
+  every 20 minutes; Wanchaq concourse is one long andesite hall open at both ends.
+- **Seasons [A climate, INVENTED customs]:** two seasons, ch'irau (dry, May-September, frost, coldest in June) and puquy
+  (rains, November-March, 81 % of 733 mm, afternoon hail storms); October and April are turning months. Qoyllur Rit'i is
+  dated by the June Pleiades [A practice, Orlove 2000], ice never cut; Inti Raymi dawn crowd on the Saqsaywaman lawn while the
+  Sapa Inca waits in Haukaypata; potato sowing September-October with the chakitaqlla [A], timed by the Pleiades; the
+  glacier melt peaks October-December, ayllu water keepers read bronze gauges at the meltwater lakes and the retreat is
+  counted yearly; Pukllay, the rain-season play, at the full moon of Hatun Puquy (February) with water and petals, no
+  Christian layer; Tipón's terraces are still farmed by their ayllu (recurring place); the maize harvest closes at Aymoray.
+- **Tourism [INVENTED]:** most visitors are citizens (travel is in the full allotment), then Mapuche and Amazon Nations
+  visitors, then Mexico, New Granada, Brazil, the Philippines, Polynesia and China (vary them; China one among several).
+  Ayllu guest houses (heirs of the tambo [A]) welcome guests with muña tea for the altitude; licensed guides from the
+  transit-house ayllu carry a short staff with a cream cord on which they knot their group's size (no flag or umbrella);
+  visitors see the Qorikancha only from its terraced gardens, which grow real maize where the chroniclers' gold garden
+  stood; Moray is a living crop station; highlanders take sea holidays at Rimaq in the coastal summer (December-March);
+  school groups from all four quarters make one journey to the navel; a rack tour line runs from the northern rim down to
+  Pisaq in the Willkamayu valley. Polynesian dress and statehood are not yet defined (plain printed wraps only).
+- **Prompt wording (after r86 QA):** atlas prompts write towers with flat roof gardens or very low dark bronze roofs and
+  ban hipped or tiled roofs, because "low thatch-shaped" still rendered steep hipped caps; garment tocapu are "a few LARGE
+  separate square cells, never letter-like marks", because small bands rendered as pseudo-text. The world_block above still
+  says "steep thatch-shaped roofs" and should be reconciled by the canon owner.
+
 ## Canon changes made by the expert panels (binding)
 
 - World: matte bronze never gold; gold only as one thin band on the single sacred zone (historic Qorikancha inner-wall plating allowed in pre-1900 panels).
@@ -117,6 +190,8 @@ Reasoning and panel lists: `canon/inca/economy_interiors.md`. Jobs: `work/r61/jo
 - Great Quipu: no body or face (cords only); knot-giver rule (it sums only human-tied knots); brown inside-the-mountain cords dashed and unknotted until a bounded consent (one ochre knot); hall carved in a lesser hill with bronze-cased racks; no office kit, helmets only for tunnellers, no rigs at a peak's foot. (25 Oct, AI ledger panel; canon/inca/ai_tension.md)
 - Religion and governance: Sapa Inca as a chosen sacred head of state who assents by the final knot (no crown, throne or gold); Panaca Council, Council of the Four Quarters (hanan/hurin banks, suyu-colour sashes), Inkap rantin, ayllu, outsider tokrikoq, tukuyrikuq audit ("the wool prevails"); law and treaties as tied cords; mit'a as a ~30-day yearly public service recorded in red knots; one sacred zone clarified (huacas, ancestor rooms, burial niches, ushnu are not temples); mallqui shown only wrapped; ceque easement with bronze-stud lines; Qoyllur Rit'i without a Christian layer, ice never cut; sun-disc pectorals matte bronze (occasion_block updated). (25 Oct, religion and governance panel; canon/inca/religion_governance.md)
 - Economy and interiors: no coin or cash; credit, not money, counted in labour days (floor allotment by right, full allotment on completed mit'a, day credit for trade work, ayni in kind); four limits (no interest, squared at Aymoray above ~90 days, not for land, homes, staples or hiring, citizens only); wrist-to-wrist bracelet payment, buyer presses the bead; wine-red guest cord for foreigners; silver-weight clearing with China; qollqa districts on lesser hills; free state dining halls; sky kancha interiors with low furniture, niches, stone pegs, q'oncha on electric elements; no office or Western home kit; nurses in pale green, no emblem in wards. (25 Oct, economy and interiors panel; canon/inca/economy_interiors.md)
+- City atlas, chapters 1-4: 12 districts in the four suyu with fixed populations, areas and densities (4 million on 160 km² built-up, 25,000/km²; capital district 900 km²); Wanchaq interchange is the main hub with four trunk lines in suyu colours; the navy line crosses the NW rim by rack beside the Qhapaq Ñan; nothing built above the 3,750 m terrace line, no light on any apu; the puma core keeps its 1532 heights; status = floor space and garden, never height; Spanish-free public life (Spanish only as a home language of Mexican and New Granadan residents); demography, languages, mode shares, climate by moon and elevations as on the fact board [INVENTED]. (25 Oct, atlas panel; canon/inca/atlas_ch1-4.md, canon/inca/atlas_factboard.md)
+- City atlas, chapters 5-7: transit in the floor allotment, suyu line colours, lines tunnel under passes and stations stay below the 3,750 m line; rack rim halt, qollqa ropeways, chasqui relay halls with drone last leg, Titicaca catamarans, airships that never overfly a snow peak, stop-charged trams without wires; two seasons (ch'irau, puquy) with Qoyllur Rit'i dated by the June Pleiades, Pukllay at the Hatun Puquy full moon, glacier water keepers, Tipón farmed by its ayllu; tourism by allotment, ayllu guest houses with muña tea, guides with a knotted cord staff, the Qorikancha seen only from its maize garden, Moray crop station, Rimaq sea holidays, a Pisaq rack tour line, visitors from Mexico, New Granada, Brazil, the Philippines, Polynesia and China [INVENTED]. (25 Oct, atlas panel; canon/inca/atlas_ch5-7.md)
 
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
 

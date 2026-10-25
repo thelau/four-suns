@@ -1,0 +1,166 @@
+{
+ "round": "qa13",
+ "world": "mexica",
+ "visible_drizzle_daynight8": true,
+ "panels": [
+  {
+   "image": "atlas_above",
+   "panel": 2,
+   "result": "pass",
+   "defects": []
+  },
+  {
+   "image": "atlas_above",
+   "panel": 3,
+   "result": "fail",
+   "defects": [
+    {
+     "panel": "3",
+     "region": "far skyline x0-1280,y100-330 (panel coords 1280w)",
+     "type": "object",
+     "severity": "major",
+     "description": "Far skyline and nearest towers (x280-610 and x1030-1280) still read as beige/white balcony slab towers and generic glass-like high-rises, not red tezontle talud-tablero stacks",
+     "fix": "re-render panel"
+    }
+   ]
+  },
+  {
+   "image": "atlas_above",
+   "panel": 5,
+   "result": "pass",
+   "defects": [
+    {
+     "panel": "5",
+     "region": "Ehecatl temple x735-870,y490-580",
+     "type": "object",
+     "severity": "minor",
+     "description": "Now plain grey stone, no thatch; low cap reads slightly domed rather than sharply conical; acceptable. Hook band on walls present; no legible text",
+     "fix": "none"
+    }
+   ]
+  },
+  {
+   "image": "atlas_above",
+   "panel": 6,
+   "result": "pass",
+   "defects": [
+    {
+     "panel": "6",
+     "region": "right curved viaduct x1050-1280,y380-700",
+     "type": "object",
+     "severity": "minor",
+     "description": "Two trains on a double-track curve, one per track; acceptable. Single cable with cabins. No text",
+     "fix": "none"
+    }
+   ]
+  },
+  {
+   "image": "atlas_above",
+   "panel": 7,
+   "result": "pass",
+   "defects": [
+    {
+     "panel": "7",
+     "region": "far skyline right x1050-1280,y300-420",
+     "type": "object",
+     "severity": "minor",
+     "description": "Distant towers in haze at right are pale and slightly slab-like, but stepped; borderline",
+     "fix": "optional re-render"
+    }
+   ]
+  },
+  {
+   "image": "atlas_above",
+   "panel": 8,
+   "result": "pass",
+   "defects": []
+  },
+  {
+   "image": "atlas_above",
+   "panel": 9,
+   "result": "pass",
+   "defects": []
+  },
+  {
+   "image": "atlas_districts",
+   "panel": 2,
+   "result": "pass",
+   "defects": [
+    {
+     "panel": "2",
+     "region": "train rear x320-420,y225-260",
+     "type": "object",
+     "severity": "minor",
+     "description": "Train tail emerges beside tower base at left edge of viaduct; reads as passing behind, borderline",
+     "fix": "optional"
+    }
+   ]
+  },
+  {
+   "image": "atlas_districts",
+   "panel": 5,
+   "result": "pass",
+   "defects": []
+  },
+  {
+   "image": "atlas_districts",
+   "panel": 9,
+   "result": "pass",
+   "defects": [
+    {
+     "panel": "9",
+     "region": "far skyline x480-950,y210-340",
+     "type": "object",
+     "severity": "minor",
+     "description": "Some distant towers slim and slab-like in haze, mostly stepped",
+     "fix": "optional"
+    }
+   ]
+  },
+  {
+   "image": "atlas_people",
+   "panel": 3,
+   "result": "fail",
+   "defects": [
+    {
+     "panel": "3",
+     "region": "right background x1230-1280,y100-200 and x1050-1100,y165-230 (panel coords)",
+     "type": "object",
+     "severity": "major",
+     "description": "Flat-topped golden slab tower and grey rectangular tower read as modern skyscrapers beside stepped stacks",
+     "fix": "re-render panel"
+    }
+   ]
+  },
+  {
+   "image": "atlas_people",
+   "panel": 9,
+   "result": "pass",
+   "defects": []
+  },
+  {
+   "image": "atlas_daynight",
+   "panel": 8,
+   "result": "pass",
+   "defects": [
+    {
+     "panel": "8",
+     "region": "viaduct left end x230-250,y130-200 (panel coords)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Viaduct deck ends at a pier against a building; borderline butt-in",
+     "fix": "optional"
+    },
+    {
+     "panel": "8",
+     "region": "cable x500-560,y120-190",
+     "type": "object",
+     "severity": "minor",
+     "description": "Cable forks at a pylon into two branches; reads as a junction, not a crossing",
+     "fix": "none"
+    }
+   ]
+  }
+ ],
+ "summary": "2 fail (above 3, people 3), 11 pass"
+}

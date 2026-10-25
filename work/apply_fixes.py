@@ -12,26 +12,27 @@ res={r['key']:I(r['url']) for r in json.load(open(f'{wd}/results.json')) if r.ge
 pl=json.load(open(f'{wd}/placement.json'))
 canon=''.join(open(f).read() for f in glob.glob(f'canon/{world}/spec.json')+glob.glob(f'canon/{world}/fixpass.json'))
 def labels_for(target,n):
-    best=None
+    """Strict: only the world's own canon label lists (never another world's caption files)."""
+    sp=json.load(open(f'canon/{world}/spec.json')); fx=json.load(open(f'canon/{world}/fixpass.json'))
+    alias={'arch_t1':['arch_t1','arch_tl1','hau_arch_tl1'],'arch_t2':['arch_t2','arch_tl2','hau_arch_tl2'],'ward_t1':['ward_t1','ward_tl1'],'ward_t2':['ward_t2','ward_tl2'],
+           'cities':['cities','hau_cities'],'context':['street'],'everyday':['everyday_fix','ward_every','everyday'],'occasions':['occasions','ward_occ']}
+    keys=alias.get(target,[target])
+    c=[]
+    for k in keys:
+        for blk in ('labels_canon','labels'):
+            v=sp.get(blk,{}).get(k)
+            if isinstance(v,list) and len(v)==n: c.append((blk+':'+k,v))
+        for jb in fx.get('jobs',[]):
+            if jb.get('key')==k and len(jb.get('labels',[]))==n: c.append(('fixpass:'+k,jb['labels']))
+    # explicit grid caption files of this world for AI/religion/governance/etc
     for f in sorted(glob.glob('work/r*/caption*.json'),key=lambda p:int(re.search(r'work/r(\d+)',p).group(1))):
         try:d=json.load(open(f))
         except:continue
-        for k,v in d.items():
-            if isinstance(v,dict) and (k==target or k.endswith('_'+target) or k.endswith(target)) and len(v.get('labels',[]))==n:
-                sc=sum(l in canon for l in v['labels'])
-                if best is None or sc>=best[0]: best=(sc,v['labels'],f)
-    if best is None:
-        try:
-            sp=json.load(open(f'canon/{world}/spec.json')); fx=json.load(open(f'canon/{world}/fixpass.json'))
-            cands=[]
-            for blk in ('labels_canon','labels'):
-                v=sp.get(blk,{}).get(target)
-                if isinstance(v,list) and len(v)==n: cands.append(v)
-            for j in fx.get('jobs',[]):
-                if j.get('key') in (target,target.replace('arch_t','arch_tl')) and len(j.get('labels',[]))==n: cands.append(j['labels'])
-            if cands: best=(0,cands[-1],'spec/fixpass')
-        except Exception as e: pass
-    return best
+        for kk,v in d.items():
+            if isinstance(v,dict) and len(v.get('labels',[]))==n and kk.startswith({'mexica':'mex_','inca':'inc_','maya':'may_','haudenosaunee':'hau_'}[world]) and kk.endswith('_'+{'ai':'ai_grid','governance':'gov_grid','religion':'rel_grid','economy':'eco_grid','interiors':'int_grid'}.get(target,'@@')):
+                c.append((f,v['labels']))
+    if not c: return None
+    return (0,c[-1][1],c[-1][0])
 by={}
 for k,p in pl.items():
     if k in res: by.setdefault(p['target'],[]).append((k,p))

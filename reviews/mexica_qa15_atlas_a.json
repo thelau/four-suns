@@ -1,0 +1,137 @@
+{
+ "images": [
+  {
+   "section": "Atlas ch5",
+   "title": "mex_atl_transport",
+   "path": "work/r90/mex_atl_transport.jpg",
+   "severity_max": "critical",
+   "defects": [
+    {
+     "panel": "8 (Silver Route port hall)",
+     "region": "right, ship x~790-1230 y~5-430 of panel",
+     "type": "object",
+     "severity": "critical",
+     "description": "Three-mast square-rigged sailing ship (traditional ships-of-the-line style), not a modern wing-sail carrier; reads as European/1500s",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Night tram)",
+     "region": "left, three women x~155-400 y~260-565",
+     "type": "anatomy",
+     "severity": "major",
+     "description": "Three near-identical women in mint nurse-style uniforms with white caps (clones, Western-nurse reading, caps not canon)",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Night tram)",
+     "region": "background tower x~780-1080 y~30-250",
+     "type": "object",
+     "severity": "major",
+     "description": "Tower is a lit beige stepped slab/apartment block, not red tezontle talud-tablero; generic skyline",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Cable car)",
+     "region": "right seated man x~870-1100 y~255-700",
+     "type": "object",
+     "severity": "major",
+     "description": "Man wears Western tailored jacket, collar and tie; not canon clothing",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Cable car)",
+     "region": "pylons and cables x~600-760 y~80-380",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Lines from pylons cross and diverge irregularly; far lines end in sky, only the left line carries cabins; pylon tops carry unclear extra wires",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "1 (Causeway maglev)",
+     "region": "distant skyline x~500-1060 y~160-300",
+     "type": "object",
+     "severity": "minor",
+     "description": "Distant towers are small and pastel/grey-blue rather than clearly red tezontle; upper tower is spindly; two separate causeways diverge without a visible join",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (Serpent incline)",
+     "region": "woman's blouse x~930-1140 y~380-500",
+     "type": "text",
+     "severity": "minor",
+     "description": "Band reads as pseudo-glyph/key-fret blobs rather than xicalcoliuhqui hooks; also scene is a vertigo-heavy view with track tapering to a station that is fine",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "Atlas ch6",
+   "title": "mex_atl_seasons",
+   "path": "work/r90/mex_atl_seasons.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "3 (May heat, low lake)",
+     "region": "canopy top right x~780-1280 y~0-170",
+     "type": "text",
+     "severity": "major",
+     "description": "Dark script-like band along the canopy looks like pseudo-lettering (not clearly ornament)",
+     "fix": "re-render panel or retouch canopy band"
+    },
+    {
+     "panel": "3 (May heat, low lake)",
+     "region": "skyline x~560-1100 y~0-320",
+     "type": "object",
+     "severity": "minor",
+     "description": "Towers are turquoise/teal pastel rather than red tezontle; consistent across the grid but off canon for red stacks",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "4 (First rains)",
+     "region": "right tower x~900-1270 y~0-420",
+     "type": "object",
+     "severity": "major",
+     "description": "Large turquoise-painted tower and plaza reads generic; red tezontle base only; rain overlay on sky is smeared",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "1 (January dawn)",
+     "region": "midground and far field",
+     "type": "object",
+     "severity": "minor",
+     "description": "Steam over frosted beds fine; labels match; seated man left grips staff with hand merging into it x~190-250 y~420-470",
+     "fix": "retouch"
+    },
+    {
+     "panel": "2 (Toxcatl)",
+     "region": "flute player x~480-940 y~40-700",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Flute and hands are sound, treatment respectful; but scene shows full sun and green-blue sky, no cold-season cue (people in light cotton, one girl bare midriff)",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Nemontemi)",
+     "region": "street",
+     "type": "object",
+     "severity": "minor",
+     "description": "Empty-days mood works (shutters, crows, one woman); the boat hull bands are glyph-like and read as pseudo-text on zoom",
+     "fix": "retouch"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 1,
+  "major": 5,
+  "minor": 7
+ },
+ "rerender_list": [
+  "mex_atl_transport \u2014 panel 8 \u2014 square-rigged sailing ship",
+  "mex_atl_transport \u2014 panel 9 \u2014 cloned nurse-style women, beige tower",
+  "mex_atl_transport \u2014 panel 3 \u2014 Western suit and tie",
+  "mex_atl_seasons \u2014 panels 3, 4 \u2014 pseudo-script canopy, generic tower"
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "images": [
+  {
+   "section": "Maya atlas ch5-7",
+   "title": "may_atl_transport",
+   "path": "work/r95/may_atl_transport.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "9 (Night sacbe train)",
+     "region": "upper-left sky, panel px x200-900,y0-300 (grid x~200-900,y~1488-1790)",
+     "type": "physics",
+     "severity": "major",
+     "description": "Overhead wires tangled: 3-4 wires fan from one pole, cross each other and a separate wire at right ends at no pole; more than one contact wire per line.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Tricycle taxi)",
+     "region": "background street trees",
+     "type": "object",
+     "severity": "minor",
+     "description": "Dense fully green leafy trees along avenue read lush against drought canon.",
+     "fix": "re-render panel (optional)"
+    },
+    {
+     "panel": "1 (Sacbe metro carriage)",
+     "region": "older woman centre",
+     "type": "object",
+     "severity": "minor",
+     "description": "Hooded shawl reads as rebozo on a local; also faint low ridge on horizon right.",
+     "fix": "retouch/accept"
+    },
+    {
+     "panel": "8 (Festival canoe)",
+     "region": "hull left edge / pole-child overlap",
+     "type": "object",
+     "severity": "minor",
+     "description": "Hull cut by panel edge, child merges with pole; no propulsion shown.",
+     "fix": "accept"
+    }
+   ]
+  },
+  {
+   "section": "Maya atlas ch5-7",
+   "title": "may_atl_seasons",
+   "path": "work/r95/may_atl_seasons.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "2 (20 March equinox serpent)",
+     "region": "whole panel",
+     "type": "object",
+     "severity": "major",
+     "description": "Label mismatch: no serpent shadow on the Castillo stair; shows glowing triangle lights and a lion-like stone head instead.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 (September hurricane)",
+     "region": "upper-right sky",
+     "type": "physics",
+     "severity": "major",
+     "description": "Satellite-style hurricane spiral with eye drawn as ground-level sky; implausible, poster-like.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "1 (January norte)",
+     "region": "left woman",
+     "type": "object",
+     "severity": "minor",
+     "description": "Large rebozo-style shawl on a local (rebozo reserved for foreigners).",
+     "fix": "re-render panel or accept"
+    },
+    {
+     "panel": "3 (Wayeb')",
+     "region": "street",
+     "type": "object",
+     "severity": "minor",
+     "description": "Not fully empty: pedestrian and tanker truck present.",
+     "fix": "accept"
+    },
+    {
+     "panel": "5 (May)",
+     "region": "cenote bottom",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Blue water pool visible in drought; deep cenote so tolerable.",
+     "fix": "accept"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 3,
+  "minor": 6
+ },
+ "rerender_list": [
+  "transport - panel 9 - tangled catenary",
+  "seasons - panel 2 - no serpent shadow",
+  "seasons - panel 8 - satellite hurricane sky"
+ ]
+}
