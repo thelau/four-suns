@@ -42,6 +42,12 @@
    "textual": false
   },
   {
+   "id": "geopolitics",
+   "title": "Geopolitics, leaders and military",
+   "groups": [],
+   "textual": false
+  },
+  {
    "id": "economy",
    "title": "Economy",
    "groups": [],
@@ -175,6 +181,12 @@
    "section": "infobox",
    "group": "",
    "kind": "factboard"
+  },
+  {
+   "match": "^geopolitics:",
+   "section": "geopolitics",
+   "group": "",
+   "kind": "geo"
   },
   {
    "match": "^digital:|digital life",
@@ -3122,6 +3134,11 @@
    "digital",
    "digital",
    "Screens, devices and media in daily life"
+  ],
+  [
+   "geopolitics",
+   "geo",
+   "Leaders, state visits, embassies and military posture"
   ]
  ],
  "intro": {
@@ -3304,7 +3321,8 @@
     "defence": "The Mexica eagle and jaguar orders were military societies of distinguished warriors. In 2035 both are commanded by the Huey Tlatoani, and the member nations hold a veto on war. The eagle order became the civil defence and rescue corps, because the Federation's greatest enemy is the ground itself.",
     "leisure": "The ballgame never stopped. Ulama, the hip game played with a solid rubber ball, is still played in our world in Sinaloa. In Cemanahuac it fills stadiums.",
     "display": "Tenochtitlan in 2035 is full of messages, but none is written. A Tlatelolco trader would recognise the logic: you know what a stall sells by the colour band on its awning and the shape of the pile, you know the price by the small tray of cacao beans, and you know the goods are honest because the market judge's clay seal is on them. The state talks in a calm, plural voice, through painted calpolli walls renewed every twenty days, through Ollin colours on every panel in a quake drill, through the jade bead on a child's wrist.",
-    "digital": "Digital life is as dense as ours but takes Mexica forms: the palm mirror in place of the phone, the screenfold for the tablet, woven cloth screens at home and trapezoid panels flush in tower walls. The machine counts and a person reads, so public screens target a place and an hour and never a face."
+    "digital": "Digital life is as dense as ours but takes Mexica forms: the palm mirror in place of the phone, the screenfold for the tablet, woven cloth screens at home and trapezoid panels flush in tower walls. The machine counts and a person reads, so public screens target a place and an hour and never a face.",
+    "geopolitics": "The Federation is the pivot power of a tripolar order with the Atlantic Republic and China, not a superpower. Its dike doctrine is defence by denial and resilience: a one-year conscript duty, a civil-defence eagle order larger than the professional jaguar order, no nuclear weapons, and a summit every 260 days, the Nauhcampa Round."
    },
    "group_leads": {
     "city|From above and afar": "Tenochtitlan is the capital of the Excan Tlatoloyan, the Mexica Federation, and with about 30 million people it is the largest city in its world. It lies at 2,240 metres on the floor of the Basin of Mexico, a closed highland valley ringed by volcanic ranges.",
@@ -3780,7 +3798,41 @@
    "canon_notes": {
     "attested": "The Basin of Mexico and its lakes and volcanoes; the Templo Mayor; calpolli; cacao and cotton as currency; the tlahcuilolli script; Nahuatl; the Triple Alliance; the veintena calendar.",
     "invented": "The 30 million population and the city's extent; the 1663 reform; the pohua rule as a law of the state; 2035 federal institutions; every number on the fact board; the AI mirrors."
-   }
+   },
+   "longform": [
+    {
+     "id": "lf-factbook",
+     "title": "Factbook",
+     "lead": "The country profile: identity, geography, people, government, economy, science, military, foreign relations, culture, and a one-page data table.",
+     "files": [
+      "canon/mexica/factbook.md"
+     ]
+    },
+    {
+     "id": "lf-geopolitics",
+     "title": "Geopolitics, leaders and military",
+     "lead": "Doctrine, partners and rivals, the international order, leaders, state visits and protocol, forces and posture.",
+     "files": [
+      "canon/mexica/geopolitics.md"
+     ]
+    },
+    {
+     "id": "lf-story",
+     "title": "Story engine",
+     "lead": "The forces, factions, flashpoints, scenarios and story seeds that generate this world's future.",
+     "files": [
+      "canon/mexica/story-engine.md"
+     ]
+    },
+    {
+     "id": "lf-timeline",
+     "title": "Timeline: real and invented history",
+     "lead": "One continuous past: real history up to the divergence, then the dated chain of consequences to 2035, each fact tagged attested, invented or adapted.",
+     "files": [
+      "docs/canon/mexica-timeline.md"
+     ]
+    }
+   ]
   },
   "inca": {
    "lead": "Tawantinsuyu is the world in which Atahualpa refuses to meet Pizarro at Cajamarca in 1532, so the Inca state is never conquered. In 2035 its capital Qosqo holds about 4 million people in its valley, living as guests of the mountain.",
@@ -3816,7 +3868,8 @@
     "defence": "In 1532 Atahualpa had just won a civil war with a large and experienced army, and his refusal to meet Pizarro at Cajamarca is the turning point of this world. How the empire then held off the Spanish belongs to the timeline chapters. This chapter shows the forces of 2035.",
     "leisure": "Andean music is played in groups, and the commonest sound in the streets of Qosqo is the siku, the panpipe that one player cannot play alone: its notes are split between two players who answer each other. Strings came to the Andes with the Spanish in our world, so here the instruments are still panpipes, notched flutes, drums and the conch, now joined by electronics. Sport follows the roads.",
     "display": "Tawantinsuyu has no money, no brands and no advertising agencies, yet its 2035 streets are not blank. Display exists to coordinate reciprocity: makers are known by cord tags and one woven cell, markets by cloth and the yapa, the state by coloured cords, hung cumbi, painted work-murals, criers and conch calls. Nothing urges a private purchase, no leader's portrait is on a wall, and the sacred is held to one precinct, the Qorikancha, with only a huaca stone, a ceque stud line and an ancestor-room door in ordinary streets.",
-    "digital": "Devices are near-universal and bright, in Andean forms: the fold-cloth phone with its tocapu border, cord bracelets, earspool earbuds, the llauto headband, and cumbi light-walls in plazas. The same cord shows to everyone at a place, with no personalised feed."
+    "digital": "Devices are near-universal and bright, in Andean forms: the fold-cloth phone with its tocapu border, cord bracelets, earspool earbuds, the llauto headband, and cumbi light-walls in plazas. The same cord shows to everyone at a place, with no personalised feed.",
+    "geopolitics": "There is no superpower. A civilisation of about 90 million with no empire abroad, no coin and no expeditionary army is the keystone of a Pacific Compact. The Sapa Inca commands nothing; a Defence Council does. No nuclear weapons, no autonomous weapons because a hand must tie the last knot, and no automatic mutual defence."
    },
    "group_leads": {
     "city|From above and afar": "Qosqo, \"the navel\", is the capital of Tawantinsuyu and home to about 4 million people. It fills the floor of the Huatanay valley in the southern Andes, a narrow trough that runs about 30 kilometres from the hill of Saqsaywaman in the north-west to the gateway wall of Rumiqolqa in the south-east.",
@@ -4235,7 +4288,41 @@
    "canon_notes": {
     "attested": "Quipu and tocapu; the mit'a and storehouse (qollqa) economy; ceque lines; mallqui ancestors; Huayna Capac's death around 1527; the puma plan of Qosqo; Quechua (Runa Simi).",
     "invented": "The Great Quipu as an AI ledger and the knot-giver rule; the 4 million population; 2035 transit as an allotment; the muon scanning of mountains; all 2035 offices and laws."
-   }
+   },
+   "longform": [
+    {
+     "id": "lf-factbook",
+     "title": "Factbook",
+     "lead": "The country profile: identity, geography, people, government, economy, science, military, foreign relations, culture, and a one-page data table.",
+     "files": [
+      "canon/inca/factbook.md"
+     ]
+    },
+    {
+     "id": "lf-geopolitics",
+     "title": "Geopolitics, leaders and military",
+     "lead": "Doctrine, partners and rivals, the international order, leaders, state visits and protocol, forces and posture.",
+     "files": [
+      "canon/inca/geopolitics.md"
+     ]
+    },
+    {
+     "id": "lf-story",
+     "title": "Story engine",
+     "lead": "The forces, factions, flashpoints, scenarios and story seeds that generate this world's future.",
+     "files": [
+      "canon/inca/story-engine.md"
+     ]
+    },
+    {
+     "id": "lf-timeline",
+     "title": "Timeline: real and invented history",
+     "lead": "One continuous past: real history up to the divergence, then the dated chain of consequences to 2035, each fact tagged attested, invented or adapted.",
+     "files": [
+      "docs/canon/inca-timeline.md"
+     ]
+    }
+   ]
   },
   "maya": {
    "lead": "The Maya League is the world in which the conquest of Yucat\u00e1n fails and the kingdoms never fall. In 2035 its capital Ichkaansiho' is a garden city in forest of about 6 million people, in a drought year, with libraries that were never burned.",
@@ -4271,7 +4358,8 @@
     "defence": "The League began as a defensive alliance. In the 1540s the northern kingdoms stopped the Montejo campaign and held the revolt of 1546, and the League still follows the doctrine that won then: hold the land, the water and the forest, and make conquest cost more than it gains. In 2035 it borders Mexico along the Grijalva river and the foot of the Chiapas highlands, in peace.",
     "leisure": "The heat hours set the rhythm of leisure in the League. Matches, concerts and festivals happen in the evening, and the night is the busiest time of the week. The ballgame, pitz, is both a rite and a sport.",
     "display": "The League talks to its people all day, but almost never in writing. A six-million city with a cacao levy, a water ration and a calendar that sets the week carries its notices, marks and warnings in things, colours, pictures and voices: water lamps, guild-band cloth, market-day rings and painted walls.",
-    "digital": "About half of any crowd holds or wears a device, in native forms: the e-paper screenfold in a woven pouch, wristband and jade ear-spool, pop-mat home screens and limestone water-table dashboards. Outdoors screens stay matte and picture-only; devices fold shut during the Wayeb'."
+    "digital": "About half of any crowd holds or wears a device, in native forms: the e-paper screenfold in a woven pouch, wristband and jade ear-spool, pop-mat home screens and limestone water-table dashboards. Outdoors screens stay matte and picture-only; devices fold shut during the Wayeb'.",
+    "geopolitics": "The lens is the shield: a three-hands rule keeps any partner below a quarter of any strategic good, in a multipolar order of Columbia, China and a rising Brazil, with Mexico a land power. About 120,000 Holkan serve in kingdom contingents under a 360-day tun-service, and no nuclear weapons, since the shallow aquifer would make them self-destructive."
    },
    "group_leads": {
     "city|From above and afar": "Ichkaansiho', \"five hills\", is the capital of the Maya League. About 6 million people live there in 2035.",
@@ -4766,7 +4854,41 @@
    "canon_notes": {
     "attested": "Ts'iib, the tzolk'in and haab' calendars, the Long Count, cenotes, sacbeob, Landa's burning of the books in 1562, Yucatec Maya, the cacao and mantle currency.",
     "invented": "The League as a 2035 state; the drought of 2035 and the heat hours; the sacbe metro; the 6 million population; the water court and draw-rights exchange; every 2035 law."
-   }
+   },
+   "longform": [
+    {
+     "id": "lf-factbook",
+     "title": "Factbook",
+     "lead": "The country profile: identity, geography, people, government, economy, science, military, foreign relations, culture, and a one-page data table.",
+     "files": [
+      "canon/maya/factbook.md"
+     ]
+    },
+    {
+     "id": "lf-geopolitics",
+     "title": "Geopolitics, leaders and military",
+     "lead": "Doctrine, partners and rivals, the international order, leaders, state visits and protocol, forces and posture.",
+     "files": [
+      "canon/maya/geopolitics.md"
+     ]
+    },
+    {
+     "id": "lf-story",
+     "title": "Story engine",
+     "lead": "The forces, factions, flashpoints, scenarios and story seeds that generate this world's future.",
+     "files": [
+      "canon/maya/story-engine.md"
+     ]
+    },
+    {
+     "id": "lf-timeline",
+     "title": "Timeline: real and invented history",
+     "lead": "One continuous past: real history up to the divergence, then the dated chain of consequences to 2035, each fact tagged attested, invented or adapted.",
+     "files": [
+      "docs/canon/maya-timeline.md"
+     ]
+    }
+   ]
   },
   "haud": {
    "lead": "The Longhouse Confederacy is the world in which the 1600s epidemics never come and the colonies stay on the coast. In 2035 its capital Onondaga is a linear longhouse city of about 1.6 million people on a small lake, where nothing rises above five storeys.",
@@ -4800,7 +4922,8 @@
     "defence": "The Great Law of Peace is a constitution for ending war between nations. The Confederacy has never kept a standing army: in the old order warriors were volunteers led by war captains, and in 2035 there is no army at all. Its security rests on the Two Row principle with New England and Qu\u00e9bec, on its neighbours' dependence on its carrying places and hydro power, and on a civil defence in which every adult serves.",
     "leisure": "Winter is long in Onondaga, with about 290 cm of lake-effect snow and six weeks of ice on the lake, and much of the city's play happens on snow and ice. Snow snake and snowshoeing are old Haudenosaunee winter skills. Ice fishing and skating fill the lake and the creek.",
     "display": "Onondaga does have advertising and public messaging; it simply does not shout. The Confederacy informs and vouches, it does not persuade. A message is made like a wampum row: a short line of beaded cells in the city's purple-and-white code, carried by something people already trust: a clan house plaque, a cooperative's colour band, a market warden's white bead slat, a reader who speaks from the hearth-hall step.",
-    "digital": "Devices are near-universal from about age eight, in Haudenosaunee forms: the oval palm-stone in a beaded pouch, scroll-panels rolled in black ash, arch-topped public panels set in elm. Everyone sees the same picture, with no feed, no autoplay and no personalisation; loud partner screens stay behind the bead-dot line at the treaty ports."
+    "digital": "Devices are near-universal from about age eight, in Haudenosaunee forms: the oval palm-stone in a beaded pouch, scroll-panels rolled in black ash, arch-topped public panels set in elm. Everyone sees the same picture, with no feed, no autoplay and no personalisation; loud partner screens stay behind the bead-dot line at the treaty ports.",
+    "geopolitics": "Many canoes, no captain. The Confederacy's deterrent is the closed door: a core of about 22,000 civil guard and runners, no standing combat army, no foreign bases, no nuclear arms, and a Consultation Covenant instead of a defence pact with the coastal states."
    },
    "group_leads": {
     "city|From above and afar": "Onondaga is the capital of the Haudenosaunee Confederacy and the seat of its council fire. Since before the Great Law, the Onondaga have been the firekeepers, at the centre of the five nations' figurative longhouse.",
@@ -5227,7 +5350,41 @@
    "canon_notes": {
     "attested": "The Great Law of Peace, the five nations, clan mothers, wampum belts, the Onondaga firekeepers, the Three Sisters, the Thanksgiving Address, adoption into a clan.",
     "invented": "The 10 million population and the 1.6 million capital; the longhouse city and its height cap; the seventh-generation review of AI; all 2035 institutions. Nothing here replaces advice from faithkeepers, clan mothers and chiefs."
-   }
+   },
+   "longform": [
+    {
+     "id": "lf-factbook",
+     "title": "Factbook",
+     "lead": "The country profile: identity, geography, people, government, economy, science, military, foreign relations, culture, and a one-page data table.",
+     "files": [
+      "canon/haudenosaunee/factbook.md"
+     ]
+    },
+    {
+     "id": "lf-geopolitics",
+     "title": "Geopolitics, leaders and military",
+     "lead": "Doctrine, partners and rivals, the international order, leaders, state visits and protocol, forces and posture.",
+     "files": [
+      "canon/haudenosaunee/geopolitics.md"
+     ]
+    },
+    {
+     "id": "lf-story",
+     "title": "Story engine",
+     "lead": "The forces, factions, flashpoints, scenarios and story seeds that generate this world's future.",
+     "files": [
+      "canon/haudenosaunee/story-engine.md"
+     ]
+    },
+    {
+     "id": "lf-timeline",
+     "title": "Timeline: real and invented history",
+     "lead": "One continuous past: real history up to the divergence, then the dated chain of consequences to 2035, each fact tagged attested, invented or adapted.",
+     "files": [
+      "docs/canon/haudenosaunee-timeline.md"
+     ]
+    }
+   ]
   }
  }
 }

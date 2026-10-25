@@ -172,7 +172,7 @@ footer{border-top:1px solid var(--rule);margin-top:20px;padding-block:36px 80px;
 #lb.on{display:flex}#lb img{max-width:100%;max-height:calc(100vh - 70px);object-fit:contain}
 #lb small{color:#cfc6b8;font:13px/1.3 var(--mono);text-align:center}
 #lb button{position:absolute;top:10px;right:14px;font-size:30px;line-height:1;background:none;border:0;color:#fff;cursor:pointer;padding:6px 12px}
-</style>
+.lf .lfd{border:1px solid var(--line,#8884);border-radius:8px;padding:8px 14px}.lf summary{cursor:pointer;font-weight:600}.lfb{max-width:78ch;line-height:1.6}.lfb h3,.lfb h4,.lfb h5{margin:1.2em 0 .4em}.lfb .tw{overflow-x:auto}.lfb table{border-collapse:collapse;font-size:.92em}.lfb th,.lfb td{border:1px solid var(--line,#8886);padding:4px 8px;text-align:left;vertical-align:top}.lfb code{font-size:.9em}</style>
 
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="top-in">
@@ -234,8 +234,9 @@ function infobox(w){
 }
 function article(w){
   const secs=w.sections;
-  const toc=secs.map(s=>`<li><a href="#${w.id}/${s.id}" data-toc="${s.id}">${esc(s.title)}</a></li>`).join("");
-  const sel=secs.map(s=>`<option value="${s.id}">${esc(s.title)}</option>`).join("");
+  const lfs=w.longform||[];
+  const toc=secs.map(s=>`<li><a href="#${w.id}/${s.id}" data-toc="${s.id}">${esc(s.title)}</a></li>`).join("")+lfs.map(s=>`<li><a href="#${w.id}/${s.id}" data-toc="${s.id}">${esc(s.title)}</a></li>`).join("");
+  const sel=secs.map(s=>`<option value="${s.id}">${esc(s.title)}</option>`).join("")+lfs.map(s=>`<option value="${s.id}">${esc(s.title)}</option>`).join("");
   const el=document.createElement("article");el.id="w-"+w.id;el.hidden=true;el.style.setProperty("--a",w.accent);
   el.innerHTML=`<div class="article">
    <nav class="toc" aria-label="Contents of ${esc(w.name)}"><b>Contents</b><ol>${toc}</ol></nav>
@@ -244,6 +245,7 @@ function article(w){
     <div class="title"><span class="eyebrow">World article</span><h1>${esc(w.name)}</h1><span class="sub">${esc(w.universe)}, in 2035</span></div>
     <div class="intro"><div class="lead-main"><p>${esc(w.lead)}</p>${w.gaps.length?`<p class="still">${esc(w.gaps.join(" · "))}</p>`:""}</div>${infobox(w)}${secs.filter(s=>s.id==="overview").map(s=>section(w,s)).join("")}</div>
     ${secs.filter(s=>s.id!=="overview").map(s=>section(w,s)).join("")}
+    ${lfs.map(s=>`<section class="sec lf" id="${w.id}-${s.id}" data-sec="${s.id}" aria-labelledby="h-${w.id}-${s.id}"><h2 id="h-${w.id}-${s.id}">${esc(s.title)}</h2>${s.lead?`<p class="lead">${esc(s.lead)}</p>`:""}<details class="lfd"><summary>Read the full entry</summary><div class="lfb">${s.html}</div></details></section>`).join("")}
    </div></div>`;
   return el;
 }

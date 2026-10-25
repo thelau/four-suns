@@ -112,7 +112,50 @@ def build_world(w):
                 short=ec["infobox"]["Capital"] + ", " + ec["infobox"]["Population"].replace(" (capital)", "").replace("About", "about"))
 
 
+
+def md2html(src):
+    import html as _h
+    def inl(s):
+        s=_h.escape(s)
+        s=re.sub(r"\*\*(.+?)\*\*",r"<b>\1</b>",s); s=re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])",r"<i>\1</i>",s); s=re.sub(r"`(.+?)`",r"<code>\1</code>",s)
+        return s
+    out=[]; lines=src.split("\n"); i=0; lst=None
+    def close():
+        nonlocal lst
+        if lst: out.append("</%s>"%lst); lst=None
+    while i<len(lines):
+        L=lines[i].rstrip()
+        if not L.strip(): close(); i+=1; continue
+        m=re.match(r"^(#{1,4})\s+(.*)",L)
+        if m:
+            close(); n=min(len(m.group(1))+2,6); out.append("<h%d>%s</h%d>"%(n,inl(m.group(2)),n)); i+=1; continue
+        if re.match(r"^\s*[-*]\s+",L):
+            if lst!="ul": close(); out.append("<ul>"); lst="ul"
+            out.append("<li>%s</li>"%inl(re.sub(r"^\s*[-*]\s+","",L))); i+=1; continue
+        if re.match(r"^\s*\d+[.)]\s+",L):
+            if lst!="ol": close(); out.append("<ol>"); lst="ol"
+            out.append("<li>%s</li>"%inl(re.sub(r"^\s*\d+[.)]\s+","",L))); i+=1; continue
+        if "|" in L and i+1<len(lines) and re.match(r"^\s*\|?\s*:?-{2,}",lines[i+1]):
+            close(); hdr=[c.strip() for c in L.strip().strip("|").split("|")]; i+=2; rows=[]
+            while i<len(lines) and "|" in lines[i] and lines[i].strip():
+                rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")]); i+=1
+            out.append('<div class="tw"><table><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>'%("".join("<th>%s</th>"%inl(c) for c in hdr),"".join("<tr>%s</tr>"%"".join("<td>%s</td>"%inl(c) for c in r) for r in rows))); continue
+        if re.match(r"^-{3,}$",L.strip()): close(); out.append("<hr>"); i+=1; continue
+        close(); para=[L]; i+=1
+        while i<len(lines) and lines[i].strip() and not re.match(r"^(#{1,4}\s|\s*[-*]\s|\s*\d+[.)]\s)",lines[i]) and "|" not in lines[i]:
+            para.append(lines[i].rstrip()); i+=1
+        out.append("<p>%s</p>"%inl(" ".join(para)))
+    close(); return "\n".join(out)
+
 worlds = [build_world(w) for w in W]
+for w in worlds:
+    lf=[]
+    for spec in E['worlds'][w['id']].get('longform',[]):
+        parts=[]
+        for fp in spec['files']:
+            if os.path.exists(P('../'+fp)): parts.append(md2html(open(P('../'+fp)).read()))
+        if parts: lf.append(dict(id=spec['id'],title=spec['title'],html='\n'.join(parts),lead=spec.get('lead','')))
+    w['longform']=lf
 used = set()
 for w in worlds:
     for s in w["sections"]:

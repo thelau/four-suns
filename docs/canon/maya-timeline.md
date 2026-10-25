@@ -55,7 +55,7 @@ THE DIVERGENCE [INVENTED]: in 1546 the eastern revolt holds. The northern kingdo
 
 ## 3. 2035 snapshot
 
-Ichkaansiho' (Merida), 6,000,000 on 1,000 km2, 6,400 garden towers in 820 clusters, 12 census districts, capital district 2,600 km2, 36% forest or park. League time UTC-6. Crossing: 20 Mar 2035 (13.1.2.10.4, 3 K'an 17 Kumk'u), Wayeb' 23-27 Mar. The lens is 80 cm above sea level at the low (140 cm average); draw cap 780,000 m3/day, 58% lens, 42% desalinated at Chicxulub; 44 C maximum on 23 May; first rain 1 Jul. League: ten or so member kingdoms (Ichkaansiho', Chichen, Kusamil, Chactemal, Nojpeten, Q'umarkaj, Iximche' and others); council of the mat, speaker from the k'atun seat; Aquifer Commission; water court; kakaw treasury. Schools 06:30-12:00; heat hours 11:00-16:00 closed outdoors.
+Ichkaansiho' (Merida), 6,000,000 on 1,000 km2, 6,400 garden towers in 820 clusters, 12 census districts, capital district 2,600 km2, 36% forest or park. League time UTC-6. Crossing: 20 Mar 2035 (13.1.2.10.4, 3 K'an 17 Kumk'u), Wayeb' 23-27 Mar. The lens is 80 cm above sea level at the low (140 cm average); draw cap 780,000 m3/day, 58% lens, 42% desalinated at Chicxulub; 44 C maximum on 23 May; first rain 1 Jul. League: ten member kingdoms (Ichkaansiho', Chichen, Kusamil, Chactemal, Nojpeten, Q'umarkaj, Iximche', Verapaz, Chontalpa, Champoton; the founding houses Pech, Xiu, Cocom, Chel and Cupul are lineages supplying office-holders across kingdoms; Mani is a League-held library town), about 38 M people on about 345,000 km2; council of the mat, speaker from the k'atun seat; Aquifer Commission; water court; kakaw treasury. Schools 06:30-12:00; heat hours 11:00-16:00 closed outdoors.
 
 ## 4. Contradictions and gaps, with rulings (applied)
 

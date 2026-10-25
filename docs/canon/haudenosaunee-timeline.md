@@ -86,3 +86,10 @@ One continuous past for the Longhouse Confederacy universe. Tags: **[ATTESTED]**
 8. **1701 and 1779 anchors.** Both depend on wars that do not occur. **Ruling:** 1701 Montreal council kept as a peace renewal; 1779 orchards are described only as "never cut", with the "cut in our world" note unchanged. New England independence dates stay unspecified; Pacific and Hudson Bay posts: **decided 25 Oct 2026**: two fur-trade posts on Hudson Bay (York, Moose), none on the Pacific coast.
 9. **"Ironwork" origin.** Real: Kahnawake crews on a French-Canadian bridge. **Ruling:** here Confederacy cooperatives build coastal-state bridges from the 1880s; Kahnawake is not a named place.
 10. **Tuscarora dress.** Gustoweh "none" vs "no feathers in atlas grids": no conflict; atlas grids show no gustoweh at all.
+11. **Army vs reserve vs standing core (26 Oct).** Timeline says "no army, an unshown armed reserve"; Geopolitics gives a ~22,000 core and ~100,000 ready. **Ruling:** no standing combat army; the core is a civil guard (rail, ports, hydro, signals, medics) armed only on Council order; numbers from Geopolitics; weapons never shown.
+12. **Runners.** Peacekeepers (police) vs a ~600 courier Runners' Service. **Ruling:** one office, two branches.
+13. **Record, not voice vs speaking assistants.** **Ruling:** barred from the fire and any clan seat; a reviewed assistant may speak to its owner on a device.
+14. **US$ anchor.** No United States exists here. **Ruling:** "US$1" is a reader anchor; in-world, one New England dollar.
+15. **Placeholder names.** Mohawk-form placeholders for Onondaga offices break the "Onondaga forms never guessed" rule. **Ruling:** show offices only.
+16. **Wendat defence clause vs Two Row.** **Ruling:** aid on shared lands only; no alliance in the sense of binding Council to another state's wars.
+

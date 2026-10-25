@@ -151,3 +151,31 @@ Cities without any messaging read as stage sets. Do not add billboards or text: 
 - Paste the world's device_block / screen_block (docs/canon/inca.md, 'Digital life, 25 Oct 2026'). Keep faces off public screens; private calls may show a small relative's face.
 
 - 26 Oct 2026 (Mexica): scene grids rendered with ONE people_block read as a uniform even after variation sheets existed. Specify each foreground person individually in scene prompts, attach a variation sheet (not the everyday sheet) as reference 1, and state the crowd mix and "no two neighbours alike".
+
+## Haudenosaunee geopolitics (25 Oct 2026)
+- Diplomacy and defence are shown as civil and plain: no flags, seals, rank insignia, parades, weapons or fortress shapes. Paste geo_block (docs/canon/haudenosaunee.md, 'Geopolitics, 25 Oct 2026') for leaders, state visits and embassy panels.
+- Foreign delegations wear their OWN plain dress from this world's canon (Quebec arrow sash, New England boiled wool, Chinese silk-lined quilting, Anishinaabe bandolier bag, Wendat small beaded edge); say "no hats or caps on anyone" because the renderer adds toques and caps to foreigners.
+- Treaties are read from a rigid wall plaque of bead-diamond cells, never a real belt; devices lie face-down in a basket at the council door (AI not in the room). Ship beside ferry: "a hand's breadth apart, not touching, no flags".
+- Show officials by office, never named; all leader names are INVENTED placeholders for consultant check. Military = rail depots, pump drills, unarmed guards, sensor drones; no nuclear (deterrent = the closed door).
+- Jobs: work/r138/haud_geo_jobs.json, captions work/r138/haud_geo_caption.json (not rendered).
+
+## Inca geopolitics and state visits (26 Oct 2026)
+- Paste geo_block (docs/canon/inca.md, Geopolitics section 10) in delegation, embassy and leaders panels. No flags, banners, coats of arms or anthems: identify an embassy by a long woven hanging on a bronze rail, a delegation by a wine-red guest cord on the wrist.
+- Visiting delegations wear dress from THIS world's canon only (Mapuche, Ashaninka, Chinese, Filipino, Mexican, Brazilian, Polynesian); never another universe's people.
+- Military panels: bareheaded, charcoal wrap jackets, red shoulder cord, no caps, medals or visible weapons; honour guard in checkerboard uncu with bronze maces.
+- Devices stay at the door in a bronze niche rack; no AI, camera or screen in an audience or treaty hall (knot-giver rule). Jobs: work/r138/inca_geo_jobs.json (not rendered).
+
+## Maya geopolitics (26 Oct 2026)
+- Power is a mat and a headband, never a face: no leader portraits, flags, anthems, motorcades or cars in any diplomacy or military panel. Show the office (raised mat, white headband, jade pectoral, stone-grey linen with a jade cord seal) and stage visits as mats of equal height in rows under a cloth awning.
+- Foreign delegations carry their own dress ONLY on foreigners (Mexican guayabera and striped rebozo, Columbian pale suits, Caribbean madras head tie, Brazilian bright cotton, Chinese mandarin-collar jacket); name "no rebozo on any Maya" and "no caps" in the NEVER line; vary the partner nation, do not default to Chinese envoys.
+- Military without weapons: write "unarmed", "no weapons" and show vests, staffs, cutters, a relief map and folded leaves; weapon words in a positive line make the renderer draw rifles. Put weapons only in the NEVER line.
+- Never make the AI a character in a negotiation panel; show human scribes on a screenfold, day-keepers with devices folded shut.
+- Scene grids: reference 1 is a variation-sheet render (people for leaders, tourists for visits), not the all-white everyday sheet. Paste geo_block from docs/canon/maya.md. Jobs: work/r138/maya_geo_jobs.json.
+
+## 26 Oct 2026, Mexica geopolitics grids (state, leaders, visits, defence)
+- State pictures need a nation-marker rule, not flags: a nation shows itself by its dress, gateway or gift; the state emblem is a round turquoise mosaic disc with the cactus-on-rock glyph; guards hold staffs with feather-mosaic discs. Say "no weapon shown or aimed", not "unarmed soldiers" alone (the model adds rifles).
+- Foreign delegations: paste each guest's dress from THEIR world's canon in the sentence (Andean tunic-coat with tocapu yoke and red yacolla, no poncho; Longhouse frock coat with bead bands and gustoweh with one feather up one down; Maya white ipil/mantle; Chinese stand-collar silk; Atlantic dark tailored coat plus one local piece), and put "never Mexica dress on foreign guests" in the NEVER line.
+- AI kept out of the room: draw it as a lacquered basket of palm mirrors by the door; never a robot, avatar or face. Drones are "small round-bodied", hovering in shade.
+- Press and protest: reporters hold palm mirrors, tlacuilos sketch, a low stone lectern; no placards, no mic logos, no banners; security is topileh with short black staffs and white canal boats with jade lamps.
+- Keep scratchpad files uniquely named per world: a shared scratch name (geo_section.md) was overwritten by another world's agent mid-run.
+- geo_block lives in docs/canon/mexica.md ("Geopolitics, 25 Oct 2026"); grids `work/r138/mexica_geo_jobs.json` (prompts 2.7k and 3.1k chars).
