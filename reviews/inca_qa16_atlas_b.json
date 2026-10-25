@@ -1,0 +1,134 @@
+{
+ "images": [
+  {
+   "section": "Atlas ch.5-7 tourists",
+   "title": "inc_atl_tourists",
+   "path": "work/r94/inc_atl_tourists.jpg",
+   "severity_max": "critical",
+   "panel_verdicts": {
+    "1": "pass (minor)",
+    "2": "FAIL",
+    "3": "FAIL",
+    "4": "pass (minor)",
+    "5": "FAIL",
+    "6": "FAIL (major, Western tourists)",
+    "7": "FAIL (payment unclear)",
+    "8": "pass",
+    "9": "FAIL (major)"
+   },
+   "defects": [
+    {
+     "panel": "2 (The Qorikancha from outside)",
+     "region": "roofs, x~250-1270,y~20-200 of 1280 panel",
+     "type": "object",
+     "severity": "critical",
+     "description": "Pitched gabled/hipped grey metal-sheet roofs with chimney-like stack on the Qorikancha; canon requires flat or very low thatch-shaped roofs. Reads as modern Western/Alpine roofing.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (The Qorikancha from outside)",
+     "region": "gold band, x~270-990,y~75-160",
+     "type": "object",
+     "severity": "major",
+     "description": "Gold frieze is a thick patterned band (with a second one at right, x~995-1270,y~200-230) rather than ONE thin band; pattern shows glyph-like cartouches (pseudo-script risk).",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Moray terraces)",
+     "region": "left couple, x~10-480,y~160-700",
+     "type": "object",
+     "severity": "critical",
+     "description": "Visitors from our world: man with black logo-less backpack, jeans, green sweater; woman in jeans-style/Western knit with crossbody strap. Reads as modern Western tourists.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (An ayllu guest house)",
+     "region": "left family, x~8-545,y~60-700 and right x~1050-1275,y~455-700",
+     "type": "object",
+     "severity": "critical",
+     "description": "Two black backpacks, jeans, fleece/jacket and a leather zip rolling suitcase (our-world luggage); family reads as Western tourists.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (A guide and her group)",
+     "region": "left pair, x~10-345,y~130-700",
+     "type": "object",
+     "severity": "major",
+     "description": "Elderly man in dark zip jacket with wire-rim glasses and woman in knit cardigan read as Western; no clear world-nation dress cues.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (Textile stalls, Chinchero)",
+     "region": "payment hands, x~230-620,y~380-540",
+     "type": "anatomy",
+     "severity": "major",
+     "description": "Wrist-to-wrist payment does not read: customer's hand pinches/ties the red thread on vendor's wrist while the vendor's open palm lies flat; reads as bracelet-tying. Vendor's second hand floats at right. Fingers plausible but no clear wrist contact.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (Textile stalls, Chinchero)",
+     "region": "customer left, x~0-450,y~10-540",
+     "type": "object",
+     "severity": "minor",
+     "description": "Plain green T-shirt and curly-haired customer read as our-world tourist; face paint on right woman is fine.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Rack-railway tour to Pisaq)",
+     "region": "carriage underside, x~380-640,y~395-520",
+     "type": "physics",
+     "severity": "major",
+     "description": "Carriage hangs on a cliff edge with no visible rack rail or track under it; cantilevered walkway/guard rail only. Distant inclined line does not connect to this carriage's route.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Rack-railway tour to Pisaq)",
+     "region": "foreground children, x~10-390,y~230-700",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Back children partly merged (3 heads behind two hats, hands at x~330-400,y~340-360 ambiguous).",
+     "fix": "retouch"
+    },
+    {
+     "panel": "1 (Visitors at Saqsaywaman)",
+     "region": "whole panel",
+     "type": "object",
+     "severity": "minor",
+     "description": "Pass: zigzag polygonal ashlar reads right, no flags or text; minor tiny background figures soft.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "4 (Rimaq beach and port)",
+     "region": "right ship x~1000-1205,y~50-300",
+     "type": "object",
+     "severity": "minor",
+     "description": "Square-rigged sail ship, acceptable; reed boats with paddles at left are the only craft near shore (evolution rule: vessels should show 2035 tech).",
+     "fix": "retouch"
+    },
+    {
+     "panel": "8 (Arrival hall, Karmenqa)",
+     "region": "whole hall",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Pass: no flags/text; tracks converge to portal and continue both ways; platform lines OK. Distant crowd soft.",
+     "fix": "retouch"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 1,
+  "panels": 9,
+  "critical": 3,
+  "major": 4,
+  "minor": 5
+ },
+ "rerender_list": [
+  "inc_atl_tourists - panel 2 - pitched metal roofs, thick gold bands",
+  "panel 3 - Western tourists (backpack, jeans)",
+  "panel 5 - backpacks, jeans, suitcase",
+  "panel 6 - Western visitors",
+  "panel 7 - payment gesture unclear",
+  "panel 9 - carriage with no rack rail"
+ ]
+}
