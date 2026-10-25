@@ -183,25 +183,25 @@
    "kind": "factboard"
   },
   {
-   "match": "^geopolitics:",
+   "match": "geopolitics:",
    "section": "geopolitics",
    "group": "",
    "kind": "geo"
   },
   {
-   "match": "^digital:|digital life",
+   "match": "digital:|digital life",
    "section": "digital",
    "group": "",
    "kind": "digital"
   },
   {
-   "match": "^display:|public display",
+   "match": "display:|public display",
    "section": "display",
    "group": "",
    "kind": "display"
   },
   {
-   "match": "^variation:|wardrobe variation",
+   "match": "variation:|wardrobe variation",
    "section": "dress",
    "group": "Variations by region, age, trade and season",
    "kind": "ward_var"
@@ -3322,7 +3322,8 @@
     "leisure": "The ballgame never stopped. Ulama, the hip game played with a solid rubber ball, is still played in our world in Sinaloa. In Cemanahuac it fills stadiums.",
     "display": "Tenochtitlan in 2035 is full of messages, but none is written. A Tlatelolco trader would recognise the logic: you know what a stall sells by the colour band on its awning and the shape of the pile, you know the price by the small tray of cacao beans, and you know the goods are honest because the market judge's clay seal is on them. The state talks in a calm, plural voice, through painted calpolli walls renewed every twenty days, through Ollin colours on every panel in a quake drill, through the jade bead on a child's wrist.",
     "digital": "Digital life is as dense as ours but takes Mexica forms: the palm mirror in place of the phone, the screenfold for the tablet, woven cloth screens at home and trapezoid panels flush in tower walls. The machine counts and a person reads, so public screens target a place and an hour and never a face.",
-    "geopolitics": "The Federation is the pivot power of a tripolar order with the Atlantic Republic and China, not a superpower. Its dike doctrine is defence by denial and resilience: a one-year conscript duty, a civil-defence eagle order larger than the professional jaguar order, no nuclear weapons, and a summit every 260 days, the Nauhcampa Round."
+    "geopolitics": "The Federation is the pivot power of a tripolar order with the Atlantic Republic and China, not a superpower. Its dike doctrine is defence by denial and resilience: a one-year conscript duty, a civil-defence eagle order larger than the professional jaguar order, no nuclear weapons, and a summit every 260 days, the Nauhcampa Round.",
+    "story": ""
    },
    "group_leads": {
     "city|From above and afar": "Tenochtitlan is the capital of the Excan Tlatoloyan, the Mexica Federation, and with about 30 million people it is the largest city in its world. It lies at 2,240 metres on the floor of the Basin of Mexico, a closed highland valley ringed by volcanic ranges.",
@@ -3832,7 +3833,13 @@
       "docs/canon/mexica-timeline.md"
      ]
     }
-   ]
+   ],
+   "attach": {
+    "overview": "lf-factbook",
+    "history": "lf-timeline",
+    "geopolitics": "lf-geopolitics",
+    "story": "lf-story"
+   }
   },
   "inca": {
    "lead": "Tawantinsuyu is the world in which Atahualpa refuses to meet Pizarro at Cajamarca in 1532, so the Inca state is never conquered. In 2035 its capital Qosqo holds about 4 million people in its valley, living as guests of the mountain.",
@@ -4322,7 +4329,13 @@
       "docs/canon/inca-timeline.md"
      ]
     }
-   ]
+   ],
+   "attach": {
+    "overview": "lf-factbook",
+    "history": "lf-timeline",
+    "geopolitics": "lf-geopolitics",
+    "story": "lf-story"
+   }
   },
   "maya": {
    "lead": "The Maya League is the world in which the conquest of Yucat\u00e1n fails and the kingdoms never fall. In 2035 its capital Ichkaansiho' is a garden city in forest of about 6 million people, in a drought year, with libraries that were never burned.",
@@ -4888,7 +4901,13 @@
       "docs/canon/maya-timeline.md"
      ]
     }
-   ]
+   ],
+   "attach": {
+    "overview": "lf-factbook",
+    "history": "lf-timeline",
+    "geopolitics": "lf-geopolitics",
+    "story": "lf-story"
+   }
   },
   "haud": {
    "lead": "The Longhouse Confederacy is the world in which the 1600s epidemics never come and the colonies stay on the coast. In 2035 its capital Onondaga is a linear longhouse city of about 1.6 million people on a small lake, where nothing rises above five storeys.",
@@ -5384,7 +5403,117 @@
       "docs/canon/haudenosaunee-timeline.md"
      ]
     }
+   ],
+   "attach": {
+    "overview": "lf-factbook",
+    "history": "lf-timeline",
+    "geopolitics": "lf-geopolitics",
+    "story": "lf-story"
+   }
+  }
+ },
+ "chapters": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "sections": [
+    "overview"
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History and divergence",
+   "lead": "Real history up to the turning point, then the dated chain of consequences to 2035.",
+   "sections": [
+    "history"
+   ]
+  },
+  {
+   "id": "land",
+   "title": "Land and climate",
+   "lead": "Geography, maps and the seasons.",
+   "sections": [
+    "geography",
+    "climate"
+   ]
+  },
+  {
+   "id": "people",
+   "title": "People and daily life",
+   "lead": "Who lives here, how they dress, eat, learn, heal, worship and write.",
+   "sections": [
+    "society",
+    "dress",
+    "food",
+    "health",
+    "language",
+    "religion"
+   ]
+  },
+  {
+   "id": "state",
+   "title": "State, power and defence",
+   "lead": "Government and law, geopolitics, leaders and the armed forces.",
+   "sections": [
+    "government",
+    "geopolitics",
+    "defence"
+   ]
+  },
+  {
+   "id": "economy",
+   "title": "Economy and the land",
+   "lead": "Trade, work, farms, markets and how a world advertises itself.",
+   "sections": [
+    "economy",
+    "rural",
+    "display"
+   ]
+  },
+  {
+   "id": "built",
+   "title": "Cities and the built world",
+   "lead": "Architecture through time, the city from above and street level, interiors and transport.",
+   "sections": [
+    "architecture",
+    "city",
+    "interiors",
+    "transport"
+   ]
+  },
+  {
+   "id": "culture",
+   "title": "Technology, culture and visitors",
+   "lead": "Science, AI and devices; sport, music and leisure; the people who come to visit.",
+   "sections": [
+    "technology",
+    "digital",
+    "leisure",
+    "tourism"
+   ]
+  },
+  {
+   "id": "stories",
+   "title": "Stories and reference",
+   "lead": "The forces that generate this world's future, and the expert notes behind every image.",
+   "sections": [
+    "story",
+    "grades"
    ]
   }
- }
+ ],
+ "story_refs": [
+  "ai",
+  "governance",
+  "religion",
+  "geo",
+  "defence",
+  "scale"
+ ],
+ "history_refs": [
+  "arch_t1",
+  "arch_t2",
+  "ward_t1",
+  "ward_t2"
+ ]
 }

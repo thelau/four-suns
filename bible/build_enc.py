@@ -156,6 +156,35 @@ for w in worlds:
             if os.path.exists(P('../'+fp)): parts.append(md2html(open(P('../'+fp)).read()))
         if parts: lf.append(dict(id=spec['id'],title=spec['title'],html='\n'.join(parts),lead=spec.get('lead','')))
     w['longform']=lf
+    # --- chapters, attached long-form texts and cross-reference image groups
+    secs={s['id']:s for s in w['sections']}
+    figs_by_kind={}
+    for s in w['sections']:
+        for g in s['groups']:
+            for f in g['figs']: figs_by_kind.setdefault(f['kind'],f)
+    def grp(name,lead,kinds):
+        fl=[dict(figs_by_kind[k]) for k in kinds if k in figs_by_kind]
+        return dict(name=name,lead=lead,figs=fl,row=False) if fl else None
+    if 'history' in secs:
+        g=grp('Seen through the centuries','Buildings and dress from before the turning point to 2035.',E['history_refs'])
+        if g: secs['history']['groups'].append(g)
+    story=dict(id='story',title='Story engine and seeds',lead=E['worlds'][w['id']]['leads'].get('story',''),groups=[],to_make=[],textual=False)
+    g=grp('Where the forces show','The institutions, beliefs, economy and armed forces the stories push against.',E['story_refs'])
+    if g: story['groups'].append(g)
+    w['sections'].append(story); secs['story']=story
+    lfm={x['id']:x for x in lf}
+    for sid,lid in E['worlds'][w['id']].get('attach',{}).items():
+        if sid in secs and lid in lfm: secs[sid]['lf']=[lfm[lid]]
+    w['longform']=[]
+    chs=[]; placed=set()
+    for c in E['chapters']:
+        ids=[i for i in c['sections'] if i in secs]
+        for i in ids: secs[i]['ch']=c['id']; placed.add(i)
+        if ids: chs.append(dict(id=c['id'],title=c['title'],lead=c.get('lead',''),sids=ids))
+    rest=[i for i in secs if i not in placed]
+    for i in rest: secs[i]['ch']=chs[-1]['id']; chs[-1]['sids'].append(i)
+    w['chapters']=chs
+    w['sections']=[secs[i] for c in chs for i in c['sids']]
 used = set()
 for w in worlds:
     for s in w["sections"]:
