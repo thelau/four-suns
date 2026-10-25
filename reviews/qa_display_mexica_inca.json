@@ -1,0 +1,397 @@
+{
+ "summary": {
+  "commerce_state_religion_read": "Mostly yes: commerce by goods, plaques, cords and trays; state by walls, panels, cords; religion kept out of streets. Weak: Mexica panel 6 reads as a flag-like state emblem; Inca hangings read as banners.",
+  "no_text": "No letters, numbers or logos found at inspected zoom; two glyph-like risks in mexica display_2 panel 7 (hazard sign exclamation and distant small signs)",
+  "failing": [
+   "mexica display_1 P3",
+   "mexica display_2 P7",
+   "inca display_1 P7",
+   "inca display_1 P8",
+   "inca display_2 P4",
+   "inca display_2 P6"
+  ]
+ },
+ "grids": {
+  "mexica/display_1.jpg": [
+   {
+    "panel": 1,
+    "verdict": "QUESTION",
+    "severity": "low",
+    "bbox_in_panel_frac": [
+     0.55,
+     0.0,
+     1,
+     0.2
+    ],
+    "note": "Distant stepped pyramid silhouettes on skyline read as second sacred zone; towers should be shaft kit",
+    "fix": "Re-render with shaft towers only, or accept as Templo Mayor if framed so"
+   },
+   {
+    "panel": 2,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Cacao tray, pay-disc with cacao pictogram, palm mirror; hooks correct; no text",
+    "fix": ""
+   },
+   {
+    "panel": 3,
+    "verdict": "FAIL",
+    "severity": "high",
+    "bbox_in_panel_frac": [
+     0.15,
+     0.4,
+     0.85,
+     0.85
+    ],
+    "note": "Brass balance scales (hard-rule violation); apron/dais band is hook band OK",
+    "fix": "Single-frame re-render: judge with a stone dais, clay seal and cloth only; replace balance with weighing cord/stone weights, no brass"
+   },
+   {
+    "panel": 4,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Black staff leaning at lintel, no sign; boat porters fine",
+    "fix": ""
+   },
+   {
+    "panel": 5,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Crier with conch and drum, foam pour, copal smoke; hands ok",
+    "fix": ""
+   },
+   {
+    "panel": 6,
+    "verdict": "QUESTION",
+    "severity": "low",
+    "bbox_in_panel_frac": [
+     0.0,
+     0.0,
+     1,
+     0.5
+    ],
+    "note": "Long vertical cloth curtains read slightly banner-like, but hang at shop doors with round plaques; pictograms only, no text",
+    "fix": "Shorten curtains to split door curtains"
+   },
+   {
+    "panel": 7,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Trike with maker pictogram and stripe; no text; check robot ok",
+    "fix": ""
+   },
+   {
+    "panel": 8,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Plain glowing panel with maize; feather wall",
+    "fix": ""
+   },
+   {
+    "panel": 9,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Marks only; bean tray; no text",
+    "fix": ""
+   }
+  ],
+  "mexica/display_2.jpg": [
+   {
+    "panel": 1,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Veintena wall: hook/chevron border, flat figures, tap and hand; no text",
+    "fix": ""
+   },
+   {
+    "panel": 2,
+    "verdict": "QUESTION",
+    "severity": "low",
+    "bbox_in_panel_frac": [
+     0.15,
+     0.0,
+     0.85,
+     0.45
+    ],
+    "note": "Ollin red/turquoise panels sit on a stepped pyramid-like terraced building (second stepped silhouette); crowd faces fine",
+    "fix": "Make the building a shaft tower or a non-stepped hall"
+   },
+   {
+    "panel": 3,
+    "verdict": "PASS",
+    "severity": "low",
+    "bbox_in_panel_frac": null,
+    "note": "Blood pavilion with drop and herb plaques; IV bag/stand slightly clinical-Western but acceptable; no cross",
+    "fix": ""
+   },
+   {
+    "panel": 4,
+    "verdict": "QUESTION",
+    "severity": "low",
+    "bbox_in_panel_frac": [
+     0.07,
+     0.3,
+     0.4,
+     0.75
+    ],
+    "note": "Man holds a bound book (leaves with plant pictograms) that reads as a Western book; census screenfold should be zig-zag",
+    "fix": "Make it a folded screenfold"
+   },
+   {
+    "panel": 5,
+    "verdict": "QUESTION",
+    "severity": "low",
+    "bbox_in_panel_frac": [
+     0.75,
+     0.35,
+     1,
+     0.5
+    ],
+    "note": "Elder holds a flat board like a clipboard; jars carry pictograms (good, no text)",
+    "fix": "Replace with a cord or a small amate scroll"
+   },
+   {
+    "panel": 6,
+    "verdict": "QUESTION",
+    "severity": "medium",
+    "bbox_in_panel_frac": [
+     0.15,
+     0.0,
+     0.85,
+     0.55
+    ],
+    "note": "Large flat teal screen with gold diadem and eagle: matches canon but the diadem reads as a Western crown (pointed tiara) and the eagle is flag-like",
+    "fix": "Make diadem a turquoise xiuhuitzolli band; screen as glowing panel with frame"
+   },
+   {
+    "panel": 7,
+    "verdict": "FAIL",
+    "severity": "high",
+    "bbox_in_panel_frac": [
+     0.0,
+     0.45,
+     0.4,
+     0.95
+    ],
+    "note": "Foreign kit: man with backpack and jeans and sneakers, woman with shoulder bag; sign has hazard triangle with exclamation mark and distant small signs have glyph-like marks; footprint trail OK",
+    "fix": "Re-render: bundles/baskets and canon clothing; sign panel with a plain triangle and no exclamation mark, distant signs blank"
+   },
+   {
+    "panel": 8,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Round black discs, drums; no banners; fine",
+    "fix": ""
+   },
+   {
+    "panel": 9,
+    "verdict": "QUESTION",
+    "severity": "medium",
+    "bbox_in_panel_frac": [
+     0.0,
+     0.0,
+     1,
+     0.6
+    ],
+    "note": "Left tiered pagoda-like green finial on a roof reads as an Asian spire; marigold arches OK in feast window; sacred precinct stepped",
+    "fix": "Remove the tiered finial"
+   }
+  ],
+  "inca/display_1.jpg": [
+   {
+    "panel": 1,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Heaps on mantle, yapa, bracelet bar; faces fine",
+    "fix": ""
+   },
+   {
+    "panel": 2,
+    "verdict": "QUESTION",
+    "severity": "low",
+    "bbox_in_panel_frac": [
+     0.0,
+     0.8,
+     1,
+     1.0
+    ],
+    "note": "Cloth border has many small tocapu-like cells in a band (rule: few large separate cells); the main cells are large and OK",
+    "fix": "Accept or re-render hanging with one large cell only"
+   },
+   {
+    "panel": 3,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Cord tag with knots, one large selvage cell; hands good",
+    "fix": ""
+   },
+   {
+    "panel": 4,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Facade band with one large cell, picture panel (bed, bowl), cord; tram ok",
+    "fix": ""
+   },
+   {
+    "panel": 5,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Steam bowl panel, skewers; no text",
+    "fix": ""
+   },
+   {
+    "panel": 6,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Pots, bell, kiln; large cell on lintel",
+    "fix": ""
+   },
+   {
+    "panel": 7,
+    "verdict": "FAIL",
+    "severity": "high",
+    "bbox_in_panel_frac": [
+     0.58,
+     0.38,
+     0.8,
+     0.7
+    ],
+    "note": "Brimmed hats: brown wide-brim hat on central man; hats on background figures; vaguely flat-cap/brim figures at far left",
+    "fix": "Re-render with chullo or bare head, headband for all figures"
+   },
+   {
+    "panel": 8,
+    "verdict": "FAIL",
+    "severity": "high",
+    "bbox_in_panel_frac": [
+     0.0,
+     0.0,
+     1,
+     1.0
+    ],
+    "note": "Wooden square-rigged sailing ship (15xx look), bearded European-looking men, riding boots, wooden pallets, brimmed-peak helmets on workers, wooden crane, lamp posts; breaks Inca evolution rule",
+    "fix": "Re-render: composite wing-sail or cargo hull, hardhat-free bare heads, Andean faces, bronze/steel crane, bales on bronze trolleys"
+   },
+   {
+    "panel": 9,
+    "verdict": "QUESTION",
+    "severity": "low",
+    "bbox_in_panel_frac": [
+     0.0,
+     0.0,
+     0.5,
+     0.4
+    ],
+    "note": "Background city looks like generic Western apartment blocks and poles; conch and cord handover fine",
+    "fix": "Replace background with kancha towers"
+   }
+  ],
+  "inca/display_2.jpg": [
+   {
+    "panel": 1,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Cord rack and picture panel; no text",
+    "fix": ""
+   },
+   {
+    "panel": 2,
+    "verdict": "QUESTION",
+    "severity": "medium",
+    "bbox_in_panel_frac": [
+     0.0,
+     0.0,
+     1,
+     0.65
+    ],
+    "note": "Four tall fringed cloth hangings in a row hang flat from rails with one large cell each (canon); but the navy/green/red/ochre row reads as banners/flags; also ponchos with diagonal multicolour bands read as tricolour",
+    "fix": "Hang fewer (1-2), not in a row, no fringed pennant look"
+   },
+   {
+    "panel": 3,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Folk mural with separate tocapu cells; children and weavers; no text; check cells are separate (they are)",
+    "fix": ""
+   },
+   {
+    "panel": 4,
+    "verdict": "FAIL",
+    "severity": "medium",
+    "bbox_in_panel_frac": [
+     0.55,
+     0.27,
+     0.65,
+     0.5
+    ],
+    "note": "Crier-side worker wears a brimmed hard hat; panpipers have red brimmed hats; Greek-key meander cuff bands on uniform",
+    "fix": "Use chullo or bare head; replace meander with separate cells"
+   },
+   {
+    "panel": 5,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Bronze bell, picture panel; cord rack; children fine",
+    "fix": ""
+   },
+   {
+    "panel": 6,
+    "verdict": "FAIL",
+    "severity": "medium",
+    "bbox_in_panel_frac": [
+     0.0,
+     0.3,
+     0.45,
+     0.6
+    ],
+    "note": "Street sweepers wear peaked caps (brimmed) with an emblem on the cap; uniform bands are Greek-key meander",
+    "fix": "Bare heads or chullo; bands as separate large cells"
+   },
+   {
+    "panel": 7,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Tram, sun disc plaque, cord rack, large cell hangings",
+    "fix": ""
+   },
+   {
+    "panel": 8,
+    "verdict": "QUESTION",
+    "severity": "low",
+    "bbox_in_panel_frac": [
+     0.2,
+     0.0,
+     0.8,
+     0.7
+    ],
+    "note": "Sapa Inca portrait on a plaza screen: allowed by canon for a national address, but the painterly framed portrait reads as a leader poster; faces and hands OK",
+    "fix": "Add crowd-lit glowing panel frame; keep"
+   },
+   {
+    "panel": 9,
+    "verdict": "PASS",
+    "severity": "-",
+    "bbox_in_panel_frac": null,
+    "note": "Huaca cairn with coca and cloth; ceque studs; fine",
+    "fix": ""
+   }
+  ]
+ }
+}

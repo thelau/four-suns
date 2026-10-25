@@ -20,7 +20,7 @@ groups={}
 for r in R:
     img,pn=r['image'],int(re.sub(r'\D','',str(r['panel'])) or 1)
     if only and img not in only: continue
-    for pre in ('r3_','r2_','rs_','rr_'):
+    for pre in ('r4_','r3_','r2_','rs_','rr_'):
         k=f'{pre}{w}_{img}_{pn}'
         if k in res and os.path.exists(f"renders/full/{re.search(r'/([0-9a-f-]{36})-image',res[k][1]['url']).group(1)}.png"):
             groups.setdefault(img,[]).append((res[k][0],k,pn-1 if MAP[img][1]*MAP[img][2]>1 else 0)); break
