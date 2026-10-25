@@ -53,3 +53,12 @@ analysing images for artefacts: missing limbs, impossible physics, wrong design,
   **Rupert's Land** (Inca), **Columbia** and **Upper Canada** (Maya).
 - 24 Oct: **urban scale** becomes an explicit graded criterion (Laurent: cities don't feel large / urban enough).
 - 24 Oct: project migrated to Claude Code to cut usage (Laurent).
+
+## 25 Oct — Mexica r19–r25 grading (expert panel)
+- Canon clarification, Templo Mayor massing: ONE stepped pyramid, a single mass, whose TWO parallel stairs climb side by side to two small shrine houses on the one summit (blue-white Tlaloc left/north, red-white Huitzilopochtli right/south); never two separate pyramids each with its own stair, never a dome. The round Ehecatl temple is a low cylinder on a round stepped base with a conical roof, smaller than either shrine, never a domed rotunda. Reason: the new cities panel 1 drew two separate pyramids and the dusk scale view a capitol-like dome. Grades: reviews/mexica_grades_r25.json.
+
+## 25 Oct — Inca r19–r25 grading (expert panel)
+- Canon clarification, coastal roofs: Rimaq uses flat roof terraces with solar shade canopies (rainless desert). The steep thatch-shaped bronze roof is highland-only. Coastal friezes are Chimu-derived clay reliefs in the wall colour, with painted tocapu only on livery. Reason: the new cities panel 3 put steep dark pyramid roofs and flag-like painted tocapu friezes on the coast, so it read as chateau or art-deco and lost the regional difference. Grades: reviews/inca_grades_r25.json.
+
+## 25 Oct — Haudenosaunee r19–r25 grading (expert panel)
+- Canon clarification, white-pine emblem: only on vehicle and vessel liveries and as one small rigid gable plaque or pictogram sign panel; never on hanging cloth banners, pennants or pole flags. Reason: scale_dusk hung about eight green and oxblood pine banners from the gables, which read as Western civic heraldry (the cities panel 4 pole panels come close). Grades: reviews/haud_grades_r25.json.

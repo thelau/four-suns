@@ -1,0 +1,45 @@
+{
+ "inc_cities_p3": {
+  "slot": "cities",
+  "aspect_ratio": "4:3",
+  "patch": {
+   "rerender": [
+    "inc_cities_p3 (must)"
+   ],
+   "aspect": "4:3, cover-crop and paste with scripts/assemble.py box x2569-3840 y0-1072, keep caption"
+  }
+ },
+ "inc_arch_t2_p7": {
+  "slot": "arch_t2",
+  "aspect_ratio": "16:9",
+  "patch": {
+   "rerender": [
+    "inc_arch_t2_p7 (must)"
+   ],
+   "aspect": "16:9, cover-crop and paste with scripts/assemble.py box x0-1272 y1432-2160, keep caption",
+   "next_pass": "p1/p2 period dress from ward_t2"
+  }
+ },
+ "inc_context_p4": {
+  "slot": "context",
+  "aspect_ratio": "16:9",
+  "patch": {
+   "rerender": [
+    "inc_context_p4 (must)",
+    "inc_context_p6 (should)"
+   ],
+   "aspect": "16:9, cover-crop and paste with scripts/assemble.py: p4 box x0-1271 y722-1426, p6 box x2570-3840 y722-1426, keep captions"
+  }
+ },
+ "inc_context_p6": {
+  "slot": "context",
+  "aspect_ratio": "16:9",
+  "patch": {
+   "rerender": [
+    "inc_context_p4 (must)",
+    "inc_context_p6 (should)"
+   ],
+   "aspect": "16:9, cover-crop and paste with scripts/assemble.py: p4 box x0-1271 y722-1426, p6 box x2570-3840 y722-1426, keep captions"
+  }
+ }
+}

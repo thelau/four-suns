@@ -48,6 +48,7 @@ The code-drawn reference sheet is `canon/haudenosaunee/ornament_ref.png` (hosted
 - Vessels: hydrofoils foil only on open deep water; ferries everywhere wear the forest-green and oxblood pine-emblem livery.
 - Signage: blank glowing panels, wampum plaques or clan-animal pictograms (turtle, wolf, bear, deer, eel, beaver, heron, hawk, snipe); any code caption must use the name of the correct nation (no Oneida 'Onayoteh' in Onondaga).
 - Superseded anchor (ff2f7b58) retired: archive only, never a reference.
+- White-pine emblem (25 Oct): only on vehicle and vessel liveries and as one small rigid gable plaque or pictogram sign panel; never on hanging cloth banners, pennants or pole flags, which read as Western civic heraldry.
 
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
 

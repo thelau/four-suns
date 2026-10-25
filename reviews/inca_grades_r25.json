@@ -1,0 +1,141 @@
+{
+ "cities": {
+  "grade": "B+ / A-",
+  "verdict": "NEEDS RE-RENDER",
+  "better_than_old": true,
+  "notes": [
+   "p1 Qosqo (new): the scale problem is fixed. Saqsaywaman's zigzag walls sit in the foreground, a dense fabric runs down the whole valley into haze, trams fill the main avenue, a gondola climbs the lesser hill, and the peaks are untouched. It reads as a big capital, not a hill town.",
+   "p1 grammar: most towers are only 4-8 storeys, square, with pyramidal hipped caps. At pause they read like a Himalayan watchtower town rather than 6-20 storey stacked kancha compounds. The Qorikancha (dark hall, centre) has no readable gold band. Minor.",
+   "p2 Kitu (new): strong. A long green volcanic valley, a cloud-capped untouched summit, a tram avenue, two gondola lines and a rack train. Small pavilion caps on the towers lean slightly wedding-cake. There are no clear Canari stepped motifs (nit).",
+   "p3 Rimaq (new) CANON FAIL on regional architecture. The megaport is excellent (gantries, rail yards, a twin-hull freighter, junk traders). But the city is andesite-style blocks under steep dark pyramid roofs with big painted tocapu friezes. On a rainless coast that reads as chateau or art-deco and looks like signal flags. Canon says the coast is adobe and rammed earth with Chimu-derived friezes, so the regional difference the panel exists to show is lost.",
+   "Unchanged p4-p6 glanced: no regressions."
+  ],
+  "patch": {
+   "rerender": [
+    "inc_cities_p3 (must)"
+   ],
+   "aspect": "4:3, cover-crop and paste with scripts/assemble.py box x2569-3840 y0-1072, keep caption"
+  },
+  "prompt_r26": {
+   "inc_cities_p3": "Hyper-realistic documentary photograph, one single 4:3 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, glyph-like marks, logos or flags anywhere; signs are plain glowing panels or tocapu squares. Tocapu are separate square cells, each a different motif, in bands of 6 to 8; never a meander or spiral. Grid panel: bright hazy coastal light, high aerial angle. WORLD (Pacific coast, rainless desert): Rimaq is built in adobe and rammed earth, not andesite: broad stepped terrace-towers 8 to 20 storeys with battered sand-coloured earthen walls, FLAT roof terraces under solar shade canopies, deep trapezoidal window reveals, Chimu-derived relief friezes cut into the clay itself (diamond lattice, stepped waves, small fish and seabird rows, same colour as the wall, unpainted); painted colour only as tocapu squares on rail and crane livery. Never steep or pyramid roofs on the coast, never chateau, art-deco or castle silhouettes. PEOPLE, tiny: dock crews in navy workwear with tocapu bands and soft caps. SCALE: Rimaq is the empire's megaport: the earthen city runs unbroken along the coast and inland to the bluffs, fading into garua haze. SCENE: aerial from 400 m over the harbour: a megaport with blue gantry cranes, container stacks, rail yards with electric freight trains, two pentamaran freighters (one long main hull and four slim outrigger hulls) at the quay; two small junk-sail China traders among them; behind, kilometres of stepped earthen terrace-towers with flat solar roofs, a tram avenue and a gondola line up the desert bluffs, bare ochre hills beyond. NEVER: steep dark roofs, flag-like squares, castles, villages, large foreground people, round arches, meanders, text."
+  }
+ },
+ "arch_t1": {
+  "grade": "A / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "p1 Before 1532 (new): a dense grid of thatched kancha compounds along the stone-lined Huatanay, hearth smoke, terraces on the hill above, and the Qorikancha as a long ashlar hall with a single thin gold band. It finally reads as a capital. No churches, no arches.",
+   "p1 nit: Saqsaywaman reads as stacked terraces rather than the three zigzag walls. The slab bridge over the canal is correct.",
+   "p2 1580s road station (new): a tambo with a trapezoidal gate, a fine-masonry kancha, and a llama caravan with every animal separate on four legs. Drovers in chullo with chuspa.",
+   "p2 nits: the drovers' tunics have cap sleeves over red undersleeves (canon unku is sleeveless). The background man wears a black-and-white poncho, a post-contact garment. Footwear reads as modern boots. All only on pause.",
+   "Unchanged p3-p9: no regressions; seams clean (the 18 px stale strip at y=810 was fixed)."
+  ],
+  "patch": null,
+  "prompt_r26": null
+ },
+ "arch_t2": {
+  "grade": "B+ / A-",
+  "verdict": "NEEDS RE-RENDER",
+  "better_than_old": true,
+  "notes": [
+   "p1 1900s gorge power station (new): a battered ashlar powerhouse with trapezoidal turbine bays, a steep dark-metal roof, penstocks and a dam. Good architecture.",
+   "p2 1930s carved deco (new): a trapezoidal cliff portal under a wall of separate tocapu cells. Correct ornament.",
+   "p1/p2 period drift: both crowds wear the 2035 people_block (wrap jackets with toggles, trainers, a modern backpack) with the same casting (charcoal man, indigo woman, ochre child, red elder, navy worker) in both panels. 1900s and 1930s are not readable from the clothes. Next pass: use the wardrobe timeline grids for period dress.",
+   "p7 2012 Inti Raymi (new) CANON FAIL: the litter bearers are in everyday charcoal wrap jackets and trainers, which reads as commuters carrying the Sapa Inka. Background celebrants wear large red-and-yellow feather crowns (about x830-1020, y1745-1800 native), and canon reserves feathers for the Sapa Inka (celebrants wear llautu, no crown). The occasion_block was not used for a ceremony panel.",
+   "p8 2027 robot carving (new): best new panel. Electric wire-saw rigs with tocapu livery cut a trapezoidal doorway, with a flower and coca offering on a tocapu cloth and crews in navy with soft caps. The QA suspect marks are geometric tocapu; no text.",
+   "p9 2035 stacked kancha towers (new): terraced compounds, steep dark roofs, a tram avenue with a plaza crowd, gondola, rack train, fabric into haze. It now reads as a district. Nit: a few vertical red-yellow-blue stripe panels at the right edge read like a tricolour (about x3650-3715, y1872-1932)."
+  ],
+  "patch": {
+   "rerender": [
+    "inc_arch_t2_p7 (must)"
+   ],
+   "aspect": "16:9, cover-crop and paste with scripts/assemble.py box x0-1272 y1432-2160, keep caption",
+   "next_pass": "p1/p2 period dress from ward_t2"
+  },
+  "prompt_r26": {
+   "inc_arch_t2_p7": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, glyph-like marks, logos or flags anywhere; signs are plain glowing panels or tocapu squares. Tocapu are separate square cells, each a different motif, in bands of 6 to 8; never a meander or spiral. Grid panel: golden dawn light, 35mm. WORLD: Haukaypata plaza, Qosqo: fine polygonal andesite buildings with trapezoidal doors and steep thatch-shaped roofs, mountains behind. OCCASION (ceremony): the Sapa Inka alone wears the red mascaypacha fringe on a woven llautu and two upright qorikenke feathers, seated on a litter dressed in tocapu cloth; sixteen litter bearers in matching red tapestry uncu with tocapu waistbands, llautu headbands, sandals; celebrants in red tapestry uncu with a tocapu waistband, a gold sun-disc pectoral, woven llautu headband (no crowns, no feather headdresses), staffs; ayllu elders in long grey wool robes with woven sashes and earspools. PEOPLE watching (2012): Andean faces, varied ages, no twins; men in wool jackets, women in mid-calf anacu dresses with a tocapu hem and a lliclla pinned by a silver tupu, flat head cloth, braids; children in knit leg warmers. SCENE: 2012 Inti Raymi: the litter procession crosses the plaza from left to right at dawn; ranks of celebrants behind; thousands of spectators packed around the plaza edges and on terraces, small in frame; the sun rising over the eastern ridge. NEVER: feather crowns or fans on anyone but the Sapa Inka, commuters carrying the litter, ponchos, brimmed hats, round arches, gold roofs, flags, text."
+  }
+ },
+ "arch35": {
+  "grade": "A / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "p5 market (new): a stone hall with trapezoidal end openings, a timber roof, blank glowing fascia panels, delivery drones, cargo trikes, potatoes, maize and woven goods, and a canon cast. There are no letters on caps or chests; the Chinese/Latin text problem is gone.",
+   "Nits: the cord-tally device is not visible. The charcoal-man/indigo-woman/ochre-child trio repeats the arch_t2 p1/p2 casting (continuity, not anatomy).",
+   "Unchanged p1-p4, p6-p9 glanced: no regressions."
+  ],
+  "patch": null,
+  "prompt_r26": null
+ },
+ "context": {
+  "grade": "A- / B+",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": true,
+  "notes": [
+   "p2 gondola (new): seen past a passenger, a valley floor packed with battered kancha towers under steep dark roofs, a tram avenue, a rack train, cabins on pylons, carved terraces and a tocapu seat band. Clear scale win. The passenger fills the left edge at full height. This is acceptable for an in-cabin context shot, but she covers part of the view.",
+   "Pre-existing, unchanged, but now a canon breach under the new scale/no-castle rule: p4 terrace lunch has a full castle citadel behind the diners, with pyramid-capped keeps trimmed in gold (about x240-730, y740-990 native). Anyone watching sees it.",
+   "Pre-existing: p6 storehouse has a castle-like hill compound with a spire or mast behind the keeper (about x3130-3470, y725-825 native).",
+   "Other panels: no regressions."
+  ],
+  "patch": {
+   "rerender": [
+    "inc_context_p4 (must)",
+    "inc_context_p6 (should)"
+   ],
+   "aspect": "16:9, cover-crop and paste with scripts/assemble.py: p4 box x0-1271 y722-1426, p6 box x2570-3840 y722-1426, keep captions"
+  },
+  "prompt_r26": {
+   "inc_context_p4": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, glyph-like marks, logos or flags anywhere; signs are plain glowing panels or tocapu squares. Tocapu are separate square cells, each a different motif, in bands of 6 to 8; never a meander or spiral. Grid panel: clear midday light, 50mm. WORLD: guests of the mountain: snow peaks and ridgelines untouched; the city fills the valley floor, lesser hills carry terraces and carved districts. Towers: kancha compounds stacked 6 to 20 storeys, battered walls of polygonal pillowed andesite, trapezoidal doors and window heads, glass infill, terrace gardens, one steep thatch-shaped roof per block in matte bronze or dark metal. Lintels, never round arches; never gold roofs, clay tiles, domes, spires, crosses, castles, keeps, turrets or tiered pagoda roofs. PEOPLE (Andean faces, varied ages, no twins): men short-haired in asymmetric charcoal, indigo or ochre wool wrap jackets with a cord toggle and a tocapu chest band, tapered trousers, trainers, never brimmed hats; women in straight mid-calf anacu dresses (indigo, maroon, black) with a tocapu hem, a lliclla pinned by one round silver tupu, flat-folded head cloth, braids; elders in deep red; children in ochre wrap tops. SCENE: terrace lunch on a carved terrace on a lesser hill: four diners at a low stone table with a tocapu cloth, a woman in an indigo anacu, a man in a charcoal wrap jacket, an elder woman in deep red, a courier in a cream knit top with a chuspa; boiled potatoes, oca, quinoa, roast cuy, ají amarillo, chicha poured from a small jug into a pair of qiru; diners seated in the lower left, under half the frame height. Beyond, the open right two thirds: the valley floor packed with 6-20 storey kancha towers on straight avenues, a gondola line, a tram, terraces on the lesser hills, the city fading into haze; snow peaks untouched. NEVER: castles, citadels, keeps, conical roofs, gold trim, tomatoes, limes, text.",
+   "inc_context_p6": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, glyph-like marks, logos or flags anywhere; signs are plain glowing panels or tocapu squares. Tocapu are separate square cells, each a different motif, in bands of 6 to 8; never a meander or spiral. Grid panel: warm afternoon light, 50mm. WORLD: guests of the mountain: snow peaks and ridgelines untouched; the city fills the valley floor, lesser hills carry terraces and carved districts. Towers: kancha compounds stacked 6 to 20 storeys, battered walls of polygonal pillowed andesite, trapezoidal doors and window heads, glass infill, terrace gardens, one steep thatch-shaped roof per block in matte bronze or dark metal. Lintels, never round arches; never gold roofs, clay tiles, domes, spires, crosses, castles, keeps, turrets or tiered pagoda roofs. PEOPLE: storehouse keeper in an indigo tunic over trousers with a tocapu chest band and quipu cords in his hands; crews in navy workwear with tocapu bands and soft caps; Andean faces, varied ages. SCENE: a heritage row of qollqa storehouses of fitted stone with straw thatch (heritage rows keep thatch) along a stone lane, sacks of chuño and bales of coca leaf at the doors; the keeper in the middle ground, waist up, checking his cords; crews moving bales on an electric cart. Behind, on the lesser hill, a carved terrace district of stacked kancha towers with steep matte bronze roofs, and the dense city beyond in haze; peaks untouched. NEVER: castles, keeps, spires, masts, conical towers, gold, text."
+  }
+ },
+ "scale_dusk": {
+  "grade": "A- / B+",
+  "verdict": "APPROVED",
+  "better_than_old": null,
+  "notes": [
+   "Scale: excellent, the best proof of 4 million so far. Lit fabric fills the valley to 30 km of haze, radiating sightline avenues, a vast lit Haukaypata with thousands of tiny figures, two tram lines, a rack railway on the right slope, a gondola line on pylons, lit terrace districts on the lesser hills, and dark untouched peaks.",
+   "Canon: the Qorikancha is the one sacred zone at the plaza head with a thin gold frieze band. But it is a flat-roofed box (Egyptian or museum-like), not the long ashlar hall under a steep matte bronze roof set by the anchor.",
+   "Evolution: the foreground towers carry steep dark roofs and tocapu bands. The mid-distance fabric reads as generic lit high-rise slabs with small hipped caps; at night this is tolerable, but strip-the-paint is borderline.",
+   "Five walkers on the left terrace are about 15% of frame height and stand off the main view: they pass the scale rule. No text found at native zoom."
+  ],
+  "patch": {
+   "next_pass": "if re-rendered: Qorikancha as a long ashlar hall under one steep matte bronze roof; mid-distance towers with battered walls and steep bronze roofs"
+  },
+  "prompt_r26": null
+ },
+ "scale_rush": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": null,
+  "notes": [
+   "Scale: strong. The 200mm canyon of terraced stone towers runs to a snow peak, with two trams, cyclists, hundreds of commuters, gondola cabins overhead, a rack train on a viaduct and a lesser hill carved to its top. The peaks are untouched.",
+   "Defect (text): a navy worker's chest band reads as pseudo-numerals ('6886') at about x2905-2973, y1863-1883. A man's back band reads as pseudo-letters at about x3242-3313, y1938-1963. Minor in frame, but it is text.",
+   "Defect (anatomy): the elder woman in a red lliclla at x3053-3093, y1813-1857 has a smeared dark, mask-like face. Visible on pause.",
+   "Canon nits: some tower roofs read as real straw thatch rather than thatch-shaped bronze. Walls are mostly vertical ashlar with few trapezoidal heads. The crowd skews towards global basics (about 35% heritage dress, canon 55%)."
+  ],
+  "patch": {
+   "retouch": [
+    "flat-fill the chest band at scale_rush.jpg x2903-2975 y1861-1885 with a plain cream stripe on navy",
+    "flat-fill the back band at x3240-3315 y1936-1965 the same way",
+    "optional: soften the face at x3050-3095 y1810-1860 to a shadowed face (tiny inpaint); check at native size"
+   ]
+  },
+  "prompt_r26": null
+ },
+ "scale_infra": {
+  "grade": "A- / B+",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "This is the r24 v2, already in renders/current. The QA3 'major' (a pagoda/castle tower pile at upper left) refers to v1 and is fixed: the blocks are now flat-topped stepped compounds of battered ashlar with tocapu bands.",
+   "Infrastructure: the best of the three. An electric rail yard with catenary and pantographs, a stone substation, new storehouse sheds with forklifts and pallets, solar canopies, a gondola, a tram avenue, fabric to the hazy valley end and untouched peaks.",
+   "The price of the fix: almost every steep thatch-shaped roof is gone. The city reads as mid-rise stone blocks with flat grey roofs, generic at distance. The storehouse sheds have grey roofs where canon wants matte bronze for new qollqa.",
+   "Nits: yard workers wear white hard hats (canon: soft caps, lamp helmets only for tunnellers; about x2100-2200, y2040-2100). A few frieze cells read as national-flag or letter shapes at zoom (about x2650-2760, y1340-1365); too small to patch."
+  ],
+  "patch": null,
+  "prompt_r26": null
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "cities": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "p1 Ichkaansiho' (new): the scale fix works. The sacred zone is the canon form: a broad platform, a colonnaded hall of square pillars and a small summit temple. Garden towers with lattice crests stand in clusters ringed by colonnaded blocks, linked by three white sacbe viaducts carrying metro trains. Water tankers and tricycle taxis are in the street, two cenotes sit low inside pale rings, and towers repeat into haze on a flat horizon. Urban scale panel: 2 -> 4.",
+   "p1 nit: the mid-distance clusters are sparse, with wide forest gaps. It reads as 3-4 M rather than 6 M, but it now passes the 'never a handful of towers' line. The forest is olive rather than the grey of the dry season.",
+   "p5 Q'umarkaj (new): the worst panel of r19 (1/1/1) is now a real highland city. The steep, narrow Tohil temple is at the centre, the plateau is cut by ravines, with pine terraces, a metro viaduct, water convoys and people kept small. Seams are clean; the panel is slightly softer than its neighbours (QA minor).",
+   "p5 evolution: the mid- and far-distance towers are plain white condo slabs with no frieze bands or crests. Strip the paint and they read as Guatemala City or Medellin. Only the foreground blocks carry Puuc bands. Should fix in the next pass, but not blocking.",
+   "Unchanged p2-p4 and p6: no regressions. p2, p3 and p4 still put onlookers in front of the city view (secondary cities, tolerated). In p6 the tower crowns are lit in tiers that lean pagoda-like (pre-existing nit)."
+  ],
+  "patch": {
+   "next_pass": "may_cities_p5 (could): give every distant tower Puuc frieze bands and lattice solar crests, no plain white slabs"
+  },
+  "prompt_r26": null
+ },
+ "arch_t1": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "p4 1650s codex library (new): better than the old panel. The old one had pseudo-glyph codex pages; the new one has none, only flat colour fields being laid down on stuccoed screenfold leaves, with jaguar-pelt codex cases on the shelves and square pillars under turquoise and achiote stepped friezes. The no-text rule now holds, and the QA marks are faint pictograms seen only on pause.",
+   "p4 canon nits: the standing woman at the left wears an openwork crochet-like head and shoulder shawl (about x110-260, y930-1230 native), and canon bans lace, crochet and eyelet. Two men wear Western palm sombreros. The cast wears 2035 people_block ipiles with floral yokes, so the period is not readable from the clothes (same drift Inca had in arch_t2).",
+   "Unchanged p1-p3 and p5-p9: no regressions. p1's round columns have no capitals, which canon allows."
+  ],
+  "patch": {
+   "next_pass": "p4: period dress from ward_t1 (1650s silk ipil, codex painter mantle), no hats, no openwork shawls"
+  },
+  "prompt_r26": null
+ },
+ "arch_t2": {
+  "grade": "B+ / A-",
+  "verdict": "NEEDS RE-RENDER",
+  "better_than_old": true,
+  "notes": [
+   "p9 2035 garden towers (new): fixes the diesel truck with pseudo-lettering. A colonnaded market street under planted towers, with a stepped-triangle footbridge, electric tricycle taxis, a water-tank trike, a metro on a far viaduct and towers into haze. The crowd mix is right: white ipiles, K'iche' huipiles, a teen in a T-shirt with a stepped band. The planting is lush for a drought year (terrace irrigation is plausible). Approved.",
+   "p2 revert to the 1950s airport: correct for the chronology. The turquoise bird emblem on the fuselage is a soft logo read (QA minor); its retouch was reverted. Leave it.",
+   "Pre-existing, now flagged, CANON FAIL (no-flags rule): p6 2012 Long Count plaza has four pole-mounted bicolour banners that read as national flags. One blue over yellow reads as the Ukrainian flag (about x3610-3705, y900-1095 native); the others are blue/white, red/white and blue/red. Anyone watching sees it. The stelae also carry carved glyph-like columns, and several men wear palm sombreros.",
+   "p1 1930s: the banners are plain turquoise and red, so they are less flag-like (nit). The panel is soft from upscaling."
+  ],
+  "patch": {
+   "rerender": [
+    "may_arch_t2_p6 (must)"
+   ],
+   "aspect": "16:9, cover-crop and paste with scripts/assemble.py box x2566-3840 y826-1484 (this grid's rows are uneven: gutters at y816-825 and y1485-1493), keep caption"
+  },
+  "prompt_r26": {
+   "may_arch_t2_p6": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, glyph-like marks, logos or flags anywhere; signs are plain glowing panels. Single panel to be pasted into a timeline grid: match its hard noon light and eye-level 35mm view. Ornament: solid stepped triangles, Puuc lattice and colonnettes, woven-mat motif; never a Greek key. WORLD: pale limestone and lime stucco in soft turquoise Maya blue and achiote red, never cobalt; Puuc friezes; square pillars or plain round columns without capitals; corbel vaults, never Roman arches. OCCASIONS: calendar-day crowd in densely embroidered multicolour ipiles with plumeria in the hair; men in white shirts with embroidered bands, a few in long white tied mantles with painted borders; one councillor in a white mantle with painted border, jade pectoral and plaited headband; K'iche' guests in ceremonial brocade huipiles and ikat cortes; no feathers except the councillor's small jade; no straw hats. SCENE: 21 December 2012, the 13 Bak'tun Long Count ending, Ichkaansiho': a wide stone plaza packed with thousands of people, three tall limestone stelae each carved with ONE standing ruler figure in deep relief, sides plain and uncarved; behind, the 1930s League tower, a stepped Puuc mass with frieze bands and a lattice crest. Decoration is plumeria garlands strung between square pillars and woven-mat canopies in turquoise and achiote with stepped-triangle borders. No banners, no poles, no pennants. People small, crowd filling the plaza to the tower base. NEVER: flags, banners, coloured stripes or blocks on poles, glyph columns or carved text on stelae, straw hats, feather crowns, Greek key, cobalt."
+  }
+ },
+ "arch35": {
+  "grade": "A- / A",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": true,
+  "notes": [
+   "p7 transit (new): the best Maya transit image so far. A colonnaded station deck with a stepped-triangle frieze and an electric metro on a white viaduct, a second viaduct and a footbridge behind, garden towers with hammocks and solar crests, tricycle taxis and a water tanker below, and clusters to a flat, hazy horizon. Scale panel: 2 -> 4-5.",
+   "p9 night (new): it replaces 'one lone tower in empty land' (1/1/2) with a lit garden-tower avenue, a sacbe metro, a night market under colonnades, trucks and thousands of small figures. The couple on the terrace is at the left edge, about 30% of frame height, off the view axis. This is acceptable for a deck shot.",
+   "p8 retouch: the monitor is now blank and the inpaint is clean at native size. The dial numerals noted by QA are gone.",
+   "Pre-existing, now a breach of the Scale rule: p1 housing is the anchor-era 'woman fills the frame, three towers in forest' composition. The canon Scale line literally bans it ('never a handful of towers in empty forest')."
+  ],
+  "patch": {
+   "rerender": [
+    "may_arch35_p1 (should)"
+   ],
+   "aspect": "16:9, cover-crop and paste with scripts/assemble.py box x0-1270 y0-709, keep caption"
+  },
+  "prompt_r26": {
+   "may_arch35_p1": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, glyph-like marks, logos or flags anywhere; signs are plain glowing panels. Single panel to be pasted into the building-type grid: match its warm late-afternoon daylight. Ornament: solid stepped triangles, Puuc lattice and colonnettes, woven-mat motif; never a Greek key. WORLD: pale limestone and lime stucco in soft turquoise Maya blue and achiote red, never cobalt; Puuc stepped-triangle friezes; square pillars or plain round columns without capitals; corbel vaults, never Roman arches. Garden towers 10-25 storeys: planted terraces with hammocks, frieze bands, lattice crests with solar. Drought: grey dry-season forest, low cenotes with pale rings. PEOPLE: white square-neck ipiles with turquoise or achiote yokes, wide linen trousers or indigo wrap skirts; one woman in five K'iche' in red-purple huipil and ikat corte; men in white embroidered shirts and wide trousers; 55% heritage, 30% mixed, 15% basics. SCALE: Ichkaansiho' holds 6 million. Hundreds of 10-25 storey garden towers stand in clusters every few hundred metres to the flat horizon, fading into heat haze, each cluster ringed by 3-6 storey colonnaded blocks and linked by white sacbe viaducts; grey forest only between clusters; metro, tricycle taxis, water convoys and solar crests visible at once; people under one fifth of frame height and never in front of the city view; never a handful of towers in empty forest. SCENE: 2035 housing. From a 14th-floor hammock terrace, 35mm, across a housing cluster: six garden towers at 30-150 m, colonnaded courtyard blocks between them with laundry and chultun lids, a white sacbe viaduct with a metro train, tricycle taxis and a water tanker in the street below, and beyond, tower clusters repeating to the flat horizon into heat haze, grey forest only in gaps. One small woman in a white ipil top and wide linen trousers waters plants at the far right edge, under one fifth of frame height, not in front of the view. NEVER: woman filling the frame, three towers in forest, empty land, hills, cobalt."
+  }
+ },
+ "context": {
+  "grade": "A- / B+",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": null,
+  "notes": [
+   "Unchanged since 24 Oct (no new panels in r19-r25); graded here against the new Scale rule.",
+   "p2 Sacbe train: a strong shot, but it is the exact image the Scale rule bans: four garden towers standing alone in grey forest with a metro crossing empty land. It reads as a resort, not 6 M. It is the only street-life panel that claims a city view.",
+   "p9 Night: three women at full height on an empty walk, with two lit towers behind. People-led and empty, so it contradicts the arch35 p9 night avenue that now sets canon.",
+   "p8 Dusk: a seated group in front of five distant towers. It is a people-led terrace scene, which is acceptable for a context grid, but it adds to the 'few towers' read (could).",
+   "Canon otherwise holds: the low cenote with pale rings, water queue with meters, codex library, turquoise palette, K'iche' share present. p5's vitrine codex shows painted figures, not letter-like strings (nit). In p7 the ballgame stands are half empty (nit)."
+  ],
+  "patch": {
+   "rerender": [
+    "may_context_p2 (must)",
+    "may_context_p9 (should)"
+   ],
+   "aspect": "16:9, cover-crop and paste with scripts/assemble.py: p2 box x1285-2555 y0-708, p9 box x2570-3840 y1445-2160, keep captions"
+  },
+  "prompt_r26": {
+   "may_context_p2": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, glyph-like marks, logos or flags anywhere; signs are plain glowing panels. Single panel to be pasted into the street-life grid: match its clear morning light. Ornament: solid stepped triangles, Puuc lattice and colonnettes, woven-mat motif; never a Greek key. WORLD: pale limestone and lime stucco in soft turquoise Maya blue and achiote red, never cobalt; Puuc stepped-triangle friezes; square pillars or plain round columns without capitals; corbel vaults, never Roman arches. Garden towers 10-25 storeys: planted terraces with hammocks, frieze bands, lattice crests with solar. Drought: grey dry-season forest, low cenotes with pale rings. PEOPLE: white square-neck ipiles with turquoise or achiote yokes, wide linen trousers or indigo wrap skirts; one woman in five K'iche' in red-purple huipil and ikat corte; men in white embroidered shirts and wide trousers; 55% heritage, 30% mixed, 15% basics. SCALE: Ichkaansiho' holds 6 million. Hundreds of 10-25 storey garden towers stand in clusters every few hundred metres to the flat horizon, fading into heat haze, each cluster ringed by 3-6 storey colonnaded blocks and linked by white sacbe viaducts; grey forest only between clusters; metro, tricycle taxis, water convoys and solar crests visible at once; people under one fifth of frame height and never in front of the city view; never a handful of towers in empty forest. SCENE: Sacbe train. 50mm from a station roof: a turquoise-and-red electric metro on a white sacbe viaduct through a dense district; tower clusters on both sides at different distances, colonnaded blocks with shops and solar canopies along the viaduct, a second viaduct and a station platform crowded with tiny commuters, tricycle taxis and a water convoy in the street below, and tower clusters repeating into heat haze to the flat horizon; grey dry-season forest only in narrow gaps. NEVER: towers standing alone in forest, empty plain, foreground people, hills, cobalt.",
+   "may_context_p9": "Hyper-realistic documentary photograph, one single 16:9 frame, no caption, ARRI Alexa 35 look, true colour. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, glyph-like marks, logos or flags anywhere; signs are plain glowing panels. Single panel to be pasted into the street-life grid: match its blue-hour night light. Ornament: solid stepped triangles, Puuc lattice and colonnettes, woven-mat motif; never a Greek key. WORLD: pale limestone and lime stucco in soft turquoise Maya blue and achiote red, never cobalt; Puuc stepped-triangle friezes; square pillars or plain round columns without capitals; corbel vaults, never Roman arches. Garden towers 10-25 storeys: planted terraces with hammocks, frieze bands, lattice crests with solar. Drought: grey dry-season forest, low cenotes with pale rings. PEOPLE: white square-neck ipiles with turquoise or achiote yokes, wide linen trousers or indigo wrap skirts; one woman in five K'iche' in red-purple huipil and ikat corte; men in white embroidered shirts and wide trousers; 55% heritage, 30% mixed, 15% basics. OCCASIONS: night out in short black ipil dresses with a square neck, brocade yoke and a hem of solid turquoise stepped triangles, platform sandals; men in black embroidered shirts. SCALE: Ichkaansiho' holds 6 million. Hundreds of 10-25 storey garden towers stand in clusters every few hundred metres to the flat horizon, fading into heat haze, each cluster ringed by 3-6 storey colonnaded blocks and linked by white sacbe viaducts; grey forest only between clusters; metro, tricycle taxis, water convoys and solar crests visible at once; people under one fifth of frame height and never in front of the city view; never a handful of towers in empty forest. SCENE: Night. 35mm from a lit sacbe promenade: three young women in black and white night-out ipiles walk at the left third, small (under one fifth of frame height), beside a crowded night market under colonnades, a lit avenue of garden towers, a metro on the viaduct, tower clusters glowing to the flat horizon. NEVER: empty walkway, a lone tower, dark empty forest, neon text, feathers, cobalt."
+  }
+ },
+ "everyday": {
+  "grade": "A / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Retouches hold. The p5 surveyor's chest band is clean at native size, and the p9 sock and heel-tab logos are gone with no smear.",
+   "Remaining nits: the faint three-stripe pattern on the p9 sneakers is visible only at zoom. The p5 levelling staff has E-type tick marks with no numerals, which is acceptable as a real instrument. The p4 heat cape is still an openwork crochet-like mesh (the standing nit since r14), and because this sheet is reference image 1 the mesh spreads into scale_rush and ward_t2.",
+   "Master reference otherwise correct: turquoise Maya blue, no lace or roses, K'iche' look, office linen jacket, elder with coral beads and a deep flower hem."
+  ],
+  "patch": {
+   "next_pass": "optional manual paint of p9 sneaker stripes; if the sheet is ever re-rendered, describe the heat cape as plain-woven cotton gauze, never crochet or net"
+  },
+  "prompt_r26": null
+ },
+ "ward_t1": {
+  "grade": "A / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Edge-fringe retouch only: gutters and panel edges are clean at native size, and the captions are intact.",
+   "Canon holds: the lord's quetzal-and-jade headdress (office holder), the 1580s trader's paddle (historic panel), K'iche' delegate in brocade and ikat. Nit: the 1880s merchant's palm hat has a Western silhouette."
+  ],
+  "patch": null,
+  "prompt_r26": null
+ },
+ "ward_t2": {
+  "grade": "A / A-",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "Retouches hold: the mark on the front of the p7 cap is removed with no visible smear, and the edge fringe is fixed.",
+   "Canon holds: the 1950s airline crew in a turquoise tailored ipil tunic over wide trousers matches the canon fix, the 1990s club wear carries stepped bands, and the 2012 Bak'tun dress is a dense multicolour ipil.",
+   "Nit: the p7 and p9 heat capes are crochet-like openwork, as in the everyday sheet."
+  ],
+  "patch": null,
+  "prompt_r26": null
+ },
+ "scale_dusk": {
+  "grade": "A / A-",
+  "verdict": "APPROVED",
+  "better_than_old": null,
+  "notes": [
+   "Scale: the best proof of 6 M in the Maya kit. Lit garden-tower clusters run to a flat horizon in blue haze, with three sacbe viaducts carrying metro trains, colonnaded blocks along a busy avenue, tricycle taxis and vans, and two low cenotes inside wide pale limestone rings with chultun drums beside them. The forest between clusters is grey and dry. No people in front of the view.",
+   "Canon: the sacred zone is the canon form (broad platform, colonnaded hall, small summit temple). At 1:1 zoom the hall's columns and white box read slightly neoclassical, like a memorial temple (about x1920-2140, y560-690 native). This is a nit at frame size.",
+   "Evolution: the foreground towers are textbook (stepped-triangle bands, hammocks, lattice solar crests). The far towers are generic lit slabs, which is tolerable at dusk. No text found."
+  ],
+  "patch": {
+   "next_pass": "if re-rendered: summit hall with square pillars and a Puuc frieze, not a white colonnaded box"
+  },
+  "prompt_r26": null
+ },
+ "scale_rush": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": null,
+  "notes": [
+   "Scale: a strong street canyon. Garden towers on both sides with a metro on a stepped-triangle viaduct overhead, a second and third viaduct receding, towers into haze, and a dense crowd with tricycle taxis, cyclists, water tankers, water meters and market stalls. People sit at the bottom of the frame, not over the vista.",
+   "Canon: plain round columns without capitals, banded in turquoise and achiote, which is correct under the new column rule. The crowd mix is close to canon (K'iche' huipiles, a youth in a T-shirt with a stepped band).",
+   "Retouch: the meter dial numerals are blanked cleanly at x2925 y1800. No other text found.",
+   "Nits: the lead water tanker has a conventional diesel-looking truck cab with no visible electric cue. The hooded heat capes are crochet-like. The lush planting softens the drought read."
+  ],
+  "patch": null,
+  "prompt_r26": null
+ },
+ "scale_infra": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED",
+  "better_than_old": null,
+  "notes": [
+   "Infrastructure: a desalinated-water treatment works with basins, white storage tanks and stepped-band domed reservoirs, a large turquoise water main beside the sacbe metro, a convoy of water tankers, a solar-roofed electric bus depot, a colonnaded pump hall with a stepped-triangle frieze, and tower clusters to a hazy flat horizon. It makes the drought economy visible. Three infrastructure layers, clear pass.",
+   "Canon: square pillars with plain abacus blocks (Puuc-correct, not classical capitals). A low cenote at the left. Grey-green forest between clusters.",
+   "Evolution nit: several garden towers taper in many tiers, like a wedding cake or Babel tower, rather than the canon's straight stacked terraces. Workers wear white pith-style hats. Neither is blocking. No text found."
+  ],
+  "patch": null,
+  "prompt_r26": null
+ }
+}

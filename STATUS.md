@@ -1,4 +1,4 @@
-# STATUS — 25 Oct 2026 (Claude Code; r19-r25 done)
+# STATUS — 25 Oct 2026 (Claude Code; r19-r29 done, Bible v20)
 
 The Visual Bible is published as **version 12**. All four worlds sit at A- or better on almost every layer after the 19–24 Oct
 full review + fix pass. This file says exactly what is done, what is paused, and what to do next, in order.
@@ -26,12 +26,15 @@ full review + fix pass. This file says exactly what is done, what is paused, and
 - Maya arch_t2 panel 2 stays the original 1950s airport (QA's mismatch note was wrong for a timeline).
 - Rendering route: krea-renderer agent + scripts/fetch_results.py (Krea MCP, workspace compute). Repo: private GitHub thelau/four-suns (Git LFS).
 
+## 2a. Expert re-grade + second fix pass (r26-r29), done
+- Expert re-grades per world (reviews/<world>_grades_r25.json): Mexica cities was B (Templo Mayor drawn as two pyramids) -> re-rendered (r26); Inca Rimaq, Inti Raymi litter, context p4/p6 re-rendered (r27); Maya timeline2 p6 flags, housing p1, context p2/p9 re-rendered (r28); Haudenosaunee cities p3/p5 re-rendered (r29). All pasted, re-captioned, in the Bible (published v20).
+- Canon additions by the expert panels (logged in docs/02-decisions-log.md): Templo Mayor massing (one pyramid, two stairs, no dome); Inca coast flat terraces + Chimu friezes; Haudenosaunee white-pine emblem only on vehicles and rigid gable plaques, never banners.
+- NOT QA'd yet after r26-r29 (image-qa on the pasted panels is the next check).
+
 ## 2b. Still open (small)
-- Maya everyday panel 9: three-stripe sneakers (too big to inpaint; re-render that single panel or accept).
-- Haudenosaunee: bin sign in scale_rush not found by retouch; islets at falls (cities p5) and lake edge (arch_t2 p9); soft far yard fixed by v2 infra.
-- Mexica arch_t2 p6: faint streak where a flag was removed. Inca scale_infra v2 not formally QA'd. Maya cities p5 slightly soft.
-- Inca/Maya/Haud/Mexica: re-grade changed images with expert-panel (not run yet) and append the round to the Expert review doc tab (Docs connector not used: see docs/05-review-history.md).
-- Mexica arch_t1 panel 7 is now a 1780s Tlatelolco market hall (label changed).
+- Mexica scale_dusk / scale_rush / scale_infra: one small pseudo-text mark each (inpaint smeared; re-render with "no text on shrines, awnings, boats" if wanted).
+- Maya everyday p9 sneaker stripes; Mexica arch_t2 p6 faint streak; Inca arch_t2 1900s/1930s panels show 2035 clothes (note for next pass).
+- Append docs/05-review-history.md section to the Docs "Expert review" tab (Docs connector not used).
 
 ## 3. Open decisions for Laurent (ask ONE at a time, in this order, each with a recommendation; none blocks §4)
 - Mexica universe map: split "Brazil and Southern Republics" into named states (map panel can propose).
@@ -39,7 +42,7 @@ full review + fix pass. This file says exactly what is done, what is paused, and
 - (Later) which world becomes the pilot episode; real Indigenous advisers (planned, not started).
 
 ## 4. Next actions, in order
-1. Expert re-grade of the changed images per world (expert-panel agent, brief reviews/briefs/GRADE_R14.md), then update grades text in the Bible.
+1. image-qa (one world at a time) on the r26-r29 pasted panels; then update the grade text in the Bible from reviews/*_grades_r25.json.
 2. Close 2b items if wanted; ask Laurent the open map decisions (section 3), one at a time.
 3. Start the must-haves (docs/07-roadmap.md): a. script and signage boards in code; b. traveller sheets Inca/Maya/Haud + crossing key frames; c. world centrepieces; d. AI/devices grids, governance, religion.
 

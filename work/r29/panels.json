@@ -1,0 +1,24 @@
+{
+ "hau_cities_p3": {
+  "slot": "cities",
+  "aspect_ratio": "4:3",
+  "patch": {
+   "rerender": [
+    "hau_cities_p3 (should)",
+    "hau_cities_p5 (should)"
+   ],
+   "aspect": "4:3, cover-crop and paste with scripts/assemble.py into cells 2 (row 1, col 3) and 4 (row 2, col 2), keep captions"
+  }
+ },
+ "hau_cities_p5": {
+  "slot": "cities",
+  "aspect_ratio": "4:3",
+  "patch": {
+   "rerender": [
+    "hau_cities_p3 (should)",
+    "hau_cities_p5 (should)"
+   ],
+   "aspect": "4:3, cover-crop and paste with scripts/assemble.py into cells 2 (row 1, col 3) and 4 (row 2, col 2), keep captions"
+  }
+ }
+}

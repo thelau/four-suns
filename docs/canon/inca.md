@@ -45,6 +45,7 @@ The code-drawn reference sheet is `canon/inca/ornament_ref.png` (hosted copy: se
 - World: ushnu stands in a plaza (as in Haukaypata) or on a lesser hill, never on a ridgeline.
 - World: no crosses of any kind; the stepped chakana is the only emblem (1950s hospital).
 - World: regional architecture: coast (Rimaq) in adobe and rammed earth with Chimú-derived friezes; Titicaca (Chukiwitu) Aymara stone, chullpa towers, totora; Kitu equatorial, wetter and greener, Cañari heritage.
+- World: coast (Rimaq) roofs are flat roof terraces with solar shade canopies (rainless desert); the steep thatch-shaped bronze roof is a highland rule and never appears on the coast. Coastal friezes are Chimu-derived reliefs cut into the clay (diamond lattice, stepped waves, fish and seabird rows) in the wall colour; painted tocapu only on livery. (25 Oct, r25 grading)
 - Ornament: tocapu are separate motif squares (ornament_ref.png); every Greek-key or spiral meander is a defect. Black-and-white checkerboard uncu reserved for honour/military dress.
 - People: city crews wear soft caps or go bareheaded; lamp helmets only for tunnellers and miners.
 - People: knitted chullo with ear flaps added for cold and rural looks; brimmed, bowler or Spanish hats never.

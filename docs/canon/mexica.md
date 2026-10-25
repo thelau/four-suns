@@ -50,6 +50,7 @@ The code-drawn reference sheet is `canon/mexica/ornament_ref.png` (hosted copy: 
 - Crowds: 40/40/20 mix plus foreign residents (Chinese, Andean, Atlantic Republic); capital crowds dense, like a 30-million city.
 - Cholollan: the Tlachihualtepetl is a vast, low, broad mound, partly earth-covered, with a small round temple on top; Cholollan, Tlaxcallan and the Purépecha are federated members, not conquered Mexica cities; Zacatecco is a 1600s northern expansion.
 - Water hyacinth is banned in pre-1890s scenes.
+- Templo Mayor massing (25 Oct, r25 grading): ONE stepped pyramid, a single mass, whose TWO parallel stairs climb side by side to two small shrine houses on the one summit (blue-white Tlaloc left/north, red-white Huitzilopochtli right/south); never two separate pyramids each with its own stair, never a dome. The round Ehecatl temple is a low cylinder on a round stepped base with a conical roof, smaller than either shrine, never a domed rotunda.
 
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
 

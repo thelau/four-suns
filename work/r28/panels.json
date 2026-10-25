@@ -1,0 +1,44 @@
+{
+ "may_arch_t2_p6": {
+  "slot": "arch_t2",
+  "aspect_ratio": "16:9",
+  "patch": {
+   "rerender": [
+    "may_arch_t2_p6 (must)"
+   ],
+   "aspect": "16:9, cover-crop and paste with scripts/assemble.py box x2566-3840 y826-1484 (this grid's rows are uneven: gutters at y816-825 and y1485-1493), keep caption"
+  }
+ },
+ "may_arch35_p1": {
+  "slot": "arch35",
+  "aspect_ratio": "16:9",
+  "patch": {
+   "rerender": [
+    "may_arch35_p1 (should)"
+   ],
+   "aspect": "16:9, cover-crop and paste with scripts/assemble.py box x0-1270 y0-709, keep caption"
+  }
+ },
+ "may_context_p2": {
+  "slot": "context",
+  "aspect_ratio": "16:9",
+  "patch": {
+   "rerender": [
+    "may_context_p2 (must)",
+    "may_context_p9 (should)"
+   ],
+   "aspect": "16:9, cover-crop and paste with scripts/assemble.py: p2 box x1285-2555 y0-708, p9 box x2570-3840 y1445-2160, keep captions"
+  }
+ },
+ "may_context_p9": {
+  "slot": "context",
+  "aspect_ratio": "16:9",
+  "patch": {
+   "rerender": [
+    "may_context_p2 (must)",
+    "may_context_p9 (should)"
+   ],
+   "aspect": "16:9, cover-crop and paste with scripts/assemble.py: p2 box x1285-2555 y0-708, p9 box x2570-3840 y1445-2160, keep captions"
+  }
+ }
+}

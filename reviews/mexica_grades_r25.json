@@ -1,0 +1,119 @@
+{
+ "cities": {
+  "grade": "B / A-",
+  "verdict": "NEEDS RE-RENDER",
+  "better_than_old": true,
+  "notes": [
+   "p1 Tenochtitlan (new): the urban scale is fixed. Dense fabric runs to the horizon, with canals full of solar water-buses, three elevated rail lines, a cable car and upright ahuejote rows. It now reads as a 30-million city, not the old 'lagoon resort'.",
+   "p1 CANON FAIL: the Templo Mayor is drawn as TWO separate pyramids, each with one stair, far apart on an open plaza. It is not one platform with two parallel stairs, and this is the city's hero view. The blue-left/red-right order, the serpent wall with xicalcoliuhqui and the round Ehecatl enclosure are correct.",
+   "p1 grammar: the background towers read as plain red-brick slabs with window grids (Medellin/Soviet housing). There are no talud bases and no tablero bands, so they fail strip-the-paint at distance. There is also a dark spire-like mast at top left (about x600-680, y0-150 native).",
+   "p6 Tenochtitlan at night (new): a strong canal avenue with an elevated train, lit water-buses, a one-directional turquoise light line, fret-banded piers and endless lit fabric. The faces read well and the woman's high bun and turquoise eye-band jacket are canon.",
+   "p6 breaks the Scale rule: four onlookers on the terrace stand at about 45% of panel height in front of the left third of the view. It is also not visibly raining and nobody wears a rain cape.",
+   "Unchanged p2-p5 glanced: no regressions. The grid rows are uneven (row 1 is 976 px, rows 2-3 are about 600/564 px). This is inherited, but it breaks the equal-panel rule; flag it to the next layout pass."
+  ],
+  "patch": {
+   "rerender": [
+    "mex_cities_p1 (must)",
+    "mex_cities_p6 (should)"
+   ],
+   "aspect": "4:3, paste with scripts/assemble.py explicit boxes (p1 box 0,0,1915,976; p6 box 1925,1596,3840,2160), keep captions"
+  },
+  "prompt_r26": {
+   "mex_cities_p1": "Hyper-realistic documentary photograph, one single 4:3 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, glyph-like marks, logos or flags anywhere; signs are plain glowing panels. Grid panel: bright midday light, high aerial angle. WORLD: towers are residential stacks: talud base, shaft of porous red tezontle and white lime stucco with turquoise accents (never brick, never plain window-grid slabs), tablero bands carrying xicalcoliuhqui (stepped band ending in a round spiral hook), chevron and eye bands, bronze louvres, planted setbacks, roof gardens. Stone-banked canals, upright ahuejote trees in rows (never weeping willows). Solar electric water-buses, elevated rail, cable cars hung from visible towers; no private cars. PEOPLE, small: men short hair or small topknot, asymmetric wrap jackets, quilted vests; women hair in a high bun or two raised twists, never braids, cropped quilted turquoise or red-ochre jackets, cream wrap trousers or huipil tunics; workers in quilted indigo coveralls; 40% full canon, 40% mixed, 20% plain basics with one local piece. SCALE: Tenochtitlan holds 30 million; continuous 6-12 storey blocks unbroken to the horizon, clusters of 20-40 storey stacks every kilometre, fading into haze; canals, causeways, elevated rail and cable cars all visible at once. SCENE: aerial from 400 m looking north-east over the city centre. The walled Templo Mayor precinct, the one sacred zone, under a tenth of the frame: ONE broad white stepped pyramid, a single mass, with TWO parallel stairs climbing side by side to its one summit, where two small shrine houses stand together: blue-and-white Tlaloc shrine on the left (north), red-and-white Huitzilopochtli shrine on the right (south); a serpent wall around the precinct; a small low round Ehecatl temple with a conical roof facing it on the plaza. Around it, tezontle-red, white and turquoise blocks with roof gardens, canals full of water-buses, elevated rail and cable-car lines on towers, stacks on every side to the horizon; open lake and stone dike only at the far right edge. NEVER: two separate pyramids, a dome, brick, glass towers, weeping willows, Greek key.",
+   "mex_cities_p6": "Hyper-realistic documentary photograph, one single 4:3 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, glyph-like marks, logos or flags anywhere; signs are plain glowing panels. Single panel to be pasted into a grid: rainy night palette, wet reflections. WORLD: towers are residential stacks: talud base, shaft of porous red tezontle and white lime stucco with turquoise accents (never brick, never plain window-grid slabs), tablero bands carrying xicalcoliuhqui (stepped band ending in a round spiral hook), chevron and eye bands, bronze louvres, planted setbacks, roof gardens. Stone-banked canals, upright ahuejote trees in rows (never weeping willows). Solar electric water-buses, elevated rail, cable cars hung from visible towers; no private cars. PEOPLE, small: men short hair or small topknot, asymmetric wrap jackets, quilted vests; women hair in a high bun or two raised twists, never braids, cropped quilted turquoise or red-ochre jackets, cream wrap trousers or huipil tunics; workers in quilted indigo coveralls; 40% full canon, 40% mixed, 20% plain basics with one local piece. Crowds under clear rubber rain capes. SCALE: Tenochtitlan holds 30 million; continuous 6-12 storey blocks unbroken to the horizon, clusters of 20-40 storey stacks every kilometre, fading into haze; canals, causeways, elevated rail and cable cars all visible at once. SCENE: rainy night from the parapet of a 20th-floor roof garden, 35mm, the parapet edge and wet planting only along the bottom edge, no people on the roof. Below, a wide canal avenue with lit solar water-buses, an elevated train crossing on piers banded with chevron and xicalcoliuhqui, cable-car cabins glowing on lit towers, crowds in clear rain capes on both quays far below, endless lit tower clusters with tablero light bands receding into rain haze, one turquoise one-directional light line along the quay, visible rain streaks. NEVER: people on the terrace or in the foreground, sparse skyline, neon text, brick, Greek key."
+  }
+ },
+ "arch_t1": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "p7 1780s Tlatelolco market hall (new) replaces the duplicated Templo Mayor. It has a square-pillared stucco arcade on a canal quay, a red xicalcoliuhqui frieze with a turquoise step band and eye band, grackles, porters unloading canoes (fine as an 18th-century scene), buns and raised twists, no braids, and Chinese silk on the stalls (Silver Route). Clean, no text.",
+   "p7 nit: the two trees at far left look like eucalyptus (Australian, unlikely in 1780s Cemanahuac). Next time ask for ahuejote or ahuehuete.",
+   "Unchanged (pre-existing nits, not blocking): p2 and p3 have European-style crenellated merlons; p8 is a fired-brick pumping station, which the canon says never; p1 is a correct one-platform, two-stair Templo Mayor."
+  ],
+  "patch": null
+ },
+ "arch_t2": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "p2 1923 Federation Deco (new): a cream and turquoise stepped deco tower with vertical xicalcoliuhqui bands, a period crowd with buns and no braids, grackles and a canal launch. Good.",
+   "p4 1960s stepped housing (new): tezontle and stucco terraces with a xicalcoliuhqui and eye-band parapet, upright poplar-like ahuejotes and a fret bridge. The hillside behind reads slightly Amalfi. Residents wear 2035 canon cuts rather than 1960s ones (minor).",
+   "p9 2035 calpolli tower (new): the best tower in the Bible. It has a clear talud base, tablero bands with fret, bronze louvres, planted setbacks, a cable car on towers, a solar water-bus and staked chinampas, and it stands inside a field of stacks. The distant cluster at left is generic beige high-rise (minor).",
+   "p6 retouch: the flag is gone. A faint vertical streak remains in the sky and mountain right of the tower (about x3500-3520, y1128-1245 native); only visible on pause."
+  ],
+  "patch": {
+   "optional": "clone-smooth the faint streak at arch_t2.jpg x3495-3525 y1125-1250 from the adjacent sky; recaption"
+  }
+ },
+ "arch35": {
+  "grade": "B+ / A-",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": true,
+  "notes": [
+   "p1 (new) fixes scale. It shows canals, raised promenades, an elevated rail, cable cars on lattice towers, ahuejote-staked chinampas and fabric fading to the horizon.",
+   "But the subject is a waterworks/pumping station and canal district, not the three 20-storey calpolli stacks the label promises. The distant towers have stepped crowns and red shafts but no readable talud or tablero, and some look like generic 1990s Chinese slabs.",
+   "Fret bands on the foreground plant and the promenade parapets are correct xicalcoliuhqui. No text found. Unchanged p2-p9 glanced: no regressions."
+  ],
+  "patch": {
+   "caption": "relabel p1 '2035, housing' -> '2035, housing district' (caption.py), so the label matches the mid-ground residential blocks; arch_t2 p9 carries the hero calpolli tower"
+  }
+ },
+ "context": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "p8 Templo Mayor plaza (new) fixes the 'empty, posed' panel. One broad white platform with TWO parallel stairs, blue Tlaloc shrine left, red Huitzilopochtli right, and the round Ehecatl temple behind on axis. The serpent wall carries xicalcoliuhqui and eye bands. Hundreds of small figures, vendors at the edges, an elder with a smoking ladle censer front left, cable cars on towers, stacks on both sides.",
+   "Nits: the shrine houses are oversized tapered blocks relative to a low platform. The far skyline is generic beige high-rise. No text.",
+   "Unchanged p1-p7 and p9 glanced: no regressions."
+  ],
+  "patch": null
+ },
+ "scale_dusk": {
+  "grade": "B+ / A",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": null,
+  "notes": [
+   "Scale: excellent. Lit fabric runs to the far lake shore with three elevated rail lines, cable cars on towers, a lit canal grid with chinampa rows and the Texcoco dike on the horizon, and small people on the terrace below the view. It reads as 30 million.",
+   "Defect: on the red Huitzilopochtli shrine, a pseudo-Latin text band ('RAMATCTCONG'-like) and a dark glyph panel sit at about x2205-2305, y798-836 native. It is tiny in frame, but it is text.",
+   "Canon: the Templo Mayor sits at dead centre as one platform with a single broad central stair. The two shrines are separate small pyramids, and a large neoclassical-looking dome (the Ehecatl temple, oversized) stands between them. It reads as a capitol at pause. It does not violate the one-sacred-zone rule, but it misses the two-stair canon.",
+   "Foreground towers carry a talud and stucco bands with fret; the red shafts read close to brick but pass as tezontle."
+  ],
+  "patch": {
+   "retouch": "flat-fill the text band and glyph panel on the red shrine with its red/white stucco: scale_dusk.jpg box x2205-2305 y798-836; check at native size",
+   "next_pass": "if re-rendered, use the new Templo Mayor massing canon (no dome)"
+  }
+ },
+ "scale_rush": {
+  "grade": "B+ / A-",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": null,
+  "notes": [
+   "Scale: strong. A canal artery with five solar water-buses and freight barges, an elevated train with fret livery, cable cars on lattice towers fading into haze, rush-hour crowds and cargo trikes on both quays, people well under a fifth of frame height.",
+   "The r25 retouch of the frieze glyphs at the right edge is clean.",
+   "Defect: pseudo-lettering remains on a teal market awning, lower right, at about x3670-3800, y1565-1625 native (minor-major).",
+   "Evolution: the tower cluster beyond the canal (about x1300-3000, y0-900) is generic beige and pink slab high-rise with no talud or tablero. It fails strip-the-paint at distance.",
+   "The vertical teal banners carry a big single spiral hook that reads almost like a 'P' at 1600 px (about x3485-3560, y1070-1160). It is acceptable ornament but borderline."
+  ],
+  "patch": {
+   "retouch": "flat-fill the awning lettering at scale_rush.jpg x3665-3805 y1560-1630 with the awning's teal/cream",
+   "next_pass": "specify far towers as tezontle stacks with talud and tablero bands"
+  }
+ },
+ "scale_infra": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": null,
+  "notes": [
+   "This is the best of the three scale shots for infrastructure: a canal lock with a tug and barge train, an aquaculture tank farm, a solar-roofed water-bus depot, an elevated rail, cable cars on towers, a riprap dike with a cycle path, ahuejote-staked chinampas, the open Texcoco lake, and fabric to the horizon in haze. The talud building with a xicalcoliuhqui frieze anchors the evolution rule.",
+   "Defect: pseudo-glyph marks on the tug wheelhouse at about x2000-2055, y1770-1792 native (minor).",
+   "Evolution nit: the tug is a conventional diesel harbour tug with no visible solar or electric cue. Far-haze towers are generic."
+  ],
+  "patch": {
+   "retouch": "flat-fill the wheelhouse marks at scale_infra.jpg x1998-2058 y1768-1794 with the white/teal paint"
+  }
+ }
+}

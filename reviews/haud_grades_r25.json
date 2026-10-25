@@ -1,0 +1,101 @@
+{
+ "cities": {
+  "grade": "A- / A-",
+  "verdict": "NEEDS RE-RENDER",
+  "better_than_old": true,
+  "notes": [
+   "p1 Onondaga (new, r21): the scale problem is fixed. Aerial from 300 m: dozens of parallel barrel-roofed rows run to the haze like furrows, with ridge skylights, tram streets and greenways, the one pine grove, one slender lattice lookout at about pine height, a ferry port and the lake. No foreground couple. It reads as a capital through extent, never height.",
+   "p1 nit (native crop x700-1270 y0-330): a small industrial port at the far lake end has flat-roofed sheds, chimney stacks and a smoke plume. It is a tiny generic-industrial patch that breaks the barrel-roof grammar. Too small to patch. The lake also reads wider than Onondaga Lake's real 1.6 km.",
+   "p4 Ganondagan (new, r21): dense rows on the slope to a large lake, a tram, a busy market street, wampum gable bands. The rows are so identical that they read slightly tiled. Pole-mounted panels with a pine emblem and a wampum field (around x790-1150 y1630-1970) are rigid sign panels, not cloth, so they pass, but they edge toward civic banners (see canon clarification).",
+   "Unchanged panels under the new scale rule: p3 Skahnehtati fails it. Two cyclists fill about half the frame in front of a single row of halls, so the Eastern Door reads as a riverside path. p5 Onguiaahra also fails: two women about a third of the frame high stand at centre in front of the city view, and the city is only two halls. p2 Tkaronto (dock workers in the foreground) is acceptable as a port work scene. p6 night street is acceptable as a street panel.",
+   "QA3 islets at p5: these are natural rocks below the falls on a river, not Onondaga Lake, so the no-islands rule does not apply. Keep 'no lake islands' in the re-render.",
+   "No letters, logos or flags in p1/p4 at native zoom. The sheet stays in the Bible until p3/p5 are replaced (priority should)."
+  ],
+  "patch": {
+   "rerender": [
+    "hau_cities_p3 (should)",
+    "hau_cities_p5 (should)"
+   ],
+   "aspect": "4:3, cover-crop and paste with scripts/assemble.py into cells 2 (row 1, col 3) and 4 (row 2, col 2), keep captions"
+  },
+  "prompt_r26": {
+   "hau_cities_p3": "Hyper-realistic documentary photograph, one single 4:3 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are blank glowing panels, wampum plaques or clan-animal pictograms. Single grid panel: clear autumn daylight, high aerial angle. Ornament: wampum rows, linked diamonds, hexagons, Two Row lanes; never Greek key or skyline. WORLD 2035: long narrow longhouse blocks only 3 to 5 storeys under continuous rounded barrel roofs of dark elm-bark-textured shingle, smoke-hole skylights along the ridge, timber-louvred gable ends with a wampum band, mass timber, stone, glass, deck galleries; every roof a barrel vault, never pitched, hipped or flat, sheds and power halls too; east-west streets with tram and greenway; bridges concrete box-girder or glulam; forest-green and oxblood liveries with a white-pine emblem on vehicles only. PEOPLE, tiny: women in charcoal jackets with a navy beaded placket or floral-beaded tunics over ribbon-hemmed skirts; men in charcoal wrap jackets with a woven border; youth in olive or black quilted bombers with floral beadwork; tan moccasin boots; 45% heritage, 40% mixed, 15% basics with one beaded piece. SCALE: reads large through extent, never height: parallel barrel-roofed rows repeat block after block into the haze, tram, rail, freight and power lines, busy streets; people under one twentieth of frame height and never in front of the city view. SCENE: Skahnehtati, the Eastern Door city of the Mohawk nation, aerial from 250 m over the Mohawk River: a concrete box-girder rail viaduct with a forest-green electric train and a tram crossing the river, a river port with an electric barge, dozens of barrel-roofed longhouse rows filling both banks and climbing the low valley sides, tram streets and greenways between them with tiny cyclists, one old white-pine grove on the near bank, rail lines and a freight yard running east up the valley toward the hazy hills, autumn maples. NEVER: large foreground cyclists or walkers, a single row of halls, a riverside path view, pitched or flat roofs, banners, flags, islands, steel trusses, text.",
+   "hau_cities_p5": "Hyper-realistic documentary photograph, one single 4:3 frame, no caption, ARRI Alexa 35 look, true colour, real weathering. Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are blank glowing panels, wampum plaques or clan-animal pictograms. Single grid panel: clear autumn daylight, high aerial angle. Ornament: wampum rows, linked diamonds, hexagons, Two Row lanes; never Greek key or skyline. WORLD 2035: long narrow longhouse blocks only 3 to 5 storeys under continuous rounded barrel roofs of dark elm-bark-textured shingle, smoke-hole skylights along the ridge, timber-louvred gable ends with a wampum band, mass timber, stone, glass, deck galleries; every roof a barrel vault, never pitched, hipped or flat, sheds and power halls too; east-west streets with tram and greenway; bridges concrete box-girder or glulam; forest-green and oxblood liveries with a white-pine emblem on vehicles only. PEOPLE, tiny: women in charcoal jackets with a navy beaded placket or floral-beaded tunics over ribbon-hemmed skirts; men in charcoal wrap jackets with a woven border; youth in olive or black quilted bombers with floral beadwork; tan moccasin boots; 45% heritage, 40% mixed, 15% basics with one beaded piece. SCALE: reads large through extent, never height: parallel barrel-roofed rows repeat block after block into the haze, tram, rail, freight and power lines, busy streets; people under one twentieth of frame height and never in front of the city view. SCENE: Onguiaahra, the Neutral-Haudenosaunee treaty city at Niagara, aerial from 300 m downstream of the falls: the falls flowing freely at the centre, mist rising; on the near rim two barrel-roofed council halls face each other across a shared green, one with a red-ochre and black Neutral (Attawandaron) band, one with the Two Row band (two parallel purple lanes on white); a low barrel-roofed timber intake hall upstream; along both gorge rims, longhouse rows repeat to the horizon, a tram and greenway along the rim, a glulam footbridge over the gorge, an electric ferry in the basin, tiny visitors on the green. NEVER: foreground figures, a lone hall, pitched or flat roofs, banners, flags, towers, casinos, text."
+  }
+ },
+ "arch_t2": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "p9 2035 Onondaga (new, r20): the retired skyline band is gone. Gable bands are purple-and-white wampum only. A high hillside view shows barrel-roofed rows running parallel along the shore and inland for kilometres, the Grand Council longhouse beside the one pine grove, trams, a ferry, and no onlookers. Good extent and a correct end to the timeline.",
+   "QA3 'wooded islet right edge': checked at native (x3360-3840 y1550-1780). It is a harbour mole and peninsula joined to the right shore, with power pylons and sheds. It is not an island. No patch.",
+   "Nit: the lake reads 4-5 km across, against a canon 'small lake with a close far shore'. The same drift shows in every new wide view (see scale notes). Tighten this in future prompts; no patch.",
+   "Unchanged p1-p8: no regressions, seams clean."
+  ],
+  "patch": null,
+  "prompt_r26": null
+ },
+ "arch35": {
+  "grade": "A- / A",
+  "verdict": "APPROVED",
+  "better_than_old": true,
+  "notes": [
+   "p1 Housing (new, r21): the best housing image so far. A planted courtyard sits between three 5-storey barrel-roofed blocks with deck galleries and planters, children and residents small, a tram at the end, and rows receding to the lake. The woman on the gallery at left is about 20% of panel height, at the edge and off the main view, so she passes.",
+   "p3 Grand Council (new, r21): a dusk gathering of hundreds of small figures in ribbon skirts and charcoal coats, the council longhouse with lit glowing pine panels, the pine grove beside it, trams both sides, rows to the lake. It is no longer a building alone in a field.",
+   "p3 canon nit: the council gable carries a generic linked-diamond band. Canon wants the Hiawatha-belt band (four hollow squares joined by a line to a central tree) on council buildings. The council hall is also no bigger than its neighbours. Fix both on the next council render (the Grand Council grid on the roadmap). Not worth a patch.",
+   "The p4 clan-house plaque was checked at native: a wampum plaque with no pseudo-letters. Unchanged panels show no regressions."
+  ],
+  "patch": {
+   "next_pass": "Grand Council hall: Hiawatha-belt gable band, visibly the largest hall on the council ground"
+  },
+  "prompt_r26": null
+ },
+ "scale_dusk": {
+  "grade": "A / A-",
+  "verdict": "APPROVED",
+  "better_than_old": null,
+  "notes": [
+   "Scale: the strongest proof of a confederacy capital in the Bible. From the lookout, dozens of parallel lit barrel roofs run to the horizon with dotted skylight ridges, tram streets between every row, rail yards on the left, a freight line and ferry port along the lake, and the one pine grove. Not one building breaks five storeys. No foreground people.",
+   "Lake: the wooded land at upper right (x2600-3840 y280-380) is a headland joined to the far shore at the frame edge, not an island. A long low trestle crosses the lake. Acceptable, though the lake again reads larger than canon.",
+   "Evolution nit: tall vertical cloth banners in forest green and oxblood, each with a white-pine emblem, hang from about eight gables (for example x1300-1630 y1580-1920). Strip the paint and they read as Western civic or heraldic banners. Too many to inpaint cleanly. The canon now says the pine emblem is for vehicles and one small gable plaque only, never cloth banners.",
+   "The big white multi-deck boat at the quay reads as a cruise ship, not the green-and-oxblood ferry livery. No text found at native zoom."
+  ],
+  "patch": {
+   "next_pass": "if re-rendered: no hanging banners; lake narrower with a close far shore; ferries in forest-green and oxblood"
+  },
+  "prompt_r26": null
+ },
+ "scale_rush": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED WITH PATCH",
+  "better_than_old": null,
+  "notes": [
+   "Scale: excellent. A 200mm 2 km east-west street of continuous 4-5 storey barrel-roofed blocks with deck galleries full of people, three forest-green trams in sequence, a busy greenway with cyclists, wampum gantries, heat vents, and the lake beyond. It is dense and urban, never tall.",
+   "r25 retouch checked: the lead tram's destination glyph is gone and the face is clean (x2250-2550 y1350-1700).",
+   "The QA3 'bin sign' was found. It is the header of the nearer tram-stop shelter, a white strip of dark pseudo-letters with a purple sub-strip under it, at x1865-1913 y1394-1418. That is still text, so flat-fill it with the shelter's dark frame colour.",
+   "Lake nit: a thin dotted breakwater or islet chain runs out into the lake at x2240-2930 y258-285, with a tiny conical spire at about x2160-2185 y235-265. It reads as islets on pause. Optional fill with the surrounding hazy water.",
+   "People nit: the foreground commuters (x1100-2100 y1650-2160) are mostly plain dark jackets, jeans and backpacks, about 25% heritage against the canon 45%. The left side and the bottom-right beaded bombers save it. One man at x3480-3600 y1830-1900 wears a brimmed hat with a beaded band, which is fine."
+  ],
+  "patch": {
+   "retouch": [
+    "flat-fill shelter header pseudo-text at scale_rush.jpg x1865-1913 y1394-1418 with the dark shelter-frame colour (must)",
+    "optional: fill the breakwater/islet line x2240-2930 y258-285 and the spire x2160-2185 y235-265 with surrounding lake/haze; check at native size"
+   ]
+  },
+  "prompt_r26": null
+ },
+ "scale_infra": {
+  "grade": "A- / A-",
+  "verdict": "APPROVED",
+  "better_than_old": null,
+  "notes": [
+   "Infrastructure: the best three-layer image for Haudenosaunee. An electric freight yard with tank and box wagons, barrel-roofed glulam train sheds with skylights, a concrete box-girder viaduct with trains, green gantry cranes, a district-heat plant under a barrel roof, transmission lines, a tram loop, and a ferry terminal with two green-and-oxblood composite catamaran ferries. Behind it, rows repeat to the hazy horizon beside the pine grove.",
+   "QA3 'pseudo-lettering on tank wagons and loco' was checked at native (x400-1950 y1250-1700). Only white-pine emblems are present, with no scribbles or glyphs. Not confirmed, so no patch.",
+   "Grammar nit: utility buildings beside the heat plant (x2950-3250 y730-960 and x3640-3800 y590-720) and a round tank have flat roofs, against the 'every roof a barrel vault' rule. They are small and read as plant equipment. Note for the next pass.",
+   "Large pine-emblem panels on gable ends are plaques, which are allowed. Workers in tan jackets on site are correct."
+  ],
+  "patch": null,
+  "prompt_r26": null
+ }
+}

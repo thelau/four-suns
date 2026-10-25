@@ -55,3 +55,7 @@ Doc sections with the same content were appended to the Claude Docs 'Expert revi
 - qa2 Mexica: 0 critical / 1 major / 23 minor; Maya: 0 / 1 / 6. Urban-scale review: scale scores Mexica 2.7, Inca 2.3, Maya 2.4, Haudenosaunee 2.0 (cities read too small in wide shots; cause: prompts asked for towers/people on terraces with no extent).
 - Fix: scale rule in every city prompt; 12 new scale shots (dusk, rush hour, infrastructure per world), 19 city/context panel re-renders, 12 QA-fix panels. QA3: Mexica 0/1/1, Inca 0/1/4, Haudenosaunee 0/2/4, Maya 0/0/6; majors fixed by retouch or re-render (Inca infra v2, Haudenosaunee infra v2).
 - Not yet done: expert-panel re-grade of the changed images; Docs connector tab not updated (paste this section into the Expert review tab).
+
+## Expert re-grade and fix pass r26-r29 (25 Oct 2026)
+- Grades: Mexica cities B/A- (Templo Mayor canon fail) -> re-render; Inca cities B+/A-, arch_t2 B+/A-, context A-/B+; Maya arch_t2 B+/A- (banner poles read as flags), context A-/B+; Haudenosaunee cities A-/A- (p3, p5 foreground crowds). Scale shots A to A- everywhere.
+- All flagged panels re-rendered, pasted and published (Bible v20). Not yet QA'd after the paste.
