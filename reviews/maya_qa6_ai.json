@@ -1,0 +1,284 @@
+{
+ "images": [
+  {
+   "section": "Maya AI grid r41",
+   "title": "may_ai_grid",
+   "path": "work/r41/may_ai_grid.jpg",
+   "severity_max": "critical",
+   "defects": [
+    {
+     "panel": "1 (Man\u00ed central library)",
+     "region": "shelves both sides, x 0-520 and 860-1280, y 0-640",
+     "type": "object",
+     "severity": "major",
+     "description": "Shelves hold hundreds of Western-style bound books with coloured spines (red, yellow, blue), not boxed screenfolds; reads as a generic modern library. Spines show pseudo-lettering texture at zoom. Corbel vault above is cubist stacked blocks, not a corbel vault; windows are rectangular.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "1 (Man\u00ed central library)",
+     "region": "open books on lecterns x 290-520,y 510-600 and x 690-860,y 520-620",
+     "type": "object",
+     "severity": "minor",
+     "description": "Open books are bound, gutter-bound pages with dense page texture (pseudo-script), not screenfold leaves.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "1 (Man\u00ed central library)",
+     "region": "far-left shelf bay and central wall friezes",
+     "type": "text",
+     "severity": "minor",
+     "description": "Colourful frieze bands could be read as writing; no legible letters found.",
+     "fix": "none"
+    },
+    {
+     "panel": "2 (Collapse chronicle lab)",
+     "region": "original screenfold on tray, x 140-720,y 460-630",
+     "type": "text",
+     "severity": "major",
+     "description": "Aged screenfold carries dense painted marks with pseudo-glyph blocks and small figures, contrary to the plain-page rule; it is on the original and will clash with composited glyphs.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (Collapse chronicle lab)",
+     "region": "whole scene",
+     "type": "object",
+     "severity": "major",
+     "description": "Reads as a generic Western conservation lab (white lab coats, stainless bench, glass-fronted cabinets at upper left). Man's shirt is a sport-jersey colour block.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (Collapse chronicle lab)",
+     "region": "upper-left cabinet, x 0-300,y 0-300",
+     "type": "object",
+     "severity": "minor",
+     "description": "Glass-fronted cabinet with jars is generic lab; blurry.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (Collapse chronicle lab)",
+     "region": "right x 1040-1275,y 115-430",
+     "type": "object",
+     "severity": "minor",
+     "description": "Hinged leaf stand is blank (OK) but stacked slab with red lines is plain; scanner arm is plausible. No hand defects seen.",
+     "fix": "none"
+    },
+    {
+     "panel": "3 (Scribe school)",
+     "region": "back wall x 10-1280,y 0-170",
+     "type": "object",
+     "severity": "major",
+     "description": "Stepped-fret and zigzag friezes in red and cream read as Greek-key or Navajo or Mexica geometric, not Maya Puuc triangles.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Scribe school)",
+     "region": "teacher's hand holding brush x 390-480,y 480-580",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Brush and fingers acceptable; teacher's left hand merges behind the girl's back. Nearly identical front-row faces for the background girls.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "4 (K'atun forecast in council)",
+     "region": "background skyline x 420-720,y 110-250 and left",
+     "type": "scale",
+     "severity": "major",
+     "description": "City is a modern glass skyline with Western-style office blocks and a distant mountain range; no lattice crests or garden towers, small and sparse. Mountains contradict flat plain canon. Foreground vegetation is green.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "4 (K'atun forecast in council)",
+     "region": "right standing engineer, x 1065-1180,y 120-520",
+     "type": "object",
+     "severity": "minor",
+     "description": "Reflective-banded worker costume matches canon. Leaf stands are plain and cream/turquoise (OK). Councillor at left has painted-border mantle OK.",
+     "fix": "none"
+    },
+    {
+     "panel": "4 (K'atun forecast in council)",
+     "region": "column bands and floor x 0-1280",
+     "type": "object",
+     "severity": "minor",
+     "description": "Red and teal column bands are plain, no Greek key. Sunken square has a turquoise tile water strip that could read as a pool (y 570-600, x 370-720).",
+     "fix": "retouch"
+    },
+    {
+     "panel": "5 (Water-ledger room)",
+     "region": "wall of tall leaves x 490-1200,y 10-390",
+     "type": "object",
+     "severity": "minor",
+     "description": "Leaves are plain cream, turquoise and maize; but they read as stained-glass windows with mullions rather than hinged leaves; background trees visible through them are green and lush.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (Water-ledger room)",
+     "region": "ledger books on tables x 100-860,y 440-690",
+     "type": "object",
+     "severity": "minor",
+     "description": "Ledger stacks are plain; faint red lines. Faces near-similar (same model) among the 6 seated staff. Hands fine.",
+     "fix": "none"
+    },
+    {
+     "panel": "6 (Cenote-cooled data halls)",
+     "region": "whole panel, vegetation",
+     "type": "scale",
+     "severity": "critical",
+     "description": "Lush green gardens and palms around cenote contradict drought canon, and the framing is a close oblique aerial of 8 halls with no city to the horizon: fails the city-scale rule.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Cenote-cooled data halls)",
+     "region": "cenote bottom x 470-930,y 480-620",
+     "type": "physics",
+     "severity": "major",
+     "description": "Deep turquoise-navy water pool at the base with splashing; cenote must be dry or metres down with dark water only. Four blue pipes end at differing heights, two hang free over the wall with no support.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Cenote-cooled data halls)",
+     "region": "roofs x 10-430,y 130-700 and others",
+     "type": "object",
+     "severity": "minor",
+     "description": "Solar roofs have a cracked-tile/crazy-paving pattern, not panels; stepped roof edges fine.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (Aquifer drone survey)",
+     "region": "drones x 165-505,y 60-255",
+     "type": "object",
+     "severity": "major",
+     "description": "Drones read as flying-saucer discs with landing gear, one carrying a hanging ring by thin cables; no rotors. Not military, but not credible propulsion.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (Aquifer drone survey)",
+     "region": "far right edge x 1262-1280",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Thin white strip down right edge (gutter bleed).",
+     "fix": "retouch"
+    },
+    {
+     "panel": "7 (Aquifer drone survey)",
+     "region": "city x 180-1150,y 220-340",
+     "type": "scale",
+     "severity": "minor",
+     "description": "City reads at scale with towers to horizon and sacbe; towers are small and look like generic square blocks, but acceptable. Forest correctly bare grey.",
+     "fix": "none"
+    },
+    {
+     "panel": "8 (Home codex, family call)",
+     "region": "granddaughter x 800-1085,y 150-515",
+     "type": "object",
+     "severity": "major",
+     "description": "Wears blue denim jeans: canon permits jeans for teenagers (people_block), so not forbidden; but her phone is held at her mouth, face turned away, no folded phone visible. Spec said folded phone turned away.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "8 (Home codex, family call)",
+     "region": "grandmother left hand x 270-330,y 480-510 and right hand x 540-620,y 385-420",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Hands plausible. The codex on the wall is a bound book with a covered edge and painted pattern, hinged like a Western book; plumeria arrangement in a vase is bouquet-like.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "8 (Home codex, family call)",
+     "region": "background lush trees and palms x 580-780 and 1050-1250",
+     "type": "physics",
+     "severity": "major",
+     "description": "Lush green tropical planting and bright canopy on the tower flat contradicts drought canon.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Public calendar wall)",
+     "region": "wall x 10-650,y 210-520",
+     "type": "scale",
+     "severity": "minor",
+     "description": "Wall of tall glowing leaves, plain and text-free (OK). Colour blocks for leaves in cream, turquoise, red, maize as spec.",
+     "fix": "none"
+    },
+    {
+     "panel": "9 (Public calendar wall)",
+     "region": "crowd x 10-600,y 480-640",
+     "type": "anatomy",
+     "severity": "major",
+     "description": "Foreground figures are small and smeared, with warped legs and fused limbs (x 10-60, y 520-600); several background figures are stick-like. Women in red and blue ipil skirts, no Western clothing.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Public calendar wall)",
+     "region": "train x 610-1100,y 430-510",
+     "type": "physics",
+     "severity": "minor",
+     "description": "Sacbe train is on a raised viaduct without visible rails; carriages are overly small. Towers at right are lit and large (city scale OK). No flags or crosses.",
+     "fix": "none"
+    }
+   ]
+  }
+ ],
+ "panel_results": [
+  {
+   "panel": "1",
+   "severity_max": "major",
+   "pass": false
+  },
+  {
+   "panel": "2",
+   "severity_max": "major",
+   "pass": false
+  },
+  {
+   "panel": "3",
+   "severity_max": "major",
+   "pass": false
+  },
+  {
+   "panel": "4",
+   "severity_max": "major",
+   "pass": false
+  },
+  {
+   "panel": "5",
+   "severity_max": "minor",
+   "pass": true
+  },
+  {
+   "panel": "6",
+   "severity_max": "critical",
+   "pass": false
+  },
+  {
+   "panel": "7",
+   "severity_max": "major",
+   "pass": false
+  },
+  {
+   "panel": "8",
+   "severity_max": "major",
+   "pass": false
+  },
+  {
+   "panel": "9",
+   "severity_max": "major",
+   "pass": false
+  }
+ ],
+ "stats": {
+  "images": 1,
+  "panels": 9,
+  "critical": 1,
+  "major": 10,
+  "minor": 15
+ },
+ "rerender_list": [
+  "may_ai_grid - 6 (lush green, pool, no city scale)",
+  "may_ai_grid - 4 (modern skyline, mountains)",
+  "may_ai_grid - 2 (pseudo-glyph codex, Western lab)",
+  "may_ai_grid - 1 (Western bound books)",
+  "may_ai_grid - 3 (stepped frets)",
+  "may_ai_grid - 7 (saucer drones)",
+  "may_ai_grid - 8 (green planting, phone)",
+  "may_ai_grid - 9 (crowd smear)"
+ ]
+}

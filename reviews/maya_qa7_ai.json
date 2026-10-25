@@ -1,0 +1,108 @@
+{
+ "images": [
+  {
+   "section": "Maya AI grid r45",
+   "title": "may_ai_grid",
+   "path": "work/r45/may_ai_grid.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "7 (Aquifer drone survey)",
+     "region": "drone rigs x160-510,y60-260 (panel-local)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Upper drone has a ring hung on thin wires with no clear attachment; upscale softness in sky/forest.",
+     "fix": "retouch or accept"
+    },
+    {
+     "panel": "9 (Public calendar wall)",
+     "region": "crowd x10-640,y480-650 (panel-local)",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Crowd smeared/low-detail: merged legs and ghosted figures near tram; mural base reads as mush.",
+     "fix": "re-render panel (optional)"
+    },
+    {
+     "panel": "9 (Public calendar wall)",
+     "region": "left wall, x10-650,y100-200",
+     "type": "text",
+     "severity": "minor",
+     "description": "Dense colourful frieze could read as pseudo-script on pause; no legible letters.",
+     "fix": "none"
+    },
+    {
+     "panel": "5 (Water-ledger room)",
+     "region": "desk codices x100-860,y500-680 (panel-local)",
+     "type": "object",
+     "severity": "minor",
+     "description": "Stacked thick book-blocks with soft ruled lines read slightly as bound books; passed previously.",
+     "fix": "none"
+    }
+   ],
+   "panel_results": [
+    {
+     "panel": 1,
+     "label": "Man\u00ed central library",
+     "result": "pass",
+     "note": "True stepped corbel vault, flat boxed jaguar-skin screenfolds, open screenfolds are zigzag leaves; no spines or text."
+    },
+    {
+     "panel": 2,
+     "label": "Collapse chronicle lab",
+     "result": "pass",
+     "note": "Screenfold blank, no painted marks; open-air terrace with lamp, not a generic lab; hands OK."
+    },
+    {
+     "panel": 3,
+     "label": "Scribe school",
+     "result": "pass",
+     "note": "Frieze is solid stepped triangles, no Greek key; hands and pens OK; faces not cloned."
+    },
+    {
+     "panel": 4,
+     "label": "K'atun forecast in council",
+     "result": "pass",
+     "note": "Flat horizon to far plain, dry grey forest, no mountains or glass; hands OK."
+    },
+    {
+     "panel": 5,
+     "label": "Water-ledger room",
+     "result": "pass",
+     "note": "Unchanged; minor codex softness."
+    },
+    {
+     "panel": 6,
+     "label": "Cenote-cooled data halls",
+     "result": "pass",
+     "note": "No pool or lush green; low cenote, dry forest; city-scale with viaduct and towers."
+    },
+    {
+     "panel": 7,
+     "label": "Aquifer drone survey",
+     "result": "pass",
+     "note": "Minor drone attachment/softness."
+    },
+    {
+     "panel": 8,
+     "label": "Home codex, family call",
+     "result": "pass",
+     "note": "Only a dry potted shrub; no lush planting; hands OK."
+    },
+    {
+     "panel": 9,
+     "label": "Public calendar wall",
+     "result": "pass",
+     "note": "Minor crowd smear."
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 1,
+  "panels": 9,
+  "critical": 0,
+  "major": 0,
+  "minor": 4
+ },
+ "rerender_list": []
+}

@@ -47,6 +47,17 @@ Board: `canon/inca/script_board.png` (3840x2160, code-drawn by `scripts/script_b
 - **Second language:** Chinese, smaller (max 40% of the cell height), always under a tocapu band, never alone; only at hubs, ports, borders, hospitals and on export packs. Shown on the board as a labelled example only.
 - **Renders stay text-free.** Prompts say: "Signs are plain glowing panels or black-framed bands of separate square tocapu cells, each cell a different flat geometric motif; numbers appear only as short knotted cords." Exact signs are composited in code from `canon/inca/glyphs/`; never on clothing, faces or crowds. Bible captions stay English (scripts/caption.py) and may lead with the matching glyph.
 
+## The Great Quipu (AI ledger panel, 25 Oct 2026)
+
+Reasoning and panel list: `canon/inca/ai_tension.md`. Job: `work/r40/jobs.json` (`inc_ai_grid`), captions `work/r40/caption.json`. Not rendered yet.
+
+- **No body, no face:** the Great Quipu appears only as cords: the light sculpture in its hall, pendants on screens, real wool cords people knot. Never a humanoid robot, avatar, face or hologram; never a deity.
+- **Knot-giver rule (2035 law; Runa Simi name left to a Quechua consultant):** the Quipu may only sum knots a person ties (ayllu quipucamayoc, storehouse keeper, household); it never ties its own. Remote sensing of a mountain's inside ("counting, not touching") is the open case.
+- **Consent on the cord:** brown cords for the inside of the mountain stay dashed and unknotted until an apu consent ceremony; consent knots one bounded count (place, quota, years) as one ochre knot. Unknotted is not zero (zero = open ring on a knotted cord).
+- **Hall:** a tall hall cut into a lesser hill at the valley edge (never the sacred zone, a tower or a ridge); polygonal andesite, trapezoidal niches, racks in perforated matte bronze cases on andesite plinths, a glowing main cord with fibre-optic pendants above. Free-air cooled, no drinking or glacier water; waste heat to terrace greenhouses.
+- **Operators and devices:** quipucamayoc in indigo tunics on stone benches knot wool on glowing bronze rails; no office chairs, monitors, keyboards or laptops. Handhelds are palm black-glass slabs in bronze frames; payment by a knotted cord bracelet; households have a bronze-bar cord reader in a kitchen niche.
+- **Survey and protest:** survey crews (navy workwear, soft caps) lay bronze muon/seismic sensor cases at a peak's foot, carried by llamas, after an offering; nothing dug, no rigs. Protest = undyed brown unknotted cords tied to the hall's gate plus an apacheta cairn with coca; no banners.
+
 ## Canon changes made by the expert panels (binding)
 
 - World: matte bronze never gold; gold only as one thin band on the single sacred zone (historic Qorikancha inner-wall plating allowed in pre-1900 panels).
@@ -69,6 +80,7 @@ Board: `canon/inca/script_board.png` (3840x2160, code-drawn by `scripts/script_b
 - Food: no tomatoes, apples, limes or bell peppers; ají amarillo or rocoto only; the urpu is carried on the back by a rope through its two low handles and chicha is served from a small jug into a pair of qiru; coca leaf appears (storehouse bales, k'intu).
 - Captions: all captions are drawn in code; every render is text-free, timelines included.
 - Script and signage: tocapu are a 24-sign ideogram set and the quipu the number system (canon/inca/script_board.png, script_spec.json); in-world numerals are knot numerals only; message bands 1-4 cells, ornament bands 6-8; Chinese second line smaller and never alone; renders stay text-free and exact signs are composited in code. (25 Oct, script board)
+- Great Quipu: no body or face (cords only); knot-giver rule (it sums only human-tied knots); brown inside-the-mountain cords dashed and unknotted until a bounded consent (one ochre knot); hall carved in a lesser hill with bronze-cased racks; no office kit, helmets only for tunnellers, no rigs at a peak's foot. (25 Oct, AI ledger panel; canon/inca/ai_tension.md)
 
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
 
@@ -118,7 +130,7 @@ Grid captions are added in code (scripts/caption.py) from the label lists in can
 
 ## Still to make (expert panel, prioritised)
 
-- **[must] The Great Quipu (AI ledger) — the world's central tension** — The tension line is 'the Great Quipu wants to count everything inside the mountain', yet no image shows the Great Quipu, its hardware, its operators or its interface. Without it there is no story engine. *Make:* 3x3 grid: Great Quipu data hall (knotted-cord light sculpture over server racks in a carved hall), quipucamayoc operators, the cord-based UI on devices, a sensor survey crew at a mountain's foot, the council debating it, a protest offering
+- **[must] The Great Quipu (AI ledger) — the world's central tension** — *Job written 25 Oct: work/r40/jobs.json `inc_ai_grid` (see "The Great Quipu").* — The tension line is 'the Great Quipu wants to count everything inside the mountain', yet no image shows the Great Quipu, its hardware, its operators or its interface. Without it there is no story engine. *Make:* 3x3 grid: Great Quipu data hall (knotted-cord light sculpture over server racks in a carved hall), quipucamayoc operators, the cord-based UI on devices, a sensor survey crew at a mountain's foot, the council debating it, a protest offering
 - **[must] Traveller sheet and crossing key frame** — The Inca traveller has no images at all, while Mexica has two. The Cusco tour guide crossing at Inti Raymi dawn is the episode's opening. *Make:* Traveller turnaround (four views, our-world Cusco guide clothes, lanyard, umbrella) plus a 16:9 key frame of the Inti Raymi dawn crossing at Saqsaywaman, with the church-on-Qorikancha seen in our world vs this one
 - **[must] Script and signage system (tocapu and quipu)** — *Built 25 Oct in code: canon/inca/script_board.png (see "Script and signage").* — The NO TEXT rule is enforced in every frame, but the world has never been shown how it does write. The kit lists the script board at 0, and the meander drift happened because there was no tocapu reference. *Make:* Script board: 24 tocapu motif squares as an alphabet or ideogram set, a quipu colour/knot key, and how they appear on wayfinding panels, screens, packaging and livery
 - **[must] Religion and ritual: huacas, ancestors and the ceque lines** — 'Mountains are sacred ancestors' is the core belief, but we see only one offering. Mallqui ancestor mummies consulted in 2035, the 41 ceque lines radiating from Qorikancha that structure the city, apu offerings and the solar calendar make the faith visible. *Make:* 3x3 grid: Qorikancha interior, an ayllu visiting a mallqui, a ceque-line marker in a street, a despacho offering to an apu, Qoyllur Rit'i glacier pilgrimage (glacier untouched), a solstice ushnu, coca k'intu, a birth or naming rite, a funeral

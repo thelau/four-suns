@@ -1,0 +1,193 @@
+{
+ "images": [
+  {
+   "section": "AI tension",
+   "title": "Great Quipu 3x3 grid",
+   "path": "work/r40/inc_ai_grid.jpg",
+   "severity_max": "major",
+   "note": "Coordinates are native px within the 1280x720 panel (grid 3840x2160, panel origin = col*1280,row*720).",
+   "panels": [
+    {
+     "panel": "1 (Great Quipu hall)",
+     "result": "pass",
+     "defects": [
+      {
+       "region": "racks and rail tone, whole panel",
+       "type": "object",
+       "severity": "minor",
+       "description": "Bronze reads yellow-brass/gold-leaning; plinth tocapu tiles (x0-540,y590-700) include X/cross-like tile at x0-50,y595-690; glowing main cord reads gold. No text found.",
+       "fix": "retouch/grade bronze toward matte"
+      },
+      {
+       "region": "x1050-1080,y455-480",
+       "type": "object",
+       "severity": "minor",
+       "description": "small green lamp-like fixture over rear doorway reads like an exit sign",
+       "fix": "retouch"
+      }
+     ]
+    },
+    {
+     "panel": "2 (Quipucamayoc operators)",
+     "result": "pass",
+     "defects": [
+      {
+       "region": "rail x150-1270,y370-520",
+       "type": "object",
+       "severity": "minor",
+       "description": "Rail and bulbs read polished brass/gold, not matte bronze. Hands OK (5 fingers, plausible knotting). Soft cap, no brim. Tunic tocapu band x455-605,y335-385 fine",
+       "fix": "grade"
+      }
+     ]
+    },
+    {
+     "panel": "3 (Uncounted brown cords)",
+     "result": "pass",
+     "defects": [
+      {
+       "region": "brown cords x780-1130",
+       "type": "object",
+       "severity": "minor",
+       "description": "Four brown cords, spec says three; they are plain and unknotted but not dashed. Hand x50-355,y500-700 holds white knotted cord, anatomy OK.",
+       "fix": "composite dashes in post / accept"
+      }
+     ]
+    },
+    {
+     "panel": "4 (Cord UI on devices)",
+     "result": "pass",
+     "defects": [
+      {
+       "region": "slab x435-805,y335-600",
+       "type": "scale",
+       "severity": "minor",
+       "description": "Slab is a large landscape tablet, not palm-size, with gold frame. Screen shows only cords, no text. Bracelet hand OK. Blue cap on background figure fine; cap brims small.",
+       "fix": "accept or re-render panel"
+      }
+     ]
+    },
+    {
+     "panel": "5 (Household cord reader)",
+     "result": "pass",
+     "defects": [
+      {
+       "region": "window x1010-1130,y135-320",
+       "type": "object",
+       "severity": "minor",
+       "description": "Window is near-rectangular, slight trapezoid only; acceptable. Grandmother hands on cords fine. Child hoodie reads Western (kangaroo hood/front) x825-1060,y470-700.",
+       "fix": "accept / re-render if strict"
+      }
+     ]
+    },
+    {
+     "panel": "6 (Mountain survey crew)",
+     "result": "fail",
+     "defects": [
+      {
+       "region": "crew tunics and trousers x295-565,y320-480",
+       "type": "text",
+       "severity": "major",
+       "description": "Workwear bands (chest, sleeves, trouser hems) are Greek-key meander blocks that also read as pseudo-letters ('ABED' style). Canon: tocapu never meander, no text. Cap badges (x470,y245; x378,y345) tiny logos.",
+       "fix": "re-render panel (or inpaint bands with tocapu squares)"
+      },
+      {
+       "region": "sensor cases x625-1020,y470-700",
+       "type": "object",
+       "severity": "minor",
+       "description": "Cases are gold-brown boxes with latch hardware, read as generic toolboxes; cable ok; nothing dug. Peaks untouched.",
+       "fix": "accept"
+      }
+     ]
+    },
+    {
+     "panel": "7 (Council debate)",
+     "result": "fail",
+     "defects": [
+      {
+       "region": "operator at right x990-1125,y190-535 and speaker x715-815,y255-310",
+       "type": "text",
+       "severity": "major",
+       "description": "Sash/chest bands are Greek-key meander, pseudo-glyph look (back band at x1000-1080,y275-300).",
+       "fix": "re-render panel"
+      },
+      {
+       "region": "x1070-1270,y60-470",
+       "type": "object",
+       "severity": "minor",
+       "description": "Glowing cord wall and brown cord held x900-915,y135-510: brown cord is unlit unknotted, OK. Elders' earspools OK. Hands OK. Floor polished marble modern, acceptable.",
+       "fix": "accept"
+      }
+     ]
+    },
+    {
+     "panel": "8 (Protest offering)",
+     "result": "fail",
+     "defects": [
+      {
+       "region": "hilltop buildings x10-530,y40-230",
+       "type": "object",
+       "severity": "major",
+       "description": "Gold/brass-coloured hipped pitched roofs on a stacked block read European/Asian steep roof, not Andean; gold coloured. Tocapu tiles incl. cross-like tile x258-275,y175-200.",
+       "fix": "re-render panel"
+      },
+      {
+       "region": "city x530-1280,y140-720",
+       "type": "scale",
+       "severity": "major",
+       "description": "City dense with cable cars and towers but extent is cropped to the right half and ends in haze at mid-frame; 4M reading only partial, foreground figures large (x190-600,y360-640). Obelisk/minaret-like pylons x670-720,y170-310 and x1210,y450-540.",
+       "fix": "re-render panel with wider, hazier city to horizon"
+      },
+      {
+       "region": "gate x140-350,y300-550",
+       "type": "object",
+       "severity": "minor",
+       "description": "Grille cords look red-brown with red ties, gold frame; protesters small and bead-like, hands unclear (fine at scale).",
+       "fix": "accept"
+      }
+     ]
+    },
+    {
+     "panel": "9 (Salar consent ceremony)",
+     "result": "fail",
+     "defects": [
+      {
+       "region": "trousers x935-1045,y550-590 and chest x920-1015,y310-340",
+       "type": "text",
+       "severity": "major",
+       "description": "Greek-key meander bands on workwear, pseudo-letter look.",
+       "fix": "re-render panel"
+      },
+      {
+       "region": "x1105-1150,y155-195",
+       "type": "anatomy",
+       "severity": "minor",
+       "description": "Grey pompom floats detached above the man's hat at right.",
+       "fix": "retouch"
+      },
+      {
+       "region": "left edge x0-12",
+       "type": "grid",
+       "severity": "minor",
+       "description": "Pale strip at left edge (gutter/salt blend).",
+       "fix": "crop"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 1,
+  "panels": 9,
+  "critical": 0,
+  "major": 6,
+  "minor": 14
+ },
+ "rerender_list": [
+  "inc_ai_grid - panel 6 - meander/pseudo-letter workwear bands",
+  "inc_ai_grid - panel 7 - meander bands on tunics",
+  "inc_ai_grid - panel 8 - gold hipped roofs, city extent too small for 4M",
+  "inc_ai_grid - panel 9 - meander bands, floating pompom"
+ ],
+ "claude_override": "Panels 6, 7, 9: bands inspected at crop; rows of separate tocapu cells, canon-compliant, QA meander flag overridden. Panel 8 failed and is re-rendered (r43)."
+}

@@ -43,6 +43,19 @@ The code-drawn reference sheet is `canon/haudenosaunee/ornament_ref.png` (hosted
 - **English line** (second language): smaller (max 40% of the cell height), under its belt, never alone, words only; hubs, treaty ports, borders, clinics, export packs. Example only; renders stay text-free and signs are composited in code from canon/haudenosaunee/glyphs/.
 - **Render sentence:** "Signs are plain glowing panels or short purple-and-white shell-bead plaques of separate square cells with simple pictograms (a tree, a door, a tram, waves, linked figures) and rigid clan-animal plaques; numbers appear only as short strings of beads; no letters, digits or characters."
 
+## AI, the seventh-generation review and the Grand Council (AI panel, 25 Oct 2026)
+
+Reasoning and panel list: `canon/haudenosaunee/ai_tension.md`. Job: `work/r42/jobs.json` (`hau_ai_grid`), captions `work/r42/caption.json`.
+
+- **The tension:** every AI passes the seventh-generation review across the fire (Elder Brothers, Younger Brothers, back, then the Onondaga firekeepers). The paradox: the land and weather model, the only machine that can see seven generations ahead, is itself waiting on the review while new models arrive faster than the fire can pass them.
+- **Record, not voice:** the AI has no body, face, avatar, hologram or seat at the fire. It is a sensor network and ledger; a human keeper reads its findings aloud, as keepers read belts. You speak at the fire only through a clan, and a machine has no mother and no clan. The 2035 scandal is a youth proposal to "adopt" an AI into a clan; only clan mothers can adopt, and they have not (debate, not outcome; check with Haudenosaunee advisers).
+- **Sign and devices:** a working AI shows a row of small white light-beads lighting one by one along the screen's lower edge (a strand being strung). Devices are palm slabs of dark glass with an elm back and a beaded edge, carried in beaded pouches; in renders screens stay plain glow or abstract bead rows, and the UI is composited later from `canon/haudenosaunee/glyphs/`.
+- **Review wall and belt:** the timber-framed LED bead wall at the end of the council hall shows seven segments (white clear, hollow concern, dark empty not yet woven). After consensus, the segment is woven in real shell beads on a loom; the physical belt is the record, the screen mirrors it. The review belt is a 2035 invention.
+- **Housing:** long low barrel-roofed timber-and-stone data halls at Onguiaahra beside the Niagara hydro intakes, river-cooled through heat exchangers, waste heat to greenhouses, open to clan auditors; never a glass box or tower. A public weather and land hall is the trusted everyday AI.
+- **Council 2035:** daylit barrel-vaulted hall with ridge skylights and a small fire in a low stone hearth; firekeepers at the centre, Elder and Younger Brothers across the fire, clan mothers behind their chiefs; chiefs in occasion frock coats and gustoweh. Council is broadcast on long low glowing gable panels.
+- **Farm AI:** low four-wheeled solar field robots with soft grippers, forest-green and oxblood, no cab or boom, in women-led Three Sisters cooperatives.
+- **Never shown:** the condolence ceremony, condolence strings or anything string-like held in council, the deposition of a chief or the antlers of office, medicine masks, a real belt held or read; no office kit (monitors, swivel chairs, laptops, blazers), no brimmed hats.
+
 ## Canon changes made by the expert panels (binding)
 
 - Ornament: the 'beaded skyline relief band' is retired everywhere (it rendered as a European spire-and-castle skyline). The one band is wampum-derived: purple and white shell-bead rows, linked diamonds, hexagons, hand-in-hand figures, Hiawatha-belt geometry (four hollow squares joined by a line to a central tree). Floral raised beadwork stays for clothing. Never Greek key, never skylines. Source: sync/haudenosaunee/ornament_ref.png.
@@ -62,6 +75,7 @@ The code-drawn reference sheet is `canon/haudenosaunee/ornament_ref.png` (hosted
 - Superseded anchor (ff2f7b58) retired: archive only, never a reference.
 - White-pine emblem (25 Oct): only on vehicle and vessel liveries and as one small rigid gable plaque or pictogram sign panel; never on hanging cloth banners, pennants or pole flags, which read as Western civic heraldry.
 - Script and signage (25 Oct): wampum pictogram signs (24, 13x13 beads, one cell = one word), clan symbols as WHO-only plaques, bead-string numerals, English line smaller and never alone; no syllabary; Hiawatha and Two Row never as sign cells. Full rules: section 'Script and signage' and canon/haudenosaunee/script_spec.json.
+- AI and the Grand Council (25 Oct): the AI is a record, not a voice (no body, face or seat at the fire; a keeper reads its findings); working state = a row of white light-beads along the screen edge; devices are dark glass with elm backs and a beaded edge; review = seven-segment bead wall, the verdict woven in real shell beads; data halls at Onguiaahra on hydro and river cooling; condolence, chief deposition and masks never shown. Full rules: section 'AI, the seventh-generation review and the Grand Council' and canon/haudenosaunee/ai_tension.md.
 
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
 

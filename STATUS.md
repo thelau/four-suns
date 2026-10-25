@@ -1,4 +1,4 @@
-# STATUS — 25 Oct 2026 (Claude Code; r19-r37 done, script boards built, Bible v24)
+# STATUS — 25 Oct 2026 (Claude Code; r19-r37 done, script boards built, Bible v25)
 
 The Visual Bible is published as **version 12**. All four worlds sit at A- or better on almost every layer after the 19–24 Oct
 full review + fix pass. This file says exactly what is done, what is paused, and what to do next, in order.
@@ -89,3 +89,9 @@ Still open: Amazon/Guarani map border is a straight line; Inca arch_t2 later pan
 Built in code (scripts/script_boards/*.py), per world: canon/<world>/script_board.png (4K), script_spec.json (sign inventory and caption rules), glyphs/ (transparent PNGs). Mexica: Nahua logographic + rebus place glyphs, 20 day signs, dot/flag/feather/pouch numerals (roadmap's "bars" corrected: bars are Maya). Inca: 24 tocapu ideograms + quipu key. Maya: logosyllabic blocks, bar-and-dot, Tzolk'in/Haab'. Haud: 24 wampum signs, nine clan symbols, bead-string numerals; Hiawatha and Two Row reserved as ornament bands only.
 To verify with native/cultural advisers before filming: Chinese lines (Mexica 3 phrases, Inca 2), Spanish lines (Maya), Haud per-nation clan lists, Inca 12 new tocapu meanings.
 Next must-haves: traveller sheets + crossing key frames (Inca, Maya, Haud), AI/devices grids, religion/calendar, governance; world centrepieces. Use canon/<world>/glyphs for code-added signs; renders still show plain blank panels.
+
+## 2g. Roadmap must-have 3 DONE: AI, devices and media grids (Bible v25)
+One 3x3 grid per world on the central tension (canon/<world>/ai_tension.md): Mexica obsidian-mirror AI, "pohua" rule (AI counts, only a human tonalpouhqui reads); Inca Great Quipu, "knot-giver" rule (it only adds knots people tie; unknotted brown cord = consent withheld, not zero); Maya paired leaves (cream = remembered k'atun, turquoise = measured water), only a human day-keeper speaks prophecy; Haudenosaunee seventh-generation bead wall, the AI is "a record, not a voice", no seat at the fire, clan adoption of an AI only by clan mothers.
+QA took 2-3 rounds each (first passes had generic Western office kit, excavator-like robots, lush green in the drought year, pools, Western hats, meander-like friezes, towers over the 5-storey cap, emblems on clothing). Lessons are in the briefs for later grids: no office kit, no excavator/military machines, no emblems on clothes, dry forest for Maya.
+Overrides logged: Inca panels 6,7,9 QA meander flag judged tocapu cells (reviews/inca_qa6_ai.json). Accepted minors: tiny pine mark on a Haud jacket (panel 5), Maya panel 9 crowd smear.
+Remaining must-haves: religion and ritual calendar, governance and law, world centrepieces; traveller sheets deferred (worlds first).
