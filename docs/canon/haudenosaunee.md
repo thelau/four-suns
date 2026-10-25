@@ -52,6 +52,7 @@ The code-drawn reference sheet is `canon/haudenosaunee/ornament_ref.png` (hosted
 - Every invented office, place or institution keeps an English production name only (record house, tally house, the
   tally, House of Learning, runners, field matron, Lake End, Salt Springs treaty quarter, Long Market, the Rows districts,
   Treaty Zone, the seventh-generation review, the Longhouse way). No Haudenosaunee-language name is coined for them.
+- "Treaty Zone" means only the upper Allegheny joint territory; the two carrying-place cities are "treaty ports". Skahnéhtati is a border customs and freight door, not a port: no foreign residence there. Timeline and rulings: docs/canon/haudenosaunee-timeline.md.
 - Lower-case "peacemaker" for court officers, never "the Peacemaker" (the founder's title).
 
 ## AI, the seventh-generation review and the Grand Council (AI panel, 25 Oct 2026)
@@ -183,7 +184,7 @@ Jobs: `work/r63/jobs.json` (`hau_eco_grid`, `hau_int_grid`), captions `work/r63/
 - Grand Council and Two Row Wampum enter the canon only as ornament: the Hiawatha-belt band (five nations linked) on council buildings and formal coats; the Two Row band (two parallel purple lanes on white) on treaty-port buildings, Tkaronto and Onguiaahra liveries. Never as text, captions, flags or banners.
 - Roof grammar is absolute in every period after 1530: barrel or bent-pole vaults only, including warehouses, ports, granaries, stations, treaty halls and backdrops; no pitched, hipped or flat roofs, no red-brick towns.
 - Three Sisters are knee-high hills a pace apart (corn, bean vines, squash leaves; October stubble with dried husks), never lawn berms or rows.
-- Towers: one slender open-lattice timber lookout per city at most (the 2030 'first timber tower' is Onondaga's one), never above about 1.5x the pines, never with a flag.
+- Towers: one slender solid-clad square timber lookout (no lattice, no bracing; Round 2 rule) per city at most (the 2030 'first timber tower' is Onondaga's one), never above about 1.5x the pines, never with a flag.
 - Bridges: concrete box-girder or glulam viaducts in 2035; historic spans are stone or steel arches, never black through-trusses.
 - Gustoweh: fitted cap, beaded headband, silver band and soft-feather crown; feather count by nation (Mohawk 3 up, Oneida 2 up 1 down, Onondaga 1 up 1 down, Cayuga 1 angled, Seneca 1 up). The Tuscarora (sixth nation, 1722; provisional) are shown from the 25 Oct variation system, caps with no feather.
 - Grand Council seating: firelight only in historic panels; Onondaga firekeepers at the centre, Elder Brothers (Mohawk, Seneca) on one side of the fire, Younger Brothers (Oneida, Cayuga) on the other, clan mothers present.
@@ -250,7 +251,7 @@ Grid captions are added in code (scripts/caption.py) from the label lists in can
 
 ## Open fixes and nits
 
-- Map: decide on fur-trade posts on the Pacific coast and Hudson Bay.
+- Map: RESOLVED 25 Oct 2026 (see Maps).
 - Nits: pseudo-letter balcony bands and beadwork frieze in two 2035 building-type panels; slightly soft wardrobe timeline 2.
 
 ## Still to make (expert panel, prioritised)
@@ -272,7 +273,8 @@ Grid captions are added in code (scripts/caption.py) from the label lists in can
 
 - Global: `bible/maps/haudenosaunee_map.jpg` (source maps/src, output maps/out/haudenosaunee_map.png). Regional: `bible/maps/haudenosaunee_regional.jpg`.
 - Map grade: A- / A.
-- Open recommendation: Decide whether Russian, Spanish or British posts reached the Pacific coast and Hudson Bay by 2035.
+- Population on the map (ruling 25 Oct 2026): "about ten million" = six nations plus adopted and allied peoples. Shown as a hatched green "Adopted and allied nations" zone (north shore of Lake Ontario from the Tkaronto enclave to the upper St Lawrence, upper Susquehanna south of the Seneca-Oneida line, upper Ohio / Allegheny headwaters), drawn over the neighbouring nations' ground; the nations there keep their own names and governments, the hatch means membership by adoption or treaty counted in the 10 M. Legend line: "Adopted and allied nations".
+- Posts (ruling 25 Oct 2026): Hudson Bay has two fur-trade posts, York Post (57.0 N, 92.4 W) and Moose Post (51.3 N, 80.6 W), brown diamonds on the world and Americas views; Cree and Anishinaabe hold the interior and bring the furs, the posts are trading doors not colonies. The Pacific coast has no posts: no Russian, Spanish or British outpost is canon, it stays Indigenous coast under "Other Indigenous nations". Source: maps/src/map4_haudenosaunee.py.
 
 ## Where the latest prompts are
 
@@ -470,7 +472,7 @@ Analogues: wampum diplomacy (mnemonic, spoken by a keeper, trust in the person p
 
 **5 Where it appears.** Tram stops (route cells in the polarity code, next-tram bead-dot count, a reading board on the shelter wall); longhouse block fronts (door-boards, painted gable band, clan plaque, a reading board); quays (crate marks, vessel livery bands, a caution panel with wave pictogram, runners); markets (door-boards, braids, vouch slats, fiddler); cargo trikes (hatch in colour thread, rigid plaque); hearth halls (care panel, notices). NEVER: billboards on buildings, rooftop signs, neon, banners or flags, LED walls, wraparound vehicle advertising, ads inside trams or hearth halls.
 
-**Treaty Zone ports (Tkaronto, Onguiaahra; the one place for louder commerce).** Partners (Québec, New England, others) advertise to their own travellers inside the port precinct only: bright animated screens on the foreign-owned frontage, shop windows, hotel fronts, product photography (outerwear, outboard motors, drinks, tourism landscapes, trainers), foreign-style sandwich boards. The charter confines it: nothing faces inland, no sound beyond the port gate, a bead-dot line set in the paving marks the threshold, dimmed at night, no ads for Confederacy citizens or aimed at children. Foreign operators pay a display levy in foreign money into the port-tolls fund. In renders the foreign screens are pictures only (no words, no brand marks, no flags). Foreigners carry the undyed guest pouch; port workers wear local dress plus one partner piece. Confederacy goods sold at the port carry the English line (existing) composited in code only.
+**treaty ports (Tkaronto, Onguiaahra; the one place for louder commerce).** Partners (Québec, New England, others) advertise to their own travellers inside the port precinct only: bright animated screens on the foreign-owned frontage, shop windows, hotel fronts, product photography (outerwear, outboard motors, drinks, tourism landscapes, trainers), foreign-style sandwich boards. The charter confines it: nothing faces inland, no sound beyond the port gate, a bead-dot line set in the paving marks the threshold, dimmed at night, no ads for Confederacy citizens or aimed at children. Foreign operators pay a display levy in foreign money into the port-tolls fund. In renders the foreign screens are pictures only (no words, no brand marks, no flags). Foreigners carry the undyed guest pouch; port workers wear local dress plus one partner piece. Confederacy goods sold at the port carry the English line (existing) composited in code only.
 
 **Status.** ATTESTED: wampum as mnemonic and diplomatic record spoken by keepers; clan mothers oversee land and food; Thanksgiving Address opens gatherings; Haudenosaunee-owned enterprises sell with heritage motifs; faithkeepers bar sacred imagery from sale (the cultural ban on selling masks is a real, widely held position). INVENTED: market wardens and vouch slat, door-board system, display rota, panel rules, dotted synthetic frame, refusals list, quiet hours, port display charter, levy.
 
@@ -484,6 +486,32 @@ DISPLAY: no words anywhere. Messages are bead-diamond cells, elm-bark door-board
 - **Roofs: only barrel vaults.** Pavilions, ceremonial huts, ferry sheds, stations and far rows are also barrel vaults of dark matte elm-bark shingle with rounded gable arches. Gable ends are plain weathered timber with a thin bead line. No peaks, hips, gambrels, dormers, barn forms, or red, green, oxblood or blue-grey roof or gable paint. Seasons change snow, leaves and light only, never roof colour.
 - **Scale:** eaves stand 3-5 storeys above the street; walkers reach the first storey only. If eaves reach head height the block reads as a shed.
 - **Bead bands are thin lines (a hand-width at human scale):** gable edge, gallery fascia, platform strip. Never a frieze across a facade, balustrade, shopfront or arch outline (reads as fairy lights).
-- **Vehicles carry only the small rigid white pine plaque.** The turtle clan plaque is for people (clothing/bags), never on a vehicle or pier. Platform edge strip is two rows of purple-and-white bead dots, never plain yellow tactile.
+- **Vehicles carry only the small rigid white pine plaque.** Clan plaques (turtle etc.) are people-side only: door-boards, house ends and the single small plaque on the device pouch; never a medallion on a garment, never on a vehicle or pier. Platform edge strip is two rows of purple-and-white bead dots, never plain yellow tactile.
 - **Wire and pantograph:** one wire per track (two tracks, two wires), pantograph head touching the wire; viaduct parapet low and solid, not a handrail. Tram network scenes show junction switches.
 - **Satellite plates** (atlas_above P1) are orbital natural-colour tiles, no people or vehicles.
+
+## Digital life, 25 Oct 2026 (full prose: canon/haudenosaunee/digital.md; jobs: work/r133/haud_digital_jobs.json, not rendered)
+
+**Principle.** Function and density as ours (nearly everyone has a device from ~age 8; screens wherever people wait, work, learn, heal), FORM from this civilisation: no rectangular slab phones or monitors by default. Forms follow what the culture already makes: rounded pouch and shell forms (beaded bags, turtle-shell rattles, gourds), black-ash splint and elm-bark craft, the barrel vault, sliding elm-bark screens, birch-bark and hide rolls, bead cabochons. Old bans (no tablets, laptops, monitors; plain-glow-only) are REPLACED; the earlier 'palm slab of dark glass' wording (AI section, ai_tension.md, interiors) is SUPERSEDED by the forms below. Still banned in renders: text and digits on screens (composite later), hinged laptops, logos, faces on screens, feeds, app grids, sacred material.
+| Device | Form | Why it differs |
+|---|---|---|
+| Personal device ('palm-stone') | smooth thick OVAL pebble of dark glass, gently domed face, curved back of pale elm or birch burl, beaded rim; lives in a beaded pouch on a strap (the pouch is the real object; clan plaque on it); pays side by side, rims touching never | the pouch culture came first and a flat rectangle does not nest in it; oval shells and stones are the native hand-form; elm and bead are the local materials |
+| Wide screen ('scroll-panel') | flexible OLED sheet rolled in a carved black-ash tube, drawn out and clipped onto an elm board or stand; arch-topped when open | Birch-bark and hide scrolls and basket tubes pre-exist; rolls carry across city and field without hinges; no laptop clamshell tradition |
+| Family screen ('hearth-wall') | ARCH-TOPPED curved panel set into the hearth-line wall at the bay end, echoing the barrel vault, framed in carved elm; sliding elm-bark slats close over it when not watched | the apartment is a vault with elm-bark sliding screens; a flat TV box would break the longhouse and the hearth stays the centre |
+| Public panel | arch-topped matte panel set in the elm shelter wall, one photograph at a time, never a free-standing rectangle; long low strip for platform counts | echoes the vault and the door-board; recessed so it cannot be a billboard |
+| School slate | slim curved glass leaf in a beaded sleeve, rolled up to a baton | the sleeve is the child's craft piece |
+| Hospital monitor | small round-cornered oval panel on a swing elm arm over the bed | oval echoes the palm-stone; arm keeps the bed side free for the relative |
+| Dashboards | dark glass strip following the curve of the cab, lamps as bead cabochons | tram and trike cabs are rounded; bead lamps are the code |
+| Wearable | beaded cuff (wrist band) with a domed glass cabochon window; ear bead audio | beadwork cuffs and bead earrings exist; the pulse wave shows in the cabochon |
+| Field/robot control | rugged palm-stone in a hide case, or a scroll-panel on the farmer's belt | hands are in the soil |
+- **Public/home:** panels are bright, matte, warm-white, same picture for everyone, calm loops, no feed, autoplay or personalisation; dimmed at dusk; Council broadcasts political only; ports loud behind the bead-dot line. Bedrooms have no screens; bedtime basket for palm-stones.
+- **Limits:** seventh-generation review of anything that shapes attention; no ads aimed at persons or children; no face recognition in public; sacred material never on screen.
+
+**device_block (max 420 chars):**
+DEVICE: palm-stone, a smooth thick oval of dark glass with a domed face, pale elm-burl back and beaded rim, carried in a beaded pouch on a strap; scroll-panels, flexible glass sheets rolled in carved black-ash tubes and clipped to elm boards; beaded wrist cuff with a glass bead window. No rectangular phones or laptops. Screens show photographs, pictograms and bead-diamond rows only.
+
+**screen_block (max 420 chars):**
+SCREEN: bright matte warm-white arch-topped panels set into elm walls and shelters, echoing the barrel vault, with carved elm frames and sliding elm-bark slats; one photograph or calm video still or a row of bead-diamond cells; everyone sees the same picture; no free-standing rectangles, feeds, neon, LED walls or ads; foreign animated screens only behind the port bead-dot line.
+
+## Variety in scenes, 26 Oct 2026 (work/r134/haud_variety_jobs.json, not rendered)
+Diagnosis: the six variation sheets were studio plates only; atlas_people, tourists, districts, daynight, seasons and context were rendered earlier with the single people_block (charcoal quilted jackets, purple placket, olive bomber, tan boots on most people). Rule: every scene grid specifies each visible person group individually (nation, age, trade or season, colour, one named trim), uses a variation sheet as reference 1 (everyday sheet only for plain basics), never writes "people in charcoal", and bans hats and caps. Four extra sheets (clan_houses, office_trades, digital_display, guests_port) in work/r134/haud_sheet_extra_jobs.json. Old grids stay in the Bible until the hau_vr_* replacements pass QA.

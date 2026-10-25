@@ -7,7 +7,7 @@ NAMES={'inca_var_youth':'youth and street','inca_var_work':'workers and occupati
 only=[a for a in sys.argv[1:] if a!='--replace']; REPL='--replace' in sys.argv
 import glob
 fix={}
-for f in glob.glob('work/r127_*/results.json'):
+for f in glob.glob('work/r127_*/results.json')+glob.glob('work/r135/results.json'):
     for r in json.load(open(f)):
         if r.get('url'): fix[r['key']]=r
 I=lambda u:re.search(r'/([0-9a-f-]{36})-image',u).group(1)
@@ -21,14 +21,14 @@ for wid,folder,d in cfg:
         Image.open(png).convert('RGB').save(out,quality=92)
         ops=[]
         for pn in range(1,10):
-            fk=f'v_{k}_{pn}'
+            fk=f'w_{k}_{pn}' if f'w_{k}_{pn}' in fix else f'v_{k}_{pn}'
             if fk in fix:
                 fp=f"renders/full/{I(fix[fk]['url'])}.png"
                 if os.path.exists(fp): ops.append({"op":"insert","src":fp,"idx":pn-1})
         if ops:
             json.dump([{"out":out,"base":out,"rows":3,"cols":3,"ops":ops}],open(f'work/atlas/asm_var_{k}.json','w'))
             subprocess.check_call([sys.executable,'scripts/assemble.py',f'work/atlas/asm_var_{k}.json'],stdout=subprocess.DEVNULL)
-        labels=[(l[:34]+'…' if len(l)>35 else l) for l in j['labels']]
+        labels=[(l[:62]+'…' if len(l)>63 else l) for l in j['labels']]
         json.dump({k:{"src":out,"dst":cap,"rows":3,"cols":3,"labels":labels}},open(f'work/atlas/cap_var_{k}.json','w'))
         subprocess.check_call([sys.executable,'scripts/caption.py',f'work/atlas/cap_var_{k}.json'],stdout=subprocess.DEVNULL)
         t=j.get('title') or f'Variation sheet {n}'

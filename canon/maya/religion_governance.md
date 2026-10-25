@@ -121,9 +121,8 @@ grid). Not shown: the k'atun seat rotation (dialogue and caption material).
   The Christian-Maya mixes we know (cross shrines, Hanal Pixán on All Saints) cannot exist here, which is why the
   funeral is not dated to 1-2 November.
 - **Historian of political structure.** The kuchkabal, halach winik, batab, ah kulel, holpop, popolna and multepal are
-  real Postclassic structures. The League is plausibly what a 1540s defensive alliance becomes when it never loses. Open
-  gap, flagged: Q'umarkaj is canon as a League city, but Alvarado took the K'iche' in 1524, before the Yucatán
-  divergence. Proposed lore (for the historian and director): the highland revolts of the 1520s to 1540s (the Kaqchikel
+  real Postclassic structures. The League is plausibly what a 1540s defensive alliance becomes when it never loses. Gap ruled 25 Oct (see docs/canon/maya-timeline.md): Q'umarkaj is canon as a League city, but Alvarado took the K'iche' in 1524, before the Yucatán
+  divergence. Adopted lore (for the historian and director): the highland revolts of the 1520s to 1540s (the Kaqchikel
   revolt of 1524 to 1530 is real) succeed later with an unconquered Yucatán and Itza Petén behind them, and the highland
   kingdoms join the League as members. The K'iche' ruler title Ajpop ("he of the mat") fits the mat seal.
 - **Legal historian.** Pre-Hispanic Yucatec justice was oral and restitutive, with the batab as judge and the halach

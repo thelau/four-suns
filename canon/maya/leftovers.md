@@ -20,7 +20,7 @@ The League's medicine has two roots that were never separated. One is a public h
 built round the two threats of a drought year: heat and bad water. The other is the healing knowledge kept by the h-men
 and the midwives, which in this world was never driven underground, because no Inquisition reached the Yucatán and the
 healers' books, such as the incantations of the Ritual of the Bacabs, survive in their own libraries. The League also
-remembers its great epidemic. Smallpox reached the peninsula ahead of the Spanish, in the 1510s, and the chronicles call
+remembers its great epidemic. A pestilence in the 1510s and smallpox from 1520 reached the peninsula, and the chronicles call
 it the "easy death". The League survived the conquest but not that sickness, and every town keeps its memory. Schooling
 runs from 06:30 to 12:00 under the heat-hours rule. Children learn ts'íib, bar-and-dot arithmetic and the calendar,
 apprentices still make codex paper by hand, and the university trains the hydrologists the drought depends on. Health
@@ -65,7 +65,7 @@ INVENTED.
 Every town keeps a memorial wall set with one small jade-green disc for each town and family line lost in the epidemics of
 the sixteenth and seventeenth centuries. Vaccination days are held in front of it, so that each generation is protected at
 the place that remembers why. Nurses use needle-free injectors, and families bring plumeria.
-Note: the smallpox epidemic of the 1510s-1520s ("mayacimil", the easy death, in the Chilam Balam books) and later colonial
+Note: the epidemics of the 1510s (unidentified) and 1520 (smallpox) ("mayacimil", the easy death, in the Chilam Balam books) and later colonial
 epidemics are ATTESTED; the memorial walls and vaccination days are INVENTED.
 
 ### 7. Scribe school: making the leaves

@@ -130,7 +130,23 @@ atlantic = NAM.intersection(ATL_POLY)
 mex_us = LOWER48.intersection(MEXICA_POLY).difference(atlantic)
 allied = LOWER48.intersection(ALLY_POLY).difference(unary_union([atlantic, mex_us]))
 southeastern = LOWER48.intersection(SE_POLY).difference(unary_union([atlantic, mex_us, allied]))
-maya = unary_union([MX('Yucatán', 'Campeche', 'Quintana Roo', 'Tabasco', 'Chiapas'), G.c('BLZ'), G.c('GTM')])
+# Xoconochco (Soconusco): the Pacific coastal plain of Chiapas from Tonala to the Suchiate, below the crest of the Sierra
+# Madre de Chiapas, is a Mexica treaty province (cacao, quetzal sanctuaries); the rest of Chiapas stays Maya League.
+XOCO_POLY = Polygon(sm([(-94.2, 16.45), (-93.55, 16.3), (-93.1, 15.95), (-92.7, 15.7), (-92.3, 15.5), (-92.0, 15.2),
+                        (-91.9, 14.9)], 1) + [(-91.9, 13.5), (-94.2, 13.5)]).buffer(0)
+_chiapas = MX('Chiapas')
+xoconochco = _chiapas.intersection(XOCO_POLY)
+maya = unary_union([MX('Yucatán', 'Campeche', 'Quintana Roo', 'Tabasco'), _chiapas.difference(xoconochco),
+                    G.c('BLZ'), G.c('GTM')])
+# Treaty provinces of the Federation (the 1519 tribute provinces, converted by the 1611 Flower Treaty): no veto.
+# Oaxaca, the Gulf coast (Veracruz), the Huasteca and Xoconochco.
+# Huasteca: the Sierra Madre Oriental east slope and coastal plain from the Panuco (south) to the Soto la Marina
+# (north) -- eastern San Luis Potosi, south Tamaulipas, north-east Hidalgo, north Queretaro, north Veracruz.
+HUAS_POLY = Polygon(sm([(-98.2, 23.35), (-98.95, 23.25), (-99.35, 22.7), (-99.45, 22.1), (-99.3, 21.45), (-99.15, 20.95),
+                        (-98.85, 20.55), (-98.3, 20.3), (-97.0, 20.3)], 1) + [(-96.0, 23.35)]).buffer(0)
+_huasteca = G.c('MEX').intersection(HUAS_POLY)
+_gulf = MX('Veracruz')
+treaty = unary_union([MX('Oaxaca'), _gulf, _huasteca, xoconochco])
 mexica = unary_union([mexico_central_america(), mex_us])
 purepecha = G.c('MEX').intersection(PUREPECHA_POLY)
 tlaxcallan = G.c('MEX').intersection(TLAX_POLY)
@@ -196,6 +212,7 @@ muisca, carib, guarani, amazon_s = [_polys(g) for g in (muisca, carib, guarani, 
 
 regions = [
     dict(key='mexica', geom=mexica, fc=JADE),
+    dict(key='treaty', geom=treaty, fc=JADE, hatch='xxxxxx', hc='#a9d6c2'),
     dict(key='maya', geom=maya, fc=JADE, hatch='//////', hc='#a9d6c2'),
     dict(key='purepecha', geom=purepecha, fc=JADE, hatch='\\\\\\\\\\\\', hc='#a9d6c2'),
     dict(key='tlaxcallan', geom=tlaxcallan, fc=JADE, hatch='\\\\\\\\\\\\', hc='#a9d6c2'),
@@ -236,6 +253,12 @@ labels = [
     dict(text='MAYA\nLEAGUE', region='maya', style='state', color='#123d2c', halo=(1.6, '#e8f3ee'),
          pos={'w': (-89.4, 19.4, 3.8, 0, 'none', 30, 3.0), 'x': (-89.7, 18.4, 11.0, 0, 'thin', 70, 8.0),
               'd': (-89.6, 18.6, 3.6, 0, 'none', 30, 2.8)}),
+    dict(text='OAXACA', region='treaty', style='region', color='#123d2c', halo=(1.6, '#e8f3ee'),
+         pos={'x': (-96.6, 17.0, 10.5, 0, 'none', 30, 8.0)}),
+    dict(text='HUASTECA', region='treaty', style='region', color='#123d2c', halo=(1.6, '#e8f3ee'),
+         pos={'x': (-98.75, 21.7, 9.0, [-70, -75, -65, 70], 'thin', 30, 7.0)}),
+    dict(text='XOCONOCHCO', style='region', color='#123d2c', kind='sea',
+         pos={'x': (-93.6, 14.3, 8.4, [-25, -20, -30, 0], 'thin', 30, 6.4)}),
     dict(text='NORTHERN\nCONFEDERACIES', region='northern', style='state', pos={'w': (-108, 53.5, 6.2)}),
     dict(text='SOUTHEASTERN\nNATIONS', region='southeastern', style='region',
          pos={'w': (-86.6, 33.3, 4.0, 0, 'none', 30, 3.2)}),
@@ -291,6 +314,7 @@ legend = [
     ('Mexica Federation', [('fill', JADE)]),
     ('Maya League (autonomous)', [('hatch', JADE, '#a9d6c2', '//////')]),
     ('Federated members (never conquered)', [('hatch', JADE, '#a9d6c2', '\\\\\\\\\\\\')]),
+    ('Treaty provinces (no veto)', [('hatch', JADE, '#a9d6c2', 'xxxxxx')]),
     ('Allied nations (Indigenous)', [('hatch', ALLY_FC, ALLY_HC, '////')]),
     ('Independent nations', [('fill', SAGE), ('fill', LSAGE), ('fill', GOLD), ('fill', LTEAL), ('fill', MAYNILA_FC)]),
     ('South American nations', [('fill', '#e6d9a0'), ('fill', '#c9bf8f'), ('fill', '#d9c9a8'), ('hatch', '#d5e3c6', '#7fa36c', '\\\\\\\\'), ('fill', '#b08a6a')]),
@@ -304,6 +328,7 @@ legend_x = [
     ('Mexica Federation', [('fill', JADE)]),
     ('Maya League (autonomous)', [('hatch', JADE, '#a9d6c2', '//////')]),
     ('Federated members (never conquered)', [('hatch', JADE, '#a9d6c2', '\\\\\\')]),
+    ('Treaty provinces (no veto)', [('hatch', JADE, '#a9d6c2', 'xxxxxx')]),
     ('Capital · city · port', [('cap',), ('dot',), ('port',)]),
     ('2035 rail corridor', [('rail',)]),
     ('Sea routes', [('line', GOLD), ('line', '#3f6f9a')]),

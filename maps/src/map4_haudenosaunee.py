@@ -22,6 +22,7 @@ WHIT_FC, WHIT_HC = '#f0e6de', '#c9a48e'
 MAHICAN = '#cbc3d9'
 TK_OUT = '#1f3a2c'
 PETUN = '#d6c6cf'
+ADOPT_FC = '#b7d3bf'
 
 english = english_colonies()
 nfrance = new_france()
@@ -155,9 +156,17 @@ ANISH_P = Polygon(smring([(-95.2, 49.4), (-93.5, 50.3), (-91.5, 50.9), (-89.5, 5
                (-80.0, 45.35), (-80.6, 45.2), (-81.0, 44.6), (-81.3, 44.3), (-81.65, 44.2), (-82.5, 44.2),
                (-83.5, 45.3), (-84.8, 45.9), (-88.0, 47.0), (-92.0, 47.5), (-95.2, 48.6)]))
 anish = unary_union([up, ont.intersection(ANISH_P).difference(unary_union([wendat, petun, neutral, tkaronto]))])
+# Adopted and allied peoples (canon ruling 25 Oct 2026): the "about ten million" count includes nations joined by adoption
+# and treaty beyond the solid core: north shore of Lake Ontario, upper Susquehanna, upper Ohio (Allegheny headwaters)
+_adopt_n = ont.intersection(Polygon([(-79.2, 43.7), (-79.2, 44.2), (-78.4, 44.45), (-77.2, 44.6), (-76.2, 44.75),
+                                      (-75.4, 44.85), (-75.5, 44.5), (-76.4, 44.1), (-77.3, 43.8), (-78.2, 43.8)])
+                            ).difference(unary_union([tkaronto, wendat, petun, neutral]))
+_adopt_s = NA.intersection(Polygon(H_SOUTH[H_SOUTH.index(J_SUSQ):] + [(-75.6, 41.35), (-76.7, 41.35)])).difference(haud)
+_adopt_o = NA.intersection(Polygon(smring([(-80.55, 41.3), (-80.6, 40.7), (-80.35, 40.2), (-79.7, 40.05), (-79.1, 40.3), (-78.85, 40.8), (-78.9, 41.3)], 3))).difference(unary_union([allied, whittlesey, english, erie, haud]))
+adopted = unary_union([_adopt_n, _adopt_s, _adopt_o]).buffer(0)
 new_spain = unary_union([mexico_central_america(), caribbean_all(), US('Florida')])
 sp_south = south_america_all().difference(G.c('BRA')).difference(G.c('FLK'))
-named = unary_union([petun, tkaronto, mahican, haud, wenro, erie, hunting, whittlesey, susq, lenape, allied, neutral, wendat, anish, english,
+named = unary_union([adopted, petun, tkaronto, mahican, haud, wenro, erie, hunting, whittlesey, susq, lenape, allied, neutral, wendat, anish, english,
                      nfrance, new_spain])
 other_ind = north_america_all().difference(named).intersection(box(-170, 15, -50, 84))
 
@@ -180,6 +189,7 @@ regions = [
     dict(key='petun', geom=petun, fc=PETUN),
     dict(key='anish', geom=anish, fc=ANISH),
     dict(key='mahican', geom=mahican, fc=MAHICAN),
+    dict(key='adopted', geom=adopted, fc=ADOPT_FC, hatch='||||', hc=HAUD),
     dict(key='haud', geom=haud, fc=HAUD),
     dict(key='tk_h', geom=tk_h, fc=HAUD, noborder=True),
     dict(key='tk_a', geom=tk_a, fc=ANISH, noborder=True),
@@ -200,6 +210,8 @@ labels = [
     dict(text='HAUDENOSAUNEE', region='haud', style='state', color='#ffffff', pos={'a': (-74.9, 43.75, 3.0, 0, 'none', 40, 2.4)}),
     dict(text='2035 TREATY\nZONE', region='allied', style='region', color='#1f3d29',
          pos={'x': (-78.9, 41.72, 5.2, 0, 'hair', 40, 3.8)}),
+    dict(text='ADOPTED AND\nALLIED NATIONS', region='adopted', style='region', color='#1f3d29',
+         pos={'x': (-79.7, 40.7, 4.4, 0, 'hair', 25, 3.4), 'd': None}),
     dict(text='MAHICAN', region='mahican', style='region', color=DK,
          pos={'x': (-73.78, 42.35, 5.6, [90, 86, 94, 0], 'hair', 40, 3.8), 'd': None}),
     dict(text='NEUTRAL\nCONFEDERACY', region='neutral', style='region', color=DK,
@@ -252,6 +264,9 @@ cities = [
     dict(label='ESOPUS', lon=-74.02, lat=41.93, post=True, pos={'x': ('l', 6.0)}),
     dict(label='CUSHNOC', lon=-69.78, lat=44.31, post=True, pos={'x': ('r', 6.0)}),
     dict(label='SUSQUEHANNA FLATS', lon=-76.07, lat=39.55, post=True, pos={'x': ('tl', 6.0)}),
+    # Hudson Bay: two fur-trade posts (Cree and Anishinaabe trade partners hold the interior); none on the Pacific coast
+    dict(label='YORK POST', lon=-92.43, lat=57.0, post=True, pos={'w': ('tl', 3.6), 'a': ('tl', 4.6)}),
+    dict(label='MOOSE POST', lon=-80.6, lat=51.27, post=True, pos={'w': ('r', 3.6), 'a': ('r', 4.6)}),
     dict(label='LONDON', lon=-0.12, lat=51.5, pos={'w': ('tl', 4.0)}),
     dict(label='AMSTERDAM', lon=4.9, lat=52.37, pos={'w': ('tr', 4.0)}),
     dict(label='CANTON', lon=113.3, lat=23.1, pos={'w': ('tl', 4.2)}),
@@ -278,6 +293,7 @@ routes = [
 legend = [
     ('Haudenosaunee Confederacy', [('fill', HAUD)]),
     ('2035 treaty zone', [('fill', ALLIED)]),
+    ('Adopted and allied nations', [('hatch', ADOPT_FC, HAUD, '||||')]),
     ('Shared treaty port', [('stripes', [HAUD, ANISH, WENDAT], TK_OUT)]),
     ('Neighbouring nations', [('fill', NEUTRAL), ('fill', WENDAT), ('fill', PETUN), ('fill', WENRO), ('fill', ERIE), ('fill', SUSQ),
                               ('fill', LENAPE), ('fill', MAHICAN), ('fill', ANISH)]),

@@ -59,7 +59,7 @@ makes the world feel inevitable rather than decorated.
     pohua rule in everyday religious life.
 - **Working dates.** These assume a Caso-type year start (1 Atlcahualo = 13 Feb 1521 Julian, 23 Feb Gregorian) and no
   correction, so all are approximate and must be verified.
-  - Year 10 Acatl runs from about 21 Oct 2034 to 15 Oct 2035. The nemontemi fall on about 16–20 Oct 2035, and 11 Tecpatl
+  - Year 10 Acatl runs from about 21 Oct 2034 to 20 Oct 2035 (Izcalli ends 15 Oct). The nemontemi fall on about 16–20 Oct 2035, and 11 Tecpatl
     begins about 21 Oct 2035. This agrees with canon "2035 = 10 Acatl".
   - Year 2 Acatl began about Oct 2026. The binding of the years happens in Panquetzaliztli (Sahagún, Book 7), which puts
     the New Fire at about late July to August 2027. This agrees with canon "New Fire 2027" (1507 + 520).
@@ -142,7 +142,7 @@ makes the world feel inevitable rather than decorated.
   language. **[INVENTED]** Members hold a veto on war and on any change to the pohua rule. That veto is why Tlaxcallan
   matters in the AI debate.
 - **Huey Tlatoani** ("great speaker", head of state) **[A]**. Historically the office was held for life and filled by a
-  small council of electors **[A]**. **[INVENTED]** In 2035 the Tlatocan elects the Huey Tlatoani for one tlalpilli
+  small council of electors **[A]**. **[INVENTED]** The life term ended at the New Fire of 1819; in 2035 the Tlatocan elects the Huey Tlatoani for one tlalpilli
   (13 years, a quarter of the 52-year bundle), counted from the New Fire, so the current term is 2027–2040. The office
   commands the eagle and jaguar orders (civil defence and rescue; details are left to the Military grid), signs
   treaties and gives the year's address. The robe is reserved: the turquoise diadem (xiuhuitzolli) and the turquoise

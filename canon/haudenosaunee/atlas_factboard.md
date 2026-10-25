@@ -157,7 +157,7 @@ in a thousand is 1,600 people.
 | Foreign residents (treaty quarter only: envoys and contract households) | 4 | 0.4 % (about 6,000) | Envoy and contract households of the neighbouring nations, of Québec and New England, and Chinese ginseng buyers. They hold guest slabs and are not citizens. |
 | All | 1,000 | 100 % | |
 
-The Tuscarora are not counted separately until the map decides whether they joined (canon).
+The Tuscarora (sixth nation, provisional, joined 1722 under Oneida sponsorship) are counted within the Oneida share until the map decides (docs/canon/haudenosaunee-timeline.md).
 
 **Clans (of every thousand residents, shown as the nine clan plaques C1-C9):**
 

@@ -1,0 +1,379 @@
+[
+ {
+  "file": "cities.jpg",
+  "cell": "all",
+  "defect": "Grid is broken: no white gutters, cells overlap at irregular sizes; cell 3 (Qosqo-adjacent) and cell 4 (Rimaq) are cropped into four small fragments (a 2x2 patch mosaic) with remnants of older panels; captions at wrong places. Being rebuilt.",
+  "severity": "critical",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "rebuild grid as 3x2 at equal size with even gutters (rebuild in progress)"
+ },
+ {
+  "file": "cities_captioned.jpg",
+  "cell": "all",
+  "defect": "Grid is broken: no white gutters, cells overlap at irregular sizes; cell 3 (Qosqo-adjacent) and cell 4 (Rimaq) are cropped into four small fragments (a 2x2 patch mosaic) with remnants of older panels; captions at wrong places. Being rebuilt.",
+  "severity": "critical",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "rebuild grid as 3x2 at equal size with even gutters (rebuild in progress)"
+ },
+ {
+  "file": "arch35_captioned.jpg",
+  "cell": "all 9",
+  "defect": "Captioned file is byte-identical to the plain file: no captions drawn on any of the 9 cells",
+  "severity": "major",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "re-run caption.py and regenerate _captioned"
+ },
+ {
+  "file": "atlas_defence_captioned.jpg",
+  "cell": "all 9",
+  "defect": "Captioned file is byte-identical to the plain file: no captions drawn on any of the 9 cells",
+  "severity": "major",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "re-run caption.py and regenerate _captioned"
+ },
+ {
+  "file": "atlas_tourists_captioned.jpg",
+  "cell": "all 9",
+  "defect": "Captioned file is byte-identical to the plain file: no captions drawn on any of the 9 cells",
+  "severity": "major",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "re-run caption.py and regenerate _captioned"
+ },
+ {
+  "file": "atlas_transport_captioned.jpg",
+  "cell": "all 9",
+  "defect": "Captioned file is byte-identical to the plain file: no captions drawn on any of the 9 cells",
+  "severity": "major",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "re-run caption.py and regenerate _captioned"
+ },
+ {
+  "file": "var_inca_var_status_captioned.jpg",
+  "cell": "3",
+  "defect": "Caption truncated with ellipsis: \"Council of the Four Quarters deleg...\"",
+  "severity": "major",
+  "bbox": [
+   860,
+   205,
+   1110,
+   225
+  ],
+  "fix": "re-caption with shorter label"
+ },
+ {
+  "file": "var_inca_var_youth_captioned.jpg",
+  "cell": "1",
+  "defect": "Caption truncated: \"Cropped wrap jacket in washed ochr...\"",
+  "severity": "major",
+  "bbox": [
+   12,
+   205,
+   275,
+   225
+  ],
+  "fix": "re-caption shorter label"
+ },
+ {
+  "file": "var_inca_var_youth_captioned.jpg",
+  "cell": "2",
+  "defect": "Caption truncated: \"Girl of 19 in a short black knit a...\"",
+  "severity": "major",
+  "bbox": [
+   478,
+   215,
+   700,
+   235
+  ],
+  "fix": "re-caption shorter label"
+ },
+ {
+  "file": "var_inca_var_status_captioned.jpg",
+  "cell": "1,2",
+  "defect": "Duplicate caption \"Panaca noble\" on a man and a woman",
+  "severity": "minor",
+  "bbox": [
+   12,
+   225,
+   590,
+   250
+  ],
+  "fix": "re-caption (e.g. Panaca nobleman / noblewoman)"
+ },
+ {
+  "file": "everyday_captioned.jpg",
+  "cell": "1,2",
+  "defect": "Duplicate caption \"2035, office\" on two different people",
+  "severity": "minor",
+  "bbox": [
+   12,
+   225,
+   590,
+   250
+  ],
+  "fix": "re-caption (office, man / office, woman)"
+ },
+ {
+  "file": "context_captioned.jpg",
+  "cell": "1,2",
+  "defect": "Caption/content mismatch: cell 1 (market stalls, no vehicle) labelled \"Morning tram\"; cell 2 (red tram, no gondola) labelled \"Gondola\"",
+  "severity": "major",
+  "bbox": [
+   10,
+   222,
+   700,
+   250
+  ],
+  "fix": "swap or re-caption cells 1 and 2"
+ },
+ {
+  "file": "atlas_people_captioned.jpg",
+  "cell": "6",
+  "defect": "Cell holds a main photo plus a column of two small detail crops (face, hat band) at right edge, reading like a pasted remnant; breaks the one-image-per-cell rule. Also present in plain file",
+  "severity": "major",
+  "bbox": [
+   1275,
+   265,
+   1400,
+   520
+  ],
+  "fix": "re-paste cell 6 as a single full-size frame (re-render cell)"
+ },
+ {
+  "file": "atlas_people.jpg",
+  "cell": "6",
+  "defect": "Same inset-crop remnant in cell 6",
+  "severity": "major",
+  "bbox": [
+   1275,
+   265,
+   1400,
+   520
+  ],
+  "fix": "re-paste cell 6 as a single full-size frame"
+ },
+ {
+  "file": "arch_t1.jpg",
+  "cell": "rows",
+  "defect": "Unequal row heights: gutters at y~810 and ~1463 of 2160 (rows 810/638/697 px at 4K, so 296/233/255 at 1280 scale); middle row visibly shorter",
+  "severity": "major",
+  "bbox": [
+   0,
+   296,
+   1280,
+   300
+  ],
+  "fix": "re-paste with equal 3x3 cell sizes"
+ },
+ {
+  "file": "arch_t1_captioned.jpg",
+  "cell": "rows",
+  "defect": "Unequal row heights: gutters at y~810 and ~1463 of 2160 (rows 810/638/697 px at 4K, so 296/233/255 at 1280 scale); middle row visibly shorter",
+  "severity": "major",
+  "bbox": [
+   0,
+   296,
+   1280,
+   300
+  ],
+  "fix": "re-paste with equal 3x3 cell sizes"
+ },
+ {
+  "file": "ward_t1.jpg",
+  "cell": "rows",
+  "defect": "Slightly unequal rows (gutters at y 739 / 1459: 739, 705, 701 px)",
+  "severity": "minor",
+  "bbox": [
+   0,
+   270,
+   1280,
+   275
+  ],
+  "fix": "re-assemble on an exact 3x3 lattice"
+ },
+ {
+  "file": "ward_t1_captioned.jpg",
+  "cell": "rows",
+  "defect": "Slightly unequal rows (gutters at y 739 / 1459: 739, 705, 701 px)",
+  "severity": "minor",
+  "bbox": [
+   0,
+   270,
+   1280,
+   275
+  ],
+  "fix": "re-assemble on an exact 3x3 lattice"
+ },
+ {
+  "file": "arch_t2.jpg",
+  "cell": "rows",
+  "defect": "Row 1 taller (gutter y 739 vs ~712 expected): rows 739/671/739",
+  "severity": "minor",
+  "bbox": [
+   0,
+   270,
+   1280,
+   275
+  ],
+  "fix": "re-assemble on an exact lattice"
+ },
+ {
+  "file": "arch_t2_captioned.jpg",
+  "cell": "rows",
+  "defect": "Row 1 taller (gutter y 739 vs ~712 expected): rows 739/671/739",
+  "severity": "minor",
+  "bbox": [
+   0,
+   270,
+   1280,
+   275
+  ],
+  "fix": "re-assemble on an exact lattice"
+ },
+ {
+  "file": "atlas_leisure.jpg",
+  "cell": "rows",
+  "defect": "Row 1 taller (gutter y 769): rows 769/676/705",
+  "severity": "minor",
+  "bbox": [
+   0,
+   285,
+   1280,
+   290
+  ],
+  "fix": "re-assemble on an exact lattice"
+ },
+ {
+  "file": "atlas_leisure_captioned.jpg",
+  "cell": "rows",
+  "defect": "Row 1 taller (gutter y 769): rows 769/676/705",
+  "severity": "minor",
+  "bbox": [
+   0,
+   285,
+   1280,
+   290
+  ],
+  "fix": "re-assemble on an exact lattice"
+ },
+ {
+  "file": "display_2.jpg",
+  "cell": "rows",
+  "defect": "Row 1 taller (gutter y 748): rows 748/668/732",
+  "severity": "minor",
+  "bbox": [
+   0,
+   277,
+   1280,
+   282
+  ],
+  "fix": "re-assemble on an exact lattice"
+ },
+ {
+  "file": "display_2_captioned.jpg",
+  "cell": "rows",
+  "defect": "Row 1 taller (gutter y 748): rows 748/668/732",
+  "severity": "minor",
+  "bbox": [
+   0,
+   277,
+   1280,
+   282
+  ],
+  "fix": "re-assemble on an exact lattice"
+ },
+ {
+  "file": "ward_t2_captioned.jpg",
+  "cell": "7,8",
+  "defect": "Caption overlaps feet/hem of figure: captions \"2027, carving engineer\" and \"2030, quipu data keeper\" cover the figures boots",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "fix": "shorten caption or anchor to cell corner"
+ },
+ {
+  "file": "var_inca_var_status_captioned.jpg",
+  "cell": "7",
+  "defect": "Caption overlaps feet/hem of figure: caption \"Huacacamayoc ayllu keeper\" covers the feet",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "fix": "shorten caption or anchor to cell corner"
+ },
+ {
+  "file": "occasions_captioned.jpg",
+  "cell": "2",
+  "defect": "Caption overlaps feet/hem of figure: caption \"2035, wedding\" touches the couples hem",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "fix": "shorten caption or anchor to cell corner"
+ },
+ {
+  "file": "var_inca_var_weather_captioned.jpg",
+  "cell": "7",
+  "defect": "Caption overlaps feet/hem of figure: caption \"Mountain-rescue volunteer\" covers boots",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "fix": "shorten caption or anchor to cell corner"
+ },
+ {
+  "file": "context_captioned.jpg",
+  "cell": "gutters",
+  "defect": "Row gutter split into two thin bands (y 1427 and 1431) between rows 2 and 3; harmless",
+  "severity": "minor",
+  "bbox": [
+   0,
+   527,
+   1280,
+   531
+  ],
+  "fix": "none needed"
+ }
+]

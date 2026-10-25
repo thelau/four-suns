@@ -16,7 +16,7 @@ ATTESTED means real history, geography or technology; INVENTED means a 2035 inve
 ## Chapter 8. Health, medicine and education
 
 In our world, smallpox reached the Valley of Mexico in 1520 with the Narváez expedition and killed a large part of the
-population within months. In Cemanahuac it arrived about forty years later, on a Gulf trading ship in 1558. By then the
+population within months. In Cemanahuac the Narváez outbreak stayed on the Totonac coast (its Spanish carriers died at Noche Triste and Otumba), and the disease reached the Valley about forty years later, on a Gulf trading ship in 1558. By then the
 Mexica had heard from Maya and Caribbean traders what the disease had done to the islands. The Huey Tlatoani closed the
 causeways, and the sick were taken by canoe to the island of Tepetzinco, where people who had survived it nursed them.
 Perhaps one person in eight died in the Valley: a disaster, but not a collapse. That year shaped what came after.

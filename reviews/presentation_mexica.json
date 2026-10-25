@@ -1,0 +1,344 @@
+[
+ {
+  "file": "cities.jpg",
+  "cell": "1 (top-left, Tenochtitlan)",
+  "defect": "In the 20:24 build the Tenochtitlan panel was pasted at the wrong size (~387x353 px in 1280 space, cell is 638x240), ran over the row 1/2 gutter into row 2 with no white seam, and a second panel (white stepped pyramid with canals, ~251x325) sat beside it inside the left cell.",
+  "severity": "critical",
+  "bbox": [
+   0,
+   0,
+   638,
+   353
+  ],
+  "fix": "re-paste cell 1 at equal size",
+  "status": "RESOLVED: file rebuilt 25 Oct 23:58; re-verified 3x2, gutters 12 px at y=712-723 and 1436-1447, 1914-1925, equal cells"
+ },
+ {
+  "file": "cities.jpg",
+  "cell": "captions (old build)",
+  "defect": "In the 20:24 build captions did not follow the cells: Chololan sat on the port image, Coatzacoalcos and Zacatecco were both on bottom-left, row 2 had no captions.",
+  "severity": "critical",
+  "bbox": [
+   0,
+   203,
+   1280,
+   708
+  ],
+  "fix": "re-caption",
+  "status": "RESOLVED in 23:58 rebuild: six captions, one per cell, content matches"
+ },
+ {
+  "file": "cities_captioned.jpg",
+  "cell": "1 (top-left, Tenochtitlan)",
+  "defect": "In the 20:24 build the Tenochtitlan panel was pasted at the wrong size (~387x353 px in 1280 space, cell is 638x240), ran over the row 1/2 gutter into row 2 with no white seam, and a second panel (white stepped pyramid with canals, ~251x325) sat beside it inside the left cell.",
+  "severity": "critical",
+  "bbox": [
+   0,
+   0,
+   638,
+   353
+  ],
+  "fix": "re-paste cell 1 at equal size",
+  "status": "RESOLVED: file rebuilt 25 Oct 23:58; re-verified 3x2, gutters 12 px at y=712-723 and 1436-1447, 1914-1925, equal cells"
+ },
+ {
+  "file": "cities_captioned.jpg",
+  "cell": "captions (old build)",
+  "defect": "In the 20:24 build captions did not follow the cells: Chololan sat on the port image, Coatzacoalcos and Zacatecco were both on bottom-left, row 2 had no captions.",
+  "severity": "critical",
+  "bbox": [
+   0,
+   203,
+   1280,
+   708
+  ],
+  "fix": "re-caption",
+  "status": "RESOLVED in 23:58 rebuild: six captions, one per cell, content matches"
+ },
+ {
+  "file": "atlas_tourists.jpg",
+  "cell": "2 (top-middle, Chinampa visit) and cell 5",
+  "defect": "Top-middle panel pasted taller than its neighbours: its bottom edge is at y~276 (gutter 829-842 px) while cells 1 and 3 end at y~228, so row 1 is uneven and the middle column pushes cell 5 smaller (starts y~281). Row heights differ per column (left/right row 2 is taller, bottom row ~219).",
+  "severity": "major",
+  "bbox": [
+   427,
+   0,
+   853,
+   281
+  ],
+  "fix": "re-paste cell 2 at equal size and rebuild the grid on a common row grid"
+ },
+ {
+  "file": "atlas_tourists_captioned.jpg",
+  "cell": "2 (top-middle caption)",
+  "defect": "Caption sits at y 193-217 while the cell ends at y~276, so it floats 60 px above the cell bottom and is not aligned with cells 1 and 3 captions; same root cause as the paste.",
+  "severity": "minor",
+  "bbox": [
+   440,
+   193,
+   640,
+   217
+  ],
+  "fix": "re-caption after re-paste"
+ },
+ {
+  "file": "atlas_above.jpg",
+  "cell": "rows 1-3",
+  "defect": "Rows are unequal: heights ~261 / 233 / 221 px (1280 space); row 1 is ~18% taller than row 3. Gutters are also very thin (4-6 px at 3840 vs 11-17 px on other cards).",
+  "severity": "major",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "rebuild grid with equal cells and standard gutter (assemble.py)"
+ },
+ {
+  "file": "atlas_above_captioned.jpg",
+  "cell": "rows 1-3",
+  "defect": "Same uneven rows as plain file; captions are drawn on fixed bands so they sit at different heights relative to the cell bottoms.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   225,
+   1280,
+   708
+  ],
+  "fix": "re-caption after rebuild"
+ },
+ {
+  "file": "atlas_districts.jpg",
+  "cell": "rows 1-3",
+  "defect": "Uneven row heights (252/226/234 px in 1280 space): row 2 is ~12% shorter than row 1; cells are not equal size.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "rebuild on equal cell grid (optional)"
+ },
+ {
+  "file": "atlas_districts_captioned.jpg",
+  "cell": "rows 1-3",
+  "defect": "Uneven row heights (252/226/234 px in 1280 space): row 2 is ~12% shorter than row 1; cells are not equal size.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "rebuild on equal cell grid (optional)"
+ },
+ {
+  "file": "food.jpg",
+  "cell": "rows 1-3",
+  "defect": "Uneven row heights (248/223/242 px in 1280 space): row 2 is ~11% shorter than row 1; cells are not equal size.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "rebuild on equal cell grid (optional)"
+ },
+ {
+  "file": "food_captioned.jpg",
+  "cell": "rows 1-3",
+  "defect": "Uneven row heights (248/223/242 px in 1280 space): row 2 is ~11% shorter than row 1; cells are not equal size.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "rebuild on equal cell grid (optional)"
+ },
+ {
+  "file": "display_2.jpg",
+  "cell": "rows 1-3",
+  "defect": "Uneven row heights (247/220/246 px in 1280 space): row 2 is ~12% shorter than rows 1 and 3; cells are not equal size.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "rebuild on equal cell grid (optional)"
+ },
+ {
+  "file": "display_2_captioned.jpg",
+  "cell": "rows 1-3",
+  "defect": "Uneven row heights (247/220/246 px in 1280 space): row 2 is ~12% shorter than rows 1 and 3; cells are not equal size.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "rebuild on equal cell grid (optional)"
+ },
+ {
+  "file": "atlas_leisure.jpg",
+  "cell": "rows 1-3",
+  "defect": "Uneven row heights (247/244/221 px in 1280 space): row 3 (object flat-lays) is ~11% shorter than row 1; cells are not equal size.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "rebuild on equal cell grid (optional)"
+ },
+ {
+  "file": "atlas_leisure_captioned.jpg",
+  "cell": "rows 1-3",
+  "defect": "Uneven row heights (247/244/221 px in 1280 space): row 3 (object flat-lays) is ~11% shorter than row 1; cells are not equal size.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "rebuild on equal cell grid (optional)"
+ },
+ {
+  "file": "ward_t2.jpg",
+  "cell": "whole grid",
+  "defect": "Grid has an extra white outer border (6-8 px at 3840 on all four sides) that no other card has; cells are inset rather than full bleed.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "rebuild with no outer border"
+ },
+ {
+  "file": "ward_t2_captioned.jpg",
+  "cell": "whole grid",
+  "defect": "Grid has an extra white outer border (6-8 px at 3840 on all four sides) that no other card has; cells are inset rather than full bleed.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "rebuild with no outer border"
+ },
+ {
+  "file": "ward_t2_captioned.jpg",
+  "cell": "3 (1930s, Federation elegance)",
+  "defect": "Caption box covers the dress hem and black-and-white border band of the figure.",
+  "severity": "minor",
+  "bbox": [
+   866,
+   204,
+   1082,
+   226
+  ],
+  "fix": "re-caption, move label or shrink"
+ },
+ {
+  "file": "ward_t1_captioned.jpg",
+  "cell": "2 (1520s, married woman)",
+  "defect": "Caption box overlaps the hem ornament of the figure.",
+  "severity": "minor",
+  "bbox": [
+   437,
+   202,
+   616,
+   222
+  ],
+  "fix": "re-caption, move label"
+ },
+ {
+  "file": "var_mex_var_office_captioned.jpg",
+  "cell": "2 (Huitzilopochtli priestess)",
+  "defect": "Caption box overlaps the figure hem and feet (long label).",
+  "severity": "minor",
+  "bbox": [
+   437,
+   213,
+   598,
+   235
+  ],
+  "fix": "re-caption with shorter label"
+ },
+ {
+  "file": "occasions_captioned.jpg",
+  "cell": "2 (wedding) and 7 (elder at ceremony)",
+  "defect": "Captions overlap feet/hem of the figures.",
+  "severity": "minor",
+  "bbox": [
+   445,
+   213,
+   562,
+   233
+  ],
+  "fix": "re-caption, move label"
+ },
+ {
+  "file": "var_mex_var_youth.jpg",
+  "cell": "rows 2/3",
+  "defect": "Gutter between rows 2 and 3 is a ~1 px hairline (y~1440 at 3840) versus 7 px for the row 1/2 gutter; cells nearly touch.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   478,
+   1280,
+   482
+  ],
+  "fix": "rebuild with equal gutters"
+ },
+ {
+  "file": "var_mex_var_youth_captioned.jpg",
+  "cell": "rows 2/3",
+  "defect": "Same hairline row 2/3 gutter as plain file.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   478,
+   1280,
+   482
+  ],
+  "fix": "rebuild with equal gutters"
+ },
+ {
+  "file": "display_2_captioned.jpg",
+  "cell": "6 (The year's address in a plaza)",
+  "defect": "Large teal screen shows a crowned-eagle emblem that reads as a flag/logo (No Text rule covers logos and flags). Not a layout defect; flag to world expert.",
+  "severity": "minor",
+  "bbox": [
+   976,
+   264,
+   1164,
+   368
+  ],
+  "fix": "re-render cell 6 without emblem, or accept as canon decision"
+ },
+ {
+  "file": "(all grids)",
+  "cell": "gutters",
+  "defect": "Gutter width is inconsistent between cards: 15-17 px (arch_t1), 11-13 px (most), 4-8 px (atlas_above, var_mex_*, arch_t2). Cosmetic.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "standardise gutter at rebuild time"
+ }
+]

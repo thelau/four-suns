@@ -1,0 +1,301 @@
+[
+ {
+  "file": "arch_t2.jpg",
+  "cell": "1 (1930s League tower) and 2 (1950s airport)",
+  "defect": "Row-1 cells 1-2 overrun the horizontal gutter; a ~20 px remnant strip of an older panel (crowd/feet) is visible under cell 1, and cell 2 butts straight onto cell 5 with no white gutter (only a 6 px white gap remains on the row-2/3 gutter; row-1/2 gutter missing under cells 1-2).",
+  "severity": "critical",
+  "bbox": [
+   0,
+   262,
+   852,
+   274
+  ],
+  "fix": "re-paste cells 1 and 2 at equal size inside the gutter grid, remove remnant strip"
+ },
+ {
+  "file": "arch_t1.jpg",
+  "cell": "row 1 (cells 1-3)",
+  "defect": "Uneven rows: row 1 is 779 px tall vs 673 and 678 for rows 2-3 (cells not equal size, top row visibly cropped taller).",
+  "severity": "major",
+  "bbox": [
+   0,
+   0,
+   1280,
+   260
+  ],
+  "fix": "rebuild grid with equal rows (re-paste at equal size)"
+ },
+ {
+  "file": "atlas_above.jpg",
+  "cell": "row 1 (cells 1-3)",
+  "defect": "Uneven rows: row 1 is ~776 px vs ~688 and ~690 (cells not equal size).",
+  "severity": "major",
+  "bbox": [
+   0,
+   0,
+   1280,
+   258
+  ],
+  "fix": "rebuild grid with equal rows"
+ },
+ {
+  "file": "atlas_transport.jpg",
+  "cell": "row 1 (cells 1-3)",
+  "defect": "Uneven rows: row 1 is 764 px vs 700 and 680 (cells not equal size).",
+  "severity": "major",
+  "bbox": [
+   0,
+   0,
+   1280,
+   255
+  ],
+  "fix": "rebuild grid with equal rows"
+ },
+ {
+  "file": "display_1.jpg",
+  "cell": "row 1 (cells 1-3)",
+  "defect": "Uneven rows: row 1 is 782 px vs 655 and 695 (cells not equal size); gutters 14-16 px, wider than most cards.",
+  "severity": "major",
+  "bbox": [
+   0,
+   0,
+   1280,
+   261
+  ],
+  "fix": "rebuild grid with equal rows"
+ },
+ {
+  "file": "atlas_districts.jpg",
+  "cell": "row 1 (cells 1-3)",
+  "defect": "Mildly uneven rows: row 1 is 743 px vs 695 and 700.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   1280,
+   248
+  ],
+  "fix": "optionally re-paste at equal size"
+ },
+ {
+  "file": "cities.jpg",
+  "cell": "whole card (2 cols x 3 rows)",
+  "defect": "No white gutters at all (cells butt together), rows uneven (~804/660/696 px). Being rebuilt (known).",
+  "severity": "critical",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "rebuild: 3x2 grid with thin white gutters, equal cells, then re-caption"
+ },
+ {
+  "file": "arch_t2_captioned.jpg",
+  "cell": "1 (1930s League tower) and 2 (1950s airport)",
+  "defect": "Row-1 cells 1-2 overrun the horizontal gutter; a ~20 px remnant strip of an older panel (crowd/feet) is visible under cell 1, and cell 2 butts straight onto cell 5 with no white gutter (only a 6 px white gap remains on the row-2/3 gutter; row-1/2 gutter missing under cells 1-2).",
+  "severity": "critical",
+  "bbox": [
+   0,
+   262,
+   852,
+   274
+  ],
+  "fix": "re-paste cells 1 and 2 at equal size inside the gutter grid, remove remnant strip"
+ },
+ {
+  "file": "arch_t1_captioned.jpg",
+  "cell": "row 1 (cells 1-3)",
+  "defect": "Uneven rows: row 1 is 779 px tall vs 673 and 678 for rows 2-3 (cells not equal size, top row visibly cropped taller).",
+  "severity": "major",
+  "bbox": [
+   0,
+   0,
+   1280,
+   260
+  ],
+  "fix": "rebuild grid with equal rows (re-paste at equal size)"
+ },
+ {
+  "file": "atlas_above_captioned.jpg",
+  "cell": "row 1 (cells 1-3)",
+  "defect": "Uneven rows: row 1 is ~776 px vs ~688 and ~690 (cells not equal size).",
+  "severity": "major",
+  "bbox": [
+   0,
+   0,
+   1280,
+   258
+  ],
+  "fix": "rebuild grid with equal rows"
+ },
+ {
+  "file": "atlas_transport_captioned.jpg",
+  "cell": "row 1 (cells 1-3)",
+  "defect": "Uneven rows: row 1 is 764 px vs 700 and 680 (cells not equal size).",
+  "severity": "major",
+  "bbox": [
+   0,
+   0,
+   1280,
+   255
+  ],
+  "fix": "rebuild grid with equal rows"
+ },
+ {
+  "file": "display_1_captioned.jpg",
+  "cell": "row 1 (cells 1-3)",
+  "defect": "Uneven rows: row 1 is 782 px vs 655 and 695 (cells not equal size); gutters 14-16 px, wider than most cards.",
+  "severity": "major",
+  "bbox": [
+   0,
+   0,
+   1280,
+   261
+  ],
+  "fix": "rebuild grid with equal rows"
+ },
+ {
+  "file": "atlas_districts_captioned.jpg",
+  "cell": "row 1 (cells 1-3)",
+  "defect": "Mildly uneven rows: row 1 is 743 px vs 695 and 700.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   1280,
+   248
+  ],
+  "fix": "optionally re-paste at equal size"
+ },
+ {
+  "file": "cities_captioned.jpg",
+  "cell": "whole card (2 cols x 3 rows)",
+  "defect": "No white gutters at all (cells butt together), rows uneven (~804/660/696 px). Being rebuilt (known).",
+  "severity": "critical",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "rebuild: 3x2 grid with thin white gutters, equal cells, then re-caption"
+ },
+ {
+  "file": "display_1_captioned.jpg",
+  "cell": "2 (Cacao stall)",
+  "defect": "Caption truncated with ellipsis: \"Cacao stall: origin seals, grade cords, the cu...\"",
+  "severity": "major",
+  "bbox": [
+   550,
+   15,
+   740,
+   45
+  ],
+  "fix": "re-caption with a shorter label or wrap"
+ },
+ {
+  "file": "atlas_people_captioned.jpg",
+  "cell": "9 (Visitors from Columbia and Brazil)",
+  "defect": "Caption typo: \"Columbia\" should be \"Colombia\".",
+  "severity": "major",
+  "bbox": [
+   1085,
+   860,
+   1360,
+   892
+  ],
+  "fix": "re-caption"
+ },
+ {
+  "file": "var_may_var_F_captioned.jpg",
+  "cell": "2 (Columbian trader)",
+  "defect": "Caption typo: \"Columbian\" should be \"Colombian\".",
+  "severity": "major",
+  "bbox": [
+   550,
+   258,
+   704,
+   285
+  ],
+  "fix": "re-caption"
+ },
+ {
+  "file": "everyday_captioned.jpg",
+  "cell": "cells 1 and 2",
+  "defect": "Two cells carry the identical label \"2035, office\" (woman, man); ambiguous.",
+  "severity": "minor",
+  "bbox": [
+   15,
+   255,
+   125,
+   285
+  ],
+  "fix": "re-caption (e.g. office, woman / office, man)"
+ },
+ {
+  "file": "occasions_captioned.jpg",
+  "cell": "2 (wedding)",
+  "defect": "Caption box overlaps the edge of the bride's hem at the bottom-left of the couple.",
+  "severity": "minor",
+  "bbox": [
+   549,
+   252,
+   704,
+   280
+  ],
+  "fix": "re-caption, move label or shrink"
+ },
+ {
+  "file": "ward_t1.jpg",
+  "cell": "1 (1530s lord)",
+  "defect": "Feather headdress touches/clips the top edge of the cell (tight crop).",
+  "severity": "minor",
+  "bbox": [
+   85,
+   0,
+   110,
+   10
+  ],
+  "fix": "re-render or re-crop with headroom"
+ },
+ {
+  "file": "ward_t1_captioned.jpg",
+  "cell": "1 (1530s lord)",
+  "defect": "Same tight crop of the headdress at the top edge.",
+  "severity": "minor",
+  "bbox": [
+   85,
+   0,
+   110,
+   10
+  ],
+  "fix": "re-render or re-crop with headroom"
+ },
+ {
+  "file": "(all grids)",
+  "cell": "gutters",
+  "defect": "Gutter width is inconsistent across cards: about 4-6 px (everyday, occasions, var_may_var_*, ward_t2, atlas_defence/seasons) vs 11-16 px (arch_t1, display_1, atlas_daynight, atlas_people, context, religion).",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "normalise gutters to one width at assembly"
+ },
+ {
+  "file": "scale_infra.jpg",
+  "cell": "single frame",
+  "defect": "No _captioned counterpart (scale_dusk and scale_rush have byte-identical captioned copies; anchor and factboard also lack one). Harmless if the Bible uses plain, inconsistent otherwise.",
+  "severity": "minor",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "fix": "add a captioned copy or confirm plain use"
+ }
+]

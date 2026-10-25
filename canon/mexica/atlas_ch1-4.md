@@ -37,7 +37,7 @@ Note: the volcanoes and the plume are ATTESTED; the warning service is INVENTED 
 ### 3. Approach: the Tetzcoco causeway
 In 1519 three causeways linked the island to the western, northern and southern shores. All three now lie inside the
 built-up city. The approach over open water is from the east, where a causeway across Lake Texcoco joins the Island to
-Tetzcoco and carries the trunk rail line beside a cycleway. The trains' noses are shaped as serpent heads with a
+Tetzcoco and carries the straddle maglev beam beside a cycleway. The trains' noses are shaped as serpent heads with a
 feather collar.
 Note: the three causeways are ATTESTED (Tlacopan, Tepeyacac, Iztapalapa); the Tetzcoco causeway is INVENTED; the serpent nose is canon.
 

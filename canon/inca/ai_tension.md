@@ -44,7 +44,7 @@ on a cord that was knotted; a dashed brown cord means the question has not been 
 6. **Operators.** Quipucamayoc wear the canon storehouse-keeper indigo tunic with trousers and cords at the belt. They
    work seated on stone benches at long andesite tables and knot real wool cords on bronze rails that glow where a knot
    is read. There are no office chairs, monitors, keyboards or laptops. Dark glass panels sit in wall niches.
-7. **Devices.** A palm-size black glass slab in a matte bronze frame, carried in the chuspa. Screens show only hanging
+7. **Devices.** (Superseded 25 Oct: handheld is now the fold-cloth, see digital.md.) A palm-size black glass slab in a matte bronze frame, carried in the chuspa. Screens show only hanging
    coloured light cords with knot beads (UI composited later from canon/inca/glyphs/). Payment and storehouse draws use
    a knotted cord bracelet touched to the slab. The household has a **cord reader**: a bronze bar in a kitchen wall niche
    from which the family's own wool cords hang; someone ties a knot by hand and the bar reads it. This is the knot-giver

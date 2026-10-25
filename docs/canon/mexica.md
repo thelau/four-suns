@@ -2,6 +2,8 @@
 
 This file is the single source of truth for this world. Prompts must be built from the blocks below. If you change canon, change it HERE and in canon/mexica/spec.json, and log it in docs/02-decisions-log.md.
 
+> Consolidated dated history (real + invented, with rulings on canon gaps): `docs/canon/mexica-timeline.md`. Treaty provinces without a veto (Oaxaca, Huasteca, Gulf coast, Xoconochco) are the 1519 tribute provinces converted after the 1611 Flower Treaty.
+
 ## Identity
 
 - **Turning point (the ONLY divergence from our history in this universe):** 1520: Cortés dies at Otumba and smallpox arrives late.
@@ -48,7 +50,7 @@ The code-drawn reference sheet is `canon/mexica/ornament_ref.png` (hosted copy: 
 - Censer: long-handled clay ladle censer; coals and smoke come from the bowl at the far end.
 - Hair lineage: 1520s men shoulder length with a fringe; 1880s to 1930s men collar length tied at the nape; from the 1950s men wear clipped sides and a small warrior-lock topknot; women at every period wear a bun or two raised twists; hanging braids are banned at every period.
 - Crowds: 40/40/20 mix plus foreign residents (Chinese, Andean, Atlantic Republic); capital crowds dense, like a 30-million city.
-- Cholollan: the Tlachihualtepetl is a vast, low, broad mound, partly earth-covered, with a small round temple on top; Cholollan, Tlaxcallan and the Purépecha are federated members, not conquered Mexica cities; Zacatecco is a 1600s northern expansion.
+- Cholollan: the Tlachihualtepetl is a vast, low, broad mound, partly earth-covered, with a small round temple on top; Cholollan, Tlaxcallan and the Purépecha are federated members, not conquered Mexica cities; Zacatecco began as Mexica prospecting camps in the 1540s and became a federated northern province in the 1600s.
 - Water hyacinth is banned in pre-1890s scenes.
 - Templo Mayor massing (25 Oct, r25 grading): ONE stepped pyramid, a single mass, whose TWO parallel stairs climb side by side to two small shrine houses on the one summit (blue-white Tlaloc left/north, red-white Huitzilopochtli right/south); never two separate pyramids each with its own stair, never a dome. The round Ehecatl temple is a low cylinder on a round stepped base with a conical roof, smaller than either shrine, never a domed rotunda.
 - Script and signage (25 Oct, script board v1): tlahcuilolli, an evolution of the real Nahua script; numerals are dots, flags (20), feathers (400) and pouches (8000), never bars; footprints for direction, never arrows; Ollin is the earthquake sign; Chinese only as a smaller second line under a glyph block. Full rules in "Script and signage" below.
@@ -118,7 +120,7 @@ Religion and calendar:
 
 Governance and law:
 - **The Federation = Excan Tlatoloyan [A]** (Tenochtitlan, Tetzcoco, Tlacopan). **[INVENTED]** Tenochtitlan is the seat of the head of state and the council; Tetzcoco holds the high court and the codex archive (amoxcalli); Tlacopan holds the treasury and the tribute (tax) office. Members by treaty: Tlaxcallan (keeps its four-lord council [A]), the Purépecha (keep the irecha and their language), Cholollan, Metztitlan and Yopitzinco. **[INVENTED]** Members hold a veto on war and on any change to the pohua rule.
-- **Huey Tlatoani [A title]:** head of state, with the turquoise diadem and mantle [A]. **[INVENTED]** Elected by the Tlatocan for one tlalpilli (13 years, counted from the New Fire; current term 2027–2040); commands the eagle and jaguar orders; gives the year's address. Render casting (a grey-haired man) is provisional.
+- **Huey Tlatoani [A title]:** head of state, with the turquoise diadem and mantle [A]. **[INVENTED]** Held for life until the New Fire of 1819; since then elected by the Tlatocan for one tlalpilli (13 years, counted from the New Fire; current term 2027–2040); commands the eagle and jaguar orders; gives the year's address. Render casting (a grey-haired man) is provisional.
 - **Cihuacoatl [A title]:** **[INVENTED]** head of government, elected by the Tlatocan and removable by it; currently a woman (casting provisional); a cream robe with black facings.
 - **Tlatocan [A name]:** **[INVENTED]** delegates of the altepetl and member nations on woven icpalli in a horseshoe. Tlaxcallan wear red-and-white; the Purépecha dark indigo with copper ear ornaments; Mexica councillors cream with red xicalcoliuhqui facings. The AI counts votes from palm mirrors on the seats, and the speaker reads the result.
 - **Calpolli [A]:** **[INVENTED]** clusters of towers of 5,000–20,000 people (about 3,000 in the capital) inside the four campan [A] plus Tlatelolco. Land is held in common [A]; residents hold use-rights, not title. A calpoleh and elders lead each one. The calpolli runs the school, the clinic, the constables, the ash niches and the **data commons** (the federal AI needs calpolli consent and audit).
@@ -142,7 +144,7 @@ Money:
 - **Cloth cash [A→2035, form INVENTED]:** small folded woven cotton notes, cream with a red border (20) or a black border (400, the quachtli), plain bands only. Rare small change: thin copper axe-shaped tokens from the Purépecha mint at Tzintzuntzan [INVENTED, from attested axe-money], never round coins.
 - **The cloth right [INVENTED]:** every seller must accept cloth, so no one can be shut out by the mirror.
 - **Reserve [INVENTED]:** dull grey silver bars in the Tlacopan vault; Silver Route trade with China settles in silver weight. Quachtli is cash, not reserve.
-- **History [INVENTED chain]:** 1540s Zacatecco silver exported as bullion to China; 1715 quachtli standard; 1819 sumptuary law lifted (except the Huey Tlatoani's turquoise and the eagle crest); 1871 cacao pegged to silver; 1923 debt servitude abolished; 1975 the cacao floats; 2010s digital cacao.
+- **History [INVENTED chain]:** ~1537 first Fujian junk on the Kuroshio, then Mexica Pacific pilots; 1540s Zacatecco silver exported as bullion to China (regular Silver Route by the 1570s); 1715 quachtli standard; 1819 sumptuary law lifted (except the Huey Tlatoani's turquoise and the eagle crest); 1871 cacao pegged to silver; 1923 debt servitude abolished; 1975 the cacao floats; 2010s digital cacao.
 - **Pohua rule in money [INVENTED]:** the AI counts balances, clearing, tax arithmetic, order matching and stall logs; a named person reads loans, the yearly tax assessment, the exchange close, market disputes and insolvencies. Machine credit scores and machine-set market prices are unlawful. Story lever: the pochteca lobby to let the mirror read credit; the members' veto blocks it.
 - **Housing:** calpolli land is common, so the capital has no mortgages or property market; households pay a use-fee to the calpolli.
 - **Wages [INVENTED]:** paid on the last day of each veintena; by custom one cloth note is handed over by hand and the rest goes to the mirror.
@@ -190,6 +192,7 @@ Grid captions are added in code (scripts/caption.py) from the label lists in can
 ## Open fixes and nits
 
 - Map: split 'Brazil and Southern Republics' into named states.
+- Map: Xoconochco (the Pacific strip of Chiapas) is a Mexica treaty province but the Maya League shading covers all Chiapas; redraw.
 - Nits: mosaic-bright facades and thin hip belts in the street grid; a slightly ornate summit temple in vehicles.
 
 ## Still to make (expert panel, prioritised)
@@ -241,7 +244,7 @@ captions `work/r80/caption.json`. Not rendered. Tags: [A] attested, **[INVENTED]
   farmland and water forest inside the district cannot be built on, so growth goes up and along rail; no arches anywhere
   (post-and-lintel [A]).
 - **Transport [INVENTED]:** Nonoalco interchange (by Tlatelolco) is the main hub: three trunk rail lines, a water-bus basin and a cable-car
-  terminus, no road forecourt. A causeway across Lake Texcoco joins the Island to Tetzcoco with the trunk rail and a cycleway.
+  terminus, no road forecourt. A causeway across Lake Texcoco joins the Island to Tetzcoco with a straddle maglev beam and a cycleway (ruling 25 Oct: maglev, not trunk rail).
   Trips: walking 30 %, rail 26 %, bicycle 16 %, water-bus 13 %, hired trike and water-taxi 6 %, cable car 5 %, other 4 %; 57 M trips a day;
   70 % of freight by barge.
 - **People [INVENTED]:** median age 37, life expectancy 80, 1.6 children per woman, 96 men per 100 women. Home languages: Nahuatl 67 %,
@@ -300,7 +303,7 @@ Prose (encyclopedia entries): `canon/mexica/leftovers.md`. Jobs: `work/r108/jobs
 `mex_lea_defence`, `mex_lea_leisure`), captions `work/r108/caption.json`, generator `work/r108/build_jobs.py`. Not rendered.
 Tags: [A] attested, **[INVENTED]**.
 
-- **The late smallpox [INVENTED, within the board's 1550s-60s range]:** it arrived in 1558 on a Gulf trading ship; the Huey
+- **The late smallpox [INVENTED, within the board's 1550s-60s range]:** Narváez's 1520 outbreak stayed local (the infected Spaniards died at Noche Triste and Otumba, the Totonac-coast focus burned out, the Valley's causeways stayed closed); it arrived in 1558 on a Gulf trading ship from the Caribbean; the Huey
   Tlatoani closed the causeways; the sick were nursed on Tepetzinco island [A island, hot springs] by survivors; about one in
   eight died in the Valley. Variolation by insufflation came from Chinese physicians on the Silver Route in the 1640s [technique A];
   vaccine came by the Gulf Route in the 1800s (Balmis 1803-06 is our world's parallel [A]). Life expectancy 80 (fact board).
@@ -321,7 +324,7 @@ Tags: [A] attested, **[INVENTED]**.
   Apan and Mezquital plains worked by Otomi farmers [A] for pulque (elders only, canon), cord, paper and plant-fibre composites;
   amaranth a staple, harvested in December; cacao from Xoconochco [A tribute] under shade trees; cochineal from the Mixteca
   [A] exported on the Silver Route; turkeys the meat animal; maguey-edged terraces (metepantli [A]) in Tlaxcallan; five-day
-  markets [A] (Otompan shown). No hacienda, no ranching: cattle, horses and sheep do not appear in farm scenes. Field machines are
+  markets [A] (Otompan shown). No hacienda, no ranching: cattle, horses and sheep do not appear in farm scenes (horses were frontier and army mounts from the 1600s to the 1930s only, never in 2035). Field machines are
   low, pale, cabless and electric; drones count and never spray; district agri-stations keep maize seed banks in clay jars, and
   the planting day is agreed by an agronomist and an elder day-reader (pohua rule). Field workers are bare-headed or wear a folded
   cotton head cloth, never straw or brimmed hats; Otomi women wear the quechquemitl [A].
@@ -384,7 +387,7 @@ Tags: [A] attested, [A->2035] attested and adapted, **[INVENTED]**. Jobs: `work/
    - **Mixtec-Zapotec (Oaxacan 5%):** pale huipil and quechquemitl with cochineal-red rhomb and step-triangle bands woven on the backstrap loom, bright stripes in women's sash; men in white tunic and wrap trousers with a striped cloth shoulder bag; their lattice bands are NOT the fret.
    - **Huastec / Gulf:** white cotton, women's quechquemitl in black-white figured weave, hair wound in a rope-and-yarn crown; men in loose white trousers, short tunic and a woven fibre headband.
    - **Maya borderlands (Xoconochco, Chiapas):** ipil with embroidered yoke and hair in a low bun, men in white tunic with a red head cloth; ordinarily crossed by trade and marriage.
-   - **Zacatecco (northern, 1600s expansion):** miners and mule-less caravaners in thick quilted trousers, deerskin trim, dust cloth over the mouth; the frontier is practical, drab and layered.
+   - **Zacatecco (northern; camps from the 1540s, province from the 1600s):** miners and mule-less caravaners in thick quilted trousers, deerskin trim, dust cloth over the mouth; the frontier is practical, drab and layered.
 9. **Religion and day-sign:** birth-sign colour is shown by a wrist cord (east red, north black, west white, south blue [A directions]) beside the vaccination jade-bead cord; the nextlahualli strip is carried in a small amate pouch; priests as canon (black xicolli, turquoise or red band); tonalpouhqui elders in a cream mantle with a seed-pouch and a bundle of red beans; no household altar items on the body; marigold garlands only in the feast windows.
 10. **Subcultures [INVENTED]:** (a) ulama fans: calpolli-club quilted vests and gourd rattles, never scarves; (b) cuicacalli youth: flower-song poets in layered huipil with a flute case; (c) dark-mirror sceptics: undyed or black clothing, a black disc pendant, no ornament, plain cord; (d) plain-rich minimalists (pochteca children): dose 0 in perfect cloth; (e) rubber-night clubbers: lacquered red and black rubber, quilted skirts, lip plugs (occasion_block territory); (f) tonalco revivalists: collar-length tied hair and 1950s cuts; (g) couriers and cyclists: cropped quilt jackets, rubber knee wraps.
 11. **Trading partner influence (strength as share of Mexica garments showing it, and how it shows).** Influence enters the Mexica kit only as one adopted detail; foreign residents keep their own dress with one local piece (the people_block rule).
@@ -447,3 +450,37 @@ DISPLAY (Mexica 2035): no ads, billboards, flags, pole banners or lettering. Mes
 - **Rail bed**: the vehicle always stands ON its rails or beam. Rails run flush in the slab directly under the car, in a narrow gap beside the platform; the platform floor itself carries no rail, groove or strip except the jade line.
 - **Window views**: a view from inside a straddle car looks down onto the beam centred under the window line, with the beam lip and guide rail visible; a view from a trunk-rail car shows the rail ahead centred. A beam at the edge of frame means the viewer is on a different line and must show a second beam or cycleway.
 - **Night light**: lit towers at night are red shaft towers with glowing louvres, never glowing pyramids.
+
+
+## Digital life, 25 Oct 2026 (Laurent: "worlds feel pre-digital"; "forms may differ from ours")
+
+Supersedes the "plain glowing panel / no tablets" lines in AI, devices and media, and Public display (kept: no ads, no text, no faces of leaders, AI has no face). Prose and captions: `canon/mexica/digital.md`. Jobs: `work/r133/mexica_digital_jobs.json` (`mex_digital_public`, `mex_digital_devices`), captions `work/r133/mex_digital_caption.json`. Not rendered. Tags **[INVENTED]** unless stated.
+
+**Principle.** Function and density match our 2035 (near-universal personal device from age 8, a screen in every home and at every stop, remote work, video calls, streaming, games). FORM is Mexica: every screen is a tezcatl (mirror), made of polished obsidian-black glass and local materials, and takes a shape from this culture, not a slab. The pohua rule governs behaviour: the machine counts (footfall, stock, time, quake), a person reads; nothing profiles a person.
+
+**Device forms, and why each differs from ours**
+1. **Palm mirror (phone equivalent).** A thick round disc, about 8 cm, black glass set in a cream ceramic, wood or bronze rim with a carved xicalcoliuhqui band (hooks round); a small turquoise bead at the rim is the "button". Why: the mirror is the culture's own object (Tezcatlipoca's tezcatl, round obsidian discs; no tradition of rectangular glass), and a disc sits in the palm with the thumb on the rim. Carried on a woven cord worn at the chest or wrist (clothes have no pockets worth the name: wrap jackets, huipils). Held one-handed, thumb on the rim; tilted like a hand mirror when talking (voice-first, speaker at the ear spool). Rim colour = owner's calpolli colour.
+2. **Screenfold (tablet and laptop equivalent).** A tall folding screen of 3 to 4 hinged leaves (glass bonded to amate-textured composite) in a carved-wood cover, opened like a codex, fanned on a low stand; one leaf is the display, the others carry a soft input surface; the stylus is a fine brush-tip pen (the tlacuilo brush). Why: the culture's book is the screenfold (amoxtli), never the bound page; folding gives a large surface in a mat-and-low-desk workplace. Used on the floor mat, a low desk, a lap, a market stall.
+3. **Home video: the cloth screen and the niche mirror.** Living-room video is a woven emissive cloth (quachtli, ~1.5 m wide) hung from a bronze rail like a wall hanging, bright matte warm-white; it rolls up when off. The kitchen carries the round niche mirror (50 to 70 cm, the household AI, never on the altar). Why: wall hangings are where this culture puts images; a hanging cloth is a surface that fits stucco walls and tremors (earthquake city: nothing heavy and rigid on walls).
+4. **Public panels.** Talud panels: tall trapezoids, wider at the base like a talud wall, framed in bronze or cream stucco, set flush into tower podiums, stop shelters and arcades; bright, matte, readable in daylight. Large plaza screens are low-curved, ox-horn wide, not billboards. Why: panels echo the tezontle talud, not the freestanding rectangle, and are built into walls (no towers of poles).
+5. **Cinema and theatre.** Round hall, tiered like a ballcourt/amphitheatre, with a curved pale cloth screen wrapping 180 degrees; seats on mats and benches. Stadiums (ullamaliztli, football) use a long low curved band screen along the rim, not a scoreboard cube.
+6. **Wearables.** Ear-spool discs (earbuds, turquoise or cream), a bead-cord wrist band with a small glass bead that glows (health and quake alert), a thin bronze-rimmed round lens worn by some workers (AR, rare, work only). Children's mirrors have a thick cream rim and a cord.
+7. **Vehicle and machine displays.** A single round dial or a curved dark strip under the windscreen, bronze-rimmed, with colour discs and pictograms (cargo trikes, water-buses, trams). Hospital monitors: round mirrors on bronze arms, ring graphs in colour. Classroom boards: a large tall cloth screen on a rail plus a teacher's brush.
+8. **Games.** The patolli board is now an illuminated stone-top table (round counters, glowing paths); ullamaliztli and football streams fill the plaza panels; kids play on palm mirrors.
+
+**Content without text.** Screens show photographs, video loops, painted imagery, colour pictograms and the glyph set (day sign plus dots for dates, Ollin for alerts, speech scroll for the AI). Letters and numerals are composited later. Brightness: matte warm-white, legible in daylight; at night soft glow, never neon. Smoke-grey shimmer when the AI speaks. Video: dance, cooking, ullamaliztli, maize, canal scenes, nature loops, drama stills with real human faces.
+
+**Rules of use (density).** About half of commuters hold a palm mirror at a stop; roughly one in three walking is at the ear. Every home has a niche mirror and a cloth screen; every stop has a talud panel; schools, hospitals, markets, stadiums have screens. Panels in public are bright and many, but SHARED: a public panel shows the same loop to everyone.
+
+**Limits and tensions.** (a) No ad targets a person: ads exist as sponsored loops (a maker's pictogram and a slow image, such as a pot being thrown) chosen per place and hour by the stallkeeper or calpolli, never by viewer; mood or face reading is illegal (the day-sign booths are the live scandal). (b) Tracking: location sharing is mutual and consent-based; the state counts crowds, not people; calpolli auditors may open the data halls. (c) The AI has no face, avatar or hologram; private video calls may show real relatives. (d) Elders prefer the big voice-led niche mirror; many keep a screenfold book and refuse the day-sign booth. (e) Kids: palm mirror from age 8 on the calpolli school rule (off in class until midday, no mirror at the family meal). (f) Nemontemi: non-essential AI quiet. (g) Quake: all screens go red and turquoise two-fold.
+
+**Still banned.** Western brand looks, slab smartphones, laptop clamshells, rectangular monitors on stands, neon, logos, QR codes, app grids, social-feed layouts, letters or numerals on any screen, leader portraits or faces on PUBLIC panels, AI faces or humanoid robots, floating holograms.
+
+**device_block (paste into prompts with devices):**
+DEVICES (Mexica 2035): phones are PALM MIRRORS, thick round discs about 8 cm of black glass in a cream ceramic or wood rim with a carved xicalcoliuhqui band and a small turquoise bead, on a woven cord at chest or wrist, held in the palm with the thumb on the rim; tablets are SCREENFOLDS, 3 to 4 hinged leaves in a carved wood cover fanned on a low stand, with a brush-tip stylus; earbuds are small turquoise ear-spool discs; screens show pictures, never letters; no slab phones, no rectangular monitors, no laptops.
+
+**screen_block (paste into prompts with screens):**
+SCREENS (Mexica 2035): bright matte warm-white imagery legible in daylight: photographs, video stills, colour pictograms, never letters or numbers. Public panels are tall trapezoids wider at the base, set flush in tezontle or stucco walls in bronze frames; home video is a woven cloth screen hung from a bronze rail; the kitchen has a round niche mirror; cinemas are round halls with a curved cloth screen; no billboards, no neon, no logos, no faces on public panels.
+
+## Scene-grid variation rule, 26 Oct 2026 (Laurent: wardrobe variety still "quite light")
+Studio variation sheets do not change ground-level scenes. Every street, tourist, district, day/night, season and context grid must name each foreground person individually (colour, dose 0-3, cut drift, wear, calpolli stripe), use a variation sheet as reference 1 (never the single everyday sheet), and follow the crowd mix. Jobs: `work/r134/mexica_variety_jobs.json` (`mex_vr_*`, replace the six old grids), extra sheets `work/r134/mexica_sheet_extra_jobs.json` (`mex_varx_*`). Not rendered.

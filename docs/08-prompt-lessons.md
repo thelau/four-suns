@@ -3,7 +3,7 @@
 Source: reviews/*_qa4..qa7 and the AI-grid rounds r38-r46. Put these in every new grid brief.
 
 ## Always include in the prompt
-- NO TEXT RULE sentence; screens, signs, pages, plaques are plain glowing panels or blank cream leaves.
+- NO TEXT RULE sentence; screens, signs, pages, plaques show pictures, video, cords and tocapu cells, or blank cream leaves (screens are NOT blank panels any more: see 25 Oct digital-life lessons; numerals added in code).
 - Reference 1 = world everyday wardrobe sheet (copy clothing only); reference 2 = ornament sheet. Prompt under 3,200 characters.
 - The world's people_block, and the one-sacred-zone rule; no private cars.
 - Scale rule for wide frames: state the population, city to the horizon, people under 1/5 frame height, never in front of the view.
@@ -39,7 +39,7 @@ Source: reviews/*_qa4..qa7 and the AI-grid rounds r38-r46. Put these in every ne
 ## Added during the atlas round (26 Oct 2026): canon animals and kit
 - OLD WORLD ANIMALS never arrived in the Mexica, Inca and Maya worlds: no horses, cattle, sheep, pigs, chickens or European dog breeds (a horse-drawn wagon appeared on an Inca bridge). Allowed: llama, alpaca, vicuña, guinea pig, turkey, Muscovy duck, Mexican and Andean dogs, bees. Haudenosaunee: colonies stayed coastal; draft animals are not shown; dogs fine.
 - Instruments: Mexica huehuetl, teponaztli, conch, flutes; Inca siku, quena, pututu, drums only (no string or brass); Maya marimba is imported (African origin via Caribbean trade) and conch, drums, flutes; Haudenosaunee water drum, rattles used publicly, fiddle (post-contact) and voices.
-- Tablets/laptops/monitors never appear: palm slabs and mirrors as plain glowing panels only.
+- Tablets/laptops/monitors: generic ones never appear; each world has its own device and screen forms (see its digital-life canon section).
 - Visitors: regional dress of their own world; no jeans, backpacks, hoodies, logo caps, camera straps, wheeled suitcases (use woven bundles, baskets, cloth-covered carts).
 - Distant skylines must be the world's tower kit (state it as colour and form, not only as a ban); a plain 'no glass towers' ban is not enough.
 - One cable per gondola line; one contact wire per tram line; trains need rails visible both ways.
@@ -126,3 +126,28 @@ Cities without any messaging read as stage sets. Do not add billboards or text: 
 - Trams: put platform, rails and wire in the sentence ("two bright rails with bogies, empty rail ahead, passengers behind a bead-dot edge, one wire per track, pantograph touching it"). Emblem: "small rigid white pine plaque, no other emblem" (the model adds turtles and stars). No poles with boards: "no banners".
 - Satellite plates must be written as orbital imagery with no people; otherwise the model gives a portrait.
 - Never paste panels into a grid at a different cell size; re-paste with equal cells via scripts/assemble.py.
+
+## 25 Oct 2026, digital life (all worlds; Haudenosaunee first)
+- Worlds looked pre-digital because we banned tablets, laptops, monitors and phones in pouches and said "screens are plain glowing panels". Replace with: paste device_block / screen_block, and state density ("a dozen commuters, half looking at slabs").
+- Render screens as photographs, calm video stills, pictograms and bead-icon rows; never request words or digits on them (composited later). Ask for "bright matte warm-white screen legible in daylight", not "plain glow".
+- Avoid "laptop", "monitor", "app", "feed" words (model draws logos and icon grids); say "folding glass panel on an elm stand", "slim glass slate", "dark glass strip".
+- Haudenosaunee: DEVICE and SCREEN blocks in docs/canon/haudenosaunee.md; jobs work/r133/haud_digital_jobs.json (hau_digital_public, hau_digital_devices).
+- FORM (Laurent, 25 Oct): do not default to slab phones or rectangular monitors; say "smooth oval palm-stone with domed glass face and elm-burl back in a beaded pouch", "scroll-panel rolled in a black-ash tube", "arch-topped panel set into the elm wall". Positive wording only; the model snaps to iPhone rectangles otherwise, so check renders.
+
+## Digital life (all worlds, 25 Oct 2026; Maya ruling first)
+- The old line "screens, signs, pages are plain glowing panels" and the bans on tablets/laptops/monitors made 2035 look pre-digital. Replace with: show devices and screens at near-2035 density (about half the crowd holding or wearing one), in NATIVE form (Maya: three-leaf e-paper screenfold in a pouch, woven wristband with stone bead, jade ear-spool, pop-mat cloth screen, hinged wall leaf, obsidian mirror, cotton cinema sheet). Paste device_block / screen_block from the canon.
+- Screen faces: "only pictures, colour fields and maps, never letters, numbers, glyphs or interface chrome"; numerals and day signs composited in code. Name the form positively; "phone" or "screen" alone yields slab phones and desk monitors, so ban "slab phones, laptops, desk monitors, glasses" in NEVER and say "folding screenfold" / "cloth screen".
+- Outdoors in sun only matte reflective leaves; emissive moving screens only indoors, in shade or at dusk. Public video pauses in heat hours; Wayeb' folds all devices shut.
+
+## Mexica digital life (25 Oct 2026)
+- Do not ask for "phone", "tablet", "TV" or "monitor": the model draws slabs and Western UI. Use palm mirror (round glass disc in a cream rim on a cord), screenfold (3-4 hinged leaves in a carved cover), cloth screen on a bronze rail, talud panel (trapezoid flush in the wall). Paste device_block / screen_block from docs/canon/mexica.md.
+- Show density in words ("six of ten commuters hold a palm mirror at chest height") and show content as video stills, photographs and colour pictograms; no letters or digits. Keep faces off public panels; faces only in a private video call.
+- Jobs: work/r133/mexica_digital_jobs.json (mex_digital_public, mex_digital_devices).
+
+## Digital life (25 Oct 2026, Inca first; apply to every world)
+- Worlds with no screens read pre-digital. The blanket "no tablets/screens" ban was our own over-correction for text. Replace it with: devices and screens are common, bright, glowing, light on faces, in near-universal use; they show pictures, video, cords/tokens and large ornament cells, never text or digits (numerals composited later).
+- Do NOT copy phone slabs and rectangular monitors. Derive each form from the world's craft, openings and hand-objects (Inca: fold-cloth, trapezoid niche pane, woven-light cumbi wall, round mirror-screen, cord bracelet, earspool bud, llauto band). Name the BANNED generic forms in the NEVER line ("phone slabs, flat TVs, rectangular monitors, keyboards, laptops"), or the renderer reverts.
+- Describe the glow and the habit (head bowed over a palm device, thumb, screen light on faces, wet-paving reflections at night, teens sharing one) to get the lived-in 2035 feel; one panel per context (station, plaza, market, class, ward, cab, cinema, night street, home).
+- Paste the world's device_block / screen_block (docs/canon/inca.md, 'Digital life, 25 Oct 2026'). Keep faces off public screens; private calls may show a small relative's face.
+
+- 26 Oct 2026 (Mexica): scene grids rendered with ONE people_block read as a uniform even after variation sheets existed. Specify each foreground person individually in scene prompts, attach a variation sheet (not the everyday sheet) as reference 1, and state the crowd mix and "no two neighbours alike".

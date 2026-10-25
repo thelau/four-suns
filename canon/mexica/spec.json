@@ -38,12 +38,12 @@
   "vehicles": [
    "Canal waterbus — in sync — solar electric catamaran with a fret livery; the skyline towers are a little pyramidal.",
    "Serpent incline — in sync — a fret-livery funicular on a tower stair; the riders are too small to drift.",
-   "Temple incline — drift — the temples are white gopuram-like towers, not Mexica; the crowd wears jeans, backpacks and a cowboy hat; the incline climbs a sacred stair.",
+   "[SUPERSEDED 26 Oct, history only] Temple incline — drift — the temples are white gopuram-like towers, not Mexica; the crowd wears jeans, backpacks and a cowboy hat; the incline climbs a sacred stair.",
    "Vertical bus — drift — a London-style double-decker with a colonial brick-and-tile town below.",
    "Causeway maglev — drift — the nose is an eagle head; it needs a serpent head with a feather collar (panel fix).",
    "Tug and barge train — in sync — electric tug with chinampa flower barges; the crew is too small to judge.",
    "Silver Route carrier — in sync — rigid wing sails and a step-fret hull band.",
-   "Lake hydrofoil — in sync — foils and a solar roof, two post-1980 technologies.",
+   "[SUPERSEDED 26 Oct, history only] Lake hydrofoil — in sync — foils and a solar roof, two post-1980 technologies.",
    "1520s root: acalli — in sync — loincloths and a dugout fit the 1520s; the Templo Mayor reads as two white towers instead of one platform with blue and red twin shrines, and the loincloths look like printed board shorts."
   ]
  },
@@ -76,15 +76,29 @@
   "vehicles": [
    "Canal waterbus",
    "Serpent incline",
-   "Temple incline",
+   "Cable car",
    "Vertical bus",
-   "Causeway maglev",
+   "Tetzcoco maglev",
    "Tug and barge train",
    "Silver Route carrier",
-   "Lake hydrofoil",
+   "Causeway tram",
    "1520s root: acalli"
   ],
-  "anchor": "Tenochtitlan, 2035"
+  "anchor": "Tenochtitlan, 2035",
+  "vehicles_superseded_26oct": {
+   "old": [
+    "Canal waterbus",
+    "Serpent incline",
+    "Temple incline",
+    "Vertical bus",
+    "Causeway maglev",
+    "Tug and barge train",
+    "Silver Route carrier",
+    "Lake hydrofoil",
+    "1520s root: acalli"
+   ],
+   "note": "26 Oct 2026: Temple incline (a funicular on a sacred stair is banned) -> Cable car (tower-setback stations); Lake hydrofoil (no hydrofoils on the shallow lake) -> Causeway tram (Tlacopan, Tepeyacac, Iztapalapa; stop-charged, no overhead wires); Causeway maglev -> Tetzcoco maglev (straddle beam with cycleway, G6). The current vehicles image still shows the old subjects; re-render panels 3 and 8 on the next vehicles round. Serpent incline stays (stepped-floor funicular on a tower flank, never a temple stair)."
+  }
  },
  "prompts_r11": {
   "cities": "Hyper-realistic documentary plate: one image, 3x2 grid of six equal panels, thin white gutters, no captions. Wide establishing shots of Mexica cities in 2035; architecture fills each frame, people are small figures. Reference images are wardrobe sheets: dress every person in the garments, silhouettes, hair and footwear shown there; do not copy the grey studio, the grid layout or any caption. NO TEXT RULE: no letters, numbers, characters, logos or flags anywhere; signs are plain glowing panels or abstract pattern only. WORLD: towers are residential stacks, never pyramids: talud base, vertical shaft, tablero bands, a few planted setbacks, flat roof gardens, no shrines on top; red tezontle, grey stone, lime stucco in red ochre, white and turquoise, glazed ceramic, bronze louvres, seismic base isolators. Stone-banked canals, willow-lined chinampa plots, solar electric water-buses, elevated rail. Talud stone benches, maguey and dahlia planters, steel shade frames. Light patterns: plain panels or one-directional running fret, never four-fold symmetric. Exactly one sacred zone per city. PEOPLE (Mexica 2035): Men: short hair, clipped sides with small topknot or crop, clean-shaven; charcoal, indigo or cream asymmetric wrap jackets, standing collar, jade brooch at one shoulder; diamond-quilted cotton jackets or vests; wide wrap-front trousers. Women: hair up in a high bun or twin raised twists; cropped quilted turquoise or red-ochre jackets over cream wrap trousers, or a square-neck cream huipil tunic with black step-fret bands over leggings. Elders: long cream huipil, red fret-hemmed wrap skirt, turquoise ear spools. Children: cream quilted jackets, turquoise trim. Workers: quilted indigo or red-ochre coveralls, reflective fret bands, rubber boots. Rain: clear rubber capes. Feet: chunky trainers or thick-soled strap sandals. Crowd: 40% full canon dress, 40% mixed, 20% plain basics always with one local piece (quilted vest, fret cuff, brooch). PANELS in order: 1 Tenochtitlan by day from high above: residential stacks to the horizon, canals, chinampas, elevated rail; at the centre the walled Templo Mayor: ONE stepped platform plastered white, two flat-roofed box shrines on top in plain painted bands, left blue-and-white, right red-and-white, one shared double stair, the only pyramid in frame. 2 Acapolco: green Pacific bay, container terminal, bulk carriers with rigid grey wing-sail panels, residential stacks on the hills. 3 Cholollan: talud-tablero university halls around quadrangles; at the centre the Great Pyramid, red and white terraces, on its summit a small ROUND temple of plain white stucco with a steep conical grey thatch roof. 4 Coatzacualco: industrial islands, tank farms, LNG carrier, mangrove river mouth. 5 Zacatecco: dry nopal canyon, electric ore railway with silver-grey wagons, terraced housing, solar mesas, the mine mouth framed by a plain talud stone portal. 6 Tenochtitlan at night: canal, residential stacks, warm terraces, horizontal light bands, one turquoise serpent light line, lit water-bus, rain. NEVER: extra pyramids, bell-shaped or patterned shrines, glass high-rises, Mediterranean villas, chapels, belfries, coal, rebozos, braids.",
@@ -249,7 +263,7 @@
   "Censer: long-handled clay ladle censer; coals and smoke come from the bowl at the far end.",
   "Hair lineage: 1520s men shoulder length with a fringe; 1880s to 1930s men collar length tied at the nape; from the 1950s men wear clipped sides and a small warrior-lock topknot; women at every period wear a bun or two raised twists; hanging braids are banned at every period.",
   "Crowds: 40/40/20 mix plus foreign residents (Chinese, Andean, Atlantic Republic); capital crowds dense, like a 30-million city.",
-  "Cholollan: the Tlachihualtepetl is a vast, low, broad mound, partly earth-covered, with a small round temple on top; Cholollan, Tlaxcallan and the Purépecha are federated members, not conquered Mexica cities; Zacatecco is a 1600s northern expansion.",
+  "Cholollan: the Tlachihualtepetl is a vast, low, broad mound, partly earth-covered, with a small round temple on top; Cholollan, Tlaxcallan and the Purépecha are federated members, not conquered Mexica cities; Zacatecco began as Mexica prospecting camps in the 1540s and became a federated northern province in the 1600s.",
   "Water hyacinth is banned in pre-1890s scenes.",
   "Templo Mayor massing (25 Oct, r25 grading): ONE stepped pyramid, a single mass, whose TWO parallel stairs climb side by side to two small shrine houses on the one summit (blue-white Tlaloc left/north, red-white Huitzilopochtli right/south); never two separate pyramids each with its own stair, never a dome. The round Ehecatl temple is a low cylinder on a round stepped base with a conical roof, smaller than either shrine, never a domed rotunda.",
   "Script and signage (25 Oct 2026, script board v1): the 2035 Mexica write tlahcuilolli, an evolution of the real Nahua script (logograms + phonetic rebus signs a, e, o, te, pan, tlan; 20 tonalpohualli day signs; additive vigesimal numerals: dot 1, flag 20, feather 400, pouch 8000, NEVER bars). Direction = footprint trails, never arrows; Ollin = the earthquake sign; transit lines = colour + day sign + dot count (rail disc, water-bus square, cable diamond); warnings in a stepped talud triangle, prohibitions with an obsidian-blade slash. Chinese is the second line: smaller, under a glyph block, never alone, verified phrases only. 2035 = year 10 Acatl; 19 Sep 2035 = day 4 Mazatl. Source: canon/mexica/script_board.png, script_spec.json, glyphs/. Renders still carry no text; signs are composited in code.",

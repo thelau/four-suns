@@ -32,3 +32,12 @@ by DOMAIN experts and then ruled on by the WORLD expert, who knows how that civi
 - Platforms: passengers behind the edge or on the platform, never on or in front of a moving train; the track bed is visible
   along the whole train.
 - Interior window views show the guideway the vehicle actually uses.
+
+## Added 25 Oct (late): guardians and the world timeline
+| Role | Agent | Judges |
+|---|---|---|
+| Presentation | presentation-guardian | grid integrity, pasted-cell size and gutters, caption on the right cell, truncated labels, softness, remnants of old panels, how each card reads. Run on every grid before publishing and after any paste. |
+| Believability | believability-guardian | the whole set of one world's images read together by a sceptical editor: one place, lived-in, history visible, tropes and AI tells. Run per world at the end of every round. |
+
+Every brief to a world expert or domain expert now starts with: read docs/canon/<world>-timeline.md (real history up to the divergence, then the dated chain of invented/adapted consequences to 2035, tagged ATTESTED / INVENTED / ADAPTED) before judging. Real and invented history are one continuous past; where they conflict, the timeline's rulings win and are logged in docs/02-decisions-log.md.
+Cross-world check (run each round): do the four worlds read as four different civilisations (dress, towers, palette, transport, advertising) or as one world with different ornament?

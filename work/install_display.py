@@ -32,7 +32,7 @@ for wid,folder,jf in cfg:
         if ops:
             json.dump([{"out":out,"base":out,"rows":3,"cols":3,"ops":ops}],open(f'work/atlas/asm_disp_{k}.json','w'))
             subprocess.check_call([sys.executable,'scripts/assemble.py',f'work/atlas/asm_disp_{k}.json'],stdout=subprocess.DEVNULL)
-        json.dump({k:{"src":out,"dst":cap,"rows":3,"cols":3,"labels":[(l[:46]+'…' if len(l)>47 else l) for l in j['labels']]}},open(f'work/atlas/cap_disp_{k}.json','w'))
+        json.dump({k:{"src":out,"dst":cap,"rows":3,"cols":3,"labels":[(l[:62]+'…' if len(l)>63 else l) for l in j['labels']]}},open(f'work/atlas/cap_disp_{k}.json','w'))
         subprocess.check_call([sys.executable,'scripts/caption.py',f'work/atlas/cap_disp_{k}.json'],stdout=subprocess.DEVNULL)
         r=subprocess.run([sys.executable,'scripts/bible_set_image.py',wid,'life',TITLES[n],cap,'--sub','Text-free public messaging: how this world advertises, informs and worships in public']+([] if '--replace' in sys.argv else ['--add']),capture_output=True,text=True)
         print(k,r.stdout.strip()[-70:],r.stderr.strip()[-100:])
