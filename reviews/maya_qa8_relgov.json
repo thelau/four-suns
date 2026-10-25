@@ -1,0 +1,178 @@
+{
+ "images": [
+  {
+   "section": "Maya",
+   "title": "Religion grid r49",
+   "path": "work/r49/may_rel_grid.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "1 (Equinox serpent, Chichen)",
+     "region": "right edge x~1160-1195,y~400-520 (panel px)",
+     "type": "object",
+     "severity": "major",
+     "description": "Tall vertical red/white/green cloth banner on a pole with crossbar: a banner on a pole, cross-like silhouette; breaks no-flags rule",
+     "fix": "retouch or re-render panel"
+    },
+    {
+     "panel": "3 (Sacred Cenote offering)",
+     "region": "priest right hand x~575-620,y~330-430",
+     "type": "object",
+     "severity": "major",
+     "description": "Censer is a Western Catholic thurible on chains; sacred-object sanity (Maya incense burner should be a clay/ceramic brazier or ladle censer)",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Sacred Cenote offering)",
+     "region": "upper-left foliage",
+     "type": "scale",
+     "severity": "minor",
+     "description": "Mid-green scrub moderately lush for drought year; cenote water acceptable as sacred exception",
+     "fix": "none"
+    },
+    {
+     "panel": "5 (Wayeb' closed days)",
+     "region": "both terraces, x0-500 and 920-1280,y60-400",
+     "type": "object",
+     "severity": "major",
+     "description": "Lush green tree and shrub planting on tower terraces and plinth tops; breaks drought canon (bare potted plants only)",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Tun-ending stone binding)",
+     "region": "priests' feet x~480-870,y~510-535",
+     "type": "object",
+     "severity": "minor",
+     "description": "Dark Western leather shoes on three priests (people_block: sandals)",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (Tun-ending stone binding)",
+     "region": "centre x~740-770,y~240-300",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Fourth figure behind the stone reads as a half head merged between priest and stone",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (Tun-ending stone binding)",
+     "region": "roof finials x~495,810,y~140-160; mast x~215,y~195",
+     "type": "object",
+     "severity": "minor",
+     "description": "Thin spire finials/mast on the roof; no crosses, tiny",
+     "fix": "none"
+    },
+    {
+     "panel": "9 (Funeral at the home altar)",
+     "region": "old woman lap x~850-950,y~495-565",
+     "type": "object",
+     "severity": "minor",
+     "description": "She reads from a bound book with page block (Western book); use blank screenfold leaf",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "Maya",
+   "title": "Governance grid r49",
+   "path": "work/r49/may_gov_grid.jpg",
+   "severity_max": "critical",
+   "defects": [
+    {
+     "panel": "3 (Batab's town assembly)",
+     "region": "skyline x~960-1280,y~160-220 (zoom)",
+     "type": "scale",
+     "severity": "critical",
+     "description": "Snow-capped mountain ridges behind the towers; canon is flat plain, drought, no mountains",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Batab's town assembly)",
+     "region": "mid-left low building frieze x~890-1010,y~215-235 (grid crop 3)",
+     "type": "text",
+     "severity": "major",
+     "description": "Letter-like pseudo-text on distant building band and signboard-like marks",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "3 (Batab's town assembly)",
+     "region": "left background trees x~60-180,y~200-290",
+     "type": "object",
+     "severity": "minor",
+     "description": "Green trees; moderately lush",
+     "fix": "none"
+    },
+    {
+     "panel": "9 (Empty-jar protest)",
+     "region": "forest canopy x0-1280,y~230-390",
+     "type": "object",
+     "severity": "major",
+     "description": "Dense saturated green forest canopy to the horizon; not dry olive/grey drought forest",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Empty-jar protest)",
+     "region": "horizon x~0-1280,y~140-170",
+     "type": "scale",
+     "severity": "minor",
+     "description": "Faint blue ridge line at horizon reads as hills; steam or smoke plume at x~1125,y~150",
+     "fix": "none"
+    },
+    {
+     "panel": "2 (Seating a halach winik)",
+     "region": "background raised hands x~180-520,y~170-240",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Some far hands mushy; foreground hands correct",
+     "fix": "none"
+    },
+    {
+     "panel": "8 (Envoys at the League)",
+     "region": "left and centre men",
+     "type": "object",
+     "severity": "minor",
+     "description": "Dark business suit and mandarin-collar jacket; accepted per canon (foreign envoys). No flags or wigs. Hands on case fine",
+     "fix": "none"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 1,
+  "major": 5,
+  "minor": 9
+ },
+ "panel_verdict": {
+  "rel": {
+   "1": "fail (banner)",
+   "2": "pass",
+   "3": "fail (Western censer)",
+   "4": "pass",
+   "5": "fail (lush green)",
+   "6": "pass (minor)",
+   "7": "pass",
+   "8": "pass",
+   "9": "pass (minor)"
+  },
+  "gov": {
+   "1": "pass",
+   "2": "pass",
+   "3": "fail (mountains, pseudo-text)",
+   "4": "pass",
+   "5": "pass",
+   "6": "pass",
+   "7": "pass",
+   "8": "pass",
+   "9": "fail (lush canopy)"
+  }
+ },
+ "rerender_list": [
+  "Religion \u2014 panel 1 \u2014 banner on pole (or retouch)",
+  "Religion \u2014 panel 3 \u2014 Western thurible",
+  "Religion \u2014 panel 5 \u2014 lush rooftop greenery",
+  "Governance \u2014 panel 3 \u2014 snow mountains and pseudo-text",
+  "Governance \u2014 panel 9 \u2014 lush green canopy"
+ ]
+}

@@ -56,6 +56,61 @@ Reasoning and panel list: `canon/haudenosaunee/ai_tension.md`. Job: `work/r42/jo
 - **Farm AI:** low four-wheeled solar field robots with soft grippers, forest-green and oxblood, no cab or boom, in women-led Three Sisters cooperatives.
 - **Never shown:** the condolence ceremony, condolence strings or anything string-like held in council, the deposition of a chief or the antlers of office, medicine masks, a real belt held or read; no office kit (monitors, swivel chairs, laptops, blazers), no brimmed hats.
 
+## Religion, calendar and governance (religion and governance panel, 25 Oct 2026)
+
+Reasoning, panel list and the status of every item (ATTESTED / EVOLVED / INVENTED): `canon/haudenosaunee/religion_governance.md`.
+Jobs: `work/r50/jobs.json` (`hau_rel_grid`, `hau_gov_grid`), captions `work/r50/caption.json`. Not rendered.
+
+**Calendar (new moons computed in code, EST):** Midwinter opens about the fifth day after the first new moon after the
+solstice (9 Jan 2035, so about 14 Jan; communities that wait for the Pleiades take the 8 Feb moon; the faithkeepers decide).
+Maple in March, Planting in May, Strawberry in June, Green Corn from late August to September, Harvest in October.
+**8 Apr 2035 is a new moon** (05:58 EST), the anniversary of the crossing eclipse. If the traveller arrives that day, Maple
+thanks has just been held and Planting is next (story fact for the director).
+
+**Religion (binding):**
+- No Handsome Lake and no Gaiwiio: his 1799 visions answered a collapse that never happens here. The older thanksgiving
+  cycle continues unreformed, run by faithkeepers appointed by clan mothers. Production name: "the Longhouse way" (names
+  in each language left to consultants). Women still farm (no 1800s shift to men). The Thanksgiving Address
+  (Ohén:ton Karihwatéhkwen) has no prophet passage.
+- One sacred zone per city = the old white-pine grove plus one one-storey ceremonial longhouse (grey elm bark, rounded bark
+  roof, a door at each end, two smoke holes), rebuilt in the old form. This is the only exception to the evolution rule.
+  Neighbourhood ceremonies use the civic hearth halls of clan-house blocks, which are not temples.
+- Shown (public): arrivals at Midwinter (exterior only), the sugar bush and first sap, women planting, the strawberry drink
+  served on the greenways (INVENTED public form), corn soup feasts outside, braiding corn, the Address in schools, public
+  Great Law recitations.
+- Never shown: medicine masks (False Face and Husk Face societies exist and are never depicted), society rites,
+  dream-guessing, stirring the ashes, naming, the Four Sacred Ceremonies, death rites, tobacco burning, the condolence,
+  condolence strings, antlers, rattles, real belts. The White Dog rite ended long ago.
+- INVENTED: devices face-down in a basket during the Address; no working AI at a ceremony and no devices in the grove; every
+  public work is opened by the Address on site, with crews bareheaded; recitation belts lie under a plain cream cloth when
+  the hall is broadcast. A small guest-faith Christian community lives in the treaty ports and worships in house halls (no
+  spires, and no crosses in renders).
+
+**Governance (binding; INVENTED 2035 institutions on attested roots):**
+- Grand Council: the fifty titles unchanged (Onondaga 14, Cayuga 10, Oneida 9, Mohawk 9, Seneca 8; caption facts only), the
+  Tadodaho chairs, matters pass Elder Brothers, Younger Brothers, back, then the firekeepers. The hall is civic and outside
+  the grove.
+- Clan mothers choose chiefs with their clan's women and may warn three times and remove. The raising (Condolence Council)
+  and the antlers are never shown; renders show the choice, with the candidate bare-headed.
+- Faces yet to come (INVENTED): the front bench of every council gallery is reserved for children (from the Great Law
+  charge, Parker 1916, to keep in view "those whose faces are yet beneath the surface of the ground").
+- Peacemaker courts (INVENTED): circles in clan-house rooms, two peacemakers named by clan mothers in staff dress;
+  restitution in goods, labour and care, and a public apology; exile to a treaty port as the extreme (provisional). Never
+  robes, gavels, a bench or a dock.
+- Wampum law: the Onondaga keep the wampum. Every 2035 law and treaty is a new belt kept flat in elm drawers in the record
+  house at Onondaga (INVENTED archive). Historic belts are never shown.
+- Two Row: the principle is stated, never the disputed 1613 paper. It is inherited by New England and Québec. Annual Two Row
+  renewal on Tkaronto harbour (INVENTED, after the 2013 campaign): a Confederacy ferry and a plain grey foreign ship side
+  by side, never touching, with no flags.
+- Treaty ports: foreigners trade and reside only at Tkaronto and Onguiaahra, the two carrying places. Customs seal
+  unreviewed devices. Revenue comes from portage and port tolls, hydro exports and review fees; there is no tax on persons,
+  and land is clan-held and never sold (INVENTED).
+- Citizenship = adoption by a clan mother; children follow the mother's clan. The 2035 token is a beaded device pouch in
+  the clan's beadwork (INVENTED).
+- 2035 Treaty Zone, upper Allegheny: a joint council of the Confederacy, Erie, Susquehannock and the people archaeologists
+  call "Whittlesey" (never that name on screen; their self-name and dress are not invented), on four benches in a square
+  round one fire.
+
 ## Canon changes made by the expert panels (binding)
 
 - Ornament: the 'beaded skyline relief band' is retired everywhere (it rendered as a European spire-and-castle skyline). The one band is wampum-derived: purple and white shell-bead rows, linked diamonds, hexagons, hand-in-hand figures, Hiawatha-belt geometry (four hollow squares joined by a line to a central tree). Floral raised beadwork stays for clothing. Never Greek key, never skylines. Source: sync/haudenosaunee/ornament_ref.png.
@@ -76,6 +131,7 @@ Reasoning and panel list: `canon/haudenosaunee/ai_tension.md`. Job: `work/r42/jo
 - White-pine emblem (25 Oct): only on vehicle and vessel liveries and as one small rigid gable plaque or pictogram sign panel; never on hanging cloth banners, pennants or pole flags, which read as Western civic heraldry.
 - Script and signage (25 Oct): wampum pictogram signs (24, 13x13 beads, one cell = one word), clan symbols as WHO-only plaques, bead-string numerals, English line smaller and never alone; no syllabary; Hiawatha and Two Row never as sign cells. Full rules: section 'Script and signage' and canon/haudenosaunee/script_spec.json.
 - AI and the Grand Council (25 Oct): the AI is a record, not a voice (no body, face or seat at the fire; a keeper reads its findings); working state = a row of white light-beads along the screen edge; devices are dark glass with elm backs and a beaded edge; review = seven-segment bead wall, the verdict woven in real shell beads; data halls at Onguiaahra on hydro and river cooling; condolence, chief deposition and masks never shown. Full rules: section 'AI, the seventh-generation review and the Grand Council' and canon/haudenosaunee/ai_tension.md.
+- Religion, calendar and governance (25 Oct, religion and governance panel): no Handsome Lake, so the older thanksgiving cycle continues, with women farming and no prophet passage in the Address; one sacred zone = the pine grove and its one-storey bark ceremonial longhouse; only public scenes (arrivals, sap, planting, strawberry drink, soup, braiding, the Address, recitations); never masks, society rites, condolence, strings, antlers or real belts. Governance: the fifty titles unchanged; clan mothers' choice shown, never the raising; children's bench (faces yet to come); peacemaker courts; wampum record house; Two Row renewal on Tkaronto harbour; treaty ports and portage tolls, no personal tax; citizenship by clan adoption; Treaty Zone joint council (no 'Whittlesey' on screen). Full rules: section 'Religion, calendar and governance' and canon/haudenosaunee/religion_governance.md.
 
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
 

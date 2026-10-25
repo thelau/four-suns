@@ -1,0 +1,124 @@
+{
+ "images": [
+  {
+   "section": "religion",
+   "title": "inc_rel_grid",
+   "path": "work/r52/inc_rel_grid.jpg",
+   "severity_max": "major",
+   "panel_status": {
+    "1": "pass",
+    "2": "pass (minor)",
+    "3": "pass",
+    "4": "pass (minor)",
+    "5": "pass",
+    "6": "fail",
+    "7": "pass (minor)",
+    "8": "pass",
+    "9": "pass"
+   },
+   "defects": [
+    {
+     "panel": "2 (ceque sweeping)",
+     "region": "tower bands left x0-310 y295-310 and right x1000-1274 y290-300",
+     "type": "object",
+     "severity": "minor",
+     "description": "Yellow-gold horizontal bands on ordinary towers; gold should be only on the Qorikancha.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (haircut)",
+     "region": "upper building x430-880 y0-110",
+     "type": "object",
+     "severity": "major",
+     "description": "Large gold-plated wall cladding, more than a thin band.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (haircut)",
+     "region": "lower-right woman scissors x670-700 y440-470",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Scissors small and thin, readable only on pause; fingers correct.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "7 (ushnu)",
+     "region": "left building doors x0-30 y100-250",
+     "type": "object",
+     "severity": "minor",
+     "description": "Gold-plated door panels beside the plaza.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "4 (k'intu)",
+     "region": "man left, garment",
+     "type": "object",
+     "severity": "minor",
+     "description": "Cape-like garment with no visible cord toggle; borderline vs wrap jacket.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "governance",
+   "title": "inc_gov_grid",
+   "path": "work/r52/inc_gov_grid.jpg",
+   "severity_max": "minor",
+   "panel_status": {
+    "1": "pass",
+    "2": "pass (minor)",
+    "3": "pass (minor)",
+    "4": "pass",
+    "5": "pass (minor)",
+    "6": "pass",
+    "7": "pass",
+    "8": "pass (minor)",
+    "9": "pass"
+   },
+   "defects": [
+    {
+     "panel": "3 (ayllu assembly)",
+     "region": "left wall x10-25 y225-245",
+     "type": "object",
+     "severity": "minor",
+     "description": "Small mark on wall faintly reads like a cross; verify.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "8 (treaty)",
+     "region": "wall candelabra x430-480 y115-160 and x755-800 y115-210",
+     "type": "object",
+     "severity": "minor",
+     "description": "Branched bronze candelabra read Western/church-like.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "5 (court)",
+     "region": "judges x280-650 y230-290",
+     "type": "object",
+     "severity": "minor",
+     "description": "Open-collar white shirts look Western under grey robes.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "2 (quipu hall)",
+     "region": "rail x240-1060 y125-150",
+     "type": "object",
+     "severity": "minor",
+     "description": "Rail tinted yellow-brass, close to gold.",
+     "fix": "retouch"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 1,
+  "minor": 8
+ },
+ "rerender_list": [
+  "inc_rel_grid panel 6 - wide gold cladding on building"
+ ]
+}

@@ -1,4 +1,4 @@
-# STATUS — 25 Oct 2026 (Claude Code; r19-r37 done, script boards built, Bible v25)
+# STATUS — 25 Oct 2026 (Claude Code; r19-r37 done, script boards built, Bible v26)
 
 The Visual Bible is published as **version 12**. All four worlds sit at A- or better on almost every layer after the 19–24 Oct
 full review + fix pass. This file says exactly what is done, what is paused, and what to do next, in order.
@@ -95,3 +95,10 @@ One 3x3 grid per world on the central tension (canon/<world>/ai_tension.md): Mex
 QA took 2-3 rounds each (first passes had generic Western office kit, excavator-like robots, lush green in the drought year, pools, Western hats, meander-like friezes, towers over the 5-storey cap, emblems on clothing). Lessons are in the briefs for later grids: no office kit, no excavator/military machines, no emblems on clothes, dry forest for Maya.
 Overrides logged: Inca panels 6,7,9 QA meander flag judged tocapu cells (reviews/inca_qa6_ai.json). Accepted minors: tiny pine mark on a Haud jacket (panel 5), Maya panel 9 crowd smear.
 Remaining must-haves: religion and ritual calendar, governance and law, world centrepieces; traveller sheets deferred (worlds first).
+
+## 2h. Roadmap must-haves 4 and 5 DONE: religion and calendar, governance and law (Bible v26)
+Two 3x3 grids per world (8 grids, 72 panels). One-page index: docs/09-religion-governance-index.md; full reasoning canon/<world>/religion_governance.md (every invented institution tagged). Prompt-failure lessons for future briefs: docs/08-prompt-lessons.md.
+QA rounds: 2-3 per grid; reviews/*_qa8_relgov.json then *_qa9_relgov.json. Final state: all 72 panels pass QA, minors only (pennant-like pole panels in Haud rel 4, faint hull patch Haud gov 7, dotted marks on a hull in Maya rel 7, smudged marks on a box in Maya gov 8, scribbles on a record sheet in Mexica rel 6, small tiled eave and pale colonnade in the far Mexica embassy gateways).
+Overrides: none this round (QA's Mexica court and embassy flags were fixed by re-render).
+To verify with advisers before filming: all Nahuatl/Quechua/Maya/Haudenosaunee names for invented offices, Mexica calendar drift dates, Wayeb' dates, Haud clan lists and sacred-boundary check, Inca 1533 treaty framing.
+Remaining roadmap: world centrepieces (Grand Council hall is partly covered; Great Quipu hall covered; Maya library covered), economy/money, interiors, health, rural, foreigners, military, sport/music, props; traveller sheets (deferred by Laurent: worlds first).

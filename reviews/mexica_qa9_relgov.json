@@ -1,0 +1,76 @@
+{
+ "images": [
+  {
+   "section": "religion",
+   "title": "mex_rel_grid",
+   "path": "work/r53/mex_rel_grid.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "6 (Tecalli/record)",
+     "region": "paper document x330-620 y455-560",
+     "type": "text",
+     "severity": "minor",
+     "description": "Tiny scribble/pseudo-script lines on the painted record sheet top-left; border glyph-like blocks. Only on zoom.",
+     "fix": "retouch"
+    }
+   ],
+   "checks": {
+    "1": "pass: one pyramid, two stairs, blue left red right, conical round Ehecatl temple at right",
+    "2": "pass: spiral-hook xicalcoliuhqui bands, no square fret; hands/paper ok",
+    "3": "pass: no spires",
+    "4": "pass",
+    "5": "pass (dark by design)",
+    "6": "pass (minor pseudo-lines)",
+    "7": "pass",
+    "8": "pass: no graffiti/glyph marks; two stairs, round temple",
+    "9": "pass"
+   }
+  },
+  {
+   "section": "governance",
+   "title": "mex_gov_grid",
+   "path": "work/r53/mex_gov_grid.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "7 (Embassy gateways)",
+     "region": "right gateway x765-860 y200-340",
+     "type": "object",
+     "severity": "major",
+     "description": "Fluted Greek/Doric columns with capitals and architrave: Western classical, not acceptable. Left gate also carries a full grey tiled Chinese roof with upturned eave x40-510 y0-110 (larger than a modest accent).",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Calpolli ballot)",
+     "region": "clay jars x50-510 y520-700, x830-1190",
+     "type": "text",
+     "severity": "minor",
+     "description": "Relief bands on jars read as pseudo-glyph/Arabic-like script.",
+     "fix": "retouch or accept"
+    }
+   ],
+   "checks": {
+    "1": "pass",
+    "2": "pass",
+    "3": "pass",
+    "4": "pass: reed-mat court, low table, Mexica reading",
+    "5": "pass: no scales, market throne",
+    "6": "minor",
+    "7": "FAIL: Greek columns",
+    "8": "pass",
+    "9": "pass: no vitrines or lamps"
+   }
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 1,
+  "minor": 2
+ },
+ "rerender_list": [
+  "mex_gov_grid - panel 7 - Greek columns on right gateway and large Chinese tiled roof on left gate"
+ ]
+}

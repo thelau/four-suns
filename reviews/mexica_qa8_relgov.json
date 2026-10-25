@@ -1,0 +1,149 @@
+{
+ "images": [
+  {
+   "section": "religion",
+   "title": "mex_rel_grid",
+   "path": "work/r47/mex_rel_grid.jpg",
+   "severity_max": "critical",
+   "defects": [
+    {
+     "panel": "1 (Templo Mayor at dawn)",
+     "region": "whole pyramid, x150-900 y30-470",
+     "type": "object",
+     "severity": "critical",
+     "description": "Two separate pyramids, each with its own single stair, instead of ONE white platform with TWO parallel stairs; blue (left) and red (right) shrines sit on separate pyramids, white platform is not shared. No round Ehecatl temple visible. Cypress-less but city view fine.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (Blood offering)",
+     "region": "bench front x5-330 y430-700 and plinth x600-930 y540-690",
+     "type": "object",
+     "severity": "major",
+     "description": "Square Greek-key meander carved on bench and plinth; ornament must be xicalcoliuhqui only.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (Blood offering)",
+     "region": "hands x600-940 y480-550",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Fingers touching paper/needle slightly tangled; blood-bank donation otherwise OK, no gore. Paper marks are scribbles, not legible.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "3 (Ochpaniztli street sweep)",
+     "region": "skyline x900-1280 y30-260",
+     "type": "object",
+     "severity": "major",
+     "description": "Gothic church-like spired towers (Western/Christian skyline), not talud-tablero tezontle stacks; also Italian cypress rows left. Reads European.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (New Fire 2027)",
+     "region": "whole panel",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Very dark with heavy noise/grain, banding in sky; low detail, mismatched with sharp neighbours. No sacrifice, crowd backs only.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Priest school)",
+     "region": "page on table x300-780 y450-570",
+     "type": "text",
+     "severity": "minor",
+     "description": "Left side of the cream sheet has faint line-like marks resembling script; should be blank cream with red frame.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "8 (Nemontemi)",
+     "region": "left facades x0-300 y380-560",
+     "type": "text",
+     "severity": "major",
+     "description": "Long frieze bands on buildings read as graffiti/pseudo-lettering.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Tlaloc rite at Pantitlan)",
+     "region": "right man x1000-1280 y280-720",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Right-hand man's fingers and bracelet read slightly smeared; no sacrifice shown.",
+     "fix": "retouch"
+    }
+   ]
+  },
+  {
+   "section": "governance",
+   "title": "mex_gov_grid",
+   "path": "work/r47/mex_gov_grid.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "3 (Calpolli assembly)",
+     "region": "bottom edge x950-1015 y712-720",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Small stray tick marks at bottom gutter edge.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "4 (Tecalli court)",
+     "region": "whole composition x0-1280",
+     "type": "object",
+     "severity": "major",
+     "description": "Reads as Western courtroom: long judges' desk on dais, three judges behind, open bound books/papers on desk; screenfold codex not used. Needs mats, cords, low carved bench.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "5 (Market judge)",
+     "region": "scales x430-660 y320-520",
+     "type": "object",
+     "severity": "major",
+     "description": "Brass balance scales with chains is the Western Lady-Justice icon; replace with cord/mirror/measure device. Market otherwise good.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (Calpolli vote)",
+     "region": "top edge x950-1015 y0-5 and right x1170-1200",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Stray tick marks at top edge; narrow seam-like strip at right edge. Seated woman wears jeans (Western).",
+     "fix": "retouch"
+    },
+    {
+     "panel": "7 (Embassy row)",
+     "region": "gates x640-1280 y260-600",
+     "type": "object",
+     "severity": "major",
+     "description": "Chinese pagoda gate and Greek columned propylon with Egyptian pylon: acceptable as foreign gateways only if framed deliberately; Greek columns are generic Western and read as classical pastiche; also cypress rows and tiny people. City to horizon is good. Recommend swap Greek gate for Andean/Atlantic Republic style.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Codex archive)",
+     "region": "glass cases x0-1280 y330-720",
+     "type": "object",
+     "severity": "major",
+     "description": "Steel-and-glass museum vitrines and anglepoise-style lamp are Western museum kit; also screenfolds lie flat inside, fine. Left edge white strip x0-8.",
+     "fix": "re-render panel"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 1,
+  "major": 7,
+  "minor": 6
+ },
+ "rerender_list": [
+  "mex_rel_grid - panel 1 - two pyramids, not one platform with two stairs",
+  "mex_rel_grid - panel 2 - Greek-key on bench/plinth",
+  "mex_rel_grid - panel 3 - gothic spired skyline",
+  "mex_rel_grid - panel 8 - pseudo-text friezes",
+  "mex_gov_grid - panel 4 - Western courtroom",
+  "mex_gov_grid - panel 5 - brass justice scales",
+  "mex_gov_grid - panel 7 - Greek columns/pagoda gateways",
+  "mex_gov_grid - panel 9 - glass museum vitrines"
+ ]
+}

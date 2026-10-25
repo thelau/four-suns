@@ -1,0 +1,102 @@
+{
+ "images": [
+  {
+   "section": "Maya",
+   "title": "Religion grid r51",
+   "path": "work/r51/may_rel_grid.jpg",
+   "severity_max": "minor",
+   "defects": [
+    {
+     "panel": "7 (Ferry/shrine)",
+     "region": "hull x340-400,y280-295 (panel px)",
+     "type": "text",
+     "severity": "minor",
+     "description": "Small dotted blue marks on hull below the frieze read as pseudo-lettering; a tiny red mark at x~180,y~135 of zoom",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (Wrapped pillar)",
+     "region": "left edge x0-20,y525-585",
+     "type": "grid",
+     "severity": "minor",
+     "description": "Cropped sun hat/head at left edge, no extra figure",
+     "fix": "none"
+    },
+    {
+     "panel": "1 (Equinox)",
+     "region": "right edge x1130-1190,y420-450",
+     "type": "scale",
+     "severity": "minor",
+     "description": "Yellow-green scrub patch, reads dry; acceptable",
+     "fix": "none"
+    }
+   ]
+  },
+  {
+   "section": "Maya",
+   "title": "Governance grid r51",
+   "path": "work/r51/may_gov_grid.jpg",
+   "severity_max": "major",
+   "defects": [
+    {
+     "panel": "3 (Offering line)",
+     "region": "upper-left x0-75,y30-160",
+     "type": "object",
+     "severity": "major",
+     "description": "Lush saturated green broadleaf plant, flat and pasted on pillar; breaks drought canon",
+     "fix": "re-render panel (or retouch: paint out)"
+    },
+    {
+     "panel": "8 (Handover)",
+     "region": "wooden box x490-690,y390-455",
+     "type": "text",
+     "severity": "minor",
+     "description": "Dark smudged marks on box lid read as pseudo-glyphs",
+     "fix": "retouch"
+    },
+    {
+     "panel": "6 (Stamping)",
+     "region": "far hills x130-300,y110-140",
+     "type": "scale",
+     "severity": "minor",
+     "description": "Faint hills on horizon; N Yucatan should be flat (only Puuc acceptable)",
+     "fix": "none"
+    }
+   ]
+  }
+ ],
+ "panel_status": {
+  "rel": {
+   "1": "pass",
+   "2": "pass",
+   "3": "pass",
+   "4": "pass",
+   "5": "pass",
+   "6": "pass",
+   "7": "pass",
+   "8": "pass",
+   "9": "pass"
+  },
+  "gov": {
+   "1": "pass",
+   "2": "pass",
+   "3": "fail",
+   "4": "pass",
+   "5": "pass",
+   "6": "pass",
+   "7": "pass",
+   "8": "pass",
+   "9": "pass"
+  }
+ },
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 1,
+  "minor": 5
+ },
+ "rerender_list": [
+  "Governance grid \u2014 panel 3 \u2014 lush green plant top-left (drought canon)"
+ ]
+}

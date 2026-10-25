@@ -1,0 +1,201 @@
+{
+ "images": [
+  {
+   "section": "religion",
+   "title": "inc_rel_grid",
+   "path": "work/r48/inc_rel_grid.jpg",
+   "severity_max": "critical",
+   "panel_status": {
+    "1": "pass",
+    "2": "pass (minor)",
+    "3": "pass",
+    "4": "pass (minor)",
+    "5": "fail",
+    "6": "fail",
+    "7": "fail",
+    "8": "pass",
+    "9": "fail"
+   },
+   "defects": [
+    {
+     "panel": "5 (Despacho before a hill is cut)",
+     "region": "two survey workers left, trousers/chest/sleeve bands, panel px x60-320 y130-560",
+     "type": "object",
+     "severity": "major",
+     "description": "Tocapu bands on navy workwear are square spirals joined in a continuous strip, reading as Greek-key meander, not separate varied cells.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (First haircut and naming)",
+     "region": "three pairs of scissors, panel x280-720 y370-470",
+     "type": "anatomy",
+     "severity": "major",
+     "description": "Scissors are wire-thin, bent and fused with fingers; implausible tool; Western-style scissors.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "6 (First haircut and naming)",
+     "region": "elder right, cord bar x1010-1150 y225-250",
+     "type": "object",
+     "severity": "minor",
+     "description": "Support bar is yellow brass, reads as gold (canon: matte bronze).",
+     "fix": "retouch"
+    },
+    {
+     "panel": "7 (Solstice at the ushnu)",
+     "region": "background right x960-1270 y150-330",
+     "type": "object",
+     "severity": "critical",
+     "description": "Background is a European castle: crenellated walls, pointed finials/spires on towers, red domed turret; no kancha/trapezoid. Violates no spires/domes; city at 4M scale not read (crowd fine, city is a fort).",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (Solstice at the ushnu)",
+     "region": "thin pole with bent top x870-890 y310-400",
+     "type": "object",
+     "severity": "minor",
+     "description": "Floating pole with flag-like bend; unreadable object.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (Solstice at the ushnu)",
+     "region": "pectoral discs on priest and attendants",
+     "type": "object",
+     "severity": "minor",
+     "description": "Discs read yellow gold, not matte bronze.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Funeral to the ancestor terrace)",
+     "region": "background tower x495-525 y165-230",
+     "type": "object",
+     "severity": "major",
+     "description": "Lit pointed spire/bell-tower silhouette in city skyline; no spires allowed.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Funeral to the ancestor terrace)",
+     "region": "right man hands and cord x1000-1080 y430-470",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Knotting hands soft and fused around cord; no actual knot visible.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "4 (Coca k'intu)",
+     "region": "train in left background x270-590 y240-470",
+     "type": "object",
+     "severity": "minor",
+     "description": "Carriages read as 19th-century Western rolling stock with clerestory roofs, not 2035 Inca rail.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "2 (Ceque line in the street)",
+     "region": "tower left band x0-300 y295-310 and right tower band",
+     "type": "object",
+     "severity": "minor",
+     "description": "Yellow band on ordinary towers reads as gold outside the Qorikancha zone.",
+     "fix": "re-render panel"
+    }
+   ]
+  },
+  {
+   "section": "governance",
+   "title": "inc_gov_grid",
+   "path": "work/r48/inc_gov_grid.jpg",
+   "severity_max": "critical",
+   "panel_status": {
+    "1": "pass",
+    "2": "pass (minor)",
+    "3": "pass",
+    "4": "pass",
+    "5": "pass",
+    "6": "pass",
+    "7": "fail",
+    "8": "pass",
+    "9": "fail"
+   },
+   "defects": [
+    {
+     "panel": "7 (Provincial governor)",
+     "region": "left and right backgrounds x0-280 y270-500 and x1030-1270 y300-500",
+     "type": "object",
+     "severity": "critical",
+     "description": "Alpine-style timber chalets with steep pitched gables, balconies and small red-roofed huts: banned steep pitched timber houses, nothing Inca.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (Provincial governor)",
+     "region": "pole banners x50-90 y420-500, x950-990 y265-380, x1200-1235 y490-550, x660-690 y355-430",
+     "type": "object",
+     "severity": "major",
+     "description": "Many colour-block banners on poles read as flags (banned; only Qorikancha allowed), with glyph-like marks inside.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (Provincial governor)",
+     "region": "man left x120-205 y365-440",
+     "type": "object",
+     "severity": "major",
+     "description": "Dark brimmed flat-cap hat; brimmed hats banned (chullo or head band only).",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "7 (Provincial governor)",
+     "region": "conifers x280-480 y170-270",
+     "type": "object",
+     "severity": "minor",
+     "description": "Cypress/pine trees read Mediterranean/Alpine, not high Andean (que\u00f1ua/eucalyptus).",
+     "fix": "retouch"
+    },
+    {
+     "panel": "9 (Public address)",
+     "region": "pole banners x735-760 y380-460, x980-1010 y380-465, x1205-1260 y430-555, x250-285 y430-540, x1040-1070 y470-545",
+     "type": "text",
+     "severity": "major",
+     "description": "Vertical banners carry glyph/letter-like marks (reads as pseudo-script), and read as flags on poles; canon allows no flags.",
+     "fix": "re-render panel"
+    },
+    {
+     "panel": "9 (Public address)",
+     "region": "screen x395-625 y240-450",
+     "type": "object",
+     "severity": "minor",
+     "description": "Woman head and shoulders on bronze-framed screen is canon (religion_governance panel 9) and acceptable as broadcast; frame has a dark rather than bronze finish, fine. Pass.",
+     "fix": "none"
+    },
+    {
+     "panel": "9 (Public address)",
+     "region": "right horizon x740-1250 y280-420",
+     "type": "scale",
+     "severity": "minor",
+     "description": "Right side is a river/transit scene with a repeated rectangular vehicle mess; blur at pasted look, otherwise 4M scale reads well.",
+     "fix": "retouch"
+    },
+    {
+     "panel": "2 (Council of the Four Quarters)",
+     "region": "seated delegates x0-480 y250-700",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Left bench faces are similar (near-clone profiles).",
+     "fix": "retouch"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 2,
+  "major": 6,
+  "minor": 10
+ },
+ "rerender_list": [
+  "rel grid panel 5 - meander on workwear",
+  "rel panel 6 - mangled scissors",
+  "rel panel 7 - European castle background with spires",
+  "rel panel 9 - spire in skyline",
+  "gov panel 7 - Alpine chalets, flag banners, brimmed hat",
+  "gov panel 9 - glyph-like flag banners"
+ ]
+}

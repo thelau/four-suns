@@ -1,0 +1,197 @@
+{
+ "images": [
+  {
+   "section": "haud",
+   "title": "Religion grid",
+   "path": "work/r50/hau_rel_grid.jpg",
+   "severity_max": "major",
+   "panel_status": {
+    "1": "pass",
+    "2": "pass",
+    "3": "pass",
+    "4": "FAIL",
+    "5": "pass",
+    "6": "pass",
+    "7": "FAIL",
+    "8": "pass",
+    "9": "pass"
+   },
+   "defects": [
+    {
+     "panel": "4 (Strawberry drink, greenway)",
+     "region": "tram front destination board and side skirt",
+     "type": "text",
+     "severity": "major",
+     "description": "Tram display shows legible digits (reads '813') and light skirt/side band carries letter-like marks and a frieze of pseudo-glyphs.",
+     "fix": "re-render panel",
+     "coords_native_px_in_panel_1280x720": [
+      400,
+      130,
+      720,
+      330
+     ]
+    },
+    {
+     "panel": "7 (Thanksgiving Address, school)",
+     "region": "boy right of speaker, jacket chest",
+     "type": "object",
+     "severity": "major",
+     "description": "White-pine emblem on a child's black jacket chest patch (clothing emblem banned) with a small pocket tag; reads as logo.",
+     "fix": "re-render panel",
+     "coords_native_px_in_panel_1280x720": [
+      975,
+      300,
+      1010,
+      330
+     ]
+    },
+    {
+     "panel": "8 (Great Law recitation)",
+     "region": "speaker headdress",
+     "type": "object",
+     "severity": "minor",
+     "description": "Feathered gustoweh on a man: allowed. Pseudo-lace on tablecloth fine. Table is a folding steel-leg table (Western kit) and crowd is dense, fine.",
+     "fix": "none",
+     "coords_native_px_in_panel_1280x720": [
+      570,
+      150,
+      640,
+      250
+     ]
+    },
+    {
+     "panel": "9 (Address before the turbines)",
+     "region": "hard hats",
+     "type": "object",
+     "severity": "minor",
+     "description": "Hard hats carry purple ornament, no text; white hard hats acceptable; harness buckles clean.",
+     "fix": "none",
+     "coords_native_px_in_panel_1280x720": [
+      830,
+      550,
+      930,
+      650
+     ]
+    }
+   ]
+  },
+  {
+   "section": "haud",
+   "title": "Governance grid",
+   "path": "work/r50/hau_gov_grid.jpg",
+   "severity_max": "major",
+   "panel_status": {
+    "1": "pass",
+    "2": "pass",
+    "3": "FAIL",
+    "4": "FAIL",
+    "5": "pass",
+    "6": "FAIL",
+    "7": "FAIL",
+    "8": "pass",
+    "9": "pass"
+   },
+   "defects": [
+    {
+     "panel": "3 (Faces yet to come)",
+     "region": "child 5th from left, navy hoodie",
+     "type": "object",
+     "severity": "major",
+     "description": "White-pine emblem printed on a child's jacket (clothing emblem banned by canon).",
+     "fix": "re-render panel",
+     "coords_native_px_in_panel_1280x720": [
+      755,
+      450,
+      810,
+      560
+     ]
+    },
+    {
+     "panel": "4 (Peacemaker court)",
+     "region": "seated woman, middle of left group (black floral jacket)",
+     "type": "object",
+     "severity": "major",
+     "description": "A white feather fan/plume rises from a woman's head; feathered gustoweh is men only.",
+     "fix": "re-render panel",
+     "coords_native_px_in_panel_1280x720": [
+      250,
+      225,
+      300,
+      285
+     ]
+    },
+    {
+     "panel": "6 (Two Row renewal, Tkaronto)",
+     "region": "right vessel",
+     "type": "object",
+     "severity": "major",
+     "description": "Plain grey hull with masts, derricks and bow roundel reads as a naval/military auxiliary; Two Row partner ship must not read military. Left ferry with pine hull emblem is acceptable (vehicle).",
+     "fix": "re-render panel",
+     "coords_native_px_in_panel_1280x720": [
+      640,
+      390,
+      1130,
+      590
+     ]
+    },
+    {
+     "panel": "7 (Portage tolls, Onguiaahra)",
+     "region": "officer on left, sleeve patch",
+     "type": "text",
+     "severity": "major",
+     "description": "Shoulder patch shows pseudo-letters; second officer's cap fine.",
+     "fix": "re-render panel",
+     "coords_native_px_in_panel_1280x720": [
+      145,
+      500,
+      215,
+      535
+     ]
+    },
+    {
+     "panel": "7 (Portage tolls, Onguiaahra)",
+     "region": "lock ship",
+     "type": "object",
+     "severity": "major",
+     "description": "Grey freighter with mast, bow roundel and grey hull reads naval/industrial; bow roundel is unreadable emblem. Lock-side structures have barrel roofs, OK.",
+     "fix": "re-render panel",
+     "coords_native_px_in_panel_1280x720": [
+      370,
+      150,
+      895,
+      650
+     ]
+    },
+    {
+     "panel": "8 (Adopted into a clan)",
+     "region": "family, light-skinned man",
+     "type": "object",
+     "severity": "minor",
+     "description": "Child holds beaded bags; no text, no feathers, respectful. Hug cluster right: hands convincingly formed, mild fused arms near x=1100-1180.",
+     "fix": "retouch",
+     "coords_native_px_in_panel_1280x720": [
+      1040,
+      250,
+      1190,
+      420
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 7,
+  "minor": 4
+ },
+ "rerender_list": [
+  "rel \u2014 panel 4 \u2014 tram digits/pseudo-text",
+  "rel \u2014 panel 7 \u2014 pine emblem on boy jacket",
+  "gov \u2014 panel 3 \u2014 pine emblem on child hoodie",
+  "gov \u2014 panel 4 \u2014 feather on woman",
+  "gov \u2014 panel 6 \u2014 grey naval-looking ship",
+  "gov \u2014 panel 7 \u2014 officer patch text + grey ship"
+ ]
+}

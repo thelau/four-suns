@@ -1,0 +1,106 @@
+{
+ "images": [
+  {
+   "section": "haud",
+   "title": "Religion grid",
+   "path": "work/r58/hau_rel_grid.jpg",
+   "severity_max": "minor",
+   "panel_status": {
+    "1": "pass",
+    "2": "pass",
+    "3": "pass",
+    "4": "pass",
+    "5": "pass",
+    "6": "pass",
+    "7": "pass",
+    "8": "pass",
+    "9": "pass"
+   },
+   "defects": [
+    {
+     "panel": "4 (Strawberry drink, greenway)",
+     "region": "pole banner and tram",
+     "type": "object",
+     "severity": "minor",
+     "description": "Tram clean, no text or digits; small rigid purple wampum panels on poles can read as pennants, canon allows only rigid plaques.",
+     "fix": "none",
+     "coords_native_px_in_panel_1280x720": [
+      840,
+      75,
+      890,
+      175
+     ]
+    },
+    {
+     "panel": "9 (Address before the turbines)",
+     "region": "right worker gloves/gear",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "Gloves and harness hardware busy but plausible; no extra fingers.",
+     "fix": "none",
+     "coords_native_px_in_panel_1280x720": [
+      1100,
+      430,
+      1280,
+      720
+     ]
+    }
+   ]
+  },
+  {
+   "section": "haud",
+   "title": "Governance grid",
+   "path": "work/r58/hau_gov_grid.jpg",
+   "severity_max": "minor",
+   "panel_status": {
+    "1": "pass",
+    "2": "pass",
+    "3": "pass",
+    "4": "pass",
+    "5": "pass",
+    "6": "pass",
+    "7": "pass",
+    "8": "pass",
+    "9": "pass"
+   },
+   "defects": [
+    {
+     "panel": "7 (Treaty port lock)",
+     "region": "lock ship hull",
+     "type": "object",
+     "severity": "minor",
+     "description": "Small unreadable white patch on green hull, no legible characters; ship white/green civilian.",
+     "fix": "none",
+     "coords_native_px_in_panel_1280x720": [
+      560,
+      520,
+      640,
+      560
+     ]
+    },
+    {
+     "panel": "5 (Wampum record house)",
+     "region": "gloved hands",
+     "type": "anatomy",
+     "severity": "minor",
+     "description": "White gloves correct, five fingers each; belt lies in drawer (not read or held up).",
+     "fix": "none",
+     "coords_native_px_in_panel_1280x720": [
+      280,
+      390,
+      920,
+      590
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "images": 2,
+  "panels": 18,
+  "critical": 0,
+  "major": 0,
+  "minor": 4
+ },
+ "rerender_list": []
+}

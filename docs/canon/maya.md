@@ -66,6 +66,7 @@ Board `canon/maya/script_board.png` (3840x2160), inventory and rules `canon/maya
 - Script: the only approved writing is the code-built ts'íib board (canon/maya/script_board.png, script_spec.json, glyphs/); bar-and-dot numerals, Spanish only as a smaller second line, never alone.
 - Superseded anchor retired from the Bible.
 - Memory system (25 Oct, library and AI panel): the paired leaf (ledger rule): every AI output is a cream leaf (remembered k'atun) beside a turquoise leaf (today's measured ledger), and prophecy is spoken only by a human day-keeper; the AI has no body, face or hologram; devices are matte cream e-paper leaves hinged in jade-green casings; codex pages are blank cream gesso with thin red frames in jaguar-spotted wooden covers; data halls ring a cenote and cool on saline water below the halocline, never the fresh lens. Full rules in "Memory system: library, codices and AI" below; reasoning in canon/maya/ai_tension.md.
+- Religion, calendar and governance (25 Oct, religion and governance panel): calendar religion without Christian residue (no crosses, candles or saints); no sacrifice, blood or skulls; no-sink rule at cenotes (offerings at the rim only); Wayeb' 23-27 March 2035 is a five-day civic closure; tun-ending stelae are bound in white cloth (k'altun), plain in renders; the dead are cremated and kept in an urn niche under the home altar; every level of power sits on a woven mat; League water court, Aquifer Commission, tun-renewed water accord on a screenfold, kakaw treasury reserve; Chichén holds the K'atun 13 Ajaw seat (provisional). Full rules in "Religion, calendar and governance" below; reasoning in canon/maya/religion_governance.md.
 
 ## Memory system: library, codices and AI (library and AI panel, 25 Oct 2026)
 
@@ -78,8 +79,68 @@ Reasoning and panel list: `canon/maya/ai_tension.md`. Job: `work/r41/jobs.json` 
 - **Codices in renders:** screenfolds of blank cream gesso leaves ruled with thin red frame lines, jaguar-spotted painted wooden covers (no pelts); no painted figures or glyphs on pages.
 - **Library:** Maní (Xiu seat, about 100 km south of the capital) holds the central library, a secular League institution (jade ground, Pop seal), with a stepped corbel-vaulted hall. Originals are Postclassic at the oldest; the 9th-century chronicles survive as hand copies remade at every k'atun ending (the scribe school), and the AI scan is a third copy, never the only one.
 - **Data halls:** low limestone halls with solar roofs and lattice crests around a deep cenote at the city edge; a closed loop on saline water drawn from below the halocline, never the fresh lens; waste heat drives membrane-distillation desalination; open to water-court auditors. Never a glass box, pyramid or tower. Airborne-EM drones (cream, turquoise bands, towed ring sensor) map the fresh/saline boundary.
-- **Home codex:** every household keeps a family chronicle screenfold on the home altar (births, harvests, rains); altar details provisional until the Religion grid.
+- **Home codex:** every household keeps a family chronicle screenfold on the home altar (births, harvests, rains, deaths); altar fixed 25 Oct, see "Religion, calendar and governance".
 - **Who argues:** for the rule, hydrologists, the water authority, the young and many day-keepers; against it, the fatalist "k'atun party"; Kusamil and Chichén resist the capital's ration; farmers distrust city data halls in a drought.
+
+## Religion, calendar and governance (religion and governance panel, 25 Oct 2026)
+
+Reasoning, panel list and status of every item (ATTESTED / EVOLVED / INVENTED): `canon/maya/religion_governance.md`.
+Jobs: `work/r49/jobs.json` (`may_rel_grid`, `may_gov_grid`), captions `work/r49/caption.json`. Not rendered.
+
+**Calendar (checked on GMT 584283):** crossing 20 Mar 2035 = 13.1.2.10.4, 3 K'an 17 Kumk'u. Wayeb' = 23 to 27 Mar 2035;
+0 Pop = 28 Mar 2035 (11 Eb'). Tun ending 13.1.3.0.0, 3 Ajaw 8 Mol = 23 Aug 2035. Last k'atun ending 13.1.0.0.0, 2 Ajaw
+3 Ch'en = 7 Sep 2032; half k'atun 13.1.10.0.0 = 17 Jul 2042; 13.2.0.0.0, 13 Ajaw = 25 May 2052. The traveller arrives three
+days before the Wayeb'. (Classic 0-based haab', as on the script board; a Yucatec convention would shift the Wayeb' by a day.)
+
+**Religion (binding):**
+- No sacrifice, blood, skulls or decapitation imagery; no Christian residue (crosses, candles, saints, All Saints dating).
+  Offerings are copal, maize, gourds of saka', breads, plumeria, cloth and jade. Light on altars is copal smoke, never candles.
+- Equinox at Chichén: the Castillo is living, stuccoed and painted (turquoise and red bands), never a grey ruin; the
+  serpent of seven light triangles on the north balustrade. As a rite it is INVENTED (in our world it is a modern gathering).
+- Chichén's single sacred zone = Castillo, Caracol and the Sacred Cenote on its sacbe (one zone).
+- No-sink rule (INVENTED): nothing goes into cenote water; offerings stay on the rim; cenote water is dark and far down.
+- Ch'a Chaak (attested): the h-men at a pole altar table, saka' and maize breads, four boys at the altar legs croaking like frogs.
+- Day-keepers (attested): K'iche' ajq'ij with tz'ite' seeds and crystals; Yucatec h-men with the sastun. The machine may
+  compute a day; only a human reads it (ledger rule). INVENTED etiquette: the device is folded shut during a reading.
+- Wayeb' (INVENTED civic form): five-day closure; offices, courts, schools and markets shut, no contracts, weddings or
+  treaties; water, health and transit run; shop shutters plain red; the year's lowest water draw.
+- Tun endings: the stela is bound in white cloth with red cord (k'altun, attested). Stelae are plain in renders.
+- Ix Chel pilgrimage to Kusamil (attested root): women pilgrims by solar hydrofoil, each offering a cloth she wove (INVENTED).
+- Rain match (INVENTED): ritual ballgame when the rains fail, at the capital's court inside its sacred zone; black hip
+  yokes, dark solid rubber ball, two stone rings.
+- Home altar (fixes the provisional altar): a low limestone ledge on the east wall; copal censer, gourds, maize ears in
+  red, white, yellow and black; the family codex; the urn niche beneath. Funerals (INVENTED form): cremation, a lidded
+  red-slip urn with a jade bead set in the niche (Landa's jade bead is attested); the death is entered in the family
+  codex; mourners in white. Do not propagate the candle on the r45 panel 8 altar.
+
+**Governance (binding; INVENTED 2035 institutions on attested Postclassic roots):**
+- Origin (working assumption): the 1540s Montejo campaign stalls, the 1546 revolt holds, and the defensive alliance
+  rebuilds the Mayapán multepal as the League. Seal: Pop mat. Every level of power sits on a woven mat.
+- League council: open colonnaded hall round a sunken square; each member kingdom sends its halach winik and elected
+  councillors; the speaker (holpop, "head of the mat") on a raised mat seat; consensus with a two-thirds fallback.
+- K'atun seat (provisional): the speaker comes from the k'atun's seat city for 20 years; Chichén holds the seat for
+  K'atun 13 Ajaw (INVENTED; epigrapher to check the Chumayel and Tizimin wheels).
+- Halach winik (provincial governor): elected by the towns, then seated on a mat and bound with a white headband in
+  public (chum, k'al hu'n, attested); women eligible; the quetzal collar is allowed (office holder).
+- Batab (town head) in the popolna; town votes are a bean count into two covered gourds, turquoise and red, and the
+  physical count is the legal one (INVENTED).
+- Water court (INVENTED): three judges in white mantles with indigo borders on a raised stone bench; no claim without
+  the paired leaf; remedies are restitution in kakaw fines and draw cuts; never robes, gavels or wigs.
+- Aquifer Commission (INVENTED): reads the lens each tun, enforces each city's draw, seals over-drawing valves with a
+  jade-green cord seal.
+- Water accord (INVENTED; precedent the 1557 Maní land treaty): renewed every tun in a drought, a screenfold with one leaf
+  per member city, each pressed with a jade seal in a red square; three copies (Maní, the city, the AI scan); never in the Wayeb'.
+- Allocation (INVENTED): draw by population minus the "Chaak share" reserve for forest and milpa; coastal cities
+  desalinate first; draw rights tradable against desalination capacity. Conflicts: the capital vs Chichén's hotel wells,
+  Kusamil vs the mainland desalination levy, farmers for the Chaak share, the k'atun party against rationing.
+- Treasury (INVENTED): the "bean house" keeps a rolling physical reserve of cacao and white cotton cloth behind the
+  kakaw and pati; Chontalpa growers pay part of the levy in beans; the auditor's cut test; a drought cuts the money too.
+- Diplomacy: envoys of Mexico (successor of New Spain) and China; no flags, foreign dress shows who is foreign; gifts
+  of cloth; letters in jaguar-wood cases. Border posts belong to the Foreigners and Defence grids.
+- Protest (INVENTED form): rows of empty clay water jars on the water court steps and a silent sit-in; never banners or
+  placards. Court guards are unarmed, in white shirts with indigo bands.
+- Open (flagged): Q'umarkaj was taken by Alvarado in 1524, before the divergence; proposed lore is that the highland
+  revolts later succeed with the League behind them and the highland kingdoms join as members.
 
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
 
@@ -130,9 +191,9 @@ Grid captions are added in code (scripts/caption.py) from the label lists in can
 - **[must] The library and the codices (core of the world)** — The world's premise is 'the libraries were never burned', yet only one context panel shows a codex; the viewer must see the memory system that the drought story depends on *Make:* 3x3 grid: Maní central library hall, screenfold conservation lab, Chilam Balam k'atun prophecy reading, scribe school, AI codex-reading terminal, home altar codex, collapse chronicle archive, public calendar wall, night reading room — JOB WRITTEN 25 Oct (combined with the other memory-system must-have): work/r41/jobs.json (may_ai_grid), not rendered
 - **[must] Script and signage system** — Glyphs are the visual identity of the world, and renders keep inventing pseudo-text; the art department needs one approved logosyllabic block system for code-added captions, wayfinding and devices *Make:* Script board: glyph block grammar, numerals (bar-and-dot), calendar day signs, wayfinding pictograms, device UI, currency marks, vehicle emblems — built in code, not rendered
 - **[must] AI, media and devices** — The tension asks whether remembering a collapse can prevent the next one; nothing shows the AI or data system that does the remembering and forecasting *Make:* 3x3 grid: phones and wearables, k'atun-forecast AI in a council room, water-ledger dashboard, newsroom, data centre cooled by cenote water, schoolroom tablet, street screen, drone survey, family video call — JOB WRITTEN 25 Oct (combined with the other memory-system must-have): work/r41/jobs.json (may_ai_grid), not rendered
-- **[must] Religion and the ritual calendar in 2035** — The arrival is on the equinox serpent shadow; viewers need to see how the 260-day tzolk'in, the haab' and the Wayeb' shape the city's week, and what a rain ceremony (ch'a chaak) looks like in a drought *Make:* 3x3 grid: ch'a chaak rain ceremony, equinox crowd at Chichén, Wayeb' closed-shop days, day-keeper (aj k'iin) consultation, home altar, Ix Chel pilgrimage at Kusamil, cenote offering, k'atun-ending stela raising, funeral
+- **[must] Religion and the ritual calendar in 2035** — The arrival is on the equinox serpent shadow; viewers need to see how the 260-day tzolk'in, the haab' and the Wayeb' shape the city's week, and what a rain ceremony (ch'a chaak) looks like in a drought *Make:* 3x3 grid: ch'a chaak rain ceremony, equinox crowd at Chichén, Wayeb' closed-shop days, day-keeper (aj k'iin) consultation, home altar, Ix Chel pilgrimage at Kusamil, cenote offering, k'atun-ending stela raising, funeral — JOB WRITTEN 25 Oct: work/r49/jobs.json (may_rel_grid), not rendered
 - **[must] Traveller sheet and arrival key frame** — The Maya traveller (a Yucatec woman from our Mérida) has no images; the film's point of view is missing *Make:* Traveller four-view sheet in our-world Mérida dress, plus arrival key frame at the Chichén equinox in the League's 2035
-- **[should] Governance and law** — 'League' implies a confederation of provinces with a council; we see one council hall but not how decisions, courts or the drought rationing are enforced *Make:* 3x3 grid: League council (multepal) session, provincial halach winik, water court, batab town hall, election or acclamation, police, border post with New Spain, embassy, protest
+- **[should] Governance and law** — 'League' implies a confederation of provinces with a council; we see one council hall but not how decisions, courts or the drought rationing are enforced *Make:* 3x3 grid: League council (multepal) session, provincial halach winik, water court, batab town hall, election or acclamation, police, border post with New Spain, embassy, protest — JOB WRITTEN 25 Oct: work/r49/jobs.json (may_gov_grid; border post moved to Foreigners/Defence), not rendered
 - **[should] Economy, money and work** — Cacao beans and cotton cloth were currency; a 2035 League economy (oil/gas from Tabasco, honey, salt, tourism, desalination, data) needs to be visible *Make:* 3x3 grid: cacao-sign currency and payment, Celestún salt works, desalination plant, Tabasco gas field, honey cooperative, office floor, port container terminal, chicle/henequen heritage factory, tourism desk
 - **[should] Rural life, milpa and drought ecology** — The drought is the story; we see water queues but not the failing milpa, the forest, the aquifer or the farmers *Make:* 3x3 grid: burned milpa with failed maize, solar irrigation, aguada drying out, forest fire, aquifer monitoring well, seed bank, village solar, ramón-nut harvest, dust storm over the plain
 - **[should] Interiors: home, office, temple** — Most shots in a film are interiors; there is one hammock terrace and one home meal *Make:* 3x3 grid: apartment with hammock hooks and altar, kitchen with comal and water meter, bedroom, office, temple interior, clinic, classroom, bar, metro carriage
