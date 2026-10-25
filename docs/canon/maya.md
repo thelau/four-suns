@@ -31,6 +31,21 @@ Solid stepped triangles, Puuc stepped fret, lattice, colonnettes, woven-mat (pop
 
 The code-drawn reference sheet is `canon/maya/ornament_ref.png` (hosted copy: see prompts/ornament_ref_urls.json). Attach it to EVERY render as a reference image, together with the everyday wardrobe sheet. Prompt sentence used: "Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours."
 
+## Script and signage (added 25 Oct 2026; board built in code)
+
+Board `canon/maya/script_board.png` (3840x2160), inventory and rules `canon/maya/script_spec.json`, single transparent signs `canon/maya/glyphs/` (512 px, ink; recolour by alpha), builder `scripts/script_boards/maya.py`. Renderers never draw writing: renders show blank sign panels and glyphs are composited in code.
+
+- **System:** ts'íib, the Classic/Postclassic logosyllabic script in unbroken use, standardised as a print and screen typeface. About 400 logograms (core words, place names, every calendar sign) plus about 90 CV syllables. Every shape keeps the diagnostic element of a real sign (K'IN quatrefoil, Ik' T, Kimi percent sign, Ajaw face, ka comb, Pop mat, Kawak grapes, emblem-glyph structure); none is a tracing and none is a pseudo-glyph. Only the signs in the inventory exist (9 syllables so far); never invent more in a render or caption.
+- **Block grammar:** square block, main sign plus compressed affixes (prefix, superfix, subfix, postfix), read left before right, top before bottom. Doubling dots, phonetic complements (HA'-a) and synharmonic spelling (ts'i-b'i = ts'ib; ka-ka-wa = kakaw).
+- **Reading order:** paired columns (A1 B1, A2 B2, then C1 D1) for books, stelae and ledgers; one left-to-right line ("line mode") for screens, signs and captions.
+- **Numerals:** dot = 1, bar = 5, shell = 0; base 20 stacked bottom-up with at least half a numeral of space between places; a numeral left of a sign has vertical bars, above or alone horizontal bars.
+- **Calendar:** Tzolk'in day signs in a red cartouche on a three-lobe pedestal; Haab' months in an indigo frame; Wayeb' in a red frame (closed days). Dates read Long Count, Tzolk'in, Haab' (GMT 584283). The crossing, 20 March 2035 = 13.1.2.10.4, 3 K'an 17 Kumk'u.
+- **Emblems:** city badges are emblem glyphs (K'UH prefix + AJAW superfix + place sign: Ichkaansiho' five hills, Kusamil swallow, Chich'en well mouth, Nojpetén island, Q'umarkaj reeds). League seal = Pop woven mat (multepal). Operator roundels: Sakbih rail BIH (turquoise), Water authority HA' (indigo), League Air IK' (red), Coast guard turtle (ink).
+- **Money:** kakaw (cacao-bean mark); pati = 400 kakaw (cotton-mantle mark); amounts are vigesimal stacks after the mark; no Spanish on money.
+- **Signs:** pictogram (optional, left), then the glyph line (largest), then the Spanish line below in plain sans, at most 55% of glyph height, never alone, never above. Arrows are stepped triangles, 90-degree turns only. Grounds: turquoise transit/water, indigo utilities, maize warnings, jade League/library, red air and alarms.
+- **Library:** shelf mark = the Long Count k'atun of the period a book covers (collapse chronicles: k'atun 10.0, AD 830).
+- **Captions:** Bible captions stay English production labels (scripts/caption.py). Romanisation (CAPS logogram, lower-case syllable) is for production only, never on in-world signs. If the board is attached to a render, add: "Reference image 3 is the script board: use it only for sign-panel shapes, colours and placement; draw every sign blank, no glyphs, letters or numbers."
+
 ## Canon changes made by the expert panels (binding)
 
 - Maya blue is a soft turquoise azure (about #4FA9BC); cobalt, royal and Delft blue are banned everywhere; achiote red, indigo and maize yellow share the palette.
@@ -48,6 +63,7 @@ The code-drawn reference sheet is `canon/maya/ornament_ref.png` (hosted copy: se
 - Food: Melipona are stingless, so keepers work bare-handed; no banana leaves or bananas; chaya or avocado leaves for the pib; cacao in gourds or red-slip cups, never Talavera.
 - Vehicles: liveries in turquoise and red stepped triangles, varied by operator; electric drive visible; the 1502-type trading canoe is galley-length with about 25 paddlers and a palm awning.
 - Text: no Spanish or glyph signage in renders; scripts and signs are made in code; pseudo-glyph strings on friezes are banned.
+- Script: the only approved writing is the code-built ts'íib board (canon/maya/script_board.png, script_spec.json, glyphs/); bar-and-dot numerals, Spanish only as a smaller second line, never alone.
 - Superseded anchor retired from the Bible.
 
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)

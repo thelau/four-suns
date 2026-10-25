@@ -1,4 +1,4 @@
-# Haudenosaunee — The Longhouse Confederacy (canon, status 24 Oct 2026)
+# Haudenosaunee — The Longhouse Confederacy (canon, status 25 Oct 2026)
 
 This file is the single source of truth for this world. Prompts must be built from the blocks below. If you change canon, change it HERE and in canon/haudenosaunee/spec.json, and log it in docs/02-decisions-log.md.
 
@@ -31,6 +31,18 @@ Wampum: purple-and-white shell-bead rows, Hiawatha-belt geometry, Two Row belt, 
 
 The code-drawn reference sheet is `canon/haudenosaunee/ornament_ref.png` (hosted copy: see prompts/ornament_ref_urls.json). Attach it to EVERY render as a reference image, together with the everyday wardrobe sheet. Prompt sentence used: "Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours."
 
+## Script and signage (25 Oct 2026; board canon/haudenosaunee/script_board.png, spec canon/haudenosaunee/script_spec.json)
+
+- **No phonetic script.** The Confederacy writes with wampum: 24 bead pictograms on a 13x13 bead cell (one cell = one word), strung into message belts of 1-4 cells read left to right (WHAT · WHERE · WHICH WAY + numeral). Mohawk, Oneida, Onondaga, Cayuga and Seneca are spoken, not spelled, in-world. No syllabary is invented (none existed; a made-up one would read as costume). Sign names on the board are English production labels.
+- **Polarity:** white on purple = places, movement, services; purple on white = care and peace (water, medicine, help, here, record, grove); white on red = caution and stop.
+- **Directions:** the city reads as one longhouse: EASTERN DOOR = eastbound (Skahnéhtati), WESTERN DOOR = westbound (Ganondagan), COUNCIL FIRE = Onondaga / civic hall; GO is the only rotating sign.
+- **Clan symbols** (turtle, wolf, bear, snipe, heron, deer, hawk, eel, beaver) are smooth silhouettes on rigid plaques; they name WHO (clan-house plaques, cooperative maker marks, signatures, seating, device profile), never a direction, line, hazard or logo. Per-nation clan lists on the board are best-attested lists to confirm with Haudenosaunee advisers.
+- **Numerals:** bead strings only (1-4 upright tubes, 5 a diamond, 0 an open ring), decimal, left to right; clock = hours, knot, minutes.
+- **Reserved:** Hiawatha and Two Row stay ornament bands only (never a sign cell, flag, banner or logo); white pine only on liveries, rigid plaques and rigid sign panels (W01, W22). Never drawn: medicine masks, condolence strings, new meanings for real belts. All other belts (message belts, the seventh-generation review belt) are 2035 inventions.
+- **Seventh-generation review:** a digital wampum wall shows a belt of seven segments (one per generation ahead; white clear, hollow concern, empty not yet woven) and the matter's path across the fire (Elder Brothers, Younger Brothers, back, then the Onondaga firekeepers). Reviewed AI carries the SEVEN GENERATIONS mark (W20).
+- **English line** (second language): smaller (max 40% of the cell height), under its belt, never alone, words only; hubs, treaty ports, borders, clinics, export packs. Example only; renders stay text-free and signs are composited in code from canon/haudenosaunee/glyphs/.
+- **Render sentence:** "Signs are plain glowing panels or short purple-and-white shell-bead plaques of separate square cells with simple pictograms (a tree, a door, a tram, waves, linked figures) and rigid clan-animal plaques; numbers appear only as short strings of beads; no letters, digits or characters."
+
 ## Canon changes made by the expert panels (binding)
 
 - Ornament: the 'beaded skyline relief band' is retired everywhere (it rendered as a European spire-and-castle skyline). The one band is wampum-derived: purple and white shell-bead rows, linked diamonds, hexagons, hand-in-hand figures, Hiawatha-belt geometry (four hollow squares joined by a line to a central tree). Floral raised beadwork stays for clothing. Never Greek key, never skylines. Source: sync/haudenosaunee/ornament_ref.png.
@@ -49,6 +61,7 @@ The code-drawn reference sheet is `canon/haudenosaunee/ornament_ref.png` (hosted
 - Signage: blank glowing panels, wampum plaques or clan-animal pictograms (turtle, wolf, bear, deer, eel, beaver, heron, hawk, snipe); any code caption must use the name of the correct nation (no Oneida 'Onayoteh' in Onondaga).
 - Superseded anchor (ff2f7b58) retired: archive only, never a reference.
 - White-pine emblem (25 Oct): only on vehicle and vessel liveries and as one small rigid gable plaque or pictogram sign panel; never on hanging cloth banners, pennants or pole flags, which read as Western civic heraldry.
+- Script and signage (25 Oct): wampum pictogram signs (24, 13x13 beads, one cell = one word), clan symbols as WHO-only plaques, bead-string numerals, English line smaller and never alone; no syllabary; Hiawatha and Two Row never as sign cells. Full rules: section 'Script and signage' and canon/haudenosaunee/script_spec.json.
 
 ## Canon issues found in earlier canon sheets (do NOT reintroduce)
 

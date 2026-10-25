@@ -1,0 +1,1323 @@
+{
+ "world": "mexica",
+ "title": "Mexica 2035 script and signage system (tlahcuilolli)",
+ "version": "v1, 25 Oct 2026",
+ "board": "canon/mexica/script_board.png",
+ "builder": "scripts/script_boards/mexica.py (glyphs in mexica_glyphs.py, kit in glyphkit.py)",
+ "system": {
+  "basis": "Evolution of the real Nahua (Aztec) script: logograms plus phonetic rebus signs (a, e, o, te, pan, tlan were already syllabic before 1520, as in the Codex Mendoza place names), the 20 tonalpohualli day signs and vigesimal dot numerals. With no conquest the script was never replaced by the Latin alphabet; it was standardised for print in the 1700s-1800s and for screens in the 1980s: one contour weight, flat pigment fills, heads facing left, one block per word.",
+  "block": "A word is one square-ish block: main sign, phonetic complements inside or under it, on a short ground line for places. Blocks run left to right, top to bottom.",
+  "numerals": "Additive vigesimal, no zero: dot = 1 (rows of five, half-dot gap), flag (pantli) = 20, feather/hair (tzontli) = 400, pouch (xiquipilli) = 8000. NO bars: bar-and-dot is Maya/Zapotec.",
+  "calendar": "Years by year bearer in a turquoise cartouche (2035 = 10 Acatl; 2027 New Fire = 2 Acatl). Days = 1-13 dots + day sign (19 Sep 2035, the crossing = 4 Mazatl, Caso correlation: 13 Aug 1521 Julian = 1 Coatl). Gregorian numbers only for foreign trade, written in dots.",
+  "direction": "Footprint trails (otli) show direction; no arrows.",
+  "earthquake": "Ollin (movement) is the one earthquake sign.",
+  "frames": {
+   "warning": "stepped talud triangle, red border, cream field, black figure",
+   "prohibition": "red ring with a red obsidian-blade slash",
+   "instruction": "turquoise rounded square, cream figure",
+   "safe/exit": "jade rounded square, cream figure",
+   "shop": "cream disc, black rim, red inner ring, colour glyph",
+   "directional panel": "black panel, cream glyphs; destination place glyph on a cream inset; exit in jade"
+  },
+  "transit_lines": [
+   {
+    "n": 1,
+    "name": "Coatl line",
+    "day_sign": "day05_coatl",
+    "colour": "#8B2E22",
+    "mode": "rail",
+    "frame": "disc"
+   },
+   {
+    "n": 2,
+    "name": "Atl line",
+    "day_sign": "day09_atl",
+    "colour": "#26A096",
+    "mode": "rail",
+    "frame": "disc"
+   },
+   {
+    "n": 3,
+    "name": "Cuauhtli line",
+    "day_sign": "day15_cuauhtli",
+    "colour": "#CD9634",
+    "mode": "rail",
+    "frame": "disc"
+   },
+   {
+    "n": 4,
+    "name": "Acatl line",
+    "day_sign": "day13_acatl",
+    "colour": "#467D50",
+    "mode": "rail",
+    "frame": "disc"
+   },
+   {
+    "n": 5,
+    "name": "Xochitl water route",
+    "day_sign": "day20_xochitl",
+    "colour": "#70305C",
+    "mode": "water",
+    "frame": "rounded square with wave"
+   },
+   {
+    "n": 6,
+    "name": "Ehecatl cable line",
+    "day_sign": "day02_ehecatl",
+    "colour": "#1B1A18",
+    "mode": "cable",
+    "frame": "diamond"
+   }
+  ],
+  "second_language": {
+   "language": "Chinese (simplified, plain sans), the Silver Route partner",
+   "rule": "Always under or beside a glyph block, at most 40% of the glyph height, never alone, never larger, never on shop marks; only verified phrases.",
+   "verified_phrases": {
+    "大神庙站": "Great Temple (Templo Mayor) station",
+    "出口": "exit",
+    "地震预警": "earthquake early warning"
+   }
+  }
+ },
+ "palette": {
+  "tezontle red": "#8B2E22",
+  "turquoise": "#26A096",
+  "cream": "#EFE5CF",
+  "black": "#1B1A18",
+  "codex ochre (glyph figures, line 3)": "#CD9634",
+  "jade (glyph figures, safe/exit, line 4)": "#467D50",
+  "brown (glyph figures)": "#7A4E2C",
+  "stone (glyph figures)": "#B29878",
+  "cochineal purple (transit line 5 only)": "#70305C"
+ },
+ "rules_for_code_added_signs_and_captions": [
+  "Renders never contain glyphs or text (NO TEXT RULE). Signs, screens and labels are plain glowing panels in the render; glyphs are composited in code from canon/mexica/glyphs/ only when a frame needs a legible sign.",
+  "Composite only signs listed here; never invent a glyph in post, never use Latin letters, digits, logos or flags inside the fiction.",
+  "Use the _mono files tinted cream on black/jade/turquoise panels for signage; use colour files on cream for shop marks, packaging and codex-style art.",
+  "Respect perspective and lighting: warp the glyph to the panel plane, match blur/grain, keep it at most as sharp as the surrounding plate.",
+  "Direction is always a footprint trail rotated to the direction of travel; never an arrow.",
+  "Numbers: dots in rows of five, flags, feathers, pouches. Never bars.",
+  "Chinese second line only from verified_phrases, under the glyph block at <=40% glyph height, never alone.",
+  "Bible captions (scripts/caption.py, English, DejaVu Sans Bold) are out-of-world labels: they sit in the dark caption box at the bottom-left of a cell and never on an in-world sign.",
+  "Four-fold rotationally symmetric light patterns are banned (they read as swastikas); Ollin is two-fold, two colours.",
+  "Ornament around signs only from canon/mexica/ornament_ref.png; never a Greek-key meander."
+ ],
+ "render_prompt_sentence": "Reference image 3 is the script and signage board: signs are plain glowing panels; if a sign shape is shown, it is a simple pictogram silhouette in this style, never letters, numbers or pseudo-script.",
+ "signs": [
+  {
+   "id": "day01_cipactli",
+   "family": "day sign",
+   "name": "Crocodile",
+   "nahuatl": "Cipactli",
+   "meaning": "Day 1; earth-monster, beginnings",
+   "construction": "Upper jaw only (codex convention), jade head, red gum, cream teeth, ochre scutes.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "jade",
+    "red",
+    "cream",
+    "ochre"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day01_cipactli.png",
+    "mono": "canon/mexica/glyphs/day01_cipactli_mono.png"
+   }
+  },
+  {
+   "id": "day02_ehecatl",
+   "family": "day sign",
+   "name": "Wind",
+   "nahuatl": "Ehecatl",
+   "meaning": "Day 2; Ehecatl, the wind",
+   "construction": "Profile head with the red buccal (duck-bill) wind mask, black hair cap, turquoise ear spool.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "ochre",
+    "red",
+    "black",
+    "turquoise"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day02_ehecatl.png",
+    "mono": "canon/mexica/glyphs/day02_ehecatl_mono.png"
+   }
+  },
+  {
+   "id": "day03_calli",
+   "family": "day sign",
+   "name": "House",
+   "nahuatl": "Calli",
+   "meaning": "Day 3; house; also the -cal phonetic sign",
+   "construction": "Stepped platform, cream walls, dark doorway, red roof band with three discs.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date. Also wayfinding base for \"building / exit\".",
+   "colours": [
+    "cream",
+    "black",
+    "red"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day03_calli.png",
+    "mono": "canon/mexica/glyphs/day03_calli_mono.png"
+   }
+  },
+  {
+   "id": "day04_cuetzpalin",
+   "family": "day sign",
+   "name": "Lizard",
+   "nahuatl": "Cuetzpalin",
+   "meaning": "Day 4; lizard",
+   "construction": "Lizard seen from above, head left, curled tail, four bent legs, dark back spots.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "jade",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day04_cuetzpalin.png",
+    "mono": "canon/mexica/glyphs/day04_cuetzpalin_mono.png"
+   }
+  },
+  {
+   "id": "day05_coatl",
+   "family": "day sign",
+   "name": "Serpent",
+   "nahuatl": "Coatl",
+   "meaning": "Day 5; serpent",
+   "construction": "S-coiled ochre body with cream belly bars, head left, red forked tongue.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "ochre",
+    "cream",
+    "red"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day05_coatl.png",
+    "mono": "canon/mexica/glyphs/day05_coatl_mono.png"
+   }
+  },
+  {
+   "id": "day06_miquiztli",
+   "family": "day sign",
+   "name": "Death",
+   "nahuatl": "Miquiztli",
+   "meaning": "Day 6; death",
+   "construction": "Skull in profile: cream cranium, dark eye socket, nasal notch, upper teeth.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "cream",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day06_miquiztli.png",
+    "mono": "canon/mexica/glyphs/day06_miquiztli_mono.png"
+   }
+  },
+  {
+   "id": "day07_mazatl",
+   "family": "day sign",
+   "name": "Deer",
+   "nahuatl": "Mazatl",
+   "meaning": "Day 7; deer",
+   "construction": "Ochre deer head, branching antler, leaf ear, black muzzle.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "ochre",
+    "cream",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day07_mazatl.png",
+    "mono": "canon/mexica/glyphs/day07_mazatl_mono.png"
+   }
+  },
+  {
+   "id": "day08_tochtli",
+   "family": "day sign",
+   "name": "Rabbit",
+   "nahuatl": "Tochtli",
+   "meaning": "Day 8; rabbit; also a year bearer",
+   "construction": "Cream rabbit head, two long ears with red inner ear, whiskers.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "cream",
+    "red"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day08_tochtli.png",
+    "mono": "canon/mexica/glyphs/day08_tochtli_mono.png"
+   }
+  },
+  {
+   "id": "day09_atl",
+   "family": "day sign",
+   "name": "Water",
+   "nahuatl": "Atl",
+   "meaning": "Day 9; water; also the a- phonetic sign",
+   "construction": "Turquoise stream band with wave lines and chalchihuitl beads, splitting into two curls with cream drops.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "turquoise",
+    "cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day09_atl.png",
+    "mono": "canon/mexica/glyphs/day09_atl_mono.png"
+   }
+  },
+  {
+   "id": "day10_itzcuintli",
+   "family": "day sign",
+   "name": "Dog",
+   "nahuatl": "Itzcuintli",
+   "meaning": "Day 10; dog",
+   "construction": "Ochre dog head, black upright ear, open mouth with teeth, spot.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "ochre",
+    "black",
+    "red",
+    "cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day10_itzcuintli.png",
+    "mono": "canon/mexica/glyphs/day10_itzcuintli_mono.png"
+   }
+  },
+  {
+   "id": "day11_ozomatli",
+   "family": "day sign",
+   "name": "Monkey",
+   "nahuatl": "Ozomatli",
+   "meaning": "Day 11; monkey",
+   "construction": "Brown round head, cream face mask round the eye and muzzle, curled black forelock, ear spool.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "brown",
+    "cream",
+    "black",
+    "turquoise"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day11_ozomatli.png",
+    "mono": "canon/mexica/glyphs/day11_ozomatli_mono.png"
+   }
+  },
+  {
+   "id": "day12_malinalli",
+   "family": "day sign",
+   "name": "Grass",
+   "nahuatl": "Malinalli",
+   "meaning": "Day 12; twisted grass",
+   "construction": "Two-strand twisted grass rope (jade and ochre) fanning into three blades.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "jade",
+    "ochre"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day12_malinalli.png",
+    "mono": "canon/mexica/glyphs/day12_malinalli_mono.png"
+   }
+  },
+  {
+   "id": "day13_acatl",
+   "family": "day sign",
+   "name": "Reed",
+   "nahuatl": "Acatl",
+   "meaning": "Day 13; reed; year bearer of 2035 (10 Acatl) and of the New Fire year 2027 (2 Acatl)",
+   "construction": "Three ochre reed shafts with nodes, red binding, jade feather tufts.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "ochre",
+    "red",
+    "jade"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day13_acatl.png",
+    "mono": "canon/mexica/glyphs/day13_acatl_mono.png"
+   }
+  },
+  {
+   "id": "day14_ocelotl",
+   "family": "day sign",
+   "name": "Jaguar",
+   "nahuatl": "Ocelotl",
+   "meaning": "Day 14; jaguar",
+   "construction": "Ochre jaguar head with black rosettes, round ear, fang.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "ochre",
+    "black",
+    "cream",
+    "red"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day14_ocelotl.png",
+    "mono": "canon/mexica/glyphs/day14_ocelotl_mono.png"
+   }
+  },
+  {
+   "id": "day15_cuauhtli",
+   "family": "day sign",
+   "name": "Eagle",
+   "nahuatl": "Cuauhtli",
+   "meaning": "Day 15; eagle",
+   "construction": "Brown eagle head, hooked ochre beak, crest of three feathers, white brow.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "brown",
+    "ochre",
+    "cream",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day15_cuauhtli.png",
+    "mono": "canon/mexica/glyphs/day15_cuauhtli_mono.png"
+   }
+  },
+  {
+   "id": "day16_cozcacuauhtli",
+   "family": "day sign",
+   "name": "Vulture",
+   "nahuatl": "Cozcacuauhtli",
+   "meaning": "Day 16; vulture; old age",
+   "construction": "Bare red head with wrinkle lines, cream hooked beak, black-and-cream feather collar (cozcatl).",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "red",
+    "cream",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day16_cozcacuauhtli.png",
+    "mono": "canon/mexica/glyphs/day16_cozcacuauhtli_mono.png"
+   }
+  },
+  {
+   "id": "day17_ollin",
+   "family": "day sign",
+   "name": "Movement",
+   "nahuatl": "Ollin",
+   "meaning": "Day 17; movement, earthquake; the Fifth Sun is 4 Ollin and ends in an earthquake. In 2035 it is THE earthquake sign.",
+   "construction": "Two crossing curved bands (red, turquoise) with curled ends, centre eye. Two-fold, never four-fold.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date. Mono version = earthquake warning and alert icon.",
+   "colours": [
+    "red",
+    "turquoise",
+    "cream",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day17_ollin.png",
+    "mono": "canon/mexica/glyphs/day17_ollin_mono.png"
+   }
+  },
+  {
+   "id": "day18_tecpatl",
+   "family": "day sign",
+   "name": "Flint",
+   "nahuatl": "Tecpatl",
+   "meaning": "Day 18; flint knife; year bearer",
+   "construction": "Pointed lens blade tilted 45 degrees, red upper half and cream lower half, eye and teeth on the division.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "red",
+    "cream",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day18_tecpatl.png",
+    "mono": "canon/mexica/glyphs/day18_tecpatl_mono.png"
+   }
+  },
+  {
+   "id": "day19_quiahuitl",
+   "family": "day sign",
+   "name": "Rain",
+   "nahuatl": "Quiahuitl",
+   "meaning": "Day 19; rain; Tlaloc",
+   "construction": "Tlaloc face: two turquoise goggle rings, curled upper-lip band, cream fangs, three falling drops.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "turquoise",
+    "cream",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day19_quiahuitl.png",
+    "mono": "canon/mexica/glyphs/day19_quiahuitl_mono.png"
+   }
+  },
+  {
+   "id": "day20_xochitl",
+   "family": "day sign",
+   "name": "Flower",
+   "nahuatl": "Xochitl",
+   "meaning": "Day 20; flower",
+   "construction": "Red cup flower in profile, three petals, ochre stamens, jade stem and leaf.",
+   "usage": "Calendar days, birthdays and names; line names on the transit network; device date display. Always paired with a dot count 1-13 when it is a date.",
+   "colours": [
+    "red",
+    "ochre",
+    "jade"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/day20_xochitl.png",
+    "mono": "canon/mexica/glyphs/day20_xochitl_mono.png"
+   }
+  },
+  {
+   "id": "place_tenochtitlan",
+   "family": "place glyph",
+   "name": "Tenochtitlan",
+   "nahuatl": "Te-noch-ti-tlan",
+   "meaning": "The capital: \"beside the stone prickly pear\"",
+   "construction": "Codex Mendoza form: stone (tetl, phonetic te) + nopal cactus (nochtli) with red fruit; -tlan unwritten. Eagle omitted: the eagle-on-cactus is the state emblem, not the city name.",
+   "usage": "Station names, city limits, addresses, maps, vehicle home ports. A place glyph always stands on a short ground line and is read as one block; phonetic complements sit inside or under it.",
+   "colours": [
+    "stone",
+    "jade",
+    "red"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/place_tenochtitlan.png",
+    "mono": "canon/mexica/glyphs/place_tenochtitlan_mono.png"
+   }
+  },
+  {
+   "id": "place_tlatelolco",
+   "family": "place glyph",
+   "name": "Tlatelolco",
+   "nahuatl": "Tlatelolco",
+   "meaning": "Twin city, the great market: \"at the round mound\"",
+   "construction": "Codex form: round sand mound (xaltelolli), cream-ochre dome speckled with sand dots, on a ground line.",
+   "usage": "Station names, city limits, addresses, maps, vehicle home ports. A place glyph always stands on a short ground line and is read as one block; phonetic complements sit inside or under it.",
+   "colours": [
+    "ochre",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/place_tlatelolco.png",
+    "mono": "canon/mexica/glyphs/place_tlatelolco_mono.png"
+   }
+  },
+  {
+   "id": "place_chapoltepec",
+   "family": "place glyph",
+   "name": "Chapoltepec",
+   "nahuatl": "Chapol-tepec",
+   "meaning": "Grasshopper Hill: springs, park, aqueduct head",
+   "construction": "Codex form: hill (tepetl, -tepec) + grasshopper (chapolin) on the summit.",
+   "usage": "Station names, city limits, addresses, maps, vehicle home ports. A place glyph always stands on a short ground line and is read as one block; phonetic complements sit inside or under it.",
+   "colours": [
+    "jade",
+    "ochre",
+    "red"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/place_chapoltepec.png",
+    "mono": "canon/mexica/glyphs/place_chapoltepec_mono.png"
+   }
+  },
+  {
+   "id": "place_coyohuacan",
+   "family": "place glyph",
+   "name": "Coyohuacan",
+   "nahuatl": "Coyo-hua-can",
+   "meaning": "Place of the coyotes; southern district",
+   "construction": "Codex form: coyote with a round hole in its body (coyoctic, \"hollow\", phonetic coyo).",
+   "usage": "Station names, city limits, addresses, maps, vehicle home ports. A place glyph always stands on a short ground line and is read as one block; phonetic complements sit inside or under it.",
+   "colours": [
+    "ochre",
+    "black",
+    "cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/place_coyohuacan.png",
+    "mono": "canon/mexica/glyphs/place_coyohuacan_mono.png"
+   }
+  },
+  {
+   "id": "place_xochimilco",
+   "family": "place glyph",
+   "name": "Xochimilco",
+   "nahuatl": "Xochi-mil-co",
+   "meaning": "In the flower fields: the fresh-water chinampa south",
+   "construction": "Codex form: cultivated field (milli, furrow rows) with flowers (xochitl) growing from it.",
+   "usage": "Station names, city limits, addresses, maps, vehicle home ports. A place glyph always stands on a short ground line and is read as one block; phonetic complements sit inside or under it.",
+   "colours": [
+    "brown",
+    "red",
+    "jade"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/place_xochimilco.png",
+    "mono": "canon/mexica/glyphs/place_xochimilco_mono.png"
+   }
+  },
+  {
+   "id": "place_cholollan",
+   "family": "place glyph",
+   "name": "Cholollan",
+   "nahuatl": "Cholollan",
+   "meaning": "Federated member city; the great hand-made hill",
+   "construction": "2035 civic glyph (no single codex form adopted): broad low stepped mound (Tlachihualtepetl) with jade cover and a small round temple.",
+   "usage": "Station names, city limits, addresses, maps, vehicle home ports. A place glyph always stands on a short ground line and is read as one block; phonetic complements sit inside or under it.",
+   "colours": [
+    "jade",
+    "cream",
+    "red"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/place_cholollan.png",
+    "mono": "canon/mexica/glyphs/place_cholollan_mono.png"
+   }
+  },
+  {
+   "id": "place_acapolco",
+   "family": "place glyph",
+   "name": "Acapolco",
+   "nahuatl": "Aca-pol-co",
+   "meaning": "Pacific port of the Silver Route: \"at the great reeds\"",
+   "construction": "Reed bundle (acatl, phonetic aca) on water (atl). 2035 standard simplification of the codex hands-breaking-reeds form.",
+   "usage": "Station names, city limits, addresses, maps, vehicle home ports. A place glyph always stands on a short ground line and is read as one block; phonetic complements sit inside or under it.",
+   "colours": [
+    "ochre",
+    "jade",
+    "turquoise"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/place_acapolco.png",
+    "mono": "canon/mexica/glyphs/place_acapolco_mono.png"
+   }
+  },
+  {
+   "id": "place_coatzacualco",
+   "family": "place glyph",
+   "name": "Coatzacualco",
+   "nahuatl": "Coa-tzacual-co",
+   "meaning": "Gulf port: \"where the serpent hides\"",
+   "construction": "Serpent (coatl) coiled over a stepped mound (tzacualli).",
+   "usage": "Station names, city limits, addresses, maps, vehicle home ports. A place glyph always stands on a short ground line and is read as one block; phonetic complements sit inside or under it.",
+   "colours": [
+    "ochre",
+    "cream",
+    "red"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/place_coatzacualco.png",
+    "mono": "canon/mexica/glyphs/place_coatzacualco_mono.png"
+   }
+  },
+  {
+   "id": "place_zacatecco",
+   "family": "place glyph",
+   "name": "Zacatecco",
+   "nahuatl": "Zaca-tec-co",
+   "meaning": "Northern silver city (1600s expansion): \"place of the grass\"",
+   "construction": "2035 standard: grass tuft (zacatl, phonetic zaca) on a ground line, tied at the base.",
+   "usage": "Station names, city limits, addresses, maps, vehicle home ports. A place glyph always stands on a short ground line and is read as one block; phonetic complements sit inside or under it.",
+   "colours": [
+    "ochre",
+    "jade",
+    "red"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/place_zacatecco.png",
+    "mono": "canon/mexica/glyphs/place_zacatecco_mono.png"
+   }
+  },
+  {
+   "id": "place_templomayor",
+   "family": "place glyph",
+   "name": "Huey Teocalli (Templo Mayor)",
+   "nahuatl": "Huey Teocalli",
+   "meaning": "The one sacred zone; also its station",
+   "construction": "Codex twin-temple sign kept to canon: ONE stepped pyramid, TWO parallel stairs, blue-white Tlaloc shrine left, red-white Huitzilopochtli shrine right.",
+   "usage": "Station names, city limits, addresses, maps, vehicle home ports. A place glyph always stands on a short ground line and is read as one block; phonetic complements sit inside or under it.",
+   "colours": [
+    "cream",
+    "turquoise",
+    "red",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/place_templomayor.png",
+    "mono": "canon/mexica/glyphs/place_templomayor_mono.png"
+   }
+  },
+  {
+   "id": "phon_a",
+   "family": "phonetic sign",
+   "name": "a (water)",
+   "nahuatl": "atl",
+   "meaning": "syllable a; suffixes -apan, -atl",
+   "construction": "Short turquoise water band with beads.",
+   "usage": "Read for sound (rebus). Sits inside or under the main sign of a block as a phonetic complement; also builds new names (foreign places, people, brands).",
+   "colours": [
+    "turquoise",
+    "cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/phon_a.png",
+    "mono": "canon/mexica/glyphs/phon_a_mono.png"
+   }
+  },
+  {
+   "id": "phon_e",
+   "family": "phonetic sign",
+   "name": "e (bean)",
+   "nahuatl": "etl",
+   "meaning": "syllable e",
+   "construction": "Kidney bean (etl), brown with cream spots.",
+   "usage": "Read for sound (rebus). Sits inside or under the main sign of a block as a phonetic complement; also builds new names (foreign places, people, brands).",
+   "colours": [
+    "brown",
+    "cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/phon_e.png",
+    "mono": "canon/mexica/glyphs/phon_e_mono.png"
+   }
+  },
+  {
+   "id": "phon_o",
+   "family": "phonetic sign",
+   "name": "o (road)",
+   "nahuatl": "otli",
+   "meaning": "syllable o; road, route",
+   "construction": "Road band (otli) with two footprints.",
+   "usage": "Read for sound (rebus). Sits inside or under the main sign of a block as a phonetic complement; also builds new names (foreign places, people, brands).",
+   "colours": [
+    "cream",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/phon_o.png",
+    "mono": "canon/mexica/glyphs/phon_o_mono.png"
+   }
+  },
+  {
+   "id": "phon_te",
+   "family": "phonetic sign",
+   "name": "te (stone)",
+   "nahuatl": "tetl",
+   "meaning": "syllable te; stone",
+   "construction": "Codex stone (tetl) with curls.",
+   "usage": "Read for sound (rebus). Sits inside or under the main sign of a block as a phonetic complement; also builds new names (foreign places, people, brands).",
+   "colours": [
+    "stone",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/phon_te.png",
+    "mono": "canon/mexica/glyphs/phon_te_mono.png"
+   }
+  },
+  {
+   "id": "phon_pan",
+   "family": "phonetic sign",
+   "name": "pan (flag)",
+   "nahuatl": "pantli",
+   "meaning": "syllable pan; also the number 20",
+   "construction": "Banner (pantli): pole with a rectangular red-and-cream banner.",
+   "usage": "Read for sound (rebus). Sits inside or under the main sign of a block as a phonetic complement; also builds new names (foreign places, people, brands).",
+   "colours": [
+    "red",
+    "cream",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/phon_pan.png",
+    "mono": "canon/mexica/glyphs/phon_pan_mono.png"
+   }
+  },
+  {
+   "id": "phon_tlan",
+   "family": "phonetic sign",
+   "name": "tlan (teeth)",
+   "nahuatl": "tlantli",
+   "meaning": "suffix -tlan, \"place of\"",
+   "construction": "Row of cream teeth (tlantli) set in a red gum.",
+   "usage": "Read for sound (rebus). Sits inside or under the main sign of a block as a phonetic complement; also builds new names (foreign places, people, brands).",
+   "colours": [
+    "red",
+    "cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/phon_tlan.png",
+    "mono": "canon/mexica/glyphs/phon_tlan_mono.png"
+   }
+  },
+  {
+   "id": "phon_tepec",
+   "family": "phonetic sign",
+   "name": "tepec (hill)",
+   "nahuatl": "tepetl",
+   "meaning": "suffix -tepec, \"on the hill\"",
+   "construction": "Codex hill (tepetl): bell mound with outward-curling foot and banded base.",
+   "usage": "Read for sound (rebus). Sits inside or under the main sign of a block as a phonetic complement; also builds new names (foreign places, people, brands).",
+   "colours": [
+    "jade",
+    "ochre"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/phon_tepec.png",
+    "mono": "canon/mexica/glyphs/phon_tepec_mono.png"
+   }
+  },
+  {
+   "id": "phon_cal",
+   "family": "phonetic sign",
+   "name": "cal (house)",
+   "nahuatl": "calli",
+   "meaning": "syllable cal; building",
+   "construction": "House (calli) as in the day sign.",
+   "usage": "Read for sound (rebus). Sits inside or under the main sign of a block as a phonetic complement; also builds new names (foreign places, people, brands).",
+   "colours": [
+    "cream",
+    "red",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/phon_cal.png",
+    "mono": "canon/mexica/glyphs/phon_cal_mono.png"
+   }
+  },
+  {
+   "id": "num_1_dot",
+   "family": "numeral",
+   "name": "Dot = 1",
+   "nahuatl": "",
+   "meaning": "1",
+   "construction": "Solid disc with ink contour, 0.11 of the block height; rows of five with a half-dot gap.",
+   "usage": "Counting is vigesimal, additive, no zero, no bars (bars are Maya/Zapotec). Dots 1-19 in rows of five; flag = 20; feather/hair = 400; pouch = 8000. Largest unit first, left to right or top to bottom.",
+   "colours": [
+    "black or colour"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/num_1_dot.png",
+    "mono": "canon/mexica/glyphs/num_1_dot_mono.png"
+   }
+  },
+  {
+   "id": "num_20_flag",
+   "family": "numeral",
+   "name": "Flag = 20",
+   "nahuatl": "pantli",
+   "meaning": "20 (pantli)",
+   "construction": "Pole with banner, as the pan phonetic sign.",
+   "usage": "Counting is vigesimal, additive, no zero, no bars (bars are Maya/Zapotec). Dots 1-19 in rows of five; flag = 20; feather/hair = 400; pouch = 8000. Largest unit first, left to right or top to bottom.",
+   "colours": [
+    "red",
+    "cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/num_20_flag.png",
+    "mono": "canon/mexica/glyphs/num_20_flag_mono.png"
+   }
+  },
+  {
+   "id": "num_400_feather",
+   "family": "numeral",
+   "name": "Feather = 400",
+   "nahuatl": "tzontli",
+   "meaning": "400 (tzontli, \"hair\", read as \"countless as hair\")",
+   "construction": "Upright plume with a quill and fringe barbs.",
+   "usage": "Counting is vigesimal, additive, no zero, no bars (bars are Maya/Zapotec). Dots 1-19 in rows of five; flag = 20; feather/hair = 400; pouch = 8000. Largest unit first, left to right or top to bottom.",
+   "colours": [
+    "jade",
+    "cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/num_400_feather.png",
+    "mono": "canon/mexica/glyphs/num_400_feather_mono.png"
+   }
+  },
+  {
+   "id": "num_8000_pouch",
+   "family": "numeral",
+   "name": "Pouch = 8000",
+   "nahuatl": "xiquipilli",
+   "meaning": "8000 (xiquipilli, the copal bag)",
+   "construction": "Tied bag with dotted body, red tie and tassels.",
+   "usage": "Counting is vigesimal, additive, no zero, no bars (bars are Maya/Zapotec). Dots 1-19 in rows of five; flag = 20; feather/hair = 400; pouch = 8000. Largest unit first, left to right or top to bottom.",
+   "colours": [
+    "cream",
+    "red",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/num_8000_pouch.png",
+    "mono": "canon/mexica/glyphs/num_8000_pouch_mono.png"
+   }
+  },
+  {
+   "id": "way_footprints",
+   "family": "wayfinding",
+   "name": "Go this way",
+   "nahuatl": "otli",
+   "meaning": "Direction (replaces the arrow)",
+   "construction": "Trail of three alternating codex footprints, heel to toe in the direction of travel. Rotate the trail; never draw an arrow.",
+   "usage": "On every directional panel. One trail per destination. Footprints are the codex sign for a journey.",
+   "colours": [
+    "black or cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/way_footprints.png",
+    "mono": "canon/mexica/glyphs/way_footprints_mono.png"
+   }
+  },
+  {
+   "id": "way_exit",
+   "family": "wayfinding",
+   "name": "Exit",
+   "nahuatl": "quiza",
+   "meaning": "Way out",
+   "construction": "Doorway (calli) with footprints leaving it to the right.",
+   "usage": "Exit doors, station exits; jade panel.",
+   "colours": [
+    "black",
+    "cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/way_exit.png",
+    "mono": "canon/mexica/glyphs/way_exit_mono.png"
+   }
+  },
+  {
+   "id": "way_info",
+   "family": "wayfinding",
+   "name": "Information / help / announcement",
+   "nahuatl": "tlahtolli",
+   "meaning": "Speech, information",
+   "construction": "Codex speech scroll: a curl issuing from a mouth point.",
+   "usage": "Help points, information desks, public-address speakers, chat in device UI.",
+   "colours": [
+    "turquoise",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/way_info.png",
+    "mono": "canon/mexica/glyphs/way_info_mono.png"
+   }
+  },
+  {
+   "id": "way_stairs",
+   "family": "wayfinding",
+   "name": "Stairs",
+   "nahuatl": "",
+   "meaning": "Stairs",
+   "construction": "Stepped profile with two footprints climbing.",
+   "usage": "Stair cores, platform access.",
+   "colours": [
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/way_stairs.png",
+    "mono": "canon/mexica/glyphs/way_stairs_mono.png"
+   }
+  },
+  {
+   "id": "way_lift",
+   "family": "wayfinding",
+   "name": "Lift",
+   "nahuatl": "",
+   "meaning": "Elevator",
+   "construction": "Person in a cabin hanging from its cable.",
+   "usage": "Lifts (every tower has seismic lifts).",
+   "colours": [
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/way_lift.png",
+    "mono": "canon/mexica/glyphs/way_lift_mono.png"
+   }
+  },
+  {
+   "id": "way_washroom",
+   "family": "wayfinding",
+   "name": "Washroom",
+   "nahuatl": "",
+   "meaning": "Toilets and washing",
+   "construction": "Water jar pouring onto two cupped hands.",
+   "usage": "Washrooms; not gendered (no gender pictograms).",
+   "colours": [
+    "turquoise",
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/way_washroom.png",
+    "mono": "canon/mexica/glyphs/way_washroom_mono.png"
+   }
+  },
+  {
+   "id": "way_clinic",
+   "family": "wayfinding",
+   "name": "Clinic / healer (ticitl)",
+   "nahuatl": "ticitl",
+   "meaning": "First aid, clinic",
+   "construction": "Herb sprig with roots inside a ring. No cross (no Christian or Red Cross sign in this world).",
+   "usage": "Clinics, first aid points, ambulance boats.",
+   "colours": [
+    "jade",
+    "cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/way_clinic.png",
+    "mono": "canon/mexica/glyphs/way_clinic_mono.png"
+   }
+  },
+  {
+   "id": "way_water",
+   "family": "wayfinding",
+   "name": "Drinking water",
+   "nahuatl": "atl",
+   "meaning": "Drinking fountain",
+   "construction": "Round jar (tecomatl) with water rising from its mouth.",
+   "usage": "Fountains, refill points.",
+   "colours": [
+    "turquoise",
+    "cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/way_water.png",
+    "mono": "canon/mexica/glyphs/way_water_mono.png"
+   }
+  },
+  {
+   "id": "way_assembly",
+   "family": "wayfinding",
+   "name": "Earthquake assembly point",
+   "nahuatl": "",
+   "meaning": "Safe open ground after a quake",
+   "construction": "Open plaza square with three people standing; always jade green.",
+   "usage": "Every block shows the route (footprints) to its assembly plaza.",
+   "colours": [
+    "jade",
+    "cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/way_assembly.png",
+    "mono": "canon/mexica/glyphs/way_assembly_mono.png"
+   }
+  },
+  {
+   "id": "mode_waterbus",
+   "family": "transport mode",
+   "name": "Water-bus",
+   "nahuatl": "acalli",
+   "meaning": "Solar electric water-bus stop",
+   "construction": "Catamaran hull with solar canopy on a wave line.",
+   "usage": "Canal stops; route roundels use the water-bus frame.",
+   "colours": [
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/mode_waterbus.png",
+    "mono": "canon/mexica/glyphs/mode_waterbus_mono.png"
+   }
+  },
+  {
+   "id": "mode_rail",
+   "family": "transport mode",
+   "name": "Elevated rail",
+   "nahuatl": "",
+   "meaning": "Rail station",
+   "construction": "Rounded train on a beam carried by two piers.",
+   "usage": "Rail stations, line roundels (disc frame).",
+   "colours": [
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/mode_rail.png",
+    "mono": "canon/mexica/glyphs/mode_rail_mono.png"
+   }
+  },
+  {
+   "id": "mode_cable",
+   "family": "transport mode",
+   "name": "Cable car",
+   "nahuatl": "",
+   "meaning": "Cable-car station",
+   "construction": "Cabin hanging from a cable that runs to a visible tower.",
+   "usage": "Cable-car stations (diamond frame).",
+   "colours": [
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/mode_cable.png",
+    "mono": "canon/mexica/glyphs/mode_cable_mono.png"
+   }
+  },
+  {
+   "id": "mode_bicycle",
+   "family": "transport mode",
+   "name": "Bicycle",
+   "nahuatl": "",
+   "meaning": "Cycle lane / bike dock",
+   "construction": "Two wheels and a frame.",
+   "usage": "Cycle lanes, docks.",
+   "colours": [
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/mode_bicycle.png",
+    "mono": "canon/mexica/glyphs/mode_bicycle_mono.png"
+   }
+  },
+  {
+   "id": "warn_volcano",
+   "family": "warning",
+   "name": "Volcanic ash",
+   "nahuatl": "popoca tepetl",
+   "meaning": "Popocatepetl ash fall",
+   "construction": "Smoking mountain: hill with rising smoke scrolls (the codex sign for Popocatepetl).",
+   "usage": "Ash-fall alerts, mask zones.",
+   "colours": [
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/warn_volcano.png",
+    "mono": "canon/mexica/glyphs/warn_volcano_mono.png"
+   }
+  },
+  {
+   "id": "warn_flood",
+   "family": "warning",
+   "name": "Flood / high water",
+   "nahuatl": "",
+   "meaning": "Canal or lake overtopping",
+   "construction": "Water band rising over a ground line, with level marks.",
+   "usage": "Flood gates, low streets, canal edges.",
+   "colours": [
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/warn_flood.png",
+    "mono": "canon/mexica/glyphs/warn_flood_mono.png"
+   }
+  },
+  {
+   "id": "warn_voltage",
+   "family": "warning",
+   "name": "High voltage",
+   "nahuatl": "xiuhcoatl",
+   "meaning": "Electric danger",
+   "construction": "Fire serpent (xiuhcoatl) as a zigzag bolt with a head; the native lightning sign.",
+   "usage": "Substations, rail power, charging hubs.",
+   "colours": [
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/warn_voltage.png",
+    "mono": "canon/mexica/glyphs/warn_voltage_mono.png"
+   }
+  },
+  {
+   "id": "warn_fire",
+   "family": "warning",
+   "name": "Fire",
+   "nahuatl": "tletl",
+   "meaning": "Fire danger",
+   "construction": "Codex fire (tletl): three stacked flame tongues with curled tips.",
+   "usage": "Fire risk, no open flame (in a prohibition ring).",
+   "colours": [
+    "red",
+    "ochre"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/warn_fire.png",
+    "mono": "canon/mexica/glyphs/warn_fire_mono.png"
+   }
+  },
+  {
+   "id": "warn_deep",
+   "family": "warning",
+   "name": "Deep water / canal edge",
+   "nahuatl": "",
+   "meaning": "Danger of falling in",
+   "construction": "Person at the edge of a ground line over water bands.",
+   "usage": "Canal quays, piers.",
+   "colours": [
+    "black"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/warn_deep.png",
+    "mono": "canon/mexica/glyphs/warn_deep_mono.png"
+   }
+  },
+  {
+   "id": "shop_tortilla",
+   "family": "shop mark",
+   "name": "Tortilla and food stall",
+   "nahuatl": "centli",
+   "meaning": "Food, maize",
+   "construction": "Ear of maize with jade husk leaves.",
+   "usage": "Food stalls, canteens, tortillerias.",
+   "colours": [
+    "ochre",
+    "jade"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/shop_tortilla.png",
+    "mono": "canon/mexica/glyphs/shop_tortilla_mono.png"
+   }
+  },
+  {
+   "id": "shop_cacao",
+   "family": "shop mark",
+   "name": "Chocolate house",
+   "nahuatl": "cacahuatl",
+   "meaning": "Cacao drink",
+   "construction": "Ribbed cacao pod beside a frothing jar.",
+   "usage": "Chocolate houses; cacao drinks.",
+   "colours": [
+    "brown",
+    "cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/shop_cacao.png",
+    "mono": "canon/mexica/glyphs/shop_cacao_mono.png"
+   }
+  },
+  {
+   "id": "shop_pharmacy",
+   "family": "shop mark",
+   "name": "Herbal pharmacy",
+   "nahuatl": "",
+   "meaning": "Medicines",
+   "construction": "Herb sprig growing from a lidded jar.",
+   "usage": "Pharmacies (ticitl tradition).",
+   "colours": [
+    "jade",
+    "cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/shop_pharmacy.png",
+    "mono": "canon/mexica/glyphs/shop_pharmacy_mono.png"
+   }
+  },
+  {
+   "id": "shop_books",
+   "family": "shop mark",
+   "name": "Books and archive",
+   "nahuatl": "amoxtli",
+   "meaning": "Bookshop, library, archive",
+   "construction": "Screenfold book (amoxtli) half open in a zigzag.",
+   "usage": "Bookshops, libraries, the codex archive.",
+   "colours": [
+    "cream",
+    "red"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/shop_books.png",
+    "mono": "canon/mexica/glyphs/shop_books_mono.png"
+   }
+  },
+  {
+   "id": "shop_textiles",
+   "family": "shop mark",
+   "name": "Cloth and clothing",
+   "nahuatl": "quachtli",
+   "meaning": "Textiles, clothing",
+   "construction": "Folded cotton cloth (quachtli) with a black step-fret border.",
+   "usage": "Clothing shops, tailors.",
+   "colours": [
+    "cream",
+    "black",
+    "red"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/shop_textiles.png",
+    "mono": "canon/mexica/glyphs/shop_textiles_mono.png"
+   }
+  },
+  {
+   "id": "shop_devices",
+   "family": "shop mark",
+   "name": "Devices and repair",
+   "nahuatl": "tezcatl",
+   "meaning": "Phones, screens, repair",
+   "construction": "Obsidian mirror (tezcatl): black disc in a cream rim with a light glint. Screens are called mirrors.",
+   "usage": "Device shops, repair counters, charging.",
+   "colours": [
+    "black",
+    "cream",
+    "turquoise"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/shop_devices.png",
+    "mono": "canon/mexica/glyphs/shop_devices_mono.png"
+   }
+  },
+  {
+   "id": "shop_pulque",
+   "family": "shop mark",
+   "name": "Pulque house (elders)",
+   "nahuatl": "octli",
+   "meaning": "Pulque, for elders by custom",
+   "construction": "Maguey plant above a round jar.",
+   "usage": "Pulque houses; elders drink (Mexica law).",
+   "colours": [
+    "jade",
+    "cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/shop_pulque.png",
+    "mono": "canon/mexica/glyphs/shop_pulque_mono.png"
+   }
+  },
+  {
+   "id": "shop_money",
+   "family": "shop mark",
+   "name": "Bank / exchange",
+   "nahuatl": "cacahuatl, quachtli",
+   "meaning": "Money, payment",
+   "construction": "Three cacao beans over a folded quachtli cloth (the two historic currencies).",
+   "usage": "Banks, exchange, payment points, wallet app.",
+   "colours": [
+    "brown",
+    "cream"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/shop_money.png",
+    "mono": "canon/mexica/glyphs/shop_money_mono.png"
+   }
+  },
+  {
+   "id": "shop_feather",
+   "family": "shop mark",
+   "name": "Featherwork",
+   "nahuatl": "quetzalli",
+   "meaning": "Luxury featherwork",
+   "construction": "Long quetzal tail feather with an eye at the tip.",
+   "usage": "Luxury featherwork boutiques.",
+   "colours": [
+    "jade",
+    "turquoise"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/shop_feather.png",
+    "mono": "canon/mexica/glyphs/shop_feather_mono.png"
+   }
+  },
+  {
+   "id": "shop_amaranth",
+   "family": "shop mark",
+   "name": "Amaranth (huauhtli)",
+   "nahuatl": "huauhtli",
+   "meaning": "Amaranth grain; packaging mark",
+   "construction": "Amaranth plant with drooping red seed plume.",
+   "usage": "Packaging and grain stalls.",
+   "colours": [
+    "red",
+    "jade"
+   ],
+   "files": {
+    "colour": "canon/mexica/glyphs/shop_amaranth.png",
+    "mono": "canon/mexica/glyphs/shop_amaranth_mono.png"
+   }
+  }
+ ]
+}

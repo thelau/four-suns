@@ -1,4 +1,4 @@
-# STATUS — 25 Oct 2026 (Claude Code; r19-r37 done, Bible v23)
+# STATUS — 25 Oct 2026 (Claude Code; r19-r37 done, script boards built, Bible v24)
 
 The Visual Bible is published as **version 12**. All four worlds sit at A- or better on almost every layer after the 19–24 Oct
 full review + fix pass. This file says exactly what is done, what is paused, and what to do next, in order.
@@ -84,3 +84,8 @@ Still open: Amazon/Guarani map border is a straight line; Inca arch_t2 later pan
 - image-qa on every r30-r37 render (reviews/*_qa5.json). Fixed: Maya 1930s panel had two Latin crosses on the colonnade (r35, re-rendered); Inca 1950s hospital and 1990s cable bridge had 2035 clothes and a Greek-key meander (r36/r37); Inca context p6 spire removed. Mexica dusk, Mexica 1985 panel, Haud rush hour, Maya drought tower, context p9, everyday p9 pass.
 - Whole Inca timeline 2 checked for era clothing: pass.
 - Grade text updated. Nothing known is open except accepted minors (stray wires in Haud rush, soft hands in a few Inca panels).
+
+## 2f. Roadmap must-have 1 DONE: script and signage boards (Bible v24)
+Built in code (scripts/script_boards/*.py), per world: canon/<world>/script_board.png (4K), script_spec.json (sign inventory and caption rules), glyphs/ (transparent PNGs). Mexica: Nahua logographic + rebus place glyphs, 20 day signs, dot/flag/feather/pouch numerals (roadmap's "bars" corrected: bars are Maya). Inca: 24 tocapu ideograms + quipu key. Maya: logosyllabic blocks, bar-and-dot, Tzolk'in/Haab'. Haud: 24 wampum signs, nine clan symbols, bead-string numerals; Hiawatha and Two Row reserved as ornament bands only.
+To verify with native/cultural advisers before filming: Chinese lines (Mexica 3 phrases, Inca 2), Spanish lines (Maya), Haud per-nation clan lists, Inca 12 new tocapu meanings.
+Next must-haves: traveller sheets + crossing key frames (Inca, Maya, Haud), AI/devices grids, religion/calendar, governance; world centrepieces. Use canon/<world>/glyphs for code-added signs; renders still show plain blank panels.

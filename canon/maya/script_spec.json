@@ -1,0 +1,1091 @@
+{
+ "world": "maya",
+ "name": "ts'íib, Maya League logosyllabic script (2035 standard)",
+ "date": "2026-10-25",
+ "board": "canon/maya/script_board.png",
+ "builder": "scripts/script_boards/maya.py",
+ "decisions": [
+  "The League never stopped writing: ts'íib is the Classic/Postclassic logosyllabic system in continuous use, standardised as a printed and screen typeface. It stays logosyllabic (~400 logograms + ~90 CV syllables), like kanji with kana: logograms for core words, place names and the calendar; syllables for everything else and for foreign names.",
+  "Block grammar: square block, main sign + compressed affixes (prefix, superfix, subfix, postfix); read left before right, top before bottom. Doubling dots, phonetic complements and synharmonic spelling are kept.",
+  "Reading order: paired columns (A1 B1, A2 B2 ...) for books, stelae and ledgers; a single left-to-right line (\"line mode\") for screens, signs and captions.",
+  "Numerals: bar-and-dot, shell zero, base 20 stacked bottom-up for any value of 20 or more; numeral left of a sign uses vertical bars, above or alone horizontal bars.",
+  "Calendar: Tzolk'in day signs in a red cartouche on a three-lobe pedestal; Haab' months in an indigo frame without pedestal; Wayeb' in a red frame (closed days). Dates: Long Count, then Tzolk'in, then Haab' (GMT 584283). 20 March 2035 = 13.1.2.10.4, 3 K'an 17 Kumk'u.",
+  "Emblem glyphs (K'UH prefix + AJAW superfix + place sign) are the city badges and operator emblems; the League seal is the pop (woven mat) sign of the multepal.",
+  "Currency: kakaw (cacao bean mark), pati = 400 kakaw (cotton mantle mark); amounts as vigesimal stacks.",
+  "Second language: Spanish only, as a smaller line below the glyph line, never alone, never above, plain sans.",
+  "Honesty rule: every shape here is a 2035 type design that keeps the diagnostic element of a real sign (K'IN quatrefoil, Ik' T, Kimi percent, Ajaw face, ka comb, Pop mat, Kawak grapes, emblem structure); none is a tracing of a monument and none is a pseudo-glyph. Signs not in this inventory do not exist yet."
+ ],
+ "palette": {
+  "turq": "#4FA9BC",
+  "red": "#B2462E",
+  "indigo": "#2B3A67",
+  "cream": "#EDE3CF",
+  "maize": "#DEAE3C",
+  "jade": "#3E8E68",
+  "ink": "#1F1F1F"
+ },
+ "colour_rules": {
+  "glyph_ink": "ink #1F1F1F or indigo #2B3A67 on lime cream #EDE3CF; reversed: cream/white on turquoise, indigo or jade",
+  "day_cartouche": "achiote red #B2462E frame and pedestal, ink interior",
+  "month_frame": "indigo #2B3A67 frame, ink interior; Wayeb' red",
+  "signage_grounds": "turquoise = transit/water/general, indigo = utilities and water authority, maize = warnings (heat, drought), jade = League/council/library, red = air and alarms",
+  "banned": "cobalt/royal/Delft blue, Greek-key meanders, gold metallic glyphs, pseudo-glyph strings"
+ },
+ "signage_rules": [
+  "Order on every sign: pictogram (optional, left) > glyph line (largest) > Spanish line (below).",
+  "Spanish line cap height at most 55% of the glyph block height; plain sans (DejaVu Sans), sentence case, correct accents.",
+  "Spanish never appears alone and never above or larger than the glyph line; money and emblems carry no Spanish.",
+  "Arrows are stepped-triangle arrows (pic_arrow), rotated in 90-degree steps only.",
+  "Numbers on signs, devices, fleets and prices are bar-and-dot; vigesimal stacks for 20+.",
+  "One glyph line per sign, max four blocks; longer text goes to paired columns on boards and screens."
+ ],
+ "caption_rules": [
+  "Bible grid captions stay English production labels drawn by scripts/caption.py; they are not in-world text.",
+  "In-world signage in renders: the render shows a blank plain panel; the glyph line and Spanish line are composited in code from canon/maya/glyphs/ (recolour by alpha), following signage_rules.",
+  "Romanisation (CAPS = logogram, lower case = syllable, italics = transcription) is for production docs only, never on in-world signs.",
+  "When this board is attached to a render as a reference, the prompt must still say: no letters, glyphs or numbers drawn; signs are blank panels."
+ ],
+ "render_reference_sentence": "Reference image 3 is the script board: use it only for sign-panel shapes, colours and placement; draw every sign blank, no glyphs, letters or numbers.",
+ "inventory": [
+  {
+   "id": "day_imix",
+   "kind": "tzolkin_day",
+   "reading": "Imix",
+   "meaning": "water lily, earth-water",
+   "number": 1,
+   "construction": "round-topped block; three knocked-out dots down the left; two stems hanging from the base; inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_01_imix.png"
+  },
+  {
+   "id": "day_ik",
+   "kind": "tzolkin_day",
+   "reading": "Ik'",
+   "meaning": "wind, breath",
+   "number": 2,
+   "construction": "T-opening knocked out of a rounded block (the Classic Ik' T, kept negative and flanked by two breath dots so it never reads as a Latin T); inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_02_ik.png"
+  },
+  {
+   "id": "day_akbal",
+   "kind": "tzolkin_day",
+   "reading": "Ak'bal",
+   "meaning": "night, darkness",
+   "number": 3,
+   "construction": "two facing curls over a dark half-disc with three knocked-out dots; inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_03_akbal.png"
+  },
+  {
+   "id": "day_kan",
+   "kind": "tzolkin_day",
+   "reading": "K'an",
+   "meaning": "ripe maize, yellow",
+   "number": 4,
+   "construction": "outlined K'an cross with four seed dots in the corners and one at the centre (outline, never a solid first-aid cross); inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_04_kan.png"
+  },
+  {
+   "id": "day_chikchan",
+   "kind": "tzolkin_day",
+   "reading": "Chikchan",
+   "meaning": "serpent",
+   "number": 5,
+   "construction": "solid diamond cut by a diagonal lattice (serpent scales); inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_05_chikchan.png"
+  },
+  {
+   "id": "day_kimi",
+   "kind": "tzolkin_day",
+   "reading": "Kimi",
+   "meaning": "death",
+   "number": 6,
+   "construction": "two dots and a slash, the 'percent' death sign; inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_06_kimi.png"
+  },
+  {
+   "id": "day_manik",
+   "kind": "tzolkin_day",
+   "reading": "Manik'",
+   "meaning": "deer, hand",
+   "number": 7,
+   "construction": "raised hand: palm block, four fingers, thumb; inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_07_manik.png"
+  },
+  {
+   "id": "day_lamat",
+   "kind": "tzolkin_day",
+   "reading": "Lamat",
+   "meaning": "Venus, star",
+   "number": 8,
+   "construction": "diagonal cross with four dots between the arms (Venus); inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_08_lamat.png"
+  },
+  {
+   "id": "day_muluk",
+   "kind": "tzolkin_day",
+   "reading": "Muluk",
+   "meaning": "jade, rain water",
+   "number": 9,
+   "construction": "jade ring with centre bead and two drops below; inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_09_muluk.png"
+  },
+  {
+   "id": "day_ok",
+   "kind": "tzolkin_day",
+   "reading": "Ok",
+   "meaning": "dog",
+   "number": 10,
+   "construction": "dog head: round skull, square snout, pointed ear; eye, nose and mouth knocked out; inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_10_ok.png"
+  },
+  {
+   "id": "day_chuwen",
+   "kind": "tzolkin_day",
+   "reading": "Chuwen",
+   "meaning": "monkey, craftsman",
+   "number": 11,
+   "construction": "monkey: hair curl over a face ring with two eyes and a muzzle; inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_11_chuwen.png"
+  },
+  {
+   "id": "day_eb",
+   "kind": "tzolkin_day",
+   "reading": "Eb",
+   "meaning": "tooth, road",
+   "number": 12,
+   "construction": "jaw block with knocked-out eye and four teeth; inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_12_eb.png"
+  },
+  {
+   "id": "day_ben",
+   "kind": "tzolkin_day",
+   "reading": "Ben",
+   "meaning": "green maize stalk",
+   "number": 13,
+   "construction": "two maize stems under a cross-band with a leaf tip; inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_13_ben.png"
+  },
+  {
+   "id": "day_ix",
+   "kind": "tzolkin_day",
+   "reading": "Ix",
+   "meaning": "jaguar",
+   "number": 14,
+   "construction": "three jaguar rosettes (ring plus centre dot); inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_14_ix.png"
+  },
+  {
+   "id": "day_men",
+   "kind": "tzolkin_day",
+   "reading": "Men",
+   "meaning": "eagle, wise one",
+   "number": 15,
+   "construction": "eagle head with hooked beak, eye knocked out; inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_15_men.png"
+  },
+  {
+   "id": "day_kib",
+   "kind": "tzolkin_day",
+   "reading": "Kib",
+   "meaning": "wax, shell",
+   "number": 16,
+   "construction": "two-and-a-quarter-turn spiral (shell, wax); inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_16_kib.png"
+  },
+  {
+   "id": "day_kaban",
+   "kind": "tzolkin_day",
+   "reading": "Kaban",
+   "meaning": "earth",
+   "number": 17,
+   "construction": "open earth curl with three trailing dots; inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_17_kaban.png"
+  },
+  {
+   "id": "day_etznab",
+   "kind": "tzolkin_day",
+   "reading": "Etz'nab",
+   "meaning": "flint",
+   "number": 18,
+   "construction": "flint lozenge with axis and cross-hatch; inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_18_etznab.png"
+  },
+  {
+   "id": "day_kawak",
+   "kind": "tzolkin_day",
+   "reading": "Kawak",
+   "meaning": "storm, rain",
+   "number": 19,
+   "construction": "grape cluster of five dots over a bracket (storm markings); inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_19_kawak.png"
+  },
+  {
+   "id": "day_ajaw",
+   "kind": "tzolkin_day",
+   "reading": "Ajaw",
+   "meaning": "lord, sun face",
+   "number": 20,
+   "construction": "lord face: two eyes and a round mouth; inside the day cartouche (rounded frame on a three-lobe pedestal)",
+   "file": "canon/maya/glyphs/day_20_ajaw.png"
+  },
+  {
+   "id": "KIN",
+   "kind": "logogram",
+   "reading": "K'IN",
+   "meaning": "sun, day",
+   "construction": "four-petal flower (solid quatrefoil) with knocked-out centre; Classic K'IN",
+   "file": "canon/maya/glyphs/kin.png"
+  },
+  {
+   "id": "SAK",
+   "kind": "logogram",
+   "reading": "SAK",
+   "meaning": "white",
+   "construction": "five separate outlined plumeria petals round a dot; 2035 League form, ties SAK to the canon plumeria",
+   "file": "canon/maya/glyphs/sak.png"
+  },
+  {
+   "id": "HA",
+   "kind": "logogram",
+   "reading": "HA'",
+   "meaning": "water",
+   "construction": "arched water-lily frame with three wave lines; 2035 form of the Classic Imix/HA' sign",
+   "file": "canon/maya/glyphs/ha.png"
+  },
+  {
+   "id": "BIH",
+   "kind": "logogram",
+   "reading": "BIH",
+   "meaning": "road, sacbe",
+   "construction": "road band with two footprints; Postclassic codex road convention",
+   "file": "canon/maya/glyphs/bih.png"
+  },
+  {
+   "id": "HUUN",
+   "kind": "logogram",
+   "reading": "HUUN",
+   "meaning": "book, paper",
+   "construction": "closed codex: jaguar-pelt cover (knocked-out rosettes) over a page-edge band",
+   "file": "canon/maya/glyphs/huun.png"
+  },
+  {
+   "id": "NAAH",
+   "kind": "logogram",
+   "reading": "NAAH",
+   "meaning": "house, building",
+   "construction": "roof band over a wall with a knocked-out stepped corbel doorway",
+   "file": "canon/maya/glyphs/naah.png"
+  },
+  {
+   "id": "IXIM",
+   "kind": "logogram",
+   "reading": "IXIM",
+   "meaning": "maize",
+   "construction": "maize cob with knocked-out kernels and two husk leaves",
+   "file": "canon/maya/glyphs/ixim.png"
+  },
+  {
+   "id": "CHEN",
+   "kind": "logogram",
+   "reading": "CH'EN",
+   "meaning": "well, cave, cenote",
+   "construction": "U-shaped stone well with LOW dark water (drought year)",
+   "file": "canon/maya/glyphs/chen.png"
+  },
+  {
+   "id": "TUN",
+   "kind": "logogram",
+   "reading": "TUN",
+   "meaning": "stone; 360-day year",
+   "construction": "rounded stone frame enclosing the Kawak grape-cluster markings",
+   "file": "canon/maya/glyphs/tun.png"
+  },
+  {
+   "id": "KATUN",
+   "kind": "logogram",
+   "reading": "K'ATUN",
+   "meaning": "20 tun (7,200 days)",
+   "construction": "TUN with a superfix of two ka combs",
+   "file": "canon/maya/glyphs/katun.png"
+  },
+  {
+   "id": "IK",
+   "kind": "logogram",
+   "reading": "IK'",
+   "meaning": "wind, air, breath",
+   "construction": "the Ik' day interior (negative T in a rounded block) without cartouche",
+   "file": "canon/maya/glyphs/ik.png"
+  },
+  {
+   "id": "syl_a",
+   "kind": "syllable",
+   "reading": "a",
+   "meaning": "vowel a; phonetic complement",
+   "construction": "rounded block with a knocked-out bar over three knocked-out dots",
+   "file": "canon/maya/glyphs/syl_a.png"
+  },
+  {
+   "id": "syl_u",
+   "kind": "syllable",
+   "reading": "u",
+   "meaning": "vowel u; \"his, her, its\"",
+   "construction": "bone bar with four knobbed ends and a knocked-out centre ring",
+   "file": "canon/maya/glyphs/syl_u.png"
+  },
+  {
+   "id": "syl_ka",
+   "kind": "syllable",
+   "reading": "ka",
+   "meaning": "syllable ka",
+   "construction": "comb / fish fin: quarter disc with knocked-out teeth (Classic ka)",
+   "file": "canon/maya/glyphs/syl_ka.png"
+  },
+  {
+   "id": "syl_wa",
+   "kind": "syllable",
+   "reading": "wa",
+   "meaning": "syllable wa",
+   "construction": "outlined dome with three strokes on a base bar",
+   "file": "canon/maya/glyphs/syl_wa.png"
+  },
+  {
+   "id": "syl_ha",
+   "kind": "syllable",
+   "reading": "ha",
+   "meaning": "syllable ha",
+   "construction": "vertical bar block with three knocked-out rungs",
+   "file": "canon/maya/glyphs/syl_ha.png"
+  },
+  {
+   "id": "syl_tsi",
+   "kind": "syllable",
+   "reading": "ts'i",
+   "meaning": "syllable ts'i (from ts'i' 'dog')",
+   "construction": "the Ok dog head without cartouche",
+   "file": "canon/maya/glyphs/syl_tsi.png"
+  },
+  {
+   "id": "syl_bi",
+   "kind": "syllable",
+   "reading": "b'i",
+   "meaning": "syllable b'i",
+   "construction": "five-dot quincunx in a rounded frame",
+   "file": "canon/maya/glyphs/syl_bi.png"
+  },
+  {
+   "id": "syl_ba",
+   "kind": "syllable",
+   "reading": "b'a",
+   "meaning": "syllable b'a (from b'ah 'gopher')",
+   "construction": "gopher head mound with two incisors",
+   "file": "canon/maya/glyphs/syl_ba.png"
+  },
+  {
+   "id": "syl_mo",
+   "kind": "syllable",
+   "reading": "mo",
+   "meaning": "syllable mo",
+   "construction": "five rings: a centre ring and four around it (Classic mo circles)",
+   "file": "canon/maya/glyphs/syl_mo.png"
+  },
+  {
+   "id": "KUH",
+   "kind": "affix",
+   "reading": "K'UH",
+   "meaning": "holy (prefix of emblem glyphs)",
+   "construction": "water-group prefix: a column of three drops",
+   "file": "canon/maya/glyphs/kuh.png"
+  },
+  {
+   "id": "AJAW_sup",
+   "kind": "affix",
+   "reading": "AJAW",
+   "meaning": "lord (superfix of emblem glyphs)",
+   "construction": "band with three rounded lobes (stylised ajaw superfix)",
+   "file": "canon/maya/glyphs/ajaw_sup.png"
+  },
+  {
+   "id": "place_ichkaansiho",
+   "kind": "place",
+   "reading": "Ichkaansiho'",
+   "meaning": "capital; older name T'ho' 'five hills'",
+   "construction": "five stepped hills, two behind three",
+   "file": "canon/maya/glyphs/place_ichkaansiho.png"
+  },
+  {
+   "id": "place_kusamil",
+   "kind": "place",
+   "reading": "Kusamil",
+   "meaning": "'place of swallows'",
+   "construction": "swallow in flight with forked tail",
+   "file": "canon/maya/glyphs/place_kusamil.png"
+  },
+  {
+   "id": "place_chichen",
+   "kind": "place",
+   "reading": "Chich'en",
+   "meaning": "'mouth of the well'",
+   "construction": "open well ring with low water segment",
+   "file": "canon/maya/glyphs/place_chichen.png"
+  },
+  {
+   "id": "place_nojpeten",
+   "kind": "place",
+   "reading": "Nojpetén",
+   "meaning": "'great island'",
+   "construction": "island disc carrying a small stepped temple over two waves",
+   "file": "canon/maya/glyphs/place_nojpeten.png"
+  },
+  {
+   "id": "place_qumarkaj",
+   "kind": "place",
+   "reading": "Q'umarkaj",
+   "meaning": "'place of old reeds'",
+   "construction": "bundle of five reeds tied with a band",
+   "file": "canon/maya/glyphs/place_qumarkaj.png"
+  },
+  {
+   "id": "month_pop",
+   "kind": "haab_month",
+   "reading": "Pop",
+   "meaning": "mat (authority)",
+   "number": 1,
+   "construction": "woven mat (pop) of nine alternating three-strand cells, same motif as the ornament sheet; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_01_pop.png"
+  },
+  {
+   "id": "month_wo",
+   "kind": "haab_month",
+   "reading": "Wo",
+   "meaning": "black conjunction",
+   "number": 2,
+   "construction": "two overlapping solid discs (black conjunction); inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_02_wo.png"
+  },
+  {
+   "id": "month_sip",
+   "kind": "haab_month",
+   "reading": "Sip",
+   "meaning": "red conjunction",
+   "number": 3,
+   "construction": "two interlocked rings (red conjunction); inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_03_sip.png"
+  },
+  {
+   "id": "month_sotz",
+   "kind": "haab_month",
+   "reading": "Sotz'",
+   "meaning": "bat",
+   "number": 4,
+   "construction": "bat with spread wings and two ears; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_04_sotz.png"
+  },
+  {
+   "id": "month_sek",
+   "kind": "haab_month",
+   "reading": "Sek",
+   "meaning": "sky band",
+   "number": 5,
+   "construction": "three-cell sky band: cross, dot, bar; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_05_sek.png"
+  },
+  {
+   "id": "month_xul",
+   "kind": "haab_month",
+   "reading": "Xul",
+   "meaning": "end, tail",
+   "number": 6,
+   "construction": "hooked tail with a dot; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_06_xul.png"
+  },
+  {
+   "id": "month_yaxkin",
+   "kind": "haab_month",
+   "reading": "Yaxk'in",
+   "meaning": "new sun",
+   "number": 7,
+   "construction": "yax bar (three knocked-out dots) over the K'IN quatrefoil; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_07_yaxkin.png"
+  },
+  {
+   "id": "month_mol",
+   "kind": "haab_month",
+   "reading": "Mol",
+   "meaning": "gathering (of water)",
+   "number": 8,
+   "construction": "bar over three falling drops; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_08_mol.png"
+  },
+  {
+   "id": "month_chen",
+   "kind": "haab_month",
+   "reading": "Ch'en",
+   "meaning": "well, cave",
+   "number": 9,
+   "construction": "the CH'EN well logogram with low water; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_09_chen.png"
+  },
+  {
+   "id": "month_yax",
+   "kind": "haab_month",
+   "reading": "Yax",
+   "meaning": "green, new",
+   "number": 10,
+   "construction": "outlined lozenge with three axial dots; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_10_yax.png"
+  },
+  {
+   "id": "month_sak",
+   "kind": "haab_month",
+   "reading": "Sak",
+   "meaning": "white",
+   "number": 11,
+   "construction": "the SAK plumeria logogram; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_11_sak.png"
+  },
+  {
+   "id": "month_keh",
+   "kind": "haab_month",
+   "reading": "Keh",
+   "meaning": "deer, red",
+   "number": 12,
+   "construction": "deer antler; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_12_keh.png"
+  },
+  {
+   "id": "month_mak",
+   "kind": "haab_month",
+   "reading": "Mak",
+   "meaning": "cover, enclosure",
+   "number": 13,
+   "construction": "lid bar over an outlined box with a dot; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_13_mak.png"
+  },
+  {
+   "id": "month_kankin",
+   "kind": "haab_month",
+   "reading": "K'ank'in",
+   "meaning": "yellow sun",
+   "number": 14,
+   "construction": "small four-block superfix (K'an seed) over the K'IN quatrefoil; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_14_kankin.png"
+  },
+  {
+   "id": "month_muwan",
+   "kind": "haab_month",
+   "reading": "Muwan",
+   "meaning": "owl, cloud",
+   "number": 15,
+   "construction": "owl eyes and beak; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_15_muwan.png"
+  },
+  {
+   "id": "month_pax",
+   "kind": "haab_month",
+   "reading": "Pax",
+   "meaning": "drum",
+   "number": 16,
+   "construction": "upright drum with cross-laced skin; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_16_pax.png"
+  },
+  {
+   "id": "month_kayab",
+   "kind": "haab_month",
+   "reading": "K'ayab",
+   "meaning": "turtle",
+   "number": 17,
+   "construction": "turtle carapace with plates, legs and head; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_17_kayab.png"
+  },
+  {
+   "id": "month_kumku",
+   "kind": "haab_month",
+   "reading": "Kumk'u",
+   "meaning": "granary",
+   "number": 18,
+   "construction": "four-step stepped granary with a knocked-out dot; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_18_kumku.png"
+  },
+  {
+   "id": "month_wayeb",
+   "kind": "haab_month",
+   "reading": "Wayeb'",
+   "meaning": "the five closed days",
+   "number": 19,
+   "construction": "five dots in a closed box, struck through; inside the month frame (square, indigo, no pedestal)",
+   "file": "canon/maya/glyphs/month_19_wayeb.png"
+  },
+  {
+   "id": "num_00",
+   "kind": "numeral",
+   "reading": "0",
+   "meaning": "number 0",
+   "construction": "shell (lens with two ridges)",
+   "file": "canon/maya/glyphs/num_00.png",
+   "file_vertical": "canon/maya/glyphs/num_00_v.png"
+  },
+  {
+   "id": "num_01",
+   "kind": "numeral",
+   "reading": "1",
+   "meaning": "number 1",
+   "construction": "0 bar(s) of five, 1 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_01.png",
+   "file_vertical": "canon/maya/glyphs/num_01_v.png"
+  },
+  {
+   "id": "num_02",
+   "kind": "numeral",
+   "reading": "2",
+   "meaning": "number 2",
+   "construction": "0 bar(s) of five, 2 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_02.png",
+   "file_vertical": "canon/maya/glyphs/num_02_v.png"
+  },
+  {
+   "id": "num_03",
+   "kind": "numeral",
+   "reading": "3",
+   "meaning": "number 3",
+   "construction": "0 bar(s) of five, 3 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_03.png",
+   "file_vertical": "canon/maya/glyphs/num_03_v.png"
+  },
+  {
+   "id": "num_04",
+   "kind": "numeral",
+   "reading": "4",
+   "meaning": "number 4",
+   "construction": "0 bar(s) of five, 4 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_04.png",
+   "file_vertical": "canon/maya/glyphs/num_04_v.png"
+  },
+  {
+   "id": "num_05",
+   "kind": "numeral",
+   "reading": "5",
+   "meaning": "number 5",
+   "construction": "1 bar(s) of five, 0 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_05.png",
+   "file_vertical": "canon/maya/glyphs/num_05_v.png"
+  },
+  {
+   "id": "num_06",
+   "kind": "numeral",
+   "reading": "6",
+   "meaning": "number 6",
+   "construction": "1 bar(s) of five, 1 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_06.png",
+   "file_vertical": "canon/maya/glyphs/num_06_v.png"
+  },
+  {
+   "id": "num_07",
+   "kind": "numeral",
+   "reading": "7",
+   "meaning": "number 7",
+   "construction": "1 bar(s) of five, 2 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_07.png",
+   "file_vertical": "canon/maya/glyphs/num_07_v.png"
+  },
+  {
+   "id": "num_08",
+   "kind": "numeral",
+   "reading": "8",
+   "meaning": "number 8",
+   "construction": "1 bar(s) of five, 3 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_08.png",
+   "file_vertical": "canon/maya/glyphs/num_08_v.png"
+  },
+  {
+   "id": "num_09",
+   "kind": "numeral",
+   "reading": "9",
+   "meaning": "number 9",
+   "construction": "1 bar(s) of five, 4 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_09.png",
+   "file_vertical": "canon/maya/glyphs/num_09_v.png"
+  },
+  {
+   "id": "num_10",
+   "kind": "numeral",
+   "reading": "10",
+   "meaning": "number 10",
+   "construction": "2 bar(s) of five, 0 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_10.png",
+   "file_vertical": "canon/maya/glyphs/num_10_v.png"
+  },
+  {
+   "id": "num_11",
+   "kind": "numeral",
+   "reading": "11",
+   "meaning": "number 11",
+   "construction": "2 bar(s) of five, 1 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_11.png",
+   "file_vertical": "canon/maya/glyphs/num_11_v.png"
+  },
+  {
+   "id": "num_12",
+   "kind": "numeral",
+   "reading": "12",
+   "meaning": "number 12",
+   "construction": "2 bar(s) of five, 2 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_12.png",
+   "file_vertical": "canon/maya/glyphs/num_12_v.png"
+  },
+  {
+   "id": "num_13",
+   "kind": "numeral",
+   "reading": "13",
+   "meaning": "number 13",
+   "construction": "2 bar(s) of five, 3 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_13.png",
+   "file_vertical": "canon/maya/glyphs/num_13_v.png"
+  },
+  {
+   "id": "num_14",
+   "kind": "numeral",
+   "reading": "14",
+   "meaning": "number 14",
+   "construction": "2 bar(s) of five, 4 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_14.png",
+   "file_vertical": "canon/maya/glyphs/num_14_v.png"
+  },
+  {
+   "id": "num_15",
+   "kind": "numeral",
+   "reading": "15",
+   "meaning": "number 15",
+   "construction": "3 bar(s) of five, 0 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_15.png",
+   "file_vertical": "canon/maya/glyphs/num_15_v.png"
+  },
+  {
+   "id": "num_16",
+   "kind": "numeral",
+   "reading": "16",
+   "meaning": "number 16",
+   "construction": "3 bar(s) of five, 1 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_16.png",
+   "file_vertical": "canon/maya/glyphs/num_16_v.png"
+  },
+  {
+   "id": "num_17",
+   "kind": "numeral",
+   "reading": "17",
+   "meaning": "number 17",
+   "construction": "3 bar(s) of five, 2 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_17.png",
+   "file_vertical": "canon/maya/glyphs/num_17_v.png"
+  },
+  {
+   "id": "num_18",
+   "kind": "numeral",
+   "reading": "18",
+   "meaning": "number 18",
+   "construction": "3 bar(s) of five, 3 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_18.png",
+   "file_vertical": "canon/maya/glyphs/num_18_v.png"
+  },
+  {
+   "id": "num_19",
+   "kind": "numeral",
+   "reading": "19",
+   "meaning": "number 19",
+   "construction": "3 bar(s) of five, 4 dot(s) of one; dots above bars",
+   "file": "canon/maya/glyphs/num_19.png",
+   "file_vertical": "canon/maya/glyphs/num_19_v.png"
+  },
+  {
+   "id": "pic_water",
+   "kind": "pictogram",
+   "reading": "-",
+   "meaning": "drinking water",
+   "spanish": "Agua potable",
+   "construction": "drop over a wave",
+   "file": "canon/maya/glyphs/pic_water.png"
+  },
+  {
+   "id": "pic_metro",
+   "kind": "pictogram",
+   "reading": "-",
+   "meaning": "metro / sakbih rail",
+   "spanish": "Metro",
+   "construction": "car on a viaduct deck",
+   "file": "canon/maya/glyphs/pic_metro.png"
+  },
+  {
+   "id": "pic_sakbe",
+   "kind": "pictogram",
+   "reading": "-",
+   "meaning": "footpath, sacbe walkway",
+   "spanish": "Paso peatonal",
+   "construction": "BIH road with footprints",
+   "file": "canon/maya/glyphs/pic_sakbe.png"
+  },
+  {
+   "id": "pic_exit",
+   "kind": "pictogram",
+   "reading": "-",
+   "meaning": "exit",
+   "spanish": "Salida",
+   "construction": "stepped corbel doorway with a stepped arrow",
+   "file": "canon/maya/glyphs/pic_exit.png"
+  },
+  {
+   "id": "pic_library",
+   "kind": "pictogram",
+   "reading": "-",
+   "meaning": "library, archive",
+   "spanish": "Biblioteca",
+   "construction": "open screenfold codex",
+   "file": "canon/maya/glyphs/pic_library.png"
+  },
+  {
+   "id": "pic_cenote",
+   "kind": "pictogram",
+   "reading": "-",
+   "meaning": "cenote, public well",
+   "spanish": "Cenote",
+   "construction": "well ring, stairs down, low water",
+   "file": "canon/maya/glyphs/pic_cenote.png"
+  },
+  {
+   "id": "pic_heat",
+   "kind": "pictogram",
+   "reading": "-",
+   "meaning": "heat shelter, shade",
+   "spanish": "Refugio de calor",
+   "construction": "K'IN sun over a corbel roof",
+   "file": "canon/maya/glyphs/pic_heat.png"
+  },
+  {
+   "id": "pic_market",
+   "kind": "pictogram",
+   "reading": "-",
+   "meaning": "market, payment",
+   "spanish": "Mercado",
+   "construction": "cacao pod",
+   "file": "canon/maya/glyphs/pic_market.png"
+  },
+  {
+   "id": "pic_info",
+   "kind": "pictogram",
+   "reading": "-",
+   "meaning": "information",
+   "spanish": "Información",
+   "construction": "speech scroll",
+   "file": "canon/maya/glyphs/pic_info.png"
+  },
+  {
+   "id": "pic_wc",
+   "kind": "pictogram",
+   "reading": "-",
+   "meaning": "toilets",
+   "spanish": "Sanitarios",
+   "construction": "figures in ipil (square neck) and in shirt and trousers",
+   "file": "canon/maya/glyphs/pic_wc.png"
+  },
+  {
+   "id": "pic_arrow",
+   "kind": "pictogram",
+   "reading": "-",
+   "meaning": "direction",
+   "construction": "three stepped blocks + shaft (stepped-triangle arrow); rotate in 90-degree steps only",
+   "file": "canon/maya/glyphs/pic_arrow.png"
+  },
+  {
+   "id": "cur_kakaw",
+   "kind": "currency",
+   "reading": "kakaw",
+   "meaning": "currency unit (cacao bean)",
+   "construction": "vertical bean with a knocked-out seam and a short top stroke",
+   "file": "canon/maya/glyphs/cur_kakaw.png"
+  },
+  {
+   "id": "cur_pati",
+   "kind": "currency",
+   "reading": "pati",
+   "meaning": "400 kakaw (cotton mantle unit)",
+   "construction": "folded cloth square with three woven stripes and a fringe",
+   "file": "canon/maya/glyphs/cur_pati.png"
+  },
+  {
+   "id": "cur_pay",
+   "kind": "currency",
+   "reading": "-",
+   "meaning": "contactless payment mark",
+   "construction": "kakaw bean with three arcs",
+   "file": "canon/maya/glyphs/cur_pay.png"
+  }
+ ],
+ "words": [
+  {
+   "id": "word_kakaw",
+   "block": {
+    "main": "syl_ka",
+    "dbl": true,
+    "sub": "syl_wa"
+   },
+   "transliteration": "ka-ka-wa",
+   "transcription": "kakaw",
+   "meaning": "cacao; currency",
+   "file": "canon/maya/glyphs/word_kakaw.png"
+  },
+  {
+   "id": "word_ha",
+   "block": {
+    "main": "HA",
+    "post": "syl_a"
+   },
+   "transliteration": "HA'-a",
+   "transcription": "ha'",
+   "meaning": "water",
+   "file": "canon/maya/glyphs/word_ha.png"
+  },
+  {
+   "id": "word_utsib",
+   "block": {
+    "main": "syl_tsi",
+    "pre": "syl_u",
+    "sub": "syl_bi"
+   },
+   "transliteration": "u-ts'i-b'i",
+   "transcription": "u ts'ib",
+   "meaning": "the writing/painting of (signature)",
+   "file": "canon/maya/glyphs/word_utsib.png"
+  },
+  {
+   "id": "word_sak",
+   "block": {
+    "main": "SAK"
+   },
+   "transliteration": "SAK",
+   "transcription": "sak",
+   "meaning": "white",
+   "file": "canon/maya/glyphs/word_sak.png"
+  },
+  {
+   "id": "word_bih",
+   "block": {
+    "main": "BIH"
+   },
+   "transliteration": "BIH",
+   "transcription": "bih",
+   "meaning": "road",
+   "file": "canon/maya/glyphs/word_bih.png"
+  },
+  {
+   "id": "word_huun",
+   "block": {
+    "main": "HUUN"
+   },
+   "transliteration": "HUUN",
+   "transcription": "huun",
+   "meaning": "book",
+   "file": "canon/maya/glyphs/word_huun.png"
+  },
+  {
+   "id": "word_naah",
+   "block": {
+    "main": "NAAH"
+   },
+   "transliteration": "NAAH",
+   "transcription": "naah",
+   "meaning": "house",
+   "file": "canon/maya/glyphs/word_naah.png"
+  },
+  {
+   "id": "word_kin",
+   "block": {
+    "main": "KIN"
+   },
+   "transliteration": "K'IN",
+   "transcription": "k'in",
+   "meaning": "sun, day, heat",
+   "file": "canon/maya/glyphs/word_kin.png"
+  },
+  {
+   "id": "word_chen",
+   "block": {
+    "main": "CHEN"
+   },
+   "transliteration": "CH'EN",
+   "transcription": "ch'en",
+   "meaning": "well, cenote",
+   "file": "canon/maya/glyphs/word_chen.png"
+  },
+  {
+   "id": "word_katun",
+   "block": {
+    "main": "KATUN"
+   },
+   "transliteration": "K'ATUN",
+   "transcription": "k'atun",
+   "meaning": "7,200-day period",
+   "file": "canon/maya/glyphs/word_katun.png"
+  },
+  {
+   "id": "emblem_ichkaansiho",
+   "block": {
+    "main": "place_ichkaansiho",
+    "pre": "KUH",
+    "sup": "AJAW_sup"
+   },
+   "transliteration": "K'UH-ICHKAANSIHO-AJAW",
+   "transcription": "k'uhul Ichkaansiho' ajaw",
+   "meaning": "emblem glyph of Ichkaansiho' (city badge, operator emblem)",
+   "file": "canon/maya/glyphs/emblem_ichkaansiho.png"
+  },
+  {
+   "id": "emblem_kusamil",
+   "block": {
+    "main": "place_kusamil",
+    "pre": "KUH",
+    "sup": "AJAW_sup"
+   },
+   "transliteration": "K'UH-KUSAMIL-AJAW",
+   "transcription": "k'uhul Kusamil ajaw",
+   "meaning": "emblem glyph of Kusamil (city badge, operator emblem)",
+   "file": "canon/maya/glyphs/emblem_kusamil.png"
+  },
+  {
+   "id": "emblem_chichen",
+   "block": {
+    "main": "place_chichen",
+    "pre": "KUH",
+    "sup": "AJAW_sup"
+   },
+   "transliteration": "K'UH-CHICHEN-AJAW",
+   "transcription": "k'uhul Chich'en ajaw",
+   "meaning": "emblem glyph of Chich'en (city badge, operator emblem)",
+   "file": "canon/maya/glyphs/emblem_chichen.png"
+  },
+  {
+   "id": "emblem_nojpeten",
+   "block": {
+    "main": "place_nojpeten",
+    "pre": "KUH",
+    "sup": "AJAW_sup"
+   },
+   "transliteration": "K'UH-NOJPETEN-AJAW",
+   "transcription": "k'uhul Nojpetén ajaw",
+   "meaning": "emblem glyph of Nojpetén (city badge, operator emblem)",
+   "file": "canon/maya/glyphs/emblem_nojpeten.png"
+  },
+  {
+   "id": "emblem_qumarkaj",
+   "block": {
+    "main": "place_qumarkaj",
+    "pre": "KUH",
+    "sup": "AJAW_sup"
+   },
+   "transliteration": "K'UH-QUMARKAJ-AJAW",
+   "transcription": "k'uhul Q'umarkaj ajaw",
+   "meaning": "emblem glyph of Q'umarkaj (city badge, operator emblem)",
+   "file": "canon/maya/glyphs/emblem_qumarkaj.png"
+  }
+ ],
+ "open": [
+  "Draw the remaining ~81 CV syllables and more logograms with an epigrapher before any longer text is used.",
+  "Real Maya-speaking advisers to review readings and Yucatec usage (planned project-wide)."
+ ]
+}

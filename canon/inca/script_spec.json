@@ -1,0 +1,617 @@
+{
+ "world": "inca",
+ "version": 1,
+ "date": "2026-10-25",
+ "board": "canon/inca/script_board.png",
+ "built_by": "scripts/script_boards/inca.py",
+ "status_of_writing": "Tawantinsuyu writes with two systems that both descend from real Inca practice: tocapu squares are ideograms (one square = one word or concept, a closed official set, not an alphabet) and the quipu is the number and ledger system (decimal knots, colour categories). Spoken Runa Simi is not spelled out phonetically on public signs; prose lives on quipu records and in speech. There are no Latin letters and no Arabic digits in-world.",
+ "panel_notes": {
+  "historian": "Grounded in: Locke 1912 (decimal knot code), Ascher and Ascher 1981 (colour, top cords as sums), Urton 2003 (binary features: ply, recto/verso attachment), Urton and Brezine 2005 (Puruchuco hierarchical sums), Hyland 2017 (Collata narrative khipus), Garcilaso 1609 (yellow = gold, red = soldiers). Tocapu: Dumbarton Oaks royal unku, about 300 cells nearly all different; meaning debated (identity, place, office); no proven phonetic reading, so an ideogram set is the defensible evolution, an alphabet is not. Twelve signs reuse ornament_ref cells; twelve are 2035 coinages in the same woven grammar (stepped edges, flat palette colours, a 12x12 module).",
+  "graphic_wayfinding": "Every sign differs by silhouette, not only colour (MIKHUY and UNU are mirrored for that reason); four-quarter suyu cells double as line colours; PURIY is the only rotating sign; numerals are knot numerals with zero drawn as an open ring on screens so it never vanishes.",
+  "futurist": "Five centuries of an unconquered state make the quipu the native data structure: the Great Quipu stores accounts as pendant trees with live top-cord sums; consent is visible as cords left unknotted.",
+  "fashion_production": "Dress and livery use ornament bands (6-8 cells, all different, any order); message bands (1-4 cells) appear only on signs, screens and packs. Renders cannot spell: prompts ask for separate tocapu squares and plain glowing panels; exact signs are composited in code."
+ },
+ "grammar": {
+  "ornament_band": "Dress, livery, architecture: 6 to 8 cells in a black frame, every cell a different motif, no repeats, never a continuous meander or spiral.",
+  "message_band": "Signs, screens, packs: 1 to 4 sign cells read left to right as WHAT, WHERE, WHICH WAY, then an optional knot numeral (count, platform, minutes, weight).",
+  "compounds": [
+   "T01 + any service = state-run version (e.g. T01 T13 state storehouse)",
+   "T11 + T12 = exit (door, then go)",
+   "T22 + T24 = protected mountain, no entry",
+   "T08 + suyu cell + numeral = rail line and platform"
+  ],
+  "checkerboard": "The full black-and-white checkerboard stays on honour and military dress; it is never a sign. T23 is its 3x3 miniature.",
+  "cell_frame": "Black frame about 1/14 of the cell; black gaps between cells about 1/9 of the cell (as ornament_ref)."
+ },
+ "signs": [
+  {
+   "id": "T01",
+   "name": "TAWANTINSUYU",
+   "meaning": "the state; public service, official",
+   "group": "I STATE AND PLACE",
+   "motif_key": "chakana",
+   "source": "ornament_ref row 2 cell 1",
+   "construction": "Red ground; black stepped cross (chakana) with three steps per corner; ochre centre square.",
+   "colours": {
+    "red": "#961C1E",
+    "black": "#1A1816",
+    "ochre": "#CC9428"
+   },
+   "usage": "Prefix for anything run by the state: ministries, storehouse network, courts, public transit operator. The only emblem of the realm (no flags, no crests).",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T01_tawantinsuyu.png"
+  },
+  {
+   "id": "T02",
+   "name": "QOSQO",
+   "meaning": "the navel: capital, city centre, you are here",
+   "group": "I STATE AND PLACE",
+   "motif_key": "navel",
+   "source": "ornament_ref row 2 cell 3",
+   "construction": "Ochre ground; black square ring; black central dot.",
+   "colours": {
+    "ochre": "#CC9428",
+    "black": "#1A1816"
+   },
+   "usage": "Qosqo as destination; on any map or panel it marks YOU ARE HERE. Centre of every district plan.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T02_qosqo.png"
+  },
+  {
+   "id": "T03",
+   "name": "CHINCHAYSUYU",
+   "meaning": "north-west quarter; northbound (Kitu)",
+   "group": "I STATE AND PLACE",
+   "motif_key": "suyu_nw",
+   "source": "new 2035 (four-quarter grammar)",
+   "construction": "Cream ground; north-west quadrant filled navy; small black centre square where the four quarters meet.",
+   "colours": {
+    "cream": "#EAE0C8",
+    "navy": "#263464",
+    "black": "#1A1816"
+   },
+   "usage": "Direction quarter on wayfinding and the colour/identity of the Chinchaysuyu transit lines (navy).",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T03_chinchaysuyu.png"
+  },
+  {
+   "id": "T04",
+   "name": "ANTISUYU",
+   "meaning": "north-east quarter; the forest, eastbound",
+   "group": "I STATE AND PLACE",
+   "motif_key": "suyu_ne",
+   "source": "new 2035 (four-quarter grammar)",
+   "construction": "Cream ground; north-east quadrant filled green; small black centre square.",
+   "colours": {
+    "cream": "#EAE0C8",
+    "green": "#286858",
+    "black": "#1A1816"
+   },
+   "usage": "Direction quarter; Antisuyu line colour (green).",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T04_antisuyu.png"
+  },
+  {
+   "id": "T05",
+   "name": "QOLLASUYU",
+   "meaning": "south-east quarter; Titicaca, the altiplano",
+   "group": "I STATE AND PLACE",
+   "motif_key": "suyu_se",
+   "source": "new 2035 (four-quarter grammar)",
+   "construction": "Cream ground; south-east quadrant filled red; small black centre square.",
+   "colours": {
+    "cream": "#EAE0C8",
+    "red": "#961C1E",
+    "black": "#1A1816"
+   },
+   "usage": "Direction quarter; Qollasuyu line colour (red).",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T05_qollasuyu.png"
+  },
+  {
+   "id": "T06",
+   "name": "KUNTISUYU",
+   "meaning": "south-west quarter; the coast, westbound",
+   "group": "I STATE AND PLACE",
+   "motif_key": "suyu_sw",
+   "source": "new 2035 (four-quarter grammar)",
+   "construction": "Cream ground; south-west quadrant filled ochre; small black centre square.",
+   "colours": {
+    "cream": "#EAE0C8",
+    "ochre": "#CC9428",
+    "black": "#1A1816"
+   },
+   "usage": "Direction quarter; Kuntisuyu line colour (ochre).",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T06_kuntisuyu.png"
+  },
+  {
+   "id": "T07",
+   "name": "ÑAN",
+   "meaning": "road, walkway, footpath, stairs",
+   "group": "II MOVEMENT",
+   "motif_key": "nan",
+   "source": "ornament_ref row 1 cell 8",
+   "construction": "Cream ground; wine stepped diagonal band, five steps from top-left to bottom-right.",
+   "colours": {
+    "cream": "#EAE0C8",
+    "wine": "#6E1423"
+   },
+   "usage": "Pedestrian routes, Qhapaq Ñan trails, stairways and terrace paths.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T07_nan.png"
+  },
+  {
+   "id": "T08",
+   "name": "ANTA ÑAN",
+   "meaning": "rail: railway, tram, metro (2035 coinage, \"metal road\")",
+   "group": "II MOVEMENT",
+   "motif_key": "rail",
+   "source": "ornament_ref row 1 cell 5",
+   "construction": "Purple ground; four cream horizontal bars.",
+   "colours": {
+    "purple": "#58285C",
+    "cream": "#EAE0C8"
+   },
+   "usage": "Stations, platforms, tram stops. Followed by a suyu cell for the line and a knot numeral for the platform.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T08_anta_nan.png"
+  },
+  {
+   "id": "T09",
+   "name": "WASKA",
+   "meaning": "rope: gondola, cable car, lift",
+   "group": "II MOVEMENT",
+   "motif_key": "cable",
+   "source": "new 2035",
+   "construction": "Black ground; ochre rope line near the top; short ochre hanger; red cabin block with a cream window band.",
+   "colours": {
+    "black": "#1A1816",
+    "ochre": "#CC9428",
+    "red": "#961C1E",
+    "cream": "#EAE0C8"
+   },
+   "usage": "Gondola stations to the carved hill districts, lifts, funiculars.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T09_waska.png"
+  },
+  {
+   "id": "T10",
+   "name": "TINKUY",
+   "meaning": "meeting: interchange, junction, chasqui relay, messages",
+   "group": "II MOVEMENT",
+   "motif_key": "cross_x",
+   "source": "ornament_ref row 1 cell 6",
+   "construction": "Black ground; ochre diagonal X; red centre square.",
+   "colours": {
+    "black": "#1A1816",
+    "ochre": "#CC9428",
+    "red": "#961C1E"
+   },
+   "usage": "Transfer points between lines, post and parcel relays, and the messages app on devices.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T10_tinkuy.png"
+  },
+  {
+   "id": "T11",
+   "name": "PUNKU",
+   "meaning": "door: entrance, exit, gate",
+   "group": "II MOVEMENT",
+   "motif_key": "door",
+   "source": "new 2035 (trapezoidal Inca door)",
+   "construction": "Wine ground; cream trapezoidal double-jamb doorway with a black trapezoid opening.",
+   "colours": {
+    "wine": "#6E1423",
+    "cream": "#EAE0C8",
+    "black": "#1A1816"
+   },
+   "usage": "Entrances and exits; EXIT is PUNKU followed by PURIY pointing away from the space.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T11_punku.png"
+  },
+  {
+   "id": "T12",
+   "name": "PURIY",
+   "meaning": "go: this way (the only sign that rotates)",
+   "group": "II MOVEMENT",
+   "motif_key": "chevron",
+   "source": "new 2035",
+   "construction": "Black ground; cream stepped chevron pointing right.",
+   "colours": {
+    "black": "#1A1816",
+    "cream": "#EAE0C8"
+   },
+   "usage": "Direction. Rotated in 90-degree steps only (right, left, up = straight on, down = below/stairs down).",
+   "rotatable": true,
+   "glyph": "canon/inca/glyphs/T12_puriy.png"
+  },
+  {
+   "id": "T13",
+   "name": "QOLLQA",
+   "meaning": "storehouse: allotment point, depot, supplies",
+   "group": "III SERVICES",
+   "motif_key": "quad_dots",
+   "source": "ornament_ref row 1 cell 4",
+   "construction": "Navy edge; four quadrants red/ochre/ochre/red, each with a cream dot (grain).",
+   "colours": {
+    "navy": "#263464",
+    "red": "#961C1E",
+    "ochre": "#CC9428",
+    "cream": "#EAE0C8"
+   },
+   "usage": "Storehouse allotment points (the moneyless economy), depots, supply lockers.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T13_qollqa.png"
+  },
+  {
+   "id": "T14",
+   "name": "QHATU",
+   "meaning": "market: exchange, trade, foreign trade desk",
+   "group": "III SERVICES",
+   "motif_key": "diamond_brown",
+   "source": "ornament_ref row 2 cell 2",
+   "construction": "Brown ground; cream diamond; small red diamond centre.",
+   "colours": {
+    "brown": "#694830",
+    "cream": "#EAE0C8",
+    "red": "#961C1E"
+   },
+   "usage": "Barter and exchange markets, the Rimaq trade houses, foreign-exchange desks for visitors.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T14_qhatu.png"
+  },
+  {
+   "id": "T15",
+   "name": "MIKHUY",
+   "meaning": "food: eating place, kitchen, farm terrace",
+   "group": "III SERVICES",
+   "motif_key": "terrace",
+   "source": "ornament_ref row 1 cell 3",
+   "construction": "Ochre ground; red stepped triangles in the top-left and bottom-right corners (terraces).",
+   "colours": {
+    "ochre": "#CC9428",
+    "red": "#961C1E"
+   },
+   "usage": "Eating places, canteens, state restaurants, farm produce.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T15_mikhuy.png"
+  },
+  {
+   "id": "T16",
+   "name": "UNU",
+   "meaning": "water: drinking water, fountain, washrooms, baths",
+   "group": "III SERVICES",
+   "motif_key": "channel",
+   "source": "ornament_ref row 2 cell 4 (mirrored)",
+   "construction": "Navy ground; cream stepped triangles in the top-right and bottom-left corners (mirror of MIKHUY).",
+   "colours": {
+    "navy": "#263464",
+    "cream": "#EAE0C8"
+   },
+   "usage": "Drinking fountains, washrooms, baths, water channels. Mirrored from MIKHUY so the pair differs by shape, not only colour.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T16_unu.png"
+  },
+  {
+   "id": "T17",
+   "name": "HAMPI",
+   "meaning": "medicine: clinic, pharmacy, first aid",
+   "group": "III SERVICES",
+   "motif_key": "seed",
+   "source": "new 2035",
+   "construction": "Green ground; cream stepped disc ring (woven circle); red centre square.",
+   "colours": {
+    "green": "#286858",
+    "cream": "#EAE0C8",
+    "red": "#961C1E"
+   },
+   "usage": "Clinics, hospitals, pharmacies, first aid. Never a cross of any kind.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T17_hampi.png"
+  },
+  {
+   "id": "T18",
+   "name": "TAMPU",
+   "meaning": "way station: lodging, hotel, home",
+   "group": "III SERVICES",
+   "motif_key": "kancha",
+   "source": "ornament_ref row 1 cell 7",
+   "construction": "Green edge; cream square ring; red square; cream centre dot (a kancha courtyard seen from above).",
+   "colours": {
+    "green": "#286858",
+    "cream": "#EAE0C8",
+    "red": "#961C1E"
+   },
+   "usage": "Lodgings and hotels (heirs of the tampu), housing compounds, home on a device.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T18_tampu.png"
+  },
+  {
+   "id": "T19",
+   "name": "KHIPU",
+   "meaning": "record: information point, data, the Great Quipu",
+   "group": "IV RECORD, SACRED AND SAFETY",
+   "motif_key": "khipu",
+   "source": "new 2035 (quipu pictogram)",
+   "construction": "Cream ground; black main cord across the top; five pendant cords (red, ochre, green, navy, wine) with black knots.",
+   "colours": {
+    "cream": "#EAE0C8",
+    "black": "#1A1816",
+    "red": "#961C1E",
+    "ochre": "#CC9428",
+    "green": "#286858",
+    "navy": "#263464",
+    "wine": "#6E1423"
+   },
+   "usage": "Information points, ledgers, archives, any screen of the Great Quipu; the record icon on devices.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T19_khipu.png"
+  },
+  {
+   "id": "T20",
+   "name": "YACHAY",
+   "meaning": "learning: school, library, museum",
+   "group": "IV RECORD, SACRED AND SAFETY",
+   "motif_key": "steps",
+   "source": "new 2035",
+   "construction": "Wine ground; a stepped triangle of squares (one ochre on top, two then three cream below).",
+   "colours": {
+    "wine": "#6E1423",
+    "cream": "#EAE0C8",
+    "ochre": "#CC9428"
+   },
+   "usage": "Schools (yachay wasi), universities, libraries, museums.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T20_yachay.png"
+  },
+  {
+   "id": "T21",
+   "name": "INTI",
+   "meaning": "the sun: the sacred zone, festival, solstice",
+   "group": "IV RECORD, SACRED AND SAFETY",
+   "motif_key": "diamond_red",
+   "source": "ornament_ref row 1 cell 1",
+   "construction": "Red ground; ochre diamond; black diamond centre.",
+   "colours": {
+    "red": "#961C1E",
+    "ochre": "#CC9428",
+    "black": "#1A1816"
+   },
+   "usage": "Marks the one sacred zone (Qorikancha), Inti Raymi and festival routes. Never on commercial goods.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T21_inti.png"
+  },
+  {
+   "id": "T22",
+   "name": "APU",
+   "meaning": "mountain lord: protected ground, do not carve",
+   "group": "IV RECORD, SACRED AND SAFETY",
+   "motif_key": "peak",
+   "source": "new 2035",
+   "construction": "Navy ground; stepped tan mountain with a cream snow cap.",
+   "colours": {
+    "navy": "#263464",
+    "tan": "#82643E",
+    "cream": "#EAE0C8"
+   },
+   "usage": "Protected mountain ground, trailheads, consent boundaries. APU + HARKAY = no entry beyond, by the mountain.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T22_apu.png"
+  },
+  {
+   "id": "T23",
+   "name": "QHAWAQ",
+   "meaning": "watcher: guard, police, emergency help",
+   "group": "IV RECORD, SACRED AND SAFETY",
+   "motif_key": "checker3",
+   "source": "ornament_ref row 1 cell 2",
+   "construction": "Cream ground; 3x3 checker with five black squares (corners and centre), the honour checker in miniature.",
+   "colours": {
+    "cream": "#EAE0C8",
+    "black": "#1A1816"
+   },
+   "usage": "Guards, police posts, emergency call points. Derived from the honour checkerboard, which itself stays on dress only.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T23_qhawaq.png"
+  },
+  {
+   "id": "T24",
+   "name": "HARKAY",
+   "meaning": "block: caution, danger, stop, closed",
+   "group": "IV RECORD, SACRED AND SAFETY",
+   "motif_key": "hourglass",
+   "source": "new 2035",
+   "construction": "Ochre ground; two black stepped triangles meeting point to point (blocking hourglass).",
+   "colours": {
+    "ochre": "#CC9428",
+    "black": "#1A1816"
+   },
+   "usage": "Hazards, closed routes, stop lines, works zones; after APU it means the mountain forbids entry.",
+   "rotatable": false,
+   "glyph": "canon/inca/glyphs/T24_harkay.png"
+  }
+ ],
+ "quipu": {
+  "structure": {
+   "main_cord": "the record spine, light tan",
+   "pendant_cords": "hang down, one account each",
+   "top_cords": "rise up; value = sum of a group of pendants",
+   "subsidiary_cords": "tied to a pendant; a qualifier or sub-count"
+  },
+  "place_values": "Decimal. Units farthest from the main cord, then tens, hundreds, thousands toward it (top cords read upward).",
+  "knots": {
+   "single": "one per unit in tens, hundreds, thousands places",
+   "long": "2 to 9 turns, units place only",
+   "figure_eight": "value 1 in the units place",
+   "none": "empty place = zero"
+  },
+  "attachment_2035": "recto (front) attachment = intake/credit; verso (back) = allotment/debit (extension of Urton's observed binary).",
+  "colour_key": [
+   {
+    "colour": "cream",
+    "hex": "#EAE0C8",
+    "category": "people: households, census, citizens",
+    "note": "natural undyed cotton, the commonest historic cord"
+   },
+   {
+    "colour": "green",
+    "hex": "#286858",
+    "category": "crops and food: harvests, storehouse food",
+    "note": ""
+   },
+   {
+    "colour": "ochre",
+    "hex": "#CC9428",
+    "category": "metals and energy: mines, lithium, power",
+    "note": "Garcilaso (1609): yellow cords counted gold"
+   },
+   {
+    "colour": "red",
+    "hex": "#961C1E",
+    "category": "labour and defence: mit'a turns, guard",
+    "note": "Garcilaso: red cords counted soldiers"
+   },
+   {
+    "colour": "navy",
+    "hex": "#263464",
+    "category": "water: glaciers, rain, channels, reservoirs",
+    "note": ""
+   },
+   {
+    "colour": "tan",
+    "hex": "#82643E",
+    "category": "herds and fibre: llamas, alpacas, wool",
+    "note": ""
+   },
+   {
+    "colour": "brown",
+    "hex": "#694830",
+    "category": "earth and stone: land, inside the mountain",
+    "note": "the cords the Great Quipu wants to knot"
+   },
+   {
+    "colour": "purple",
+    "hex": "#58285C",
+    "category": "offerings and ritual: huacas, festivals",
+    "note": ""
+   },
+   {
+    "colour": "wine",
+    "hex": "#6E1423",
+    "category": "goods in transit: freight, chasqui parcels",
+    "note": ""
+   },
+   {
+    "colour": "black",
+    "hex": "#1A1816",
+    "category": "time: days, turns, the calendar",
+    "note": ""
+   }
+  ],
+  "worked_example": {
+   "pendant_1": {
+    "colour": "green",
+    "value": 3705,
+    "knots": "3 single (thousands), 7 single (hundreds), none (tens), long knot of 5 turns (units)",
+    "reads": "maize sacks"
+   },
+   "pendant_2": {
+    "colour": "green",
+    "value": 1021,
+    "knots": "1 single, none, 2 single, figure-eight",
+    "reads": "chuño sacks"
+   },
+   "top_cord": {
+    "colour": "green",
+    "value": 4726,
+    "knots": "4 single, 7 single, 2 single, long knot of 6",
+    "reads": "sum of the green pendants"
+   },
+   "pendant_3": {
+    "colour": "cream",
+    "value": 48,
+    "reads": "households"
+   },
+   "subsidiary": {
+    "colour": "red",
+    "value": 12,
+    "reads": "of the 48 households, 12 on mit'a turn"
+   }
+  }
+ },
+ "knot_numerals": {
+  "use": "Screens, signs, livery, packaging: the only numerals in-world.",
+  "construction": "A short vertical cord; places stacked top (highest) to bottom (units). Upper places: dots (single knots). Units: figure-eight for 1, capsule with 2-9 turn marks for 2-9. On screens zero is drawn as an open ring.",
+  "clock": "hours and minutes as two numerals side by side (14 and 5 = 14:05).",
+  "glyphs": {
+   "N0_light": "canon/inca/glyphs/knot_numeral_0_light.png",
+   "N1_light": "canon/inca/glyphs/knot_numeral_1_light.png",
+   "N2_light": "canon/inca/glyphs/knot_numeral_2_light.png",
+   "N3_light": "canon/inca/glyphs/knot_numeral_3_light.png",
+   "N4_light": "canon/inca/glyphs/knot_numeral_4_light.png",
+   "N5_light": "canon/inca/glyphs/knot_numeral_5_light.png",
+   "N6_light": "canon/inca/glyphs/knot_numeral_6_light.png",
+   "N7_light": "canon/inca/glyphs/knot_numeral_7_light.png",
+   "N8_light": "canon/inca/glyphs/knot_numeral_8_light.png",
+   "N9_light": "canon/inca/glyphs/knot_numeral_9_light.png",
+   "P1_light": "canon/inca/glyphs/knot_place_1_light.png",
+   "P2_light": "canon/inca/glyphs/knot_place_2_light.png",
+   "P3_light": "canon/inca/glyphs/knot_place_3_light.png",
+   "P4_light": "canon/inca/glyphs/knot_place_4_light.png",
+   "P5_light": "canon/inca/glyphs/knot_place_5_light.png",
+   "P6_light": "canon/inca/glyphs/knot_place_6_light.png",
+   "P7_light": "canon/inca/glyphs/knot_place_7_light.png",
+   "P8_light": "canon/inca/glyphs/knot_place_8_light.png",
+   "P9_light": "canon/inca/glyphs/knot_place_9_light.png",
+   "N0_dark": "canon/inca/glyphs/knot_numeral_0_dark.png",
+   "N1_dark": "canon/inca/glyphs/knot_numeral_1_dark.png",
+   "N2_dark": "canon/inca/glyphs/knot_numeral_2_dark.png",
+   "N3_dark": "canon/inca/glyphs/knot_numeral_3_dark.png",
+   "N4_dark": "canon/inca/glyphs/knot_numeral_4_dark.png",
+   "N5_dark": "canon/inca/glyphs/knot_numeral_5_dark.png",
+   "N6_dark": "canon/inca/glyphs/knot_numeral_6_dark.png",
+   "N7_dark": "canon/inca/glyphs/knot_numeral_7_dark.png",
+   "N8_dark": "canon/inca/glyphs/knot_numeral_8_dark.png",
+   "N9_dark": "canon/inca/glyphs/knot_numeral_9_dark.png",
+   "P1_dark": "canon/inca/glyphs/knot_place_1_dark.png",
+   "P2_dark": "canon/inca/glyphs/knot_place_2_dark.png",
+   "P3_dark": "canon/inca/glyphs/knot_place_3_dark.png",
+   "P4_dark": "canon/inca/glyphs/knot_place_4_dark.png",
+   "P5_dark": "canon/inca/glyphs/knot_place_5_dark.png",
+   "P6_dark": "canon/inca/glyphs/knot_place_6_dark.png",
+   "P7_dark": "canon/inca/glyphs/knot_place_7_dark.png",
+   "P8_dark": "canon/inca/glyphs/knot_place_8_dark.png",
+   "P9_dark": "canon/inca/glyphs/knot_place_9_dark.png",
+   "K_single": "canon/inca/glyphs/knot_single.png",
+   "K_long5": "canon/inca/glyphs/knot_long5.png",
+   "K_figure_eight": "canon/inca/glyphs/knot_figure_eight.png"
+  }
+ },
+ "applications": {
+  "wayfinding": "Matte bronze frame, black glass face; one message band per row; knot numeral in its own dark box to the right; Chinese line only at transit hubs, ports, borders and hospitals.",
+  "device_screen": "Home screen of tocapu app cells (black-framed squares); clock and counts as knot numerals; notification = a short red cord; dock = mini quipu of unread counts by colour.",
+  "great_quipu": "Dark console: glowing main cord across the top, pendants in category colours with bright knot nodes, top cords with live sums, header ornament band. Brown cords for the inside of the mountain are dashed and unknotted (consent withheld).",
+  "packaging": "Kraft or cream pack with a message band (contents, origin quarter), weight as a knot numeral and a real cord tag (the storehouse record). Export packs add one small Chinese line.",
+  "livery": "Matte dark bronze body; waist ornament band of 8 different cells; line identity at the nose = suyu cell + knot numeral; sill stripe in the suyu colour."
+ },
+ "second_language": {
+  "language": "Chinese (Silver Route partner)",
+  "rule": "Smaller (max 40% of the cell height), always under a tocapu band, never alone; only at transit hubs, ports, borders, hospitals and on export packs.",
+  "examples": {
+   "铁路 · 往中心 · 二号站台": "rail, to the centre, platform 2",
+   "高原冻干土豆": "highland freeze-dried potato (export pack)"
+  },
+  "in_renders": "Never. Krea renders stay text-free; this line exists only on this board and in code overlays."
+ },
+ "caption_rules": [
+  "Bible captions stay out-of-world: English, scripts/caption.py style (DejaVu Sans Bold, dark rounded box, bottom-left).",
+  "A caption naming a sign concept may lead with that glyph PNG at caption height (e.g. the T13 cell before STOREHOUSE).",
+  "In-world signage added in code: composite glyph PNGs onto plain glowing panels in the render with a perspective warp; message bands of 1-4 cells; numbers only as knot numerals.",
+  "Never composite signs onto clothing, faces or moving crowds; dress bands stay as rendered ornament.",
+  "Never add Latin letters or Arabic digits to an in-world surface; never show the Chinese line without its tocapu band."
+ ],
+ "render_rules": {
+  "prompt_sentence": "Signs are plain glowing panels or black-framed bands of separate square tocapu cells, each cell a different flat geometric motif in red, wine, ochre, cream, navy, green, purple and brown; numbers appear only as short knotted cords; no letters, digits or characters.",
+  "reference": "This board may be attached as an extra reference image for sign-heavy panels (stations, Great Quipu, devices); the wardrobe sheet and ornament sheet stay references 1 and 2."
+ }
+}
