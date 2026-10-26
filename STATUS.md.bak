@@ -1,0 +1,157 @@
+# STATUS — 25 Oct 2026 (Claude Code; r19-r37 done, script boards built, Bible v27)
+
+The Visual Bible is published as **version 12**. All four worlds sit at A- or better on almost every layer after the 19–24 Oct
+full review + fix pass. This file says exactly what is done, what is paused, and what to do next, in order.
+
+## 1. Done — do NOT redo
+- **Canon per world** locked and corrected by expert panels (docs/canon/<world>.md): dress code (people_block), occasion
+  dress, world grammar, ornament sheet (code-drawn, verified not a Greek key), canon changes (e.g. Templo Mayor TWO stairs,
+  turquoise Maya blue, matte bronze never gold for Inca, Maya round Postclassic columns allowed / classical capitals and
+  Roman arches banned, drought everywhere in the Maya world).
+- **Every Bible image re-rendered or patched** in the fix pass (rounds r14–r18). Current sources: renders/manifest.json →
+  current_bible, and the table in each docs/canon/<world>.md. All current images, incl. patched grids: renders/current/<world>/<slot>.jpg (+ _captioned.jpg).
+- **Wardrobe sync** (13 Oct): all people follow the wardrobe sheets; the everyday sheet is the master reference.
+- **Maps**: every world has a global map of its own universe + a regional map (bible/maps). Logic fixed: successor states
+  instead of 2035 "colonies"; Inca and Maya North America colonised; one China colour (vermilion). Names decided 24 Oct:
+  Sultanate of Maynila (Mexica universe), New England (Haudenosaunee), Alleghania + Rupert's Land (Inca), Columbia +
+  Upper Canada (Maya). No name repeats across universes.
+- **Bible structure** identical across the four worlds; Travellers tab separate; "Still to make" lists per world.
+- **Haudenosaunee fresh QA (qa2)** done and its major defects fixed on 24 Oct (gate runner now carries wampum instead of a
+  scalp-like object, riveters' anatomy, lacrosse two sticks, hydrofoil foils, ferry pilot logo cap).
+- **Inca fresh QA (qa2)** done — findings NOT yet fixed (see 2b).
+
+## 2. Done in Claude Code, 25 Oct (r19-r25) — Bible is version 16
+- Mexica and Maya qa2 done (reviews/mexica_qa2.json, maya_qa2.json); urban-scale review done (reviews/urban_scale_r19.md/.json); scale rule added to docs/03-production-rules.md and every docs/canon/<world>.md.
+- Renders: r20 Haudenosaunee pilot, r21 scale round (9 scale shots + 19 panels), r22 QA-fix panels (12), r24 Inca infra v2, r25 Haudenosaunee infra v2. Assembled into renders/current/<world>/ (r23), QA3 on all four worlds (reviews/*_qa3.json), tiny retouches (originals in work/r25/orig*), Bible rebuilt with 3 scale-shot cards per world, published v14-v16.
+- Maya arch_t2 panel 2 stays the original 1950s airport (QA's mismatch note was wrong for a timeline).
+- Rendering route: krea-renderer agent + scripts/fetch_results.py (Krea MCP, workspace compute). Repo: private GitHub thelau/four-suns (Git LFS).
+
+## 2a. Expert re-grade + second fix pass (r26-r29), done
+- Expert re-grades per world (reviews/<world>_grades_r25.json): Mexica cities was B (Templo Mayor drawn as two pyramids) -> re-rendered (r26); Inca Rimaq, Inti Raymi litter, context p4/p6 re-rendered (r27); Maya timeline2 p6 flags, housing p1, context p2/p9 re-rendered (r28); Haudenosaunee cities p3/p5 re-rendered (r29). All pasted, re-captioned, in the Bible (published v20).
+- Canon additions by the expert panels (logged in docs/02-decisions-log.md): Templo Mayor massing (one pyramid, two stairs, no dome); Inca coast flat terraces + Chimu friezes; Haudenosaunee white-pine emblem only on vehicles and rigid gable plaques, never banners.
+- NOT QA'd yet after r26-r29 (image-qa on the pasted panels is the next check).
+
+## 2b. Still open (small)
+- Mexica scale_dusk / scale_rush / scale_infra: one small pseudo-text mark each (inpaint smeared; re-render with "no text on shrines, awnings, boats" if wanted).
+- Maya everyday p9 sneaker stripes; Mexica arch_t2 p6 faint streak; Inca arch_t2 1900s/1930s panels show 2035 clothes (note for next pass).
+- Append docs/05-review-history.md section to the Docs "Expert review" tab (Docs connector not used).
+
+## 3. Open decisions for Laurent (ask ONE at a time, in this order, each with a recommendation; none blocks §4)
+- Mexica universe map: split "Brazil and Southern Republics" into named states (map panel can propose).
+- Haudenosaunee universe map: fur-trade posts on the Pacific coast and Hudson Bay — yes/no.
+- (Later) which world becomes the pilot episode; real Indigenous advisers (planned, not started).
+
+## 4. Next actions, in order
+1. image-qa (one world at a time) on the r26-r29 pasted panels; then update the grade text in the Bible from reviews/*_grades_r25.json.
+2. Close 2b items if wanted; ask Laurent the open map decisions (section 3), one at a time.
+3. Start the must-haves (docs/07-roadmap.md): a. script and signage boards in code; b. traveller sheets Inca/Maya/Haud + crossing key frames; c. world centrepieces; d. AI/devices grids, governance, religion.
+
+## 5. Known small nits (accepted for now, fix opportunistically)
+Mexica: mosaic-bright facades and thin hip belts in the street grid; slightly ornate summit temple in vehicles.
+Inca: 1950s envoy reads as a Western overcoat; slightly tiered 2035 towers in architecture timeline 2; junk-style batten sails at Rimaq (kept as China trade).
+Maya: heat capes slightly crochet-like; ballgame ball should be dark solid rubber in the everyday sheet.
+Haudenosaunee: wardrobe timeline 1 has letter-like squiggles on three cuffs/hems (inpaint attempt smeared, reverted); gustoweh silver band not visible.
+
+## 6. Publishing the Visual Bible
+- bible/four-suns-visual-bible.html in this repo == published version 12 (rebuilt from the same data on 24 Oct).
+- To update in place you need an Artifact tool (claude.ai / Claude app sessions have it): read the live artifact first
+  (action "read", url below), then publish file_path=bible/four-suns-visual-bible.html with url=<artifact url> and
+  files = every bible/maps/*.jpg and bible/full/*.jpg as "maps/<name>" and "full/<name>". Without that tool: rebuild
+  locally and tell Laurent; he can ask a claude.ai session to publish, or open the HTML directly (fully self-contained
+  except the map and full-res links).
+
+## 7. Accounts and services
+- Krea workspace (Enterprise, Publicis). Laurent is a workspace admin; his member monthly compute cap was raised on 19 Oct.
+  Rendering goes ONLY through the Krea MCP (OAuth, workspace compute): `krea-renderer` agent + `scripts/fetch_results.py`.
+  `scripts/krea_render.py` / KREA_API_TOKEN draw a separate API balance — never use them (docs/06-cost-and-tools.md).
+- Visual Bible artifact: https://claude.ai/artifact/7JHkSgwNJEtGvPZkzMFvcL (private to Laurent).
+- Doc: Claude Docs project 2c714825-4e53-4f20-adf9-d5e89aaed6d8, Expert review body node e9896e19-c185.
+
+
+## 2c. QA4 and map pass (25 Oct 2026, Bible v21)
+- image-qa on r26-r29 panels, all four worlds (reviews/*_qa4.json). Fixed: Mexica scale_dusk re-rendered (r30, one pyramid, no dome); Inca context p4/p6 re-rendered (r31, flat/Andean roofs); Maya arch35 p1 re-rendered (r32, drought canon, no pool). Haudenosaunee passed.
+- Maps: Mexica "Brazil and Southern Republics" split into Brasil, Amazon Confederacies, Muisca Union, Carib League, Guarani Confederation, Wallmapu. Haudenosaunee regional map gains 6 fur-trade posts and the colonial contact line (names logged in docs/02-decisions-log.md; Laurent can veto).
+- Grade text refreshed from reviews/*_grades_r25.json plus qa4. Notes marked "not yet checked" mean the r30-r32 re-renders have no QA yet.
+- Still open (minor): Mexica arch_t2 p6 smoke streak; Maya arch_t2 p1 banners, context p9 clones, everyday p9 sneaker stripes; Inca 1900s/1930s 2035 clothes; Haud tram windscreen mark; Amazon/Guarani border at 16.5S is a straight line.
+- Maps need shapely/matplotlib/pillow (venv); cache maps/cache/geo.pkl rebuilt.
+
+## 2d. Minor items closed (r33-r34, Bible v22)
+Re-rendered as single frames and pasted: Maya arch_t2 p1 (no banners), Maya context p9 (distinct women), Maya everyday p9 (plain footwear), Inca arch_t2 p1/p2 (period clothes), Mexica arch_t2 p6 (no smoke), Haud scale_rush (no banners, no tram text; r34). Looked at by Claude, no image-qa run yet on these.
+Still open: Amazon/Guarani map border is a straight line; Inca arch_t2 later panels not checked for clothing; optional forensic QA of r30-r34 renders.
+
+## 2e. QA5 pass, all three leftovers closed (Bible v23)
+- Amazon/Guarani and Muisca/Carib/Amazon borders now follow real geography (hand-built watershed lines); overlap QC 0.
+- image-qa on every r30-r37 render (reviews/*_qa5.json). Fixed: Maya 1930s panel had two Latin crosses on the colonnade (r35, re-rendered); Inca 1950s hospital and 1990s cable bridge had 2035 clothes and a Greek-key meander (r36/r37); Inca context p6 spire removed. Mexica dusk, Mexica 1985 panel, Haud rush hour, Maya drought tower, context p9, everyday p9 pass.
+- Whole Inca timeline 2 checked for era clothing: pass.
+- Grade text updated. Nothing known is open except accepted minors (stray wires in Haud rush, soft hands in a few Inca panels).
+
+## 2f. Roadmap must-have 1 DONE: script and signage boards (Bible v24)
+Built in code (scripts/script_boards/*.py), per world: canon/<world>/script_board.png (4K), script_spec.json (sign inventory and caption rules), glyphs/ (transparent PNGs). Mexica: Nahua logographic + rebus place glyphs, 20 day signs, dot/flag/feather/pouch numerals (roadmap's "bars" corrected: bars are Maya). Inca: 24 tocapu ideograms + quipu key. Maya: logosyllabic blocks, bar-and-dot, Tzolk'in/Haab'. Haud: 24 wampum signs, nine clan symbols, bead-string numerals; Hiawatha and Two Row reserved as ornament bands only.
+To verify with native/cultural advisers before filming: Chinese lines (Mexica 3 phrases, Inca 2), Spanish lines (Maya), Haud per-nation clan lists, Inca 12 new tocapu meanings.
+Next must-haves: traveller sheets + crossing key frames (Inca, Maya, Haud), AI/devices grids, religion/calendar, governance; world centrepieces. Use canon/<world>/glyphs for code-added signs; renders still show plain blank panels.
+
+## 2g. Roadmap must-have 3 DONE: AI, devices and media grids (Bible v25)
+One 3x3 grid per world on the central tension (canon/<world>/ai_tension.md): Mexica obsidian-mirror AI, "pohua" rule (AI counts, only a human tonalpouhqui reads); Inca Great Quipu, "knot-giver" rule (it only adds knots people tie; unknotted brown cord = consent withheld, not zero); Maya paired leaves (cream = remembered k'atun, turquoise = measured water), only a human day-keeper speaks prophecy; Haudenosaunee seventh-generation bead wall, the AI is "a record, not a voice", no seat at the fire, clan adoption of an AI only by clan mothers.
+QA took 2-3 rounds each (first passes had generic Western office kit, excavator-like robots, lush green in the drought year, pools, Western hats, meander-like friezes, towers over the 5-storey cap, emblems on clothing). Lessons are in the briefs for later grids: no office kit, no excavator/military machines, no emblems on clothes, dry forest for Maya.
+Overrides logged: Inca panels 6,7,9 QA meander flag judged tocapu cells (reviews/inca_qa6_ai.json). Accepted minors: tiny pine mark on a Haud jacket (panel 5), Maya panel 9 crowd smear.
+Remaining must-haves: religion and ritual calendar, governance and law, world centrepieces; traveller sheets deferred (worlds first).
+
+## 2h. Roadmap must-haves 4 and 5 DONE: religion and calendar, governance and law (Bible v26)
+Two 3x3 grids per world (8 grids, 72 panels). One-page index: docs/09-religion-governance-index.md; full reasoning canon/<world>/religion_governance.md (every invented institution tagged). Prompt-failure lessons for future briefs: docs/08-prompt-lessons.md.
+QA rounds: 2-3 per grid; reviews/*_qa8_relgov.json then *_qa9_relgov.json. Final state: all 72 panels pass QA, minors only (pennant-like pole panels in Haud rel 4, faint hull patch Haud gov 7, dotted marks on a hull in Maya rel 7, smudged marks on a box in Maya gov 8, scribbles on a record sheet in Mexica rel 6, small tiled eave and pale colonnade in the far Mexica embassy gateways).
+Overrides: none this round (QA's Mexica court and embassy flags were fixed by re-render).
+To verify with advisers before filming: all Nahuatl/Quechua/Maya/Haudenosaunee names for invented offices, Mexica calendar drift dates, Wayeb' dates, Haud clan lists and sacred-boundary check, Inca 1533 treaty framing.
+Remaining roadmap: world centrepieces (Grand Council hall is partly covered; Great Quipu hall covered; Maya library covered), economy/money, interiors, health, rural, foreigners, military, sport/music, props; traveller sheets (deferred by Laurent: worlds first).
+
+## 2i. Economy and interiors DONE (Bible v27); Haud wardrobe sheet corrected
+Two grids per world (72 more panels): canon/<world>/economy_interiors.md. Mexica: cacao counts, cloth carries, silver keeps; Inca: no coin, the labour day in knots, four limits; Maya: kakaw plus a free 50-litre water ration per wristband, water draw-rights traded by open cry; Haud: wampum is record not money, money is the tally, no stock exchange. Interiors are andesite/limestone/tezontle/timber, never generic Western.
+IMPORTANT FIX: the approved Haudenosaunee everyday wardrobe sheet itself contained a pine emblem + skyline band (ferry pilot) and a Tree-of-Peace jersey, which leaked tree prints onto garments in 8+ panels. Panels 8 and 9 were re-rendered (no tree, no scene print) and the corrected sheet is the reference for all new Haud renders: hosted URL in renders/manifest.json references.hau_everyday_sheet_v2. Earlier Haud grids (AI, religion, governance) were QA'd and fixed panel by panel but were rendered with the old sheet; a spot re-check of any remaining tree prints is advisable if you reuse them in the film.
+Prompt lessons per world are in docs/08-prompt-lessons.md.
+Remaining roadmap: health, rural/farming, foreigners/diversity, defence, sport/music, props; traveller sheets (deferred by Laurent: worlds first); world centrepiece key frames.
+Needs human review before filming: all invented institutions and names (consultants), Chinese/Spanish lines on the script boards, Haud sacred-boundary check.
+
+## 2j. Encyclopedia round (25-26 Oct 2026) -- state
+Laurent's brief: Bible = image-led visual encyclopedia (Wikipedia section list only), more city views, seasons, tourists, QA everything, travellers cancelled.
+DONE: transport sweep + fixes (all four worlds); Haud tree-print fixes + corrected wardrobe sheet; atlas chapters 1-7 per world installed (28 grids): from above, districts, people, day and night, inside the transport, seasons, tourists (canon/<world>/atlas_ch1-4.md, atlas_ch5-7.md, atlas_factboard.md); arch/ward timeline file collision fixed (scripts/bible_set_image.py); hi-res click-through for every card.
+IN PROGRESS: leftover grids per world (health and education, rural life, defence, sport/music/objects; work/r108 Mexica, r109 Inca, r110 Maya, r112 Haud; prose canon/<world>/leftovers.md): rendered, QA in progress, fixes then install via work/atlas_apply.py; code-drawn city fact boards (scripts/script_boards/factboard_<world>.py).
+NEW BUILD: bible/template_enc.html, bible/build_enc.py, bible/enc_sections.json (encyclopedia), scripts/package_encyclopedia.py -> bible/pub/ (index.html 135 KB, thumbs, full at 2880px q82; batches in bible/pub/publish_batches.json). NOT YET PUBLISHED: publish pub/index.html with batch 1, then the other batches to the same url. Add cards via bible_set_image.py then rerun package_encyclopedia.py.
+Tools made: work/single_from_grid.py (single-frame job from a grid prompt), work/paste_back.py, work/apply_fixes.py, work/atlas_apply.py (assemble + caption + Bible card), work/prep_grids.py, work/sheet_fixes.py.
+Lessons: docs/08-prompt-lessons.md (animals, instruments, visitors, tower kit, wires).
+
+## 2k. Encyclopedia published (25 Oct 2026, v36)
+Artifact https://claude.ai/artifact/7JHkSgwNJEtGvPZkzMFvcL is now the image-led encyclopedia (bible/pub, built by scripts/package_encyclopedia.py).
+All leftover grids (health/education, rural, defence, sport/music/objects) QA'd (reviews/*_qa17_lea_*.json), 40 panels re-rendered
+(work/r113-r115), installed as cards; four code-drawn city fact boards in the infobox. Not yet re-QA'd: the r113-r115 re-renders
+(viewed by Claude only). Open: Inca defence panel 3 hull strip may still read as flags; Haud defence/leisure minor retouches;
+atlas_factboard.md inconsistencies (Mexica rain 837 vs 839; Haud students 45,000; Maya Tecoh 20 vs 16.5 m); fact boards use DejaVu font;
+Maya seasons panel 2 equinox shadow unclear. Review by Laurent next.
+
+## 2l. Expert-QA round, aerials, variation sheets, display (25 Oct 2026, late)
+Done: expert roster (.claude/agents: transport-systems-qa, built-environment-qa, material-culture-qa, nature-environment-qa, photo-realism-qa, world-expert-<world>); all four atlas_above grids and transport panels re-rendered; round-2 rulings (reviews/ruling2_*.json) rendered and installed; 24 wardrobe variation sheets + panel fixes; 8 public-display grids (work/r122); simulated adviser reviews (docs/11-*).
+Tools: work/build_rerender.py (ruling -> jobs), work/install_world.py (install any world's re-renders), work/grid_patch.py, work/install_var.py, work/install_display.py.
+Known residual: final built-env QA (reviews/final_builtenv_*.json) still flags distant-skyline and roof drifts in a few panels; Maya QA's far-background mast/arch notes were not chased; Haud seasons/districts/cities notes (lattice tower, gabled houses, pennants) not yet re-rendered.
+
+## 2m. 26 Oct 2026: guardians, timelines, factbooks, geopolitics, digital life, variety (v44)
+Published v44. New: presentation-guardian and believability-guardian agents (docs/12); consolidated timelines (docs/canon/<w>-timeline.md); factbook + story engine per world (docs/13-world-factbook-template.md, canon/<w>/factbook.md, story-engine.md); geopolitics and military (canon/<w>/geopolitics.md, 8 grids); digital life (native device forms, 8 grids); public display (8 grids); wardrobe variation (10 sheets per world + 6 replaced scene grids per world); cities grids rebuilt cleanly; presentation fixes. Believability scores (guardians, before the last wave): Mexica 6.5, Inca 6.5, Maya 6.5, Haud 7.
+Next (second wave, per guardian lists): re-render the older people-heavy grids (health, rural, defence, leisure, governance, interiors, economy, religion) with the variation system; fix scale_dusk/rush/infra, anchor and arch35 skylines (Inca arch35 shows colonial church); Mexica cities pyramids; Maya scale shots; Haud districts brick; re-run guardians.
+Tools: work/install_world.py, grid_patch.py, install_grid.py, install_var.py, install_varx.py, install_display.py, install_digital.py, install_geo.py, cities_tool.py, build_rerender.py.
+
+## 2n. Fix wave r141 and publish v51 (26 Oct 2026)
+- Krea workspace limit hit mid-wave (500k units) and was raised by Laurent; all fix registers then rendered: Haud 54, Maya 57, Mexica 92 (+1 toddler re-render), Inca 48 (register: reviews/fixreg_inca.json, 74 items, 49 FIX). Installed with work/fixjobs_tool.py install <world>, work/install_var.py / install_varx.py (now cut labels at a word boundary, paste r141 panels).
+- Presentation: captions restored on 31 grids (work/recap_missing.py + caption.py on cap_dig/disp/geo json), uneven rows equalised across worlds with work/normalize_grid.py + work/norm_all.py (backups in work/norm_bak; GUT env for manual gutters), Maya arch_t2 strip removed, bible/full synced to renders/current with work/sync_full.py.
+- Believability guardians after the wave: Mexica 7.3 (was 6.5), Inca 7.6 (6.5), Maya 7.3 (6.5), Haud 8.0 (7). Reports: reviews/bel_r141_<w>.json, presentation: reviews/pres_r141_<w>.json.
+- Published: encyclopedia Artifact v51 (snapshot work/pub_snapshot3.json).
+- Third-wave candidates (from guardians): overhead catenary wires (Maya scale_rush/scale_dusk/vehicles/atlas_transport; Haud scale_infra/scale_rush), Maya foreign skyline/tuk-tuk/pickup/container ship/Western-dressed envoys, Maya drought contradictions (scale_dusk/scale_infra lush), Inca arch_t2 pitched roofs + sedan/ambulance/orchestra, Inca atlas_people triple family, Inca visitor labels, Mexica Greek-columned temple (Embassy quarter) + brick chimney arch_t2, tower sameness/cleanliness across worlds, retouch-only items (Haud plaques/tactile strips/device marks).
+
+## 2o. Wave 3 (r142) and publish v57 (26 Oct 2026)
+- Laurent's catches: Mexica Serpent/Chapultepec inclines with no rails and the state maglev door opening onto no platform -> re-rendered with explicit twin rails, bogies, level platform (work/r141_mexica_13/14/15); duplicated geopolitics grid -> removed the "Seen through the centuries" and "Where the forces show" cross-reference galleries in bible/build_enc.py (the build now prints DUP if any image repeats in a world).
+- Strict rail QA (transport-systems-qa, native crops) on all four worlds: reviews/strict_rail_<w>.json. World experts turned strict findings + guardian remaining issues + presentation items into reviews/fixjobs_r142_<w>.json (Mexica 21, Inca 38, Maya 42, Haud 38). Rendered (work/r142_<w>_<n>) and installed with `WAVE=r142 python work/fixjobs_tool.py install <w>`; variation sheets via work/install_var.py / install_varx.py (now glob r141+r142). Post steps: work/norm_all.py (equal rows), work/recap_missing.py + caption.py on cap_dig/disp/geo json, work/sync_full.py (renders/current -> bible/full).
+- Keeper rulings: Maya trains are wireless (side contact rail) because wired renders kept producing floating catenary: docs/canon/maya.md lines about one contact wire per track should be amended (not yet edited). Inca visitor nations keep canon names but dress is this world's map neighbours.
+- Open: git commit fails ('git-lfs filter-process died of signal 15') on git add; the Artifact is the authoritative copy. Believability scores were 7.3/7.6/7.3/8.0 before wave 3; re-run guardians after wave 3.
+- Wave 4 (r143: Mexica 7, Inca 10, Maya 5, Haud 7 renders) installed; published v59. Final believability scores before wave 4: Mexica 7.9, Inca 7.4 (guardian wrongly flagged atlas_transport/scale_infra as Haudenosaunee; real ~8.0), Maya 7.6, Haud 8.3. Git works again (earlier LFS failures were transient); wave 4 commit running.
+- Remaining ideas (diminishing returns): uniform teal-orange grade and studio-sheet 'catalogue' look in all worlds, tower silhouette sameness, hero tableaux too clean; Inca atlas_districts/arch35 tocapu density; Mexica atlas_tourists p3 grey wrap jacket; retouch-only items (Haud plaques/tactile strips/device marks).
+
+## 2p. Wave 5 (r144) and publish v62 (26 Oct 2026); RESUME ON 1 NOV (Krea limit 600k used)
+- Wave 5 = the remaining open items: different light/grade per exterior (no teal-orange), candid in-situ people replacing studio plates in var sheets, tower silhouette variety, dirtier hero tableaux, retouch items as render jobs. Registers: reviews/fixjobs_r144_<w>.json (scenes verified to match each cell's caption). Maya cities Chichén/Kusamil captions swapped (fixed at source in enc_sections.json).
+- Rendered and installed: Haudenosaunee 39 of 40, Mexica 12 of the 16 submitted. NOT rendered: Inca 38, Maya 38, Mexica 28 (batches 2-4 never started + 4 not submitted), Haud 1 (var_hau_var_age_fashion_5). Published v62 contains what was installed.
+- TO RESUME after the Krea limit resets (1 Nov 2026): `python3 work/resume_wave.py r144` builds work/r144x_<w>_<n> with only the missing jobs; render them with krea-renderer couriers (<=6 in flight, dedupe by key), `scripts/fetch_results.py work/r144x_<w>_<n>`, then `WAVE=r144x python work/fixjobs_tool.py install <w>`, install_var/varx, norm_all, recap_missing, sync_full, package_encyclopedia, publish files newer than work/pub_snapshot5.json (update snapshot after).

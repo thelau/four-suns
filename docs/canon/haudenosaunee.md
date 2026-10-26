@@ -604,3 +604,8 @@ Files: `canon/haudenosaunee/factbook.md` (template sections A.1-A.12, data table
 - **Roof and wall colour:** green or oxblood on barrel roofs, walls or gables is banned everywhere (verified in defence, leisure, health, rural, display_2 on 26 Oct); green/oxblood is livery for vehicles only. Heritage clerestory streetcars, cobra-head and Victorian lamps, banners, clock towers, mansards and brick are all banned as post-divergence imports.
 - **Lookout as landmark:** one tower per city; in a grid it may appear in at most 2 of 9 panels, always a solid-clad square timber cab on four legs.
 - **Turtle and pine:** turtle never on vehicles, vessels (including pillars and wheelhouse panels); pine only on vehicles, never on building walls.
+
+## Light, season and utility buildings (r144, 26 Oct 2026)
+- No default golden hour. Every set of exteriors cycles flat overcast, rain, wet night, snow squall, winter dusk, sap-thaw grey, harsh noon and lake mist; muted true colour.
+- Utility buildings (stone mill, lock-house, timber hall, flat-roof workshop, turbine hall) may be non-vault, 3 storeys max, always beside vault housing. Housing and civic blocks stay barrel-vault.
+- White pine only on vehicles; turtle and other clan animals never on vehicles or rail structures. Platform edge is bead dots, never yellow.
