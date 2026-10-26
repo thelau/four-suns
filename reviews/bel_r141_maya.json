@@ -1,0 +1,160 @@
+{
+ "world": "maya",
+ "round": "r141",
+ "score": 7.3,
+ "previous_score": 6.5,
+ "delta": 0.8,
+ "verdict": "Clearly one place now: terraced stepped garden towers, turquoise/achiote/indigo frieze grammar, pillar viaducts, cenote water queues, hammocks, water ledgers and a real calendar/water-court institutional life run through almost every frame, and the skyline problem that sank the last review (glass-slab Asian-Latin metropolis) is mostly gone. Wardrobe variety is much better (indigo wrap skirts, ikat, overalls, hi-vis, black night dress, brown cotton). What still reads as constructed: over-white, over-clean tableaux; symmetric tower hero shots; the same three or four faces; overhead catenary wires and a few residual generic skylines/vehicles; lush green forest in some scale shots that contradicts the drought year; and four-wheeled generic kit (tuk-tuk, pickup, container ship, pine forests).",
+ "what_improved": [
+  "Skylines: scale_dusk, scale_infra, atlas_above (aerial dawn, dusk, night, sacred zone), atlas_seasons, religion and governance now show slender terraced garden towers with hammocks and planting instead of glass slabs; they are the world's signature and consistent across 20+ images.",
+  "Crowds: atlas_daynight, atlas_people, economy, digital_2 and var_* sheets have indigo, brown, ikat, red, purple, black-ground and hi-vis workwear; white is mostly under half in everyday crowds (transport, market, school-run, night out).",
+  "Drought palette: dry-season bare forest, dust devil, failed milpa, cenote with wide pale rings, water lamps/gauges, empty-jar protest, jerrycan queues, water convoy trucks are present in captions and pictures (atlas_seasons, atlas_rural, religion, economy, governance, anchor).",
+  "Digital life now is in-world: pocket screenfold, five-leaf tablets, pop-mat screens, wristband payment, ear-spools, drone yoke, leaf walls (display_1/2, digital_1/2); the baroque mirror frames of the earlier review are gone, replaced by stepped-frame round mirrors.",
+  "Public display and religion in public: calendar wall, water-court red hands, Ch'a Chaak pole altar, day-keeper consultations, storm lamps, civic jars, blank panels replaced by pot/shell pictogram boards in economy.",
+  "History visible: timeline sets (arch_t1/t2, ward_t1/t2) carry the lineage Postclassic hall -> sacbe station -> League tower -> garden housing -> 2035, with steam, tram, propeller airliner, ballcourt, so the divergence reads as a continuous civilisation rather than a 1500s reskin."
+ ],
+ "convergence_test": "Mostly pass: screens, trams, hydrofoils, drones, solar roofs are given Maya forms (leaf folds, turquoise stepped bands, ts'iib-style picture boards). Fails remain in a few off-the-shelf forms: Indian-style auto-rickshaw as tricycle taxi, container ship hull with ISO containers, white pickup truck, Isuzu-like water tanker, outboard motor on the proa, standard highway bus, overhead pantograph wires, Mao-collar black suit and business suits on envoys.",
+ "remaining_issues": [
+  {
+   "image": "scale_rush",
+   "panel": "whole",
+   "issue": "Right-hand skyline still has slim glass/spire towers plus grey slab blocks behind the terraced ones (Dubai-like); overhead catenary poles and wires cross the sky; three-wheel tuk-tuk is an Indian autorickshaw in a teal livery. Crowd: roughly half still near-white.",
+   "fix": "Replace distant background with only terraced stepped towers in haze on a flat dry plain; remove wires and poles (power from third rail or the viaduct beam); swap the tuk-tuk for the wide two-axle solar tricycle seen in vehicles; put at least four more figures in indigo, brown ikat and hi-vis."
+  },
+  {
+   "image": "scale_dusk",
+   "panel": "whole",
+   "issue": "Forest is lush dense green and the sky is a lush sunset, contradicting the 2035 drought; overhead wire and white catenary mast beside the train; only three figures and only one is white-clad, so the 'crowd' feels staged as a hero three-shot.",
+   "fix": "Grey-brown leafless dry-season canopy with pale limestone gaps, no overhead wire, add two or three commuters further along the platform, one carrying a jerrycan, one with a child."
+  },
+  {
+   "image": "scale_infra",
+   "panel": "whole",
+   "issue": "Aerial of treatment works is convincing but canopy is dense green, not drought; solar bus park with identical buses and tiny uniform white-clad pedestrians; tower silhouettes repeated at nearly the same size.",
+   "fix": "Dry grey forest with visible cleared dust verges and one empty pale reservoir basin; vary tower heights and distance; add two work trucks and a queue of people with jerrycans at the gate."
+  },
+  {
+   "image": "vehicles",
+   "panel": "Sacbe metro; Ocean proa; Water convoy; Wing-sail coaster",
+   "issue": "Overhead catenary on the metro (contradicts the no-wire canon); outboard engine on the proa is a recognisable Japanese-style housing; the tanker is a generic cab-over Japanese truck; the wing-sail coaster is a standard container ship with ISO boxes.",
+   "fix": "Metro on a pillar viaduct with a side contact rail; replace outboard with a flat electric pod motor wrapped in woven mat; tanker with a rounded cab and stepped-frieze tank; container stacks replaced by lashed crates in turquoise-ochre bands."
+  },
+  {
+   "image": "vehicles / atlas_transport",
+   "panel": "Highland bus; Highland coach to Q'umarkaj",
+   "issue": "Pine-forest mountain road looks like the Sierra Nevada or Alps; the K'iche' highlands should read as cloud forest, terraces and volcanic cones.",
+   "fix": "Cloud-forest road with agave, volcanic cone in haze, terraced milpa, stepped retaining walls with triangle inlay."
+  },
+  {
+   "image": "atlas_transport",
+   "panel": "Night sacbe train",
+   "issue": "Pantograph wire and gantry above the platform; train and platform generic LRT with a yellow tactile strip.",
+   "fix": "Remove the wire, use side rail and a woven-mat pattern in the tactile strip; keep the lit towers beyond."
+  },
+  {
+   "image": "atlas_above",
+   "panel": "At skyline height",
+   "issue": "Behind the terraced towers there is a dense glass skyline running to the horizon (Mexico City/Shanghai) and a white rooftop water tank with pipework; contradicts the flat dry horizon and the tower typology.",
+   "fix": "Replace the background with a haze of terraced towers on a perfectly flat horizon and a pale dry forest; keep the laundry and the woman."
+  },
+  {
+   "image": "atlas_above",
+   "panel": "The northern plain from orbit",
+   "issue": "Satellite tile looks like Google imagery and has pink salt pans that read as Las Coloradas; reads as our world, not a 6 million city.",
+   "fix": "Show dense dotted urban fabric around ring road, sacbe arteries and reservoirs at orbit scale, or swap for the code-drawn map."
+  },
+  {
+   "image": "digital_1",
+   "panel": "Tram cab dash",
+   "issue": "Steering wheel and speedometer-style dial in a 'tram' on a road with a viaduct; reads as a coach driver; also a modern grey screen in the corner.",
+   "fix": "Make it a rail cab: central lever console, woven dash panel, rail lines in the windscreen, no steering wheel."
+  },
+  {
+   "image": "atlas_people",
+   "panel": "all nine",
+   "issue": "Nine consecutive hero line-ups: people stand in a row, face camera, identical soft clamshell light, same clean pavement and same ahistorical postures; several faces repeat across rows (same young woman with long braid and teal earrings).",
+   "fix": "Break to two or three candid images: dockers mid-task, students walking with bikes, a family on a bench; vary faces, ages, builds, and add real accessories (child's school bag, shopping, tools)."
+  },
+  {
+   "image": "atlas_people",
+   "panel": "Visitors from Columbia and Brazil; Mexican residents",
+   "issue": "Spelling 'Columbia' in caption (should be Colombia unless canon deliberately differs); visitors dressed as Western tourists in resort wear (floral sundress, board shorts), which reads as contemporary Cancun not the League; 'Mexican residents' sit on Western wooden chairs.",
+   "fix": "Dress visitors in their own world's forms (Aztec-lineage mantles or linen suits with indigenous trim) plus League visitor wristband; fix caption spelling; replace chairs with stools or mats."
+  },
+  {
+   "image": "var_may_varx_J / var_may_var_F",
+   "panel": "Chinese trader; Kusamil trader; Mexican visitor; Columbian trader",
+   "issue": "A black Mao-collar suit and frog-fastened shirt are very specific to our China; on a Maya-only map, 'Chinese' as a trade partner needs to be stated by canon, otherwise it reads as Western import. Business suits and a blazer on 'Columbian trader' are also our-world clothes. 'Columbian' misspelled.",
+   "fix": "If the trading partners exist in canon, render them in their own parallel-history forms (silk or cotton robes with their own trims); otherwise remove the Mao suit and give the Kusamil trader a Maya-linen tunic with button loop."
+  },
+  {
+   "image": "geo_2",
+   "panel": "Arrival by sacbe viaduct; Embassy quarter gate; Press with leaves and a crier; Day-keepers exchange",
+   "issue": "Envoys wear Western business suits, shades, floral sundresses and one black Mao-style suit; reads as a modern airport arrivals hall.",
+   "fix": "Dress the delegation in their own nations' dress as per map, with identical League guest headband, hand luggage in woven mats."
+  },
+  {
+   "image": "occasions",
+   "panel": "2035, night out; 2035, airline crew",
+   "issue": "Black ipil mini with platform sandals reads like fast-fashion; airline crew in monotone turquoise pantsuit is the only one of nine without a pattern; also the sheet is nine studio cut-outs on flat grey, looks like a catalogue not a world.",
+   "fix": "Keep for wardrobe sheet only; ensure these never appear in the hero scenes without context (night street, aerial light) and that crew look is shown in an airport scene with other Maya-stripe uniforms."
+  },
+  {
+   "image": "atlas_defence",
+   "panel": "Unarmed guards at the water court",
+   "issue": "Heavy dark carved double doors with stone steps read as a European cathedral; guards in white peaked caps look like Western doormen.",
+   "fix": "Open corbel-vault portal with lattice screens, no doors; guards in plaited headband and white mantle."
+  },
+  {
+   "image": "atlas_defence",
+   "panel": "Late night",
+   "issue": "White pickup truck with amber roof lights is a recognisable Toyota Hilux type; the only generic Western vehicle at night.",
+   "fix": "Replace with a boxy electric utility cart with a turquoise stripe and a lattice roof rack."
+  },
+  {
+   "image": "atlas_daynight",
+   "panel": "Heat-hours rush; Sunrise market; School run",
+   "issue": "Many figures wear modern Western garments (grey jacket, black crop top and shorts, blue sneakers, polo shirt, hiking backpacks); white is not the issue here but the Western garment ratio is high and uniform, 'generic Latin America'.",
+   "fix": "Keep denim and trainers but make the garments Maya-cut: wrap skirts, tied trousers, embroidered shirts, woven-pattern backpacks; two or three elders in full traditional dress."
+  },
+  {
+   "image": "anchor",
+   "panel": "whole",
+   "issue": "Strong image, but the foreground tiles and white jerrycans are very clean and wet-polished; the distant tower is a pointed spiky cluster (Disney-castle silhouette) and the maglev train is a bullet train; everyone's clothes pristine.",
+   "fix": "Add dust, patched jerrycans, stained hems, a hand-written-style pictogram board; make the skyline slender terraced stepped towers on a pillar viaduct; train with a Maya-banded livery."
+  },
+  {
+   "image": "arch35 / ai / cities",
+   "panel": "most panels",
+   "issue": "Pervasive clean, polished, spotless pale limestone with turquoise-red trim: no graffiti-equivalents, no repairs, no laundry, no rust, no stains, no dust on glass; city of 6 million with little visible poverty or clutter beyond the Kanasin panel.",
+   "fix": "Add a 'worn' pass: patched awnings, mended walls, hung washing on balconies, cracked paving, hand-painted notices (pictogram only), parked bicycles and carts, repair crews with scaffolding."
+  },
+  {
+   "image": "cities / atlas_seasons / atlas_leisure",
+   "panel": "Q'umarkaj, highland city; April burn; Fans in the stands",
+   "issue": "Q'umarkaj panel shows pine mountains and generic white bus; burn scene has hi-vis workers in a forest, fine, but 'Fans in the stands' is very tightly cropped close-up with the same woman three times and similar smiling faces (AI face repetition).",
+   "fix": "Cloud forest for Q'umarkaj; for fans shoot a wider crowd with varied faces, ages, a child on shoulders, a vendor, rain capes."
+  },
+  {
+   "image": "all 2035 scenes",
+   "panel": "overall",
+   "issue": "Same colour grade across the set (warm golden hour, teal and terracotta, hazy sky) and the same blue-sky weather; few overcast, rainy, night-wet or midday white-out shots despite a drought year with 44 degree heat.",
+   "fix": "Add three or four images with different light: midday white sky, dust haze, pre-storm cloud, interior lamp light, to break the teal-orange filter."
+  },
+  {
+   "image": "all hero shots",
+   "panel": "overall",
+   "issue": "Symmetrical hero composition and the same garden-tower silhouette recur (tower pair on the horizon, centred woman in white, same viaduct). Towers are often rendered identical in repeats.",
+   "fix": "Alter tower typologies (round, square, stepped, cluster of four), include a street-level slice with towers cropped by foreground, and let some frames be off-centre and cluttered."
+  }
+ ],
+ "checks": {
+  "one_real_place": "Yes for ~85% of the set; foreign: scale_rush skyline and tuk-tuk, atlas_above 'At skyline height', vehicles highland bus and container ship, geo_2 and var_F visitor dress, atlas_transport night train catenary.",
+  "wardrobe_white_le_half": "Mostly pass in crowd scenes (daynight, market, transit); still white-dominant in scale_infra, atlas_health, atlas_leisure ceremonies, religion, display_2, interiors and every portrait sheet; ward and var sheets are fine because they are catalogue sheets.",
+  "drought_palette_flat_horizon": "Mixed: rural, seasons, religion, anchor and cenote images are excellent; scale_dusk and scale_infra canopy are lush green, atlas_above orbit and vehicles highland bus are wrong; horizon flatness is good except highland panels (allowed).",
+  "slender_terraced_towers": "Pass nearly everywhere; fails in scale_rush background, atlas_above 'At skyline height' and a few spiky 'castle' clusters (anchor, digital_1 panel 2).",
+  "public_display": "Pass: calendar wall, water-court hands, leaf walls, pictogram boards, pole altar, storm lamps; no blank sign panels remain.",
+  "digital_life": "Pass: leaf screens, wristband payment, pop-mat screens, ear-spools, drone yoke, leaf wall; the weakest is the tram cab dash.",
+  "convergence_test": "Pass for screens, drones, hydrofoils, solar; fail for autorickshaw, container ship, pickup, overhead wire, Mao suit, Western tourist dress."
+ }
+}

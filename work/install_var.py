@@ -10,6 +10,11 @@ fix={}
 for f in glob.glob('work/r127_*/results.json')+glob.glob('work/r135/results.json'):
     for r in json.load(open(f)):
         if r.get('url'): fix[r['key']]=r
+import re as _re
+for f in glob.glob('work/r141_*/results.json'):
+    for r in json.load(open(f)):
+        m=_re.match(r'fj_[a-z]+_var_(.+)_(\d)$',r.get('key','')) if r.get('url') else None
+        if m: fix['w_%s_%s'%(m.group(1),m.group(2))]=r
 I=lambda u:re.search(r'/([0-9a-f-]{36})-image',u).group(1)
 for wid,folder,d in cfg:
     if only and wid not in only: continue
@@ -28,7 +33,7 @@ for wid,folder,d in cfg:
         if ops:
             json.dump([{"out":out,"base":out,"rows":3,"cols":3,"ops":ops}],open(f'work/atlas/asm_var_{k}.json','w'))
             subprocess.check_call([sys.executable,'scripts/assemble.py',f'work/atlas/asm_var_{k}.json'],stdout=subprocess.DEVNULL)
-        labels=[(l[:62]+'…' if len(l)>63 else l) for l in j['labels']]
+        labels=[(l if len(l)<=44 else l[:44].rsplit(' ',1)[0].rstrip(',;:-')) for l in j['labels']]
         json.dump({k:{"src":out,"dst":cap,"rows":3,"cols":3,"labels":labels}},open(f'work/atlas/cap_var_{k}.json','w'))
         subprocess.check_call([sys.executable,'scripts/caption.py',f'work/atlas/cap_var_{k}.json'],stdout=subprocess.DEVNULL)
         t=j.get('title') or f'Variation sheet {n}'

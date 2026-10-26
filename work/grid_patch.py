@@ -17,7 +17,7 @@ subprocess.check_call([sys.executable,'scripts/assemble.py',f])
 E_=json.load(open('bible/enc_sections.json'))
 labels=None
 for c in E_['worlds'][wid]['cards']:
-    if c['title']==title and c.get('labels'): labels=c['labels']
+    if c['title']==title and c.get('labels') and (not os.environ.get('SECTION') or c.get('src')==os.environ['SECTION']): labels=c['labels']
 sub=''
 src=[l for l in open('bible/build.py') if l.startswith('worlds=json.loads(')][0]
 W=json.loads(eval(src.rstrip()[len('worlds=json.loads('):-1]))
@@ -25,7 +25,7 @@ for w in W:
     if w['id']==wid:
         for sec in ('life','arch','ward','world'):
             for c in w.get(sec,[]):
-                if c[0]==title: sub=c[1]; section=sec
+                if c[0]==title and (not os.environ.get('SECTION') or sec==os.environ['SECTION']): sub=c[1]; section=sec
 if labels and rows*cols>1:
     json.dump({image:{"src":base,"dst":dst,"rows":rows,"cols":cols,"labels":labels}},open(f'work/atlas/cap_{folder}_{image}_gp.json','w'))
     subprocess.check_call([sys.executable,'scripts/caption.py',f'work/atlas/cap_{folder}_{image}_gp.json'])

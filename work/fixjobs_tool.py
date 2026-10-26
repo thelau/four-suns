@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""fixjobs_tool.py build <w> | install <w>   (reviews/fixjobs_<w>.json -> work/r141_<w>/jobs.json -> grid_patch)"""
+import json,re,os,sys,copy,subprocess,glob
+os.chdir('/Users/laurentthevenet/Documents/four-suns')
+mode,w=sys.argv[1:3]
+folder={'mexica':'mexica','inca':'inca','maya':'maya','haud':'haudenosaunee'}[w]
+TPL={'mexica':('work/r116a/jobs.json','fx2_mex_lea_rural_8'),'inca':('work/r113a/jobs.json','fx_inc_lea_defence_1'),'maya':('work/r113b/jobs.json','fx_may_lea_health_3'),'haud':('work/r114/jobs.json','fx_hau_lea_defence_1')}[w]
+TAIL={'mexica':"no brass scales, tablets, slab phones, backpacks, horses, cattle, brimmed hats, Greek key, pyramid-shaped or wide wedding-cake towers, glass or pink slab towers, spires, Western churches",
+'inca':"banners, pennants, flags, pitched or gabled or hipped roofs, tile roofs, church towers, spires, glass slabs, brimmed hats, horses, tablets, slab phones, Greek key",
+'maya':"pyramid-shaped or wide wedding-cake towers, glass slabs, lush green, round Roman arches, cobalt, brimmed hats, rebozo, tablets, slab phones, horses, baroque ornament",
+'haud':"banners and flags on poles, lattice masts, more than one lookout tower, brick, gabled or pitched roofs, painted green or oxblood roofs, turtle plaques on vehicles, yellow platform strips, cars, tablets, slab phones, brimmed hats, tree or animal prints on clothes"}[w]
+GRID={'cities':(3,2),'anchor':(1,1),'scale_dusk':(1,1),'scale_rush':(1,1),'scale_infra':(1,1)}
+def titles(stem):
+    econ={'mexica':'Economy and money','inca':'Economy without money','maya':'Economy, money and work','haud':'Economy and money'}[w]
+    rel='Religion and ritual' if w=='inca' else 'Religion and ritual calendar'
+    arch35='2035 by place type' if w=='inca' else '2035 by building type'
+    T={'anchor':('world','City anchor'),'arch_t1':('arch','Timeline, part 1'),'arch_t2':('arch','Timeline, part 2'),'arch35':('arch',arch35),'ward_t1':('ward','Timeline, part 1'),'ward_t2':('ward','Timeline, part 2'),
+    'context':('ward','2035 in context'),'cities':('life','Cities'),'vehicles':('life','Vehicles'),'food':('life','Food'),'scale_dusk':('life','Scale: dusk view'),'scale_rush':('life','Scale: rush hour'),'scale_infra':('life','Scale: infrastructure'),
+    'ai':('life','AI, devices and media'),'religion':('life',rel),'governance':('life','Governance and law'),'economy':('life',econ),'interiors':('life','Interiors'),
+    'display_1':('life','Display: Markets and commerce'),'display_2':('life','Display: Civic, state and religious display'),'digital_1':('life','Digital: Screens in public'),'digital_2':('life','Digital: Devices in hands and homes'),
+    'geo_1':('life','Geopolitics: Leaders and offices'),'geo_2':('life','Geopolitics: State visits and embassies'),
+    'atlas_above':('life','Atlas: From above and afar'),'atlas_transport':('life','Atlas: Inside the transport'),'atlas_daynight':('life','Atlas: Day and night'),'atlas_districts':('life','Atlas: Districts'),
+    'atlas_seasons':('life','Atlas: Seasons'),'atlas_people':('life','Atlas: People of the city'),'atlas_tourists':('life','Atlas: Tourists and visitors'),'atlas_defence':('life','Atlas: Defence and civil protection'),
+    'atlas_leisure':('life','Atlas: Sport, music and objects'),'atlas_health':('life','Atlas: Health and education'),'atlas_rural':('life','Atlas: Rural life and farming')}
+    return T.get(stem)
+fj=json.load(open(f'reviews/fixjobs_{w}.json')); fj=fj if isinstance(fj,list) else fj.get('jobs') or fj.get('fixjobs')
+fj=[x for x in fj if isinstance(x,dict) and x.get('scene')]
+for x in fj: x['image']=re.sub(r'\.jpg$','',str(x['image'])); x['panel']=int(re.sub(r'\D','',str(x['panel'])) or 1)
+if mode=='build':
+    T=[j for j in json.load(open(TPL[0])) if j['key']==TPL[1]][0]; p=T['input']['prompt']
+    head=re.sub(r'2035, [^.]*\.','2035.',p[:p.index('WORLD:')] if 'WORLD:' in p else p[:p.index('PEOPLE')],count=1)
+    J=[]; seen=set()
+    for x in fj:
+        k=f"fj_{w}_{x['image']}_{x['panel']}"
+        if k in seen: continue
+        seen.add(k); j=copy.deepcopy(T); j['key']=k
+        for q in ('labels','section','title','replaces_url','rows','cols'): j.pop(q,None)
+        pr=head+'SCENE: '+x['scene'].strip()+' ONE single continuous photograph of one scene, never a collage. NO TEXT RULE: no letters, numbers, glyphs, logos or flags. NEVER: text, '+TAIL+'.'
+        if len(pr)>=3200: pr=pr[:3199-len(' NEVER: text.')]+' NEVER: text.'
+        j['input']['prompt']=pr; J.append(j)
+    n=0
+    for i in range(0,len(J),8):
+        d=f'work/r141_{w}_{i//8}'; os.makedirs(d,exist_ok=True); json.dump(J[i:i+8],open(d+'/jobs.json','w'),indent=1); n+=1
+    print(w,len(J),'jobs in',n,'batches')
+else:
+    res={}
+    for f in glob.glob(f'work/r141_{w}_*/results.json'):
+        for r in json.load(open(f)):
+            if r.get('url') and os.path.exists(f"renders/full/{re.search(r'/([0-9a-f-]{36})-image',r['url']).group(1)}.png"): res[r['key']]=(f,r)
+    groups={}
+    for x in fj:
+        k=f"fj_{w}_{x['image']}_{x['panel']}"
+        if k in res:
+            tt=titles(x['image'])
+            if not tt: print('no title',x['image']); continue
+            r_,c_=GRID.get(x['image'],(3,3)); groups.setdefault(x['image'],[]).append((res[k][0],k,x['panel']-1 if r_*c_>1 else 0))
+    for img,fx in groups.items():
+        sec,title=titles(img); r_,c_=GRID.get(img,(3,3))
+        env=dict(os.environ,SECTION=sec)
+        cmd=[sys.executable,'work/grid_patch.py',w,folder,img,title,str(r_),str(c_)]+[f'{f}:{k}:{i}' for f,k,i in fx]
+        r=subprocess.run(cmd,capture_output=True,text=True,env=env); print(img,len(fx),r.stdout.strip().splitlines()[-1:],r.stderr.strip()[-150:])

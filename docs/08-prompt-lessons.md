@@ -179,3 +179,11 @@ Cities without any messaging read as stage sets. Do not add billboards or text: 
 - Press and protest: reporters hold palm mirrors, tlacuilos sketch, a low stone lectern; no placards, no mic logos, no banners; security is topileh with short black staffs and white canal boats with jade lamps.
 - Keep scratchpad files uniquely named per world: a shared scratch name (geo_section.md) was overwritten by another world's agent mid-run.
 - geo_block lives in docs/canon/mexica.md ("Geopolitics, 25 Oct 2026"); grids `work/r138/mexica_geo_jobs.json` (prompts 2.7k and 3.1k chars).
+
+## Haudenosaunee fix-register lessons (26 Oct 2026)
+- Reviewers audited only some grids for roof colour; defence, leisure, health, rural and display_2 still had green/oxblood barrel roofs. Every Haud prompt now adds: "dark elm-bark shingle roofs and plain weathered timber gables, no painted green, red or blue roofs or walls".
+- Tools to ban in prompt text: "clerestory heritage tram", "cobra-head lamp post", "clock tower", "brick", "Victorian lamp", "tablet", "pole banner", "yellow tactile strip". Say instead: "low-floor green tram", "low timber lantern post", "oval beaded slate", "purple-and-white bead-dot platform edge".
+- Name each person group's colour; never "people in charcoal". Reference sheets (var_*) overuse the diagonal placket: put "no diagonal placket on more than one person" in scene prompts.
+
+## 26 Oct 2026 (Mexica fix register)
+- Models drift to Greek-key hems, braids on children, kimono robes, laptops/tablets, tall sailing ships, noren curtains and needle towers whenever a scene is loose. Name the replacement in the prompt (hook-ended stepped band, two raised twists, straight-sleeved wrap coat with side cord, screenfold/palm mirror, wing-sail catamaran, round plaque over split curtain). Per-panel jobs are in reviews/fixjobs_mexica.json.

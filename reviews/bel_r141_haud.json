@@ -1,0 +1,37 @@
+{
+ "world":"haud","date":"2026-10-26","round":"r141","score":8.0,"previous_score":7.0,"delta":1.0,
+ "verdict":"Now reads as one place with a history. Wardrobe is clearly varied (rust, mustard, olive, indigo, burgundy, cream, work blues, children in colour, elders in beadwork); charcoal-with-placket is roughly 1 in 5 or less in most frames and I saw no hats. Barrel-vault elm-bark blocks of 3-5 storeys dominate aerials and street frames; the lookout is mostly a single tower. Public display (wall panels, bead-dot boards, flood-warning boards) and digital life (oval palm-stone, wrist band, wall screens) are visible in pictures, not just captions. Remaining weakness: the same green tram/ferry livery everywhere, a few frames with several overhead wires and pole clutter, a conventional Western-looking ferry and viaduct in scale_infra, and a still-slightly-uniform studio-grid face type. Convergence test mostly passed.",
+ "what_improved":[
+  "Wardrobe variety: anchor, atlas_people, var_* and display/digital frames now cast crowds in rust, mustard, olive, indigo, burgundy, cream and work blue; charcoal is a minority; no hats seen.",
+  "Slab phones largely replaced by beaded oval palm-stone, wrist band and wall panels (digital_1/2, display_1/2).",
+  "Scale and fabric: scale_rush and atlas_above show 3-5 storey vaulted elm-bark blocks with continuous street life, bike lane, trams; reads as a big city by extent, no skyline cliche.",
+  "Layered history in public: treaty-port, ginseng buyers, Quebec/New England households, Abenaki/Mahican families, ironworkers abroad, vote/wampum record house make divergence visible in people, not only text.",
+  "Class and work variety: timber works, field robots, flood crews, skywalkers, hospitals, schools, ice fishing, markets."
+ ],
+ "remaining_issues":[
+  {"image":"scale_infra","panel":"whole frame","issue":"Several overhead wires crossing at different heights over a multi-track yard with many poles; ferries and concrete viaduct look like generic Western/Scandinavian infrastructure; lookout is a brick-like square tower plus very clean empty apron with only 8 people","fix":"One contact wire per track on matching poles, remove the crossing wires; give ferries the elm-bark/bead-band hull treatment and a distinctive silhouette; add cargo crew, forklifts at work, stained concrete and repair gear on the apron."},
+  {"image":"scale_rush","panel":"whole frame","issue":"Multiple long diagonal wires cut across the street at different heights beside the tram, plus pole rows; foreground woman is again the charcoal jacket with beaded hem","fix":"Single wire above the tram line only; move the foreground figure to a rust or indigo coat."},
+  {"image":"atlas_transport / cities / atlas_above","panel":"Lake End interchange from above, Approach by corridor rail, Night skyline","issue":"Green tram and green/red ferry repeat in nearly every transport frame; lookout visible in many aerials (Onondaga, Lake End, night skyline, rooftop views) so it reads as a stamp","fix":"Show at least two other liveries (rust, indigo, cream) and one freight/maintenance vehicle; hide the lookout in haze or behind blocks in all but one aerial."},
+  {"image":"anchor","panel":"hero shot","issue":"Six-person symmetric line-up walking at camera, same pose as many other hero frames; two of six still in charcoal-style jackets","fix":"Break into an uneven group mid-conversation, one turned away, one child running, tram partly out of frame."},
+  {"image":"var_*_studio grids (age_fashion, contact_subcultures, ward_t2, wardrobe sheets)","panel":"studio full-body figures","issue":"Grey-seamless studio backdrop and same frontal stance read as a catalogue; faces look similar across sheets","fix":"Keep for reference only; place figures on streets with age, build and weathering variation (stooped elder, stocky worker, heavy-set aunt)."},
+  {"image":"atlas_tourists / display_2 / varx_digital_display","panel":"embassy street, glowing panel, treaty-port avenue","issue":"Neon shopfronts and bright colour screens of generic Asian/Western mall type","fix":"Frame explicitly as treaty-port, bounded by bead-dot line, and keep Confederacy side to wood, lantern and slow-image panels."},
+  {"image":"atlas_leisure / atlas_seasons / atlas_defence","panel":"sport, winter, reserve drill","issue":"Lacrosse and hockey-like arena frames carry generic NHL-like kit and padding; Reserve drill with drone reads generic military-uniform","fix":"Use Confederacy-specific colours and bead-band trim, wooden sticks, no pads that look like ice-hockey; runner/guard uniforms in the same indigo-and-bead language."},
+  {"image":"everyday, context, arch35","panel":"older core frames","issue":"Cleaner and lower-density than the newer set; very few repairs, laundry, handcarts or notices","fix":"Add hung washing on balconies, patched bark, a stacked firewood bay, delivery trikes and a bead-dot notice board."}
+ ],
+ "checks":{
+  "one_real_place":"yes: same lake, same vault block, same bead-band, same green livery across eras (ward_t1/t2, arch_t1/t2 to 2035)",
+  "charcoal_placket_share":"about 1 in 5 or below in street and market frames; higher in studio sheets and a few hero frames",
+  "hats":"none seen",
+  "blocks_3_5_storeys_barrel_vault":"yes",
+  "lookout":"single, repeated too often",
+  "one_wire_per_track":"failed in scale_infra and scale_rush; fine elsewhere",
+  "public_display":"good",
+  "digital_life":"good, oval and wrist forms",
+  "convergence_test":"mostly pass; fails: ferries/viaduct in scale_infra, neon in atlas_tourists, ice-hockey kit"
+ },
+ "three_changes":[
+  "Fix wires: one per track in scale_infra and scale_rush.",
+  "Vary vehicle liveries and hide the lookout in all but one aerial.",
+  "Break symmetric hero shots and studio catalogue look; add repair, laundry and clutter to the older core frames."
+ ]
+}

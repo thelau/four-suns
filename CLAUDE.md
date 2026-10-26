@@ -49,7 +49,7 @@ Goal: **hyper-realistic, consistent, slop-free visual world-building** ("the who
 2. **Evolution rule**: heritage survives as rules, proportions, materials and ornament on 2035 density and technology.
    Exactly ONE sacred zone per city. Vessels show ≥2 post-1980 technologies; never raw logs, reeds, thatch or paddles as the
    2035 vessel. Test: strip the paint, nothing should read as a 1500s original nor as generic Western.
-3. **People sync**: every 2035 prompt pastes the world's `people_block` (and `occasion_block` only for festive/night/ceremony
+3. **People sync** (updated 26 Oct: also paste the world's `variation_block` and `device_block`/`screen_block`; the people_block is only the core, and its old 'charcoal by default' style lines are capped by the variation rules; see docs/14-parallel-worlds-principle.md): every 2035 prompt pastes the world's `people_block` (and `occasion_block` only for festive/night/ceremony
    panels) from `docs/canon/<world>.md`, and attaches the world's **everyday wardrobe sheet** as reference image 1.
 4. **Ornament sync**: attach the world's code-drawn **ornament sheet** (`canon/<world>/ornament_ref.png`) as reference image 2.
    The renderer otherwise turns every native pattern into a Greek-key meander.

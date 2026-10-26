@@ -17,7 +17,18 @@ for jf in glob.glob('work/r136*/jobs.json'):
         if not os.path.exists(png): print('missing',k); continue
         out=f'renders/current/{folder}/var_{k}.jpg'; cap=out.replace('.jpg','_captioned.jpg')
         Image.open(png).convert('RGB').save(out,quality=92)
-        labels=[(l[:62]+'…' if len(l)>63 else l) for l in j['labels']]
+        ops=[]
+        for pn in range(1,10):
+            fk='fj_%s_var_%s_%d'%(folder,k,pn)
+            for f2 in glob.glob('work/r141_*/results.json'):
+                for r2 in json.load(open(f2)):
+                    if r2.get('key')==fk and r2.get('url'):
+                        fp="renders/full/%s.png"%I(r2['url'])
+                        if os.path.exists(fp): ops.append({"op":"insert","src":fp,"idx":pn-1})
+        if ops:
+            json.dump([{"out":out,"base":out,"rows":3,"cols":3,"ops":ops}],open(f'work/atlas/asm_varx_{k}.json','w'))
+            subprocess.check_call([sys.executable,'scripts/assemble.py',f'work/atlas/asm_varx_{k}.json'],stdout=subprocess.DEVNULL)
+        labels=[(l if len(l)<=44 else l[:44].rsplit(' ',1)[0].rstrip(',;:-')) for l in j['labels']]
         json.dump({k:{"src":out,"dst":cap,"rows":3,"cols":3,"labels":labels}},open(f'work/atlas/cap_varx_{k}.json','w'))
         subprocess.check_call([sys.executable,'scripts/caption.py',f'work/atlas/cap_varx_{k}.json'],stdout=subprocess.DEVNULL)
         t=j.get('title') or k

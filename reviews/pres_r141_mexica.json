@@ -1,0 +1,281 @@
+{
+ "world": "mexica",
+ "round": "r141",
+ "files_reviewed": 47,
+ "summary": "Layout 3x3 and cities 2x3 are structurally complete in every card (no duplicated or missing panels, no leftover older-panel remnants found, no visible paste seams or banding at 1600 px and native crops). Main defects: uneven row heights in 23 cards, one caption/content mismatch (varx_family cell 7), ward_t2 outer frame.",
+ "findings": [
+  {
+   "image": "var_mex_varx_family",
+   "panel": 7,
+   "issue": "Label 'Toddler' sits on an adult woman in a red wrap skirt; the toddler appears only in cell 8 beside the aunt ('Aunt, at home'). Caption/content mismatch or wrong panel order.",
+   "fix": "retouch (re-caption cell 7 and 8 to match, or rerender cell 7 as a toddler)",
+   "severity": "major"
+  },
+  {
+   "image": "ward_t2",
+   "panel": "all",
+   "issue": "Outer white frame (~6 px left/top/right, ~12 px bottom) that no other card has; cell grid is inset and gutters differ (7-13 px). Captions '1900s, rubber worker' and '1930s, Federation elegance' run into boots and hem.",
+   "fix": "reassemble",
+   "severity": "minor"
+  },
+  {
+   "image": "atlas_above",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 784/699/664); cells are not equal size, top row is taller by up to 17%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "major"
+  },
+  {
+   "image": "atlas_leisure",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 740/732/663); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "major"
+  },
+  {
+   "image": "atlas_tourists",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 748/670/723); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "major"
+  },
+  {
+   "image": "display_2",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 741/658/737); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "major"
+  },
+  {
+   "image": "digital_2",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 740/670/722); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "major"
+  },
+  {
+   "image": "food",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 744/667/726); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "major"
+  },
+  {
+   "image": "arch_t2",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 749/681/714); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "everyday",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 743/681/721); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "var_mex_var_season",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 743/678/724); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "var_mex_varx_crowd",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 741/680/722); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "var_mex_varx_school",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 742/680/723); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "var_mex_var_region",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 741/684/722); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "var_mex_var_office",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 741/690/718); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "atlas_defence",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 737/718/681); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "geo_2",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 736/717/682); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "atlas_daynight",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 740/705/693); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "atlas_people",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 742/703/692); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "arch35",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 742/701/693); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "economy",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 743/704/692); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "display_1",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 743/693/703); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "var_mex_var_foreign",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 735/691/724); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "var_mex_var_work",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 742/695/710); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "occasions",
+   "panel": "rows",
+   "issue": "Uneven row heights in px at 3840x2160 (row1/row2/row3 = 741/704/697); cells are not equal size, top row is taller by up to 5-12%. Gutter widths also vary (3-15 px) within the card.",
+   "fix": "reassemble (equal cells, even gutters)",
+   "severity": "minor"
+  },
+  {
+   "image": "var_mex_var_youth",
+   "panel": "all",
+   "issue": "Gutter detector found only one clear horizontal gutter (y~740); row 2/3 boundary is a hairline (<3 px) and the bottom two rows read as one 1412 px band. Gutter thinner than siblings.",
+   "fix": "reassemble",
+   "severity": "minor"
+  },
+  {
+   "image": "var_mex_var_office",
+   "panel": "row2/row3",
+   "issue": "Horizontal gutters 8 px and 3 px: uneven.",
+   "fix": "reassemble",
+   "severity": "minor"
+  },
+  {
+   "image": "var_mex_varx_night",
+   "panel": "rows",
+   "issue": "Gutters only 3-4 px (others 8-15); uneven with the 9 px verticals.",
+   "fix": "reassemble",
+   "severity": "minor"
+  },
+  {
+   "image": "digital_2",
+   "panel": "all",
+   "issue": "3x3 grid without any in-image caption: _captioned.jpg is byte-identical to the plain file. Fine if the card is label-free in the Bible; otherwise captions missing.",
+   "fix": "recaption (confirm against bible/enc_sections.json; no labels for these cards)",
+   "severity": "minor"
+  },
+  {
+   "image": "display_1",
+   "panel": "all",
+   "issue": "3x3 grid without any in-image caption: _captioned.jpg is byte-identical to the plain file. Fine if the card is label-free in the Bible; otherwise captions missing.",
+   "fix": "recaption (confirm against bible/enc_sections.json; no labels for these cards)",
+   "severity": "minor"
+  },
+  {
+   "image": "display_2",
+   "panel": "all",
+   "issue": "3x3 grid without any in-image caption: _captioned.jpg is byte-identical to the plain file. Fine if the card is label-free in the Bible; otherwise captions missing.",
+   "fix": "recaption (confirm against bible/enc_sections.json; no labels for these cards)",
+   "severity": "minor"
+  },
+  {
+   "image": "geo_1",
+   "panel": "all",
+   "issue": "3x3 grid without any in-image caption: _captioned.jpg is byte-identical to the plain file. Fine if the card is label-free in the Bible; otherwise captions missing.",
+   "fix": "recaption (confirm against bible/enc_sections.json; no labels for these cards)",
+   "severity": "minor"
+  },
+  {
+   "image": "geo_2",
+   "panel": "all",
+   "issue": "3x3 grid without any in-image caption: _captioned.jpg is byte-identical to the plain file. Fine if the card is label-free in the Bible; otherwise captions missing.",
+   "fix": "recaption (confirm against bible/enc_sections.json; no labels for these cards)",
+   "severity": "minor"
+  },
+  {
+   "image": "atlas_defence",
+   "panel": "all",
+   "issue": "3x3 grid without any in-image caption: _captioned.jpg is byte-identical to the plain file. Fine if the card is label-free in the Bible; otherwise captions missing.",
+   "fix": "recaption (confirm against bible/enc_sections.json; no labels for these cards)",
+   "severity": "minor"
+  },
+  {
+   "image": "atlas_leisure",
+   "panel": "all",
+   "issue": "3x3 grid without any in-image caption: _captioned.jpg is byte-identical to the plain file. Fine if the card is label-free in the Bible; otherwise captions missing.",
+   "fix": "recaption (confirm against bible/enc_sections.json; no labels for these cards)",
+   "severity": "minor"
+  },
+  {
+   "image": "atlas_health",
+   "panel": "all",
+   "issue": "Captioned version differs from the plain file and carries captions; fine. Labels are longer and wider than sibling cards (e.g. 'Hospital water gate and ambulance boat') but fully readable.",
+   "fix": "none",
+   "severity": "minor"
+  },
+  {
+   "image": "religion",
+   "panel": "5",
+   "issue": "New Fire 2027 (archive) panel is very dark and low in detail (sharpness 0.04 of the median); reads as a murky near-black frame beside bright neighbours. Content may be intentional, exposure mismatch is notable.",
+   "fix": "retouch (lift exposure) or rerender",
+   "severity": "minor"
+  },
+  {
+   "image": "arch_t2",
+   "panel": "1",
+   "issue": "Caption '1900s, oil company HQ' sits across the faces of the hatted foreground men.",
+   "fix": "re-caption (move label)",
+   "severity": "minor"
+  },
+  {
+   "image": "atlas_people",
+   "panel": "7",
+   "issue": "Caption 'Maya and Andean traders' sits over the left woman's lower body but readable; labels at bottom-left overlap foreground detail in several cells (cell 9 'Chinese-Mexica family' crops chins).",
+   "fix": "re-caption",
+   "severity": "minor"
+  }
+ ]
+}
