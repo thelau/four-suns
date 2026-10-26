@@ -1,0 +1,27 @@
+{
+ "world": "maya",
+ "round": "r142",
+ "score": 7.6,
+ "previous_score": 7.3,
+ "delta": 0.3,
+ "verdict": "Wave 3 cleaned the worst tells: no overhead catenary, pylons, tuk-tuks, pickups, container ships or warships found at 1600 px or in zooms; scale_dusk is now a convincing dry-season elevated platform with visible rails and bare forest; scale_infra is drought-dry with a water-works, pipeline and terraced garden towers; the glass-slab skyline is gone. It is one place. What still breaks belief: rubber-tyred road vehicles remain central (scale_rush minibus and bus at a kerb, scale_infra tanker convoy, vehicles tricycle taxi and highland bus, atlas_transport tanker cab), contradicting the rails-at-platforms rule; governance 'Envoys at the League' puts two foreign men in a Western dark suit and a Chinese high-collar jacket, so visitors are not in this world's dress; hero shots are still clean and white-heavy.",
+ "what_improved": [
+  "scale_dusk: dry bare forest, elevated platform, visible twin rails, tactile paving, lit terraced towers; no wires, no road vehicle.",
+  "scale_infra: leafless drought forest, solar canopies, cistern queue with jerrycans; towers carry Maya-grammar frieze bands and planting; no Dubai-like glass skyline.",
+  "atlas_above, governance, religion skylines: slender terraced garden towers, consistent across 20+ images; empty-jar protest skyline reads as Ichkaansiho', not generic.",
+  "No overhead wires or pylons, tuk-tuks, pickups, container ships, outboard motors or warships seen in any of 47 images; coast-guard cutter is a wing-sail catamaran.",
+  "Visitors in atlas_people/ward_t2 (Columbian, Brazilian, Caribbean, Chinese, Mexican) are in own-region dress adapted to local cloth; sacbe metro interiors and platforms show rails and platform edges."
+ ],
+ "remaining_issues": [
+  {"image":"governance","panel":"Envoys at the League (row 3 col 2)","issue":"Two foreign envoys wear a Western charcoal business suit with tie and a black Chinese high-collar jacket with leather dress shoes; the only generic-Western element in the world and the most visible tell.","fix":"Dress both envoys in their homelands' formal cloth made of local-weave materials: a Columbian trader in a layered cotton ruana with a hat, a Chinese delegate in an indigo-dyed long gown with cloth shoes, both sandalled or cloth-shod, handing over the box to the halach winik."},
+  {"image":"scale_rush","panel":"single frame","issue":"Foreground is a rubber-tyred minibus on asphalt beside a kerb with a bus at right, plus the metro overhead; breaks the every-vehicle-on-rails-at-a-platform rule and reads as a generic Asian bus stop.","fix":"Replace the minibus and bus with a sacbe tram standing at the platform on visible embedded rails with the crowd boarding, keep the viaduct metro above, bare dry road reduced to a paved concourse."},
+  {"image":"scale_infra","panel":"single frame","issue":"Convoy of four large tanker trucks on a dirt road plus a bus park and a white tanker truck; heavy road haulage with no rails or platform; tanker design reads generic global truck.","fix":"Show the water leaving on a rail spur: a tank-wagon freight train loading at a platform beside the clarifier and a pipeline, the queue at the cistern gate unchanged."},
+  {"image":"vehicles","panel":"Tricycle taxi","issue":"Four-wheeled rubber-tyred van with a solar roof on a white gravel track; named a tricycle but is a golf-bus; no rails.","fix":"Make it a small rail-guided tram car or a three-wheeled pedicab-tram standing at a low platform on visible narrow-gauge rails along the coast lagoon."},
+  {"image":"vehicles","panel":"Water convoy and Highland bus","issue":"A truck refilling jerrycans on a quay and a bus on a mountain road, both on tarmac without rails.","fix":"Re-stage as a tank-wagon and a coach on a metre-gauge hill railway at a platform with its rails visible in the foreground."},
+  {"image":"atlas_transport","panel":"Water convoy tanker cab","issue":"Cab view of a road convoy with street lamps on a viaduct; a generic highway.","fix":"Change to a driver's cab view of a freight tram on a viaduct with rails and signal posts ahead."},
+  {"image":"atlas_tourists","panel":"Tricycle taxi, Highland coach, Tour hammock-boat","issue":"Road vehicles again; hammock boat is a pleasure boat with a canopy but no visible technology.","fix":"Swap taxi and coach for tram or ferry at platforms; give the boat a quiet electric pod and solar canopy."},
+  {"image":"atlas_districts, atlas_tourists, atlas_people","panel":"hero tableaux","issue":"Same four faces, same white/turquoise palette, uniform cleanliness; gleaming floors and unmarked white cotton even at dockworker and field panels.","fix":"Add dust, sweat-darkened cloth, patched hems, mud on hems and some darker working clothes in every crowd; vary ages and body types."},
+  {"image":"atlas_economy / food","panel":"Grain inspection, Kusamil","issue":"Bulk-carrier hull with funnel and masts behind the grain pile reads as a modern freighter.","fix":"Replace it with a wing-sail cargo ship with a visible solar-and-sail rig, grain sacks and a rail wagon on the quay."},
+  {"image":"atlas_defence","panel":"Coast-guard wing-sail cutter","issue":"White modern catamaran with a radome and a flat screen; solid but sterile, with no wear, no weather, no hull-art beyond the sail.","fix":"Add salt streaks, rope coils, patched paint, painted frieze on the hull, and a rail-served boat ramp behind."}
+ ]
+}
