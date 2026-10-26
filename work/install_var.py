@@ -11,7 +11,7 @@ for f in glob.glob('work/r127_*/results.json')+glob.glob('work/r135/results.json
     for r in json.load(open(f)):
         if r.get('url'): fix[r['key']]=r
 import re as _re
-for f in glob.glob('work/r141_*/results.json'):
+for f in glob.glob('work/r14[12]_*/results.json'):
     for r in json.load(open(f)):
         m=_re.match(r'fj_[a-z]+_var_(.+)_(\d)$',r.get('key','')) if r.get('url') else None
         if m: fix['w_%s_%s'%(m.group(1),m.group(2))]=r

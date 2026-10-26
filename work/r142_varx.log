@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "/Users/laurentthevenet/Documents/four-suns/scripts/assemble.py", line 71, in <module>
+    for j in json.load(open(sys.argv[1])): run(j)
+                                           ~~~^^^
+  File "/Users/laurentthevenet/Documents/four-suns/scripts/assemble.py", line 53, in run
+    S = Image.open(op["src"]).convert("RGB")
+        ~~~~~~~~~~^^^^^^^^^^^
+  File "/private/tmp/claude-501/-Users-laurentthevenet-Documents-four-suns/49af5947-fa22-417b-87b9-1e0da33c1732/scratchpad/venv/lib/python3.14/site-packages/PIL/Image.py", line 3665, in open
+    prefix = fp.read(16)
+TimeoutError: [Errno 60] Operation timed out
+hau_varx_clan_houses rm -> full/haud_variation_three_clan_households_family_not_uniform.jpg 
+hau_varx_office_trades lic trades -> full/haud_variation_office_mastery_and_public_trades.jpg 
+hau_varx_digital_display lay kit -> full/haud_variation_digital_life_and_public_display_kit.jpg 
+hau_varx_guests_port ighbours -> full/haud_variation_guests_port_workers_and_neighbours.jpg 
+may_varx_G l/maya_variation_everyday_dark_and_coloured_grounds_of_the_capital.jpg 
+may_varx_H -> full/maya_variation_carried_kit_digital_life_and_public_display.jpg 
+may_varx_I dar dress -> full/maya_variation_season_weather_and_calendar_dress.jpg 
+may_varx_J and income -> full/maya_variation_residents_by_district_and_income.jpg 
+inca_varx_children_elders ca_variation_children_and_elders_ages_3_to_85_full_body_same_plate.jpg 
+inca_varx_urban_adults full/inca_variation_urban_adults_29_to_60_by_trade_qosqo_full_body.jpg 
+inca_varx_digital ariation_digital_life_worn_and_carried_qosqo_2035_full_body_each_p.jpg 
+inca_varx_festive_sport variation_festive_ritual_sport_and_night_dress_qosqo_2035_full_bod.jpg 
+Traceback (most recent call last):
+  File "/Users/laurentthevenet/Documents/four-suns/work/install_varx.py", line 30, in <module>
+    subprocess.check_call([sys.executable,'scripts/assemble.py',f'work/atlas/asm_varx_{k}.json'],stdout=subprocess.DEVNULL)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 420, in check_call
+    raise CalledProcessError(retcode, cmd)
+subprocess.CalledProcessError: Command '['/private/tmp/claude-501/-Users-laurentthevenet-Documents-four-suns/49af5947-fa22-417b-87b9-1e0da33c1732/scratchpad/venv/bin/python', 'scripts/assemble.py', 'work/atlas/asm_varx_mex_varx_crowd.json']' returned non-zero exit status 1.

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """fixjobs_tool.py build <w> | install <w>   (reviews/fixjobs_<w>.json -> work/r141_<w>/jobs.json -> grid_patch)"""
+import os
 import json,re,os,sys,copy,subprocess,glob
 os.chdir('/Users/laurentthevenet/Documents/four-suns')
 mode,w=sys.argv[1:3]
@@ -23,7 +24,7 @@ def titles(stem):
     'atlas_seasons':('life','Atlas: Seasons'),'atlas_people':('life','Atlas: People of the city'),'atlas_tourists':('life','Atlas: Tourists and visitors'),'atlas_defence':('life','Atlas: Defence and civil protection'),
     'atlas_leisure':('life','Atlas: Sport, music and objects'),'atlas_health':('life','Atlas: Health and education'),'atlas_rural':('life','Atlas: Rural life and farming')}
     return T.get(stem)
-fj=json.load(open(f'reviews/fixjobs_{w}.json')); fj=fj if isinstance(fj,list) else fj.get('jobs') or fj.get('fixjobs')
+fj=json.load(open(f'reviews/fixjobs_{os.environ.get("WAVE","")+"_" if os.environ.get("WAVE") else ""}{w}.json')); fj=fj if isinstance(fj,list) else fj.get('jobs') or fj.get('fixjobs')
 fj=[x for x in fj if isinstance(x,dict) and x.get('scene')]
 for x in fj: x['image']=re.sub(r'\.jpg$','',str(x['image'])); x['panel']=int(re.sub(r'\D','',str(x['panel'])) or 1)
 if mode=='build':
@@ -40,11 +41,11 @@ if mode=='build':
         j['input']['prompt']=pr; J.append(j)
     n=0
     for i in range(0,len(J),8):
-        d=f'work/r141_{w}_{i//8}'; os.makedirs(d,exist_ok=True); json.dump(J[i:i+8],open(d+'/jobs.json','w'),indent=1); n+=1
+        d=f'work/{os.environ.get('WAVE','r141')}_{w}_{i//8}'; os.makedirs(d,exist_ok=True); json.dump(J[i:i+8],open(d+'/jobs.json','w'),indent=1); n+=1
     print(w,len(J),'jobs in',n,'batches')
 else:
     res={}
-    for f in glob.glob(f'work/r141_{w}_*/results.json'):
+    for f in glob.glob(f'work/{os.environ.get("WAVE","r141")}_{w}_*/results.json'):
         for r in json.load(open(f)):
             if r.get('url') and os.path.exists(f"renders/full/{re.search(r'/([0-9a-f-]{36})-image',r['url']).group(1)}.png"): res[r['key']]=(f,r)
     groups={}

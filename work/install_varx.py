@@ -20,7 +20,7 @@ for jf in glob.glob('work/r136*/jobs.json'):
         ops=[]
         for pn in range(1,10):
             fk='fj_%s_var_%s_%d'%(folder,k,pn)
-            for f2 in glob.glob('work/r141_*/results.json'):
+            for f2 in glob.glob('work/r14[12]_*/results.json'):
                 for r2 in json.load(open(f2)):
                     if r2.get('key')==fk and r2.get('url'):
                         fp="renders/full/%s.png"%I(r2['url'])

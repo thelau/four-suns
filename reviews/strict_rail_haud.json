@@ -1,0 +1,212 @@
+[
+ {
+  "image": "scale_infra.jpg",
+  "panel": "whole frame",
+  "issue": "Overhead wires: at least 5-6 separate catenary/pole wires fan diagonally across the shed, loco and quay at different heights and cross each other; more than one wire per track and some end at poles with no track beneath (over the quayside).",
+  "severity": "major",
+  "fix_scene_hint": "Re-render with a single contact wire per track, running parallel to the rails from pole to pole, none crossing; no wires over the quay or water."
+ },
+ {
+  "image": "scale_infra.jpg",
+  "panel": "two ferries top right",
+  "issue": "Both ferries read as generic Great Lakes / Western car ferries (white tiered superstructure, red/green hull, mast, side-loading deck); only the bead band and turtle mark are local.",
+  "severity": "major",
+  "fix_scene_hint": "Replace by the world's own catamaran / flettner-rotor-sail hulls shown in the vehicles sheet, low hulls, integrated sail rotors, no tiered white superstructure."
+ },
+ {
+  "image": "scale_infra.jpg",
+  "panel": "elevated viaduct and small train top left",
+  "issue": "Generic plain concrete highway-style viaduct; the train on it has no visible rail, no catenary and a stub end at the left tower with no portal; reads Western.",
+  "severity": "major",
+  "fix_scene_hint": "Show a slim viaduct with a clearly visible double rail, one catenary wire, ending in a portal or station at both ends, with local ornament band."
+ },
+ {
+  "image": "scale_infra.jpg",
+  "panel": "loco and shed",
+  "issue": "Loco rails run into the shed and are visible; track at lower-left foreground runs out of frame in two different gauges/directions with no turnout; minor but the two foreground tracks cross without a switch.",
+  "severity": "minor",
+  "fix_scene_hint": "Show a clear turnout where the two foreground tracks merge, or keep them parallel."
+ },
+ {
+  "image": "scale_rush.jpg",
+  "panel": "street tram and wires",
+  "issue": "Tram sits on rails, but the pantograph sits under a wire that is not continuous: a second sloping wire crosses the street from upper left to the building at right at balcony height, crossing the tram's wire; rails end in blur at distance without a stop.",
+  "severity": "major",
+  "fix_scene_hint": "One straight contact wire above the tram track, pole-to-pole along the street; no diagonal wires to building facades."
+ },
+ {
+  "image": "scale_rush.jpg",
+  "panel": "tram front",
+  "issue": "Rails under the tram front are faint; wheels hidden by skirt (acceptable) but the second track to the left/right is a faint double line that merges into paving with no visible switch.",
+  "severity": "minor",
+  "fix_scene_hint": "Show both tracks as clear steel rails in the paving, continuing to the horizon."
+ },
+ {
+  "image": "scale_dusk.jpg",
+  "panel": "tram street, lower right",
+  "issue": "Several trams on 3-4 tracks that converge and cross; one horizontal wire crosses the street at lower right in front of a pole and the tracks; people walk on the tracks between rails in the foreground.",
+  "severity": "major",
+  "fix_scene_hint": "Two clean parallel tracks with one wire each, pedestrians on the paved margins, none on the rails."
+ },
+ {
+  "image": "context.jpg",
+  "panel": "panel 6 (middle right), lacrosse",
+  "issue": "Players wear full ice-hockey kit: caged hockey helmets, hockey jerseys, gloves and pads, indoor ice-rink style, with lacrosse sticks. Reads as ice hockey, not lacrosse.",
+  "severity": "major",
+  "fix_scene_hint": "Players in light jerseys, shorts, lacrosse gloves and a light helmet with face cage only for box lacrosse; wooden floor, no hockey jerseys or pads."
+ },
+ {
+  "image": "atlas_leisure.jpg",
+  "panel": "panel 1 lacrosse on ice",
+  "issue": "Players in black caged hockey helmets, hockey gloves, on an ice rink with lacrosse sticks; ice-hockey kit.",
+  "severity": "major",
+  "fix_scene_hint": "Lacrosse on a wooden-floor arena in light kit, or if on ice then clearly named ice game without hockey helmets."
+ },
+ {
+  "image": "atlas_leisure.jpg",
+  "panel": "panel 2 tram behind fence",
+  "issue": "Tram stands on a track behind a mesh fence beyond the platform; track and wire fine but the tram runs behind snow with its rails only partially visible.",
+  "severity": "minor",
+  "fix_scene_hint": "Show both rails clearly along the full tram length."
+ },
+ {
+  "image": "atlas_tourists.jpg",
+  "panel": "panel 9 lacrosse",
+  "issue": "Crowd wears hockey-style jerseys; the players are in plausible kit. Minor.",
+  "severity": "minor",
+  "fix_scene_hint": "Crowd in local dress or neutral clothing."
+ },
+ {
+  "image": "arch_t2.jpg",
+  "panel": "panel 2 lacrosse",
+  "issue": "Goalie in hockey-style pads, mask and a hockey net; players in padded hockey-like gloves on a dirt floor.",
+  "severity": "minor",
+  "fix_scene_hint": "Lacrosse goalie with lacrosse-style gear and a lacrosse goal."
+ },
+ {
+  "image": "atlas_defence.jpg",
+  "panel": "panel 2 (top middle) tram, roof crew",
+  "issue": "Crew stand on the roof of a tram under a live wire to clear a branch; the tram roof is flat and has no pantograph, so it is not clear where it draws power; only a few metres of rail are visible, ending in snow under the cab.",
+  "severity": "major",
+  "fix_scene_hint": "Tram with roof pantograph lowered, wire shown dead or crew on an insulated tower wagon, rails visible and continuing past both ends."
+ },
+ {
+  "image": "atlas_defence.jpg",
+  "panel": "panel 4 (middle left) pier tram",
+  "issue": "A train of green cars stands on the wooden wharf behind the rescue boat; no rails are visible under it and it sits at the dock edge between bollards.",
+  "severity": "major",
+  "fix_scene_hint": "Show a visible double rail set into the wharf deck with a buffer stop or station, the train set back from the edge."
+ },
+ {
+  "image": "atlas_defence.jpg",
+  "panel": "panel 6 tram with stretcher",
+  "issue": "Tram wheels sit on a track half buried in snow; rail visible only near the front; people carry a stretcher close to the track. Mostly fine.",
+  "severity": "minor",
+  "fix_scene_hint": "Clear the rails of snow along the tram length."
+ },
+ {
+  "image": "atlas_transport.jpg",
+  "panel": "panel 5 ship railway",
+  "issue": "Rail cradle with a wide hull on a narrow two-rail incline; hull beam much wider than gauge, outriggers carry it, but no catenary or visible traction cable on the track near the hull (only a cable top right).",
+  "severity": "minor",
+  "fix_scene_hint": "Wide-gauge or four-rail cradle track with the haul cable running between the rails to the winch house."
+ },
+ {
+  "image": "atlas_above.jpg",
+  "panel": "panel 2 (top middle) snow tram",
+  "issue": "Tram in the snowy street has no pantograph or wire visible and track partly lost under snow.",
+  "severity": "minor",
+  "fix_scene_hint": "Add a pantograph and one wire; keep the rails visible."
+ },
+ {
+  "image": "atlas_above.jpg",
+  "panel": "panel 7 (bottom left) station",
+  "issue": "Two trams in a covered station on separate tracks; wire crosses over the water at the right of the roof; rails visible.",
+  "severity": "minor",
+  "fix_scene_hint": "One wire per track ending at the station roof, not extending over the water."
+ },
+ {
+  "image": "atlas_daynight.jpg",
+  "panel": "panel 9 (bottom right) night shelter",
+  "issue": "A glazed cabin shaped like a tram car stands over/by the rails with the pine plaque; unclear whether it is a vehicle or a shelter; no wheels or wire.",
+  "severity": "minor",
+  "fix_scene_hint": "Either a shelter beside the track with no pine plaque, or a clear tram with wheels, pantograph and wire."
+ },
+ {
+  "image": "atlas_daynight.jpg",
+  "panel": "panel 7 (bottom left) tram",
+  "issue": "Tram at wet platform; rails are barely visible under the vehicle; wire present.",
+  "severity": "minor",
+  "fix_scene_hint": "Show both rails and the wheels along the full tram."
+ },
+ {
+  "image": "anchor.jpg",
+  "panel": "station panel (bottom right of scene)",
+  "issue": "Green low-floor tram at a platform with passengers at the edge; the rails and wheels along the full vehicle length are hidden (only a thin strip visible at lower right).",
+  "severity": "major",
+  "fix_scene_hint": "Show the platform edge, a clear gap and both rails along the full tram length."
+ },
+ {
+  "image": "cities.jpg",
+  "panel": "top panel, wooden railcar",
+  "issue": "Open wooden railcar sits at the frame edge on narrow timber track; no wire or pantograph or other power source is visible, the track on the left ends in sleepers and weeds.",
+  "severity": "major",
+  "fix_scene_hint": "Show a single overhead wire with a trolley pole, or battery car with a tidy rail track continuing both ways to a stop."
+ },
+ {
+  "image": "cities.jpg",
+  "panel": "dam / boat panel",
+  "issue": "Large boat on a transporter cradle with its rails visible at the bottom right, but the big incline at right has doubled rails on a wall with no vehicle and no end; the boat cradle seems wider than its rails.",
+  "severity": "minor",
+  "fix_scene_hint": "Show a cradle with four wheel sets on a wide-gauge track and the incline ending at the water."
+ },
+ {
+  "image": "economy.jpg",
+  "panel": "freight train panel 6",
+  "issue": "Electric-style loco and container train on an embankment with no catenary or third rail; gantry above carries no wire; pine tree logo on the loco front (vehicle exterior, ok).",
+  "severity": "major",
+  "fix_scene_hint": "Add a single catenary wire and pantograph on the loco, or show a battery/diesel loco with exhaust."
+ },
+ {
+  "image": "economy.jpg",
+  "panel": "panel 5 hydro hall tram",
+  "issue": "Tram sits at the right inside the hall beside a turbine, rails along the yellow line only faintly visible.",
+  "severity": "minor",
+  "fix_scene_hint": "Show a clear track and stop inside the hall."
+ },
+ {
+  "image": "geo_2.jpg",
+  "panel": "panel 1 (top left)",
+  "issue": "Ferry with a white tiered superstructure and a grey warship next to it: generic Western ferry and military vessel.",
+  "severity": "major",
+  "fix_scene_hint": "Local green and maroon ferry with the world's low hull; no warship."
+ },
+ {
+  "image": "geo_2.jpg",
+  "panel": "panel 8 freight cars",
+  "issue": "Maroon boxcars and loading gantry: generic North American freight stock, no wire or locomotive, tracks run to the frame edge.",
+  "severity": "minor",
+  "fix_scene_hint": "Use the world's livery container wagons with a visible loco and wire."
+ },
+ {
+  "image": "atlas_seasons.jpg",
+  "panel": "panel 9 (bottom right)",
+  "issue": "White pine sign on a stop post (not a vehicle exterior).",
+  "severity": "minor",
+  "fix_scene_hint": "Remove the pine sign from the post, put it on the vehicle exterior."
+ },
+ {
+  "image": "governance.jpg",
+  "panel": "panel 7 and panel 6 ferries",
+  "issue": "Green and white ferry and bulk carrier look like generic Western lake boats; panel 7 ship in the lock is a plain Western freighter.",
+  "severity": "minor",
+  "fix_scene_hint": "Local hulls with sail rotors."
+ },
+ {
+  "image": "digital_1.jpg",
+  "panel": "panel 1 and panel 5 platforms",
+  "issue": "Several wires cross above the tram at different heights in panel 1 and near the pole in panel 5.",
+  "severity": "minor",
+  "fix_scene_hint": "One wire per track."
+ }
+]

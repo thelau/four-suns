@@ -167,10 +167,10 @@ for w in worlds:
         return dict(name=name,lead=lead,figs=fl,row=False) if fl else None
     if 'history' in secs:
         g=grp('Seen through the centuries','Buildings and dress from before the turning point to 2035.',E['history_refs'])
-        if g: secs['history']['groups'].append(g)
+        if g and False: secs['history']['groups'].append(g)  # cross-reference galleries removed 26 Oct: they showed the same images twice
     story=dict(id='story',title='Story engine and seeds',lead=E['worlds'][w['id']]['leads'].get('story',''),groups=[],to_make=[],textual=False)
     g=grp('Where the forces show','The institutions, beliefs, economy and armed forces the stories push against.',E['story_refs'])
-    if g: story['groups'].append(g)
+    if g and False: story['groups'].append(g)  # cross-reference galleries removed 26 Oct
     w['sections'].append(story); secs['story']=story
     lfm={x['id']:x for x in lf}
     for sid,lid in E['worlds'][w['id']].get('attach',{}).items():
@@ -185,6 +185,11 @@ for w in worlds:
     for i in rest: secs[i]['ch']=chs[-1]['id']; chs[-1]['sids'].append(i)
     w['chapters']=chs
     w['sections']=[secs[i] for c in chs for i in c['sids']]
+import collections as _c
+for w in worlds:
+    _cnt=_c.Counter(f['url'] for s in w['sections'] for g in s['groups'] for f in g['figs'])
+    _d={u:n for u,n in _cnt.items() if n>1}
+    if _d: print('DUP',w['id'],_d)
 used = set()
 for w in worlds:
     for s in w["sections"]:
