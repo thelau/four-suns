@@ -16,7 +16,7 @@ def titles(stem):
     rel='Religion and ritual' if w=='inca' else 'Religion and ritual calendar'
     arch35='2035 by place type' if w=='inca' else '2035 by building type'
     T={'anchor':('world','City anchor'),'arch_t1':('arch','Timeline, part 1'),'arch_t2':('arch','Timeline, part 2'),'arch35':('arch',arch35),'ward_t1':('ward','Timeline, part 1'),'ward_t2':('ward','Timeline, part 2'),
-    'context':('ward','2035 in context'),'cities':('life','Cities'),'vehicles':('life','Vehicles'),'food':('life','Food'),'scale_dusk':('life','Scale: dusk view'),'scale_rush':('life','Scale: rush hour'),'scale_infra':('life','Scale: infrastructure'),
+    'context':('ward','2035 in context'),'everyday':('ward','2035, everyday'),'occasions':('ward','2035, occasions'),'cities':('life','Cities'),'vehicles':('life','Vehicles'),'food':('life','Food'),'scale_dusk':('life','Scale: dusk view'),'scale_rush':('life','Scale: rush hour'),'scale_infra':('life','Scale: infrastructure'),
     'ai':('life','AI, devices and media'),'religion':('life',rel),'governance':('life','Governance and law'),'economy':('life',econ),'interiors':('life','Interiors'),
     'display_1':('life','Display: Markets and commerce'),'display_2':('life','Display: Civic, state and religious display'),'digital_1':('life','Digital: Screens in public'),'digital_2':('life','Digital: Devices in hands and homes'),
     'geo_1':('life','Geopolitics: Leaders and offices'),'geo_2':('life','Geopolitics: State visits and embassies'),
@@ -30,15 +30,39 @@ for x in fj: x['image']=re.sub(r'\.jpg$','',str(x['image'])); x['panel']=int(re.
 if mode=='build':
     T=[j for j in json.load(open(TPL[0])) if j['key']==TPL[1]][0]; p=T['input']['prompt']
     head=re.sub(r'2035, [^.]*\.','2035.',p[:p.index('WORLD:')] if 'WORLD:' in p else p[:p.index('PEOPLE')],count=1)
+    head=head.replace('plaques show a plain turtle never antlers','vehicle plaques show the white pine only, never a turtle, never antlers')
+    if 'CLOTHING RULE:' in head: head=head[:head.index('CLOTHING RULE:')]
+    CORE=open(f'canon/{folder}/core_block.txt').read().strip() if os.path.exists(f'canon/{folder}/core_block.txt') else ''
+    MB=json.load(open('renders/manifest.json'))
+    SHEETURL={k:v['url'] for k,v in MB['current_bible'].get(folder,MB['current_bible'].get(w,{})).items() if isinstance(v,dict) and v.get('url') and k in ('ward_t1','ward_t2','occasions','everyday')}
+    if w=='haud': SHEETURL['everyday']=MB['references']['hau_everyday_sheet_v2']
+    VARURL={}
+    for rf in glob.glob('work/r120*/results.json')+glob.glob('work/r136*/results.json'):
+        for r in json.load(open(rf)):
+            if r.get('url'): VARURL[r['key']]=r['url']
     J=[]; seen=set()
     for x in fj:
         k=f"fj_{w}_{x['image']}_{x['panel']}"
         if k in seen: continue
         seen.add(k); j=copy.deepcopy(T); j['key']=k
         for q in ('labels','section','title','replaces_url','rows','cols'): j.pop(q,None)
-        pr=head+'SCENE: '+x['scene'].strip()+' ONE single continuous photograph of one scene, never a collage. NO TEXT RULE: no letters, numbers, glyphs, logos or flags. NEVER: text, '+TAIL+'.'
-        if len(pr)>=3200: pr=pr[:3199-len(' NEVER: text.')]+' NEVER: text.'
+        r1=(x.get('ref1') or 'everyday').split('/')[-1].replace('.jpg','')
+        historic=r1 in ('ward_t1','ward_t2') or x['image']=='arch_t1' or (x['image']=='arch_t2' and x['panel']<9) or x['image'] in ('ward_t1','ward_t2') or (x['image']=='vehicles' and re.match(r'.{0,140}?\b1[0-9]{3}s?\b',x['scene']))
+        core=CORE
+        if w=='maya' and re.search(r"highland|Q'umarkaj|pine ridge|mountain",x['scene'],re.I): core=core.replace('dead-flat straight horizon; ','')
+        h=re.sub(r'\s*[^.]*2035[^.]*\.\s*',' ',head,count=1) if historic else head
+        skipcore=historic or x.get('no_core') or x.get('core') is False
+        pr=h+(('CORE: '+core+' ') if (core and not skipcore) else '')+'SCENE: '+x['scene'].strip()+' ONE single continuous photograph of one scene, never a collage. NO TEXT RULE: no letters, numbers, glyphs, logos or flags. NEVER: text, '+TAIL+'.'
+        if r1=='none':
+            j['input']['image_urls']=j['input']['image_urls'][1:]
+            pr=re.sub(r'Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only\. Reference image 2 is the ornament sheet','Reference image 1 is the ornament sheet',pr)
+        elif r1 in SHEETURL: j['input']['image_urls'][0]=SHEETURL[r1]
+        elif r1!='everyday':
+            rk=re.sub(r'^var_','',r1)
+            if rk in VARURL: j['input']['image_urls'][0]=VARURL[rk]
+            else: print('no url for ref1',x['ref1'])
         j['input']['prompt']=pr; J.append(j)
+        if len(pr)>2400: print('long prompt',k,len(pr))
     n=0
     for i in range(0,len(J),8):
         d=f'work/{os.environ.get('WAVE','r141')}_{w}_{i//8}'; os.makedirs(d,exist_ok=True); json.dump(J[i:i+8],open(d+'/jobs.json','w'),indent=1); n+=1
@@ -52,6 +76,7 @@ else:
     for x in fj:
         k=f"fj_{w}_{x['image']}_{x['panel']}"
         if k in res:
+            if x['image'].startswith('var_'): continue  # variation sheets: work/install_var.py / install_varx.py
             tt=titles(x['image'])
             if not tt: print('no title',x['image']); continue
             r_,c_=GRID.get(x['image'],(3,3)); groups.setdefault(x['image'],[]).append((res[k][0],k,x['panel']-1 if r_*c_>1 else 0))
@@ -60,3 +85,7 @@ else:
         env=dict(os.environ,SECTION=sec)
         cmd=[sys.executable,'work/grid_patch.py',w,folder,img,title,str(r_),str(c_)]+[f'{f}:{k}:{i}' for f,k,i in fx]
         r=subprocess.run(cmd,capture_output=True,text=True,env=env); print(img,len(fx),r.stdout.strip().splitlines()[-1:],r.stderr.strip()[-150:])
+    for x in fj:
+        k=f"fj_{w}_{x['image']}_{x['panel']}"
+        if x.get('new_caption') and k in res:
+            subprocess.run([sys.executable,'work/fix_caption.py',folder,x['image'],f"{x['panel']}={x['new_caption']}"])

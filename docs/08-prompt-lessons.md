@@ -42,7 +42,7 @@ Source: reviews/*_qa4..qa7 and the AI-grid rounds r38-r46. Put these in every ne
 - Tablets/laptops/monitors: generic ones never appear; each world has its own device and screen forms (see its digital-life canon section).
 - Visitors: regional dress of their own world; no jeans, backpacks, hoodies, logo caps, camera straps, wheeled suitcases (use woven bundles, baskets, cloth-covered carts).
 - Distant skylines must be the world's tower kit (state it as colour and form, not only as a ban); a plain 'no glass towers' ban is not enough.
-- One cable per gondola line; one contact wire per tram line; trains need rails visible both ways.
+- One cable per gondola line; one contact wire per tram line (except Maya and Inca: wireless); trains need rails visible both ways.
 
 ## Mexica transport and aerials (ruling 25 Oct 2026)
 - A rail vehicle must stand ON a visible guideway for its full length. State: beam width, rails or skirts, piers, platform edge with jade line, passengers behind it, nothing in front of the nose. For interiors state what the window shows (beam centred ahead, cycleway on a separate strip, lake both sides) and the camera height above the beam. Never use "train at platform" alone; a platform-level train hides its track.
@@ -50,7 +50,7 @@ Source: reviews/*_qa4..qa7 and the AI-grid rounds r38-r46. Put these in every ne
 - Aerials that read as AI miniatures: golden sunset in every frame, identical stepped pyramids, hero symmetry, everything in focus, spotless, sparse people. Fix with off-axis documentary drone photos, haze, grain, clutter, uneven crowds, mixed weather and hours, shaft towers (talud base, vertical shaft, planted setbacks), not stepped pyramids. Write the single frame without grid wording.
 
 ## Added after the Maya transport and photo-realism audit (25 Oct 2026)
-- Maya rail: a train must stand ON a deck with two steel rails visible along its whole length, one straight contact wire per track on slim masts meeting the pantograph. Platform: edge cut back, tactile strip, gap, lattice gate, passengers BEHIND the strip, nobody ahead of the nose. No rails in streets. Say all of this as a scene sentence; "no flying train" alone does not work.
+- Maya rail: a train must stand ON a deck with two steel rails visible along its whole length, no masts, wires or pantographs (wireless ruling 26 Oct: flush contact rail in the parapet). Platform: edge cut back, tactile strip, gap, lattice gate, passengers BEHIND the strip, nobody ahead of the nose. No rails in streets. Say all of this as a scene sentence; "no flying train" alone does not work.
 - Maya tower: state the kit as form and colour: "slender terraced garden tower, 10 to 25 storeys, stacked hammock terraces, vertical core, lattice solar crest, colonnaded podium, cream stucco with turquoise and achiote bands; no pyramid, no slab". Models clone one pyramid across a horizon; ask for 3 heights and irregular spacing.
 - Maya 2035 vessels: never raw dugout or bare-chested paddlers; white composite hull, electric pods, solar awning, canon dress.
 - Aerials read as AI because of miniature optics: specify drone height, lens, haze that desaturates with distance, film grain, clutter, uneven crowds, asymmetric framing; ban saturated orange dusk, turquoise pools and tilt-shift. Satellite plates: Sentinel-2 look, desaturated, irregular fractal city, unequal sinkholes.
@@ -110,7 +110,7 @@ Cities without any messaging read as stage sets. Do not add billboards or text: 
 - Describe the BACKGROUND with the same tower kit as the foreground: "every tower, near or far, is a slender terraced garden tower, cream stucco with turquoise and achiote bands, lattice solar crest, fading in haze". Otherwise the model adds a generic glass skyline.
 - Say "dead-flat straight horizon, no hills" and "sun-bleached straw, olive and grey, no lush green, no ivy" in every frame; haze plus height otherwise becomes mountains and vertical forests.
 - Pyramids appear from stepped setbacks and lattice crests: ask for "straight shafts" and state the single sacred platform only in frames that are about it. Do not use "temple" for anything else.
-- Water: "cenote water dark, far below a pale ring"; "sea milky pale green-grey, opaque". Rail: "both rails visible along the full train, masts 40 m apart, plain white tanker with no marks".
+- Water: "cenote water dark, far below a pale ring"; "sea milky pale green-grey, opaque". Rail: "both rails visible along the full train, no masts or wires, plain white tanker with no marks".
 
 ## Mexica round 2 (25 Oct 2026, skylines, rails, night)
 - State the tower kit as form and colour for EVERY visible tower, including the distant haze ("square-plan straight red shaft, talud base, planted setbacks, flat roof garden"). Without it the model fills the far view with grey glass, balcony slabs or stepped red pyramids; stepped red forms on water read as a second sacred zone, so name them "straight shafts" and never use "pyramid", "temple" or "stepped" for towers.

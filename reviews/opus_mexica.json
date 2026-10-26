@@ -1,0 +1,800 @@
+{
+ "world": "mexica",
+ "score_out_of_10": 6.0,
+ "verdict": "One recognisable world: tezontle shafts, canals, chinampas, quilted dress, palm mirrors and a clear sacred precinct hold together. It is not yet believable as a documentary. It is undermined by: a Gothic church behind a school (health c7); a state maglev door opening onto air (geo_1 c7); a white stepped pyramid in about 20 non-precinct frames, 11 of them introduced by wave 5 because its boilerplate literally asks for 'one sacred white pyramid'; tiered wedding-cake towers; banned items that still slip through (braids, spears, slab tablets, pole banners, an arrow sign); three captions their pictures contradict; and 99 grey-studio standees in full-dose fret that read as a casting catalogue. Most of the 28 queued jobs would not fix their cells: they lack the source image, use the wrong reference sheet and repeat the pyramid trigger.",
+ "findings": [
+  {
+   "image": "atlas_health",
+   "cell": 7,
+   "caption": "Telpochcalli: the calpolli school",
+   "issue": "Verified at native res: twin Gothic cathedral spires (Sagrada-Familia-like) stand in the background between the columns, and the black column bands carry white letter-like marks (pseudo-script). A Western church in an uncolonised Tenochtitlan is the single most damaging import in the world.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Documentary photo under the deep post-and-lintel portico of a calpolli telpochcalli: twelve-year-olds in indigo quilted school jackets carry a long bundle on poles in a quake drill while others sit on reed mats; square red tezontle columns with one plain cream band and a xicalcoliuhqui hook band in red and black only; beyond, a courtyard of low stucco school buildings and two straight red tezontle residential shafts with roof gardens. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "geo_1",
+   "cell": 7,
+   "caption": "The state maglev car",
+   "issue": "Verified: the open door sits a full storey above the platform where the honour guard stands, so the Cihuacoatl steps out onto air; the car rests on a flat deck rather than straddling a beam. Exactly the 'door onto no platform' defect Laurent caught.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The cream state maglev car with one red cloth band and a round turquoise mosaic disc on its flank straddles a 3 m concrete beam on paired square tezontle piers; its skirts wrap the beam, beam visible at nose and tail; it stands at a side platform 4.5 m wide whose floor is exactly level with the open door sill, a jade line 1 m from the edge, a waist-high bronze screen with a door matching the train door; the Cihuacoatl in a cream robe with black facings steps level onto the platform; two honour guards hold staffs topped with feather-mosaic discs; lake and towers behind. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_above",
+   "cell": 1,
+   "caption": "The Valley of Mexico from orbit",
+   "issue": "Caption says orbit; image is a group of nine people on a terrace with the city behind. A sceptic reads this as a mislabel.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Sentinel-2 style natural-colour satellite image of the Valley of Mexico from orbit, about 25 percent saturation, no people: the saline grey-green Lake Texcoco in the east behind a straight stone dike, the fresh Xochimilco-Chalco lake in the south, a ragged fractal grey-red urban mass filling the valley floor, chinampa grids as fine dark stripes, the snow caps of Popocatepetl and Iztaccihuatl to the south-east, thin cloud. No text, flags or logos."
+  },
+  {
+   "image": "atlas_districts",
+   "cell": 5,
+   "caption": "Freight port: Azcapotzalco",
+   "issue": "Installed in wave 5 (r144) and now worse: a tall white stepped pyramid with a top temple rises over the harbour. It reads as a second sacred zone and breaks the one-sacred-zone rule. Cause: the r144 boilerplate 'one sacred white pyramid zone only' puts a white pyramid in every frame.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The Azcapotzalco freight port at dusk in drizzle: electric barges and a tug at stone quays, cargo bundles under tarps, low gantry cranes, stevedores in indigo and rust quilted coveralls with reflective stripes, puddles, rope and crates. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_districts",
+   "cell": 7,
+   "caption": "Waterfront towers: Iztapalapa",
+   "issue": "Installed in wave 5 (r144) and now worse: a white stepped pyramid at right and the towers themselves are tiered wedding-cake stacks. It reads as a second sacred zone and breaks the one-sacred-zone rule. Cause: the r144 boilerplate 'one sacred white pyramid zone only' puts a white pyramid in every frame.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Iztapalapa waterfront at hazy noon: a stone quay with fishing and water-taxi boats, people mending nets and sitting on bollards, laundry on tower balconies-free setbacks, behind them a row of middle-income residential towers. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_districts",
+   "cell": 8,
+   "caption": "Chapoltepec park and terraces",
+   "issue": "Installed in wave 5 (r144) and now worse: a white stepped pyramid looms out of the mist. It reads as a second sacred zone and breaks the one-sacred-zone rule. Cause: the r144 boilerplate 'one sacred white pyramid zone only' puts a white pyramid in every frame.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Chapoltepec park at misty dawn: a wet stone path through old ahuehuete and ahuejote trees, low planted stucco terraces of the wealthy district stepping up a hillside, joggers and an elder with a broom, lamp posts still lit. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_districts",
+   "cell": 9,
+   "caption": "City edge: Cuauhtitlan",
+   "issue": "Installed in wave 5 (r144) and now worse: a white stepped pyramid stands on the horizon 30 km from the precinct. It reads as a second sacred zone and breaks the one-sacred-zone rule. Cause: the r144 boilerplate 'one sacred white pyramid zone only' puts a white pyramid in every frame.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The northern city edge at Cuauhtitlan in morning haze: the last towers give way to chinampa plots and a drainage canal, farmers in head cloths and rubber boots working mud beds staked with upright ahuejote trees, laundry on lines, a cargo trike on a dirt track. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_daynight",
+   "cell": 1,
+   "caption": "4:30 Pre-dawn barges",
+   "issue": "r144 render: a lit white stepped pyramid stands at the end of the canal; second sacred zone in a working-barge frame.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "4:30 pre-dawn on a canal quay: barge crews in indigo quilted coveralls and head cloths unload maize sacks and greens by lamp light, one woman counts crates, steam from a comal stall, dark water. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_daynight",
+   "cell": 4,
+   "caption": "13:30 Midday meal",
+   "issue": "r144 render: a white stepped pyramid fills the background behind the diners.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "13:30 midday meal at long shared tables under an awning on a canal terrace: office and market workers eating tortillas and bowls by hand, a cook ladling, an elder with a gourd cup. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_transport",
+   "cell": 1,
+   "caption": "Causeway maglev, over the lake",
+   "issue": "r144 render: a white pyramid sits on the water behind; the train runs on a conventional deck, not a straddle beam.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The Tetzcoco causeway at grey noon: a stone dike carries a cycleway and walkway, a ditch of upright ahuejote trees, then a teal maglev straddling a 3 m concrete beam on paired tezontle piers standing in saline lake water, skirts wrapping the beam, beam visible ahead to the horizon; commuters walk and cycle on the dike. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_transport",
+   "cell": 9,
+   "caption": "Night tram, Tlacopan causeway",
+   "issue": "r144 render: a glowing white stepped pyramid closes the vista at the end of the causeway.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Night on the Tlacopan causeway: a low-floor tram with rails flush in wet stone paving, no overhead wire, stopped at a stop with a charging plate; food stalls with clay lamps, passengers boarding; across the water lit louvres on red shaft towers. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_seasons",
+   "cell": 7,
+   "caption": "October: the lake at its highest",
+   "issue": "r144 render: white stepped pyramid on the far shore.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "October on a lakeside quay: the lake brim-full against the top step, water lapping the stone, boats tied high, families and workers in light rain capes, clouds clearing over the volcanoes. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_above",
+   "cell": 3,
+   "caption": "Approach: the Tetzcoco causeway",
+   "issue": "r144 render: a pedestrian street lined with tiered wedding-cake towers leading to a white pyramid; no maglev beam, no dike, no cycleway, no lake on both sides.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Documentary drone photograph 120 m off-axis over the Tetzcoco causeway: a straight stone dike across saline grey-green Lake Texcoco carrying a cycleway with cyclists, a ditch of upright ahuejote trees, a raised maglev beam on piers with a teal train, water-bus lanes alongside, the Island skyline ahead in haze. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_above",
+   "cell": 7,
+   "caption": "The city from Lake Texcoco",
+   "issue": "r144 render: tiered stepped-pyramid towers on both banks and a white pyramid at the end; timber boat with lantern.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "From a low electric composite launch on Lake Texcoco at dusk: the long eastern waterfront of the Island, a stone dike, quays with boats, the city running unbroken to the horizon. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "display_2",
+   "cell": 7,
+   "caption": "Transit stop: line colours, footprints",
+   "issue": "A sign bar shows a bus icon, a right-pointing arrow and coloured dots: arrows are banned (footprints only) and the icon bar reads as Western wayfinding.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "A raised rail platform at a calpolli stop: on the stone floor a trail of jade footprint inlays leads to the exit, a round colour disc for the line set in a pillar, a talud-shaped glowing panel showing a slow picture of maize; the train stands on twin rails flush in a slab beside the platform, passengers behind the jade line. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "geo_2",
+   "cell": 9,
+   "caption": "Security and press at the gate",
+   "issue": "Verified: both guards hold obsidian-bladed spears; canon says no weapon shown or carried at receptions.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Security at the causeway gatehouse: two bare-headed topileh constables in short red-ochre quilted vests with short black staffs, reporters holding palm mirrors, a tlacuilo sketching, white canal boats with jade lamps holding the channel. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "geo_2",
+   "cell": 2,
+   "caption": "Maglev at the Tetzcoco beam",
+   "issue": "Verified: the hostess has a long hanging braid (banned at every period); Chinese and Atlantic delegates wear identical Western suits and ties with no local piece and no own dress; maglev sits on a flat deck under a concrete flyover.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "A delegation arriving at the Tetzcoco maglev beam station: the cream state car straddles a concrete beam on tezontle piers, door level with the platform; the Atlantic Republic envoy in a dark tailored coat with a jade brooch, two Chinese envoys in silk stand-collar jackets with frog toggles, a Maynila delegate in a collarless tunic and brimless cap; the Mexica hostess in a cream wrap coat with hair pinned up in a high bun; garlands offered. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "context",
+   "cell": 3,
+   "caption": "Tlatelolco market",
+   "issue": "Verified: front woman has a hanging braid over her shoulder.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Tlatelolco market hall: stalls in rows by trade, mounded chiles, squash flowers and maize, a tray of cacao beans as price, a woman with her hair in a high bun buying greens from a stallholder in a plain apron, crowded aisles. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "context",
+   "cell": 4,
+   "caption": "School run",
+   "issue": "Verified: the girl wears two hanging braids; schoolboys behind wear Western backpacks, knee socks and blazer-like uniforms.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "School run on a chinampa path at 7:45: a father in a plain indigo quilted jacket walks a girl with two raised twists and a quilted cream school jacket with a quilted satchel; other children with quilted satchels, a mother on a cargo bicycle, a water-bus at the canal. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "everyday",
+   "cell": 8,
+   "caption": "2035, seismic engineer",
+   "issue": "She holds a black rectangular slab tablet. This sheet is the MASTER reference attached as reference 1 to every job, so the slab propagates.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Studio plate, grey backdrop: a seismic engineer, woman in her 30s, in a red-ochre quilted suit with plain reflective stripes, hair in a high bun, holding a round palm mirror on a cord and a folded three-leaf screenfold in a carved wood cover, rubber boots. No text, flags or logos."
+  },
+  {
+   "image": "ward_t2",
+   "cell": 8,
+   "caption": "2027, New Fire generation",
+   "issue": "He holds a slab tablet; slab devices are banned and 2027 should show the screenfold or palm mirror.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Studio plate, grey backdrop: a young man in 2027 in a grey-and-black quilted jacket with a xicalcoliuhqui hook band at the sleeves, clipped sides and topknot, holding a round obsidian palm mirror on a cord and a clay lamp from the New Fire. No text, flags or logos."
+  },
+  {
+   "image": "religion",
+   "cell": 8,
+   "caption": "Nemontemi: the empty days",
+   "issue": "A procession crowd fills the precinct terrace; the nemontemi are a five-day shutdown with streets empty. The image contradicts its caption.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Nemontemi, the empty days: a wide calpolli street and canal under a still grey sky, shutters down, market stalls folded and tied, a single elder sitting in a doorway, one cat on the step, no boats moving, a dark glass panel in a wall. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "religion",
+   "cell": 1,
+   "caption": "Templo Mayor at dawn",
+   "issue": "Vertical cloth banners on poles flank the stair; canon bans flags, pole banners and pennants.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The Templo Mayor at dawn seen from the west plaza: ONE broad white stepped platform, TWO parallel stairs climbing side by side to two small shrine houses on the single summit, blue-and-white Tlaloc left, red-and-white Huitzilopochtli right, copal smoke; priests in black sleeveless xicolli over cream tunics at the stair foot, public offering marigolds at the base; the round Ehecatl temple with a conical roof to one side; no poles or banners. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "food",
+   "cell": 3,
+   "caption": "Chocolate bar",
+   "issue": "Background is generic grey balcony-slab apartment blocks (East Asian or Latin American suburb), not the tower kit; the food grid is the only grid whose city looks foreign.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "A chocolate house counter: a man pours cacao foam from a height into a gourd cup, cacao pods and beans on the wooden bar, a canal and towers through the open side. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "food",
+   "cell": 5,
+   "caption": "Canal delivery",
+   "issue": "Background is generic grey balcony-slab apartment blocks (East Asian or Latin American suburb), not the tower kit; the food grid is the only grid whose city looks foreign.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Canal delivery: a cargo trike with a maker's pictogram loads tamale baskets from a teal electric delivery boat at a stone quay; a water-bus passes. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "food",
+   "cell": 6,
+   "caption": "Insect snacks",
+   "issue": "Background is generic grey balcony-slab apartment blocks (East Asian or Latin American suburb), not the tower kit; the food grid is the only grid whose city looks foreign.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Insect snacks stall: a young woman in a turquoise quilted jacket holds a paper cone of chapulines, husk cones of insects on the counter, a grackle on a post. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "food",
+   "cell": 9,
+   "caption": "Noodle fusion",
+   "issue": "Background is generic grey balcony-slab apartment blocks (East Asian or Latin American suburb), not the tower kit; the food grid is the only grid whose city looks foreign.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Noodle fusion stall: a cook in a quilted vest ladles maize-noodle broth into clay bowls for a customer at the counter, steam, a canal view. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_transport",
+   "cell": 5,
+   "caption": "Serpent incline",
+   "issue": "The image is a level guideway running straight along a canal into a station: no incline, no stepped floor, no tower flank. Caption and picture disagree.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "A serpent incline: a stepped-floor funicular car climbing a steep track on the planted flank of a tall red tezontle residential tower, its twin rails visible above and below the car, a lower station at the canal quay and an upper station in a tower setback, passengers inside on stepped benches. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_transport",
+   "cell": 7,
+   "caption": "Cargo trike",
+   "issue": "Background skyline has small domes, grey glass slabs, a tiered stepped tower and bridged twin towers. Generic foreign city.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": "mex_r144_8",
+   "fix_scene": null
+  },
+  {
+   "image": "vehicles",
+   "cell": 5,
+   "caption": "Causeway maglev",
+   "issue": "Train rides on top of a flat ornamented girder rather than straddling a beam (canon: skirts wrap the beam). The label is also stale: spec.json now says 'Tetzcoco maglev'.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The Tetzcoco maglev crossing the lake: a teal straddle-type train whose skirts wrap a 3 m concrete box beam with a raised lip, beam visible at nose and tail, on paired square tezontle piers every 40 m standing in saline water, a cycleway on the stone dike alongside. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "vehicles",
+   "cell": 4,
+   "caption": "Vertical bus",
+   "issue": "Reads as an ordinary Western city bus on a car-park ramp.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "A vertical bus climbing the spiral ramp inside the atrium of a large tower: a short rounded battery-electric bus with a plain front and lamps only, quilted benches visible inside, a walking lane beside the ramp with residents walking down, planted balustrades. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "cities",
+   "cell": 3,
+   "caption": "Cholollan, federated city",
+   "issue": "The Tlachihualtepetl is a smooth white masonry pyramid with no small round temple on top; canon calls for a vast, low, partly earth-covered mound with a small round temple and an open pilgrim path. As drawn it reads as a second Templo Mayor.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Cholollan seen from a rooftop: the Tlachihualtepetl, a vast, low, broad mound partly covered in grass and scrub with exposed stone terraces, an open terraced pilgrim path winding up, a small round temple with a conical roof on top; the federated city of low courtyards and a few red shaft towers around it, a market below. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_tourists",
+   "cell": 1,
+   "caption": "Visitors at the Templo Mayor",
+   "issue": "Background: a giant tiered stepped-pyramid tower, bridged twin towers and a beige megastructure; no Templo Mayor actually visible beyond marigold steps.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Visitors at the foot of the Templo Mayor stair: a Purepecha couple in dark indigo with copper ear ornaments and a Maya League visitor in a white ipil lay marigolds at the stair foot; behind them the one broad white platform with two parallel stairs and the blue Tlaloc and red Huitzilopochtli shrine houses; a guide with a short turquoise-disc staff. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_tourists",
+   "cell": 2,
+   "caption": "Chinampa visit, Xochimilco",
+   "issue": "Background skyline of white and grey glass slab towers.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Visitors on a farmer's flat electric barge in a Xochimilco canal: a family from Tlaxcallan and an elder buy seedling blocks from a farmer in a head cloth; chinampa beds staked with tall upright ahuejote trees on both sides. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "digital_1",
+   "cell": 1,
+   "caption": "Tower podium panels",
+   "issue": "Public panel shows two dancers in feather headdresses with faces; canon bans faces on public panels and the penacho.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "A tower podium with three tall trapezoid glowing panels set flush in the tezontle wall, each showing one slow painted image: ripening maize, steam over a pot, a loom; passers-by walk past on the canal walk. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "digital_1",
+   "cell": 4,
+   "caption": "Plaza match screen",
+   "issue": "Behind the curved screen stand several stepped pyramids and temple towers; multiple sacred-looking structures.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Evening in a calpolli plaza: a low curved ox-horn-wide screen shows an ulama match; families sit on mats and benches, vendors with clay lamps. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "display_2",
+   "cell": 8,
+   "caption": "Dark-mirror protest, no placards",
+   "issue": "Background is a row of stepped pyramid platforms: second sacred zones behind a civic protest.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "A lawful seated protest in a plaza before a plain civic hall with a flat roof garden: rows of people in undyed and black clothing hold up round black discs, drums and a conch, constables with short black staffs standing at ease. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "display_2",
+   "cell": 9,
+   "caption": "Precinct edge in a feast window",
+   "issue": "Templo Mayor drawn as a multi-tier tower with a green pagoda-like finial and a single central stair; massing is wrong (one platform, two stairs, two shrines).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": "mex_r144_40",
+   "fix_scene": null
+  },
+  {
+   "image": "context",
+   "cell": 8,
+   "caption": "Templo Mayor plaza",
+   "issue": "Two separate shrine towers flank a central stair: it reads as a gateway, not one pyramid with two parallel stairs. Children carry Western backpacks.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": "mex_r144_19",
+   "fix_scene": null
+  },
+  {
+   "image": "scale_dusk",
+   "cell": 1,
+   "caption": "single frame",
+   "issue": "Templo Mayor shown as a huge white truncated pyramid topped by a garden building (no two shrines); flanking towers are tiered wedding cakes.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": "mex_r144_15",
+   "fix_scene": null
+  },
+  {
+   "image": "scale_rush",
+   "cell": 1,
+   "caption": "single frame",
+   "issue": "Lattice steel cable pylons and a grey generic high-rise skyline behind the red shafts.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": "mex_r144_17",
+   "fix_scene": null
+  },
+  {
+   "image": "atlas_leisure",
+   "cell": 1,
+   "caption": "Ulama: a league match",
+   "issue": "Background hill of stacked stepped pyramid-terraces above the stadium.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "An ulama league match in an I-shaped stadium court with sloping walls and vertical stone rings; barefoot players in leather hip yokes strike the solid rubber ball; packed stands with gourd rattles and conches. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_leisure",
+   "cell": 5,
+   "caption": "Canoe racing, Xochimilco",
+   "issue": "A stepped pyramid closes the canal vista.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Canoe racing on the Xochimilco racing canal: four paddled racing canoes, crowds on stone banks under upright ahuejote rows. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "arch35",
+   "cell": 3,
+   "caption": "2035, council hall",
+   "issue": "Council hall is a wide stepped pyramid with a glass box on top: a pyramid silhouette and a glass box, both banned, and it competes with the Templo Mayor.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The 2035 federal council hall: a broad low civic building with a battered talud base, red tezontle walls with tablero bands, deep bronze louvres, a planted flat roof and a wide stair to a colonnade of square piers; crowds in the forecourt. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "ward_t1",
+   "cell": 6,
+   "caption": "1650s, silk trade",
+   "issue": "Rose-embroidered fringed shawl reads as the Spanish manton de Manila, an import of our colonial world.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Studio plate, grey backdrop: a woman in the 1650s in a cream huipil under a China-trade silk mantle woven with cloud and crane motifs in jade and red, xicalcoliuhqui border, hair in two raised twists, jade ear spools, sandals. No text, flags or logos."
+  },
+  {
+   "image": "var_mex_var_foreign",
+   "cell": 8,
+   "caption": "Maynila sailor",
+   "issue": "Wears full Mexica xicalcoliuhqui hem bands on tunic and trousers; canon: foreign residents keep their own dress plus ONE local piece.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Studio plate, grey backdrop: a Maynila sailor in a collarless white tunic, a woven-border sarong over short trousers, a brimless cap, rubber boots, one Mexica jade brooch as his only local piece. No text, flags or logos."
+  },
+  {
+   "image": "var_mex_var_foreign",
+   "cell": 4,
+   "caption": "Andean man",
+   "issue": "Andean tunic carries the Mexica xicalcoliuhqui hem, not tocapu cells; foreign dress has become 'Mexica with a scarf'.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Studio plate, grey backdrop: an Andean man in a long black wrap tunic-coat with a yoke of separate tocapu squares, a red mantle on one shoulder, a woven llauto headband, a vicuna scarf, no poncho, one Mexica jade brooch. No text, flags or logos."
+  },
+  {
+   "image": "var_mex_varx_crowd",
+   "cell": 2,
+   "caption": "Plain dose-0 pochteca",
+   "issue": "Wide-sleeved crossed robe tied with a flat obi sash: a kimono, banned by the robe rule.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Studio plate, grey backdrop: a pochteca merchant in a plain dark indigo asymmetric wrap coat with straight wrist-length sleeves, a standing collar, a side-knotted woven cord belt, no ornament, holding a slim black staff. No text, flags or logos."
+  },
+  {
+   "image": "var_mex_varx_family",
+   "cell": 1,
+   "caption": "Grandfather",
+   "issue": "Kimono-cut grey robe with obi-style sash (robe rule).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Studio plate, grey backdrop: a grandfather in a long charcoal asymmetric wrap coat with straight sleeves, standing collar, jade brooch at one shoulder, side-knotted cord belt, cane, turquoise ear spools. No text, flags or logos."
+  },
+  {
+   "image": "occasions",
+   "cell": 1,
+   "caption": "2035, formal work",
+   "issue": "Same man, garment and pose as everyday cell 1 (2035, office); near-duplicate across two sheets.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Studio plate, grey backdrop: formal work dress, a woman councillor in a long cream wrap coat with red xicalcoliuhqui facings at the collar only, jade lip plug and ear spools, hair in a high bun. No text, flags or logos."
+  },
+  {
+   "image": "var_mex_*/everyday/occasions/ward_t1/ward_t2",
+   "cell": "grid",
+   "caption": "all studio cells",
+   "issue": "Eleven sheets (99 cells) of frontal grey-backdrop standees with the same light and full-dose fret on almost every garment. Read as a casting catalogue; the r144 plan to swap 4 cells per sheet for candids will give half-studio, half-street sheets, which looks worse.",
+   "severity": "major",
+   "kind": "canon",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "religion",
+   "cell": 2,
+   "caption": "Blood offering (nextlahualli)",
+   "issue": "A small white domed rotunda behind the pyramid (domes banned; Ehecatl must be conical).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "See queued_job_audit or reuse the cell caption with: Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_defence",
+   "cell": 4,
+   "caption": "Volcano drill, Amecameca",
+   "issue": "Platform edge carries a yellow tactile strip, not the jade line; the train is on rails, platform at door level (OK).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "See queued_job_audit or reuse the cell caption with: Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "governance",
+   "cell": 9,
+   "caption": "Codex archive, Tetzcoco",
+   "issue": "Codices stand upright on shelves like books; canon says flat in low cases or zig-zag on lecterns.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The amoxcalli at Tetzcoco: screenfold codices lie flat in low glass-free wooden cases and one is open zig-zag on a lectern, an archivist in white gloves turning a leaf, a tlacuilo copying with a brush. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "religion",
+   "cell": 5,
+   "caption": "New Fire 2027 (archive)",
+   "issue": "Almost black frame; reads unfinished.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "See queued_job_audit or reuse the cell caption with: Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "arch_t1",
+   "cell": 9,
+   "caption": "1860s, railway terminus",
+   "issue": "Steam locomotive and iron train shed read as a European station repainted with fret.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "See queued_job_audit or reuse the cell caption with: Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_tourists",
+   "cell": 8,
+   "caption": "Arrival hall, Nonoalco",
+   "issue": "Visitors with backpacks and wheeled luggage (banned for visitors).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "See queued_job_audit or reuse the cell caption with: Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "geo_2",
+   "cell": 6,
+   "caption": "Embassy quarter gateways",
+   "issue": "Grey glass towers in background.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "See queued_job_audit or reuse the cell caption with: Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "image": "atlas_seasons",
+   "cell": 9,
+   "caption": "Nemontemi: the empty days",
+   "issue": "Street of plank doors and rubble stone reads colonial Mexican.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "See queued_job_audit or reuse the cell caption with: Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  }
+ ],
+ "queued_job_audit": [
+  {
+   "id": "mex_r144_7",
+   "verdict": "rewrite",
+   "why": "Caption is 'Cable-car cabin and its station'; current cell is fine apart from grade. The boilerplate adds 'one sacred white pyramid zone only', which in r144 put a white pyramid in every frame. Say how the cabin hangs.",
+   "new_scene": "Inside a cable-car cabin leaving its station in a tower setback in rain haze: six commuters on quilted benches, wet windows; outside, the single haul cable runs to the next slim concrete mast, the next cabin hangs vertically beneath it, canals below. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_8",
+   "verdict": "rewrite",
+   "why": "Must fix the foreign skyline (domes, glass, tiered towers); the queued scene only changes light.",
+   "new_scene": "A cargo trike of a calpolli carrying cooperative laden with crates on a canal street at dusty midday, a weathered rider in a sleeveless quilted vest, faded awnings, a market behind. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_15",
+   "verdict": "rewrite",
+   "why": "'Same view, keep existing composition' is meaningless: the job sends only the wardrobe and ornament sheets, not the current image. The render will be a new random scene. It also keeps the wrong Templo Mayor massing.",
+   "new_scene": "Wet dusk over the Island from a roof terrace: in the middle distance the Templo Mayor, one broad white platform with two parallel stairs to a blue and a red shrine house, lit; a maglev straddling its beam on tezontle piers crosses the frame; canals and chinampas with lamp-lit boats; a family in rain capes on the terrace edge, under one fifth of frame height. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_16",
+   "verdict": "rewrite",
+   "why": "Same 'keep composition' problem (no source image). Describe it.",
+   "new_scene": "Overcast noon above the Texcoco dike sluice: an electric tug pushes two covered barges into a stone lock, sluice gates, a solar-roofed quay of water-buses, a cycleway on the dike, spirulina raceways, dike workers in red-ochre suits. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_17",
+   "verdict": "rewrite",
+   "why": "Same 'keep composition' problem; the real defect (lattice pylons, grey skyline) is only half-named.",
+   "new_scene": "Rush hour in steady rain on a canal bridge: a solar water-bus and barges below, a maglev straddling its beam on square tezontle piers, a cable-car line on slim round concrete masts with one cable per line and cabins hanging beneath, crowded market quays with awnings and bicycles, commuters in clear rubber capes. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_18",
+   "verdict": "rewrite",
+   "why": "Current cell is good on the precinct (two stairs, Ehecatl); its defect is tiered tapered towers behind. The queued scene does not mention the precinct, so it may be lost.",
+   "new_scene": "Tenochtitlan, the capital, in white midday haze: a family on a roof edge looks over the walled precinct, the Templo Mayor one broad white platform with two parallel stairs to a blue Tlaloc and a red Huitzilopochtli shrine house, the round Ehecatl temple with a conical roof facing it, canals and dense 6-12 storey blocks to the horizon. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_19",
+   "verdict": "rewrite",
+   "why": "The defect is massing (two separate towers flanking one stair) and Western backpacks; the queued scene changes light only.",
+   "new_scene": "The Templo Mayor plaza at overcast noon: from the west plaza, ONE broad white stepped platform with TWO parallel stairs climbing side by side to two small shrine houses on one summit, blue-and-white left, red-and-white right; a school group with quilted satchels and a teacher, elders offering at the stair foot, serpent wall. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_20",
+   "verdict": "rewrite",
+   "why": "'Same anchor view' without the anchor image as reference. The model will invent a new anchor and it will no longer match the Bible's hero frame. Either attach the current anchor as reference image 3 or describe it.",
+   "new_scene": "A wet canal quay market on the Island at overcast noon: a father in indigo coveralls, a mother in a clear rubber cape over a red wrap skirt and two children in quilted vests walk past stalls; grackles on fret-banded bollards; a teal water-bus at the quay; in the distance, small, the broad white Templo Mayor platform with its two shrines. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_21",
+   "verdict": "rewrite",
+   "why": "Light change is fine, but drop the pyramid clause and keep visitors in their own dress.",
+   "new_scene": "A tour boat on the Island canals in lake mist: a flat electric barge with a worn canopy, a guide with a short turquoise-disc staff, visitors from Tlaxcallan in red-and-white mantles, an Andean couple with tocapu bags, a Maya woman in a white ipil. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_22",
+   "verdict": "rewrite",
+   "why": "The scene says 'same garment type as the sheet' but reference 1 is the everyday master sheet, not this variation sheet, so the model cannot see the garment; name it. Swapping only cells 1-4 to street candids leaves a half-studio, half-street sheet. Render all nine cells of the sheet as candids or none.",
+   "new_scene": "Candid documentary photo, real place, not a studio: chinampa farmer, an older woman in patched indigo coveralls, a white head cloth, rubber boots, wooden pole, caught mid-task in a street or workplace of the city, background busy and out of focus, other people partly in frame. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_23",
+   "verdict": "rewrite",
+   "why": "The scene says 'same garment type as the sheet' but reference 1 is the everyday master sheet, not this variation sheet, so the model cannot see the garment; name it. Swapping only cells 1-4 to street candids leaves a half-studio, half-street sheet. Render all nine cells of the sheet as candids or none.",
+   "new_scene": "Candid documentary photo, real place, not a studio: mason, a man in tezontle-dust grey coveralls with red knee patches, plain helmet, trowel on his belt, caught mid-task in a street or workplace of the city, background busy and out of focus, other people partly in frame. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_24",
+   "verdict": "rewrite",
+   "why": "The scene says 'same garment type as the sheet' but reference 1 is the everyday master sheet, not this variation sheet, so the model cannot see the garment; name it. Swapping only cells 1-4 to street candids leaves a half-studio, half-street sheet. Render all nine cells of the sheet as candids or none.",
+   "new_scene": "Candid documentary photo, real place, not a studio: trike carrier, a woman in a sleeveless quilted vest with strap, short wrap skirt, sandals, pulling a wicker-loaded cargo trike, caught mid-task in a street or workplace of the city, background busy and out of focus, other people partly in frame. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_25",
+   "verdict": "rewrite",
+   "why": "The scene says 'same garment type as the sheet' but reference 1 is the everyday master sheet, not this variation sheet, so the model cannot see the garment; name it. Swapping only cells 1-4 to street candids leaves a half-studio, half-street sheet. Render all nine cells of the sheet as candids or none.",
+   "new_scene": "Candid documentary photo, real place, not a studio: featherworker, an older woman in a cream smock dotted with feather scraps, a loupe on a cord, holding a tray of feathers, caught mid-task in a street or workplace of the city, background busy and out of focus, other people partly in frame. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_26",
+   "verdict": "rewrite",
+   "why": "The scene says 'same garment type as the sheet' but reference 1 is the everyday master sheet, not this variation sheet, so the model cannot see the garment; name it. Swapping only cells 1-4 to street candids leaves a half-studio, half-street sheet. Render all nine cells of the sheet as candids or none.",
+   "new_scene": "Candid documentary photo, real place, not a studio: courier, a young woman in an oversized cropped rust quilted jacket, cycling shorts, knee pads, trainers, a quilted bag, caught mid-task in a street or workplace of the city, background busy and out of focus, other people partly in frame. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_27",
+   "verdict": "rewrite",
+   "why": "The scene says 'same garment type as the sheet' but reference 1 is the everyday master sheet, not this variation sheet, so the model cannot see the garment; name it. Swapping only cells 1-4 to street candids leaves a half-studio, half-street sheet. Render all nine cells of the sheet as candids or none.",
+   "new_scene": "Candid documentary photo, real place, not a studio: ulama fan, a young man in a turquoise calpolli club quilted vest over a cream tunic, wide trousers, gourd rattle, caught mid-task in a street or workplace of the city, background busy and out of focus, other people partly in frame. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_28",
+   "verdict": "rewrite",
+   "why": "The scene says 'same garment type as the sheet' but reference 1 is the everyday master sheet, not this variation sheet, so the model cannot see the garment; name it. Swapping only cells 1-4 to street candids leaves a half-studio, half-street sheet. Render all nine cells of the sheet as candids or none.",
+   "new_scene": "Candid documentary photo, real place, not a studio: flower-song poet, a young woman in a long green quilted coat over a cream huipil, two raised twists, a flute case, caught mid-task in a street or workplace of the city, background busy and out of focus, other people partly in frame. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_29",
+   "verdict": "rewrite",
+   "why": "The scene says 'same garment type as the sheet' but reference 1 is the everyday master sheet, not this variation sheet, so the model cannot see the garment; name it. Swapping only cells 1-4 to street candids leaves a half-studio, half-street sheet. Render all nine cells of the sheet as candids or none.",
+   "new_scene": "Candid documentary photo, real place, not a studio: dark-mirror sceptic, a young man in undyed black quilted jacket and wide trousers, a black disc pendant, no ornament, caught mid-task in a street or workplace of the city, background busy and out of focus, other people partly in frame. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_30",
+   "verdict": "rewrite",
+   "why": "The scene says 'same garment type as the sheet' but reference 1 is the everyday master sheet, not this variation sheet, so the model cannot see the garment; name it. Swapping only cells 1-4 to street candids leaves a half-studio, half-street sheet. Render all nine cells of the sheet as candids or none. The queued text asks for 'blue-black painted hands': canon says priests wear no body paint.",
+   "new_scene": "Candid documentary photo, real place, not a studio: tlaloc priest, a priest in a black sleeveless xicolli over a cream tunic with a turquoise collar band and a copal bag, hair pinned up, no body paint, caught mid-task in a street or workplace of the city, background busy and out of focus, other people partly in frame. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_31",
+   "verdict": "rewrite",
+   "why": "The scene says 'same garment type as the sheet' but reference 1 is the everyday master sheet, not this variation sheet, so the model cannot see the garment; name it. Swapping only cells 1-4 to street candids leaves a half-studio, half-street sheet. Render all nine cells of the sheet as candids or none. The queued text gives her a 'red-trimmed cream mantle': canon priest dress is the black xicolli.",
+   "new_scene": "Candid documentary photo, real place, not a studio: huitzilopochtli priestess, a priestess in a black sleeveless xicolli over a cream tunic with a red collar band and a copal bag, hair in two raised twists, caught mid-task in a street or workplace of the city, background busy and out of focus, other people partly in frame. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_32",
+   "verdict": "rewrite",
+   "why": "The scene says 'same garment type as the sheet' but reference 1 is the everyday master sheet, not this variation sheet, so the model cannot see the garment; name it. Swapping only cells 1-4 to street candids leaves a half-studio, half-street sheet. Render all nine cells of the sheet as candids or none. 'Scroll case' reads Western or Chinese; judges carry screenfolds.",
+   "new_scene": "Candid documentary photo, real place, not a studio: tecalli judge, a judge in a deep indigo wrap robe with cream facings, carrying a folded screenfold, caught mid-task in a street or workplace of the city, background busy and out of focus, other people partly in frame. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_33",
+   "verdict": "rewrite",
+   "why": "The scene says 'same garment type as the sheet' but reference 1 is the everyday master sheet, not this variation sheet, so the model cannot see the garment; name it. Swapping only cells 1-4 to street candids leaves a half-studio, half-street sheet. Render all nine cells of the sheet as candids or none. 'Tilma robe with black-and-red border and a cane' drifts from canon (cream robe, black facings).",
+   "new_scene": "Candid documentary photo, real place, not a studio: cihuacoatl, an older woman in a cream robe with black facings, turquoise ear spools, hair pinned up, caught mid-task in a street or workplace of the city, background busy and out of focus, other people partly in frame. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_34",
+   "verdict": "rewrite",
+   "why": "No source image attached, so 'the same keyframe subject' cannot be kept. Travellers belong in the Travellers tab only; check it is not a Mexica-tab cell. Describe it fully.",
+   "new_scene": "Ximena, a conservator from our Mexico City in a green field jacket, grey hoodie and backpack, kneels on cracked plaza paving just after the 19 September quake, looking up; around her Mexica in quilted jackets and huipils crouch in the jade-marked assembly plaza; behind, the Templo Mayor, one broad white platform with two parallel stairs to a blue and a red shrine house; cable cars on slim concrete masts; grackles in the air. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_35",
+   "verdict": "rewrite",
+   "why": "Name each worker so the line-up becomes a candid scene; drop the pyramid clause.",
+   "new_scene": "Shift start on a working calpolli quay at grey dawn: a dock worker coiling rope, a woman in a rust coverall, a mother with a toddler, a teen with a quilted satchel and a limping elder with a cane, each in worn and repaired work clothes, walking, not posing. Every tower near or far is a square-plan straight red tezontle shaft with a battered talud base, white and turquoise bands, bronze louvres and a flat roof garden, in three different heights and widths, irregularly spaced, stained and weathered; no stepped, tiered or pyramid silhouettes, no domes, spires, glass slabs or balcony blocks anywhere in view. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_36",
+   "verdict": "ok",
+   "why": "Matches caption and fixes the posed line-up; only remove the tower boilerplate if present.",
+   "new_scene": null
+  },
+  {
+   "id": "mex_r144_37",
+   "verdict": "rewrite",
+   "why": "'Replace the grey wrap jacket' needs the source image, which is not sent. The canon form of the Tlachihualtepetl (low earth mound, small round temple) is not stated, so a white pyramid will come back.",
+   "new_scene": "Pilgrims at Cholollan in overcast light: on the open terraced pilgrim path of the Tlachihualtepetl, a vast low grassy mound with exposed stone terraces and a small round temple with a conical roof on top, pilgrims in quilted vests, quechquemitl capes and one man in a knee-length side-slit square-collar cotton tunic; dust on hems. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  },
+  {
+   "id": "mex_r144_38",
+   "verdict": "drop",
+   "why": "Checked at zoom: the Calpoleh's staff already ends in a round feather-mosaic disc, which canon allows. There is no eagle finial to remove.",
+   "new_scene": null
+  },
+  {
+   "id": "mex_r144_39",
+   "verdict": "drop",
+   "why": "The current Skater cell shows no skateboard (helmet in hand). Converting one cell to a candid breaks the sheet's consistency.",
+   "new_scene": null
+  },
+  {
+   "id": "mex_r144_40",
+   "verdict": "rewrite",
+   "why": "Removing a finial does not fix the massing (multi-tier tower, single stair).",
+   "new_scene": "The precinct edge in a feast window: marigold garlands and flower arches on the serpent wall gate, offerings at the stair foot; behind, the Templo Mayor, one broad white platform with two parallel stairs to a blue Tlaloc and a red Huitzilopochtli shrine house on one summit; priests in black xicolli on the stairs only. People individually varied in age, build and wear: a few in plain undyed or indigo cloth with no trim, some with one hem band, few with full trim; hair in a high bun, two raised twists or a short crop, never hanging braids; round palm mirrors on cords. Overcast or hazy natural light, true muted colour, grain. No text, flags or logos."
+  }
+ ],
+ "sonnet_missed": [
+  "Gothic twin spires and pseudo-script column bands in atlas_health c7 (Telpochcalli); r142 said 'no Western church imports remain'.",
+  "geo_1 c7 state maglev: door a storey above the platform (opens onto air). r142 praised this cell as fixed.",
+  "geo_2 c9 guards carry obsidian-blade spears (weapon shown).",
+  "Hanging braids: geo_2 c2 hostess, context c3 market woman, context c4 schoolgirl.",
+  "Slab tablets in everyday c8 (the master reference attached to every job) and ward_t2 c8.",
+  "Caption and picture disagree: atlas_above c1 'from orbit' is a terrace group; atlas_transport c5 'Serpent incline' is a level beam; religion c8 'Nemontemi, the empty days' shows a crowd.",
+  "Arrow pictogram and icon bar on display_2 c7 (arrows banned; footprints only).",
+  "Stepped-pyramid second sacred zones in non-precinct frames: digital_1 c4, display_2 c8, display_1 c3, economy c7, leisure c1/c5, arch35 c3 (council hall as stepped pyramid with glass top).",
+  "Food grid c3/c5/c6/c9 backgrounds are grey balcony-slab apartment blocks.",
+  "Vehicles c5 maglev does not straddle its beam; the label is stale against spec.json.",
+  "Robe rule: kimono-cut robes with obi sashes on varx_crowd c2 pochteca and varx_family c1, and Mexica hem bands on foreign residents (var_foreign c4, c8).",
+  "ward_t1 c6: manton-de-Manila rose shawl (colonial-world import).",
+  "religion c1: pole banners flanking the stair.",
+  "Process: the 28 queued jobs attach the everyday sheet as reference 1, against the 26 Oct rule (a variation sheet), and five ask to 'keep the existing composition' without sending the image."
+ ],
+ "sonnet_wrong": [
+  "r142: 'Vertical bus has no visible track or stop' is not a defect. Canon vertical buses are road vehicles on spiral ramps.",
+  "r142: 'add a modern waterbus behind the acalli to mark it as heritage' would plant a 2035 vessel in a labelled 1520s history panel.",
+  "r142 and r141: recommended 'ponchos' for visitors; canon bans ponchos.",
+  "r142: 'Break rhythm with broad setback slabs' and 'Towers vary in footprint, height and crown' became r144 boilerplate and produced tiered wedding-cake towers (districts c7, above c3, c7), which canon bans.",
+  "r142: 'geo_1 state maglev sits on a pier viaduct with platform': the door opens onto air.",
+  "r142: 'No Greek columns or Western church imports remain': atlas_health c7 has Gothic spires.",
+  "r141: counted the Cholollan pyramid as a second sacred zone. Canon allows the Tlachihualtepetl; the real fault is its form (smooth white pyramid, not a low earth mound with a round temple).",
+  "r142: 'drones are generic grey saucers' is not a defect. Canon specifies small round-bodied drones.",
+  "r142: 'add a glyph station column' to the geo_2 maglev invites pseudo-script."
+ ],
+ "counts": {
+  "blocker|render": 3,
+  "major|render": 42,
+  "minor|render": 13,
+  "major|canon": 1
+ }
+}

@@ -335,7 +335,7 @@ CORRECTED everyday sheet (manifest references.hau_everyday_sheet_v2) + ornament 
 
 - **Prompt clauses (every Haudenosaunee prompt from now on):** the clothing clause ("no tree, pine, conifer or fir shape and no landscape
   or skyline scene print on any garment or bag; plackets carry only small round sun discs, crescent moons and five-point stars in plain bead
-  dots; sweaters plain dark wool with beaded diamond hems; no turtle or animal medallions on clothing; plaques show a plain turtle never
+  dots; sweaters plain dark wool with beaded diamond hems; no turtle or animal medallions on clothing; vehicle plaques show the white pine only, never a turtle, never
   antlers") and the text clause ("ferry, tram and ship hulls plain solid colour with only a small rigid white-pine plaque; gantry signboards,
   destination boards and windscreen headers plain dark glass or solid colour with no letters or numerals"), after QA found pseudo-script on
   ferry hulls, a tram destination board and a gantry board, and a turtle medallion on a chest in r89.
@@ -372,7 +372,7 @@ everyday sheet (manifest references.hau_everyday_sheet_v2) + ornament sheet. Not
   scene print on any garment or bag; no turtle or animal medallions on clothing; plackets carry only small round sun discs, crescent
   moons and five-point stars in plain bead dots; sweaters plain dark wool with beaded diamond hems. EMBLEM RULE: the white-pine emblem
   appears only as one small rigid plaque on the OUTSIDE body of a vehicle; no tree emblem on walls, vaults, interiors, signs or
-  garments; plaques show a plain turtle never antlers. NO TEXT: hulls, boards, screens and windscreens plain dark glass or solid
+  garments; vehicle plaques show the white pine only, never a turtle, never antlers. NO TEXT: hulls, boards, screens and windscreens plain dark glass or solid
   colour." In renders this is stricter than the script canon (no pine on rigid sign panels); composited signs may still use W01.
 - **Health [INVENTED on A roots]:** no 1600s epidemics; smallpox reaches the carrying places in the 1720s and is met by variolation
   (Boston 1721 [A]) and a treaty-port quarantine kept into the 1900s; vaccination after 1800 becomes a clan-house duty (yearly

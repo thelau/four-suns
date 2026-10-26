@@ -1,0 +1,1366 @@
+{
+ "world": "inca",
+ "score_out_of_10": 5.5,
+ "verdict": "The Inca world has a real core: religion, governance, interiors, geo_1/2, economy and the wardrobe timelines read as one civilisation with its own history (ceque studs, mallqui, cord law, a knot-giver AI). Believability collapses in the atlas and street grids. One family photo fills panel 1 of four different grids. The rack train's door opens onto an empty track and a guide stands in mid-air. Eleven cells show something other than their caption. Overhead wires contradict the wireless canon. A Sapa Inca wears a gold crown, and bowler hats, a church bell and a Western bouquet slipped through. The same nine people from the everyday sheet recur everywhere under one golden grade. The queued wave 5 will not cure this: every job still attaches that sheet, and its cable ban will float the gondolas.",
+ "findings": [
+  {
+   "image": "SET",
+   "cell": "grid",
+   "caption": "(whole world)",
+   "issue": "Duplicate panel: atlas_daynight c1, atlas_health c1, atlas_leisure c1 and atlas_rural c1 are the same picture (same five-person family: ochre boy, red-shawled grandmother, man in charcoal, woman in pale green, woman in grey wrap, on the same stone steps with the same city behind). None of the four shows its caption (pre-dawn freight, children's ward, siku band, alpaca herd). This is the director's 'same grid twice' defect, four times, and Sonnet did not catch it. Probably a paste or slot bug in the panel-1 fix wave.",
+   "severity": "blocker",
+   "kind": "code",
+   "already_queued": null,
+   "fix_scene": "Check the panel-1 paste step in scripts/assemble.py and manifest.json for these four grids, then re-render each panel from its own caption (see the four cell findings below). No text, flags or logos."
+  },
+  {
+   "image": "SET",
+   "cell": "grid",
+   "caption": "(whole world)",
+   "issue": "Stock cast: the nine figures of the everyday master sheet (charcoal man with hands in pockets, indigo woman with silver tupu and head wrap, ochre boy in knit leg warmers, red elder in a plaid lliclla, navy tunneller in a lamp helmet, cream-sweater courier, blue-dress woman with a rigid tablet) come back almost unchanged in anchor, scale_dusk, scale_infra, context c8, arch35 c8, arch_t1 c9, arch_t2 c1/c2/c9, atlas_above c7, atlas_districts c2/c5/c6, atlas_defence c1, food c8, religion c5 and the four duplicate panels. Root cause: every queued r144x job still attaches the everyday sheet a44add20 as reference 1 with 'dress people from it'.",
+   "severity": "major",
+   "kind": "canon",
+   "already_queued": null,
+   "fix_scene": "Attach the nearest var_* sheet as reference 1 (urban_adults, children_elders, work, suyu), add 'take only plate style, do not copy the nine people', and paste the people_block, variation_block and device_block, as docs/08 says. No text, flags or logos."
+  },
+  {
+   "image": "SET",
+   "cell": "grid",
+   "caption": "(whole world)",
+   "issue": "Lamp helmets and rigid tablets spread through the set: the tunneller's lamp helmet appears in plazas, markets, schools and wards (canon: tunnellers only), and the storehouse keeper's rigid tablet slab is carried in more than 15 cells (canon device = fold-cloth). Both come from everyday c5 and c9.",
+   "severity": "major",
+   "kind": "canon",
+   "already_queued": null,
+   "fix_scene": "Re-render everyday c9 with a fold-cloth instead of the slab. Add 'lamp helmet only underground; no rigid tablet or phone slab, fold-cloth only' to every people prompt. No text, flags or logos."
+  },
+  {
+   "image": "SET",
+   "cell": "grid",
+   "caption": "(whole world)",
+   "issue": "Rimaq geography is inconsistent. cities c3 shows Rimaq as a desert adobe coast, but display_1 c8, economy c8, economy c9, atlas_defence c3 and vehicles c7 put snow peaks or green andesite terraces right behind the Pacific port. A viewer sees Rimaq as two different cities.",
+   "severity": "major",
+   "kind": "canon",
+   "already_queued": null,
+   "fix_scene": "Rimaq quay on the Pacific: dry ochre desert hills and grey sea fog behind, flat-roofed adobe and rammed-earth halls with Chimu lattice friezes cut into the clay, no snow peaks and no green terraces in view, workers in undyed cotton and navy work kit. No text, flags or logos."
+  },
+  {
+   "image": "SET",
+   "cell": "grid",
+   "caption": "(whole world)",
+   "issue": "The Sapa Inca is three different people: grey-haired with two feathers behind a cloth in governance c1; a grey figure with a red collar and no feathers or cloth in geo_1 c1; a young man in a gold rayed crown in display_2 c8. The canon fixed look (grey hair, earspools, red mascaypacha on a llautu, two qorikenke feathers, low stone tiana, sheer cloth) appears only in governance c1.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Use governance c1 as the reference for the Sapa Inca in geo_1 c1 and display_2 c8. No text, flags or logos."
+  },
+  {
+   "image": "SET",
+   "cell": "grid",
+   "caption": "(whole world)",
+   "issue": "Grade and staging: most street and city cells share one warm golden-hour teal-and-amber grade, and many end in a catalogue line of five to ten people facing the camera (anchor, context c8, atlas_above c7, arch_t2 c9, display_2 c2, atlas_daynight c8, atlas_defence c1/c6). These are the main 'AI' tells at contact-sheet size.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "everyday",
+   "cell": "grid",
+   "caption": "Wardrobe 2035 everyday (master reference)",
+   "issue": "c5 tunneller's reflective bands carry letter-like marks. c9 storehouse keeper holds a rigid tablet slab, which was banned after the digital-life ruling. This sheet is reference 1 in every queued job, so both defects spread.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Studio wardrobe plate, plain grey backdrop, a storehouse keeper of about 50 in an indigo tunic over tapered trousers with quipu cords at the belt, holding a palm-sized folded woven fold-cloth with a bronze toggle edge, bareheaded. No text, flags or logos."
+  },
+  {
+   "image": "atlas_daynight",
+   "cell": 1,
+   "caption": "4:45 Pre-dawn freight",
+   "issue": "Daylight family on steps; no freight, no darkness. Same image as health/leisure/rural c1.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, 4:45 before dawn in the Qayra rail yard, deep blue dark with frost on the stone, a low electric freight train of wine-red wagons centred on its visible pair of steel rails, the rails continuing into the dark in both directions, two loaders in charcoal quilted wrap coats and knit chullos lifting cloth-wrapped bales from a raised stone platform with a bronze edge strip, breath visible, white lamps on stone posts, flat-roofed andesite storehouses behind. No text, flags or logos."
+  },
+  {
+   "image": "atlas_health",
+   "cell": 1,
+   "caption": "Children's ward",
+   "issue": "Outdoor family on steps, nurse with tablet; no ward, no beds, no children in care. Duplicate panel.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, inside a children's ward of a sky-kancha hospital, low stone beds with alpaca fleeces, three children in bed, parents sitting on woven mats beside them, a nurse in a pale green wrap tunic adjusting a bronze drip stand, an oxygen bottle, knitted toy llamas, trapezoid windows onto the valley, soft overcast light, no emblem on any wall. No text, flags or logos."
+  },
+  {
+   "image": "atlas_rural",
+   "cell": 1,
+   "caption": "Alpaca herd on the puna",
+   "issue": "City plaza family; no alpacas, no puna. Duplicate panel.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, open puna at 4,400 m, cold wind and low grey cloud, a herd of about forty alpacas in mixed natural colours with coloured ear tassels grazing ichu grass, a herder of about 60 in a striped wool coat and ear-flap chullo with a woven sling, a teenage girl in a quilted wrap coat behind, stone corral and a small flat-roofed stone hut in the distance, no sheep, cattle or horses. No text, flags or logos."
+  },
+  {
+   "image": "atlas_leisure",
+   "cell": 1,
+   "caption": "Siku band",
+   "issue": "Family lineup; no panpipes, no band. Duplicate panel.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, an ayllu siku band of twelve players in a small stone plaza at dusk, panpipes of two sizes (ira and arka) played in pairs facing each other, two large bass drums, players of different ages in plain wool and knit chullos, a few with one tocapu cuff, neighbours listening from steps, lamps just lit, no strings or brass. No text, flags or logos."
+  },
+  {
+   "image": "atlas_transport",
+   "cell": 1,
+   "caption": "Rack railway: carriage and rim halt",
+   "issue": "Verified at native resolution: the platform serves an empty near track; the train stands on the far track; a crew member in the open door faces the platform across the empty track, so the door opens onto no platform. No rack rail under the train. This is the director's exact complaint.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, the rim halt of the navy rack railway on a cold clear morning, a two-car rack train with stepped carriages standing centred on its visible pair of running rails with a toothed rack rail between them on stone sleepers, the same rails climbing behind into a trapezoid stone portal with a flat lintel, the train's open door level with a raised andesite platform with a bronze edge strip, passengers stepping straight from door to platform, nobody on the track bed, the valley city in haze below. No text, flags or logos."
+  },
+  {
+   "image": "atlas_tourists",
+   "cell": 9,
+   "caption": "Rack-railway tour to Pisaq",
+   "issue": "Verified at zoom: the guide stands outside the carriage wall, above the gorge in mid-air. No rails or rack visible.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, inside an open-sided rack-railway tour carriage descending to Pisaq, a woman guide of about 40 standing in the aisle holding a short staff with a knotted cream cord, a dozen visitors on wooden benches (two Mapuche women in black kupam with silver, a Mexican couple in embroidered cotton, an Aymara family), all inside the carriage rail, the rack rail and running rails visible ahead through the front glass, terraces of the Willkamayu valley below. No text, flags or logos."
+  },
+  {
+   "image": "atlas_tourists",
+   "cell": 3,
+   "caption": "Moray terraces",
+   "issue": "Shows a lakeshore fishing beach with totora boats; nothing of Moray's circular terraces.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, the concentric circular terraces of Moray seen from the rim, green and ochre crop rings, bronze sensor posts with cord tags on the terrace edges, a school group of mixed ages and a few visitors walking down the stone steps with a guide holding a knotted-cord staff, dry-season light, dusty path. No text, flags or logos."
+  },
+  {
+   "image": "atlas_above",
+   "cell": 1,
+   "caption": "The Qosqo valley from orbit",
+   "issue": "Eye-level street scene with people; no orbital view.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": "K001",
+   "fix_scene": "Satellite plate, near-nadir, true colour at low saturation, dry June: the whole Huatanay valley running NW to SE, the built-up city filling the valley floor in an irregular grey-ochre fabric, green terraced lesser hills, brown untouched slopes above, Huacarpay lake small and dark at the SE end, no people, no clouds over the city. No text, flags or logos."
+  },
+  {
+   "image": "atlas_above",
+   "cell": 2,
+   "caption": "The puma plan from the air",
+   "issue": "Street-level tram in a market; no aerial, no puma plan.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": "K002",
+   "fix_scene": "Single frame, documentary drone photograph at 150 m, off-axis, dry-season haze: the low puma-shaped core of one- and two-storey fitted-andesite kancha courts with trapezoid doors, Saqsaywaman's zigzag terrace walls forming the head on the hill, the Haukaypata plaza with its ushnu, towers only beyond the core edge, people scattered in the lanes. No text, flags or logos."
+  },
+  {
+   "image": "var_inca_var_visitors",
+   "cell": 4,
+   "caption": "Chinese merchant",
+   "issue": "Caption and image do not match: a bare-chested Amazonian man in a feather armband and loincloth.",
+   "severity": "blocker",
+   "kind": "code",
+   "already_queued": null,
+   "fix_scene": "Caption fix: relabel c4 'Amazon Nations visitor' and c6 'Chinese merchant' (c6 shows the Chinese quilted frog-clasp coat), then render a new Mexican man for the free slot. No text, flags or logos."
+  },
+  {
+   "image": "var_inca_var_visitors",
+   "cell": 6,
+   "caption": "Mexican man of 38",
+   "issue": "Shows a Chinese-style quilted coat with frog clasps, not a Mexican man.",
+   "severity": "blocker",
+   "kind": "code",
+   "already_queued": null,
+   "fix_scene": "Studio wardrobe plate, plain grey backdrop, a Mexican man of 38 visiting Qosqo in a white cotton embroidered shirt, a striped wool ruana-style shoulder cloth, dark trousers and sandals, a wine-red guest cord on his wrist, no tocapu on him. No text, flags or logos."
+  },
+  {
+   "image": "scale_rush",
+   "cell": 1,
+   "caption": "(single frame, rush hour)",
+   "issue": "Overhead catenary poles and wires over the tram (canon: wireless). The hillside behind is our-world Cusco red-brick informal housing. The crowd wears hoodies, a three-stripe tracksuit, dungarees, backpacks and bike helmets: our-world street clothes.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": "K020",
+   "fix_scene": "Single frame, documentary photograph, overcast morning rush at a Larapa tram stop, a red wireless tram on grooved rails in a terracotta-red paved lane with a low andesite kerb, a bronze charging post at the raised stone platform, open sky with no poles or wires, a dense crowd boarding. People of different ages, builds and faces, each dressed differently: wrap jackets, quilted wrap coats, cloaks knotted at one shoulder, anacu dresses, knit chullos, folded head cloths; tocapu on at most one in three, the rest plain or mended camelid wool. Behind: 6-20 storey battered fitted-andesite courts with trapezoid windows and flat green lids, filling the valley into haze. No text, flags or logos."
+  },
+  {
+   "image": "anchor",
+   "cell": 1,
+   "caption": "City anchor",
+   "issue": "Windowless battered stone stepped towers with people standing on the parapets read as a fortress or ziggurat hill town, not a 2035 city of 4 million. No transit visible, a tunneller's lamp helmet in the plaza, stock cast.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": "K023",
+   "fix_scene": "Single frame, documentary photograph, Qosqo valley floor in a cold afternoon shower: kancha towers of 6-20 storeys in battered fitted andesite with trapezoid glass windows, terrace gardens on setbacks, flat green or very low bronze lids, of clearly different footprints and heights, a red wireless tram in its terracotta lane, two gondola lines with cabins hanging beneath their cables up to a terrace station, the city filling the valley into haze. People of different ages, builds and faces, each dressed differently: wrap jackets, quilted wrap coats, cloaks knotted at one shoulder, anacu dresses, knit chullos, folded head cloths; tocapu on at most one in three, the rest plain or mended camelid wool. No text, flags or logos."
+  },
+  {
+   "image": "scale_infra",
+   "cell": 1,
+   "caption": "(single frame, infrastructure)",
+   "issue": "Stock cast posed in a row. Pyramid-capped stepped towers (banned). Little infrastructure despite the slot's purpose. Rigid tablet.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": "K022",
+   "fix_scene": ""
+  },
+  {
+   "image": "scale_dusk",
+   "cell": 1,
+   "caption": "(single frame, dusk)",
+   "issue": "Stock cast with lamp helmet and tablet; a stone needle-spire tower in the background.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": "K021",
+   "fix_scene": ""
+  },
+  {
+   "image": "atlas_transport",
+   "cell": 2,
+   "caption": "Gondola cabin and its station",
+   "issue": "No station. One cabin hangs at a pylon crossarm with a vertical cable dropping from the top of the frame, a second hangs on a separate thin cable, and a sea lies behind Qosqo.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, inside a gondola terrace station, a cabin with woven-band livery hanging vertically from its detachable grip on the single haul cable as it rounds the large sheave wheel, the cable leaving the station in one clean sagging span to a fitted-stone pylon, passengers stepping in from a stone platform, the valley city and terraced hills below, no sea. No text, flags or logos."
+  },
+  {
+   "image": "atlas_transport",
+   "cell": 5,
+   "caption": "Titicaca catamaran, Chukiwitu",
+   "issue": "Catamaran is good, but gondola cabins hang over the open lake on cables with no pylons or stations.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, Chukiwitu quay on Lake Titicaca, a solar catamaran with totora-shaped composite bows moored at a stone quay, Aymara women in layered tasselled shoulder cloths and men in ear-flap chullos boarding, Lupaqa chullpa towers on the hill above, clear cold light, no cables over the water. No text, flags or logos."
+  },
+  {
+   "image": "atlas_transport",
+   "cell": 7,
+   "caption": "Rimaq port hall",
+   "issue": "No hall: an open quay with wooden striped-sail catamarans. That breaks the vessel rule (needs two or more post-1980 technologies) and shows no guest-cord desk.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, inside the long Rimaq port hall of rammed earth with Chimu lattice friezes and a flat roof with shade slats, foreign arrivals (Chinese traders in stand-collar jackets, a Filipino in a barong-like shirt, Polynesian travellers in printed wraps) at low stone counters where clerks tie wine-red guest cords on their wrists, wing-sail catamaran freighters visible through the open seaward end. No text, flags or logos."
+  },
+  {
+   "image": "atlas_transport",
+   "cell": 9,
+   "caption": "Wanchaq interchange concourse",
+   "issue": "Symmetric hero shot of a generic European glass-shed terminus with pantographs and catenary. Canon: one long andesite hall open at both ends.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, off-axis, the Wanchaq concourse as one long fitted-andesite hall open at both ends with trapezoid side openings and a flat stone-beam roof with light slots, two trains in navy and red line colours centred on their visible rails at raised platforms with bronze edge strips, a crowd crossing unevenly. People of different ages, builds and faces, each dressed differently: wrap jackets, quilted wrap coats, cloaks knotted at one shoulder, anacu dresses, knit chullos, folded head cloths; tocapu on at most one in three, the rest plain or mended camelid wool. No text, flags or logos."
+  },
+  {
+   "image": "atlas_daynight",
+   "cell": 6,
+   "caption": "17:45 Evening rush: the gondola",
+   "issue": "Shows tram boarding, not the gondola.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": "K013",
+   "fix_scene": ""
+  },
+  {
+   "image": "atlas_daynight",
+   "cell": 7,
+   "caption": "18:20 Dusk on the Huatanay",
+   "issue": "Daylight weavers on paving, no channel, not dusk. Near-duplicate of c5 (looms).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, 18:20 dusk on the Huatanay channel, a straight stone-lined channel with low water, lamps coming on along both banks, people walking home on the embankment, a tram crossing a flat-lintel bridge on corbelled andesite piers, towers with lit trapezoid windows, blue sky with a last pale band. No text, flags or logos."
+  },
+  {
+   "image": "atlas_daynight",
+   "cell": 9,
+   "caption": "2:30 Late night, frost",
+   "issue": "Tram has a pantograph and overhead wire (verified at zoom). Streets are wet, not frosty.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, 2:30 on a frosty dry-season night, an almost empty street with white frost on the stone paving, a red wireless tram on grooved rails in its terracotta lane with no overhead wire, two unarmed ayllu night wardens in navy with hand lamps, street lamps dimmed, the Milky Way above the dark apu with no light on it. No text, flags or logos."
+  },
+  {
+   "image": "atlas_people",
+   "cell": 4,
+   "caption": "Students: Mapuche and Kitu classmates",
+   "issue": "No Mapuche markers (trarilonko, kupam, silver) and no Kitu markers (long single braid, ring headband). Reads as Qosqo stock cast plus a man in cargo pants with a backpack.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, three Yachaywasi students on campus steps: a Mapuche young woman in a black kupam with a silver trapelakucha and woven trarilonko, a Kitu young man with one long braid and a woven ring headband in green wool, a Qosqo student in a grey wrap shirt, woven shoulder bags, laughing over a fold-cloth. No text, flags or logos."
+  },
+  {
+   "image": "atlas_people",
+   "cell": 5,
+   "caption": "A coastal family from Rimaq",
+   "issue": "Verified at zoom: the tram shows an amber LED destination display (pseudo-text), and overhead catenary is visible.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, a coastal family from Rimaq in undyed native cotton with red shell-bead collars and thin cotton head cloths waiting at a Qosqo tram stop, a red wireless tram with a plain dark front and lamps only on grooved rails, no overhead wire. No text, flags or logos."
+  },
+  {
+   "image": "atlas_people",
+   "cell": 7,
+   "caption": "Amazonian families in Larapa",
+   "issue": "No cushma, no achiote lines: reads as Inca porters in rust.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, two Ashaninka families in brown cushma robes with achiote face lines, one woman adding a wool lliclla, carrying woven bags past Larapa's working towers, children in light cotton. No text, flags or logos."
+  },
+  {
+   "image": "atlas_people",
+   "cell": 8,
+   "caption": "Visitors: China and the Philippines",
+   "issue": "No Chinese and no Filipino visitors visible (Mapuche woman, Amazon man, bearded white man). Overhead wires above the tram.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, a Chinese trading delegation in stand-collar silk-lined jackets and a Filipino couple in a pina-cloth barong and a cotton wrap skirt, all with wine-red guest cords on the wrist, at the Haukaypata edge with a local guide holding a knotted-cord staff. No text, flags or logos."
+  },
+  {
+   "image": "atlas_districts",
+   "cell": 1,
+   "caption": "Old core: Hanan Qosqo",
+   "issue": "Our-world glass and concrete towers in the puma core (canon: the core keeps its 1532 heights).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": "K010",
+   "fix_scene": ""
+  },
+  {
+   "image": "atlas_districts",
+   "cell": 2,
+   "caption": "Business district: Wanchaq",
+   "issue": "Same four-person group walking beside a red tram as c5 and c6: one composition used three times.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": "K008",
+   "fix_scene": ""
+  },
+  {
+   "image": "atlas_districts",
+   "cell": 5,
+   "caption": "Market district: Rimaqpampa",
+   "issue": "Repeat of the c2 composition; no market visible.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": "K009",
+   "fix_scene": ""
+  },
+  {
+   "image": "atlas_districts",
+   "cell": 6,
+   "caption": "Working towers: Larapa",
+   "issue": "Repeat of the c2 composition.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": "K011",
+   "fix_scene": ""
+  },
+  {
+   "image": "atlas_districts",
+   "cell": 9,
+   "caption": "City edge: Rumiqolqa gate",
+   "issue": "Warden in a peaked police-style cap (banned) with a Western police look; an ambiguous mule-like pack animal.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, the Rumiqolqa gate at the SE city edge, the fitted-stone gateway on the old road, a bareheaded warden in navy with reflective tocapu cells, a llama train with ear tassels passing, edge towers ending and farmland beginning, Huacarpay lake beyond. No text, flags or logos."
+  },
+  {
+   "image": "atlas_above",
+   "cell": 7,
+   "caption": "Night skyline, moonlit glacier",
+   "issue": "A ten-person stock-cast line on a terrace; our-world slab apartment towers with window grids; no glacier and no moon.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": "K006",
+   "fix_scene": ""
+  },
+  {
+   "image": "atlas_above",
+   "cell": 8,
+   "caption": "The Qorikancha from the air",
+   "issue": "No sacred zone visible, only tapered stepped towers along a river.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": "K026",
+   "fix_scene": ""
+  },
+  {
+   "image": "arch35",
+   "cell": 1,
+   "caption": "Housing",
+   "issue": "A one-storey bermed bunker. For a city of 4 million, 'Housing' must show sky-kancha towers.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, a 12-storey sky-kancha housing tower of stepped courts in battered fitted andesite with ochre plaster bands, trapezoid glass windows, terrace gardens on every setback, laundry and potted queñua on the courts, a flat green roof garden, residents on the lower court. No text, flags or logos."
+  },
+  {
+   "image": "arch35",
+   "cell": 6,
+   "caption": "School",
+   "issue": "No children; a tunneller with a lamp helmet walks past. Does not read as a school.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, an ayllu primary school court open to the sky, children of 6-11 in ochre and rust wrap tops with woven school bags playing and tying cords, a teacher in a grey wrap shirt, a school garden of quinoa and maize, trapezoid classroom doors. No text, flags or logos."
+  },
+  {
+   "image": "arch35",
+   "cell": 7,
+   "caption": "Transit hub",
+   "issue": "A low glass pavilion with no tracks and no vehicles: not a transit hub.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, a transit hub of fitted andesite with a flat bronze-lidded roof, a gondola station on top with a cabin hanging below its cable, a wireless tram and a valley train on visible rails at raised stone platforms below, crowds changing lines. No text, flags or logos."
+  },
+  {
+   "image": "arch35",
+   "cell": 9,
+   "caption": "Night",
+   "issue": "Verified at zoom: background towers have hipped/pitched dark metal roofs (banned). A masked man with a backpack.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, night in a tower lane, every roof flat with green gardens or a flat bronze lid with a parapet, lit trapezoid windows, bronze lamps, residents walking home. No text, flags or logos."
+  },
+  {
+   "image": "arch_t1",
+   "cell": 9,
+   "caption": "1880s, storehouses",
+   "issue": "2035 stock cast (navy reflective workwear, ochre boy with leg warmers) in an 1880s panel. Rectangular sheds instead of round qollqa with metal doors. A box-like loco with no visible wheels.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, period photograph look, 1880s, a row of round stone qollqa storehouses with conical straw roofs and new riveted iron doors, a small steam locomotive with visible wheels on rails beside them, workers in long unku-coats and wrapped leggings with chullos, sepia-toned daylight. No text, flags or logos."
+  },
+  {
+   "image": "arch_t2",
+   "cell": 1,
+   "caption": "1900s, gorge power station",
+   "issue": "2035 cast (navy reflective workwear, woman with a rigid tablet) in a 1900s panel. Canon: women engineers in cream anacu.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, early 1900s photograph look, a gorge hydro power hall of fitted andesite with a flat roof, a penstock beside a waterfall, women engineers in cream anacu with tocapu belts holding rolled drawings, workers in wool tunics, no modern workwear. No text, flags or logos."
+  },
+  {
+   "image": "arch_t2",
+   "cell": 2,
+   "caption": "1930s, carved deco",
+   "issue": "An egg-shaped private car charging at a bronze post: anachronistic, and canon allows no private cars. The building is not a carved deco hall with tocapu reliefs. 2035 family.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, 1930s photograph look, a carved hall cut into a lesser hill with Art Deco stepped jambs and tocapu reliefs in the stone, people in 1930s Inca dress (long anacu evening dresses, knee trousers and wrap coats) arriving on foot from a tram stop, no cars. No text, flags or logos."
+  },
+  {
+   "image": "arch_t2",
+   "cell": 3,
+   "caption": "1950s, hospital",
+   "issue": "A futuristic concrete pod ambulance and 2035 dress in a 1950s panel.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, 1950s photograph look, a terraced hospital of fitted andesite with a stepped chakana carved over the door, a rounded 1950s electric hospital cart with an open stretcher bay, nurses in pale green wrap tunics of the period. No text, flags or logos."
+  },
+  {
+   "image": "arch_t2",
+   "cell": 5,
+   "caption": "1980s, concert hall",
+   "issue": "Verified at zoom: two brass trumpets played (canon: no brass in Inca-made music).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, 1980s photograph look, a carved concert hall with stone tiers, an ensemble of siku panpipes, quena, large drums and one pututu conch, players in 1980s alpaca knitwear, audience on tiers. No text, flags or logos."
+  },
+  {
+   "image": "arch_t2",
+   "cell": 9,
+   "caption": "2035, stacked kancha towers",
+   "issue": "Four-person catalogue line facing the camera; stepped wedding-cake towers.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, stacked sky-kancha towers of different heights with straight battered shafts and flat green lids, people on different terrace levels mid-action, a cyclist and a child with a wool bag. No text, flags or logos."
+  },
+  {
+   "image": "cities",
+   "cell": 5,
+   "caption": "Putuqsi, negotiated mine",
+   "issue": "Facades carry vertical red/white/blue stripes that read as national flags, and chimneys sit on the roofs.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, Putuqsi below its untouched red hill, a mine portal of fitted stone with an offering cairn and coca, ore wagons on visible rails, flat-roofed stone buildings each with one thin band of separate tocapu cells, miners in lamp helmets, llamas, dry altiplano light, no chimneys. No text, flags or logos."
+  },
+  {
+   "image": "cities",
+   "cell": 1,
+   "caption": "Qosqo, capital",
+   "issue": "Stock cast walking at the camera; the capital is barely visible.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": "K018",
+   "fix_scene": ""
+  },
+  {
+   "image": "context",
+   "cell": 8,
+   "caption": "Dusk",
+   "issue": "Seven people lined up facing the camera, a tunneller's lamp helmet in the plaza, a woman holding a rigid tablet.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, dusk on a plaza in front of a lit transit hall, people crossing in different directions, some holding glowing fold-cloths, a tram passing in its lane, wet stone reflections. People of different ages, builds and faces, each dressed differently: wrap jackets, quilted wrap coats, cloaks knotted at one shoulder, anacu dresses, knit chullos, folded head cloths; tocapu on at most one in three, the rest plain or mended camelid wool. No text, flags or logos."
+  },
+  {
+   "image": "digital_1",
+   "cell": 1,
+   "caption": "Tram-stop light band",
+   "issue": "Shows a mainline train at a heavy-rail platform; no tram stop and no light band.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, a tram stop at dusk, a narrow woven-light band in the red line colour along the shelter lintel showing a moving picture of the approaching tram and knotted-cord pendants, commuters waiting behind a bronze edge strip, a red wireless tram on grooved rails. No text, flags or logos."
+  },
+  {
+   "image": "digital_1",
+   "cell": 2,
+   "caption": "Plaza woven-light wall",
+   "issue": "A woman films with a rigid phone slab. The public screen shows performers' faces (public screens: no faces except the Sapa Inca).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, a plaza woven-light cumbi wall hung from a bronze rail showing panpipe players' hands and a landscape, the crowd watching, some holding open fold-cloths. No text, flags or logos."
+  },
+  {
+   "image": "display_1",
+   "cell": 2,
+   "caption": "Weavers' cooperative stall",
+   "issue": "Three identical weavers: same face, dress, head wrap and tupu (clones).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, a weavers' cooperative stall, three weavers of 25, 45 and 70 with different faces and dress (rust wrap, green anacu, red elder dress), the best cloth hung over the stall front, a buyer feeling the selvage. No text, flags or logos."
+  },
+  {
+   "image": "display_1",
+   "cell": 6,
+   "caption": "Potters' and metal row",
+   "issue": "A large bronze church-type bell in the centre of the frame: a colonial Christian object.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, a potters' and metal row, clay urpu and qiru in heaps, bronze tupu pins and mirrors on cloth, a smith at a small furnace, a glowing panel with a pot picture. No text, flags or logos."
+  },
+  {
+   "image": "display_1",
+   "cell": 8,
+   "caption": "Export pallets, Rimaq port",
+   "issue": "Highland snow peaks and andesite terraces behind the Pacific port.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, export pallets of alpaca fibre and silver ingots with ochre and wine cord tags on a Rimaq quay, desert hills and sea fog behind, adobe halls with Chimu friezes, a wing-sail freighter. No text, flags or logos."
+  },
+  {
+   "image": "display_2",
+   "cell": 1,
+   "caption": "Cord rack at a tower base",
+   "issue": "Shows a tram shelter with a tapestry; no cord rack.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, at a tower base a bronze bar carrying a rack of coloured pendant cords (red, green, navy, cream), a glowing plain panel with a picture of a hoe beside it, a woman reading the cords, a man tying one. No text, flags or logos."
+  },
+  {
+   "image": "display_2",
+   "cell": 8,
+   "caption": "Plaza screen, Sapa Inca address",
+   "issue": "The Sapa Inca wears a gold rayed crown and has none of the fixed look (canon: no crown, no gold).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, a plaza woven-light wall showing the grey-haired Sapa Inca seated on a low stone tiana, red mascaypacha fringe on a woven llautu with two black-and-white feathers, a sheer cloth half-drawn before him, the crowd listening, a pututu player on the steps, no crown and no gold. No text, flags or logos."
+  },
+  {
+   "image": "economy",
+   "cell": 9,
+   "caption": "Export silver and lithium",
+   "issue": "Snow peaks directly behind the Rimaq harbour.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, Rimaq export quay, grey silver ingots and lithium drums with ochre cord tags, desert hills and sea fog behind, a wing-sail freighter loading. No text, flags or logos."
+  },
+  {
+   "image": "economy",
+   "cell": 8,
+   "caption": "Rimaq trade house",
+   "issue": "A snow peak through the doorway; no wine-red guest cord on the Chinese trader.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "food",
+   "cell": 4,
+   "caption": "Tuber market",
+   "issue": "Verified at zoom: six or more men in bowler and brimmed hats (colonial, explicitly banned).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, a tuber market of potato and oca heaps on woven cloths, sellers bareheaded or in knit chullos and folded head cloths, a buyer getting the yapa handful. No text, flags or logos."
+  },
+  {
+   "image": "food",
+   "cell": 2,
+   "caption": "Pachamanca",
+   "issue": "Background towers have steep pyramid or obelisk caps with gold bands (c5 and c9 too).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, a pachamanca opened on a terrace, steaming earth oven, families with bowls, the valley towers behind with flat green lids and straight battered shafts. No text, flags or logos."
+  },
+  {
+   "image": "geo_1",
+   "cell": 6,
+   "caption": "Panaca elders",
+   "issue": "Three clone men: same face, hair, earspool and robe.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, three panaca elders of different ages and faces, one woman in purple with twin silver tupu, one stooped man with large earspools in black, one younger man in wine wool, around a cord table. No text, flags or logos."
+  },
+  {
+   "image": "geo_1",
+   "cell": 1,
+   "caption": "Assent audience",
+   "issue": "Sapa Inca lacks the fixed look (no llautu fringe, no feathers, no sheer cloth).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "governance",
+   "cell": 9,
+   "caption": "Public address",
+   "issue": "The plaza screen shows a young woman, not the Sapa Inca (the only face allowed on public screens).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, dusk over the Haukaypata, a woven-light wall showing the grey-haired Sapa Inca with a red fringe on his llautu and two feathers, crowds below, a pututu player at the top of the steps. No text, flags or logos."
+  },
+  {
+   "image": "occasions",
+   "cell": 2,
+   "caption": "2035, wedding",
+   "issue": "The bride holds a bouquet (canon: one kantuta sprig) under a white veil-like cloth; the groom wears black suit trousers and oxfords (canon: wrapped trousers and sandals). Both are listed under 'do not reintroduce'.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Studio wardrobe plate, grey backdrop, a bride in a red-and-cream cumbi anacu with twin silver tupu, a flat-folded cream head cloth and one sprig of red kantuta, a groom in a cream tunic-coat, red yacolla knotted on one shoulder, wrapped trousers and sandals. No text, flags or logos."
+  },
+  {
+   "image": "occasions",
+   "cell": 3,
+   "caption": "2035, Inti Raymi",
+   "issue": "Gold sun-disc pectoral, gold staff and a gold crown band with feathers (canon: matte bronze, llautu, no crown, feathers only on the Sapa Inca).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Studio wardrobe plate, grey backdrop, an Inti Raymi celebrant in a red tapestry uncu with a tocapu waistband, a matte bronze sun-disc pectoral, a woven llautu headband, sandals and a wooden staff. No text, flags or logos."
+  },
+  {
+   "image": "vehicles",
+   "cell": 1,
+   "caption": "Rack railway",
+   "issue": "No rack rail. The train stands on the far track behind an empty near track; crew in peaked caps.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, a rack train in navy line livery standing centred on its visible pair of rails with a toothed rack rail between them, at a raised stone platform with a bronze edge strip directly beside it, passengers behind the strip, the rails climbing into a trapezoid portal. No text, flags or logos."
+  },
+  {
+   "image": "vehicles",
+   "cell": 9,
+   "caption": "1530s root: llama caravan",
+   "issue": "The runner wears a 2035 cream courier sweater and trainers, and a child wears navy reflective workwear: not 1530s.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, painterly-photographic reconstruction, 1530s, a llama caravan with ear tassels on the Qhapaq Nan, drivers in sleeveless knee-length unku and sandals, a chasqui runner with a pututu and a quipu, snow peaks, no modern clothing. No text, flags or logos."
+  },
+  {
+   "image": "var_inca_var_visitors",
+   "cell": 3,
+   "caption": "Ashaninka woman of 40",
+   "issue": "Inca red anacu and ochre lliclla; no brown cushma.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Studio wardrobe plate, grey backdrop, an Ashaninka woman of 40 in a brown cushma with achiote face lines and seed necklaces, a wine-red guest cord on her wrist. No text, flags or logos."
+  },
+  {
+   "image": "var_inca_var_visitors",
+   "cell": 2,
+   "caption": "Mapuche man of 50",
+   "issue": "A young man in a blue tocapu robe; no trarilonko, no makun, no silver.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Studio wardrobe plate, grey backdrop, a Mapuche man of 50 in a striped makun poncho, a woven trarilonko headband and dark trousers, a wine-red guest cord on his wrist, no tocapu. No text, flags or logos."
+  },
+  {
+   "image": "var_inca_var_visitors",
+   "cell": "grid",
+   "caption": "Visitors sheet",
+   "issue": "No foreigner wears the wine-red guest cord, and Inca tocapu bands are stamped on every foreigner's clothes (Brazilian shirt, Polynesian wrap).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "var_inca_var_youth",
+   "cell": "grid",
+   "caption": "(captions c1, c2)",
+   "issue": "Captions truncated mid-word ('Cropped wrap jacket in washed ochre with', 'Girl of 19 in a short black knit anacu w'): the prompt text leaks into the caption.",
+   "severity": "major",
+   "kind": "code",
+   "already_queued": null,
+   "fix_scene": "Caption fix: use short role labels ('Cropped wrap jacket, 20', 'Night-out girl, 19'). No text, flags or logos."
+  },
+  {
+   "image": "var_inca_varx_children_elders",
+   "cell": "grid",
+   "caption": "(all captions)",
+   "issue": "Captions truncated mid-word on all four varx sheets (children_elders, digital, festive_sport, urban_adults), for example 'Grandfather of 78 in a grey wrap robe wi'. Looks unfinished.",
+   "severity": "major",
+   "kind": "code",
+   "already_queued": null,
+   "fix_scene": "Caption fix: regenerate captions for the four varx grids as role plus age, at most 32 characters. No text, flags or logos."
+  },
+  {
+   "image": "atlas_tourists",
+   "cell": 4,
+   "caption": "Rimaq beach and port",
+   "issue": "A Riviera-like town of white villas and a white superyacht or cruise ferry: generic Western.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, Rimaq beach in the coastal summer, highland families in undyed cotton and shade cloths on grey sand, reed-shaped composite fishing boats, adobe flat-roofed town with Chimu friezes, desert hills, a wing-sail freighter offshore. No text, flags or logos."
+  },
+  {
+   "image": "atlas_tourists",
+   "cell": 8,
+   "caption": "Arrival hall, Karmenqa",
+   "issue": "A generic glass-and-steel airport hall; the Mapuche trio are clone triplets.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, the Karmenqa arrival hall of fitted andesite with a flat stone-beam roof and trapezoid openings, travellers of many nations with woven bundles, a Mapuche couple and their teenage son with different faces, an altitude-clinic nurse offering muña tea. No text, flags or logos."
+  },
+  {
+   "image": "atlas_defence",
+   "cell": 6,
+   "caption": "Honour guard",
+   "issue": "A symmetric catalogue line that includes a child and an elder carrying maces (the honour guard is a mit'a turn at 18).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, an honour guard of eight young adults in black-and-white checkerboard uncu with red yokes and llautu holding bronze star-headed maces, mid-march across Haukaypata, off-axis, watchers in the background. No text, flags or logos."
+  },
+  {
+   "image": "atlas_health",
+   "cell": 9,
+   "caption": "Earthquake lab",
+   "issue": "Desktop monitors, keyboard, office chair, tablet slabs and generic hi-vis jackets: office kit that is explicitly banned.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Single frame, documentary photograph, the Yachaywasi shake-table lab, a polygonal andesite wall specimen on a bronze shake table, engineers on stone benches with fold-cloths and trapezoid wall panes showing wave lines, no desks or monitors. No text, flags or logos."
+  },
+  {
+   "image": "ai",
+   "cell": 4,
+   "caption": "Cord UI on devices",
+   "issue": "A rigid framed glass tablet slab instead of a fold-cloth.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "ai",
+   "cell": 6,
+   "caption": "Mountain survey crew",
+   "issue": "Crew in peaked baseball caps (banned; also in c9).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "ai",
+   "cell": 7,
+   "caption": "Council debate",
+   "issue": "Five elders on one bench: no hanan/hurin banks and no quarter sashes, so it does not read as the Council.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "context",
+   "cell": 3,
+   "caption": "Barter market",
+   "issue": "The caption contradicts canon: no barter, it is day-credit and the yapa.",
+   "severity": "minor",
+   "kind": "code",
+   "already_queued": null,
+   "fix_scene": "Caption fix: 'Market: day credit and yapa'. No text, flags or logos."
+  },
+  {
+   "image": "context",
+   "cell": 5,
+   "caption": "Courier",
+   "issue": "A background man in a white shirt, khaki chinos and backpack reads as an our-world tourist.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "cities",
+   "cell": 6,
+   "caption": "Qhapaq Nan viaduct",
+   "issue": "A generic white European diesel multiple unit.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "digital_2",
+   "cell": 9,
+   "caption": "Courier at night",
+   "issue": "Glass bus shelter and a generic Citadis-type tram.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "display_2",
+   "cell": 7,
+   "caption": "(station cords)",
+   "issue": "Hanging cords are Chinese decorative knots; tram has an LED headsign.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "economy",
+   "cell": 6,
+   "caption": "Qollqa district",
+   "issue": "Gabled barn-like sheds; canon says new qollqa have low matte bronze roofs.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "economy",
+   "cell": 7,
+   "caption": "Vertical archipelago freight",
+   "issue": "A child walks on the track bed.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "food",
+   "cell": 8,
+   "caption": "Home meal",
+   "issue": "Eaten outdoors among ruins, not at home; stock family.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "geo_1",
+   "cell": 9,
+   "caption": "Wool audit",
+   "issue": "Glowing pseudo-script squiggles on a bronze lantern screen (verified at zoom).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "geo_2",
+   "cell": 3,
+   "caption": "Haukaypata reception",
+   "issue": "A stepped pyramid platform with a door on top (pyramids banned).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "governance",
+   "cell": 7,
+   "caption": "Provincial governor (tokrikoq)",
+   "issue": "Gabled slate roofs on the background housing.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "interiors",
+   "cell": 1,
+   "caption": "Kancha courtyard home",
+   "issue": "The view is our-world informal brick sprawl with no towers.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "interiors",
+   "cell": 9,
+   "caption": "Cavern club bar",
+   "issue": "Dancers in full gathered pollera skirts (canon: no pollera).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "religion",
+   "cell": 5,
+   "caption": "Despacho before a hill is cut",
+   "issue": "Stock family lineup; gabled thatch on the background compound.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "atlas_seasons",
+   "cell": 6,
+   "caption": "December: the glacier melt",
+   "issue": "Hi-vis safety vest with a clipboard; gauge graduations read as tiny glyphs.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": "K014",
+   "fix_scene": ""
+  },
+  {
+   "image": "atlas_seasons",
+   "cell": 2,
+   "caption": "June solstice: Inti Raymi frost",
+   "issue": "Gold earspools (2035 personal ornament is silver or bronze).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "atlas_seasons",
+   "cell": 9,
+   "caption": "May: the maize harvest",
+   "issue": "Conifers in the background.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": "K015",
+   "fix_scene": ""
+  },
+  {
+   "image": "atlas_rural",
+   "cell": 3,
+   "caption": "Moray crop station",
+   "issue": "Peaked baseball caps.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "atlas_rural",
+   "cell": 9,
+   "caption": "Puna school",
+   "issue": "A flat white whiteboard rectangle and a generic Western coach bus.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "atlas_leisure",
+   "cell": 9,
+   "caption": "Everyday objects",
+   "issue": "A rigid black phone slab on the flat-lay (canon: the fold-cloth is the phone).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "atlas_leisure",
+   "cell": 5,
+   "caption": "Pichca",
+   "issue": "A six-sided cube die (canon: five-sided).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "atlas_districts",
+   "cell": 8,
+   "caption": "Saqsaywaman park and panaca terraces",
+   "issue": "A girl in a Western sailor-style school uniform with a backpack.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "vehicles",
+   "cell": 8,
+   "caption": "High airship",
+   "issue": "Moored on a roof garden inside the city (canon: masts outside the cities).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "ward_t2",
+   "cell": 3,
+   "caption": "1950s, envoy to China",
+   "issue": "Western camel overcoat, suit trousers and oxfords (a known nit, still present).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "ward_t2",
+   "cell": 6,
+   "caption": "2012, Inti Raymi",
+   "issue": "Gold sun-disc pectoral (timeline: bronze in 2012).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": ""
+  },
+  {
+   "image": "var_inca_var_suyu",
+   "cell": "grid",
+   "caption": "Collasuyu / Cuntisuyu",
+   "issue": "Captions spell 'Collasuyu' and 'Cuntisuyu'; canon ruling is Qullasuyu and Kuntisuyu.",
+   "severity": "minor",
+   "kind": "code",
+   "already_queued": null,
+   "fix_scene": "Caption fix: Qullasuyu, Qullasuyu south, Kuntisuyu. No text, flags or logos."
+  },
+  {
+   "image": "factboard",
+   "cell": "grid",
+   "caption": "City fact board",
+   "issue": "Quarter populations sum to 3.91 M against 4.00 M (the 0.09 M core is in no quarter).",
+   "severity": "minor",
+   "kind": "canon",
+   "already_queued": null,
+   "fix_scene": ""
+  }
+ ],
+ "queued_job_audit": [
+  {
+   "id": "SYSTEMIC",
+   "verdict": "rewrite",
+   "why": "All 38 queued prompts attach the everyday master sheet a44add20 as reference 1 with 'dress people from it', which is the root cause of the stock cast. None pastes people_block, variation_block or device_block. The wrapper still says 'signs and screens are plain glowing panels', a line the digital-life ruling withdrew. The stock line 'No poles, wires or cables' contradicts every job that asks for a ropeway or gondola (K003, K006, K013, K022) and will produce floating cabins. Several people lists drift into our-world clothes (faded jersey, rain jackets, plastic bag, school sweater, hi-vis vest, cargo trousers), the failure scale_rush already shows.",
+   "new_scene": "Wrapper: reference 1 = the nearest var_* sheet (urban_adults for streets, children_elders for families, work for crews) + 'take only plate style, do not copy the nine people'; paste people_block + variation_block (+ device_block where people hold devices); replace 'plain glowing panels' with the screen_block sentence; replace 'No poles, wires or cables' with 'No overhead tram wires or pantographs; gondola cabins hang beneath their single cable between stone pylons'; replace Western garment words with canon cuts (cropped wrap jacket, quilted wrap coat, cloak knotted at one shoulder, knit chullo)."
+  },
+  {
+   "id": "K001",
+   "verdict": "rewrite",
+   "why": "'Orbital-high oblique' combined with a '35 mm documentary photograph' and 'cloud sheets lying in the valley' gives a mountain landscape with the city hidden. Canon panel 1 is a satellite near-nadir plate in dry June.",
+   "new_scene": "Satellite plate, near-nadir, true colour at 25 % saturation, dry June, no clouds over the city: the whole Huatanay valley NW to SE filled with an irregular grey-ochre city fabric, green terraced lesser hills, brown untouched upper slopes, small dark Huacarpay lake at the SE end, no people. No text, flags or logos."
+  },
+  {
+   "id": "K002",
+   "verdict": "rewrite",
+   "why": "Does not name the puma core, Saqsaywaman head or the 1532 height cap, so it will give a generic tower aerial. 'Laundry-coloured roof gardens' is noise.",
+   "new_scene": "Documentary drone photograph at 150 m, off-axis, dry-season haze: the low puma-shaped core of one- and two-storey fitted-andesite kancha courts, Saqsaywaman's zigzag terrace walls as the head on the hill, Haukaypata plaza with its ushnu, towers starting only beyond the core edge, people scattered in the lanes. No text, flags or logos."
+  },
+  {
+   "id": "K003",
+   "verdict": "rewrite",
+   "why": "Asks for a ropeway cabin while banning all cables, so the cabin will float.",
+   "new_scene": "Documentary photograph at skyline height in Wanchaq, flat overcast: towers of different footprint, height and crown (broad squat block with three setbacks and a green lid, slim flat-capped stair core, long gallery block), battered fitted andesite with trapezoid windows; a gondola cabin hanging beneath its single sagging cable between two stone pylons; awnings, laundry and stalls at the tower feet. No text, flags or logos."
+  },
+  {
+   "id": "K004",
+   "verdict": "rewrite",
+   "why": "The rack train has no rails sentence, so the known failure (no rack, floating train) will repeat.",
+   "new_scene": "Documentary photograph, pre-dawn blue frost on the NW rim: a navy rack train centred on its visible pair of running rails with a toothed rack rail between them on stone sleepers, the same rails continuing into a trapezoid stone portal with a flat lintel; the stone-paved Qhapaq Nan beside it with walkers in quilted wrap coats and knit chullos, breath visible. No text, flags or logos."
+  },
+  {
+   "id": "K005",
+   "verdict": "ok",
+   "why": "Matches the caption; harsh noon breaks the golden grade. Needs only the wrapper fixes.",
+   "new_scene": ""
+  },
+  {
+   "id": "K006",
+   "verdict": "rewrite",
+   "why": "A ropeway cabin with no cables allowed. Also does not stop the terrace lineup, and the glacier and moon are weakly stated.",
+   "new_scene": "Documentary photograph at night from a terrace edge, no people in the foreground: a full moon lighting the snowfield of Ausangate on the horizon with no light on the mountain, below it the valley city of lit trapezoid windows in battered andesite towers of different heights with flat lids, a lit gondola cabin beneath its cable between stone pylons. No text, flags or logos."
+  },
+  {
+   "id": "K007",
+   "verdict": "rewrite",
+   "why": "'Wireless trams and a rack train' with no rails or platform sentence. 'Plastic capes' and 'umbrellas' read as our world.",
+   "new_scene": "Documentary drone photograph at 80 m over the Wanchaq interchange in cold rain: two trains in navy and red on visible rails at raised stone platforms with bronze edge strips, wireless trams on grooved rails in terracotta lanes, commuters in felted waxed wool cloaks knotted at one shoulder, wet stone. No text, flags or logos."
+  },
+  {
+   "id": "K008",
+   "verdict": "rewrite",
+   "why": "Fixes the repetition, but 'work jacket', 'knit cardigan' and 'faded jersey' pull our-world clothes, and there is no rail or platform sentence for the tram.",
+   "new_scene": "Documentary photograph, harsh noon in Wanchaq: four office workers at a raised stone tram platform with a bronze edge strip, a woman of 50 in a plain grey wrap jacket, a young man in a cropped ochre wrap jacket with a fold-cloth, a Kitu man with one long braid and a ring headband, an older man in a quilted wrap coat; a red wireless tram on grooved rails in its terracotta lane; towers of varied height behind. No text, flags or logos."
+  },
+  {
+   "id": "K009",
+   "verdict": "rewrite",
+   "why": "Right fix (a real market), but 'grey work jacket' and 'green knit jumper' drift to generic, and the yapa and cord tags are missing.",
+   "new_scene": "Documentary photograph, overcast afternoon in Rimaqpampa market: potatoes and quinoa heaped on woven cloths, cloth hung over stall fronts, cord tags on goods, a seller giving the yapa handful, shoppers of different ages in faded wrap dresses, quilted wrap coats and knit chullos, an Aymara woman with a tasselled shoulder cloth, a red wireless tram behind. No text, flags or logos."
+  },
+  {
+   "id": "K010",
+   "verdict": "rewrite",
+   "why": "Asks for 'stone towers of varied height behind' in the old core, which contradicts canon (1532 heights) and repeats the defect. Rain jackets, plastic bag and lunch bucket are our world.",
+   "new_scene": "Documentary photograph, wet morning in Hanan Qosqo: one- and two-storey fitted-andesite kancha walls with trapezoid doorways along a narrow stone lane, no towers in the core, towers only faint in the far haze down-valley, people in quilted wrap coats, knit chullos and folded head cloths, an elder with a cane, a schoolgirl with a woven shoulder bag. No text, flags or logos."
+  },
+  {
+   "id": "K011",
+   "verdict": "rewrite",
+   "why": "'Crumpled work jacket', 'green cardigan' and 'black quilted jacket' are generic; there is no tram rail sentence.",
+   "new_scene": "Documentary photograph, weekday in Larapa: a crane-free street of dense 15-storey sky-kancha towers with laundry on the courts, a man in a dusty navy rail-crew wrap jacket with a red shoulder cord, a heavy woman in a green anacu with a market bag, an elderly man in an undyed wool coat with a cane, an Ashaninka woman in a brown cushma, a red wireless tram on grooved rails behind. No text, flags or logos."
+  },
+  {
+   "id": "K012",
+   "verdict": "rewrite",
+   "why": "Never mentions the ceque line or its bronze studs, so it cannot match the caption.",
+   "new_scene": "Documentary photograph, drizzly 7:40 morning: a straight line of bronze studs set in the stone paving running down a street toward the Qorikancha, two members of the assigned ayllu sweeping along it with brooms of ichu grass, a mother and daughter stepping over it, a teen on a skateboard, wet paving. No text, flags or logos."
+  },
+  {
+   "id": "K013",
+   "verdict": "rewrite",
+   "why": "A gondola station with 'no poles, wires or cables' produces a floating cabin; 'plastic sheet' and 'work kit' are generic.",
+   "new_scene": "Documentary photograph, 17:45 rain at a gondola terrace station: a queue boarding a cabin that hangs vertically from its grip on the single haul cable around the sheave wheel, the cable leaving in one sagging span to a stone pylon, commuters in felted wool cloaks knotted at one shoulder, a child in rubber boots, lamps on wet stone. No text, flags or logos."
+  },
+  {
+   "id": "K014",
+   "verdict": "rewrite",
+   "why": "Keeps the 'worn hi-vis vest with a clipboard', which is the our-world defect, and does not stop gauge graduations becoming glyphs.",
+   "new_scene": "Documentary photograph, harsh white noon at a meltwater lake below a retreating glacier: an ayllu water keeper in navy with reflective tocapu cells reading a plain bronze gauge post marked only with knotted cords, milky green-grey water, a woman in an undyed wool wrap recording knots on a cord. No text, flags or logos."
+  },
+  {
+   "id": "K015",
+   "verdict": "rewrite",
+   "why": "Good intent, but it does not stop the conifers or Old World animals.",
+   "new_scene": "Documentary photograph, cold overcast May afternoon: maize harvest drying on mended cloths on a terrace, farmers in brown homespun and knit chullos, a boy asleep on sacks, a grandmother husking, polylepis trees and bare hills behind, llamas only, no pines or cypress. No text, flags or logos."
+  },
+  {
+   "id": "K016",
+   "verdict": "ok",
+   "why": "The weather variety is welcome. Add 'flat roofs with shade canopies, no dome' against the small white dome in the current cell.",
+   "new_scene": ""
+  },
+  {
+   "id": "K017",
+   "verdict": "ok",
+   "why": "The current cell is already fine; this is a grade-variety swap. Low priority.",
+   "new_scene": ""
+  },
+  {
+   "id": "K018",
+   "verdict": "rewrite",
+   "why": "A night-market close-up cannot carry the caption 'Qosqo, capital'; the city must read at scale. 'Faded jersey' is generic.",
+   "new_scene": "Documentary photograph, night from a terrace above Haukaypata: the plaza with its ushnu and a crowded food market of steaming stalls below, then the valley city of lit trapezoid windows in battered towers of different heights filling the valley to the horizon, gondola cabins lit on their cables, no light on the dark apu above. No text, flags or logos."
+  },
+  {
+   "id": "K019",
+   "verdict": "drop",
+   "why": "context c1 is already correct (grooved rails, terracotta lane, no wire). A re-render risks new rail errors for little gain.",
+   "new_scene": ""
+  },
+  {
+   "id": "K020",
+   "verdict": "rewrite",
+   "why": "'Clear sky' contradicts 'flat overcast'; 'school uniform' pulls Western sailor uniforms; no rail or lane sentence.",
+   "new_scene": "Documentary photograph, overcast morning rush at a Larapa tram stop: a red wireless tram on grooved rails in a terracotta-red lane with a low andesite kerb, a bronze charging post at the raised stone platform, no poles or wires overhead, a dense crowd in cropped and quilted wrap jackets, anacu, knit chullos and woven school bags, two Aymara women in tasselled shoulder cloths; towers of battered andesite with flat green lids filling the valley behind. No text, flags or logos."
+  },
+  {
+   "id": "K021",
+   "verdict": "rewrite",
+   "why": "Naming 'pole, hook or mast' invites them (docs/08). There is no tram rail sentence.",
+   "new_scene": "Documentary photograph, wet dusk with drizzle: a red wireless tram on grooved rails in a terracotta lane, flat-capped towers of different heights with lit trapezoid windows, a bare dark ridge with no structures, pedestrians in dark wool cloaks and knit chullos, puddles reflecting lamps. No text, flags or logos."
+  },
+  {
+   "id": "K022",
+   "verdict": "rewrite",
+   "why": "Asks for a ropeway pylon and a rack halt while banning cables; 'wireless train' at a charging post confuses train and tram.",
+   "new_scene": "Documentary photograph, harsh noon from a terrace: in one view, a valley train on visible rails at a raised stone platform, a red wireless tram on grooved rails in its terracotta lane, a gondola line with cabins hanging beneath one sagging cable between fitted-stone pylons up to a terrace station, and the rack line climbing into a trapezoid portal; varied flat-lidded towers filling the valley. No text, flags or logos."
+  },
+  {
+   "id": "K023",
+   "verdict": "rewrite",
+   "why": "Good variety, but it never asks for windows or glass, so the windowless fortress towers will return, and there is no transit for the anchor.",
+   "new_scene": "Documentary photograph, cold afternoon shower over Qosqo: kancha towers of 6-20 storeys in battered fitted andesite with trapezoid glass windows and terrace gardens, flat green or very low bronze lids, clearly varied footprints, a red wireless tram in its lane, gondola cabins on their cables to a terrace station, a mixed crowd in wrap jackets, anacu, quilted coats and chullos crossing a wet plaza, the city filling the valley into haze. No text, flags or logos."
+  },
+  {
+   "id": "K024",
+   "verdict": "rewrite",
+   "why": "'Covered market hall' with 'tarpaulin awnings' pulls pitched sheds and plastic.",
+   "new_scene": "Documentary photograph, a flat-roofed fitted-andesite market hall with light slots, rows of stalls under faded cloth awnings, potatoes and chuño in heaps on woven cloths, a woman with a baby in a striped lliclla, an old man in a knit chullo, porters with rope-carried urpu, nobody in helmets. No text, flags or logos."
+  },
+  {
+   "id": "K025",
+   "verdict": "rewrite",
+   "why": "Does not stop people standing on the ushnu (the current defect).",
+   "new_scene": "Documentary photograph, blue hour on a plaza: a low stepped stone ushnu dais with a basin and nothing on top, nobody standing on it, a crowd of mixed ages seated and standing around it, grandmothers in faded shawls, children in wrap tops. No text, flags or logos."
+  },
+  {
+   "id": "K026",
+   "verdict": "rewrite",
+   "why": "Does not say what the Qorikancha looks like (a long low fitted-ashlar hall around a court with terraced maize gardens), so the model will invent a temple or a tower.",
+   "new_scene": "Documentary drone photograph at 100 m, off-axis, dust haze: the Qorikancha as a long low fitted-ashlar compound around an inner court under very low matte bronze roofs with one thin gold band, terraced gardens of real maize below it, surrounded by low core courts and lanes with people, towers only at the far edge. No text, flags or logos."
+  },
+  {
+   "id": "K027",
+   "verdict": "drop",
+   "why": "Turning single cells of a grey-plate wardrobe sheet into candid scenes makes a mixed, unfinished-looking sheet and spoils its use as reference 1. Move all candid versions to a new 'in context' grid instead.",
+   "new_scene": ""
+  },
+  {
+   "id": "K028",
+   "verdict": "drop",
+   "why": "Same sheet-mixing problem. The scene also says 'navy tram-crew uniform'; canon tram crew wear a charcoal wrap jacket with a red shoulder cord and a quarter cuff.",
+   "new_scene": ""
+  },
+  {
+   "id": "K029",
+   "verdict": "drop",
+   "why": "Same sheet-mixing problem.",
+   "new_scene": ""
+  },
+  {
+   "id": "K030",
+   "verdict": "drop",
+   "why": "Same sheet-mixing problem. 'Walking a corridor' contradicts the sky-kancha no-corridor canon; it should be a ward court.",
+   "new_scene": ""
+  },
+  {
+   "id": "K031",
+   "verdict": "drop",
+   "why": "Same sheet-mixing problem. The cell's caption is truncated, which this job does not fix (code).",
+   "new_scene": ""
+  },
+  {
+   "id": "K032",
+   "verdict": "drop",
+   "why": "Same sheet-mixing problem.",
+   "new_scene": ""
+  },
+  {
+   "id": "K033",
+   "verdict": "drop",
+   "why": "Same sheet-mixing problem; 'cargo trousers' is generic.",
+   "new_scene": ""
+  },
+  {
+   "id": "K034",
+   "verdict": "drop",
+   "why": "Same sheet-mixing problem.",
+   "new_scene": ""
+  },
+  {
+   "id": "K035",
+   "verdict": "drop",
+   "why": "Same sheet-mixing problem.",
+   "new_scene": ""
+  },
+  {
+   "id": "K036",
+   "verdict": "drop",
+   "why": "Same sheet-mixing problem.",
+   "new_scene": ""
+  },
+  {
+   "id": "K037",
+   "verdict": "drop",
+   "why": "Same sheet-mixing problem; a 'board game' should be pichca with a five-sided die.",
+   "new_scene": ""
+  },
+  {
+   "id": "K038",
+   "verdict": "drop",
+   "why": "Same sheet-mixing problem.",
+   "new_scene": ""
+  }
+ ],
+ "sonnet_missed": [
+  "Four identical panels: atlas_daynight c1 = atlas_health c1 = atlas_leisure c1 = atlas_rural c1 (same family photo), none matching its caption.",
+  "atlas_transport c1: train on the far track, open door over an empty track (door onto no platform), no rack rail. vehicles c1: no rack rail, train behind an empty track. r142 even praised vehicles c1.",
+  "atlas_tourists c9: the guide stands in mid-air outside the rack carriage.",
+  "atlas_tourists c3 'Moray terraces' is a lake beach; atlas_above c1 'from orbit' and c2 'puma plan' are street scenes; atlas_daynight c6 shows a tram, not the gondola; digital_1 c1 shows a mainline train, not a tram-stop light band; display_2 c1 has no cord rack; arch35 c6/c7 have no school and no transit hub.",
+  "Overhead catenary and pantographs: scale_rush, atlas_daynight c9, atlas_people c5 and c8, atlas_transport c9.",
+  "The Sapa Inca in a gold rayed crown (display_2 c8); three different Sapa Incas across the set; a young woman on the national-address screen (governance c9).",
+  "Bowler hats in the food tuber market; church-type bell in display_1 c6; wedding bouquet, suit trousers and oxfords in occasions c2; gold crown band and pectoral in occasions c3.",
+  "Clone faces: display_1 c2 (three weavers), geo_1 c6 (three panaca elders), atlas_tourists c8 (Mapuche trio).",
+  "Rimaq geography: snow peaks behind the Pacific port in display_1 c8 and economy c8/c9.",
+  "The everyday master sheet (still attached to every queued job) is the root cause of the stock cast, lamp helmets and rigid tablets.",
+  "Truncated captions on all four varx sheets (r141 noted only var sheets in passing; r142 dropped it); Collasuyu/Cuntisuyu spelling.",
+  "arch_t1 c9 and arch_t2 c1-c3 put 2035 dress (navy reflective workwear, tablets) into 1880s-1950s panels; vehicles c9 '1530s' wears 2035 clothes.",
+  "Pitched or hipped roofs verified in arch35 c9; pyramid/obelisk gold-banded towers in food c2/c5/c9 and scale_infra."
+ ],
+ "sonnet_wrong": [
+  "r142: atlas_transport and scale_infra 'show the Haudenosaunee world'. False: both show andesite, tocapu livery and Andean peaks (verified cell by cell). The error hid the real atlas_transport defects (c1 door onto no platform, c5 floating gondolas, c7 no hall, c9 pantographs).",
+  "r142: 'arch_t2 1980s concert hall: quena/siku/drum ensemble, no brass'. Two brass trumpets are clearly played (verified at zoom).",
+  "r142: '1930s open vintage touring car' and '1950s boxy microvan'. The installed images show an egg-shaped modern pod car and a concrete pod ambulance; the finding is right in spirit but describes a different image.",
+  "r142: 'vehicles: rack railway stands at a raised bronze-edged platform with rails visible'. No rack rail, and the train is on the far track.",
+  "r142: 'atlas_people has three clearly different households, no repeated pose'. True, but it missed that c4, c7 and c8 do not show the nations their captions name.",
+  "r141/r142: the visitor-label fix ('relabel by this world's map, Zhongguo-equivalent') conflicts with canon. China, the Philippines, Mexico, New Granada and Brazil ARE on the Inca map (inca.md, tourism and geopolitics); the defect is mismatched figures, not the names."
+ ]
+}

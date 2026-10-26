@@ -61,7 +61,7 @@ VEIN = [  # start-month initial, high, low, rain
     ('F', 25, 9, 6), ('M', 26, 10, 8), ('M', 27, 11, 17), ('A', 27, 12, 26), ('M', 27, 13, 36), ('M', 26, 13, 87),
     ('J', 25, 13, 102), ('J', 24, 13, 114), ('J', 24, 13, 112), ('A', 24, 13, 108), ('S', 23, 13, 94),
     ('S', 23, 12, 59), ('O', 23, 11, 12)]
-RAIN_TOTAL = sum(v[3] for v in VEIN)           # 839 (the atlas text says 837; see report)
+RAIN_TOTAL = sum(v[3] for v in VEIN)           # 839
 RAIN_WET = sum(v[3] for v in VEIN[11:18])      # veintenas 12-18 = 676
 
 

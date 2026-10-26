@@ -513,3 +513,7 @@ Foreign leaders (all [I]): a Mapuche lonko of lonkos **Aylla Namku**; a Polynesi
 
 ## Factbook and story engine, 26 Oct 2026
 Files: `canon/inca/factbook.md` (template section A, Levels 1 and 2, data table) and `canon/inca/story-engine.md` (section B). Binding numbers added: national area 4.2 M km2 (geopolitics), density 21/km2, urban share 61%; Rimaq 7.2 M (largest city), Kitu 3.1 M, Chukiwitu 2.6 M; Council of the Four Quarters 600 delegates (Chinchaysuyu 267, Qullasuyu 167, Kuntisuyu 113, Antisuyu 53), five-year term, elected at Qhapaq Raymi; 14.6 bn worked labour-days a year (state mit'a 14%); guest-cord rate 1 labour-day = about USD 70 (GDP-equivalent about USD 1.0 T); energy hydro 50, solar 22, gas 12, wind 7, geothermal 5, biomass 4. Story-engine secret (the unsaid, not public): the official storehouse stock is 24 months, the ministry's internal count is 14 months. Defence figures follow the Geopolitics section (180,000 professionals, 130,000 conscripts, 1.8% of labour-days).
+
+
+## Ruling 26 Oct 2026 (Opus review): no overhead wires on any Inca rail
+Trams, valley trains and rack trains are wireless (batteries and a flush ground contact strip): no masts, catenary or pantographs in any Inca frame. Gondola cabins still hang from their haul rope between towers. Supersedes any earlier line about tram contact wires.

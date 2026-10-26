@@ -1,0 +1,14 @@
+start
+('inca_variation_variation_sheet_6.jpg', np.float64(9.1), 'renders/current/inca/var_inca_varx_urban_adults_captioned.jpg', np.float64(9.3))
+('maya_city_fact_board.jpg', np.float64(64.8), 'renders/current/maya/geo_2_captioned.jpg', np.float64(65.6))
+('maya_script_and_signage.jpg', np.float64(65.8), 'renders/current/maya/vehicles_captioned.jpg', np.float64(66.4))
+('mexica_city_fact_board.jpg', np.float64(79.3), 'renders/current/mexica/ward_t1_captioned.jpg', np.float64(81.1))
+('mexica_script_and_signage.jpg', np.float64(75.4), 'renders/current/mexica/ward_t1_captioned.jpg', np.float64(78.9))
+Traceback (most recent call last):
+  File "/Users/laurentthevenet/Documents/four-suns/bible/build_enc.py", line 15, in <module>
+    thumbs_f, tpl_f, sec_f, out_f = ARGS[:4]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 0)
+ok 426 KB {'mexica': ['overview', 'history', 'geography', 'climate', 'society', 'dress', 'food', 'health', 'language', 'religion', 'government', 'geopolitics', 'defence', 'economy', 'rural', 'display', 'architecture', 'city', 'interiors', 'transport', 'technology', 'digital', 'leisure', 'tourism', 'story', 'grades'], 'inca': ['overview', 'history', 'geography', 'climate', 'society', 'dress', 'food', 'health', 'language', 'religion', 'government', 'geopolitics', 'defence', 'economy', 'rural', 'display', 'architecture', 'city', 'interiors', 'transport', 'technology', 'digital', 'leisure', 'tourism', 'story', 'grades'], 'maya': ['overview', 'history', 'geography', 'climate', 'society', 'dress', 'food', 'health', 'language', 'religion', 'government', 'geopolitics', 'defence', 'economy', 'rural', 'display', 'architecture', 'city', 'interiors', 'transport', 'technology', 'digital', 'leisure', 'tourism', 'story', 'grades'], 'haud': ['overview', 'history', 'geography', 'climate', 'society', 'dress', 'food', 'health', 'language', 'religion', 'government', 'geopolitics', 'defence', 'economy', 'rural', 'display', 'architecture', 'city', 'interiors', 'transport', 'technology', 'digital', 'leisure', 'tourism', 'story', 'grades']}
+index.html 427 KB | thumbs 0 = 0.0 MB | full 202 = 170.0 MB | maps 2.6 MB | total 173.1 MB in 212 files, 6 batches
+FIN

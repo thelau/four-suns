@@ -1,0 +1,1038 @@
+{
+ "world": "haud",
+ "score_out_of_10": 5.5,
+ "verdict": "From the contact sheet it looks finished; at cell level it does not hold. A sceptic finds Toronto's CN Tower in a treaty-renewal frame, glass towers above the 5-storey cap in three frames, a cable car hanging from one wire across the sky, pseudo-text on a tram and a clinic door, steel lattice towers, US pickups and a military truck, and a turtle on almost every vehicle. That last one is a prompt bug: the preamble still says 'plaques show a plain turtle'. Wave 5 fixed liveries, rain and bead edges, but it kept or added turtles in most of the cells it targeted, and made atlas_above 3 a refugee camp. Its var jobs were never installed and are unusable anyway. Too many captions are false ('from above', 'Recording studio', 'Everyday objects', 'Snow snake', 'Cities'). Fix the preamble first, then the blockers, then the platform-shot monotony.",
+ "findings": [
+  {
+   "image": "grid-wide (25+ cells)",
+   "cell": "grid",
+   "caption": "(many)",
+   "issue": "Turtle plaques on vehicles and rail structures in at least 27 cells, verified at zoom: anchor, scale_dusk (station vault), ai 2/5, arch35 2/3/6, atlas_above 9, atlas_daynight 2/7/9, atlas_defence 2/3/6, atlas_districts 6, atlas_health 9, atlas_rural 1/4/9 (robots, train), atlas_seasons 5, atlas_tourists 2/3, atlas_transport 1/4/7/9, cities 6, digital_1 1, digital_2 3/6, economy 6, geo_2 8, governance 7, vehicles 1. Root cause: the shared prompt preamble still carries the old EMBLEM RULE line 'plaques show a plain turtle never antlers' (verbatim in work/r144x_haud_0/jobs.json), which contradicts 'never a turtle' in the same prompt; the renderer obeys the turtle line. Wave 5 targeted 13 turtle cells and fixed only about half.",
+   "severity": "blocker",
+   "kind": "canon",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "prompt preamble (all r144 jobs)",
+   "cell": "grid",
+   "caption": "n/a",
+   "issue": "Delete 'plaques show a plain turtle never antlers' from the EMBLEM RULE preamble and replace with 'no animal of any kind on any vehicle, vessel, robot, station or pier; one small rigid white-pine plaque only'. Until this is done every re-render re-introduces the turtle.",
+   "severity": "blocker",
+   "kind": "code",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "renders/current/haudenosaunee var sheets",
+   "cell": "grid",
+   "caption": "var_hau_var_work 2/5, var_seasons 2/5, var_age_fashion 2",
+   "issue": "Wave 5 jobs r144_haud_35 to 39 were rendered (work/r144_haud_4) but never installed: work/r144_install_haud.log shows 'no title var_hau_var_*'. Only 34 of 40 wave-5 jobs are in the Bible, not 39. The five renders should NOT be installed: every one defaults to the charcoal placket jacket (the cell garments are a blue pinafore, an oilcloth apron, a navy wrap tunic, a navy quilted wrap with skis, a tan coat with shawl) because the prompt says 'in the same garment as that cell', which the model cannot see, and attaches the everyday sheet as reference 1; four also carry turtle plaques (truck, sugar pan, lookout cab, minibus, tram, boat).",
+   "severity": "major",
+   "kind": "code",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "set-wide",
+   "cell": "grid",
+   "caption": "(all exteriors)",
+   "issue": "Golden-hour sunset grade still dominates heroes (anchor, scale_dusk, scale_infra, ai 6, atlas_seasons, display_2 4, tr2) despite the r144 'no default golden hour' rule; and roughly 90 studio plates on one grey seamless with the same frontal pose (everyday, occasions, ward_t1/t2, ten var sheets) read as a catalogue.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "set-wide",
+   "cell": "grid",
+   "caption": "(platform scenes)",
+   "issue": "The family-on-a-platform-beside-a-train composition is the default scene: cities 1-6 (all six), atlas_districts 1-3, atlas_above 2/4/7, digital_1 1, context 1, anchor, vehicles 1/7. A sceptic sees one stock shot re-dressed twenty times.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "anchor",
+   "cell": "grid",
+   "caption": "City anchor",
+   "issue": "No city at all: a single platform, one track, lake and forest at sunset; turtle plaque on the tram door pillar (verified); plain grey tactile paving instead of bead dots. Sonnet r142 praised it as fixed.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Onondaga 2035 city anchor on a flat overcast late-afternoon: from a third-storey gallery, the Eastern Rows run to the horizon as dozens of parallel 3 to 5 storey barrel-vault elm-bark blocks with ridge skylights, an indigo tram on one wire in the street below at a platform edged with two rows of purple-and-white bead dots, laundry, cargo trikes and a mixed crowd in rust, olive, indigo and cream, the lake grey beyond; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "scale_rush",
+   "cell": "grid",
+   "caption": "Evening rush (single frame)",
+   "issue": "Grey glazed stepped high-rise towers of about 8 to 10 storeys stand behind the vault rows (verified at zoom), breaking the 5-storey cap in the frame meant to prove scale by extent; painted Western bicycle pictogram on the lane; crowd of generic backpacks and jeans.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Evening rush hour on an east-west street of the Western Rows, wet overcast dusk: 3 to 5 storey barrel-vault elm-bark blocks on both sides repeating to the horizon with no taller building anywhere, a rust-and-cream tram on one wire, a dense crowd of commuters in rust, indigo, olive, mustard and cream wraps with beaded edges, cargo trikes, laundry on galleries; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "scale_dusk",
+   "cell": "grid",
+   "caption": "Dusk (single frame)",
+   "issue": "Turtle plaque on the station vault (rail structure, verified); orange sunset grade; small wooded island in Onondaga Lake (canon: no islands).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Winter dusk over the rows seen from the lookout cab, low cloud and blue light: Lake End station's glulam vault with only a thin bead line at the gable, two tram lines with one wire each, window light along hundreds of barrel-vault blocks, Onondaga Lake with no islands; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "scale_infra",
+   "cell": "grid",
+   "caption": "Infrastructure (single frame)",
+   "issue": "Two pine-covered islands in Onondaga Lake (canon: no islands); sunset grade; crowd in jeans and backpacks; otherwise the strongest infrastructure frame.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Lake End port and rail yard on a flat grey morning: corridor trains on a pale concrete viaduct with one wire per track, two different catamaran ferries with rotor sails at the quay, stacked glulam, crews in work blue and rust, an open lake with no islands; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_above",
+   "cell": "grid",
+   "caption": "From above and afar",
+   "issue": "Only cells 6 and 9 are elevated views; 2, 4 and 7 are ground-level platform scenes and 1 is a low oblique of a hamlet, so the chapter 'from above' is not delivered and three captions are false ('At roof height', 'Lake End interchange from above', 'from orbit').",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "atlas_above",
+   "cell": 1,
+   "caption": "Onondaga Lake and the corridor from orbit",
+   "issue": "Low oblique aerial with clouds of about thirty single-storey huts along a canal: a 1.6 M city reads as a hamlet; ruling2 asks for an orbital natural-colour plate.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Orbital natural-colour satellite plate of Onondaga Lake in late spring: the lake with no islands, the 32 km built band along the east-west corridor reading as a fine grey-brown grain of thousands of parallel barrel-vault rows, green fields and forest around, Onondaga Creek running free; no people or vehicles visible. No text, flags or logos."
+  },
+  {
+   "image": "atlas_above",
+   "cell": 2,
+   "caption": "Winter: snow on the rows",
+   "issue": "Wave 5 (r144_haud_01) fixed the snow and the plaque but the frame is a tram platform, not the rows, and a steel X-braced lattice tower stands behind (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Snow squall over the Eastern Rows seen from a fourth-storey gallery: dozens of snow-covered barrel-vault elm-bark roofs in parallel lines fading into falling snow, ridge skylights glowing, a tram on one wire in the street, people hunched in rust and indigo coats, one solid-clad timber lookout at most, no lattice; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_above",
+   "cell": 3,
+   "caption": "Summer: the greenways in leaf",
+   "issue": "Wave 5 (r144_haud_02) turned it into a muddy grey lane of single-storey bark huts with a military 6x6 cargo truck and a second truck: it reads as a refugee camp in late autumn, not summer greenways (verified). Wave 5 made this cell worse.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "High summer aerial at 120 m on a hazy noon: a tree-lined greenway with a tram line and cycle path between 3 to 5 storey barrel-vault elm-bark blocks in full leaf, Three Sisters hills in a courtyard garden, laundry, cargo trikes, children and elders in light ribbon shirts and calico, no motor trucks; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_above",
+   "cell": 4,
+   "caption": "At roof height",
+   "issue": "Caption says roof height; image is a ground-level tram platform (wave 5 r144_haud_16 fixed only the plaque).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Drone view at roof height along a row of barrel-vault elm-bark ridges in hazy afternoon light: patched shingle courses, narrow ridge skylights, solar strips on the flanks, a rust-and-cream tram on one wire in the street four storeys below, rows repeating to the horizon; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_above",
+   "cell": 5,
+   "caption": "Approach by corridor rail",
+   "issue": "Wave 5 (r144_haud_03): pedestrians walk along the open viaduct deck edge with no parapet beside a moving train; a white US bucket truck; the wire touches no pantograph; windowless bunker-like vaults.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Approach by corridor rail at harsh noon: a rust-and-cream corridor train on a pale concrete viaduct with a low solid parapet, pantograph touching one wire per track on slim glulam poles, no people on the deck, fields and the first barrel-vault rows below; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_above",
+   "cell": 7,
+   "caption": "Lake End interchange from above",
+   "issue": "Ground-level platform, not 'from above'; raised pantographs push into a canopy with no contact wire (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Lake End interchange from a drone at 120 m on an overcast morning: a long glulam through-station vault open at both ends, four tracks each with one wire, tram loops and junction switches, ferry quay alongside, crowds flowing between; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_above",
+   "cell": 8,
+   "caption": "The pine grove and the council ground",
+   "issue": "No grove: a paved plaza with a few trees and fairy-light bead friezes across facades.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Aerial in lake mist of the one grove of old white pines with its single one-storey bark ceremonial longhouse, doors closed, the long civic council vault and its open ground beside it, visitors kept to the kerb, rows of vault blocks around; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_above",
+   "cell": 9,
+   "caption": "Night skyline from the southern hills",
+   "issue": "Wave 5 (r144_haud_05): a tram-sized cabin hangs from a single wire across the whole sky with no towers or stations (verified); turtle plaque on the train. This is exactly the floating-vehicle defect Laurent caught elsewhere.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Night from the southern hills in steady rain: wet haze over thousands of lit barrel-vault blocks and the dark lake, the corridor viaduct with a lit train under one wire, no cable car, no lookout, no neon; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "ai",
+   "cell": 2,
+   "caption": "Seventh-generation wall",
+   "issue": "Wave 5 (r144_haud_24) gave the people palm-stones but the image is a station platform with a decorative bead mural, not the seven-segment review wall; turtle plaque on the train door (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Inside the review hall in grey soft light: a long wall of seven large bead segments (white clear, hollow concern, dark not yet woven), citizens reading it holding oval beaded palm-stones, a keeper standing aside; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "ai",
+   "cell": 5,
+   "caption": "Council live on the street",
+   "issue": "Turtle on the tram nose (verified); five family members hold palm-stones identically like trays; nothing shows a council broadcast.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "A tram shelter in the Eastern Rows on a drizzly evening: an arch-topped matte panel set in the elm wall shows a still photograph of the council fire, people glance at it while waiting, an indigo tram arrives on one wire; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "ai",
+   "cell": 7,
+   "caption": "Three Sisters field robots",
+   "issue": "No robot visible; crops in rows (canon: hills a pace apart).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Women's cooperative field in overcast late spring: knee-high Three Sisters hills a pace apart, three low rounded field robots weeding between them, a field matron with a scroll-panel on her belt; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "ai",
+   "cell": 6,
+   "caption": "Youth council",
+   "issue": "Hall with an ogee-pointed gable and chimney; sunset grade.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "arch35",
+   "cell": 1,
+   "caption": "2035, Housing",
+   "issue": "Wave 5 (r144_haud_33) failed: a steel lattice fire tower (verified), cross-arm wooden poles, and a view over one-storey Quonset huts in mud; no 3 to 5 storey housing at all.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "2035 housing on a grey-blue midday: a woman in an olive wool coat on the fourth-storey deck gallery of a barrel-vault elm-bark clan-house block, laundry line, patched shingle, firewood, a repair ladder, below her the street and parallel blocks of the same height to the horizon; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "arch35",
+   "cell": 2,
+   "caption": "2035, Workplace",
+   "issue": "Turtle plaque on the shunting loco (verified); wave 5 r144_haud_34 added laundry but kept the turtle.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "A mass-timber office and workshop block in flat grey light with a yard track, a small green shunter carrying only a white-pine plaque, a repair crew on a ladder, laundry on the upper gallery, three workers in indigo, rust and olive; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "arch35",
+   "cell": 3,
+   "caption": "2035, Grand Council",
+   "issue": "Wave 5 (r144_haud_30): turtle on the tram nose (verified); the hall reads as a station because a tram platform dominates; bead friezes across the facade.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The Grand Council hall from outside at blue hour: one long barrel vault with rounded ends and a thin Hiawatha-belt band at the gable, councillors arriving on foot in mixed colours across an open ground, no tram or platform in frame; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "arch35",
+   "cell": 6,
+   "caption": "2035, School",
+   "issue": "Wave 5 rain fix worked, but a US-style school-bus body in navy with a turtle roundel (verified) and a twin-head lamp mast.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The school in grey rain: a 3-storey barrel-vault school block, a teacher and children in hooded coats and rubber boots in a puddled yard with a corn bed, a low timber post lamp, no buses or cars; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "arch35",
+   "cell": 9,
+   "caption": "2035, Night",
+   "issue": "Tram destination boards carry pseudo-text glyphs (verified); pier pavilions with ogee gables; fairy-light bead friezes.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Wet night on a lake-side street: a tram on one wire with blank dark destination glass, warm windows in 3 to 5 storey barrel-vault blocks, thin bead lines only at gables, reflections on wet paving, couples walking; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "arch35",
+   "cell": 8,
+   "caption": "2035, White pine grove",
+   "issue": "Trees read as generic fir/redwood, no bark longhouse; teen in mesh running shoes with a swoosh-like stripe (verified).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "arch35",
+   "cell": 4,
+   "caption": "2035, Clan house",
+   "issue": "Single-storey vault with a carved sea turtle (flippers) and mall-like glass interior; a clan house is a 3 to 5 storey block.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "arch35",
+   "cell": 7,
+   "caption": "2035, Transit",
+   "issue": "Fur-trimmed hoods (canon fur-free); large painted pine on the ferry hull rather than a small plaque.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "arch_t1",
+   "cell": 5,
+   "caption": "1700s, Treaty port hall",
+   "issue": "Delegates with modern spectacles and 20th-century haircuts (verified); a hanging band upper left forms pseudo-Latin letters (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "A 1700s treaty port hall interior lit by windows and a hearth: Confederacy speakers in stroud matchcoats and silver brooches, New England and Quebec traders in period coats, a bark-and-timber barrel vault overhead, no writing on any cloth; No text, flags or logos."
+  },
+  {
+   "image": "arch_t1",
+   "cell": 8,
+   "caption": "1870s, Railway hall",
+   "issue": "American 4-4-0, top hats and frock coats: reads as Victorian America.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "arch_t2",
+   "cell": 1,
+   "caption": "1930s, Steel tower",
+   "issue": "Caption 'Steel tower' but image is a stone obelisk monument with a sea-turtle roundel; a streamlined US 1930s car drives on the tram rails with a turtle on its nose; clerestory streetcar; sunset.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "1930s Onondaga in overcast light: a riveted steel-and-glulam signal tower beside the tram depot under a barrel vault, a 1930s streamlined tram in green livery on rails with a small pine plaque, pedestrians in ribbon-worked wool coats and shawls, no cars; No text, flags or logos."
+  },
+  {
+   "image": "arch_t2",
+   "cell": 4,
+   "caption": "1980s, Treaty archive",
+   "issue": "Large Tree-of-Life relief on the facade (tree emblem on walls banned; verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "1980s treaty archive in grey light: a concrete-and-timber barrel-vault hall with a thin purple-and-white bead line at the gable only, staff carrying boxes in 1980s ribbon shirts and wool coats; No text, flags or logos."
+  },
+  {
+   "image": "arch_t2",
+   "cell": 7,
+   "caption": "2027, Seventh Generation chamber, interior",
+   "issue": "A woman holds long bead strings at the fire (strings are never shown); men in Western suits and ties.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "2027 seventh-generation chamber: a keeper reads findings from a scroll-panel beside the fire while a seven-segment bead wall glows behind, Elder and Younger Brothers seated on either side in plain charcoal long coats with beaded collars, clan mothers present, no strings, no ties; No text, flags or logos."
+  },
+  {
+   "image": "arch_t2",
+   "cell": 8,
+   "caption": "2030, First timber tower",
+   "issue": "Open X-braced lattice tower with a pyramid roof; ruling2 requires solid-clad square timber, no bracing.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "2030, Onondaga's one timber lookout on opening day under flat cloud: a slender solid-clad square glulam tower on four legs with a small cab, no lattice, no X bracing, no flag, about 1.5 times the height of the old pines, the barrel-vault rows below; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "arch_t2",
+   "cell": 9,
+   "caption": "2035, Onondaga",
+   "issue": "Lattice power pylons and white flat-roof blocks on the far shore (verified).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "atlas_daynight",
+   "cell": 2,
+   "caption": "4:50 Sunrise on the lake",
+   "issue": "A boat hull with a wheelhouse sits on rail bogies on a pier track, turtle on its side (verified): a boat-train chimera; no sunrise visible.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "4:50 sunrise in lake mist: a forest-green ferry with rotor sails leaving the Lake End quay, first light on the water, fishers on the pier, a small white-pine plaque on the bow; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_daynight",
+   "cell": 7,
+   "caption": "19:30 Dusk over the rows",
+   "issue": "Wave 5 (r144_haud_28) fixed the livery but the indigo tram still carries a turtle roundel on its nose (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "19:30 dusk with low cloud over a row street: an indigo-and-cream tram on one wire, the tram carries only one small rigid white-pine plaque on its nose and no turtle or other animal anywhere on the vehicle, a couple in cream and rust coats, wet paving, 3 to 5 storey vault blocks; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_daynight",
+   "cell": 9,
+   "caption": "1:30 Late night",
+   "issue": "Wave 5 (r144_haud_29) fixed the livery but kept the turtle on the tram nose (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "1:30 late night, rain on an open timber tram shelter: a rust-and-cream tram on one wire, the tram carries only one small rigid white-pine plaque on its nose and no turtle or other animal anywhere on the vehicle, a fox on the verge, two walkers in rust and indigo; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_daynight",
+   "cell": 4,
+   "caption": "12:10 Midday in the hearth hall",
+   "issue": "Brimmed fedora in the background (hat ban).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "atlas_daynight",
+   "cell": 3,
+   "caption": "7:40 School morning",
+   "issue": "US yellow-school-bus body (navy) and steel palisade fence; mother and daughter in matching coats.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "atlas_defence",
+   "cell": 2,
+   "caption": "Corridor emergency team",
+   "issue": "Wave 5 (r144_haud_20) failed: turtle octagon plaque still on the train door (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The corridor emergency team beside a stopped tram on an overcast day: crew in indigo with bead trim carrying a stretcher and rope kit, the tram carries only one small rigid white-pine plaque on its nose and no turtle or other animal anywhere on the vehicle; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_defence",
+   "cell": 3,
+   "caption": "Flood-control crew",
+   "issue": "Turtle plaque on the work vehicle door (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Flood-control crew on a swollen creek bank in rain: crews in hard hats on site, sandbags, a small electric work truck with only a white-pine plaque; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_defence",
+   "cell": 6,
+   "caption": "Civil defence drill",
+   "issue": "Turtle plaque on the tram side (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Civil defence drill in snow: residents walking calmly from a block to a heated shelter, runners in white sashes with purple diamonds, a tram stopped on one wire with only a white-pine plaque; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_defence",
+   "cell": 1,
+   "caption": "Border post, Treaty Zone",
+   "issue": "Image is a lake-bridge kiosk, not an upper-Allegheny border; caption/place mismatch.",
+   "severity": "minor",
+   "kind": "code",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "atlas_districts",
+   "cell": 1,
+   "caption": "Council ground edge",
+   "issue": "Wave 5 (r144_haud_31): a white Ford-Super-Duty-style pickup (verified); no private cars, US truck form.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Council ground edge on a wet working day: a drainage trench being dug in a muddy lawn, patched tarp, firewood, people in work blue and rust, a woman with a laundry basket, the long council vault behind, a cargo trike, no cars or pickups; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_districts",
+   "cell": 6,
+   "caption": "Mass-timber works, west shore",
+   "issue": "Wave 5 (r144_haud_10) delivered the utility buildings, but a navy US pickup with a turtle door plaque and pseudo-text fender badge sits in front (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Mass-timber works on the west shore in cool overcast: glulam stacks, a gantry crane, flat-roof fabrication sheds and a stone-footed kiln, crew in work blue and rust mending a frame, an electric flatbed cart with only a white-pine plaque; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_districts",
+   "cell": 2,
+   "caption": "Salt Springs treaty quarter",
+   "issue": "Shows a residential gallery and fountain; no foreigners, no business district, nothing to say treaty quarter.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The Salt Springs treaty quarter on a flat grey morning: tailored-wool cooperative staff and New England and Quebec envoys with undyed guest pouches crossing a square of 4-storey barrel-vault office blocks, the old salt spring well-house of stone, a tram on one wire; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_districts",
+   "cell": "1-3",
+   "caption": "Council ground edge / Salt Springs / Clan-house rows",
+   "issue": "Three adjacent cells share the same composition (group left, dark train right on a platform, lake behind).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "atlas_health",
+   "cell": 1,
+   "caption": "The clan clinic",
+   "issue": "Purple door sign carries pseudo-Latin text (verified).",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The clan clinic door in a 3-storey vault block on a grey morning: a purple-on-white care panel with only a bead pictogram, a nurse in a navy wrap tunic greeting an elder and child; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_health",
+   "cell": 9,
+   "caption": "Mobile clinic tram",
+   "issue": "Turtle plaque on the clinic tram (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "A mobile clinic tram parked at a rural halt in overcast light, nurse in navy wrap tunic at the door, a queue of elders and parents, the tram carries only one small rigid white-pine plaque on its nose and no turtle or other animal anywhere on the vehicle; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_leisure",
+   "cell": 6,
+   "caption": "Snow snake",
+   "issue": "Children ride a toboggan down an ice run; snow snake is a polished wooden pole thrown along an iced trough.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Snow snake on a frozen greenway on a grey winter afternoon: a man throws a long polished wooden snow snake along a straight iced trough while a crowd of families watches its length; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_leisure",
+   "cell": 7,
+   "caption": "Recording studio",
+   "issue": "Singers and a fiddler stand outdoors on a snowy balcony over single-storey huts with a lattice tower; not a studio.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Inside a public music studio in a vault block: a young woman singing and a man with a water drum before microphones, elm-bark acoustic panels, a technician at a curved dark-glass console, winter window light; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_leisure",
+   "cell": 8,
+   "caption": "Everyday objects",
+   "issue": "Three musicians with Plains-style frame drums; no everyday objects flat-lay.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Overhead flat-lay on an elm table in soft daylight: an oval palm-stone in its beaded pouch, a black-ash basket, a tally pouch of undyed hide with a clan bead edge, a corn braid, a beaded knit cap, a snow-snake, a scroll-panel tube. No text, flags or logos."
+  },
+  {
+   "image": "atlas_leisure",
+   "cell": "grid",
+   "caption": "(fiddle, drums)",
+   "issue": "The same fiddler appears in cells 2, 4, 7 and 8 and Plains-style frame drums in 2, 4 and 8 (the canon water drum is a small kettle drum).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "atlas_people",
+   "cell": "grid",
+   "caption": "People of the city",
+   "issue": "All nine cells are lined-up, camera-facing group portraits.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "atlas_people",
+   "cell": 2,
+   "caption": "Morning tram stop, eastern rows",
+   "issue": "Yellow tactile platform strip (verified); several in blue jeans and logo-like trainers.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Morning tram stop in the Eastern Rows, overcast: commuters waiting behind two rows of purple-and-white bead dots, a mix of rust, mustard, indigo and olive coats with beaded edges, a tram arriving on one wire; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_people",
+   "cell": 7,
+   "caption": "Quebec and New England households",
+   "issue": "Everyone wears Haudenosaunee beaded wraps and ribbon skirts; canon says coastal-born residents wear their own cut with one gift piece.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "A Quebec-born husband in a wool mackinaw and arrow sash and a New England-born wife in plain boiled-wool greys, each with one beaded collar from the clan house, with their children dressed like clan-house peers, at the door of a vault block on a grey day; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_rural",
+   "cell": 1,
+   "caption": "A women's cooperative at dawn",
+   "issue": "The farmhouse is a gambrel barn with dormers (banned form); turtle plaques on the field robots (verified); golden dawn.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "A women's cooperative at an overcast dawn: the field matron and crew in canvas smocks with beaded sleeve bands walking out past a barrel-vault seed house, low field robots with only a white-pine plaque, Three Sisters hills; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_rural",
+   "cell": 9,
+   "caption": "Farm market at a corridor halt",
+   "issue": "Turtle on the corridor train and robot cart (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Farm market at a corridor halt on a grey autumn day: black-ash baskets of corn, beans and squash on trestles, a corridor train at the platform behind with only a white-pine plaque; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_seasons",
+   "cell": 5,
+   "caption": "May: planting",
+   "issue": "Planting in long furrow rows (canon: hills a pace apart); military-looking robot with a turtle plaque (verified); one-storey sheds.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "May planting under flat cloud: women in kerchiefs and calico setting corn into knee-high hills a pace apart, a low field robot with only a white-pine plaque, 3 to 5 storey vault blocks at the field edge; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_tourists",
+   "cell": 2,
+   "caption": "At the council ground's edge",
+   "issue": "Black US Ram-style pickup with a turtle plaque at the council ground (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Visitors at the council ground's kerb on an overcast day: a guide in a red finger-woven sash with a family from Ganondagan and two guest-pouch travellers, the long council vault beyond, no vehicles; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_tourists",
+   "cell": 3,
+   "caption": "On the lake ferry",
+   "issue": "Turtle plaque on the ferry wheelhouse (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "On the lake ferry in grey wind: visitors at the rail, the wheelhouse plain with only a small white-pine plaque on the outside hull; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_transport",
+   "cell": 1,
+   "caption": "Corridor rail: carriage and platform",
+   "issue": "Orient-Express brass Pullman interior (generic Western luxury), yellow tactile strip (verified), turtle plaque.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Corridor rail carriage at a platform, flat daylight: a plain elm-and-felt interior with a beaded-edge seat back and bead-cabochon lamps, level boarding onto a platform edged with two rows of purple-and-white bead dots; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_transport",
+   "cell": 9,
+   "caption": "Western Rows station",
+   "issue": "Turtle on the train door (verified); the door sill sits above the platform and a woman climbs steps (not level boarding).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Western Rows through station under a glulam barrel vault open at both ends, overcast: a corridor train with its floor level with a platform edged in purple-and-white bead dots, passengers stepping straight in, one wire per track; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "atlas_transport",
+   "cell": 3,
+   "caption": "Bridge of an electric laker",
+   "issue": "Bridge displays show tiny pseudo-text (verified).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "cities",
+   "cell": "grid",
+   "caption": "Cities",
+   "issue": "All six cells are a family on a platform beside a train; none shows the named city (no Tkaronto sandbar spit, no Onguiaahra falls or hydro halls, no Ganondagan).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "cities",
+   "cell": 1,
+   "caption": "Onondaga, capital",
+   "issue": "Wave 5 (r144_haud_06) fixed the plaque, but barrel blocks behind rise to about 8 to 9 storeys (verified), above the cap.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Onondaga from the south hill on a flat overcast day: the band of 3 to 5 storey barrel-vault elm-bark rows running to the horizon along the lake, trams and greenways in the streets, the one timber lookout small in the distance; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "cities",
+   "cell": 5,
+   "caption": "Onguiaahra, treaty city",
+   "issue": "The hull rides on log rollers on a flatcar with no padded cradle arms; two crew stand in the track gauge in front of the moving cradle (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Onguiaahra marine railway in grey spray: a green hydrofoil seated in two padded cradle arms on wide-gauge double rails, T-foils folded up, wire ending at the winch house, crew standing clear on the side walkway, the falls and timber barrel-vault intake halls beyond; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "cities",
+   "cell": 6,
+   "caption": "The corridor at night",
+   "issue": "Wave 5 (r144_haud_19) failed: turtle plaque still on the tram (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The corridor at night in true dark blue: a rust-and-cream tram at a platform edged with bead dots, the tram carries only one small rigid white-pine plaque on its nose and no turtle or other animal anywhere on the vehicle, window glow, passengers boarding; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "cities",
+   "cell": 4,
+   "caption": "Ganondagan, Western Door",
+   "issue": "Wooden clerestory heritage streetcar, banned as a post-divergence import by the 26 Oct fix register.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "context",
+   "cell": 1,
+   "caption": "Morning rail",
+   "issue": "Wave 5 (r144_haud_21) fixed the edge, but seven people stand evenly spaced facing camera, including a harnessed ironworker and a woman lacrosse player in shorts on a commuter platform: a wardrobe line-up, not a morning.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Morning rail in flat grey light: commuters waiting behind two rows of bead dots, some reading palm-stones, a child tugging a parent, a man with a bike, a tram on one wire; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "context",
+   "cell": 7,
+   "caption": "School garden",
+   "issue": "Single-storey bark longhouse behind a pole fence reads as a 1600s village; the boy holds a rectangular slab tablet (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "School garden in October overcast: children and a teacher harvesting at knee-high Three Sisters hills behind a 3-storey vault school, a boy holding a curved glass school slate in a beaded sleeve; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "digital_1",
+   "cell": 1,
+   "caption": "Tram stop at rush hour",
+   "issue": "Wave 5 (r144_haud_23): four posed people, not rush hour; turtle on the train nose (verified); no white light-bead row as the job asked.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Tram stop at rush hour under a glulam canopy, overcast: a crowd of commuters behind bead dots, a woman reading an oval beaded palm-stone with a row of white light-beads along its lower edge, the tram carries only one small rigid white-pine plaque on its nose and no turtle or other animal anywhere on the vehicle; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "digital_1",
+   "cell": 9,
+   "caption": "Dusk on the block front",
+   "issue": "Glazed high-rise towers of about 8 to 10 storeys behind (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Dusk on a block front: a young man and his grandmother on an elm bench reading palm-stones, an arch-topped panel in the wall, 3 to 5 storey vault blocks to the end of the street and nothing taller; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "digital_1",
+   "cell": 4,
+   "caption": "Quay board in rain",
+   "issue": "Yellow hard hat and baseball cap on the quay; generic US dockworkers.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "digital_2",
+   "cell": 3,
+   "caption": "Remote work",
+   "issue": "Turtle on the tram nose (verified); vault blocks about 6 to 7 storeys.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Remote work at a gallery window in soft daylight: a woman with a scroll-panel on an elm board, outside a green tram on one wire carrying only a white-pine plaque passing 4-storey barrel-vault blocks; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "display_1",
+   "cell": 4,
+   "caption": "The craft cooperative",
+   "issue": "Two Western card-payment terminals with keypads on the stall (verified); canon pays palm-stone to palm-stone side by side.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The craft cooperative stall, warm interior light: a beadworker and a buyer holding their oval palm-stones side by side, rims not touching, beadwork and baskets on the counter, a clan plaque on the door-board; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "display_1",
+   "cell": 9,
+   "caption": "Winter market at dusk",
+   "issue": "Several ornate clock or minaret towers with pyramid caps and pitched snowy roofs (verified): an Alpine Christmas market.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Winter market at dusk in snow inside the Long Market rows: stalls under barrel-vault galleries, maple on snow, steaming corn soup, lanterns on low timber posts, no towers; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "display_2",
+   "cell": 1,
+   "caption": "The tram-stop panel",
+   "issue": "Tangled multi-wire catenary with steel cross-arm masts, wires crossing (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "A tram stop on a grey day: one contact wire on slim glulam poles over one track, an arch-topped matte panel showing a single lake photograph set in the elm shelter wall, a rust tram arriving; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "economy",
+   "cell": 6,
+   "caption": "Carrying-place freight toll",
+   "issue": "Wave 5 (r144_haud_22) fixed the edge but added a black US pickup with a turtle door plaque, a steel lattice guard tower (prison look) and a turtle on the trailer (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Carrying-place freight toll in grey rain: a round timber toll booth and barrier beside a rail crossing, a freight train waiting under one wire with only a white-pine plaque, an electric flatbed cart, clerks and drivers in oilcloth, no lattice tower; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "economy",
+   "cell": 9,
+   "caption": "Mohawk ironworkers abroad",
+   "issue": "Three near-identical faces in identical gear.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "geo_1",
+   "cell": 3,
+   "caption": "Across the fire",
+   "issue": "Three men at a raised judges' bench at the hall end read as a Western tribunal; the Brothers are not seated by side across the fire.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The Grand Council in a long bark-and-glulam vault by firelight: Elder Brothers on one side of the fire, Younger Brothers on the other, the Onondaga firekeepers at the centre, clan mothers present, a public gallery behind a rail, no raised bench; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "geo_1",
+   "cell": 5,
+   "caption": "A port warden's desk",
+   "issue": "Pseudo-Latin letters stamped on the wooden block (verified). Small enough to retouch.",
+   "severity": "major",
+   "kind": "code",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "geo_2",
+   "cell": 1,
+   "caption": "Ferry and ship side by side",
+   "issue": "Our-world Toronto skyline with the CN Tower behind the ships (verified): a direct import of our post-divergence history, and canon says Tkaronto has no Toronto skyline. The ferry and grey ship are not side by side either.",
+   "severity": "blocker",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Two Row renewal at Tkaronto harbour on an overcast morning: a forest-green Confederacy ferry and a plain grey foreign ship moving side by side, never touching, behind the long curved sandbar spit, low barrel-vault port halls on the shore, envoys watching from the quay, no skyline, no flags; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "geo_2",
+   "cell": 8,
+   "caption": "The Eastern Door gate",
+   "issue": "Turtle on the freight loco nose (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "The Eastern Door freight gate at Skahnéhtati on a grey day: an electric freight loco under one wire with only a white-pine plaque passing a customs gantry, customs staff in navy quilted wraps; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "governance",
+   "cell": 7,
+   "caption": "Portage tolls, Onguiaahra",
+   "issue": "Turtle plaque on the barge hull (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Portage tolls at Onguiaahra in overcast light: a family barge in green and oxblood with only a small white-pine plaque waiting at the toll quay, toll keepers in navy wraps; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "governance",
+   "cell": 2,
+   "caption": "A clan mother names a chief",
+   "issue": "Her hand on the seated man's shoulder reads as the raising itself (canon: the choice shown, never the raising).",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "interiors",
+   "cell": "1, 3, 9",
+   "caption": "Clan house / Two families / House council",
+   "issue": "Red, white and blue streamers hang from the vault ribs (verified in 9): they read as US-flag bunting or pennants.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "House council in the hearth hall, late-afternoon window light: the speaker standing at the fire, the household on two-tier platforms, elm-bark screens, corn braids and storage baskets on the beams, no hanging cloth streamers; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "occasions",
+   "cell": "1 and 4",
+   "caption": "2035, formal / 2035, council day",
+   "issue": "Near-duplicate: same man, same black floral frock coat, same gustoweh, same pose.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Studio full-length plate on mid-grey: a Seneca man in his 60s, council day, plain charcoal long coat with a beaded collar and a Seneca gustoweh with one upright feather, holding a folded scroll-panel, three-quarter stance. No text, flags or logos."
+  },
+  {
+   "image": "religion",
+   "cell": 1,
+   "caption": "Midwinter, grove longhouse",
+   "issue": "Doors open, people walking in; canon: Midwinter only from outside the grove with doors closed.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Midwinter at dusk in snow, seen from beyond the white pines: the one-storey bark ceremonial longhouse with doors closed and smoke from the roof holes, families waiting quietly at the grove's edge with soup pails; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "vehicles",
+   "cell": 1,
+   "caption": "Corridor rail",
+   "issue": "Wave 5 (r144_haud_13) fixed the bead edge but the turtle stays on the tram nose (verified).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Hero corridor tram at a platform in clear neutral daylight, forest-green, the tram carries only one small rigid white-pine plaque on its nose and no turtle or other animal anywhere on the vehicle, platform edge of two rows of bead dots, passengers behind it in rust, indigo and olive; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "vehicles",
+   "cell": 9,
+   "caption": "1600s root: elm-bark canoe",
+   "issue": "The woman wears the 2035 sun, moon and star placket jacket, an anachronism in a 1600s scene.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "1600s on a calm lake at dawn: a stitched elm-bark canoe paddled by a man and a woman in deerskin and trade-cloth with porcupine-quill edges, a palisaded bark longhouse village with smoke on the shore. No text, flags or logos."
+  },
+  {
+   "image": "vehicles",
+   "cell": 4,
+   "caption": "Canal barge",
+   "issue": "A white US-style box truck on the quay.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "ward_t2",
+   "cell": 3,
+   "caption": "1950s, skywalker",
+   "issue": "A turtle on a sheriff-star medallion on the chest (verified): breaks both the turtle-on-garment and star-badge rules.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Studio full-length plate on mid-grey: a 1950s Mohawk skywalker in a canvas work shirt, braces, leather tool belt and a white hard hat with a beaded band, short hair, no badge or medallion. No text, flags or logos."
+  },
+  {
+   "image": "ward_t2",
+   "cell": 9,
+   "caption": "2035, office",
+   "issue": "Melted pointed-arch hem band (verified) that resembles the retired skyline band.",
+   "severity": "minor",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": null
+  },
+  {
+   "image": "everyday",
+   "cell": 5,
+   "caption": "2035, skywalker",
+   "issue": "The background is a field of one-storey Quonset huts: the master reference teaches the model a military-camp Onondaga.",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "2035 skywalker on a steel beam high over the Eastern Rows in flat grey light: a quilted tan jacket, harness, beaded-band hard hat, below him dozens of 3 to 5 storey barrel-vault blocks to the horizon; Barrel-vault elm-bark blocks of 3 to 5 storeys; vehicles carry only a small rigid white-pine plaque; overcast muted true colour. No text, flags or logos."
+  },
+  {
+   "image": "var_hau_varx_guests_port",
+   "cell": "1-3",
+   "caption": "Quebec guest / New England guest / Chinese buyer",
+   "issue": "The foreign guests wear the Confederacy diagonal beaded wrap band and moccasins; canon says foreigners wear their own clothes with the undyed guest pouch (var_contact_subcultures 1-3 get it right).",
+   "severity": "major",
+   "kind": "render",
+   "already_queued": null,
+   "fix_scene": "Studio full-length plate on mid-grey: a Chinese ginseng buyer, man, 40, in a silk-lined quilted jacket with a stand collar, plain wool trousers, leather shoes, an undyed unbeaded guest pouch on a strap. No text, flags or logos."
+  },
+  {
+   "image": "var sheets",
+   "cell": "captions",
+   "caption": "var_nations 3, var_place_class 6, var_contact_subcultures 2/3/5, var_work 4",
+   "issue": "Captions are truncated mid-phrase ('a clan', 'a', 'guest with an', 'at').",
+   "severity": "minor",
+   "kind": "code",
+   "already_queued": null,
+   "fix_scene": null
+  }
+ ],
+ "queued_job_audit": [
+  {
+   "id": "var_hau_var_age_fashion_5 (r144_haud_40, work/r144x_haud_0/jobs.json)",
+   "verdict": "rewrite",
+   "why": "(1) 'in the same garment as that cell' cannot be seen by the model; reference 1 is the everyday sheet, so it will default to the charcoal placket jacket, as all five sibling renders in work/r144_haud_4 did. (2) The preamble still says 'plaques show a plain turtle', which contradicts the tail; the siblings came back with turtles. (3) The siblings were never installed ('no title' in r144_install_haud.log), so the install path for var cells must be fixed or this render will not land either. (4) Putting 2 in-situ photos into a 9-plate studio sheet makes the sheet inconsistent. Better to make a separate in-situ people grid, or else use the scene below with the age_fashion sheet as reference 1.",
+   "new_scene": "Candid documentary photo, overcast late morning, on the stone steps of the House of Learning on the south hill: a slim university student, man, 21, glasses, short hair, mid-stride pushing a bicycle, wearing an olive quilted bomber with small beaded diamond motifs on the chest, a plain black tee, olive cargo trousers and tan soft-soled shoes with beaded tongues, a canvas field bag on a strap and an oval palm-stone pouch; other students in rust, cream and indigo wool wraps behind him; 3-storey barrel-vault elm-bark lecture blocks; muted true colour; no hats; no vehicle, no animal plaque anywhere. No text, flags or logos."
+  }
+ ],
+ "sonnet_missed": [
+  "Turtle plaques on vehicles and rail structures in 27+ cells, and the preamble line that causes them.",
+  "geo_2 cell 1: real Toronto skyline with the CN Tower.",
+  "Buildings above 5 storeys: scale_rush glass towers, digital_1 9, cities 1, digital_2 3.",
+  "atlas_above 9: a cable cabin on a single wire spanning the sky with no towers.",
+  "Steel lattice towers: arch35 1, atlas_above 2, arch_t2 8, economy 6, atlas_people 6; clock or minaret towers in display_1 9.",
+  "US pickups or trucks: atlas_districts 1 and 6, atlas_tourists 2, economy 6; military 6x6 truck in atlas_above 3; US school-bus bodies in arch35 6 and atlas_daynight 3.",
+  "Pseudo-text: arch35 9 tram boards, atlas_health 1 door sign, geo_1 5 block, arch_t1 5 hanging band, atlas_transport 3 displays.",
+  "False captions: atlas_above 1/2/3/4/7/8, ai 2 and 7, atlas_leisure 6/7/8, atlas_districts 2, and the whole cities grid (no city depicted).",
+  "Yellow tactile strips (atlas_people 2, atlas_transport 1), card-payment terminals (display_1 4), tangled catenary (display_2 1), a boat on bogies (atlas_daynight 2).",
+  "Banned forms: gambrel barn (atlas_rural 1), furrow rows instead of hills (atlas_seasons 5, ai 7), US-flag-like bunting in interiors 1/3/9, turtle-star medallion on a garment (ward_t2 3).",
+  "Foreigners dressed as Haudenosaunee (atlas_people 7, varx_guests_port 1-3); occasions 1 and 4 near-duplicates; anachronistic 2035 jacket in the 1600s canoe (vehicles 9).",
+  "The wave-5 var jobs were never installed, and they failed anyway (charcoal default)."
+ ],
+ "sonnet_wrong": [
+  "r142 praises the anchor as 'asymmetric and worn'. It is still a sunset platform with no city in it and a turtle on the tram.",
+  "r141/r142 say 'blocks 3-5 storeys: yes' and 'scale_rush: no skyline cliche'. scale_rush shows glass towers of about 8 to 10 storeys.",
+  "r141 says 'hats: none seen'. There is a fedora in atlas_daynight 4, a hard hat and baseball cap off-site in digital_1 4, a bucket hat in digital_2 7, and a cap in interiors 9.",
+  "r142 says 'single timber lookout: pass'. There are lattice towers in five cells and several clock towers in display_1 9.",
+  "r142 says Quebec and New England households are 'present as people'. They are dressed in Confederacy beadwork, against canon.",
+  "r142 says 'lacrosse: pass'. Canon shows lacrosse as a men's game, but everyday 9 and context 1 show a woman player.",
+  "r142 spends its top priority on faint extra wires, a minor issue, and misses the blockers. Its 8.3 score is not credible."
+ ]
+}

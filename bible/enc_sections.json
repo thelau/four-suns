@@ -489,8 +489,8 @@
    "1530s root: llama caravan"
   ],
   "inca|everyday": [
-   "2035, office",
-   "2035, office",
+   "2035, office, man",
+   "2035, office, woman",
    "2035, street",
    "2035, cold",
    "2035, tunneller",
@@ -513,7 +513,7 @@
   "inca|context": [
    "Morning tram",
    "Gondola",
-   "Barter market",
+   "Market: day credit and yapa",
    "Terrace lunch",
    "Courier",
    "Storehouse",
@@ -548,12 +548,12 @@
    "Water convoy",
    "Ocean proa",
    "Highland bus",
-   "Festival canoe",
-   "1500s root: trading canoe"
+   "Shrine quay and electric launch",
+   "Festival canoe"
   ],
   "maya|everyday": [
-   "2035, office",
-   "2035, office",
+   "2035, office, woman",
+   "2035, office, man",
    "2035, street",
    "2035, heat",
    "2035, water engineer",
@@ -615,8 +615,8 @@
    "1600s root: elm-bark canoe"
   ],
   "haud|everyday": [
-   "2035, office",
-   "2035, office",
+   "2035, office, woman",
+   "2035, office, man",
    "2035, street",
    "2035, winter",
    "2035, skywalker",
@@ -3022,6 +3022,28 @@
    "January: height of the rains",
    "February: Pukllay, the rain play",
    "May: the maize harvest"
+  ],
+  "haud|ward_t1": [
+   "1530s, man",
+   "1530s, clan mother",
+   "1580s, council runner",
+   "1650s, trade cloth",
+   "1700s, envoy",
+   "1760s, council speaker",
+   "1800s, moosehair embroidery",
+   "1820s, lacrosse player",
+   "1880s, bridge builder"
+  ],
+  "haud|ward_t2": [
+   "1900s, clan mother",
+   "1930s, evening",
+   "1950s, skywalker",
+   "1970s, ribbon work",
+   "1990s, bomber",
+   "2012, summer gathering",
+   "2027, seventh generation juror",
+   "2030, lake ferry pilot",
+   "2035, office"
   ]
  },
  "row_kinds": [
@@ -3294,7 +3316,7 @@
     "Divergence": "1520: Cortés dies at Otumba; smallpox arrives late",
     "Capital": "Tenochtitlan",
     "Population": "About 30 million (capital)",
-    "Climate": "Highland tropical, 2,240 m; dry Nov to May, rains to mid-Oct, 837 mm a year",
+    "Climate": "Highland tropical, 2,240 m; dry Nov to May, rains to mid-Oct, 839 mm a year",
     "Script": "Tlahcuilolli (painted writing)",
     "Ruling system": "Excan Tlatoloyan, the Mexica Federation; Huey Tlatoani and council (Tlatocan)"
    },
@@ -3307,7 +3329,7 @@
     "religion": "Blood donation replaced sacrifice, and the ritual calendar of twenty-day veintenas still frames the year, ending in the five empty days of Nemontemi.",
     "language": "Tlahcuilolli, 'painted writing': logograms plus phonetic rebus signs, one block per word. The board is drawn in code, because image models cannot write it.",
     "architecture": "Heritage survives as rules, not copies: talud bases, tablero bands and stepped silhouettes in red tezontle and lime stucco. Towers are residential stacks, never pyramids, and stand on seismic base isolators.",
-    "dress": "One written dress code dresses every person: charcoal, indigo or cream asymmetric wrap jackets with a jade brooch, diamond-quilted cotton and wide wrap trousers. A separate set covers festive and ceremonial occasions.",
+    "dress": "A strong shared core, worn many ways: wrap fronts, square-neck tunics, diamond-quilted cotton and wide wrap trousers, with a jade or turquoise fastening. Colour, ornament dose, cut and wear change with calpolli, class, age, trade and season, so no two people match. A separate set covers festive and ceremonial occasions.",
     "food": "Market hall, induction comal, chocolate bar, spirulina farm, canal delivery and pulque house: chinampa farms and canals feed the city.",
     "interiors": "One interior grammar from tower flat to hospital, with the kitchen, temazcal and school.",
     "technology": "Is AI the end of the Fifth Sun? Screens are called mirrors, after Tezcatlipoca's smoking mirror, and the AI never has a body or a face.",
@@ -3861,7 +3883,7 @@
     "religion": "Mountains are ancestors, not storehouses. Huacas, the mummified ancestors and the 41 ceque lines that may not be built across anchor the ritual calendar.",
     "language": "Two systems from real Inca practice: tocapu squares as ideograms in a closed set of 24, and the quipu for numbers and ledgers. No Latin letters or Arabic digits exist in this world.",
     "architecture": "Kancha courtyard compounds stack into towers on sight-line avenues. Lesser hills are carved only after an offering, and the cut stone comes back as terraces.",
-    "dress": "One written dress code dresses every person: asymmetric wrap jackets with a chest band of tocapu squares, anacu dresses with a lliclla pinned by a silver tupu, and knitted chullos in the cold. A separate set covers occasions.",
+    "dress": "A shared Andean core read at a glance: wrap jackets, unku tunics, anacu dresses with a lliclla pinned by a silver tupu, and knitted chullos in the cold. Province headgear, band colour and office dress carry the variety; tocapu bands mark office and occasion, not every garment. A separate set covers occasions.",
     "food": "Storehouse hall, pachamanca earth oven, freeze-dried chuño, tuber markets, chicha houses and lake fish: highland food follows the harvest and the storehouse.",
     "interiors": "The kancha home, the terrace office and the Qorikancha court share one interior grammar.",
     "technology": "The Great Quipu, the AI ledger, wants to count everything inside the mountain. Its rule is the knot-giver rule: it may only sum knots that a person ties.",
@@ -3870,10 +3892,10 @@
     "climate": "Qosqo lies in the tropics at 3,400 metres. It has no summer and winter in the European sense: days are mild all year, with highs of 20 to 22 °C, and what changes is the rain and the cold of the nights.",
     "tourism": "Travel inside Tawantinsuyu is part of the full allotment, so most visitors to Qosqo are the country's own citizens. They come from the coast, the altiplano, the northern highlands of Kitu and the Amazon edge, often on a school or ayllu journey to \"the navel\".",
     "city": "Qosqo (Cusco) seen from orbit to street level, by district, by hour and at its true scale.",
-    "health": "Health care and schooling are part of the floor allotment: every person in Tawantinsuyu, citizen or guest, is treated without charge, and every child has a place in an ayllu school within ten minutes' walk of home. Life expectancy in Qosqo is 79 years. Two things shape medicine here.",
+    "health": "Health care and schooling are part of the floor allotment: every person in Tawantinsuyu, citizen or guest, is treated without charge, and every child has a place in an ayllu school within ten minutes' walk of home. Life expectancy in Qosqo is 79 years. Two things shape medicine here: altitude, since oxygen, heart and lung care are everyday work at 3,400 metres, and continuity, since no colonial church took over the hospitals and the state pharmacy still sells coca, muña and cinchona bark beside modern drugs.",
     "rural": "Of Tawantinsuyu's people, many still live and work outside the cities, and every urban ayllu keeps farms on several floors of the mountains, from the high puna to the warm valleys, linked by freight rail. This is the \"vertical archipelago\" of the Andes: wool and freeze-dried potatoes come down from the heights, maize, coca and fruit come up. The herds are camelids: alpacas for fibre and llamas for loads and meat.",
     "defence": "In 1532 Atahualpa had just won a civil war with a large and experienced army, and his refusal to meet Pizarro at Cajamarca is the turning point of this world. How the empire then held off the Spanish belongs to the timeline chapters. This chapter shows the forces of 2035.",
-    "leisure": "Andean music is played in groups, and the commonest sound in the streets of Qosqo is the siku, the panpipe that one player cannot play alone: its notes are split between two players who answer each other. Strings came to the Andes with the Spanish in our world, so here the instruments are still panpipes, notched flutes, drums and the conch, now joined by electronics. Sport follows the roads.",
+    "leisure": "Andean music is played in groups, and the commonest sound in the streets of Qosqo is the siku, the panpipe that one player cannot play alone: its notes are split between two players who answer each other. Strings came to the Andes with the Spanish in our world, so here the instruments are still panpipes, notched flutes, drums and the conch, now joined by electronics. Sport follows the roads: the national sport is the chasqui relay, run with a knotted cord for a baton.",
     "display": "Tawantinsuyu has no money, no brands and no advertising agencies, yet its 2035 streets are not blank. Display exists to coordinate reciprocity: makers are known by cord tags and one woven cell, markets by cloth and the yapa, the state by coloured cords, hung cumbi, painted work-murals, criers and conch calls. Nothing urges a private purchase, no leader's portrait is on a wall, and the sacred is held to one precinct, the Qorikancha, with only a huaca stone, a ceque stud line and an ancestor-room door in ordinary streets.",
     "digital": "Devices are near-universal and bright, in Andean forms: the fold-cloth phone with its tocapu border, cord bracelets, earspool earbuds, the llauto headband, and cumbi light-walls in plazas. The same cord shows to everyone at a place, with no personalised feed.",
     "geopolitics": "There is no superpower. A civilisation of about 90 million with no empire abroad, no coin and no expeditionary army is the keystone of a Pacific Compact. The Sapa Inca commands nothing; a Defence Council does. No nuclear weapons, no autonomous weapons because a hand must tie the last knot, and no automatic mutual defence."
@@ -3960,8 +3982,8 @@
      "kind": "everyday",
      "caption": "Nine everyday looks, studio",
      "labels": [
-      "2035, office",
-      "2035, office",
+      "2035, office, man",
+      "2035, office, woman",
       "2035, street",
       "2035, cold",
       "2035, tunneller",
@@ -4000,7 +4022,7 @@
      "labels": [
       "Morning tram",
       "Gondola",
-      "Barter market",
+      "Market: day credit and yapa",
       "Terrace lunch",
       "Courier",
       "Storehouse",
@@ -4357,13 +4379,13 @@
     "religion": "A calendar religion runs the civic week: the 260-day tzolk'in names every day, and the 365-day haab' ends in the five closed days of the Wayeb'. In a drought year its work is rain.",
     "language": "Ts'iib, the Classic and Postclassic logosyllabic script in unbroken use: about 400 logograms and 90 syllables, standardised for print and screens.",
     "architecture": "Pale limestone and lime stucco painted Maya blue and achiote red, with Puuc friezes of stepped triangles and corbel vaults only, never Roman arches. Garden towers of 10 to 25 storeys stack terraces, hammocks and planting.",
-    "dress": "One written dress code dresses every person: the white cotton ipil with an embroidered yoke and hem in Maya blue, achiote red, indigo or maize yellow, and wide linen trousers. One woman in five wears highland K'iche' brocade.",
+    "dress": "One Maya core bent by place and calling: handwoven cotton, a stepped-triangle, lattice or plumeria band and a woven wristband with a jade bead. Yucatec boxy ipil tops and wrap trousers sit beside Chichén long ipils, Kusamil indigo and highland K'iche' brocade; white is only the Yucatec ground. A separate set covers occasions.",
     "food": "A pib earth oven, tamal counters, melipona honey, cacao cafes and Kusamil catch; in the drought year, the drought kitchen.",
     "interiors": "The tower flat, the hammock room, the heat clinic and the market hall share one interior grammar.",
     "technology": "The central tension is a new drought: can remembering a collapse prevent the next one? The library at Maní keeps the chronicle and the prophecy together, and the AI is tied to the water ledger.",
     "transport": "The League moves people without private cars. Three trips in ten go by the sacbe metro, seven elevated lines of about 240 km; no line runs underground, to protect the water.",
     "society": "Ichkaansiho' is a Yucatec city with a large highland minority. Half of its people speak Yucatec Maya at home, and almost everyone speaks it.",
-    "climate": "Northern Yucatán has two seasons. The dry season runs from November to May and ends in the hottest weeks of the year.",
+    "climate": "Northern Yucatán has two seasons. The dry season runs from November to May and ends in the hottest weeks of the year. The rains run from June to October; in 2035 they fail in June and the first soaking rain comes only on 1 July.",
     "tourism": "Travel inside the League is old. Pilgrims crossed to the island of Ix Chel and traders walked the sacbeob centuries before the 2035 trains.",
     "city": "Ichkaansiho' (Mérida) seen from orbit to street level, by district, by hour and at its true scale.",
     "health": "The League's medicine has two roots that were never separated. One is a public health service of clinics and hospitals, built round the two threats of a drought year: heat and bad water. The other is the healing knowledge kept by the h-men and the midwives, which in this world was never driven underground, because no Inquisition reached the Yucatán and the healers' books, such as the incantations of the Ritual of the Bacabs, survive in their own libraries.",
@@ -4475,8 +4497,8 @@
      "kind": "everyday",
      "caption": "Nine everyday looks, studio",
      "labels": [
-      "2035, office",
-      "2035, office",
+      "2035, office, woman",
+      "2035, office, man",
       "2035, street",
       "2035, heat",
       "2035, water engineer",
@@ -4530,7 +4552,7 @@
      "section": "geography",
      "group": "Cities of the country",
      "kind": "cities",
-     "caption": "Ichkaansiho', Kusamil, Chichén, Nojpetén, Q'umarkaj",
+     "caption": "Ichkaansiho', Chichén, Kusamil, Nojpetén, Q'umarkaj",
      "labels": [
       "Ichkaansiho', capital",
       "Chichén, observatory city",
@@ -4573,8 +4595,8 @@
       "Water convoy",
       "Ocean proa",
       "Highland bus",
-      "Festival canoe",
-      "1500s root: trading canoe"
+      "Shrine quay and electric launch",
+      "Festival canoe"
      ]
     },
     {
@@ -4916,7 +4938,7 @@
     "Divergence": "The epidemics of the 1600s never come; colonies stay coastal",
     "Capital": "Onondaga, the council fire",
     "Population": "1.6 million (capital); about 10 million (Confederacy)",
-    "Climate": "Temperate with snowy winters; mean temperature 10 degrees C",
+    "Climate": "Temperate with snowy winters; mean temperature 10 °C",
     "Script": "Wampum (bead pictograms)",
     "Ruling system": "The Great Law of Peace: consensus councils and clan mothers"
    },
@@ -4929,7 +4951,7 @@
     "religion": "The Longhouse ceremonial cycle, shown only where it is public. Nothing private is depicted.",
     "language": "There is no phonetic script. The Confederacy writes with wampum: 24 bead pictograms on a 13 by 13 bead cell, strung into message belts. The five languages are spoken, not spelled.",
     "architecture": "Long narrow longhouse blocks of only three to five storeys under continuous barrel roofs of elm-bark-textured shingle, with smoke-hole skylights along the ridge, mass timber, stone and deck galleries.",
-    "dress": "One written dress code dresses every person: charcoal wool jackets with beaded plackets, ribbon-hemmed skirts, asymmetric wrap jackets with a woven border band, and bombers with floral beadwork for the young.",
+    "dress": "Six nations, clan-house threads and four seasons of dress around one core: wool jackets with beaded plackets or woven border bands, ribbon-hemmed skirts, and bombers with floral beadwork for the young. Nation, age, trade and season decide the look; nothing becomes a uniform.",
     "food": "Corn soup, sugar bush, boiled cornbread, lake fish and wild strawberries: the table follows the Three Sisters and the seasons.",
     "interiors": "The clan house hearth line, the store room, the clinic and the house council share one interior grammar.",
     "technology": "Every AI must pass a seventh-generation review before it may run, and the record of the review is a belt. The AI is a record, not a voice, and has no clan.",
@@ -5024,7 +5046,17 @@
      "group": "Timeline, part 1",
      "kind": "ward_t1",
      "caption": "1530s to 1880s",
-     "labels": null
+     "labels": [
+      "1530s, man",
+      "1530s, clan mother",
+      "1580s, council runner",
+      "1650s, trade cloth",
+      "1700s, envoy",
+      "1760s, council speaker",
+      "1800s, moosehair embroidery",
+      "1820s, lacrosse player",
+      "1880s, bridge builder"
+     ]
     },
     {
      "src": "ward",
@@ -5034,8 +5066,8 @@
      "kind": "everyday",
      "caption": "Nine everyday looks, studio",
      "labels": [
-      "2035, office",
-      "2035, office",
+      "2035, office, woman",
+      "2035, office, man",
       "2035, street",
       "2035, winter",
       "2035, skywalker",
@@ -5089,7 +5121,7 @@
      "section": "geography",
      "group": "Cities of the country",
      "kind": "cities",
-     "caption": "Onondaga, Tkaronto, Skahnéhtati, Onguiaahra, Ganondagan",
+     "caption": "Onondaga, Tkaronto, Skahnéhtati, Ganondagan, Onguiaahra",
      "labels": [
       "Onondaga, capital",
       "Tkaronto, treaty port",

@@ -85,7 +85,7 @@ INVENTED (nurses' dress is canon).
 The Valley of Mexico lies at 2,240 metres in the tropics, so its seasons are of rain and dryness rather than of summer
 and winter. Nahuatl names two: tonalco, the time of sun, and xopan, the green time. The dry season runs from November
 to May, beginning with clear, cold dawns and ending in dusty heat. The rains come in late May and last until
-mid-October, bringing 81 % of the year's 837 millimetres, mostly as afternoon storms. Days reach 22 to 27 °C all year,
+mid-October, bringing 81 % of the year's 839 millimetres, mostly as afternoon storms. Days reach 22 to 27 °C all year,
 and nights fall to between 7 and 13 °C. The edges of the city see about six frost nights a year, while the Island sees
 none. Lake Texcoco rises about 80 centimetres from its May low to its October high. The calendar does not keep step with
 the seasons. The 365-day count has never been leap-corrected, so the twenty-day veintenas have drifted about four months

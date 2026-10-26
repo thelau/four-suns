@@ -1,0 +1,5519 @@
+{
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "groups": [
+    "City anchor"
+   ],
+   "textual": false
+  },
+  {
+   "id": "history",
+   "title": "History and divergence",
+   "groups": [],
+   "textual": true
+  },
+  {
+   "id": "geography",
+   "title": "Geography and map",
+   "groups": [
+    "Maps",
+    "Cities of the country"
+   ],
+   "textual": false
+  },
+  {
+   "id": "climate",
+   "title": "Climate and seasons",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "society",
+   "title": "Demographics and society",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "government",
+   "title": "Government and law",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "geopolitics",
+   "title": "Geopolitics, leaders and military",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "economy",
+   "title": "Economy",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "display",
+   "title": "Public display and commerce",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "religion",
+   "title": "Religion and calendar",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "language",
+   "title": "Language and writing",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "architecture",
+   "title": "Architecture",
+   "groups": [
+    "Timeline, part 1",
+    "Timeline, part 2",
+    "2035 by building type"
+   ],
+   "textual": false
+  },
+  {
+   "id": "city",
+   "title": "The city",
+   "groups": [
+    "From above and afar",
+    "Districts",
+    "Day and night",
+    "Scale shots"
+   ],
+   "textual": false
+  },
+  {
+   "id": "transport",
+   "title": "Transport",
+   "groups": [
+    "Vehicles",
+    "Inside the transport"
+   ],
+   "textual": false
+  },
+  {
+   "id": "dress",
+   "title": "Dress and wardrobe",
+   "groups": [
+    "Timeline, part 1",
+    "Timeline, part 2",
+    "Everyday, 2035",
+    "Occasions, 2035",
+    "In context, 2035",
+    "Variations by region, age, trade and season"
+   ],
+   "textual": false
+  },
+  {
+   "id": "food",
+   "title": "Food",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "health",
+   "title": "Health and education",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "rural",
+   "title": "Rural life and farming",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "defence",
+   "title": "Defence and civil protection",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "leisure",
+   "title": "Sport, music and leisure",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "interiors",
+   "title": "Interiors",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "technology",
+   "title": "Technology and AI",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "digital",
+   "title": "Digital life and devices",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "tourism",
+   "title": "Tourism and visitors",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "grades",
+   "title": "Expert grades and canon notes",
+   "groups": [],
+   "textual": true
+  }
+ ],
+ "rules": [
+  {
+   "match": "fact ?board",
+   "section": "infobox",
+   "group": "",
+   "kind": "factboard"
+  },
+  {
+   "match": "geopolitics:",
+   "section": "geopolitics",
+   "group": "",
+   "kind": "geo"
+  },
+  {
+   "match": "digital:|digital life",
+   "section": "digital",
+   "group": "",
+   "kind": "digital"
+  },
+  {
+   "match": "display:|public display",
+   "section": "display",
+   "group": "",
+   "kind": "display"
+  },
+  {
+   "match": "variation:|wardrobe variation",
+   "section": "dress",
+   "group": "Variations by region, age, trade and season",
+   "kind": "ward_var"
+  },
+  {
+   "match": "atlas: ?health",
+   "section": "health",
+   "group": "",
+   "kind": "health"
+  },
+  {
+   "match": "atlas: ?rural",
+   "section": "rural",
+   "group": "",
+   "kind": "rural"
+  },
+  {
+   "match": "atlas: ?defence",
+   "section": "defence",
+   "group": "",
+   "kind": "defence"
+  },
+  {
+   "match": "atlas: ?sport",
+   "section": "leisure",
+   "group": "",
+   "kind": "leisure"
+  },
+  {
+   "match": "^world:",
+   "section": "overview",
+   "group": "City anchor",
+   "kind": "anchor"
+  },
+  {
+   "match": "^arch:timeline, part 1",
+   "section": "architecture",
+   "group": "Timeline, part 1",
+   "kind": "arch_t1"
+  },
+  {
+   "match": "^arch:timeline, part 2",
+   "section": "architecture",
+   "group": "Timeline, part 2",
+   "kind": "arch_t2"
+  },
+  {
+   "match": "^arch:2035",
+   "section": "architecture",
+   "group": "2035 by building type",
+   "kind": "arch35"
+  },
+  {
+   "match": "^ward:timeline, part 1",
+   "section": "dress",
+   "group": "Timeline, part 1",
+   "kind": "ward_t1"
+  },
+  {
+   "match": "^ward:timeline, part 2",
+   "section": "dress",
+   "group": "Timeline, part 2",
+   "kind": "ward_t2"
+  },
+  {
+   "match": "^ward:2035,? everyday",
+   "section": "dress",
+   "group": "Everyday, 2035",
+   "kind": "everyday"
+  },
+  {
+   "match": "^ward:2035,? occasions",
+   "section": "dress",
+   "group": "Occasions, 2035",
+   "kind": "occasions"
+  },
+  {
+   "match": "^ward:2035 in context",
+   "section": "dress",
+   "group": "In context, 2035",
+   "kind": "context"
+  },
+  {
+   "match": ":2035 in context",
+   "section": "dress",
+   "group": "In context, 2035",
+   "kind": "context"
+  },
+  {
+   "match": ":world map",
+   "section": "geography",
+   "group": "Maps",
+   "kind": "worldmap"
+  },
+  {
+   "match": ":regional map",
+   "section": "geography",
+   "group": "Maps",
+   "kind": "regionmap"
+  },
+  {
+   "match": ":cities",
+   "section": "geography",
+   "group": "Cities of the country",
+   "kind": "cities"
+  },
+  {
+   "match": "atlas: ?from above",
+   "section": "city",
+   "group": "From above and afar",
+   "kind": "atlas_above"
+  },
+  {
+   "match": "atlas: ?districts",
+   "section": "city",
+   "group": "Districts",
+   "kind": "atlas_districts"
+  },
+  {
+   "match": "atlas: ?day and night",
+   "section": "city",
+   "group": "Day and night",
+   "kind": "atlas_daynight"
+  },
+  {
+   "match": ":scale",
+   "section": "city",
+   "group": "Scale shots",
+   "kind": "scale"
+  },
+  {
+   "match": "atlas: ?people|demograph|portrait",
+   "section": "society",
+   "group": "",
+   "kind": "atlas_people"
+  },
+  {
+   "match": "atlas: ?inside|inside the transport|interior of the|cabin",
+   "section": "transport",
+   "group": "Inside the transport",
+   "kind": "atlas_transport"
+  },
+  {
+   "match": "vehicle|transport|train|metro|tram",
+   "section": "transport",
+   "group": "Vehicles",
+   "kind": "vehicles"
+  },
+  {
+   "match": "atlas: ?season|season|climate|weather",
+   "section": "climate",
+   "group": "",
+   "kind": "atlas_seasons"
+  },
+  {
+   "match": "atlas: ?tourist|tourist|visitor",
+   "section": "tourism",
+   "group": "",
+   "kind": "atlas_tourists"
+  },
+  {
+   "match": ":food",
+   "section": "food",
+   "group": "",
+   "kind": "food"
+  },
+  {
+   "match": ":interior",
+   "section": "interiors",
+   "group": "",
+   "kind": "interiors"
+  },
+  {
+   "match": "ai, devices|:ai |artificial|devices and media",
+   "section": "technology",
+   "group": "",
+   "kind": "ai"
+  },
+  {
+   "match": "script|signage|glyph|writing",
+   "section": "language",
+   "group": "",
+   "kind": "script"
+  },
+  {
+   "match": "religion|ritual|calendar",
+   "section": "religion",
+   "group": "",
+   "kind": "religion"
+  },
+  {
+   "match": "governance|law|council",
+   "section": "government",
+   "group": "",
+   "kind": "governance"
+  },
+  {
+   "match": "econom|money|trade",
+   "section": "economy",
+   "group": "",
+   "kind": "economy"
+  }
+ ],
+ "labels": {
+  "mexica|cities": [
+   "Tenochtitlan, capital",
+   "Acapolco, Pacific port",
+   "Cholollan, federated city",
+   "Coatzacualco, Gulf industry",
+   "Zacatecco, northern silver city",
+   "Tenochtitlan at night"
+  ],
+  "mexica|food": [
+   "Market hall",
+   "Induction comal",
+   "Chocolate bar",
+   "Spirulina farm",
+   "Canal delivery",
+   "Insect snacks",
+   "Pulque house",
+   "Family meal",
+   "Noodle fusion"
+  ],
+  "mexica|vehicles": [
+   "Canal waterbus",
+   "Serpent incline",
+   "Chapultepec incline",
+   "Vertical bus",
+   "Causeway maglev",
+   "Tug and barge train",
+   "Silver Route carrier",
+   "Cable car",
+   "1520s root: acalli"
+  ],
+  "mexica|everyday": [
+   "2035, office",
+   "2035, street",
+   "2035, student",
+   "2035, rain",
+   "2035, canal worker",
+   "2035, elder",
+   "2035, child",
+   "2035, seismic engineer",
+   "2035, ballgame"
+  ],
+  "mexica|occasions": [
+   "2035, formal work",
+   "2035, wedding",
+   "2035, festival",
+   "2035, New Fire",
+   "2035, night out",
+   "2035, ballgame match",
+   "2035, elder at ceremony",
+   "2035, child at festival",
+   "2035, uniform of honour"
+  ],
+  "inca|cities": [
+   "Qosqo, capital",
+   "Kitu, northern capital",
+   "Rimaq, Pacific megaport",
+   "Chukiwitu, Lake Titicaca",
+   "Putuqsi, negotiated mine",
+   "Qhapaq Ñan viaduct"
+  ],
+  "inca|food": [
+   "Storehouse hall",
+   "Pachamanca",
+   "Chuño in the open air",
+   "Tuber market",
+   "Chicha house",
+   "Quinoa noodles",
+   "Lake fish",
+   "Home meal",
+   "Night street"
+  ],
+  "inca|vehicles": [
+   "Rack railway",
+   "Gondola",
+   "Cable freight",
+   "Chasqui relay",
+   "Titicaca catamaran",
+   "Pentamaran freighter",
+   "Coastal foiler",
+   "High airship",
+   "1530s root: llama caravan"
+  ],
+  "inca|everyday": [
+   "2035, office",
+   "2035, office",
+   "2035, street",
+   "2035, cold",
+   "2035, tunneller",
+   "2035, elder",
+   "2035, child",
+   "2035, chasqui courier",
+   "2035, storehouse keeper"
+  ],
+  "inca|occasions": [
+   "2035, formal work",
+   "2035, wedding",
+   "2035, Inti Raymi",
+   "2035, ceremony",
+   "2035, night out",
+   "2035, envoy to China",
+   "2035, elder at ceremony",
+   "2035, child at festival",
+   "2035, uniform of honour"
+  ],
+  "inca|context": [
+   "Morning tram",
+   "Gondola",
+   "Barter market",
+   "Terrace lunch",
+   "Courier",
+   "Storehouse",
+   "School",
+   "Dusk",
+   "Cavern club"
+  ],
+  "maya|cities": [
+   "Ichkaansiho', capital",
+   "Chichén, observatory city",
+   "Kusamil, shrine and port",
+   "Nojpetén, island city",
+   "Q'umarkaj, highland city",
+   "Sacbe at night"
+  ],
+  "maya|food": [
+   "Pib oven",
+   "Tamal counter",
+   "Melipona honey",
+   "Cacao café",
+   "Market",
+   "Kusamil catch",
+   "Drought kitchen",
+   "Home meal",
+   "Night market"
+  ],
+  "maya|vehicles": [
+   "Sacbe metro",
+   "Kusamil hydrofoil",
+   "Wing-sail coaster",
+   "Tricycle taxi",
+   "Water convoy",
+   "Ocean proa",
+   "Highland bus",
+   "Festival canoe",
+   "1500s root: trading canoe"
+  ],
+  "maya|everyday": [
+   "2035, office",
+   "2035, office",
+   "2035, street",
+   "2035, heat",
+   "2035, water engineer",
+   "2035, elder",
+   "2035, child",
+   "2035, highland market",
+   "2035, ballgame"
+  ],
+  "maya|occasions": [
+   "2035, formal work",
+   "2035, wedding",
+   "2035, festival",
+   "2035, ceremony",
+   "2035, night out",
+   "2035, airline crew",
+   "2035, elder at ceremony",
+   "2035, child at festival",
+   "2035, K'iche' formal"
+  ],
+  "maya|context": [
+   "Water queue",
+   "Sacbe train",
+   "Hammock afternoon",
+   "Market",
+   "Library",
+   "Dry cenote",
+   "Ballgame",
+   "Dusk",
+   "Night"
+  ],
+  "haud|cities": [
+   "Onondaga, capital",
+   "Tkaronto, treaty port",
+   "Skahnéhtati, Eastern Door",
+   "Ganondagan, Western Door",
+   "Onguiaahra, treaty city",
+   "The corridor at night"
+  ],
+  "haud|food": [
+   "Corn soup",
+   "Sugar bush",
+   "Harvest table",
+   "Lake fish",
+   "Boiled cornbread",
+   "Wild strawberries",
+   "Market hall",
+   "Home meal",
+   "Night food hall"
+  ],
+  "haud|vehicles": [
+   "Corridor rail",
+   "Lake ferry",
+   "Electric laker",
+   "Canal barge",
+   "Portage hydrofoil",
+   "Winter shuttle",
+   "Freight train",
+   "Ironworkers' crane",
+   "1600s root: elm-bark canoe"
+  ],
+  "haud|everyday": [
+   "2035, office",
+   "2035, office",
+   "2035, street",
+   "2035, winter",
+   "2035, skywalker",
+   "2035, clan mother",
+   "2035, child",
+   "2035, ferry pilot",
+   "2035, lacrosse"
+  ],
+  "haud|occasions": [
+   "2035, formal",
+   "2035, evening",
+   "2035, wedding",
+   "2035, council day",
+   "2035, night out",
+   "2035, designer",
+   "2035, seventh generation juror",
+   "2035, strawberry season",
+   "2035, longhouse architect"
+  ],
+  "haud|context": [
+   "Morning rail",
+   "Lake ferry",
+   "Corn harvest",
+   "Skywalkers",
+   "Market",
+   "Lacrosse",
+   "School garden",
+   "Dusk",
+   "First snow"
+  ],
+  "mexica|arch_t1": [
+   "Before 1520, Templo Mayor",
+   "1580s, causeway gatehouse",
+   "1600s, tecpan palace",
+   "1650s, merchant house",
+   "1715, New Fire reshelling",
+   "1720s, flood dike",
+   "1767, Templo Mayor enlarged",
+   "1800s, pumping station",
+   "1860s, railway terminus"
+  ],
+  "mexica|arch_t2": [
+   "1900s, oil company HQ",
+   "1923, Federation Deco",
+   "1950s, university library",
+   "1960s, stepped housing",
+   "1975, New Fire Hall",
+   "1985, earthquake retrofit",
+   "1990s, steel tower",
+   "2027, New Fire reshell",
+   "2035, calpolli tower"
+  ],
+  "mexica|arch35": [
+   "2035, housing",
+   "2035, workplace",
+   "2035, council hall",
+   "2035, household altar",
+   "2035, market",
+   "2035, telpochcalli school",
+   "2035, transit hub",
+   "2035, chinampas",
+   "2035, night"
+  ],
+  "mexica|ward_t1": [
+   "1520s, noble",
+   "1520s, married woman",
+   "1530s, quilted armour",
+   "1580s, plated quilt",
+   "1600s, horse frontier",
+   "1650s, silk trade",
+   "1700s, court woman",
+   "1760s, court robe",
+   "1820s, porter"
+  ],
+  "mexica|ward_t2": [
+   "1880s, merchant",
+   "1900s, rubber worker",
+   "1930s, Federation elegance",
+   "1950s, diplomat",
+   "1975, New Fire",
+   "1990s, club night",
+   "2012, office",
+   "2027, New Fire generation",
+   "2035, street"
+  ],
+  "mexica|context": [
+   "Dawn chinampas",
+   "Morning commute",
+   "Tlatelolco market",
+   "School run",
+   "Office terrace",
+   "Rain on the causeway",
+   "Ballcourt",
+   "Templo Mayor plaza",
+   "Night market"
+  ],
+  "inca|arch_t1": [
+   "Before 1532, Qosqo",
+   "1580s, road station",
+   "1600s, first carved hall",
+   "1650s, quipu archive",
+   "1700s, sun temple",
+   "1720s, bridge",
+   "1840s, tunnel portal",
+   "1860s, mountain railway",
+   "1880s, storehouses"
+  ],
+  "inca|arch_t2": [
+   "1900s, gorge power station",
+   "1930s, carved deco",
+   "1950s, hospital",
+   "1960s, kancha housing",
+   "1980s, concert hall",
+   "1990s, cable bridge",
+   "2012, Inti Raymi plaza",
+   "2027, robot carving",
+   "2035, stacked kancha towers"
+  ],
+  "inca|arch35": [
+   "Housing",
+   "Workplace",
+   "Council",
+   "Storehouse",
+   "Market",
+   "School",
+   "Transit hub",
+   "Ushnu",
+   "Night"
+  ],
+  "inca|ward_t1": [
+   "1530s, nobleman",
+   "1530s, noblewoman",
+   "1580s, chasqui runner",
+   "1650s, Pacific silk",
+   "1700s, quipu keeper",
+   "1760s, court unku",
+   "1800s, first trousers",
+   "1820s, tunnel master",
+   "1880s, railway engineer"
+  ],
+  "inca|ward_t2": [
+   "1900s, engineer",
+   "1930s, evening",
+   "1950s, envoy to China",
+   "1970s, knitwear",
+   "1990s, cavern club",
+   "2012, Inti Raymi",
+   "2027, carving engineer",
+   "2030, quipu data keeper",
+   "2035, street"
+  ],
+  "maya|arch_t1": [
+   "Before 1530, Postclassic hall",
+   "1580s, sea port",
+   "1600s, vaulted palace",
+   "1650s, codex library",
+   "1700s, monster-mouth facade",
+   "1720s, ballcourt",
+   "1800s, waterworks",
+   "1870s, sacbe station",
+   "1900s, chicle trading house"
+  ],
+  "maya|arch_t2": [
+   "1930s, League tower",
+   "1950s, airport",
+   "1960s, garden housing",
+   "1980s, observatory",
+   "1990s, transit hall",
+   "2012, Long Count plaza",
+   "2027, cenote civic centre",
+   "2030, rain catchment",
+   "2035, garden towers"
+  ],
+  "maya|arch35": [
+   "2035, housing",
+   "2035, workplace",
+   "2035, League council",
+   "2035, library",
+   "2035, market",
+   "2035, school",
+   "2035, transit",
+   "2035, cenote",
+   "2035, night"
+  ],
+  "maya|ward_t1": [
+   "1530s, lord of a province",
+   "1530s, noblewoman",
+   "1580s, sea trader",
+   "1650s, silk ipil",
+   "1700s, codex painter",
+   "1760s, court mantle",
+   "1820s, ballplayer",
+   "1850s, highland delegate (K'iche')",
+   "1880s, sea merchant"
+  ],
+  "maya|ward_t2": [
+   "1900s, chicle harvester",
+   "1930s, evening",
+   "1950s, League airline crew",
+   "1970s, cropped ipil",
+   "1990s, club night",
+   "2012, Bak'tun celebration",
+   "2027, drought volunteer",
+   "2030, AI librarian",
+   "2035, heat wear"
+  ],
+  "haud|arch_t1": [
+   "Before 1530, Longhouse town",
+   "1580s, Palisade entrance",
+   "1600s, Council longhouse",
+   "1650s, Grand Council hall, interior",
+   "1700s, Treaty port hall",
+   "1720s, Lake port",
+   "1800s, Canal lock",
+   "1870s, Railway hall",
+   "1900s, Steel bridge"
+  ],
+  "haud|arch_t2": [
+   "1930s, Steel tower",
+   "1950s, Lacrosse arena",
+   "1960s, Long hall",
+   "1980s, Treaty archive",
+   "1990s, Glulam hall",
+   "2012, Tkaronto lakeport hall",
+   "2027, Seventh Generation chamber, interior",
+   "2030, First timber tower",
+   "2035, Onondaga"
+  ],
+  "haud|arch35": [
+   "2035, Housing",
+   "2035, Workplace",
+   "2035, Grand Council",
+   "2035, Clan house",
+   "2035, Market",
+   "2035, School",
+   "2035, Transit",
+   "2035, White pine grove",
+   "2035, Night"
+  ],
+  "mexica|ai": [
+   "Household mirror",
+   "AI day-sign reader",
+   "Lake-cooled data halls",
+   "Council AI hearing",
+   "Newsroom",
+   "Kids on handhelds",
+   "Robot chinampa tender",
+   "Temple AI debate",
+   "Quake early warning"
+  ],
+  "mexica|ai_p5": [
+   "Household mirror",
+   "AI day-sign reader",
+   "Lake-cooled data halls",
+   "Council AI hearing",
+   "Newsroom",
+   "Kids on handhelds",
+   "Robot chinampa tender",
+   "Temple AI debate",
+   "Quake early warning"
+  ],
+  "mexica|ai_p7": [
+   "Household mirror",
+   "AI day-sign reader",
+   "Lake-cooled data halls",
+   "Council AI hearing",
+   "Newsroom",
+   "Kids on handhelds",
+   "Robot chinampa tender",
+   "Temple AI debate",
+   "Quake early warning"
+  ],
+  "mexica|ai_p8": [
+   "Household mirror",
+   "AI day-sign reader",
+   "Lake-cooled data halls",
+   "Council AI hearing",
+   "Newsroom",
+   "Kids on handhelds",
+   "Robot chinampa tender",
+   "Temple AI debate",
+   "Quake early warning"
+  ],
+  "inca|ai": [
+   "Great Quipu hall",
+   "Quipucamayoc operators",
+   "Uncounted brown cords",
+   "Cord UI on devices",
+   "Household cord reader",
+   "Mountain survey crew",
+   "Council debate",
+   "Protest offering",
+   "Salar consent ceremony"
+  ],
+  "maya|ai": [
+   "Maní central library",
+   "Collapse chronicle lab",
+   "Scribe school",
+   "K'atun forecast in council",
+   "Water-ledger room",
+   "Cenote-cooled data halls",
+   "Aquifer drone survey",
+   "Home codex, family call",
+   "Public calendar wall"
+  ],
+  "haud|ai": [
+   "Grand Council in session",
+   "Seventh-generation wall",
+   "Clan mothers' caucus",
+   "Data longhouses, Onguiaahra",
+   "Council live on the street",
+   "Youth council",
+   "Three Sisters field robots",
+   "Weather and land hall",
+   "Weaving the verdict"
+  ],
+  "inca|ai_p8": [
+   "Great Quipu hall",
+   "Quipucamayoc operators",
+   "Uncounted brown cords",
+   "Cord UI on devices",
+   "Household cord reader",
+   "Mountain survey crew",
+   "Council debate",
+   "Protest offering",
+   "Salar consent ceremony"
+  ],
+  "haud|ai_p1": [
+   "Grand Council in session",
+   "Seventh-generation wall",
+   "Clan mothers' caucus",
+   "Data longhouses, Onguiaahra",
+   "Council live on the street",
+   "Youth council",
+   "Three Sisters field robots",
+   "Weather and land hall",
+   "Weaving the verdict"
+  ],
+  "haud|ai_p4": [
+   "Grand Council in session",
+   "Seventh-generation wall",
+   "Clan mothers' caucus",
+   "Data longhouses, Onguiaahra",
+   "Council live on the street",
+   "Youth council",
+   "Three Sisters field robots",
+   "Weather and land hall",
+   "Weaving the verdict"
+  ],
+  "haud|ai_p5": [
+   "Grand Council in session",
+   "Seventh-generation wall",
+   "Clan mothers' caucus",
+   "Data longhouses, Onguiaahra",
+   "Council live on the street",
+   "Youth council",
+   "Three Sisters field robots",
+   "Weather and land hall",
+   "Weaving the verdict"
+  ],
+  "haud|ai_p7": [
+   "Grand Council in session",
+   "Seventh-generation wall",
+   "Clan mothers' caucus",
+   "Data longhouses, Onguiaahra",
+   "Council live on the street",
+   "Youth council",
+   "Three Sisters field robots",
+   "Weather and land hall",
+   "Weaving the verdict"
+  ],
+  "haud|ai_p9": [
+   "Grand Council in session",
+   "Seventh-generation wall",
+   "Clan mothers' caucus",
+   "Data longhouses, Onguiaahra",
+   "Council live on the street",
+   "Youth council",
+   "Three Sisters field robots",
+   "Weather and land hall",
+   "Weaving the verdict"
+  ],
+  "maya|ai_p1": [
+   "Maní central library",
+   "Collapse chronicle lab",
+   "Scribe school",
+   "K'atun forecast in council",
+   "Water-ledger room",
+   "Cenote-cooled data halls",
+   "Aquifer drone survey",
+   "Home codex, family call",
+   "Public calendar wall"
+  ],
+  "maya|ai_p2": [
+   "Maní central library",
+   "Collapse chronicle lab",
+   "Scribe school",
+   "K'atun forecast in council",
+   "Water-ledger room",
+   "Cenote-cooled data halls",
+   "Aquifer drone survey",
+   "Home codex, family call",
+   "Public calendar wall"
+  ],
+  "maya|ai_p3": [
+   "Maní central library",
+   "Collapse chronicle lab",
+   "Scribe school",
+   "K'atun forecast in council",
+   "Water-ledger room",
+   "Cenote-cooled data halls",
+   "Aquifer drone survey",
+   "Home codex, family call",
+   "Public calendar wall"
+  ],
+  "maya|ai_p4": [
+   "Maní central library",
+   "Collapse chronicle lab",
+   "Scribe school",
+   "K'atun forecast in council",
+   "Water-ledger room",
+   "Cenote-cooled data halls",
+   "Aquifer drone survey",
+   "Home codex, family call",
+   "Public calendar wall"
+  ],
+  "maya|ai_p6": [
+   "Maní central library",
+   "Collapse chronicle lab",
+   "Scribe school",
+   "K'atun forecast in council",
+   "Water-ledger room",
+   "Cenote-cooled data halls",
+   "Aquifer drone survey",
+   "Home codex, family call",
+   "Public calendar wall"
+  ],
+  "maya|ai_p8": [
+   "Maní central library",
+   "Collapse chronicle lab",
+   "Scribe school",
+   "K'atun forecast in council",
+   "Water-ledger room",
+   "Cenote-cooled data halls",
+   "Aquifer drone survey",
+   "Home codex, family call",
+   "Public calendar wall"
+  ],
+  "mexica|religion": [
+   "Templo Mayor at dawn",
+   "Blood offering (nextlahualli)",
+   "Ochpaniztli street sweep",
+   "Household altar",
+   "New Fire 2027 (archive)",
+   "Priest school (calmecac)",
+   "Feast of the dead",
+   "Nemontemi: the empty days",
+   "Tlaloc rite at Pantitlan"
+  ],
+  "mexica|governance": [
+   "Huey Tlatoani addresses the city",
+   "Federal council (Tlatocan)",
+   "Calpolli assembly",
+   "Tecalli court hearing",
+   "Market judge",
+   "Calpolli vote",
+   "Embassy row",
+   "Dark-mirror protest",
+   "Codex archive, Tetzcoco"
+  ],
+  "inca|religion": [
+   "Qorikancha inner court",
+   "Ceque line in the street",
+   "Consulting the mallqui",
+   "Coca k'intu",
+   "Despacho before a hill is cut",
+   "First haircut and naming",
+   "Solstice at the ushnu",
+   "Qoyllur Rit'i pilgrimage",
+   "Funeral to the ancestor terrace"
+  ],
+  "inca|governance": [
+   "Sapa Inca's assent",
+   "Council of the Four Quarters",
+   "Ayllu assembly",
+   "Mit'a turn roster",
+   "Court hearing",
+   "Census audit",
+   "Provincial governor (tokrikoq)",
+   "Treaty: Mapuche and Amazon envoys",
+   "Public address"
+  ],
+  "maya|religion": [
+   "Equinox serpent, Chichén",
+   "Ch'a Chaak, failed milpa",
+   "Sacred Cenote offering",
+   "Day-keeper consultation",
+   "Wayeb' closed days",
+   "Tun-ending stone binding",
+   "Ix Chel pilgrims, Kusamil",
+   "Rain match, ballcourt",
+   "Funeral at the home altar"
+  ],
+  "maya|governance": [
+   "League council of the mat",
+   "Seating a halach winik",
+   "Batab's town assembly",
+   "Water court hearing",
+   "Aquifer commission seal",
+   "Water accord on a codex",
+   "Kakaw treasury, cacao levy",
+   "Envoys at the League",
+   "Empty-jar protest"
+  ],
+  "haud|religion": [
+   "Midwinter, grove longhouse",
+   "Maple thanks, first sap",
+   "Planting, the women's seed",
+   "Strawberry drink, greenway",
+   "Green Corn feast",
+   "Harvest, braided corn",
+   "Thanksgiving Address, school",
+   "Great Law recitation, day 4",
+   "Address before the turbines"
+  ],
+  "haud|governance": [
+   "Grand Council, across the fire",
+   "A clan mother names a chief",
+   "Faces yet to come",
+   "Peacemaker court",
+   "Wampum record house",
+   "Two Row renewal, Tkaronto",
+   "Portage tolls, Onguiaahra",
+   "Adopted into a clan",
+   "Treaty Zone council, Allegheny"
+  ],
+  "maya|rel_p1": [
+   "Equinox serpent, Chichén",
+   "Ch'a Chaak, failed milpa",
+   "Sacred Cenote offering",
+   "Day-keeper consultation",
+   "Wayeb' closed days",
+   "Tun-ending stone binding",
+   "Ix Chel pilgrims, Kusamil",
+   "Rain match, ballcourt",
+   "Funeral at the home altar"
+  ],
+  "maya|rel_p3": [
+   "Equinox serpent, Chichén",
+   "Ch'a Chaak, failed milpa",
+   "Sacred Cenote offering",
+   "Day-keeper consultation",
+   "Wayeb' closed days",
+   "Tun-ending stone binding",
+   "Ix Chel pilgrims, Kusamil",
+   "Rain match, ballcourt",
+   "Funeral at the home altar"
+  ],
+  "maya|rel_p5": [
+   "Equinox serpent, Chichén",
+   "Ch'a Chaak, failed milpa",
+   "Sacred Cenote offering",
+   "Day-keeper consultation",
+   "Wayeb' closed days",
+   "Tun-ending stone binding",
+   "Ix Chel pilgrims, Kusamil",
+   "Rain match, ballcourt",
+   "Funeral at the home altar"
+  ],
+  "maya|rel_p6": [
+   "Equinox serpent, Chichén",
+   "Ch'a Chaak, failed milpa",
+   "Sacred Cenote offering",
+   "Day-keeper consultation",
+   "Wayeb' closed days",
+   "Tun-ending stone binding",
+   "Ix Chel pilgrims, Kusamil",
+   "Rain match, ballcourt",
+   "Funeral at the home altar"
+  ],
+  "maya|gov_p3": [
+   "League council of the mat",
+   "Seating a halach winik",
+   "Batab's town assembly",
+   "Water court hearing",
+   "Aquifer commission seal",
+   "Water accord on a codex",
+   "Kakaw treasury, cacao levy",
+   "Envoys at the League",
+   "Empty-jar protest"
+  ],
+  "maya|gov_p9": [
+   "League council of the mat",
+   "Seating a halach winik",
+   "Batab's town assembly",
+   "Water court hearing",
+   "Aquifer commission seal",
+   "Water accord on a codex",
+   "Kakaw treasury, cacao levy",
+   "Envoys at the League",
+   "Empty-jar protest"
+  ],
+  "inca|rel_p5": [
+   "Qorikancha inner court",
+   "Ceque line in the street",
+   "Consulting the mallqui",
+   "Coca k'intu",
+   "Despacho before a hill is cut",
+   "First haircut and naming",
+   "Solstice at the ushnu",
+   "Qoyllur Rit'i pilgrimage",
+   "Funeral to the ancestor terrace"
+  ],
+  "inca|rel_p6": [
+   "Qorikancha inner court",
+   "Ceque line in the street",
+   "Consulting the mallqui",
+   "Coca k'intu",
+   "Despacho before a hill is cut",
+   "First haircut and naming",
+   "Solstice at the ushnu",
+   "Qoyllur Rit'i pilgrimage",
+   "Funeral to the ancestor terrace"
+  ],
+  "inca|rel_p7": [
+   "Qorikancha inner court",
+   "Ceque line in the street",
+   "Consulting the mallqui",
+   "Coca k'intu",
+   "Despacho before a hill is cut",
+   "First haircut and naming",
+   "Solstice at the ushnu",
+   "Qoyllur Rit'i pilgrimage",
+   "Funeral to the ancestor terrace"
+  ],
+  "inca|rel_p9": [
+   "Qorikancha inner court",
+   "Ceque line in the street",
+   "Consulting the mallqui",
+   "Coca k'intu",
+   "Despacho before a hill is cut",
+   "First haircut and naming",
+   "Solstice at the ushnu",
+   "Qoyllur Rit'i pilgrimage",
+   "Funeral to the ancestor terrace"
+  ],
+  "inca|gov_p7": [
+   "Sapa Inca's assent",
+   "Council of the Four Quarters",
+   "Ayllu assembly",
+   "Mit'a turn roster",
+   "Court hearing",
+   "Census audit",
+   "Provincial governor (tokrikoq)",
+   "Treaty: Mapuche and Amazon envoys",
+   "Public address"
+  ],
+  "inca|gov_p9": [
+   "Sapa Inca's assent",
+   "Council of the Four Quarters",
+   "Ayllu assembly",
+   "Mit'a turn roster",
+   "Court hearing",
+   "Census audit",
+   "Provincial governor (tokrikoq)",
+   "Treaty: Mapuche and Amazon envoys",
+   "Public address"
+  ],
+  "mexica|gov_p4": [
+   "Huey Tlatoani addresses the city",
+   "Federal council (Tlatocan)",
+   "Calpolli assembly",
+   "Tecalli court hearing",
+   "Market judge",
+   "Calpolli vote",
+   "Embassy row",
+   "Dark-mirror protest",
+   "Codex archive, Tetzcoco"
+  ],
+  "mexica|gov_p5": [
+   "Huey Tlatoani addresses the city",
+   "Federal council (Tlatocan)",
+   "Calpolli assembly",
+   "Tecalli court hearing",
+   "Market judge",
+   "Calpolli vote",
+   "Embassy row",
+   "Dark-mirror protest",
+   "Codex archive, Tetzcoco"
+  ],
+  "mexica|gov_p7": [
+   "Huey Tlatoani addresses the city",
+   "Federal council (Tlatocan)",
+   "Calpolli assembly",
+   "Tecalli court hearing",
+   "Market judge",
+   "Calpolli vote",
+   "Embassy row",
+   "Dark-mirror protest",
+   "Codex archive, Tetzcoco"
+  ],
+  "mexica|gov_p9": [
+   "Huey Tlatoani addresses the city",
+   "Federal council (Tlatocan)",
+   "Calpolli assembly",
+   "Tecalli court hearing",
+   "Market judge",
+   "Calpolli vote",
+   "Embassy row",
+   "Dark-mirror protest",
+   "Codex archive, Tetzcoco"
+  ],
+  "mexica|rel_p1": [
+   "Templo Mayor at dawn",
+   "Blood offering (nextlahualli)",
+   "Ochpaniztli street sweep",
+   "Household altar",
+   "New Fire 2027 (archive)",
+   "Priest school (calmecac)",
+   "Feast of the dead",
+   "Nemontemi: the empty days",
+   "Tlaloc rite at Pantitlan"
+  ],
+  "mexica|rel_p2": [
+   "Templo Mayor at dawn",
+   "Blood offering (nextlahualli)",
+   "Ochpaniztli street sweep",
+   "Household altar",
+   "New Fire 2027 (archive)",
+   "Priest school (calmecac)",
+   "Feast of the dead",
+   "Nemontemi: the empty days",
+   "Tlaloc rite at Pantitlan"
+  ],
+  "mexica|rel_p3": [
+   "Templo Mayor at dawn",
+   "Blood offering (nextlahualli)",
+   "Ochpaniztli street sweep",
+   "Household altar",
+   "New Fire 2027 (archive)",
+   "Priest school (calmecac)",
+   "Feast of the dead",
+   "Nemontemi: the empty days",
+   "Tlaloc rite at Pantitlan"
+  ],
+  "mexica|rel_p8": [
+   "Templo Mayor at dawn",
+   "Blood offering (nextlahualli)",
+   "Ochpaniztli street sweep",
+   "Household altar",
+   "New Fire 2027 (archive)",
+   "Priest school (calmecac)",
+   "Feast of the dead",
+   "Nemontemi: the empty days",
+   "Tlaloc rite at Pantitlan"
+  ],
+  "haud|rel_p4": [
+   "Midwinter, grove longhouse",
+   "Maple thanks, first sap",
+   "Planting, the women's seed",
+   "Strawberry drink, greenway",
+   "Green Corn feast",
+   "Harvest, braided corn",
+   "Thanksgiving Address, school",
+   "Great Law recitation, day 4",
+   "Address before the turbines"
+  ],
+  "haud|rel_p7": [
+   "Midwinter, grove longhouse",
+   "Maple thanks, first sap",
+   "Planting, the women's seed",
+   "Strawberry drink, greenway",
+   "Green Corn feast",
+   "Harvest, braided corn",
+   "Thanksgiving Address, school",
+   "Great Law recitation, day 4",
+   "Address before the turbines"
+  ],
+  "haud|gov_p3": [
+   "Grand Council, across the fire",
+   "A clan mother names a chief",
+   "Faces yet to come",
+   "Peacemaker court",
+   "Wampum record house",
+   "Two Row renewal, Tkaronto",
+   "Portage tolls, Onguiaahra",
+   "Adopted into a clan",
+   "Treaty Zone council, Allegheny"
+  ],
+  "haud|gov_p4": [
+   "Grand Council, across the fire",
+   "A clan mother names a chief",
+   "Faces yet to come",
+   "Peacemaker court",
+   "Wampum record house",
+   "Two Row renewal, Tkaronto",
+   "Portage tolls, Onguiaahra",
+   "Adopted into a clan",
+   "Treaty Zone council, Allegheny"
+  ],
+  "haud|gov_p6": [
+   "Grand Council, across the fire",
+   "A clan mother names a chief",
+   "Faces yet to come",
+   "Peacemaker court",
+   "Wampum record house",
+   "Two Row renewal, Tkaronto",
+   "Portage tolls, Onguiaahra",
+   "Adopted into a clan",
+   "Treaty Zone council, Allegheny"
+  ],
+  "haud|gov_p7": [
+   "Grand Council, across the fire",
+   "A clan mother names a chief",
+   "Faces yet to come",
+   "Peacemaker court",
+   "Wampum record house",
+   "Two Row renewal, Tkaronto",
+   "Portage tolls, Onguiaahra",
+   "Adopted into a clan",
+   "Treaty Zone council, Allegheny"
+  ],
+  "mexica|economy": [
+   "Tlatelolco market day",
+   "Paying in cacao",
+   "Wage day: the hand-given cloth",
+   "Pochteca house: voyage review",
+   "Pochteca exchange: the spoken close",
+   "Silver Route office, Acapolco",
+   "Tribute hall, Tlacopan",
+   "Loan reading (counting house)",
+   "Amanteca featherwork boutique"
+  ],
+  "mexica|interiors": [
+   "Tower flat: living room",
+   "Kitchen: metate and induction comal",
+   "Temazcal bath",
+   "Child's room",
+   "Office floor (seismic engineers)",
+   "Chocolate house",
+   "Calpolli school classroom",
+   "Ehecatl temple interior",
+   "Calpolli hospital ward"
+  ],
+  "inca|economy": [
+   "Storehouse allotment",
+   "Labour-credit cord",
+   "Ayni work day",
+   "Paying at a stall",
+   "State dining hall",
+   "Qollqa district",
+   "Vertical archipelago freight",
+   "Rimaq trade house",
+   "Export silver and lithium"
+  ],
+  "inca|interiors": [
+   "Kancha courtyard home",
+   "Kitchen: q'oncha stove",
+   "Sleeping room niches",
+   "Terrace office",
+   "Storehouse ministry desk",
+   "Qorikancha inner court",
+   "Classroom: yupana and cords",
+   "Hospital ward",
+   "Cavern club bar"
+  ],
+  "maya|economy": [
+   "Paying in kakaw, bean change",
+   "Draw-rights exchange",
+   "North-coast salt at dawn",
+   "Weavers' cooperative, pati cloth",
+   "Night shift, heat hours",
+   "Henequen drought cooperative",
+   "Cacao levy, Chontalpa",
+   "Visitor water wristbands",
+   "Kusamil free port"
+  ],
+  "maya|interiors": [
+   "Tower flat, east-wall altar",
+   "Hammock room at night",
+   "Kitchen: comal and cistern",
+   "Trading-house office, dawn",
+   "Temple hall, sacred zone",
+   "Night reading room",
+   "Heat clinic",
+   "Classroom: beans and sticks",
+   "Market hall at dawn"
+  ],
+  "haud|economy": [
+   "Paying side by side, in tallies",
+   "Exchange desk, Tkaronto port",
+   "Woods-grown ginseng",
+   "Mass-timber works",
+   "Turbine hall, Onguiaahra",
+   "Carrying-place freight toll",
+   "Clan mothers allot the fields",
+   "Export contract woven as a belt",
+   "Mohawk ironworkers abroad"
+  ],
+  "haud|interiors": [
+   "Clan house: the hearth line",
+   "Grandmother's compartment",
+   "Two families, one hearth",
+   "Store room: corn and beans",
+   "Teenager's alcove",
+   "Cooperative office, cradleboard",
+   "Clinic: three generations",
+   "Immersion class, model longhouse",
+   "House council, hearth hall"
+  ],
+  "inca|eco_p1": [
+   "Storehouse allotment",
+   "Labour-credit cord",
+   "Ayni work day",
+   "Paying at a stall",
+   "State dining hall",
+   "Qollqa district",
+   "Vertical archipelago freight",
+   "Rimaq trade house",
+   "Export silver and lithium"
+  ],
+  "inca|eco_p6": [
+   "Storehouse allotment",
+   "Labour-credit cord",
+   "Ayni work day",
+   "Paying at a stall",
+   "State dining hall",
+   "Qollqa district",
+   "Vertical archipelago freight",
+   "Rimaq trade house",
+   "Export silver and lithium"
+  ],
+  "inca|eco_p9": [
+   "Storehouse allotment",
+   "Labour-credit cord",
+   "Ayni work day",
+   "Paying at a stall",
+   "State dining hall",
+   "Qollqa district",
+   "Vertical archipelago freight",
+   "Rimaq trade house",
+   "Export silver and lithium"
+  ],
+  "inca|int_p4": [
+   "Kancha courtyard home",
+   "Kitchen: q'oncha stove",
+   "Sleeping room niches",
+   "Terrace office",
+   "Storehouse ministry desk",
+   "Qorikancha inner court",
+   "Classroom: yupana and cords",
+   "Hospital ward",
+   "Cavern club bar"
+  ],
+  "inca|int_p9": [
+   "Kancha courtyard home",
+   "Kitchen: q'oncha stove",
+   "Sleeping room niches",
+   "Terrace office",
+   "Storehouse ministry desk",
+   "Qorikancha inner court",
+   "Classroom: yupana and cords",
+   "Hospital ward",
+   "Cavern club bar"
+  ],
+  "maya|eco_p5": [
+   "Paying in kakaw, bean change",
+   "Draw-rights exchange",
+   "North-coast salt at dawn",
+   "Weavers' cooperative, pati cloth",
+   "Night shift, heat hours",
+   "Henequen drought cooperative",
+   "Cacao levy, Chontalpa",
+   "Visitor water wristbands",
+   "Kusamil free port"
+  ],
+  "maya|eco_p9": [
+   "Paying in kakaw, bean change",
+   "Draw-rights exchange",
+   "North-coast salt at dawn",
+   "Weavers' cooperative, pati cloth",
+   "Night shift, heat hours",
+   "Henequen drought cooperative",
+   "Cacao levy, Chontalpa",
+   "Visitor water wristbands",
+   "Kusamil free port"
+  ],
+  "maya|int_p1": [
+   "Tower flat, east-wall altar",
+   "Hammock room at night",
+   "Kitchen: comal and cistern",
+   "Trading-house office, dawn",
+   "Temple hall, sacred zone",
+   "Night reading room",
+   "Heat clinic",
+   "Classroom: beans and sticks",
+   "Market hall at dawn"
+  ],
+  "maya|int_p3": [
+   "Tower flat, east-wall altar",
+   "Hammock room at night",
+   "Kitchen: comal and cistern",
+   "Trading-house office, dawn",
+   "Temple hall, sacred zone",
+   "Night reading room",
+   "Heat clinic",
+   "Classroom: beans and sticks",
+   "Market hall at dawn"
+  ],
+  "maya|int_p8": [
+   "Tower flat, east-wall altar",
+   "Hammock room at night",
+   "Kitchen: comal and cistern",
+   "Trading-house office, dawn",
+   "Temple hall, sacred zone",
+   "Night reading room",
+   "Heat clinic",
+   "Classroom: beans and sticks",
+   "Market hall at dawn"
+  ],
+  "maya|int_p9": [
+   "Tower flat, east-wall altar",
+   "Hammock room at night",
+   "Kitchen: comal and cistern",
+   "Trading-house office, dawn",
+   "Temple hall, sacred zone",
+   "Night reading room",
+   "Heat clinic",
+   "Classroom: beans and sticks",
+   "Market hall at dawn"
+  ],
+  "mexica|eco_p1": [
+   "Tlatelolco market day",
+   "Paying in cacao",
+   "Wage day: the hand-given cloth",
+   "Pochteca house: voyage review",
+   "Pochteca exchange: the spoken close",
+   "Silver Route office, Acapolco",
+   "Tribute hall, Tlacopan",
+   "Loan reading (counting house)",
+   "Amanteca featherwork boutique"
+  ],
+  "mexica|eco_p2": [
+   "Tlatelolco market day",
+   "Paying in cacao",
+   "Wage day: the hand-given cloth",
+   "Pochteca house: voyage review",
+   "Pochteca exchange: the spoken close",
+   "Silver Route office, Acapolco",
+   "Tribute hall, Tlacopan",
+   "Loan reading (counting house)",
+   "Amanteca featherwork boutique"
+  ],
+  "mexica|eco_p3": [
+   "Tlatelolco market day",
+   "Paying in cacao",
+   "Wage day: the hand-given cloth",
+   "Pochteca house: voyage review",
+   "Pochteca exchange: the spoken close",
+   "Silver Route office, Acapolco",
+   "Tribute hall, Tlacopan",
+   "Loan reading (counting house)",
+   "Amanteca featherwork boutique"
+  ],
+  "mexica|eco_p4": [
+   "Tlatelolco market day",
+   "Paying in cacao",
+   "Wage day: the hand-given cloth",
+   "Pochteca house: voyage review",
+   "Pochteca exchange: the spoken close",
+   "Silver Route office, Acapolco",
+   "Tribute hall, Tlacopan",
+   "Loan reading (counting house)",
+   "Amanteca featherwork boutique"
+  ],
+  "mexica|eco_p6": [
+   "Tlatelolco market day",
+   "Paying in cacao",
+   "Wage day: the hand-given cloth",
+   "Pochteca house: voyage review",
+   "Pochteca exchange: the spoken close",
+   "Silver Route office, Acapolco",
+   "Tribute hall, Tlacopan",
+   "Loan reading (counting house)",
+   "Amanteca featherwork boutique"
+  ],
+  "mexica|eco_p7": [
+   "Tlatelolco market day",
+   "Paying in cacao",
+   "Wage day: the hand-given cloth",
+   "Pochteca house: voyage review",
+   "Pochteca exchange: the spoken close",
+   "Silver Route office, Acapolco",
+   "Tribute hall, Tlacopan",
+   "Loan reading (counting house)",
+   "Amanteca featherwork boutique"
+  ],
+  "mexica|eco_p8": [
+   "Tlatelolco market day",
+   "Paying in cacao",
+   "Wage day: the hand-given cloth",
+   "Pochteca house: voyage review",
+   "Pochteca exchange: the spoken close",
+   "Silver Route office, Acapolco",
+   "Tribute hall, Tlacopan",
+   "Loan reading (counting house)",
+   "Amanteca featherwork boutique"
+  ],
+  "mexica|int_p5": [
+   "Tower flat: living room",
+   "Kitchen: metate and induction comal",
+   "Temazcal bath",
+   "Child's room",
+   "Office floor (seismic engineers)",
+   "Chocolate house",
+   "Calpolli school classroom",
+   "Ehecatl temple interior",
+   "Calpolli hospital ward"
+  ],
+  "mexica|int_p6": [
+   "Tower flat: living room",
+   "Kitchen: metate and induction comal",
+   "Temazcal bath",
+   "Child's room",
+   "Office floor (seismic engineers)",
+   "Chocolate house",
+   "Calpolli school classroom",
+   "Ehecatl temple interior",
+   "Calpolli hospital ward"
+  ],
+  "mexica|int_p8": [
+   "Tower flat: living room",
+   "Kitchen: metate and induction comal",
+   "Temazcal bath",
+   "Child's room",
+   "Office floor (seismic engineers)",
+   "Chocolate house",
+   "Calpolli school classroom",
+   "Ehecatl temple interior",
+   "Calpolli hospital ward"
+  ],
+  "maya|int_p2": [
+   "Tower flat, east-wall altar",
+   "Hammock room at night",
+   "Kitchen: comal and cistern",
+   "Trading-house office, dawn",
+   "Temple hall, sacred zone",
+   "Night reading room",
+   "Heat clinic",
+   "Classroom: beans and sticks",
+   "Market hall at dawn"
+  ],
+  "mexica|int_p4": [
+   "Tower flat: living room",
+   "Kitchen: metate and induction comal",
+   "Temazcal bath",
+   "Child's room",
+   "Office floor (seismic engineers)",
+   "Chocolate house",
+   "Calpolli school classroom",
+   "Ehecatl temple interior",
+   "Calpolli hospital ward"
+  ],
+  "mexica|int_p9": [
+   "Tower flat: living room",
+   "Kitchen: metate and induction comal",
+   "Temazcal bath",
+   "Child's room",
+   "Office floor (seismic engineers)",
+   "Chocolate house",
+   "Calpolli school classroom",
+   "Ehecatl temple interior",
+   "Calpolli hospital ward"
+  ],
+  "haud|int_p1": [
+   "Clan house: the hearth line",
+   "Grandmother's compartment",
+   "Two families, one hearth",
+   "Store room: corn and beans",
+   "Teenager's alcove",
+   "Cooperative office, cradleboard",
+   "Clinic: three generations",
+   "Immersion class, model longhouse",
+   "House council, hearth hall"
+  ],
+  "haud|int_p3": [
+   "Clan house: the hearth line",
+   "Grandmother's compartment",
+   "Two families, one hearth",
+   "Store room: corn and beans",
+   "Teenager's alcove",
+   "Cooperative office, cradleboard",
+   "Clinic: three generations",
+   "Immersion class, model longhouse",
+   "House council, hearth hall"
+  ],
+  "haud|int_p8": [
+   "Clan house: the hearth line",
+   "Grandmother's compartment",
+   "Two families, one hearth",
+   "Store room: corn and beans",
+   "Teenager's alcove",
+   "Cooperative office, cradleboard",
+   "Clinic: three generations",
+   "Immersion class, model longhouse",
+   "House council, hearth hall"
+  ],
+  "haud|int_p9": [
+   "Clan house: the hearth line",
+   "Grandmother's compartment",
+   "Two families, one hearth",
+   "Store room: corn and beans",
+   "Teenager's alcove",
+   "Cooperative office, cradleboard",
+   "Clinic: three generations",
+   "Immersion class, model longhouse",
+   "House council, hearth hall"
+  ],
+  "haud|eco_p5": [
+   "Paying side by side, in tallies",
+   "Exchange desk, Tkaronto port",
+   "Woods-grown ginseng",
+   "Mass-timber works",
+   "Turbine hall, Onguiaahra",
+   "Carrying-place freight toll",
+   "Clan mothers allot the fields",
+   "Export contract woven as a belt",
+   "Mohawk ironworkers abroad"
+  ],
+  "haud|int_p6": [
+   "Clan house: the hearth line",
+   "Grandmother's compartment",
+   "Two families, one hearth",
+   "Store room: corn and beans",
+   "Teenager's alcove",
+   "Cooperative office, cradleboard",
+   "Clinic: three generations",
+   "Immersion class, model longhouse",
+   "House council, hearth hall"
+  ],
+  "mexica|atlas_above": [
+   "The Valley of Mexico from orbit",
+   "Dawn over the volcanoes",
+   "Approach: the Tetzcoco causeway",
+   "At skyline height",
+   "The sacred zone from the air",
+   "Nonoalco interchange from above",
+   "The city from Lake Texcoco",
+   "Dusk over the Xochimilco chinampas",
+   "Night skyline from the north"
+  ],
+  "mexica|atlas_districts": [
+   "Old core: the Island",
+   "Business district: Tlatelolco",
+   "Market streets",
+   "University quarter: Coyohuacan",
+   "Freight port: Azcapotzalco",
+   "Working tower belt: Ecatepec",
+   "Waterfront towers: Iztapalapa",
+   "Chapoltepec park and terraces",
+   "City edge: Cuauhtitlan"
+  ],
+  "mexica|atlas_people": [
+   "Shift start: a working calpolli",
+   "Quiet wealth: Tlacopan",
+   "Four generations",
+   "Chinampa crew, Xochimilco",
+   "Students: a Purepecha classmate",
+   "Tlaxcaltec family",
+   "Maya and Andean traders",
+   "Atlantic Republic and Maynila residents",
+   "Chinese-Mexica family"
+  ],
+  "mexica|atlas_daynight": [
+   "4:30 Pre-dawn barges",
+   "6:20 Dawn on the roof garden",
+   "7:45 School run",
+   "13:30 Midday meal",
+   "16:30 Afternoon downpour",
+   "18:00 Evening rush",
+   "19:00 Dusk",
+   "22:30 Night out",
+   "2:30 Late night"
+  ],
+  "inca|atlas_above": [
+   "The Qosqo valley from orbit",
+   "The puma plan from the air",
+   "Aerial dusk down the valley",
+   "At skyline height: Wanchaq",
+   "Approach: rack railway and royal road",
+   "Skyline from the southern rim",
+   "Night skyline, moonlit glacier",
+   "The Qorikancha from the air",
+   "Wanchaq interchange from above"
+  ],
+  "inca|atlas_districts": [
+   "Old core: Hanan Qosqo",
+   "Business district: Wanchaq",
+   "University quarter: Toqokachi",
+   "Rail and storehouses: Qayra",
+   "Market district: Rimaqpampa",
+   "Working towers: Larapa",
+   "Waterfront: the Huatanay channel",
+   "Saqsaywaman park and panaca terraces",
+   "City edge: Rumiqolqa gate"
+  ],
+  "inca|atlas_people": [
+   "Shift change at Qayra",
+   "A royal-descent family",
+   "Four generations",
+   "Students: Mapuche and Kitu classmates",
+   "A coastal family from Rimaq",
+   "Aymara traders",
+   "Amazonian families in Larapa",
+   "Visitors: China and the Philippines",
+   "Retired elders at dice"
+  ],
+  "inca|atlas_daynight": [
+   "4:45 Pre-dawn freight",
+   "6:15 Dawn: k'intu to the apu",
+   "7:40 Sweeping the ceque line",
+   "12:45 Midday on the terrace",
+   "15:30 Afternoon looms, dry wind",
+   "17:45 Evening rush: the gondola",
+   "18:20 Dusk on the Huatanay",
+   "22:00 Night out: chicha street",
+   "2:30 Late night, frost"
+  ],
+  "maya|atlas_above": [
+   "The northern plain from orbit",
+   "Aerial dawn",
+   "Aerial dusk over the western plain",
+   "At skyline height",
+   "Approach by sacbe and road",
+   "Skyline from the dry plain",
+   "Night skyline",
+   "The sacred zone from the air",
+   "Itzimná interchange from above"
+  ],
+  "maya|atlas_districts": [
+   "Old core: T'Hó",
+   "Market district: K'iwik",
+   "Business district: Chuburná",
+   "University quarter: Cholul",
+   "Harbour and water works: Chicxulub",
+   "Low-income towers: Kanasín",
+   "Middle-income towers and cenote park: Caucel",
+   "High-income garden courts: Temozón",
+   "The dry edge: Tecoh"
+  ],
+  "maya|atlas_people": [
+   "Dawn shift: Kanasín",
+   "Trading-house family: Chuburná",
+   "Four generations",
+   "Students: Cholul",
+   "K'iche' family from Q'umarkaj",
+   "Mexican residents",
+   "Caribbean dockworkers: Chicxulub",
+   "Kusamil islanders",
+   "Visitors from Columbia and Brazil"
+  ],
+  "maya|atlas_daynight": [
+   "4:30 Pre-dawn water queue",
+   "5:20 Sunrise market",
+   "6:15 School run",
+   "10:40 Heat-hours rush",
+   "13:00 Heat hours",
+   "16:15 The second morning",
+   "18:30 Dusk",
+   "21:30 Night out",
+   "1:30 Late night"
+  ],
+  "haud|atlas_above": [
+   "Onondaga Lake and the corridor from orbit",
+   "Winter: snow on the rows",
+   "Summer: the greenways in leaf",
+   "At roof height",
+   "Approach by corridor rail",
+   "From the lake ferry",
+   "Lake End interchange from above",
+   "The pine grove and the council ground",
+   "Night skyline from the southern hills"
+  ],
+  "haud|atlas_districts": [
+   "Council ground edge",
+   "Salt Springs treaty quarter",
+   "Clan-house rows",
+   "University on the south hill",
+   "Harbour and ferry quarter, Lake End",
+   "Mass-timber works, west shore",
+   "Market street",
+   "Onondaga Creek greenway",
+   "Edge of the corridor"
+  ],
+  "haud|atlas_people": [
+   "A clan house at its door",
+   "Morning tram stop, eastern rows",
+   "Elders",
+   "University students",
+   "Shift change at the timber works",
+   "Abenaki and Mahican families",
+   "Quebec and New England households",
+   "Chinese ginseng buyers",
+   "An Anishinaabe-Onondaga family"
+  ],
+  "haud|atlas_daynight": [
+   "3:50 Pre-dawn at the market dock",
+   "4:50 Sunrise on the lake",
+   "7:40 School morning",
+   "12:10 Midday in the hearth hall",
+   "15:30 Lacrosse practice",
+   "17:10 Evening rush, Lake End",
+   "19:30 Dusk over the rows",
+   "21:30 Night out: a social dance",
+   "1:30 Late night"
+  ],
+  "mexica|atlas_transport": [
+   "Causeway maglev, over the lake",
+   "Elevated rail platform",
+   "Cable-car cabin and its station",
+   "Water-bus cabin",
+   "Serpent incline",
+   "Vertical bus",
+   "Cargo trike",
+   "Silver Route port hall, Acapolco",
+   "Night tram, Tlacopan causeway"
+  ],
+  "mexica|atlas_seasons": [
+   "January dawn: the dry cold",
+   "Toxcatl in the cold season",
+   "May heat: the lake at its lowest",
+   "First rains",
+   "Peak rains: an afternoon storm",
+   "End of the rains: the flower harvest",
+   "October: the lake at its highest",
+   "Izcalli: the yearly fire",
+   "Nemontemi: the empty days"
+  ],
+  "mexica|atlas_tourists": [
+   "Visitors at the Templo Mayor",
+   "Chinampa visit, Xochimilco",
+   "Pilgrims at Cholollan",
+   "Arriving at Acapolco",
+   "A calpolli guest house",
+   "A guide and her group, Tlatelolco",
+   "Featherwork stalls, Amantlan",
+   "Arrival hall, Nonoalco",
+   "Tour boat on the Island canals"
+  ],
+  "mexica|fix_districts_p2": [
+   "Old core: the Island",
+   "Business district: Tlatelolco",
+   "Market streets",
+   "University quarter: Coyohuacan",
+   "Freight port: Azcapotzalco",
+   "Working tower belt: Ecatepec",
+   "Waterfront towers: Iztapalapa",
+   "Chapoltepec park and terraces",
+   "City edge: Cuauhtitlan"
+  ],
+  "mexica|fix_districts_p5": [
+   "Old core: the Island",
+   "Business district: Tlatelolco",
+   "Market streets",
+   "University quarter: Coyohuacan",
+   "Freight port: Azcapotzalco",
+   "Working tower belt: Ecatepec",
+   "Waterfront towers: Iztapalapa",
+   "Chapoltepec park and terraces",
+   "City edge: Cuauhtitlan"
+  ],
+  "mexica|fix_districts_p9": [
+   "Old core: the Island",
+   "Business district: Tlatelolco",
+   "Market streets",
+   "University quarter: Coyohuacan",
+   "Freight port: Azcapotzalco",
+   "Working tower belt: Ecatepec",
+   "Waterfront towers: Iztapalapa",
+   "Chapoltepec park and terraces",
+   "City edge: Cuauhtitlan"
+  ],
+  "mexica|fix_above_p2": [
+   "The Valley of Mexico from orbit",
+   "Dawn over the volcanoes",
+   "Approach: the Tetzcoco causeway",
+   "At skyline height",
+   "The sacred zone from the air",
+   "Nonoalco interchange from above",
+   "The city from Lake Texcoco",
+   "Dusk over the Xochimilco chinampas",
+   "Night skyline from the north"
+  ],
+  "mexica|fix_above_p3": [
+   "The Valley of Mexico from orbit",
+   "Dawn over the volcanoes",
+   "Approach: the Tetzcoco causeway",
+   "At skyline height",
+   "The sacred zone from the air",
+   "Nonoalco interchange from above",
+   "The city from Lake Texcoco",
+   "Dusk over the Xochimilco chinampas",
+   "Night skyline from the north"
+  ],
+  "mexica|fix_above_p8": [
+   "The Valley of Mexico from orbit",
+   "Dawn over the volcanoes",
+   "Approach: the Tetzcoco causeway",
+   "At skyline height",
+   "The sacred zone from the air",
+   "Nonoalco interchange from above",
+   "The city from Lake Texcoco",
+   "Dusk over the Xochimilco chinampas",
+   "Night skyline from the north"
+  ],
+  "mexica|fix_above_p9": [
+   "The Valley of Mexico from orbit",
+   "Dawn over the volcanoes",
+   "Approach: the Tetzcoco causeway",
+   "At skyline height",
+   "The sacred zone from the air",
+   "Nonoalco interchange from above",
+   "The city from Lake Texcoco",
+   "Dusk over the Xochimilco chinampas",
+   "Night skyline from the north"
+  ],
+  "mexica|fix_above_p5": [
+   "The Valley of Mexico from orbit",
+   "Dawn over the volcanoes",
+   "Approach: the Tetzcoco causeway",
+   "At skyline height",
+   "The sacred zone from the air",
+   "Nonoalco interchange from above",
+   "The city from Lake Texcoco",
+   "Dusk over the Xochimilco chinampas",
+   "Night skyline from the north"
+  ],
+  "mexica|fix_above_p6": [
+   "The Valley of Mexico from orbit",
+   "Dawn over the volcanoes",
+   "Approach: the Tetzcoco causeway",
+   "At skyline height",
+   "The sacred zone from the air",
+   "Nonoalco interchange from above",
+   "The city from Lake Texcoco",
+   "Dusk over the Xochimilco chinampas",
+   "Night skyline from the north"
+  ],
+  "mexica|fix_above_p7": [
+   "The Valley of Mexico from orbit",
+   "Dawn over the volcanoes",
+   "Approach: the Tetzcoco causeway",
+   "At skyline height",
+   "The sacred zone from the air",
+   "Nonoalco interchange from above",
+   "The city from Lake Texcoco",
+   "Dusk over the Xochimilco chinampas",
+   "Night skyline from the north"
+  ],
+  "mexica|fix_daynight_p8": [
+   "4:30 Pre-dawn barges",
+   "6:20 Dawn on the roof garden",
+   "7:45 School run",
+   "13:30 Midday meal",
+   "16:30 Afternoon downpour",
+   "18:00 Evening rush",
+   "19:00 Dusk",
+   "22:30 Night out",
+   "2:30 Late night"
+  ],
+  "mexica|fix_people_p3": [
+   "Shift start: a working calpolli",
+   "Quiet wealth: Tlacopan",
+   "Four generations",
+   "Chinampa crew, Xochimilco",
+   "Students: a Purepecha classmate",
+   "Tlaxcaltec family",
+   "Maya and Andean traders",
+   "Atlantic Republic and Maynila residents",
+   "Chinese-Mexica family"
+  ],
+  "mexica|fix_people_p9": [
+   "Shift start: a working calpolli",
+   "Quiet wealth: Tlacopan",
+   "Four generations",
+   "Chinampa crew, Xochimilco",
+   "Students: a Purepecha classmate",
+   "Tlaxcaltec family",
+   "Maya and Andean traders",
+   "Atlantic Republic and Maynila residents",
+   "Chinese-Mexica family"
+  ],
+  "mexica|fix2_above_p3": [
+   "The Valley of Mexico from orbit",
+   "Dawn over the volcanoes",
+   "Approach: the Tetzcoco causeway",
+   "At skyline height",
+   "The sacred zone from the air",
+   "Nonoalco interchange from above",
+   "The city from Lake Texcoco",
+   "Dusk over the Xochimilco chinampas",
+   "Night skyline from the north"
+  ],
+  "mexica|fix2_people_p3": [
+   "Shift start: a working calpolli",
+   "Quiet wealth: Tlacopan",
+   "Four generations",
+   "Chinampa crew, Xochimilco",
+   "Students: a Purepecha classmate",
+   "Tlaxcaltec family",
+   "Maya and Andean traders",
+   "Atlantic Republic and Maynila residents",
+   "Chinese-Mexica family"
+  ],
+  "inca|atlas_transport": [
+   "Rack railway: carriage and rim halt",
+   "Gondola cabin and its station",
+   "Cable freight to the qollqa",
+   "Chasqui relay hall",
+   "Titicaca catamaran, Chukiwitu",
+   "High airship cabin",
+   "Rimaq port hall",
+   "Night tram",
+   "Wanchaq interchange concourse"
+  ],
+  "inca|atlas_seasons": [
+   "Early June: Qoyllur Rit'i",
+   "June solstice: Inti Raymi frost",
+   "July: the dry terraces",
+   "September: potato sowing",
+   "October: the first rain",
+   "December: the glacier melt",
+   "January: height of the rains",
+   "February: Pukllay, the rain play",
+   "May: the maize harvest"
+  ],
+  "inca|atlas_tourists": [
+   "Visitors at Saqsaywaman",
+   "The Qorikancha from outside",
+   "Moray terraces",
+   "Rimaq beach and port",
+   "An ayllu guest house",
+   "A guide and her group",
+   "Textile stalls, Chinchero",
+   "Arrival hall, Karmenqa",
+   "Rack-railway tour to Pisaq"
+  ],
+  "maya|atlas_transport": [
+   "Sacbe metro carriage at a platform",
+   "Itzimná interchange concourse",
+   "Tricycle taxi",
+   "Water convoy tanker cab",
+   "Kusamil hydrofoil cabin",
+   "Wing-sail coaster deck",
+   "Highland coach to Q'umarkaj",
+   "Festival canoe, Kusamil channel",
+   "Night sacbe train"
+  ],
+  "maya|atlas_seasons": [
+   "January: the cool norte",
+   "20 March: the equinox serpent",
+   "23-27 March: the Wayeb' empty days",
+   "April: the burn, late dry season",
+   "May: the heat peak, white sky",
+   "June: the rains fail",
+   "1 July: the first soaking rain",
+   "September: hurricane season sky",
+   "November: harvest of the dry milpa"
+  ],
+  "maya|atlas_tourists": [
+   "Visitors at Chichén: the Caracol and the Castillo",
+   "The Ix Chel shrine, Kusamil",
+   "The Kusamil ferry quay",
+   "A cenote park on the Ring",
+   "A courtyard guesthouse",
+   "A guide and her group, T'Hó",
+   "Textile and honey stalls",
+   "Arrival hall, Chichén",
+   "Tour hammock-boat, Celestún"
+  ],
+  "inca|fix_above_p2": [
+   "The Qosqo valley from orbit",
+   "The puma plan from the air",
+   "Aerial dusk down the valley",
+   "At skyline height: Wanchaq",
+   "Approach: rack railway and royal road",
+   "Skyline from the southern rim",
+   "Night skyline, moonlit glacier",
+   "The Qorikancha from the air",
+   "Wanchaq interchange from above"
+  ],
+  "inca|fix_above_p4": [
+   "The Qosqo valley from orbit",
+   "The puma plan from the air",
+   "Aerial dusk down the valley",
+   "At skyline height: Wanchaq",
+   "Approach: rack railway and royal road",
+   "Skyline from the southern rim",
+   "Night skyline, moonlit glacier",
+   "The Qorikancha from the air",
+   "Wanchaq interchange from above"
+  ],
+  "inca|fix_above_p8": [
+   "The Qosqo valley from orbit",
+   "The puma plan from the air",
+   "Aerial dusk down the valley",
+   "At skyline height: Wanchaq",
+   "Approach: rack railway and royal road",
+   "Skyline from the southern rim",
+   "Night skyline, moonlit glacier",
+   "The Qorikancha from the air",
+   "Wanchaq interchange from above"
+  ],
+  "inca|fix_above_p9": [
+   "The Qosqo valley from orbit",
+   "The puma plan from the air",
+   "Aerial dusk down the valley",
+   "At skyline height: Wanchaq",
+   "Approach: rack railway and royal road",
+   "Skyline from the southern rim",
+   "Night skyline, moonlit glacier",
+   "The Qorikancha from the air",
+   "Wanchaq interchange from above"
+  ],
+  "inca|fix_districts_p1": [
+   "Old core: Hanan Qosqo",
+   "Business district: Wanchaq",
+   "University quarter: Toqokachi",
+   "Rail and storehouses: Qayra",
+   "Market district: Rimaqpampa",
+   "Working towers: Larapa",
+   "Waterfront: the Huatanay channel",
+   "Saqsaywaman park and panaca terraces",
+   "City edge: Rumiqolqa gate"
+  ],
+  "inca|fix_districts_p4": [
+   "Old core: Hanan Qosqo",
+   "Business district: Wanchaq",
+   "University quarter: Toqokachi",
+   "Rail and storehouses: Qayra",
+   "Market district: Rimaqpampa",
+   "Working towers: Larapa",
+   "Waterfront: the Huatanay channel",
+   "Saqsaywaman park and panaca terraces",
+   "City edge: Rumiqolqa gate"
+  ],
+  "inca|fix_daynight_p1": [
+   "4:45 Pre-dawn freight",
+   "6:15 Dawn: k'intu to the apu",
+   "7:40 Sweeping the ceque line",
+   "12:45 Midday on the terrace",
+   "15:30 Afternoon looms, dry wind",
+   "17:45 Evening rush: the gondola",
+   "18:20 Dusk on the Huatanay",
+   "22:00 Night out: chicha street",
+   "2:30 Late night, frost"
+  ],
+  "inca|fix_daynight_p2": [
+   "4:45 Pre-dawn freight",
+   "6:15 Dawn: k'intu to the apu",
+   "7:40 Sweeping the ceque line",
+   "12:45 Midday on the terrace",
+   "15:30 Afternoon looms, dry wind",
+   "17:45 Evening rush: the gondola",
+   "18:20 Dusk on the Huatanay",
+   "22:00 Night out: chicha street",
+   "2:30 Late night, frost"
+  ],
+  "inca|fix_daynight_p4": [
+   "4:45 Pre-dawn freight",
+   "6:15 Dawn: k'intu to the apu",
+   "7:40 Sweeping the ceque line",
+   "12:45 Midday on the terrace",
+   "15:30 Afternoon looms, dry wind",
+   "17:45 Evening rush: the gondola",
+   "18:20 Dusk on the Huatanay",
+   "22:00 Night out: chicha street",
+   "2:30 Late night, frost"
+  ],
+  "inca|fix_daynight_p7": [
+   "4:45 Pre-dawn freight",
+   "6:15 Dawn: k'intu to the apu",
+   "7:40 Sweeping the ceque line",
+   "12:45 Midday on the terrace",
+   "15:30 Afternoon looms, dry wind",
+   "17:45 Evening rush: the gondola",
+   "18:20 Dusk on the Huatanay",
+   "22:00 Night out: chicha street",
+   "2:30 Late night, frost"
+  ],
+  "inca|fix_daynight_p9": [
+   "4:45 Pre-dawn freight",
+   "6:15 Dawn: k'intu to the apu",
+   "7:40 Sweeping the ceque line",
+   "12:45 Midday on the terrace",
+   "15:30 Afternoon looms, dry wind",
+   "17:45 Evening rush: the gondola",
+   "18:20 Dusk on the Huatanay",
+   "22:00 Night out: chicha street",
+   "2:30 Late night, frost"
+  ],
+  "inca|fix_daynight_p6": [
+   "4:45 Pre-dawn freight",
+   "6:15 Dawn: k'intu to the apu",
+   "7:40 Sweeping the ceque line",
+   "12:45 Midday on the terrace",
+   "15:30 Afternoon looms, dry wind",
+   "17:45 Evening rush: the gondola",
+   "18:20 Dusk on the Huatanay",
+   "22:00 Night out: chicha street",
+   "2:30 Late night, frost"
+  ],
+  "inca|fix_daynight_p8": [
+   "4:45 Pre-dawn freight",
+   "6:15 Dawn: k'intu to the apu",
+   "7:40 Sweeping the ceque line",
+   "12:45 Midday on the terrace",
+   "15:30 Afternoon looms, dry wind",
+   "17:45 Evening rush: the gondola",
+   "18:20 Dusk on the Huatanay",
+   "22:00 Night out: chicha street",
+   "2:30 Late night, frost"
+  ],
+  "inca|fix_people_p4": [
+   "Shift change at Qayra",
+   "A royal-descent family",
+   "Four generations",
+   "Students: Mapuche and Kitu classmates",
+   "A coastal family from Rimaq",
+   "Aymara traders",
+   "Amazonian families in Larapa",
+   "Visitors: China and the Philippines",
+   "Retired elders at dice"
+  ],
+  "inca|fix_people_p6": [
+   "Shift change at Qayra",
+   "A royal-descent family",
+   "Four generations",
+   "Students: Mapuche and Kitu classmates",
+   "A coastal family from Rimaq",
+   "Aymara traders",
+   "Amazonian families in Larapa",
+   "Visitors: China and the Philippines",
+   "Retired elders at dice"
+  ],
+  "inca|fix_people_p9": [
+   "Shift change at Qayra",
+   "A royal-descent family",
+   "Four generations",
+   "Students: Mapuche and Kitu classmates",
+   "A coastal family from Rimaq",
+   "Aymara traders",
+   "Amazonian families in Larapa",
+   "Visitors: China and the Philippines",
+   "Retired elders at dice"
+  ],
+  "haud|fix_districts_p2": [
+   "Council ground edge",
+   "Salt Springs treaty quarter",
+   "Clan-house rows",
+   "University on the south hill",
+   "Harbour and ferry quarter, Lake End",
+   "Mass-timber works, west shore",
+   "Market street",
+   "Onondaga Creek greenway",
+   "Edge of the corridor"
+  ],
+  "haud|fix_districts_p5": [
+   "Council ground edge",
+   "Salt Springs treaty quarter",
+   "Clan-house rows",
+   "University on the south hill",
+   "Harbour and ferry quarter, Lake End",
+   "Mass-timber works, west shore",
+   "Market street",
+   "Onondaga Creek greenway",
+   "Edge of the corridor"
+  ],
+  "haud|fix_districts_p6": [
+   "Council ground edge",
+   "Salt Springs treaty quarter",
+   "Clan-house rows",
+   "University on the south hill",
+   "Harbour and ferry quarter, Lake End",
+   "Mass-timber works, west shore",
+   "Market street",
+   "Onondaga Creek greenway",
+   "Edge of the corridor"
+  ],
+  "haud|fix_districts_p8": [
+   "Council ground edge",
+   "Salt Springs treaty quarter",
+   "Clan-house rows",
+   "University on the south hill",
+   "Harbour and ferry quarter, Lake End",
+   "Mass-timber works, west shore",
+   "Market street",
+   "Onondaga Creek greenway",
+   "Edge of the corridor"
+  ],
+  "haud|fix_above_p7": [
+   "Onondaga Lake and the corridor from orbit",
+   "Winter: snow on the rows",
+   "Summer: the greenways in leaf",
+   "At roof height",
+   "Approach by corridor rail",
+   "From the lake ferry",
+   "Lake End interchange from above",
+   "The pine grove and the council ground",
+   "Night skyline from the southern hills"
+  ],
+  "maya|fix_above_p2": [
+   "The northern plain from orbit",
+   "Aerial dawn",
+   "Aerial dusk over the western plain",
+   "At skyline height",
+   "Approach by sacbe and road",
+   "Skyline from the dry plain",
+   "Night skyline",
+   "The sacred zone from the air",
+   "Itzimná interchange from above"
+  ],
+  "maya|fix_above_p5": [
+   "The northern plain from orbit",
+   "Aerial dawn",
+   "Aerial dusk over the western plain",
+   "At skyline height",
+   "Approach by sacbe and road",
+   "Skyline from the dry plain",
+   "Night skyline",
+   "The sacred zone from the air",
+   "Itzimná interchange from above"
+  ],
+  "maya|fix_above_p6": [
+   "The northern plain from orbit",
+   "Aerial dawn",
+   "Aerial dusk over the western plain",
+   "At skyline height",
+   "Approach by sacbe and road",
+   "Skyline from the dry plain",
+   "Night skyline",
+   "The sacred zone from the air",
+   "Itzimná interchange from above"
+  ],
+  "maya|fix_above_p9": [
+   "The northern plain from orbit",
+   "Aerial dawn",
+   "Aerial dusk over the western plain",
+   "At skyline height",
+   "Approach by sacbe and road",
+   "Skyline from the dry plain",
+   "Night skyline",
+   "The sacred zone from the air",
+   "Itzimná interchange from above"
+  ],
+  "maya|fix_districts_p6": [
+   "Old core: T'Hó",
+   "Market district: K'iwik",
+   "Business district: Chuburná",
+   "University quarter: Cholul",
+   "Harbour and water works: Chicxulub",
+   "Low-income towers: Kanasín",
+   "Middle-income towers and cenote park: Caucel",
+   "High-income garden courts: Temozón",
+   "The dry edge: Tecoh"
+  ],
+  "maya|fix_districts_p5": [
+   "Old core: T'Hó",
+   "Market district: K'iwik",
+   "Business district: Chuburná",
+   "University quarter: Cholul",
+   "Harbour and water works: Chicxulub",
+   "Low-income towers: Kanasín",
+   "Middle-income towers and cenote park: Caucel",
+   "High-income garden courts: Temozón",
+   "The dry edge: Tecoh"
+  ],
+  "maya|fix_people_p7": [
+   "Dawn shift: Kanasín",
+   "Trading-house family: Chuburná",
+   "Four generations",
+   "Students: Cholul",
+   "K'iche' family from Q'umarkaj",
+   "Mexican residents",
+   "Caribbean dockworkers: Chicxulub",
+   "Kusamil islanders",
+   "Visitors from Columbia and Brazil"
+  ],
+  "maya|fix_daynight_p3": [
+   "4:30 Pre-dawn water queue",
+   "5:20 Sunrise market",
+   "6:15 School run",
+   "10:40 Heat-hours rush",
+   "13:00 Heat hours",
+   "16:15 The second morning",
+   "18:30 Dusk",
+   "21:30 Night out",
+   "1:30 Late night"
+  ],
+  "maya|fix_daynight_p4": [
+   "4:30 Pre-dawn water queue",
+   "5:20 Sunrise market",
+   "6:15 School run",
+   "10:40 Heat-hours rush",
+   "13:00 Heat hours",
+   "16:15 The second morning",
+   "18:30 Dusk",
+   "21:30 Night out",
+   "1:30 Late night"
+  ],
+  "maya|fix_daynight_p6": [
+   "4:30 Pre-dawn water queue",
+   "5:20 Sunrise market",
+   "6:15 School run",
+   "10:40 Heat-hours rush",
+   "13:00 Heat hours",
+   "16:15 The second morning",
+   "18:30 Dusk",
+   "21:30 Night out",
+   "1:30 Late night"
+  ],
+  "inca|fix2_above_p8": [
+   "The Qosqo valley from orbit",
+   "The puma plan from the air",
+   "Aerial dusk down the valley",
+   "At skyline height: Wanchaq",
+   "Approach: rack railway and royal road",
+   "Skyline from the southern rim",
+   "Night skyline, moonlit glacier",
+   "The Qorikancha from the air",
+   "Wanchaq interchange from above"
+  ],
+  "mexica|fix_seasons_p3": [
+   "January dawn: the dry cold",
+   "Toxcatl in the cold season",
+   "May heat: the lake at its lowest",
+   "First rains",
+   "Peak rains: an afternoon storm",
+   "End of the rains: the flower harvest",
+   "October: the lake at its highest",
+   "Izcalli: the yearly fire",
+   "Nemontemi: the empty days"
+  ],
+  "mexica|fix_seasons_p4": [
+   "January dawn: the dry cold",
+   "Toxcatl in the cold season",
+   "May heat: the lake at its lowest",
+   "First rains",
+   "Peak rains: an afternoon storm",
+   "End of the rains: the flower harvest",
+   "October: the lake at its highest",
+   "Izcalli: the yearly fire",
+   "Nemontemi: the empty days"
+  ],
+  "mexica|fix_transport_p3": [
+   "Causeway maglev, over the lake",
+   "Elevated rail platform",
+   "Cable-car cabin and its station",
+   "Water-bus cabin",
+   "Serpent incline",
+   "Vertical bus",
+   "Cargo trike",
+   "Silver Route port hall, Acapolco",
+   "Night tram, Tlacopan causeway"
+  ],
+  "mexica|fix_transport_p8": [
+   "Causeway maglev, over the lake",
+   "Elevated rail platform",
+   "Cable-car cabin and its station",
+   "Water-bus cabin",
+   "Serpent incline",
+   "Vertical bus",
+   "Cargo trike",
+   "Silver Route port hall, Acapolco",
+   "Night tram, Tlacopan causeway"
+  ],
+  "mexica|fix_transport_p9": [
+   "Causeway maglev, over the lake",
+   "Elevated rail platform",
+   "Cable-car cabin and its station",
+   "Water-bus cabin",
+   "Serpent incline",
+   "Vertical bus",
+   "Cargo trike",
+   "Silver Route port hall, Acapolco",
+   "Night tram, Tlacopan causeway"
+  ],
+  "mexica|fix_tourists_p1": [
+   "Visitors at the Templo Mayor",
+   "Chinampa visit, Xochimilco",
+   "Pilgrims at Cholollan",
+   "Arriving at Acapolco",
+   "A calpolli guest house",
+   "A guide and her group, Tlatelolco",
+   "Featherwork stalls, Amantlan",
+   "Arrival hall, Nonoalco",
+   "Tour boat on the Island canals"
+  ],
+  "mexica|fix_tourists_p2": [
+   "Visitors at the Templo Mayor",
+   "Chinampa visit, Xochimilco",
+   "Pilgrims at Cholollan",
+   "Arriving at Acapolco",
+   "A calpolli guest house",
+   "A guide and her group, Tlatelolco",
+   "Featherwork stalls, Amantlan",
+   "Arrival hall, Nonoalco",
+   "Tour boat on the Island canals"
+  ],
+  "mexica|fix_tourists_p4": [
+   "Visitors at the Templo Mayor",
+   "Chinampa visit, Xochimilco",
+   "Pilgrims at Cholollan",
+   "Arriving at Acapolco",
+   "A calpolli guest house",
+   "A guide and her group, Tlatelolco",
+   "Featherwork stalls, Amantlan",
+   "Arrival hall, Nonoalco",
+   "Tour boat on the Island canals"
+  ],
+  "mexica|fix_tourists_p6": [
+   "Visitors at the Templo Mayor",
+   "Chinampa visit, Xochimilco",
+   "Pilgrims at Cholollan",
+   "Arriving at Acapolco",
+   "A calpolli guest house",
+   "A guide and her group, Tlatelolco",
+   "Featherwork stalls, Amantlan",
+   "Arrival hall, Nonoalco",
+   "Tour boat on the Island canals"
+  ],
+  "mexica|fix_tourists_p9": [
+   "Visitors at the Templo Mayor",
+   "Chinampa visit, Xochimilco",
+   "Pilgrims at Cholollan",
+   "Arriving at Acapolco",
+   "A calpolli guest house",
+   "A guide and her group, Tlatelolco",
+   "Featherwork stalls, Amantlan",
+   "Arrival hall, Nonoalco",
+   "Tour boat on the Island canals"
+  ],
+  "maya|fix_tourists_p3": [
+   "Visitors at Chichén: the Caracol and the Castillo",
+   "The Ix Chel shrine, Kusamil",
+   "The Kusamil ferry quay",
+   "A cenote park on the Ring",
+   "A courtyard guesthouse",
+   "A guide and her group, T'Hó",
+   "Textile and honey stalls",
+   "Arrival hall, Chichén",
+   "Tour hammock-boat, Celestún"
+  ],
+  "maya|fix_tourists_p8": [
+   "Visitors at Chichén: the Caracol and the Castillo",
+   "The Ix Chel shrine, Kusamil",
+   "The Kusamil ferry quay",
+   "A cenote park on the Ring",
+   "A courtyard guesthouse",
+   "A guide and her group, T'Hó",
+   "Textile and honey stalls",
+   "Arrival hall, Chichén",
+   "Tour hammock-boat, Celestún"
+  ],
+  "maya|fix_tourists_p9": [
+   "Visitors at Chichén: the Caracol and the Castillo",
+   "The Ix Chel shrine, Kusamil",
+   "The Kusamil ferry quay",
+   "A cenote park on the Ring",
+   "A courtyard guesthouse",
+   "A guide and her group, T'Hó",
+   "Textile and honey stalls",
+   "Arrival hall, Chichén",
+   "Tour hammock-boat, Celestún"
+  ],
+  "maya|fix_tourists_p6": [
+   "Visitors at Chichén: the Caracol and the Castillo",
+   "The Ix Chel shrine, Kusamil",
+   "The Kusamil ferry quay",
+   "A cenote park on the Ring",
+   "A courtyard guesthouse",
+   "A guide and her group, T'Hó",
+   "Textile and honey stalls",
+   "Arrival hall, Chichén",
+   "Tour hammock-boat, Celestún"
+  ],
+  "maya|fix_seasons_p2": [
+   "January: the cool norte",
+   "20 March: the equinox serpent",
+   "23-27 March: the Wayeb' empty days",
+   "April: the burn, late dry season",
+   "May: the heat peak, white sky",
+   "June: the rains fail",
+   "1 July: the first soaking rain",
+   "September: hurricane season sky",
+   "November: harvest of the dry milpa"
+  ],
+  "maya|fix_seasons_p8": [
+   "January: the cool norte",
+   "20 March: the equinox serpent",
+   "23-27 March: the Wayeb' empty days",
+   "April: the burn, late dry season",
+   "May: the heat peak, white sky",
+   "June: the rains fail",
+   "1 July: the first soaking rain",
+   "September: hurricane season sky",
+   "November: harvest of the dry milpa"
+  ],
+  "maya|fix_seasons_p1": [
+   "January: the cool norte",
+   "20 March: the equinox serpent",
+   "23-27 March: the Wayeb' empty days",
+   "April: the burn, late dry season",
+   "May: the heat peak, white sky",
+   "June: the rains fail",
+   "1 July: the first soaking rain",
+   "September: hurricane season sky",
+   "November: harvest of the dry milpa"
+  ],
+  "maya|fix_transport_p9": [
+   "Sacbe metro carriage at a platform",
+   "Itzimná interchange concourse",
+   "Tricycle taxi",
+   "Water convoy tanker cab",
+   "Kusamil hydrofoil cabin",
+   "Wing-sail coaster deck",
+   "Highland coach to Q'umarkaj",
+   "Festival canoe, Kusamil channel",
+   "Night sacbe train"
+  ],
+  "maya|fix_transport_p1": [
+   "Sacbe metro carriage at a platform",
+   "Itzimná interchange concourse",
+   "Tricycle taxi",
+   "Water convoy tanker cab",
+   "Kusamil hydrofoil cabin",
+   "Wing-sail coaster deck",
+   "Highland coach to Q'umarkaj",
+   "Festival canoe, Kusamil channel",
+   "Night sacbe train"
+  ],
+  "maya|fix_transport_p3": [
+   "Sacbe metro carriage at a platform",
+   "Itzimná interchange concourse",
+   "Tricycle taxi",
+   "Water convoy tanker cab",
+   "Kusamil hydrofoil cabin",
+   "Wing-sail coaster deck",
+   "Highland coach to Q'umarkaj",
+   "Festival canoe, Kusamil channel",
+   "Night sacbe train"
+  ],
+  "inca|fix_tourists_p2": [
+   "Visitors at Saqsaywaman",
+   "The Qorikancha from outside",
+   "Moray terraces",
+   "Rimaq beach and port",
+   "An ayllu guest house",
+   "A guide and her group",
+   "Textile stalls, Chinchero",
+   "Arrival hall, Karmenqa",
+   "Rack-railway tour to Pisaq"
+  ],
+  "inca|fix_tourists_p3": [
+   "Visitors at Saqsaywaman",
+   "The Qorikancha from outside",
+   "Moray terraces",
+   "Rimaq beach and port",
+   "An ayllu guest house",
+   "A guide and her group",
+   "Textile stalls, Chinchero",
+   "Arrival hall, Karmenqa",
+   "Rack-railway tour to Pisaq"
+  ],
+  "inca|fix_tourists_p5": [
+   "Visitors at Saqsaywaman",
+   "The Qorikancha from outside",
+   "Moray terraces",
+   "Rimaq beach and port",
+   "An ayllu guest house",
+   "A guide and her group",
+   "Textile stalls, Chinchero",
+   "Arrival hall, Karmenqa",
+   "Rack-railway tour to Pisaq"
+  ],
+  "inca|fix_tourists_p6": [
+   "Visitors at Saqsaywaman",
+   "The Qorikancha from outside",
+   "Moray terraces",
+   "Rimaq beach and port",
+   "An ayllu guest house",
+   "A guide and her group",
+   "Textile stalls, Chinchero",
+   "Arrival hall, Karmenqa",
+   "Rack-railway tour to Pisaq"
+  ],
+  "inca|fix_tourists_p7": [
+   "Visitors at Saqsaywaman",
+   "The Qorikancha from outside",
+   "Moray terraces",
+   "Rimaq beach and port",
+   "An ayllu guest house",
+   "A guide and her group",
+   "Textile stalls, Chinchero",
+   "Arrival hall, Karmenqa",
+   "Rack-railway tour to Pisaq"
+  ],
+  "inca|fix_tourists_p9": [
+   "Visitors at Saqsaywaman",
+   "The Qorikancha from outside",
+   "Moray terraces",
+   "Rimaq beach and port",
+   "An ayllu guest house",
+   "A guide and her group",
+   "Textile stalls, Chinchero",
+   "Arrival hall, Karmenqa",
+   "Rack-railway tour to Pisaq"
+  ],
+  "inca|fix_transport_p2": [
+   "Rack railway: carriage and rim halt",
+   "Gondola cabin and its station",
+   "Cable freight to the qollqa",
+   "Chasqui relay hall",
+   "Titicaca catamaran, Chukiwitu",
+   "High airship cabin",
+   "Rimaq port hall",
+   "Night tram",
+   "Wanchaq interchange concourse"
+  ],
+  "inca|fix_transport_p5": [
+   "Rack railway: carriage and rim halt",
+   "Gondola cabin and its station",
+   "Cable freight to the qollqa",
+   "Chasqui relay hall",
+   "Titicaca catamaran, Chukiwitu",
+   "High airship cabin",
+   "Rimaq port hall",
+   "Night tram",
+   "Wanchaq interchange concourse"
+  ],
+  "inca|fix_transport_p8": [
+   "Rack railway: carriage and rim halt",
+   "Gondola cabin and its station",
+   "Cable freight to the qollqa",
+   "Chasqui relay hall",
+   "Titicaca catamaran, Chukiwitu",
+   "High airship cabin",
+   "Rimaq port hall",
+   "Night tram",
+   "Wanchaq interchange concourse"
+  ],
+  "inca|fix_seasons_p3": [
+   "Early June: Qoyllur Rit'i",
+   "June solstice: Inti Raymi frost",
+   "July: the dry terraces",
+   "September: potato sowing",
+   "October: the first rain",
+   "December: the glacier melt",
+   "January: height of the rains",
+   "February: Pukllay, the rain play",
+   "May: the maize harvest"
+  ],
+  "inca|fix_seasons_p5": [
+   "Early June: Qoyllur Rit'i",
+   "June solstice: Inti Raymi frost",
+   "July: the dry terraces",
+   "September: potato sowing",
+   "October: the first rain",
+   "December: the glacier melt",
+   "January: height of the rains",
+   "February: Pukllay, the rain play",
+   "May: the maize harvest"
+  ],
+  "inca|fix_seasons_p6": [
+   "Early June: Qoyllur Rit'i",
+   "June solstice: Inti Raymi frost",
+   "July: the dry terraces",
+   "September: potato sowing",
+   "October: the first rain",
+   "December: the glacier melt",
+   "January: height of the rains",
+   "February: Pukllay, the rain play",
+   "May: the maize harvest"
+  ],
+  "inca|fix_seasons_p9": [
+   "Early June: Qoyllur Rit'i",
+   "June solstice: Inti Raymi frost",
+   "July: the dry terraces",
+   "September: potato sowing",
+   "October: the first rain",
+   "December: the glacier melt",
+   "January: height of the rains",
+   "February: Pukllay, the rain play",
+   "May: the maize harvest"
+  ],
+  "inca|fix_seasons_p4": [
+   "Early June: Qoyllur Rit'i",
+   "June solstice: Inti Raymi frost",
+   "July: the dry terraces",
+   "September: potato sowing",
+   "October: the first rain",
+   "December: the glacier melt",
+   "January: height of the rains",
+   "February: Pukllay, the rain play",
+   "May: the maize harvest"
+  ]
+ },
+ "row_kinds": [
+  "scale",
+  "worldmap",
+  "regionmap"
+ ],
+ "wanted": [
+  [
+   "overview",
+   "factboard",
+   "City fact board for the infobox (population, districts, languages, climate), drawn in code"
+  ],
+  [
+   "history",
+   "divergence",
+   "A divergence timeline plate"
+  ],
+  [
+   "society",
+   "atlas_people",
+   "People of the city"
+  ],
+  [
+   "climate",
+   "atlas_seasons",
+   "Seasons through the year"
+  ],
+  [
+   "transport",
+   "atlas_transport",
+   "Inside the transport"
+  ],
+  [
+   "tourism",
+   "atlas_tourists",
+   "Tourists and visitors"
+  ],
+  [
+   "city",
+   "atlas_above",
+   "From above and afar"
+  ],
+  [
+   "city",
+   "atlas_districts",
+   "Districts"
+  ],
+  [
+   "city",
+   "atlas_daynight",
+   "Day and night"
+  ],
+  [
+   "interiors",
+   "interiors",
+   "Interiors"
+  ],
+  [
+   "food",
+   "food",
+   "Food"
+  ],
+  [
+   "technology",
+   "ai",
+   "AI, devices and media"
+  ],
+  [
+   "religion",
+   "religion",
+   "Religion and calendar"
+  ],
+  [
+   "government",
+   "governance",
+   "Government and law"
+  ],
+  [
+   "economy",
+   "economy",
+   "Economy"
+  ],
+  [
+   "health",
+   "health",
+   "Health and education"
+  ],
+  [
+   "rural",
+   "rural",
+   "Rural life and farming"
+  ],
+  [
+   "defence",
+   "defence",
+   "Defence and civil protection"
+  ],
+  [
+   "leisure",
+   "leisure",
+   "Sport, music and leisure"
+  ],
+  [
+   "display",
+   "display",
+   "Advertising, civic and religious display (text-free)"
+  ],
+  [
+   "digital",
+   "digital",
+   "Screens, devices and media in daily life"
+  ],
+  [
+   "geopolitics",
+   "geo",
+   "Leaders, state visits, embassies and military posture"
+  ]
+ ],
+ "intro": {
+  "eyebrow": "A visual encyclopedia of four parallel worlds",
+  "premise": "Four Suns is an anthology film about four parallel universes, each seen in 2035. In each one, exactly one Indigenous civilisation was never conquered, because of one turning point in history; everything else in that world follows from that single change. The four worlds never coexist and each has its own map. This encyclopedia documents what each world looks like, from its maps and cities to its dress, food, transport and daily life.",
+  "how": [
+   "Pick a world. Each world is one article, with a contents list on the left (a menu at the top on a phone) and an infobox with the key facts.",
+   "Images come first. Each tile is a plate of nine (or six) panels; tap it for the full-resolution render, and open the figure index for the panel names.",
+   "Nothing in a render contains writing. Every sign, caption and script is drawn in code, so the script boards are the only place a world's writing appears.",
+   "Sections appear only when images exist. A quiet 'still to make' line marks what is planned but not yet drawn."
+  ]
+ },
+ "glossary": [
+  [
+   "Pohua rule",
+   "Mexica",
+   "From the Nahuatl verb pohua, 'to count' and 'to read'. The machine counts, a person reads: an AI may count a vote, a deadline or a forecast, but a verdict, a result or a naming day is read aloud by a named human."
+  ],
+  [
+   "Tezcatl",
+   "Mexica",
+   "'Mirror'. Every screen in the Mexica world is called a mirror, after Tezcatlipoca, the 'smoking mirror'. An active AI shows a slow smoke-grey shimmer in black glass."
+  ],
+  [
+   "Calpolli",
+   "Mexica",
+   "A neighbourhood community of 5,000 to 20,000 people who hold their land in common. Land cannot be bought or sold, so there is no property market."
+  ],
+  [
+   "Xicalcoliuhqui",
+   "Mexica",
+   "The stepped fret ending in a round spiral hook, the Mexica ornament drawn in code and attached to every render."
+  ],
+  [
+   "Tlahcuilolli",
+   "Mexica",
+   "'Painted writing', the Nahua script: logograms plus phonetic rebus signs, one block per word."
+  ],
+  [
+   "Knot-giver rule",
+   "Inca",
+   "The Great Quipu, the AI ledger, may only sum knots that a person ties. It adds what the ayllus give it and never ties its own knots."
+  ],
+  [
+   "Apu",
+   "Inca",
+   "A mountain that is an ancestor, not a storehouse. The Inca live as its guests: snow peaks are never built on or lit."
+  ],
+  [
+   "Ayllu",
+   "Inca",
+   "The kin and neighbourhood corporation. In the city, an ayllu is a few kancha towers; homes are an allotment by right and cannot be sold."
+  ],
+  [
+   "Ceque",
+   "Inca",
+   "One of 41 sight lines radiating from the Qorikancha. They may not be built across."
+  ],
+  [
+   "Mit'a",
+   "Inca",
+   "Turns of labour owed to the state, repaid with food, chicha and feasts. In this world it replaces money."
+  ],
+  [
+   "Quipu and tocapu",
+   "Inca",
+   "Quipu is the knotted-cord system for numbers and ledgers. Tocapu squares are ideograms, one square for one word, in a closed set of 24."
+  ],
+  [
+   "Kancha",
+   "Inca",
+   "A courtyard compound; in 2035, stacked into courtyard towers."
+  ],
+  [
+   "Heat hours",
+   "Maya",
+   "In a drought year, from 11:00 to 16:00 no one works outdoors and the markets close, which gives the city a heat-hours rush that our world does not have."
+  ],
+  [
+   "K'atun",
+   "Maya",
+   "A period of about 20 years in the Long Count. The current one is K'atun 13 Ajaw (2032 to 2052); the Maya books treat history as returning cycles."
+  ],
+  [
+   "Tzolk'in and haab'",
+   "Maya",
+   "The 260-day count that names every day, and the 365-day civic year that ends in five closed days, the Wayeb'."
+  ],
+  [
+   "Sacbe metro",
+   "Maya",
+   "The elevated metro, named for the white causeways (sacbeob) of old. No line is underground, because the fresh water lens lies about 8 m below the street."
+  ],
+  [
+   "Cenote",
+   "Maya",
+   "A limestone sinkhole open to the groundwater. The plain has no rivers, so cenotes and the aquifer are the water supply."
+  ],
+  [
+   "Ts'iib",
+   "Maya",
+   "The Classic and Postclassic logosyllabic script, in unbroken use in this world."
+  ],
+  [
+   "Seventh-generation review",
+   "Haudenosaunee",
+   "Every AI must pass the council's review before it may run. The record of the review is a wampum belt of seven segments, never all woven at once."
+  ],
+  [
+   "Great Law of Peace",
+   "Haudenosaunee",
+   "The Confederacy's constitution: consensus councils, with clan mothers who choose the chiefs."
+  ],
+  [
+   "Wampum",
+   "Haudenosaunee",
+   "Shell beads strung into message belts. Here also the writing system: 24 bead pictograms on a 13 by 13 bead cell, one cell for one word."
+  ],
+  [
+   "Firekeepers",
+   "Haudenosaunee",
+   "The Onondaga, who keep the council fire at the centre of the five nations' figurative longhouse."
+  ],
+  [
+   "Longhouse city",
+   "Haudenosaunee",
+   "A city built as continuous barrel-roofed rows of three to five storeys. It grows outward, never upward."
+  ]
+ ],
+ "canon_general": {
+  "intro": "Every statement in this encyclopedia is one of three kinds. The footer of each world lists examples.",
+  "kinds": [
+   [
+    "Attested",
+    "Real history, geography or living practice, for example the Basin of Mexico, quipu, the 260-day calendar, wampum belts."
+   ],
+   [
+    "Evolved",
+    "An attested root whose 2035 form is ours, for example calpolli land held in common, now with cable cars."
+   ],
+   [
+    "Invented",
+    "A 2035 institution or number that follows from the turning point and never existed, for example city populations and the AI rules. These are fiction and are checked with consultants before filming."
+   ]
+  ],
+  "note": "Names in Indigenous languages are the production team's best reading of the sources and are left to language consultants. Nothing here replaces advice from the peoples concerned."
+ },
+ "worlds": {
+  "mexica": {
+   "lead": "Cemanahuac is the world in which Cortés dies at Otumba in 1520 and smallpox arrives late, so the Mexica are never conquered. In 2035 its capital Tenochtitlan is a lake city of about 30 million people, built around movement because the Fifth Sun is said to end in an earthquake.",
+   "infobox": {
+    "Universe": "Cemanahuac",
+    "Divergence": "1520: Cortés dies at Otumba; smallpox arrives late",
+    "Capital": "Tenochtitlan",
+    "Population": "About 30 million (capital)",
+    "Climate": "Highland tropical, 2,240 m; dry Nov to May, rains to mid-Oct, 837 mm a year",
+    "Script": "Tlahcuilolli (painted writing)",
+    "Ruling system": "Excan Tlatoloyan, the Mexica Federation; Huey Tlatoani and council (Tlatocan)"
+   },
+   "leads": {
+    "overview": "Tenochtitlan lies at 2,240 m on the floor of the Basin of Mexico, with canals, stepped towers of red tezontle and no private cars. Exactly one sacred zone stands at its centre: the walled precinct of the Templo Mayor.",
+    "history": "In 1520 Cortés dies at Otumba and smallpox arrives late. The Triple Alliance survives, the lakes are never drained, and the city grows around open water. After a 1663 reform the Mexica hold that the Sun is fed by the living, not the dead.",
+    "geography": "A closed highland basin ringed by volcanoes. The saline Lake Texcoco survives behind a stone dike, and the fresh Xochimilco-Chalco lake behind a belt of chinampa farms.",
+    "government": "A federation led by a Huey Tlatoani with a council, where land is held by calpolli and cannot be sold. The pohua rule applies throughout: the machine counts, a person reads.",
+    "economy": "Cacao counts, cloth carries, silver keeps. Prices are counted in cacao, cash is carried as quachtli cotton cloth, and the treasury keeps silver from the Silver Route.",
+    "religion": "Blood donation replaced sacrifice, and the ritual calendar of twenty-day veintenas still frames the year, ending in the five empty days of Nemontemi.",
+    "language": "Tlahcuilolli, 'painted writing': logograms plus phonetic rebus signs, one block per word. The board is drawn in code, because image models cannot write it.",
+    "architecture": "Heritage survives as rules, not copies: talud bases, tablero bands and stepped silhouettes in red tezontle and lime stucco. Towers are residential stacks, never pyramids, and stand on seismic base isolators.",
+    "dress": "One written dress code dresses every person: charcoal, indigo or cream asymmetric wrap jackets with a jade brooch, diamond-quilted cotton and wide wrap trousers. A separate set covers festive and ceremonial occasions.",
+    "food": "Market hall, induction comal, chocolate bar, spirulina farm, canal delivery and pulque house: chinampa farms and canals feed the city.",
+    "interiors": "One interior grammar from tower flat to hospital, with the kitchen, temazcal and school.",
+    "technology": "Is AI the end of the Fifth Sun? Screens are called mirrors, after Tezcatlipoca's smoking mirror, and the AI never has a body or a face.",
+    "transport": "There are no private cars. Trips are made on foot, by rail, bicycle, water-bus and cable car, and about seven-tenths of freight moves by barge. Every vehicle is battery-electric with a plain front.",
+    "society": "About 30 million people live in Tenochtitlan. Their median age is 37 and their life expectancy 80, and there are 96 men for every 100 women.",
+    "climate": "The Valley of Mexico lies at 2,240 metres in the tropics, so its seasons are of rain and dryness rather than of summer and winter. Nahuatl names two: tonalco, the time of sun, and xopan, the green time.",
+    "tourism": "Most of the city's visitors come from inside its own world. Families come from the Federation's other cities, such as Zacatecco in the north, Acapolco on the Pacific and Cholollan, and from the member nations, Tlaxcallan and the Purepecha.",
+    "city": "Tenochtitlan seen from orbit to street level, by district, by hour and at its true scale.",
+    "health": "In our world, smallpox reached the Valley of Mexico in 1520 with the Narváez expedition and killed a large part of the population within months. In Cemanahuac it arrived about forty years later, on a Gulf trading ship in 1558. By then the Mexica had heard from Maya and Caribbean traders what the disease had done to the islands.",
+    "rural": "Tenochtitlan's 30 million people eat from the whole Federation. The chinampas of the southern lakes grow greens and flowers; most staple food comes from beyond them. The farming system is the one that existed in 1519, scaled up: milpa maize with beans and squash, amaranth and chia, maguey for sap and fibre, turkeys, and tribute crops from the hot lands.",
+    "defence": "The Mexica eagle and jaguar orders were military societies of distinguished warriors. In 2035 both are commanded by the Huey Tlatoani, and the member nations hold a veto on war. The eagle order became the civil defence and rescue corps, because the Federation's greatest enemy is the ground itself.",
+    "leisure": "The ballgame never stopped. Ulama, the hip game played with a solid rubber ball, is still played in our world in Sinaloa. In Cemanahuac it fills stadiums.",
+    "display": "Tenochtitlan in 2035 is full of messages, but none is written. A Tlatelolco trader would recognise the logic: you know what a stall sells by the colour band on its awning and the shape of the pile, you know the price by the small tray of cacao beans, and you know the goods are honest because the market judge's clay seal is on them. The state talks in a calm, plural voice, through painted calpolli walls renewed every twenty days, through Ollin colours on every panel in a quake drill, through the jade bead on a child's wrist.",
+    "digital": "Digital life is as dense as ours but takes Mexica forms: the palm mirror in place of the phone, the screenfold for the tablet, woven cloth screens at home and trapezoid panels flush in tower walls. The machine counts and a person reads, so public screens target a place and an hour and never a face.",
+    "geopolitics": "The Federation is the pivot power of a tripolar order with the Atlantic Republic and China, not a superpower. Its dike doctrine is defence by denial and resilience: a one-year conscript duty, a civil-defence eagle order larger than the professional jaguar order, no nuclear weapons, and a summit every 260 days, the Nauhcampa Round.",
+    "story": ""
+   },
+   "group_leads": {
+    "city|From above and afar": "Tenochtitlan is the capital of the Excan Tlatoloyan, the Mexica Federation, and with about 30 million people it is the largest city in its world. It lies at 2,240 metres on the floor of the Basin of Mexico, a closed highland valley ringed by volcanic ranges.",
+    "city|Districts": "Tenochtitlan is divided into twelve census districts and about 3,000 calpolli, neighbourhood communities of 5,000 to 20,000 people that hold their land in common.",
+    "city|Day and night": "These plates follow a single working day, Wednesday 5 September 2035. In the city's count it is 3 Acatl, the last day of the veintena Atemoztli, and so a wage day: wages are paid on the last day of every twenty-day veintena.",
+    "transport|Inside the transport": "Tenochtitlan has no private cars. Its 57 million daily trips are made on foot (30 %), by rail (26 %), by bicycle (16 %), by water-bus (13 %), by hired trike or water-taxi (6 %), by cable car (5 %) and by lake ferry or tower incline (4 %).",
+    "dress|Variations by region, age, trade and season": "A strong core with four dials: colour, ornament dose, cut drift and wear. People differ by calpolli, class, age, trade, season, confederate nation and trading partner, and the worlds never converge on one global look."
+   },
+   "cards": [
+    {
+     "src": "world",
+     "title": "City anchor",
+     "section": "overview",
+     "group": "City anchor",
+     "kind": "anchor",
+     "caption": "Tenochtitlan, 2035: canal market, twin-stair Templo Mayor",
+     "labels": null
+    },
+    {
+     "src": "arch",
+     "title": "Timeline, part 1",
+     "section": "architecture",
+     "group": "Timeline, part 1",
+     "kind": "arch_t1",
+     "caption": "Before 1520 to 1860s",
+     "labels": [
+      "Before 1520, Templo Mayor",
+      "1580s, causeway gatehouse",
+      "1600s, tecpan palace",
+      "1650s, merchant house",
+      "1715, New Fire reshelling",
+      "1720s, flood dike",
+      "1767, Templo Mayor enlarged",
+      "1800s, pumping station",
+      "1860s, railway terminus"
+     ]
+    },
+    {
+     "src": "arch",
+     "title": "Timeline, part 2",
+     "section": "architecture",
+     "group": "Timeline, part 2",
+     "kind": "arch_t2",
+     "caption": "1900s to 2035",
+     "labels": [
+      "1900s, oil company HQ",
+      "1923, Federation Deco",
+      "1950s, university library",
+      "1960s, stepped housing",
+      "1975, New Fire Hall",
+      "1985, earthquake retrofit",
+      "1990s, steel tower",
+      "2027, New Fire reshell",
+      "2035, calpolli tower"
+     ]
+    },
+    {
+     "src": "arch",
+     "title": "2035 by building type",
+     "section": "architecture",
+     "group": "2035 by building type",
+     "kind": "arch35",
+     "caption": "Housing to night",
+     "labels": [
+      "2035, housing",
+      "2035, workplace",
+      "2035, council hall",
+      "2035, household altar",
+      "2035, market",
+      "2035, telpochcalli school",
+      "2035, transit hub",
+      "2035, chinampas",
+      "2035, night"
+     ]
+    },
+    {
+     "src": "ward",
+     "title": "2035, everyday",
+     "section": "dress",
+     "group": "Everyday, 2035",
+     "kind": "everyday",
+     "caption": "Nine everyday looks, studio",
+     "labels": [
+      "2035, office",
+      "2035, street",
+      "2035, student",
+      "2035, rain",
+      "2035, canal worker",
+      "2035, elder",
+      "2035, child",
+      "2035, seismic engineer",
+      "2035, ballgame"
+     ]
+    },
+    {
+     "src": "ward",
+     "title": "2035, occasions",
+     "section": "dress",
+     "group": "Occasions, 2035",
+     "kind": "occasions",
+     "caption": "Nine occasion looks, studio",
+     "labels": [
+      "2035, formal work",
+      "2035, wedding",
+      "2035, festival",
+      "2035, New Fire",
+      "2035, night out",
+      "2035, ballgame match",
+      "2035, elder at ceremony",
+      "2035, child at festival",
+      "2035, uniform of honour"
+     ]
+    },
+    {
+     "src": "ward",
+     "title": "2035 in context",
+     "section": "dress",
+     "group": "In context, 2035",
+     "kind": "context",
+     "caption": "A day in Tenochtitlan",
+     "labels": [
+      "Dawn chinampas",
+      "Morning commute",
+      "Tlatelolco market",
+      "School run",
+      "Office terrace",
+      "Rain on the causeway",
+      "Ballcourt",
+      "Templo Mayor plaza",
+      "Night market"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Cities",
+     "section": "geography",
+     "group": "Cities of the country",
+     "kind": "cities",
+     "caption": "Tenochtitlan, Acapolco, Cholollan, Coatzacualco, Zacatecco",
+     "labels": [
+      "Tenochtitlan, capital",
+      "Acapolco, Pacific port",
+      "Cholollan, federated city",
+      "Coatzacualco, Gulf industry",
+      "Zacatecco, northern silver city",
+      "Tenochtitlan at night"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "World map",
+     "section": "geography",
+     "group": "Maps",
+     "kind": "worldmap",
+     "caption": "This universe in 2035, global",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Regional map",
+     "section": "geography",
+     "group": "Maps",
+     "kind": "regionmap",
+     "caption": "The Valley of Mexico and neighbours",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Vehicles",
+     "section": "transport",
+     "group": "Vehicles",
+     "kind": "vehicles",
+     "caption": "2035, with one historic root",
+     "labels": [
+      "Canal waterbus",
+      "Serpent incline",
+      "Chapultepec incline",
+      "Vertical bus",
+      "Causeway maglev",
+      "Tug and barge train",
+      "Silver Route carrier",
+      "Cable car",
+      "1520s root: acalli"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Food",
+     "section": "food",
+     "group": "",
+     "kind": "food",
+     "caption": "2035, street to home",
+     "labels": [
+      "Market hall",
+      "Induction comal",
+      "Chocolate bar",
+      "Spirulina farm",
+      "Canal delivery",
+      "Insect snacks",
+      "Pulque house",
+      "Family meal",
+      "Noodle fusion"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Scale: dusk view",
+     "section": "city",
+     "group": "Scale shots",
+     "kind": "scale",
+     "caption": "Dusk over Tenochtitlan, 2035",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Scale: rush hour",
+     "section": "city",
+     "group": "Scale shots",
+     "kind": "scale",
+     "caption": "Rush hour in Tenochtitlan, 2035",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Scale: infrastructure",
+     "section": "city",
+     "group": "Scale shots",
+     "kind": "scale",
+     "caption": "The infrastructure of Tenochtitlan, 2035",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Script and signage",
+     "section": "language",
+     "group": "",
+     "kind": "script",
+     "caption": "Writing, numerals and signs, built in code",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "AI, devices and media",
+     "section": "technology",
+     "group": "",
+     "kind": "ai",
+     "caption": "Is AI the end of the Fifth Sun?",
+     "labels": [
+      "Household mirror",
+      "AI day-sign reader",
+      "Lake-cooled data halls",
+      "Council AI hearing",
+      "Newsroom",
+      "Kids on handhelds",
+      "Robot chinampa tender",
+      "Temple AI debate",
+      "Quake early warning"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Religion and ritual calendar",
+     "section": "religion",
+     "group": "",
+     "kind": "religion",
+     "caption": "What replaced sacrifice: blood donation, the empty days",
+     "labels": [
+      "Templo Mayor at dawn",
+      "Blood offering (nextlahualli)",
+      "Ochpaniztli street sweep",
+      "Household altar",
+      "New Fire 2027 (archive)",
+      "Priest school (calmecac)",
+      "Feast of the dead",
+      "Nemontemi: the empty days",
+      "Tlaloc rite at Pantitlan"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Governance and law",
+     "section": "government",
+     "group": "",
+     "kind": "governance",
+     "caption": "Huey Tlatoani, Tlatocan, calpolli, the tecalli court",
+     "labels": [
+      "Huey Tlatoani addresses the city",
+      "Federal council (Tlatocan)",
+      "Calpolli assembly",
+      "Tecalli court hearing",
+      "Market judge",
+      "Calpolli vote",
+      "Embassy row",
+      "Dark-mirror protest",
+      "Codex archive, Tetzcoco"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Economy and money",
+     "section": "economy",
+     "group": "",
+     "kind": "economy",
+     "caption": "Cacao counts, cloth carries, silver keeps",
+     "labels": [
+      "Tlatelolco market day",
+      "Paying in cacao",
+      "Wage day: the hand-given cloth",
+      "Pochteca house: voyage review",
+      "Pochteca exchange: the spoken close",
+      "Silver Route office, Acapolco",
+      "Tribute hall, Tlacopan",
+      "Loan reading (counting house)",
+      "Amanteca featherwork boutique"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Interiors",
+     "section": "interiors",
+     "group": "",
+     "kind": "interiors",
+     "caption": "Tower flat, kitchen, temazcal, school, hospital",
+     "labels": [
+      "Tower flat: living room",
+      "Kitchen: metate and induction comal",
+      "Temazcal bath",
+      "Child's room",
+      "Office floor (seismic engineers)",
+      "Chocolate house",
+      "Calpolli school classroom",
+      "Ehecatl temple interior",
+      "Calpolli hospital ward"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: From above and afar",
+     "section": "city",
+     "group": "From above and afar",
+     "kind": "atlas_above",
+     "caption": "The Valley of Mexico from orbit to the street",
+     "labels": [
+      "The Valley of Mexico from orbit",
+      "Dawn over the volcanoes",
+      "Approach: the Tetzcoco causeway",
+      "At skyline height",
+      "The sacred zone from the air",
+      "Nonoalco interchange from above",
+      "The city from Lake Texcoco",
+      "Dusk over the Xochimilco chinampas",
+      "Night skyline from the north"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: Districts",
+     "section": "city",
+     "group": "Districts",
+     "kind": "atlas_districts",
+     "caption": "Old core, business, university, harbour, towers, edge",
+     "labels": [
+      "Old core: the Island",
+      "Business district: Tlatelolco",
+      "Market streets",
+      "University quarter: Coyohuacan",
+      "Freight port: Azcapotzalco",
+      "Working tower belt: Ecatepec",
+      "Waterfront towers: Iztapalapa",
+      "Chapoltepec park and terraces",
+      "City edge: Cuauhtitlan"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: People of the city",
+     "section": "society",
+     "group": "",
+     "kind": "atlas_people",
+     "caption": "Demographics by neighbourhood, class and origin",
+     "labels": [
+      "Shift start: a working calpolli",
+      "Quiet wealth: Tlacopan",
+      "Four generations",
+      "Chinampa crew, Xochimilco",
+      "Students: a Purepecha classmate",
+      "Tlaxcaltec family",
+      "Maya and Andean traders",
+      "Atlantic Republic and Maynila residents",
+      "Chinese-Mexica family"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: Day and night",
+     "section": "city",
+     "group": "Day and night",
+     "kind": "atlas_daynight",
+     "caption": "Pre-dawn to late night",
+     "labels": [
+      "4:30 Pre-dawn barges",
+      "6:20 Dawn on the roof garden",
+      "7:45 School run",
+      "13:30 Midday meal",
+      "16:30 Afternoon downpour",
+      "18:00 Evening rush",
+      "19:00 Dusk",
+      "22:30 Night out",
+      "2:30 Late night"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: Inside the transport",
+     "section": "transport",
+     "group": "Inside the transport",
+     "kind": "atlas_transport",
+     "caption": "Maglev, platform, cable car, water-bus, incline, port, night tram",
+     "labels": [
+      "Causeway maglev, over the lake",
+      "Elevated rail platform",
+      "Cable-car cabin and its station",
+      "Water-bus cabin",
+      "Serpent incline",
+      "Vertical bus",
+      "Cargo trike",
+      "Silver Route port hall, Acapolco",
+      "Night tram, Tlacopan causeway"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: Seasons",
+     "section": "climate",
+     "group": "",
+     "kind": "atlas_seasons",
+     "caption": "The Valley of Mexico through the year",
+     "labels": [
+      "January dawn: the dry cold",
+      "Toxcatl in the cold season",
+      "May heat: the lake at its lowest",
+      "First rains",
+      "Peak rains: an afternoon storm",
+      "End of the rains: the flower harvest",
+      "October: the lake at its highest",
+      "Izcalli: the yearly fire",
+      "Nemontemi: the empty days"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: Tourists and visitors",
+     "section": "tourism",
+     "group": "",
+     "kind": "atlas_tourists",
+     "caption": "Visitors from Tlaxcallan, Purepecha, the Maya, the Andes, the Atlantic Republic and Maynila",
+     "labels": [
+      "Visitors at the Templo Mayor",
+      "Chinampa visit, Xochimilco",
+      "Pilgrims at Cholollan",
+      "Arriving at Acapolco",
+      "A calpolli guest house",
+      "A guide and her group, Tlatelolco",
+      "Featherwork stalls, Amantlan",
+      "Arrival hall, Nonoalco",
+      "Tour boat on the Island canals"
+     ]
+    }
+   ],
+   "to_make": {
+    "overview": "City fact board (population, districts, climate, languages), drawn in code."
+   },
+   "canon_notes": {
+    "attested": "The Basin of Mexico and its lakes and volcanoes; the Templo Mayor; calpolli; cacao and cotton as currency; the tlahcuilolli script; Nahuatl; the Triple Alliance; the veintena calendar.",
+    "invented": "The 30 million population and the city's extent; the 1663 reform; the pohua rule as a law of the state; 2035 federal institutions; every number on the fact board; the AI mirrors."
+   },
+   "longform": [
+    {
+     "id": "lf-factbook",
+     "title": "Factbook",
+     "lead": "The country profile: identity, geography, people, government, economy, science, military, foreign relations, culture, and a one-page data table.",
+     "files": [
+      "canon/mexica/factbook.md"
+     ]
+    },
+    {
+     "id": "lf-geopolitics",
+     "title": "Geopolitics, leaders and military",
+     "lead": "Doctrine, partners and rivals, the international order, leaders, state visits and protocol, forces and posture.",
+     "files": [
+      "canon/mexica/geopolitics.md"
+     ]
+    },
+    {
+     "id": "lf-story",
+     "title": "Story engine",
+     "lead": "The forces, factions, flashpoints, scenarios and story seeds that generate this world's future.",
+     "files": [
+      "canon/mexica/story-engine.md"
+     ]
+    },
+    {
+     "id": "lf-timeline",
+     "title": "Timeline: real and invented history",
+     "lead": "One continuous past: real history up to the divergence, then the dated chain of consequences to 2035, each fact tagged attested, invented or adapted.",
+     "files": [
+      "docs/canon/mexica-timeline.md"
+     ]
+    }
+   ],
+   "attach": {
+    "overview": "lf-factbook",
+    "history": "lf-timeline",
+    "geopolitics": "lf-geopolitics",
+    "story": "lf-story"
+   }
+  },
+  "inca": {
+   "lead": "Tawantinsuyu is the world in which Atahualpa refuses to meet Pizarro at Cajamarca in 1532, so the Inca state is never conquered. In 2035 its capital Qosqo holds about 4 million people in its valley, living as guests of the mountain.",
+   "infobox": {
+    "Universe": "Tawantinsuyu",
+    "Divergence": "1532: Atahualpa refuses to meet Pizarro at Cajamarca",
+    "Capital": "Qosqo (Cusco)",
+    "Population": "About 4 million (capital)",
+    "Climate": "Highland tropical, 3,400 m; dry May to Sep, rains Nov to Mar, 733 mm a year",
+    "Script": "Tocapu squares and the quipu",
+    "Ruling system": "The Sapa Inca, the four suyu and ayllu councils; labour service (mit'a) instead of money"
+   },
+   "leads": {
+    "overview": "Qosqo, 'the navel', is the capital of Tawantinsuyu. It fills a narrow valley with courtyard towers on sight-line avenues and terraced hills, and no light is ever shone on the ridges above.",
+    "history": "In 1532 Atahualpa refuses to meet Pizarro. He had just won a civil war against Huascar, caused by a succession with no rule after smallpox killed Huayna Capac around 1527; that death happened in this world too.",
+    "geography": "A trough about 30 km long, from the hill of Saqsaywaman in the north-west to the gateway wall of Rumiqolqa in the south-east. The great plaza of Haukaypata, the city's datum, lies at 3,399 m.",
+    "government": "The state rests on the ancestors, who still own land and take part in politics after death, and on a ledger counted from the bottom up. Offices include the Sapa Inca, the four suyu and the ayllu councils.",
+    "economy": "No money. The state takes its revenue in labour (the mit'a) and repays in food, chicha and feasts; the Great Quipu sums storehouse credit, and transit is part of every citizen's allotment.",
+    "religion": "Mountains are ancestors, not storehouses. Huacas, the mummified ancestors and the 41 ceque lines that may not be built across anchor the ritual calendar.",
+    "language": "Two systems from real Inca practice: tocapu squares as ideograms in a closed set of 24, and the quipu for numbers and ledgers. No Latin letters or Arabic digits exist in this world.",
+    "architecture": "Kancha courtyard compounds stack into towers on sight-line avenues. Lesser hills are carved only after an offering, and the cut stone comes back as terraces.",
+    "dress": "One written dress code dresses every person: asymmetric wrap jackets with a chest band of tocapu squares, anacu dresses with a lliclla pinned by a silver tupu, and knitted chullos in the cold. A separate set covers occasions.",
+    "food": "Storehouse hall, pachamanca earth oven, freeze-dried chuño, tuber markets, chicha houses and lake fish: highland food follows the harvest and the storehouse.",
+    "interiors": "The kancha home, the terrace office and the Qorikancha court share one interior grammar.",
+    "technology": "The Great Quipu, the AI ledger, wants to count everything inside the mountain. Its rule is the knot-giver rule: it may only sum knots that a person ties.",
+    "transport": "There are no private cars. Four trunk lines meet at Wanchaq, each in the colour of its quarter; transit is part of the floor allotment, so no one pays a fare.",
+    "society": "Qosqo has about 4 million people. Its median age is 36, and men and women are nearly equal in number.",
+    "climate": "Qosqo lies in the tropics at 3,400 metres. It has no summer and winter in the European sense: days are mild all year, with highs of 20 to 22 °C, and what changes is the rain and the cold of the nights.",
+    "tourism": "Travel inside Tawantinsuyu is part of the full allotment, so most visitors to Qosqo are the country's own citizens. They come from the coast, the altiplano, the northern highlands of Kitu and the Amazon edge, often on a school or ayllu journey to \"the navel\".",
+    "city": "Qosqo (Cusco) seen from orbit to street level, by district, by hour and at its true scale.",
+    "health": "Health care and schooling are part of the floor allotment: every person in Tawantinsuyu, citizen or guest, is treated without charge, and every child has a place in an ayllu school within ten minutes' walk of home. Life expectancy in Qosqo is 79 years. Two things shape medicine here.",
+    "rural": "Of Tawantinsuyu's people, many still live and work outside the cities, and every urban ayllu keeps farms on several floors of the mountains, from the high puna to the warm valleys, linked by freight rail. This is the \"vertical archipelago\" of the Andes: wool and freeze-dried potatoes come down from the heights, maize, coca and fruit come up. The herds are camelids: alpacas for fibre and llamas for loads and meat.",
+    "defence": "In 1532 Atahualpa had just won a civil war with a large and experienced army, and his refusal to meet Pizarro at Cajamarca is the turning point of this world. How the empire then held off the Spanish belongs to the timeline chapters. This chapter shows the forces of 2035.",
+    "leisure": "Andean music is played in groups, and the commonest sound in the streets of Qosqo is the siku, the panpipe that one player cannot play alone: its notes are split between two players who answer each other. Strings came to the Andes with the Spanish in our world, so here the instruments are still panpipes, notched flutes, drums and the conch, now joined by electronics. Sport follows the roads.",
+    "display": "Tawantinsuyu has no money, no brands and no advertising agencies, yet its 2035 streets are not blank. Display exists to coordinate reciprocity: makers are known by cord tags and one woven cell, markets by cloth and the yapa, the state by coloured cords, hung cumbi, painted work-murals, criers and conch calls. Nothing urges a private purchase, no leader's portrait is on a wall, and the sacred is held to one precinct, the Qorikancha, with only a huaca stone, a ceque stud line and an ancestor-room door in ordinary streets.",
+    "digital": "Devices are near-universal and bright, in Andean forms: the fold-cloth phone with its tocapu border, cord bracelets, earspool earbuds, the llauto headband, and cumbi light-walls in plazas. The same cord shows to everyone at a place, with no personalised feed.",
+    "geopolitics": "There is no superpower. A civilisation of about 90 million with no empire abroad, no coin and no expeditionary army is the keystone of a Pacific Compact. The Sapa Inca commands nothing; a Defence Council does. No nuclear weapons, no autonomous weapons because a hand must tie the last knot, and no automatic mutual defence."
+   },
+   "group_leads": {
+    "city|From above and afar": "Qosqo, \"the navel\", is the capital of Tawantinsuyu and home to about 4 million people. It fills the floor of the Huatanay valley in the southern Andes, a narrow trough that runs about 30 kilometres from the hill of Saqsaywaman in the north-west to the gateway wall of Rumiqolqa in the south-east.",
+    "city|Districts": "Qosqo is divided into twelve districts, grouped into the four quarters, or suyu, that meet at Haukaypata, as the city of 1532 was. Because the valley runs south-east, Qullasuyu, the down-valley quarter, holds almost half the people.",
+    "city|Day and night": "These plates follow one day in August 2035, in the moon the Inca call Chakra Yapuy, \"the ploughing of the fields\", in the middle of the dry season. At 3,400 metres the air is thin and clear.",
+    "transport|Inside the transport": "Qosqo has no private cars. Of every 1,000 trips, 350 are made on foot, 260 by tram, 120 on the valley rail line, 90 by gondola, 70 by bicycle, 50 by state coach, 30 by hired trike and 30 by rack railway and inclines.",
+    "dress|Variations by region, age, trade and season": "The more centralised the state, the more variation is readable at a glance: province headgear, band colour and office dress rather than free fashion. Foreign influence stays small and strongest in the port."
+   },
+   "cards": [
+    {
+     "src": "world",
+     "title": "City anchor",
+     "section": "overview",
+     "group": "City anchor",
+     "kind": "anchor",
+     "caption": "Qosqo, 2035: the Qorikancha avenue",
+     "labels": null
+    },
+    {
+     "src": "arch",
+     "title": "Timeline, part 1",
+     "section": "architecture",
+     "group": "Timeline, part 1",
+     "kind": "arch_t1",
+     "caption": "Before 1532 to 1880s",
+     "labels": [
+      "Before 1532, Qosqo",
+      "1580s, road station",
+      "1600s, first carved hall",
+      "1650s, quipu archive",
+      "1700s, sun temple",
+      "1720s, bridge",
+      "1840s, tunnel portal",
+      "1860s, mountain railway",
+      "1880s, storehouses"
+     ]
+    },
+    {
+     "src": "arch",
+     "title": "Timeline, part 2",
+     "section": "architecture",
+     "group": "Timeline, part 2",
+     "kind": "arch_t2",
+     "caption": "1900s to 2035",
+     "labels": [
+      "1900s, gorge power station",
+      "1930s, carved deco",
+      "1950s, hospital",
+      "1960s, kancha housing",
+      "1980s, concert hall",
+      "1990s, cable bridge",
+      "2012, Inti Raymi plaza",
+      "2027, robot carving",
+      "2035, stacked kancha towers"
+     ]
+    },
+    {
+     "src": "arch",
+     "title": "2035 by place type",
+     "section": "architecture",
+     "group": "2035 by building type",
+     "kind": "arch35",
+     "caption": "Housing to night",
+     "labels": [
+      "Housing",
+      "Workplace",
+      "Council",
+      "Storehouse",
+      "Market",
+      "School",
+      "Transit hub",
+      "Ushnu",
+      "Night"
+     ]
+    },
+    {
+     "src": "ward",
+     "title": "2035, everyday",
+     "section": "dress",
+     "group": "Everyday, 2035",
+     "kind": "everyday",
+     "caption": "Nine everyday looks, studio",
+     "labels": [
+      "2035, office",
+      "2035, office",
+      "2035, street",
+      "2035, cold",
+      "2035, tunneller",
+      "2035, elder",
+      "2035, child",
+      "2035, chasqui courier",
+      "2035, storehouse keeper"
+     ]
+    },
+    {
+     "src": "ward",
+     "title": "2035, occasions",
+     "section": "dress",
+     "group": "Occasions, 2035",
+     "kind": "occasions",
+     "caption": "Nine occasion looks, studio",
+     "labels": [
+      "2035, formal work",
+      "2035, wedding",
+      "2035, Inti Raymi",
+      "2035, ceremony",
+      "2035, night out",
+      "2035, envoy to China",
+      "2035, elder at ceremony",
+      "2035, child at festival",
+      "2035, uniform of honour"
+     ]
+    },
+    {
+     "src": "ward",
+     "title": "2035 in context",
+     "section": "dress",
+     "group": "In context, 2035",
+     "kind": "context",
+     "caption": "A day in Qosqo",
+     "labels": [
+      "Morning tram",
+      "Gondola",
+      "Barter market",
+      "Terrace lunch",
+      "Courier",
+      "Storehouse",
+      "School",
+      "Dusk",
+      "Cavern club"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Cities",
+     "section": "geography",
+     "group": "Cities of the country",
+     "kind": "cities",
+     "caption": "Qosqo, Kitu, Rimaq, Chukiwitu, Putuqsi",
+     "labels": [
+      "Qosqo, capital",
+      "Kitu, northern capital",
+      "Rimaq, Pacific megaport",
+      "Chukiwitu, Lake Titicaca",
+      "Putuqsi, negotiated mine",
+      "Qhapaq Ñan viaduct"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "World map",
+     "section": "geography",
+     "group": "Maps",
+     "kind": "worldmap",
+     "caption": "This universe in 2035, global",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Regional map",
+     "section": "geography",
+     "group": "Maps",
+     "kind": "regionmap",
+     "caption": "The Andes from Kitu to the Maule",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Vehicles",
+     "section": "transport",
+     "group": "Vehicles",
+     "kind": "vehicles",
+     "caption": "2035, with one historic root",
+     "labels": [
+      "Rack railway",
+      "Gondola",
+      "Cable freight",
+      "Chasqui relay",
+      "Titicaca catamaran",
+      "Pentamaran freighter",
+      "Coastal foiler",
+      "High airship",
+      "1530s root: llama caravan"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Food",
+     "section": "food",
+     "group": "",
+     "kind": "food",
+     "caption": "2035, street to home",
+     "labels": [
+      "Storehouse hall",
+      "Pachamanca",
+      "Chuño in the open air",
+      "Tuber market",
+      "Chicha house",
+      "Quinoa noodles",
+      "Lake fish",
+      "Home meal",
+      "Night street"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Scale: dusk view",
+     "section": "city",
+     "group": "Scale shots",
+     "kind": "scale",
+     "caption": "Dusk over Qosqo, 2035",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Scale: rush hour",
+     "section": "city",
+     "group": "Scale shots",
+     "kind": "scale",
+     "caption": "Rush hour in Qosqo, 2035",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Scale: infrastructure",
+     "section": "city",
+     "group": "Scale shots",
+     "kind": "scale",
+     "caption": "The infrastructure of Qosqo, 2035",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Script and signage",
+     "section": "language",
+     "group": "",
+     "kind": "script",
+     "caption": "Writing, numerals and signs, built in code",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "AI, devices and media",
+     "section": "technology",
+     "group": "",
+     "kind": "ai",
+     "caption": "The Great Quipu and the negotiated mountain",
+     "labels": [
+      "Great Quipu hall",
+      "Quipucamayoc operators",
+      "Uncounted brown cords",
+      "Cord UI on devices",
+      "Household cord reader",
+      "Mountain survey crew",
+      "Council debate",
+      "Protest offering",
+      "Salar consent ceremony"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Religion and ritual",
+     "section": "religion",
+     "group": "",
+     "kind": "religion",
+     "caption": "Huacas, ancestors, the ceque lines",
+     "labels": [
+      "Qorikancha inner court",
+      "Ceque line in the street",
+      "Consulting the mallqui",
+      "Coca k'intu",
+      "Despacho before a hill is cut",
+      "First haircut and naming",
+      "Solstice at the ushnu",
+      "Qoyllur Rit'i pilgrimage",
+      "Funeral to the ancestor terrace"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Governance and law",
+     "section": "government",
+     "group": "",
+     "kind": "governance",
+     "caption": "Sapa Inca, the Four Quarters, ayllu and mit'a",
+     "labels": [
+      "Sapa Inca's assent",
+      "Council of the Four Quarters",
+      "Ayllu assembly",
+      "Mit'a turn roster",
+      "Court hearing",
+      "Census audit",
+      "Provincial governor (tokrikoq)",
+      "Treaty: Mapuche and Amazon envoys",
+      "Public address"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Economy without money",
+     "section": "economy",
+     "group": "",
+     "kind": "economy",
+     "caption": "Labour credit, storehouses, ayni, the Rimaq trade house",
+     "labels": [
+      "Storehouse allotment",
+      "Labour-credit cord",
+      "Ayni work day",
+      "Paying at a stall",
+      "State dining hall",
+      "Qollqa district",
+      "Vertical archipelago freight",
+      "Rimaq trade house",
+      "Export silver and lithium"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Interiors",
+     "section": "interiors",
+     "group": "",
+     "kind": "interiors",
+     "caption": "Kancha home, the terrace office, the Qorikancha court",
+     "labels": [
+      "Kancha courtyard home",
+      "Kitchen: q'oncha stove",
+      "Sleeping room niches",
+      "Terrace office",
+      "Storehouse ministry desk",
+      "Qorikancha inner court",
+      "Classroom: yupana and cords",
+      "Hospital ward",
+      "Cavern club bar"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: From above and afar",
+     "section": "city",
+     "group": "From above and afar",
+     "kind": "atlas_above",
+     "caption": "Qosqo from orbit to the street",
+     "labels": [
+      "The Qosqo valley from orbit",
+      "The puma plan from the air",
+      "Aerial dusk down the valley",
+      "At skyline height: Wanchaq",
+      "Approach: rack railway and royal road",
+      "Skyline from the southern rim",
+      "Night skyline, moonlit glacier",
+      "The Qorikancha from the air",
+      "Wanchaq interchange from above"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: Districts",
+     "section": "city",
+     "group": "Districts",
+     "kind": "atlas_districts",
+     "caption": "Old core, business, university, rail, market, towers, edge",
+     "labels": [
+      "Old core: Hanan Qosqo",
+      "Business district: Wanchaq",
+      "University quarter: Toqokachi",
+      "Rail and storehouses: Qayra",
+      "Market district: Rimaqpampa",
+      "Working towers: Larapa",
+      "Waterfront: the Huatanay channel",
+      "Saqsaywaman park and panaca terraces",
+      "City edge: Rumiqolqa gate"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: Day and night",
+     "section": "city",
+     "group": "Day and night",
+     "kind": "atlas_daynight",
+     "caption": "Pre-dawn freight to late-night frost",
+     "labels": [
+      "4:45 Pre-dawn freight",
+      "6:15 Dawn: k'intu to the apu",
+      "7:40 Sweeping the ceque line",
+      "12:45 Midday on the terrace",
+      "15:30 Afternoon looms, dry wind",
+      "17:45 Evening rush: the gondola",
+      "18:20 Dusk on the Huatanay",
+      "22:00 Night out: chicha street",
+      "2:30 Late night, frost"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: People of the city",
+     "section": "society",
+     "group": "",
+     "kind": "atlas_people",
+     "caption": "Demographics by neighbourhood, class and origin",
+     "labels": [
+      "Shift change at Qayra",
+      "A royal-descent family",
+      "Four generations",
+      "Students: Mapuche and Kitu classmates",
+      "A coastal family from Rimaq",
+      "Aymara traders",
+      "Amazonian families in Larapa",
+      "Visitors: China and the Philippines",
+      "Retired elders at dice"
+     ]
+    }
+   ],
+   "to_make": {
+    "overview": "City fact board (population, districts, climate, languages), drawn in code."
+   },
+   "canon_notes": {
+    "attested": "Quipu and tocapu; the mit'a and storehouse (qollqa) economy; ceque lines; mallqui ancestors; Huayna Capac's death around 1527; the puma plan of Qosqo; Quechua (Runa Simi).",
+    "invented": "The Great Quipu as an AI ledger and the knot-giver rule; the 4 million population; 2035 transit as an allotment; the muon scanning of mountains; all 2035 offices and laws."
+   },
+   "longform": [
+    {
+     "id": "lf-factbook",
+     "title": "Factbook",
+     "lead": "The country profile: identity, geography, people, government, economy, science, military, foreign relations, culture, and a one-page data table.",
+     "files": [
+      "canon/inca/factbook.md"
+     ]
+    },
+    {
+     "id": "lf-geopolitics",
+     "title": "Geopolitics, leaders and military",
+     "lead": "Doctrine, partners and rivals, the international order, leaders, state visits and protocol, forces and posture.",
+     "files": [
+      "canon/inca/geopolitics.md"
+     ]
+    },
+    {
+     "id": "lf-story",
+     "title": "Story engine",
+     "lead": "The forces, factions, flashpoints, scenarios and story seeds that generate this world's future.",
+     "files": [
+      "canon/inca/story-engine.md"
+     ]
+    },
+    {
+     "id": "lf-timeline",
+     "title": "Timeline: real and invented history",
+     "lead": "One continuous past: real history up to the divergence, then the dated chain of consequences to 2035, each fact tagged attested, invented or adapted.",
+     "files": [
+      "docs/canon/inca-timeline.md"
+     ]
+    }
+   ],
+   "attach": {
+    "overview": "lf-factbook",
+    "history": "lf-timeline",
+    "geopolitics": "lf-geopolitics",
+    "story": "lf-story"
+   }
+  },
+  "maya": {
+   "lead": "The Maya League is the world in which the conquest of Yucatán fails and the kingdoms never fall. In 2035 its capital Ichkaansiho' is a garden city in forest of about 6 million people, in a drought year, with libraries that were never burned.",
+   "infobox": {
+    "Universe": "The Maya League",
+    "Divergence": "The conquest of the Yucatán fails; the kingdoms never fall",
+    "Capital": "Ichkaansiho' (Mérida)",
+    "Population": "About 6 million (capital)",
+    "Climate": "Tropical lowland; dry Nov to May, rains Jun to Oct; 2035 is a drought year",
+    "Script": "Ts'iib (logosyllabic)",
+    "Ruling system": "A league of kingdoms with Postclassic institutions; water draw-rights decide the drought politics"
+   },
+   "leads": {
+    "overview": "Ichkaansiho', 'five hills', is a garden city: clusters of terraced towers of 10 to 25 storeys stand in forest, on a flat limestone plain with a sacred platform at its core.",
+    "history": "The conquest of Yucatán fails and the kingdoms never fall. In our world Diego de Landa burned the Xiu books at Maní in 1562; here nothing burned, so the libraries remember their own collapse.",
+    "geography": "About 9 m above the sea on the dead-flat limestone plain of northern Yucatán, 35 km from the coast. The plain has no rivers; all water lies underground and is reached through cenotes.",
+    "government": "A league of kingdoms with Postclassic offices such as the halach winik and the multepal council. In a drought year the water court and the draw-rights exchange sit at the centre of law.",
+    "economy": "Cacao beans are small change and cotton mantles the large unit, as at contact. With no encomienda or hacienda, the League keeps salt, honey, cloth and canoe trade, and in the drought year a water ration.",
+    "religion": "A calendar religion runs the civic week: the 260-day tzolk'in names every day, and the 365-day haab' ends in the five closed days of the Wayeb'. In a drought year its work is rain.",
+    "language": "Ts'iib, the Classic and Postclassic logosyllabic script in unbroken use: about 400 logograms and 90 syllables, standardised for print and screens.",
+    "architecture": "Pale limestone and lime stucco painted Maya blue and achiote red, with Puuc friezes of stepped triangles and corbel vaults only, never Roman arches. Garden towers of 10 to 25 storeys stack terraces, hammocks and planting.",
+    "dress": "One written dress code dresses every person: the white cotton ipil with an embroidered yoke and hem in Maya blue, achiote red, indigo or maize yellow, and wide linen trousers. One woman in five wears highland K'iche' brocade.",
+    "food": "A pib earth oven, tamal counters, melipona honey, cacao cafes and Kusamil catch; in the drought year, the drought kitchen.",
+    "interiors": "The tower flat, the hammock room, the heat clinic and the market hall share one interior grammar.",
+    "technology": "The central tension is a new drought: can remembering a collapse prevent the next one? The library at Maní keeps the chronicle and the prophecy together, and the AI is tied to the water ledger.",
+    "transport": "The League moves people without private cars. Three trips in ten go by the sacbe metro, seven elevated lines of about 240 km; no line runs underground, to protect the water.",
+    "society": "Ichkaansiho' is a Yucatec city with a large highland minority. Half of its people speak Yucatec Maya at home, and almost everyone speaks it.",
+    "climate": "Northern Yucatán has two seasons. The dry season runs from November to May and ends in the hottest weeks of the year.",
+    "tourism": "Travel inside the League is old. Pilgrims crossed to the island of Ix Chel and traders walked the sacbeob centuries before the 2035 trains.",
+    "city": "Ichkaansiho' (Mérida) seen from orbit to street level, by district, by hour and at its true scale.",
+    "health": "The League's medicine has two roots that were never separated. One is a public health service of clinics and hospitals, built round the two threats of a drought year: heat and bad water. The other is the healing knowledge kept by the h-men and the midwives, which in this world was never driven underground, because no Inquisition reached the Yucatán and the healers' books, such as the incantations of the Ritual of the Bacabs, survive in their own libraries.",
+    "rural": "Outside the cities, the League is a land of villages on a flat limestone plain, each built round a cenote or a cistern, a plaza and a great ceiba. The milpa, the maize field shared with beans and squash, is still the centre of rural life and of the calendar. It is cut from the forest, burned, sown with a planting stick and left to the forest again after a few years.",
+    "defence": "The League began as a defensive alliance. In the 1540s the northern kingdoms stopped the Montejo campaign and held the revolt of 1546, and the League still follows the doctrine that won then: hold the land, the water and the forest, and make conquest cost more than it gains. In 2035 it borders Mexico along the Grijalva river and the foot of the Chiapas highlands, in peace.",
+    "leisure": "The heat hours set the rhythm of leisure in the League. Matches, concerts and festivals happen in the evening, and the night is the busiest time of the week. The ballgame, pitz, is both a rite and a sport.",
+    "display": "The League talks to its people all day, but almost never in writing. A six-million city with a cacao levy, a water ration and a calendar that sets the week carries its notices, marks and warnings in things, colours, pictures and voices: water lamps, guild-band cloth, market-day rings and painted walls.",
+    "digital": "About half of any crowd holds or wears a device, in native forms: the e-paper screenfold in a woven pouch, wristband and jade ear-spool, pop-mat home screens and limestone water-table dashboards. Outdoors screens stay matte and picture-only; devices fold shut during the Wayeb'.",
+    "geopolitics": "The lens is the shield: a three-hands rule keeps any partner below a quarter of any strategic good, in a multipolar order of Columbia, China and a rising Brazil, with Mexico a land power. About 120,000 Holkan serve in kingdom contingents under a 360-day tun-service, and no nuclear weapons, since the shallow aquifer would make them self-destructive."
+   },
+   "group_leads": {
+    "city|From above and afar": "Ichkaansiho', \"five hills\", is the capital of the Maya League. About 6 million people live there in 2035.",
+    "city|Districts": "The city is divided into twelve census districts. Their names are real place names of the Mérida area, and their populations and areas are given on the fact board.",
+    "city|Day and night": "Wednesday 16 May 2035 is 13.1.2.13.1 in the Long Count, 8 Imix 9 Sip. It falls in the hottest weeks of a drought year, six weeks before the late first rains (1 July).",
+    "transport|Inside the transport": "The League moves people without private cars. In the capital, three trips in ten go by the sacbe metro, seven elevated lines of about 240 km on white viaducts, and regional trains share the same decks out to Chichén, Maní and the coast.",
+    "dress|Variations by region, age, trade and season": "A federation of kingdoms: high variation around a hard core, by kingdom and language group, office, trade and heat season. White is only the Yucatec ground; the League also wears red, black, indigo, purple and brown."
+   },
+   "cards": [
+    {
+     "src": "world",
+     "title": "City anchor",
+     "section": "overview",
+     "group": "City anchor",
+     "kind": "anchor",
+     "caption": "Ichkaansiho', 2035: a drought morning at street level",
+     "labels": null
+    },
+    {
+     "src": "arch",
+     "title": "Timeline, part 1",
+     "section": "architecture",
+     "group": "Timeline, part 1",
+     "kind": "arch_t1",
+     "caption": "Before 1530 to 1900s",
+     "labels": [
+      "Before 1530, Postclassic hall",
+      "1580s, sea port",
+      "1600s, vaulted palace",
+      "1650s, codex library",
+      "1700s, monster-mouth facade",
+      "1720s, ballcourt",
+      "1800s, waterworks",
+      "1870s, sacbe station",
+      "1900s, chicle trading house"
+     ]
+    },
+    {
+     "src": "arch",
+     "title": "Timeline, part 2",
+     "section": "architecture",
+     "group": "Timeline, part 2",
+     "kind": "arch_t2",
+     "caption": "1930s to 2035",
+     "labels": [
+      "1930s, League tower",
+      "1950s, airport",
+      "1960s, garden housing",
+      "1980s, observatory",
+      "1990s, transit hall",
+      "2012, Long Count plaza",
+      "2027, cenote civic centre",
+      "2030, rain catchment",
+      "2035, garden towers"
+     ]
+    },
+    {
+     "src": "arch",
+     "title": "2035 by building type",
+     "section": "architecture",
+     "group": "2035 by building type",
+     "kind": "arch35",
+     "caption": "Housing to night",
+     "labels": [
+      "2035, housing",
+      "2035, workplace",
+      "2035, League council",
+      "2035, library",
+      "2035, market",
+      "2035, school",
+      "2035, transit",
+      "2035, cenote",
+      "2035, night"
+     ]
+    },
+    {
+     "src": "ward",
+     "title": "Timeline, part 1",
+     "section": "dress",
+     "group": "Timeline, part 1",
+     "kind": "ward_t1",
+     "caption": "1530s to 1880s",
+     "labels": [
+      "1530s, lord of a province",
+      "1530s, noblewoman",
+      "1580s, sea trader",
+      "1650s, silk ipil",
+      "1700s, codex painter",
+      "1760s, court mantle",
+      "1820s, ballplayer",
+      "1850s, highland delegate (K'iche')",
+      "1880s, sea merchant"
+     ]
+    },
+    {
+     "src": "ward",
+     "title": "2035, everyday",
+     "section": "dress",
+     "group": "Everyday, 2035",
+     "kind": "everyday",
+     "caption": "Nine everyday looks, studio",
+     "labels": [
+      "2035, office",
+      "2035, office",
+      "2035, street",
+      "2035, heat",
+      "2035, water engineer",
+      "2035, elder",
+      "2035, child",
+      "2035, highland market",
+      "2035, ballgame"
+     ]
+    },
+    {
+     "src": "ward",
+     "title": "2035, occasions",
+     "section": "dress",
+     "group": "Occasions, 2035",
+     "kind": "occasions",
+     "caption": "Nine occasion looks, studio",
+     "labels": [
+      "2035, formal work",
+      "2035, wedding",
+      "2035, festival",
+      "2035, ceremony",
+      "2035, night out",
+      "2035, airline crew",
+      "2035, elder at ceremony",
+      "2035, child at festival",
+      "2035, K'iche' formal"
+     ]
+    },
+    {
+     "src": "ward",
+     "title": "2035 in context",
+     "section": "dress",
+     "group": "In context, 2035",
+     "kind": "context",
+     "caption": "A drought day in Ichkaansiho'",
+     "labels": [
+      "Water queue",
+      "Sacbe train",
+      "Hammock afternoon",
+      "Market",
+      "Library",
+      "Dry cenote",
+      "Ballgame",
+      "Dusk",
+      "Night"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Cities",
+     "section": "geography",
+     "group": "Cities of the country",
+     "kind": "cities",
+     "caption": "Ichkaansiho', Kusamil, Chichén, Nojpetén, Q'umarkaj",
+     "labels": [
+      "Ichkaansiho', capital",
+      "Chichén, observatory city",
+      "Kusamil, shrine and port",
+      "Nojpetén, island city",
+      "Q'umarkaj, highland city",
+      "Sacbe at night"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "World map",
+     "section": "geography",
+     "group": "Maps",
+     "kind": "worldmap",
+     "caption": "This universe in 2035, global",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Regional map",
+     "section": "geography",
+     "group": "Maps",
+     "kind": "regionmap",
+     "caption": "The Maya League and neighbours",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Vehicles",
+     "section": "transport",
+     "group": "Vehicles",
+     "kind": "vehicles",
+     "caption": "2035, with one historic root",
+     "labels": [
+      "Sacbe metro",
+      "Kusamil hydrofoil",
+      "Wing-sail coaster",
+      "Tricycle taxi",
+      "Water convoy",
+      "Ocean proa",
+      "Highland bus",
+      "Festival canoe",
+      "1500s root: trading canoe"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Food",
+     "section": "food",
+     "group": "",
+     "kind": "food",
+     "caption": "2035, street to home",
+     "labels": [
+      "Pib oven",
+      "Tamal counter",
+      "Melipona honey",
+      "Cacao café",
+      "Market",
+      "Kusamil catch",
+      "Drought kitchen",
+      "Home meal",
+      "Night market"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Scale: dusk view",
+     "section": "city",
+     "group": "Scale shots",
+     "kind": "scale",
+     "caption": "Dusk over Ichkaansiho', 2035",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Scale: rush hour",
+     "section": "city",
+     "group": "Scale shots",
+     "kind": "scale",
+     "caption": "Rush hour in Ichkaansiho', 2035",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Scale: infrastructure",
+     "section": "city",
+     "group": "Scale shots",
+     "kind": "scale",
+     "caption": "The infrastructure of Ichkaansiho', 2035",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Script and signage",
+     "section": "language",
+     "group": "",
+     "kind": "script",
+     "caption": "Writing, numerals and signs, built in code",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "AI, devices and media",
+     "section": "technology",
+     "group": "",
+     "kind": "ai",
+     "caption": "The library and the water ledger",
+     "labels": [
+      "Maní central library",
+      "Collapse chronicle lab",
+      "Scribe school",
+      "K'atun forecast in council",
+      "Water-ledger room",
+      "Cenote-cooled data halls",
+      "Aquifer drone survey",
+      "Home codex, family call",
+      "Public calendar wall"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Religion and ritual calendar",
+     "section": "religion",
+     "group": "",
+     "kind": "religion",
+     "caption": "Equinox, drought rain rites, Wayeb', the home altar",
+     "labels": [
+      "Equinox serpent, Chichén",
+      "Ch'a Chaak, failed milpa",
+      "Sacred Cenote offering",
+      "Day-keeper consultation",
+      "Wayeb' closed days",
+      "Tun-ending stone binding",
+      "Ix Chel pilgrims, Kusamil",
+      "Rain match, ballcourt",
+      "Funeral at the home altar"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Governance and law",
+     "section": "government",
+     "group": "",
+     "kind": "governance",
+     "caption": "The League, the water court, the aquifer commission",
+     "labels": [
+      "League council of the mat",
+      "Seating a halach winik",
+      "Batab's town assembly",
+      "Water court hearing",
+      "Aquifer commission seal",
+      "Water accord on a codex",
+      "Kakaw treasury, cacao levy",
+      "Envoys at the League",
+      "Empty-jar protest"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Economy, money and work",
+     "section": "economy",
+     "group": "",
+     "kind": "economy",
+     "caption": "Kakaw, the water ration, salt, the free port",
+     "labels": [
+      "Paying in kakaw, bean change",
+      "Draw-rights exchange",
+      "North-coast salt at dawn",
+      "Weavers' cooperative, pati cloth",
+      "Night shift, heat hours",
+      "Henequen drought cooperative",
+      "Cacao levy, Chontalpa",
+      "Visitor water wristbands",
+      "Kusamil free port"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Interiors",
+     "section": "interiors",
+     "group": "",
+     "kind": "interiors",
+     "caption": "Tower flat, hammock room, heat clinic, market hall",
+     "labels": [
+      "Tower flat, east-wall altar",
+      "Hammock room at night",
+      "Kitchen: comal and cistern",
+      "Trading-house office, dawn",
+      "Temple hall, sacred zone",
+      "Night reading room",
+      "Heat clinic",
+      "Classroom: beans and sticks",
+      "Market hall at dawn"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: From above and afar",
+     "section": "city",
+     "group": "From above and afar",
+     "kind": "atlas_above",
+     "caption": "Ichkaansiho' from orbit to the street",
+     "labels": [
+      "The northern plain from orbit",
+      "Aerial dawn",
+      "Aerial dusk over the western plain",
+      "At skyline height",
+      "Approach by sacbe and road",
+      "Skyline from the dry plain",
+      "Night skyline",
+      "The sacred zone from the air",
+      "Itzimná interchange from above"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: Districts",
+     "section": "city",
+     "group": "Districts",
+     "kind": "atlas_districts",
+     "caption": "Old core, markets, business, university, harbour, towers",
+     "labels": [
+      "Old core: T'Hó",
+      "Market district: K'iwik",
+      "Business district: Chuburná",
+      "University quarter: Cholul",
+      "Harbour and water works: Chicxulub",
+      "Low-income towers: Kanasín",
+      "Middle-income towers and cenote park: Caucel",
+      "High-income garden courts: Temozón",
+      "The dry edge: Tecoh"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: People of the city",
+     "section": "society",
+     "group": "",
+     "kind": "atlas_people",
+     "caption": "Demographics by neighbourhood, class and origin",
+     "labels": [
+      "Dawn shift: Kanasín",
+      "Trading-house family: Chuburná",
+      "Four generations",
+      "Students: Cholul",
+      "K'iche' family from Q'umarkaj",
+      "Mexican residents",
+      "Caribbean dockworkers: Chicxulub",
+      "Kusamil islanders",
+      "Visitors from Columbia and Brazil"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: Day and night",
+     "section": "city",
+     "group": "Day and night",
+     "kind": "atlas_daynight",
+     "caption": "Pre-dawn water queue to the late-night sacbe",
+     "labels": [
+      "4:30 Pre-dawn water queue",
+      "5:20 Sunrise market",
+      "6:15 School run",
+      "10:40 Heat-hours rush",
+      "13:00 Heat hours",
+      "16:15 The second morning",
+      "18:30 Dusk",
+      "21:30 Night out",
+      "1:30 Late night"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: Inside the transport",
+     "section": "transport",
+     "group": "Inside the transport",
+     "kind": "atlas_transport",
+     "caption": "Sacbe metro, concourse, taxi, tanker, hydrofoil, coaster, coach, canoe, night train",
+     "labels": [
+      "Sacbe metro carriage at a platform",
+      "Itzimná interchange concourse",
+      "Tricycle taxi",
+      "Water convoy tanker cab",
+      "Kusamil hydrofoil cabin",
+      "Wing-sail coaster deck",
+      "Highland coach to Q'umarkaj",
+      "Festival canoe, Kusamil channel",
+      "Night sacbe train"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: Seasons",
+     "section": "climate",
+     "group": "",
+     "kind": "atlas_seasons",
+     "caption": "The drought year: norte, equinox, Wayeb', the failed rains, first rain, harvest",
+     "labels": [
+      "January: the cool norte",
+      "20 March: the equinox serpent",
+      "23-27 March: the Wayeb' empty days",
+      "April: the burn, late dry season",
+      "May: the heat peak, white sky",
+      "June: the rains fail",
+      "1 July: the first soaking rain",
+      "September: hurricane season sky",
+      "November: harvest of the dry milpa"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: Tourists and visitors",
+     "section": "tourism",
+     "group": "",
+     "kind": "atlas_tourists",
+     "caption": "Chichén, Kusamil, the cenote park, T'Hó and the arrival hall",
+     "labels": [
+      "Visitors at Chichén: the Caracol and the Castillo",
+      "The Ix Chel shrine, Kusamil",
+      "The Kusamil ferry quay",
+      "A cenote park on the Ring",
+      "A courtyard guesthouse",
+      "A guide and her group, T'Hó",
+      "Textile and honey stalls",
+      "Arrival hall, Chichén",
+      "Tour hammock-boat, Celestún"
+     ]
+    }
+   ],
+   "to_make": {
+    "overview": "City fact board (population, districts, climate, languages), drawn in code."
+   },
+   "canon_notes": {
+    "attested": "Ts'iib, the tzolk'in and haab' calendars, the Long Count, cenotes, sacbeob, Landa's burning of the books in 1562, Yucatec Maya, the cacao and mantle currency.",
+    "invented": "The League as a 2035 state; the drought of 2035 and the heat hours; the sacbe metro; the 6 million population; the water court and draw-rights exchange; every 2035 law."
+   },
+   "longform": [
+    {
+     "id": "lf-factbook",
+     "title": "Factbook",
+     "lead": "The country profile: identity, geography, people, government, economy, science, military, foreign relations, culture, and a one-page data table.",
+     "files": [
+      "canon/maya/factbook.md"
+     ]
+    },
+    {
+     "id": "lf-geopolitics",
+     "title": "Geopolitics, leaders and military",
+     "lead": "Doctrine, partners and rivals, the international order, leaders, state visits and protocol, forces and posture.",
+     "files": [
+      "canon/maya/geopolitics.md"
+     ]
+    },
+    {
+     "id": "lf-story",
+     "title": "Story engine",
+     "lead": "The forces, factions, flashpoints, scenarios and story seeds that generate this world's future.",
+     "files": [
+      "canon/maya/story-engine.md"
+     ]
+    },
+    {
+     "id": "lf-timeline",
+     "title": "Timeline: real and invented history",
+     "lead": "One continuous past: real history up to the divergence, then the dated chain of consequences to 2035, each fact tagged attested, invented or adapted.",
+     "files": [
+      "docs/canon/maya-timeline.md"
+     ]
+    }
+   ],
+   "attach": {
+    "overview": "lf-factbook",
+    "history": "lf-timeline",
+    "geopolitics": "lf-geopolitics",
+    "story": "lf-story"
+   }
+  },
+  "haud": {
+   "lead": "The Longhouse Confederacy is the world in which the 1600s epidemics never come and the colonies stay on the coast. In 2035 its capital Onondaga is a linear longhouse city of about 1.6 million people on a small lake, where nothing rises above five storeys.",
+   "infobox": {
+    "Universe": "The Longhouse Confederacy",
+    "Divergence": "The epidemics of the 1600s never come; colonies stay coastal",
+    "Capital": "Onondaga, the council fire",
+    "Population": "1.6 million (capital); about 10 million (Confederacy)",
+    "Climate": "Temperate with snowy winters; mean temperature 10 degrees C",
+    "Script": "Wampum (bead pictograms)",
+    "Ruling system": "The Great Law of Peace: consensus councils and clan mothers"
+   },
+   "leads": {
+    "overview": "Onondaga sits on small Onondaga Lake, 7.6 km long, as dozens of parallel east-west rows of three to five storeys under continuous barrel roofs. It reads as large through extent and density, never height.",
+    "history": "The epidemics of the 1600s never come and the colonies stay on the coast, so the Confederacy grows to about ten million people. Onondaga, home of the firekeepers, becomes the capital.",
+    "geography": "A linear city about 32 km long on the Confederacy's east-west corridor, on the shores of Onondaga Lake. Its ten districts are arranged like the parts of one longhouse, from the Eastern Door to the Western Door.",
+    "government": "The Great Law of Peace. A matter goes from the Elder Brothers (Mohawk, Seneca) across the fire to the Younger Brothers (Oneida, Cayuga), and last to the Onondaga firekeepers; nothing is decided until everyone agrees.",
+    "economy": "Wampum is the Confederacy's information technology but not money; tallies, tolls and treaty ports carry trade. Land belongs to the clans and is never sold, so there is no property market and no luxury district.",
+    "religion": "The Longhouse ceremonial cycle, shown only where it is public. Nothing private is depicted.",
+    "language": "There is no phonetic script. The Confederacy writes with wampum: 24 bead pictograms on a 13 by 13 bead cell, strung into message belts. The five languages are spoken, not spelled.",
+    "architecture": "Long narrow longhouse blocks of only three to five storeys under continuous barrel roofs of elm-bark-textured shingle, with smoke-hole skylights along the ridge, mass timber, stone and deck galleries.",
+    "dress": "One written dress code dresses every person: charcoal wool jackets with beaded plackets, ribbon-hemmed skirts, asymmetric wrap jackets with a woven border band, and bombers with floral beadwork for the young.",
+    "food": "Corn soup, sugar bush, boiled cornbread, lake fish and wild strawberries: the table follows the Three Sisters and the seasons.",
+    "interiors": "The clan house hearth line, the store room, the clinic and the house council share one interior grammar.",
+    "technology": "Every AI must pass a seventh-generation review before it may run, and the record of the review is a belt. The AI is a record, not a voice, and has no clan.",
+    "transport": "Corridor rail, lake ferries, electric lakers, canal barges and winter shuttles tie the long city together; the ironworkers' crane is the historic root.",
+    "society": "Onondaga has 1.6 million people, and almost all of them are citizens of the Confederacy. Citizenship comes through a mother's clan or through adoption by a clan mother.",
+    "city": "Onondaga, the council fire seen from orbit to street level, by district, by hour and at its true scale.",
+    "health": "The epidemics that emptied the Haudenosaunee towns in our seventeenth century never came, so the Confederacy entered its long contact with the coast at full strength. When smallpox finally reached the carrying places in the 1720s, the Confederacy took up variolation, which Boston had begun in 1721, and the treaty ports held a quarantine that lasted into the twentieth century. Vaccination arrived soon after 1800 and became a civic duty kept by the clan houses.",
+    "rural": "The fields belong to the women. In our seventeenth century, observers described Haudenosaunee women working their fields together under a matron they had chosen. That form never ended here, because the men were never pushed onto the land and no Handsome Lake reform shifted farming to them.",
+    "defence": "The Great Law of Peace is a constitution for ending war between nations. The Confederacy has never kept a standing army: in the old order warriors were volunteers led by war captains, and in 2035 there is no army at all. Its security rests on the Two Row principle with New England and Québec, on its neighbours' dependence on its carrying places and hydro power, and on a civil defence in which every adult serves.",
+    "leisure": "Winter is long in Onondaga, with about 290 cm of lake-effect snow and six weeks of ice on the lake, and much of the city's play happens on snow and ice. Snow snake and snowshoeing are old Haudenosaunee winter skills. Ice fishing and skating fill the lake and the creek.",
+    "display": "Onondaga does have advertising and public messaging; it simply does not shout. The Confederacy informs and vouches, it does not persuade. A message is made like a wampum row: a short line of beaded cells in the city's purple-and-white code, carried by something people already trust: a clan house plaque, a cooperative's colour band, a market warden's white bead slat, a reader who speaks from the hearth-hall step.",
+    "digital": "Devices are near-universal from about age eight, in Haudenosaunee forms: the oval palm-stone in a beaded pouch, scroll-panels rolled in black ash, arch-topped public panels set in elm. Everyone sees the same picture, with no feed, no autoplay and no personalisation; loud partner screens stay behind the bead-dot line at the treaty ports.",
+    "geopolitics": "Many canoes, no captain. The Confederacy's deterrent is the closed door: a core of about 22,000 civil guard and runners, no standing combat army, no foreign bases, no nuclear arms, and a Consultation Covenant instead of a defence pact with the coastal states."
+   },
+   "group_leads": {
+    "city|From above and afar": "Onondaga is the capital of the Haudenosaunee Confederacy and the seat of its council fire. Since before the Great Law, the Onondaga have been the firekeepers, at the centre of the five nations' figurative longhouse.",
+    "city|Districts": "Onondaga is divided into ten census districts, arranged like the parts of one longhouse. The council fire sits at its centre, at the south-east end of the lake.",
+    "city|Day and night": "One ordinary spring weekday: Tuesday 8 May 2035, the day after the new moon that opens the Planting season. The Confederacy keeps standard time all year, so in May the sun rises before five and sets soon after seven.",
+    "dress|Variations by region, age, trade and season": "Six nations with their own trims, clan-house threads and four seasons of dress. Outside influence stays small and local, strongest at the treaty ports; nothing becomes a uniform."
+   },
+   "cards": [
+    {
+     "src": "world",
+     "title": "City anchor",
+     "section": "overview",
+     "group": "City anchor",
+     "kind": "anchor",
+     "caption": "Onondaga, 2035: October on the longhouse spine",
+     "labels": null
+    },
+    {
+     "src": "arch",
+     "title": "Timeline, part 1",
+     "section": "architecture",
+     "group": "Timeline, part 1",
+     "kind": "arch_t1",
+     "caption": "Before 1530 to 1900s",
+     "labels": [
+      "Before 1530, Longhouse town",
+      "1580s, Palisade entrance",
+      "1600s, Council longhouse",
+      "1650s, Grand Council hall, interior",
+      "1700s, Treaty port hall",
+      "1720s, Lake port",
+      "1800s, Canal lock",
+      "1870s, Railway hall",
+      "1900s, Steel bridge"
+     ]
+    },
+    {
+     "src": "arch",
+     "title": "Timeline, part 2",
+     "section": "architecture",
+     "group": "Timeline, part 2",
+     "kind": "arch_t2",
+     "caption": "1930s to 2035",
+     "labels": [
+      "1930s, Steel tower",
+      "1950s, Lacrosse arena",
+      "1960s, Long hall",
+      "1980s, Treaty archive",
+      "1990s, Glulam hall",
+      "2012, Tkaronto lakeport hall",
+      "2027, Seventh Generation chamber, interior",
+      "2030, First timber tower",
+      "2035, Onondaga"
+     ]
+    },
+    {
+     "src": "arch",
+     "title": "2035 by building type",
+     "section": "architecture",
+     "group": "2035 by building type",
+     "kind": "arch35",
+     "caption": "Housing to night",
+     "labels": [
+      "2035, Housing",
+      "2035, Workplace",
+      "2035, Grand Council",
+      "2035, Clan house",
+      "2035, Market",
+      "2035, School",
+      "2035, Transit",
+      "2035, White pine grove",
+      "2035, Night"
+     ]
+    },
+    {
+     "src": "ward",
+     "title": "Timeline, part 1",
+     "section": "dress",
+     "group": "Timeline, part 1",
+     "kind": "ward_t1",
+     "caption": "1530s to 1880s",
+     "labels": null
+    },
+    {
+     "src": "ward",
+     "title": "2035, everyday",
+     "section": "dress",
+     "group": "Everyday, 2035",
+     "kind": "everyday",
+     "caption": "Nine everyday looks, studio",
+     "labels": [
+      "2035, office",
+      "2035, office",
+      "2035, street",
+      "2035, winter",
+      "2035, skywalker",
+      "2035, clan mother",
+      "2035, child",
+      "2035, ferry pilot",
+      "2035, lacrosse"
+     ]
+    },
+    {
+     "src": "ward",
+     "title": "2035, occasions",
+     "section": "dress",
+     "group": "Occasions, 2035",
+     "kind": "occasions",
+     "caption": "Nine occasion looks, studio",
+     "labels": [
+      "2035, formal",
+      "2035, evening",
+      "2035, wedding",
+      "2035, council day",
+      "2035, night out",
+      "2035, designer",
+      "2035, seventh generation juror",
+      "2035, strawberry season",
+      "2035, longhouse architect"
+     ]
+    },
+    {
+     "src": "ward",
+     "title": "2035 in context",
+     "section": "dress",
+     "group": "In context, 2035",
+     "kind": "context",
+     "caption": "Autumn in Onondaga",
+     "labels": [
+      "Morning rail",
+      "Lake ferry",
+      "Corn harvest",
+      "Skywalkers",
+      "Market",
+      "Lacrosse",
+      "School garden",
+      "Dusk",
+      "First snow"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Cities",
+     "section": "geography",
+     "group": "Cities of the country",
+     "kind": "cities",
+     "caption": "Onondaga, Tkaronto, Skahnéhtati, Onguiaahra, Ganondagan",
+     "labels": [
+      "Onondaga, capital",
+      "Tkaronto, treaty port",
+      "Skahnéhtati, Eastern Door",
+      "Ganondagan, Western Door",
+      "Onguiaahra, treaty city",
+      "The corridor at night"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "World map",
+     "section": "geography",
+     "group": "Maps",
+     "kind": "worldmap",
+     "caption": "This universe in 2035, global",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Regional map",
+     "section": "geography",
+     "group": "Maps",
+     "kind": "regionmap",
+     "caption": "The Confederacy and the Great Lakes",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Vehicles",
+     "section": "transport",
+     "group": "Vehicles",
+     "kind": "vehicles",
+     "caption": "2035, with one historic root",
+     "labels": [
+      "Corridor rail",
+      "Lake ferry",
+      "Electric laker",
+      "Canal barge",
+      "Portage hydrofoil",
+      "Winter shuttle",
+      "Freight train",
+      "Ironworkers' crane",
+      "1600s root: elm-bark canoe"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Food",
+     "section": "food",
+     "group": "",
+     "kind": "food",
+     "caption": "2035, street to home",
+     "labels": [
+      "Corn soup",
+      "Sugar bush",
+      "Harvest table",
+      "Lake fish",
+      "Boiled cornbread",
+      "Wild strawberries",
+      "Market hall",
+      "Home meal",
+      "Night food hall"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Scale: dusk view",
+     "section": "city",
+     "group": "Scale shots",
+     "kind": "scale",
+     "caption": "Dusk over Onondaga, 2035",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Scale: rush hour",
+     "section": "city",
+     "group": "Scale shots",
+     "kind": "scale",
+     "caption": "Rush hour in Onondaga, 2035",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Scale: infrastructure",
+     "section": "city",
+     "group": "Scale shots",
+     "kind": "scale",
+     "caption": "The infrastructure of Onondaga, 2035",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Script and signage",
+     "section": "language",
+     "group": "",
+     "kind": "script",
+     "caption": "Writing, numerals and signs, built in code",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "AI, devices and media",
+     "section": "technology",
+     "group": "",
+     "kind": "ai",
+     "caption": "The seventh-generation AI review",
+     "labels": [
+      "Grand Council in session",
+      "Seventh-generation wall",
+      "Clan mothers' caucus",
+      "Data longhouses, Onguiaahra",
+      "Council live on the street",
+      "Youth council",
+      "Three Sisters field robots",
+      "Weather and land hall",
+      "Weaving the verdict"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Religion and ritual calendar",
+     "section": "religion",
+     "group": "",
+     "kind": "religion",
+     "caption": "The ceremonial cycle, shown only where public",
+     "labels": [
+      "Midwinter, grove longhouse",
+      "Maple thanks, first sap",
+      "Planting, the women's seed",
+      "Strawberry drink, greenway",
+      "Green Corn feast",
+      "Harvest, braided corn",
+      "Thanksgiving Address, school",
+      "Great Law recitation, day 4",
+      "Address before the turbines"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Governance and law",
+     "section": "government",
+     "group": "",
+     "kind": "governance",
+     "caption": "Grand Council, clan mothers, Two Row, the Treaty Zone",
+     "labels": [
+      "Grand Council, across the fire",
+      "A clan mother names a chief",
+      "Faces yet to come",
+      "Peacemaker court",
+      "Wampum record house",
+      "Two Row renewal, Tkaronto",
+      "Portage tolls, Onguiaahra",
+      "Adopted into a clan",
+      "Treaty Zone council, Allegheny"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Economy and money",
+     "section": "economy",
+     "group": "",
+     "kind": "economy",
+     "caption": "Tallies, wampum as record, tolls, the treaty-port desk",
+     "labels": [
+      "Paying side by side, in tallies",
+      "Exchange desk, Tkaronto port",
+      "Woods-grown ginseng",
+      "Mass-timber works",
+      "Turbine hall, Onguiaahra",
+      "Carrying-place freight toll",
+      "Clan mothers allot the fields",
+      "Export contract woven as a belt",
+      "Mohawk ironworkers abroad"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Interiors",
+     "section": "interiors",
+     "group": "",
+     "kind": "interiors",
+     "caption": "The clan house hearth line, store room, clinic, house council",
+     "labels": [
+      "Clan house: the hearth line",
+      "Grandmother's compartment",
+      "Two families, one hearth",
+      "Store room: corn and beans",
+      "Teenager's alcove",
+      "Cooperative office, cradleboard",
+      "Clinic: three generations",
+      "Immersion class, model longhouse",
+      "House council, hearth hall"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: People of the city",
+     "section": "society",
+     "group": "",
+     "kind": "atlas_people",
+     "caption": "Clan houses, neighbours and visitors",
+     "labels": [
+      "A clan house at its door",
+      "Morning tram stop, eastern rows",
+      "Elders",
+      "University students",
+      "Shift change at the timber works",
+      "Abenaki and Mahican families",
+      "Quebec and New England households",
+      "Chinese ginseng buyers",
+      "An Anishinaabe-Onondaga family"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: Day and night",
+     "section": "city",
+     "group": "Day and night",
+     "kind": "atlas_daynight",
+     "caption": "Pre-dawn market dock to late night",
+     "labels": [
+      "3:50 Pre-dawn at the market dock",
+      "4:50 Sunrise on the lake",
+      "7:40 School morning",
+      "12:10 Midday in the hearth hall",
+      "15:30 Lacrosse practice",
+      "17:10 Evening rush, Lake End",
+      "19:30 Dusk over the rows",
+      "21:30 Night out: a social dance",
+      "1:30 Late night"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: From above and afar",
+     "section": "city",
+     "group": "From above and afar",
+     "kind": "atlas_above",
+     "caption": "Onondaga from orbit to roof height, in two seasons",
+     "labels": [
+      "Onondaga Lake and the corridor from orbit",
+      "Winter: snow on the rows",
+      "Summer: the greenways in leaf",
+      "At roof height",
+      "Approach by corridor rail",
+      "From the lake ferry",
+      "Lake End interchange from above",
+      "The pine grove and the council ground",
+      "Night skyline from the southern hills"
+     ]
+    },
+    {
+     "src": "life",
+     "title": "Atlas: Districts",
+     "section": "city",
+     "group": "Districts",
+     "kind": "atlas_districts",
+     "caption": "Council ground, treaty quarter, clan rows, university, harbour, timber works",
+     "labels": [
+      "Council ground edge",
+      "Salt Springs treaty quarter",
+      "Clan-house rows",
+      "University on the south hill",
+      "Harbour and ferry quarter, Lake End",
+      "Mass-timber works, west shore",
+      "Market street",
+      "Onondaga Creek greenway",
+      "Edge of the corridor"
+     ]
+    }
+   ],
+   "to_make": {
+    "overview": "City fact board (population, districts, climate, languages), drawn in code."
+   },
+   "canon_notes": {
+    "attested": "The Great Law of Peace, the five nations, clan mothers, wampum belts, the Onondaga firekeepers, the Three Sisters, the Thanksgiving Address, adoption into a clan.",
+    "invented": "The 10 million population and the 1.6 million capital; the longhouse city and its height cap; the seventh-generation review of AI; all 2035 institutions. Nothing here replaces advice from faithkeepers, clan mothers and chiefs."
+   },
+   "longform": [
+    {
+     "id": "lf-factbook",
+     "title": "Factbook",
+     "lead": "The country profile: identity, geography, people, government, economy, science, military, foreign relations, culture, and a one-page data table.",
+     "files": [
+      "canon/haudenosaunee/factbook.md"
+     ]
+    },
+    {
+     "id": "lf-geopolitics",
+     "title": "Geopolitics, leaders and military",
+     "lead": "Doctrine, partners and rivals, the international order, leaders, state visits and protocol, forces and posture.",
+     "files": [
+      "canon/haudenosaunee/geopolitics.md"
+     ]
+    },
+    {
+     "id": "lf-story",
+     "title": "Story engine",
+     "lead": "The forces, factions, flashpoints, scenarios and story seeds that generate this world's future.",
+     "files": [
+      "canon/haudenosaunee/story-engine.md"
+     ]
+    },
+    {
+     "id": "lf-timeline",
+     "title": "Timeline: real and invented history",
+     "lead": "One continuous past: real history up to the divergence, then the dated chain of consequences to 2035, each fact tagged attested, invented or adapted.",
+     "files": [
+      "docs/canon/haudenosaunee-timeline.md"
+     ]
+    }
+   ],
+   "attach": {
+    "overview": "lf-factbook",
+    "history": "lf-timeline",
+    "geopolitics": "lf-geopolitics",
+    "story": "lf-story"
+   }
+  }
+ },
+ "chapters": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "sections": [
+    "overview"
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History and divergence",
+   "lead": "Real history up to the turning point, then the dated chain of consequences to 2035.",
+   "sections": [
+    "history"
+   ]
+  },
+  {
+   "id": "land",
+   "title": "Land and climate",
+   "lead": "Geography, maps and the seasons.",
+   "sections": [
+    "geography",
+    "climate"
+   ]
+  },
+  {
+   "id": "people",
+   "title": "People and daily life",
+   "lead": "Who lives here, how they dress, eat, learn, heal, worship and write.",
+   "sections": [
+    "society",
+    "dress",
+    "food",
+    "health",
+    "language",
+    "religion"
+   ]
+  },
+  {
+   "id": "state",
+   "title": "State, power and defence",
+   "lead": "Government and law, geopolitics, leaders and the armed forces.",
+   "sections": [
+    "government",
+    "geopolitics",
+    "defence"
+   ]
+  },
+  {
+   "id": "economy",
+   "title": "Economy and the land",
+   "lead": "Trade, work, farms, markets and how a world advertises itself.",
+   "sections": [
+    "economy",
+    "rural",
+    "display"
+   ]
+  },
+  {
+   "id": "built",
+   "title": "Cities and the built world",
+   "lead": "Architecture through time, the city from above and street level, interiors and transport.",
+   "sections": [
+    "architecture",
+    "city",
+    "interiors",
+    "transport"
+   ]
+  },
+  {
+   "id": "culture",
+   "title": "Technology, culture and visitors",
+   "lead": "Science, AI and devices; sport, music and leisure; the people who come to visit.",
+   "sections": [
+    "technology",
+    "digital",
+    "leisure",
+    "tourism"
+   ]
+  },
+  {
+   "id": "stories",
+   "title": "Stories and reference",
+   "lead": "The forces that generate this world's future, and the expert notes behind every image.",
+   "sections": [
+    "story",
+    "grades"
+   ]
+  }
+ ],
+ "story_refs": [
+  "ai",
+  "governance",
+  "religion",
+  "geo",
+  "defence",
+  "scale"
+ ],
+ "history_refs": [
+  "arch_t1",
+  "arch_t2",
+  "ward_t1",
+  "ward_t2"
+ ]
+}

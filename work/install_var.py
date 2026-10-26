@@ -11,8 +11,11 @@ for f in glob.glob('work/r127_*/results.json')+glob.glob('work/r135/results.json
     for r in json.load(open(f)):
         if r.get('url'): fix[r['key']]=r
 import re as _re
-for f in glob.glob('work/r14[12]_*/results.json'):
+EXCL={'work/r144_haud_4'}; EXKEY={'fj_inca_var_inca_var_visitors_4'} if not glob.glob('work/r145_inca_*/results.json') else set()
+for f in sorted(glob.glob('work/r14[1-9]_*/results.json')):
+    if os.path.dirname(f) in EXCL: continue
     for r in json.load(open(f)):
+        if r.get('key') in EXKEY: continue
         m=_re.match(r'fj_[a-z]+_var_(.+)_(\d)$',r.get('key','')) if r.get('url') else None
         if m: fix['w_%s_%s'%(m.group(1),m.group(2))]=r
 I=lambda u:re.search(r'/([0-9a-f-]{36})-image',u).group(1)
@@ -34,6 +37,8 @@ for wid,folder,d in cfg:
             json.dump([{"out":out,"base":out,"rows":3,"cols":3,"ops":ops}],open(f'work/atlas/asm_var_{k}.json','w'))
             subprocess.check_call([sys.executable,'scripts/assemble.py',f'work/atlas/asm_var_{k}.json'],stdout=subprocess.DEVNULL)
         labels=[(l if len(l)<=44 else l[:44].rsplit(' ',1)[0].rstrip(',;:-')) for l in j['labels']]
+        VL=json.load(open('work/var_labels.json')) if os.path.exists('work/var_labels.json') else {}
+        labels=VL.get(out,labels)
         json.dump({k:{"src":out,"dst":cap,"rows":3,"cols":3,"labels":labels}},open(f'work/atlas/cap_var_{k}.json','w'))
         subprocess.check_call([sys.executable,'scripts/caption.py',f'work/atlas/cap_var_{k}.json'],stdout=subprocess.DEVNULL)
         t=j.get('title') or f'Variation sheet {n}'

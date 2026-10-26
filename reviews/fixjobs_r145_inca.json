@@ -1,0 +1,913 @@
+{
+ "wave": "r145 (wave 6), Inca",
+ "date": "2026-10-26",
+ "render_from": "2026-11-01",
+ "core_block": "canon/inca/core_block.txt",
+ "wrapper": "Every 2035 scene is pasted after canon/inca/core_block.txt; jobs marked core:false are historic panels (pre-2035) and take neither the core block nor the 2035 blocks. Reference 1 = the ref1 sheet ('take only plate style and garment grammar, do not copy its people'); reference 2 = canon/inca/ornament_ref.png. Add occasion_block only to festive/night/ceremony scenes and geo_block to Sapa Inca, delegation and defence scenes. Never add a blanket 'no poles, wires or cables' line; gondola scenes state the haul rope.",
+ "dropped_from_r144": [
+  "K019",
+  "K027",
+  "K028",
+  "K029",
+  "K030",
+  "K031",
+  "K032",
+  "K033",
+  "K034",
+  "K035",
+  "K036",
+  "K037",
+  "K038"
+ ],
+ "jobs": [
+  {
+   "id": "I6-001",
+   "image": "atlas_daynight",
+   "panel": 1,
+   "priority": 1,
+   "scene": "Documentary photograph, 4:45 before dawn in the Qayra rail yard, deep blue darkness, white frost on the stone. A low electric freight train of wine-red wagons stands centred on its visible pair of steel rails, the rails running on into the dark both ways; the raised andesite loading platform with a bronze edge strip is level with the wagon floors. Three loaders lift cloth-wrapped bales across: a stocky man of 50 in a charcoal quilted wrap coat and ear-flap chullo, a woman of 30 in a rust wrap jacket and folded head cloth, a youth in a charcoal rail-crew jacket with a red shoulder cord, breath visible. White lamps on stone posts, flat-roofed andesite storehouses behind. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "r141 pasted one generic family-on-steps photo into panel 1 of five grids; this cell shows daylight steps, no freight, no dark (Opus blocker, verified)."
+  },
+  {
+   "id": "I6-002",
+   "image": "atlas_health",
+   "panel": 1,
+   "priority": 1,
+   "scene": "Documentary photograph inside a children's ward on a court of a sky-kancha hospital, soft overcast light through trapezoid windows onto the valley towers. Three children lie on low stone beds with alpaca fleeces; a mother of 30 in a green anacu and a grandfather of 70 in a grey wrap robe sit on woven mats beside them; a nurse of 40 in a pale green wrap tunic adjusts a bronze drip stand beside an oxygen bottle; knitted toy llamas on the fleeces; a trapezoid glass pane in a wall niche shows a slow picture of llamas. Andesite lower walls, ochre clay plaster, plain walls with no emblem. No text, flags or logos.",
+   "ref1": "var_inca_varx_children_elders",
+   "why": "Same duplicated family photo; no ward, beds or children in care (verified)."
+  },
+  {
+   "id": "I6-003",
+   "image": "atlas_leisure",
+   "panel": 1,
+   "priority": 1,
+   "scene": "Documentary photograph at dusk in a small stone plaza: an ayllu siku band of twelve players in two facing rows, ira and arka panpipes of two sizes played in pairs, two large double-headed bass drums; players from 14 to 70 in plain mended wool, knit chullos, a cropped ochre wrap jacket, a grey wrap robe, one with a single tocapu cuff. Neighbours listen from the steps, a child on a shoulder, a grandmother in a red lliclla. Lamps just lit on andesite walls with trapezoid doorways, sky-kancha towers with flat green roofs behind. Panpipes and drums only, no strings or brass. No text, flags or logos.",
+   "ref1": "var_inca_varx_festive_sport",
+   "why": "Same duplicated family photo; no panpipes, no band (verified)."
+  },
+  {
+   "id": "I6-004",
+   "image": "atlas_rural",
+   "panel": 1,
+   "priority": 1,
+   "scene": "Documentary photograph on the open puna at 4,400 m, cold wind, low grey cloud, ichu grass bent flat. A herd of about forty alpacas in mixed natural colours with red and pink ear tassels grazes; a herder of 60 in a striped brown-and-cream wool coat and ear-flap chullo carries a woven sling; a teenage girl in a quilted wrap coat and flat woven cap follows with a small Andean dog. A dry-stone corral and a small flat-roofed stone hut with a solar panel in the distance, a bog of green cushion plants. Camelids only in the herd. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "Same duplicated family photo in a city plaza; no alpacas, no puna (verified)."
+  },
+  {
+   "id": "I6-005",
+   "image": "atlas_districts",
+   "panel": 1,
+   "priority": 1,
+   "scene": "Documentary photograph, wet morning in Hanan Qosqo, the puma core kept at its 1532 height: a narrow stone lane between one- and two-storey walls of fitted pillowed andesite with trapezoid doorways and niches, flat turf roofs, a line of bronze ceque studs in the wet paving. People pass at different paces: a woman of 45 in a quilted wrap coat and folded head cloth, an elder of 80 with a cane in a grey wool robe, a schoolgirl with a woven shoulder bag, a Kitu man with one long braid. Towers appear only faint in the haze far down-valley. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "r141 generic scene; shows our-world glass towers inside the core (canon: 1532 heights) and backpacks. K010 rewritten per audit."
+  },
+  {
+   "id": "I6-006",
+   "image": "atlas_transport",
+   "panel": 1,
+   "priority": 1,
+   "scene": "Documentary photograph, cold clear morning at the rim halt of the navy rack line above Qosqo. A two-car navy rack train with stepped carriages stands centred on its two running rails with a toothed rack rail between them on stone sleepers; the same rails climb behind it into a trapezoid stone portal with a flat lintel. The raised andesite platform with a bronze edge strip runs directly beside the train, its edge at door height; passengers step straight from the open door onto it: a woman of 60 in a red lliclla, a young man in a cropped ochre wrap jacket, a child in a knit chullo. The valley city lies in haze below. Nobody stands on the track bed. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Verified: train on the far track, open door over an empty track, no rack rail (the director's complaint)."
+  },
+  {
+   "id": "I6-007",
+   "image": "atlas_tourists",
+   "panel": 9,
+   "priority": 1,
+   "scene": "Documentary photograph inside a glazed panoramic rack-railway carriage descending to Pisaq. A woman guide of 40 in a charcoal wrap jacket stands in the aisle holding a short staff with a knotted cream cord; a dozen visitors sit on wooden benches inside the glazed walls: two Mapuche women in black kupam with silver, a Mexican couple in embroidered cotton, an Aymara family in layered tasselled shoulder cloths, all with wine-red guest cords on their wrists. Through the front glass the two running rails with the toothed rack rail between them run down ahead on stone sleepers; Willkamayu valley terraces below. No text, flags or logos.",
+   "ref1": "var_inca_var_visitors",
+   "why": "Verified: the guide stands outside the carriage over the gorge; no rails. Glazed carriage keeps everyone inside."
+  },
+  {
+   "id": "I6-008",
+   "image": "atlas_tourists",
+   "panel": 3,
+   "priority": 1,
+   "scene": "Documentary photograph from the rim of Moray: concentric circular stone terraces stepping down into the bowl, green and ochre crop rings, bronze sensor posts with cord tags on the terrace edges. A school group of 10-year-olds in ochre wrap tops and knit chullos and a few visitors (a Brazilian man in bright cotton, a Filipino woman with a wine-red guest cord) walk down the stone steps behind a guide holding a short staff with a knotted cream cord. Dry-season light, dusty path, bare brown hills around. No text, flags or logos.",
+   "ref1": "var_inca_var_visitors",
+   "why": "Cell shows a lake fishing beach; nothing of Moray (verified)."
+  },
+  {
+   "id": "I6-009",
+   "image": "atlas_above",
+   "panel": 1,
+   "priority": 1,
+   "scene": "Satellite plate, near-nadir, true colour at low saturation, dry June, clear sky over the city: the whole Huatanay valley running NW to SE filled wall to wall with an irregular grey-ochre city fabric of courts and flat green roofs, straight sightline avenues, green terraced lesser hills along the edges, brown untouched upper slopes and ridges, the small dark Huacarpay lake at the SE end, the Anta plain beyond the NW rim. Orbital imagery with no people. No text, flags or logos.",
+   "ref1": null,
+   "why": "Eye-level street scene under an 'from orbit' caption (verified). K001 rewritten per audit."
+  },
+  {
+   "id": "I6-010",
+   "image": "atlas_above",
+   "panel": 2,
+   "priority": 1,
+   "scene": "Documentary drone photograph at 150 m, off-axis, dry-season haze: the low puma-shaped core of Qosqo, one- and two-storey fitted-andesite kancha courts with trapezoid doors and flat turf roofs; the zigzag terrace walls of Saqsaywaman forming the puma's head on the hill above; the open Haukaypata plaza with its stepped stone ushnu; beyond the core edge a ring of 6 to 20 storey battered andesite towers with flat green lids. Small people scattered in the lanes. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Street-level tram scene, no aerial, no puma plan (verified). K002 rewritten per audit."
+  },
+  {
+   "id": "I6-011",
+   "image": "scale_rush",
+   "panel": 1,
+   "priority": 1,
+   "scene": "Documentary photograph, overcast morning rush at a Larapa tram stop. A red wireless tram on grooved rails in a terracotta-red lane with a low andesite kerb, its doors level with the raised stone platform, a bronze charging post at the stop, open grey sky above the lane. A dense crowd boards: a nurse in a pale green wrap tunic, a man of 50 in a quilted wrap coat, two Aymara women in tasselled shoulder cloths, a teen in an oversize cropped jacket with cord bracelets, a girl with a woven school bag, an elder in a cloak knotted at one shoulder. Behind, 6 to 20 storey battered andesite courts with trapezoid windows and flat green roofs fill the valley into haze. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Verified: catenary poles and wires, our-world brick hillside, hoodies, tracksuit, dungarees, backpacks, bike helmets. K020 rewritten."
+  },
+  {
+   "id": "I6-012",
+   "image": "atlas_districts",
+   "panel": 2,
+   "priority": 2,
+   "scene": "Documentary photograph, harsh white noon in Wanchaq, the district of state houses: four office workers walk toward a raised stone tram platform with a bronze edge strip: a woman of 50 in a plain grey wrap jacket, a young man in a cropped ochre wrap jacket opening a fold-cloth, a Kitu man with one long braid and a green ring headband, an older man in a quilted wrap coat. A red wireless tram stands on grooved rails in its terracotta lane, doors level with the platform. Behind, broad stepped office courts and slim flat-capped stair cores of battered andesite with trapezoid glass windows, flat cumbi hangings on bronze rails. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "r141 generic scene reused in c2/c5/c6 (same group three times, verified). K008 rewritten per audit."
+  },
+  {
+   "id": "I6-013",
+   "image": "atlas_districts",
+   "panel": 5,
+   "priority": 2,
+   "scene": "Documentary photograph, overcast afternoon in the Rimaqpampa market: potatoes, oca and quinoa heaped on woven cloths, a weavers' cloth hung over a stall front, short cord tags on goods, a seller of 60 in a folded head cloth giving the yapa handful to a buyer. Shoppers of different ages in faded wrap dresses, quilted wrap coats and knit chullos, an Aymara woman with a tasselled shoulder cloth, a boy with a woven school bag. A red wireless tram passes behind on grooved rails in its terracotta lane; flat-roofed market halls and towers with green roofs. No text, flags or logos.",
+   "ref1": "var_inca_var_suyu",
+   "why": "Repeat of the c2 composition; no market (verified). K009 rewritten per audit."
+  },
+  {
+   "id": "I6-014",
+   "image": "atlas_districts",
+   "panel": 6,
+   "priority": 2,
+   "scene": "Documentary photograph, weekday in Larapa, the densest working district: a street canyon of 15-storey sky-kancha towers in battered andesite with ochre plaster bands, laundry and potted queñua on every court, a flat folk-painted mural of terrace work on a tower base. A man of 35 in a dusty charcoal rail-crew wrap jacket with a red shoulder cord, a heavy woman in a green anacu with a market bag, an elderly man with a cane in an undyed wool coat, an Ashaninka woman in a brown cushma. A red wireless tram on grooved rails in its terracotta lane behind. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "Repeat of the c2 composition (verified). K011 rewritten per audit."
+  },
+  {
+   "id": "I6-015",
+   "image": "atlas_districts",
+   "panel": 9,
+   "priority": 2,
+   "scene": "Documentary photograph at the Rumiqolqa gate on the SE city edge: the massive fitted-stone gateway on the old royal road, a bareheaded warden in a navy wrap jacket with reflective tocapu cells watching a llama train with red ear tassels pass through, its driver in a striped wool coat and ear-flap chullo. Beyond the gate the last flat-roofed andesite towers end and ayllu farmland of maize and potato begins, Huacarpay lake small in the distance. Late afternoon, dry wind, dust. No text, flags or logos.",
+   "ref1": "var_inca_var_weather",
+   "why": "Warden in a peaked police cap; mule-like pack animal (verified)."
+  },
+  {
+   "id": "I6-016",
+   "image": "atlas_people",
+   "panel": 1,
+   "priority": 2,
+   "scene": "Documentary photograph, flat grey morning at the Qayra rail yards: the night shift hands over to the day shift beside a row of wine-red freight wagons standing on their visible rails. A woman of 45 in a charcoal rail-crew wrap jacket with a red shoulder cord passes a knotted cord roll to a young man arriving in a cropped rust jacket; an older loader in a quilted wrap coat and ear-flap chullo yawns; a courier in a cream knit top with a chuspa cuts through. Behind, long flat-roofed qollqa halls with low bronze lids and terraced storehouses on the lesser hill. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "r141 generic scene: stepped pyramid towers behind, golden grade, identical navy coveralls; needs its own shift-change scene."
+  },
+  {
+   "id": "I6-017",
+   "image": "atlas_people",
+   "panel": 2,
+   "priority": 2,
+   "scene": "Documentary photograph, a panaca family of royal descent leaving their wide terrace court in Qolqampata below Saqsaywaman: the father of 55 in a black tunic-coat with large silver earspools, the mother of 50 in a straight purple anacu with twin silver tupu and a wine lliclla, a daughter of 20 in a cropped wine wrap jacket with one large tocapu patch, a grandmother of 80 in deep red with a cane. Garden terraces with queñua and flowers, fitted andesite walls with trapezoid doorways, the city of flat-roofed towers far below in haze. Status shows as space and garden, silver only. No text, flags or logos.",
+   "ref1": "var_inca_var_status",
+   "why": "r141 generic scene: a bunker door, a boy with a backpack, nothing reads as panaca (no earspools, no wine and purple)."
+  },
+  {
+   "id": "I6-018",
+   "image": "atlas_people",
+   "panel": 3,
+   "priority": 2,
+   "scene": "Documentary photograph in a sky-kancha court open to the sky: four generations of one family at a low table, a great-grandmother of 88 in deep red with a patterned lliclla, her son of 64 in a grey wrap robe, his daughter of 38 in a mustard anacu with a baby on her back in a striped carrying cloth, and a boy of 9 in an ochre wrap top showing a fold-cloth to the elder. Trapezoid doors around the court, a cuy pen, laundry, potted queñua, a flat-roofed tower court opposite. Soft overcast light. No text, flags or logos.",
+   "ref1": "var_inca_varx_children_elders",
+   "why": "r141 generic market scene with stepped pyramid towers and only three generations."
+  },
+  {
+   "id": "I6-019",
+   "image": "atlas_people",
+   "panel": 4,
+   "priority": 2,
+   "scene": "Documentary photograph, three Yachaywasi university students on campus steps between andesite courts: a Mapuche young woman in a black kupam with a silver trapelakucha pectoral and a woven trarilonko headband, a Kitu young man with one long braid and a green woven ring headband, a Qosqo student in a grey wrap shirt with a wide collar band and a knotted neck cord. Woven shoulder bags, all three laughing over one open fold-cloth. Bright overcast noon. No text, flags or logos.",
+   "ref1": "var_inca_var_youth",
+   "why": "No Mapuche or Kitu markers; stock cast plus cargo pants and a backpack (verified)."
+  },
+  {
+   "id": "I6-020",
+   "image": "atlas_people",
+   "panel": 5,
+   "priority": 2,
+   "scene": "Documentary photograph, a coastal family from Rimaq waiting at a Qosqo tram stop: a father of 40 and a mother of 36 in undyed native cotton with red shell-bead collars and thin cotton head cloths, a daughter of 10, all with light wool wraps added against the highland cold. A red wireless tram with a plain dark front and two lamps arrives on grooved rails in its terracotta lane, doors level with the raised stone platform, a bronze charging post, open sky above the lane. Battered andesite towers with flat green roofs behind, cold valley light. No text, flags or logos.",
+   "ref1": "var_inca_var_suyu",
+   "why": "Overhead catenary and an LED destination display (pseudo-text); sea behind a Qosqo scene (verified)."
+  },
+  {
+   "id": "I6-021",
+   "image": "atlas_people",
+   "panel": 7,
+   "priority": 2,
+   "scene": "Documentary photograph, two Ashaninka families walking past the working towers of Larapa: men and women in long brown cushma robes with red achiote lines on their faces and seed necklaces, one woman adding a striped wool lliclla against the cold, children in light cotton, woven bags of manioc and fruit. Around them Qosqo residents in wrap jackets and knit chullos; 15-storey sky-kancha towers with laundry on the courts, a red wireless tram on grooved rails behind. Overcast afternoon. No text, flags or logos.",
+   "ref1": "var_inca_var_visitors",
+   "why": "No cushma, no achiote: reads as Inca porters in rust (verified)."
+  },
+  {
+   "id": "I6-022",
+   "image": "atlas_people",
+   "panel": 8,
+   "priority": 2,
+   "scene": "Documentary photograph at the edge of the Haukaypata plaza: a Chinese trading delegation in dark stand-collar silk-lined jackets and slim trousers and a Filipino couple, the man in a sheer pina-cloth barong, the woman in a cotton wrap skirt and blouse, all with wine-red guest cords on their wrists, listening to a local guide of 45 in a charcoal wrap jacket holding a short staff with a knotted cream cord. The stepped stone ushnu and low andesite courts of the core behind, mid-morning light. No text, flags or logos.",
+   "ref1": "var_inca_var_visitors",
+   "why": "No Chinese or Filipino visitors visible; overhead wires (verified)."
+  },
+  {
+   "id": "I6-023",
+   "image": "anchor",
+   "panel": 1,
+   "priority": 2,
+   "scene": "Documentary photograph, cold afternoon shower over Qosqo seen from a wet plaza on the valley floor: kancha towers of 6 to 20 storeys in battered fitted andesite, of clearly different footprints and heights, with trapezoid glass windows, terrace gardens on the setbacks and flat green or very low bronze lids, filling the valley into haze; a red wireless tram in its terracotta lane; two gondola lines whose cabins hang beneath single sagging haul ropes between stone towers up to a terrace station. A mixed crowd crosses, small in frame: wrap jackets, anacu, quilted coats, a cloak knotted at one shoulder, chullos, folded head cloths, one fold-cloth glowing. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Windowless stepped fortress towers, no transit, lamp helmet in the plaza, stock cast (verified). K023 rewritten."
+  },
+  {
+   "id": "I6-024",
+   "image": "scale_infra",
+   "panel": 1,
+   "priority": 2,
+   "scene": "Documentary photograph, harsh white noon from a terrace edge above the valley, the whole network in one view: a valley train centred on its visible rails at a raised stone platform with a bronze edge strip at door height; a red wireless tram on grooved rails in its terracotta lane; a gondola line whose cabins hang beneath one sagging haul rope between fitted-stone towers up to a terrace station; the navy rack line climbing into a trapezoid portal. Flat-lidded battered andesite towers of varied height fill the valley into haze. Two workers in navy crew jackets small in the foreground corner. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "Stock cast posed in a row, pyramid-capped towers, little infrastructure, rigid tablet (verified). K022 rewritten."
+  },
+  {
+   "id": "I6-025",
+   "image": "scale_dusk",
+   "panel": 1,
+   "priority": 2,
+   "scene": "Documentary photograph, wet dusk with drizzle on a valley avenue: a red wireless tram on grooved rails in a terracotta lane, doors level with the raised stone platform; flat-capped towers of different heights with lit trapezoid windows; above them a bare dark ridge with nothing built on it. Pedestrians spread unevenly: a woman of 30 in a felted waxed wool cloak knotted at one shoulder, an elder with a cane, a courier in a cream knit top, a teen with a fold-cloth lighting her face; puddles reflect the lamps. No text, flags or logos.",
+   "ref1": "var_inca_var_weather",
+   "why": "Stock cast with lamp helmet and rigid tablet; a stone needle spire behind (verified). K021 rewritten."
+  },
+  {
+   "id": "I6-026",
+   "image": "atlas_transport",
+   "panel": 2,
+   "priority": 2,
+   "scene": "Documentary photograph inside a gondola terrace station of fitted andesite with a flat stone-beam roof: a cabin with woven-band livery hangs vertically from its grip on the single haul rope as it rounds the large sheave wheel; the rope leaves the station in one clean sagging span to a fitted-stone tower below. Passengers step in from the stone platform: a woman of 50 in a quilted wrap coat, a boy in a knit chullo, a man in a charcoal wrap jacket. Through the open end, the valley city and terraced hills below. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "No station; cabins on a crossarm and a stray vertical cable; a sea behind Qosqo; peaked cap (verified)."
+  },
+  {
+   "id": "I6-027",
+   "image": "atlas_transport",
+   "panel": 5,
+   "priority": 2,
+   "scene": "Documentary photograph, clear cold morning at the Chukiwitu stone quay on Lake Titicaca: a solar catamaran with totora-shaped composite bows and a flat solar roof moored alongside, Aymara women in layered tasselled shoulder cloths and flat woven caps and men in ear-flap chullos boarding with bundles across a gangway level with the deck. Lupaqa chullpa towers on the hill above the flat-roofed stone town, deep blue lake, open sky over the water. No text, flags or logos.",
+   "ref1": "var_inca_var_suyu",
+   "why": "Catamaran good, but gondola cabins hang over open water with no towers (verified)."
+  },
+  {
+   "id": "I6-028",
+   "image": "atlas_transport",
+   "panel": 7,
+   "priority": 2,
+   "scene": "Documentary photograph inside the long Rimaq port hall: rammed-earth walls with Chimu diamond-lattice friezes cut into the clay, a flat roof with shade slats casting stripes of light. Foreign arrivals queue at low stone counters where clerks in slim stand-collar wrap jackets tie wine-red guest cords on their wrists: Chinese traders in stand-collar jackets, a Filipino man in a barong, Polynesian travellers in printed wraps. Through the open seaward end, white wing-sail catamaran freighters at the quay, grey sea fog and dry ochre desert hills. No text, flags or logos.",
+   "ref1": "var_inca_var_visitors",
+   "why": "No hall; wooden striped-sail boats break the vessel rule; highland peaks at Rimaq (verified)."
+  },
+  {
+   "id": "I6-029",
+   "image": "atlas_transport",
+   "panel": 9,
+   "priority": 2,
+   "scene": "Documentary photograph, off-axis, the Wanchaq interchange concourse: one long fitted-andesite hall open at both ends, trapezoid side openings, a flat stone-beam roof with light slots and bare stone beams above the tracks. Two trains in navy and red line colours stand centred on their visible rails beside raised platforms with bronze edge strips at door height. A crowd crosses unevenly: a nurse in a pale green tunic, an Aymara trader with a bundle, a student in a grey wrap shirt, an elder in a quilted wrap coat, a teen with a fold-cloth. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Symmetric European glass-shed terminus with pantographs and catenary (verified)."
+  },
+  {
+   "id": "I6-030",
+   "image": "atlas_daynight",
+   "panel": 6,
+   "priority": 2,
+   "scene": "Documentary photograph, 17:45 rain at a gondola terrace station: a queue boards a cabin that hangs vertically from its grip on the single haul rope around the large sheave wheel, the rope leaving in one sagging span to a fitted-stone tower; a line of lit cabins climbs to the terrace districts. Commuters in felted waxed wool cloaks knotted at one shoulder, a nurse in pale green under a wool hood-cloth, a child in rubber boots, a man reading a glowing fold-cloth. Blue-grey dusk, lamps on wet stone. No text, flags or logos.",
+   "ref1": "var_inca_var_weather",
+   "why": "Shows tram boarding, not the gondola (verified). K013 rewritten (haul rope stated)."
+  },
+  {
+   "id": "I6-031",
+   "image": "atlas_daynight",
+   "panel": 7,
+   "priority": 2,
+   "scene": "Documentary photograph, 18:20 dusk on the Huatanay channel: a straight stone-lined channel with low water, lamps coming on along both banks, people walking home on the embankment (a mother with a child on her back, two students, an elder with a cane), a red wireless tram crossing a flat-lintel bridge on corbelled andesite piers. Towers with lit trapezoid windows and flat green roofs line the water; blue sky with a last pale band over the dark ridge. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Daylight weavers, no channel, not dusk; near-duplicate of c5 (verified)."
+  },
+  {
+   "id": "I6-032",
+   "image": "atlas_daynight",
+   "panel": 9,
+   "priority": 2,
+   "scene": "Documentary photograph, 2:30 on a frosty dry-season night: an almost empty street, white frost on the stone paving and kerbs, a red wireless tram gliding on grooved rails in its terracotta lane with clear night sky above it. Two unarmed ayllu night wardens in navy wrap jackets with reflective tocapu cells carry hand lamps. Street lamps dimmed; above the flat-roofed towers the Milky Way with its dark-cloud llama over the black apu, which carries no light. No text, flags or logos.",
+   "ref1": "var_inca_var_weather",
+   "why": "Pantograph and overhead wire; wet streets, not frost (verified)."
+  },
+  {
+   "id": "I6-033",
+   "image": "atlas_daynight",
+   "panel": 3,
+   "priority": 2,
+   "scene": "Documentary photograph, drizzly 7:40 morning: a straight line of bronze studs set in the stone paving runs down a street toward the Qorikancha. Two members of the assigned ayllu, a woman of 55 in a folded head cloth and a man of 30 in a navy wrap jacket, sweep along it with brooms of ichu grass; a mother and daughter in quilted wrap coats step over it, a teen glides past on a skateboard, a courier in a cream knit top runs with a chuspa. Wet paving, low andesite walls with trapezoid doors. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "No ceque studs in the cell, so the caption is unreadable. K012 rewritten per audit."
+  },
+  {
+   "id": "I6-034",
+   "image": "atlas_above",
+   "panel": 7,
+   "priority": 2,
+   "scene": "Documentary photograph at night from an empty terrace edge: a full moon lights the snowfield of Ausangate on the horizon, the mountain itself unlit; below, the valley city of lit trapezoid windows in battered andesite towers of different heights and footprints with flat lids fades into blue haze; one lit gondola cabin hangs beneath its haul rope between two stone towers. No text, flags or logos.",
+   "ref1": null,
+   "why": "Ten-person stock line, slab towers with window grids, no glacier, no moon (verified). K006 rewritten."
+  },
+  {
+   "id": "I6-035",
+   "image": "atlas_above",
+   "panel": 8,
+   "priority": 2,
+   "scene": "Documentary drone photograph at 100 m, off-axis, dust haze: the Qorikancha, the one sacred zone, as a long low fitted-ashlar compound around an inner court under very low matte bronze roofs with one thin gold band, its terraced gardens of real maize stepping down below it; around it the low one- and two-storey courts and lanes of the core with people in them; flat-lidded towers only at the far edge of the view. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "No sacred zone visible, only tapered towers (verified). K026 rewritten."
+  },
+  {
+   "id": "I6-036",
+   "image": "atlas_above",
+   "panel": 5,
+   "priority": 2,
+   "scene": "Documentary photograph, pre-dawn blue frost on the NW rim above Qosqo: a navy rack train centred on its two running rails with a toothed rack rail between them on stone sleepers, the same rails continuing into a trapezoid stone portal with a flat lintel; beside the line the stone-paved Qhapaq Nan with walkers in quilted wrap coats and knit chullos, breath visible; lamps still lit, the valley city below in blue haze. No text, flags or logos.",
+   "ref1": "var_inca_var_weather",
+   "why": "Two trains on plain rails, no rack rail, no frost (verified). K004 rewritten."
+  },
+  {
+   "id": "I6-037",
+   "image": "atlas_above",
+   "panel": 6,
+   "priority": 2,
+   "scene": "Documentary photograph, skyline from the southern rim in harsh white noon, overhead sun, short hard shadows, pale bleached sky, desaturated true colour: valley towers of varied footprint and height with straight battered shafts, a broad court block, a long low gallery tower, a slim flat-capped stair core, flat green roofs and low bronze lids; awnings, laundry and dust at street level; two walkers on the rim ledge in plain wool, small in frame. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Stepped wedding-cake towers and checkerboard honour cloth on civilians. K005 kept ('ok'), wrapper lines folded into the scene."
+  },
+  {
+   "id": "I6-038",
+   "image": "arch35",
+   "panel": 1,
+   "priority": 2,
+   "scene": "Documentary photograph, a 12-storey sky-kancha housing tower of stacked courts in battered fitted andesite with ochre plaster bands, trapezoid glass windows, a terrace garden on every setback, laundry and potted queñua on the courts, a flat green roof garden; neighbouring housing towers of other heights beside it. Residents on the lower court: a grandmother shelling beans, two children with a ball, a man of 40 carrying a clay pot. Clear morning light. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "A one-storey bermed bunker cannot carry 'Housing' for a city of 4 million (verified)."
+  },
+  {
+   "id": "I6-039",
+   "image": "arch35",
+   "panel": 6,
+   "priority": 2,
+   "scene": "Documentary photograph, an ayllu primary school court open to the sky on a sky-kancha tower: children of 6 to 11 in ochre and rust wrap tops with woven school bags play and tie cords at a low stone bench, a teacher of 45 in a grey wrap shirt kneels with a yupana counting board, a school garden of quinoa and maize in stone beds, trapezoid classroom doors around the court, the valley towers beyond. Bright overcast. No text, flags or logos.",
+   "ref1": "var_inca_varx_children_elders",
+   "why": "No children; a tunneller in a lamp helmet walks past (verified)."
+  },
+  {
+   "id": "I6-040",
+   "image": "arch35",
+   "panel": 7,
+   "priority": 2,
+   "scene": "Documentary photograph, a transit hub of fitted andesite with a flat bronze-lidded roof: a gondola station on top where cabins hang beneath their single haul rope rounding the sheave wheel; below, a red wireless tram on grooved rails and a valley train centred on its visible rails, both at raised stone platforms with bronze edge strips at door height; crowds changing lines across a wide stone forecourt. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "A low glass pavilion with no tracks or vehicles (verified)."
+  },
+  {
+   "id": "I6-041",
+   "image": "arch35",
+   "panel": 9,
+   "priority": 2,
+   "scene": "Documentary photograph, night in a tower lane: battered andesite sky-kancha towers, every roof flat with a green garden or a flat bronze lid behind a parapet, lit trapezoid windows, bronze lamps low on the walls, wet paving. Residents walk home: a couple in cropped wrap jackets, an elder in a cloak knotted at one shoulder, a girl with a glowing fold-cloth, a courier in a cream knit top. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Hipped and pitched dark roofs behind; masked man with backpack (verified)."
+  },
+  {
+   "id": "I6-042",
+   "image": "arch35",
+   "panel": 8,
+   "priority": 2,
+   "scene": "Documentary photograph, blue hour on a plaza: a low stepped stone ushnu dais with a basin, its top bare and empty of people; a crowd of mixed ages seated and standing around it, grandmothers in faded red shawls, children in ochre wrap tops, a man in a quilted wrap coat, a student with a fold-cloth; long flat cumbi hangings on bronze rails on the surrounding andesite courts; lamps on, cold light. No text, flags or logos.",
+   "ref1": "var_inca_varx_children_elders",
+   "why": "Stock cast posed on top of the ushnu like a stage, golden grade. K025 rewritten."
+  },
+  {
+   "id": "I6-043",
+   "image": "arch_t1",
+   "panel": 9,
+   "priority": 2,
+   "scene": "Period photograph look, 1880s, sepia-toned daylight: a long row of round fitted-stone qollqa storehouses on a hillside terrace, each with a riveted iron door and a low conical straw roof; a small steam locomotive with large visible spoked wheels on rails beside them pulls two open wagons of sacks; workers in long unku-coats over wrapped leggings and knit chullos load the wagons, an engineer in a long unku-coat holds a quipu. Andesite terrace walls, mountains behind. No text, flags or logos.",
+   "ref1": "ward_t1",
+   "core": false,
+   "why": "2035 stock cast and reflective workwear in an 1880s panel; rectangular sheds instead of the timeline's round qollqa with metal doors; box loco. ref1 is the 1530-1880 wardrobe timeline (no var sheet fits)."
+  },
+  {
+   "id": "I6-044",
+   "image": "arch_t2",
+   "panel": 1,
+   "priority": 2,
+   "scene": "Early 1900s photograph look: a gorge hydro power hall of fitted andesite with a flat roof and trapezoid windows, a riveted penstock beside a waterfall, two women engineers in cream anacu with tocapu belts holding rolled drawings, workers in wool tunics and knee trousers pushing an ore cart on narrow rails; period dress throughout, wool and cotton only. No text, flags or logos.",
+   "ref1": "ward_t2",
+   "core": false,
+   "why": "2035 cast with a rigid tablet and reflective workwear in a 1900s panel (verified). ref1 is the 1900-2035 wardrobe timeline."
+  },
+  {
+   "id": "I6-045",
+   "image": "arch_t2",
+   "panel": 2,
+   "priority": 2,
+   "scene": "1930s photograph look: a carved Art Deco hall cut into a lesser hill, stepped jambs and tall trapezoid doorways with tocapu reliefs carved in the stone, bronze lamps; people in 1930s Inca dress, women in long anacu evening dresses with silver tupu, men in knee trousers and wrap coats, arriving on foot up the stone steps. No text, flags or logos.",
+   "ref1": "ward_t2",
+   "core": false,
+   "why": "Egg-shaped private car at a charging post (no private cars, anachronistic) and a 2035 family (verified)."
+  },
+  {
+   "id": "I6-046",
+   "image": "arch_t2",
+   "panel": 3,
+   "priority": 2,
+   "scene": "1950s photograph look: a terraced hospital of fitted andesite with a stepped chakana carved over the door, a rounded 1950s electric hospital cart with an open stretcher bay drawn up at the steps, nurses in pale green wrap tunics of the period helping an elder, visitors in 1950s wool wrap coats and anacu. No text, flags or logos.",
+   "ref1": "ward_t2",
+   "core": false,
+   "why": "Futuristic concrete pod ambulance and 2035 dress in a 1950s panel (verified)."
+  },
+  {
+   "id": "I6-047",
+   "image": "arch_t2",
+   "panel": 5,
+   "priority": 2,
+   "scene": "1980s photograph look: a carved concert hall with stone tiers, an ensemble of siku panpipe players in pairs, quena flutes, large drums and one pututu conch on the stage terrace; players in 1980s alpaca knitwear and wrap jackets, audience on the stone tiers; panpipes, flutes, drums and conch only. No text, flags or logos.",
+   "ref1": "ward_t2",
+   "core": false,
+   "why": "Two brass trumpets played (no brass in Inca music, verified)."
+  },
+  {
+   "id": "I6-048",
+   "image": "arch_t2",
+   "panel": 9,
+   "priority": 2,
+   "scene": "Documentary photograph, stacked sky-kancha towers of different heights with straight battered andesite shafts, terrace gardens and flat green lids; people on different terrace levels mid-action: a woman hanging laundry, two men carrying a planter, a cyclist on the lane below, a child with a wool bag running down an outdoor stair; a gondola cabin hangs beneath its haul rope between stone towers. Cool morning light. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Four-person catalogue line facing the camera; wedding-cake towers (verified)."
+  },
+  {
+   "id": "I6-049",
+   "image": "cities",
+   "panel": 5,
+   "priority": 2,
+   "scene": "Documentary photograph, Putuqsi below its untouched red hill in dry altiplano light: a mine portal of fitted stone with an offering cairn and coca leaves, ore wagons on visible rails leaving the portal, miners in lamp helmets and navy work kit coming off shift, a llama train. Flat-roofed stone buildings in earth tones around a plaza, a few with one thin band of separate tocapu cells, cord racks on bronze bars. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "Vertical red-white-blue facade stripes read as flags (verified)."
+  },
+  {
+   "id": "I6-050",
+   "image": "cities",
+   "panel": 1,
+   "priority": 2,
+   "scene": "Documentary photograph at night from a terrace above Haukaypata: the plaza with its stepped ushnu and a crowded food market of steaming stalls below, then the valley city of lit trapezoid windows in battered towers of different heights filling the valley to the horizon, gondola cabins lit beneath their haul ropes, the dark apu above with no light on it. People small in frame. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Stock cast walking at the camera; the capital of 4 million barely shows (urban scale rule). K018 rewritten."
+  },
+  {
+   "id": "I6-051",
+   "image": "context",
+   "panel": 8,
+   "priority": 2,
+   "scene": "Documentary photograph, dusk on a wet plaza in front of a lit transit hall of fitted andesite: people cross in different directions, unposed and spread out: a woman of 30 reading a glowing fold-cloth, an elder in a cloak knotted at one shoulder, two teens in cropped jackets sharing one fold-cloth, a courier in a cream knit top running, a nurse in pale green. A red wireless tram passes in its terracotta lane; wet stone reflects the lamps. No text, flags or logos.",
+   "ref1": "var_inca_varx_digital",
+   "why": "Seven people lined up facing the camera, lamp helmet in the plaza, rigid tablet (verified)."
+  },
+  {
+   "id": "I6-052",
+   "image": "digital_1",
+   "panel": 1,
+   "priority": 2,
+   "scene": "Documentary photograph, a tram stop at dusk: along the lintel of the stone shelter runs a narrow woven-light band in the red line colour showing a moving picture of the approaching tram and a few knotted-cord pendants. Commuters wait behind the bronze edge strip of the raised platform; a red wireless tram on grooved rails in its terracotta lane slides in, doors level with the platform. Light from the band falls on the faces. No text, flags or logos.",
+   "ref1": "var_inca_varx_digital",
+   "why": "Shows a mainline train at a heavy-rail platform; no tram stop, no light band (verified)."
+  },
+  {
+   "id": "I6-053",
+   "image": "digital_1",
+   "panel": 2,
+   "priority": 2,
+   "scene": "Documentary photograph, evening in a plaza: a large woven-light cumbi wall hung from a bronze rail shows close-up hands playing panpipes and a mountain landscape, visible weave grain, bright light on the crowd. People watch standing and sitting on steps; several hold open fold-cloths glowing in their palms, a child on a father's shoulders, an elder with a cane. The wall shows hands and landscape only. No text, flags or logos.",
+   "ref1": "var_inca_varx_digital",
+   "why": "Rigid phone slab filming; performers' faces on a public screen (verified)."
+  },
+  {
+   "id": "I6-054",
+   "image": "display_1",
+   "panel": 2,
+   "priority": 2,
+   "scene": "Documentary photograph, a weavers' cooperative stall in the katu market: three weavers of 25, 45 and 70 with different faces, hair and dress (a rust wrap jacket with a bun, a green anacu with braids, a deep red elder's dress with a folded head cloth), one working a backstrap loom; their best cloth hangs over the stall front as its shopfront; a buyer of 40 feels the selvage; a cord tag on each folded cloth. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "Three clone weavers (verified)."
+  },
+  {
+   "id": "I6-055",
+   "image": "display_1",
+   "panel": 6,
+   "priority": 2,
+   "scene": "Documentary photograph, a potters' and metal row in the market: clay urpu jars and paired qiru beakers in heaps on cloth, bronze tupu pins and polished bronze mirrors laid out, a smith of 50 at a small electric furnace beating a tupu, a glowing plain panel with a picture of a pot above the stall, a buyer pressing inner wrists with the seller to pay. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "A church-type bronze bell centre frame: a colonial Christian object (verified)."
+  },
+  {
+   "id": "I6-056",
+   "image": "display_1",
+   "panel": 8,
+   "priority": 2,
+   "scene": "Documentary photograph, export pallets of alpaca fibre bales and grey silver ingots with ochre and wine cord tags on the Rimaq quay; behind, dry ochre desert hills and grey sea fog, flat-roofed adobe and rammed-earth halls with Chimu lattice friezes cut into the clay, a white wing-sail freighter at the berth; dockers in undyed cotton and navy work kit, a clerk with a fold-cloth. No text, flags or logos.",
+   "ref1": "var_inca_var_suyu",
+   "why": "Andesite terraces and snow peaks behind the Pacific port; sailing ship (verified)."
+  },
+  {
+   "id": "I6-057",
+   "image": "display_2",
+   "panel": 1,
+   "priority": 2,
+   "scene": "Documentary photograph at a tower base: a bronze bar carries a rack of coloured pendant cords (red, green, navy, cream, black) for the day; beside it a glowing plain panel shows a picture of a hoe and a water jug. A woman of 60 reads the cords with her fingers, a man of 30 in a charcoal wrap jacket ties a red cord, a boy watches. Andesite tower wall with a flat folk-painted mural of terrace work behind. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Shows a tram shelter with a tapestry; no cord rack (verified)."
+  },
+  {
+   "id": "I6-058",
+   "image": "display_2",
+   "panel": 8,
+   "priority": 2,
+   "scene": "Documentary photograph, dusk in a plaza: a woven-light cumbi wall hung from a bronze rail shows the grey-haired Sapa Inca seated on a low stone tiana, large silver earspools, a red mascaypacha fringe on a woven llautu headband with two upright black-and-white feathers, a tocapu tunic, a sheer cloth half-drawn before him; the crowd below listens, a pututu player on the steps. His headdress is the woven llautu alone, with no crown or gold. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Sapa Inca in a gold rayed crown, young, none of the fixed look (verified)."
+  },
+  {
+   "id": "I6-059",
+   "image": "economy",
+   "panel": 9,
+   "priority": 2,
+   "scene": "Documentary photograph, the Rimaq export quay: grey silver ingots and sealed lithium drums with ochre cord tags stacked on low electric pallet carts, a white wing-sail freighter loading at the berth, dockers in undyed cotton and navy work kit, a quipucamayoc in an indigo tunic checking a knotted cord; behind, flat-roofed rammed-earth warehouses and dry ochre desert hills in grey sea fog. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "Snow peaks directly behind the Rimaq harbour (verified)."
+  },
+  {
+   "id": "I6-060",
+   "image": "food",
+   "panel": 4,
+   "priority": 2,
+   "scene": "Documentary photograph, a tuber market: heaps of potatoes, oca, ulluco and chuño on woven cloths, a seller of 60 in a flat-folded head cloth adding the yapa handful to a buyer's bag, an Aymara woman in a flat woven cap, a boy carrying a sack, shoppers in knit chullos and folded cloths or bareheaded. Flat-roofed andesite market hall behind. No brimmed hat on anyone. No text, flags or logos.",
+   "ref1": "var_inca_var_suyu",
+   "why": "Six or more men in bowler and brimmed hats (verified)."
+  },
+  {
+   "id": "I6-061",
+   "image": "food",
+   "panel": 2,
+   "priority": 2,
+   "scene": "Documentary photograph, a pachamanca opened on a terrace: hot stones lifted off a steaming earth oven, potatoes, oca, maize and herb-wrapped meat inside, families with clay bowls, a grandfather in a knit chullo, a woman of 40 in a rust wrap jacket. Behind, valley towers with straight battered andesite shafts and flat green roofs, terraced hills. No text, flags or logos.",
+   "ref1": "var_inca_varx_children_elders",
+   "why": "Pyramid and obelisk towers with gold bands behind (verified)."
+  },
+  {
+   "id": "I6-062",
+   "image": "geo_1",
+   "panel": 6,
+   "priority": 2,
+   "scene": "Documentary photograph, three panaca elders of different ages and faces around a low stone cord table with a knotted cord laid on it: a woman of 70 in purple with twin silver tupu, a stooped man of 85 with large silver earspools in black, a man of 55 in wine wool with short grey hair. A trapezoid window in fitted andesite walls. No text, flags or logos.",
+   "ref1": "var_inca_var_status",
+   "why": "Three clone men (verified)."
+  },
+  {
+   "id": "I6-063",
+   "image": "geo_1",
+   "panel": 1,
+   "priority": 2,
+   "scene": "Documentary photograph, an assent audience in a trapezoid hall of fitted andesite: the grey-haired Sapa Inca seated on a low stone tiana, large silver earspools, a red mascaypacha fringe on a woven llautu headband with two upright black-and-white qorikenke feathers, a tocapu tunic; attendants hold a sheer cloth half-drawn before him; he ties the final knot on a law cord held out by a barefoot delegate. His headdress is the woven llautu alone, with no crown or gold. No text, flags or logos.",
+   "ref1": "var_inca_var_status",
+   "why": "Sapa Inca lacks the fixed look (no llautu fringe, feathers or cloth); must match governance c1 (verified)."
+  },
+  {
+   "id": "I6-064",
+   "image": "governance",
+   "panel": 9,
+   "priority": 2,
+   "scene": "Documentary photograph, dusk over the Haukaypata: a large woven-light wall hung from a bronze rail shows the grey-haired Sapa Inca seated, a red fringe on his llautu and two upright feathers; crowds fill the plaza below, a pututu player stands at the top of the steps, lamps on low andesite courts, the dark apu above. The Sapa Inca is the only face on the wall. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "The national-address screen shows a young woman (verified)."
+  },
+  {
+   "id": "I6-065",
+   "image": "occasions",
+   "panel": 2,
+   "priority": 2,
+   "scene": "Studio wardrobe plate, plain grey backdrop, full figures: a bride in a straight red-and-cream cumbi anacu pinned with twin silver tupu and a flat-folded cream head cloth, holding one sprig of red kantuta; a groom in a cream tunic-coat with a red yacolla knotted on one shoulder, wrapped trousers and sandals. Even soft studio light. No text, flags or logos.",
+   "ref1": "var_inca_varx_festive_sport",
+   "why": "Bouquet, veil-like cloth, suit trousers and oxfords: all on the do-not-reintroduce list. Studio plate stays a studio plate."
+  },
+  {
+   "id": "I6-066",
+   "image": "occasions",
+   "panel": 3,
+   "priority": 2,
+   "scene": "Studio wardrobe plate, plain grey backdrop, full figure: an Inti Raymi celebrant of 30 in a red tapestry uncu with a tocapu waistband, a matte bronze sun-disc pectoral, a plain woven llautu headband, sandals and a plain wooden staff. Bronze and wool only, with no gold, crown or feathers. Even soft studio light. No text, flags or logos.",
+   "ref1": "var_inca_varx_festive_sport",
+   "why": "Gold pectoral, gold staff and a gold crown band with feathers (canon: matte bronze, llautu)."
+  },
+  {
+   "id": "I6-067",
+   "image": "vehicles",
+   "panel": 1,
+   "priority": 2,
+   "scene": "Documentary photograph, a navy rack train standing centred on its two running rails with a toothed rack rail between them on stone sleepers, rails visible along its whole length; a raised stone platform with a bronze edge strip runs directly beside it, its edge at door height, passengers waiting behind the strip; ahead of the train the same rails climb into a trapezoid portal with a flat stone lintel. Crew bareheaded in charcoal wrap jackets with red shoulder cords. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "No rack rail; train behind an empty near track (verified; r142 wrongly praised it)."
+  },
+  {
+   "id": "I6-068",
+   "image": "vehicles",
+   "panel": 9,
+   "priority": 2,
+   "scene": "Painterly-photographic reconstruction, 1530s: a llama caravan with red ear tassels on the stone-paved Qhapaq Nan, drivers in sleeveless knee-length unku and sandals with woven bags, a chasqui runner with a pututu conch and a quipu at his belt, a stone tambo below, snow peaks. Period dress of wool and cotton throughout. No text, flags or logos.",
+   "ref1": "ward_t1",
+   "core": false,
+   "why": "Runner in a 2035 courier sweater and trainers, child in reflective workwear (verified)."
+  },
+  {
+   "id": "I6-069",
+   "image": "var_inca_var_visitors",
+   "panel": 2,
+   "priority": 2,
+   "scene": "Studio wardrobe plate, plain grey backdrop, full figure: a Mapuche man of 50 visiting Qosqo in a striped Mapuche makun mantle over the shoulders, a woven trarilonko headband, a silver pin, dark trousers and boots, a wine-red guest cord on his wrist; his own Mapuche weave throughout. Even soft studio light. No text, flags or logos.",
+   "ref1": "var_inca_var_visitors",
+   "why": "Caption 'Mapuche man' over a young man in a blue tocapu robe (verified after the label rewrite). Studio plate only."
+  },
+  {
+   "id": "I6-070",
+   "image": "everyday",
+   "panel": 9,
+   "priority": 2,
+   "scene": "Studio wardrobe plate, plain grey backdrop, full figure: a woman storehouse keeper of about 45 in an indigo unku tunic over tapered trousers, quipu cords at the belt, bareheaded, holding a palm-sized folded woven fold-cloth with a bronze toggle edge open in one hand, its soft glow on her face. Even soft studio light. No text, flags or logos.",
+   "ref1": "everyday",
+   "why": "Rigid tablet slab on the master sheet; the source of the slab in 15+ cells (verified)."
+  },
+  {
+   "id": "I6-071",
+   "image": "atlas_tourists",
+   "panel": 4,
+   "priority": 2,
+   "scene": "Documentary photograph, Rimaq beach in the coastal summer: highland families on holiday on grey sand under cotton shade cloths, a grandmother in a red lliclla with her feet in the water, children in light cotton, a Brazilian couple with wine-red guest cords; reed-shaped composite fishing boats with electric pods drawn up; behind, a flat-roofed adobe town with Chimu friezes and solar shade canopies, dry ochre desert hills, a wing-sail freighter offshore in sea haze. No text, flags or logos.",
+   "ref1": "var_inca_var_weather",
+   "why": "Riviera town of white villas and a superyacht: generic Western (verified)."
+  },
+  {
+   "id": "I6-072",
+   "image": "atlas_tourists",
+   "panel": 8,
+   "priority": 2,
+   "scene": "Documentary photograph, the Karmenqa arrival hall of fitted andesite with a flat stone-beam roof and trapezoid openings: travellers with woven bundles and cloth-covered carts, a Mapuche couple and their teenage son with clearly different faces and ages in black kupam and makun, a Chinese trader, a highland family; an altitude-clinic nurse in pale green offers cups of muna tea; a trapezoid glass pane in a niche shows a slow picture of llamas. No text, flags or logos.",
+   "ref1": "var_inca_var_visitors",
+   "why": "Generic glass-and-steel airport hall; Mapuche clone triplets (verified)."
+  },
+  {
+   "id": "I6-073",
+   "image": "atlas_defence",
+   "panel": 6,
+   "priority": 2,
+   "scene": "Documentary photograph, an honour guard of eight young adults of 18 to 22, men and women, in black-and-white checkerboard uncu with red yokes and woven llautu, holding bronze star-headed maces, marching across Haukaypata off-axis and mid-stride; watchers along the edge of the plaza, low andesite courts behind. No text, flags or logos.",
+   "ref1": "var_inca_var_status",
+   "why": "Symmetric catalogue line including a child and an elder (the guard is a mit'a turn at 18, verified)."
+  },
+  {
+   "id": "I6-074",
+   "image": "atlas_health",
+   "panel": 9,
+   "priority": 2,
+   "scene": "Documentary photograph, the Yachaywasi shake-table lab: a full-size wall of polygonal fitted andesite on a bronze shake table in a high stone hall; engineers on stone benches with open fold-cloths, a trapezoid glass pane inset in the wall showing coloured wave lines, a student tying a knotted cord record; crew in charcoal wrap jackets and a woman in a grey wrap shirt. Benches and fold-cloths only, with no desks or monitors. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Desktop monitors, keyboard, office chair, tablets, hi-vis jackets (verified)."
+  },
+  {
+   "id": "I6-075",
+   "image": "atlas_defence",
+   "panel": 1,
+   "priority": 2,
+   "scene": "Documentary photograph, the Defence House on a low spur above Wanchaq behind three zigzag terrace walls of huge fitted andesite in the manner of Saqsaywaman, a long flat-roofed andesite hall on top; two officers in charcoal wrap jackets with red shoulder cords, bareheaded and unarmed, walk up the stone stair beside a woman of 45 in a grey wrap shirt with a fold-cloth; the valley towers below in haze. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Stock cast with a lamp helmet; the Defence House and its zigzag walls never appear (verified)."
+  },
+  {
+   "id": "I6-076",
+   "image": "atlas_defence",
+   "panel": 3,
+   "priority": 2,
+   "scene": "Documentary photograph, a coast-guard hydrofoil of dark grey composite up on its foils off the Rimaq coast, a bareheaded crew in charcoal wrap jackets with red shoulder cords on deck; behind, the flat-roofed adobe port of Rimaq with Chimu friezes, dry ochre desert hills and grey sea fog over a cold grey-green Pacific. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "Andesite terraces and green cliffs behind 'Rimaq' (Rimaq geography finding, verified)."
+  },
+  {
+   "id": "I6-077",
+   "image": "atlas_seasons",
+   "panel": 6,
+   "priority": 2,
+   "scene": "Documentary photograph, harsh white noon at a meltwater lake below a retreating glacier: an ayllu water keeper in a navy wrap jacket with reflective tocapu cells reads a plain bronze gauge post that carries only knotted cords; milky green-grey water; a woman of 40 in an undyed wool wrap ties the reading on a navy cord; dry grass and moraine, the glacier above untouched. No text, flags or logos.",
+   "ref1": "var_inca_var_weather",
+   "why": "Our-world hi-vis vest with clipboard; gauge graduations read as glyphs (verified). K014 rewritten."
+  },
+  {
+   "id": "I6-078",
+   "image": "ai",
+   "panel": 4,
+   "priority": 2,
+   "scene": "Documentary photograph, close on hands in a market: a woman of 40 opens a palm-sized fold-cloth, stiff woven glass-fibre cloth with a woven tocapu border, bronze toggle edge and cord tassel, its bright soft-edged picture showing glowing coloured knotted-cord pendants; a man presses the bronze bead of his cord bracelet to the cloth to settle a day credit. Stalls hung with cloth behind, soft daylight. No text, flags or logos.",
+   "ref1": "var_inca_varx_digital",
+   "why": "Overruled Opus 'minor': the cell's subject IS the device and it shows a rigid framed tablet."
+  },
+  {
+   "id": "I6-079",
+   "image": "atlas_leisure",
+   "panel": 9,
+   "priority": 2,
+   "scene": "Top-down flat-lay on undyed wool cloth of everyday kit: a braided wool cord bracelet with bronze beads, a cord key with a small bronze tag, a coca chuspa bag, a woven shoulder school bag, a silver tupu pin, and a palm-sized folded fold-cloth with a woven tocapu border, bronze toggle edge and cord tassel, its corner open on a soft glowing picture. Even soft light. No text, flags or logos.",
+   "ref1": null,
+   "why": "Overruled Opus 'minor': the canon kit flat-lay shows a rigid black phone slab."
+  },
+  {
+   "id": "I6-080",
+   "image": "food",
+   "panel": 9,
+   "priority": 2,
+   "scene": "Documentary photograph, a night food street: a cook of 35 in a charcoal wrap jacket turning anticucho skewers over a stone grill, people eating from clay bowls, a grandmother in a red lliclla, students in cropped wrap jackets and woven shoulder bags, a woman in a quilted wrap coat. Behind, battered andesite towers with lit trapezoid windows, every roof flat with a green garden or a low bronze lid, the dark apu above with no light on it. No text, flags or logos.",
+   "ref1": "var_inca_var_youth",
+   "why": "Hipped and pyramid-capped towers behind; a backpacker (Opus food c2 finding names c9 too; verified)."
+  },
+  {
+   "id": "I6-081",
+   "image": "atlas_above",
+   "panel": 4,
+   "priority": 3,
+   "scene": "Documentary photograph at skyline height in Wanchaq, flat overcast: towers of different footprint, height and crown (a broad squat block with three setbacks and a green lid, a slim flat-capped stair core, a long gallery block) in battered fitted andesite with trapezoid windows; a gondola cabin hangs beneath its single sagging haul rope between two stone towers; awnings, laundry and stalls at the tower feet, small figures in the lanes. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Current cell is acceptable; K003 kept as grade variety, rewritten so the cabin hangs from its rope."
+  },
+  {
+   "id": "I6-082",
+   "image": "atlas_above",
+   "panel": 9,
+   "priority": 3,
+   "scene": "Documentary drone photograph at 80 m over the Wanchaq interchange in cold rain: two trains in navy and red standing on visible rails at raised stone platforms with bronze edge strips at door height, wireless trams on grooved rails in terracotta lanes, gondola cabins hanging beneath haul ropes to a terrace station; commuters in felted waxed wool cloaks knotted at one shoulder, wet stone. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Current cell is good; K007 kept for weather variety only, rewritten with rails and platforms."
+  },
+  {
+   "id": "I6-083",
+   "image": "atlas_seasons",
+   "panel": 9,
+   "priority": 3,
+   "scene": "Documentary photograph, cold overcast May afternoon: maize harvest drying on mended cloths on a terrace, farmers in brown homespun and knit chullos, a boy asleep on sacks, a grandmother husking cobs, llamas waiting with empty panniers; queñua trees and bare brown hills behind, the only trees in view. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "Conifers behind; checkerboard honour cloth on a farmer. K015 rewritten."
+  },
+  {
+   "id": "I6-084",
+   "image": "cities",
+   "panel": 3,
+   "priority": 3,
+   "scene": "Documentary photograph, the Rimaq Pacific megaport in grey sea fog: damp adobe walls with Chimu friezes and salt stains, flat roofs with solar shade canopies, a white wing-sail freighter half hidden in haze, electric quay carts, dockers in undyed cotton and navy work kit, women with shawls and baskets, laundry strung between buildings, a wet quay, dry ochre desert hills faint behind. No text, flags or logos.",
+   "ref1": "var_inca_var_suyu",
+   "why": "Current cell sound; K016 kept ('ok') for weather variety, with flat shade roofs instead of the small dome."
+  },
+  {
+   "id": "I6-085",
+   "image": "cities",
+   "panel": 4,
+   "priority": 3,
+   "scene": "Documentary photograph, Chukiwitu on Lake Titicaca in pre-dawn blue with frost on the quay and totora: a battery foil ferry moored with frosted solar panels, fishermen in ear-flap chullos and quilted wrap coats, women in layered Aymara tasselled shoulder cloths and flat woven caps, smoke from cook fires, Lupaqa chullpa towers on the hill. Cold blue-grey light. No text, flags or logos.",
+   "ref1": "var_inca_var_suyu",
+   "why": "Current cell fine; K017 kept ('ok') as a grade-variety swap, lowest priority."
+  },
+  {
+   "id": "I6-086",
+   "image": "arch35",
+   "panel": 5,
+   "priority": 3,
+   "scene": "Documentary photograph, a flat-roofed fitted-andesite market hall with light slots in the stone roof: rows of stalls under faded cloth awnings, potatoes and chuño in heaps on woven cloths, a woman with a baby in a striped lliclla, an old man in a knit chullo, porters carrying urpu on the back by a rope through the low handles, a seller giving the yapa. No text, flags or logos.",
+   "ref1": "var_inca_var_suyu",
+   "why": "Lamp helmet in the market; K024 rewritten per audit (no tarpaulin or pitched sheds)."
+  },
+  {
+   "id": "I6-087",
+   "image": "atlas_daynight",
+   "panel": 8,
+   "priority": 3,
+   "scene": "Documentary photograph, 22:00 on a chicha street of cavern clubs: a crowd spread unevenly along a narrow andesite lane under bronze lamps, young people in black knit tunic-dresses with metallic tocapu squares, short felt capes, cropped wrap jackets and boots, two siku players at a doorway, friends sharing chicha from paired qiru on a stone bench, a couple laughing over a glowing fold-cloth. Everyone turned toward each other, away from the camera. No text, flags or logos.",
+   "ref1": "var_inca_var_youth",
+   "why": "Subject reads, but it is a six-person line facing the camera (set-level staging tell)."
+  },
+  {
+   "id": "I6-088",
+   "image": "display_2",
+   "panel": 2,
+   "priority": 3,
+   "scene": "Documentary photograph on a Council day: long flat cumbi hangings, each with one large tocapu cell on a navy, green, red or ochre field, hang from bronze rails on an andesite tower face; council delegates in black jackets with quarter-colour sashes walk past in twos and threes, talking; a woman delegate of 60 ties a cord at a rack; onlookers on the steps. No text, flags or logos.",
+   "ref1": "var_inca_var_status",
+   "why": "Subject reads, but nine people stand in a catalogue line facing the camera."
+  },
+  {
+   "id": "I6-089",
+   "image": "var_inca_var_visitors",
+   "panel": 4,
+   "priority": 3,
+   "scene": "Studio wardrobe plate, plain grey backdrop, full figure: an Amazon Nations man of 35 visiting Qosqo in a long brown cushma robe with red achiote lines on his face, a seed necklace, a feather-edged armband, a woven bag and sandals, a wine-red guest cord on his wrist. Even soft studio light. No text, flags or logos.",
+   "ref1": "var_inca_var_visitors",
+   "why": "Bare-chested loincloth figure is a primitivist cliche for a 2035 visitor; canon Amazon dress is the cushma."
+  },
+  {
+   "id": "I6-090",
+   "image": "var_inca_var_visitors",
+   "panel": 6,
+   "priority": 3,
+   "scene": "Studio wardrobe plate, plain grey backdrop, full figure: a Chinese merchant of 45 in a dark quilted silk-lined stand-collar jacket with frog clasps, slim trousers and cloth shoes, a wine-red guest cord on his wrist; plain Chinese fabric with no Andean bands. Even soft studio light. No text, flags or logos.",
+   "ref1": "var_inca_var_visitors",
+   "why": "Inca tocapu bands stamped on a foreigner's coat; no guest cord."
+  },
+  {
+   "id": "I6-091",
+   "image": "ai",
+   "panel": 6,
+   "priority": 3,
+   "scene": "Documentary photograph at the foot of a snow peak: a survey crew in navy workwear with tocapu bands and soft brimless caps lays bronze sensor cases on the scree after an offering, a woman elder in deep red holds coca beside a small cairn, llamas carry the cases; nothing dug, the glacier above untouched. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "Peaked baseball caps on the crew."
+  },
+  {
+   "id": "I6-092",
+   "image": "atlas_leisure",
+   "panel": 5,
+   "priority": 3,
+   "scene": "Documentary photograph, pichca at home in a sky-kancha room: a family on woven mats around a low round stone board, a girl of 8 throws a small five-sided bone die, maize-kernel counters on the board, a grandmother in deep red, a father and a boy watching; trapezoid niches with folded cloth, a window onto the valley towers. No text, flags or logos.",
+   "ref1": "var_inca_varx_children_elders",
+   "why": "A six-sided cube die (canon: five-sided pichca die)."
+  },
+  {
+   "id": "I6-093",
+   "image": "atlas_rural",
+   "panel": 9,
+   "priority": 3,
+   "scene": "Documentary photograph, a one-room puna school of stone with a flat roof and solar panels: children of 6 to 12 in quilted wrap coats and ear-flap chullos on stone benches with fold-cloths, a teacher of 35 in a grey wrap shirt pointing at a trapezoid glass pane in a wall niche showing a picture of alpacas; through the door a small rounded electric school coach in navy and cream, the open puna beyond. No text, flags or logos.",
+   "ref1": "var_inca_varx_children_elders",
+   "why": "Blank Western whiteboard and a generic coach bus."
+  },
+  {
+   "id": "I6-094",
+   "image": "interiors",
+   "panel": 9,
+   "priority": 3,
+   "scene": "Documentary photograph, a cavern club bar in a carved andesite chamber: a single-block andesite bar, chicha poured from a small jug into paired qiru, couples dancing in straight black knit tunic-dresses with metallic tocapu squares, wrap jackets and short felt capes, warm cord lights along the rock, a siku and electronics duo in a niche. No text, flags or logos.",
+   "ref1": "var_inca_var_youth",
+   "why": "Dancers in gathered pollera skirts (canon: no pollera)."
+  },
+  {
+   "id": "I6-095",
+   "image": "food",
+   "panel": 5,
+   "priority": 3,
+   "scene": "Documentary photograph, a chicha house court: a woman of 35 carries an urpu jar on her back by a rope through its two low handles while an older woman pours chicha from a small jug into a pair of wooden qiru; drinkers on stone benches; behind, low fitted-andesite courts with flat turf roofs and the valley towers with flat green lids. No text, flags or logos.",
+   "ref1": "var_inca_varx_children_elders",
+   "why": "Steep thatch hall and a pointed spire tower behind a 2035 scene."
+  },
+  {
+   "id": "I6-096",
+   "image": "economy",
+   "panel": 8,
+   "priority": 3,
+   "scene": "Documentary photograph inside the Rimaq trade house: rammed-earth walls with Chimu lattice friezes, a doorway open onto grey sea fog and dry desert; a Chinese trader of 35 in a dark stand-collar jacket with a wine-red guest cord on her wrist presses wrists with an Inca clerk in a slim stand-collar wrap coat across a table of silver ingots, alpaca fleece and folded cloth. No text, flags or logos.",
+   "ref1": "var_inca_var_visitors",
+   "why": "A snow peak through the doorway at Rimaq; no guest cord on the trader."
+  },
+  {
+   "id": "I6-097",
+   "image": "ward_t2",
+   "panel": 3,
+   "priority": 3,
+   "scene": "Studio wardrobe plate, plain grey backdrop, full figure: a 1950s Inca envoy to China in a long camel-wool wrap coat closed at one shoulder with a cord toggle, a tocapu yoke band, a red yacolla knotted on one shoulder, wrapped trousers and soft leather boots. Even soft studio light. No text, flags or logos.",
+   "ref1": "ward_t2",
+   "core": false,
+   "why": "Western camel overcoat, suit trousers and oxfords (known nit; timeline says camel-wool WRAP coat)."
+  },
+  {
+   "id": "I6-098",
+   "image": "ward_t2",
+   "panel": 6,
+   "priority": 3,
+   "scene": "Studio wardrobe plate, plain grey backdrop, full figure: a 2012 Inti Raymi celebrant in a red tapestry uncu with a tocapu waistband, a matte bronze sun-disc pectoral, a woven llautu headband, sandals and a plain wooden staff. Bronze and wool only, with no gold. Even soft studio light. No text, flags or logos.",
+   "ref1": "var_inca_varx_festive_sport",
+   "why": "Gold pectoral and gold staff (timeline ruling: bronze in 2012)."
+  }
+ ]
+}
