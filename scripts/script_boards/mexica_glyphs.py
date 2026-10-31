@@ -766,9 +766,12 @@ def g_flood(p):
 
 @glyph('warn_voltage', WARN, 'High voltage', 'Electric danger', 'Fire serpent (xiuhcoatl) as a zigzag bolt with a head; the native lightning sign.', 'Substations, rail power, charging hubs.', 'xiuhcoatl', ['black'])
 def g_voltage(p):
-    pts = [(62, 6), (30, 48), (54, 48), (32, 94), (74, 40), (50, 40), (70, 6)]
+    # xiuhcoatl: the zigzag bolt is the fire serpent's body; head faces left with open jaws and the upturned snout
+    pts = [(60, 30), (30, 56), (52, 56), (32, 98), (76, 46), (54, 46), (72, 30)]
     p.poly(pts, FIG, ol=False)
-    p.circ(66, 10, 7, FIG, ol=False)
+    p.poly([(74, 32), (74, 12), (64, 6), (40, 8), (26, 14), (46, 18), (60, 19), (60, 21), (44, 24), (32, 30), (50, 32), (58, 32)], FIG, ol=False)
+    p.stroke([(28, 13), (22, 7), (24, 1), (31, 2)], 3.4, FIG)
+    p.circ(60, 12, 2.8, PAPER, ol=False)
 
 
 @glyph('warn_fire', WARN, 'Fire', 'Fire danger', 'Codex fire (tletl): three stacked flame tongues with curled tips.', 'Fire risk, no open flame (in a prohibition ring).', 'tletl', ['red', 'ochre'])

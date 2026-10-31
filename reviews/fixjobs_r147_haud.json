@@ -1,0 +1,1631 @@
+{
+ "wave": "r147",
+ "world": "haud",
+ "date": "2026-10-31",
+ "render_from": "after wave 6 (r145) and wave 7 (r146) are installed",
+ "core_block": "canon/haudenosaunee/core_block.txt",
+ "notes": "A+ pass (reviews/grades_aplus_haud.json). Every job is a single-panel render pasted with scripts/assemble.py. Period jobs (arch_t1, arch_t2 2, ward_t1) must be built without the 2035 core block. No code retouches (coordinator, 31 Oct: retouch only for marks under 40 px on flat uniform areas; none qualified). BUG IN WAVE 6: r145_haud_49 targets atlas_seasons panel 5, but the planting/turtle-robot defect is panel 4 (cell 5 is the good June strawberries); drop r145_haud_49 (r147 atlas_seasons 4 replaces it) or change its panel to 4 and drop the r147 job. Studio-sheet jobs (everyday, occasions, ward_t*, var_*) keep the mid-grey seamless and the sheet light; everyday cells 2, 3, 8, 9 change the master reference, so re-host the everyday sheet URL after install. City kit (31 Oct, keeper): 56 scenes rewritten to canon/haudenosaunee/city_kit.md; r147_haud_165..168 are city-kit audit fixes (reviews/citykit_audit_haud.json); r147_haud_169..177 are the 9-panel city_kit reference grid (new image, work/new_grids_haud.json; core false, ref1 none). arch_t2 p3 (r147_haud_165) is a period panel: no core block.",
+ "jobs": [
+  {
+   "id": "r147_haud_01",
+   "image": "ai",
+   "panel": 8,
+   "priority": 1,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "The weather and land hall: a public timber barrel-vault hall where a keeper in a charcoal long coat reads the model's findings aloud to citizens; arch-topped matte panels show a calm lake-level chart as bead-diamond rows; visitors in everyday clothes; no work gear. No text, flags or logos.",
+   "why": "A Hiawatha-belt replica used as a wall mural and a harnessed ironworker indoors."
+  },
+  {
+   "id": "r147_haud_02",
+   "image": "arch35",
+   "panel": 5,
+   "priority": 1,
+   "ref1": "var_hau_var_place_class",
+   "scene": "2035, the Long Market covered market street in flat winter light: a long glulam barrel vault with ridge skylights over two rows of stalls with elm-bark door-boards, hung corn braids, black-ash baskets of beans and squash; only one thin purple-and-white bead line at each gable; shoppers: a Mohawk woman in an oxblood wool wrap coat, an Onondaga clerk in cream with a thin purple edge, a Seneca teen in a red ribbon shirt, a Cayuga elder in navy with ochre beadwork, an Oneida man in a green and cream wrap jacket, a courier in a rust windcloth jacket; at most one charcoal jacket. No text, flags or logos.",
+   "why": "A bead frieze along both upper walls reads as pseudo-letters; five of eight people in charcoal or black quilting and two olive floral bombers (frequency caps)."
+  },
+  {
+   "id": "r147_haud_03",
+   "image": "arch_t1",
+   "panel": 3,
+   "priority": 1,
+   "ref1": "everyday",
+   "scene": "1600s, the council longhouse at Onondaga in winter overcast: one long bark longhouse with a rounded bent-pole roof of grey elm bark, a door at each end, two smoke holes; Confederacy delegates arriving in red and blue stroud matchcoats, linen shirts and silver brooches, long hair or scalp locks, each person different; snow on the ground, a creek, forest behind; only canoes on the water, no sailing ship; walls of plain bark, no bead friezes, nothing hanging from poles. No text, flags or logos.",
+   "why": "European two-masted ship on the inland lake, trophy-like hair or feather poles (canon: nothing hair-like or trophy-like), a giant bead frieze, cloned braid backs. Period scene: build without the 2035 core block."
+  },
+  {
+   "id": "r147_haud_04",
+   "image": "arch_t1",
+   "panel": 8,
+   "priority": 1,
+   "ref1": "everyday",
+   "scene": "1870s, the railway hall at Onondaga in light rain: a long timber station under one glulam-like bent-timber barrel vault of dark bark shingle, open at both ends; a small dark-green tank locomotive with a plain smokebox and short chimney (no cowcatcher, no brass bell, not an American 4-4-0) at a low platform; travellers in 1870s cloth coats with beaded cuffs, women in calico and leggings with shawls, bareheaded or with plain head scarves; no top hats. No text, flags or logos.",
+   "why": "An American 4-4-0, top hats and frock coats read as Victorian America; stacked disc artefacts in the vault. Period scene: build without the 2035 core block."
+  },
+  {
+   "id": "r147_haud_05",
+   "image": "arch_t2",
+   "panel": 2,
+   "priority": 1,
+   "ref1": "everyday",
+   "scene": "1950s, a box lacrosse game in a timber arena under a barrel-vault roof of glulam ribs: Confederacy players in 1950s wool jerseys with beaded diamond hems, no numbers, leather gloves, short wooden sticks with gut netting, no helmets or cages, leather boots; a crowd in 1950s wool coats and dresses with beaded collars on timber stands; grainy 1950s press-photo look. No text, flags or logos.",
+   "why": "Modern caged helmets, padded gloves and trainers make the 1950s game read as the 2020s. Period scene: build without the 2035 core block."
+  },
+  {
+   "id": "r147_haud_06",
+   "image": "arch_t2",
+   "panel": 5,
+   "priority": 1,
+   "ref1": "everyday",
+   "scene": "1990s, a long glulam hall: a smooth round barrel vault of curved glulam ribs, rounded at both ends, dark elm-bark shingle outside, a timber-louvred gable end with one thin purple-and-white bead line; plain timber end wall with no relief; people in 1990s clothes (olive bombers, wool coats with beaded collars) entering. No text, flags or logos.",
+   "why": "A large Tree-of-Life relief on the end wall (no tree emblem on walls) and a vault that reads pointed."
+  },
+  {
+   "id": "r147_haud_07",
+   "image": "atlas_above",
+   "panel": 6,
+   "priority": 1,
+   "ref1": "var_hau_var_seasons",
+   "scene": "From the lake ferry: on the open deck of a ferry crossing Onondaga Lake in morning mist, a few passengers at the rail; ahead, 2 km off, Lake End: timber piers with ferries, the long rounded vault of the interchange and beside it one tall closed square timber tower clad in grey shingle from the ground to the top, a glazed room under a small rounded roof at its head; left and right along the shore, 5-storey blocks under low rounded roofs, every ridge level, fading into haze; one unbroken sheet of open water all around. No text, flags or logos.",
+   "why": "Caption says from the ferry but the frame is the pier at boarding; a big floral livery and a white pine on a bollard (pine on vehicles only)."
+  },
+  {
+   "id": "r147_haud_08",
+   "image": "atlas_daynight",
+   "panel": 8,
+   "priority": 1,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "21:30 night out, a social dance in a hearth hall: young women in short black beaded overdresses and platform boots dance with young men; a singer beats a small water drum (a little wooden keg with a hide head) held on his knee with a slim curved stick, another shakes a horn rattle. No text, flags or logos.",
+   "why": "A large log drum on a stand reads as a powwow drum (canon: small water drum)."
+  },
+  {
+   "id": "r147_haud_09",
+   "image": "atlas_districts",
+   "panel": 4,
+   "priority": 1,
+   "ref1": "var_hau_var_place_class",
+   "scene": "University, South Hill: 4-storey blocks of the House of Learning with straight timber walls over grey stone, rows of tall windows and low rounded barrel roofs of dark elm-bark shingle with ridge skylights, round a lawn quad; students walking; elm trees in autumn. No text, flags or logos.",
+   "why": "Beehive glass-and-timber domes (roof grammar: barrel vaults only)."
+  },
+  {
+   "id": "r147_haud_10",
+   "image": "atlas_districts",
+   "panel": 5,
+   "priority": 1,
+   "ref1": "var_hau_var_work",
+   "scene": "Lake End harbour and ferries: forest-green and oxblood ferries at timber piers, each with only one small rigid white-pine plaque on the hull side; harbour workers and passengers; behind, 5-storey blocks with deck galleries under low rounded roofs, every ridge level. No text, flags or logos.",
+   "why": "Turtle plaques on both ferry hulls (no animal on vessels)."
+  },
+  {
+   "id": "r147_haud_11",
+   "image": "atlas_districts",
+   "panel": 9,
+   "priority": 1,
+   "ref1": "var_hau_var_work",
+   "scene": "Edge of the corridor in late October: cooperative fields with stubble hills end abruptly at the city's first 4-storey rows under low rounded roofs; a corridor train crosses a pale concrete viaduct with a low solid parapet on two rails under one contact wire on slim glulam poles; women of the cooperative with baskets of squash. No text, flags or logos.",
+   "why": "A dark steel trestle viaduct (canon: concrete or glulam), no wire, sap buckets in an autumn scene."
+  },
+  {
+   "id": "r147_haud_12",
+   "image": "atlas_leisure",
+   "panel": 4,
+   "priority": 1,
+   "ref1": "var_hau_var_seasons",
+   "scene": "Ice fishing on the frozen lake under flat grey cloud: a family at a hole beside a wooden sled shelter with no emblem, an elder with a small water drum on her knee, a man with a fiddle; felt-lined boots (no fur); on the shore behind, 4-storey rows under low rounded roofs. No text, flags or logos.",
+   "why": "A turtle plaque on the sled (vehicle), a Plains frame drum, the same fiddler as cell 2, fur-trimmed boots."
+  },
+  {
+   "id": "r147_haud_13",
+   "image": "atlas_leisure",
+   "panel": 9,
+   "priority": 1,
+   "ref1": "var_hau_var_seasons",
+   "scene": "Winter market at blue dusk under low cloud on the lake shore: maple on snow, a woman ladles a hot drink, skaters beyond; a dark service van with only a small rigid white-pine plaque; behind, 4-storey rows under low rounded roofs with lit windows. No text, flags or logos.",
+   "why": "A turtle plaque on the dark vehicle (no animal on vehicles); not a flat area under 40 px, so not a retouch."
+  },
+  {
+   "id": "r147_haud_14",
+   "image": "atlas_people",
+   "panel": 1,
+   "priority": 1,
+   "ref1": "var_hau_varx_clan_houses",
+   "scene": "A clan house at its door: three generations at the ground-floor door of a 4-storey clan-house block, straight timber walls over grey stone, deck galleries above, a rigid clan plaque by the door; each person in a different colour and cut; caught mid-conversation, not lined up. No text, flags or logos.",
+   "why": "The clan house is a one-storey round domed hut and the family is lined up facing camera."
+  },
+  {
+   "id": "r147_haud_15",
+   "image": "atlas_people",
+   "panel": 6,
+   "priority": 1,
+   "ref1": "var_hau_var_nations",
+   "scene": "Abenaki and Mahican families on a lakeside path, overcast: an Abenaki woman with double-curve beadwork, a Mahican man with trade-silver brooches, children and an elder; behind, 4-storey blocks with straight timber walls over a grey stone ground floor, rows of windows and deck galleries, each capped by a low rounded barrel roof of dark elm-bark shingle with ridge skylights, every ridge at one height. No text, flags or logos.",
+   "why": "An open-frame lookout (ruling2: solid-clad cab) and a tiered pagoda-like hall."
+  },
+  {
+   "id": "r147_haud_16",
+   "image": "atlas_seasons",
+   "panel": 4,
+   "priority": 1,
+   "ref1": "var_hau_var_work",
+   "scene": "May planting under flat cloud: women in kerchiefs and calico skirts set corn seed into knee-high hills of earth a pace apart, a girl drops bean seeds, a grandmother works with a hoe; a low four-wheeled solar field robot in forest green and oxblood with soft grippers and no emblem waits at the field edge; beyond the field the city's 4-storey rows under low rounded roofs. No text, flags or logos.",
+   "why": "Verified on the crop: planting in furrow rows and a military-looking robot with a turtle plaque. r145_haud_49 targets panel 5 by mistake (cell 5 is the good June strawberries): drop r145_haud_49 or change its panel to 4; this job replaces it."
+  },
+  {
+   "id": "r147_haud_17",
+   "image": "atlas_tourists",
+   "panel": 6,
+   "priority": 1,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "A guide and her group in the glazed top room of the timber tower on the Lake End quay, 65 m up, overcast: a woman guide in a red finger-woven sash points east over the city to visitors in their own plain wool coats; below, hundreds of long 3- and 4-storey blocks under low rounded roofs run in parallel rows to the haze, every ridge level, the long low Grand Council hall and the dark crowns of the pine grove in the middle distance. No text, flags or logos.",
+   "why": "The guide is a man (caption says her), an X-braced open lookout tower, a wooded island and a dozen halls (village scale)."
+  },
+  {
+   "id": "r147_haud_18",
+   "image": "atlas_tourists",
+   "panel": 7,
+   "priority": 1,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "The record house from outside: a long 3-storey block of timber over grey stone under a low rounded barrel roof, a thin purple-and-white bead line on the gable end; foreign visitors at the kerb with a guide in a red sash. No text, flags or logos.",
+   "why": "A round domed hut with a wide floral frieze."
+  },
+  {
+   "id": "r147_haud_19",
+   "image": "atlas_tourists",
+   "panel": 9,
+   "priority": 1,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "Visiting fans at a men's lacrosse match on a greenway field: timber stands under a rounded roof full of visitors from other nations; behind the stands 4-storey rows under low rounded roofs. No text, flags or logos.",
+   "why": "Women play (men's game in canon) and an X-braced lookout with a turtle plaque."
+  },
+  {
+   "id": "r147_haud_20",
+   "image": "atlas_transport",
+   "panel": 2,
+   "priority": 1,
+   "ref1": "var_hau_var_place_class",
+   "scene": "Lake ferry cabin in flat morning light: passengers on elm benches in a glulam-ribbed cabin, a mother reading, a child at the window, an elder dozing; through the windows the lake and a second forest-green ferry with only a small white-pine plaque. No text, flags or logos.",
+   "why": "A turtle plaque on the neighbouring ferry's wheelhouse; a posed family facing camera at sunset."
+  },
+  {
+   "id": "r147_haud_21",
+   "image": "atlas_transport",
+   "panel": 8,
+   "priority": 1,
+   "ref1": "var_hau_var_place_class",
+   "scene": "Inside a modern low-floor tram on an east-west street: pale elm-veneer panels, grey felt seats, aluminium grab poles, wide windows, passengers in mixed dress; through the windows 4-storey blocks with deck galleries under low rounded roofs of dark elm-bark shingle, greenway trees and slim glulam poles with one contact wire per track; no cars. No text, flags or logos.",
+   "why": "Through the windows a European street of 6-8 storey glass offices with parked cars and steel cross-arm poles."
+  },
+  {
+   "id": "r147_haud_22",
+   "image": "context",
+   "panel": 2,
+   "priority": 1,
+   "ref1": "var_hau_var_place_class",
+   "scene": "Lake ferry at Lake End under flat grey cloud: a forest-green and oxblood ferry with one small rigid white-pine plaque on the hull side, electric drive, at a timber pier; behind, dozens of parallel 5-storey blocks under low rounded roofs of dark elm-bark shingle with ridge skylights line the shore and continue to the haze, every ridge level; commuters boarding: an Oneida woman in green and cream, a Cayuga man in navy with ochre beadwork, a student in a sage corduroy wrap, an elder in a plum shawl. No text, flags or logos.",
+   "why": "An open braced lookout on the far shore (ruling2: solid-clad only) and only six halls in forest (urban scale)."
+  },
+  {
+   "id": "r147_haud_23",
+   "image": "context",
+   "panel": 3,
+   "priority": 1,
+   "ref1": "var_hau_var_work",
+   "scene": "Corn harvest in a women's cooperative field at the city edge, October overcast: knee-high hills a pace apart of dried corn stalks and squash; a field matron in a canvas smock with beaded sleeve bands and women pickers in calico skirts, sage and rust wool, kerchiefs; a low four-wheeled solar field robot in forest green and oxblood with soft grippers carries crates; the city's 4-storey rows under low rounded roofs stand along the field edge. No text, flags or logos.",
+   "why": "Single-storey bark domes and a wooden cart read as a 1600s village; no 2035 cues; two matching rust jackets."
+  },
+  {
+   "id": "r147_haud_24",
+   "image": "context",
+   "panel": 9,
+   "priority": 1,
+   "ref1": "var_hau_var_seasons",
+   "scene": "First snow on a greenway at blue dusk under low cloud: a family walking past 4-storey blocks with straight timber walls and lit deck galleries under low rounded roofs of dark elm-bark shingle, lamps on low timber posts; a mother in a plum quilted parka with a felt-lined hood (no fur), a father in an olive wool wrap coat, a child in a red ribbon-banded quilted tunic, an elder in navy with a shawl; every face clear and natural. No text, flags or logos.",
+   "why": "A man behind has a blank melted face (generation artefact); maroon parka with a fur ruff (fur-free); greenhouse-like 1-2 storey halls."
+  },
+  {
+   "id": "r147_haud_25",
+   "image": "digital_1",
+   "panel": 4,
+   "priority": 1,
+   "ref1": "var_hau_var_work",
+   "scene": "Quay board in rain: a white-on-red wave caution cell on the quay wall; runners in charcoal wrap jackets with white sashes; workers in oilcloth with oval palm-stones; slim glulam poles. No text, flags or logos.",
+   "why": "A hard hat and ball cap off site, rectangular phones, steel cross-arm masts, runners in shorts."
+  },
+  {
+   "id": "r147_haud_26",
+   "image": "digital_2",
+   "panel": 7,
+   "priority": 1,
+   "ref1": "var_hau_var_work",
+   "scene": "Field robots: a woman field matron in a canvas smock and kerchief reads a scroll-panel; low four-wheeled solar robots in forest green and oxblood with soft grippers among Three Sisters hills; across the field the city's 4-storey rows under low rounded roofs. No text, flags or logos.",
+   "why": "A brimmed bucket hat, a harness on a farmer, black domed pods, a man alone."
+  },
+  {
+   "id": "r147_haud_27",
+   "image": "display_1",
+   "panel": 3,
+   "priority": 1,
+   "ref1": "var_hau_var_place_class",
+   "scene": "Corn, beans and squash stall in a greenway market under flat cloud: black-ash baskets; behind, 4-storey blocks with deck galleries under low rounded roofs and elm trees; low wooded hills far off. No text, flags or logos.",
+   "why": "Pseudo-Latin lettering on a red pitched alpine building in the background, snowy mountains."
+  },
+  {
+   "id": "r147_haud_28",
+   "image": "display_1",
+   "panel": 7,
+   "priority": 1,
+   "ref1": "var_hau_var_place_class",
+   "scene": "Cargo trike courier at a market: the trike box carries the owner's colour thread as a thin bead line and one small rigid white-pine plaque; no animal; behind, 4-storey blocks with deck galleries under low rounded roofs, every ridge level. No text, flags or logos.",
+   "why": "A turtle plaque on the cargo trike and an open braced lookout."
+  },
+  {
+   "id": "r147_haud_29",
+   "image": "display_2",
+   "panel": 3,
+   "priority": 1,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "The reading: a public reader named by the clan mothers speaks from the hearth-hall step to a standing crowd in varied Confederacy dress; a low square stone hearth set in the floor on the room's centre line, a small flame under a slim steel hood whose flue rises straight to the ridge skylight; glulam ribs overhead. No text, flags or logos.",
+   "why": "A Scandinavian hanging fireplace and a crowd in jeans, hoodies and flannel."
+  },
+  {
+   "id": "r147_haud_30",
+   "image": "display_2",
+   "panel": 6,
+   "priority": 1,
+   "ref1": "var_hau_var_age_fashion",
+   "scene": "Vaccination day notice: a purple-on-white care cell on a hearth-hall door; a nurse speaks to elders on a bench; a forest-green ferry with only a white-pine plaque beyond. No text, flags or logos.",
+   "why": "A turtle on the ferry screen housing, free-standing panels, a red care notice (care is purple on white)."
+  },
+  {
+   "id": "r147_haud_31",
+   "image": "economy",
+   "panel": 5,
+   "priority": 1,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "Turbine hall at Onguiaahra: generator housings in a long timber-and-stone barrel-vault hall, technicians in grey-blue coveralls with beaded cuff bands, a visiting clan auditor in a charcoal coat reading a scroll-panel; no tram, no yellow floor lines. No text, flags or logos.",
+   "why": "A tram runs inside the turbine hall beside a yellow floor line; a rectangular tablet."
+  },
+  {
+   "id": "r147_haud_32",
+   "image": "everyday",
+   "panel": 3,
+   "priority": 1,
+   "ref1": "everyday",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: a 2035 street look, woman, 24, in a rust quilted wrap jacket with a beaded diamond cuff, a cream knit top, wide sage corduroy trousers, plain dark trainers with a beaded tongue and no logo or stripes, braids, a beaded pouch on a strap. No text, flags or logos.",
+   "why": "Grey trainers carry a New-Balance-like N patch and midsole marks (logo rule); on a shoe, not a flat area, so not a retouch."
+  },
+  {
+   "id": "r147_haud_33",
+   "image": "everyday",
+   "panel": 9,
+   "priority": 1,
+   "ref1": "everyday",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: a 2035 lacrosse player, man, 22, in a dark wool jersey with a single small white crescent moon at the chest and beaded diamond hems, no number, shorts over leggings, a wooden stick with gut netting, trainers with beaded tongues, braid. No text, flags or logos.",
+   "why": "A woman player; canon shows lacrosse as a men's game (the master sheet teaches every later render)."
+  },
+  {
+   "id": "r147_haud_34",
+   "image": "food",
+   "panel": 3,
+   "priority": 1,
+   "ref1": "var_hau_var_place_class",
+   "scene": "A harvest table in a hearth hall: a long elm table with corn, beans, squash, venison stew and cornbread; a family of different ages and builds, each dressed differently (oxblood wrap, cream overdress, navy cardigan, rust shirt), no two alike, no charcoal placket jacket. No text, flags or logos.",
+   "why": "Two cloned men in identical charcoal wrap jackets with the same face."
+  },
+  {
+   "id": "r147_haud_35",
+   "image": "food",
+   "panel": 7,
+   "priority": 1,
+   "ref1": "var_hau_var_place_class",
+   "scene": "The market hall: a glulam barrel vault over stalls of corn braids, beans, maple tins and squash; shoppers individually dressed (an Onondaga clerk in cream, a Seneca teen in red and white ribbon, a Mohawk woman in oxblood, an elder in a plum shawl); no work gear. No text, flags or logos.",
+   "why": "A harnessed ironworker in a hard hat shops in the market (work gear off site is banned)."
+  },
+  {
+   "id": "r147_haud_36",
+   "image": "food",
+   "panel": 8,
+   "priority": 1,
+   "ref1": "var_hau_varx_clan_houses",
+   "scene": "Home meal in a clan-house apartment: a low square stone hearth set in the floor on the centre line of the aisle, a small flame and an induction ring flush in the stone, a slim steel hood above with its flue rising to the ridge skylight; corn braids on the glulam ribs, elm-bark sliding screens, two families eating cornbread and corn soup from wooden bowls on mats and low benches. No text, flags or logos.",
+   "why": "A Western woodstove with a flue pipe and a stainless kitchen (canon: hearth on the centre line, never a woodstove)."
+  },
+  {
+   "id": "r147_haud_37",
+   "image": "geo_1",
+   "panel": 1,
+   "priority": 1,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "The Grand Council hall at dawn in grey mist: one long low building whose single great rounded roof of dark elm-bark shingle rises from low grey stone walls, both ends rounded with the roof curving down over them, ridge skylights, tall timber doors at each end; one thin Hiawatha-belt line above the east door; delegates walk in across the mown council ground edged by low stone kerbs; 3-storey rows far behind and the dark crowns of the pine grove to the east. No text, flags or logos.",
+   "why": "Metre-high friezes with pseudo-glyphs, an open braced lookout, mountains."
+  },
+  {
+   "id": "r147_haud_38",
+   "image": "geo_1",
+   "panel": 9,
+   "priority": 1,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "The Runners at blue dusk under low cloud: runners in charcoal quilted wrap jackets with white finger-woven sashes with purple diamonds over one shoulder, walking on a greenway; behind, 4-storey rows under low rounded roofs with lit windows. No text, flags or logos.",
+   "why": "No runner sash; olive and tan jackets; an open lookout."
+  },
+  {
+   "id": "r147_haud_39",
+   "image": "geo_2",
+   "panel": 2,
+   "priority": 1,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "Arrival by corridor rail: a foreign delegation in its own dress steps from a modern forest-green and oxblood corridor carriage with a smooth flush body, wide dark windows and sliding plug doors at a bead-dot platform edge under a glulam station vault; a host in a charcoal long coat greets them. No text, flags or logos.",
+   "why": "A heritage Pullman, a porter in a peaked cap and a yellow edge."
+  },
+  {
+   "id": "r147_haud_40",
+   "image": "geo_2",
+   "panel": 3,
+   "priority": 1,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "Reception under the vault: the foreign delegation in its own clothes sits across the fire from the Council; a child offers water; a basket of face-down devices by the door. No text, flags or logos.",
+   "why": "No foreign delegation distinguishable; the device basket stands by the fire."
+  },
+  {
+   "id": "r147_haud_41",
+   "image": "geo_2",
+   "panel": 7,
+   "priority": 1,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "The embassy street at Tkaronto treaty port, overcast: 3-storey port blocks with straight timber walls under low rounded roofs; foreign shop fronts with bright animated screens stop at a bead-dot line; a consulate door with a rigid plaque and a coloured door cloth. No text, flags or logos.",
+   "why": "A steel lattice lookout and no foreign screens or threshold."
+  },
+  {
+   "id": "r147_haud_42",
+   "image": "geo_2",
+   "panel": 9,
+   "priority": 1,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "The hydro intake at Onguiaahra: 2-storey timber-and-stone intake halls under low rounded roofs beside the river, the falls running free; two wardens in charcoal coats. No text, flags or logos.",
+   "why": "A glass-and-steel green and oxblood hall, steel masts and a spire on the far bank."
+  },
+  {
+   "id": "r147_haud_43",
+   "image": "governance",
+   "panel": 1,
+   "priority": 1,
+   "ref1": "everyday",
+   "scene": "Grand Council across the fire in a daylit barrel-vault hall: Onondaga firekeepers seated at the centre by a small fire in a low stone hearth, Elder Brothers (Mohawk, Seneca) on one side, Younger Brothers (Oneida, Cayuga) on the other, clan mothers behind their chiefs; chiefs in frock coats and gustoweh; no raised bench, no table at the hall end, nothing hung on the end wall. No text, flags or logos.",
+   "why": "Officials at a raised end table read as a tribunal; a big vertical belt on the end wall; clan mothers in front of chiefs."
+  },
+  {
+   "id": "r147_haud_44",
+   "image": "governance",
+   "panel": 2,
+   "priority": 1,
+   "ref1": "var_hau_varx_clan_houses",
+   "scene": "A clan mother names a chief: in a clan-house hearth hall with a low stone hearth set in the floor at its centre, a clan mother in a black velvet floral overdress stands and speaks to her clan's women seated on benches; the candidate sits bareheaded among them; nobody touches him; no ceremony objects. No text, flags or logos.",
+   "why": "Her hand on the seated man's shoulder reads as the raising itself (canon: the choice, never the raising)."
+  },
+  {
+   "id": "r147_haud_45",
+   "image": "governance",
+   "panel": 3,
+   "priority": 1,
+   "ref1": "var_hau_var_age_fashion",
+   "scene": "Faces yet to come: a council gallery with the front bench of children; behind them adults in everyday dress (no work gear); a speaker across the hall addresses the fire, not the children; barrel vault, one thin bead line at the gable, nothing hanging. No text, flags or logos.",
+   "why": "A harnessed worker in a hard hat in the gallery, the speaker turned to the children, a vertical bead banner."
+  },
+  {
+   "id": "r147_haud_46",
+   "image": "governance",
+   "panel": 4,
+   "priority": 1,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "Peacemaker court: a circle of benches in a clan-house room under a glulam barrel vault; two peacemakers in plain charcoal staff coats with beaded collars and small silver brooches, bareheaded; the parties and relatives in everyday dress; no bench, gavel or dock. No text, flags or logos.",
+   "why": "A pitched-gable interior and a peacemaker in a gustoweh (canon: two peacemakers in staff dress)."
+  },
+  {
+   "id": "r147_haud_47",
+   "image": "governance",
+   "panel": 6,
+   "priority": 1,
+   "ref1": "everyday",
+   "scene": "Two Row renewal on Tkaronto harbour, overcast: a forest-green and oxblood Confederacy ferry with a small white-pine plaque and a plain grey foreign ship lie side by side, parallel, not touching; the harbour closed by one long curved low sandbar spit with grass and trees; open water. No text, flags or logos.",
+   "why": "The foreign ship wears Confederacy oxblood bead livery and the harbour shows rocky islands."
+  },
+  {
+   "id": "r147_haud_48",
+   "image": "governance",
+   "panel": 9,
+   "priority": 1,
+   "ref1": "everyday",
+   "scene": "Treaty Zone council on the upper Allegheny, autumn mist: four benches in a square round one fire under an open timber barrel-vault shelter; Confederacy delegates and delegates of the neighbouring nations in plain wool coats with small beaded edges (no invented regalia). No text, flags or logos.",
+   "why": "An octagonal pitched gazebo roof and U-shaped seating (canon: four benches in a square)."
+  },
+  {
+   "id": "r147_haud_49",
+   "image": "interiors",
+   "panel": 8,
+   "priority": 1,
+   "ref1": "var_hau_var_age_fashion",
+   "scene": "Immersion class with a model longhouse in a hearth hall: an elder and children build a bent-pole model; glulam ribs of a barrel vault with a ridge skylight; corn braids hang from the ribs; nothing else hangs from the vault. No text, flags or logos.",
+   "why": "Red, white and blue streamers hang from every rib (US-bunting read, same defect as cells 1, 3 and 9)."
+  },
+  {
+   "id": "r147_haud_50",
+   "image": "religion",
+   "panel": 2,
+   "priority": 1,
+   "ref1": "everyday",
+   "scene": "Maple thanks at first sap in a sugar bush, thaw-grey morning: families in wool coats and beaded-band knit caps gather by sap buckets on maples and a steaming barrel-vault sugarhouse; men bareheaded or in knit caps; nothing on any head that branches or points. No text, flags or logos.",
+   "why": "Three brown stub feathers on a man's cap read as antler tines (antlers are never shown)."
+  },
+  {
+   "id": "r147_haud_51",
+   "image": "religion",
+   "panel": 3,
+   "priority": 1,
+   "ref1": "var_hau_var_work",
+   "scene": "Planting, the women's seed: women in kerchiefs and calico skirts set corn seed into knee-high earth hills a pace apart, beans and squash seed beside; a grandmother passes seed from a black-ash basket; overcast May. No text, flags or logos.",
+   "why": "Planting into flat tilled furrows (canon: hills a pace apart); a smokestack on a far hall."
+  },
+  {
+   "id": "r147_haud_52",
+   "image": "var_hau_varx_office_trades",
+   "panel": 2,
+   "priority": 1,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: Grand Council staff, man, 50, in a plain charcoal long wool coat to the knee with a beaded collar of small white diamonds on purple, one small round silver brooch, dark trousers, low moccasin shoes, short grey hair. No text, flags or logos.",
+   "why": "Navy coat (canon: charcoal) with a collar band of meander-like pseudo-letter blocks."
+  },
+  {
+   "id": "r147_haud_53",
+   "image": "ward_t2",
+   "panel": 5,
+   "priority": 1,
+   "ref1": "everyday",
+   "scene": "Studio full-length plate on mid-grey seamless: a 1990s Seneca youth, 19, in an olive quilted bomber with raised floral beadwork on the shoulders, a plain black T-shirt, loose dark jeans, plain dark leather trainers with a beaded tongue and no logo, short hair. No text, flags or logos.",
+   "why": "A smeared code retouch blurs both trainers, visible at cell size."
+  },
+  {
+   "id": "r147_haud_54",
+   "image": "ward_t2",
+   "panel": 7,
+   "priority": 1,
+   "ref1": "everyday",
+   "scene": "Studio full-length plate on mid-grey seamless: a 2027 seventh-generation juror, woman, 50, in a plain charcoal long wool coat to the knee with a beaded collar of small white diamonds, one small round silver brooch, dark trousers, low moccasin shoes; she holds a carved black-ash scroll-panel tube; plain hem. No text, flags or logos.",
+   "why": "A turtle badge-brooch on the chest (no animal medallion, no badge), a mountain-landscape hem band (no scene print) and a black rectangular slab."
+  },
+  {
+   "id": "r147_haud_55",
+   "image": "ai",
+   "panel": 1,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "Grand Council in session in a daylit barrel-vaulted hall with ridge skylights: Onondaga firekeepers at the centre by a small fire in a low stone hearth, Elder Brothers on one side and Younger Brothers on the other, clan mothers seated directly behind their chiefs; chiefs in black frock coats with raised floral bands and gustoweh; a speaker stands with empty hands; one thin bead line at the gable only. No text, flags or logos.",
+   "why": "Clan mothers sit as a separate row at the far end, the speaker holds a dark slab, bead friezes on every pillar."
+  },
+  {
+   "id": "r147_haud_56",
+   "image": "ai",
+   "panel": 3,
+   "priority": 2,
+   "ref1": "var_hau_varx_clan_houses",
+   "scene": "Clan mothers' caucus in the civic hearth hall on the ground floor of a clan-house block: five clan mothers in black velvet floral overdresses and ribbon skirts confer on benches round a low square stone hearth with a sealed flame; glulam ribs, elm-bark screens, windows to the street. No text, flags or logos.",
+   "why": "Set inside a one-storey bark longhouse with an open fire, which reads as the ceremonial longhouse interior (never shown)."
+  },
+  {
+   "id": "r147_haud_57",
+   "image": "ai",
+   "panel": 4,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "Data halls at Onguiaahra in flat light: long 2-storey timber-and-stone halls under low rounded barrel roofs beside the Niagara hydro intakes, river-cooling pipes and heat exchangers, greenhouses taking the waste heat; one thin bead line on each gable end; slim glulam lamp posts, no banners. No text, flags or logos.",
+   "why": "Thick bead friezes along the hall facades and bead-banded posts that read as banner poles."
+  },
+  {
+   "id": "r147_haud_58",
+   "image": "ai",
+   "panel": 6,
+   "priority": 2,
+   "ref1": "var_hau_var_age_fashion",
+   "scene": "Youth council in a clan-house hearth hall, overcast window light: teens and twenties on two benches across a small hearth, in cropped quilted vests, wide corduroy trousers, ribbon-edge scarves and beaded knit caps; one speaks, others listen; barrel-vault ceiling of glulam ribs. No text, flags or logos.",
+   "why": "A hall with an ogee gable and a brick chimney, sunset grade, people posed on steps with no council."
+  },
+  {
+   "id": "r147_haud_59",
+   "image": "arch35",
+   "panel": 7,
+   "priority": 2,
+   "ref1": "var_hau_var_seasons",
+   "scene": "2035, transit at Lake End in a snow squall: a forest-green and oxblood lake ferry with one small rigid white-pine plaque on the hull side at a timber pier, a tram on two rails under one contact wire beside the barrel-vault interchange hall; passengers in winter quilted parkas to the knee with felt-lined hoods (no fur), beaded-band knit caps, snow boots, in olive, navy, rust and plum. No text, flags or logos.",
+   "why": "Fur-ruff hoods (canon: fur-free) and a large painted pine on the ferry hull instead of a small rigid plaque."
+  },
+  {
+   "id": "r147_haud_60",
+   "image": "arch_t1",
+   "panel": 1,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "Before 1530, a palisaded Onondaga longhouse town on a hilltop above a stream, grey overcast morning: six to eight long bark longhouses with rounded bent-pole roofs of grey elm bark, plain bark walls, smoke rising from roof holes, a double palisade of sharpened posts, knee-high Three Sisters hills a pace apart outside; people in deerskin with porcupine-quill and moosehair work, men in breechcloth, leggings and robes with scalp locks; no beads on buildings, no lake islands. No text, flags or logos.",
+   "why": "Purple-and-white wampum friezes on pre-contact bark houses and the gate lintel (bead bands of that size are post-contact); wooded islands in the lake. Period scene: build without the 2035 core block."
+  },
+  {
+   "id": "r147_haud_61",
+   "image": "arch_t1",
+   "panel": 4,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "1650s, Grand Council inside a long bark council house by firelight only: Onondaga firekeepers at the centre beside a low fire, Elder Brothers (Mohawk, Seneca) on one side of the fire and Younger Brothers (Oneida, Cayuga) on the other, clan mothers seated behind their chiefs; men in red and blue stroud matchcoats and linen shirts, women in stroud skirts and leggings; a speaker stands with open empty hands addressing the fire; nobody holds beads or strings. No text, flags or logos.",
+   "why": "The speaker holds a short bead string at the fire, which reads as a condolence string (never shown). Period scene: build without the 2035 core block."
+  },
+  {
+   "id": "r147_haud_62",
+   "image": "arch_t1",
+   "panel": 6,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "1720s, a lake port at a carrying place under flat cloud: long timber warehouses under bark-shingled barrel vaults, plain weathered board walls with one thin bead line at each gable end only; bark canoes and a few small wooden sailing boats at a timber quay; traders and carriers in stroud matchcoats, linen shirts and leggings; bales of fur and casks. No text, flags or logos.",
+   "why": "Heavy bead friezes run across the warehouse facades (bead bands must be thin lines). Period scene: build without the 2035 core block."
+  },
+  {
+   "id": "r147_haud_63",
+   "image": "arch_t1",
+   "panel": 7,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "1800s, a stone canal lock on the Oswego-Seneca route, overcast autumn: dressed-stone lock walls, plain weathered timber lock gates with iron fittings, a bark-shingled barrel-vault lock-keeper house; a horse-drawn wooden canal boat in the chamber; Confederacy lock crew in 1800s cloth coats with floral beadwork on cuffs and bags only, women in calico skirts and leggings. No text, flags or logos.",
+   "why": "Floral beadwork painted on the lock gates and a frieze on the building (ornament belongs on clothing; bands are thin lines). Period scene: build without the 2035 core block."
+  },
+  {
+   "id": "r147_haud_64",
+   "image": "arch_t2",
+   "panel": 6,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "2012, the Tkaronto lakeport hall on the harbour, overcast: a long timber hall under a rounded roof on the quay with a thin Two Row line (two purple lanes on white) on the gable end; the harbour closed by one long curved low sandbar spit with grass and trees, open lake beyond; a green-and-oxblood ferry with a small white-pine plaque at the pier. No text, flags or logos.",
+   "why": "Rocky pine islands like the Thousand Islands instead of the Tkaronto harbour closed by one curved sandbar spit."
+  },
+  {
+   "id": "r147_haud_65",
+   "image": "atlas_daynight",
+   "panel": 1,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "3:50 pre-dawn at the market dock in blue dark and wet: carriers unload crates from a freight car under a barrel-vault shed, women of the market in quilted coats and shawls; everyone bareheaded or in beaded-band knit caps. No text, flags or logos.",
+   "why": "A dock worker in a ball cap and another in a flat cap (hat ban)."
+  },
+  {
+   "id": "r147_haud_66",
+   "image": "atlas_daynight",
+   "panel": 4,
+   "priority": 2,
+   "ref1": "var_hau_varx_clan_houses",
+   "scene": "12:10 midday in the hearth hall: people eat corn soup at long tables; a low square stone hearth set in the floor on the room's centre line, a small flame under a slim steel hood whose flue rises straight to the ridge skylight; no hats. No text, flags or logos.",
+   "why": "A fedora in the background and a masonry open fireplace."
+  },
+  {
+   "id": "r147_haud_67",
+   "image": "atlas_daynight",
+   "panel": 6,
+   "priority": 2,
+   "ref1": "var_hau_var_place_class",
+   "scene": "17:10 evening rush at Lake End: crowds on a pale concrete platform stand behind a strip of two rows of purple-and-white bead dots, a train on two rails beside them under one contact wire; nobody walks along the train side. No text, flags or logos.",
+   "why": "Commuters walk hard against the train side with no bead-dot edge strip."
+  },
+  {
+   "id": "r147_haud_68",
+   "image": "atlas_defence",
+   "panel": 4,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "Lake rescue at Lake End: a forest-green and oxblood rescue boat with one small white-pine plaque pulls a swimmer aboard; crew in oxblood quilted jackets; a tram behind on two rails under one wire; plain hulls with thin bead lines. No text, flags or logos.",
+   "why": "A thick bead frieze and painted floral livery on the boat and tram."
+  },
+  {
+   "id": "r147_haud_69",
+   "image": "atlas_defence",
+   "panel": 9,
+   "priority": 2,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "A runners' house: a hearth hall under glulam ribs with a low square stone hearth set in the floor on the room's centre line, a small flame under a slim steel hood whose flue rises straight to the ridge skylight; a runner with her white sash over one shoulder listens to two parties on benches; no cells. No text, flags or logos.",
+   "why": "The sash worn as a cape band and a pitched barn interior."
+  },
+  {
+   "id": "r147_haud_70",
+   "image": "atlas_districts",
+   "panel": 3,
+   "priority": 2,
+   "ref1": "var_hau_varx_clan_houses",
+   "scene": "Clan-house rows: a paved east-west street between two rows of 4-storey blocks with straight timber walls over a grey stone ground floor, rows of windows and deck galleries, each capped by a low rounded barrel roof of dark elm-bark shingle with ridge skylights, every ridge at one height; laundry on the galleries, a modern low-floor tram on two rails under one contact wire, cargo trikes, children and elders; no platform, no parked train. No text, flags or logos.",
+   "why": "A muddy unpaved lane and the same group-left, train-right composition as cells 1 and 2."
+  },
+  {
+   "id": "r147_haud_71",
+   "image": "atlas_health",
+   "panel": 4,
+   "priority": 2,
+   "ref1": "var_hau_var_nations",
+   "scene": "Language house for adopted families: an elder teaches adults and children at a table in a hearth hall of a clan-house block, glulam ribs, elm-bark screens; adoptees in their own cut with one beaded gift piece. No text, flags or logos.",
+   "why": "A generic glass-walled lodge and grey sweatshirts with no clan-house cue."
+  },
+  {
+   "id": "r147_haud_72",
+   "image": "atlas_health",
+   "panel": 6,
+   "priority": 2,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "Vaccination day in the hearth hall: a nurse in a navy wrap tunic applies a skin patch to a boy on his grandmother's lap; children wait on a bench; a low square stone hearth set in the floor at the room's centre under a slim steel hood. No text, flags or logos.",
+   "why": "An open masonry fireplace behind the children."
+  },
+  {
+   "id": "r147_haud_73",
+   "image": "atlas_people",
+   "panel": 3,
+   "priority": 2,
+   "ref1": "var_hau_var_age_fashion",
+   "scene": "Elders on a bench on a greenway: an elder woman in a plum velvet dress and grey shawl and an elder man in a rust wrap jacket and finger-woven sash laughing; behind them barrel-vault blocks of 3 to 5 storeys under dark elm-bark shingle with narrow ridge skylights. No text, flags or logos.",
+   "why": "Domed round huts behind (wrong building grammar)."
+  },
+  {
+   "id": "r147_haud_74",
+   "image": "atlas_people",
+   "panel": 9,
+   "priority": 2,
+   "ref1": "var_hau_var_nations",
+   "scene": "An Anishinaabe-Onondaga family on a timber pier: the father with a bandolier-style bag, the mother in Onondaga navy with a thin purple edge, two children; behind them a forest-green and oxblood ferry with a small white-pine plaque; the pier edge in bead dots. No text, flags or logos.",
+   "why": "A white generic ferry and a yellow pier edge line."
+  },
+  {
+   "id": "r147_haud_75",
+   "image": "atlas_rural",
+   "panel": 7,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "Greenhouse on data-hall heat at Onguiaahra in winter: a long timber-ribbed barrel-vault greenhouse, heat pipes from the data halls; outside, flat snowy Niagara country to a level horizon. No text, flags or logos.",
+   "why": "A steel hoop greenhouse in a snowy mountain valley (Onguiaahra is flat)."
+  },
+  {
+   "id": "r147_haud_76",
+   "image": "atlas_seasons",
+   "panel": 1,
+   "priority": 2,
+   "ref1": "var_hau_var_seasons",
+   "scene": "January deep cold on the Onondaga Creek greenway: a family walks a snowy path past 4-storey blocks with straight timber walls and deck galleries under snowy low rounded roofs, quilted parkas with felt-lined hoods (no fur), beaded-band knit caps, mitts on cords; flat cold light. No text, flags or logos.",
+   "why": "Fur-ruff hoods and one-storey halls in forest (village scale), golden light."
+  },
+  {
+   "id": "r147_haud_77",
+   "image": "atlas_seasons",
+   "panel": 9,
+   "priority": 2,
+   "ref1": "var_hau_var_seasons",
+   "scene": "November first snow at a timber tram shelter under a small barrel-vault roof on glulam posts: a family waits; plain shelter panels with no emblem; the creek beyond. No text, flags or logos.",
+   "why": "A white-pine sign panel on the shelter post (render rule: pine only on vehicles); steel posts and a flat roof."
+  },
+  {
+   "id": "r147_haud_78",
+   "image": "atlas_tourists",
+   "panel": 5,
+   "priority": 2,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "A clan guesthouse: a host serves corn soup to foreign guests (plain foreign coats, undyed guest pouches) at a low square stone hearth set in the floor on the room's centre line, a small flame under a slim steel hood whose flue rises straight to the ridge skylight; elm-bark screens. No text, flags or logos.",
+   "why": "A big masonry open fireplace (Western form)."
+  },
+  {
+   "id": "r147_haud_79",
+   "image": "atlas_transport",
+   "panel": 5,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "Portage hydrofoil on the marine railway at Onguiaahra: the forest-green and oxblood hydrofoil sits in two padded cradle arms with its T-foils folded up clear of the wide-gauge double rails, climbing the escarpment toward a winch house; crew in navy quilted wrap jackets. No text, flags or logos.",
+   "why": "A generic black motor yacht with no foils and no livery."
+  },
+  {
+   "id": "r147_haud_80",
+   "image": "context",
+   "panel": 4,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "Skywalkers abroad: a Mohawk ironworker cooperative crew on a high steel beam over a dense coastal New England port city of tall buildings, overcast; quilted tan jackets, harness, white hard hats with beaded bands, rubber boots; each face different. No text, flags or logos.",
+   "why": "High steel over lake and forest with no tall city: the 5-storey Confederacy builds long; skywalkers work on the coast."
+  },
+  {
+   "id": "r147_haud_81",
+   "image": "context",
+   "panel": 5,
+   "priority": 2,
+   "ref1": "var_hau_var_place_class",
+   "scene": "Market on a greenway under flat cloud: elm-bark door-boards over stalls with hung corn braids and jars, a market warden hanging a white bead vouch slat; behind, barrel-vault blocks of 3 to 5 storeys under dark elm-bark shingle with narrow ridge skylights with deck galleries; shoppers individually dressed in oxblood, indigo, sage, cream and rust. No text, flags or logos.",
+   "why": "Pitched-roof sheds and an A-frame behind the stall, village-scale background."
+  },
+  {
+   "id": "r147_haud_82",
+   "image": "context",
+   "panel": 6,
+   "priority": 2,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "Box lacrosse at a timber rink under a glulam barrel vault: men players; a crowd of fans in many different clothes (oxblood, navy, cream, olive), a few in team scarves of plain colour bands, each scarf different, no numerals. No text, flags or logos.",
+   "why": "The whole crowd wears identical purple striped scarves (cloned)."
+  },
+  {
+   "id": "r147_haud_83",
+   "image": "digital_1",
+   "panel": 2,
+   "priority": 2,
+   "ref1": "var_hau_var_place_class",
+   "scene": "Market payment side by side: two palm-stones lie flat with parallel edges, a white light-bead strand along both; shoppers bareheaded. No text, flags or logos.",
+   "why": "Ball caps and a brimmed hat in the background crowd."
+  },
+  {
+   "id": "r147_haud_84",
+   "image": "digital_1",
+   "panel": 5,
+   "priority": 2,
+   "ref1": "var_hau_var_place_class",
+   "scene": "Station platform: palm-stones in hands, a long low glowing count strip; a modern rust-and-cream tram on two rails under one wire. No text, flags or logos.",
+   "why": "A heritage-looking red-and-cream streetcar (banned import)."
+  },
+  {
+   "id": "r147_haud_85",
+   "image": "digital_1",
+   "panel": 6,
+   "priority": 2,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "Treaty-port avenue at Tkaronto: foreign animated product screens behind a bead-dot line; 3-storey port blocks with deck galleries under low rounded roofs line the avenue to the vanishing point, every ridge at one height. No text, flags or logos.",
+   "why": "7-9 storey white blocks at the vanishing point (5-storey cap)."
+  },
+  {
+   "id": "r147_haud_86",
+   "image": "digital_1",
+   "panel": 7,
+   "priority": 2,
+   "ref1": "var_hau_varx_clan_houses",
+   "scene": "Hospital corridor under a glulam barrel vault: a relative at a bed, an oval monitor on an elm swing arm, timber bed frame. No text, flags or logos.",
+   "why": "A generic Western hospital with flat ceiling and chrome bed rails."
+  },
+  {
+   "id": "r147_haud_87",
+   "image": "digital_2",
+   "panel": 2,
+   "priority": 2,
+   "ref1": "var_hau_varx_clan_houses",
+   "scene": "Family screen at the hearth: an arch-topped hearth-wall screen with sliding slats; a low square stone hearth on the centre line with a sealed flame and slim flue. No text, flags or logos.",
+   "why": "A Western wall fireplace with an open firebox."
+  },
+  {
+   "id": "r147_haud_88",
+   "image": "display_1",
+   "panel": 1,
+   "priority": 2,
+   "ref1": "var_hau_var_place_class",
+   "scene": "Long Market arcade: plain weathered timber stall fronts with elm-bark door-boards, hung corn braids and rigid clan plaques; one thin bead line at the gable; a fiddler; no painted green or oxblood fascias. No text, flags or logos.",
+   "why": "Green and oxblood painted fascias (wall colour ban) and wide friezes on both galleries."
+  },
+  {
+   "id": "r147_haud_89",
+   "image": "display_1",
+   "panel": 8,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "The quay at loading: crates with bead-diamond maker marks carried to a forest-green and oxblood ferry with a white-pine plaque; behind, long 3-storey quay blocks with straight timber walls under low rounded roofs. No text, flags or logos.",
+   "why": "Gambrel-profile roofs, an open braced lookout and a black-and-white ferry."
+  },
+  {
+   "id": "r147_haud_90",
+   "image": "display_2",
+   "panel": 4,
+   "priority": 2,
+   "ref1": "var_hau_var_seasons",
+   "scene": "Flood warning on the quay in rain: a small white-on-red caution cell with a wave pictogram on the quay wall; runners in sashes go door to door; overcast. No text, flags or logos.",
+   "why": "Default sunset grade and a large mural instead of a small caution cell."
+  },
+  {
+   "id": "r147_haud_91",
+   "image": "display_2",
+   "panel": 5,
+   "priority": 2,
+   "ref1": "var_hau_var_place_class",
+   "scene": "A glowing panel, slow images: an arch-topped matte panel set into an elm wall shows one photograph of the lake; a mother and son look up. No text, flags or logos.",
+   "why": "A flat rectangular panel (canon: arch-topped, set in the wall)."
+  },
+  {
+   "id": "r147_haud_92",
+   "image": "display_2",
+   "panel": 8,
+   "priority": 2,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "The treaty port avenue: foreign shop fronts with bright animated product screens stop at a bead-dot line in the paving; Confederacy side quiet elm and bead; timber lamp posts; a green ferry. No text, flags or logos.",
+   "why": "Foreign posters in Confederacy frames, no bead-dot threshold, steel lamps, white cruise ferries."
+  },
+  {
+   "id": "r147_haud_93",
+   "image": "economy",
+   "panel": 2,
+   "priority": 2,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "Exchange desk at the Tkaronto port: a timber counter under a barrel vault; a port clerk in a plain charcoal coat with a beaded collar sets a foreign guest's palm-stone beside a guest slab on the counter while a Chinese buyer in a silk-lined stand-collar jacket waits with an undyed guest pouch; no notes, coins or text. No text, flags or logos.",
+   "why": "No exchange desk is shown (a sorting hall with a phone being sealed) and a wide bead panel hangs like a banner."
+  },
+  {
+   "id": "r147_haud_94",
+   "image": "economy",
+   "panel": 3,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "Woods-grown ginseng under a maple canopy: women of a cooperative kneel among small ginseng plants with red berry clusters and lift thin forked roots the size of a finger; canvas smocks, kerchiefs, sage and rust wool. No text, flags or logos.",
+   "why": "Carrot-sized roots (woods-grown roots are small and forked); two olive quilted jackets."
+  },
+  {
+   "id": "r147_haud_95",
+   "image": "economy",
+   "panel": 4,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "Mass-timber works: a CNC gantry cutting a glulam beam in a long timber barrel-vault hall; millwrights in leather aprons and ear protection; plain machine housings with no labels or markings. No text, flags or logos.",
+   "why": "Pseudo-text labels on the CNC gantry; not a flat area, so not a retouch."
+  },
+  {
+   "id": "r147_haud_96",
+   "image": "economy",
+   "panel": 8,
+   "priority": 2,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "Export contract woven as a belt in the record house: a woman weaves purple-and-white shell beads on a loom while New England envoys in plain grey boiled-wool coats and felted waistcoats watch and hold their own paper; elm drawers; nothing hung on the walls. No text, flags or logos.",
+   "why": "Wall-hung belt panels read as banners; the foreign side in corporate suits and ties."
+  },
+  {
+   "id": "r147_haud_97",
+   "image": "economy",
+   "panel": 9,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "Mohawk ironworkers abroad: three ironworkers of clearly different ages, faces and builds on a high beam over a coastal New England harbour, quilted tan jackets and harness, white hard hats with beaded bands; plain steel columns. No text, flags or logos.",
+   "why": "Three near-identical faces in identical gear (cloned trio)."
+  },
+  {
+   "id": "r147_haud_98",
+   "image": "everyday",
+   "panel": 2,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: a 2035 office man, 40, in an asymmetric charcoal wrap jacket whose woven border band is a clean row of purple-and-white linked diamonds, dark trousers, low moccasin shoes with beaded vamps, short hair. No text, flags or logos.",
+   "why": "The wrap border band is a scroll of glyph-like squiggles (pseudo-script at zoom), not ornament-sheet diamonds."
+  },
+  {
+   "id": "r147_haud_99",
+   "image": "food",
+   "panel": 4,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "Lake fish at a Lake End quay, grey morning: a woman and a man of a fishing cooperative in oilcloth aprons sort small lake fish into black-ash baskets beside a forest-green and oxblood electric workboat with a small white-pine plaque; the lake one unbroken sheet of open water to a far shore lined with low rows. No text, flags or logos.",
+   "why": "A third olive bomber in the grid, a generic silver speedboat and wooded islands in the lake."
+  },
+  {
+   "id": "r147_haud_100",
+   "image": "food",
+   "panel": 9,
+   "priority": 2,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "Night food hall under a glulam barrel vault: long tables, steaming bowls and fry bread; a group of friends each in a different look (a short black beaded overdress, a rust windcloth jacket, a cream ribbon shirt, one olive bomber), lamps glowing. No text, flags or logos.",
+   "why": "Three olive floral bombers at one table (cap: once per frame)."
+  },
+  {
+   "id": "r147_haud_101",
+   "image": "geo_1",
+   "panel": 5,
+   "priority": 2,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "A port warden's desk: hands set a short white-bead receipt slat on an elm desk; through the window a forest-green and oxblood ferry with a white-pine plaque. No text, flags or logos.",
+   "why": "A visible blur smear left by the r145 retouch; a generic white workboat."
+  },
+  {
+   "id": "r147_haud_102",
+   "image": "geo_1",
+   "panel": 6,
+   "priority": 2,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "The envoy boards the rail: a modern corridor carriage in forest green and oxblood with a smooth flush body, wide dark windows and sliding plug doors, a white-pine plaque, pantograph on one contact wire, level boarding at a bead-dot edge. No text, flags or logos.",
+   "why": "A heritage Pullman carriage with brass rails (Orient-Express read)."
+  },
+  {
+   "id": "r147_haud_103",
+   "image": "geo_2",
+   "panel": 4,
+   "priority": 2,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "The treaty read: a keeper reads from a rigid wall plaque of separate bead-diamond cells with simple pictograms; visitors listen. No text, flags or logos.",
+   "why": "The plaque is a generic diamond lattice, not cells with pictograms."
+  },
+  {
+   "id": "r147_haud_104",
+   "image": "interiors",
+   "panel": 6,
+   "priority": 2,
+   "ref1": "var_hau_varx_clan_houses",
+   "scene": "Cooperative office: beadworkers at a long elm table under glulam ribs, a baby in a cradleboard hung on a post; at the end a low square stone hearth set in the floor on the room's centre line, a small flame under a slim steel hood whose flue rises straight to the ridge skylight; through the window 4-storey rows under low rounded roofs. No text, flags or logos.",
+   "why": "A Western masonry fireplace with an open firebox; ogee gables outside the window."
+  },
+  {
+   "id": "r147_haud_105",
+   "image": "interiors",
+   "panel": 7,
+   "priority": 2,
+   "ref1": "var_hau_varx_clan_houses",
+   "scene": "Clinic, three generations: a midwife in a navy wrap tunic with a beaded collar checks a pregnant woman on a platform bed; her mother and grandmother sit close; a small oval monitor on an elm swing arm over the bed; glulam vault. No text, flags or logos.",
+   "why": "A boxy rectangular monitor on the desk (canon: oval panel on an elm swing arm)."
+  },
+  {
+   "id": "r147_haud_106",
+   "image": "occasions",
+   "panel": 3,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "Studio full-length plate on mid-grey seamless: a 2035 bride, 28, in a cream wool overdress with raised white floral beadwork over a cream skirt and leggings, beaded moccasins, braids, holding a black-ash basket of marriage bread in both hands. No text, flags or logos.",
+   "why": "The bride carries no marriage-bread basket (canon)."
+  },
+  {
+   "id": "r147_haud_107",
+   "image": "occasions",
+   "panel": 7,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "Studio full-length plate on mid-grey seamless: a 2035 seventh-generation juror, man, 58, in a plain charcoal long coat with a beaded collar and one small round silver brooch, dark trousers, low moccasin shoes, holding a carved black-ash scroll-panel tube, short grey hair. No text, flags or logos.",
+   "why": "He holds a silver rectangular tablet (banned form) and wears no silver brooch."
+  },
+  {
+   "id": "r147_haud_108",
+   "image": "religion",
+   "panel": 5,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "Green Corn feast outdoors at long tables on a greenway: families eat corn soup and green corn; one visiting Onondaga man wears a gustoweh with one feather up and one down; others bareheaded; a thin bead line at the hall gables only. No text, flags or logos.",
+   "why": "A gustoweh with two upright feathers matches no nation; pseudo-glyph cap band; thick gallery friezes."
+  },
+  {
+   "id": "r147_haud_109",
+   "image": "religion",
+   "panel": 7,
+   "priority": 2,
+   "ref1": "var_hau_var_age_fashion",
+   "scene": "The Thanksgiving Address in a school: an elder speaks bareheaded to children on benches in a timber classroom under glulam ribs; through the window 4-storey blocks under low rounded roofs of dark elm-bark shingle with ridge skylights, and trees; devices face-down in a basket. No text, flags or logos.",
+   "why": "Three small church-like spires through the window; two olive bombers."
+  },
+  {
+   "id": "r147_haud_110",
+   "image": "religion",
+   "panel": 9,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "Address before the turbines at a new turbine hall: a woman speaker named by the clan mothers speaks bareheaded; the crew stand quiet with heads up, hard hats in hand, hands at their sides; grey sky. No text, flags or logos.",
+   "why": "Crew heads bowed (canon: quiet, no bow)."
+  },
+  {
+   "id": "r147_haud_111",
+   "image": "var_hau_var_place_class",
+   "panel": 5,
+   "priority": 2,
+   "ref1": "var_hau_var_place_class",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: a South Hill student, woman, 20, of the House of Learning in a sage wool wrap coat with a narrow beaded cuff, a cream knit top, wide brown corduroy trousers, a canvas field bag on a strap, plain dark trainers with a beaded tongue and no logo, patch or midsole marks, braid. No text, flags or logos.",
+   "why": "New-Balance-like N patches on the grey trainers (logo rule); on shoes, not a flat area, so not a retouch."
+  },
+  {
+   "id": "r147_haud_112",
+   "image": "var_hau_var_place_class",
+   "panel": 6,
+   "priority": 2,
+   "ref1": "var_hau_var_place_class",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: a Creek Valley resident, man, 35, in mixed family wear: an indigo quilted wrap jacket with a beaded diamond hem, a grey wool sweater, dark trousers, plain dark trainers with a beaded tongue and no logo, letters or patch, a beaded pouch on a strap, short hair. No text, flags or logos.",
+   "why": "An NB-like logo on the right trainer (logo rule)."
+  },
+  {
+   "id": "r147_haud_113",
+   "image": "var_hau_var_work",
+   "panel": 1,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: a field matron, woman, 55, in a canvas smock with beaded sleeve bands, a kerchief, rubber boots; a rugged oval palm-stone in a hide case on her belt and a carved black-ash scroll-panel tube in her hand. No text, flags or logos.",
+   "why": "She holds a black rectangular tablet (banned form)."
+  },
+  {
+   "id": "r147_haud_114",
+   "image": "var_hau_var_work",
+   "panel": 4,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: a hydro technician at Onguiaahra, woman, 32, in a grey-blue coverall with a beaded cuff band, hair covered by a plain knotted scarf, holding a rugged oval palm-stone in a hide case. No text, flags or logos.",
+   "why": "She holds a black rectangular beaded tablet (banned form)."
+  },
+  {
+   "id": "r147_haud_115",
+   "image": "var_hau_varx_clan_houses",
+   "panel": 4,
+   "priority": 2,
+   "ref1": "var_hau_varx_clan_houses",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: the Amber house mother, 32, with a baby in a cradleboard on her back, in a rust calico overdress over a long skirt whose hem band is stepped ribbon appliqué in amber and cream with small bead diamonds only, leggings, moccasin boots. No text, flags or logos.",
+   "why": "The skirt hem band reads as letters at cell size."
+  },
+  {
+   "id": "r147_haud_116",
+   "image": "var_hau_varx_office_trades",
+   "panel": 3,
+   "priority": 2,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: a runner, 28, an unarmed peacekeeper, in a charcoal quilted wrap jacket with a white finger-woven sash with purple diamonds worn over one shoulder and across the chest, dark trousers, moccasin boots with beaded vamps. No text, flags or logos.",
+   "why": "The sash is tied round the waist (canon: over one shoulder); NB-like trainers."
+  },
+  {
+   "id": "r147_haud_117",
+   "image": "var_hau_varx_office_trades",
+   "panel": 5,
+   "priority": 2,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: a midwife, woman, 45, in a navy wrap tunic with a beaded collar of small white flowers, dark trousers, soft moccasin shoes, no emblem or cross. No text, flags or logos.",
+   "why": "The top reads as US hospital scrubs and its collar band is pseudo-glyph blocks."
+  },
+  {
+   "id": "r147_haud_118",
+   "image": "vehicles",
+   "panel": 2,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "Lake ferry at Lake End in drizzle: a forest-green and oxblood electric ferry with a composite hull and one small rigid white-pine plaque on the hull side, at a timber pier with a barrel-vault ferry shed; passengers in wool wrap coats and quilted jackets in navy, rust and sage; plain hulls. No text, flags or logos.",
+   "why": "A carved tree on the pier building wall, a pitched pier shelter, blue jeans and a tiny logo on the second hull."
+  },
+  {
+   "id": "r147_haud_119",
+   "image": "vehicles",
+   "panel": 3,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "An electric laker on Lake Ontario under grey sky: a long battery-electric bulk carrier in forest green and oxblood with two plain white rotor sails, one small rigid white-pine plaque on the bow, a thin bead line at the wheelhouse. No text, flags or logos.",
+   "why": "Large pines painted on the bow and both rotor sails (canon: one small plaque)."
+  },
+  {
+   "id": "r147_haud_120",
+   "image": "vehicles",
+   "panel": 5,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "The portage hydrofoil on open deep water: a forest-green and oxblood composite hydrofoil flying on T-foils, one small rigid white-pine plaque and one thin bead line on the hull side, plain hull otherwise. No text, flags or logos.",
+   "why": "A thick bead frieze and painted floral bow on the hull."
+  },
+  {
+   "id": "r147_haud_121",
+   "image": "vehicles",
+   "panel": 7,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "A freight train on the corridor line in flat light: an electric locomotive in forest green and oxblood with one small rigid white-pine plaque, pantograph on one contact wire on slim glulam poles, hauling container and timber flats on two steel rails past barrel-vault works halls; two crew in navy quilted wrap jackets at the cab door. No text, flags or logos.",
+   "why": "A posed family on a platform is the subject; the freight train is secondary."
+  },
+  {
+   "id": "r147_haud_122",
+   "image": "vehicles",
+   "panel": 8,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "Ironworkers' crane abroad: a tower crane on a high-rise site in a coastal New England city, overcast; a Mohawk ironworker cooperative crew guiding a steel beam on the hook, quilted tan jackets, harness, white hard hats with beaded bands. No text, flags or logos.",
+   "why": "No crane in the frame although the caption names one."
+  },
+  {
+   "id": "r147_haud_123",
+   "image": "ward_t1",
+   "panel": 1,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "Studio full-length plate on mid-grey seamless: a 1530s Haudenosaunee man, 30, bare-chested in a deerskin breechcloth, fringeless deerskin leggings tied below the knee, a deerskin robe over one shoulder with porcupine-quill bands, soft-soled moccasins, a scalp lock with the head otherwise shaved. No text, flags or logos.",
+   "why": "A shirt-like tunic and full hair instead of breechcloth, leggings, robe and scalp lock (canon wardrobe timeline). Period plate: build without the 2035 core block."
+  },
+  {
+   "id": "r147_haud_124",
+   "image": "ward_t1",
+   "panel": 3,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "Studio full-length plate on mid-grey seamless: a 1580s council runner, man, 25, in a deerskin breechcloth, leggings and a light robe with moosehair embroidery, moccasins, scalp lock, a small hide pouch on a strap; his hands are empty. No text, flags or logos.",
+   "why": "The runner holds a purple-and-white wampum string, which reads as a condolence string (never drawn). Period plate: build without the 2035 core block."
+  },
+  {
+   "id": "r147_haud_125",
+   "image": "ward_t2",
+   "panel": 9,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "Studio full-length plate on mid-grey seamless: a 2035 Onondaga office woman, 35, in a cream wool wrap jacket with a thin purple edge and a narrow beaded diamond hem band, slim charcoal trousers, tan moccasin boots with beaded vamps, low bun. No text, flags or logos.",
+   "why": "A melted pointed-arch hem band that resembles the retired skyline band."
+  },
+  {
+   "id": "r147_haud_126",
+   "image": "ai",
+   "panel": 9,
+   "priority": 3,
+   "ref1": "everyday",
+   "scene": "Weaving the verdict: in a quiet room of the council hall a woman weaves one segment of the seven-segment review belt in purple-and-white shell beads on a wooden loom, two clan mothers watching; window to a grey sky; no vehicles visible. No text, flags or logos.",
+   "why": "A green tram is visible through the hall end and olive bombers fill the back."
+  },
+  {
+   "id": "r147_haud_127",
+   "image": "arch_t1",
+   "panel": 2,
+   "priority": 3,
+   "ref1": "everyday",
+   "scene": "1580s, the palisade entrance of a hilltop town at dusk-grey light: an overlapping double palisade gate of sharpened posts, bark longhouses beyond; a runner in deerskin leggings, breechcloth and robe with a scalp lock arrives carrying a small bundle and a short string of white shell beads in his hand; two elders in quill-worked robes receive him; no large woven belts. No text, flags or logos.",
+   "why": "A large woven purple-and-white belt in 1580s hands is anachronistic (big belts follow the trade-bead era). Period scene: build without the 2035 core block."
+  },
+  {
+   "id": "r147_haud_128",
+   "image": "arch_t1",
+   "panel": 9,
+   "priority": 3,
+   "ref1": "everyday",
+   "scene": "1900s, a steel arch bridge built by a Confederacy ironworker cooperative over a river gorge, flat grey light: riveted steel arch, stone abutments; a crew of five ironworkers in canvas work shirts, braces and caps with beaded cuffs, each face and build clearly different, walking a girder. No text, flags or logos.",
+   "why": "Two ironworkers share the same face (twin faces). Period scene: build without the 2035 core block."
+  },
+  {
+   "id": "r147_haud_129",
+   "image": "atlas_defence",
+   "panel": 5,
+   "priority": 3,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "Runners at the council ground: two runners in charcoal quilted wrap jackets with white finger-woven sashes with purple diamonds over one shoulder; behind them the mown council ground and the Grand Council hall, one long low building under a single great rounded roof of dark elm-bark shingle; low wooded hills far off. No text, flags or logos.",
+   "why": "Distant snowy mountains (not Onondaga)."
+  },
+  {
+   "id": "r147_haud_130",
+   "image": "atlas_defence",
+   "panel": 8,
+   "priority": 3,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "Restitution in public view under flat overcast: a young man repairs a deck-gallery rail on a 4-storey clan-house block while a runner and an elder watch; across the garden court the next block's straight timber walls, galleries and low rounded roof. No text, flags or logos.",
+   "why": "Default sunset grade (light rule)."
+  },
+  {
+   "id": "r147_haud_131",
+   "image": "atlas_districts",
+   "panel": 7,
+   "priority": 3,
+   "ref1": "var_hau_var_place_class",
+   "scene": "Long Market: the covered market street under a glulam barrel vault, stalls with corn braids and door-boards; shoppers individually dressed and all bareheaded or in beaded-band knit caps. No text, flags or logos.",
+   "why": "A shopper in a ball cap (hat ban)."
+  },
+  {
+   "id": "r147_haud_132",
+   "image": "atlas_health",
+   "panel": 3,
+   "priority": 3,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "A hospital ward under a glulam barrel vault: beds in pairs, a relative at every bed, small oval monitors on elm swing arms over the beds; a nurse in a navy wrap tunic. No text, flags or logos.",
+   "why": "Free-standing rectangular monitor pillars in the aisle."
+  },
+  {
+   "id": "r147_haud_133",
+   "image": "atlas_leisure",
+   "panel": 3,
+   "priority": 3,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "A family social dance in a hearth hall: families of all ages in varied colours dance in a line; one thin bead line at the gable only; glulam ribs and a low hearth set in the floor at the centre. No text, flags or logos.",
+   "why": "A wide bead frieze across the arena and a crowd in dark jackets (charcoal cap)."
+  },
+  {
+   "id": "r147_haud_134",
+   "image": "atlas_people",
+   "panel": 4,
+   "priority": 3,
+   "ref1": "var_hau_var_age_fashion",
+   "scene": "University students of the House of Learning walking and talking on the steps of a 4-storey campus block with straight timber walls and a low rounded roof, caught in motion, each in a different 2035 look (quilted vest, corduroy, ribbon scarf, cream wrap). No text, flags or logos.",
+   "why": "A posed four-across portrait."
+  },
+  {
+   "id": "r147_haud_135",
+   "image": "atlas_rural",
+   "panel": 5,
+   "priority": 3,
+   "ref1": "var_hau_var_work",
+   "scene": "The seed house: a timber barrel-vault store with elm drawers and hung corn braids; a seed keeper and a girl sort beans in trays. No text, flags or logos.",
+   "why": "A grey block-wall vault reads as a bunker."
+  },
+  {
+   "id": "r147_haud_136",
+   "image": "atlas_seasons",
+   "panel": 2,
+   "priority": 3,
+   "ref1": "var_hau_var_work",
+   "scene": "March sap run in a sugar bush: sap tubing between maples, workers in oilcloth aprons and rubber boots; a steaming barrel-vault sugarhouse of dark shingle. No text, flags or logos.",
+   "why": "A gabled pitched-metal sugarhouse reads Western."
+  },
+  {
+   "id": "r147_haud_137",
+   "image": "atlas_seasons",
+   "panel": 3,
+   "priority": 3,
+   "ref1": "var_hau_var_seasons",
+   "scene": "April thaw at the field edge: a family works the wet ground, one carrying seedling trays, another walking with a hoe, caught mid-task, not lined up; behind, the city's 4-storey rows under low rounded roofs, every ridge level. No text, flags or logos.",
+   "why": "Five people lined up facing camera."
+  },
+  {
+   "id": "r147_haud_138",
+   "image": "atlas_seasons",
+   "panel": 6,
+   "priority": 3,
+   "ref1": "var_hau_var_seasons",
+   "scene": "July high summer at the lake under hazy noon: swimmers off a timber dock, women on the grass in ribbon shirts and calico; a forest-green ferry with a white-pine plaque on the water; the shore beyond lined with 4-storey rows under low rounded roofs; no jewellery shaped like a cross. No text, flags or logos.",
+   "why": "A small cross-like pendant on a seated woman (no cross); on skin, so not a retouch."
+  },
+  {
+   "id": "r147_haud_139",
+   "image": "atlas_seasons",
+   "panel": 7,
+   "priority": 3,
+   "ref1": "var_hau_var_work",
+   "scene": "Late August Green Corn soup at long tables on the greenway under high cloud; behind, corn in knee-high hills a pace apart with beans and squash, not rows, and beyond them 4-storey rows under low rounded roofs. No text, flags or logos.",
+   "why": "Corn in straight rows behind (hills rule)."
+  },
+  {
+   "id": "r147_haud_140",
+   "image": "atlas_tourists",
+   "panel": 4,
+   "priority": 3,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "Beadwork and maple stalls: elm stalls with door-boards, maple tins and sugar cones, beadwork; visitors taste maple sugar; a market warden hangs a vouch slat. No text, flags or logos.",
+   "why": "Canvas tent stalls; maple barely visible."
+  },
+  {
+   "id": "r147_haud_141",
+   "image": "atlas_tourists",
+   "panel": 8,
+   "priority": 3,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "Visitors on a greenway between 4-storey rows under low rounded roofs, on cargo trikes and bicycles; trike boxes carry the owner's colour thread as a thin bead line and one small rigid white-pine plaque. No text, flags or logos.",
+   "why": "Large painted floral panels on the trikes."
+  },
+  {
+   "id": "r147_haud_142",
+   "image": "atlas_transport",
+   "panel": 6,
+   "priority": 3,
+   "ref1": "var_hau_var_seasons",
+   "scene": "Winter shuttle cabin on a groomed greenway lane: passengers in quilted parkas with felt-lined hoods (no fur) and beaded-band knit caps, skis racked, a heated shelter ahead. No text, flags or logos.",
+   "why": "One fur-trimmed hood (fur-free canon)."
+  },
+  {
+   "id": "r147_haud_143",
+   "image": "digital_1",
+   "panel": 3,
+   "priority": 3,
+   "ref1": "var_hau_varx_digital_display",
+   "scene": "Hearth-hall wall screen: an arch-topped panel framed in carved elm with sliding elm-bark slats half open, showing a calm lake photograph. No text, flags or logos.",
+   "why": "The screen reads as a window (no elm frame or slats) with a Thousand-Islands view."
+  },
+  {
+   "id": "r147_haud_144",
+   "image": "digital_1",
+   "panel": 8,
+   "priority": 3,
+   "ref1": "var_hau_var_age_fashion",
+   "scene": "School gate: children with beaded slate sleeves; 3-storey school blocks with tall windows under low rounded roofs behind. No text, flags or logos.",
+   "why": "A glass dome in the background (outside the vault grammar)."
+  },
+  {
+   "id": "r147_haud_145",
+   "image": "display_1",
+   "panel": 6,
+   "priority": 3,
+   "ref1": "var_hau_var_place_class",
+   "scene": "The market warden tastes soup at a stall with a white vouch slat and a rigid clan plaque on the post; plain timber behind. No text, flags or logos.",
+   "why": "Green painted panels behind (wall colour ban)."
+  },
+  {
+   "id": "r147_haud_146",
+   "image": "economy",
+   "panel": 7,
+   "priority": 3,
+   "ref1": "var_hau_varx_clan_houses",
+   "scene": "Clan mothers allot the fields in spring: three clan mothers of different ages and dress (black velvet floral overdress, plum shawl over calico, navy cardigan with a beaded collar) walk a field edge marking boundaries with oxblood stakes; across the field the city's 4-storey rows under low rounded roofs end abruptly. No text, flags or logos.",
+   "why": "Three women in near-identical black velvet floral dresses."
+  },
+  {
+   "id": "r147_haud_147",
+   "image": "everyday",
+   "panel": 8,
+   "priority": 3,
+   "ref1": "everyday",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: a 2035 ferry pilot, man, 45, in a navy quilted wrap-front jacket with a plain beaded diamond border band, dark work trousers, rubber deck boots, a beaded-band knit cap. No text, flags or logos.",
+   "why": "The only location shot (a deck) on a studio master sheet; the master reference should be uniform."
+  },
+  {
+   "id": "r147_haud_148",
+   "image": "food",
+   "panel": 1,
+   "priority": 3,
+   "ref1": "var_hau_var_place_class",
+   "scene": "Corn soup at a greenway stall in steam and drizzle: a woman of a women's cooperative ladles hominy corn soup with beans from a big pot into wooden bowls; customers: a student in sage corduroy, a Cayuga elder in navy and ochre, an Oneida man in green and cream; barrel-vault blocks of 3 to 5 storeys under dark elm-bark shingle with narrow ridge skylights behind. No text, flags or logos.",
+   "why": "The server and queue copy the everyday sheet looks verbatim (placket jacket, olive bomber)."
+  },
+  {
+   "id": "r147_haud_149",
+   "image": "food",
+   "panel": 6,
+   "priority": 3,
+   "ref1": "var_hau_var_seasons",
+   "scene": "Wild strawberries by Onondaga Creek in June overcast: women and children pick tiny wild strawberries into small black-ash baskets on a grassy bank; beyond, the lake one unbroken sheet of open water to a near shore lined with low rows. No text, flags or logos.",
+   "why": "A wooded island in the lake (canon: no islands)."
+  },
+  {
+   "id": "r147_haud_150",
+   "image": "geo_1",
+   "panel": 4,
+   "priority": 3,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "The Council speaker addresses the fire in a charcoal long coat with a beaded collar; plain timber wall with one thin bead line. No text, flags or logos.",
+   "why": "Wide floral and bead friezes behind."
+  },
+  {
+   "id": "r147_haud_151",
+   "image": "geo_1",
+   "panel": 8,
+   "priority": 3,
+   "ref1": "var_hau_var_work",
+   "scene": "Reserve drill in the rail depot under a long glulam vault: crews lay hoses beside a modern corridor train with a smooth flush body and wide dark windows; the depot floor edge marked with two rows of bead dots, no yellow line. No text, flags or logos.",
+   "why": "A yellow line on the depot floor."
+  },
+  {
+   "id": "r147_haud_152",
+   "image": "geo_2",
+   "panel": 6,
+   "priority": 3,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "The shared meal: hosts and guests share one bowl in the centre; guests in their own dress; everyone bareheaded. No text, flags or logos.",
+   "why": "A man in a ball cap and a Chinese guest in a Confederacy beaded sash."
+  },
+  {
+   "id": "r147_haud_153",
+   "image": "interiors",
+   "panel": 5,
+   "priority": 3,
+   "ref1": "var_hau_var_age_fashion",
+   "scene": "Teenager's alcove: a girl lies on a built-in platform with a beaded cushion reading her palm-stone; elm-bark screen walls, a ridge skylight; on the wall a beaded bag and a knit cap. No text, flags or logos.",
+   "why": "A lacrosse stick on a girl's alcove wall (canon shows lacrosse as a men's game)."
+  },
+  {
+   "id": "r147_haud_154",
+   "image": "occasions",
+   "panel": 6,
+   "priority": 3,
+   "ref1": "everyday",
+   "scene": "Studio full-length plate on mid-grey seamless: a 2035 designer, woman, 33, in an avant-garde clay-dyed linen wrap coat with a sculpted asymmetric collar edged in one narrow band of hand beadwork, wide trousers, platform moccasin boots. No text, flags or logos.",
+   "why": "The designer coat has no beaded, ribbon or woven edge (core rule b)."
+  },
+  {
+   "id": "r147_haud_155",
+   "image": "religion",
+   "panel": 6,
+   "priority": 3,
+   "ref1": "var_hau_varx_clan_houses",
+   "scene": "Harvest: women and children braid corn by the husks on the deck galleries of a clan-house block, the braids hung on the rails, autumn overcast; clothes in sage, rust, oxblood, cream and navy, one olive jacket at most. No text, flags or logos.",
+   "why": "Three olive quilted jackets in the front row."
+  },
+  {
+   "id": "r147_haud_156",
+   "image": "religion",
+   "panel": 8,
+   "priority": 3,
+   "ref1": "everyday",
+   "scene": "Great Law recitation, day four, in a civic hall: listeners on benches; a bare table under a plain cream cloth with nothing on it; a small fire in a low stone hearth; one thin bead line at the gable. No text, flags or logos.",
+   "why": "Wide wall friezes; the fire lies directly on the floor slab."
+  },
+  {
+   "id": "r147_haud_157",
+   "image": "var_hau_var_contact_subcultures",
+   "panel": 3,
+   "priority": 3,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: a Chinese ginseng buyer, man, 50, in a dark silk-lined quilted jacket with a stand collar and knotted frog buttons, plain wool trousers, leather shoes, an undyed, unbeaded guest pouch on a strap. No text, flags or logos.",
+   "why": "The jacket reads as a British waxed quilt, not the canon silk-lined stand-collar jacket."
+  },
+  {
+   "id": "r147_haud_158",
+   "image": "var_hau_var_contact_subcultures",
+   "panel": 5,
+   "priority": 3,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: an Onguiaahra port worker, man, 40, in local dress plus one partner piece: a navy quilted wrap jacket with a beaded border band, a Quebec wool toque with a plain band, canvas work trousers, plain black rubber boots with no labels or marks. No text, flags or logos.",
+   "why": "Tiny brand labels on the rubber boot tops; on boots, not a flat area, so not a retouch."
+  },
+  {
+   "id": "r147_haud_159",
+   "image": "var_hau_var_contact_subcultures",
+   "panel": 7,
+   "priority": 3,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: a box-lacrosse fan, man, 24, in a team scarf of plain colour bands with no numerals, an olive wool jacket with a beaded cuff, dark trousers, plain trainers with a beaded tongue and no logo, N or midsole marks. No text, flags or logos.",
+   "why": "NB-530-like trainers with a faint N and midsole marks."
+  },
+  {
+   "id": "r147_haud_160",
+   "image": "var_hau_var_nations",
+   "panel": 8,
+   "priority": 3,
+   "ref1": "var_hau_var_contact_subcultures",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: a Quebec-born adopted spouse, man, 38, in his own Quebec clothes: a grey wool mackinaw coat, a red-blue-white woven arrow sash (ceinture flechee) at the waist, dark wool trousers, leather boots, with one clan-house gift piece only: a beaded collar. No text, flags or logos.",
+   "why": "A plain red sash (not the arrow sash) and three Confederacy pieces (canon: one gift piece)."
+  },
+  {
+   "id": "r147_haud_161",
+   "image": "var_hau_var_seasons",
+   "panel": 2,
+   "priority": 3,
+   "ref1": "var_hau_var_seasons",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: a winter-shuttle commuter, woman, 30, in an olive quilted parka to the knee with a felt-lined hood, a beaded-band knit cap, mitts on a cord, snow boots with a beaded tongue, carrying modern cross-country skis and poles. No text, flags or logos.",
+   "why": "Antique 1930s wooden skis with cable bindings, not 2035 kit."
+  },
+  {
+   "id": "r147_haud_162",
+   "image": "var_hau_var_work",
+   "panel": 2,
+   "priority": 3,
+   "ref1": "var_hau_var_work",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: a sugar-bush worker, man, 40, in an oilcloth apron over a wool shirt with a beaded cuff, rubber boots, carrying a lidded sap bucket; no steam. No text, flags or logos.",
+   "why": "Steam rises from a sap bucket (sap is cold when gathered)."
+  },
+  {
+   "id": "r147_haud_163",
+   "image": "var_hau_varx_clan_houses",
+   "panel": 3,
+   "priority": 3,
+   "ref1": "var_hau_varx_clan_houses",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: the Teal house daughter, 17, in a cropped quilted vest, wide corduroy trousers and a long sash woven as a clean row of teal, purple and white linked diamonds and hexagons, beaded lace shoes, braids. No text, flags or logos.",
+   "why": "The sash is a column of glyph-like blocks (seal-script read at zoom)."
+  },
+  {
+   "id": "r147_haud_164",
+   "image": "var_hau_varx_digital_display",
+   "panel": 5,
+   "priority": 3,
+   "ref1": "var_hau_varx_digital_display",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: an elder, woman, 72, in a black velvet floral overdress and grey shawl, reading a palm-stone: a smooth thick oval of dark glass with a domed glowing face, a pale elm-burl back and a beaded rim, its beaded pouch on a strap. No text, flags or logos.",
+   "why": "The palm-stone reads as a plain grey river stone."
+  },
+  {
+   "id": "r147_haud_165",
+   "image": "arch_t2",
+   "panel": 3,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "1960s, a long civic hall in grey winter light: a long single-storey hall of board-marked concrete and timber under one smooth rounded barrel roof of ribbed concrete, both ends plain, a timber door in the end wall, a row of small windows along the side; one thin purple-and-white bead line, a hand wide, along the eaves only; snow on the ground, pines behind; a few people in 1960s wool coats with beaded collars walk to the door. Period scene. No text, flags or logos.",
+   "why": "City-kit audit: a wide purple bead frieze runs across the whole facade (bead ornament on buildings is one thin line). Period scene: build without the 2035 core block."
+  },
+  {
+   "id": "r147_haud_166",
+   "image": "atlas_seasons",
+   "panel": 8,
+   "priority": 2,
+   "ref1": "var_hau_var_seasons",
+   "scene": "October harvest colours in a clan-house garden court under high grey cloud: women and a boy husk and braid corn on benches between two 4-storey clan-house blocks; braided corn hangs from the deck-gallery rails above them; the blocks have straight timber walls over a grey stone ground floor and low rounded barrel roofs of dark elm-bark shingle; red and orange maples in the court; people in sage, rust, oxblood and cream wool. No text, flags or logos.",
+   "why": "City-kit audit: a one-storey domed hut in a forest behind the corn racks reads as a village; the harvest happens in the rows."
+  },
+  {
+   "id": "r147_haud_167",
+   "image": "atlas_health",
+   "panel": 2,
+   "priority": 2,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "The garden pharmacy of a clan clinic on a cool autumn morning: raised beds of sage, bergamot and purple coneflower in the court of a 3-storey clinic block with straight timber walls over a grey stone ground floor, tall windows, deck galleries and a low rounded barrel roof of dark elm-bark shingle; a pharmacist in a navy wrap tunic with a beaded collar picks herbs while a young woman in an olive quilted coat waits with a cloth bag; the next blocks of the same height behind. No text, flags or logos.",
+   "why": "City-kit audit: the pharmacy is a one-storey vaulted hut in a garden (village scale); clinics sit in 3-storey blocks."
+  },
+  {
+   "id": "r147_haud_168",
+   "image": "geo_1",
+   "panel": 7,
+   "priority": 2,
+   "ref1": "var_hau_varx_office_trades",
+   "scene": "The Firekeepers' Guard: two guards, a man and a woman in plain charcoal long coats with beaded collars, bareheaded, hands empty, stand quietly at the east door of the Grand Council hall on an overcast morning: tall plain timber doors set in a low grey stone wall, the hall's single great rounded roof of dark elm-bark shingle curving above, one thin Hiawatha-belt line over the door; a girl in a ribbon-banded tunic runs past across the mown ground. No text, flags or logos.",
+   "why": "City-kit audit: the hall behind is a low hut-like vault with a wide floral frieze and bead-banded posts; the Grand Council hall has low stone walls under one great rounded roof and one thin line over the door."
+  },
+  {
+   "id": "r147_haud_169",
+   "image": "city_kit",
+   "panel": 1,
+   "priority": 1,
+   "ref1": "none",
+   "core": false,
+   "scene": "Architectural reference photograph for the Onondaga city kit, 2035, flat overcast daylight, true colour, the subject whole and sharp, a few small people only for scale, nobody posed: one clan-house row block seen three-quarter from the deck gallery of the neighbouring block across a tram street: a long narrow block about 140 m long and 16 m wide, four storeys of straight vertical walls, the ground floor of grey Onondaga limestone, the upper floors of weathered grey-brown mass timber with rows of tall windows on every floor and a continuous timber deck gallery along the long face with laundry, firewood and bicycles; on top one low rounded barrel roof of dark elm-bark shingle whose rise is about one storey, so the walls are clearly taller than the roof, a single line of narrow skylights along the ridge, solar strips on the flanks; the near gable end a flat wall of plain weathered timber following the arch, louvred under it, a door below, one thin purple-and-white bead line along the arch; identical blocks beyond, every ridge at the same height. Unpainted stone, timber and shingle.",
+   "why": "Reference panel of the Haudenosaunee city kit (canon/haudenosaunee/city_kit.md); once approved it is attached as an extra reference image to every Onondaga skyline prompt.",
+   "new_image": true,
+   "new_caption": "H1 row block"
+  },
+  {
+   "id": "r147_haud_170",
+   "image": "city_kit",
+   "panel": 2,
+   "priority": 1,
+   "ref1": "none",
+   "core": false,
+   "scene": "Architectural reference photograph for the Onondaga city kit, 2035, soft overcast daylight, true colour, eye level on an east-west tram street in the Eastern Rows: the long walls of two 4-storey row blocks face each other across the street, their grey limestone ground floors with deep timber doors, each door with one elm-bark door-board and one small smooth rigid clan plaque, timber deck galleries on every floor above; in the middle a modern green low-floor tram with flush sides and wide dark windows on two steel rails in a grass track bed under one contact wire on slim glulam poles; an elm greenway with a cycle lane and low timber lantern posts; the low rounded barrel roofs of dark elm-bark shingle visible at the top, ridges level, the street receding to a vanishing point of the same blocks; a few walkers in rust, indigo and sage.",
+   "why": "Reference panel of the Haudenosaunee city kit (canon/haudenosaunee/city_kit.md); once approved it is attached as an extra reference image to every Onondaga skyline prompt.",
+   "new_image": true,
+   "new_caption": "Ground floor and tram street"
+  },
+  {
+   "id": "r147_haud_171",
+   "image": "city_kit",
+   "panel": 3,
+   "priority": 1,
+   "ref1": "none",
+   "core": false,
+   "scene": "Architectural reference photograph for the Onondaga city kit, 2035, drone at roof height on a hazy morning: the camera skims along the ridge of a long row block, its low rounded barrel roof of dark elm-bark-textured shingle laid in uneven weathered courses with a few lighter repair patches, a single line of narrow smoke-hole skylights along the ridge with thin flue vapour, solar strips on the lower flanks only; the arched gable end in the foreground in plain weathered timber with one thin purple-and-white bead line following the arch; parallel ridges of the same height repeat to the horizon in level lines with tree-lined streets between; four storeys below, small walkers. No people close.",
+   "why": "Reference panel of the Haudenosaunee city kit (canon/haudenosaunee/city_kit.md); once approved it is attached as an extra reference image to every Onondaga skyline prompt.",
+   "new_image": true,
+   "new_caption": "Roofs, ridge skylights, bead line"
+  },
+  {
+   "id": "r147_haud_172",
+   "image": "city_kit",
+   "panel": 4,
+   "priority": 1,
+   "ref1": "none",
+   "core": false,
+   "scene": "Architectural reference photograph for the Onondaga city kit, 2035, flat grey morning, true colour: the Grand Council hall alone on its mown council ground edged by low stone kerbs, seen from the kerb path: one long low building about 110 m long whose single great rounded roof of dark elm-bark shingle rises from low walls of dressed grey limestone about one storey high; both ends rounded in plan with the roof curving down over them; one line of smoke-hole skylights along the ridge; tall plain timber doors at the east end with one thin Hiawatha-belt line above them, nothing else on the walls; a few small walkers on the path; beyond the lawn 3-storey row blocks with level ridges, and to the east the dark crowns of a grove of tall old white pines rising above everything.",
+   "why": "Reference panel of the Haudenosaunee city kit (canon/haudenosaunee/city_kit.md); once approved it is attached as an extra reference image to every Onondaga skyline prompt.",
+   "new_image": true,
+   "new_caption": "Grand Council hall, council ground"
+  },
+  {
+   "id": "r147_haud_173",
+   "image": "city_kit",
+   "panel": 5,
+   "priority": 1,
+   "ref1": "none",
+   "core": false,
+   "scene": "Architectural reference photograph for the Onondaga city kit, 2035, overcast afternoon, true colour, seen from the Lake End quay: the interchange, one long hall about 300 m long and 22 m high, one tall rounded barrel vault on exposed curved glulam arches set close together, open at the near end so the arches and four tracks with level pale platforms show inside, a modern green corridor train at a platform under one contact wire per track; the outer skin dark elm-bark shingle with a long glazed strip along the ridge and solar strips on the flanks; one thin purple-and-white bead line following the arch of the open end; tram loops in front with a modern low-floor tram; 5-storey row blocks with level ridges beside it; crowds small.",
+   "why": "Reference panel of the Haudenosaunee city kit (canon/haudenosaunee/city_kit.md); once approved it is attached as an extra reference image to every Onondaga skyline prompt.",
+   "new_image": true,
+   "new_caption": "Lake End interchange"
+  },
+  {
+   "id": "r147_haud_174",
+   "image": "city_kit",
+   "panel": 6,
+   "priority": 1,
+   "ref1": "none",
+   "core": false,
+   "scene": "Architectural reference photograph for the Onondaga city kit, 2035, flat overcast light, true colour, from the shore park of the Lake End quay: one tall closed square tower of solid mass timber about 70 m high and 10 m wide, its four walls clad in weathered grey shingle running straight from the ground to the top with a few narrow vertical window slits, solid on all four sides down to the ground; at its head a two-storey glazed room with timber mullions under a small rounded roof of dark shingle; it stands alone on the timber quay beside the lake, about four times as high as the 5-storey row blocks with low rounded roofs along the shore; timber piers and a forest-green catamaran ferry below; walkers small at its foot.",
+   "why": "Reference panel of the Haudenosaunee city kit (canon/haudenosaunee/city_kit.md); once approved it is attached as an extra reference image to every Onondaga skyline prompt.",
+   "new_image": true,
+   "new_caption": "The one tower (2030)"
+  },
+  {
+   "id": "r147_haud_175",
+   "image": "city_kit",
+   "panel": 7,
+   "priority": 1,
+   "ref1": "none",
+   "core": false,
+   "scene": "Architectural reference photograph for the Onondaga city kit, 2035, blue winter dusk under low cloud, seen from the glazed top room of the tower on the Lake End quay, 65 m up, looking east-south-east over the city: right below, the long rounded glulam vault of the Lake End interchange with tram loops and the corridor tracks running east; thousands of long 3- to 5-storey row blocks under low rounded roofs with lit windows in parallel east-west rows to the horizon, every ridge level, ridge skylights glowing in long lines; in the middle distance the long low Grand Council hall on its snowy lawn and directly behind it the dark unlit crowns of the white-pine grove, the only thing above the roofs; left, the Long Market vault running east; right, the South Hill with campus blocks; low wooded hills on the horizon. No sun in the sky.",
+   "why": "Reference panel of the Haudenosaunee city kit (canon/haudenosaunee/city_kit.md); once approved it is attached as an extra reference image to every Onondaga skyline prompt.",
+   "new_image": true,
+   "new_caption": "V1: east from the tower at dusk"
+  },
+  {
+   "id": "r147_haud_176",
+   "image": "city_kit",
+   "panel": 8,
+   "priority": 1,
+   "ref1": "none",
+   "core": false,
+   "scene": "Architectural reference photograph for the Onondaga city kit, 2035, clear morning with light haze, a wide panorama from the South Hill top looking north-west: in front, 4-storey campus blocks round lawn quads; across the middle, thousands of long 3- and 4-storey row blocks under low rounded roofs in parallel east-west rows, every ridge level, greenways and tram lines between; right of centre and nearer, the dark crowns of the white-pine grove above the roofs and the long low Grand Council hall on its lawn just left of it; in the centre, 7 km off at the near end of the lake, the long Lake End vault and one tall closed square timber tower with a glazed top room, the only vertical in the city; beyond, the narrow open lake stretching away north-west, 5-storey blocks on its right shore, rows on its left; the Western Rows running left into haze; flat lowland on the horizon.",
+   "why": "Reference panel of the Haudenosaunee city kit (canon/haudenosaunee/city_kit.md); once approved it is attached as an extra reference image to every Onondaga skyline prompt.",
+   "new_image": true,
+   "new_caption": "V2: north-west from the South Hill"
+  },
+  {
+   "id": "r147_haud_177",
+   "image": "city_kit",
+   "panel": 9,
+   "priority": 1,
+   "ref1": "none",
+   "core": false,
+   "scene": "Architectural reference photograph for the Onondaga city kit, 2035, overcast afternoon, from the open deck of a ferry in mid-lake 2 km off Lake End, looking south-east: open water in the foreground; in the centre one tall closed square timber tower clad in grey shingle with a glazed top room standing on the quay, the long rounded vault of the interchange just behind and right of it; left of centre long timber piers with two forest-green ferries and the mouth of a creek; along the whole shore a park strip and behind it 5-storey row blocks under low rounded roofs with level ridges, the city rising gently toward the South Hill on the horizon; far left of centre the dark crowns of a pine grove above the roofs; right, the rows continue along the south-west shore into haze.",
+   "why": "Reference panel of the Haudenosaunee city kit (canon/haudenosaunee/city_kit.md); once approved it is attached as an extra reference image to every Onondaga skyline prompt.",
+   "new_image": true,
+   "new_caption": "V3: Lake End from the ferry"
+  }
+ ],
+ "retouch": []
+}

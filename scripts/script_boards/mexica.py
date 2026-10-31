@@ -191,7 +191,7 @@ def header(b):
            'set as one block per word. Built in code: the only place where glyphs exist. Renders show plain panels; signs are added in code from canon/mexica/glyphs/.',
            22, False, MUTED)
     tx = W - 60
-    b.text(tx, 78, 'Cemanahuac universe  ·  board v1  ·  25 Oct 2026', 24, True, RED, anchor='ra')
+    b.text(tx, 78, 'Cemanahuac universe  ·  board v1.1  ·  31 Oct 2026', 24, True, RED, anchor='ra')
     b.text(tx, 110, 'palette: canon/mexica/ornament_ref.png + codex pigments', 20, False, MUTED, anchor='ra')
     fret_strip(b, H - 30, 30, 'eye')
 
@@ -454,79 +454,92 @@ def sec_shops(b, x0, y0, w):
     b.para(x0, y0 + 64 + 2 * (2 * r + 54) - 6, 'Merchants (pochteca houses) add their own mark beside the trade mark: a place glyph or a day sign, never letters or a logo wordmark.', w, 16, fill=INK)
 
 
-def phone(b, x, y, w, h):
-    b.rect(x, y, x + w, y + h, fill=(18, 17, 16), r=34)
-    b.rect(x + 10, y + 10, x + w - 10, y + h - 10, fill=(30, 28, 26), r=26)
-    b.rect(x + w / 2 - 36, y + 20, x + w / 2 + 36, y + 34, fill=(10, 10, 10), r=7)
+def palm_mirror(b, cx, cy, R):
+    """Palm mirror (canon 26 Oct 2026): a thick round disc of black glass in a cream ceramic rim with a carved
+    hook band, a turquoise bead as the button, worn on a woven cord. Never a slab, never an app grid."""
+    # woven cord rising from the top of the rim
+    for dx in (-0.16, 0.16):
+        b.line([(cx + dx * R, cy - R * 0.96), (cx + dx * R * 0.55, cy - R * 1.22), (cx, cy - R * 1.32)], BROWN, R * 0.05)
+    b.circle(cx, cy - R * 1.32, R * 0.05, fill=BROWN)
+    # cream ceramic rim with a carved band of step-and-hook marks
+    b.circle(cx, cy, R, fill=CREAM, outline=INK, w=3)
+    n = 28
+    for i in range(n):
+        a = 2 * math.pi * i / n
+        r0, r1 = R * 0.86, R * 0.96
+        a2 = a + 2 * math.pi / n * 0.55
+        col = RED if i % 2 == 0 else INK
+        b.poly([(cx + r0 * math.cos(a), cy + r0 * math.sin(a)), (cx + r1 * math.cos(a), cy + r1 * math.sin(a)),
+                (cx + r1 * math.cos(a2), cy + r1 * math.sin(a2))], fill=col)
+    # black glass
+    gr = R * 0.82
+    b.circle(cx, cy, gr, fill=(24, 23, 22), outline=INK, w=2)
+    # turquoise bead = the button, low right on the rim
+    a = math.radians(40)
+    b.circle(cx + R * 0.91 * math.cos(a), cy + R * 0.91 * math.sin(a), R * 0.075, fill=TURQ, outline=INK, w=2)
+    return gr
 
 
 def sec_device(b, x0, y0, w):
     b.heading(x0, y0, 8, 'Device UI', 'screens are "mirrors" (tezcatl)')
-    pw, ph = 236, 440
+    R = 138
     y = y0 + 60
-    # phone 1: home screen
-    x = x0
-    phone(b, x, y, pw, ph)
-    # status: signal = 3 rising dots, battery = bar of dots
-    for i in range(3):
-        b.circle(x + 34 + i * 14, y + 50 - i * 3, 4 + i, fill=CREAM)
-    for i in range(4):
-        b.circle(x + pw - 70 + i * 12, y + 50, 4, fill=TURQ)
-    b.rect(x + 40, y + 78, x + pw - 40, y + 196, fill=(44, 41, 38), r=14)
-    b.glyph('day07_mazatl', x + 54, y + 86, 92)
+    # mirror 1: home face
+    cx, cy = x0 + R + 4, y + 40 + R
+    gr = palm_mirror(b, cx, cy, R)
+    for i in range(3):   # signal: three rising dots
+        b.circle(cx - 46 + i * 14, cy - gr * 0.62 - i * 3, 4 + i, fill=CREAM)
+    for i in range(4):   # charge: turquoise dots
+        b.circle(cx + 16 + i * 12, cy - gr * 0.62, 4, fill=TURQ)
+    b.glyph('day07_mazatl', cx - 50, cy - 66, 100)
     for k in range(4):
-        b.circle(x + 160 + (k % 2) * 22, y + 112 + (k // 2) * 24, 8, fill=RED)
-    b.rect(x + 150, y + 160, x + 196, y + 188, outline=TURQ, w=3, r=3)
-    b.glyph('day13_acatl', x + 160, y + 161, 26, mono=CREAM)
-    apps = [('way_info', TURQ), ('way_footprints', JADE), ('shop_money', OCHRE), ('mode_waterbus', TURQ), ('day20_xochitl', RED),
-            ('shop_devices', PURPLE), ('day17_ollin', RED), ('way_clinic', JADE), ('shop_books', BROWN)]
-    s = 46
-    for i, (gid, col) in enumerate(apps):
-        r_, c = divmod(i, 3)
-        ax = x + 36 + c * 60
-        ay = y + 220 + r_ * 64
-        b.rect(ax, ay, ax + s + 6, ay + s + 6, fill=col, r=12)
-        b.glyph(gid, ax + 6, ay + 6, s - 6, mono=CREAM)
-    b.text(x + pw / 2, y + ph + 10, 'home: day 4 Mazatl, year 10 Acatl', 16, False, INK, anchor='ma')
-    # phone 2: quake alert
-    x2 = x0 + pw + 34
-    phone(b, x2, y, pw, ph)
-    b.rect(x2 + 10, y + 44, x2 + pw - 10, y + ph - 10, fill=RED, r=24)
-    warn_sign(b, 'day17_ollin', x2 + pw / 2, y + 210, 150)
+        b.circle(cx - 33 + k * 22, cy + 44, 8, fill=RED)
+    b.rect(cx - 50, cy + 62, cx - 6, cy + 92, outline=TURQ, w=3, r=3)
+    b.glyph('day13_acatl', cx - 41, cy + 63, 28, mono=CREAM)
+    for k in range(10):   # year number: 10 dots in two rows of five
+        b.circle(cx + 6 + (k % 5) * 11, cy + 70 + (k // 5) * 13, 4, fill=CREAM)
+    b.text(cx, cy + R + 14, 'home: day 4 Mazatl, year 10 Acatl', 16, False, INK, anchor='ma')
+    # mirror 2: quake alert, two-fold red and turquoise
+    cx2 = cx + 2 * R + 40
+    gr = palm_mirror(b, cx2, cy, R)
+    b.d.pieslice([b.s(cx2 - gr), b.s(cy - gr), b.s(cx2 + gr), b.s(cy + gr)], 90, 270, fill=RED)
+    b.d.pieslice([b.s(cx2 - gr), b.s(cy - gr), b.s(cx2 + gr), b.s(cy + gr)], 270, 90, fill=TURQ)
+    warn_sign(b, 'day17_ollin', cx2, cy - 6, 96)
     # countdown: seconds to shaking, 1 flag + 5 dots = 25 s
-    b.glyph('num_20_flag', x2 + 44, y + 236, 50, mono=CREAM)
+    b.glyph('num_20_flag', cx2 - 70, cy - 2, 34, mono=CREAM)
     for k in range(5):
-        b.circle(x2 + 108 + k * 20, y + 262, 7.5, fill=CREAM)
-    b.rect(x2 + 30, y + 306, x2 + pw - 30, y + 372, fill=JADE, r=10)
-    b.glyph('way_footprints', x2 + 44, y + 312, 54, mono=CREAM)
-    b.glyph('way_assembly', x2 + 120, y + 312, 54, mono=CREAM)
-    b.text(x2 + pw / 2, y + 396, '地震预警', 22, False, CREAM, anchor='ma', zh=True)
-    b.text(x2 + pw / 2, y + ph + 10, 'quake alert: 25 s, walk to plaza', 16, False, INK, anchor='ma')
+        b.circle(cx2 - 26 + k * 17, cy + 16, 6, fill=CREAM)
+    b.rect(cx2 - 56, cy + 34, cx2 + 56, cy + 74, fill=JADE, r=9)
+    b.glyph('way_footprints', cx2 - 50, cy + 37, 34, mono=CREAM)
+    b.glyph('way_assembly', cx2 + 14, cy + 37, 34, mono=CREAM)
+    b.text(cx2, cy + 79, '地震预警', 15, False, CREAM, anchor='ma', zh=True)
+    b.text(cx2, cy + R + 14, 'quake alert: 25 s, walk to plaza', 16, False, INK, anchor='ma')
     # rules
-    rx = x2 + pw + 30
+    rx = cx2 + R + 30
     rw = x0 + w - rx
-    rules = ['Date = day sign + 1-13 dots; year in the turquoise cartouche.',
-             'Status: rising dots = signal, turquoise dots = charge.',
-             'App icons are glyphs on pigment tiles, never letters.',
-             'Quake alert (this world\'s counterpart of our SASMEX): Ollin in the stepped triangle, seconds to shaking as flag + dots, route to the assembly plaza.',
+    rules = ['Phone = palm mirror: a round black-glass disc, about 8 cm, in a cream ceramic rim with a carved hook band; '
+             'the turquoise bead is the button; worn on a woven cord. Never a slab, never an app grid.',
+             'Date = day sign + 1-13 dots; year in the turquoise cartouche. Status: rising dots = signal, turquoise dots = charge.',
+             'Voice first: the AI speaks as a slow smoke-grey shimmer in the glass; pictures and glyphs, never letters.',
+             'Quake alert (this world\'s SASMEX): every mirror turns red and turquoise, two-fold, never four-fold; '
+             'Ollin in the stepped triangle, seconds as flag + dots, route to the assembly plaza.',
              'Chinese line (here 地震预警, "earthquake early warning") only under glyphs, smaller.',
-             'On screen in renders: plain glowing panels only; UI is composited in code.']
+             'On screen in renders: plain glowing glass only; UI is composited in code.']
     yy = y + 4
-    rules = rules[:-1] + [rules[-1]]
     for t in rules:
         b.circle(rx + 6, yy + 10, 5, fill=RED)
-        yy = b.para(rx + 20, yy, t, rw - 20, 16, fill=INK) + 10
+        yy = b.para(rx + 20, yy, t, rw - 20, 16, fill=INK) + 8
     # ticket gate screen: line mark, fare in cacao + dots, footprints = go
-    gy = yy + 14
-    b.rect(rx, gy, rx + rw, gy + 120, fill=(30, 28, 26), r=12)
-    roundel(b, rx + 16, gy + 16, 88, LINES[3])
-    b.rect(rx + 120, gy + 22, rx + 230, gy + 98, fill=CREAM, r=8)
-    b.glyph('shop_money', rx + 126, gy + 26, 66)
+    gy = yy + 8
+    b.rect(rx, gy, rx + rw, gy + 104, fill=(30, 28, 26), r=12)
+    roundel(b, rx + 14, gy + 12, 80, LINES[3])
+    b.rect(rx + 110, gy + 18, rx + 214, gy + 88, fill=CREAM, r=8)
+    b.glyph('shop_money', rx + 116, gy + 22, 62)
     for k in range(2):
-        b.circle(rx + 202, gy + 44 + k * 26, 8, fill=RED)
-    b.rect(rx + rw - 120, gy + 16, rx + rw - 16, gy + 104, fill=JADE, r=8)
-    b.glyph('way_footprints', rx + rw - 110, gy + 22, 80, mono=CREAM)
-    b.text(rx, gy + 128, 'ticket gate: Acatl line; fare = money mark + 2 dots; footprints = walk on', 16, False, INK)
+        b.circle(rx + 190, gy + 38 + k * 24, 7.5, fill=RED)
+    b.rect(rx + rw - 110, gy + 12, rx + rw - 14, gy + 92, fill=JADE, r=8)
+    b.glyph('way_footprints', rx + rw - 102, gy + 18, 72, mono=CREAM)
+    b.para(rx, gy + 112, 'ticket gate: Acatl line; fare = money mark + 2 dots; footprints = walk on', rw, 16, fill=INK)
 
 
 def sec_packaging(b, x0, y0, w):
@@ -625,7 +638,7 @@ def write_spec():
     spec = {
         'world': 'mexica',
         'title': 'Mexica 2035 script and signage system (tlahcuilolli)',
-        'version': 'v1, 25 Oct 2026',
+        'version': 'v1.1, 31 Oct 2026 (device UI redrawn as palm mirrors)',
         'board': 'canon/mexica/script_board.png',
         'builder': 'scripts/script_boards/mexica.py (glyphs in mexica_glyphs.py, kit in glyphkit.py)',
         'system': {

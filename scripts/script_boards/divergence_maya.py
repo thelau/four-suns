@@ -19,7 +19,7 @@ FADE = mix(GREY, PANEL, 0.1)
 # ------------------------------------------------------------------ canon (maya-timeline.md section 1, all ATTESTED)
 BEFORE = [
     ('A', 'c. 1000 BCE-150 CE', 'Preclassic cities (Nakbe, El Mirador); the 260- and 365-day counts; the Long Count begins.'),
-    ('A', '250-800', 'Classic kingdoms: Tikal, Calakmul, Cobá, Palenque. Women rule; sacbeob link towns.'),
+    ('A', '250-800', 'Classic kingdoms: Tikal, Calakmul, Cobá, Palenque; some ruled by women (Lady Six Sky); sacbeob link towns.'),
     ('A', '800-950', 'Terminal Classic collapse after multi-decade droughts; the southern cities empty.'),
     ('A', '900-1200', 'Chichén Itzá at its peak: the Castillo, the Caracol, the Sacred Cenote.'),
     ('A', 'c. 1220-1441', 'Mayapán rules the north by multepal, "joint rule": lords seated together.'),
@@ -41,7 +41,8 @@ OURS = [
     ('1847', 'The Caste War begins.'),
 ]
 FORK = ('In 1546 the eastern revolt holds. The northern kingdoms (Pech, Xiu, Cocom, Chel, Cupul) have fought Montejo '
-        'for two decades; here the Xiu do not submit, and the Otzmal feud is settled by marriage and a council. Short of '
+        'for two decades; here the Xiu and Pech, who came to terms in 1542, break with him and join the revolt, and the '
+        'Otzmal feud is settled by marriage and a council. Short of '
         'men, water and gold (the north has no rivers; wells and cenotes are guarded), the Spanish retreat to Campeche, '
         'then to Tabasco.')
 # the League's chain (maya-timeline.md section 2; treaty years from factbook.md / maya.md Geopolitics)
@@ -72,8 +73,8 @@ BOXES = {
         "Mexico across the Grijalva; no Mexica empire, since Cortés lived.",
         "A Spanish Caribbean; Columbia and Brazil sell grain and send visitors."]),
     'THE LEAGUE, 1900-2035': ("WHERE THE CHAIN ARRIVES, 2035", [
-        "Ten member kingdoms, about 38 M people on about 345,000 km²; council of the mat.",
-        "Ichkaansiho', 6 M: a garden city of terraced towers on the dry plain.",
+        "Ten member kingdoms, about 38 M people on about 311,000 km²; council of the mat.",
+        "Ichkaansiho', 6 M: a garden city of courtyard streets and garden towers on the dry plain.",
         "Spanish is the second line on signs, never the state language."]),
 }
 

@@ -17,13 +17,13 @@ Template: `docs/13-world-factbook-template.md` section A. Spine: `docs/canon/mex
 ## 2. Geography and environment
 | Row | Entry |
 |---|---|
-| Area | **3.8 M km2** within the mapped frontier (Pacific coast at 35 N to the lower Mississippi, south to Xoconochco) (I, measured from `maps/src/map1_mexica.py`, +-10 %). Allied northern and plains nations beyond it are not counted. |
+| Area | **2.75 M km2** within the canon frontier (Pacific coast at 35 N to the lower Mississippi, south to Xoconochco): core 2.46, members 0.08, treaty provinces 0.21 (I, measured from the Natural Earth units of `canon/mexica/world_states.json`, ruling of 31 Oct 2026; was 3.8 M km2, which the frontier cannot hold). Allied northern and plains nations beyond it are not counted. Central America south of the Maya League is not Federation (five independent states, see `canon/mexica/world_gazetteer.md`). |
 | Terrain | Central volcanic highland (Valley at 2,240 m, A), two coastal plains, the Oaxaca-Chiapas mountains, northern deserts and the Zacatecco plateau. |
 | Climate | Highland temperate (Valley: 839 mm, 81 % in rains, A basis), tropical Gulf and Pacific, arid north. Seasons tonalco and xopan (A). |
 | Resources | Silver (Zacatecco), copper (Tzintzuntzan), obsidian, oil and gas (Coatzacualco, I), rubber, cacao (Xoconochco), cochineal, maize, geothermal heat, tezontle. Lithium and tin are imported from Tawantinsuyu (I). |
 | Water | Lake Texcoco (saline, 2,236 m) behind the stone dike; Xochimilco-Chalco fresh; Chapoltepec-successor aqueducts, water forest 1,400 km2 (I). Subsidence at most 2 cm a year (I). |
 | Hazards | **Quakes** (the Guerrero gap, A geology; 19 Sep 1985 struck here too), Popocatepetl ash, xopan hail, Gulf hurricanes, northern drought, lake-level swing of 80 cm. |
-| Borders | East and south: Maya League (autonomous trading partner); southeast: Xoconochco strip; north and northwest: allied plains and Great Basin nations; northeast: the Mississippi and the Atlantic Republic beyond the Appalachian front. Sea: Pacific (Silver Route), Gulf (Gulf Route to the Free Caribbean). |
+| Borders | East and south: Maya League (autonomous trading partner); southeast: Xoconochco strip (beyond the League: Cuzcatlan and the isthmus states, never Federation); north and northwest: allied plains and Great Basin nations; northeast: the Mississippi and the Atlantic Republic beyond the Appalachian front. Sea: Pacific (Silver Route), Gulf (Gulf Route to the Free Caribbean). |
 | Chokepoints | The Texcoco dike and sluices; the three 1519 causeways (A); Nonoalco interchange; Acapolco port hall; the Isthmus rail link to Coatzacualco; the Red River and Mississippi crossings. |
 | Land use | Built-up 0.4 %, farmland 21 %, forest 38 %, grazing-free scrub and desert 40 % (I; no cattle ranching). |
 | Environmental policy | Water-forest rule (no building on it), chinampa and farmland inviolable inside the capital district, one-use plastics banned, lake water (never drinking water) for cooling. Emissions 2.4 t CO2 per head (I). |
@@ -122,6 +122,7 @@ Doctrine: "trade before treaty, treaty before war" (I). The order is tripolar: t
 | Free Caribbean | Gulf Route, sugar, tobacco; Compact of Havana 1840. |
 | Atlantic Republic, British North | Atlantic Republic: rivalry plus deep trade, hotline, no alliance; British North: weak ties. |
 | Distant | Brasil, Muisca Union, Guarani, Japan, Europe: little contact. |
+| Every other state | Named, with borders, populations and the reason for each border, in `canon/mexica/world_gazetteer.md` and `world_states.json` (31 Oct 2026). |
 Soft power: chocolate, ulama, the tlahcuilolli aesthetic, vaccines. Embassies show their nation only in their gateway (canon). Sanctions and leverage: lithium (Tawantinsuyu on us), silver (us on China).
 
 ## 9. Leaders and elites (public offices only; all names I)
@@ -137,8 +138,8 @@ The divergence: Cortes dies at Otumba (7 Jul 1520). Events that explain the pres
 | Item | Value | Tag |
 |---|---|---|
 | Population (Federation / capital) | 150 M / 30 M | I |
-| Area | 3.8 M km2 | I |
-| Density (national / capital built-up) | 39 per km2 / 15,000 | I |
+| Area | 2.75 M km2 (ruling 31 Oct 2026) | I |
+| Density (national / capital built-up) | 55 per km2 / 15,000 | I |
 | Urban share | 78 % | I |
 | Life expectancy (capital / national) | 80 / 77 | I |
 | Median age (capital / national) | 37 / 34 | I |

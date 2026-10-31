@@ -1,0 +1,38 @@
+{
+  "id": "inca-worldmap-world-map",
+  "world": "inca",
+  "section": "geography",
+  "group": "Maps",
+  "title": "World map",
+  "caption": "This universe in 2035, global",
+  "kind": "worldmap",
+  "form": "map",
+  "rows": 1,
+  "cols": 1,
+  "cells": [],
+  "labels_from": null,
+  "master": {
+    "path": "maps/out/inca_map.png",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "maps/inca_map.jpg",
+  "alt": "A map drawn in code from the Inca world (Tawantinsuyu). Geography and map, World map: This universe in 2035, global.",
+  "grade": {
+    "grade": "to redraw",
+    "note": "Being redrawn from the new world gazetteer (new map set).",
+    "after_fixes": "redraw",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "drawn in code",
+    "date": "2026-10-24"
+  },
+  "tags": [
+    "inca",
+    "geography",
+    "worldmap",
+    "map"
+  ]
+}

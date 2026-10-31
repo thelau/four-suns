@@ -1,0 +1,75 @@
+{
+  "id": "maya-rural-rural-life-and-farming",
+  "world": "maya",
+  "section": "rural",
+  "group": "",
+  "title": "Atlas: Rural life and farming",
+  "caption": "Milpa, wells and villages",
+  "kind": "rural",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "The milpa in August"
+    },
+    {
+      "n": 2,
+      "label": "House garden and meliponary"
+    },
+    {
+      "n": 3,
+      "label": "Henequen rope walk, drought cooperative"
+    },
+    {
+      "n": 4,
+      "label": "Cenote well team"
+    },
+    {
+      "n": 5,
+      "label": "Aquifer survey over the forest"
+    },
+    {
+      "n": 6,
+      "label": "Village cistern"
+    },
+    {
+      "n": 7,
+      "label": "Seed house, Maní"
+    },
+    {
+      "n": 8,
+      "label": "Dry forest and the ramón harvest"
+    },
+    {
+      "n": 9,
+      "label": "Village market at dusk"
+    }
+  ],
+  "labels_from": "caption spec (work/atlas/cap_norm_maya_atlas_rural.json)",
+  "master": {
+    "path": "renders/current/maya/atlas_rural_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/maya_atlas_rural_life_and_farming.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Maya world (The Maya League). Rural life and farming: Milpa, wells and villages. Panels, left to right and top to bottom: The milpa in August; House garden and meliponary; Henequen rope walk, drought cooperative; Cenote well team; Aquifer survey over the forest; Village cistern; Seed house, Maní; Dry forest and the ramón harvest; Village market at dusk.",
+  "grade": {
+    "grade": "B+",
+    "note": "To reach A+: 7 cell(s) queued for re-render (waves 6-8). Main issue: The whole garden is lush green and the comb looks like honeybee comb.",
+    "after_fixes": "A+ if every listed fix and pending cell lands clean (re-grade after install)",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26"
+  },
+  "tags": [
+    "maya",
+    "rural",
+    "rural",
+    "photo-grid"
+  ]
+}

@@ -78,9 +78,9 @@ def panel_people(c, x, y, w, h):
     y0 = panel(c, x, y, w, h, 'PEOPLE AND LAND', PAL)
     cw = (w - 56) / 2
     cells = [('Population', '150,000,000', '', 'peak about 155 M around 2050'),
-             ('Area', '3.8 M', 'km²', 'within the mapped frontier'),
+             ('Area', '2.75 M', 'km²', 'within the canon frontier'),
              ('Capital district', '30 M', '= 20 %', 'Tenochtitlan'),
-             ('Density', '39', 'per km²', 'capital built-up: 15,000'),
+             ('Density', '55', 'per km²', 'capital built-up: 15,000'),
              ('Urban', '78 %', '', 'no informal settlement'),
              ('Growth', '0.3 %', 'a year', 'net migration +0.15 M a year')]
     yy = y0 + 22

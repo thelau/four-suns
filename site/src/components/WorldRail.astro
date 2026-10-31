@@ -1,0 +1,61 @@
+---
+// The world's contents beside a section page (sticky on desktop, a "Contents" menu on phones and tablets).
+import { world, worldChapters, worlds, neighbours } from "../lib/content";
+import { worldUrl, sectionUrl, atlasUrl } from "../lib/urls";
+interface Props { wid: string; sid?: string; currentTitle: string }
+const { wid, sid, currentTitle } = Astro.props;
+const w = world(wid);
+const chapters = worldChapters(wid);
+const all = worlds();
+const { prev, next } = neighbours(all, all.findIndex((x) => x.id === wid));
+---
+<aside class="rail" aria-label={`${w.name} contents`} data-pagefind-ignore="all">
+  <a class="home" href={worldUrl(wid)}><span class="eyebrow">{w.universe}</span><b>{w.name}</b></a>
+  <nav aria-label={`${w.name} sections`}>
+    <ol>
+      {chapters.map((c) => (
+        <li>
+          <span class="ch">{c.title}</span>
+          <ol>{c.items.map((s) => <li><a href={sectionUrl(wid, s.id)} aria-current={s.id === sid ? "page" : undefined}>{s.title}</a></li>)}</ol>
+        </li>
+      ))}
+    </ol>
+  </nav>
+  <div class="side">
+    <a href={atlasUrl(wid)}>{w.name} in the atlas</a>
+    <a href="/glossary/">Glossary</a>
+    {prev && <a href={worldUrl(prev.id)}>← {prev.name}</a>}
+    {next && <a href={worldUrl(next.id)}>{next.name} →</a>}
+  </div>
+</aside>
+<details class="railm" data-pagefind-ignore="all">
+  <summary><span class="eyebrow">{w.name}</span><span class="cur">{currentTitle}</span></summary>
+  <div class="menu">
+    <nav aria-label={`${w.name} sections`}>
+      <ol>
+        <li><ol><li><a href={worldUrl(wid)}>{w.name}: overview and contents</a></li></ol></li>
+        {chapters.map((c) => (
+          <li>
+            <span class="ch">{c.title}</span>
+            <ol>{c.items.map((s) => <li><a href={sectionUrl(wid, s.id)} aria-current={s.id === sid ? "page" : undefined}>{s.title}</a></li>)}</ol>
+          </li>
+        ))}
+      </ol>
+    </nav>
+    <div class="side">
+      <a href={atlasUrl(wid)}>Atlas</a>
+      <a href="/glossary/">Glossary</a>
+      {prev && <a href={worldUrl(prev.id)}>← {prev.name}</a>}
+      {next && <a href={worldUrl(next.id)}>{next.name} →</a>}
+    </div>
+  </div>
+</details>
+<script>
+  // close the phone menu with Escape or after choosing a link; keep the current item in view in the desktop rail
+  const d = document.querySelector<HTMLDetailsElement>(".railm");
+  d?.addEventListener("click", (e) => { if ((e.target as HTMLElement).closest("a")) d.open = false; });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && d?.open) { d.open = false; d.querySelector("summary")?.focus(); } });
+  const cur = document.querySelector<HTMLElement>(".rail a[aria-current]");
+  const rail = document.querySelector<HTMLElement>(".rail");
+  if (cur && rail && cur.offsetTop + cur.offsetHeight > rail.clientHeight - 24) rail.scrollTop = cur.offsetTop - rail.clientHeight + 160;
+</script>

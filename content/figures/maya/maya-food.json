@@ -1,0 +1,75 @@
+{
+  "id": "maya-food",
+  "world": "maya",
+  "section": "food",
+  "group": "",
+  "title": "Food",
+  "caption": "2035, street to home",
+  "kind": "food",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Pib oven"
+    },
+    {
+      "n": 2,
+      "label": "Tamal counter"
+    },
+    {
+      "n": 3,
+      "label": "Melipona honey"
+    },
+    {
+      "n": 4,
+      "label": "Cacao café"
+    },
+    {
+      "n": 5,
+      "label": "Market"
+    },
+    {
+      "n": 6,
+      "label": "Kusamil catch"
+    },
+    {
+      "n": 7,
+      "label": "Drought kitchen"
+    },
+    {
+      "n": 8,
+      "label": "Home meal"
+    },
+    {
+      "n": 9,
+      "label": "Night market"
+    }
+  ],
+  "labels_from": "encyclopedia",
+  "master": {
+    "path": "renders/current/maya/food_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/maya_food.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Maya world (The Maya League). Food: 2035, street to home. Panels, left to right and top to bottom: Pib oven; Tamal counter; Melipona honey; Cacao café; Market; Kusamil catch; Drought kitchen; Home meal; Night market.",
+  "grade": {
+    "grade": "B+",
+    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: The second woman wears a hooded round-hole crochet cape (31 Oct heat-cape ruling).",
+    "after_fixes": "A+ if every listed fix and pending cell lands clean (re-grade after install)",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26"
+  },
+  "tags": [
+    "maya",
+    "food",
+    "food",
+    "photo-grid"
+  ]
+}

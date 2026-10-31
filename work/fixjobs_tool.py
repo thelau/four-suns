@@ -6,10 +6,10 @@ os.chdir('/Users/laurentthevenet/Documents/four-suns')
 mode,w=sys.argv[1:3]
 folder={'mexica':'mexica','inca':'inca','maya':'maya','haud':'haudenosaunee'}[w]
 TPL={'mexica':('work/r116a/jobs.json','fx2_mex_lea_rural_8'),'inca':('work/r113a/jobs.json','fx_inc_lea_defence_1'),'maya':('work/r113b/jobs.json','fx_may_lea_health_3'),'haud':('work/r114/jobs.json','fx_hau_lea_defence_1')}[w]
-TAIL={'mexica':"no brass scales, tablets, slab phones, backpacks, horses, cattle, brimmed hats, Greek key, pyramid-shaped or wide wedding-cake towers, glass or pink slab towers, spires, Western churches",
-'inca':"banners, pennants, flags, pitched or gabled or hipped roofs, tile roofs, church towers, spires, glass slabs, brimmed hats, horses, tablets, slab phones, Greek key",
-'maya':"pyramid-shaped or wide wedding-cake towers, glass slabs, lush green, round Roman arches, cobalt, brimmed hats, rebozo, tablets, slab phones, horses, baroque ornament",
-'haud':"banners and flags on poles, lattice masts, more than one lookout tower, brick, gabled or pitched roofs, painted green or oxblood roofs, turtle plaques on vehicles, yellow platform strips, cars, tablets, slab phones, brimmed hats, tree or animal prints on clothes"}[w]
+TAIL={'mexica':"no brass scales, tablets, slab phones, backpacks, horses, cattle, brimmed hats, Greek key, towers on stepped or tiered bases, wedding-cake or chimney-thin towers, crenellated or spired tops, glass or pink slab towers, lattice pylons, Western churches",
+'inca':"banners, flags, pitched, gabled or hipped roofs, tile roofs, church towers, spires, tapering or wedding-cake towers, castle keeps, glass or concrete slab blocks, brick houses, lattice pylons, brimmed hats, horses, tablets, slab phones, Greek key",
+'maya':"tapering or ledged towers, glass slabs, lone towers in forest, orange sky, lush green, round Roman arches, cobalt, brimmed hats, rebozo on Maya women, tablets, slab phones, horses, baroque ornament",
+'haud':"flags or banners, X-braced or open-frame structures, buildings over five storeys, brick walls, pitched, gabled or domed roofs, painted roofs or walls, wide bead friezes, wall fireplaces, antique trams or carriages, sunset glow, animal plaques on vehicles, yellow platform lines, cars, trucks, tablets, slab phones, brimmed hats, ball caps, tree or animal prints"}[w]
 GRID={'cities':(3,2),'anchor':(1,1),'scale_dusk':(1,1),'scale_rush':(1,1),'scale_infra':(1,1)}
 def titles(stem):
     econ={'mexica':'Economy and money','inca':'Economy without money','maya':'Economy, money and work','haud':'Economy and money'}[w]
@@ -52,7 +52,7 @@ if mode=='build':
         if w=='maya' and re.search(r"highland|Q'umarkaj|pine ridge|mountain",x['scene'],re.I): core=core.replace('dead-flat straight horizon; ','')
         h=re.sub(r'\s*[^.]*2035[^.]*\.\s*',' ',head,count=1) if historic else head
         skipcore=historic or x.get('no_core') or x.get('core') is False
-        pr=h+(('CORE: '+core+' ') if (core and not skipcore) else '')+'SCENE: '+x['scene'].strip()+' ONE single continuous photograph of one scene, never a collage. NO TEXT RULE: no letters, numbers, glyphs, logos or flags. NEVER: text, '+TAIL+'.'
+        pr=h+(('CORE: '+core+' ') if (core and not skipcore) else '')+'SCENE: '+x['scene'].strip()+' ONE single continuous photograph of one scene, never a collage. NO TEXT RULE: no letters, numbers, glyphs, logos or flags. NEVER: text, '+(TAIL.replace('antique trams or carriages, ','') if historic else TAIL)+'.'
         if r1=='none':
             j['input']['image_urls']=j['input']['image_urls'][1:]
             pr=re.sub(r'Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only\. Reference image 2 is the ornament sheet','Reference image 1 is the ornament sheet',pr)
@@ -61,6 +61,11 @@ if mode=='build':
             rk=re.sub(r'^var_','',r1)
             if rk in VARURL: j['input']['image_urls'][0]=VARURL[rk]
             else: print('no url for ref1',x['ref1'])
+        # city kit sheet (canon/<folder>/city_kit.md) as an extra reference for skyline/tower scenes, once it is hosted
+        KIT=MB.get('references',{}).get(f'{w}_city_kit')
+        if KIT and x['image']!='city_kit' and not historic and re.search(r'tower|skyline|city beyond|rooftops|across the (?:city|valley|lake)|district',x['scene'],re.I):
+            j['input']['image_urls'].append(KIT)
+            pr=pr.replace('SCENE: ',f'Reference image {len(j["input"]["image_urls"])} is the city kit sheet: copy building forms only. SCENE: ',1)
         j['input']['prompt']=pr; J.append(j)
         if len(pr)>2400: print('long prompt',k,len(pr))
     n=0

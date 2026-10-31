@@ -1,0 +1,149 @@
+# Mexica city kit: Tenochtitlan 2035 (LOCKED 31 Oct 2026, Mexica keeper)
+
+Binding for every Mexica prompt from wave r147 on. It supersedes the words "talud base", "tablero bands", "planted/stepped
+setbacks" and "shaft" in older tower lines (docs/canon/mexica.md, spec.json world_block, atlas prose). The ideas survive;
+the words that made the renderer draw pyramids do not. Ruling logged in docs/02-decisions-log.md (31 Oct 2026, city kit).
+
+## 1. Why the towers became pyramids (diagnosis, 31 Oct)
+- Cells checked at ~640-1280 px: anchor, scale_dusk, scale_infra, arch35 p8-p9, atlas_daynight p5/p8, atlas_seasons p1/p2,
+  atlas_defence p3, digital_1 p9, display_1 p1, cities p4, economy p1, atlas_above p2, atlas_transport p2, ai p6/p8,
+  digital_2 p4, vehicles p1. The defect is one form: a chimney-thin red shaft standing on a 2-4 tier stepped stone
+  podium two to four times its width. At any distance that reads as a pyramid with a tower on top (a second sacred zone).
+- Trigger words, in order of weight:
+  1. **"talud base"** (core_block.txt, world_block, the r147 tower sentence pasted in 49 scenes). "Talud" is the
+     Teotihuacan talud-tablero pyramid profile; with "Mexica" and "red tezontle" the renderer builds that profile.
+  2. **"tablero bands"** (world_block, atlas prose, a lesson line "talud-tablero tezontle towers"): talud + tablero = tiers.
+  3. **"planted setbacks", "stepped setbacks", "stepped flanks", "terrace(d)"**: wedding-cake stacking and hill towns.
+  4. **"shaft"** with no proportion: chimney or pencil towers (8-12 x taller than wide); the renderer then adds a broad
+     stepped podium to make them stand.
+  5. **"pyramid" / "stepped" in negations and the r144 boilerplate "one sacred white pyramid zone only"**: the word is
+     drawn even when banned (Opus found 11 white pyramids introduced by that boilerplate).
+- Other drift, same cells: towers rising alone out of open water or off island podiums; red towers ON the Island next to
+  the Templo Mayor (contradicts the fact board: the Island is 3-5 storey courtyard houses); crowns with merlons, flared
+  caps, lattice tufts; all towers the same red; cable-car supports drawn as lattice pylons; volcanoes placed behind the
+  temple or in the wrong quarter.
+
+## 2. The four building types (exact grammar)
+Proportions in storeys at 3.3 m. Colour shares are across a view, not per tower.
+
+**T1 Calpolli stack (residential tower).** The only tall type besides T3.
+- Plan: square, 25-40 m a side. Height 20-40 storeys. Height:width 2:1 to 4:1, never above 5:1 (never chimney-thin).
+- Base: walls run straight to the ground. The lowest two floors are darker rough tezontle, flush with the walls above
+  (the old talud survives only as a batter of at most 1 in 10, under 1 m, invisible at distance). No ledge, step, tier
+  or podium wider than the tower. Square-headed doorways under flat lintels; stone ash niches in the base wall; a thin
+  dark seismic gap at ground level (the base isolators are below it, unseen).
+- Body: one straight square prism. Porous red tezontle and red-ochre stucco (about 60 % of towers), cream lime stucco
+  (25 %), turquoise stucco (15 %). Thin horizontal bands every ~6 floors (white on red, turquoise on cream): this is all
+  that is left of the tablero. Deep square window openings in a regular grid with bronze louvres; no balconies.
+- Sky gardens: one or two double-height planted floors cut INTO the block across a full face (a dark void with trees),
+  the block continuing above at the same width. Cable-car stations and serpent-incline upper stations sit here.
+  The silhouette stays a straight prism from ground to roof.
+- Crown: flat roof; a low solid parapet with one red-and-black xicalcoliuhqui hook band; roof garden trees, water tanks,
+  solar panels, laundry. Nothing above tree height. No merlons, crenellations, flared caps, lattices, spires or shrines.
+- Wear: patched brighter stucco, dust and rain streaks, mixed ages, repairs.
+
+**T2 Courtyard block (the fabric).** 6-12 storeys (Island old core 3-5). Perimeter blocks round a planted court,
+continuous street walls, flat roof gardens with solar panels and laundry; mixed red ochre, cream and turquoise stucco on
+tezontle; ground-floor arcades of square piers with flat lintels on canal walks; no setbacks, no balconies.
+
+**T3 Pochteca merchant tower (Tlatelolco only).** T1 form at 25-35 storeys, never taller than the tallest stacks
+(wealth is gardens, not height). The plainest towers in the city: dark unbanded red-brown tezontle, no colour bands, no
+ornament, bronze louvres only, plain parapet.
+
+**T4 Civic and works hall.** 1-4 storeys, long and low; a deep portico of square piers carrying flat lintels; straight
+walls on a low plain stone plinth (one slight lean at most, never steps); planted flat roof; cream bands. Covers council
+and tribute halls, stations (Nonoalco), markets, pump and AI halls in the dike, hospitals and schools.
+
+**Supports.** Rail and maglev: paired square tezontle-clad piers, plain pier feet (transport canon). Cable cars: one cable
+loop on slim square tezontle-clad columns, never lattice.
+
+## 3. Height bands by district (fact board + atlas)
+| District | What stands there |
+|---|---|
+| 1 The Island (85 km²) | T2 at 3-5 storeys, every lot built; NO towers. The Templo Mayor (about 45 m) is the tallest thing on it. |
+| 2 Tlatelolco | T3 merchant cluster (10-15 towers) round the low great-market hall; the Canton quarter; Nonoalco interchange (T4) on its west. |
+| 3 Tlacopan | T2 6-12 + T1 clusters 20-35; embassy row and the aqueduct along the Tlacopan causeway. |
+| 4 Azcapotzalco | Freight port: canal basins, low gantry cranes, sawtooth workshop halls, T2 6-10; few towers. |
+| 5 Tepeyacac-Ecatepec | Working tower belt: T1 20-30, close-set, plainer stucco (cream, pink-faded red), laundry on sky gardens. |
+| 6 Cuauhtitlan | Last T1 clusters end abruptly at maize and maguey; rail viaducts run on. |
+| 7 Chapoltepec | T2 6-10 in deep garden courts on the western hills; ahuehuete groves; no towers. |
+| 8 Coyohuacan | University T4 halls 4-8 storeys on black Xitle lava; a few T1 20-30 beyond. |
+| 9 Iztapalapa-Huixachtlan | T1 12-25 along the fresh-lake quays; the bare protected Huixachtlan hill. |
+| 10 Xochimilco-Chalco | Height cap 4 storeys, chinampas; towers only beyond the belt's northern edge. |
+| 11 Tetzcoco | Garden city across the lake, T2 4-10; seen from the Island only as a low far shore. |
+| 12 Tlalpan-Ajusco | T2 4-8 on the foothills; water forest above, unbuilt. |
+Placement: towers always rise out of continuous T2 fabric, 60-120 m apart within a cluster, clusters about 1 km apart;
+never standing in open water, on an islet or alone against sky, park or lake.
+
+## 4. Landmarks (fixed positions; km from the Templo Mayor, x east, y north)
+| # | Landmark | Position | Form |
+|---|---|---|---|
+| L1 | Templo Mayor precinct (the ONE sacred zone) | 0, 0 | Walled square ~350 m; ONE broad white stepped platform on the east side facing west, TWO parallel stairs, blue-white Tlaloc shrine north/left, red-white Huitzilopochtli south/right from the west plaza; round Ehecatl temple in the plaza facing it; serpent wall; calmecac colonnade. Only stepped form in the city. |
+| L2 | Tlatelolco market and merchant cluster | 0, +2.5 | Low great-market hall; T3 cluster round it. |
+| L3 | Nonoalco interchange | -1.5, +2.5 | Long low tezontle T4 hall, three trunk-rail viaducts curving in, water-bus basin, cable-car terminus on its planted roof; no road forecourt. |
+| L4 | Texcoco dike | straight N-S line at x = +3, from y -8 to +8 | Stone-faced, flat-topped, cycleway and ahuejote row on the crest; locks, pump halls, low straight-walled AI halls with solar roofs, spirulina raceways; pale salt band on the lake face. |
+| L5 | Tetzcoco causeway | +3, 0 straight east to Tetzcoco (+25, 0) | Stone dike with cycleway, ahuejote ditch and the straddle maglev beam on paired piers in the lake. |
+| L6 | Three 1519 causeways | north to Tepeyacac, west to Tlacopan, south to Iztapalapa | Inside the city: straight canal avenues with causeway trams (rails flush, no wires). |
+| L7 | Chapoltepec hill and aqueduct | -5, -1.5 | Rocky wooded hill, ahuehuete groves; twin aqueduct channels on a low solid wall along the Tlacopan causeway, flat lintel bridges, never arcades. |
+| L8 | Tepeyacac hills | 0..+5, +7..+12 | Bare brown-green ridge north of the Island; nothing built on top (no basilica, no shrine). |
+| L9 | Huixachtlan (New Fire hill) | +4, -10 | Bare protected hill, only a low stone hearth platform on the summit; New Fire Hall (T4) at its foot. |
+| L10 | Lake Texcoco | east of the dike to Tetzcoco | Saline, milky grey-green, salt-crust shores (saltworks north-east). The only dark expanse at night. |
+| L11 | Xochimilco-Chalco lake and chinampas | about +3, -19 | Fresh lake, chinampa grid staked with upright ahuejotes, 4-storey lake towns. |
+| L12 | Volcanoes | Iztaccihuatl bearing ~119°, Popocatepetl ~131° from L1, 60-70 km | Izta: long snowy ridge, always LEFT of (north of) Popo when both face you; Popo: cone with a thin plume. South-east rim only. |
+| L13 | Ajusco and the water forest | about -10, -30 | Dark fir-and-pine mountain on the south-south-west horizon. |
+| L14 | Coyohuacan university | about -6, -12 | T4 colonnaded halls on black lava. |
+
+## 5. The skyline from three fixed viewpoints
+Every skyline frame of the capital is one of these or lies between two of them; elements keep their order.
+
+**V1 Lake view: from Lake Texcoco or the Tetzcoco causeway, ~6 km out, looking west.**
+Left to right: Iztapalapa quay towers (T1 12-25) and the bare Huixachtlan hill; across the whole frame, the straight
+dike with its low AI halls and locks; behind it the LOW Island of 3-5 storey roofs with the small broad white platform
+near the centre; the maglev beam runs from the camera to the Island; right of centre, the dark plain Tlatelolco cluster;
+far behind across the width, T1 clusters of Tlacopan and Azcapotzalco fading into haze with green Chapoltepec hill left
+of centre; far right, the close-set Ecatepec belt and the Tepeyacac hills; the low blue Sierra de las Cruces on the
+horizon. No volcanoes (they are behind the camera). From the water the far clusters still read as one continuous wall of
+towers behind the dike (atlas ch. 1 #7); the low Island is the gap in front of it.
+
+**V2 North view: from the Tepeyacac hills looking south-south-east (the night-skyline view).**
+Foreground: the Ecatepec T1 belt; mid-ground: continuous T2 fabric with canals and rail viaducts; right of centre the
+Tlatelolco cluster and, beyond it, the low Island with the white platform small; on the left Lake Texcoco as a flat pale
+(at night dark) sheet edged by the straight dike; on the left-centre horizon Iztaccihuatl then, to its right, Popocatepetl;
+Ajusco on the far right horizon. At night: lit louvres to the horizon, one-directional light lines, the lake black.
+
+**V3 Precinct view: from the west plaza looking east.**
+The Templo Mayor fills the centre: two parallel stairs, Tlaloc blue-white on the left, Huitzilopochtli red-white on the
+right; the round Ehecatl temple in the plaza in front; the serpent wall at the plaza edge. Behind the temple: only low
+precinct buildings and open sky over the lake. No towers anywhere in this frame. On clear days the volcanoes stand low at
+the far right (south-east), never behind the temple.
+
+## 6. BAN list (skyline and buildings)
+Towers on stepped, tiered or terraced bases; podiums wider than the tower; wedding-cake or stepped-back towers; pyramid
+or temple silhouettes outside L1 (white or red, lit or dark); chimney-thin or pencil towers; round towers; crowns with
+merlons, crenellations, flared capitals, lattice crests, spires, domes, cupolas or pitched roofs; balcony slabs; glass
+curtain walls and grey glass slabs; brick; lattice pylons and masts; cranes, chimneys and needle towers on the skyline
+(port gantries only inside port views); towers on the Island; towers standing in open water or alone; multicoloured
+hill towns of stepped terraces; arches and arcades of arches; church, basilica, pagoda, gopuram, Kremlin or cathedral
+shapes; volcanoes behind the Templo Mayor or north of the city.
+
+## 7. Prompt wording (paste, do not paraphrase)
+- **Core block tower line** (canon/mexica/core_block.txt, 646 chars in all): "Towers: broad square blocks, straight
+  walls to the ground, a flush darker stone base, red tezontle, some cream or turquoise, white bands, roof gardens, mixed
+  heights; no stepped base, terraces or pyramid tiers."
+- **Scene tower sentence** (any frame where towers are prominent): "Every tower in view, near or far, is a broad square
+  block about a third as wide as it is tall, walls straight to the ground, its lowest two floors darker rough stone flush
+  with the rest; red tezontle, a few cream or turquoise; thin white bands, bronze louvres, a flat roof garden; mixed
+  heights and weathering; no stepped base, terraces or pyramid tiers, no spires, domes or glass slabs."
+- **Short form** in passing: "broad square red towers" (never "shafts").
+- **Island**: "the low Island of three- to five-storey courtyard blocks" (never towers on it).
+- **Templo Mayor** only in frames about it or when it sits in a V1/V2 view; never as boilerplate ("one sacred zone
+  only" is a canon rule for reviewers, not prompt text).
+- **Words banned from Mexica prompt text**: talud, tablero, shaft, setback, terrace/terraced (for buildings; a place is a
+  "roof garden" or "quay"), podium (say "base"), tier, ziggurat, crown, mast, pylon, lattice, and "pyramid"/"stepped"
+  except for the Templo Mayor, the Tlachihualtepetl, the yacatas and the xicalcoliuhqui band. Bans go in the TAIL
+  (work/fixjobs_tool.py), once.
+
+## 8. Reference sheet
+`city_kit` (9 panels, r147, new image, section Architecture, title "City kit"): T1 whole, T1 base, T1 sky garden and
+crown, T2 courtyard block, T3 merchant cluster, T4 civic hall, Island old core with the precinct, V1 lake view, V2 north
+view. Once rendered and approved, attach it as an extra reference image to every capital skyline prompt.

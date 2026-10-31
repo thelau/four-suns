@@ -1,0 +1,1789 @@
+{
+ "world": "mexica",
+ "date": "2026-10-31",
+ "bar": "A+ = film-ready, canon-exact, no visible defect at cell level, captions match",
+ "items": [
+  {
+   "title": "City anchor",
+   "file": "bible/full/mexica_city_anchor.jpg",
+   "key": "anchor",
+   "grade_now": "pending",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1
+   ],
+   "gaps": [],
+   "a_plus_when": "after r145/r146 pending cells land and pass QA"
+  },
+  {
+   "title": "arch: Timeline, part 1",
+   "file": "bible/full/mexica_arch_timeline_part_1.jpg",
+   "key": "arch_t1",
+   "grade_now": "C",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    9
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Three stair flights instead of two parallel stairs; loose long hair on women. Templo Mayor massing is canon-critical.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch_t1_p1 (priority 1)"
+    },
+    {
+     "cell": 2,
+     "issue": "Hanging braids (banned at every period) and square castle merlons that read as a European fort.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch_t1_p2 (priority 1)"
+    },
+    {
+     "cell": 3,
+     "issue": "European castle merlons and Italian cypress: reads as a colonial or Mediterranean building.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch_t1_p3 (priority 1)"
+    },
+    {
+     "cell": 4,
+     "issue": "Plateresque carved door frame and a striped serape: Spanish-colonial imports in an unconquered city.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch_t1_p4 (priority 2)"
+    },
+    {
+     "cell": 5,
+     "issue": "Massing drawn as a tall single tower with one ramp, and four hanging braids.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch_t1_p5 (priority 1)"
+    },
+    {
+     "cell": 6,
+     "issue": "A modern street lamp post stands on the 1720s dike (anachronism); too large and non-uniform for a code retouch.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch_t1_p6 (priority 3)"
+    },
+    {
+     "cell": 7,
+     "issue": "Caption-picture mismatch: the cell shows a market colonnade and no Templo Mayor at all.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch_t1_p7 (priority 1)"
+    },
+    {
+     "cell": 8,
+     "issue": "A woman with a long hanging braid at right.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch_t1_p8 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "arch: Timeline, part 2",
+   "file": "bible/full/mexica_arch_timeline_part_2.jpg",
+   "key": "arch_t2",
+   "grade_now": "C+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Fired-brick European palazzo with bowler hats and peaked caps: generic Western.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch_t2_p1 (priority 1)"
+    },
+    {
+     "cell": 3,
+     "issue": "Foreground woman wears long loose hair (canon: bun or raised twists at every period). Otherwise strong; keep the composition.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch_t2_p3 (priority 3)"
+    },
+    {
+     "cell": 4,
+     "issue": "Arched bridge, a poler in a brimmed hat and an arched boat canopy (arches and hats banned; 1960s boats are motor craft).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch_t2_p4 (priority 2)"
+    },
+    {
+     "cell": 5,
+     "issue": "Drawn as a giant red stepped pyramid with a brazier: a second sacred zone. Canon: a civic hall at the hill foot.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch_t2_p5 (priority 1)"
+    },
+    {
+     "cell": 6,
+     "issue": "Skyline of tiered gopuram-like stepped towers (skyline rule).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch_t2_p6 (priority 2)"
+    },
+    {
+     "cell": 7,
+     "issue": "Thin chimney-like towers on the skyline read as industrial stacks.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch_t2_p7 (priority 3)"
+    },
+    {
+     "cell": 8,
+     "issue": "Drawn as a round tiered wedding-cake drum, not the one platform with two stairs; Western backpack.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch_t2_p8 (priority 1)"
+    },
+    {
+     "cell": 9,
+     "issue": "Round pencil-like towers with flared capitals: not the square tower kit.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch_t2_p9 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes land and pass cell-level QA"
+  },
+  {
+   "title": "arch: 2035 by building type",
+   "file": "bible/full/mexica_2035_by_building_type.jpg",
+   "key": "arch35",
+   "grade_now": "C+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    3
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Italian cypress rows, towers on stepped podiums, maglev riding on a flat deck.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch35_p1 (priority 1)"
+    },
+    {
+     "cell": 2,
+     "issue": "Green banker's desk lamps read as a Western office.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch35_p2 (priority 3)"
+    },
+    {
+     "cell": 4,
+     "issue": "Altar is a shelf with glass vases, not a niche; a spire tower in the window.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch35_p4 (priority 2)"
+    },
+    {
+     "cell": 5,
+     "issue": "Plain wooden dugout boats as 2035 vessels (evolution rule: two post-1980 technologies).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch35_p5 (priority 2)"
+    },
+    {
+     "cell": 6,
+     "issue": "A pseudo-text sign board on the wall (NO TEXT rule); too large for a safe code retouch.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch35_p6 (priority 2)"
+    },
+    {
+     "cell": 7,
+     "issue": "Lattice steel pylons, a crane and a grey glass skyline; Western backpacks.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch35_p7 (priority 1)"
+    },
+    {
+     "cell": 8,
+     "issue": "A poled boat as 2035 vessel and towers on stepped pyramid bases.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch35_p8 (priority 1)"
+    },
+    {
+     "cell": 9,
+     "issue": "Glowing towers on stepped pyramid bases and a lattice pylon.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#arch35_p9 (priority 1)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "ward: Timeline, part 1",
+   "file": "bible/full/mexica_ward_timeline_part_1.jpg",
+   "key": "ward_t1",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    6
+   ],
+   "gaps": [
+    {
+     "cell": 3,
+     "issue": "Holds a spiked European metal mace instead of a macuahuitl.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#ward_t1_p3 (priority 1)"
+    },
+    {
+     "cell": 5,
+     "issue": "Lasso and cut read as a Mexican charro: a colonial-world image.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#ward_t1_p5 (priority 3)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "ward: Timeline, part 2",
+   "file": "bible/full/mexica_ward_timeline_part_2.jpg",
+   "key": "ward_t2",
+   "grade_now": "B",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    8
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Coat has lapels (silhouette rule: never lapels).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#ward_t2_p1 (priority 3)"
+    },
+    {
+     "cell": 2,
+     "issue": "Topknot in 1900s: hair lineage says men wear collar-length hair tied at the nape 1880s-1930s.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#ward_t2_p2 (priority 2)"
+    },
+    {
+     "cell": 4,
+     "issue": "Horsebit loafers (a Western luxury-brand cue); a code retouch on shoe leather would smear.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#ward_t2_p4 (priority 3)"
+    },
+    {
+     "cell": 7,
+     "issue": "Horsebit loafers (Western brand cue); not a flat-area retouch.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#ward_t2_p7 (priority 3)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "ward: 2035, everyday",
+   "file": "bible/full/mexica_2035_everyday.jpg",
+   "key": "everyday",
+   "grade_now": "B",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    8
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "The shoulder brooch reads as a teddy-bear figurine; canon is a jade brooch. Master reference, so it must be exact.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#everyday_p1 (priority 3)"
+    },
+    {
+     "cell": 5,
+     "issue": "Holds a long punting pole; as the master reference it propagates poled boats into 2035 scenes.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#everyday_p5 (priority 1)"
+    },
+    {
+     "cell": 6,
+     "issue": "Verified at zoom: the yoke band is a squared Greek-key meander, banned everywhere; this sheet is reference 1 for every job.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#everyday_p6 (priority 1)"
+    },
+    {
+     "cell": 9,
+     "issue": "Hip yoke reads as a leather pouch over compression shorts with a knee pad, not the U-yoke over a deerskin guard.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#everyday_p9 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "ward: 2035, occasions",
+   "file": "bible/full/mexica_2035_occasions.jpg",
+   "key": "occasions",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1
+   ],
+   "gaps": [
+    {
+     "cell": 7,
+     "issue": "Verified at zoom: the yoke band forms letter-like shapes (E, F, P): pseudo-script.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#occasions_p7 (priority 2)"
+    },
+    {
+     "cell": 9,
+     "issue": "Eagle-wing pauldrons stand in for the canon eagle-feather crest (costume-drama look).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#occasions_p9 (priority 3)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "ward: 2035 in context",
+   "file": "bible/full/mexica_2035_in_context.jpg",
+   "key": "context",
+   "grade_now": "pending",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "gaps": [],
+   "a_plus_when": "after r145/r146 pending cells land and pass QA"
+  },
+  {
+   "title": "Variation: Variation 1: youth and street",
+   "file": "bible/full/mexica_variation_variation_1_youth_and_street.jpg",
+   "key": "var_mex_var_youth",
+   "grade_now": "A-",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": [
+    {
+     "cell": 8,
+     "issue": "Slicked-back Western hair; canon men wear clipped sides with a topknot or a crop.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_var_youth_p8 (priority 3)"
+    },
+    {
+     "cell": 9,
+     "issue": "Coat has lapels (never lapels).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_var_youth_p9 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes land and pass cell-level QA"
+  },
+  {
+   "title": "Variation: Variation 2: workers and occupations",
+   "file": "bible/full/mexica_variation_variation_2_workers_and_occupations.jpg",
+   "key": "var_mex_var_work",
+   "grade_now": "A-",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": [
+    {
+     "cell": 5,
+     "issue": "Western buttoned collared shirt (silhouette rule).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_var_work_p5 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes land and pass cell-level QA"
+  },
+  {
+   "title": "Variation: Variation 3: regions and confederates",
+   "file": "bible/full/mexica_variation_variation_3_regions_and_confederates.jpg",
+   "key": "var_mex_var_region",
+   "grade_now": "B+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "Huipil carries the Mexica spiral-hook fret; confederate dress uses its own motifs, not the ornament sheet.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_var_region_p2 (priority 2)"
+    },
+    {
+     "cell": 9,
+     "issue": "Jacket carries a Nordic reindeer-sweater motif: a European import.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_var_region_p9 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes land and pass cell-level QA"
+  },
+  {
+   "title": "Variation: Variation 4: elders, officials and clergy",
+   "file": "bible/full/mexica_variation_variation_4_elders_officials_and_clergy.jpg",
+   "key": "var_mex_var_office",
+   "grade_now": "B+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": [
+    {
+     "cell": 3,
+     "issue": "Judge wears a cream cape over an indigo tabard; canon judges wear deep indigo wrap robes with cream facings.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_var_office_p3 (priority 2)"
+    },
+    {
+     "cell": 7,
+     "issue": "Pochteca elder in full-dose fret with a grey vest and loose hair; humility rule says plain dark indigo, dose 0.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_var_office_p7 (priority 2)"
+    },
+    {
+     "cell": 8,
+     "issue": "Staff is full height; canon topileh carry a short black staff.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_var_office_p8 (priority 3)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes land and pass cell-level QA"
+  },
+  {
+   "title": "Variation: Variation 5: season and weather",
+   "file": "bible/full/mexica_variation_variation_5_season_and_weather.jpg",
+   "key": "var_mex_var_season",
+   "grade_now": "A",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": [
+    {
+     "cell": 7,
+     "issue": "The quake bag is a Western hiking backpack.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_var_season_p7 (priority 3)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes land and pass cell-level QA"
+  },
+  {
+   "title": "Variation: Variation 6: trading-partner residents",
+   "file": "bible/full/mexica_variation_variation_6_trading_partner_residents.jpg",
+   "key": "var_mex_var_foreign",
+   "grade_now": "A+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    3,
+    4,
+    7,
+    8,
+    9
+   ],
+   "gaps": [],
+   "a_plus_when": "already A+"
+  },
+  {
+   "title": "Variation: mixed crowd, market day",
+   "file": "bible/full/mexica_variation_mixed_crowd_market_day.jpg",
+   "key": "var_mex_varx_crowd",
+   "grade_now": "A-",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    2
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Dose 2 full trim; canon wealth shows as fine cloth at dose 1.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_varx_crowd_p1 (priority 3)"
+    },
+    {
+     "cell": 6,
+     "issue": "Mantle carries Mexica spiral-hook and eye bands; Tlaxcallan keeps its own motifs.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_varx_crowd_p6 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Variation: family and household",
+   "file": "bible/full/mexica_variation_family_and_household.jpg",
+   "key": "var_mex_varx_family",
+   "grade_now": "A+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1
+   ],
+   "gaps": [],
+   "a_plus_when": "already A+"
+  },
+  {
+   "title": "Variation: schools and workplaces",
+   "file": "bible/full/mexica_variation_schools_and_workplaces.jpg",
+   "key": "var_mex_varx_school",
+   "grade_now": "B+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "Polo-shirt collar (silhouette rule).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_varx_school_p2 (priority 3)"
+    },
+    {
+     "cell": 4,
+     "issue": "Western white lab coat with lapels and buttons; canon doctors wear a cream wrap coat with a turquoise collar band.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_varx_school_p4 (priority 2)"
+    },
+    {
+     "cell": 7,
+     "issue": "A letter-like badge patch on the vest (NO TEXT); sits on patterned quilting, not a flat area, so render.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_varx_school_p7 (priority 3)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes land and pass cell-level QA"
+  },
+  {
+   "title": "Variation: night out and leisure",
+   "file": "bible/full/mexica_variation_night_out_and_leisure.jpg",
+   "key": "var_mex_varx_night",
+   "grade_now": "B",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": [
+    {
+     "cell": 4,
+     "issue": "Near-duplicate of the youth sheet's clubber (same model, garment and pose): reads as a casting catalogue.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_varx_night_p4 (priority 2)"
+    },
+    {
+     "cell": 5,
+     "issue": "Near-duplicate of the youth sheet's flower-song poet (same face, coat and pose).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_varx_night_p5 (priority 2)"
+    },
+    {
+     "cell": 9,
+     "issue": "Mother wears a wide-sleeved crossed robe tied with a sash (robe rule: reads as kimono).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#var_mex_varx_night_p9 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes land and pass cell-level QA"
+  },
+  {
+   "title": "Cities",
+   "file": "bible/full/mexica_cities.jpg",
+   "key": "cities",
+   "grade_now": "C",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    3
+   ],
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "Hillside towers are tiered wedding-cake terraces (skyline rule).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#cities_p2 (priority 2)"
+    },
+    {
+     "cell": 4,
+     "issue": "Shafts on stepped grey pyramid plinths and pencil-thin chimney towers.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#cities_p4 (priority 2)"
+    },
+    {
+     "cell": 5,
+     "issue": "Arched tunnel portal, colonial hillside houses and towers on stepped plinths.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#cities_p5 (priority 2)"
+    },
+    {
+     "cell": 6,
+     "issue": "The night maglev rides on top of a flat deck, not straddling its beam.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#cities_p6 (priority 1)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "World map",
+   "file": "bible/maps/mexica_map.jpg",
+   "grade_now": "redraw",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": []
+  },
+  {
+   "title": "Regional map",
+   "file": "bible/maps/mexica_regional.jpg",
+   "grade_now": "redraw",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": []
+  },
+  {
+   "title": "Vehicles",
+   "file": "bible/full/mexica_vehicles.jpg",
+   "key": "vehicles",
+   "grade_now": "C+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    4,
+    5
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "The water-bus runs on the open lake, not a canal; picture is fine, label is wrong.",
+     "fix": "caption",
+     "spec": "Lake water-bus"
+    },
+    {
+     "cell": 2,
+     "issue": "A stepped-pyramid hill town on the horizon and Italian cypress; canon puts serpent inclines on tower flanks.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#vehicles_p2 (priority 2)"
+    },
+    {
+     "cell": 6,
+     "issue": "Generic brick high-rises behind and a diesel funnel on the tug.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#vehicles_p6 (priority 2)"
+    },
+    {
+     "cell": 7,
+     "issue": "Red needle spires on the headland (skyline rule).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#vehicles_p7 (priority 2)"
+    },
+    {
+     "cell": 8,
+     "issue": "A tiered terraced building at right and a poler in a brimmed straw hat.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#vehicles_p8 (priority 2)"
+    },
+    {
+     "cell": 9,
+     "issue": "Background Templo Mayor drawn as a long platform with four or more stairs and shrines far apart.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#vehicles_p9 (priority 1)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Food",
+   "file": "bible/full/mexica_food.jpg",
+   "key": "food",
+   "grade_now": "C+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    3,
+    5,
+    6,
+    9
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Caption says market hall but the cell is an open-air lakeside market with towers on stepped plinths.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#food_p1 (priority 2)"
+    },
+    {
+     "cell": 2,
+     "issue": "No clay comal on the induction plate: the cell does not show what the caption names.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#food_p2 (priority 3)"
+    },
+    {
+     "cell": 4,
+     "issue": "Italian cypress rows and tiered towers behind.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#food_p4 (priority 2)"
+    },
+    {
+     "cell": 8,
+     "issue": "Western-height dining table and chairs (floor culture) and a tower on a stepped plinth.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#food_p8 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Scale: dusk view",
+   "file": "bible/full/mexica_scale_dusk_view.jpg",
+   "key": "scale_dusk",
+   "grade_now": "pending",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1
+   ],
+   "gaps": [],
+   "a_plus_when": "after r145/r146 pending cells land and pass QA"
+  },
+  {
+   "title": "Scale: rush hour",
+   "file": "bible/full/mexica_scale_rush_hour.jpg",
+   "key": "scale_rush",
+   "grade_now": "pending",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1
+   ],
+   "gaps": [],
+   "a_plus_when": "after r145/r146 pending cells land and pass QA"
+  },
+  {
+   "title": "Scale: infrastructure",
+   "file": "bible/full/mexica_scale_infrastructure.jpg",
+   "key": "scale_infra",
+   "grade_now": "pending",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1
+   ],
+   "gaps": [],
+   "a_plus_when": "after r145/r146 pending cells land and pass QA"
+  },
+  {
+   "title": "Script and signage",
+   "file": "bible/full/mexica_script_and_signage.jpg",
+   "key": "script",
+   "grade_now": "A-",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": [
+    {
+     "cell": "section 6 (Warnings)",
+     "issue": "High-voltage sign was a plain lightning bolt; canon voltage sign is the fire-serpent (xiuhcoatl) bolt.",
+     "fix": "plate",
+     "spec": "DONE: scripts/script_boards/mexica_glyphs.py g_voltage() redrawn with a serpent head facing left, open jaws and upturned snout; glyph library canon/mexica/glyphs/warn_voltage*.png and script_spec.json (v1.1) re-exported."
+    },
+    {
+     "cell": "section 8 (Device UI)",
+     "issue": "Phones drawn as rectangular slab smartphones with an app-icon grid; the 26 Oct digital canon bans slab phones and app grids (phones are round palm mirrors on cords).",
+     "fix": "plate",
+     "spec": "DONE: scripts/script_boards/mexica.py sec_device() rewritten (palm_mirror(): round black-glass disc in a cream ceramic rim with carved step band, turquoise bead button, woven cord; home face = day sign + dots + year cartouche with 10 dots; quake alert split red/turquoise two-fold; rules text updated). Re-run -> canon/mexica/script_board.png (board v1.1, 31 Oct 2026); viewed at 1:1. Install to bible/full/mexica_script_and_signage.jpg."
+    }
+   ],
+   "a_plus_when": "after the listed fixes land and pass cell-level QA"
+  },
+  {
+   "title": "AI, devices and media",
+   "file": "bible/full/mexica_ai_devices_and_media.jpg",
+   "key": "ai",
+   "grade_now": "C",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Mirror is a big oval looking-glass hung on the wall, not the round niche mirror; posed onlookers.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#ai_p1 (priority 1)"
+    },
+    {
+     "cell": 2,
+     "issue": "The booth is a plain standing looking-glass under striped awnings; the scandal (booth vs human reader) is not legible.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#ai_p2 (priority 1)"
+    },
+    {
+     "cell": 3,
+     "issue": "A stepped pyramid with a tower on the horizon (second sacred zone).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#ai_p3 (priority 1)"
+    },
+    {
+     "cell": 4,
+     "issue": "Reads as a fashion fitting before a mirror; stone thrones instead of the icpalli horseshoe.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#ai_p4 (priority 1)"
+    },
+    {
+     "cell": 5,
+     "issue": "Caption-picture mismatch: the cell shows a bead-threading class, not a newsroom.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#ai_p5 (priority 1)"
+    },
+    {
+     "cell": 7,
+     "issue": "Towers on stepped pyramid plinths behind.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#ai_p7 (priority 2)"
+    },
+    {
+     "cell": 8,
+     "issue": "A city of towers on stepped plinths with canvas sailboats behind (ship and skyline rules).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#ai_p8 (priority 1)"
+    },
+    {
+     "cell": 9,
+     "issue": "Glowing towers on stepped pyramid plinths; no assembly lines shown.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#ai_p9 (priority 1)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes land and pass cell-level QA"
+  },
+  {
+   "title": "Religion and ritual calendar",
+   "file": "bible/full/mexica_religion_and_ritual_calendar.jpg",
+   "key": "religion",
+   "grade_now": "B",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    2,
+    5,
+    8
+   ],
+   "gaps": [
+    {
+     "cell": 3,
+     "issue": "Lattice pylons and a far terraced hill town (skyline rule).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#religion_p3 (priority 3)"
+    },
+    {
+     "cell": 4,
+     "issue": "Altar niche set in an exterior street wall with a needle spire behind; canon altar is indoors.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#religion_p4 (priority 3)"
+    },
+    {
+     "cell": 7,
+     "issue": "Framed portrait photos and votive candles: the Catholic ofrenda trope; Western shirts.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#religion_p7 (priority 1)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Governance and law",
+   "file": "bible/full/mexica_governance_and_law.jpg",
+   "key": "governance",
+   "grade_now": "C+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    9
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Italian cypress and stepped red terraces behind the speaker.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#governance_p1 (priority 3)"
+    },
+    {
+     "cell": 3,
+     "issue": "A lattice pylon and an industrial haze skyline.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#governance_p3 (priority 3)"
+    },
+    {
+     "cell": 4,
+     "issue": "Centre judge wears a turquoise diadem (reserved for the Huey Tlatoani); judges not in indigo with cream facings; cypress and lattice masts.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#governance_p4 (priority 1)"
+    },
+    {
+     "cell": 5,
+     "issue": "Judge in a turquoise diadem-like cap; no bronze balance, no stone dais.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#governance_p5 (priority 2)"
+    },
+    {
+     "cell": 6,
+     "issue": "Jars are open; canon ballot jars are lidded.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#governance_p6 (priority 3)"
+    },
+    {
+     "cell": 7,
+     "issue": "European spired skyline and lattice pylons behind embassy row.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#governance_p7 (priority 2)"
+    },
+    {
+     "cell": 8,
+     "issue": "Protest is standing (canon: seated); spired European towers and cypress on the horizon.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#governance_p8 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Economy and money",
+   "file": "bible/full/mexica_economy_and_money.jpg",
+   "key": "economy",
+   "grade_now": "C+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    6,
+    7
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Towers on stepped plinths; the train rides a flat deck.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#economy_p1 (priority 2)"
+    },
+    {
+     "cell": 2,
+     "issue": "Caption says paying in cacao but no payment is shown: no pay-disc, no beans, no mirror.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#economy_p2 (priority 1)"
+    },
+    {
+     "cell": 4,
+     "issue": "Pochteca in bright full-dose dress (humility rule) and a standing vanity mirror.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#economy_p4 (priority 2)"
+    },
+    {
+     "cell": 5,
+     "issue": "Shows a young man by day on red stepped tiers (reads as a pyramid); canon close is spoken at dusk by an elder with the black staff.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#economy_p5 (priority 2)"
+    },
+    {
+     "cell": 8,
+     "issue": "Round-arched wall niche (no arches) and a far spire.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#economy_p8 (priority 3)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Interiors",
+   "file": "bible/full/mexica_interiors.jpg",
+   "key": "interiors",
+   "grade_now": "B",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Glass high-rise skyline through the opening.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#interiors_p1 (priority 3)"
+    },
+    {
+     "cell": 5,
+     "issue": "Table model is a Maya El Castillo four-stair pyramid, a stepped pyramid in the window and a slab device in hand.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#interiors_p5 (priority 1)"
+    },
+    {
+     "cell": 6,
+     "issue": "A molinillo whisk (banned) and stepped pyramids in both windows.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#interiors_p6 (priority 1)"
+    },
+    {
+     "cell": 9,
+     "issue": "Ornate stepped temple-like towers through the far window.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#interiors_p9 (priority 3)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes land and pass cell-level QA"
+  },
+  {
+   "title": "Atlas: From above and afar",
+   "file": "bible/full/mexica_atlas_from_above_and_afar.jpg",
+   "key": "atlas_above",
+   "grade_now": "C",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    3,
+    7
+   ],
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "Posed rooftop group, towers on stepped plinths, maglev on a flat deck.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_above_p2 (priority 2)"
+    },
+    {
+     "cell": 4,
+     "issue": "Caption says skyline height but the frame shows only low-rise roofs.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_above_p4 (priority 3)"
+    },
+    {
+     "cell": 5,
+     "issue": "Crowds climbing the stairs (only priests climb), a thatched drum for the Ehecatl temple, pole banners.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_above_p5 (priority 1)"
+    },
+    {
+     "cell": 6,
+     "issue": "Piers on stepped plinths with fret, tiered towers behind, trains on a flat deck.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_above_p6 (priority 2)"
+    },
+    {
+     "cell": 8,
+     "issue": "A poled boat, towers on stepped plinths and a maglev on a flat deck in the chinampa zone.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_above_p8 (priority 2)"
+    },
+    {
+     "cell": 9,
+     "issue": "A posed group fills the foreground in front of the city view (people rule) and a lattice pylon.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_above_p9 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Atlas: Districts",
+   "file": "bible/full/mexica_atlas_districts.jpg",
+   "key": "atlas_districts",
+   "grade_now": "B",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    3,
+    5,
+    7,
+    8,
+    9
+   ],
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "Grey glass high-rise at left, a glass storefront and a tower on a stepped plinth.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_districts_p2 (priority 3)"
+    },
+    {
+     "cell": 6,
+     "issue": "Caption says working tower belt but the cell shows a low colonial terraced hillside with no towers; Western backpacks.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_districts_p6 (priority 1)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Atlas: People of the city",
+   "file": "bible/full/mexica_atlas_people_of_the_city.jpg",
+   "key": "atlas_people",
+   "grade_now": "B",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    3
+   ],
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "Posed line-up; towers with tiered tops and a chimney-spire behind.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_people_p2 (priority 2)"
+    },
+    {
+     "cell": 5,
+     "issue": "Dark crossed robes read as kimono (robe rule).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_people_p5 (priority 3)"
+    },
+    {
+     "cell": 6,
+     "issue": "Their borders carry the Mexica hook bands; Tlaxcallan keeps its own motifs.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_people_p6 (priority 3)"
+    },
+    {
+     "cell": 8,
+     "issue": "Towers with pointed Kremlin-like finials behind (skyline rule).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_people_p8 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Atlas: Day and night",
+   "file": "bible/full/mexica_atlas_day_and_night.jpg",
+   "key": "atlas_daynight",
+   "grade_now": "C",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    4
+   ],
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "A raw fur pelt cape (no fur; September is warm and wet) and grey generic towers.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_daynight_p2 (priority 2)"
+    },
+    {
+     "cell": 3,
+     "issue": "Towers on large stepped plinths; the maglev rides a flat deck.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_daynight_p3 (priority 2)"
+    },
+    {
+     "cell": 5,
+     "issue": "Towers on stepped pyramid bases in the centre.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_daynight_p5 (priority 2)"
+    },
+    {
+     "cell": 6,
+     "issue": "Grey glass high-rise skyline, Western backpacks and a generic bus-like train.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_daynight_p6 (priority 2)"
+    },
+    {
+     "cell": 7,
+     "issue": "Tiered wedding-cake towers across the water.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_daynight_p7 (priority 2)"
+    },
+    {
+     "cell": 8,
+     "issue": "Glowing towers on stepped pyramid bases across the lake.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_daynight_p8 (priority 2)"
+    },
+    {
+     "cell": 9,
+     "issue": "Constables carry full-length poles; canon topileh carry a short black staff.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_daynight_p9 (priority 3)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Atlas: Inside the transport",
+   "file": "bible/full/mexica_atlas_inside_the_transport.jpg",
+   "key": "atlas_transport",
+   "grade_now": "B-",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+   ],
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "Twin stepped pyramid towers on the horizon (second sacred zone).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_transport_p2 (priority 2)"
+    },
+    {
+     "cell": 8,
+     "issue": "Towers on stepped plinths at right.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_transport_p8 (priority 3)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Atlas: Seasons",
+   "file": "bible/full/mexica_atlas_seasons.jpg",
+   "key": "atlas_seasons",
+   "grade_now": "C+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    7,
+    9
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Towers on big stepped pyramid podiums.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_seasons_p1 (priority 2)"
+    },
+    {
+     "cell": 2,
+     "issue": "Ornate tiered Kremlin-like red towers and pole bunting.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_seasons_p2 (priority 2)"
+    },
+    {
+     "cell": 3,
+     "issue": "Ornate tiered red tower with a spire behind; a woman with long loose hair.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_seasons_p3 (priority 2)"
+    },
+    {
+     "cell": 5,
+     "issue": "A poler with a long pole drives the 2035 boat (evolution rule).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_seasons_p5 (priority 1)"
+    },
+    {
+     "cell": 6,
+     "issue": "Ornate tiered pagoda-like red towers behind.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_seasons_p6 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Atlas: Tourists and visitors",
+   "file": "bible/full/mexica_atlas_tourists_and_visitors.jpg",
+   "key": "atlas_tourists",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    9
+   ],
+   "gaps": [
+    {
+     "cell": 5,
+     "issue": "A fringed striped serape-like shawl reads Mexican-colonial; the guest-house cues (courtyard, quake bag) are missing.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_tourists_p5 (priority 3)"
+    },
+    {
+     "cell": 6,
+     "issue": "Guide carries a long plain pole (canon: short turquoise-disc staff); towers on stepped plinths.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_tourists_p6 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Atlas: Health and education",
+   "file": "bible/full/mexica_atlas_health_and_education.jpg",
+   "key": "atlas_health",
+   "grade_now": "C+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    6,
+    7,
+    9
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Multicoloured stepped hill-town terraces on the far shore (skyline rule).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_health_p1 (priority 3)"
+    },
+    {
+     "cell": 2,
+     "issue": "Multicoloured stepped terraces behind the court wall.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_health_p2 (priority 2)"
+    },
+    {
+     "cell": 3,
+     "issue": "Verified at zoom: the elder's yoke is a squared Greek-key meander (banned everywhere).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_health_p3 (priority 1)"
+    },
+    {
+     "cell": 4,
+     "issue": "Dome-like capsule temazcals (canon: low vaults, never domes) and a multicoloured stepped hill town behind.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_health_p4 (priority 2)"
+    },
+    {
+     "cell": 5,
+     "issue": "A stepped-pyramid hill town fills the background at right.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_health_p5 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Atlas: Rural life and farming",
+   "file": "bible/full/mexica_atlas_rural_life_and_farming.jpg",
+   "key": "atlas_rural",
+   "grade_now": "B+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "The helper wears a cap; field workers are bare-headed or in a head cloth.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_rural_p2 (priority 3)"
+    },
+    {
+     "cell": 3,
+     "issue": "White baseball caps on field workers (banned).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_rural_p3 (priority 2)"
+    },
+    {
+     "cell": 7,
+     "issue": "Multicoloured Mexican-pueblo houses and a yellow tactile strip; keeper ruling: andesite and white stucco with a red-white parapet band.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_rural_p7 (priority 2)"
+    },
+    {
+     "cell": 9,
+     "issue": "Train doors sit a high step above the platform (canon: doors level with the platform).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_rural_p9 (priority 3)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes land and pass cell-level QA"
+  },
+  {
+   "title": "Atlas: Defence and civil protection",
+   "file": "bible/full/mexica_atlas_defence_and_civil_protection.jpg",
+   "key": "atlas_defence",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    4
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "One tower on a stepped plinth behind.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_defence_p1 (priority 3)"
+    },
+    {
+     "cell": 2,
+     "issue": "Soldier wears a cream civilian vest, not the canon jaguar kit; towers on stepped plinths.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_defence_p2 (priority 2)"
+    },
+    {
+     "cell": 3,
+     "issue": "Large stepped pyramid podiums under the towers on the far shore.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_defence_p3 (priority 2)"
+    },
+    {
+     "cell": 7,
+     "issue": "Towers with stepped tiered crowns; officers in work dress rather than parade dress.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_defence_p7 (priority 3)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Atlas: Sport, music and objects",
+   "file": "bible/full/mexica_atlas_sport_music_and_objects.jpg",
+   "key": "atlas_leisure",
+   "grade_now": "C+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    2,
+    5
+   ],
+   "gaps": [
+    {
+     "cell": 3,
+     "issue": "Caption says patolli hall but the game is on an outdoor terrace; towers on stepped plinths behind.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_leisure_p3 (priority 2)"
+    },
+    {
+     "cell": 4,
+     "issue": "Fliers in white Papantla-like costume (canon bans it) and grey glass towers behind.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_leisure_p4 (priority 2)"
+    },
+    {
+     "cell": 6,
+     "issue": "No electronics visible (caption mismatch) and towers on stepped plinths.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_leisure_p6 (priority 2)"
+    },
+    {
+     "cell": 7,
+     "issue": "Label says \"Kitchen\" but the flat-lay shows two obsidian knives, a gourd cup and a quilted cloth-note wallet.",
+     "fix": "caption",
+     "spec": "Obsidian knives, cup, wallet"
+    },
+    {
+     "cell": 8,
+     "issue": "Palm mirrors drawn as handled hand-mirrors; canon phones are round discs on cords.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_leisure_p8 (priority 1)"
+    },
+    {
+     "cell": 9,
+     "issue": "Handled hand-mirror instead of a palm mirror; the counting tray and quake whistle are missing.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#atlas_leisure_p9 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "City fact board",
+   "file": "bible/full/mexica_city_fact_board.jpg",
+   "key": "factboard",
+   "grade_now": "A+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": [],
+   "a_plus_when": "already A+"
+  },
+  {
+   "title": "Display: Markets and commerce",
+   "file": "bible/full/mexica_display_markets_and_commerce.jpg",
+   "key": "display_1",
+   "grade_now": "B-",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    3,
+    6
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Towers on stepped pyramid plinths along the canal.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#display_1_p1 (priority 2)"
+    },
+    {
+     "cell": 2,
+     "issue": "The shopper's device is a handled hand-mirror, not a palm mirror.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#display_1_p2 (priority 1)"
+    },
+    {
+     "cell": 4,
+     "issue": "Towers on stepped plinths and a canvas-sailed boat (ship rule).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#display_1_p4 (priority 2)"
+    },
+    {
+     "cell": 7,
+     "issue": "Stepped red terrace walls behind read as a pyramid.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#display_1_p7 (priority 3)"
+    },
+    {
+     "cell": 8,
+     "issue": "A woman with a long hanging braid (banned) and stepped terraces behind.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#display_1_p8 (priority 1)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Display: Civic, state and religious display",
+   "file": "bible/full/mexica_display_civic_state_and_religious_display.jpg",
+   "key": "display_2",
+   "grade_now": "C+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    3,
+    7,
+    8,
+    9
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "The top of a stepped pyramid peeks over the wall (second sacred zone).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#display_2_p1 (priority 3)"
+    },
+    {
+     "cell": 2,
+     "issue": "Panels show a three-armed triskelion with radio waves: not Ollin and three-fold; towers on stepped plinths.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#display_2_p2 (priority 1)"
+    },
+    {
+     "cell": 4,
+     "issue": "A multicoloured stepped temple behind and a handled mirror.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#display_2_p4 (priority 2)"
+    },
+    {
+     "cell": 6,
+     "issue": "A ring of towers on stepped pyramid bases around the lake.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#display_2_p6 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Digital: Screens in public",
+   "file": "bible/full/mexica_digital_screens_in_public.jpg",
+   "key": "digital_1",
+   "grade_now": "C+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    4
+   ],
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "Skyline of multicoloured stepped temple towers with cross-like finials.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#digital_1_p2 (priority 2)"
+    },
+    {
+     "cell": 3,
+     "issue": "Pay-disc is a beige plastic box; a stepped hill town behind.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#digital_1_p3 (priority 2)"
+    },
+    {
+     "cell": 7,
+     "issue": "Two girls with hanging braids (banned) and a stepped temple through the window.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#digital_1_p7 (priority 1)"
+    },
+    {
+     "cell": 8,
+     "issue": "An ornate stepped temple tower through the window.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#digital_1_p8 (priority 2)"
+    },
+    {
+     "cell": 9,
+     "issue": "Night skyline of ornate stepped and spired towers; a scribble mark on a dash disc.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#digital_1_p9 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Digital: Devices in hands and homes",
+   "file": "bible/full/mexica_digital_devices_in_hands_and_homes.jpg",
+   "key": "digital_2",
+   "grade_now": "B-",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    7,
+    8
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Towers on stepped plinths across the lake.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#digital_2_p1 (priority 3)"
+    },
+    {
+     "cell": 3,
+     "issue": "A multicoloured stepped temple through the window.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#digital_2_p3 (priority 2)"
+    },
+    {
+     "cell": 4,
+     "issue": "Towers on stepped plinths across the lake.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#digital_2_p4 (priority 2)"
+    },
+    {
+     "cell": 5,
+     "issue": "Towers on stepped plinths and a poled boat.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#digital_2_p5 (priority 2)"
+    },
+    {
+     "cell": 6,
+     "issue": "Ornate stepped temple and a pagoda through the window.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#digital_2_p6 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Geopolitics: Leaders and offices",
+   "file": "bible/full/mexica_geopolitics_leaders_and_offices.jpg",
+   "key": "geo_1",
+   "grade_now": "C",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    7
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Towers on stepped plinths behind the portico.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#geo_1_p1 (priority 3)"
+    },
+    {
+     "cell": 2,
+     "issue": "Cihuacoatl in a red-banded huipil, not the canon cream robe with black facings.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#geo_1_p2 (priority 1)"
+    },
+    {
+     "cell": 3,
+     "issue": "Speaker drawn as a young woman outdoors; handled mirrors; cypress and stepped plinths.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#geo_1_p3 (priority 1)"
+    },
+    {
+     "cell": 5,
+     "issue": "Reporters hold handled hand-mirrors.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#geo_1_p5 (priority 2)"
+    },
+    {
+     "cell": 6,
+     "issue": "The rock is drawn as an arched brick gate (no-arch rule); cypress.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#geo_1_p6 (priority 2)"
+    },
+    {
+     "cell": 8,
+     "issue": "Leopard-print costumes for the jaguar order and a slab tablet in the background.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#geo_1_p8 (priority 1)"
+    },
+    {
+     "cell": 9,
+     "issue": "A soft cloth sail on the catamaran (ship rule).",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#geo_1_p9 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "Geopolitics: State visits and embassies",
+   "file": "bible/full/mexica_geopolitics_state_visits_and_embassies.jpg",
+   "key": "geo_2",
+   "grade_now": "C+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    2,
+    6,
+    9
+   ],
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "The state barge is a timber barge pushed by a poler; towers on stepped plinths.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#geo_2_p1 (priority 2)"
+    },
+    {
+     "cell": 3,
+     "issue": "White plastic megaphones instead of conch trumpets; ornate tiered towers behind.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#geo_2_p3 (priority 2)"
+    },
+    {
+     "cell": 4,
+     "issue": "The guest gift is a replica of the Aztec Sun Stone, a tourist cliche.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#geo_2_p4 (priority 3)"
+    },
+    {
+     "cell": 5,
+     "issue": "Atlantic guest in a plain Western suit with no local piece.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#geo_2_p5 (priority 3)"
+    },
+    {
+     "cell": 7,
+     "issue": "Gustoweh carry two upright feathers; canon Onondaga is one up, one down.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#geo_2_p7 (priority 3)"
+    },
+    {
+     "cell": 8,
+     "issue": "A Sun Stone wall relief, a poncho-like blanket on the Andean delegate and an Atlantic suit and tie with no local piece.",
+     "fix": "render",
+     "spec": "reviews/fixjobs_r147_mexica.json#geo_2_p8 (priority 2)"
+    }
+   ],
+   "a_plus_when": "after the listed fixes and the pending cells land and pass cell-level QA"
+  },
+  {
+   "title": "The divergence, ~1325 to 2035",
+   "file": "bible/full/mexica_the_divergence_1325_to_2035.jpg",
+   "key": "divergence",
+   "grade_now": "A+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": [],
+   "a_plus_when": "already A+"
+  },
+  {
+   "title": "The festival year 10 Acatl",
+   "file": "bible/full/mexica_the_festival_year_10_acatl.jpg",
+   "key": "festival",
+   "grade_now": "A+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": [],
+   "a_plus_when": "already A+"
+  },
+  {
+   "title": "Federation fact board",
+   "file": "bible/full/mexica_federation_fact_board.jpg",
+   "key": "fedboard",
+   "grade_now": "A+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "gaps": [],
+   "a_plus_when": "already A+"
+  }
+ ],
+ "summary": {
+  "counts_now": {
+   "A+": 6,
+   "A": 1,
+   "A-": 4,
+   "B+": 8,
+   "B": 7,
+   "B-": 3,
+   "C+": 12,
+   "C": 6,
+   "pending": 5,
+   "redraw": 2
+  },
+  "items_total": 54,
+  "a_plus_now": 6,
+  "a_plus_once_fixes_land": 47,
+  "note_a_plus_once_fixes_land": "Every graded item becomes A+ only if each r147 render (and its r145/r146 pending cells) passes cell-level QA on install; the 5 fully pending items and 2 maps are graded when they land.",
+  "render_jobs_written": 171,
+  "render_jobs_by_priority": {
+   "1": 41,
+   "2": 86,
+   "3": 44
+  },
+  "caption_fixes": 2,
+  "plate_fixes_made": 2,
+  "retouches": 0,
+  "dominant_defect": "Square shafts standing on 2-4 tier stepped stone podiums (read as pyramids / second sacred zones) in about 60 cells; second: handled hand-mirrors instead of palm-mirror discs; third: Western/colonial imports (cypress, lapels, caps, braids).",
+  "canon_inconsistency_found": "docs/canon/mexica.md relationship table lists Cholollan, Metztitlan, Yopitzinco as \"members / treaty provinces without veto\", but factbook.md, the timeline (1611) and the Federation board give them the veto. Not edited here; keeper should align the table."
+ }
+}

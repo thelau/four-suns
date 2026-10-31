@@ -1,0 +1,36 @@
+---
+import { site, worlds } from "../lib/content";
+import { worldUrl } from "../lib/urls";
+const S = site();
+---
+<footer class="site" data-pagefind-ignore="all">
+  <div class="wrap">
+    <div class="colophon">
+      <b>Four Suns</b>
+      <p>{S.eyebrow}. The visual bible of an anthology film by Laurent: four parallel universes, each seen in 2035.</p>
+      <p>No render contains writing: every caption, label and script is drawn in code.</p>
+    </div>
+    <nav aria-label="Worlds">
+      <h2>Worlds</h2>
+      <ul>{worlds().map((w) => <li><a href={worldUrl(w.id)}>{w.name}</a></li>)}</ul>
+    </nav>
+    <nav aria-label="Reference">
+      <h2>Reference</h2>
+      <ul>
+        <li><a href="/atlas/">Atlas</a></li>
+        <li><a href="/glossary/">Glossary</a></li>
+        <li><a href="/about/">About and credits</a></li>
+        <li><a href="/search/">Search</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Data">
+      <h2>Data</h2>
+      <ul>
+        <li><a href="/about/#api">API for bots</a></li>
+        <li><a href="/api/v1/index.json">api/v1/index.json</a></li>
+        <li><a href="/openapi.json">openapi.json</a></li>
+        <li><a href="/llms.txt">llms.txt</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>

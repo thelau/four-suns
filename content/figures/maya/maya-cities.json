@@ -1,0 +1,63 @@
+{
+  "id": "maya-cities",
+  "world": "maya",
+  "section": "geography",
+  "group": "Cities of the country",
+  "title": "Cities",
+  "caption": "Ichkaansiho', Chichén, Kusamil, Nojpetén, Q'umarkaj",
+  "kind": "cities",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 2,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Ichkaansiho', capital"
+    },
+    {
+      "n": 2,
+      "label": "Chichén, observatory city"
+    },
+    {
+      "n": 3,
+      "label": "Kusamil, shrine and port"
+    },
+    {
+      "n": 4,
+      "label": "Nojpetén, island city"
+    },
+    {
+      "n": 5,
+      "label": "Q'umarkaj, highland city"
+    },
+    {
+      "n": 6,
+      "label": "Sacbe at night"
+    }
+  ],
+  "labels_from": "encyclopedia",
+  "master": {
+    "path": "renders/current/maya/cities_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/maya_cities.jpg",
+  "alt": "A grid of six photographs, two across and three down, from the Maya world (The Maya League). Geography and map, Cities: Ichkaansiho', Chichén, Kusamil, Nojpetén, Q'umarkaj. Panels, left to right and top to bottom: Ichkaansiho', capital; Chichén, observatory city; Kusamil, shrine and port; Nojpetén, island city; Q'umarkaj, highland city; Sacbe at night.",
+  "grade": {
+    "grade": "B+",
+    "note": "To reach A+: 6 cell(s) queued for re-render (waves 6-8). Main issue: The Caracol is a fat striped drum, no Castillo in the 'observatory city', a far skyline of spiky stacked tower",
+    "after_fixes": "A+ if every listed fix and pending cell lands clean (re-grade after install)",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26"
+  },
+  "tags": [
+    "maya",
+    "geography",
+    "cities",
+    "photo-grid"
+  ]
+}

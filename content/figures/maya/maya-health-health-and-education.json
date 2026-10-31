@@ -1,0 +1,75 @@
+{
+  "id": "maya-health-health-and-education",
+  "world": "maya",
+  "section": "health",
+  "group": "",
+  "title": "Atlas: Health and education",
+  "caption": "Clinics, schools and care",
+  "kind": "health",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "A heat post on the street"
+    },
+    {
+      "n": 2,
+      "label": "Hospital ward"
+    },
+    {
+      "n": 3,
+      "label": "An h-men's consultation"
+    },
+    {
+      "n": 4,
+      "label": "Midwife and hammock birth"
+    },
+    {
+      "n": 5,
+      "label": "Cenote water safety lab"
+    },
+    {
+      "n": 6,
+      "label": "Vaccination day at the epidemic memorial"
+    },
+    {
+      "n": 7,
+      "label": "Scribe school: making the leaves"
+    },
+    {
+      "n": 8,
+      "label": "University: the lens seminar, Cholul"
+    },
+    {
+      "n": 9,
+      "label": "Library classroom"
+    }
+  ],
+  "labels_from": "caption spec (work/atlas/cap_recap_maya_atlas_health.json)",
+  "master": {
+    "path": "renders/current/maya/atlas_health_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/maya_atlas_health_and_education.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Maya world (The Maya League). Health and education: Clinics, schools and care. Panels, left to right and top to bottom: A heat post on the street; Hospital ward; An h-men's consultation; Midwife and hammock birth; Cenote water safety lab; Vaccination day at the epidemic memorial; Scribe school: making the leaves; University: the lens seminar, Cholul; Library classroom.",
+  "grade": {
+    "grade": "B+",
+    "note": "To reach A+: 8 cell(s) queued for re-render (waves 6-8). Main issue: The cenote water reads saturated blue and the pale ring is weak.",
+    "after_fixes": "A+ if every listed fix and pending cell lands clean (re-grade after install)",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26"
+  },
+  "tags": [
+    "maya",
+    "health",
+    "health",
+    "photo-grid"
+  ]
+}

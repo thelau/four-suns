@@ -142,10 +142,10 @@ SIGNS = [
      'new 2035 (four-quarter grammar)', ['cream', 'green', 'black'],
      'Cream ground; north-east quadrant filled green; small black centre square.',
      'Direction quarter; Antisuyu line colour (green).'),
-    ('T05', 'suyu_se', 'QOLLASUYU', 'south-east quarter; Titicaca, the altiplano', 'I',
+    ('T05', 'suyu_se', 'QULLASUYU', 'south-east quarter; Titicaca, the altiplano', 'I',
      'new 2035 (four-quarter grammar)', ['cream', 'red', 'black'],
      'Cream ground; south-east quadrant filled red; small black centre square.',
-     'Direction quarter; Qollasuyu line colour (red).'),
+     'Direction quarter; Qullasuyu line colour (red).'),
     ('T06', 'suyu_sw', 'KUNTISUYU', 'south-west quarter; the coast, westbound', 'I',
      'new 2035 (four-quarter grammar)', ['cream', 'ochre', 'black'],
      'Cream ground; south-west quadrant filled ochre; small black centre square.',
@@ -693,13 +693,29 @@ def app_wayfinding(pen, x, y, w, h):
 
 
 def app_phone(pen, x, y, w, h):
-    tile_frame(pen, x, y, w, h, '2  DEVICE SCREEN (phone home)',
-               'Apps are tocapu cells; counts and the clock are knot numerals; no letters on the screen. '
-               'Notification badge = a short red cord.')
+    tile_frame(pen, x, y, w, h, '2  FOLD-CLOTH SCREEN (home)',
+               'The phone is a fold-cloth: stiff woven cloth, tocapu border, bronze toggle edge, cord tassel; never a '
+               'rigid slab. Apps are tocapu cells; clock and counts are knot numerals; badge = a short red cord.')
     phw, phh = 250, h - 118
     px, py = x + 20, y + 42
-    pen.rect(px, py, px + phw, py + phh, fill=BRONZE, radius=34)
-    pen.rect(px + 9, py + 9, px + phw - 9, py + phh - 9, fill=SCREEN, radius=27)
+    # woven cloth body: soft corners, a tocapu border woven into the selvage, a bronze toggle edge, a fold line
+    cloth = (122, 52, 46)
+    pen.rect(px - 10, py - 8, px + phw + 10, py + phh + 8, fill=cloth, radius=16)
+    for yy in range(int(py - 4), int(py + phh + 6), 6):
+        pen.rect(px - 8, yy, px + phw + 8, yy + 2, fill=(108, 44, 40))
+    bkeys = ['diamond_red', 'quad_dots', 'steps', 'cross_x', 'kancha', 'peak', 'seed', 'rail']
+    for i in range(int(phh // 40)):
+        draw_motif(pen, bkeys[i % len(bkeys)], px - 6, py + 4 + i * 40, 30)
+    pen.rect(px + phw + 2, py + 10, px + phw + 12, py + phh - 10, fill=BRONZE, radius=4)
+    for yy in (py + 40, py + phh / 2, py + phh - 40):
+        pen.circle(px + phw + 7, yy, 7, fill=(196, 160, 96), outline=INK, width=2)
+    # cord tassel at the lower corner
+    pen.line([(px + phw + 12, py + phh - 150), (px + phw + 34, py + phh - 110)], P['red'], 4)
+    pen.circle(px + phw + 34, py + phh - 108, 6, fill=P['red'])
+    for dx in (-6, -2, 2, 6):
+        pen.line([(px + phw + 34, py + phh - 106), (px + phw + 34 + dx, py + phh - 66)], P['red'], 3)
+    pen.rect(px + 30, py + 9, px + phw - 9, py + phh - 9, fill=SCREEN, radius=14)
+    pen.line([(px + 30, py + phh / 2), (px + phw - 9, py + phh / 2)], (60, 64, 72), 2)
     numeral(pen, px + 44, py + 26, 14, size=26)
     numeral(pen, px + 74, py + 26, 5, size=26)
     pen.rect(px + phw - 62, py + 32, px + phw - 30, py + 46, outline=(200, 194, 178), width=2, radius=3)
@@ -820,12 +836,12 @@ def app_packaging(pen, x, y, w, h):
 
 def app_livery(pen, x, y, w, h):
     tile_frame(pen, x, y, w, h, '5  TRANSIT LIVERY (Qosqo tram, side)',
-               'Waist band: 8 different cells, no repeat, never a meander. Line = suyu cell + knot numeral at the nose; '
-               'line colour = suyu colour (navy, green, red, ochre).')
+               'Waist band: 8 different cells, no repeat, never a meander. Line = suyu cell + knot numeral at the nose. '
+               'Wireless: battery and a flush ground strip, no pantograph or overhead wire.')
     tx, ty, tw_, th = x + 10, y + 110, w - 20, 170
-    # roof + pantograph
-    pen.line([(tx + 300, ty - 6), (tx + 340, ty - 46), (tx + 380, ty - 6)], INK, 4)
-    pen.rect(tx + 310, ty - 50, tx + 370, ty - 44, fill=INK)
+    # roof: battery pods only (no pantograph, no wire)
+    for bx_ in (tx + 140, tx + 360):
+        pen.rect(bx_, ty - 16, bx_ + 120, ty + 2, fill=(70, 62, 50), radius=6)
     pen.poly([(tx + 40, ty), (tx + tw_ - 40, ty), (tx + tw_, ty + 50), (tx + tw_, ty + th), (tx, ty + th), (tx, ty + 50)],
              fill=BRONZE)
     # windows
@@ -849,6 +865,7 @@ def app_livery(pen, x, y, w, h):
         pen.circle(bxx + 18, ty + th + 22, 12, fill=INK)
         pen.circle(bxx + 62, ty + th + 22, 12, fill=INK)
     pen.rect(tx - 10, ty + th + 34, tx + tw_ + 10, ty + th + 38, fill=GREY)
+    pen.rect(tx + 60, ty + th + 30, tx + tw_ - 60, ty + th + 34, fill=BRONZE)  # flush ground contact strip
     # line colours = suyu colours
     ly = ty + th + 62
     for i, (k, c, n) in enumerate([('suyu_nw', 'navy', 1), ('suyu_ne', 'green', 2), ('suyu_se', 'red', 3), ('suyu_sw', 'ochre', 4)]):
@@ -864,7 +881,7 @@ def build_board():
     pen = Pen(img, S)
     # header
     pen.text(60, 52, 'TAWANTINSUYU 2035  ·  SCRIPT AND SIGNAGE: TOCAPU SIGNS AND THE QUIPU KEY', 52, bold=True)
-    pen.text(3780, 66, 'Four Suns · Inca · code-drawn reference · v1 · 25 Oct 2026', 24, fill=GREY, anchor='ra')
+    pen.text(3780, 66, 'Four Suns · Inca · code-drawn reference · v2 · 31 Oct 2026', 24, fill=GREY, anchor='ra')
     pen.text(3780, 98, 'renders stay text-free; exact signs only by code overlay', 24, fill=GREY, anchor='ra')
     draw_library(pen)
     draw_quipu(pen)
@@ -887,6 +904,10 @@ def build_board():
 
 
 # ---------------------------------------------------------------- glyph PNGs
+# T05 label normalised to QULLASUYU (31 Oct, quarter-name ruling); file name kept for the boards that load it
+LEGACY_FN = {'T05': 'T05_qollasuyu.png'}
+
+
 def save_glyphs():
     os.makedirs(OUT_GLYPHS, exist_ok=True)
     files = {}
@@ -899,6 +920,7 @@ def save_glyphs():
         pen.rect(m, m, G - m, G - m, fill=INK + (255,))
         draw_motif(pen, sg[1], m + f, m + f, G - 2 * (m + f))
         fn = f'{sg[0]}_{sg[2].lower().replace(" ", "_").replace("ñ", "n")}.png'
+        fn = LEGACY_FN.get(sg[0], fn)  # keep file names other boards already reference
         img.resize((G, G), Image.LANCZOS).save(os.path.join(OUT_GLYPHS, fn))
         files[sg[0]] = 'canon/inca/glyphs/' + fn
     # knot numerals 0-9 (units form) and upper-place forms 1-9, cream on transparent and ink on transparent

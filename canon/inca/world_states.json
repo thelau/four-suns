@@ -1,0 +1,5486 @@
+{
+ "universe": "Tawantinsuyu",
+ "year": 2035,
+ "keeper": "Inca world expert, 31 Oct 2026",
+ "conventions": {
+  "units": "adm0 = ADM0_A3 in maps/data/ne_50m_admin_0_countries.geojson; adm1 = adm1_code in maps/data/ne_10m_admin_1_states_provinces.geojson; minus_adm1 removes provinces from that state's adm0 (each removed unit is listed by exactly one other state).",
+  "clip": "List of {from, ring}: the state also takes the part of unit `from` (owned by another state) inside `ring`; the owner keeps the rest. Used only for canon lines no unit follows: the Maule, the Atuel, the Salado, Rapa Nui, Nunavik (55 N) and Labrador.",
+  "population": "millions, 2035",
+  "tags": "A attested, AD adapted, I invented",
+  "relation": "to Tawantinsuyu",
+  "trade_share_pct": "share of Tawantinsuyu trade (factbook partner shares, sums to 100)"
+ },
+ "states": [
+  {
+   "id": "tawantinsuyu",
+   "name": "Tawantinsuyu",
+   "kind": "focus",
+   "continent": "South America",
+   "units": {
+    "adm0": [
+     "PER",
+     "ECU",
+     "CHL"
+    ],
+    "adm1": [
+     "BOL-1936",
+     "BOL-1937",
+     "BOL-1939",
+     "BOL-1291",
+     "BOL-1292",
+     "BOL-1941",
+     "COL-1406",
+     "ARG-1301",
+     "ARG-1303",
+     "ARG-1305",
+     "ARG-1300",
+     "ARG-1302",
+     "ARG-1273",
+     "ARG-1275"
+    ],
+    "minus_adm1": [
+     "PER-585",
+     "PER-583",
+     "PER-572",
+     "ECU-1270",
+     "ECU-1286",
+     "ECU-1288",
+     "CHL-20010",
+     "CHL-2702",
+     "CHL-2700",
+     "CHL-2701",
+     "CHL-2704",
+     "CHL-2691",
+     "CHL-2692"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Qosqo",
+    "lon": -71.9787,
+    "lat": -13.5167
+   },
+   "other_cities": [
+    {
+     "name": "Rimaq",
+     "lon": -77.03,
+     "lat": -12.05,
+     "pop_m": 7.2
+    },
+    {
+     "name": "Kitu",
+     "lon": -78.47,
+     "lat": -0.18,
+     "pop_m": 3.1
+    },
+    {
+     "name": "Chukiwitu",
+     "lon": -69.89,
+     "lat": -15.89,
+     "pop_m": 2.6
+    },
+    {
+     "name": "Tumi",
+     "lon": -79.03,
+     "lat": -8.11,
+     "pop_m": 1.9
+    },
+    {
+     "name": "Arikipa",
+     "lon": -71.54,
+     "lat": -16.4,
+     "pop_m": 1.6
+    },
+    {
+     "name": "Ayakuchu",
+     "lon": -74.22,
+     "lat": -13.16,
+     "pop_m": 0.9
+    },
+    {
+     "name": "Putuqsi",
+     "lon": -65.75,
+     "lat": -19.58,
+     "pop_m": 0.45
+    },
+    {
+     "name": "Tiwanaku-Wiñay",
+     "lon": -68.67,
+     "lat": -16.55,
+     "pop_m": 0.4
+    }
+   ],
+   "population_m": 90.0,
+   "government": "Sapa Inca (sacred head of state for life, assent by the final knot); Council of the Four Quarters (600 delegates) makes law and elects the Inkap rantin, who governs",
+   "relation": "self",
+   "trade_share_pct": null,
+   "alliances": [
+    "amazon_cord",
+    "hatun_tinkuy",
+    "maule_cord",
+    "pacific_compact",
+    "pacific_nfz_1987"
+   ],
+   "note": "The Inca state that Atahualpa kept by refusing Cajamarca in 1532: the four suyu from the Angasmayo (Mayo river) to the Maule, the keystone of the Pacific Compact, moneyless, defence-only.",
+   "tag": "I"
+  },
+  {
+   "id": "southern_nations",
+   "name": "Southern Nations",
+   "kind": "confederacy",
+   "continent": "South America",
+   "units": {
+    "adm0": [],
+    "adm1": [
+     "CHL-20010",
+     "CHL-2702",
+     "CHL-2700",
+     "CHL-2701",
+     "CHL-2704",
+     "CHL-2691",
+     "CHL-2692",
+     "ARG-1276",
+     "ARG-1297",
+     "ARG-1274",
+     "ARG-1271",
+     "ARG-1272",
+     "ARG-1296"
+    ],
+    "minus_adm1": []
+   },
+   "clip": [
+    {
+     "from": "CHL-2705",
+     "ring": [
+      [
+       -73.6,
+       -35.28
+      ],
+      [
+       -73.2,
+       -35.28
+      ],
+      [
+       -72.42,
+       -35.32
+      ],
+      [
+       -72.1,
+       -35.42
+      ],
+      [
+       -71.75,
+       -35.52
+      ],
+      [
+       -71.4,
+       -35.62
+      ],
+      [
+       -71.1,
+       -35.78
+      ],
+      [
+       -70.8,
+       -35.93
+      ],
+      [
+       -70.45,
+       -36.05
+      ],
+      [
+       -70.2,
+       -36.6
+      ],
+      [
+       -70.2,
+       -37.2
+      ],
+      [
+       -73.6,
+       -37.2
+      ],
+      [
+       -73.6,
+       -35.28
+      ]
+     ]
+    },
+    {
+     "from": "ARG-1275",
+     "ring": [
+      [
+       -70.45,
+       -36.05
+      ],
+      [
+       -70.15,
+       -35.7
+      ],
+      [
+       -69.9,
+       -35.32
+      ],
+      [
+       -69.45,
+       -35.08
+      ],
+      [
+       -68.8,
+       -35.0
+      ],
+      [
+       -68.0,
+       -35.05
+      ],
+      [
+       -66.3,
+       -35.05
+      ],
+      [
+       -66.3,
+       -38.2
+      ],
+      [
+       -71.2,
+       -38.2
+      ],
+      [
+       -71.2,
+       -36.05
+      ],
+      [
+       -70.45,
+       -36.05
+      ]
+     ]
+    },
+    {
+     "from": "ARG-1295",
+     "ring": [
+      [
+       -63.6,
+       -35.05
+      ],
+      [
+       -63.2,
+       -35.2
+      ],
+      [
+       -62.3,
+       -35.3
+      ],
+      [
+       -61.4,
+       -35.45
+      ],
+      [
+       -60.5,
+       -35.6
+      ],
+      [
+       -59.6,
+       -35.72
+      ],
+      [
+       -58.7,
+       -35.82
+      ],
+      [
+       -57.9,
+       -35.85
+      ],
+      [
+       -57.37,
+       -35.76
+      ],
+      [
+       -56.0,
+       -35.6
+      ],
+      [
+       -56.0,
+       -41.5
+      ],
+      [
+       -63.6,
+       -41.5
+      ],
+      [
+       -63.6,
+       -35.05
+      ]
+     ]
+    }
+   ],
+   "capital": {
+    "name": "Temuko",
+    "lon": -72.59,
+    "lat": -38.74
+   },
+   "other_cities": [
+    {
+     "name": "Konsepsion (Penco)",
+     "lon": -73.05,
+     "lat": -36.83
+    },
+    {
+     "name": "Walla (Mar del Plata)",
+     "lon": -57.55,
+     "lat": -38.0
+    },
+    {
+     "name": "Bahía Blanca",
+     "lon": -62.27,
+     "lat": -38.72
+    }
+   ],
+   "population_m": 9.0,
+   "government": "Mapuche confederacy of lof and regional councils under a lonko of lonkos (Aylla Namku) and the great parliament; militia nation, no standing army",
+   "relation": "ally",
+   "trade_share_pct": 9,
+   "alliances": [
+    "hatun_tinkuy",
+    "maule_cord"
+   ],
+   "note": "The Mapuche and their Pehuenche, Huilliche and Tehuelche neighbours, never conquered by Inca, Spain or a republic; bound to Tawantinsuyu by the Maule Cord (1810s, renewed 2021).",
+   "tag": "AD"
+  },
+  {
+   "id": "amazon_nations",
+   "name": "Amazon Nations",
+   "kind": "confederacy",
+   "continent": "South America",
+   "units": {
+    "adm0": [],
+    "adm1": [
+     "PER-585",
+     "PER-583",
+     "PER-572",
+     "ECU-1286",
+     "ECU-1288",
+     "BOL-1293",
+     "COL-1283",
+     "COL-1426",
+     "COL-1424",
+     "BRA-592",
+     "BRA-670"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Iquitos",
+    "lon": -73.25,
+    "lat": -3.75
+   },
+   "other_cities": [
+    {
+     "name": "Manaó (Manaus)",
+     "lon": -60.02,
+     "lat": -3.12
+    },
+    {
+     "name": "Pucallpa",
+     "lon": -74.55,
+     "lat": -8.38
+    },
+    {
+     "name": "Puerto Maldonado",
+     "lon": -69.19,
+     "lat": -12.6
+    }
+   ],
+   "population_m": 6.0,
+   "government": "Confederacy of self-governing lowland peoples (Asháninka, Shipibo, Awajún, forest Kichwa, Tikuna, Yanomami and others) with a joint council and forest guard",
+   "relation": "ally",
+   "trade_share_pct": 7,
+   "alliances": [
+    "amazon_cord",
+    "hatun_tinkuy"
+   ],
+   "note": "The lowland peoples beyond Antisuyu: treaty partners on the Amazon Cord (1930s), no road, mine or army on their land without consent; they hold the headwaters the Andes drink from.",
+   "tag": "I"
+  },
+  {
+   "id": "new_granada",
+   "name": "New Granada",
+   "kind": "state",
+   "continent": "South America",
+   "units": {
+    "adm0": [
+     "COL",
+     "VEN",
+     "PAN"
+    ],
+    "adm1": [],
+    "minus_adm1": [
+     "COL-1406",
+     "COL-1283",
+     "COL-1426",
+     "COL-1424"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Bogotá",
+    "lon": -74.07,
+    "lat": 4.71
+   },
+   "other_cities": [
+    {
+     "name": "Caracas",
+     "lon": -66.9,
+     "lat": 10.49
+    },
+    {
+     "name": "Cartagena",
+     "lon": -75.51,
+     "lat": 10.39
+    },
+    {
+     "name": "Panamá",
+     "lon": -79.52,
+     "lat": 8.98
+    },
+    {
+     "name": "Popayán",
+     "lon": -76.61,
+     "lat": 2.44
+    }
+   ],
+   "population_m": 45.0,
+   "government": "Spanish-speaking presidential republic, successor of the 1537 colony and viceroyalty; associate of the Pacific Compact",
+   "relation": "rival",
+   "trade_share_pct": 7,
+   "alliances": [
+    "hatun_tinkuy",
+    "pacific_compact"
+   ],
+   "note": "Spanish-descended republic north of the Angasmayo, holding the isthmus and its canal; border rival (Pasto skirmishes 1840s, Putumayo standoff 2019) and a 7 % trade partner.",
+   "tag": "AD"
+  },
+  {
+   "id": "mexico",
+   "name": "Mexico",
+   "kind": "state",
+   "continent": "North America",
+   "units": {
+    "adm0": [
+     "MEX"
+    ],
+    "adm1": [
+     "USA-3521",
+     "USA-3523",
+     "USA-3526",
+     "USA-3520",
+     "USA-3524",
+     "USA-3536",
+     "CLP+00?"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Mexico City",
+    "lon": -99.13,
+    "lat": 19.43
+   },
+   "other_cities": [
+    {
+     "name": "Acapulco",
+     "lon": -99.88,
+     "lat": 16.85
+    },
+    {
+     "name": "Los Ángeles",
+     "lon": -118.24,
+     "lat": 34.05
+    },
+    {
+     "name": "San Antonio de Béxar",
+     "lon": -98.49,
+     "lat": 29.42
+    },
+    {
+     "name": "Guadalajara",
+     "lon": -103.35,
+     "lat": 20.67
+    },
+    {
+     "name": "San Diego",
+     "lon": -117.16,
+     "lat": 32.72
+    }
+   ],
+   "population_m": 140.0,
+   "government": "Spanish-speaking federal republic, successor of New Spain; Pacific Compact member",
+   "relation": "partner",
+   "trade_share_pct": 12,
+   "alliances": [
+    "hatun_tinkuy",
+    "pacific_compact",
+    "pacific_nfz_1987"
+   ],
+   "note": "Successor of New Spain, holding the old northern provinces from Texas to California; the oldest Pacific route partner (Acapulco-Rimaq), warm, no rivalry.",
+   "tag": "AD"
+  },
+  {
+   "id": "guatemala",
+   "name": "Guatemala",
+   "kind": "state",
+   "continent": "North America",
+   "units": {
+    "adm0": [
+     "GTM"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Guatemala City",
+    "lon": -90.51,
+    "lat": 14.63
+   },
+   "other_cities": [],
+   "population_m": 20.0,
+   "government": "Spanish-speaking republic, successor of the Captaincy of Guatemala",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Spanish-descended republic of the isthmus; trades with the Compact as an observer.",
+   "tag": "A"
+  },
+  {
+   "id": "honduras",
+   "name": "Honduras",
+   "kind": "state",
+   "continent": "North America",
+   "units": {
+    "adm0": [
+     "HND"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tegucigalpa",
+    "lon": -87.21,
+    "lat": 14.07
+   },
+   "other_cities": [],
+   "population_m": 12.0,
+   "government": "Spanish-speaking republic, successor of the Captaincy of Guatemala",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Spanish-descended republic of the isthmus; trades with the Compact as an observer.",
+   "tag": "A"
+  },
+  {
+   "id": "el_salvador",
+   "name": "El Salvador",
+   "kind": "state",
+   "continent": "North America",
+   "units": {
+    "adm0": [
+     "SLV"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "San Salvador",
+    "lon": -89.19,
+    "lat": 13.69
+   },
+   "other_cities": [],
+   "population_m": 6.8,
+   "government": "Spanish-speaking republic, successor of the Captaincy of Guatemala",
+   "relation": "partner",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy",
+    "pacific_compact",
+    "pacific_nfz_1987"
+   ],
+   "note": "Small Pacific-coast republic and Pacific Compact member: coffee, cacao and the Compact's Central American ports.",
+   "tag": "A"
+  },
+  {
+   "id": "nicaragua",
+   "name": "Nicaragua",
+   "kind": "state",
+   "continent": "North America",
+   "units": {
+    "adm0": [
+     "NIC"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Managua",
+    "lon": -86.25,
+    "lat": 12.13
+   },
+   "other_cities": [],
+   "population_m": 7.6,
+   "government": "Spanish-speaking republic, successor of the Captaincy of Guatemala",
+   "relation": "partner",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy",
+    "pacific_compact",
+    "pacific_nfz_1987"
+   ],
+   "note": "Small Pacific-coast republic and Pacific Compact member: coffee, cacao and the Compact's Central American ports.",
+   "tag": "A"
+  },
+  {
+   "id": "costa_rica",
+   "name": "Costa Rica",
+   "kind": "state",
+   "continent": "North America",
+   "units": {
+    "adm0": [
+     "CRI"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "San José",
+    "lon": -84.09,
+    "lat": 9.93
+   },
+   "other_cities": [],
+   "population_m": 5.5,
+   "government": "Spanish-speaking republic, successor of the Captaincy of Guatemala",
+   "relation": "partner",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy",
+    "pacific_compact",
+    "pacific_nfz_1987"
+   ],
+   "note": "Small Pacific-coast republic and Pacific Compact member: coffee, cacao and the Compact's Central American ports.",
+   "tag": "A"
+  },
+  {
+   "id": "antillean_confederation",
+   "name": "Antillean Confederation",
+   "kind": "federation",
+   "continent": "North America",
+   "units": {
+    "adm0": [
+     "CUB",
+     "DOM",
+     "PRI"
+    ],
+    "adm1": [
+     "USG+00?"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Havana",
+    "lon": -82.37,
+    "lat": 23.11
+   },
+   "other_cities": [
+    {
+     "name": "Santo Domingo",
+     "lon": -69.93,
+     "lat": 18.49
+    },
+    {
+     "name": "San Juan",
+     "lon": -66.11,
+     "lat": 18.47
+    }
+   ],
+   "population_m": 25.0,
+   "government": "Spanish-speaking federal republic of Cuba, Santo Domingo and Puerto Rico",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Spanish Antilles united after independence (1890s), the federation Betances and Martí argued for.",
+   "tag": "AD"
+  },
+  {
+   "id": "haiti",
+   "name": "Haiti",
+   "kind": "state",
+   "continent": "North America",
+   "units": {
+    "adm0": [
+     "HTI"
+    ],
+    "adm1": [
+     "UMI-5177"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Port-au-Prince",
+    "lon": -72.34,
+    "lat": 18.54
+   },
+   "other_cities": [],
+   "population_m": 13.0,
+   "government": "Kreyòl- and French-speaking republic (1804)",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The republic of the 1804 revolution, on the western third of Hispaniola.",
+   "tag": "A"
+  },
+  {
+   "id": "west_indies",
+   "name": "West Indies Federation",
+   "kind": "federation",
+   "continent": "North America",
+   "units": {
+    "adm0": [
+     "JAM",
+     "BHS",
+     "TCA",
+     "CYM",
+     "VGB",
+     "VIR",
+     "AIA",
+     "KNA",
+     "ATG",
+     "MSR",
+     "DMA",
+     "LCA",
+     "VCT",
+     "GRD",
+     "BRB",
+     "TTO",
+     "BLZ"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Port of Spain",
+    "lon": -61.52,
+    "lat": 10.66
+   },
+   "other_cities": [],
+   "population_m": 7.5,
+   "government": "English-speaking parliamentary federation",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The English-speaking islands and Belize, federated since 1958 and never dissolved.",
+   "tag": "AD"
+  },
+  {
+   "id": "brazil",
+   "name": "Brazil",
+   "kind": "state",
+   "continent": "South America",
+   "units": {
+    "adm0": [
+     "BRA",
+     "URY"
+    ],
+    "adm1": [
+     "BOL-1938"
+    ],
+    "minus_adm1": [
+     "BRA-592",
+     "BRA-670"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Rio de Janeiro",
+    "lon": -43.17,
+    "lat": -22.91
+   },
+   "other_cities": [
+    {
+     "name": "São Paulo",
+     "lon": -46.63,
+     "lat": -23.55
+    },
+    {
+     "name": "Porto Velho",
+     "lon": -63.9,
+     "lat": -8.76
+    },
+    {
+     "name": "Montevideo",
+     "lon": -56.16,
+     "lat": -34.9
+    },
+    {
+     "name": "Salvador",
+     "lon": -38.51,
+     "lat": -12.97
+    }
+   ],
+   "population_m": 230.0,
+   "government": "Portuguese-speaking federal republic (empire until 1889); largest army in the Americas south of the Rio Grande",
+   "relation": "rival",
+   "trade_share_pct": 9,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Portuguese-descended giant from the Atlantic to the Madeira and Acre; reaches the Madre de Dios through Pando. Cold, correct rival: gold miners, Madeira dams, cocaine routes; observer seat on the Amazon Cord.",
+   "tag": "AD"
+  },
+  {
+   "id": "guarani_republic",
+   "name": "Guarani Republic",
+   "kind": "state",
+   "continent": "South America",
+   "units": {
+    "adm0": [
+     "PRY"
+    ],
+    "adm1": [
+     "BOL-1940",
+     "ARG-1312",
+     "ARG-1308",
+     "ARG-1307",
+     "ARG-1306"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Asunción",
+    "lon": -57.58,
+    "lat": -25.26
+   },
+   "other_cities": [
+    {
+     "name": "Santa Cruz",
+     "lon": -63.18,
+     "lat": -17.78
+    },
+    {
+     "name": "Corrientes",
+     "lon": -58.83,
+     "lat": -27.47
+    }
+   ],
+   "population_m": 15.0,
+   "government": "Guarani-speaking republic, successor of the isolated Asunción colony and the mission towns",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Guarani beyond the Chiquitania foothills: a Guarani-first republic from the Pilcomayo to the Paraná, with the Chiriguano and Chiquitano lands of the Andean piedmont.",
+   "tag": "AD"
+  },
+  {
+   "id": "plata_republic",
+   "name": "Plata Republic",
+   "kind": "state",
+   "continent": "South America",
+   "units": {
+    "adm0": [],
+    "adm1": [
+     "ARG-5493",
+     "ARG-1295",
+     "ARG-1310",
+     "ARG-1309",
+     "ARG-1299",
+     "ARG-1304",
+     "ARG-1298"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Buenos Aires",
+    "lon": -58.38,
+    "lat": -34.6
+   },
+   "other_cities": [
+    {
+     "name": "Rosario",
+     "lon": -60.64,
+     "lat": -32.95
+    },
+    {
+     "name": "Córdoba",
+     "lon": -64.18,
+     "lat": -31.42
+    }
+   ],
+   "population_m": 22.0,
+   "government": "Spanish-speaking federal republic of the Plata provinces",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Spanish-descended river republic between the Salado frontier and the Guarani: grain, cattle and the estuary port, rival of Brazil across the Plata.",
+   "tag": "AD"
+  },
+  {
+   "id": "guiana",
+   "name": "Guiana",
+   "kind": "state",
+   "continent": "South America",
+   "units": {
+    "adm0": [
+     "GUY",
+     "SUR"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Paramaribo",
+    "lon": -55.2,
+    "lat": 5.85
+   },
+   "other_cities": [],
+   "population_m": 1.5,
+   "government": "Dutch- and Sranan-speaking republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The old Dutch Guiana coast from the Essequibo to the Marowijne, independent since 1975.",
+   "tag": "AD"
+  },
+  {
+   "id": "alleghania",
+   "name": "Alleghania",
+   "kind": "great power",
+   "continent": "North America",
+   "units": {
+    "adm0": [
+     "USA"
+    ],
+    "adm1": [],
+    "minus_adm1": [
+     "USA-3521",
+     "USA-3523",
+     "USA-3526",
+     "USA-3520",
+     "USA-3524",
+     "USA-3536",
+     "USA-3563",
+     "USA-3517"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Philadelphia",
+    "lon": -75.17,
+    "lat": 39.95
+   },
+   "other_cities": [
+    {
+     "name": "New York",
+     "lon": -74.01,
+     "lat": 40.71
+    },
+    {
+     "name": "Chicago",
+     "lon": -87.63,
+     "lat": 41.88
+    },
+    {
+     "name": "Seattle",
+     "lon": -122.33,
+     "lat": 47.61
+    }
+   ],
+   "population_m": 230.0,
+   "government": "English-speaking federal republic (independent 1780s); leads the Atlantic Concert",
+   "relation": "rival",
+   "trade_share_pct": 2,
+   "alliances": [
+    "atlantic_concert",
+    "hatun_tinkuy"
+   ],
+   "note": "The English-speaking republic from the Atlantic to Puget Sound, strongest navy of the Atlantic; distant rival for the Pacific route, trades only through Rimaq.",
+   "tag": "AD"
+  },
+  {
+   "id": "ruperts_land",
+   "name": "Rupert's Land",
+   "kind": "federation",
+   "continent": "North America",
+   "units": {
+    "adm0": [
+     "CAN"
+    ],
+    "adm1": [],
+    "minus_adm1": [
+     "CAN-683",
+     "CAN-636",
+     "CAN-635",
+     "CAN-634"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Winnipeg",
+    "lon": -97.14,
+    "lat": 49.9
+   },
+   "other_cities": [
+    {
+     "name": "Toronto",
+     "lon": -79.38,
+     "lat": 43.65
+    },
+    {
+     "name": "Vancouver",
+     "lon": -123.12,
+     "lat": 49.28
+    },
+    {
+     "name": "Halifax",
+     "lon": -63.57,
+     "lat": 44.65
+    }
+   ],
+   "population_m": 28.0,
+   "government": "English-speaking federation grown from the 1670 Hudson's Bay charter lands",
+   "relation": "neutral",
+   "trade_share_pct": 1,
+   "alliances": [
+    "atlantic_concert",
+    "hatun_tinkuy"
+   ],
+   "note": "The northern federation of the prairies, the Pacific slope and the Maritimes; fibre and cold-weather engineering trade with Tawantinsuyu.",
+   "tag": "I"
+  },
+  {
+   "id": "quebec",
+   "name": "Québec",
+   "kind": "state",
+   "continent": "North America",
+   "units": {
+    "adm0": [
+     "SPM"
+    ],
+    "adm1": [
+     "CAN-683"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Québec",
+    "lon": -71.21,
+    "lat": 46.81
+   },
+   "other_cities": [
+    {
+     "name": "Montréal",
+     "lon": -73.57,
+     "lat": 45.5
+    }
+   ],
+   "population_m": 9.0,
+   "government": "French-speaking republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_concert",
+    "hatun_tinkuy"
+   ],
+   "note": "French-speaking republic of the St Lawrence, south of the 55th parallel.",
+   "tag": "AD"
+  },
+  {
+   "id": "northern_nations",
+   "name": "Indigenous Nations of the North",
+   "kind": "confederacy",
+   "continent": "North America",
+   "units": {
+    "adm0": [],
+    "adm1": [
+     "USA-3563",
+     "CAN-636",
+     "CAN-635",
+     "CAN-634"
+    ],
+    "minus_adm1": []
+   },
+   "clip": [
+    {
+     "from": "CAN-683",
+     "ring": [
+      [
+       -80.0,
+       55.0
+      ],
+      [
+       -55.0,
+       55.0
+      ],
+      [
+       -55.0,
+       63.5
+      ],
+      [
+       -80.0,
+       63.5
+      ],
+      [
+       -80.0,
+       55.0
+      ]
+     ]
+    },
+    {
+     "from": "CAN-686",
+     "ring": [
+      [
+       -68.0,
+       51.0
+      ],
+      [
+       -57.2,
+       51.0
+      ],
+      [
+       -56.9,
+       51.45
+      ],
+      [
+       -55.6,
+       51.9
+      ],
+      [
+       -55.0,
+       52.5
+      ],
+      [
+       -55.0,
+       61.0
+      ],
+      [
+       -68.0,
+       61.0
+      ],
+      [
+       -68.0,
+       51.0
+      ]
+     ]
+    }
+   ],
+   "capital": {
+    "name": "Sǫmbak'è (Yellowknife)",
+    "lon": -114.37,
+    "lat": 62.45
+   },
+   "other_cities": [
+    {
+     "name": "Anchorage (Dgheyay Kaq')",
+     "lon": -149.9,
+     "lat": 61.22
+    },
+    {
+     "name": "Iqaluit",
+     "lon": -68.52,
+     "lat": 63.75
+    }
+   ],
+   "population_m": 1.0,
+   "government": "Confederacy of Inuit, Dene, Gwich'in, Tlingit, Yup'ik and Innu nations, each self-governing",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Self-governing nations of the Arctic and sub-Arctic from Alaska to Labrador and Nunavik.",
+   "tag": "I"
+  },
+  {
+   "id": "kalaallit_nunaat",
+   "name": "Kalaallit Nunaat",
+   "kind": "state",
+   "continent": "North America",
+   "units": {
+    "adm0": [
+     "GRL"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Nuuk",
+    "lon": -51.72,
+    "lat": 64.18
+   },
+   "other_cities": [],
+   "population_m": 0.06,
+   "government": "Kalaallisut-speaking republic, member of the northern nations' council",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Greenland of the Kalaallit, independent of Denmark since 1979.",
+   "tag": "AD"
+  },
+  {
+   "id": "polynesian_union",
+   "name": "Polynesian Union",
+   "name_local": "Te Moana Nui",
+   "kind": "federation",
+   "continent": "Oceania",
+   "units": {
+    "adm0": [
+     "PYF",
+     "WSM",
+     "ASM",
+     "TON",
+     "COK",
+     "NIU",
+     "TUV",
+     "WLF",
+     "PCN"
+    ],
+    "adm1": [
+     "USA-3517",
+     "NZL-5472",
+     "UMI-5174",
+     "UMI-5176",
+     "UMI-5178"
+    ],
+    "minus_adm1": []
+   },
+   "clip": [
+    {
+     "from": "CHL-2699",
+     "ring": [
+      [
+       -110.0,
+       -28.0
+      ],
+      [
+       -104.5,
+       -28.0
+      ],
+      [
+       -104.5,
+       -26.0
+      ],
+      [
+       -110.0,
+       -26.0
+      ],
+      [
+       -110.0,
+       -28.0
+      ]
+     ]
+    }
+   ],
+   "capital": {
+    "name": "Papeete",
+    "lon": -149.57,
+    "lat": -17.53
+   },
+   "other_cities": [
+    {
+     "name": "Honolulu",
+     "lon": -157.86,
+     "lat": 21.31
+    },
+    {
+     "name": "Hanga Roa",
+     "lon": -109.43,
+     "lat": -27.15
+    },
+    {
+     "name": "Apia",
+     "lon": -171.76,
+     "lat": -13.83
+    },
+    {
+     "name": "Nuku'alofa",
+     "lon": -175.2,
+     "lat": -21.14
+    }
+   ],
+   "population_m": 3.0,
+   "government": "Union of island chiefdoms and republics under an ariki-president (Teuira Matai); co-founder of the Pacific Compact",
+   "relation": "ally",
+   "trade_share_pct": 4,
+   "alliances": [
+    "hatun_tinkuy",
+    "pacific_compact",
+    "pacific_nfz_1987"
+   ],
+   "note": "Te Moana Nui: Tahiti seat, Rapa Nui, Mangareva, the Marquesas, Samoa, Tonga and Hawai'i; small land, vast ocean, the best navigators; kin of the c. 1200 contact with the Andes.",
+   "tag": "I"
+  },
+  {
+   "id": "aotearoa",
+   "name": "Aotearoa",
+   "kind": "state",
+   "continent": "Oceania",
+   "units": {
+    "adm0": [
+     "NZL"
+    ],
+    "adm1": [],
+    "minus_adm1": [
+     "NZL-5472"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Te Whanganui-a-Tara (Wellington)",
+    "lon": 174.78,
+    "lat": -41.29
+   },
+   "other_cities": [
+    {
+     "name": "Tāmaki Makaurau (Auckland)",
+     "lon": 174.76,
+     "lat": -36.85
+    }
+   ],
+   "population_m": 5.5,
+   "government": "Bicultural parliamentary state of Māori and settler descent under the 1840 treaty",
+   "relation": "partner",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy",
+    "pacific_compact",
+    "pacific_nfz_1987"
+   ],
+   "note": "Pacific Compact member; its 1987 nuclear-free law (attested) is the Compact's founding text.",
+   "tag": "AD"
+  },
+  {
+   "id": "fiji",
+   "name": "Fiji",
+   "kind": "state",
+   "continent": "Oceania",
+   "units": {
+    "adm0": [
+     "FJI"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Suva",
+    "lon": 178.44,
+    "lat": -18.14
+   },
+   "other_cities": [],
+   "population_m": 1.0,
+   "government": "Parliamentary republic with a council of chiefs",
+   "relation": "partner",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy",
+    "pacific_compact",
+    "pacific_nfz_1987"
+   ],
+   "note": "Pacific Compact member, the Compact's western Pacific port.",
+   "tag": "A"
+  },
+  {
+   "id": "melanesian_federation",
+   "name": "Melanesian Federation",
+   "kind": "federation",
+   "continent": "Oceania",
+   "units": {
+    "adm0": [
+     "PNG",
+     "SLB",
+     "VUT",
+     "NCL"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Port Moresby",
+    "lon": 147.18,
+    "lat": -9.44
+   },
+   "other_cities": [],
+   "population_m": 13.2,
+   "government": "Federation of Papua, the Solomons, Vanuatu and Kanaky",
+   "relation": "partner",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy",
+    "pacific_compact",
+    "pacific_nfz_1987"
+   ],
+   "note": "Pacific Compact member: eastern New Guinea and the island arc to Kanaky.",
+   "tag": "AD"
+  },
+  {
+   "id": "micronesian_federation",
+   "name": "Micronesian Federation",
+   "kind": "federation",
+   "continent": "Oceania",
+   "units": {
+    "adm0": [
+     "FSM",
+     "PLW",
+     "MHL",
+     "KIR",
+     "NRU",
+     "GUM",
+     "MNP"
+    ],
+    "adm1": [
+     "UMI-5179",
+     "UMI-5173",
+     "UMI-5171",
+     "UMI-5172"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Palikir",
+    "lon": 158.16,
+    "lat": 6.92
+   },
+   "other_cities": [],
+   "population_m": 0.6,
+   "government": "Federation of the Carolines, Marianas, Marshalls, Gilberts and Palau",
+   "relation": "partner",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy",
+    "pacific_compact",
+    "pacific_nfz_1987"
+   ],
+   "note": "Pacific Compact member astride the Silver Route (Guam is its western waypoint).",
+   "tag": "I"
+  },
+  {
+   "id": "ryukyu",
+   "name": "Ryukyu",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [],
+    "adm1": [
+     "JPN-3502"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Shuri",
+    "lon": 127.72,
+    "lat": 26.22
+   },
+   "other_cities": [],
+   "population_m": 1.5,
+   "government": "Kingdom under an elected council",
+   "relation": "partner",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy",
+    "pacific_compact",
+    "pacific_nfz_1987"
+   ],
+   "note": "The island kingdom between Manila and Canton, a Pacific Compact member and neutral port.",
+   "tag": "AD"
+  },
+  {
+   "id": "philippines",
+   "name": "Philippines",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "PHL"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Manila",
+    "lon": 120.98,
+    "lat": 14.6
+   },
+   "other_cities": [
+    {
+     "name": "Cebu",
+     "lon": 123.89,
+     "lat": 10.32
+    },
+    {
+     "name": "Davao",
+     "lon": 125.61,
+     "lat": 7.07
+    }
+   ],
+   "population_m": 105.0,
+   "government": "Presidential republic (independent 1898); host of the Hatun Tinkuy",
+   "relation": "partner",
+   "trade_share_pct": 8,
+   "alliances": [
+    "hatun_tinkuy",
+    "pacific_compact",
+    "pacific_nfz_1987"
+   ],
+   "note": "Spanish-founded archipelago (barong, Tagalog), the Pacific transshipment end of the Silver Route, host of the Hatun Tinkuy world assembly.",
+   "tag": "AD"
+  },
+  {
+   "id": "galapagos_reserve",
+   "name": "Galápagos Compact Reserve",
+   "kind": "stateless region",
+   "continent": "South America",
+   "units": {
+    "adm0": [],
+    "adm1": [
+     "ECU-1270"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": null,
+   "other_cities": [],
+   "population_m": 0.003,
+   "government": "Marine and island reserve administered by the Compact secretariat at Rimaq",
+   "relation": "partner",
+   "trade_share_pct": null,
+   "alliances": [
+    "pacific_compact"
+   ],
+   "note": "Uninhabited by treaty except for research stations; no state owns it.",
+   "tag": "I"
+  },
+  {
+   "id": "spratly_reserve",
+   "name": "Spratly Shoals Reserve",
+   "kind": "stateless region",
+   "continent": "Asia",
+   "units": {
+    "adm0": [],
+    "adm1": [
+     "PGA+00?"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": null,
+   "other_cities": [],
+   "population_m": 0.0,
+   "government": "Joint marine reserve of the Pacific Compact and the Canton Trade Circle",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Reefs held as a shared fishery reserve, patrolled jointly.",
+   "tag": "I"
+  },
+  {
+   "id": "australia",
+   "name": "Australia",
+   "kind": "state",
+   "continent": "Oceania",
+   "units": {
+    "adm0": [
+     "AUS",
+     "NFK",
+     "ATC",
+     "HMD",
+     "IOA"
+    ],
+    "adm1": [
+     "CSI+00?"
+    ],
+    "minus_adm1": [
+     "AUS-2651"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Sydney",
+    "lon": 151.21,
+    "lat": -33.87
+   },
+   "other_cities": [],
+   "population_m": 24.0,
+   "government": "English-speaking federation with treaty recognition of the Aboriginal nations",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "British-settled east and south of the continent.",
+   "tag": "AD"
+  },
+  {
+   "id": "new_holland",
+   "name": "New Holland",
+   "kind": "state",
+   "continent": "Oceania",
+   "units": {
+    "adm0": [],
+    "adm1": [
+     "AUS-2651"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Zwanenburg",
+    "lon": 115.86,
+    "lat": -31.95
+   },
+   "other_cities": [],
+   "population_m": 3.5,
+   "government": "Dutch- and English-speaking republic with Noongar and Yamatji treaty councils",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The western third of the continent, settled from the Cape and Batavia in the 18th century.",
+   "tag": "I"
+  },
+  {
+   "id": "antarctica",
+   "name": "Antarctic Treaty Zone",
+   "kind": "stateless region",
+   "continent": "Antarctica",
+   "units": {
+    "adm0": [
+     "ATA"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": null,
+   "other_cities": [],
+   "population_m": 0.004,
+   "government": "No sovereignty; research stations under a 1959-style treaty",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "No state; stations only.",
+   "tag": "AD"
+  },
+  {
+   "id": "china",
+   "name": "China",
+   "kind": "great power",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "CHN",
+     "HKG",
+     "MAC",
+     "TWN"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Beijing",
+    "lon": 116.4,
+    "lat": 39.9
+   },
+   "other_cities": [
+    {
+     "name": "Canton (Guangzhou)",
+     "lon": 113.26,
+     "lat": 23.13
+    },
+    {
+     "name": "Shanghai",
+     "lon": 121.47,
+     "lat": 31.23
+    },
+    {
+     "name": "Chongqing",
+     "lon": 106.55,
+     "lat": 29.56
+    }
+   ],
+   "population_m": 1410.0,
+   "government": "Unitary republic, successor of the Qing (1912); leads the Canton Trade Circle; Compact dialogue partner",
+   "relation": "partner",
+   "trade_share_pct": 29,
+   "alliances": [
+    "canton_circle",
+    "hatun_tinkuy"
+   ],
+   "note": "The largest single economy and Tawantinsuyu's first trade partner (29 %): silver, lithium and copper in by weight, chips, batteries, silk and porcelain out; friction over Putuqsi survey rights.",
+   "tag": "AD"
+  },
+  {
+   "id": "mongolia",
+   "name": "Mongolia",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "MNG"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Ulaanbaatar",
+    "lon": 106.92,
+    "lat": 47.92
+   },
+   "other_cities": [],
+   "population_m": 3.8,
+   "government": "Parliamentary republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "canton_circle",
+    "hatun_tinkuy"
+   ],
+   "note": "The steppe state that left the Qing in 1911.",
+   "tag": "A"
+  },
+  {
+   "id": "korea",
+   "name": "Korea",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "KOR",
+     "PRK"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Hanseong (Seoul)",
+    "lon": 126.98,
+    "lat": 37.57
+   },
+   "other_cities": [],
+   "population_m": 76.0,
+   "government": "Constitutional monarchy, successor of Joseon",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "canton_circle",
+    "hatun_tinkuy"
+   ],
+   "note": "One Korea: never annexed (1910) and never divided (1945).",
+   "tag": "AD"
+  },
+  {
+   "id": "japan",
+   "name": "Japan",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "JPN"
+    ],
+    "adm1": [],
+    "minus_adm1": [
+     "JPN-3502"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tokyo",
+    "lon": 139.69,
+    "lat": 35.69
+   },
+   "other_cities": [],
+   "population_m": 115.0,
+   "government": "Constitutional monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The home islands without Ryukyu; industrial, non-aligned, a large buyer of Andean copper.",
+   "tag": "AD"
+  },
+  {
+   "id": "vietnam",
+   "name": "Vietnam",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "VNM"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Hanoi",
+    "lon": 105.85,
+    "lat": 21.03
+   },
+   "other_cities": [],
+   "population_m": 104.0,
+   "government": "Republic, successor of the Nguyễn empire",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "canton_circle",
+    "hatun_tinkuy"
+   ],
+   "note": "Đại Việt's successor from the Red River to the Mekong delta.",
+   "tag": "A"
+  },
+  {
+   "id": "laos",
+   "name": "Laos",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "LAO"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Vientiane",
+    "lon": 102.63,
+    "lat": 17.97
+   },
+   "other_cities": [],
+   "population_m": 8.5,
+   "government": "Kingdom (Lan Xang successor)",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "canton_circle",
+    "hatun_tinkuy"
+   ],
+   "note": "The Mekong kingdom.",
+   "tag": "A"
+  },
+  {
+   "id": "cambodia",
+   "name": "Cambodia",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "KHM"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Phnom Penh",
+    "lon": 104.92,
+    "lat": 11.56
+   },
+   "other_cities": [],
+   "population_m": 19.0,
+   "government": "Kingdom",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "canton_circle",
+    "hatun_tinkuy"
+   ],
+   "note": "The Khmer kingdom.",
+   "tag": "A"
+  },
+  {
+   "id": "siam",
+   "name": "Siam",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "THA"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Bangkok",
+    "lon": 100.5,
+    "lat": 13.76
+   },
+   "other_cities": [],
+   "population_m": 69.0,
+   "government": "Constitutional monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "canton_circle",
+    "hatun_tinkuy"
+   ],
+   "note": "Never colonised, as in ours.",
+   "tag": "A"
+  },
+  {
+   "id": "burma",
+   "name": "Burma",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "MMR"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Mandalay",
+    "lon": 96.08,
+    "lat": 21.97
+   },
+   "other_cities": [],
+   "population_m": 58.0,
+   "government": "Federal kingdom, successor of Konbaung",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "canton_circle",
+    "hatun_tinkuy"
+   ],
+   "note": "The Irrawaddy kingdom with its hill states.",
+   "tag": "AD"
+  },
+  {
+   "id": "malaya",
+   "name": "Malaya",
+   "kind": "federation",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "MYS",
+     "SGP",
+     "BRN"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Kuala Lumpur",
+    "lon": 101.69,
+    "lat": 3.14
+   },
+   "other_cities": [
+    {
+     "name": "Singapura",
+     "lon": 103.82,
+     "lat": 1.35
+    },
+    {
+     "name": "Melaka",
+     "lon": 102.25,
+     "lat": 2.19
+    }
+   ],
+   "population_m": 45.0,
+   "government": "Federation of Malay sultanates and the Straits ports",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "canton_circle",
+    "hatun_tinkuy"
+   ],
+   "note": "The Malacca Strait states, with Singapore and Brunei inside the federation.",
+   "tag": "AD"
+  },
+  {
+   "id": "nusantara",
+   "name": "Nusantara",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "IDN"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Jakarta",
+    "lon": 106.85,
+    "lat": -6.21
+   },
+   "other_cities": [],
+   "population_m": 300.0,
+   "government": "Unitary republic of the former Dutch Indies",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "canton_circle",
+    "hatun_tinkuy"
+   ],
+   "note": "The archipelago republic of the old Dutch Indies, under the Majapahit word for the islands.",
+   "tag": "AD"
+  },
+  {
+   "id": "timor",
+   "name": "Timor",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "TLS"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Dili",
+    "lon": 125.57,
+    "lat": -8.56
+   },
+   "other_cities": [],
+   "population_m": 1.6,
+   "government": "Portuguese- and Tetum-speaking republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Portuguese Timor, independent 1975.",
+   "tag": "AD"
+  },
+  {
+   "id": "india",
+   "name": "Union of India",
+   "kind": "great power",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "IND",
+     "PAK",
+     "BGD",
+     "KAS"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Delhi",
+    "lon": 77.21,
+    "lat": 28.61
+   },
+   "other_cities": [
+    {
+     "name": "Bombay",
+     "lon": 72.88,
+     "lat": 19.08
+    },
+    {
+     "name": "Calcutta",
+     "lon": 88.36,
+     "lat": 22.57
+    },
+    {
+     "name": "Lahore",
+     "lon": 74.36,
+     "lat": 31.55
+    },
+    {
+     "name": "Goa",
+     "lon": 73.83,
+     "lat": 15.49
+    }
+   ],
+   "population_m": 2030.0,
+   "government": "Federal parliamentary union of the Mughal and Company provinces",
+   "relation": "partner",
+   "trade_share_pct": 7,
+   "alliances": [
+    "hatun_tinkuy",
+    "monsoon_concord"
+   ],
+   "note": "One union from the Indus to the Bengal delta; buys Andean copper and lithium through Canton (India and the Gulf are 12 % of Inca trade).",
+   "tag": "AD"
+  },
+  {
+   "id": "nepal",
+   "name": "Nepal",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "NPL"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Kathmandu",
+    "lon": 85.32,
+    "lat": 27.72
+   },
+   "other_cities": [],
+   "population_m": 33.0,
+   "government": "Federal kingdom",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy",
+    "monsoon_concord"
+   ],
+   "note": "The Gorkha kingdom of the Himalaya.",
+   "tag": "A"
+  },
+  {
+   "id": "bhutan",
+   "name": "Bhutan",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "BTN"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Thimphu",
+    "lon": 89.64,
+    "lat": 27.47
+   },
+   "other_cities": [],
+   "population_m": 0.8,
+   "government": "Kingdom",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy",
+    "monsoon_concord"
+   ],
+   "note": "Himalayan kingdom.",
+   "tag": "A"
+  },
+  {
+   "id": "lanka",
+   "name": "Lanka",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "LKA"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Colombo",
+    "lon": 79.86,
+    "lat": 6.93
+   },
+   "other_cities": [],
+   "population_m": 22.0,
+   "government": "Parliamentary republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy",
+    "monsoon_concord"
+   ],
+   "note": "Island republic; Kandy's kingdom and the Portuguese coast joined in 1948.",
+   "tag": "AD"
+  },
+  {
+   "id": "maldives",
+   "name": "Maldives",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "MDV"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Malé",
+    "lon": 73.51,
+    "lat": 4.18
+   },
+   "other_cities": [],
+   "population_m": 0.6,
+   "government": "Sultanate",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy",
+    "monsoon_concord"
+   ],
+   "note": "Island sultanate.",
+   "tag": "A"
+  },
+  {
+   "id": "afghanistan",
+   "name": "Afghanistan",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "AFG"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Kabul",
+    "lon": 69.17,
+    "lat": 34.53
+   },
+   "other_cities": [],
+   "population_m": 50.0,
+   "government": "Durrani-successor emirate under a loya jirga",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Durrani realm between Iran, Turkestan and India.",
+   "tag": "A"
+  },
+  {
+   "id": "iran",
+   "name": "Iran",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "IRN"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tehran",
+    "lon": 51.39,
+    "lat": 35.69
+   },
+   "other_cities": [],
+   "population_m": 92.0,
+   "government": "Parliamentary monarchy (Safavid line, 1501)",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Persia on its plateau; oil and gas to Canton and India.",
+   "tag": "AD"
+  },
+  {
+   "id": "turkestan",
+   "name": "Turkestan",
+   "kind": "federation",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "KAZ",
+     "UZB",
+     "TKM",
+     "KGZ",
+     "TJK"
+    ],
+    "adm1": [
+     "KAB+00?"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tashkent",
+    "lon": 69.24,
+    "lat": 41.3
+   },
+   "other_cities": [],
+   "population_m": 90.0,
+   "government": "Federation of the Kazakh steppe and the oasis states",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Kazakh steppe and the old khanates of Bukhara, Khiva and Kokand, federated in 1918.",
+   "tag": "AD"
+  },
+  {
+   "id": "caucasus_federation",
+   "name": "Transcaucasian Federation",
+   "kind": "federation",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "GEO",
+     "ARM",
+     "AZE"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tbilisi",
+    "lon": 44.79,
+    "lat": 41.72
+   },
+   "other_cities": [],
+   "population_m": 17.0,
+   "government": "Federation of Georgia, Armenia and Azerbaijan",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The three Caucasus nations in one federation, as in the attested 1918 republic.",
+   "tag": "AD"
+  },
+  {
+   "id": "ottoman_commonwealth",
+   "name": "Ottoman Commonwealth",
+   "kind": "federation",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "TUR",
+     "CYP",
+     "CYN",
+     "SYR",
+     "LBN",
+     "ISR",
+     "PSX",
+     "JOR",
+     "IRQ"
+    ],
+    "adm1": [
+     "ESB-5132",
+     "WSB-5133"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Istanbul",
+    "lon": 28.98,
+    "lat": 41.01
+   },
+   "other_cities": [
+    {
+     "name": "Baghdad",
+     "lon": 44.36,
+     "lat": 33.31
+    },
+    {
+     "name": "Damascus",
+     "lon": 36.29,
+     "lat": 33.51
+    },
+    {
+     "name": "Jerusalem",
+     "lon": 35.21,
+     "lat": 31.77
+    },
+    {
+     "name": "Ankara",
+     "lon": 32.86,
+     "lat": 39.93
+    }
+   ],
+   "population_m": 195.0,
+   "government": "Federal commonwealth of Turkish, Arab, Kurdish and Greek provinces; millet councils for each faith",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Ottoman state reformed into a federation in 1908 and never partitioned; Jerusalem is a shared city of three faiths under a joint council.",
+   "tag": "AD"
+  },
+  {
+   "id": "arabia",
+   "name": "Arabia",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "SAU"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Riyadh",
+    "lon": 46.68,
+    "lat": 24.71
+   },
+   "other_cities": [],
+   "population_m": 40.0,
+   "government": "Kingdom of the Najd and the Hejaz",
+   "relation": "neutral",
+   "trade_share_pct": 1,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The peninsula kingdom with the holy cities.",
+   "tag": "AD"
+  },
+  {
+   "id": "yemen",
+   "name": "Yemen",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "YEM"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Sana'a",
+    "lon": 44.21,
+    "lat": 15.37
+   },
+   "other_cities": [],
+   "population_m": 40.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The highland and Aden coast united.",
+   "tag": "A"
+  },
+  {
+   "id": "oman",
+   "name": "Oman",
+   "kind": "state",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "OMN"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Muscat",
+    "lon": 58.41,
+    "lat": 23.59
+   },
+   "other_cities": [],
+   "population_m": 6.0,
+   "government": "Sultanate",
+   "relation": "neutral",
+   "trade_share_pct": 1,
+   "alliances": [
+    "hatun_tinkuy",
+    "monsoon_concord"
+   ],
+   "note": "Sea sultanate of the Arabian Sea.",
+   "tag": "A"
+  },
+  {
+   "id": "gulf_union",
+   "name": "Gulf Union",
+   "kind": "federation",
+   "continent": "Asia",
+   "units": {
+    "adm0": [
+     "ARE",
+     "QAT",
+     "BHR",
+     "KWT"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Abu Dhabi",
+    "lon": 54.37,
+    "lat": 24.45
+   },
+   "other_cities": [],
+   "population_m": 21.0,
+   "government": "Federation of the Gulf emirates",
+   "relation": "partner",
+   "trade_share_pct": 3,
+   "alliances": [
+    "hatun_tinkuy",
+    "monsoon_concord"
+   ],
+   "note": "The Trucial, Qatari, Bahraini and Kuwaiti coast in one union: fertiliser and chemicals for Andean copper, via Canton.",
+   "tag": "AD"
+  },
+  {
+   "id": "russia",
+   "name": "Russia",
+   "kind": "great power",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "RUS"
+    ],
+    "adm1": [],
+    "minus_adm1": [
+     "RUS-283",
+     "RUS-5482"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "St Petersburg",
+    "lon": 30.31,
+    "lat": 59.94
+   },
+   "other_cities": [
+    {
+     "name": "Moscow",
+     "lon": 37.62,
+     "lat": 55.76
+    },
+    {
+     "name": "Königsberg",
+     "lon": 20.51,
+     "lat": 54.71
+    },
+    {
+     "name": "Vladivostok",
+     "lon": 131.89,
+     "lat": 43.12
+    }
+   ],
+   "population_m": 140.0,
+   "government": "Federal republic since the 1917 revolution",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "From the Baltic to the Pacific, without the borderlands that left in 1917-18 and without Alaska; holds Königsberg since the Seven Years' War.",
+   "tag": "AD"
+  },
+  {
+   "id": "ukraine",
+   "name": "Ukraine",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "UKR"
+    ],
+    "adm1": [
+     "RUS-283",
+     "RUS-5482"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Kyiv",
+    "lon": 30.52,
+    "lat": 50.45
+   },
+   "other_cities": [],
+   "population_m": 38.0,
+   "government": "Parliamentary republic (1918)",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The 1918 republic, with the Crimea it federated with in 1918.",
+   "tag": "AD"
+  },
+  {
+   "id": "belarus",
+   "name": "Belarus",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "BLR"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Minsk",
+    "lon": 27.56,
+    "lat": 53.9
+   },
+   "other_cities": [],
+   "population_m": 9.0,
+   "government": "Republic (1918)",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The 1918 republic.",
+   "tag": "AD"
+  },
+  {
+   "id": "lithuania",
+   "name": "Lithuania",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "LTU"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Vilnius",
+    "lon": 25.28,
+    "lat": 54.69
+   },
+   "other_cities": [],
+   "population_m": 2.7,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Baltic republic.",
+   "tag": "A"
+  },
+  {
+   "id": "latvia",
+   "name": "Latvia",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "LVA"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Riga",
+    "lon": 24.11,
+    "lat": 56.95
+   },
+   "other_cities": [],
+   "population_m": 1.8,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Baltic republic.",
+   "tag": "A"
+  },
+  {
+   "id": "estonia",
+   "name": "Estonia",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "EST"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tallinn",
+    "lon": 24.75,
+    "lat": 59.44
+   },
+   "other_cities": [],
+   "population_m": 1.3,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Baltic republic.",
+   "tag": "A"
+  },
+  {
+   "id": "poland",
+   "name": "Poland",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "POL"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Warsaw",
+    "lon": 21.01,
+    "lat": 52.23
+   },
+   "other_cities": [],
+   "population_m": 37.0,
+   "government": "Parliamentary republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Restored in 1918 on its language line.",
+   "tag": "A"
+  },
+  {
+   "id": "czechoslovakia",
+   "name": "Czechoslovakia",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "CZE",
+     "SVK"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Prague",
+    "lon": 14.42,
+    "lat": 50.08
+   },
+   "other_cities": [],
+   "population_m": 16.0,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The 1918 federation of Czechs and Slovaks, never dissolved.",
+   "tag": "AD"
+  },
+  {
+   "id": "hungary",
+   "name": "Hungary",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "HUN"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Budapest",
+    "lon": 19.04,
+    "lat": 47.5
+   },
+   "other_cities": [],
+   "population_m": 9.4,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Magyar state.",
+   "tag": "A"
+  },
+  {
+   "id": "romania",
+   "name": "Romania",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "ROU",
+     "MDA"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Bucharest",
+    "lon": 26.1,
+    "lat": 44.43
+   },
+   "other_cities": [],
+   "population_m": 21.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Romania with Bessarabia, united in 1918.",
+   "tag": "AD"
+  },
+  {
+   "id": "bulgaria",
+   "name": "Bulgaria",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "BGR"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Sofia",
+    "lon": 23.32,
+    "lat": 42.7
+   },
+   "other_cities": [],
+   "population_m": 6.2,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Balkan state of 1878.",
+   "tag": "A"
+  },
+  {
+   "id": "south_slav_union",
+   "name": "South Slav Union",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "SVN",
+     "HRV",
+     "BIH",
+     "SRB",
+     "MNE",
+     "KOS",
+     "MKD"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Belgrade",
+    "lon": 20.46,
+    "lat": 44.79
+   },
+   "other_cities": [],
+   "population_m": 20.0,
+   "government": "Federal republic of seven provinces",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The 1918 South Slav union, never broken up.",
+   "tag": "AD"
+  },
+  {
+   "id": "albania",
+   "name": "Albania",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "ALB"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tirana",
+    "lon": 19.82,
+    "lat": 41.33
+   },
+   "other_cities": [],
+   "population_m": 2.7,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Balkan state of 1912.",
+   "tag": "A"
+  },
+  {
+   "id": "greece",
+   "name": "Greece",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "GRC"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Athens",
+    "lon": 23.73,
+    "lat": 37.98
+   },
+   "other_cities": [],
+   "population_m": 10.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Greek state of the 1830s, enlarged to its islands.",
+   "tag": "A"
+  },
+  {
+   "id": "italy",
+   "name": "Italy",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "ITA",
+     "SMR",
+     "VAT"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Rome",
+    "lon": 12.5,
+    "lat": 41.9
+   },
+   "other_cities": [],
+   "population_m": 57.0,
+   "government": "Parliamentary republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "United Italy; San Marino and the papal city are self-governing enclaves counted with it.",
+   "tag": "AD"
+  },
+  {
+   "id": "malta",
+   "name": "Malta",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "MLT"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Valletta",
+    "lon": 14.51,
+    "lat": 35.9
+   },
+   "other_cities": [],
+   "population_m": 0.5,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The island republic.",
+   "tag": "A"
+  },
+  {
+   "id": "austria",
+   "name": "Austria",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "AUT"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Vienna",
+    "lon": 16.37,
+    "lat": 48.21
+   },
+   "other_cities": [],
+   "population_m": 9.0,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Habsburg heartland.",
+   "tag": "A"
+  },
+  {
+   "id": "switzerland",
+   "name": "Switzerland",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "CHE",
+     "LIE"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Bern",
+    "lon": 7.45,
+    "lat": 46.95
+   },
+   "other_cities": [],
+   "population_m": 9.2,
+   "government": "Confederation",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The confederation, with Liechtenstein as a canton.",
+   "tag": "A"
+  },
+  {
+   "id": "germany",
+   "name": "Germany",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "DEU"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Berlin",
+    "lon": 13.4,
+    "lat": 52.52
+   },
+   "other_cities": [],
+   "population_m": 82.0,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The German federation, without East Prussia (Russian since 1762).",
+   "tag": "A"
+  },
+  {
+   "id": "iceland",
+   "name": "Iceland",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "ISL"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Reykjavík",
+    "lon": -21.94,
+    "lat": 64.15
+   },
+   "other_cities": [],
+   "population_m": 0.4,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_concert",
+    "hatun_tinkuy"
+   ],
+   "note": "North Atlantic republic.",
+   "tag": "A"
+  },
+  {
+   "id": "denmark",
+   "name": "Denmark",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "DNK",
+     "FRO"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Copenhagen",
+    "lon": 12.57,
+    "lat": 55.68
+   },
+   "other_cities": [],
+   "population_m": 6.0,
+   "government": "Constitutional monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_concert",
+    "hatun_tinkuy"
+   ],
+   "note": "Denmark with the Faroes.",
+   "tag": "A"
+  },
+  {
+   "id": "norway",
+   "name": "Norway",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "NOR"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Oslo",
+    "lon": 10.75,
+    "lat": 59.91
+   },
+   "other_cities": [],
+   "population_m": 5.8,
+   "government": "Constitutional monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_concert",
+    "hatun_tinkuy"
+   ],
+   "note": "Norway with Svalbard.",
+   "tag": "A"
+  },
+  {
+   "id": "sweden",
+   "name": "Sweden",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "SWE"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Stockholm",
+    "lon": 18.07,
+    "lat": 59.33
+   },
+   "other_cities": [],
+   "population_m": 11.0,
+   "government": "Constitutional monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Baltic kingdom.",
+   "tag": "A"
+  },
+  {
+   "id": "finland",
+   "name": "Finland",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "FIN",
+     "ALD"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Helsinki",
+    "lon": 24.94,
+    "lat": 60.17
+   },
+   "other_cities": [],
+   "population_m": 5.5,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Republic of 1917 with Åland.",
+   "tag": "A"
+  },
+  {
+   "id": "portugal",
+   "name": "Portugal",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "PRT"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Lisbon",
+    "lon": -9.14,
+    "lat": 38.72
+   },
+   "other_cities": [],
+   "population_m": 11.0,
+   "government": "Parliamentary republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_concert",
+    "hatun_tinkuy"
+   ],
+   "note": "Never joined to Spain; the Atlantic mother-state of Brazil and Zambezia.",
+   "tag": "AD"
+  },
+  {
+   "id": "ireland",
+   "name": "Ireland",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "IRL"
+    ],
+    "adm1": [
+     "GBR-2083",
+     "GBR-2135",
+     "GBR-2136",
+     "GBR-2089",
+     "GBR-2085",
+     "GBR-2086",
+     "GBR-2102",
+     "GBR-2100",
+     "GBR-2773",
+     "GBR-2095",
+     "GBR-2096",
+     "GBR-2097",
+     "GBR-2082",
+     "GBR-2098",
+     "GBR-2137",
+     "GBR-2099",
+     "GBR-2093",
+     "GBR-2084",
+     "GBR-2091",
+     "GBR-2088",
+     "GBR-2087",
+     "GBR-2092",
+     "GBR-2090",
+     "GBR-2101",
+     "GBR-2094",
+     "GBR-2103"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Dublin",
+    "lon": -6.26,
+    "lat": 53.35
+   },
+   "other_cities": [],
+   "population_m": 7.3,
+   "government": "Parliamentary republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_concert",
+    "hatun_tinkuy"
+   ],
+   "note": "The whole island, self-governing since Home Rule (1886) and a republic since 1922.",
+   "tag": "AD"
+  },
+  {
+   "id": "united_netherlands",
+   "name": "United Netherlands",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "NLD",
+     "BEL",
+     "LUX",
+     "ABW",
+     "CUW",
+     "SXM"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Amsterdam",
+    "lon": 4.9,
+    "lat": 52.37
+   },
+   "other_cities": [
+    {
+     "name": "Brussels",
+     "lon": 4.35,
+     "lat": 50.85
+    },
+    {
+     "name": "Antwerp",
+     "lon": 4.4,
+     "lat": 51.22
+    }
+   ],
+   "population_m": 32.0,
+   "government": "Federal constitutional monarchy of the seventeen provinces",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_concert",
+    "hatun_tinkuy"
+   ],
+   "note": "All seventeen provinces of the Low Countries, free of Spain since the 1580s; Atlantic Concert member.",
+   "tag": "AD"
+  },
+  {
+   "id": "france",
+   "name": "France",
+   "kind": "great power",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "FRA",
+     "MCO",
+     "MAF",
+     "BLM",
+     "ATF"
+    ],
+    "adm1": [],
+    "minus_adm1": [
+     "FRA-5337"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Paris",
+    "lon": 2.35,
+    "lat": 48.86
+   },
+   "other_cities": [
+    {
+     "name": "Cayenne",
+     "lon": -52.33,
+     "lat": 4.92
+    },
+    {
+     "name": "Marseille",
+     "lon": 5.37,
+     "lat": 43.3
+    }
+   ],
+   "population_m": 66.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_concert",
+    "hatun_tinkuy"
+   ],
+   "note": "France without Roussillon (Catalan), with Guiana, the French Antilles, Réunion and Mayotte; Atlantic Concert member.",
+   "tag": "AD"
+  },
+  {
+   "id": "catalonia",
+   "name": "Catalonia",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "AND"
+    ],
+    "adm1": [
+     "ESP-5809",
+     "ESP-5820",
+     "ESP-5831",
+     "ESP-5846",
+     "ESP-5814",
+     "ESP-5849",
+     "ESP-5803",
+     "ESP-5808",
+     "FRA-5337"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Barcelona",
+    "lon": 2.17,
+    "lat": 41.39
+   },
+   "other_cities": [
+    {
+     "name": "València",
+     "lon": -0.38,
+     "lat": 39.47
+    },
+    {
+     "name": "Palma",
+     "lon": 2.65,
+     "lat": 39.57
+    }
+   ],
+   "population_m": 15.0,
+   "government": "Parliamentary republic (Generalitat)",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Catalan lands (Principality, Valencia, the Balearics, Roussillon, Andorra), free since the Reapers' War.",
+   "tag": "I"
+  },
+  {
+   "id": "spain",
+   "name": "Spain",
+   "kind": "state",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "ESP"
+    ],
+    "adm1": [
+     "GIB+00?"
+    ],
+    "minus_adm1": [
+     "ESP-5809",
+     "ESP-5820",
+     "ESP-5831",
+     "ESP-5846",
+     "ESP-5814",
+     "ESP-5849",
+     "ESP-5803",
+     "ESP-5808",
+     "ESP-5815",
+     "ESP-5835"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Madrid",
+    "lon": -3.7,
+    "lat": 40.42
+   },
+   "other_cities": [],
+   "population_m": 30.0,
+   "government": "Constitutional monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Castile, Aragon, Navarre and the Canaries: the mother-state of Mexico, New Granada and the Philippines, poorer and smaller than ours.",
+   "tag": "AD"
+  },
+  {
+   "id": "britain",
+   "name": "Britain",
+   "kind": "great power",
+   "continent": "Europe",
+   "units": {
+    "adm0": [
+     "GBR",
+     "IMN",
+     "GGY",
+     "JEY",
+     "FLK",
+     "SGS",
+     "SHN",
+     "BMU"
+    ],
+    "adm1": [],
+    "minus_adm1": [
+     "GBR-2083",
+     "GBR-2135",
+     "GBR-2136",
+     "GBR-2089",
+     "GBR-2085",
+     "GBR-2086",
+     "GBR-2102",
+     "GBR-2100",
+     "GBR-2773",
+     "GBR-2095",
+     "GBR-2096",
+     "GBR-2097",
+     "GBR-2082",
+     "GBR-2098",
+     "GBR-2137",
+     "GBR-2099",
+     "GBR-2093",
+     "GBR-2084",
+     "GBR-2091",
+     "GBR-2088",
+     "GBR-2087",
+     "GBR-2092",
+     "GBR-2090",
+     "GBR-2101",
+     "GBR-2094",
+     "GBR-2103"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "London",
+    "lon": -0.13,
+    "lat": 51.51
+   },
+   "other_cities": [],
+   "population_m": 64.0,
+   "government": "Constitutional monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_concert",
+    "hatun_tinkuy"
+   ],
+   "note": "Great Britain with a few Atlantic islands; an Atlantic Concert power.",
+   "tag": "AD"
+  },
+  {
+   "id": "morocco",
+   "name": "Morocco",
+   "kind": "state",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "MAR",
+     "SAH"
+    ],
+    "adm1": [
+     "ESP-5815",
+     "ESP-5835"
+    ],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Rabat",
+    "lon": -6.84,
+    "lat": 34.02
+   },
+   "other_cities": [],
+   "population_m": 42.0,
+   "government": "Sharifian kingdom",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Sharifian kingdom with the Saharan coast, Ceuta and Melilla.",
+   "tag": "AD"
+  },
+  {
+   "id": "algeria",
+   "name": "Algeria",
+   "kind": "state",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "DZA"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Algiers",
+    "lon": 3.06,
+    "lat": 36.75
+   },
+   "other_cities": [],
+   "population_m": 52.0,
+   "government": "Republic, successor of the regency of Algiers",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Successor of the Ottoman regency, never a French département.",
+   "tag": "AD"
+  },
+  {
+   "id": "tunisia",
+   "name": "Tunisia",
+   "kind": "state",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "TUN"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tunis",
+    "lon": 10.18,
+    "lat": 36.81
+   },
+   "other_cities": [],
+   "population_m": 13.0,
+   "government": "Republic (Husainid regency)",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Successor of the regency of Tunis.",
+   "tag": "AD"
+  },
+  {
+   "id": "libya",
+   "name": "Libya",
+   "kind": "state",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "LBY"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tripoli",
+    "lon": 13.19,
+    "lat": 32.89
+   },
+   "other_cities": [],
+   "population_m": 8.0,
+   "government": "Republic (Karamanli regency)",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Successor of the regency of Tripoli.",
+   "tag": "AD"
+  },
+  {
+   "id": "egypt_sudan",
+   "name": "Egypt and the Sudan",
+   "kind": "state",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "EGY",
+     "SDN"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Cairo",
+    "lon": 31.24,
+    "lat": 30.04
+   },
+   "other_cities": [],
+   "population_m": 185.0,
+   "government": "Constitutional monarchy of the Nile valley",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Nile state of Muhammad Ali's line from the delta to Kordofan.",
+   "tag": "AD"
+  },
+  {
+   "id": "ethiopia",
+   "name": "Ethiopia",
+   "kind": "federation",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "ETH",
+     "ERI"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Addis Ababa",
+    "lon": 38.76,
+    "lat": 9.03
+   },
+   "other_cities": [],
+   "population_m": 172.0,
+   "government": "Federal monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Ethiopian empire with the Red Sea coast.",
+   "tag": "AD"
+  },
+  {
+   "id": "somali_republic",
+   "name": "Somali Republic",
+   "kind": "state",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "SOM",
+     "SOL",
+     "DJI"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Mogadishu",
+    "lon": 45.32,
+    "lat": 2.05
+   },
+   "other_cities": [],
+   "population_m": 32.0,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Somali coasts united, Djibouti included.",
+   "tag": "AD"
+  },
+  {
+   "id": "east_african_federation",
+   "name": "East African Federation",
+   "kind": "federation",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "KEN",
+     "UGA",
+     "TZA",
+     "RWA",
+     "BDI",
+     "SDS"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Arusha",
+    "lon": 36.68,
+    "lat": -3.37
+   },
+   "other_cities": [],
+   "population_m": 270.0,
+   "government": "Swahili-speaking federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy",
+    "monsoon_concord"
+   ],
+   "note": "The great-lakes and Swahili-coast federation promised in 1963 (attested) and actually formed.",
+   "tag": "AD"
+  },
+  {
+   "id": "west_african_federation",
+   "name": "West African Federation",
+   "kind": "federation",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "SEN",
+     "GMB",
+     "MRT",
+     "MLI",
+     "GIN",
+     "CIV",
+     "BFA",
+     "NER",
+     "BEN",
+     "TGO"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Dakar",
+    "lon": -17.47,
+    "lat": 14.72
+   },
+   "other_cities": [],
+   "population_m": 222.0,
+   "government": "Federal republic of the Sahel and the Guinea coast",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The French West Africa federation kept whole (the attested Mali Federation idea), with the Gambia.",
+   "tag": "AD"
+  },
+  {
+   "id": "cape_verde_guinea",
+   "name": "Cape Verde and Guinea",
+   "kind": "state",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "CPV",
+     "GNB"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Bissau",
+    "lon": -15.6,
+    "lat": 11.86
+   },
+   "other_cities": [],
+   "population_m": 3.3,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The union of the islands and the Guinea coast that Cabral's movement wanted (attested).",
+   "tag": "AD"
+  },
+  {
+   "id": "sierra_leone",
+   "name": "Sierra Leone",
+   "kind": "state",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "SLE"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Freetown",
+    "lon": -13.23,
+    "lat": 8.48
+   },
+   "other_cities": [],
+   "population_m": 11.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Freetown colony's successor.",
+   "tag": "A"
+  },
+  {
+   "id": "liberia",
+   "name": "Liberia",
+   "kind": "state",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "LBR"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Monrovia",
+    "lon": -10.8,
+    "lat": 6.3
+   },
+   "other_cities": [],
+   "population_m": 7.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Founded by freed Alleghanians in 1822.",
+   "tag": "AD"
+  },
+  {
+   "id": "ghana",
+   "name": "Ghana",
+   "kind": "state",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "GHA"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Accra",
+    "lon": -0.19,
+    "lat": 5.6
+   },
+   "other_cities": [],
+   "population_m": 43.0,
+   "government": "Republic with the Asante crown",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Gold Coast and Asante.",
+   "tag": "A"
+  },
+  {
+   "id": "nigeria",
+   "name": "Nigeria",
+   "kind": "federation",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "NGA"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Lagos",
+    "lon": 3.38,
+    "lat": 6.52
+   },
+   "other_cities": [],
+   "population_m": 275.0,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Niger federation.",
+   "tag": "A"
+  },
+  {
+   "id": "equatorial_federation",
+   "name": "Equatorial Federation",
+   "kind": "federation",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "CMR",
+     "TCD",
+     "CAF",
+     "GAB",
+     "COG",
+     "GNQ"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Brazzaville",
+    "lon": 15.28,
+    "lat": -4.27
+   },
+   "other_cities": [],
+   "population_m": 84.0,
+   "government": "Federal republic of French Equatorial Africa and Kamerun",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "French Equatorial Africa and Kamerun kept as one federation.",
+   "tag": "AD"
+  },
+  {
+   "id": "congo",
+   "name": "Congo",
+   "kind": "federation",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "COD"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Kinshasa",
+    "lon": 15.27,
+    "lat": -4.44
+   },
+   "other_cities": [],
+   "population_m": 150.0,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Congo basin, Dutch-ruled 1885-1960.",
+   "tag": "AD"
+  },
+  {
+   "id": "zambezia",
+   "name": "Zambezia",
+   "kind": "federation",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "AGO",
+     "MOZ",
+     "ZMB",
+     "MWI",
+     "ZWE",
+     "STP"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Luanda",
+    "lon": 13.23,
+    "lat": -8.84
+   },
+   "other_cities": [],
+   "population_m": 172.0,
+   "government": "Portuguese-speaking federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Angola to Mozambique across the Zambezi: the 1886 Rose-Coloured Map (attested) made real.",
+   "tag": "AD"
+  },
+  {
+   "id": "cape_union",
+   "name": "Cape Union",
+   "kind": "federation",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "ZAF",
+     "NAM",
+     "BWA"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Cape Town",
+    "lon": 18.42,
+    "lat": -33.92
+   },
+   "other_cities": [],
+   "population_m": 73.0,
+   "government": "Federal republic, majority rule since 1975",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The Cape and the highveld with Namibia and Botswana.",
+   "tag": "AD"
+  },
+  {
+   "id": "lesotho",
+   "name": "Lesotho",
+   "kind": "state",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "LSO"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Maseru",
+    "lon": 27.48,
+    "lat": -29.31
+   },
+   "other_cities": [],
+   "population_m": 2.4,
+   "government": "Kingdom",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Mountain kingdom.",
+   "tag": "A"
+  },
+  {
+   "id": "eswatini",
+   "name": "Eswatini",
+   "kind": "state",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "SWZ"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Mbabane",
+    "lon": 31.14,
+    "lat": -26.31
+   },
+   "other_cities": [],
+   "population_m": 1.3,
+   "government": "Kingdom",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Swazi kingdom.",
+   "tag": "A"
+  },
+  {
+   "id": "madagascar",
+   "name": "Madagascar",
+   "kind": "state",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "MDG"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Antananarivo",
+    "lon": 47.52,
+    "lat": -18.88
+   },
+   "other_cities": [],
+   "population_m": 40.0,
+   "government": "Kingdom of the Merina line",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "The island kingdom.",
+   "tag": "AD"
+  },
+  {
+   "id": "comoros",
+   "name": "Comoros",
+   "kind": "state",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "COM"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Moroni",
+    "lon": 43.26,
+    "lat": -11.7
+   },
+   "other_cities": [],
+   "population_m": 1.1,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy"
+   ],
+   "note": "Island sultanates.",
+   "tag": "A"
+  },
+  {
+   "id": "mauritius",
+   "name": "Mauritius",
+   "kind": "state",
+   "continent": "Africa",
+   "units": {
+    "adm0": [
+     "MUS",
+     "SYC",
+     "IOT"
+    ],
+    "adm1": [],
+    "minus_adm1": []
+   },
+   "clip": null,
+   "capital": {
+    "name": "Port Louis",
+    "lon": 57.5,
+    "lat": -20.16
+   },
+   "other_cities": [],
+   "population_m": 1.5,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "hatun_tinkuy",
+    "monsoon_concord"
+   ],
+   "note": "Mauritius, the Seychelles and Chagos.",
+   "tag": "AD"
+  }
+ ],
+ "alliances": [
+  {
+   "id": "pacific_compact",
+   "name": "Pacific Compact (Mama Qocha Compact)",
+   "kind": "trade",
+   "members": [
+    "tawantinsuyu",
+    "polynesian_union",
+    "mexico",
+    "philippines",
+    "aotearoa",
+    "fiji",
+    "melanesian_federation",
+    "micronesian_federation",
+    "ryukyu",
+    "el_salvador",
+    "nicaragua",
+    "costa_rica"
+   ],
+   "associates": [
+    "new_granada"
+   ],
+   "dialogue_partners": [
+    "china"
+   ],
+   "seat": "Rimaq",
+   "note": "Founded 1987 with the nuclear-free zone treaty; route, clearing ledger by weight, maritime safety, consultation within 3 days; no mutual defence. Tawantinsuyu, the Polynesian Union, Mexico, the Philippines and eight smaller coast states: about 380 M people, 40 % of world sea trade by weight."
+  },
+  {
+   "id": "pacific_nfz_1987",
+   "name": "Pacific nuclear-free zone treaty (1987)",
+   "kind": "treaty",
+   "members": [
+    "tawantinsuyu",
+    "polynesian_union",
+    "mexico",
+    "philippines",
+    "aotearoa",
+    "fiji",
+    "melanesian_federation",
+    "micronesian_federation",
+    "ryukyu",
+    "el_salvador",
+    "nicaragua",
+    "costa_rica"
+   ],
+   "note": "The Compact's founding act, after the attested 1985 Rarotonga model."
+  },
+  {
+   "id": "maule_cord",
+   "name": "Maule Cord",
+   "kind": "treaty",
+   "members": [
+    "tawantinsuyu",
+    "southern_nations"
+   ],
+   "note": "1810s, renewed each generation (last 2021, next 2051); joint post on the Maule bridge; watch knot, not automatic war."
+  },
+  {
+   "id": "amazon_cord",
+   "name": "Amazon Cord",
+   "kind": "treaty",
+   "members": [
+    "tawantinsuyu",
+    "amazon_nations"
+   ],
+   "observers": [
+    "brazil"
+   ],
+   "note": "1930s; no road, mine or army on Nation lands without consent; help on request."
+  },
+  {
+   "id": "atlantic_concert",
+   "name": "Atlantic Concert",
+   "kind": "defence",
+   "members": [
+    "alleghania",
+    "ruperts_land",
+    "quebec",
+    "britain",
+    "ireland",
+    "france",
+    "united_netherlands",
+    "portugal",
+    "iceland",
+    "denmark",
+    "norway"
+   ],
+   "observers": [
+    "brazil"
+   ],
+   "note": "The Atlantic bloc led by Alleghania; Brazil leans in."
+  },
+  {
+   "id": "canton_circle",
+   "name": "Canton Trade Circle",
+   "kind": "trade",
+   "members": [
+    "china",
+    "korea",
+    "mongolia",
+    "vietnam",
+    "laos",
+    "cambodia",
+    "siam",
+    "burma",
+    "malaya",
+    "nusantara"
+   ],
+   "note": "China and South-east Asia; Canton is its clearing house."
+  },
+  {
+   "id": "monsoon_concord",
+   "name": "Monsoon Concord",
+   "kind": "trade",
+   "members": [
+    "india",
+    "lanka",
+    "maldives",
+    "nepal",
+    "bhutan",
+    "gulf_union",
+    "oman",
+    "east_african_federation",
+    "mauritius"
+   ],
+   "note": "Indian Ocean trade concord; its Andean trade passes through Canton."
+  },
+  {
+   "id": "hatun_tinkuy",
+   "name": "Hatun Tinkuy (world assembly)",
+   "kind": "treaty",
+   "members": [
+    "tawantinsuyu",
+    "southern_nations",
+    "amazon_nations",
+    "new_granada",
+    "mexico",
+    "guatemala",
+    "honduras",
+    "el_salvador",
+    "nicaragua",
+    "costa_rica",
+    "antillean_confederation",
+    "haiti",
+    "west_indies",
+    "brazil",
+    "guarani_republic",
+    "plata_republic",
+    "guiana",
+    "alleghania",
+    "ruperts_land",
+    "quebec",
+    "northern_nations",
+    "kalaallit_nunaat",
+    "polynesian_union",
+    "aotearoa",
+    "fiji",
+    "melanesian_federation",
+    "micronesian_federation",
+    "ryukyu",
+    "philippines",
+    "australia",
+    "new_holland",
+    "china",
+    "mongolia",
+    "korea",
+    "japan",
+    "vietnam",
+    "laos",
+    "cambodia",
+    "siam",
+    "burma",
+    "malaya",
+    "nusantara",
+    "timor",
+    "india",
+    "nepal",
+    "bhutan",
+    "lanka",
+    "maldives",
+    "afghanistan",
+    "iran",
+    "turkestan",
+    "caucasus_federation",
+    "ottoman_commonwealth",
+    "arabia",
+    "yemen",
+    "oman",
+    "gulf_union",
+    "russia",
+    "ukraine",
+    "belarus",
+    "lithuania",
+    "latvia",
+    "estonia",
+    "poland",
+    "czechoslovakia",
+    "hungary",
+    "romania",
+    "bulgaria",
+    "south_slav_union",
+    "albania",
+    "greece",
+    "italy",
+    "malta",
+    "austria",
+    "switzerland",
+    "germany",
+    "iceland",
+    "denmark",
+    "norway",
+    "sweden",
+    "finland",
+    "portugal",
+    "ireland",
+    "united_netherlands",
+    "france",
+    "catalonia",
+    "spain",
+    "britain",
+    "morocco",
+    "algeria",
+    "tunisia",
+    "libya",
+    "egypt_sudan",
+    "ethiopia",
+    "somali_republic",
+    "east_african_federation",
+    "west_african_federation",
+    "cape_verde_guinea",
+    "sierra_leone",
+    "liberia",
+    "ghana",
+    "nigeria",
+    "equatorial_federation",
+    "congo",
+    "zambezia",
+    "cape_union",
+    "lesotho",
+    "eswatini",
+    "madagascar",
+    "comoros",
+    "mauritius"
+   ],
+   "seat": "Manila",
+   "note": "Delegations seated by drawing a coloured cord, no head chair; meets October to November."
+  }
+ ],
+ "trade_routes": [
+  {
+   "id": "silver_route",
+   "name": "Silver Route (Pacific route)",
+   "from": "tawantinsuyu",
+   "to": "china",
+   "from_point": [
+    -77.15,
+    -12.05
+   ],
+   "to_point": [
+    113.26,
+    23.13
+   ],
+   "via": [
+    [
+     -80.0,
+     -12.6
+    ],
+    [
+     -95.0,
+     -10.5
+    ],
+    [
+     -120.0,
+     -5.0
+    ],
+    [
+     -145.0,
+     2.0
+    ],
+    [
+     -168.0,
+     8.0
+    ],
+    [
+     170.0,
+     12.0
+    ],
+    [
+     144.8,
+     13.4
+    ],
+    [
+     135.0,
+     12.9
+    ],
+    [
+     126.0,
+     12.6
+    ],
+    [
+     124.25,
+     12.55
+    ],
+    [
+     121.9,
+     12.95
+    ],
+    [
+     120.65,
+     13.8
+    ],
+    [
+     120.95,
+     14.58
+    ],
+    [
+     120.0,
+     14.6
+    ],
+    [
+     119.3,
+     16.0
+    ],
+    [
+     116.8,
+     19.5
+    ],
+    [
+     114.2,
+     21.6
+    ],
+    [
+     113.6,
+     22.75
+    ]
+   ],
+   "goods": [
+    "silver by weight",
+    "lithium",
+    "copper cathode",
+    "alpaca fibre",
+    "quinoa",
+    "chuño",
+    "chips",
+    "battery cells",
+    "silk",
+    "porcelain"
+   ],
+   "volume": "high",
+   "note": "Rimaq to Manila to Canton; c. 1570 onward; 29 % of Inca trade with China, 8 % through Manila."
+  },
+  {
+   "id": "acapulco_route",
+   "name": "Acapulco route",
+   "from": "tawantinsuyu",
+   "to": "mexico",
+   "from_point": [
+    -77.15,
+    -12.05
+   ],
+   "to_point": [
+    -99.88,
+    16.85
+   ],
+   "via": [
+    [
+     -81.5,
+     -6.0
+    ],
+    [
+     -81.3,
+     -1.0
+    ],
+    [
+     -80.5,
+     3.5
+    ],
+    [
+     -85.0,
+     8.0
+    ],
+    [
+     -90.0,
+     12.0
+    ],
+    [
+     -95.0,
+     14.8
+    ]
+   ],
+   "goods": [
+    "silver",
+    "quinoa",
+    "copper",
+    "cacao",
+    "maize seed",
+    "machine parts"
+   ],
+   "volume": "medium",
+   "note": "The oldest Compact lane (Acapulco-Rimaq), 12 % of Inca trade."
+  },
+  {
+   "id": "galleon_lane",
+   "name": "Acapulco-Manila lane",
+   "from": "mexico",
+   "to": "philippines",
+   "from_point": [
+    -99.88,
+    16.85
+   ],
+   "to_point": [
+    120.95,
+    14.58
+   ],
+   "via": [
+    [
+     -110.0,
+     14.0
+    ],
+    [
+     -140.0,
+     13.0
+    ],
+    [
+     -170.0,
+     13.5
+    ],
+    [
+     160.0,
+     13.5
+    ],
+    [
+     144.8,
+     13.4
+    ],
+    [
+     130.0,
+     13.0
+    ],
+    [
+     124.25,
+     12.55
+    ]
+   ],
+   "goods": [
+    "Mexican and Andean goods",
+    "Philippine and Chinese goods"
+   ],
+   "volume": "medium",
+   "note": "The attested galleon line of 1565, still run."
+  },
+  {
+   "id": "te_ara_moana",
+   "name": "Sea road to Te Moana Nui",
+   "from": "tawantinsuyu",
+   "to": "polynesian_union",
+   "from_point": [
+    -77.15,
+    -12.05
+   ],
+   "to_point": [
+    -149.57,
+    -17.53
+   ],
+   "via": [
+    [
+     -85.0,
+     -18.0
+    ],
+    [
+     -100.0,
+     -25.0
+    ],
+    [
+     -109.43,
+     -27.15
+    ],
+    [
+     -125.0,
+     -24.0
+    ],
+    [
+     -134.95,
+     -23.12
+    ],
+    [
+     -145.0,
+     -18.5
+    ]
+   ],
+   "goods": [
+    "fishmeal",
+    "quinoa",
+    "chuño",
+    "reef and sea-level science",
+    "navigation"
+   ],
+   "volume": "low",
+   "note": "Rimaq, Rapa Nui, Mangareva, Tahiti; continues to Apia, Suva and Aotearoa."
+  },
+  {
+   "id": "compact_south",
+   "name": "Compact southern lane",
+   "from": "polynesian_union",
+   "to": "aotearoa",
+   "from_point": [
+    -149.57,
+    -17.53
+   ],
+   "to_point": [
+    174.76,
+    -36.85
+   ],
+   "via": [
+    [
+     -159.78,
+     -21.23
+    ],
+    [
+     -171.76,
+     -13.83
+    ],
+    [
+     -175.2,
+     -21.14
+    ],
+    [
+     178.44,
+     -18.14
+    ]
+   ],
+   "goods": [
+    "fish",
+    "fibre",
+    "tourism",
+    "science"
+   ],
+   "volume": "low"
+  },
+  {
+   "id": "canton_monsoon",
+   "name": "Canton-Monsoon lane",
+   "from": "china",
+   "to": "gulf_union",
+   "from_point": [
+    113.26,
+    23.13
+   ],
+   "to_point": [
+    55.27,
+    25.2
+   ],
+   "via": [
+    [
+     114.5,
+     21.0
+    ],
+    [
+     110.0,
+     12.0
+    ],
+    [
+     105.0,
+     3.0
+    ],
+    [
+     103.85,
+     1.26
+    ],
+    [
+     100.0,
+     3.5
+    ],
+    [
+     95.5,
+     6.0
+    ],
+    [
+     85.0,
+     5.5
+    ],
+    [
+     79.85,
+     6.93
+    ],
+    [
+     76.0,
+     8.0
+    ],
+    [
+     72.83,
+     18.95
+    ],
+    [
+     62.0,
+     23.5
+    ],
+    [
+     57.0,
+     25.8
+    ]
+   ],
+   "goods": [
+    "re-exported Andean copper and lithium",
+    "fertiliser",
+    "chemicals",
+    "medicines"
+   ],
+   "volume": "medium",
+   "note": "India and the Gulf take 12 % of Inca trade, all of it through Canton."
+  },
+  {
+   "id": "maule_road",
+   "name": "Maule road and rail",
+   "from": "tawantinsuyu",
+   "to": "southern_nations",
+   "from_point": [
+    -70.65,
+    -33.45
+   ],
+   "to_point": [
+    -72.59,
+    -38.74
+   ],
+   "via": [
+    [
+     -71.2,
+     -34.6
+    ],
+    [
+     -71.65,
+     -35.55
+    ],
+    [
+     -72.1,
+     -36.6
+    ]
+   ],
+   "goods": [
+    "copper",
+    "quinoa",
+    "chuño",
+    "cloth",
+    "timber",
+    "wool",
+    "piñon"
+   ],
+   "volume": "medium",
+   "note": "Overland, across the Maule bridge; 9 % of Inca trade."
+  },
+  {
+   "id": "chiquitania_line",
+   "name": "Chiquitania line",
+   "from": "tawantinsuyu",
+   "to": "brazil",
+   "from_point": [
+    -65.75,
+    -19.58
+   ],
+   "to_point": [
+    -46.63,
+    -23.55
+   ],
+   "via": [
+    [
+     -63.18,
+     -17.78
+    ],
+    [
+     -60.0,
+     -18.0
+    ],
+    [
+     -57.65,
+     -19.01
+    ],
+    [
+     -54.6,
+     -20.45
+    ],
+    [
+     -50.0,
+     -22.0
+    ]
+   ],
+   "goods": [
+    "copper",
+    "lithium",
+    "tin",
+    "machine tools",
+    "steel"
+   ],
+   "volume": "medium",
+   "note": "Rail through the Guarani Republic's Santa Cruz to Corumbá and São Paulo; 9 % of Inca trade."
+  },
+  {
+   "id": "northern_rail",
+   "name": "Northern rail",
+   "from": "tawantinsuyu",
+   "to": "new_granada",
+   "from_point": [
+    -78.47,
+    -0.18
+   ],
+   "to_point": [
+    -74.07,
+    4.71
+   ],
+   "via": [
+    [
+     -77.64,
+     0.81
+    ],
+    [
+     -77.28,
+     1.21
+    ],
+    [
+     -77.05,
+     1.62
+    ],
+    [
+     -76.61,
+     2.44
+    ],
+    [
+     -75.5,
+     3.5
+    ]
+   ],
+   "goods": [
+    "copper",
+    "quinoa",
+    "fibre",
+    "coffee",
+    "emeralds"
+   ],
+   "volume": "medium",
+   "note": "Kitu to Bogotá through the Angasmayo checkpoints; coca seizures."
+  },
+  {
+   "id": "amazon_river",
+   "name": "Amazon river road",
+   "from": "tawantinsuyu",
+   "to": "amazon_nations",
+   "from_point": [
+    -72.69,
+    -12.86
+   ],
+   "to_point": [
+    -60.02,
+    -3.12
+   ],
+   "via": [
+    [
+     -74.55,
+     -8.38
+    ],
+    [
+     -73.25,
+     -3.75
+    ],
+    [
+     -70.0,
+     -4.2
+    ],
+    [
+     -65.0,
+     -3.5
+    ]
+   ],
+   "goods": [
+    "rail power",
+    "medicine",
+    "forest produce"
+   ],
+   "volume": "low",
+   "note": "From the Antisuyu railheads down the Ucayali to Iquitos and Manaó; 7 % of Inca trade."
+  },
+  {
+   "id": "north_atlantic",
+   "name": "North Atlantic lane",
+   "from": "alleghania",
+   "to": "britain",
+   "from_point": [
+    -74.01,
+    40.6
+   ],
+   "to_point": [
+    -0.1,
+    51.4
+   ],
+   "via": [
+    [
+     -65.0,
+     41.5
+    ],
+    [
+     -45.0,
+     46.0
+    ],
+    [
+     -25.0,
+     49.5
+    ],
+    [
+     -8.0,
+     50.0
+    ]
+   ],
+   "goods": [
+    "machines",
+    "grain",
+    "finance"
+   ],
+   "volume": "high",
+   "note": "Atlantic Concert core lane."
+  },
+  {
+   "id": "lusophone_atlantic",
+   "name": "Lusophone Atlantic",
+   "from": "brazil",
+   "to": "zambezia",
+   "from_point": [
+    -43.17,
+    -22.91
+   ],
+   "to_point": [
+    13.23,
+    -8.84
+   ],
+   "via": [
+    [
+     -35.0,
+     -16.0
+    ],
+    [
+     -20.0,
+     -12.0
+    ],
+    [
+     0.0,
+     -9.5
+    ]
+   ],
+   "goods": [
+    "grain",
+    "oil",
+    "machines"
+   ],
+   "volume": "medium",
+   "note": "Brazil, Portugal and Zambezia."
+  },
+  {
+   "id": "isthmus_canal",
+   "name": "Isthmus canal lane",
+   "from": "alleghania",
+   "to": "new_granada",
+   "from_point": [
+    -74.01,
+    40.6
+   ],
+   "to_point": [
+    -79.52,
+    8.98
+   ],
+   "via": [
+    [
+     -74.0,
+     30.0
+    ],
+    [
+     -75.0,
+     20.0
+    ],
+    [
+     -79.9,
+     9.35
+    ],
+    [
+     -79.7,
+     9.1
+    ]
+   ],
+   "goods": [
+    "Atlantic Concert shipping to the Pacific"
+   ],
+   "volume": "medium",
+   "note": "New Granada's canal (1921); the Concert's door to the Pacific route."
+  }
+ ],
+ "flashpoints": [
+  {
+   "name": "Putuqsi: the negotiated mountain",
+   "lon": -65.75,
+   "lat": -19.62,
+   "note": "2035 consent vote on counting the inside of the mountain; China and Brazil press for survey rights and lithium offtake."
+  },
+  {
+   "name": "The Maule line",
+   "lon": -71.65,
+   "lat": -35.55,
+   "note": "Glacier meltwater and the joint basin authority; the 2034 water annex was left untied nine months."
+  },
+  {
+   "name": "Madre de Dios (Amazon Cord)",
+   "lon": -69.19,
+   "lat": -12.6,
+   "note": "Brazilian gold miners; 2027 clash, border sealed on the Nations' request."
+  },
+  {
+   "name": "Angasmayo rail checkpoints",
+   "lon": -77.05,
+   "lat": 1.62,
+   "note": "Coca leaf stays leaf in Inca law; cocaine seizures on the northern rail."
+  },
+  {
+   "name": "Putumayo river",
+   "lon": -75.2,
+   "lat": -0.1,
+   "note": "2019 standoff with New Granada, 11 days, ended by a shared-cord survey."
+  },
+  {
+   "name": "The 200-nautical-mile line",
+   "lon": -81.8,
+   "lat": -13.5,
+   "note": "Illegal fishing fleets and pirate foilers on the Humboldt fishery; Compact patrol incidents."
+  },
+  {
+   "name": "Ausangate airspace",
+   "lon": -71.23,
+   "lat": -13.79,
+   "note": "Drone intrusions over the apus; 2031 survey-drone affair with China."
+  },
+  {
+   "name": "Isthmus canal",
+   "lon": -79.7,
+   "lat": 9.1,
+   "note": "The Atlantic Concert's Pacific door, under New Granadan control; Compact watches the tolls."
+  },
+  {
+   "name": "Plata estuary",
+   "lon": -57.84,
+   "lat": -34.47,
+   "note": "Brazil and the Plata Republic across the river (Colonia); outside Inca interests but on the Chiquitania trade."
+  },
+  {
+   "name": "Spratly Shoals Reserve",
+   "lon": 114.3,
+   "lat": 10.0,
+   "note": "Joint Compact-Canton reserve; fishing-fleet incursions test it."
+  }
+ ],
+ "military": [
+  {
+   "state": "tawantinsuyu",
+   "posture": "Defence only (\"guests of the mountain, keepers of the road\"): terrain denial by reversible demolition, no troops abroad, no nuclear arms; 180,000 professionals, 130,000 conscripts, 3 M reserve.",
+   "bases": [
+    {
+     "name": "Defence House, Qosqo",
+     "lon": -71.958,
+     "lat": -13.546
+    },
+    {
+     "name": "Maule line (joint post)",
+     "lon": -71.65,
+     "lat": -35.55
+    },
+    {
+     "name": "Putuqsi consent garrison",
+     "lon": -65.75,
+     "lat": -19.58
+    },
+    {
+     "name": "Angasmayo border posts",
+     "lon": -77.05,
+     "lat": 1.62
+    },
+    {
+     "name": "Rimaq Sea Guard base",
+     "lon": -77.15,
+     "lat": -12.05
+    },
+    {
+     "name": "Titicaca flotilla, Chukiwitu",
+     "lon": -69.89,
+     "lat": -15.89
+    },
+    {
+     "name": "Kitu northern command",
+     "lon": -78.47,
+     "lat": -0.18
+    }
+   ]
+  },
+  {
+   "state": "brazil",
+   "posture": "Largest army in the Americas south of the Rio Grande; forward posture on the Madeira and Acre.",
+   "bases": [
+    {
+     "name": "Madeira command, Porto Velho",
+     "lon": -63.9,
+     "lat": -8.76
+    },
+    {
+     "name": "Acre-Pando garrison, Cobija",
+     "lon": -68.77,
+     "lat": -11.03
+    },
+    {
+     "name": "Fleet base, Rio de Janeiro",
+     "lon": -43.17,
+     "lat": -22.91
+    }
+   ]
+  },
+  {
+   "state": "new_granada",
+   "posture": "Border army facing the Angasmayo; canal guard and Caribbean fleet.",
+   "bases": [
+    {
+     "name": "Popayán southern command",
+     "lon": -76.61,
+     "lat": 2.44
+    },
+    {
+     "name": "Cartagena fleet",
+     "lon": -75.51,
+     "lat": 10.39
+    },
+    {
+     "name": "Canal garrison, Panamá",
+     "lon": -79.52,
+     "lat": 8.98
+    }
+   ]
+  },
+  {
+   "state": "southern_nations",
+   "posture": "Militia nation, no standing army; every household armed for the frontier; shares the Maule watch.",
+   "bases": [
+    {
+     "name": "Maule bridge (joint post)",
+     "lon": -71.65,
+     "lat": -35.55
+    },
+    {
+     "name": "Temuko muster ground",
+     "lon": -72.59,
+     "lat": -38.74
+    }
+   ]
+  },
+  {
+   "state": "amazon_nations",
+   "posture": "Forest guard only; Inca drones and crews on request under the Amazon Cord.",
+   "bases": [
+    {
+     "name": "Iquitos forest guard",
+     "lon": -73.25,
+     "lat": -3.75
+    }
+   ]
+  },
+  {
+   "state": "mexico",
+   "posture": "Regional navy on two oceans; Compact sea patrols from Acapulco.",
+   "bases": [
+    {
+     "name": "Acapulco Pacific fleet",
+     "lon": -99.88,
+     "lat": 16.85
+    },
+    {
+     "name": "San Diego",
+     "lon": -117.16,
+     "lat": 32.72
+    }
+   ]
+  },
+  {
+   "state": "polynesian_union",
+   "posture": "Sea guard and navigators; Compact rescue and anti-piracy patrols.",
+   "bases": [
+    {
+     "name": "Papeete",
+     "lon": -149.57,
+     "lat": -17.53
+    },
+    {
+     "name": "Honolulu",
+     "lon": -157.86,
+     "lat": 21.31
+    }
+   ]
+  },
+  {
+   "state": "alleghania",
+   "posture": "Strongest Atlantic navy; contests the Pacific route through the isthmus canal and Puget Sound.",
+   "bases": [
+    {
+     "name": "Norfolk",
+     "lon": -76.3,
+     "lat": 36.95
+    },
+    {
+     "name": "Puget Sound",
+     "lon": -122.62,
+     "lat": 47.56
+    }
+   ]
+  },
+  {
+   "state": "china",
+   "posture": "Largest economy, large navy; depends on Andean metals and the Compact's ports.",
+   "bases": [
+    {
+     "name": "Canton",
+     "lon": 113.26,
+     "lat": 23.13
+    },
+    {
+     "name": "Hainan",
+     "lon": 110.35,
+     "lat": 20.02
+    }
+   ]
+  }
+ ],
+ "world_population_m": 8516.0
+}

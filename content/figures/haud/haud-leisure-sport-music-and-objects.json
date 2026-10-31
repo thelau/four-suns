@@ -1,0 +1,75 @@
+{
+  "id": "haud-leisure-sport-music-and-objects",
+  "world": "haud",
+  "section": "leisure",
+  "group": "",
+  "title": "Atlas: Sport, music and objects",
+  "caption": "Sport, instruments, everyday props",
+  "kind": "leisure",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Box lacrosse practice"
+    },
+    {
+      "n": 2,
+      "label": "Fiddle and water drum"
+    },
+    {
+      "n": 3,
+      "label": "A family social dance"
+    },
+    {
+      "n": 4,
+      "label": "Ice fishing"
+    },
+    {
+      "n": 5,
+      "label": "Snowshoeing in the sugar bush"
+    },
+    {
+      "n": 6,
+      "label": "Snow snake"
+    },
+    {
+      "n": 7,
+      "label": "Recording studio"
+    },
+    {
+      "n": 8,
+      "label": "Everyday objects"
+    },
+    {
+      "n": 9,
+      "label": "Winter market"
+    }
+  ],
+  "labels_from": "caption spec (work/atlas/cap_recap_haudenosaunee_atlas_leisure.json)",
+  "master": {
+    "path": "renders/current/haudenosaunee/atlas_leisure_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/haud_atlas_sport_music_and_objects.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Sport, music and leisure, Sport, music and objects: Sport, instruments, everyday props. Panels, left to right and top to bottom: Box lacrosse practice; Fiddle and water drum; A family social dance; Ice fishing; Snowshoeing in the sugar bush; Snow snake; Recording studio; Everyday objects; Winter market.",
+  "grade": {
+    "grade": "B",
+    "note": "To reach A+: 7 cell(s) queued for re-render (waves 6-8). Main issue: A turtle plaque on the sled (vehicle), a Plains frame drum, the same fiddler as cell 2, fur-trimmed boots.",
+    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26"
+  },
+  "tags": [
+    "haud",
+    "leisure",
+    "leisure",
+    "photo-grid"
+  ]
+}

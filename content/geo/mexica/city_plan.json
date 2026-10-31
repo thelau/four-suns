@@ -1,0 +1,2364 @@
+{
+ "city": "Tenochtitlan",
+ "world": "mexica",
+ "year": 2035,
+ "centre": {
+  "lon": -99.1313,
+  "lat": 19.4346
+ },
+ "datum": "Templo Mayor plaza 2,240 m; Lake Texcoco 2,236 m; Xochimilco-Chalco 2,239 m; canals 2,238 m; dike crest 2,242 m",
+ "notes": "Coordinates on the real Basin of Mexico (WGS84), laid out in km from the Templo Mayor as in the city kit (canon/mexica/city_kit.md section 4; 1 km east = 0.009527 deg, 1 km north = 0.009044 deg). District rings tile the 2,000 km2 built-up area without overlaps; the lakes, the Tepeyacac hills and Chapoltepec park lie outside it, as do the chinampa belt, the water forest and the northern farmland (open_land). height_m is the typical roof, max_height_m the district cap from the city kit (40 storeys = 132 m anywhere; the Island 5 storeys; Xochimilco-Chalco 4). Generator: work/gazetteer_mexica/build_city.py.",
+ "districts": [
+  {
+   "id": "d1",
+   "name": "The Island (Moyotlan, Teopan, Atzacualco, Cuepopan and the precinct)",
+   "ring": [
+    [
+     -99.17893,
+     19.40566
+    ],
+    [
+     -99.17322,
+     19.40566
+    ],
+    [
+     -99.17226,
+     19.43098
+    ],
+    [
+     -99.17409,
+     19.43214
+    ],
+    [
+     -99.17512,
+     19.46354
+    ],
+    [
+     -99.15512,
+     19.46354
+    ],
+    [
+     -99.15512,
+     19.44817
+    ],
+    [
+     -99.10272,
+     19.44817
+    ],
+    [
+     -99.10272,
+     19.3532
+    ],
+    [
+     -99.17893,
+     19.3532
+    ],
+    [
+     -99.17893,
+     19.40566
+    ]
+   ],
+   "pop_k": 2100,
+   "area_km2": 85,
+   "drawn_km2": 84.8,
+   "height_m": 13,
+   "max_height_m": 17,
+   "storeys": "T2 at 3-5 storeys; no towers",
+   "use": "civic",
+   "note": "The 1519 island and the reclaimed western lagoon: every lot built with 3-5 storey courtyard houses on canals; the Templo Mayor (45 m) is the tallest thing on it (city kit). The four campan meet at the precinct.",
+   "tag": "AD"
+  },
+  {
+   "id": "d2",
+   "name": "Tlatelolco",
+   "ring": [
+    [
+     -99.15512,
+     19.44817
+    ],
+    [
+     -99.15512,
+     19.49067
+    ],
+    [
+     -99.10272,
+     19.49067
+    ],
+    [
+     -99.10272,
+     19.44817
+    ],
+    [
+     -99.15512,
+     19.44817
+    ]
+   ],
+   "pop_k": 700,
+   "area_km2": 25,
+   "drawn_km2": 25.9,
+   "height_m": 30,
+   "max_height_m": 116,
+   "storeys": "T2 6-12 round the low market; T3 merchant towers 25-35",
+   "use": "mixed",
+   "note": "The twin city: the great-market hall, the exchange, 10-15 plain T3 merchant towers, the Canton quarter and the Nonoalco interchange on its west.",
+   "tag": "AD"
+  },
+  {
+   "id": "d3",
+   "name": "Tlacopan",
+   "ring": [
+    [
+     -99.3123,
+     19.50333
+    ],
+    [
+     -99.15512,
+     19.47801
+    ],
+    [
+     -99.15512,
+     19.46354
+    ],
+    [
+     -99.17512,
+     19.46354
+    ],
+    [
+     -99.17409,
+     19.43214
+    ],
+    [
+     -99.17373,
+     19.43191
+    ],
+    [
+     -99.18084,
+     19.43641
+    ],
+    [
+     -99.19513,
+     19.42917
+    ],
+    [
+     -99.19476,
+     19.42013
+    ],
+    [
+     -99.3123,
+     19.42013
+    ],
+    [
+     -99.3123,
+     19.50333
+    ]
+   ],
+   "pop_k": 2400,
+   "area_km2": 120,
+   "drawn_km2": 115.8,
+   "height_m": 30,
+   "max_height_m": 116,
+   "storeys": "T2 6-12, T1 clusters 20-35",
+   "use": "mixed",
+   "note": "Alliance seat of the treasury, the tribute office and the silver vault; embassy row and the twin aqueduct along the Tlacopan causeway canal; T1 clusters every kilometre.",
+   "tag": "AD"
+  },
+  {
+   "id": "d4",
+   "name": "Azcapotzalco",
+   "ring": [
+    [
+     -99.3123,
+     19.59739
+    ],
+    [
+     -99.15035,
+     19.58835
+    ],
+    [
+     -99.14083,
+     19.57026
+    ],
+    [
+     -99.14845,
+     19.54313
+    ],
+    [
+     -99.15512,
+     19.49067
+    ],
+    [
+     -99.15512,
+     19.47801
+    ],
+    [
+     -99.3123,
+     19.50333
+    ],
+    [
+     -99.3123,
+     19.59739
+    ]
+   ],
+   "pop_k": 3200,
+   "area_km2": 190,
+   "drawn_km2": 194.0,
+   "height_m": 25,
+   "max_height_m": 40,
+   "storeys": "T2 6-10, few towers; port halls",
+   "use": "port",
+   "note": "The freight port of the old Tepanec capital: canal basins, low gantry cranes, sawtooth workshop halls, rail yards to the north.",
+   "tag": "I"
+  },
+  {
+   "id": "d5",
+   "name": "Tepeyacac-Ecatepec",
+   "ring": [
+    [
+     -99.14845,
+     19.54313
+    ],
+    [
+     -99.14559,
+     19.516
+    ],
+    [
+     -99.13606,
+     19.50153
+    ],
+    [
+     -99.11225,
+     19.49972
+    ],
+    [
+     -99.10463,
+     19.50333
+    ],
+    [
+     -99.10272,
+     19.52052
+    ],
+    [
+     -99.0951,
+     19.54855
+    ],
+    [
+     -99.10082,
+     19.57478
+    ],
+    [
+     -99.11701,
+     19.58383
+    ],
+    [
+     -99.14083,
+     19.57026
+    ],
+    [
+     -99.15035,
+     19.58835
+    ],
+    [
+     -99.17893,
+     19.63357
+    ],
+    [
+     -99.11225,
+     19.70592
+    ],
+    [
+     -99.02591,
+     19.72908
+    ],
+    [
+     -99.02651,
+     19.72401
+    ],
+    [
+     -99.02567,
+     19.72135
+    ],
+    [
+     -99.02651,
+     19.71497
+    ],
+    [
+     -99.01222,
+     19.67879
+    ],
+    [
+     -98.99793,
+     19.63357
+    ],
+    [
+     -99.00746,
+     19.59739
+    ],
+    [
+     -99.03127,
+     19.57478
+    ],
+    [
+     -99.05985,
+     19.55217
+    ],
+    [
+     -99.08367,
+     19.52956
+    ],
+    [
+     -99.10272,
+     19.50695
+    ],
+    [
+     -99.10272,
+     19.49067
+    ],
+    [
+     -99.15512,
+     19.49067
+    ],
+    [
+     -99.14845,
+     19.54313
+    ]
+   ],
+   "pop_k": 5200,
+   "area_km2": 255,
+   "drawn_km2": 260.1,
+   "height_m": 75,
+   "max_height_m": 99,
+   "storeys": "T1 20-30, close-set",
+   "use": "housing",
+   "note": "The working tower belt on the northern shore, round the bare Tepeyacac hills: the 1950s-2000s migrants' calpolli stacks in plainer stucco, laundry on every sky garden.",
+   "tag": "I"
+  },
+  {
+   "id": "d6",
+   "name": "Cuauhtitlan and the northern plain",
+   "ring": [
+    [
+     -99.29325,
+     19.76561
+    ],
+    [
+     -99.02365,
+     19.76561
+    ],
+    [
+     -99.02423,
+     19.74344
+    ],
+    [
+     -99.02591,
+     19.72908
+    ],
+    [
+     -99.11225,
+     19.70592
+    ],
+    [
+     -99.17893,
+     19.63357
+    ],
+    [
+     -99.15035,
+     19.58835
+    ],
+    [
+     -99.29325,
+     19.59739
+    ],
+    [
+     -99.29325,
+     19.76561
+    ]
+   ],
+   "pop_k": 3500,
+   "area_km2": 360,
+   "drawn_km2": 358.3,
+   "height_m": 45,
+   "max_height_m": 99,
+   "storeys": "T1 clusters along rail, T2 between",
+   "use": "housing",
+   "note": "The newest ring: tower clusters along the rail lines ending abruptly at maize and maguey; viaducts run on.",
+   "tag": "I"
+  },
+  {
+   "id": "d7",
+   "name": "Chapoltepec and the western hills",
+   "ring": [
+    [
+     -99.3123,
+     19.42013
+    ],
+    [
+     -99.19476,
+     19.42013
+    ],
+    [
+     -99.19418,
+     19.40566
+    ],
+    [
+     -99.17328,
+     19.40746
+    ],
+    [
+     -99.17322,
+     19.40566
+    ],
+    [
+     -99.17893,
+     19.40566
+    ],
+    [
+     -99.17893,
+     19.33512
+    ],
+    [
+     -99.32183,
+     19.33512
+    ],
+    [
+     -99.3123,
+     19.42013
+    ]
+   ],
+   "pop_k": 1500,
+   "area_km2": 140,
+   "drawn_km2": 133.9,
+   "height_m": 26,
+   "max_height_m": 33,
+   "storeys": "T2 6-10 in deep garden courts; no towers",
+   "use": "housing",
+   "note": "The wealthiest district: low blocks in deep gardens on the western hills; the ahuehuete groves and the springs of Chapoltepec (the park is outside the built-up area).",
+   "tag": "I"
+  },
+  {
+   "id": "d8",
+   "name": "Coyohuacan",
+   "ring": [
+    [
+     -99.29801,
+     19.33512
+    ],
+    [
+     -99.17893,
+     19.33512
+    ],
+    [
+     -99.17893,
+     19.3532
+    ],
+    [
+     -99.12177,
+     19.3532
+    ],
+    [
+     -99.12177,
+     19.26909
+    ],
+    [
+     -99.29801,
+     19.26909
+    ],
+    [
+     -99.29801,
+     19.33512
+    ]
+   ],
+   "pop_k": 2600,
+   "area_km2": 150,
+   "drawn_km2": 147.1,
+   "height_m": 25,
+   "max_height_m": 99,
+   "storeys": "T4 halls 4-8 on the lava; T1 20-30 beyond",
+   "use": "civic",
+   "note": "The federal university on the black Xitle lava field and dense housing round it.",
+   "tag": "I"
+  },
+  {
+   "id": "d9",
+   "name": "Iztapalapa-Huixachtlan",
+   "ring": [
+    [
+     -99.12177,
+     19.26638
+    ],
+    [
+     -99.12177,
+     19.3532
+    ],
+    [
+     -99.10272,
+     19.3532
+    ],
+    [
+     -98.93124,
+     19.38034
+    ],
+    [
+     -98.93124,
+     19.26638
+    ],
+    [
+     -98.96935,
+     19.26638
+    ],
+    [
+     -98.98364,
+     19.3116
+    ],
+    [
+     -99.01222,
+     19.32065
+    ],
+    [
+     -99.03127,
+     19.31522
+    ],
+    [
+     -99.04556,
+     19.26638
+    ],
+    [
+     -99.12177,
+     19.26638
+    ]
+   ],
+   "pop_k": 3800,
+   "area_km2": 180,
+   "drawn_km2": 183.3,
+   "height_m": 60,
+   "max_height_m": 83,
+   "storeys": "T1 12-25 on the fresh-lake quays",
+   "use": "housing",
+   "note": "Middle-income towers on the peninsula between the two lakes, round the bare protected Huixachtlan, the New Fire hill.",
+   "tag": "I"
+  },
+  {
+   "id": "d10",
+   "name": "Xochimilco-Chalco",
+   "ring": [
+    [
+     -99.14273,
+     19.24468
+    ],
+    [
+     -99.12177,
+     19.26909
+    ],
+    [
+     -99.12177,
+     19.26638
+    ],
+    [
+     -98.93124,
+     19.26638
+    ],
+    [
+     -98.93124,
+     19.30798
+    ],
+    [
+     -98.79787,
+     19.30798
+    ],
+    [
+     -98.79787,
+     19.19493
+    ],
+    [
+     -98.85265,
+     19.19493
+    ],
+    [
+     -98.8455,
+     19.22206
+    ],
+    [
+     -98.87408,
+     19.24468
+    ],
+    [
+     -98.91219,
+     19.25101
+    ],
+    [
+     -98.9503,
+     19.24829
+    ],
+    [
+     -98.99793,
+     19.25553
+    ],
+    [
+     -99.04556,
+     19.2501
+    ],
+    [
+     -99.09319,
+     19.25191
+    ],
+    [
+     -99.12177,
+     19.24015
+    ],
+    [
+     -99.1313,
+     19.22206
+    ],
+    [
+     -99.11225,
+     19.20126
+    ],
+    [
+     -99.09372,
+     19.19493
+    ],
+    [
+     -99.14273,
+     19.19493
+    ],
+    [
+     -99.14273,
+     19.24468
+    ]
+   ],
+   "pop_k": 1600,
+   "area_km2": 180,
+   "drawn_km2": 177.8,
+   "height_m": 12,
+   "max_height_m": 13.2,
+   "storeys": "height cap 4 storeys",
+   "use": "farm",
+   "note": "The chinampa lake towns of the fresh lake: Xochimilco, Cuitlahuac, Mixquic, Ayotzinco and Chalco; building capped at 4 storeys to protect the beds.",
+   "tag": "I"
+  },
+  {
+   "id": "d11",
+   "name": "Tetzcoco and the eastern shore",
+   "ring": [
+    [
+     -98.89552,
+     19.50469
+    ],
+    [
+     -98.88837,
+     19.52052
+    ],
+    [
+     -98.87599,
+     19.54313
+    ],
+    [
+     -98.86519,
+     19.5793
+    ],
+    [
+     -98.83979,
+     19.5793
+    ],
+    [
+     -98.83979,
+     19.30798
+    ],
+    [
+     -98.93124,
+     19.30798
+    ],
+    [
+     -98.93124,
+     19.38034
+    ],
+    [
+     -98.89552,
+     19.50469
+    ]
+   ],
+   "pop_k": 2400,
+   "area_km2": 210,
+   "drawn_km2": 216.7,
+   "height_m": 22,
+   "max_height_m": 33,
+   "storeys": "T2 4-10; garden city",
+   "use": "civic",
+   "note": "Alliance seat of the high court and the codex archive, a garden city since Nezahualcoyotl, from Chimalhuacan and Coatlinchan to old Tetzcoco; seen from the Island only as a low far shore.",
+   "tag": "AD"
+  },
+  {
+   "id": "d12",
+   "name": "Tlalpan and the Ajusco foothills",
+   "ring": [
+    [
+     -99.26467,
+     19.26909
+    ],
+    [
+     -99.12177,
+     19.26909
+    ],
+    [
+     -99.14273,
+     19.24468
+    ],
+    [
+     -99.14273,
+     19.19493
+    ],
+    [
+     -99.26467,
+     19.19945
+    ],
+    [
+     -99.26467,
+     19.26909
+    ]
+   ],
+   "pop_k": 1000,
+   "area_km2": 105,
+   "drawn_km2": 104.7,
+   "height_m": 20,
+   "max_height_m": 26,
+   "storeys": "T2 4-8 on the foothills",
+   "use": "housing",
+   "note": "The southern edge on the volcanic slopes, held down by the water-forest rule; nothing above it is built.",
+   "tag": "I"
+  }
+ ],
+ "water": [
+  {
+   "name": "Lake Texcoco (saline)",
+   "kind": "saline lake behind the stone dike; mean 2,236 m, 80 cm seasonal swing",
+   "area_km2": 840,
+   "ring": [
+    [
+     -99.10272,
+     19.36225
+    ],
+    [
+     -99.10272,
+     19.50695
+    ],
+    [
+     -99.08367,
+     19.52956
+    ],
+    [
+     -99.05985,
+     19.55217
+    ],
+    [
+     -99.03127,
+     19.57478
+    ],
+    [
+     -99.00746,
+     19.59739
+    ],
+    [
+     -98.99793,
+     19.63357
+    ],
+    [
+     -99.02651,
+     19.72401
+    ],
+    [
+     -99.02174,
+     19.76471
+    ],
+    [
+     -98.9884,
+     19.79184
+    ],
+    [
+     -98.92172,
+     19.80088
+    ],
+    [
+     -98.85979,
+     19.76923
+    ],
+    [
+     -98.84074,
+     19.70592
+    ],
+    [
+     -98.8455,
+     19.65166
+    ],
+    [
+     -98.85979,
+     19.59739
+    ],
+    [
+     -98.87599,
+     19.54313
+    ],
+    [
+     -98.88837,
+     19.52052
+    ],
+    [
+     -98.90266,
+     19.48886
+    ],
+    [
+     -98.92172,
+     19.45721
+    ],
+    [
+     -98.92648,
+     19.42103
+    ],
+    [
+     -98.94553,
+     19.38938
+    ],
+    [
+     -98.99317,
+     19.3731
+    ],
+    [
+     -99.07414,
+     19.35953
+    ],
+    [
+     -99.10272,
+     19.36225
+    ]
+   ]
+  },
+  {
+   "name": "Xochimilco-Chalco lake (fresh)",
+   "kind": "fresh lake, 2,239 m; chinampas on its shores",
+   "area_km2": 212,
+   "ring": [
+    [
+     -99.12177,
+     19.24015
+    ],
+    [
+     -99.09319,
+     19.25191
+    ],
+    [
+     -99.04556,
+     19.2501
+    ],
+    [
+     -98.99793,
+     19.25553
+    ],
+    [
+     -98.9503,
+     19.24829
+    ],
+    [
+     -98.91219,
+     19.25101
+    ],
+    [
+     -98.87408,
+     19.24468
+    ],
+    [
+     -98.8455,
+     19.22206
+    ],
+    [
+     -98.85503,
+     19.18589
+    ],
+    [
+     -98.92172,
+     19.17413
+    ],
+    [
+     -98.99793,
+     19.17684
+    ],
+    [
+     -99.06461,
+     19.18498
+    ],
+    [
+     -99.11225,
+     19.20126
+    ],
+    [
+     -99.1313,
+     19.22206
+    ],
+    [
+     -99.12177,
+     19.24015
+    ]
+   ]
+  }
+ ],
+ "sacred_zone": {
+  "name": "Templo Mayor precinct (walled square about 350 m; the one sacred zone)",
+  "ring": [
+   [
+    -99.13416,
+    19.43302
+   ],
+   [
+    -99.13082,
+    19.43302
+   ],
+   [
+    -99.13082,
+    19.43618
+   ],
+   [
+    -99.13416,
+    19.43618
+   ],
+   [
+    -99.13416,
+    19.43302
+   ]
+  ]
+ },
+ "landmarks": [
+  {
+   "name": "Templo Mayor precinct (L1)",
+   "lon": -99.1313,
+   "lat": 19.4346,
+   "height_m": 45,
+   "kind": "the ONE sacred zone: one broad white stepped platform on the east side facing west, two parallel stairs, Tlaloc blue-white north, Huitzilopochtli red-white south; round Ehecatl temple in the plaza; serpent wall; calmecac colonnade",
+   "tag": "A",
+   "km_from_templo_mayor": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Huey Tecpan and the Tlatocan hall",
+   "lon": -99.13035,
+   "lat": 19.43053,
+   "height_m": 14,
+   "kind": "palace of the Huey Tlatoani on Motecuhzoma's palace site, T4 courts; the Tlatocan horseshoe hall",
+   "tag": "AD",
+   "km_from_templo_mayor": [
+    0.1,
+    -0.5
+   ]
+  },
+  {
+   "name": "Tlatelolco great market and merchant towers (L2)",
+   "lon": -99.1313,
+   "lat": 19.45721,
+   "height_m": 110,
+   "kind": "low great-market hall (T4) and 10-15 plain T3 towers of 25-35 storeys",
+   "tag": "AD",
+   "km_from_templo_mayor": [
+    0.0,
+    2.5
+   ]
+  },
+  {
+   "name": "Canton quarter",
+   "lon": -99.13987,
+   "lat": 19.45902,
+   "height_m": 30,
+   "kind": "red-lacquered lintel gateways at lane mouths, wholly in the tezontle kit",
+   "tag": "I",
+   "km_from_templo_mayor": [
+    -0.9,
+    2.7
+   ]
+  },
+  {
+   "name": "Nonoalco interchange (L3)",
+   "lon": -99.14559,
+   "lat": 19.45721,
+   "height_m": 18,
+   "kind": "long low tezontle T4 hall, three trunk viaducts curving in, water-bus basin, cable terminus on the planted roof, no road forecourt",
+   "tag": "I",
+   "km_from_templo_mayor": [
+    -1.5,
+    2.5
+   ]
+  },
+  {
+   "name": "Texcoco dike (L4)",
+   "lon": -99.10272,
+   "lat": 19.4346,
+   "height_m": 6,
+   "kind": "straight N-S stone dike, x = +3 from y -8 to +8; crest 2,242 m, 6 m above the saline lake; locks, pump halls, AI halls with solar roofs, spirulina raceways",
+   "tag": "AD",
+   "outside_plan": true,
+   "km_from_templo_mayor": [
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Federal AI halls in the dike",
+   "lon": -99.10272,
+   "lat": 19.46173,
+   "height_m": 8,
+   "kind": "low straight-walled lake-cooled halls; the watch room",
+   "tag": "I",
+   "outside_plan": true,
+   "km_from_templo_mayor": [
+    3.0,
+    3.0
+   ]
+  },
+  {
+   "name": "Tetzcoco causeway (L5)",
+   "lon": -99.02651,
+   "lat": 19.4346,
+   "height_m": 4,
+   "kind": "stone dike with cycleway, ahuejote ditch and the straddle maglev beam on paired piers",
+   "tag": "I",
+   "outside_plan": true,
+   "km_from_templo_mayor": [
+    11.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Tlacopan causeway and the twin aqueduct (L6, L7)",
+   "lon": -99.1656,
+   "lat": 19.44907,
+   "height_m": 4,
+   "kind": "canal avenue with causeway tram; twin aqueduct channels on a low solid tezontle wall, flat lintel bridges",
+   "tag": "A",
+   "km_from_templo_mayor": [
+    -3.6,
+    1.6
+   ]
+  },
+  {
+   "name": "Chapoltepec hill (L7)",
+   "lon": -99.17893,
+   "lat": 19.42103,
+   "height_m": 85,
+   "kind": "rocky wooded hill, ahuehuete groves, the springs",
+   "tag": "A",
+   "outside_plan": true,
+   "km_from_templo_mayor": [
+    -5.0,
+    -1.5
+   ]
+  },
+  {
+   "name": "Tlacopan treasury and the silver vault",
+   "lon": -99.18846,
+   "lat": 19.45631,
+   "height_m": 20,
+   "kind": "T4 treasury and tribute halls; the Silver Weighing is held here",
+   "tag": "I",
+   "km_from_templo_mayor": [
+    -6.0,
+    2.4
+   ]
+  },
+  {
+   "name": "Embassy row",
+   "lon": -99.15988,
+   "lat": 19.44681,
+   "height_m": 20,
+   "kind": "missions on the Tlacopan causeway canal, each shown only by its gateway",
+   "tag": "I",
+   "km_from_templo_mayor": [
+    -3.0,
+    1.4
+   ]
+  },
+  {
+   "name": "Tepeyacac hills (L8)",
+   "lon": -99.10748,
+   "lat": 19.52052,
+   "height_m": 490,
+   "kind": "bare brown-green ridge, nothing built on top",
+   "tag": "A",
+   "outside_plan": true,
+   "km_from_templo_mayor": [
+    2.5,
+    9.5
+   ]
+  },
+  {
+   "name": "Tepetzinco memorial island",
+   "lon": -99.07509,
+   "lat": 19.44003,
+   "height_m": 10,
+   "kind": "epidemic memorial terrace, a wall of plain clay discs, on the hot-spring island where the sick of 1558 were nursed",
+   "tag": "AD",
+   "outside_plan": true,
+   "km_from_templo_mayor": [
+    5.9,
+    0.6
+   ]
+  },
+  {
+   "name": "Huixachtlan, the New Fire hill (L9)",
+   "lon": -99.09319,
+   "lat": 19.34416,
+   "height_m": 220,
+   "kind": "bare protected hill, a low stone hearth platform on the summit",
+   "tag": "A",
+   "km_from_templo_mayor": [
+    4.0,
+    -10.0
+   ]
+  },
+  {
+   "name": "New Fire Hall",
+   "lon": -99.09319,
+   "lat": 19.35139,
+   "height_m": 15,
+   "kind": "T4 hall at the foot of Huixachtlan (1975)",
+   "tag": "I",
+   "km_from_templo_mayor": [
+    4.0,
+    -9.2
+   ]
+  },
+  {
+   "name": "Lake Texcoco (L10)",
+   "lon": -99.02651,
+   "lat": 19.50695,
+   "height_m": 0,
+   "kind": "saline, milky grey-green, 850 km2; the only dark expanse at night",
+   "tag": "A",
+   "outside_plan": true,
+   "km_from_templo_mayor": [
+    11.0,
+    8.0
+   ]
+  },
+  {
+   "name": "Xochimilco-Chalco lake and chinampas (L11)",
+   "lon": -99.10272,
+   "lat": 19.26276,
+   "height_m": 0,
+   "kind": "fresh lake, chinampa grid staked with ahuejotes",
+   "tag": "A",
+   "km_from_templo_mayor": [
+    3.0,
+    -19.0
+   ]
+  },
+  {
+   "name": "Coyohuacan university (L14)",
+   "lon": -99.18846,
+   "lat": 19.32607,
+   "height_m": 25,
+   "kind": "T4 colonnaded halls on the black Xitle lava",
+   "tag": "I",
+   "km_from_templo_mayor": [
+    -6.0,
+    -12.0
+   ]
+  },
+  {
+   "name": "Tetzcoco high court and codex archive",
+   "lon": -98.88552,
+   "lat": 19.51238,
+   "height_m": 18,
+   "kind": "the tecalli apex court and the amoxcalli, in Nezahualcoyotl's gardens",
+   "tag": "AD",
+   "km_from_templo_mayor": [
+    25.8,
+    8.6
+   ]
+  },
+  {
+   "name": "Saltworks (tequixquitl pans)",
+   "lon": -98.93124,
+   "lat": 19.63357,
+   "height_m": 0,
+   "kind": "shallow evaporation pans on the north-east shore",
+   "tag": "A",
+   "outside_plan": true,
+   "km_from_templo_mayor": [
+    21.0,
+    22.0
+   ]
+  },
+  {
+   "name": "Iztaccihuatl (L12)",
+   "lon": -98.63137,
+   "lat": 19.17152,
+   "height_m": 5230,
+   "kind": "long snowy ridge; always left of (north of) Popocatepetl",
+   "tag": "A",
+   "outside_plan": true,
+   "km_from_templo_mayor": [
+    52.5,
+    -29.1
+   ]
+  },
+  {
+   "name": "Popocatepetl (L12)",
+   "lon": -98.6424,
+   "lat": 19.03113,
+   "height_m": 5426,
+   "kind": "cone with a thin plume, watched by the warning AI",
+   "tag": "A",
+   "outside_plan": true,
+   "km_from_templo_mayor": [
+    51.3,
+    -44.6
+   ]
+  },
+  {
+   "name": "Ajusco and the water forest (L13)",
+   "lon": -99.22657,
+   "lat": 19.16328,
+   "height_m": 3930,
+   "kind": "dark fir and pine mountain, sacred oyamel forest, no buildings",
+   "tag": "A",
+   "outside_plan": true,
+   "km_from_templo_mayor": [
+    -10.0,
+    -30.0
+   ]
+  }
+ ],
+ "transit": {
+  "lines": [
+   {
+    "id": "L1",
+    "name": "Coatl line (line 1)",
+    "mode": "rail",
+    "colour": "#8B2E22",
+    "day_sign": "Coatl",
+    "overhead_wire": false,
+    "note": "North-south trunk: Cuauhtitlan to the Ajusco foot through Nonoalco; four-track viaduct outside the Island, cut-and-cover under its western edge. Post-and-lintel paired piers, flush contact rail.",
+    "stations": [
+     {
+      "name": "Cuauhtitlan",
+      "lon": -99.17893,
+      "lat": 19.68783
+     },
+     {
+      "name": "Tultitlan",
+      "lon": -99.1656,
+      "lat": 19.64714
+     },
+     {
+      "name": "Cuauhtepec",
+      "lon": -99.15797,
+      "lat": 19.60191
+     },
+     {
+      "name": "Tenayocan",
+      "lon": -99.17131,
+      "lat": 19.54313
+     },
+     {
+      "name": "Tlalnepantla",
+      "lon": -99.18655,
+      "lat": 19.52052
+     },
+     {
+      "name": "Azcapotzalco",
+      "lon": -99.18655,
+      "lat": 19.48525
+     },
+     {
+      "name": "Popotlan",
+      "lon": -99.17512,
+      "lat": 19.46716
+     },
+     {
+      "name": "Nonoalco",
+      "lon": -99.14559,
+      "lat": 19.45721
+     },
+     {
+      "name": "Cuepopan",
+      "lon": -99.14845,
+      "lat": 19.44184
+     },
+     {
+      "name": "Moyotlan",
+      "lon": -99.14654,
+      "lat": 19.42013
+     },
+     {
+      "name": "Xoloc",
+      "lon": -99.13892,
+      "lat": 19.38938
+     },
+     {
+      "name": "Huitzilopochco",
+      "lon": -99.14654,
+      "lat": 19.35863
+     },
+     {
+      "name": "Coyohuacan",
+      "lon": -99.16178,
+      "lat": 19.34778
+     },
+     {
+      "name": "Copilco",
+      "lon": -99.17703,
+      "lat": 19.3324
+     },
+     {
+      "name": "Xitle university",
+      "lon": -99.18846,
+      "lat": 19.32065
+     },
+     {
+      "name": "Tlalpan",
+      "lon": -99.16941,
+      "lat": 19.28809
+     },
+     {
+      "name": "Ajusco foot",
+      "lon": -99.18846,
+      "lat": 19.24468
+     }
+    ],
+    "length_km": 55.5
+   },
+   {
+    "id": "L2",
+    "name": "Atl line (line 2)",
+    "mode": "rail",
+    "colour": "#26A096",
+    "day_sign": "Atl",
+    "overhead_wire": false,
+    "note": "North-east to west trunk: Ecatepec down the lake shore corridor east of the Tepeyacac hills, through Nonoalco to Tlacopan and the Naucalpan heights.",
+    "stations": [
+     {
+      "name": "Ecatepec",
+      "lon": -99.03127,
+      "lat": 19.60282
+     },
+     {
+      "name": "Tulpetlac",
+      "lon": -99.0589,
+      "lat": 19.57569
+     },
+     {
+      "name": "Xalostoc",
+      "lon": -99.07986,
+      "lat": 19.54765
+     },
+     {
+      "name": "Tepeyacac",
+      "lon": -99.11415,
+      "lat": 19.49429
+     },
+     {
+      "name": "Tlatelolco north",
+      "lon": -99.12749,
+      "lat": 19.4762
+     },
+     {
+      "name": "Nonoalco",
+      "lon": -99.14559,
+      "lat": 19.45721
+     },
+     {
+      "name": "Embassy row",
+      "lon": -99.16369,
+      "lat": 19.45178
+     },
+     {
+      "name": "Tlacopan",
+      "lon": -99.19036,
+      "lat": 19.45902
+     },
+     {
+      "name": "Totoltepec",
+      "lon": -99.21894,
+      "lat": 19.46535
+     },
+     {
+      "name": "Naucalpan",
+      "lon": -99.24181,
+      "lat": 19.46897
+     },
+     {
+      "name": "Huixquilucan heights",
+      "lon": -99.27039,
+      "lat": 19.4545
+     }
+    ],
+    "length_km": 34.0
+   },
+   {
+    "id": "L3",
+    "name": "Cuauhtli line (line 3)",
+    "mode": "rail",
+    "colour": "#CD9634",
+    "day_sign": "Cuauhtli",
+    "overhead_wire": false,
+    "note": "Nonoalco to Chalco: under the Island (Great Temple station is the one signed with the verified Chinese line), then on viaduct over the Iztapalapa peninsula and along the fresh-lake towns.",
+    "stations": [
+     {
+      "name": "Nonoalco",
+      "lon": -99.14559,
+      "lat": 19.45721
+     },
+     {
+      "name": "Tlatelolco market",
+      "lon": -99.1313,
+      "lat": 19.4545
+     },
+     {
+      "name": "Great Temple",
+      "lon": -99.12844,
+      "lat": 19.43822
+     },
+     {
+      "name": "Teopan",
+      "lon": -99.11796,
+      "lat": 19.41651
+     },
+     {
+      "name": "Iztacalco",
+      "lon": -99.11225,
+      "lat": 19.393
+     },
+     {
+      "name": "Mexicaltzinco",
+      "lon": -99.11987,
+      "lat": 19.36225
+     },
+     {
+      "name": "Iztapalapa",
+      "lon": -99.09319,
+      "lat": 19.35411
+     },
+     {
+      "name": "New Fire Hall",
+      "lon": -99.08748,
+      "lat": 19.34778
+     },
+     {
+      "name": "Culhuacan",
+      "lon": -99.10653,
+      "lat": 19.32245
+     },
+     {
+      "name": "Tlaltenco",
+      "lon": -99.05032,
+      "lat": 19.2899
+     },
+     {
+      "name": "Cuitlahuac",
+      "lon": -99.02174,
+      "lat": 19.26276
+     },
+     {
+      "name": "Ayotzinco",
+      "lon": -98.95506,
+      "lat": 19.26276
+     },
+     {
+      "name": "Chalco",
+      "lon": -98.8979,
+      "lat": 19.26638
+     }
+    ],
+    "length_km": 43.6
+   },
+   {
+    "id": "L4",
+    "name": "Acatl line (line 4)",
+    "mode": "rail",
+    "colour": "#467D50",
+    "day_sign": "Acatl",
+    "overhead_wire": false,
+    "note": "The western horseshoe: Tepeyacac round the west of the Island to Iztapalapa; the lake and the dike close the east, so it is not a ring.",
+    "stations": [
+     {
+      "name": "Tepeyacac",
+      "lon": -99.11415,
+      "lat": 19.49429
+     },
+     {
+      "name": "Ticoman",
+      "lon": -99.13892,
+      "lat": 19.51057
+     },
+     {
+      "name": "Tenayocan",
+      "lon": -99.17131,
+      "lat": 19.54313
+     },
+     {
+      "name": "Azcapotzalco",
+      "lon": -99.18655,
+      "lat": 19.48525
+     },
+     {
+      "name": "Tlacopan",
+      "lon": -99.19036,
+      "lat": 19.45902
+     },
+     {
+      "name": "Chapoltepec",
+      "lon": -99.16941,
+      "lat": 19.43731
+     },
+     {
+      "name": "Atlacuihuayan",
+      "lon": -99.18846,
+      "lat": 19.40204
+     },
+     {
+      "name": "Mixcoac",
+      "lon": -99.19418,
+      "lat": 19.37491
+     },
+     {
+      "name": "Tizapan",
+      "lon": -99.19227,
+      "lat": 19.34778
+     },
+     {
+      "name": "Coyohuacan",
+      "lon": -99.16178,
+      "lat": 19.34778
+     },
+     {
+      "name": "Huitzilopochco",
+      "lon": -99.14654,
+      "lat": 19.35863
+     },
+     {
+      "name": "Mexicaltzinco",
+      "lon": -99.11987,
+      "lat": 19.36225
+     },
+     {
+      "name": "Iztapalapa",
+      "lon": -99.09319,
+      "lat": 19.35411
+     }
+    ],
+    "length_km": 42.3
+   },
+   {
+    "id": "M1",
+    "name": "Tetzcoco causeway maglev",
+    "mode": "maglev",
+    "colour": "#EFE5CF",
+    "overhead_wire": false,
+    "note": "Twin-track straddle beam on paired tezontle-clad piers in the lake beside the cycleway and ahuejote ditch (canon); about eight minutes from the Island end to the eastern shore; the state maglev car uses it.",
+    "stations": [
+     {
+      "name": "Island end (causeway gate)",
+      "lon": -99.10653,
+      "lat": 19.4346
+     },
+     {
+      "name": "Tetzcoco",
+      "lon": -98.89314,
+      "lat": 19.4346
+     }
+    ],
+    "length_km": 22.4
+   },
+   {
+    "id": "T1",
+    "name": "Tlacopan causeway tram",
+    "mode": "tram",
+    "colour": "#8B2E22",
+    "overhead_wire": false,
+    "note": "The 1519 causeway west, now a canal avenue; rails flush, recharged at each stop, no wires; runs all night (canon).",
+    "stations": [
+     {
+      "name": "Precinct west gate",
+      "lon": -99.13511,
+      "lat": 19.4355
+     },
+     {
+      "name": "Tlaxilpan",
+      "lon": -99.14178,
+      "lat": 19.43822
+     },
+     {
+      "name": "Cuepopan",
+      "lon": -99.1494,
+      "lat": 19.44184
+     },
+     {
+      "name": "Embassy row",
+      "lon": -99.15797,
+      "lat": 19.44545
+     },
+     {
+      "name": "Aqueduct bridge",
+      "lon": -99.1656,
+      "lat": 19.44907
+     },
+     {
+      "name": "Popotlan",
+      "lon": -99.17512,
+      "lat": 19.45359
+     },
+     {
+      "name": "Tlacopan",
+      "lon": -99.19036,
+      "lat": 19.45902
+     }
+    ],
+    "length_km": 6.4
+   },
+   {
+    "id": "T2",
+    "name": "Tepeyacac causeway tram",
+    "mode": "tram",
+    "colour": "#26A096",
+    "overhead_wire": false,
+    "note": "The 1519 causeway north from the precinct through Tlatelolco to the foot of the Tepeyacac hills.",
+    "stations": [
+     {
+      "name": "Precinct north gate",
+      "lon": -99.13225,
+      "lat": 19.43686
+     },
+     {
+      "name": "Cuepopan quay",
+      "lon": -99.13321,
+      "lat": 19.44455
+     },
+     {
+      "name": "Tlatelolco market",
+      "lon": -99.1313,
+      "lat": 19.4545
+     },
+     {
+      "name": "Santiago quay",
+      "lon": -99.12844,
+      "lat": 19.46354
+     },
+     {
+      "name": "Atzacualco",
+      "lon": -99.12368,
+      "lat": 19.47349
+     },
+     {
+      "name": "Tepeyacac",
+      "lon": -99.11606,
+      "lat": 19.48886
+     }
+    ],
+    "length_km": 6.1
+   },
+   {
+    "id": "T3",
+    "name": "Iztapalapa causeway tram",
+    "mode": "tram",
+    "colour": "#CD9634",
+    "overhead_wire": false,
+    "note": "The 1519 causeway south (the Cortes-Motecuhzoma meeting road) to Xoloc and on to Iztapalapa.",
+    "stations": [
+     {
+      "name": "Precinct south gate",
+      "lon": -99.13225,
+      "lat": 19.43189
+     },
+     {
+      "name": "Teopan",
+      "lon": -99.13321,
+      "lat": 19.42194
+     },
+     {
+      "name": "Tlaxcoaque",
+      "lon": -99.13416,
+      "lat": 19.41109
+     },
+     {
+      "name": "Xoloc",
+      "lon": -99.13606,
+      "lat": 19.38938
+     },
+     {
+      "name": "Acachinanco",
+      "lon": -99.13416,
+      "lat": 19.37762
+     },
+     {
+      "name": "Mexicaltzinco",
+      "lon": -99.11987,
+      "lat": 19.36225
+     },
+     {
+      "name": "Iztapalapa",
+      "lon": -99.09319,
+      "lat": 19.35411
+     }
+    ],
+    "length_km": 11.2
+   },
+   {
+    "id": "W5",
+    "name": "Xochitl water route (route 5)",
+    "mode": "ferry",
+    "colour": "#70305C",
+    "day_sign": "Xochitl",
+    "note": "The main water-bus canal from the chinampas to Tlatelolco on the line of the old Viga canal; piers every few hundred metres (only the main piers drawn); solar catamarans.",
+    "stations": [
+     {
+      "name": "Xochimilco",
+      "lon": -99.10463,
+      "lat": 19.26005
+     },
+     {
+      "name": "Nativitas",
+      "lon": -99.10653,
+      "lat": 19.27542
+     },
+     {
+      "name": "Culhuacan quay",
+      "lon": -99.10844,
+      "lat": 19.31884
+     },
+     {
+      "name": "Mexicaltzinco quay",
+      "lon": -99.11796,
+      "lat": 19.36134
+     },
+     {
+      "name": "Iztacalco quay",
+      "lon": -99.11225,
+      "lat": 19.393
+     },
+     {
+      "name": "Jamaica market",
+      "lon": -99.11796,
+      "lat": 19.41109
+     },
+     {
+      "name": "Teopan quay",
+      "lon": -99.12177,
+      "lat": 19.42556
+     },
+     {
+      "name": "Templo Mayor quay",
+      "lon": -99.12558,
+      "lat": 19.43641
+     },
+     {
+      "name": "Cuepopan quay",
+      "lon": -99.13321,
+      "lat": 19.44455
+     },
+     {
+      "name": "Tlatelolco basin",
+      "lon": -99.13892,
+      "lat": 19.45811
+     }
+    ],
+    "length_km": 22.7
+   },
+   {
+    "id": "W6",
+    "name": "Lake ferry to Tetzcoco",
+    "mode": "ferry",
+    "colour": "#70305C",
+    "note": "Electric ferries from the dike landing across Lake Texcoco, calling at the Tepetzinco memorial island.",
+    "stations": [
+     {
+      "name": "Dike landing",
+      "lon": -99.10082,
+      "lat": 19.44545
+     },
+     {
+      "name": "Tepetzinco",
+      "lon": -99.07509,
+      "lat": 19.44003
+     },
+     {
+      "name": "Tetzcoco quay",
+      "lon": -98.90647,
+      "lat": 19.51419
+     }
+    ],
+    "length_km": 22.3
+   },
+   {
+    "id": "C1",
+    "name": "Ehecatl cable line (route 6)",
+    "mode": "cable",
+    "colour": "#1B1A18",
+    "day_sign": "Ehecatl",
+    "note": "From the planted roof of the Nonoalco hall north to Cuautepec, round the west foot of the Tepeyacac hills (no pylon on the bare hills); one cable loop on slim square tezontle-clad columns; stations in sky-garden floors.",
+    "stations": [
+     {
+      "name": "Nonoalco roof",
+      "lon": -99.14559,
+      "lat": 19.45721
+     },
+     {
+      "name": "Vallejo",
+      "lon": -99.15607,
+      "lat": 19.48525
+     },
+     {
+      "name": "Ticoman",
+      "lon": -99.15226,
+      "lat": 19.516
+     },
+     {
+      "name": "Zacatenco",
+      "lon": -99.15416,
+      "lat": 19.54132
+     },
+     {
+      "name": "Cuautepec",
+      "lon": -99.15607,
+      "lat": 19.57207
+     }
+    ],
+    "length_km": 12.9
+   },
+   {
+    "id": "C2",
+    "name": "Chapoltepec cable",
+    "mode": "cable",
+    "colour": "#1B1A18",
+    "note": "From the Chapoltepec rail station up the western hills to the Naucalpan heights.",
+    "stations": [
+     {
+      "name": "Chapoltepec",
+      "lon": -99.16941,
+      "lat": 19.43731
+     },
+     {
+      "name": "Tecamachalco",
+      "lon": -99.20751,
+      "lat": 19.44274
+     },
+     {
+      "name": "Totoltepec heights",
+      "lon": -99.23419,
+      "lat": 19.44907
+     },
+     {
+      "name": "Naucalpan heights",
+      "lon": -99.26086,
+      "lat": 19.44364
+     }
+    ],
+    "length_km": 9.8
+   },
+   {
+    "id": "C3",
+    "name": "Ajusco foothills cable",
+    "mode": "cable",
+    "colour": "#1B1A18",
+    "note": "From the Xitle university up the lava slopes to the Ajusco foothill towns; it stops below the water forest.",
+    "stations": [
+     {
+      "name": "Xitle university",
+      "lon": -99.18846,
+      "lat": 19.32065
+     },
+     {
+      "name": "Padierna",
+      "lon": -99.21132,
+      "lat": 19.29532
+     },
+     {
+      "name": "Tepeximilpa",
+      "lon": -99.22275,
+      "lat": 19.26819
+     },
+     {
+      "name": "Ajusco foot",
+      "lon": -99.23228,
+      "lat": 19.23925
+     }
+    ],
+    "length_km": 10.3
+   },
+   {
+    "id": "C4",
+    "name": "Iztapalapa heights cable",
+    "mode": "cable",
+    "colour": "#1B1A18",
+    "note": "Across the eastern Iztapalapa tower quays to the Santa Catarina range foot, skirting Huixachtlan.",
+    "stations": [
+     {
+      "name": "Iztapalapa",
+      "lon": -99.09319,
+      "lat": 19.35411
+     },
+     {
+      "name": "Tlacotepec",
+      "lon": -99.05985,
+      "lat": 19.33692
+     },
+     {
+      "name": "Xaltepec",
+      "lon": -99.02841,
+      "lat": 19.32065
+     },
+     {
+      "name": "Teotongo",
+      "lon": -98.99983,
+      "lat": 19.30798
+     }
+    ],
+    "length_km": 11.1
+   }
+  ],
+  "note": "Canon names: rail lines 1-4 (Coatl red, Atl turquoise, Cuauhtli ochre, Acatl jade), Xochitl water route (purple), Ehecatl cable line (black), the Tetzcoco causeway maglev and the three causeway trams. Routes, station names and the other cable and water lines are keeper inventions (listed in the gazetteer). Not drawn: the full water-bus net (about 60 routes), the other 24 of the 28 cable lines, the serpent inclines and vertical buses inside tower clusters."
+ },
+ "structures": [
+  {
+   "name": "Texcoco dike",
+   "kind": "stone dike, crest 2,242 m",
+   "path": [
+    [
+     -99.10272,
+     19.36225
+    ],
+    [
+     -99.10272,
+     19.50695
+    ]
+   ]
+  },
+  {
+   "name": "Chapoltepec twin aqueduct",
+   "kind": "two channels on a low solid wall along the Tlacopan causeway",
+   "path": [
+    [
+     -99.17893,
+     19.42917
+    ],
+    [
+     -99.17512,
+     19.45359
+    ],
+    [
+     -99.1656,
+     19.44907
+    ],
+    [
+     -99.1494,
+     19.44184
+    ],
+    [
+     -99.13511,
+     19.4355
+    ]
+   ]
+  },
+  {
+   "name": "Tetzcoco causeway",
+   "kind": "stone dike with cycleway, ahuejote ditch and maglev beam",
+   "path": [
+    [
+     -99.10272,
+     19.4346
+    ],
+    [
+     -98.94839,
+     19.4346
+    ]
+   ]
+  },
+  {
+   "name": "Tlacopan causeway (1519)",
+   "kind": "canal avenue",
+   "path": [
+    [
+     -99.13511,
+     19.4355
+    ],
+    [
+     -99.19036,
+     19.45902
+    ]
+   ]
+  },
+  {
+   "name": "Tepeyacac causeway (1519)",
+   "kind": "canal avenue",
+   "path": [
+    [
+     -99.13225,
+     19.43686
+    ],
+    [
+     -99.11606,
+     19.48886
+    ]
+   ]
+  },
+  {
+   "name": "Iztapalapa causeway (1519)",
+   "kind": "canal avenue",
+   "path": [
+    [
+     -99.13225,
+     19.43189
+    ],
+    [
+     -99.13606,
+     19.38938
+    ],
+    [
+     -99.13416,
+     19.37762
+    ],
+    [
+     -99.11987,
+     19.36225
+    ],
+    [
+     -99.09319,
+     19.35411
+    ]
+   ]
+  },
+  {
+   "name": "Old Viga canal (water-bus trunk)",
+   "kind": "stone-banked canal",
+   "path": [
+    [
+     -99.10463,
+     19.26005
+    ],
+    [
+     -99.10844,
+     19.31884
+    ],
+    [
+     -99.11796,
+     19.36134
+    ],
+    [
+     -99.11225,
+     19.393
+    ],
+    [
+     -99.12177,
+     19.42556
+    ],
+    [
+     -99.12558,
+     19.43641
+    ]
+   ]
+  }
+ ],
+ "open_land": [
+  {
+   "name": "Chinampa belt (southern shore)",
+   "use": "farm",
+   "note": "canon 420 km2 in all: this southern band plus the chinampa blocks inside the Xochimilco-Chalco district (d10, use farm) on the northern shore; anchored beds staked with ahuejotes",
+   "ring": [
+    [
+     -99.1313,
+     19.22206
+    ],
+    [
+     -99.11225,
+     19.20126
+    ],
+    [
+     -99.06461,
+     19.18498
+    ],
+    [
+     -98.99793,
+     19.17684
+    ],
+    [
+     -98.92172,
+     19.17413
+    ],
+    [
+     -98.85503,
+     19.18589
+    ],
+    [
+     -98.8455,
+     19.22206
+    ],
+    [
+     -98.81692,
+     19.19493
+    ],
+    [
+     -98.83598,
+     19.13615
+    ],
+    [
+     -98.94077,
+     19.11806
+    ],
+    [
+     -99.05509,
+     19.12258
+    ],
+    [
+     -99.14273,
+     19.15876
+    ],
+    [
+     -99.14273,
+     19.19493
+    ],
+    [
+     -99.1313,
+     19.22206
+    ]
+   ]
+  },
+  {
+   "name": "Tepeyacac hills (unbuilt)",
+   "use": "park",
+   "ring": [
+    [
+     -99.13606,
+     19.50153
+    ],
+    [
+     -99.11225,
+     19.49972
+    ],
+    [
+     -99.10463,
+     19.50333
+    ],
+    [
+     -99.10272,
+     19.52052
+    ],
+    [
+     -99.0951,
+     19.54855
+    ],
+    [
+     -99.10082,
+     19.57478
+    ],
+    [
+     -99.11701,
+     19.58383
+    ],
+    [
+     -99.14083,
+     19.57026
+    ],
+    [
+     -99.14845,
+     19.54313
+    ],
+    [
+     -99.14559,
+     19.516
+    ],
+    [
+     -99.13606,
+     19.50153
+    ]
+   ]
+  },
+  {
+   "name": "Santa Catarina range (unbuilt)",
+   "use": "park",
+   "note": "bare volcanic hills east of Huixachtlan",
+   "ring": [
+    [
+     -99.04556,
+     19.26638
+    ],
+    [
+     -98.96935,
+     19.26638
+    ],
+    [
+     -98.98364,
+     19.3116
+    ],
+    [
+     -99.01222,
+     19.32065
+    ],
+    [
+     -99.03127,
+     19.31522
+    ],
+    [
+     -99.04556,
+     19.26638
+    ]
+   ]
+  },
+  {
+   "name": "Chapoltepec park and springs",
+   "use": "park",
+   "ring": [
+    [
+     -99.19418,
+     19.40566
+    ],
+    [
+     -99.17322,
+     19.40747
+    ],
+    [
+     -99.17226,
+     19.43098
+    ],
+    [
+     -99.18084,
+     19.43641
+    ],
+    [
+     -99.19513,
+     19.42917
+    ],
+    [
+     -99.19418,
+     19.40566
+    ]
+   ]
+  },
+  {
+   "name": "Water forest of Ajusco and the Sierra de las Cruces",
+   "use": "forest",
+   "note": "part of the 1,400 km2 calpolli water forest; recharge pits, no buildings",
+   "ring": [
+    [
+     -99.4171,
+     19.19493
+    ],
+    [
+     -99.14273,
+     19.19493
+    ],
+    [
+     -99.15035,
+     19.07284
+    ],
+    [
+     -99.4171,
+     19.07284
+    ],
+    [
+     -99.4171,
+     19.19493
+    ]
+   ]
+  },
+  {
+   "name": "Northern milpa and maguey plain",
+   "use": "farm",
+   "note": "canon 280 km2",
+   "ring": [
+    [
+     -99.29325,
+     19.76561
+    ],
+    [
+     -99.02365,
+     19.76561
+    ],
+    [
+     -99.01698,
+     19.83254
+    ],
+    [
+     -99.29325,
+     19.83254
+    ],
+    [
+     -99.29325,
+     19.76561
+    ]
+   ]
+  }
+ ],
+ "area_note": "area_km2 is the fact-board area; drawn_km2 the ring as drawn (simplified, so within a few per cent).",
+ "canon_checks": {
+  "total_pop_k": 30000,
+  "built_km2": 2000,
+  "max_height_m": 132,
+  "district_height_caps": {
+   "d1": 17,
+   "d10": 13.2,
+   "d7": 33,
+   "d11": 33,
+   "d12": 26
+  },
+  "lines": {
+   "L1": {
+    "stations": 17,
+    "length_km": 55.5
+   },
+   "L2": {
+    "stations": 11,
+    "length_km": 34.0
+   },
+   "L3": {
+    "stations": 13,
+    "length_km": 43.6
+   },
+   "L4": {
+    "stations": 13,
+    "length_km": 42.3
+   },
+   "M1": {
+    "stations": 2,
+    "length_km": 22.4
+   },
+   "T1": {
+    "stations": 7,
+    "length_km": 6.4
+   },
+   "T2": {
+    "stations": 6,
+    "length_km": 6.1
+   },
+   "T3": {
+    "stations": 7,
+    "length_km": 11.2
+   },
+   "W5": {
+    "stations": 10,
+    "length_km": 22.7
+   },
+   "W6": {
+    "stations": 3,
+    "length_km": 22.3
+   },
+   "C1": {
+    "stations": 5,
+    "length_km": 12.9
+   },
+   "C2": {
+    "stations": 4,
+    "length_km": 9.8
+   },
+   "C3": {
+    "stations": 4,
+    "length_km": 10.3
+   },
+   "C4": {
+    "stations": 4,
+    "length_km": 11.1
+   }
+  },
+  "mode_counts": {
+   "rail": 4,
+   "maglev": 1,
+   "tram": 3,
+   "ferry": 2,
+   "cable": 4
+  }
+ }
+}

@@ -374,7 +374,7 @@ def clock(c, x, y, w, h):
     # the arithmetic, step by step
     ay = cy1 + 136
     c.line([(x + 28, ay - 20), (x + w - 28, ay - 20)], GRID, 2, curve=False)
-    steps = [('Margin', '80 cm to 60 cm = 20 cm of table ≈ 78 Mm³'),
+    steps = [('Margin', '20 cm of table × 2,600 km² × specific yield 0.15 ≈ 78 Mm³'),
              ('Loss', 'lens draw 165 − recharge 105 = 60 Mm³ a year'),
              ('Clock', '78 ÷ 60 = 1.3 years ≈ 16 months'),
              ('Build', 'desalination 120 → 180 Mm³ a year ≈ 30 months'),

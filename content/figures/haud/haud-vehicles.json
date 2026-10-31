@@ -1,0 +1,75 @@
+{
+  "id": "haud-vehicles",
+  "world": "haud",
+  "section": "transport",
+  "group": "Vehicles",
+  "title": "Vehicles",
+  "caption": "2035, with one historic root",
+  "kind": "vehicles",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Corridor rail"
+    },
+    {
+      "n": 2,
+      "label": "Lake ferry"
+    },
+    {
+      "n": 3,
+      "label": "Electric laker"
+    },
+    {
+      "n": 4,
+      "label": "Canal barge"
+    },
+    {
+      "n": 5,
+      "label": "Portage hydrofoil"
+    },
+    {
+      "n": 6,
+      "label": "Winter shuttle"
+    },
+    {
+      "n": 7,
+      "label": "Freight train"
+    },
+    {
+      "n": 8,
+      "label": "Ironworkers' crane"
+    },
+    {
+      "n": 9,
+      "label": "1600s root: elm-bark canoe"
+    }
+  ],
+  "labels_from": "encyclopedia",
+  "master": {
+    "path": "renders/current/haudenosaunee/vehicles_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/haud_vehicles.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Transport, Vehicles: 2035, with one historic root. Panels, left to right and top to bottom: Corridor rail; Lake ferry; Electric laker; Canal barge; Portage hydrofoil; Winter shuttle; Freight train; Ironworkers' crane; 1600s root: elm-bark canoe.",
+  "grade": {
+    "grade": "A-",
+    "note": "To reach A+: 8 cell(s) queued for re-render (waves 6-8). Main issue: A carved tree on the pier building wall, a pitched pier shelter, blue jeans and a tiny logo on the second hull",
+    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26"
+  },
+  "tags": [
+    "haud",
+    "transport",
+    "vehicles",
+    "photo-grid"
+  ]
+}

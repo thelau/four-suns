@@ -56,17 +56,18 @@ OURS = [
 ]
 HERE_LINE = 'Here instead: Huascar lives, the mallqui are never seized, the ceques stay in use.'
 CHAIN1 = [
-    (1532, '1532', 'I', 'labour', 'Pizarro, facing an army of tens of thousands, is shadowed back to the coast'),
-    (1533, '1533', 'I', 'time', 'Cajamarca settlement: Atahualpa is Sapa Inca, Huascar lives; the Panaca Council chooses every heir'),
-    (1533, '1533', 'I', 'ritual', 'The mallqui are never seized; the 41 ceque lines stay in use; Kitu becomes the second capital'),
-    (1537, '1530s to 1540s', 'AD', 'labour', 'Spain keeps Mexico, Panama and New Granada (from 1537); the border sits at the Angasmayo'),
-    (1540, '1540s', 'I', 'metal', 'Putuqsi is opened under a bounded consent, offering first: the first "negotiated mountain"'),
+    (1532, '1532', 'I', 'labour', 'Pizarro, facing tens of thousands, is shadowed back to the coast'),
+    (1533, '1533', 'I', 'time', 'Cajamarca settlement: Atahualpa rules, Huascar lives; a Panaca Council chooses heirs'),
+    (1533, '1533', 'I', 'ritual', 'The mallqui are never seized; the 41 ceques stay in use; Kitu becomes the second capital'),
+    (1537, '1530s to 1540s', 'AD', 'labour', 'Spain keeps Mexico, Panama and, from 1537, New Granada; border at the Angasmayo'),
+    (1540, '1540s', 'I', 'metal', 'Putuqsi opens under a bounded consent, offering first: the first "negotiated mountain"'),
     (1550, '1550s to 1560s', 'I', 'people', 'Epidemics come by sea; tambo quarantine and the cord census: a dip, no collapse'),
-    (1565, '1565 onward', 'AD', 'trade', 'A Pacific route links Rimaq, the Mexican ports, Manila and Canton; Rimaq becomes the megaport'),
+    (1565, '1565 onward', 'AD', 'trade', 'A Pacific route links Rimaq, Mexico, Manila and Canton; Rimaq becomes the megaport'),
     (1570, 'c. 1570', 'I', 'trade', 'Trade with China: silk and porcelain arrive, Putuqsi silver leaves by weight'),
-    (1600, 'By 1600', 'I', 'ritual', 'Capacocha has ended long before the modern state; no animal is killed in public rites'),
-    (1600, '1600s', 'I', 'earth', 'First carved hall: a lesser hill is cut after a despacho; "guests of the mountain" becomes custom'),
+    (1600, 'By 1600', 'I', 'ritual', 'Capacocha ended long before the modern state; no animal is killed in public rites'),
+    (1600, '1600s', 'I', 'earth', 'First carved hall: a lesser hill is cut after a despacho; "guests of the mountain" is custom'),
     (1650, '1650', 'AD', 'earth', 'Cusco earthquake: the fitted walls stand, and there is no cathedral to fall'),
+    (1700, '1700s', 'I', 'time', 'Quipu archives fill the niches; no strings or brass in Inca music'),
 ]
 CHAIN2 = [
     (1810, '1810s', 'I', 'labour', 'First shared cord treaty with the Mapuche at the Maule'),
@@ -306,7 +307,7 @@ def build():
         print(years, 'labels end at', t2 + label_h(3), 'band bottom', by_ + bh_)
 
     b2y, b2h = b1y + b1h + 14, 588
-    chain_band(b2y, b2h, '1532–1650', 'SETTLING THE SUCCESSION', 'the refusal and what follows', CHAIN1, True)
+    chain_band(b2y, b2h, '1532–1800', 'SETTLING THE SUCCESSION', 'the refusal and what follows', CHAIN1, True)
     b3y, b3h = b2y + b2h + 14, 588
     chain_band(b3y, b3h, '1810–2035', 'STEEL, CABLE AND THE QUIPU', 'from the Maule cord to the 2035 solstice', CHAIN2, False)
 

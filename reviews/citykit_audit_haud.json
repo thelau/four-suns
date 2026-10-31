@@ -1,0 +1,839 @@
+{
+ "world": "haud",
+ "date": "2026-10-31",
+ "by": "Haudenosaunee keeper (city kit)",
+ "kit": "canon/haudenosaunee/city_kit.md",
+ "scope": "Every non-pending cell of the Haudenosaunee Bible that shows Onondaga's (or another Confederacy city's) buildings or skyline, plus interiors carrying a kit-covered drift (wall fireplaces, heritage carriages). Pending r145/r146 cells (anchor, the three scale shots, cities, most of atlas_above and arch35, etc.) are excluded; their scenes were revised to the kit in place. Studio wardrobe plates, code-drawn boards, pre-1900 history cells (arch_t1), and rural or forest cells with no building in view are out of scope.",
+ "method": "Grids from bible/full/haud_*.jpg read whole at 1600 px with pending cells greyed out, offending cells cropped to 960 px; checked against the kit's building types (H1-H4), district bands, landmark order (V1/V2/V3) and the ban list. reviews/grades_aplus_haud.json and reviews/opus_haud.json cross-read; prompt text from work/r141-r145_haud_*/jobs.json, the core block and the TAIL in work/fixjobs_tool.py.",
+ "verdict": "Not consistent today. The dominant drift is an open X-braced timber fire tower in most outdoor frames, caused by the TAIL ('lattice masts, more than one lookout tower') in all 262 r141-r145 prompts, 'one distant timber lookout' in scenes and the canon wording 'four-leg ... lookout ... with a small cab'. Second: one-storey Quonset huts and domes where 3-5 storey blocks belong ('barrel-vault block/rows' and 'longhouse' with no walls or storeys). Third: barn-proportioned vaults, wide bead friezes, our-world blocks over the cap at vanishing points, heritage carriages, wall fireplaces, islands and sunsets. The closest existing cells to the kit are atlas_districts p3 and religion p6 (4-storey galleried blocks under a rounded roof). After r145/r146/r147 land, every Onondaga skyline cell is rendered from the kit wording with the new core block and TAIL.",
+ "counts": {
+  "cells_listed": 102,
+  "match_now": 20,
+  "mismatch_now": 82,
+  "covered_by_existing_jobs": 78,
+  "new_jobs": 4
+ },
+ "pending_scenes_revised": {
+  "r145": "50 scenes rewritten: anchor_p1, scale_rush_p1, scale_dusk_p1 (now V1 from the tower), scale_infra_p1, cities p1 (V2)/p2/p3/p4/p6, atlas_above p2/p3/p7/p8/p9, arch35 p1/p3/p4/p6/p9, arch_t2 p8 (the 2030 tower, kit form)/p9 (V2), the Grand Council hall frames (arch35 p3, atlas_above p8, atlas_districts p1, atlas_tourists p2), the corridor carriage (atlas_transport p1), the hearth frames (interiors p1/p3/p9) and every scene naming 'barrel-vault blocks/rows' without storeys",
+  "r146": "no change needed (atlas_daynight p5 already names 3-storey blocks and plain gables; the rest are studio plates)",
+  "r147": "56 existing scenes rewritten (tower, rows, Grand Council hall, hearth, carriage, lake and light wording; every 'no tower(s)', 'no spires', 'no islands' negation removed); 4 new audit jobs r147_haud_165..168; city_kit r147_haud_169..177"
+ },
+ "cells": [
+  {
+   "cell": "arch_t2_p3",
+   "file": "bible/full/haud_arch_timeline_part_2.jpg",
+   "place": "1960s long hall",
+   "matches_kit_now": false,
+   "finding_now": "Period long hall acceptable in form, but a wide purple bead frieze runs across the whole facade.",
+   "action": "new: reviews/fixjobs_r147_haud.json#r147_haud_165"
+  },
+  {
+   "cell": "arch_t2_p5",
+   "file": "bible/full/haud_arch_timeline_part_2.jpg",
+   "place": "1990s glulam hall",
+   "matches_kit_now": false,
+   "finding_now": "Tree relief on the end wall, vault reads pointed.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_06 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "arch_t2_p6",
+   "file": "bible/full/haud_arch_timeline_part_2.jpg",
+   "place": "2012 Tkaronto lakeport hall",
+   "matches_kit_now": false,
+   "finding_now": "Rocky pine islands instead of the sandbar spit; hall vault from the ground with a wide band.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_64 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "arch35_p5",
+   "file": "bible/full/haud_2035_by_building_type.jpg",
+   "place": "Long Market",
+   "matches_kit_now": false,
+   "finding_now": "Kit form (glulam vault over stalls between galleries) but wide bead friezes along both upper walls.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_02 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "arch35_p7",
+   "file": "bible/full/haud_2035_by_building_type.jpg",
+   "place": "Lake End transit",
+   "matches_kit_now": true,
+   "finding_now": "Glulam canopy, modern tram, ferry: kit H3 grammar (fur hoods and painted pine handled by the job).",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_59 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "context_p2",
+   "file": "bible/full/haud_2035_in_context.jpg",
+   "place": "Lake ferry, Lake End",
+   "matches_kit_now": false,
+   "finding_now": "Open braced fire tower on the far shore; six halls in forest instead of the rows.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_22 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "context_p3",
+   "file": "bible/full/haud_2035_in_context.jpg",
+   "place": "Corn harvest, city edge",
+   "matches_kit_now": false,
+   "finding_now": "One-storey bark domes read as a 1600s village.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_23 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "context_p4",
+   "file": "bible/full/haud_2035_in_context.jpg",
+   "place": "Skywalkers abroad",
+   "matches_kit_now": false,
+   "finding_now": "High steel over lake and forest, no city (abroad: New England, outside the Onondaga kit).",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_80 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "context_p5",
+   "file": "bible/full/haud_2035_in_context.jpg",
+   "place": "Greenway market",
+   "matches_kit_now": false,
+   "finding_now": "Pitched sheds and an A-frame behind the stall.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_81 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "context_p9",
+   "file": "bible/full/haud_2035_in_context.jpg",
+   "place": "First snow, greenway",
+   "matches_kit_now": false,
+   "finding_now": "One- to two-storey Quonset huts instead of 4-storey blocks.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_24 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "vehicles_p2",
+   "file": "bible/full/haud_vehicles.jpg",
+   "place": "Lake ferry pier",
+   "matches_kit_now": false,
+   "finding_now": "Pitched pier shelter.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_118 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "vehicles_p7",
+   "file": "bible/full/haud_vehicles.jpg",
+   "place": "Freight train",
+   "matches_kit_now": true,
+   "finding_now": "Tall rounded-end blocks behind with level ridges (posed family handled by the job).",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_121 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "food_p2",
+   "file": "bible/full/haud_food.jpg",
+   "place": "Sugar bush",
+   "matches_kit_now": true,
+   "finding_now": "Glazed glulam sugarhouse under a rounded roof: an H3 works shed; steam is real.",
+   "action": "none"
+  },
+  {
+   "cell": "food_p4",
+   "file": "bible/full/haud_food.jpg",
+   "place": "Lake fish",
+   "matches_kit_now": false,
+   "finding_now": "Wooded islands in the lake.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_99 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "food_p6",
+   "file": "bible/full/haud_food.jpg",
+   "place": "Wild strawberries",
+   "matches_kit_now": false,
+   "finding_now": "A wooded island in the lake.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_149 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "food_p7",
+   "file": "bible/full/haud_food.jpg",
+   "place": "Market hall",
+   "matches_kit_now": true,
+   "finding_now": "Glazed glulam vault over stalls (people handled by the job).",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_35 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "food_p8",
+   "file": "bible/full/haud_food.jpg",
+   "place": "Home meal",
+   "matches_kit_now": false,
+   "finding_now": "Western woodstove with a flue pipe in a stainless kitchen.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_36 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "ai_p4",
+   "file": "bible/full/haud_ai_devices_and_media.jpg",
+   "place": "Data halls, Onguiaahra",
+   "matches_kit_now": false,
+   "finding_now": "Long 2-storey vaulted halls acceptable, but wide friezes and glass hoop greenhouses; the prompt word \"longhouses\" dropped.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_57 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "ai_p6",
+   "file": "bible/full/haud_ai_devices_and_media.jpg",
+   "place": "Youth council",
+   "matches_kit_now": false,
+   "finding_now": "Ogee-gabled hall with a brick chimney, sunset grade.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_58 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "ai_p1",
+   "file": "bible/full/haud_ai_devices_and_media.jpg",
+   "place": "Grand Council in session (interior)",
+   "matches_kit_now": false,
+   "finding_now": "Bead friezes on every pillar.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_55 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "religion_p3",
+   "file": "bible/full/haud_religion_and_ritual_calendar.jpg",
+   "place": "Planting",
+   "matches_kit_now": false,
+   "finding_now": "Far hall complex with a smokestack above the roofs.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_51 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "religion_p5",
+   "file": "bible/full/haud_religion_and_ritual_calendar.jpg",
+   "place": "Green Corn feast",
+   "matches_kit_now": false,
+   "finding_now": "Kit form (4-storey galleried block under a rounded roof) but wide friezes and sunset.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_108 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "religion_p6",
+   "file": "bible/full/haud_religion_and_ritual_calendar.jpg",
+   "place": "Harvest, braided corn",
+   "matches_kit_now": true,
+   "finding_now": "4-storey galleried block under a low rounded roof: the H1 form.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_155 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "religion_p7",
+   "file": "bible/full/haud_religion_and_ritual_calendar.jpg",
+   "place": "Thanksgiving Address, school",
+   "matches_kit_now": false,
+   "finding_now": "Spire-like shapes through the window.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_109 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "religion_p9",
+   "file": "bible/full/haud_religion_and_ritual_calendar.jpg",
+   "place": "Address at the turbines",
+   "matches_kit_now": true,
+   "finding_now": "Utility vault hall at Onguiaahra (people handled by the job).",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_110 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "governance_p2",
+   "file": "bible/full/haud_governance_and_law.jpg",
+   "place": "Clan mother names a chief",
+   "matches_kit_now": false,
+   "finding_now": "A Western wall fireplace behind.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_44 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "governance_p4",
+   "file": "bible/full/haud_governance_and_law.jpg",
+   "place": "Peacemaker court",
+   "matches_kit_now": false,
+   "finding_now": "Pitched-gable interior.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_46 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "governance_p6",
+   "file": "bible/full/haud_governance_and_law.jpg",
+   "place": "Two Row renewal, Tkaronto",
+   "matches_kit_now": false,
+   "finding_now": "Rocky islands instead of the sandbar spit.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_47 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "governance_p9",
+   "file": "bible/full/haud_governance_and_law.jpg",
+   "place": "Treaty Zone council",
+   "matches_kit_now": false,
+   "finding_now": "Octagonal pitched gazebo roof.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_48 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "economy_p4",
+   "file": "bible/full/haud_economy_and_money.jpg",
+   "place": "Mass-timber works",
+   "matches_kit_now": true,
+   "finding_now": "Glulam works shed (H3).",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_95 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "economy_p5",
+   "file": "bible/full/haud_economy_and_money.jpg",
+   "place": "Turbine hall",
+   "matches_kit_now": true,
+   "finding_now": "Utility vault hall (tram inside handled by the job).",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_31 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "economy_p7",
+   "file": "bible/full/haud_economy_and_money.jpg",
+   "place": "Clan mothers allot the fields",
+   "matches_kit_now": false,
+   "finding_now": "One-storey Quonset halls at the field edge read as a camp.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_146 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "interiors_p6",
+   "file": "bible/full/haud_interiors.jpg",
+   "place": "Cooperative office",
+   "matches_kit_now": false,
+   "finding_now": "Western masonry fireplace; domes and ogee gables through the window.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_104 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "interiors_p8",
+   "file": "bible/full/haud_interiors.jpg",
+   "place": "Immersion class",
+   "matches_kit_now": true,
+   "finding_now": "Glulam interior, model bent-pole longhouse.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_49 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "atlas_people_p1",
+   "file": "bible/full/haud_atlas_people_of_the_city.jpg",
+   "place": "Clan house at its door",
+   "matches_kit_now": false,
+   "finding_now": "One-storey round domed hut instead of a 4-storey block.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_14 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_people_p3",
+   "file": "bible/full/haud_atlas_people_of_the_city.jpg",
+   "place": "Elders",
+   "matches_kit_now": false,
+   "finding_now": "Domed huts behind.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_73 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "atlas_people_p4",
+   "file": "bible/full/haud_atlas_people_of_the_city.jpg",
+   "place": "University students",
+   "matches_kit_now": false,
+   "finding_now": "Two-storey walls under a vault as tall again: barn proportion.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_134 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_people_p6",
+   "file": "bible/full/haud_atlas_people_of_the_city.jpg",
+   "place": "Abenaki and Mahican families",
+   "matches_kit_now": false,
+   "finding_now": "Open braced lookout and a tiered pagoda-like hall.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_15 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_daynight_p1",
+   "file": "bible/full/haud_atlas_day_and_night.jpg",
+   "place": "Market dock",
+   "matches_kit_now": true,
+   "finding_now": "Glulam dock vault (caps handled by the job).",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_65 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "atlas_daynight_p4",
+   "file": "bible/full/haud_atlas_day_and_night.jpg",
+   "place": "Hearth hall",
+   "matches_kit_now": false,
+   "finding_now": "Masonry open fireplace.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_66 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_daynight_p6",
+   "file": "bible/full/haud_atlas_day_and_night.jpg",
+   "place": "Evening rush, Lake End",
+   "matches_kit_now": true,
+   "finding_now": "Glulam station vault (H3).",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_67 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "atlas_above_p6",
+   "file": "bible/full/haud_atlas_from_above_and_afar.jpg",
+   "place": "From the lake ferry",
+   "matches_kit_now": false,
+   "finding_now": "A pier at boarding, no city across the water.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_07 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_districts_p3",
+   "file": "bible/full/haud_atlas_districts.jpg",
+   "place": "Clan-house rows",
+   "matches_kit_now": true,
+   "finding_now": "3-storey galleried blocks under rounded roofs, the closest existing cell to H1 (a parked heritage-looking carriage handled by the job).",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_70 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_districts_p4",
+   "file": "bible/full/haud_atlas_districts.jpg",
+   "place": "University, South Hill",
+   "matches_kit_now": false,
+   "finding_now": "Beehive glass-and-timber domes.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_09 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_districts_p5",
+   "file": "bible/full/haud_atlas_districts.jpg",
+   "place": "Lake End harbour",
+   "matches_kit_now": false,
+   "finding_now": "One-storey Quonset rows on the far shore.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_10 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_districts_p7",
+   "file": "bible/full/haud_atlas_districts.jpg",
+   "place": "Long Market",
+   "matches_kit_now": true,
+   "finding_now": "Glulam vault market street.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_131 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "atlas_districts_p9",
+   "file": "bible/full/haud_atlas_districts.jpg",
+   "place": "Edge of the corridor",
+   "matches_kit_now": false,
+   "finding_now": "Dark steel trestle viaduct.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_11 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_transport_p2",
+   "file": "bible/full/haud_atlas_inside_the_transport.jpg",
+   "place": "Ferry cabin",
+   "matches_kit_now": false,
+   "finding_now": "Brass-and-wood heritage cabin at sunset.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_20 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "atlas_transport_p8",
+   "file": "bible/full/haud_atlas_inside_the_transport.jpg",
+   "place": "Tram interior",
+   "matches_kit_now": false,
+   "finding_now": "Wood-and-brass heritage interior; 6-8 storey glass blocks outside.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_21 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_seasons_p1",
+   "file": "bible/full/haud_atlas_seasons.jpg",
+   "place": "January, greenway",
+   "matches_kit_now": false,
+   "finding_now": "One- to two-storey snowy Quonsets.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_76 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_seasons_p2",
+   "file": "bible/full/haud_atlas_seasons.jpg",
+   "place": "March sap run",
+   "matches_kit_now": false,
+   "finding_now": "Gabled sugarhouse.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_136 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "atlas_seasons_p3",
+   "file": "bible/full/haud_atlas_seasons.jpg",
+   "place": "April thaw",
+   "matches_kit_now": false,
+   "finding_now": "One-storey Quonset rows across the water and a tall tower at the edge.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_137 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_seasons_p4",
+   "file": "bible/full/haud_atlas_seasons.jpg",
+   "place": "May planting",
+   "matches_kit_now": false,
+   "finding_now": "One-storey Quonsets beside the field.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_16 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_seasons_p6",
+   "file": "bible/full/haud_atlas_seasons.jpg",
+   "place": "July at the lake",
+   "matches_kit_now": false,
+   "finding_now": "Forest shore, no city.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_138 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_seasons_p7",
+   "file": "bible/full/haud_atlas_seasons.jpg",
+   "place": "Green Corn soup",
+   "matches_kit_now": false,
+   "finding_now": "A one-storey Quonset behind corn rows.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_139 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_seasons_p8",
+   "file": "bible/full/haud_atlas_seasons.jpg",
+   "place": "October harvest colours",
+   "matches_kit_now": false,
+   "finding_now": "A one-storey domed hut in forest behind the racks (village read).",
+   "action": "new: reviews/fixjobs_r147_haud.json#r147_haud_166"
+  },
+  {
+   "cell": "atlas_tourists_p1",
+   "file": "bible/full/haud_atlas_tourists_and_visitors.jpg",
+   "place": "Arrival hall, Lake End",
+   "matches_kit_now": true,
+   "finding_now": "Interior of the glulam interchange vault (H3).",
+   "action": "none"
+  },
+  {
+   "cell": "atlas_tourists_p5",
+   "file": "bible/full/haud_atlas_tourists_and_visitors.jpg",
+   "place": "Clan guesthouse",
+   "matches_kit_now": false,
+   "finding_now": "Big masonry open fireplace.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_78 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_tourists_p6",
+   "file": "bible/full/haud_atlas_tourists_and_visitors.jpg",
+   "place": "Guide on the lookout",
+   "matches_kit_now": false,
+   "finding_now": "Open braced tower; one-storey Quonsets in forest; an island.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_17 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_tourists_p7",
+   "file": "bible/full/haud_atlas_tourists_and_visitors.jpg",
+   "place": "Record house",
+   "matches_kit_now": false,
+   "finding_now": "One-storey dome with a floral frieze.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_18 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_tourists_p8",
+   "file": "bible/full/haud_atlas_tourists_and_visitors.jpg",
+   "place": "Visitors on the greenway",
+   "matches_kit_now": false,
+   "finding_now": "One-storey Quonsets in forest.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_141 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_tourists_p9",
+   "file": "bible/full/haud_atlas_tourists_and_visitors.jpg",
+   "place": "Lacrosse match",
+   "matches_kit_now": false,
+   "finding_now": "X-braced tower with a turtle plaque.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_19 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_health_p2",
+   "file": "bible/full/haud_atlas_health_and_education.jpg",
+   "place": "Herbal garden pharmacy",
+   "matches_kit_now": false,
+   "finding_now": "One-storey vaulted hut in a garden (village scale).",
+   "action": "new: reviews/fixjobs_r147_haud.json#r147_haud_167"
+  },
+  {
+   "cell": "atlas_health_p3",
+   "file": "bible/full/haud_atlas_health_and_education.jpg",
+   "place": "Hospital ward",
+   "matches_kit_now": true,
+   "finding_now": "Glulam vault ward (monitor pillars handled by the job).",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_132 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "atlas_health_p6",
+   "file": "bible/full/haud_atlas_health_and_education.jpg",
+   "place": "Vaccination day",
+   "matches_kit_now": false,
+   "finding_now": "Western open fireplace.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_72 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_health_p7",
+   "file": "bible/full/haud_atlas_health_and_education.jpg",
+   "place": "Elders' day house",
+   "matches_kit_now": true,
+   "finding_now": "Window view of the lake; wooded far shore acceptable for an outer-district lake park.",
+   "action": "none"
+  },
+  {
+   "cell": "atlas_health_p8",
+   "file": "bible/full/haud_atlas_health_and_education.jpg",
+   "place": "Seventh-generation lesson",
+   "matches_kit_now": true,
+   "finding_now": "Hearth ring set in the floor at the centre.",
+   "action": "none"
+  },
+  {
+   "cell": "atlas_rural_p5",
+   "file": "bible/full/haud_atlas_rural_life_and_farming.jpg",
+   "place": "Seed house",
+   "matches_kit_now": false,
+   "finding_now": "Grey block vault reads as a bunker.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_135 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "atlas_rural_p7",
+   "file": "bible/full/haud_atlas_rural_life_and_farming.jpg",
+   "place": "Greenhouse on data-hall heat",
+   "matches_kit_now": false,
+   "finding_now": "Steel hoop greenhouse with mountains.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_75 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_defence_p4",
+   "file": "bible/full/haud_atlas_defence_and_civil_protection.jpg",
+   "place": "Lake rescue",
+   "matches_kit_now": false,
+   "finding_now": "Heritage-looking tram under a pier canopy; frieze on the boat.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_68 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "atlas_defence_p5",
+   "file": "bible/full/haud_atlas_defence_and_civil_protection.jpg",
+   "place": "Runners at the council ground",
+   "matches_kit_now": false,
+   "finding_now": "Mountains and forest, no council ground.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_129 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_defence_p8",
+   "file": "bible/full/haud_atlas_defence_and_civil_protection.jpg",
+   "place": "Restitution",
+   "matches_kit_now": false,
+   "finding_now": "One-storey Quonsets and sunset.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_130 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_defence_p9",
+   "file": "bible/full/haud_atlas_defence_and_civil_protection.jpg",
+   "place": "Runners' house",
+   "matches_kit_now": false,
+   "finding_now": "A large raised stone hearth against the wall.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_69 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_leisure_p3",
+   "file": "bible/full/haud_atlas_sport_music_and_objects.jpg",
+   "place": "Family social dance",
+   "matches_kit_now": false,
+   "finding_now": "Wide bead frieze across the arena.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_133 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_leisure_p4",
+   "file": "bible/full/haud_atlas_sport_music_and_objects.jpg",
+   "place": "Ice fishing",
+   "matches_kit_now": false,
+   "finding_now": "One-storey Quonset row on the shore.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_12 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_leisure_p9",
+   "file": "bible/full/haud_atlas_sport_music_and_objects.jpg",
+   "place": "Winter market",
+   "matches_kit_now": false,
+   "finding_now": "One-storey Quonsets on the shore, sunset.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_13 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "display_1_p1",
+   "file": "bible/full/haud_display_markets_and_commerce.jpg",
+   "place": "Long Market arcade",
+   "matches_kit_now": true,
+   "finding_now": "Glulam vault street with galleries (fascia colour and friezes handled by the job).",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_88 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "display_1_p3",
+   "file": "bible/full/haud_display_markets_and_commerce.jpg",
+   "place": "Corn stall",
+   "matches_kit_now": false,
+   "finding_now": "Red pitched alpine building, snowy mountains.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_27 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "display_1_p7",
+   "file": "bible/full/haud_display_markets_and_commerce.jpg",
+   "place": "Cargo trike courier",
+   "matches_kit_now": false,
+   "finding_now": "Open braced tower; vaults of barn proportion with wide friezes.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_28 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "display_1_p8",
+   "file": "bible/full/haud_display_markets_and_commerce.jpg",
+   "place": "Quay at loading",
+   "matches_kit_now": false,
+   "finding_now": "Gambrel profiles and a braced tower.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_89 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "display_2_p3",
+   "file": "bible/full/haud_display_civic_state_and_religious_display.jpg",
+   "place": "The reading",
+   "matches_kit_now": false,
+   "finding_now": "Hanging Scandinavian fireplace.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_29 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "display_2_p4",
+   "file": "bible/full/haud_display_civic_state_and_religious_display.jpg",
+   "place": "Flood warning on the quay",
+   "matches_kit_now": false,
+   "finding_now": "One-storey quay vaults, sunset.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_90 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "display_2_p6",
+   "file": "bible/full/haud_display_civic_state_and_religious_display.jpg",
+   "place": "Vaccination notice",
+   "matches_kit_now": false,
+   "finding_now": "Hall with wide friezes.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_30 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "display_2_p7",
+   "file": "bible/full/haud_display_civic_state_and_religious_display.jpg",
+   "place": "Port gate",
+   "matches_kit_now": true,
+   "finding_now": "Treaty-port foreign frontage (flat glass pavilions allowed in the port precinct only).",
+   "action": "none"
+  },
+  {
+   "cell": "display_2_p8",
+   "file": "bible/full/haud_display_civic_state_and_religious_display.jpg",
+   "place": "Treaty port avenue",
+   "matches_kit_now": false,
+   "finding_now": "Wide friezes, white cruise ferries.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_92 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "digital_1_p3",
+   "file": "bible/full/haud_digital_screens_in_public.jpg",
+   "place": "Hearth-hall screen",
+   "matches_kit_now": false,
+   "finding_now": "Thousand-Islands view through the screen.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_143 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "digital_1_p4",
+   "file": "bible/full/haud_digital_screens_in_public.jpg",
+   "place": "Quay board",
+   "matches_kit_now": false,
+   "finding_now": "Steel cross-arm masts.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_25 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "digital_1_p5",
+   "file": "bible/full/haud_digital_screens_in_public.jpg",
+   "place": "Station platform",
+   "matches_kit_now": false,
+   "finding_now": "Blocks acceptable; a red heritage tram in the distance.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_84 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "digital_1_p6",
+   "file": "bible/full/haud_digital_screens_in_public.jpg",
+   "place": "Treaty-port avenue",
+   "matches_kit_now": false,
+   "finding_now": "7-9 storey white blocks at the vanishing point.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_85 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "digital_1_p7",
+   "file": "bible/full/haud_digital_screens_in_public.jpg",
+   "place": "Hospital corridor",
+   "matches_kit_now": false,
+   "finding_now": "Generic Western hospital with a flat ceiling.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_86 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "digital_1_p8",
+   "file": "bible/full/haud_digital_screens_in_public.jpg",
+   "place": "School gate",
+   "matches_kit_now": false,
+   "finding_now": "A glass dome behind.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_144 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "digital_2_p2",
+   "file": "bible/full/haud_digital_devices_in_hands_and_homes.jpg",
+   "place": "Family screen at the hearth",
+   "matches_kit_now": false,
+   "finding_now": "Western wall fireplace.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_87 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "digital_2_p7",
+   "file": "bible/full/haud_digital_devices_in_hands_and_homes.jpg",
+   "place": "Field robots",
+   "matches_kit_now": false,
+   "finding_now": "One-storey Quonset on the far shore.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_26 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "geo_1_p1",
+   "file": "bible/full/haud_geopolitics_leaders_and_offices.jpg",
+   "place": "Council fire house at dawn",
+   "matches_kit_now": false,
+   "finding_now": "Long low vault hall close to H2, but an open pole tower and wide floral friezes.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_37 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "geo_1_p6",
+   "file": "bible/full/haud_geopolitics_leaders_and_offices.jpg",
+   "place": "Envoy boards the rail",
+   "matches_kit_now": false,
+   "finding_now": "Heritage Pullman carriage.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_102 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "geo_1_p7",
+   "file": "bible/full/haud_geopolitics_leaders_and_offices.jpg",
+   "place": "Firekeepers' Guard",
+   "matches_kit_now": false,
+   "finding_now": "Low hut-like vault with a wide frieze; bead-banded posts.",
+   "action": "new: reviews/fixjobs_r147_haud.json#r147_haud_168"
+  },
+  {
+   "cell": "geo_1_p8",
+   "file": "bible/full/haud_geopolitics_leaders_and_offices.jpg",
+   "place": "Reserve drill, rail depot",
+   "matches_kit_now": false,
+   "finding_now": "Heritage red-and-green lined carriages.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_151 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "geo_1_p9",
+   "file": "bible/full/haud_geopolitics_leaders_and_offices.jpg",
+   "place": "Runners at dusk",
+   "matches_kit_now": false,
+   "finding_now": "Low glowing vault halls under a sunset.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_38 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "geo_2_p2",
+   "file": "bible/full/haud_geopolitics_state_visits_and_embassies.jpg",
+   "place": "Arrival by corridor rail",
+   "matches_kit_now": false,
+   "finding_now": "Heritage Pullman, porter in a peaked cap.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_39 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "geo_2_p3",
+   "file": "bible/full/haud_geopolitics_state_visits_and_embassies.jpg",
+   "place": "Reception under the vault",
+   "matches_kit_now": true,
+   "finding_now": "Glulam vault hall with a floor hearth ring.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_40 (scene already consistent with the kit or about people)"
+  },
+  {
+   "cell": "geo_2_p7",
+   "file": "bible/full/haud_geopolitics_state_visits_and_embassies.jpg",
+   "place": "Embassy street",
+   "matches_kit_now": false,
+   "finding_now": "Steel lattice tower on the quay.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_41 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "geo_2_p9",
+   "file": "bible/full/haud_geopolitics_state_visits_and_embassies.jpg",
+   "place": "Hydro intake",
+   "matches_kit_now": false,
+   "finding_now": "Glass-and-steel green and oxblood hall, steel masts.",
+   "action": "covered: reviews/fixjobs_r147_haud.json#r147_haud_42 (scene rewritten to the kit wording)"
+  }
+ ]
+}

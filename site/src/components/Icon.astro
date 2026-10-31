@@ -1,0 +1,14 @@
+---
+// Small line icons (inline SVG, currentColor).
+interface Props { name: "search" | "sun" | "moon" | "mark" | "plus" | "minus" | "reset" | "external" | "arrow"; class?: string }
+const { name, class: cls } = Astro.props;
+---
+{name === "search" && <svg class={cls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>}
+{name === "sun" && <svg class={cls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"/></svg>}
+{name === "moon" && <svg class={cls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>}
+{name === "mark" && <svg class={cls} viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="7" r="4.2" fill="#b5392b"/><circle cx="17" cy="7" r="4.2" fill="#c27a1e"/><circle cx="7" cy="17" r="4.2" fill="#2e8c86"/><circle cx="17" cy="17" r="4.2" fill="#5b3a7a"/></svg>}
+{name === "plus" && <svg class={cls} viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>}
+{name === "minus" && <svg class={cls} viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>}
+{name === "reset" && <svg class={cls} viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 15v5h-5M4 4l6 6M20 20l-6-6"/></svg>}
+{name === "external" && <svg class={cls} viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>}
+{name === "arrow" && <svg class={cls} viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>}

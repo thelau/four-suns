@@ -1,0 +1,75 @@
+{
+  "id": "mexica-food",
+  "world": "mexica",
+  "section": "food",
+  "group": "",
+  "title": "Food",
+  "caption": "2035, street to home",
+  "kind": "food",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Market hall"
+    },
+    {
+      "n": 2,
+      "label": "Induction comal"
+    },
+    {
+      "n": 3,
+      "label": "Chocolate house"
+    },
+    {
+      "n": 4,
+      "label": "Spirulina farm"
+    },
+    {
+      "n": 5,
+      "label": "Canal delivery"
+    },
+    {
+      "n": 6,
+      "label": "Insect snacks"
+    },
+    {
+      "n": 7,
+      "label": "Pulque house"
+    },
+    {
+      "n": 8,
+      "label": "Family meal"
+    },
+    {
+      "n": 9,
+      "label": "Chinese-Mexica noodle stall"
+    }
+  ],
+  "labels_from": "encyclopedia",
+  "master": {
+    "path": "renders/current/mexica/food_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/mexica_food.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Mexica world (Cemanahuac). Food: 2035, street to home. Panels, left to right and top to bottom: Market hall; Induction comal; Chocolate house; Spirulina farm; Canal delivery; Insect snacks; Pulque house; Family meal; Chinese-Mexica noodle stall.",
+  "grade": {
+    "grade": "C+",
+    "note": "To reach A+: 8 cell(s) queued for re-render (waves 6-8). Main issue: Caption says market hall but the cell is an open-air lakeside market with towers on stepped plinths.",
+    "after_fixes": null,
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-31"
+  },
+  "tags": [
+    "mexica",
+    "food",
+    "food",
+    "photo-grid"
+  ]
+}

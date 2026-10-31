@@ -1,0 +1,75 @@
+{
+  "id": "haud-atlas-daynight-day-and-night",
+  "world": "haud",
+  "section": "city",
+  "group": "Day and night",
+  "title": "Atlas: Day and night",
+  "caption": "Pre-dawn market dock to late night",
+  "kind": "atlas_daynight",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "3:50 Pre-dawn at the market dock"
+    },
+    {
+      "n": 2,
+      "label": "4:50 Sunrise on the lake"
+    },
+    {
+      "n": 3,
+      "label": "7:40 School morning"
+    },
+    {
+      "n": 4,
+      "label": "12:10 Midday in the hearth hall"
+    },
+    {
+      "n": 5,
+      "label": "15:30 Lacrosse practice"
+    },
+    {
+      "n": 6,
+      "label": "17:10 Evening rush, Lake End"
+    },
+    {
+      "n": 7,
+      "label": "19:30 Dusk over the rows"
+    },
+    {
+      "n": 8,
+      "label": "21:30 Night out: a social dance"
+    },
+    {
+      "n": 9,
+      "label": "1:30 Late night"
+    }
+  ],
+  "labels_from": "encyclopedia",
+  "master": {
+    "path": "renders/current/haudenosaunee/atlas_daynight_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/haud_atlas_day_and_night.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). The city, Day and night: Pre-dawn market dock to late night. Panels, left to right and top to bottom: 3:50 Pre-dawn at the market dock; 4:50 Sunrise on the lake; 7:40 School morning; 12:10 Midday in the hearth hall; 15:30 Lacrosse practice; 17:10 Evening rush, Lake End; 19:30 Dusk over the rows; 21:30 Night out: a social dance; 1:30 Late night.",
+  "grade": {
+    "grade": "B+",
+    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: A large log drum on a stand reads as a powwow drum (canon: small water drum).",
+    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26"
+  },
+  "tags": [
+    "haud",
+    "city",
+    "atlas_daynight",
+    "photo-grid"
+  ]
+}

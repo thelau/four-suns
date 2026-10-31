@@ -1,0 +1,8 @@
+---
+// Pagefind metadata for search results (one element per key: Pagefind reads one key:value per attribute).
+interface Props { kicker: string; world?: string; image?: string }
+const { kicker, world, image } = Astro.props;
+---
+<span hidden data-pagefind-meta={`kicker:${kicker}`}></span>
+{world && <span hidden data-pagefind-meta={`world_id:${world}`}></span>}
+{image && <span hidden data-pagefind-meta={`image:${image}`}></span>}

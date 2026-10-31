@@ -89,10 +89,15 @@ def hall(c, x, y, w, h):
     # --- public gallery at the west end: children on the front bench
     gy0, gy1 = fy - 230, fy + 230
     for k, bx in enumerate((380, 450, 520, 590)):
-        c.rect(bx, gy0, bx + 34, gy1, fill=YELLOW if k == 3 else mix(TAN, PANEL, 0.25), outline=INK, w=2, r=6)
+        if k == 3:   # the children's front bench: white with child dots, so it never reads as a nation colour
+            c.rect(bx, gy0, bx + 34, gy1, fill=WHITE, outline=INK, w=4, r=6)
+            for cy_ in range(int(gy0) + 26, int(gy1) - 10, 42):
+                c.circle(bx + 17, cy_, 7, fill=INK)
+        else:
+            c.rect(bx, gy0, bx + 34, gy1, fill=mix(TAN, PANEL, 0.25), outline=INK, w=2, r=6)
     c.text(497, gy0 - 76, 'PUBLIC', 40, True, INK, anchor='mm')
     c.text(497, gy0 - 32, 'GALLERY', 40, True, INK, anchor='mm')
-    c.text(300, gy1 + 44, 'front bench (yellow):', SMALL, True, INK, anchor='lm')
+    c.text(300, gy1 + 44, 'front bench (dotted):', SMALL, True, INK, anchor='lm')
     c.text(300, gy1 + 88, 'children,', SMALL, False, INK, anchor='lm')
     c.text(300, gy1 + 132, '"faces yet to come"', SMALL, False, INK, anchor='lm')
     # --- review wall at the end of the hall
@@ -148,7 +153,9 @@ def below_hall(c, x, y, w):
     # right column
     step_badge(c, lx1 + 28, ly + 22, 1, r=24)
     para(c, lx1 + 76, ly, 'a matter\'s path across the fire (see right)', BODY, colw - 100)
-    c.rect(lx1 + 4, ly + 76, lx1 + 52, ly + 108, fill=YELLOW, outline=INK, w=2, r=6)
+    c.rect(lx1 + 4, ly + 76, lx1 + 52, ly + 108, fill=WHITE, outline=INK, w=4, r=6)
+    for dx_ in (16, 28, 40):
+        c.circle(lx1 + dx_, ly + 92, 4, fill=INK)
     para(c, lx1 + 76, ly + 70, 'the children\'s front bench: a gallery custom; speakers still address the fire', BODY, colw - 100)
     para(c, lx1 + 76, ly + 186, 'Tuscarora (sixth nation since 1722): no titles of their own; the fifty are unchanged', BODY,
          colw - 100, fill=GREY)

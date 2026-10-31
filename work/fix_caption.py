@@ -31,6 +31,11 @@ for c in e['worlds'].get(wid, {}).get('cards', []):
     if c.get('kind') == img and c.get('labels'):
         for k, l in edits.items(): c['labels'][k - 1] = l
 json.dump(e, open('bible/enc_sections.json', 'w'), ensure_ascii=False, indent=1)
+if os.path.exists('work/var_labels.json'):   # variation sheets are re-captioned from var_labels.json by install_var/install_varx
+    vl = json.load(open('work/var_labels.json'))
+    if base in vl:
+        for k, l in edits.items(): vl[base][k - 1] = l
+        json.dump(vl, open('work/var_labels.json', 'w'), ensure_ascii=False, indent=1)
 if latest is None and key in e['labels']:
     rows, cols = (3, 2) if img == 'cities' else (3, 3)
     latest = f'work/atlas/cap_fix_{folder}_{img}.json'

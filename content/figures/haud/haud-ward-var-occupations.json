@@ -1,0 +1,75 @@
+{
+  "id": "haud-ward-var-occupations",
+  "world": "haud",
+  "section": "dress",
+  "group": "Variations by region, age, trade and season",
+  "title": "Variation: occupations",
+  "caption": "Studio variation sheet, nine personas",
+  "kind": "ward_var",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Field matron, 55"
+    },
+    {
+      "n": 2,
+      "label": "Sugar-bush worker"
+    },
+    {
+      "n": 3,
+      "label": "Mass-timber millwright"
+    },
+    {
+      "n": 4,
+      "label": "Hydro technician, Onguiaahra"
+    },
+    {
+      "n": 5,
+      "label": "Clan clinic midwife"
+    },
+    {
+      "n": 6,
+      "label": "Runner, unarmed peacekeeper"
+    },
+    {
+      "n": 7,
+      "label": "Tram driver"
+    },
+    {
+      "n": 8,
+      "label": "Beadwork master"
+    },
+    {
+      "n": 9,
+      "label": "House of Learning lecturer"
+    }
+  ],
+  "labels_from": "caption spec (work/atlas/cap_var_hau_var_work.json)",
+  "master": {
+    "path": "renders/current/haudenosaunee/var_hau_var_work_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/haud_variation_occupations_no_hard_hats_outside_work_sites.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Dress and wardrobe, occupations: Studio variation sheet, nine personas. Panels, left to right and top to bottom: Field matron, 55; Sugar-bush worker; Mass-timber millwright; Hydro technician, Onguiaahra; Clan clinic midwife; Runner, unarmed peacekeeper; Tram driver; Beadwork master; House of Learning lecturer.",
+  "grade": {
+    "grade": "A-",
+    "note": "To reach A+: 3 cell(s) queued for re-render (waves 6-8). Main issue: She holds a black rectangular tablet (banned form).",
+    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26"
+  },
+  "tags": [
+    "haud",
+    "dress",
+    "ward_var",
+    "photo-grid"
+  ]
+}

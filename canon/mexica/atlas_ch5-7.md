@@ -35,7 +35,7 @@ earthquake early-warning system (SASMEX, since 1991) is the ATTESTED model for t
 
 ### 3. Cable-car cabin and its station
 Cable cars link tower clusters where canals and viaducts cannot reach. Each line is a single cable loop carried on slender
-towers, with outbound and return cabins on two parallel spans. Stations are built into the setbacks of residential
+towers, with outbound and return cabins on two parallel spans. Stations are built into the recessed sky-garden floors of residential
 towers, so riders step out at a garden terrace rather than at street level.
 Note: monocable gondola systems are ATTESTED technology (Medellin 2004; our Mexico City's Cablebus 2021); the tower-top
 stations are INVENTED.
@@ -47,8 +47,8 @@ hundred metres, and many riders carry market goods home.
 Note: canal transport is ATTESTED for 1519 (the canoe traffic described by Cortes); the solar water-bus is canon (INVENTED).
 
 ### 5. Serpent incline
-The inclines are funiculars that climb the stepped flanks of the tallest residential stacks, from a canal-level station
-to a station on a high setback. Their cars have stepped floors, so passengers stand level as the car climbs. No incline runs on any temple stair.
+The inclines are funiculars that climb steep tracks on slim piers up one face of the tallest residential stacks, from a canal-level station
+to a station in a high sky-garden floor. Their cars have stepped floors, so passengers stand level as the car climbs. No incline runs on any temple stair.
 Note: stepped-floor funicular cars are ATTESTED technology; the tower inclines are INVENTED (canon: no funicular on the
 sacred stair).
 

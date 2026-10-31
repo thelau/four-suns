@@ -1,0 +1,75 @@
+{
+  "id": "haud-atlas-districts",
+  "world": "haud",
+  "section": "city",
+  "group": "Districts",
+  "title": "Atlas: Districts",
+  "caption": "Council ground, treaty quarter, clan rows, university, harbour, timber works",
+  "kind": "atlas_districts",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Council ground edge"
+    },
+    {
+      "n": 2,
+      "label": "Salt Springs treaty quarter"
+    },
+    {
+      "n": 3,
+      "label": "Clan-house rows"
+    },
+    {
+      "n": 4,
+      "label": "University, South Hill"
+    },
+    {
+      "n": 5,
+      "label": "Lake End harbour and ferries"
+    },
+    {
+      "n": 6,
+      "label": "Mass-timber works, West Shore"
+    },
+    {
+      "n": 7,
+      "label": "Long Market"
+    },
+    {
+      "n": 8,
+      "label": "Onondaga Creek greenway"
+    },
+    {
+      "n": 9,
+      "label": "Edge of the corridor"
+    }
+  ],
+  "labels_from": "encyclopedia",
+  "master": {
+    "path": "renders/current/haudenosaunee/atlas_districts_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/haud_atlas_districts.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). The city, Districts: Council ground, treaty quarter, clan rows, university, harbour, timber works. Panels, left to right and top to bottom: Council ground edge; Salt Springs treaty quarter; Clan-house rows; University, South Hill; Lake End harbour and ferries; Mass-timber works, West Shore; Long Market; Onondaga Creek greenway; Edge of the corridor.",
+  "grade": {
+    "grade": "B",
+    "note": "To reach A+: 8 cell(s) queued for re-render (waves 6-8). Main issue: Beehive glass-and-timber domes (roof grammar: barrel vaults only).",
+    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-31"
+  },
+  "tags": [
+    "haud",
+    "city",
+    "atlas_districts",
+    "photo-grid"
+  ]
+}

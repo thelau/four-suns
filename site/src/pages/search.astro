@@ -1,0 +1,61 @@
+---
+import Base from "../layouts/Base.astro";
+import { worlds } from "../lib/content";
+---
+<Base title="Search" description="Search the Four Suns encyclopedia: worlds, sections, plates and the glossary." current="search">
+  <div class="wrap">
+    <header class="pagehead">
+      <ol class="crumbs"><li><a href="/">Four Suns</a></li><li>Search</li></ol>
+      <h1>Search</h1>
+    </header>
+    <form class="searchpage" role="search" action="/search/" method="get" id="sp">
+      <label class="sr-only" for="sq">Search the encyclopedia</label>
+      <input id="sq" name="q" type="search" placeholder="Try ‘cable car’, ‘wampum’ or ‘drought’" autocomplete="off" />
+      <div class="gfilter" style="position:static;padding:0;border:0;background:none">
+        <div class="chips" role="group" aria-label="Limit to a world">
+          <button type="button" aria-pressed="true" data-sw="">All worlds</button>
+          {worlds().map((w) => <button type="button" aria-pressed="false" data-sw={w.name} class={`w-${w.id}`}><span class="dot" aria-hidden="true"></span>{w.name}</button>)}
+        </div>
+        <output id="scount" aria-live="polite"></output>
+      </div>
+      <ul class="results" id="sres"></ul>
+    </form>
+  </div>
+</Base>
+<script>
+  import { loadPagefind, renderResults } from "../scripts/search";
+  const form = document.querySelector<HTMLFormElement>("#sp")!;
+  const input = document.querySelector<HTMLInputElement>("#sq")!;
+  const res = document.querySelector<HTMLUListElement>("#sres")!;
+  const count = document.querySelector<HTMLOutputElement>("#scount")!;
+  const chips = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-sw]"));
+  let world = "";
+  let seq = 0;
+  const run = async () => {
+    const q = input.value.trim();
+    const me = ++seq;
+    const url = new URL(location.href);
+    if (q) url.searchParams.set("q", q); else url.searchParams.delete("q");
+    history.replaceState(null, "", url);
+    if (!q) { res.innerHTML = ""; count.textContent = ""; return; }
+    const pf = await loadPagefind();
+    if (!pf) { count.textContent = "Search is built with the site: run npm run build, then npm run preview."; return; }
+    const s = await pf.search(q, world ? { filters: { world } } : {});
+    if (me !== seq) return;
+    const data = await Promise.all(s.results.slice(0, 40).map((r: { data: () => Promise<unknown> }) => r.data()));
+    if (me !== seq) return;
+    res.innerHTML = renderResults(data as never);
+    count.textContent = s.results.length ? `${s.results.length} result${s.results.length === 1 ? "" : "s"}${s.results.length > 40 ? ", showing 40" : ""}` : `Nothing found for “${q}”.`;
+  };
+  let t = 0;
+  input.addEventListener("input", () => { clearTimeout(t); t = window.setTimeout(run, 160); });
+  form.addEventListener("submit", (e) => { e.preventDefault(); run(); });
+  chips.forEach((c) => c.addEventListener("click", () => {
+    world = c.dataset.sw || "";
+    chips.forEach((x) => x.setAttribute("aria-pressed", String(x === c)));
+    run();
+  }));
+  const q0 = new URLSearchParams(location.search).get("q");
+  if (q0) { input.value = q0; run(); }
+  input.focus();
+</script>

@@ -12,6 +12,10 @@ ARGS = sys.argv[1:]
 EXT = None  # --external-thumbs DIR: reference thumbnails as files (DIR/<slug>.jpg, 960 px, q72) instead of base64
 if "--external-thumbs" in ARGS:
     i = ARGS.index("--external-thumbs"); EXT = os.path.abspath(ARGS[i + 1]); del ARGS[i:i + 2]
+DATA_JSON = None  # --data-json FILE: also dump the page data (used by enc_pages.py for the hub + per-world pages)
+if "--data-json" in ARGS:
+    i = ARGS.index("--data-json"); DATA_JSON = os.path.abspath(ARGS[i + 1]); del ARGS[i:i + 2]
+# out_f "-" = do not write the single-page HTML (package_encyclopedia.py builds the split pages from --data-json)
 thumbs_f, tpl_f, sec_f, out_f = ARGS[:4]
 P = lambda f: f if os.path.isabs(f) else os.path.join(HERE, f)
 
@@ -229,9 +233,13 @@ elif False:
             im.save(dst, "JPEG", quality=72, optimize=True)
         thumbs[k] = f"{ext_rel}/{slug}.jpg"
 data = dict(worlds=worlds, thumbs=thumbs, intro=E["intro"], glossary=E["glossary"], canon_general=E["canon_general"])
+if E.get("credits"): data["credits"] = E["credits"]
+if DATA_JSON:
+    os.makedirs(os.path.dirname(DATA_JSON), exist_ok=True)
+    json.dump(data, open(DATA_JSON, "w"), ensure_ascii=False)
 html = open(P(tpl_f)).read().replace("/*DATA*/null", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
-open(P(out_f), "w").write(html)
-if EXT:
+if out_f != "-": open(P(out_f), "w").write(html)
+if EXT and out_f != "-":
     urls = sorted({f["url"] for w in worlds for s in w["sections"] for g in s["groups"] for f in g["figs"]}
                   | {f["url"] for w in worlds for f in (w.get("ibx") or {}).values() if f})
     json.dump(dict(full=urls, thumbs=[]), open(P(out_f) + ".assets.json", "w"), indent=1)

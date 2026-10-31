@@ -1,0 +1,1392 @@
+{
+ "world": "inca",
+ "date": "2026-10-31",
+ "bar": "A+",
+ "items": [
+  {
+   "title": "City anchor",
+   "key": "anchor",
+   "file": "bible/full/inca_city_anchor.jpg",
+   "grade_now": "pending",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1
+   ],
+   "grade_after_fixes": "pending",
+   "gaps": [],
+   "note": "Single frame; its only cell is queued (r145 I6-023). Not graded."
+  },
+  {
+   "title": "Timeline, part 1",
+   "key": "arch_t1",
+   "file": "bible/full/inca_arch_timeline_part_1.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "A small round voussoir-arch bridge over the canal (cell 970,545-1110,600); canon: no round arches anywhere, lintels only. Rest of the cell is strong: keep its composition.",
+     "fix": "render",
+     "spec": "I8-001 in reviews/fixjobs_r147_inca.json (priority 3, ref1 ward_t1)"
+    },
+    {
+     "cell": 6,
+     "issue": "The leading man wears a striped poncho with a head opening (verified at zoom); canon: no poncho on Inca people at any date.",
+     "fix": "render",
+     "spec": "I8-002 in reviews/fixjobs_r147_inca.json (priority 2, ref1 ward_t1)"
+    },
+    {
+     "cell": 7,
+     "issue": "The man wears a striped poncho (verified at zoom); canon: no poncho on Inca people.",
+     "fix": "render",
+     "spec": "I8-003 in reviews/fixjobs_r147_inca.json (priority 2, ref1 ward_t1)"
+    }
+   ]
+  },
+  {
+   "title": "Timeline, part 2",
+   "key": "arch_t2",
+   "file": "bible/full/inca_arch_timeline_part_2.jpg",
+   "grade_now": "B",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    2,
+    3,
+    5,
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 6,
+     "issue": "Former retouch: a small dark gabled-roof house at the top-right edge (pitched roofs banned); code inpaint failed the A+ bar.",
+     "fix": "render",
+     "spec": "I8-082 in reviews/fixjobs_r147_inca.json (priority 3, ref1 ward_t2)"
+    },
+    {
+     "cell": 7,
+     "issue": "The litter figure reads as a woman, has no mascaypacha fringe and wears a fan of brown feathers; shiny gold pectoral and staff discs (2012 = matte bronze). The Sapa Inca must match governance c1.",
+     "fix": "render",
+     "spec": "I8-004 in reviews/fixjobs_r147_inca.json (priority 1, ref1 ward_t2)"
+    },
+    {
+     "cell": 8,
+     "issue": "Crew in peaked baseball caps; a steep pitched metal roof behind; stock everyday cast.",
+     "fix": "render",
+     "spec": "I8-005 in reviews/fixjobs_r147_inca.json (priority 2, ref1 ward_t2)"
+    }
+   ]
+  },
+  {
+   "title": "2035 by place type",
+   "key": "arch35",
+   "file": "bible/full/inca_2035_by_place_type.jpg",
+   "grade_now": "B",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "Our-world Cusco brick sprawl on the right hillside; facade masonry is a grid of small square tiles (canon: polygonal pillowed andesite); posed stock trio.",
+     "fix": "render",
+     "spec": "I8-006 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_urban_adults)"
+    },
+    {
+     "cell": 3,
+     "issue": "Raw concrete coffered ceiling (ruling: soffits are fitted andesite or clay plaster, never raw concrete); delegates lack suyu-colour sashes.",
+     "fix": "render",
+     "spec": "I8-007 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_status)"
+    },
+    {
+     "cell": 4,
+     "issue": "Background reads as castle keeps of a hill town; civilians in black-and-white checker caps (honour pattern); the cell does not read as a storehouse.",
+     "fix": "render",
+     "spec": "I8-008 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_work)"
+    }
+   ]
+  },
+  {
+   "title": "Timeline, part 1",
+   "key": "ward_t1",
+   "file": "bible/full/inca_ward_timeline_part_1.jpg",
+   "grade_now": "A",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 9,
+     "issue": "Former retouch: the pocket-watch dial shows tick marks and numerals (text rule).",
+     "fix": "render",
+     "spec": "I8-083 in reviews/fixjobs_r147_inca.json (priority 3, ref1 ward_t1)"
+    }
+   ]
+  },
+  {
+   "title": "Timeline, part 2",
+   "key": "ward_t2",
+   "file": "bible/full/inca_ward_timeline_part_2.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    3,
+    6
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "Former retouch: shiny gold shoulder discs (gold only before 1900); a hue shift also caught skin.",
+     "fix": "render",
+     "spec": "I8-084 in reviews/fixjobs_r147_inca.json (priority 2, ref1 ward_t2)"
+    },
+    {
+     "cell": 5,
+     "issue": "Plain tee and fly-front cargo trousers read as our-world streetwear (core: no fly-front cut).",
+     "fix": "render",
+     "spec": "I8-009 in reviews/fixjobs_r147_inca.json (priority 3, ref1 ward_t2)"
+    },
+    {
+     "cell": 8,
+     "issue": "Holds a rigid tablet slab (device rule: the fold-cloth is the device).",
+     "fix": "render",
+     "spec": "I8-010 in reviews/fixjobs_r147_inca.json (priority 1, ref1 ward_t2)"
+    }
+   ]
+  },
+  {
+   "title": "2035, everyday",
+   "key": "everyday",
+   "file": "bible/full/inca_2035_everyday.jpg",
+   "grade_now": "B",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Chest band is a row of small mushy cells that read as pseudo-glyphs at zoom; this is the master reference, so the defect propagates.",
+     "fix": "render",
+     "spec": "I8-011 in reviews/fixjobs_r147_inca.json (priority 1, ref1 everyday)"
+    },
+    {
+     "cell": 3,
+     "issue": "Chest band and shawl band read as letters (a, S, E, F, C) at zoom: pseudo-text on the master sheet.",
+     "fix": "render",
+     "spec": "I8-012 in reviews/fixjobs_r147_inca.json (priority 1, ref1 everyday)"
+    },
+    {
+     "cell": 5,
+     "issue": "Reflective bands carry letter-like marks (Opus, verified).",
+     "fix": "render",
+     "spec": "I8-013 in reviews/fixjobs_r147_inca.json (priority 1, ref1 everyday)"
+    },
+    {
+     "cell": 7,
+     "issue": "Sash cells are glyph-like squiggles at zoom.",
+     "fix": "render",
+     "spec": "I8-014 in reviews/fixjobs_r147_inca.json (priority 1, ref1 everyday)"
+    },
+    {
+     "cell": 8,
+     "issue": "Collar cells are spirals (canon: never a spiral or meander).",
+     "fix": "render",
+     "spec": "I8-015 in reviews/fixjobs_r147_inca.json (priority 1, ref1 everyday)"
+    }
+   ]
+  },
+  {
+   "title": "2035, occasions",
+   "key": "occasions",
+   "file": "bible/full/inca_2035_occasions.jpg",
+   "grade_now": "B",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    2,
+    3
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Tunic-coat closes with centre buttons (canon: wrap closure); yoke is many small glyph cells.",
+     "fix": "render",
+     "spec": "I8-016 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_festive_sport)"
+    },
+    {
+     "cell": 4,
+     "issue": "Twin GOLD tupu and gold earrings (2035: silver or matte bronze, never gold); lliclla borders are columns of small letter-like glyphs.",
+     "fix": "render",
+     "spec": "I8-017 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_varx_festive_sport)"
+    },
+    {
+     "cell": 6,
+     "issue": "The front column has eleven small cells (bands are 6 to 8); suit trousers and oxfords.",
+     "fix": "render",
+     "spec": "I8-018 in reviews/fixjobs_r147_inca.json (priority 3, ref1 var_inca_varx_festive_sport)"
+    },
+    {
+     "cell": 7,
+     "issue": "Former retouch: gold earspools (2035 ornament is silver or matte bronze).",
+     "fix": "render",
+     "spec": "I8-085 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_festive_sport)"
+    },
+    {
+     "cell": 8,
+     "issue": "Former retouch: gold medallion on the llautu.",
+     "fix": "render",
+     "spec": "I8-086 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_festive_sport)"
+    },
+    {
+     "cell": 9,
+     "issue": "Buttoned sleeved checker coat with riding boots and no mace reads as European hussar; canon honour dress = checkerboard uncu, red yoke, llautu, bronze star-headed mace.",
+     "fix": "render",
+     "spec": "I8-019 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_varx_festive_sport)"
+    }
+   ]
+  },
+  {
+   "title": "2035 in context",
+   "key": "context",
+   "file": "bible/full/inca_2035_in_context.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    8
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Background is our-world informal hillside sprawl with a slab tower; the woman holds a dark rigid phone-like device.",
+     "fix": "render",
+     "spec": "I8-020 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_varx_urban_adults)"
+    },
+    {
+     "cell": 3,
+     "issue": "Former retouch: gold hoop earring on the centre woman; a hue mask caught skin.",
+     "fix": "render",
+     "spec": "I8-087 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_urban_adults)"
+    },
+    {
+     "cell": 4,
+     "issue": "A modern glass bottle on the table (canon: chicha from a small jug into paired qiru).",
+     "fix": "render",
+     "spec": "I8-021 in reviews/fixjobs_r147_inca.json (priority 3, ref1 var_inca_varx_urban_adults)"
+    },
+    {
+     "cell": 5,
+     "issue": "Background man in white shirt, khaki chinos and backpack reads as an our-world tourist; a needle tower behind.",
+     "fix": "render",
+     "spec": "I8-022 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_urban_adults)"
+    },
+    {
+     "cell": 6,
+     "issue": "Five people lined up facing the camera: the catalogue-line AI tell (Opus SET finding).",
+     "fix": "render",
+     "spec": "I8-023 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_urban_adults)"
+    },
+    {
+     "cell": 9,
+     "issue": "Former retouch: gold hoop earring on the dancer.",
+     "fix": "render",
+     "spec": "I8-088 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_festive_sport)"
+    }
+   ]
+  },
+  {
+   "title": "Variation: youth and street",
+   "key": "var_inca_var_youth",
+   "file": "bible/full/inca_variation_youth_and_street.jpg",
+   "grade_now": "A+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [],
+   "note": "All nine cells A+; the mid-word caption truncation Opus flagged is gone."
+  },
+  {
+   "title": "Variation: workers and occupations",
+   "key": "var_inca_var_work",
+   "file": "bible/full/inca_variation_workers_and_occupations.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 4,
+     "issue": "Carries a rigid slab in a hip holster (reads as a tablet).",
+     "fix": "render",
+     "spec": "I8-024 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_var_work)"
+    },
+    {
+     "cell": 7,
+     "issue": "Holds a rigid book or tablet slab.",
+     "fix": "render",
+     "spec": "I8-025 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_var_work)"
+    }
+   ]
+  },
+  {
+   "title": "Variation: the four Suyu and provinces",
+   "key": "var_inca_var_suyu",
+   "file": "bible/full/inca_variation_the_four_suyu_and_provinces.jpg",
+   "grade_now": "A-",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 6,
+     "issue": "Wears a tall checker cylinder cap, the Colca/Kuntisuyu marker (canon Qullasuyu: flat-topped cap tied under the chin or ear-flap chullo).",
+     "fix": "render",
+     "spec": "I8-026 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_suyu)"
+    }
+   ]
+  },
+  {
+   "title": "Variation: status, offices and clergy",
+   "key": "var_inca_var_status",
+   "file": "bible/full/inca_variation_status_offices_and_clergy.jpg",
+   "grade_now": "A+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [],
+   "note": "All nine cells A+ (auditor folio reads as woven cloth, accepted)."
+  },
+  {
+   "title": "Variation: weather and altitude",
+   "key": "var_inca_var_weather",
+   "file": "bible/full/inca_variation_weather_and_altitude.jpg",
+   "grade_now": "A-",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 6,
+     "issue": "Wears a stiff wide-brimmed sun bonnet (brimmed hats banned; canon coast: thin cotton cloth or a wide pale face cloth).",
+     "fix": "render",
+     "spec": "I8-027 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_weather)"
+    }
+   ]
+  },
+  {
+   "title": "Variation: visitors from trading partners",
+   "key": "var_inca_var_visitors",
+   "file": "bible/full/inca_variation_visitors_from_trading_partners.jpg",
+   "grade_now": "B",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    2,
+    4,
+    6
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Cloak and skirt carry Inca tocapu bands (foreigners keep their own weave); no guest cord.",
+     "fix": "render",
+     "spec": "I8-028 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_visitors)"
+    },
+    {
+     "cell": 3,
+     "issue": "Cell shows an Inca highland woman in an ochre mantle on the visitors sheet; the slot is the Ashaninka visitor (caption changes with it).",
+     "fix": "render",
+     "spec": "I8-029 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_var_visitors)"
+    },
+    {
+     "cell": 3,
+     "issue": "Slot re-rendered as the Ashaninka visitor (I8 job).",
+     "fix": "caption",
+     "spec": "Asháninka woman, 40"
+    },
+    {
+     "cell": 5,
+     "issue": "Bark-cloth wrap carries an Inca checker and tocapu hem; no guest cord.",
+     "fix": "render",
+     "spec": "I8-030 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_visitors)"
+    },
+    {
+     "cell": 7,
+     "issue": "Wears an Inca tocapu sash and tocapu hem; no guest cord.",
+     "fix": "render",
+     "spec": "I8-031 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_visitors)"
+    }
+   ]
+  },
+  {
+   "title": "Variation: Children and elders, ages 3 to 85 (full body, same plate)",
+   "key": "var_inca_varx_children_elders",
+   "file": "bible/full/inca_variation_children_and_elders_ages_3_to_85_full_body_same_plate.jpg",
+   "grade_now": "A-",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Knit leg warmers carry red letter-like marks (pseudo-text at zoom).",
+     "fix": "render",
+     "spec": "I8-032 in reviews/fixjobs_r147_inca.json (priority 3, ref1 var_inca_varx_children_elders)"
+    },
+    {
+     "cell": 2,
+     "issue": "Leg-warmer band and chuspa carry letter-like marks at zoom.",
+     "fix": "render",
+     "spec": "I8-033 in reviews/fixjobs_r147_inca.json (priority 3, ref1 var_inca_varx_children_elders)"
+    },
+    {
+     "cell": "title",
+     "issue": "Item title is a truncated prompt fragment: \"Variation: Children and elders, ages 3 to 85 (full body, same plate)\".",
+     "fix": "caption",
+     "spec": "Variation: children and elders"
+    }
+   ]
+  },
+  {
+   "title": "Variation: Urban adults 29 to 60 by trade, Qosqo (full body)",
+   "key": "var_inca_varx_urban_adults",
+   "file": "bible/full/inca_variation_urban_adults_29_to_60_by_trade_qosqo_full_body.jpg",
+   "grade_now": "A-",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 5,
+     "issue": "Full black-and-white checkerboard vest (honour dress only); sash cells letter-like.",
+     "fix": "render",
+     "spec": "I8-034 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_urban_adults)"
+    },
+    {
+     "cell": "title",
+     "issue": "Item title is a truncated prompt fragment: \"Variation: Urban adults 29 to 60 by trade, Qosqo (full body)\".",
+     "fix": "caption",
+     "spec": "Variation: urban adults by trade"
+    }
+   ]
+  },
+  {
+   "title": "Variation: Digital life worn and carried, Qosqo 2035 (full body, each p",
+   "key": "var_inca_varx_digital",
+   "file": "bible/full/inca_variation_digital_life_worn_and_carried_qosqo_2035_full_body_each_p.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "Generic sci-fi HUD hologram (concentric rings, UI boxes) and a glowing temple implant; canon AR = llauto band with a glass bead, screens show only cords and tocapu.",
+     "fix": "render",
+     "spec": "I8-035 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_digital)"
+    },
+    {
+     "cell": 8,
+     "issue": "Holds a dark rigid tablet in a case, no glow (reads as a slab).",
+     "fix": "render",
+     "spec": "I8-036 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_varx_digital)"
+    },
+    {
+     "cell": "title",
+     "issue": "Item title is a truncated prompt fragment: \"Variation: Digital life worn and carried, Qosqo 2035 (full body, each p\".",
+     "fix": "caption",
+     "spec": "Variation: digital life"
+    }
+   ]
+  },
+  {
+   "title": "Variation: Festive, ritual, sport and night dress, Qosqo 2035 (full bod",
+   "key": "var_inca_varx_festive_sport",
+   "file": "bible/full/inca_variation_festive_ritual_sport_and_night_dress_qosqo_2035_full_bod.jpg",
+   "grade_now": "A-",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 5,
+     "issue": "Western football kit (stitched leather ball, studded boots, striped socks); Inca sport is the chasqui relay, already on c4. Caption changes with it.",
+     "fix": "render",
+     "spec": "I8-037 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_festive_sport)"
+    },
+    {
+     "cell": 5,
+     "issue": "Slot re-rendered as a siku dancer (I8 job).",
+     "fix": "caption",
+     "spec": "Siku dancer, 19"
+    },
+    {
+     "cell": "title",
+     "issue": "Item title is a truncated prompt fragment: \"Variation: Festive, ritual, sport and night dress, Qosqo 2035 (full bod\".",
+     "fix": "caption",
+     "spec": "Variation: festive, sport, night"
+    }
+   ]
+  },
+  {
+   "title": "Cities",
+   "key": "cities",
+   "file": "bible/full/inca_cities.jpg",
+   "grade_now": "B",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "Kitu reads as a gorge village, not a 3.1 M city; tiered pagoda-like hipped roofs and pitched red roofs (banned).",
+     "fix": "render",
+     "spec": "I8-038 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_suyu)"
+    },
+    {
+     "cell": 6,
+     "issue": "Generic white European diesel multiple unit; two walkers in poncho-like mantles.",
+     "fix": "render",
+     "spec": "I8-039 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_work)"
+    }
+   ]
+  },
+  {
+   "title": "World map",
+   "key": "map_world",
+   "file": "bible/maps/inca_map.jpg",
+   "grade_now": "redraw",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "redraw",
+   "gaps": [],
+   "note": "Being redrawn; not graded."
+  },
+  {
+   "title": "Regional map",
+   "key": "map_regional",
+   "file": "bible/maps/inca_regional.jpg",
+   "grade_now": "redraw",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "redraw",
+   "gaps": [],
+   "note": "Being redrawn; not graded."
+  },
+  {
+   "title": "Vehicles",
+   "key": "vehicles",
+   "file": "bible/full/inca_vehicles.jpg",
+   "grade_now": "B",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "Background is our-world Cusco brick sprawl with slab blocks.",
+     "fix": "render",
+     "spec": "I8-040 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_urban_adults)"
+    },
+    {
+     "cell": 3,
+     "issue": "Woman holds a rigid tablet; a worker wears a tunneller lamp helmet at a surface terminal.",
+     "fix": "render",
+     "spec": "I8-041 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_var_work)"
+    },
+    {
+     "cell": 5,
+     "issue": "Hulls are raw totora reed bundles (vessel rule: no reeds as the 2035 vessel); conifers on the shore.",
+     "fix": "render",
+     "spec": "I8-042 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_suyu)"
+    },
+    {
+     "cell": 7,
+     "issue": "A crewman stands on the cabin roof at speed; stern figure in a poncho-like mantle; generic green brick hillside instead of the Rimaq desert coast.",
+     "fix": "render",
+     "spec": "I8-043 in reviews/fixjobs_r147_inca.json (priority 3, ref1 var_inca_var_work)"
+    },
+    {
+     "cell": 8,
+     "issue": "Moored on a roof garden inside the city (canon: masts outside the cities); lamp helmets on ground crew; a rigid tablet; crenellated castle towers.",
+     "fix": "render",
+     "spec": "I8-044 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_var_work)"
+    }
+   ]
+  },
+  {
+   "title": "Food",
+   "key": "food",
+   "file": "bible/full/inca_food.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    2,
+    4,
+    5,
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 6,
+     "issue": "Background figures in brimmed and bowler hats; a gabled steep-roofed hall and a gold-banded tower cap.",
+     "fix": "render",
+     "spec": "I8-045 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_urban_adults)"
+    },
+    {
+     "cell": 8,
+     "issue": "\"Home meal\" is eaten outdoors among ruins with the stock everyday cast; not a home.",
+     "fix": "render",
+     "spec": "I8-046 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_children_elders)"
+    }
+   ]
+  },
+  {
+   "title": "Scale: dusk view",
+   "key": "scale_dusk",
+   "file": "bible/full/inca_scale_dusk_view.jpg",
+   "grade_now": "pending",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1
+   ],
+   "grade_after_fixes": "pending",
+   "gaps": [],
+   "note": "Single frame queued (r145 I6-025). Not graded."
+  },
+  {
+   "title": "Scale: rush hour",
+   "key": "scale_rush",
+   "file": "bible/full/inca_scale_rush_hour.jpg",
+   "grade_now": "pending",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1
+   ],
+   "grade_after_fixes": "pending",
+   "gaps": [],
+   "note": "Single frame queued (r145 I6-011). Not graded."
+  },
+  {
+   "title": "Scale: infrastructure",
+   "key": "scale_infra",
+   "file": "bible/full/inca_scale_infrastructure.jpg",
+   "grade_now": "pending",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1
+   ],
+   "grade_after_fixes": "pending",
+   "gaps": [],
+   "note": "Single frame queued (r145 I6-024). Not graded."
+  },
+  {
+   "title": "Script and signage",
+   "key": "plate_script",
+   "file": "bible/full/inca_script_and_signage.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": "IN USE 2",
+     "issue": "Device drawn as a rigid phone slab; the digital-life ruling (25 Oct) makes the fold-cloth the phone.",
+     "fix": "plate",
+     "spec": "scripts/script_boards/inca.py app_phone: woven cloth body with tocapu selvage, bronze toggle edge, cord tassel; title \"2  FOLD-CLOTH SCREEN (home)\". DONE; output canon/inca/script_board.png."
+    },
+    {
+     "cell": "IN USE 5",
+     "issue": "Tram livery drawn with a pantograph (ruling 26 Oct: no overhead wire or pantograph on any Inca rail).",
+     "fix": "plate",
+     "spec": "app_livery: pantograph removed, roof battery pods and a flush bronze ground strip drawn, note says wireless. DONE."
+    },
+    {
+     "cell": "T05",
+     "issue": "Label QOLLASUYU; the quarter name ruling (25 Oct) is Qullasuyu.",
+     "fix": "plate",
+     "spec": "Label QULLASUYU; LEGACY_FN keeps glyph file T05_qollasuyu.png so other boards still load it; script_spec.json regenerated. DONE. Copy canon/inca/script_board.png to bible/full/inca_script_and_signage.jpg on the next Bible build."
+    }
+   ],
+   "note": "Fixed in code: the device panel drew a rigid phone slab (now a fold-cloth), the tram livery drew a pantograph (now wireless with a ground strip), T05 label QOLLASUYU -> QULLASUYU (glyph file name kept), header v2 31 Oct."
+  },
+  {
+   "title": "AI, devices and media",
+   "key": "ai",
+   "file": "bible/full/inca_ai_devices_and_media.jpg",
+   "grade_now": "B",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    4,
+    6
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Former retouch: a small glowing green box over the far door reads as an EXIT sign.",
+     "fix": "render",
+     "spec": "I8-089 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_work)"
+    },
+    {
+     "cell": 5,
+     "issue": "An open fire burns in the kitchen (canon: q'oncha on electric elements, no flame); stock elder and ochre boy.",
+     "fix": "render",
+     "spec": "I8-047 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_children_elders)"
+    },
+    {
+     "cell": 7,
+     "issue": "Five similar elders on one bench: no facing banks, no suyu sashes, so it does not read as the Council (Opus).",
+     "fix": "render",
+     "spec": "I8-048 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_status)"
+    },
+    {
+     "cell": 8,
+     "issue": "Coloured cords on the gate (canon protest = undyed brown unknotted cords); our-world brick sprawl with lattice pylons behind.",
+     "fix": "render",
+     "spec": "I8-049 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_var_youth)"
+    },
+    {
+     "cell": 9,
+     "issue": "A worker in a peaked baseball cap; Greek-key meander bands on jacket and trousers.",
+     "fix": "render",
+     "spec": "I8-050 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_var_work)"
+    }
+   ]
+  },
+  {
+   "title": "Religion and ritual",
+   "key": "religion",
+   "file": "bible/full/inca_religion_and_ritual.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Sun priest robe is covered in tocapu bands (canon vestment: plain cream robe, one red hem band).",
+     "fix": "render",
+     "spec": "I8-051 in reviews/fixjobs_r147_inca.json (priority 3, ref1 var_inca_var_status)"
+    },
+    {
+     "cell": 2,
+     "issue": "Background is a dense our-world hillside town; crew in peaked caps; gold bands on thatched towers outside the sacred zone.",
+     "fix": "render",
+     "spec": "I8-052 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_urban_adults)"
+    },
+    {
+     "cell": 5,
+     "issue": "Stock everyday family in a catalogue line, crew in peaked caps, gabled thatch behind (Opus minor, verified).",
+     "fix": "render",
+     "spec": "I8-053 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_status)"
+    }
+   ]
+  },
+  {
+   "title": "Governance and law",
+   "key": "governance",
+   "file": "bible/full/inca_governance_and_law.jpg",
+   "grade_now": "A-",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 7,
+     "issue": "Hipped dark-slate roofs behind (banned); navy crew in a catalogue row.",
+     "fix": "render",
+     "spec": "I8-054 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_status)"
+    }
+   ]
+  },
+  {
+   "title": "Economy without money",
+   "key": "economy",
+   "file": "bible/full/inca_economy_without_money.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    8,
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 6,
+     "issue": "Long gabled thatched barns (new qollqa = very low matte bronze lids); steel lattice pylons.",
+     "fix": "render",
+     "spec": "I8-055 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_work)"
+    },
+    {
+     "cell": 7,
+     "issue": "A loader wears a tunneller lamp helmet; a child walks on the track bed (Opus).",
+     "fix": "render",
+     "spec": "I8-056 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_work)"
+    }
+   ]
+  },
+  {
+   "title": "Interiors",
+   "key": "interiors",
+   "file": "bible/full/inca_interiors.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "Ground-level court with our-world brick hillside sprawl behind (canon: the sky kancha sits in a tower).",
+     "fix": "render",
+     "spec": "I8-057 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_children_elders)"
+    },
+    {
+     "cell": 4,
+     "issue": "The view is our-world brick sprawl.",
+     "fix": "render",
+     "spec": "I8-058 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_urban_adults)"
+    },
+    {
+     "cell": 8,
+     "issue": "Former retouch: embossed pseudo-letters \"B3 cO\" on the bronze bedside box.",
+     "fix": "render",
+     "spec": "I8-090 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_work)"
+    }
+   ]
+  },
+  {
+   "title": "Atlas: From above and afar",
+   "key": "atlas_above",
+   "file": "bible/full/inca_atlas_from_above_and_afar.jpg",
+   "grade_now": "A+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [],
+   "note": "Only c3 is gradable (all others queued); c3 is A+."
+  },
+  {
+   "title": "Atlas: Districts",
+   "key": "atlas_districts",
+   "file": "bible/full/inca_atlas_districts.jpg",
+   "grade_now": "B",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    2,
+    5,
+    6,
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 3,
+     "issue": "A student wears a tunneller lamp helmet; stock everyday cast on the steps; tile-grid masonry.",
+     "fix": "render",
+     "spec": "I8-059 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_var_youth)"
+    },
+    {
+     "cell": 4,
+     "issue": "Caption promises storehouses; the cell shows the Qayra rail yards only.",
+     "fix": "caption",
+     "spec": "Rail yards: Qayra"
+    },
+    {
+     "cell": 7,
+     "issue": "Cyclist in helmet, face mask and shorts and a runner in a singlet = our-world sportswear; no towers for a district of 330,000.",
+     "fix": "render",
+     "spec": "I8-060 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_urban_adults)"
+    },
+    {
+     "cell": 8,
+     "issue": "Western sailor and pinafore school uniforms with backpacks; gold earring on the panaca man; our-world brick sprawl on the hill.",
+     "fix": "render",
+     "spec": "I8-061 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_children_elders)"
+    }
+   ]
+  },
+  {
+   "title": "Atlas: Day and night",
+   "key": "atlas_daynight",
+   "file": "bible/full/inca_atlas_day_and_night.jpg",
+   "grade_now": "A",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    3,
+    6,
+    7,
+    8,
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "Former retouch: gold hoop earring on the elder.",
+     "fix": "render",
+     "spec": "I8-091 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_children_elders)"
+    },
+    {
+     "cell": 5,
+     "issue": "Former retouch: gold drop earrings on two weavers.",
+     "fix": "render",
+     "spec": "I8-092 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_urban_adults)"
+    }
+   ]
+  },
+  {
+   "title": "Atlas: People of the city",
+   "key": "atlas_people",
+   "file": "bible/full/inca_atlas_people_of_the_city.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 6,
+     "issue": "Woman wears a tall Colca cylinder cap (Qullasuyu marker = flat cap tied under the chin); gold hoops on woman and girl; our-world brick sprawl behind.",
+     "fix": "render",
+     "spec": "I8-062 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_suyu)"
+    }
+   ]
+  },
+  {
+   "title": "Atlas: Tourists and visitors",
+   "key": "atlas_tourists",
+   "file": "bible/full/inca_atlas_tourists_and_visitors.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    3,
+    4,
+    8,
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "The terraced garden shows shrubs and flowers, no maize (canon: visitors see the Qorikancha only from its maize garden).",
+     "fix": "render",
+     "spec": "I8-063 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_visitors)"
+    },
+    {
+     "cell": 6,
+     "issue": "Guide has no short staff (canon: guides carry a short staff with a cream cord knotted with the group size).",
+     "fix": "render",
+     "spec": "I8-064 in reviews/fixjobs_r147_inca.json (priority 3, ref1 var_inca_var_visitors)"
+    }
+   ]
+  },
+  {
+   "title": "Atlas: Inside the transport",
+   "key": "atlas_transport",
+   "file": "bible/full/inca_atlas_inside_the_transport.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    2,
+    5,
+    7,
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 3,
+     "issue": "A line of steel monopoles with crossarms and several wires reads as an electricity transmission line; no single haul rope or stone pylons.",
+     "fix": "render",
+     "spec": "I8-065 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_work)"
+    },
+    {
+     "cell": 4,
+     "issue": "The clerk holds a rigid tablet slab.",
+     "fix": "render",
+     "spec": "I8-066 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_var_work)"
+    }
+   ]
+  },
+  {
+   "title": "Atlas: Seasons",
+   "key": "atlas_seasons",
+   "file": "bible/full/inca_atlas_seasons.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    6,
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 1,
+     "issue": "One ukuku wears a horned headdress with a dark mask-like face (canon: no masks).",
+     "fix": "render",
+     "spec": "I8-067 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_weather)"
+    },
+    {
+     "cell": 2,
+     "issue": "Former retouch: gold earspools and hoops on the man and woman (Opus minor, verified).",
+     "fix": "render",
+     "spec": "I8-093 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_festive_sport)"
+    },
+    {
+     "cell": 7,
+     "issue": "Two farmers in black-and-white checkerboard coats (checkerboard = honour dress only).",
+     "fix": "render",
+     "spec": "I8-068 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_weather)"
+    }
+   ]
+  },
+  {
+   "title": "Atlas: Health and education",
+   "key": "atlas_health",
+   "file": "bible/full/inca_atlas_health_and_education.jpg",
+   "grade_now": "A-",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "A flat rectangular wall monitor showing a skull X-ray (screen_block: never a plain rectangle) in a generic Western OR.",
+     "fix": "render",
+     "spec": "I8-069 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_work)"
+    },
+    {
+     "cell": 6,
+     "issue": "Former retouch: a needle spire in the distant city.",
+     "fix": "render",
+     "spec": "I8-094 in reviews/fixjobs_r147_inca.json (priority 3, ref1 var_inca_varx_children_elders)"
+    }
+   ]
+  },
+  {
+   "title": "Atlas: Rural life and farming",
+   "key": "atlas_rural",
+   "file": "bible/full/inca_atlas_rural_life_and_farming.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 3,
+     "issue": "Four crew in peaked baseball caps; a standing man with a rigid clipboard or tablet.",
+     "fix": "render",
+     "spec": "I8-070 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_work)"
+    },
+    {
+     "cell": 4,
+     "issue": "A stock navy tunneller in a lamp helmet at the sluice (lamp helmets underground only).",
+     "fix": "render",
+     "spec": "I8-071 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_work)"
+    }
+   ]
+  },
+  {
+   "title": "Atlas: Sport, music and objects",
+   "key": "atlas_leisure",
+   "file": "bible/full/inca_atlas_sport_music_and_objects.jpg",
+   "grade_now": "A+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    5,
+    9
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [],
+   "note": "All six gradable cells A+ (stepped setbacks and full skirts checked, within canon)."
+  },
+  {
+   "title": "Atlas: Defence and civil protection",
+   "key": "atlas_defence",
+   "file": "bible/full/inca_atlas_defence_and_civil_protection.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    3,
+    6
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 2,
+     "issue": "A stock navy tunneller in a lamp helmet at the planning table.",
+     "fix": "render",
+     "spec": "I8-072 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_status)"
+    },
+    {
+     "cell": 5,
+     "issue": "Two officers hold rigid tablet slabs; glossy white sci-fi console.",
+     "fix": "render",
+     "spec": "I8-073 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_var_status)"
+    }
+   ]
+  },
+  {
+   "title": "City fact board",
+   "key": "plate_factboard",
+   "file": "bible/full/inca_city_fact_board.jpg",
+   "grade_now": "A",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": "HOW PEOPLE MOVE",
+     "issue": "Subtitle \"trips, per 1,000\" over values printed as percent.",
+     "fix": "plate",
+     "spec": "Subtitle now \"share of trips\". DONE."
+    },
+    {
+     "cell": "QUARTERS block",
+     "issue": "Four quarters sum to 3.91 M against 4.00 M (the 0.09 M core sat in no quarter).",
+     "fix": "plate",
+     "spec": "scripts/script_boards/factboard_inca.py: fifth row \"Qosqo core 0.09 M\" with the T02 navel glyph, assert sum 4.00; output canon/inca/city_factboard.jpg (+ renders/current/inca/factboard.jpg). DONE; copy to bible/full/inca_city_fact_board.jpg on the next Bible build."
+    }
+   ],
+   "note": "All sums checked (districts 4.00 M, land 900 km2, ages 490/510, languages and modes 1,000, elevations). Fixed in code: quarters now list the Qosqo core so they sum to 4.00 M; the movement panel subtitle no longer says \"per 1,000\" over percent values."
+  },
+  {
+   "title": "Display: Markets and commerce",
+   "key": "display_1",
+   "file": "bible/full/inca_display_markets_and_commerce.jpg",
+   "grade_now": "A-",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    2,
+    6,
+    8
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 9,
+     "issue": "Lamp-helmet tunneller on the platform, stock everyday cast, a generic yellow European tram with no tocapu livery and a steel-and-glass shelter.",
+     "fix": "render",
+     "spec": "I8-074 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_urban_adults)"
+    }
+   ]
+  },
+  {
+   "title": "Display: Civic, state and religious display",
+   "key": "display_2",
+   "file": "bible/full/inca_display_civic_state_and_religious_display.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    2,
+    8
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 3,
+     "issue": "Caption says mural of work; the cell shows an abstract tocapu tapestry (canon: flat folk-painted murals of work on tower base walls).",
+     "fix": "render",
+     "spec": "I8-075 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_urban_adults)"
+    },
+    {
+     "cell": 7,
+     "issue": "Chinese decorative knots on the rack; a glowing tram headsign (Opus minor, verified).",
+     "fix": "render",
+     "spec": "I8-076 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_varx_urban_adults)"
+    }
+   ]
+  },
+  {
+   "title": "Digital: Screens in public",
+   "key": "digital_1",
+   "file": "bible/full/inca_digital_screens_in_public.jpg",
+   "grade_now": "A+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    2
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [],
+   "note": "All seven gradable cells A+."
+  },
+  {
+   "title": "Digital: Devices in hands and homes",
+   "key": "digital_2",
+   "file": "bible/full/inca_digital_devices_in_hands_and_homes.jpg",
+   "grade_now": "A+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [],
+   "note": "All nine cells A+ (fold-cloths, earspool buds, llauto band, bracelet all canon)."
+  },
+  {
+   "title": "Geopolitics: Leaders and offices",
+   "key": "geo_1",
+   "file": "bible/full/inca_geopolitics_leaders_and_offices.jpg",
+   "grade_now": "B+",
+   "grade_after_pending": "pending",
+   "pending_cells": [
+    1,
+    6
+   ],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 7,
+     "issue": "A campanile-like belfry tower behind (reads as a colonial church); uncu lacks the red yoke; maces polished gold.",
+     "fix": "render",
+     "spec": "I8-077 in reviews/fixjobs_r147_inca.json (priority 2, ref1 var_inca_var_status)"
+    },
+    {
+     "cell": 9,
+     "issue": "A woman writes on a rigid tablet with a stylus; the lamp face glows with pseudo-script squiggles (Opus, verified).",
+     "fix": "render",
+     "spec": "I8-078 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_var_status)"
+    }
+   ]
+  },
+  {
+   "title": "Geopolitics: State visits and embassies",
+   "key": "geo_2",
+   "file": "bible/full/inca_geopolitics_state_visits_and_embassies.jpg",
+   "grade_now": "B",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": 3,
+     "issue": "A stepped pyramid platform with a door on top dominates (pyramids banned; the ushnu is a low dais); honour guard in plain black; gold maces.",
+     "fix": "render",
+     "spec": "I8-079 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_var_visitors)"
+    },
+    {
+     "cell": 4,
+     "issue": "The paired qiru are polished gold-tone metal beakers engraved with pseudo-script glyph grids; a chicha stream arcs impossibly between the cups.",
+     "fix": "render",
+     "spec": "I8-080 in reviews/fixjobs_r147_inca.json (priority 1, ref1 var_inca_var_visitors)"
+    },
+    {
+     "cell": 8,
+     "issue": "The Polynesian double-hull canoe planes at speed with no visible propulsion or post-1980 technology (vessel rule).",
+     "fix": "render",
+     "spec": "I8-081 in reviews/fixjobs_r147_inca.json (priority 3, ref1 var_inca_var_work)"
+    }
+   ]
+  },
+  {
+   "title": "The fork at Cajamarca",
+   "key": "plate_fork",
+   "file": "bible/full/inca_the_fork_at_cajamarca.jpg",
+   "grade_now": "A",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [
+    {
+     "cell": "lane 2",
+     "issue": "The cord jumped from 1650 to 1810 with no pendant; the 1700s of the canon timeline were missing.",
+     "fix": "plate",
+     "spec": "scripts/script_boards/divergence_inca.py: lane 2 renamed 1532-1800, 1700s pendant \"Quipu archives fill the niches; no strings or brass in Inca music\", five lane-2 texts shortened so no label overflows. DONE; output renders/current/inca/divergence.jpg; copy to bible/full/inca_the_fork_at_cajamarca.jpg on the next Bible build."
+    }
+   ],
+   "note": "All dates verified against docs/canon/inca-timeline.md (2035 June solstice 12:33 UTC = 07:33 Qosqo, Thursday). Fixed in code: lane 2 jumped from 1650 to 1810 with no pendant; now 1532-1800 with a 1700s pendant (quipu archives; no strings or brass), texts tightened to fit."
+  },
+  {
+   "title": "The twelve moons",
+   "key": "plate_calendar",
+   "file": "bible/full/inca_the_twelve_moons.jpg",
+   "grade_now": "A+",
+   "grade_after_pending": null,
+   "pending_cells": [],
+   "grade_after_fixes": "A+",
+   "gaps": [],
+   "note": "Facts checked: moon names, festival moons, two seasons, rain 733 mm summing to the fact board, solstice sunrise north/south, Chusaq Plaza on the Nov/Dec boundary. A+."
+  }
+ ],
+ "summary": {
+  "counts_now": {
+   "A+": 7,
+   "A": 4,
+   "A-": 8,
+   "B+": 18,
+   "B": 10,
+   "pending": 4,
+   "redraw": 2
+  },
+  "items": 53,
+  "graded": 47,
+  "aplus_now": 7,
+  "aplus_once_fixes_land": 17,
+  "aplus_once_fixes_and_pending_land": 47,
+  "render_jobs": 94,
+  "render_jobs_file": "reviews/fixjobs_r147_inca.json",
+  "retouches": 0,
+  "retouch_note": "16 earlier retouch boxes (13 cells) failed the coordinator code test and are now render jobs I8-082..I8-094",
+  "captions": 7,
+  "plate_fixes_made": 6,
+  "method": "Every non-pending cell cropped from bible/full at native size (~1270 px) and read; suspects zoomed 2-4x. Opus findings re-verified; several Opus cells (captions on var sheets, suyu spelling) were already fixed.",
+  "bible_note": "Plate fixes are in canon/inca/city_factboard.jpg, canon/inca/script_board.png and renders/current/inca/divergence.jpg; bible/full copies were not touched (rule) and must be refreshed by the next Bible build.",
+  "scale": "A+ film-ready, canon-exact, no visible defect at cell level; A one trivial nit; A- one real minor fix; B+ one or two real fixes; B three or more."
+ }
+}

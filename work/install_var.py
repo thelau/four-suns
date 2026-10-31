@@ -45,5 +45,7 @@ for wid,folder,d in cfg:
         t=t.split(':',1)[1].strip() if t.startswith('Wardrobe variation:') else t
         t=NAMES.get(k,t)
         title='Variation: '+t[:60]
+        VT=json.load(open('work/var_titles.json')) if os.path.exists('work/var_titles.json') else {}
+        title=VT.get(title,title)
         r=subprocess.run([sys.executable,'scripts/bible_set_image.py',wid,'ward',title,cap,'--sub','Studio variation sheet, nine personas']+([] if REPL else ['--add']),capture_output=True,text=True)
         print(k,r.stdout.strip()[-80:],r.stderr.strip()[-120:])

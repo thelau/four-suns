@@ -1009,42 +1009,63 @@ def app_livery(pen, x, y, w, h):
 
 
 def app_phone(pen, x, y, w, h):
-    tile_frame(pen, x, y, w, h, '3  DEVICE SCREEN (phone home)',
-               'Apps are sign cells; clock and counts are bead strings; no letters on screen. The SEVEN GENERATIONS mark in '
-               'the status bar shows the assistant passed review.')
-    phw, phh = 252, h - 118
-    px, py = x + 18, y + 42
-    pen.rect(px, py, px + phw, py + phh, fill=P['charcoal'], radius=34)
-    pen.rect(px + 9, py + 9, px + phw - 9, py + phh - 9, fill=SCREEN, radius=27)
-    w1 = tally(pen, px + 34, py + 28, 14, 20, P['white'])
-    knot(pen, px + 34 + w1 + 9, py + 38, 20, P['yellow'])
-    tally(pen, px + 34 + w1 + 18, py + 28, 5, 20, P['white'])
-    sign_cell(pen, 'seven', px + phw - 58, py + 24, 26, frame=2, beads=False)
+    # 26 Oct digital canon: the personal device is the palm-stone, a thick OVAL of dark glass with a domed face,
+    # pale elm-burl back showing as a rim, and a beaded rim; no rectangular phones (docs/canon/haudenosaunee.md, Digital life)
+    tile_frame(pen, x, y, w, h, '3  DEVICE SCREEN (palm-stone home)',
+               'Apps are sign cells; clock and counts are bead strings; no letters on screen. The SEVEN GENERATIONS mark '
+               'shows the assistant passed review.')
+    phw, phh = 300, h - 112
+    cx, cy = x + 18 + phw / 2, y + 42 + phh / 2
+    rx, ry = phw / 2, phh / 2
+    ELM = (198, 164, 118)
+    pen.poly(ell(cx, cy + 4, rx + 2, ry + 2), fill=(150, 120, 84))          # shadow edge of the elm back
+    pen.poly(ell(cx, cy, rx, ry), fill=ELM)                                  # elm-burl back seen as a rim
+    for k in range(64):                                                     # beaded rim
+        t = 2 * math.pi * k / 64
+        pen.circle(cx + (rx - 13) * math.cos(t), cy + (ry - 13) * math.sin(t), 5.2,
+                   fill=P['purple'] if k % 2 else P['white'])
+    irx, iry = rx - 26, ry - 26
+    pen.poly(ell(cx, cy, irx, iry), fill=SCREEN)                             # domed dark-glass face
+    pen.poly(ell(cx - irx * 0.32, cy - iry * 0.55, irx * 0.34, iry * 0.10, deg=-20), fill=(44, 42, 52))  # soft glare
+    # status: clock 14:05 and the SEVEN GENERATIONS mark
+    w1 = tally_width(14, 16)
+    w2 = tally_width(5, 16)
+    tot = w1 + 14 + w2
+    sx0 = cx - tot / 2 - 18
+    tally(pen, sx0, cy - iry + 40, 14, 16, P['white'])
+    knot(pen, sx0 + w1 + 7, cy - iry + 48, 16, P['yellow'])
+    tally(pen, sx0 + w1 + 14, cy - iry + 40, 5, 16, P['white'])
+    sign_cell(pen, 'seven', sx0 + tot + 10, cy - iry + 36, 24, frame=2, beads=False)
+    # nine app cells in a 3 x 3 block inside the oval
     keys = ['record', 'tram', 'medicine', 'food', 'meeting', 'home', 'learn', 'exchange', 'lake']
-    cs = 56
+    cs, pitch = 50, 62
+    gx0, gy0 = cx - pitch - cs / 2, cy - pitch - cs / 2 - 6
     for i, k in enumerate(keys):
-        cx = px + 30 + (i % 3) * 68
-        cy = py + 84 + (i // 3) * 74
-        pen.rect(cx - 3, cy - 3, cx + cs + 3, cy + cs + 3, fill=LEATHER, radius=6)
-        draw_sign(pen, k, cx, cy, cs)
+        ax = gx0 + (i % 3) * pitch
+        ay = gy0 + (i // 3) * pitch
+        pen.rect(ax - 3, ay - 3, ax + cs + 3, ay + cs + 3, fill=LEATHER, radius=6)
+        draw_sign(pen, k, ax, ay, cs)
     # badge on messages (meeting = index 4): one white bead on a short thread
-    bx, by = px + 30 + 68 + cs - 6, py + 84 + 74 - 14
-    pen.rect(bx - 2, by, bx + 2, by + 22, fill=(150, 146, 140))
-    pen.circle(bx, by + 24, 8, fill=P['white'])
+    bx, by = gx0 + pitch + cs - 6, gy0 + pitch - 14
+    pen.rect(bx - 2, by, bx + 2, by + 18, fill=(150, 146, 140))
+    pen.circle(bx, by + 20, 7, fill=P['white'])
     # dock: the owner's clan + help
-    dy = py + phh - 82
-    pen.rect(px + 26, dy - 10, px + phw - 26, dy - 8, fill=(70, 66, 74))
-    clan_plaque(pen, 'wolf', px + 54, dy, 52)
-    sign_cell(pen, 'help', px + phw - 108, dy, 52, frame=3)
-    sx = px + phw + 28
-    notes = [('clock', 'bead strings 14 and 5 with a knot = 14:05'),
+    dy = gy0 + 3 * pitch + 6
+    clan_plaque(pen, 'wolf', cx - 52, dy, 44)
+    sign_cell(pen, 'help', cx + 8, dy, 44, frame=3)
+    # the assistant at work: a row of white light-beads along the lower edge, lighting one by one
+    for k in range(7):
+        pen.circle(cx - 54 + k * 18, cy + iry - 22, 4.5, fill=P['white'] if k < 4 else (70, 66, 74))
+    sx = x + 18 + phw + 26
+    notes = [('form', 'oval palm-stone: dark glass, elm-burl back, beaded rim'),
+             ('clock', 'bead strings 14 and 5 with a knot = 14:05'),
              ('apps', 'record, tram, clinic, food, messages, home, school, market, ferry'),
              ('badge', 'one white bead hanging on the messages cell'),
              ('dock', "the owner's clan plaque (profile) and HELP")]
-    yy = py + 6
+    yy = y + 48
     for t, d in notes:
         pen.text(sx, yy, t, 18, bold=True)
-        yy = pen.wrap(sx, yy + 24, d, 17, x + w - sx, fill=GREY, lh=1.22) + 12
+        yy = pen.wrap(sx, yy + 24, d, 17, x + w - sx, fill=GREY, lh=1.22) + 10
 
 
 def app_packaging(pen, x, y, w, h):

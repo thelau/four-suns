@@ -1,0 +1,60 @@
+---
+import { worlds } from "../lib/content";
+import { worldUrl, atlasUrl } from "../lib/urls";
+import Icon from "./Icon.astro";
+interface Props { world?: string; current?: string }
+const { world, current } = Astro.props;
+---
+<header class="top" data-pagefind-ignore="all">
+  <div class="top-in">
+    <a class="brand" href="/" aria-label="Four Suns encyclopedia, home"><Icon name="mark" class="sun" /><b>Four Suns</b><span class="eyebrow">Encyclopedia</span></a>
+    <nav class="nav" aria-label="Main">
+      {worlds().map((w) => (
+        <a class={`w-${w.id}`} href={worldUrl(w.id)} aria-current={world === w.id ? "true" : undefined}><span class="dot" aria-hidden="true"></span>{w.name}</a>
+      ))}
+      <span class="sep" aria-hidden="true"></span>
+      <a href={atlasUrl()} aria-current={current === "atlas" ? "page" : undefined}>Atlas</a>
+      <a href="/glossary/" aria-current={current === "glossary" ? "page" : undefined}>Glossary</a>
+      <a href="/about/" aria-current={current === "about" ? "page" : undefined}>About</a>
+    </nav>
+    <div class="tools">
+      <form class="search" role="search" action="/search/" method="get" data-search>
+        <label class="sr-only" for="q">Search the encyclopedia</label>
+        <Icon name="search" class="mag" />
+        <input id="q" name="q" type="search" placeholder="Search" autocomplete="off" spellcheck="false"
+          aria-controls="search-panel" aria-expanded="false" aria-autocomplete="list" />
+        <kbd aria-hidden="true">/</kbd>
+        <div id="search-panel" class="search-panel" hidden role="region" aria-label="Search results" aria-live="polite"></div>
+      </form>
+      <a class="iconbtn search-m" href="/search/" aria-label="Search"><Icon name="search" /></a>
+      <button class="iconbtn" type="button" data-theme-toggle aria-label="Switch colour theme">
+        <span class="theme-ico-light"><Icon name="moon" /></span><span class="theme-ico-dark"><Icon name="sun" /></span>
+      </button>
+    </div>
+  </div>
+</header>
+<script>
+  import { initHeaderSearch } from "../scripts/search";
+  // theme toggle: flips between light and dark and remembers the choice; follows the system until then
+  const root = document.documentElement;
+  const btn = document.querySelector<HTMLButtonElement>("[data-theme-toggle]");
+  const mq = matchMedia("(prefers-color-scheme: dark)");
+  const label = () => {
+    const dark = root.getAttribute("data-theme-resolved") === "dark";
+    btn?.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
+  };
+  label();
+  btn?.addEventListener("click", () => {
+    const next = root.getAttribute("data-theme-resolved") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    root.setAttribute("data-theme-resolved", next);
+    try { localStorage.setItem("fs-theme", next); } catch {}
+    label();
+  });
+  mq.addEventListener("change", (e) => {
+    if (root.hasAttribute("data-theme")) return;
+    root.setAttribute("data-theme-resolved", e.matches ? "dark" : "light");
+    label();
+  });
+  initHeaderSearch();
+</script>

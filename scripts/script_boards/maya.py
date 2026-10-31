@@ -1444,60 +1444,85 @@ def panel_wayfinding(img, d, x, y, w, h):
          "Arrows are stepped triangles, 90° turns only.", sw_, 17, PAL['ink'])
 
 
-def phone(img, d, x, y, w, h):
-    d.rounded_rectangle([x, y, x + w, y + h], radius=38, fill=PAL['ink'])
-    sx, sy, sw_, sh = x + 14, y + 16, w - 28, h - 32
-    d.rounded_rectangle([sx, sy, sx + sw_, sy + sh], radius=28, fill=PAL['cream'])
-    stamp_num(img, 14, sx + 22, sy + 16, 44, PAL['ink'])
-    stamp_vig(img, 35, sx + 74, sy + 14, 36, PAL['ink'])
-    stamp(img, mask(lambda g: numeral(g, 3, 'v'), 26, 54, 0.04), sx + sw_ - 92, sy + 14, PAL['ink'])
-    stamp_day(img, 'kan', sx + sw_ - 66, sy + 12, 54)
-    cy = sy + 82
-    d.rounded_rectangle([sx + 14, cy, sx + sw_ - 14, cy + 126], radius=14, fill=PAL['indigo'])
-    stamp_block(img, W_HA, sx + 22, cy + 8, 70, PAL['cream'])
-    stamp_vig(img, 61, sx + 100, cy + 14, 42, PAL['cream'])
-    bx0, bx1 = sx + 156, sx + sw_ - 30
-    d.rounded_rectangle([bx0, cy + 30, bx1, cy + 50], radius=10, fill=PAL['cream'])
-    d.rounded_rectangle([bx0, cy + 30, bx0 + (bx1 - bx0) * 0.62, cy + 50], radius=10, fill=PAL['turq'])
-    text(d, (sx + 26, cy + 106), 'Ración de agua: 61 litros', 16, PAL['cream'], anchor='lm')
-    apps = [('HA', PAL['turq']), ('HUUN', PAL['red']), ('BIH', PAL['indigo']), ('cur_kakaw', PAL['jade']),
-            ('KIN', PAL['maize']), ('CHEN', PAL['indigo']), ('pic_info', PAL['turq']), ('KATUN', PAL['red']),
-            ('NAAH', PAL['jade'])]
-    gy = cy + 146
-    A = 80
-    gapx = (sw_ - 28 - 3 * A) / 2
-    for i, (sid, col) in enumerate(apps):
-        r, c = divmod(i, 3)
-        ax, ay = sx + 14 + c * (A + gapx), gy + r * (A + 14)
-        d.rounded_rectangle([ax, ay, ax + A, ay + A], radius=16, fill=col)
-        stamp_sign(img, sid, ax + 10, ay + 10, A - 20, PAL['ink'] if col == PAL['maize'] else PAL['white'], 0.06)
-    d.rounded_rectangle([sx + sw_ / 2 - 50, sy + sh - 16, sx + sw_ / 2 + 50, sy + sh - 9], radius=4, fill=PAL['ink'])
+def jar_pic(d, x, y, w, h, level, fill, ink=PAL['ink']):
+    """Water-ration jar picture (never a number): outline jar, filled to `level` (0-1) in jade, maize or red."""
+    nx0, nx1 = x + w * 0.34, x + w * 0.66
+    body = [x - w * 0.12, y + h * 0.2, x + w * 1.12, y + h]
+    top = body[1] + (body[3] - body[1]) * (1 - level)
+    d.rounded_rectangle([body[0] + 4, max(top, body[1] + 4), body[2] - 4, body[3] - 4], radius=int(w * 0.42), fill=fill)
+    d.rounded_rectangle(body, radius=int(w * 0.45), outline=ink, width=4)
+    d.rectangle([nx0, y + h * 0.08, nx1, y + h * 0.22], outline=ink, width=4)
+    d.rectangle([nx0 - 8, y, nx1 + 8, y + h * 0.09], fill=ink)
+
+
+def pocket_leaf(img, d, x, y, w, h):
+    """The pocket leaf (k'ab leaf): a palm-size three-leaf screenfold of matte cream e-paper in a jade-green cover."""
+    d.rounded_rectangle([x, y + 10, x + w, y + h], radius=16, fill=PAL['jade'])          # open cover behind the leaves
+    lw, gap = (w - 24 - 2 * 10) / 3, 10
+    for k in range(3):
+        lx = x + 12 + k * (lw + gap)
+        ly0, ly1 = y + 30, y + h - 14
+        d.rectangle([lx, ly0, lx + lw, ly1], fill=PAL['cream'])
+        d.rectangle([lx - 2, ly0 - 20, lx + lw + 2, ly0], fill=PAL['stone'])            # small cloth hood on the top edge
+        for t in range(int(lx), int(lx + lw), 9):
+            d.line([t, ly0 - 18, t + 5, ly0 - 2], fill=PAL['white'], width=2)            # woven hood texture
+        if k < 2:
+            d.rectangle([lx + lw + 2, ly0, lx + lw + gap - 2, ly1], fill=(48, 112, 82))   # jade hinge
+        cxl = lx + lw / 2
+        if k == 0:   # today: day sign + the five-day market colour (no clock face)
+            stamp(img, mask(lambda g: numeral(g, 3, 'v'), 22, 52, 0.04), cxl - 64, ly0 + 26, PAL['ink'])
+            stamp_day(img, 'kan', cxl - 36, ly0 + 18, 74)
+            cols = [PAL['red'], PAL['white'], PAL['ink'], PAL['maize'], PAL['turq']]
+            sx = cxl - (5 * 26 + 4 * 6) / 2
+            for i, col in enumerate(cols):
+                bx = sx + i * 32
+                d.rectangle([bx, ly0 + 130, bx + 26, ly0 + 156], fill=col, outline=PAL['mid'], width=1)
+            d.rectangle([sx - 5, ly0 + 125, sx + 31, ly0 + 161], outline=PAL['indigo'], width=4)  # today's market colour
+            stamp_block(img, W_KIN, cxl - 30, ly0 + 186, 60, PAL['indigo'])
+        elif k == 1:  # water: HA' word + the ration as a jar picture (maize = conserve, March 2035)
+            stamp_block(img, W_HA, cxl - 34, ly0 + 14, 68, PAL['indigo'])
+            jar_pic(d, cxl - 42, ly0 + 104, 84, 124, 0.55, PAL['maize'])
+        else:         # apps: one logogram each
+            apps = [('HA', PAL['turq']), ('HUUN', PAL['red']), ('BIH', PAL['indigo']), ('cur_kakaw', PAL['jade']),
+                    ('KATUN', PAL['red']), ('NAAH', PAL['jade'])]
+            A = int(min((lw - 30) / 2, 70))
+            for i, (sid, col) in enumerate(apps):
+                r, c = divmod(i, 2)
+                ax, ay = lx + (lw - 2 * A - 10) / 2 + c * (A + 10), ly0 + 16 + r * (A + 12)
+                d.rounded_rectangle([ax, ay, ax + A, ay + A], radius=12, fill=col)
+                stamp_sign(img, sid, ax + 8, ay + 8, A - 16, PAL['white'], 0.06)
+
+
+def wristband(img, d, x, y, w, h):
+    """Woven direction-colour wristband with a small round stone bead reader; no watch face."""
+    d.rounded_rectangle([x, y, x + w, y + h], radius=h // 2, fill=PAL['red'])
+    m = mask(lambda g: [stepped_tri(g, k / 7, 0.0, (k + 0.85) / 7, 1.0, 3) for k in range(7)], int(w - 40), int(h * 0.5))
+    stamp(img, m, x + 20, y + int(h * 0.25), PAL['white'])
+    R = int(h * 0.62)
+    bx, by = x + w / 2 - R / 2, y + h / 2 - R / 2
+    d.ellipse([bx, by, bx + R, by + R], fill=PAL['stone'], outline=PAL['mid'], width=3)
+    d.ellipse([bx + R * 0.22, by + R * 0.22, bx + R * 0.78, by + R * 0.78], fill=PAL['cream'])
 
 
 def panel_device(img, d, x, y, w, h):
-    cx, cy = card(img, d, x, y, w, h, '9  Device UI')
-    pw = 320
-    phone(img, d, cx, cy, pw, h - 86 - 20)
-    tx = cx + pw + 24
-    items = ["Status bar: time 14:35 written 14 + vigesimal 35 (1 over 15); today's day sign 3 K'an.",
-             "Card: HA'-a + 61 = today's water ration in litres. The Spanish line is an optional setting, always smaller.",
-             "Apps: one logogram each: water, library, sakbih, wallet, weather, aquifer, messages, k'atun "
-             "forecast, home.",
-             "UI text: indigo or ink on cream; turquoise = water, maize = warnings, jade = council."]
-    yy = cy + 2
+    cx, cy = card(img, d, x, y, w, h, '9  Device UI', 'the pocket leaf')
+    W_ = w - 48
+    pocket_leaf(img, d, cx, cy, W_, 300)
+    yy = cy + 322
+    items = ["Pocket leaf: a palm-size three-leaf screenfold of matte cream e-paper in a jade-green cover, a cloth hood "
+             "on each leaf; never a slab phone.",
+             "Left leaf: today's day sign (3 K'an) and the five-day market colour; no clock face, the day is bands of sun.",
+             "Middle leaf: the water ration as a jar picture, jade = normal, maize = conserve, red = cut; never a number.",
+             "Right leaf: one logogram per app. Spanish is an optional setting, always smaller."]
+    tw_ = W_ - 190
     for s in items:
-        yy = wrap(d, (tx, yy), s, x + w - tx - 20, 17, PAL['ink']) + 12
-    # watch: day sign + water ration
-    R = 132
-    wx, wy = tx + (x + w - tx - 20 - R) / 2, yy + 22
-    d.rounded_rectangle([wx + R * 0.3, wy - 26, wx + R * 0.7, wy + R + 26], radius=10, fill=PAL['indigo'])
-    d.ellipse([wx, wy, wx + R, wy + R], fill=PAL['ink'])
-    d.ellipse([wx + 9, wy + 9, wx + R - 9, wy + R - 9], fill=PAL['cream'])
-    stamp(img, mask(lambda g: numeral(g, 3, 'v'), 18, 40, 0.04), wx + 26, wy + 24, PAL['ink'])
-    stamp_day(img, 'kan', wx + 44, wy + 18, 52)
-    stamp_block(img, W_HA, wx + 30, wy + 74, 36, PAL['turq'])
-    stamp_vig(img, 61, wx + 70, wy + 76, 24, PAL['ink'])
-    text(d, (wx + R / 2, wy + R + 46), 'Watch: day sign, water left today', 16, PAL['ink'], anchor='mm')
+        yy = wrap(d, (cx, yy), s, tw_, 16, PAL['ink'], lh=1.25) + 8
+    bw, bh = 160, 58
+    bx, by = cx + W_ - bw, cy + 360
+    wristband(img, d, bx, by, bw, bh)
+    wrap(d, (bx, by + bh + 14), 'Wristband: woven in the birth-direction colour, round stone bead reader; no watch face.',
+         bw, 15, PAL['ink'], lh=1.25)
+    assert yy < y + h - 8, yy
 
 
 def panel_ledger(img, d, x, y, w, h):
@@ -1572,32 +1597,35 @@ def panel_currency(img, d, x, y, w, h):
         text(d, (xx + S / 2, cy + S + 16), nm, 18, PAL['ink'], True, anchor='mm')
         text(d, (xx + S / 2, cy + S + 38), sub, 15, PAL['mid'], anchor='mm')
     yy = cy + S + 64
-    # coin
-    R = 70
+    # the stone reader: a small round stone with a blank glowing face (no coins, no card terminal)
+    R = 66
     ccx = cx + R + 4
     d.ellipse([ccx - R, yy, ccx + R, yy + 2 * R], fill=PAL['stone'], outline=PAL['mid'], width=3)
-    d.ellipse([ccx - R + 10, yy + 10, ccx + R - 10, yy + 2 * R - 10], outline=PAL['mid'], width=2)
-    stamp_sign(img, 'cur_kakaw', ccx - 44, yy + 36, 66, PAL['ink'])
-    stamp_num(img, 5, ccx + 4, yy + 44, 50, PAL['ink'], 'v')
-    # note
-    nx = cx + 2 * R + 26
-    nw, nh = x + w - 24 - nx, 140
-    d.rectangle([nx, yy, nx + nw, yy + nh], fill=PAL['cream'], outline=PAL['indigo'], width=3)
-    m = mask(lambda g: [stepped_tri(g, k / 14, 0.0, (k + 0.8) / 14, 1.0, 2) for k in range(14)], nw - 12, 18)
-    stamp(img, m, nx + 6, yy + 6, PAL['turq'])
-    stamp(img, m.transpose(Image.FLIP_TOP_BOTTOM), nx + 6, yy + nh - 24, PAL['red'])
-    stamp_sign(img, 'cur_kakaw', nx + 16, yy + 34, 74, PAL['indigo'])
-    stamp_vig(img, 20, nx + 96, yy + 28, 46, PAL['indigo'])
-    stamp_sign(img, 'month_pop', nx + nw - 88, yy + 34, 74, PAL['jade'])
-    yy += nh + 20
-    # price tag
-    d.rounded_rectangle([cx, yy, cx + 200, yy + 112], radius=10, fill=PAL['maize'])
+    d.ellipse([ccx - R + 18, yy + 18, ccx + R - 18, yy + 2 * R - 18], fill=PAL['white'], outline=(236, 222, 190), width=6)
+    text(d, (ccx, yy + 2 * R + 18), 'stone reader', 15, PAL['mid'], anchor='mm')
+    # bean change: real cacao beans, legal under 20 kakaw
+    bx0 = cx + 2 * R + 30
+    for i, (u, v) in enumerate([(0, 0), (34, 6), (68, -2), (14, 40), (50, 44), (86, 36)]):
+        d.ellipse([bx0 + u, yy + 34 + v, bx0 + u + 30, yy + 34 + v + 18], fill=(92, 52, 38), outline=PAL['ink'], width=2)
+    text(d, (bx0 + 58, yy + 2 * R + 18), 'bean change', 15, PAL['mid'], anchor='mm')
+    # one pati: a folded plain white cotton tile with a woven hem (a price marker, never a note)
+    tx0 = bx0 + 140
+    tw0, th0 = x + w - 24 - tx0, 104
+    d.rectangle([tx0, yy + 14, tx0 + tw0, yy + 14 + th0], fill=PAL['white'], outline=PAL['stone'], width=3)
+    d.line([tx0, yy + 14 + th0 / 2, tx0 + tw0, yy + 14 + th0 / 2], fill=PAL['stone'], width=2)
+    m = mask(lambda g: [stepped_tri(g, k / 8, 0.0, (k + 0.8) / 8, 1.0, 2) for k in range(8)], int(tw0 - 12), 14)
+    stamp(img, m, tx0 + 6, yy + th0 - 6, PAL['turq'])
+    text(d, (tx0 + tw0 / 2, yy + 2 * R + 18), 'one pati, cloth tile', 15, PAL['mid'], anchor='mm')
+    yy += 2 * R + 48
+    # receipt on the pocket leaf (amounts are bar-and-dot only on leaves and ledgers)
+    d.rounded_rectangle([cx, yy, cx + 200, yy + 112], radius=10, fill=PAL['cream'], outline=PAL['indigo'], width=3)
     stamp_sign(img, 'cur_kakaw', cx + 10, yy + 18, 76)
     stamp_vig(img, 45, cx + 96, yy + 6, 54)
-    wrap(d, (cx + 220, yy + 4), 'Price 45 kakaw = 2 over 5. Note: 20 kakaw, pop-mat League seal.',
-         x + w - cx - 244, 16, PAL['ink'])
+    wrap(d, (cx + 220, yy + 4), 'Receipt on the pocket leaf: 45 kakaw = 2 over 5. Market prices are bean dishes and '
+         'cloth tiles, never numerals.', x + w - cx - 244, 16, PAL['ink'])
     yy += 126
-    wrap(d, (cx, yy), "Amounts are always vigesimal stacks after the bean mark; no Spanish on money.", w - 48, 16, PAL['ink'])
+    wrap(d, (cx, yy), "Amounts are vigesimal stacks after the bean mark; no notes, no coins, no Spanish on money.",
+         w - 48, 16, PAL['ink'])
 
 
 def roundel(img, d, x, y, S, bg, spec, fg=PAL['white'], ring=None):

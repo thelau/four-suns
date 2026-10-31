@@ -1,0 +1,783 @@
+{
+ "world": "inca",
+ "date": "2026-10-31",
+ "by": "Inca keeper (city kit)",
+ "kit": "canon/inca/city_kit.md",
+ "scope": "Every non-pending cell of the Inca Bible that shows Qosqo's buildings or skyline (plus Kitu, Rimaq and the provincial town cells that carry tower or roof drift). Pending r145/r146 cells are excluded (not yet rendered); their scenes were revised to the kit in place. Studio wardrobe plates, code-drawn boards, pre-1900 history cells, rural puna and lake cells with no city in view, and pure interiors without a view are out of scope.",
+ "method": "Grids cropped from bible/full/inca_*.jpg and read at 640 px per cell, suspects at 960 px; checked against the kit's four building types, district height bands, landmark order (V1/V2/V3), the slope rule and the ban list. Opus and A+ findings (reviews/opus_inca.json, reviews/grades_aplus_inca.json) were cross-read.",
+ "verdict": "Not consistent today. The dominant drift is one form: tapering, stepped or pyramid-capped towers and windowless keeps, caused by the prompt words 'battered', 'stacked kancha', 'terrace gardens on the setbacks' and 'shafts'. Second: our-world Cusco brick sprawl on unstated hillsides. Third: thatched, hipped or gabled roofs on post-1900 buildings from 'very low bronze lid' and 'thatched heritage halls'. One good cell (atlas_above p3) already shows the kit. After r145/r146/r147 land, every Qosqo skyline cell is rendered from the kit wording.",
+ "counts": {
+  "cells_listed": 95,
+  "match_now": 37,
+  "mismatch_now": 58,
+  "covered_by_existing_jobs": 33,
+  "new_jobs": 25
+ },
+ "pending_scenes_revised": {
+  "r145": "35 scenes: anchor_p1, scale_infra_p1, scale_dusk_p1, scale_rush_p1, cities_p1, atlas_above p1/p2/p4/p6/p7/p8/p9, atlas_districts p2/p5/p6/p9, arch35 p1/p8/p9, arch_t2 p9 and every r145 scene naming 'battered', 'lids', 'stone towers' for gondolas or 'terrace station'",
+  "r146": "mountain p2/p3/p5/p6/p8/p9 (lids, battered); mountain p1/p2/p4/p6/p7/p8 trimmed under the 2,400-char prompt cap",
+  "r147": "37 existing scenes rewritten (tower, slope, qollqa, ushnu, roof wording); 25 new audit jobs I8-095..I8-119; city_kit I8-120..I8-128"
+ },
+ "cells": [
+  {
+   "cell": "arch_t2_p4",
+   "file": "bible/full/inca_arch_timeline_part_2.jpg",
+   "place": "Qosqo, 1960s",
+   "matches_kit_now": true,
+   "finding_now": "1960s kancha housing: courts, square piers, flat planted roofs (period building; consistent with T2).",
+   "action": "none"
+  },
+  {
+   "cell": "arch_t2_p7",
+   "file": "bible/full/inca_arch_timeline_part_2.jpg",
+   "place": "Haukaypata, 2012",
+   "matches_kit_now": false,
+   "finding_now": "Steep thatched heritage halls round Haukaypata in a post-1900 frame (core roofs are flat; thatch only pre-1900).",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-004 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "arch_t2_p8",
+   "file": "bible/full/inca_arch_timeline_part_2.jpg",
+   "place": "lesser hill, 2027",
+   "matches_kit_now": false,
+   "finding_now": "A steep pitched metal roof on the hill behind the carving.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-005 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "arch35_p2",
+   "file": "bible/full/inca_2035_by_place_type.jpg",
+   "place": "Qosqo",
+   "matches_kit_now": false,
+   "finding_now": "Tiered workplace block and our-world brick sprawl on the right hillside; tile-grid masonry.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-006 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "arch35_p3",
+   "file": "bible/full/inca_2035_by_place_type.jpg",
+   "place": "Hatunkancha (interior)",
+   "matches_kit_now": true,
+   "finding_now": "Council hall interior; flat ceiling; no skyline (a soffit fix is queued for other reasons).",
+   "action": "already queued for another reason: reviews/fixjobs_r147_inca.json#I8-007 (scene follows the kit)"
+  },
+  {
+   "cell": "arch35_p4",
+   "file": "bible/full/inca_2035_by_place_type.jpg",
+   "place": "Qayra qollqa",
+   "matches_kit_now": false,
+   "finding_now": "Castle keeps of a hill town behind the storehouse.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-008 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "context_p1",
+   "file": "bible/full/inca_2035_in_context.jpg",
+   "place": "Huatanay channel",
+   "matches_kit_now": false,
+   "finding_now": "Our-world informal hillside sprawl and a slab tower behind the tram.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-020 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "context_p2",
+   "file": "bible/full/inca_2035_in_context.jpg",
+   "place": "gondola over Qosqo",
+   "matches_kit_now": false,
+   "finding_now": "Slim stepped towers on a terraced hill town and a lattice pylon outside the cabin.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-095"
+  },
+  {
+   "cell": "context_p3",
+   "file": "bible/full/inca_2035_in_context.jpg",
+   "place": "katu market",
+   "matches_kit_now": true,
+   "finding_now": "Low flat-roofed stone buildings behind the stalls; no banned form.",
+   "action": "already queued for another reason: reviews/fixjobs_r147_inca.json#I8-087 (scene follows the kit)"
+  },
+  {
+   "cell": "context_p4",
+   "file": "bible/full/inca_2035_in_context.jpg",
+   "place": "tower roof garden",
+   "matches_kit_now": false,
+   "finding_now": "Windowless keeps with flat crenellated tops on the hill behind the lunch.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-021 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "context_p5",
+   "file": "bible/full/inca_2035_in_context.jpg",
+   "place": "tower street",
+   "matches_kit_now": false,
+   "finding_now": "A needle tower behind the courier.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-022 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "context_p6",
+   "file": "bible/full/inca_2035_in_context.jpg",
+   "place": "storehouse depot",
+   "matches_kit_now": false,
+   "finding_now": "Green hipped caps on the depot towers.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-023 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "context_p7",
+   "file": "bible/full/inca_2035_in_context.jpg",
+   "place": "ayllu school",
+   "matches_kit_now": false,
+   "finding_now": "Green hipped copper roofs on the school; castle-like keeps behind.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-096"
+  },
+  {
+   "cell": "vehicles_p2",
+   "file": "bible/full/inca_vehicles.jpg",
+   "place": "gondola, Qosqo slope",
+   "matches_kit_now": false,
+   "finding_now": "Lattice pylon; our-world brick sprawl on the slope behind.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-040 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "vehicles_p3",
+   "file": "bible/full/inca_vehicles.jpg",
+   "place": "freight ropeway top",
+   "matches_kit_now": true,
+   "finding_now": "Stone sheave tower and flat-roofed hall; consistent (queued for other reasons).",
+   "action": "already queued for another reason: reviews/fixjobs_r147_inca.json#I8-041 (scene follows the kit)"
+  },
+  {
+   "cell": "vehicles_p7",
+   "file": "bible/full/inca_vehicles.jpg",
+   "place": "Rimaq coast",
+   "matches_kit_now": false,
+   "finding_now": "Green brick hillside instead of the desert coast (regional rule, Rimaq adobe).",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-043 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "vehicles_p8",
+   "file": "bible/full/inca_vehicles.jpg",
+   "place": "Anta plain mast",
+   "matches_kit_now": false,
+   "finding_now": "Crenellated castle towers below the airship mast.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-044 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "food_p6",
+   "file": "bible/full/inca_food.jpg",
+   "place": "market hall",
+   "matches_kit_now": false,
+   "finding_now": "A gabled steep-roofed hall and a gold-banded tower cap behind the cook.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-045 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "food_p8",
+   "file": "bible/full/inca_food.jpg",
+   "place": "home meal",
+   "matches_kit_now": true,
+   "finding_now": "Saqsaywaman-style walls behind a family meal; no banned form.",
+   "action": "already queued for another reason: reviews/fixjobs_r147_inca.json#I8-046 (scene follows the kit)"
+  },
+  {
+   "cell": "ai_p5",
+   "file": "bible/full/inca_ai_devices_and_media.jpg",
+   "place": "sky-kancha kitchen",
+   "matches_kit_now": true,
+   "finding_now": "Interior with a window to the mountains; consistent.",
+   "action": "already queued for another reason: reviews/fixjobs_r147_inca.json#I8-047 (scene follows the kit)"
+  },
+  {
+   "cell": "ai_p8",
+   "file": "bible/full/inca_ai_devices_and_media.jpg",
+   "place": "Great Quipu hall gate",
+   "matches_kit_now": false,
+   "finding_now": "Our-world brick sprawl with lattice pylons across the valley.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-049 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "religion_p1",
+   "file": "bible/full/inca_religion_and_ritual.jpg",
+   "place": "Qorikancha inner court",
+   "matches_kit_now": true,
+   "finding_now": "Fitted ashlar court, one thin gold band; consistent with L1.",
+   "action": "already queued for another reason: reviews/fixjobs_r147_inca.json#I8-051 (scene follows the kit)"
+  },
+  {
+   "cell": "religion_p2",
+   "file": "bible/full/inca_religion_and_ritual.jpg",
+   "place": "sightline avenue",
+   "matches_kit_now": false,
+   "finding_now": "Thatched towers with gold bands and a dense our-world hillside town at the avenue's end.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-052 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "religion_p4",
+   "file": "bible/full/inca_religion_and_ritual.jpg",
+   "place": "rail station",
+   "matches_kit_now": true,
+   "finding_now": "Flat-roofed stone station buildings; consistent.",
+   "action": "none"
+  },
+  {
+   "cell": "religion_p5",
+   "file": "bible/full/inca_religion_and_ritual.jpg",
+   "place": "lesser hill",
+   "matches_kit_now": false,
+   "finding_now": "Gabled thatched halls behind the despacho.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-053 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "religion_p6",
+   "file": "bible/full/inca_religion_and_ritual.jpg",
+   "place": "ayllu court",
+   "matches_kit_now": false,
+   "finding_now": "Steep gabled thatched roofs on a 2035 court.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-109"
+  },
+  {
+   "cell": "religion_p7",
+   "file": "bible/full/inca_religion_and_ritual.jpg",
+   "place": "Haukaypata",
+   "matches_kit_now": false,
+   "finding_now": "A steep hipped thatched hall in 2035 Haukaypata.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-110"
+  },
+  {
+   "cell": "religion_p9",
+   "file": "bible/full/inca_religion_and_ritual.jpg",
+   "place": "burial niches above the city",
+   "matches_kit_now": false,
+   "finding_now": "A palace-like block with low hipped roofs in the lit city below.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-111"
+  },
+  {
+   "cell": "governance_p3",
+   "file": "bible/full/inca_governance_and_law.jpg",
+   "place": "ayllu court",
+   "matches_kit_now": false,
+   "finding_now": "Steep gabled thatched roofs round a 2035 ayllu court.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-112"
+  },
+  {
+   "cell": "governance_p7",
+   "file": "bible/full/inca_governance_and_law.jpg",
+   "place": "Kuntisuyu town",
+   "matches_kit_now": false,
+   "finding_now": "Hipped dark-slate roofs behind the governor.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-054 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "economy_p1",
+   "file": "bible/full/inca_economy_without_money.jpg",
+   "place": "storehouse hall",
+   "matches_kit_now": true,
+   "finding_now": "Interior, window to a snow peak; consistent.",
+   "action": "none"
+  },
+  {
+   "cell": "economy_p4",
+   "file": "bible/full/inca_economy_without_money.jpg",
+   "place": "market hall",
+   "matches_kit_now": true,
+   "finding_now": "Square stone pillars, flat roof; consistent with T2 kallanka.",
+   "action": "none"
+  },
+  {
+   "cell": "economy_p6",
+   "file": "bible/full/inca_economy_without_money.jpg",
+   "place": "qollqa district",
+   "matches_kit_now": false,
+   "finding_now": "Long gabled thatched barns as new qollqa; steel lattice pylons.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-055 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "economy_p7",
+   "file": "bible/full/inca_economy_without_money.jpg",
+   "place": "freight platform",
+   "matches_kit_now": true,
+   "finding_now": "Rail, stone portal; no city in view.",
+   "action": "already queued for another reason: reviews/fixjobs_r147_inca.json#I8-056 (scene follows the kit)"
+  },
+  {
+   "cell": "interiors_p1",
+   "file": "bible/full/inca_interiors.jpg",
+   "place": "sky-kancha court",
+   "matches_kit_now": false,
+   "finding_now": "Our-world brick hillside sprawl over the parapet.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-057 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "interiors_p4",
+   "file": "bible/full/inca_interiors.jpg",
+   "place": "tower office",
+   "matches_kit_now": false,
+   "finding_now": "The view is our-world brick sprawl.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-058 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "interiors_p6",
+   "file": "bible/full/inca_interiors.jpg",
+   "place": "Qorikancha inner court",
+   "matches_kit_now": true,
+   "finding_now": "Fitted ashlar, thin gold band, flat; consistent.",
+   "action": "none"
+  },
+  {
+   "cell": "interiors_p7",
+   "file": "bible/full/inca_interiors.jpg",
+   "place": "classroom",
+   "matches_kit_now": true,
+   "finding_now": "Marginal: a small hillside glimpse in one window, no banned form legible at 640 px.",
+   "action": "none"
+  },
+  {
+   "cell": "atlas_above_p3",
+   "file": "bible/full/inca_atlas_from_above_and_afar.jpg",
+   "place": "aerial dusk down-valley",
+   "matches_kit_now": true,
+   "finding_now": "Closest existing cell to the kit: broad blocky towers, vertical walls, lit windows, flat roofs, Ausangate down-valley (V1 order). Use as a positive example.",
+   "action": "none"
+  },
+  {
+   "cell": "atlas_districts_p3",
+   "file": "bible/full/inca_atlas_districts.jpg",
+   "place": "Toqokachi",
+   "matches_kit_now": false,
+   "finding_now": "The Yachaywasi drawn as a tall tapering keep with tile-grid masonry.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-059 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_districts_p4",
+   "file": "bible/full/inca_atlas_districts.jpg",
+   "place": "Qayra",
+   "matches_kit_now": true,
+   "finding_now": "Rail yards and farm terraces; no towers in view (caption issue only).",
+   "action": "none"
+  },
+  {
+   "cell": "atlas_districts_p7",
+   "file": "bible/full/inca_atlas_districts.jpg",
+   "place": "Huatanay channel",
+   "matches_kit_now": false,
+   "finding_now": "No towers for a district of 330,000 (10-14 storey band missing).",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-060 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_districts_p8",
+   "file": "bible/full/inca_atlas_districts.jpg",
+   "place": "Saqsaywaman lawn",
+   "matches_kit_now": false,
+   "finding_now": "Our-world brick housing on the hill behind the lawn.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-061 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_daynight_p2",
+   "file": "bible/full/inca_atlas_day_and_night.jpg",
+   "place": "lookout above Qosqo",
+   "matches_kit_now": false,
+   "finding_now": "Slender windowless keeps in the valley below.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-091 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_daynight_p4",
+   "file": "bible/full/inca_atlas_day_and_night.jpg",
+   "place": "tower roof garden",
+   "matches_kit_now": false,
+   "finding_now": "Windowless keep towers fill the skyline.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-113"
+  },
+  {
+   "cell": "atlas_daynight_p5",
+   "file": "bible/full/inca_atlas_day_and_night.jpg",
+   "place": "loom court",
+   "matches_kit_now": true,
+   "finding_now": "Low stone courts; consistent (queued for earrings).",
+   "action": "already queued for another reason: reviews/fixjobs_r147_inca.json#I8-092 (scene follows the kit)"
+  },
+  {
+   "cell": "atlas_people_p6",
+   "file": "bible/full/inca_atlas_people_of_the_city.jpg",
+   "place": "wool market",
+   "matches_kit_now": false,
+   "finding_now": "Our-world brick sprawl behind the traders.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-062 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_people_p9",
+   "file": "bible/full/inca_atlas_people_of_the_city.jpg",
+   "place": "Rimaqpampa market",
+   "matches_kit_now": false,
+   "finding_now": "A tower with a stepped, tiered top behind the market.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-097"
+  },
+  {
+   "cell": "atlas_tourists_p1",
+   "file": "bible/full/inca_atlas_tourists_and_visitors.jpg",
+   "place": "Saqsaywaman",
+   "matches_kit_now": true,
+   "finding_now": "Zigzag walls on the hill; consistent with L4.",
+   "action": "none"
+  },
+  {
+   "cell": "atlas_tourists_p2",
+   "file": "bible/full/inca_atlas_tourists_and_visitors.jpg",
+   "place": "Qorikancha garden",
+   "matches_kit_now": true,
+   "finding_now": "Curved ashlar wall and garden terraces; consistent with L1 (queued for maize).",
+   "action": "already queued for another reason: reviews/fixjobs_r147_inca.json#I8-063 (scene follows the kit)"
+  },
+  {
+   "cell": "atlas_tourists_p5",
+   "file": "bible/full/inca_atlas_tourists_and_visitors.jpg",
+   "place": "ayllu guest house",
+   "matches_kit_now": true,
+   "finding_now": "Stone courtyard house; consistent.",
+   "action": "none"
+  },
+  {
+   "cell": "atlas_tourists_p6",
+   "file": "bible/full/inca_atlas_tourists_and_visitors.jpg",
+   "place": "Saqsaywaman",
+   "matches_kit_now": true,
+   "finding_now": "Zigzag walls; consistent.",
+   "action": "already queued for another reason: reviews/fixjobs_r147_inca.json#I8-064 (scene follows the kit)"
+  },
+  {
+   "cell": "atlas_transport_p3",
+   "file": "bible/full/inca_atlas_inside_the_transport.jpg",
+   "place": "qollqa ropeway",
+   "matches_kit_now": false,
+   "finding_now": "Windowless fortress-like stone block at the top station; transmission-line monopoles.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-065 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_transport_p8",
+   "file": "bible/full/inca_atlas_inside_the_transport.jpg",
+   "place": "night tram stop",
+   "matches_kit_now": false,
+   "finding_now": "Our-world lit hillside sprawl climbing to the ridge.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-119"
+  },
+  {
+   "cell": "atlas_seasons_p2",
+   "file": "bible/full/inca_atlas_seasons.jpg",
+   "place": "Saqsaywaman lawn",
+   "matches_kit_now": true,
+   "finding_now": "Zigzag walls; consistent.",
+   "action": "already queued for another reason: reviews/fixjobs_r147_inca.json#I8-093 (scene follows the kit)"
+  },
+  {
+   "cell": "atlas_seasons_p8",
+   "file": "bible/full/inca_atlas_seasons.jpg",
+   "place": "Pukllay plaza",
+   "matches_kit_now": true,
+   "finding_now": "Stone walls with hangings; consistent.",
+   "action": "none"
+  },
+  {
+   "cell": "atlas_health_p4",
+   "file": "bible/full/inca_atlas_health_and_education.jpg",
+   "place": "Karmenqa clinic",
+   "matches_kit_now": true,
+   "finding_now": "Marginal: small distant blocks; no banned form legible.",
+   "action": "none"
+  },
+  {
+   "cell": "atlas_health_p6",
+   "file": "bible/full/inca_atlas_health_and_education.jpg",
+   "place": "epidemic memorial",
+   "matches_kit_now": false,
+   "finding_now": "A needle spire and keep-like towers in the city beyond the wall.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-094 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_health_p7",
+   "file": "bible/full/inca_atlas_health_and_education.jpg",
+   "place": "ayllu school court",
+   "matches_kit_now": true,
+   "finding_now": "Low courts with flat roofs; consistent.",
+   "action": "none"
+  },
+  {
+   "cell": "atlas_leisure_p2",
+   "file": "bible/full/inca_atlas_sport_music_and_objects.jpg",
+   "place": "night club terrace",
+   "matches_kit_now": true,
+   "finding_now": "City lights below; consistent.",
+   "action": "none"
+  },
+  {
+   "cell": "atlas_leisure_p3",
+   "file": "bible/full/inca_atlas_sport_music_and_objects.jpg",
+   "place": "Larapa stadium",
+   "matches_kit_now": false,
+   "finding_now": "Stands topped by windowless keeps and stepped blocks; Larapa's 18-20 storey towers missing.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-107"
+  },
+  {
+   "cell": "atlas_leisure_p6",
+   "file": "bible/full/inca_atlas_sport_music_and_objects.jpg",
+   "place": "ayllu dance",
+   "matches_kit_now": true,
+   "finding_now": "Stone stands only; consistent.",
+   "action": "none"
+  },
+  {
+   "cell": "atlas_leisure_p8",
+   "file": "bible/full/inca_atlas_sport_music_and_objects.jpg",
+   "place": "radio studio",
+   "matches_kit_now": false,
+   "finding_now": "Window view of a stepped hill town.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-108"
+  },
+  {
+   "cell": "atlas_defence_p2",
+   "file": "bible/full/inca_atlas_defence_and_civil_protection.jpg",
+   "place": "Defence House",
+   "matches_kit_now": false,
+   "finding_now": "Window view of tiered stepped blocks (scene now sets the room under a skylight).",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-072 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_defence_p5",
+   "file": "bible/full/inca_atlas_defence_and_civil_protection.jpg",
+   "place": "lookout above Qosqo",
+   "matches_kit_now": false,
+   "finding_now": "Tiered stepped hill town below the drone team.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-073 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "atlas_defence_p7",
+   "file": "bible/full/inca_atlas_defence_and_civil_protection.jpg",
+   "place": "Haukaypata",
+   "matches_kit_now": false,
+   "finding_now": "A large stepped, pyramid-like building in Haukaypata (core is two storeys; second sacred-zone read).",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-098"
+  },
+  {
+   "cell": "atlas_defence_p9",
+   "file": "bible/full/inca_atlas_defence_and_civil_protection.jpg",
+   "place": "tower-district square",
+   "matches_kit_now": false,
+   "finding_now": "Tiered stepped blocks round the square.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-099"
+  },
+  {
+   "cell": "display_1_p1",
+   "file": "bible/full/inca_display_markets_and_commerce.jpg",
+   "place": "Rimaqpampa market",
+   "matches_kit_now": false,
+   "finding_now": "Windowless keeps with planted crenellated tops.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-100"
+  },
+  {
+   "cell": "display_1_p4",
+   "file": "bible/full/inca_display_markets_and_commerce.jpg",
+   "place": "tambo",
+   "matches_kit_now": true,
+   "finding_now": "Flat-roofed stone tambo; consistent.",
+   "action": "none"
+  },
+  {
+   "cell": "display_1_p5",
+   "file": "bible/full/inca_display_markets_and_commerce.jpg",
+   "place": "food hall",
+   "matches_kit_now": true,
+   "finding_now": "Marginal: distant blocks partly hidden by awnings; no banned form legible at 640 px.",
+   "action": "none"
+  },
+  {
+   "cell": "display_1_p7",
+   "file": "bible/full/inca_display_markets_and_commerce.jpg",
+   "place": "market gate",
+   "matches_kit_now": false,
+   "finding_now": "Keeps and stepped blocks behind the gate.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-101"
+  },
+  {
+   "cell": "display_1_p9",
+   "file": "bible/full/inca_display_markets_and_commerce.jpg",
+   "place": "tambo tram stop",
+   "matches_kit_now": false,
+   "finding_now": "Steel-and-glass shelter; keeps behind.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-074 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "display_2_p3",
+   "file": "bible/full/inca_display_civic_state_and_religious_display.jpg",
+   "place": "tower foot mural",
+   "matches_kit_now": true,
+   "finding_now": "Tower foot wall; consistent (queued for the mural subject).",
+   "action": "already queued for another reason: reviews/fixjobs_r147_inca.json#I8-075 (scene follows the kit)"
+  },
+  {
+   "cell": "display_2_p4",
+   "file": "bible/full/inca_display_civic_state_and_religious_display.jpg",
+   "place": "plaza",
+   "matches_kit_now": true,
+   "finding_now": "Flat-roofed stone buildings, hangings at the foot; consistent.",
+   "action": "none"
+  },
+  {
+   "cell": "display_2_p6",
+   "file": "bible/full/inca_display_civic_state_and_religious_display.jpg",
+   "place": "tower street",
+   "matches_kit_now": false,
+   "finding_now": "A windowless keep tower with a long hanging down its face.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-114"
+  },
+  {
+   "cell": "display_2_p7",
+   "file": "bible/full/inca_display_civic_state_and_religious_display.jpg",
+   "place": "station",
+   "matches_kit_now": false,
+   "finding_now": "A fortress hill town built on the ridge behind the station.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-076 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "display_2_p9",
+   "file": "bible/full/inca_display_civic_state_and_religious_display.jpg",
+   "place": "street corner",
+   "matches_kit_now": false,
+   "finding_now": "The lane is lined with tiered blocks with planted ledges.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-115"
+  },
+  {
+   "cell": "digital_1_p6",
+   "file": "bible/full/inca_digital_screens_in_public.jpg",
+   "place": "tram cab",
+   "matches_kit_now": false,
+   "finding_now": "A castle-like hill town on the slope through the windscreen.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-116"
+  },
+  {
+   "cell": "digital_1_p8",
+   "file": "bible/full/inca_digital_screens_in_public.jpg",
+   "place": "night panel row",
+   "matches_kit_now": true,
+   "finding_now": "Marginal: dark upper blocks; no banned form legible.",
+   "action": "none"
+  },
+  {
+   "cell": "digital_2_p1",
+   "file": "bible/full/inca_digital_devices_in_hands_and_homes.jpg",
+   "place": "tram interior",
+   "matches_kit_now": false,
+   "finding_now": "Stepped, tiered towers through the windows.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-102"
+  },
+  {
+   "cell": "digital_2_p3",
+   "file": "bible/full/inca_digital_devices_in_hands_and_homes.jpg",
+   "place": "plaza steps",
+   "matches_kit_now": false,
+   "finding_now": "Stepped pyramid-like towers fill the background.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-103"
+  },
+  {
+   "cell": "digital_2_p5",
+   "file": "bible/full/inca_digital_devices_in_hands_and_homes.jpg",
+   "place": "sky-kancha court",
+   "matches_kit_now": false,
+   "finding_now": "A row of stepped, tapering towers behind the court.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-104"
+  },
+  {
+   "cell": "digital_2_p6",
+   "file": "bible/full/inca_digital_devices_in_hands_and_homes.jpg",
+   "place": "gondola gate",
+   "matches_kit_now": false,
+   "finding_now": "Stepped towers in the soft-focus background.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-105"
+  },
+  {
+   "cell": "digital_2_p7",
+   "file": "bible/full/inca_digital_devices_in_hands_and_homes.jpg",
+   "place": "lane wall",
+   "matches_kit_now": false,
+   "finding_now": "A stepped hill town behind the wall.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-106"
+  },
+  {
+   "cell": "digital_2_p8",
+   "file": "bible/full/inca_digital_devices_in_hands_and_homes.jpg",
+   "place": "study niche",
+   "matches_kit_now": false,
+   "finding_now": "Stepped keeps on a terraced hill behind the niche.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-117"
+  },
+  {
+   "cell": "digital_2_p9",
+   "file": "bible/full/inca_digital_devices_in_hands_and_homes.jpg",
+   "place": "night tram stop",
+   "matches_kit_now": false,
+   "finding_now": "Glass shelter and our-world lit hillside sprawl up to the ridge.",
+   "action": "NEW job appended: reviews/fixjobs_r147_inca.json#I8-118"
+  },
+  {
+   "cell": "geo_1_p4",
+   "file": "bible/full/inca_geopolitics_leaders_and_offices.jpg",
+   "place": "protocol office terrace",
+   "matches_kit_now": true,
+   "finding_now": "Low flat stone buildings; consistent.",
+   "action": "none"
+  },
+  {
+   "cell": "geo_1_p5",
+   "file": "bible/full/inca_geopolitics_leaders_and_offices.jpg",
+   "place": "defence briefing",
+   "matches_kit_now": true,
+   "finding_now": "Low stone walls; consistent.",
+   "action": "none"
+  },
+  {
+   "cell": "geo_1_p7",
+   "file": "bible/full/inca_geopolitics_leaders_and_offices.jpg",
+   "place": "Haukaypata",
+   "matches_kit_now": false,
+   "finding_now": "A campanile-like belfry behind the honour guard.",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-077 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "geo_2_p3",
+   "file": "bible/full/inca_geopolitics_state_visits_and_embassies.jpg",
+   "place": "Haukaypata",
+   "matches_kit_now": false,
+   "finding_now": "A stepped pyramid platform with a door on top dominates (pyramids banned; ushnu is knee-high).",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-079 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "geo_2_p5",
+   "file": "bible/full/inca_geopolitics_state_visits_and_embassies.jpg",
+   "place": "state house court",
+   "matches_kit_now": true,
+   "finding_now": "Fitted stone walls; consistent.",
+   "action": "none"
+  },
+  {
+   "cell": "geo_2_p7",
+   "file": "bible/full/inca_geopolitics_state_visits_and_embassies.jpg",
+   "place": "embassy quarter",
+   "matches_kit_now": true,
+   "finding_now": "Long kancha walls with gates; consistent.",
+   "action": "none"
+  },
+  {
+   "cell": "geo_2_p9",
+   "file": "bible/full/inca_geopolitics_state_visits_and_embassies.jpg",
+   "place": "press line",
+   "matches_kit_now": true,
+   "finding_now": "Stone walls; consistent.",
+   "action": "none"
+  },
+  {
+   "cell": "cities_p2",
+   "file": "bible/full/inca_cities.jpg",
+   "place": "Kitu",
+   "matches_kit_now": false,
+   "finding_now": "Tiered pagoda-like hipped roofs and pitched red roofs (Kitu on the same tower grammar, darker stone).",
+   "action": "covered: reviews/fixjobs_r147_inca.json#I8-038 (scene rewritten to the kit wording)"
+  },
+  {
+   "cell": "cities_p6",
+   "file": "bible/full/inca_cities.jpg",
+   "place": "Qhapaq Ñan viaduct",
+   "matches_kit_now": true,
+   "finding_now": "Viaduct and portal; consistent with supports rule.",
+   "action": "already queued for another reason: reviews/fixjobs_r147_inca.json#I8-039 (scene follows the kit)"
+  }
+ ]
+}

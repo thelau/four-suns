@@ -23,7 +23,7 @@ OCCASIONS ONLY: men in a long black wrap tunic-coat with a tocapu yoke and a red
 
 ## World grammar (world_block — architecture, materials, signage, street furniture)
 
-WORLD: the Inca are guests of the mountain: peaks and ridgelines untouched; cities fill valley floors, lesser hills carry terraces and carved districts. Towers: kancha compounds stacked 6 to 20 storeys, battered walls of polygonal pillowed andesite, trapezoidal doors and window heads, glass infill, terrace gardens, flat roof gardens or very low matte bronze roofs (never pitched, gabled, hipped, thatch-shaped, steep or tiled; heritage qollqa rows alone keep low straw thatch). Lintels and corbels, never round arches. Never gold roofs, clay tiles, pyramids, pagodas, domes, spires or crosses; the chakana is the only emblem. Heritage qollqa keep straw thatch, new qollqa have matte bronze roofs. One sacred zone per city, matte bronze with one thin gold band; ushnu in a plaza. Coast: adobe and rammed earth; Titicaca: Aymara stone and totora. Signs: plain glowing panels or tocapu squares. NO TEXT RULE: no letters, numbers, characters, logos or flags.
+WORLD: the Inca are guests of the mountain: peaks and ridgelines untouched; cities fill valley floors, lesser hills carry farm terraces and long low stone rows along the contours. Towers: sky kancha towers of 6 to 20 storeys, broad square blocks of fitted grey stone about half as wide as tall, walls vertical from the street to a flat roof garden, polygonal pillowed andesite on the lowest two floors, rows of deep trapezoid windows on every floor, open courts with trees cut into the facades every few floors, some upper floors in ochre or rust clay plaster. Roofs are flat: planted, or a flat matte bronze roof plate behind a parapet (never pitched, gabled, hipped, thatched or tiled); heritage qollqa rows alone keep low straw thatch, new qollqa have flat bronze roof plates. The puma core keeps two storeys. Lintels and corbels, never round arches. Never gold roofs, clay tiles, pagodas, domes, spires or crosses; the chakana is the only emblem. One sacred zone per city, matte bronze with one thin gold band; the ushnu is a knee-high dais in a plaza. Coast: adobe and rammed earth; Titicaca: Aymara stone and totora. Signs: plain glowing panels or tocapu squares. NO TEXT RULE: no letters, numbers, characters, logos or flags. Full grammar: canon/inca/city_kit.md.
 
 ## Tocapu rule
 
@@ -113,7 +113,7 @@ captions `work/r86/caption.json`, generator `work/r86/build_jobs.py`. Not render
   the puma core keeps its 1532 heights; homes are allotted, so no property market or informal settlement; status shows as
   floor space and garden (22 m² a person in Larapa, 60 in Qolqampata), never height; ayllu farmland cannot be built on.
 - **Transport [INVENTED]:** Wanchaq interchange joins the four trunk lines in suyu colours (navy, green, red, ochre); the
-  valley rail line (32 km, 18 stations) and 140 km of trams run the floor; 9 gondola lines (42 km) climb to the terrace
+  valley rail line (35 km, 18 stations; 32 km corrected to the real valley 31 Oct 2026) and 140 km of trams run the floor; 9 gondola lines (42 km) climb to the terrace
   districts; the navy Chinchaysuyu line crosses the NW rim on a rack beside the Qhapaq Nan [A] road; state electric
   coaches, no private cars. Trip shares per 1,000: walk 350, tram 260, valley rail 120, gondola 90, cycle 70, coach 50,
   hired trike 30, rack and inclines 30.
@@ -215,6 +215,7 @@ Tags: [A] attested, **[INVENTED]**. Runa Simi names of invented institutions are
 
 - World: matte bronze never gold; gold only as one thin band on the single sacred zone (historic Qorikancha inner-wall plating allowed in pre-1900 panels).
 - World: no clay tile and no round arches anywhere; lintels, corbels and trapezoids only.
+- World (31 Oct 2026, city kit, supersedes the next line's wording): towers are broad square blocks with vertical walls, open courts cut into the facades and flat roofs; 'stacked', 'battered', 'terrace gardens on setbacks' and 'very low bronze lid' are withdrawn from prompts (they drew tapering, stepped and pyramid-capped towers); the 2035 core roofs are flat; new qollqa have flat bronze roof plates; hillsides are always described (contour rows, farm terraces, bare upper slopes). canon/inca/city_kit.md.
 - World: tower typology fixed to the city anchor (stacked kancha compounds, battered walls, flat roof gardens or a flat/very low matte bronze lid (steep straw thatch only on heritage buildings and pre-1900 panels)); stepped wedding-cake, pyramid, pagoda, hipped/flared caps, domes and spires banned.
 - World: masonry is polygonal pillowed andesite with sunken joints, not a grid of square tiles; trapezoidal window heads at least on lower floors.
 - World: qollqa rule: heritage rows keep straw thatch, new 2035 qollqa get matte bronze roofs.
@@ -317,7 +318,7 @@ Grid captions are added in code (scripts/caption.py) from the label lists in can
 - Earlier rounds (r10–r12) are in spec.json (prompts, prompts_r11, prompts_r12, prompts_canon) — history only, superseded by fixpass.json.
 
 ## Scale rule (paste into every city or wide-view prompt; added 25 Oct 2026)
-SCALE: Qosqo holds 4 million. The valley floor is filled wall to wall for its whole length with 6-20 storey stacked kancha towers on straight sightline avenues, carved terrace districts on the lesser hills, the city fading into haze down-valley; trams, gondola lines and rack railway visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a hill town, castle, village or a few towers in an empty valley.
+SCALE: Qosqo holds 4 million. The valley floor is filled wall to wall for its whole length with broad square grey-stone towers of 6-20 storeys (walls vertical, flat roof gardens, rows of trapezoid windows) on straight sightline avenues round the low two-storey puma core, long low stone rows along the contours of the lesser hills between farm terraces, the upper slopes bare, the city fading into haze down-valley; trams, gondola lines and rack railway visible at once; rush-hour crowds; people under one fifth of frame height and never in front of the city view; never a hill town, castle, village or a few towers in an empty valley.
 
 ## Transport and aerial rules (ruling 25 Oct 2026; binding, paste into transport and aerial prompts)
 - ROOFS: flat roof gardens or very low matte bronze only. Never pitched, gabled, hipped, pyramidal, spired, tiled. The old "steep/low thatch-shaped" wording is withdrawn.
@@ -326,7 +327,7 @@ SCALE: Qosqo holds 4 million. The valley floor is filled wall to wall for its wh
 - PLATFORMS: raised ~1 m stone platforms with a bronze edge strip and a visible gap and track bed; passengers stand behind the strip; nobody on the track bed or in front of a train nose; rails visible along the train's whole length.
 - TRAMS: wireless (stop-charged from a bronze charging post; no overhead wire, no pantograph), on grooved rails in a lane paved in a different colour; cyclists and pedestrians in their own lane or behind a low andesite wall, never on the rails.
 - GONDOLAS: monocable with detachable grip, cabins hang vertically below the cable, cable sags, spacing uneven, sheave wheels at stations, pylons at towers.
-- AERIALS: documentary drone photograph at 70-120 m, off-axis, haze, grain, clutter, uneven clustered crowds, never satellite-clean or one-point symmetric; the tower kit stated as form and colour (fitted grey andesite, battered, courts, flat green roofs). Panel 1 of an aerial chapter is satellite-style, true colour, near-nadir, dry June.
+- AERIALS: documentary drone photograph at 70-120 m, off-axis, haze, grain, clutter, uneven clustered crowds, never satellite-clean or one-point symmetric; the tower kit stated as form and colour (broad square grey-stone blocks, vertical walls, open courts, flat green roofs; canon/inca/city_kit.md). Panel 1 of an aerial chapter is satellite-style, true colour, near-nadir, dry June.
 
 ## Wardrobe variation system, 25 Oct
 
@@ -429,7 +430,7 @@ SCREENS: never a plain rectangle or flat TV. Woven-light cumbi walls hung from a
 Tags: [A] attested, [I] invented, [AD] adapted. Every Runa Simi form of an invented office or treaty is provisional and marked for a Quechua consultant. No real living person appears; all names are [I]. Other universes never appear: delegations wear dress from THIS world's canon only.
 
 ### 1. Power position and doctrine
-- **Position [I]:** Tawantinsuyu (about 90 M, 4.2 M km2 from the Angasmayo to the Maule) is the **keystone of the Pacific Compact** and the regional power of the Southern Americas. Not a superpower: it projects no force abroad. It holds the Pacific route (Rimaq is the clearing port), the lithium, copper, tin and silver of the high plateau (sold by weight, bounded by mountain consent), 40 % of the world's alpaca and vicuna fibre, and the most earthquake-proof infrastructure on Earth.
+- **Position [I]:** Tawantinsuyu (about 90 M, 2.4 M km2 from the Angasmayo to the Maule; area corrected 31 Oct 2026, see "World gazetteer") is the **keystone of the Pacific Compact** and the regional power of the Southern Americas. Not a superpower: it projects no force abroad. It holds the Pacific route (Rimaq is the clearing port), the lithium, copper, tin and silver of the high plateau (sold by weight, bounded by mountain consent), 40 % of the world's alpaca and vicuna fibre, and the most earthquake-proof infrastructure on Earth.
 - **Doctrine, "Guests of the mountain, keepers of the road" [I]:** (1) defend the mountain and the road, never expand; (2) terrain denial in depth: tunnels, viaducts and bridges are built to be closed and reopened by crews (reversible demolition); (3) no foreign troops, bases or flags on Inca soil, and no Inca troops abroad except rescue and observer teams; (4) no first use of force; (5) a hand must tie the last knot before any weapon fires (no autonomous lethal system); (6) treaties by shared cord, each party tying only its own knots; (7) trade by reciprocity and weight, never debt.
 - **Dependencies [I]:** it imports advanced chips, battery cells and rare machine tools from China, and food staples nothing (self-sufficient). It exports silver, lithium, copper, fibre, quinoa, chuño, earthquake engineering and mountain rescue.
 
@@ -512,8 +513,26 @@ Foreign leaders (all [I]): a Mapuche lonko of lonkos **Aylla Namku**; a Polynesi
 ### 10. geo_block (paste in geopolitics, delegation and embassy prompts; stored in canon/inca/spec.json)
 "GEO: Tawantinsuyu is the keystone of the Pacific Compact, not a superpower. No flags, banners, pennants, coats of arms or anthems anywhere; delegations are marked by a wine-red guest cord on the wrist and, at embassies, by a long woven hanging from a bronze rail in the home nation's weave. The Sapa Inca sits on a low stone tiana behind a thin cloth and gives assent by tying a final knot; the Inkap rantin (a woman) and the Council chair govern. Treaties are one shared cord with knots tied by each side; coca k'intu, paired qiru of chicha, cumbi gifts, honour guard with bronze star-headed maces and a pututu. Devices are left in a bronze niche rack at the hall door; records are tied cords. Visiting delegations wear their own dress: Mapuche black küpam, silver trapelakucha, trarilonko and striped makuñ (men); Asháninka brown cushma with achiote lines; Chinese diplomats in dark stand-collar jackets and slim trousers; Filipino barong; Mexican and New Granadan embroidered blouses, rebozo, ruana; Brazilian bright cotton and linen; Polynesian bark-cloth-pattern wraps, fine mat sash, flower garlands. Military: charcoal wrap jackets with a red shoulder cord, bareheaded, no caps, no medals, no visible weapons; honour guard in black-and-white checkerboard uncu."
 
+## City kit (Inca keeper ruling 31 Oct 2026; binding)
+Source of truth: `canon/inca/city_kit.md` (four building types, district height bands, 17 landmark positions, three fixed
+skyline viewpoints, ban list, paste-ready wording); audit `reviews/citykit_audit_inca.json`.
+- **T1 sky kancha tower** 6-20 storeys: broad square block (height:width 1:1 to 2:1), walls vertical to a flat roof garden,
+  polygonal andesite foot flush with coursed grey stone above, deep trapezoid windows on every floor, a double-height open
+  court with trees every 4-6 floors, about one in three with ochre or rust plaster upper floors. **T2** the two-storey 1532
+  core, 3-8 storey court blocks and long kallanka halls (civic, transit, market). **T3** contour rows: long low stone rows on
+  the lesser hills below 3,750 m between farm terraces, rock-cut halls. **T4** qollqa rows: heritage round with thatch, new
+  square with flat bronze roof plates.
+- Heights by district (city_plan.json): core 2 storeys, Qolqampata 3-5, Toqokachi 6-10, Karmenqa 6-12, Kayaukachi 8-14,
+  Wanchaq and Larapa 18-20 (tallest), Rimaqpampa 10-14, Qayra 6-12, Huancaro 8-14, Tipón 10-14, Huacarpay 6-14 clusters.
+- Skyline views: V1 down-valley from Saqsaywaman (Ausangate on the horizon left of centre), V2 across from the southern
+  rim (core and Saqsaywaman left, Wanchaq centre-right, Pachatusan right, no snow peak), V3 Haukaypata street level (Qorikancha
+  roof line ahead, towers only beyond the core). Supports: gondolas on slim square stone-clad pylons, never lattice.
+- Prompt words withdrawn: battered, stacked (buildings), shaft, setback, tier, terraced (buildings), terrace gardens/district/
+  station, lid, very low roof, glass infill, stepped ushnu; 'pyramid' never. Core block line: "Qosqo: broad square grey-stone
+  blocks, vertical walls, trapezoid windows, flat roof gardens; bare upper slopes."
+
 ## Factbook and story engine, 26 Oct 2026
-Files: `canon/inca/factbook.md` (template section A, Levels 1 and 2, data table) and `canon/inca/story-engine.md` (section B). Binding numbers added: national area 4.2 M km2 (geopolitics), density 21/km2, urban share 61%; Rimaq 7.2 M (largest city), Kitu 3.1 M, Chukiwitu 2.6 M; Council of the Four Quarters 600 delegates (Chinchaysuyu 267, Qullasuyu 167, Kuntisuyu 113, Antisuyu 53), five-year term, elected at Qhapaq Raymi; 14.6 bn worked labour-days a year (state mit'a 14%); guest-cord rate 1 labour-day = about USD 70 (GDP-equivalent about USD 1.0 T); energy hydro 50, solar 22, gas 12, wind 7, geothermal 5, biomass 4. Story-engine secret (the unsaid, not public): the official storehouse stock is 24 months, the ministry's internal count is 14 months. Defence figures follow the Geopolitics section (180,000 professionals, 130,000 conscripts, 1.8% of labour-days).
+Files: `canon/inca/factbook.md` (template section A, Levels 1 and 2, data table) and `canon/inca/story-engine.md` (section B). Binding numbers added: national area 2.4 M km2, density 38/km2 (corrected 31 Oct 2026 from 4.2 M and 21, see "World gazetteer"), urban share 61%; Rimaq 7.2 M (largest city), Kitu 3.1 M, Chukiwitu 2.6 M; Council of the Four Quarters 600 delegates (Chinchaysuyu 267, Qullasuyu 167, Kuntisuyu 113, Antisuyu 53), five-year term, elected at Qhapaq Raymi; 14.6 bn worked labour-days a year (state mit'a 14%); guest-cord rate 1 labour-day = about USD 70 (GDP-equivalent about USD 1.0 T); energy hydro 50, solar 22, gas 12, wind 7, geothermal 5, biomass 4. Story-engine secret (the unsaid, not public): the official storehouse stock is 24 months, the ministry's internal count is 14 months. Defence figures follow the Geopolitics section (180,000 professionals, 130,000 conscripts, 1.8% of labour-days).
 
 
 ## Ruling 26 Oct 2026 (Opus review): no overhead wires on any Inca rail
@@ -528,3 +547,21 @@ Register: `reviews/fixjobs_r146_inca.json` (grid `mountain`, section technology;
 - **Power:** hydro is run-of-river with the powerhouse inside the rock (no high dams flooding ayllu land); solar rows are raised for grazing and step around huacas; wind stands on the coast AND the flat puna plains, never on ridges. Transmission is buried in stone-covered trenches or run through the rail tunnels: no lattice pylons in any Inca frame (same reason as wireless rail: the apu views stay clear).
 - **Copper:** electrowinning halls on hydro power (no smelter stacks or smoke); salmon-pink cathodes in bundles with ochre cord tags; freight in wine-red wagons on wireless rail.
 - **Glaciers:** gauge huts with bronze notched staffs at the meltwater lakes; the yearly retreat is shown as a line of small cairns on the bare rock (no numerals); nobody on the ice.
+
+## World gazetteer (keeper ruling 31 Oct 2026; binding)
+Files: `canon/inca/world_gazetteer.md` (readable, butterfly logic, one paragraph per state, invented list), `canon/inca/world_states.json`
+(114 states and stateless regions from Natural Earth units, alliances, trade routes, flashpoints, military), `canon/inca/city_plan.json`
+(Qosqo: 12 district rings on the real Huatanay valley, water, the Qorikancha sacred zone, landmarks, transit). Validate:
+`python3 scripts/validate_gazetteer.py inca`. Maps and the interactive atlas draw from these files; no grey "other states".
+- **World 2035:** 8.52 billion. Spain is the power hurt most (no Peruvian silver): United Netherlands (all seventeen provinces), Portugal
+  never joined to Spain, Catalonia free since the 1640s, Ottoman Commonwealth never partitioned; Brazil at its canon size (230 M, Madeira,
+  Pando, Uruguay); Plata Republic and Guarani Republic in place of Argentina and Paraguay; Antillean Confederation, Haiti, West Indies
+  Federation; the Pacific Compact's eight smaller coast states are Aotearoa, Fiji, the Melanesian and Micronesian Federations, Ryukyu,
+  El Salvador, Nicaragua and Costa Rica (Compact total 380 M). China (1.41 B) holds Hong Kong, Macau and Taiwan; Korea is one state.
+- **Corrections:** Tawantinsuyu measures **2.4 M km2** (density 38/km2), not 4.2 M (impossible inside the Angasmayo-Maule borders);
+  the Qosqo **valley line is 35 km** (18 stations), not 32. Factbook, fact board data and plate script, encyclopedia row corrected.
+- **Borders as units:** Nariño inside (the Angasmayo read as the Mayo river); Loreto, Ucayali, Madre de Dios, Orellana, Pastaza, Beni,
+  the Colombian Amazon and Brazil's Amazonas and Roraima are the Amazon Nations; the Southern Nations' line is the Maule, the Atuel
+  and the Salado; Rapa Nui and the Galápagos are not Inca (Polynesian Union; Compact reserve).
+- **Qosqo place names:** colonial names never existed here. Karmenqa (our Santa Ana), Toqokachi (San Blas), Kayaukachi (Belén),
+  Chakillchaka (Santiago), Kachipampa (San Sebastián), Sucsu and Aucaylli (the ayllus of San Jerónimo), Tipón (Oropesa).

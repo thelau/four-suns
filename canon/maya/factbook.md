@@ -17,7 +17,7 @@ Template: docs/13-world-factbook-template.md, section A. Source of truth stays d
 ### 2. Geography and environment
 | Row | Entry | Tag |
 |---|---|---|
-| Area | ~345,000 km2 (Yucatán peninsula ~138,000; Tabasco 25,000; lowland Chiapas ~45,000; Belize 23,000; Guatemala 109,000, per the map). Copán lies outside the League, in the Isthmian Union. | AD/I |
+| Area | ~311,000 km2 on the canon map line (Yucatán peninsula ~139,000; Tabasco east of the Grijalva ~14,900; lowland Chiapas ~26,500; Belize ~23,000; Guatemala ~108,700). Corrected 31 Oct 2026 from ~345,000, which assumed all of Tabasco and ~45,000 of Chiapas (canon/maya/world_gazetteer.md). Copán lies outside the League, in the Isthmian Union. | AD/I |
 | Terrain | Northern plain flat to the horizon, karst, no rivers; Puuc hills (~100-300 m); Petén lakes and forest; K'iche' highlands to 4,200 m (volcanoes). | A |
 | Climate | North: Aw/BS, normal rain 953 mm at the capital, 1,200-1,500 south, 1,000-4,000 highlands; hurricane season Jun-Nov. 2035 (year 11 Eb'): 507 mm = 53 %; hottest day 44 C on 23 May; heat leaf on 118 days. | A/I |
 | Water | One shared freshwater lens floating on seawater under the north (~55,000 km2). Capital district (2,600 km2): table 140 cm above sea level on average, 80 cm at the 2035 low; lens 56 m average, 32 m at low (Ghyben-Herzberg 40:1). Normal recharge ~19 % of rain (181 mm, 471 Mm3/yr over the district); 2035 recharge ~8 % (41 mm, 105 Mm3/yr). Draw cap 780,000 m3/day (285 Mm3/yr): 58 % lens (165 Mm3/yr), 42 % desalinated at Chicxulub (120 Mm3/yr). 2035 lens deficit ≈ 60 Mm3/yr. Commission red line: table 60 cm (lens 24 m), below which pumps up-cone salt; margin 20 cm ≈ 78 Mm3 ≈ 16 months at the 2035 deficit. | I on A physics |
@@ -61,23 +61,23 @@ Template: docs/13-world-factbook-template.md, section A. Source of truth stays d
 | Who decides | The Commission's reading, then the Chichén-held chair, then the capital's draw; money decides at the margin (Coast bloc). | I |
 
 
-### 4a. The ten member kingdoms (keeper, 31 Oct 2026)
-Only figures already in canon are entered; everything else is **not set** (do not invent in prompts; set it here first). Seat-city populations are the cities in section 1, not the kingdoms. Heads are from section 9 and story-engine.md section 4. Language tags: canon = stated in canon; A = our-world attested language of that place, added here.
+### 4a. The ten member kingdoms (keeper, 31 Oct 2026; figures set with the world gazetteer)
+Seat-city populations are the cities in section 1 plus the gazetteer; kingdom populations, seats and borders are set in `canon/maya/world_states.json` (kind "member kingdom") and explained in `canon/maya/world_gazetteer.md` section 2. Heads are from section 9 and story-engine.md section 4; heads still "not set" must not be invented in prompts. Language tags: canon = stated in canon; A = our-world attested language of that place.
 
 | # | Kingdom | Seat city | Main language | Seat city, 2035 | Kingdom, 2035 | Council seats | Head |
 |---|---|---|---|---|---|---|---|
-| 1 | Ichkaansiho' | Ichkaansiho' (T'Hó) | Yucatec (canon; capital homes Yucatec 50, Spanish 14, K'iche' 13 %) | 6.0 M | not set | not set | Aj Kib' Pech, halach winik |
-| 2 | Chichén | Chichén | Yucatec (A) | ~420,000 | not set | not set | Ix Sak Tz'unun Cupul, halach winik; the k'atun seat, so the holpop (Ix Sak Nikte' Chel Kan) is of Chichén |
-| 3 | Kusamil | Kusamil (Cozumel) | Yucatec (A); free-port trading houses | ~310,000 | not set | not set | Ix Kisim Pole, halach winik |
-| 4 | Chactemal | Chactemal (Chetumal) | Yucatec (A) | not set | not set | not set | not set |
-| 5 | Nojpetén | Nojpetén (island) | Itza' (canon) | ~190,000 | not set | not set | Aj Chan Pat Kan Ek' |
-| 6 | Q'umarkaj | Q'umarkaj | K'iche' (canon) | ~260,000 | not set | not set | Ajpop Kej B'alam |
-| 7 | Iximche' | Iximche' | Kaqchikel (canon) | not set | not set | not set | Ajpop Q'anil Sotz'il |
-| 8 | Verapaz | not set | Q'eqchi' (canon, maya-timeline.md) | not set | not set | not set | not set |
-| 9 | Chontalpa | not set | Chontal (canon: the cacao coast) | not set | not set | not set | Aj K'ayab' Canul, halach winik |
-| 10 | Champotón | Champotón | not set | not set | not set | not set | not set |
+| 1 | Ichkaansiho' | Ichkaansiho' (T'Hó) | Yucatec (canon; capital homes Yucatec 50, Spanish 14, K'iche' 13 %) | 6.0 M | 8.6 M | 18 | Aj Kib' Pech, halach winik |
+| 2 | Chichén | Chichén | Yucatec (A) | ~420,000 | 1.7 M | 5 | Ix Sak Tz'unun Cupul, halach winik; the k'atun seat, so the holpop (Ix Sak Nikte' Chel Kan) is of Chichén |
+| 3 | Kusamil | Kusamil (Cozumel) | Yucatec (A); free-port trading houses | ~310,000 | 1.5 M | 5 | Ix Kisim Pole, halach winik |
+| 4 | Chactemal | Chactemal (Chetumal) | Yucatec (A); Mopan and Q'eqchi' in the south (A) | ~240,000 (I) | 1.4 M | 5 | not set |
+| 5 | Nojpetén | Nojpetén (island) | Itza' (canon) | ~190,000 | 1.9 M | 5 | Aj Chan Pat Kan Ek' |
+| 6 | Q'umarkaj | Q'umarkaj | K'iche' (canon) | ~260,000 (Xelajú ~450,000 is larger) | 7.8 M | 17 | Ajpop Kej B'alam |
+| 7 | Iximche' | Iximche' | Kaqchikel (canon) | ~330,000 (I) | 7.3 M | 16 | Ajpop Q'anil Sotz'il |
+| 8 | Verapaz | Kob'an (Cobán; I) | Q'eqchi' (canon, maya-timeline.md) | ~210,000 (I) | 3.0 M | 7 | not set |
+| 9 | Chontalpa | Potonchán (attested Chontal port at the Grijalva mouth; I as seat) | Chontal (canon: the cacao coast) | ~380,000 (I) | 3.4 M | 7 | Aj K'ayab' Canul, halach winik |
+| 10 | Champotón | Champotón | Yucatec (A) | ~150,000 (I) | 1.4 M | 5 | not set |
 
-Totals and rules: League 38.0 M on ~345,000 km2; council ~90 seats (each kingdom sends its halach winik or ajpop plus elected councillors). The five seat-city figures set so far sum to 7.18 M. When kingdom populations and seats are set, they must sum to 38.0 M and ~90. Maní (~60,000) is a League-held library town, not a kingdom; the five founding houses (Pech, Xiu, Cocom, Chel, Cupul) are lineages, not kingdoms.
+Totals and rules: League 38.0 M on ~311,000 km2; council 90 seats, degressive: each kingdom at least 5, none above 18 (a fifth of the mat), the rest by population (the highland kingdoms hold 40 seats for 47 % of the people). Maní (~60,000) is a League-held library town, not a kingdom; the five founding houses (Pech, Xiu, Cocom, Chel, Cupul) are lineages, not kingdoms. Other League cities: Campeche ~250,000 (Champotón kingdom), Pole ~50,000 (hydrofoil port, Kusamil kingdom), Iztapa (Pacific port, Iximche' kingdom).
 
 ### 5. Economy
 | Row | Entry | Tag |
@@ -125,8 +125,8 @@ Divergence 1546 (revolt holds). Events that explain 2035: (1) 771-889 Terminal C
 | Item | Value | Tag |
 |---|---|---|
 | Population (League / capital) | 38.0 M / 6.0 M | I |
-| Area | 345,000 km2 (capital district 2,600) | AD |
-| Density | 110 per km2 (capital footprint 6,000) | I |
+| Area | ~311,000 km2 (capital district 2,600) | AD |
+| Density | 122 per km2 (capital footprint 6,000) | I |
 | Urban share | 71 % | I |
 | Median age | 29 (capital 33) | I |
 | Life expectancy | 74 (capital 78) | I |

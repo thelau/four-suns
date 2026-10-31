@@ -1,0 +1,7349 @@
+{
+ "universe": "The Maya League",
+ "year": 2035,
+ "keeper": "world expert of the Maya League (keeper ruling 31 Oct 2026)",
+ "sources": [
+  "docs/canon/maya.md",
+  "docs/canon/maya-timeline.md",
+  "canon/maya/geopolitics.md",
+  "canon/maya/factbook.md",
+  "canon/maya/story-engine.md",
+  "maps/src/map3_maya.py"
+ ],
+ "conventions": {
+  "geometry": "state = (union(adm0) - union(minus_adm1)) + union(adm1) + union(unit ∩ ring for adm1_parts); adm0 = ADM0_A3 in maps/data/ne_50m_admin_0_countries.geojson; adm1 = adm1_code in maps/data/ne_10m_admin_1_states_provinces.geojson. A split unit sits in minus_adm1 of its adm0 owner and as complementary adm1_parts in the receiving states. clip is unused (null).",
+  "kingdoms": "kind \"member kingdom\" with parent \"maya_league\": the ten kingdoms partition the League and are excluded from the world unit and population totals.",
+  "old_world": "Old-World drift (keeper, 31 Oct 2026, replaces the convergence rule): the 1546 divergence reaches the Old World along named chains (Kusamil and the stronger Dutch Atlantic; the Darien colony and no 1707 union; no Belgium and so no Belgian Congo; a Dutch Cape, Ceylon and Malacca; an Atlantic-only Columbia in the Pacific war) plus named contingencies; every entry says why its border moved or held (see world_gazetteer.md section 1).",
+  "populations": "2035, millions. Americas set by the keeper (League, Mexico 75 M as canon); Old World = Natural Earth POP_EST x a 2019-2035 growth factor per UN subregion, with overrides for the largest states."
+ },
+ "world_population_m": 8512.0,
+ "world_population_note": "Sum of all top-level states and regions; lower than our 2035 (~8.8 B) mainly because Mexico with its north holds 75 M (canon) instead of our ~235 M for the same land.",
+ "trade_shares_note": "Shares of League trade per canon (Mexico 24, Columbia 22, China 15, Atlantic Europe 11 split among members, Caribbean 9 split among the island states, Brazil 9, Isthmian Union 4, others 6 of which 0.5 unassigned). Assigned total 99.5.",
+ "states": [
+  {
+   "id": "maya_league",
+   "name": "The Maya League",
+   "name_local": "Multepal (u multepalil Maya'ob)",
+   "kind": "focus",
+   "units": {
+    "adm0": [
+     "BLZ",
+     "GTM"
+    ],
+    "adm1": [
+     "MEX-2737",
+     "MEX-2722",
+     "MEX-2736"
+    ],
+    "adm1_parts": [
+     {
+      "code": "MEX-2725",
+      "ring": [
+       [
+        -92.65,
+        18.62
+       ],
+       [
+        -92.72,
+        18.42
+       ],
+       [
+        -92.82,
+        18.2
+       ],
+       [
+        -92.93,
+        17.99
+       ],
+       [
+        -93.02,
+        17.8
+       ],
+       [
+        -92.98,
+        17.6
+       ],
+       [
+        -92.85,
+        17.45
+       ],
+       [
+        -92.68,
+        17.3
+       ],
+       [
+        -92.5,
+        17.17
+       ],
+       [
+        -92.3,
+        17.0
+       ],
+       [
+        -92.13,
+        16.8
+       ],
+       [
+        -92.02,
+        16.58
+       ],
+       [
+        -91.96,
+        16.38
+       ],
+       [
+        -91.98,
+        16.15
+       ],
+       [
+        -92.06,
+        15.9
+       ],
+       [
+        -92.14,
+        15.62
+       ],
+       [
+        -92.16,
+        15.35
+       ],
+       [
+        -92.1,
+        15.13
+       ],
+       [
+        -92.15,
+        14.95
+       ],
+       [
+        -92.18,
+        14.75
+       ],
+       [
+        -92.23,
+        14.53
+       ],
+       [
+        -92.3,
+        13.6
+       ],
+       [
+        -85.0,
+        13.6
+       ],
+       [
+        -85.0,
+        23.5
+       ],
+       [
+        -92.65,
+        23.5
+       ],
+       [
+        -92.65,
+        18.62
+       ]
+      ]
+     },
+     {
+      "code": "MEX-2735",
+      "ring": [
+       [
+        -92.65,
+        18.62
+       ],
+       [
+        -92.72,
+        18.42
+       ],
+       [
+        -92.82,
+        18.2
+       ],
+       [
+        -92.93,
+        17.99
+       ],
+       [
+        -93.02,
+        17.8
+       ],
+       [
+        -92.98,
+        17.6
+       ],
+       [
+        -92.85,
+        17.45
+       ],
+       [
+        -92.68,
+        17.3
+       ],
+       [
+        -92.5,
+        17.17
+       ],
+       [
+        -92.3,
+        17.0
+       ],
+       [
+        -92.13,
+        16.8
+       ],
+       [
+        -92.02,
+        16.58
+       ],
+       [
+        -91.96,
+        16.38
+       ],
+       [
+        -91.98,
+        16.15
+       ],
+       [
+        -92.06,
+        15.9
+       ],
+       [
+        -92.14,
+        15.62
+       ],
+       [
+        -92.16,
+        15.35
+       ],
+       [
+        -92.1,
+        15.13
+       ],
+       [
+        -92.15,
+        14.95
+       ],
+       [
+        -92.18,
+        14.75
+       ],
+       [
+        -92.23,
+        14.53
+       ],
+       [
+        -92.3,
+        13.6
+       ],
+       [
+        -85.0,
+        13.6
+       ],
+       [
+        -85.0,
+        23.5
+       ],
+       [
+        -92.65,
+        23.5
+       ],
+       [
+        -92.65,
+        18.62
+       ]
+      ]
+     }
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Ichkaansiho'",
+    "lon": -89.6237,
+    "lat": 20.9671
+   },
+   "other_cities": [
+    {
+     "name": "Chichén",
+     "lon": -88.57,
+     "lat": 20.68,
+     "pop_m": 0.42
+    },
+    {
+     "name": "Q'umarkaj",
+     "lon": -91.17,
+     "lat": 15.02,
+     "pop_m": 0.26
+    },
+    {
+     "name": "Kusamil",
+     "lon": -86.95,
+     "lat": 20.51,
+     "pop_m": 0.31
+    },
+    {
+     "name": "Nojpetén",
+     "lon": -89.89,
+     "lat": 16.93,
+     "pop_m": 0.19
+    },
+    {
+     "name": "Maní (League library town)",
+     "lon": -89.39,
+     "lat": 20.39,
+     "pop_m": 0.06
+    },
+    {
+     "name": "Potonchán",
+     "lon": -92.6,
+     "lat": 18.45,
+     "pop_m": 0.38
+    },
+    {
+     "name": "Iximche'",
+     "lon": -90.99,
+     "lat": 14.74,
+     "pop_m": 0.33
+    },
+    {
+     "name": "Xelajú",
+     "lon": -91.52,
+     "lat": 14.84,
+     "pop_m": 0.45
+    },
+    {
+     "name": "Chactemal",
+     "lon": -88.3,
+     "lat": 18.5,
+     "pop_m": 0.24
+    },
+    {
+     "name": "Kob'an",
+     "lon": -90.37,
+     "lat": 15.47,
+     "pop_m": 0.21
+    },
+    {
+     "name": "Campeche",
+     "lon": -90.53,
+     "lat": 19.85,
+     "pop_m": 0.25
+    },
+    {
+     "name": "Champotón",
+     "lon": -90.72,
+     "lat": 19.35,
+     "pop_m": 0.15
+    },
+    {
+     "name": "Pole (hydrofoil port)",
+     "lon": -87.12,
+     "lat": 20.58,
+     "pop_m": 0.05
+    }
+   ],
+   "population_m": 38.0,
+   "government": "Federation of ten member kingdoms on one woven mat: council of the mat (~90 seats, consensus with a two-thirds fallback), a civilian speaker (holpop) from the k'atun seat city (Chichén, 2032-2052), Aquifer Commission, water court",
+   "relation": "self",
+   "trade_share_pct": null,
+   "alliances": [
+    "treaty_of_kusamil",
+    "grijalva_accord",
+    "amity_and_grain_treaty",
+    "league_brazil_consultation"
+   ],
+   "note": "The League (Multepal, \"joint rule\"): the Yucatec revolt of 1546 held and the lords rebuilt the Mayapán council; the highland kingdoms joined in the 1550s. ~311,000 km2 on the canon map line (Grijalva and the Chiapas highland foot in the west, the Isthmian Union in the south). A middle power: first in hydrology and civil defence, last of the big four on land power; joins no bloc (the three-hands rule).",
+   "tag": "AD",
+   "area_km2": 311000,
+   "league_held": [
+    {
+     "name": "Maní",
+     "lon": -89.39,
+     "lat": 20.39,
+     "note": "League-held library and seed-house town inside Ichkaansiho' kingdom; not a kingdom"
+    }
+   ],
+   "council_seats": 90
+  },
+  {
+   "id": "ichkaansiho",
+   "name": "Ichkaansiho'",
+   "kind": "member kingdom",
+   "parent": "maya_league",
+   "units": {
+    "adm1_parts": [
+     {
+      "code": "MEX-2737",
+      "ring": [
+       [
+        -88.9,
+        23.0
+       ],
+       [
+        -88.92,
+        21.2
+       ],
+       [
+        -89.0,
+        20.85
+       ],
+       [
+        -89.1,
+        20.5
+       ],
+       [
+        -89.3,
+        20.0
+       ],
+       [
+        -89.35,
+        19.4
+       ],
+       [
+        -89.35,
+        19.0
+       ],
+       [
+        -91.5,
+        19.0
+       ],
+       [
+        -91.5,
+        23.0
+       ],
+       [
+        -88.9,
+        23.0
+       ]
+      ]
+     }
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Ichkaansiho'",
+    "lon": -89.6237,
+    "lat": 20.9671
+   },
+   "other_cities": [],
+   "population_m": 8.6,
+   "government": "Kingdom of the League: halach winik Aj Kib' Pech; 18 council seats",
+   "relation": "self",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The capital kingdom: western Yucatán (old Chakan, Ceh Pech, Hocabá, Ah Kin Chel and the Xiu lands round Maní). 6.0 M in the capital, 2.6 M in the Puuc towns, Izamal, Ticul and the henequen belt. Seats capped at 18 (a fifth of the mat), below its population share.",
+   "tag": "I",
+   "council_seats": 18,
+   "language": "Yucatec",
+   "head": "halach winik Aj Kib' Pech"
+  },
+  {
+   "id": "chichen",
+   "name": "Chichén",
+   "kind": "member kingdom",
+   "parent": "maya_league",
+   "units": {
+    "adm1_parts": [
+     {
+      "code": "MEX-2737",
+      "ring": [
+       [
+        -88.9,
+        23.0
+       ],
+       [
+        -88.92,
+        21.2
+       ],
+       [
+        -89.0,
+        20.85
+       ],
+       [
+        -89.1,
+        20.5
+       ],
+       [
+        -89.3,
+        20.0
+       ],
+       [
+        -89.35,
+        19.4
+       ],
+       [
+        -89.35,
+        19.0
+       ],
+       [
+        -87.0,
+        19.0
+       ],
+       [
+        -87.0,
+        23.0
+       ],
+       [
+        -88.9,
+        23.0
+       ]
+      ]
+     }
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Chichén",
+    "lon": -88.57,
+    "lat": 20.68
+   },
+   "other_cities": [],
+   "population_m": 1.7,
+   "government": "Kingdom of the League: halach winik Ix Sak Tz'unun Cupul; the holpop Ix Sak Nikte' Chel Kan is of Chichén; 5 council seats",
+   "relation": "self",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Eastern Yucatán (Cupul, Sotuta of the Cocom, Tases, Chikinchel): the k'atun seat city for K'atun 13 Ajaw, pilgrims and hotels, the equinox; hotel wells are a 2035 flashpoint.",
+   "tag": "I",
+   "council_seats": 5,
+   "language": "Yucatec",
+   "head": "halach winik Ix Sak Tz'unun Cupul; the holpop Ix Sak Nikte' Chel Kan is of Chichén"
+  },
+  {
+   "id": "kusamil",
+   "name": "Kusamil",
+   "kind": "member kingdom",
+   "parent": "maya_league",
+   "units": {
+    "adm1_parts": [
+     {
+      "code": "MEX-2736",
+      "ring": [
+       [
+        -89.8,
+        19.85
+       ],
+       [
+        -88.3,
+        19.78
+       ],
+       [
+        -88.0,
+        19.62
+       ],
+       [
+        -87.7,
+        19.55
+       ],
+       [
+        -87.2,
+        19.5
+       ],
+       [
+        -85.5,
+        19.5
+       ],
+       [
+        -85.5,
+        22.5
+       ],
+       [
+        -89.8,
+        22.5
+       ],
+       [
+        -89.8,
+        19.85
+       ]
+      ]
+     }
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Kusamil",
+    "lon": -86.95,
+    "lat": 20.51
+   },
+   "other_cities": [],
+   "population_m": 1.5,
+   "government": "Kingdom of the League: halach winik Ix Kisim Pole; 5 council seats",
+   "relation": "self",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The island of Ix Chel and the north-east coast (old Ecab, Pole, Kob'a, Tulum): the free port, the hydrofoil, the Treaty of Kusamil (1971); lives on its own desalination and refuses the mainland levy. Kob'a's rival claim to the 13 Ajaw seat lies inside it.",
+   "tag": "I",
+   "council_seats": 5,
+   "language": "Yucatec; free-port trading houses",
+   "head": "halach winik Ix Kisim Pole"
+  },
+  {
+   "id": "chactemal",
+   "name": "Chactemal",
+   "kind": "member kingdom",
+   "parent": "maya_league",
+   "units": {
+    "adm1": [
+     "BLZ-1323",
+     "BLZ-1324",
+     "BLZ-1325",
+     "BLZ-1326",
+     "BLZ-1355",
+     "BLZ-1356"
+    ],
+    "adm1_parts": [
+     {
+      "code": "MEX-2736",
+      "ring": [
+       [
+        -89.8,
+        19.85
+       ],
+       [
+        -88.3,
+        19.78
+       ],
+       [
+        -88.0,
+        19.62
+       ],
+       [
+        -87.7,
+        19.55
+       ],
+       [
+        -87.2,
+        19.5
+       ],
+       [
+        -85.5,
+        19.5
+       ],
+       [
+        -85.5,
+        17.0
+       ],
+       [
+        -89.8,
+        17.0
+       ],
+       [
+        -89.8,
+        19.85
+       ]
+      ]
+     }
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Chactemal",
+    "lon": -88.3,
+    "lat": 18.5
+   },
+   "other_cities": [],
+   "population_m": 1.4,
+   "government": "Kingdom of the League: not set; 5 council seats",
+   "relation": "self",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Southern Quintana Roo and the whole Belize coast (old Cochuah, Uaymil, Chetumal and Dzuluinicob): the Chetumal bay post, logwood and mahogany reserves. Never English: the logwood coast stayed Maya.",
+   "tag": "I",
+   "council_seats": 5,
+   "language": "Yucatec; Mopan and Q'eqchi' in the south",
+   "head": "not set"
+  },
+  {
+   "id": "nojpeten",
+   "name": "Nojpetén",
+   "kind": "member kingdom",
+   "parent": "maya_league",
+   "units": {
+    "adm1": [
+     "GTM-1944"
+    ],
+    "adm1_parts": [
+     {
+      "code": "MEX-2722",
+      "ring": [
+       [
+        -90.3,
+        18.75
+       ],
+       [
+        -90.0,
+        19.1
+       ],
+       [
+        -89.7,
+        19.45
+       ],
+       [
+        -89.4,
+        19.8
+       ],
+       [
+        -89.0,
+        20.3
+       ],
+       [
+        -88.0,
+        20.3
+       ],
+       [
+        -88.0,
+        17.0
+       ],
+       [
+        -90.45,
+        17.0
+       ],
+       [
+        -90.4,
+        18.3
+       ],
+       [
+        -90.3,
+        18.75
+       ]
+      ]
+     },
+     {
+      "code": "MEX-2735",
+      "ring": [
+       [
+        -92.3,
+        13.6
+       ],
+       [
+        -92.23,
+        14.53
+       ],
+       [
+        -92.18,
+        14.75
+       ],
+       [
+        -92.15,
+        14.95
+       ],
+       [
+        -92.1,
+        15.13
+       ],
+       [
+        -92.16,
+        15.35
+       ],
+       [
+        -92.14,
+        15.62
+       ],
+       [
+        -92.06,
+        15.9
+       ],
+       [
+        -91.98,
+        16.15
+       ],
+       [
+        -91.96,
+        16.38
+       ],
+       [
+        -92.02,
+        16.58
+       ],
+       [
+        -92.13,
+        16.8
+       ],
+       [
+        -92.3,
+        17.0
+       ],
+       [
+        -89.0,
+        17.0
+       ],
+       [
+        -89.0,
+        13.6
+       ],
+       [
+        -92.3,
+        13.6
+       ]
+      ]
+     }
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Nojpetén",
+    "lon": -89.89,
+    "lat": 16.93
+   },
+   "other_cities": [],
+   "population_m": 1.9,
+   "government": "Kingdom of the League: Aj Chan Pat Kan Ek'; 5 council seats",
+   "relation": "self",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Petén lakes and forest, Calakmul and the Río Bec, and the Lacandon forest and upper Usumacinta: the Itza kingdom that never fell (our 1697). Island temples; the largest forest reserves of the Chaak share; the proposed 'sacbe of water' would start here.",
+   "tag": "I",
+   "council_seats": 5,
+   "language": "Itza'; Mopan, Lacandon",
+   "head": "Aj Chan Pat Kan Ek'"
+  },
+  {
+   "id": "qumarkaj",
+   "name": "Q'umarkaj",
+   "kind": "member kingdom",
+   "parent": "maya_league",
+   "units": {
+    "adm1": [
+     "GTM-3467",
+     "GTM-1955",
+     "GTM-1945",
+     "GTM-1943",
+     "GTM-1947",
+     "GTM-1946",
+     "GTM-1952"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Q'umarkaj",
+    "lon": -91.17,
+    "lat": 15.02
+   },
+   "other_cities": [],
+   "population_m": 7.8,
+   "government": "Kingdom of the League: ajpop Kej B'alam; 17 council seats",
+   "relation": "self",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The K'iche' highlands, the Mam west and the Pacific piedmont: rebuilt after the 1550s revolts; the largest highland kingdom, the main source of migrants to the capital, and the voice of highland autonomy. Xelajú (~450,000) is larger than the seat.",
+   "tag": "I",
+   "council_seats": 17,
+   "language": "K'iche'; Mam, Q'anjob'al, Tz'utujil",
+   "head": "ajpop Kej B'alam"
+  },
+  {
+   "id": "iximche",
+   "name": "Iximche'",
+   "kind": "member kingdom",
+   "parent": "maya_league",
+   "units": {
+    "adm1": [
+     "GTM-1949",
+     "GTM-1954",
+     "GTM-1953",
+     "GTM-1951",
+     "GTM-1950",
+     "GTM-1957",
+     "GTM-1961",
+     "GTM-1962",
+     "GTM-1956",
+     "GTM-1963",
+     "GTM-1960"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Iximche'",
+    "lon": -90.99,
+    "lat": 14.74
+   },
+   "other_cities": [],
+   "population_m": 7.3,
+   "government": "Kingdom of the League: ajpop Q'anil Sotz'il; 16 council seats",
+   "relation": "self",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Kaqchikel highlands, the valley of Kaminaljuyu, the Pacific coast port of Iztapa and the eastern lowlands down to the Ch'orti' country beside Copán (which is Isthmian). No Spanish capital was ever built in the valley.",
+   "tag": "I",
+   "council_seats": 16,
+   "language": "Kaqchikel; Tz'utujil, Poqomam, Ch'orti', Xinka",
+   "head": "ajpop Q'anil Sotz'il"
+  },
+  {
+   "id": "verapaz",
+   "name": "Verapaz",
+   "kind": "member kingdom",
+   "parent": "maya_league",
+   "units": {
+    "adm1": [
+     "GTM-1948",
+     "GTM-1942",
+     "GTM-1959"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Kob'an",
+    "lon": -90.37,
+    "lat": 15.47
+   },
+   "other_cities": [],
+   "population_m": 3.0,
+   "government": "Kingdom of the League: not set; 7 council seats",
+   "relation": "self",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Q'eqchi' cloud-forest kingdom that joined without war (the attested 1537-40 peaceful mission is its root), with Izabal and the Caribbean outlet: Chixoy hydro, cardamom and coffee, the rainiest kingdom.",
+   "tag": "I",
+   "council_seats": 7,
+   "language": "Q'eqchi'; Poqomchi', Achi",
+   "head": "not set"
+  },
+  {
+   "id": "chontalpa",
+   "name": "Chontalpa",
+   "kind": "member kingdom",
+   "parent": "maya_league",
+   "units": {
+    "adm1_parts": [
+     {
+      "code": "MEX-2725",
+      "ring": [
+       [
+        -92.65,
+        18.62
+       ],
+       [
+        -92.72,
+        18.42
+       ],
+       [
+        -92.82,
+        18.2
+       ],
+       [
+        -92.93,
+        17.99
+       ],
+       [
+        -93.02,
+        17.8
+       ],
+       [
+        -92.98,
+        17.6
+       ],
+       [
+        -92.85,
+        17.45
+       ],
+       [
+        -92.68,
+        17.3
+       ],
+       [
+        -92.5,
+        17.17
+       ],
+       [
+        -92.3,
+        17.0
+       ],
+       [
+        -92.13,
+        16.8
+       ],
+       [
+        -92.02,
+        16.58
+       ],
+       [
+        -91.96,
+        16.38
+       ],
+       [
+        -91.98,
+        16.15
+       ],
+       [
+        -92.06,
+        15.9
+       ],
+       [
+        -92.14,
+        15.62
+       ],
+       [
+        -92.16,
+        15.35
+       ],
+       [
+        -92.1,
+        15.13
+       ],
+       [
+        -92.15,
+        14.95
+       ],
+       [
+        -92.18,
+        14.75
+       ],
+       [
+        -92.23,
+        14.53
+       ],
+       [
+        -92.3,
+        13.6
+       ],
+       [
+        -85.0,
+        13.6
+       ],
+       [
+        -85.0,
+        23.5
+       ],
+       [
+        -92.65,
+        23.5
+       ],
+       [
+        -92.65,
+        18.62
+       ]
+      ]
+     },
+     {
+      "code": "MEX-2722",
+      "ring": [
+       [
+        -93.0,
+        19.25
+       ],
+       [
+        -92.0,
+        19.25
+       ],
+       [
+        -91.15,
+        18.95
+       ],
+       [
+        -90.7,
+        18.8
+       ],
+       [
+        -90.3,
+        18.75
+       ],
+       [
+        -90.4,
+        18.3
+       ],
+       [
+        -90.45,
+        17.0
+       ],
+       [
+        -93.0,
+        17.0
+       ],
+       [
+        -93.0,
+        19.25
+       ]
+      ]
+     },
+     {
+      "code": "MEX-2735",
+      "ring": [
+       [
+        -92.5,
+        17.17
+       ],
+       [
+        -92.68,
+        17.3
+       ],
+       [
+        -92.85,
+        17.45
+       ],
+       [
+        -92.98,
+        17.6
+       ],
+       [
+        -93.02,
+        17.8
+       ],
+       [
+        -92.93,
+        17.99
+       ],
+       [
+        -92.82,
+        18.2
+       ],
+       [
+        -92.72,
+        18.42
+       ],
+       [
+        -92.65,
+        18.62
+       ],
+       [
+        -92.65,
+        19.5
+       ],
+       [
+        -89.0,
+        19.5
+       ],
+       [
+        -89.0,
+        17.0
+       ],
+       [
+        -92.3,
+        17.0
+       ],
+       [
+        -92.5,
+        17.17
+       ]
+      ]
+     }
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Potonchán",
+    "lon": -92.6,
+    "lat": 18.45
+   },
+   "other_cities": [],
+   "population_m": 3.4,
+   "government": "Kingdom of the League: halach winik Aj K'ayab' Canul; 7 council seats",
+   "relation": "self",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Chontal cacao coast: east-bank Tabasco to the Grijalva, the Términos lagoon and Xicalango, Acalan on the Candelaria, and the Ch'ol lowlands of Palenque. Pays the 12 % cacao levy (half in beans) and lands the Campeche Sound gas; the Grijalva bridge to Mexican Villahermosa is its gate.",
+   "tag": "I",
+   "council_seats": 7,
+   "language": "Chontal; Ch'ol, Tseltal",
+   "head": "halach winik Aj K'ayab' Canul"
+  },
+  {
+   "id": "champoton",
+   "name": "Champotón",
+   "kind": "member kingdom",
+   "parent": "maya_league",
+   "units": {
+    "adm1_parts": [
+     {
+      "code": "MEX-2722",
+      "ring": [
+       [
+        -93.0,
+        19.25
+       ],
+       [
+        -92.0,
+        19.25
+       ],
+       [
+        -91.15,
+        18.95
+       ],
+       [
+        -90.7,
+        18.8
+       ],
+       [
+        -90.3,
+        18.75
+       ],
+       [
+        -90.0,
+        19.1
+       ],
+       [
+        -89.7,
+        19.45
+       ],
+       [
+        -89.4,
+        19.8
+       ],
+       [
+        -89.0,
+        20.3
+       ],
+       [
+        -89.0,
+        23.0
+       ],
+       [
+        -93.0,
+        23.0
+       ],
+       [
+        -93.0,
+        19.25
+       ]
+      ]
+     }
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Champotón",
+    "lon": -90.72,
+    "lat": 19.35
+   },
+   "other_cities": [],
+   "population_m": 1.4,
+   "government": "Kingdom of the League: not set; 5 council seats",
+   "relation": "self",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Campeche coast and the Chenes (old Ah Canul, Can Pech, Champotón): the 1517 victory site, the Holkan depot, the Campeche sea wall (now a coast guard station); part of the gas-and-cacao bloc.",
+   "tag": "I",
+   "council_seats": 5,
+   "language": "Yucatec",
+   "head": "not set"
+  },
+  {
+   "id": "mexico",
+   "name": "Mexico",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "MEX"
+    ],
+    "adm1": [
+     "USA-3521",
+     "USA-3523",
+     "USA-3526",
+     "USA-3520",
+     "USA-3524",
+     "USA-3536"
+    ],
+    "minus_adm1": [
+     "MEX-2737",
+     "MEX-2722",
+     "MEX-2736",
+     "MEX-2725",
+     "MEX-2735"
+    ],
+    "adm1_parts": [
+     {
+      "code": "MEX-2725",
+      "ring": [
+       [
+        -92.65,
+        18.62
+       ],
+       [
+        -92.72,
+        18.42
+       ],
+       [
+        -92.82,
+        18.2
+       ],
+       [
+        -92.93,
+        17.99
+       ],
+       [
+        -93.02,
+        17.8
+       ],
+       [
+        -92.98,
+        17.6
+       ],
+       [
+        -92.85,
+        17.45
+       ],
+       [
+        -92.68,
+        17.3
+       ],
+       [
+        -92.5,
+        17.17
+       ],
+       [
+        -92.3,
+        17.0
+       ],
+       [
+        -92.13,
+        16.8
+       ],
+       [
+        -92.02,
+        16.58
+       ],
+       [
+        -91.96,
+        16.38
+       ],
+       [
+        -91.98,
+        16.15
+       ],
+       [
+        -92.06,
+        15.9
+       ],
+       [
+        -92.14,
+        15.62
+       ],
+       [
+        -92.16,
+        15.35
+       ],
+       [
+        -92.1,
+        15.13
+       ],
+       [
+        -92.15,
+        14.95
+       ],
+       [
+        -92.18,
+        14.75
+       ],
+       [
+        -92.23,
+        14.53
+       ],
+       [
+        -92.3,
+        13.6
+       ],
+       [
+        -92.3,
+        10.0
+       ],
+       [
+        -120.0,
+        10.0
+       ],
+       [
+        -120.0,
+        35.0
+       ],
+       [
+        -92.65,
+        35.0
+       ],
+       [
+        -92.65,
+        18.62
+       ]
+      ]
+     },
+     {
+      "code": "MEX-2735",
+      "ring": [
+       [
+        -92.65,
+        18.62
+       ],
+       [
+        -92.72,
+        18.42
+       ],
+       [
+        -92.82,
+        18.2
+       ],
+       [
+        -92.93,
+        17.99
+       ],
+       [
+        -93.02,
+        17.8
+       ],
+       [
+        -92.98,
+        17.6
+       ],
+       [
+        -92.85,
+        17.45
+       ],
+       [
+        -92.68,
+        17.3
+       ],
+       [
+        -92.5,
+        17.17
+       ],
+       [
+        -92.3,
+        17.0
+       ],
+       [
+        -92.13,
+        16.8
+       ],
+       [
+        -92.02,
+        16.58
+       ],
+       [
+        -91.96,
+        16.38
+       ],
+       [
+        -91.98,
+        16.15
+       ],
+       [
+        -92.06,
+        15.9
+       ],
+       [
+        -92.14,
+        15.62
+       ],
+       [
+        -92.16,
+        15.35
+       ],
+       [
+        -92.1,
+        15.13
+       ],
+       [
+        -92.15,
+        14.95
+       ],
+       [
+        -92.18,
+        14.75
+       ],
+       [
+        -92.23,
+        14.53
+       ],
+       [
+        -92.3,
+        13.6
+       ],
+       [
+        -92.3,
+        10.0
+       ],
+       [
+        -120.0,
+        10.0
+       ],
+       [
+        -120.0,
+        35.0
+       ],
+       [
+        -92.65,
+        35.0
+       ],
+       [
+        -92.65,
+        18.62
+       ]
+      ]
+     }
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Mexico City",
+    "lon": -99.13,
+    "lat": 19.43
+   },
+   "other_cities": [
+    {
+     "name": "Guadalajara",
+     "lon": -103.35,
+     "lat": 20.67,
+     "pop_m": 3.4
+    },
+    {
+     "name": "Monterrey",
+     "lon": -100.31,
+     "lat": 25.67,
+     "pop_m": 3.0
+    },
+    {
+     "name": "Los Ángeles",
+     "lon": -118.24,
+     "lat": 34.05,
+     "pop_m": 2.6
+    },
+    {
+     "name": "Puebla",
+     "lon": -98.21,
+     "lat": 19.04,
+     "pop_m": 2.2
+    },
+    {
+     "name": "San Antonio de Béxar",
+     "lon": -98.49,
+     "lat": 29.42,
+     "pop_m": 0.8
+    },
+    {
+     "name": "Veracruz",
+     "lon": -96.13,
+     "lat": 19.17,
+     "pop_m": 0.9
+    },
+    {
+     "name": "Villahermosa (Grijalva bridge)",
+     "lon": -92.93,
+     "lat": 17.99,
+     "pop_m": 0.55
+    }
+   ],
+   "population_m": 75.0,
+   "government": "Federal republic, Spanish-speaking",
+   "relation": "rival",
+   "trade_share_pct": 24,
+   "alliances": [
+    "grijalva_accord"
+   ],
+   "note": "Successor of New Spain (1821), the League's largest neighbour and a land power with its own agenda. It keeps the north (California to Texas): Spain, shut out of the Yucatán and harried from the League's free port, held the northern Gulf and the Pacific coast harder, so there was no Texas revolt and no 1846-48 war. Grijalva Accord (1853), 20 km demilitarised strips since the 1911 bridge clash, upper-river dams; the 2032 eleven-day holdback.",
+   "tag": "AD"
+  },
+  {
+   "id": "columbia",
+   "name": "Columbia",
+   "kind": "great power",
+   "units": {
+    "adm0": [
+     "USA"
+    ],
+    "minus_adm1": [
+     "USA-3521",
+     "USA-3523",
+     "USA-3526",
+     "USA-3520",
+     "USA-3524",
+     "USA-3536",
+     "USA-3563",
+     "USA-3517"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Washington",
+    "lon": -77.04,
+    "lat": 38.91
+   },
+   "other_cities": [
+    {
+     "name": "New York",
+     "lon": -74.0,
+     "lat": 40.71,
+     "pop_m": 18.5
+    },
+    {
+     "name": "Chicago",
+     "lon": -87.63,
+     "lat": 41.88,
+     "pop_m": 9.0
+    },
+    {
+     "name": "Philadelphia",
+     "lon": -75.17,
+     "lat": 39.95,
+     "pop_m": 6.0
+    },
+    {
+     "name": "New Orleans (grain port)",
+     "lon": -90.07,
+     "lat": 29.95,
+     "pop_m": 1.4
+    },
+    {
+     "name": "Seattle",
+     "lon": -122.33,
+     "lat": 47.61,
+     "pop_m": 3.0
+    }
+   ],
+   "population_m": 255.0,
+   "government": "Federal republic, English-speaking",
+   "relation": "partner",
+   "trade_share_pct": 22,
+   "alliances": [
+    "amity_and_grain_treaty",
+    "atlantic_pact"
+   ],
+   "note": "The English-speaking Atlantic republic of 1776, which took the name Columbia; from the Atlantic to the Rockies and the Oregon coast, without the Mexican north. The Atlantic naval and financial pole, nuclear-armed. Amity and Grain Treaty (1888): sells maize through Kusamil in the drought, buys Chontalpa cacao; navy visits at Kusamil capped at three ships for 14 days.",
+   "tag": "AD"
+  },
+  {
+   "id": "upper_canada",
+   "name": "Upper Canada",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "CAN"
+    ],
+    "minus_adm1": [
+     "CAN-683",
+     "CAN-636",
+     "CAN-635",
+     "CAN-634",
+     "CAN-686"
+    ],
+    "adm1_parts": [
+     {
+      "code": "CAN-686",
+      "ring": [
+       [
+        -60.0,
+        46.0
+       ],
+       [
+        -52.0,
+        46.0
+       ],
+       [
+        -52.0,
+        52.0
+       ],
+       [
+        -55.2,
+        51.9
+       ],
+       [
+        -56.0,
+        51.7
+       ],
+       [
+        -56.6,
+        51.5
+       ],
+       [
+        -57.6,
+        51.2
+       ],
+       [
+        -60.0,
+        51.2
+       ],
+       [
+        -60.0,
+        46.0
+       ]
+      ]
+     }
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Toronto",
+    "lon": -79.38,
+    "lat": 43.65
+   },
+   "other_cities": [
+    {
+     "name": "Vancouver",
+     "lon": -123.12,
+     "lat": 49.28,
+     "pop_m": 3.2
+    },
+    {
+     "name": "Halifax",
+     "lon": -63.57,
+     "lat": 44.65,
+     "pop_m": 0.5
+    }
+   ],
+   "population_m": 30.0,
+   "government": "Federal republic of loyalist origin, English-speaking",
+   "relation": "partner",
+   "trade_share_pct": 1.2,
+   "alliances": [
+    "atlantic_pact"
+   ],
+   "note": "The English-speaking loyalist provinces from the Maritimes and Newfoundland to the Pacific coast, never confederated with Quebec and a republic since; buys cacao and honey.",
+   "tag": "AD"
+  },
+  {
+   "id": "quebec",
+   "name": "Quebec",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "SPM"
+    ],
+    "adm1_parts": [
+     {
+      "code": "CAN-683",
+      "ring": [
+       [
+        -81,
+        44
+       ],
+       [
+        -56,
+        44
+       ],
+       [
+        -56,
+        55
+       ],
+       [
+        -81,
+        55
+       ],
+       [
+        -81,
+        44
+       ]
+      ]
+     }
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Québec",
+    "lon": -71.21,
+    "lat": 46.81
+   },
+   "other_cities": [
+    {
+     "name": "Montréal",
+     "lon": -73.57,
+     "lat": 45.5,
+     "pop_m": 4.5
+    }
+   ],
+   "population_m": 9.5,
+   "government": "Republic, French-speaking",
+   "relation": "partner",
+   "trade_share_pct": 0.8,
+   "alliances": [
+    "atlantic_pact"
+   ],
+   "note": "Lower Canada on the St Lawrence, a French-speaking republic that never joined the English provinces; its cacao importers boycotted the League for six weeks in 2034 over the levy. Holds Saint-Pierre.",
+   "tag": "AD"
+  },
+  {
+   "id": "northern_nations",
+   "name": "Indigenous Nations of the North",
+   "kind": "confederacy",
+   "units": {
+    "adm1": [
+     "USA-3563",
+     "CAN-636",
+     "CAN-635",
+     "CAN-634"
+    ],
+    "adm1_parts": [
+     {
+      "code": "CAN-683",
+      "ring": [
+       [
+        -81,
+        55
+       ],
+       [
+        -56,
+        55
+       ],
+       [
+        -56,
+        64
+       ],
+       [
+        -81,
+        64
+       ],
+       [
+        -81,
+        55
+       ]
+      ]
+     },
+     {
+      "code": "CAN-686",
+      "ring": [
+       [
+        -60.0,
+        51.2
+       ],
+       [
+        -57.6,
+        51.2
+       ],
+       [
+        -56.6,
+        51.5
+       ],
+       [
+        -56.0,
+        51.7
+       ],
+       [
+        -55.2,
+        51.9
+       ],
+       [
+        -52.0,
+        52.0
+       ],
+       [
+        -52.0,
+        61.0
+       ],
+       [
+        -68.0,
+        61.0
+       ],
+       [
+        -68.0,
+        51.2
+       ],
+       [
+        -60.0,
+        51.2
+       ]
+      ]
+     }
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Sitka (council seat)",
+    "lon": -135.33,
+    "lat": 57.05
+   },
+   "other_cities": [],
+   "population_m": 0.35,
+   "government": "Treaty confederacy of self-governing nations (Inuit, Yupik, Iñupiat, Aleut, Tlingit, Haida, Dene, Innu)",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Arctic and sub-Arctic north, never settled by a colonial state: Russia left Russian America in 1867 without a buyer (Columbia, with only the Oregon coast on the Pacific, did not want it), and England and Columbia recognised the northern nations by treaty. Distant from the League.",
+   "tag": "AD"
+  },
+  {
+   "id": "hawaii",
+   "name": "Hawaiʻi",
+   "kind": "state",
+   "units": {
+    "adm1": [
+     "USA-3517"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Honolulu",
+    "lon": -157.86,
+    "lat": 21.31
+   },
+   "other_cities": [],
+   "population_m": 1.1,
+   "government": "Constitutional monarchy",
+   "relation": "neutral",
+   "trade_share_pct": 0.1,
+   "alliances": [],
+   "note": "The Kingdom of Hawaiʻi was never annexed: Columbia, an Atlantic power without California, had no Pacific fleet base to want it; a mid-Pacific port on the routes to Canton.",
+   "tag": "I"
+  },
+  {
+   "id": "cuba",
+   "name": "Cuba",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "CUB"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Havana",
+    "lon": -82.37,
+    "lat": 23.11
+   },
+   "other_cities": [
+    {
+     "name": "Santiago de Cuba",
+     "lon": -75.82,
+     "lat": 20.02,
+     "pop_m": 0.5
+    }
+   ],
+   "population_m": 11.5,
+   "government": "Republic",
+   "relation": "partner",
+   "trade_share_pct": 3.5,
+   "alliances": [
+    "treaty_of_kusamil"
+   ],
+   "note": "Free island republic since the 1890s, armed partly through Kusamil; the League's largest Caribbean partner, Treaty of Kusamil signatory, Cuban Spanish on every Chicxulub quay, home of a League-born diaspora.",
+   "tag": "AD"
+  },
+  {
+   "id": "haiti",
+   "name": "Haiti",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "HTI"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Port-au-Prince",
+    "lon": -72.34,
+    "lat": 18.54
+   },
+   "other_cities": [],
+   "population_m": 13.0,
+   "government": "Republic",
+   "relation": "partner",
+   "trade_share_pct": 0.5,
+   "alliances": [
+    "treaty_of_kusamil"
+   ],
+   "note": "Free since 1804 (attested); Haitian creole dock and hotel families in the capital; Treaty of Kusamil.",
+   "tag": "A"
+  },
+  {
+   "id": "dominican_republic",
+   "name": "Dominican Republic",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "DOM"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Santo Domingo",
+    "lon": -69.93,
+    "lat": 18.49
+   },
+   "other_cities": [],
+   "population_m": 12.0,
+   "government": "Republic",
+   "relation": "partner",
+   "trade_share_pct": 1.5,
+   "alliances": [
+    "treaty_of_kusamil"
+   ],
+   "note": "Spanish Hispaniola's successor; Treaty of Kusamil; sugar and cloth trade through Kusamil.",
+   "tag": "A"
+  },
+  {
+   "id": "jamaica",
+   "name": "Jamaica",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "JAM",
+     "CYM"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Kingston",
+    "lon": -76.79,
+    "lat": 18.0
+   },
+   "other_cities": [],
+   "population_m": 3.0,
+   "government": "Parliamentary republic, English-speaking",
+   "relation": "partner",
+   "trade_share_pct": 1.5,
+   "alliances": [
+    "treaty_of_kusamil"
+   ],
+   "note": "English since 1655 (attested), free since 1962 with the Cayman Islands; the old hammock and marimba route; Jamaican crane crews at Chicxulub; Treaty of Kusamil.",
+   "tag": "AD"
+  },
+  {
+   "id": "puerto_rico",
+   "name": "Puerto Rico",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "PRI"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "San Juan",
+    "lon": -66.11,
+    "lat": 18.47
+   },
+   "other_cities": [],
+   "population_m": 3.3,
+   "government": "Republic, Spanish-speaking",
+   "relation": "partner",
+   "trade_share_pct": 1.0,
+   "alliances": [
+    "treaty_of_kusamil"
+   ],
+   "note": "Free since 1898: Columbia fought no war with Spain, so the 1897 autonomy charter became independence; Treaty of Kusamil.",
+   "tag": "I"
+  },
+  {
+   "id": "bahamas",
+   "name": "Bahamas",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "BHS",
+     "TCA"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Nassau",
+    "lon": -77.35,
+    "lat": 25.05
+   },
+   "other_cities": [],
+   "population_m": 0.47,
+   "government": "Parliamentary monarchy",
+   "relation": "partner",
+   "trade_share_pct": 0.5,
+   "alliances": [
+    "treaty_of_kusamil"
+   ],
+   "note": "English-speaking islands with the Turks and Caicos; watch the Florida Strait; Treaty of Kusamil.",
+   "tag": "AD"
+  },
+  {
+   "id": "eastern_caribbean_federation",
+   "name": "Eastern Caribbean Federation",
+   "kind": "federation",
+   "units": {
+    "adm0": [
+     "TTO",
+     "BRB",
+     "GRD",
+     "VCT",
+     "LCA",
+     "DMA",
+     "ATG",
+     "KNA",
+     "AIA",
+     "MSR",
+     "VGB",
+     "VIR"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Port of Spain",
+    "lon": -61.52,
+    "lat": 10.66
+   },
+   "other_cities": [],
+   "population_m": 2.5,
+   "government": "Federal parliamentary republic",
+   "relation": "partner",
+   "trade_share_pct": 0.5,
+   "alliances": [
+    "treaty_of_kusamil"
+   ],
+   "note": "The English-speaking Lesser Antilles, Trinidad and the Virgin Islands (the Danish half never sold to Columbia), federated since 1962 where our \"Little Eight\" failed; the Treaty of Kusamil's basin cooperation held it together.",
+   "tag": "I"
+  },
+  {
+   "id": "isthmian_union",
+   "name": "Isthmian Union",
+   "kind": "federation",
+   "units": {
+    "adm0": [
+     "HND",
+     "SLV",
+     "NIC",
+     "CRI"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "San Salvador",
+    "lon": -89.19,
+    "lat": 13.69
+   },
+   "other_cities": [
+    {
+     "name": "Tegucigalpa",
+     "lon": -87.21,
+     "lat": 14.07,
+     "pop_m": 1.6
+    },
+    {
+     "name": "Managua",
+     "lon": -86.25,
+     "lat": 12.13,
+     "pop_m": 1.4
+    },
+    {
+     "name": "San José",
+     "lon": -84.09,
+     "lat": 9.93,
+     "pop_m": 1.5
+    }
+   ],
+   "population_m": 29.0,
+   "government": "Federal republic of four Spanish-speaking states",
+   "relation": "rival",
+   "trade_share_pct": 4.0,
+   "alliances": [],
+   "note": "Honduras, El Salvador, Nicaragua and Costa Rica: the provinces of the old Captaincy General left over once Guatemala was Maya, federated since the 1820s. Quiet southern rivalry; Copán lies here; Mam, Ch'orti' and Ixil kin on both sides; highland coach border posts.",
+   "tag": "AD"
+  },
+  {
+   "id": "new_granada",
+   "name": "New Granada",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "COL",
+     "PAN"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Bogotá",
+    "lon": -74.07,
+    "lat": 4.71
+   },
+   "other_cities": [],
+   "population_m": 60.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": 0.6,
+   "alliances": [],
+   "note": "Bolívar's republic kept its 1831 name, New Granada (the name Columbia already belonged to the northern republic), and the isthmus of Panama, which no northern power pried loose.",
+   "tag": "AD"
+  },
+  {
+   "id": "venezuela",
+   "name": "Venezuela",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "VEN"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Caracas",
+    "lon": -66.9,
+    "lat": 10.49
+   },
+   "other_cities": [],
+   "population_m": 31.0,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": 0.4,
+   "alliances": [],
+   "note": "Spanish-speaking successor state as in our world; Caribbean neighbour across the basin.",
+   "tag": "A"
+  },
+  {
+   "id": "guyana",
+   "name": "Guyana",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "GUY"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Georgetown",
+    "lon": -58.16,
+    "lat": 6.8
+   },
+   "other_cities": [],
+   "population_m": 0.9,
+   "government": "Republic, English-speaking",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The British Guiana of our world (the Guianas were English, Dutch and French).",
+   "tag": "A"
+  },
+  {
+   "id": "suriname",
+   "name": "Suriname",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "SUR"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Paramaribo",
+    "lon": -55.2,
+    "lat": 5.85
+   },
+   "other_cities": [],
+   "population_m": 0.66,
+   "government": "Republic, Dutch-speaking",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Dutch Guiana of our world; Dutch Atlantic ties.",
+   "tag": "A"
+  },
+  {
+   "id": "ecuador",
+   "name": "Ecuador",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "ECU"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Quito",
+    "lon": -78.47,
+    "lat": -0.18
+   },
+   "other_cities": [],
+   "population_m": 19.5,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Spanish-speaking successor state.",
+   "tag": "A"
+  },
+  {
+   "id": "peru",
+   "name": "Peru",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "PER"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Lima",
+    "lon": -77.04,
+    "lat": -12.05
+   },
+   "other_cities": [],
+   "population_m": 36.5,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Spanish-speaking successor of the Viceroyalty of Peru; Potosí silver flowed as in our world.",
+   "tag": "A"
+  },
+  {
+   "id": "bolivia",
+   "name": "Bolivia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "BOL"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Sucre",
+    "lon": -65.26,
+    "lat": -19.03
+   },
+   "other_cities": [],
+   "population_m": 13.5,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "southern_compact"
+   ],
+   "note": "Spanish-speaking successor state; in the Southern Compact.",
+   "tag": "A"
+  },
+  {
+   "id": "chile",
+   "name": "Chile",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "CHL"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Santiago",
+    "lon": -70.67,
+    "lat": -33.45
+   },
+   "other_cities": [],
+   "population_m": 20.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Spanish-speaking successor state.",
+   "tag": "A"
+  },
+  {
+   "id": "argentina",
+   "name": "Argentina",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "ARG"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Buenos Aires",
+    "lon": -58.38,
+    "lat": -34.6
+   },
+   "other_cities": [],
+   "population_m": 48.5,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "southern_compact"
+   ],
+   "note": "Spanish-speaking successor state; grain exporter and Brazil's partner in the Southern Compact.",
+   "tag": "A"
+  },
+  {
+   "id": "paraguay",
+   "name": "Paraguay",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "PRY"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Asunción",
+    "lon": -57.58,
+    "lat": -25.26
+   },
+   "other_cities": [],
+   "population_m": 7.9,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "southern_compact"
+   ],
+   "note": "Spanish- and Guaraní-speaking.",
+   "tag": "A"
+  },
+  {
+   "id": "uruguay",
+   "name": "Uruguay",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "URY"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Montevideo",
+    "lon": -56.16,
+    "lat": -34.9
+   },
+   "other_cities": [],
+   "population_m": 3.4,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "southern_compact"
+   ],
+   "note": "Buffer republic of 1828 as in our world.",
+   "tag": "A"
+  },
+  {
+   "id": "brazil",
+   "name": "Brazil",
+   "kind": "great power",
+   "units": {
+    "adm0": [
+     "BRA"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Brasília",
+    "lon": -47.88,
+    "lat": -15.79
+   },
+   "other_cities": [
+    {
+     "name": "São Paulo",
+     "lon": -46.63,
+     "lat": -23.55,
+     "pop_m": 23.0
+    },
+    {
+     "name": "Rio de Janeiro",
+     "lon": -43.17,
+     "lat": -22.91,
+     "pop_m": 13.5
+    },
+    {
+     "name": "Alcântara (launch site)",
+     "lon": -44.42,
+     "lat": -2.4,
+     "pop_m": 0.03
+    },
+    {
+     "name": "Belém",
+     "lon": -48.49,
+     "lat": -1.46,
+     "pop_m": 2.4
+    }
+   ],
+   "population_m": 225.0,
+   "government": "Federal republic, Portuguese-speaking",
+   "relation": "partner",
+   "trade_share_pct": 9,
+   "alliances": [
+    "league_brazil_consultation",
+    "southern_compact"
+   ],
+   "note": "Portuguese since 1500, free in 1822 (attested): the rising South Atlantic pole of grain and space launch, without nuclear weapons. Sells the League radar and interceptor drones and satellite rides from Alcântara, mediated the 2032 Grijalva standoff; consultation clause, no automatic defence; Brazilian holidaymakers.",
+   "tag": "A"
+  },
+  {
+   "id": "england",
+   "name": "England",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "GBR",
+     "JEY",
+     "GGY",
+     "IMN",
+     "BMU",
+     "FLK",
+     "SGS",
+     "SHN",
+     "IOT",
+     "PCN"
+    ],
+    "minus_adm1": [
+     "GBR-2026",
+     "GBR-2138",
+     "GBR-2017",
+     "GBR-2016",
+     "GBR-2015",
+     "GBR-2025",
+     "GBR-2023",
+     "GBR-2024",
+     "GBR-2022",
+     "GBR-2009",
+     "GBR-2006",
+     "GBR-2005",
+     "GBR-2008",
+     "GBR-2011",
+     "GBR-2746",
+     "GBR-2745",
+     "GBR-2014",
+     "GBR-2013",
+     "GBR-2012",
+     "GBR-2019",
+     "GBR-2020",
+     "GBR-2018",
+     "GBR-2021",
+     "GBR-2772",
+     "GBR-2744",
+     "GBR-2747",
+     "GBR-2007",
+     "GBR-2002",
+     "GBR-2004",
+     "GBR-2003",
+     "GBR-2001",
+     "GBR-2010"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "London",
+    "lon": -0.12,
+    "lat": 51.51
+   },
+   "other_cities": [],
+   "population_m": 64.5,
+   "government": "Parliamentary monarchy (England, Wales and Northern Ireland)",
+   "relation": "partner",
+   "trade_share_pct": 3.0,
+   "alliances": [
+    "atlantic_europe",
+    "atlantic_pact"
+   ],
+   "note": "No Act of Union in 1707: Scotland stayed a separate kingdom (see Scotland), so the state is England, with Wales, Ulster and the Atlantic islands. London is half of the League's \"Atlantic Europe\" (shipping insurance, wing-sail finance, the Atlantic route's end) and still inside that bloc. Never held British Honduras or the Cape; holds Bermuda, the Falklands and the South Atlantic islands.",
+   "tag": "AD"
+  },
+  {
+   "id": "scotland",
+   "name": "Scotland",
+   "kind": "state",
+   "units": {
+    "adm1": [
+     "GBR-2026",
+     "GBR-2138",
+     "GBR-2017",
+     "GBR-2016",
+     "GBR-2015",
+     "GBR-2025",
+     "GBR-2023",
+     "GBR-2024",
+     "GBR-2022",
+     "GBR-2009",
+     "GBR-2006",
+     "GBR-2005",
+     "GBR-2008",
+     "GBR-2011",
+     "GBR-2746",
+     "GBR-2745",
+     "GBR-2014",
+     "GBR-2013",
+     "GBR-2012",
+     "GBR-2019",
+     "GBR-2020",
+     "GBR-2018",
+     "GBR-2021",
+     "GBR-2772",
+     "GBR-2744",
+     "GBR-2747",
+     "GBR-2007",
+     "GBR-2002",
+     "GBR-2004",
+     "GBR-2003",
+     "GBR-2001",
+     "GBR-2010"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Edinburgh",
+    "lon": -3.19,
+    "lat": 55.95
+   },
+   "other_cities": [],
+   "population_m": 5.6,
+   "government": "Parliamentary monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe",
+    "atlantic_pact"
+   ],
+   "note": "The Company of Scotland's Darien colony (1698) survived on supplies bought at the Kusamil free port, so Scotland was never bankrupted into the 1707 union; it kept its own crown after 1714 and its own state. North Sea oil, Atlantic shipping, a member of Atlantic Europe.",
+   "tag": "I"
+  },
+  {
+   "id": "ireland",
+   "name": "Ireland",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "IRL"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Dublin",
+    "lon": -6.26,
+    "lat": 53.35
+   },
+   "other_cities": [],
+   "population_m": 5.09,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe"
+   ],
+   "note": "Free in 1922 as ours, partitioned as ours (Ulster stayed with the English crown); member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "netherlands",
+   "name": "Netherlands",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "NLD",
+     "BEL",
+     "ABW",
+     "CUW",
+     "SXM"
+    ],
+    "minus_adm1": [
+     "BEL-2",
+     "BEL-3476",
+     "BEL-3477",
+     "BEL-3481",
+     "BEL-3482"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Amsterdam",
+    "lon": 4.9,
+    "lat": 52.37
+   },
+   "other_cities": [],
+   "population_m": 26.5,
+   "government": "Parliamentary monarchy",
+   "relation": "partner",
+   "trade_share_pct": 4.0,
+   "alliances": [
+    "atlantic_europe",
+    "atlantic_pact"
+   ],
+   "note": "The Dutch revolt took all the Dutch-speaking provinces: Spain's treasure fleets were bled at the Yucatán Channel by Sea Beggars watering at Kusamil, and Parma's reconquest of the 1580s stalled, so Flanders, Brabant and Antwerp stayed with the Republic (no Belgium was ever made). Amsterdam and Antwerp, the first friends of Kusamil, are the other half of Atlantic Europe; keeps Aruba, Curaçao and Sint Maarten.",
+   "tag": "I"
+  },
+  {
+   "id": "france",
+   "name": "France",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "FRA",
+     "LUX",
+     "MCO",
+     "MAF",
+     "BLM",
+     "PYF",
+     "WLF",
+     "ATF"
+    ],
+    "adm1": [
+     "BEL-2",
+     "BEL-3476",
+     "BEL-3477",
+     "BEL-3481",
+     "BEL-3482"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Paris",
+    "lon": 2.35,
+    "lat": 48.86
+   },
+   "other_cities": [],
+   "population_m": 73.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": 1.5,
+   "alliances": [
+    "atlantic_europe",
+    "atlantic_pact"
+   ],
+   "note": "The Walloon south and Luxembourg, left to Spain when the Dutch took Flanders, fell to Louis XIV's wars (1667-84) and stayed French. Keeps Guiana, Guadeloupe, Martinique and Polynesia; Monaco absorbed in 1861; tied to Quebec by language; nuclear-armed; member of Atlantic Europe.",
+   "tag": "I"
+  },
+  {
+   "id": "germany",
+   "name": "Germany",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "DEU"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Berlin",
+    "lon": 13.4,
+    "lat": 52.52
+   },
+   "other_cities": [],
+   "population_m": 83.0,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": 1.0,
+   "alliances": [
+    "atlantic_europe",
+    "atlantic_pact"
+   ],
+   "note": "Unified in 1871 and reunified in 1990 as ours: the German question was settled in Europe's wars, which ran close to ours. Machinery for the League's solar works and desalination plant; member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "denmark",
+   "name": "Denmark",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "DNK",
+     "GRL",
+     "FRO"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Copenhagen",
+    "lon": 12.57,
+    "lat": 55.68
+   },
+   "other_cities": [],
+   "population_m": 6.1,
+   "government": "Parliamentary monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe",
+    "atlantic_pact"
+   ],
+   "note": "Kept the Danish West Indies until the 1960s and never sold them to Columbia (they joined the Eastern Caribbean Federation); Greenland and the Faroes self-governing under its crown as ours. Member of Atlantic Europe.",
+   "tag": "AD"
+  },
+  {
+   "id": "spain",
+   "name": "Spain",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "ESP"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Madrid",
+    "lon": -3.7,
+    "lat": 40.42
+   },
+   "other_cities": [],
+   "population_m": 45.7,
+   "government": "Parliamentary monarchy",
+   "relation": "neutral",
+   "trade_share_pct": 1.0,
+   "alliances": [
+    "atlantic_europe",
+    "atlantic_pact"
+   ],
+   "note": "Lost the Yucatán war (1527-47) and, with it, the southern Netherlands; kept New Spain, Peru and the Caribbean into the 1800s. Its home borders are the old Castilian-Aragonese ones. The League's old enemy, now a modest partner in Atlantic Europe; the Roman arch it brought in the 1540s is the one form the League never adopted.",
+   "tag": "AD"
+  },
+  {
+   "id": "portugal",
+   "name": "Portugal",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "PRT"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Lisbon",
+    "lon": -9.14,
+    "lat": 38.72
+   },
+   "other_cities": [],
+   "population_m": 9.96,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": 0.5,
+   "alliances": [
+    "atlantic_europe",
+    "atlantic_pact"
+   ],
+   "note": "Restored in 1640 as ours; Brazil's mother country; member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "italy",
+   "name": "Italy",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "ITA"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Rome",
+    "lon": 12.5,
+    "lat": 41.9
+   },
+   "other_cities": [],
+   "population_m": 58.5,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe",
+    "atlantic_pact"
+   ],
+   "note": "Unified in 1861-70 as ours: the Risorgimento was a European affair. Member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "san_marino",
+   "name": "San Marino",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "SMR"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "San Marino",
+    "lon": 12.45,
+    "lat": 43.94
+   },
+   "other_cities": [],
+   "population_m": 0.03,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "An old kingdom or nation on its own language line, which the Atlantic drift did not move (the oldest republic).",
+   "tag": "A"
+  },
+  {
+   "id": "vatican",
+   "name": "Vatican City",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "VAT"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Vatican City",
+    "lon": 12.45,
+    "lat": 41.9
+   },
+   "other_cities": [],
+   "population_m": 0.0,
+   "government": "Elective monarchy (the Holy See)",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "As ours (1929); the Church never entered the League (no missions, no cross in Maya religion).",
+   "tag": "A"
+  },
+  {
+   "id": "andorra",
+   "name": "Andorra",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "AND"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Andorra la Vella",
+    "lon": 1.52,
+    "lat": 42.51
+   },
+   "other_cities": [],
+   "population_m": 0.07,
+   "government": "Co-principality",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "An old kingdom or nation on its own language line, which the Atlantic drift did not move (since 1278).",
+   "tag": "A"
+  },
+  {
+   "id": "switzerland",
+   "name": "Switzerland",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "CHE"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Bern",
+    "lon": 7.45,
+    "lat": 46.95
+   },
+   "other_cities": [],
+   "population_m": 8.66,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The confederation as ours (1291-1848). Associated with Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "liechtenstein",
+   "name": "Liechtenstein",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "LIE"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Vaduz",
+    "lon": 9.52,
+    "lat": 47.14
+   },
+   "other_cities": [],
+   "population_m": 0.04,
+   "government": "Principality",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "An old kingdom or nation on its own language line, which the Atlantic drift did not move (since 1719).",
+   "tag": "A"
+  },
+  {
+   "id": "austria",
+   "name": "Austria",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "AUT"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Vienna",
+    "lon": 16.37,
+    "lat": 48.21
+   },
+   "other_cities": [],
+   "population_m": 8.97,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Eastern Europe's 20th century ran close to ours (the empires fell in a great war fought, as ours, over Europe, with Columbia on the Atlantic side), so its national states stand on their language lines.",
+   "tag": "A"
+  },
+  {
+   "id": "norway",
+   "name": "Norway",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "NOR"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Oslo",
+    "lon": 10.75,
+    "lat": 59.91
+   },
+   "other_cities": [],
+   "population_m": 5.51,
+   "government": "Parliamentary monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_pact"
+   ],
+   "note": "Free of Sweden in 1905 as ours; wing-sail and hull yards that trade designs with the League's composite-hull works; holds Svalbard.",
+   "tag": "A"
+  },
+  {
+   "id": "sweden",
+   "name": "Sweden",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "SWE"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Stockholm",
+    "lon": 18.07,
+    "lat": 59.33
+   },
+   "other_cities": [],
+   "population_m": 10.6,
+   "government": "Parliamentary monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe"
+   ],
+   "note": "An old kingdom or nation on its own language line, which the Atlantic drift did not move; member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "finland",
+   "name": "Finland",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "FIN",
+     "ALD"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Helsinki",
+    "lon": 24.94,
+    "lat": 60.17
+   },
+   "other_cities": [],
+   "population_m": 5.72,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe"
+   ],
+   "note": "Eastern Europe's 20th century ran close to ours (the empires fell in a great war fought, as ours, over Europe, with Columbia on the Atlantic side), so its national states stand on their language lines; member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "iceland",
+   "name": "Iceland",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "ISL"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Reykjavík",
+    "lon": -21.94,
+    "lat": 64.15
+   },
+   "other_cities": [],
+   "population_m": 0.37,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_pact"
+   ],
+   "note": "Free of Denmark in 1944 as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "estonia",
+   "name": "Estonia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "EST"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tallinn",
+    "lon": 24.75,
+    "lat": 59.44
+   },
+   "other_cities": [],
+   "population_m": 1.37,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe",
+    "atlantic_pact"
+   ],
+   "note": "Eastern Europe's 20th century ran close to ours (the empires fell in a great war fought, as ours, over Europe, with Columbia on the Atlantic side), so its national states stand on their language lines; member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "latvia",
+   "name": "Latvia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "LVA"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Riga",
+    "lon": 24.11,
+    "lat": 56.95
+   },
+   "other_cities": [],
+   "population_m": 1.97,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe",
+    "atlantic_pact"
+   ],
+   "note": "Eastern Europe's 20th century ran close to ours (the empires fell in a great war fought, as ours, over Europe, with Columbia on the Atlantic side), so its national states stand on their language lines; member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "lithuania",
+   "name": "Lithuania",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "LTU"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Vilnius",
+    "lon": 25.28,
+    "lat": 54.69
+   },
+   "other_cities": [],
+   "population_m": 2.87,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe",
+    "atlantic_pact"
+   ],
+   "note": "Eastern Europe's 20th century ran close to ours (the empires fell in a great war fought, as ours, over Europe, with Columbia on the Atlantic side), so its national states stand on their language lines; member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "poland",
+   "name": "Poland",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "POL"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Warsaw",
+    "lon": 21.01,
+    "lat": 52.23
+   },
+   "other_cities": [],
+   "population_m": 35.3,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe",
+    "atlantic_pact"
+   ],
+   "note": "Eastern Europe's 20th century ran close to ours (the empires fell in a great war fought, as ours, over Europe, with Columbia on the Atlantic side), so its national states stand on their language lines; member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "slovakia",
+   "name": "Slovakia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "SVK"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Bratislava",
+    "lon": 17.11,
+    "lat": 48.15
+   },
+   "other_cities": [],
+   "population_m": 5.07,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe"
+   ],
+   "note": "Eastern Europe's 20th century ran close to ours (the empires fell in a great war fought, as ours, over Europe, with Columbia on the Atlantic side), so its national states stand on their language lines; member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "hungary",
+   "name": "Hungary",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "HUN"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Budapest",
+    "lon": 19.04,
+    "lat": 47.5
+   },
+   "other_cities": [],
+   "population_m": 9.09,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe"
+   ],
+   "note": "Eastern Europe's 20th century ran close to ours (the empires fell in a great war fought, as ours, over Europe, with Columbia on the Atlantic side), so its national states stand on their language lines; member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "czech_republic",
+   "name": "Czech Republic",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "CZE"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Prague",
+    "lon": 14.42,
+    "lat": 50.08
+   },
+   "other_cities": [],
+   "population_m": 9.92,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe",
+    "atlantic_pact"
+   ],
+   "note": "Eastern Europe's 20th century ran close to ours (the empires fell in a great war fought, as ours, over Europe, with Columbia on the Atlantic side), so its national states stand on their language lines; member of Atlantic Europe.",
+   "tag": "AD"
+  },
+  {
+   "id": "slovenia",
+   "name": "Slovenia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "SVN"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Ljubljana",
+    "lon": 14.51,
+    "lat": 46.06
+   },
+   "other_cities": [],
+   "population_m": 2.03,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe"
+   ],
+   "note": "The Ottoman retreat from the Balkans ran as ours (nothing in it depended on the Americas); a national state; member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "croatia",
+   "name": "Croatia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "HRV"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Zagreb",
+    "lon": 15.98,
+    "lat": 45.81
+   },
+   "other_cities": [],
+   "population_m": 3.95,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe"
+   ],
+   "note": "The Ottoman retreat from the Balkans ran as ours (nothing in it depended on the Americas); a national state; member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "bosnia",
+   "name": "Bosnia and Herzegovina",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "BIH"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Sarajevo",
+    "lon": 18.41,
+    "lat": 43.86
+   },
+   "other_cities": [],
+   "population_m": 3.2,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Ottoman retreat from the Balkans ran as ours (nothing in it depended on the Americas); a national state.",
+   "tag": "A"
+  },
+  {
+   "id": "serbia",
+   "name": "Serbia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "SRB"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Belgrade",
+    "lon": 20.46,
+    "lat": 44.82
+   },
+   "other_cities": [],
+   "population_m": 6.74,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Ottoman retreat from the Balkans ran as ours (nothing in it depended on the Americas); a national state.",
+   "tag": "A"
+  },
+  {
+   "id": "montenegro",
+   "name": "Montenegro",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "MNE"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Podgorica",
+    "lon": 19.26,
+    "lat": 42.44
+   },
+   "other_cities": [],
+   "population_m": 0.6,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Ottoman retreat from the Balkans ran as ours (nothing in it depended on the Americas); a national state.",
+   "tag": "A"
+  },
+  {
+   "id": "kosovo",
+   "name": "Kosovo",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "KOS"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Pristina",
+    "lon": 21.17,
+    "lat": 42.66
+   },
+   "other_cities": [],
+   "population_m": 1.74,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Ottoman retreat from the Balkans ran as ours (nothing in it depended on the Americas); a national state.",
+   "tag": "A"
+  },
+  {
+   "id": "albania",
+   "name": "Albania",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "ALB"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tirana",
+    "lon": 19.82,
+    "lat": 41.33
+   },
+   "other_cities": [],
+   "population_m": 2.77,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Ottoman retreat from the Balkans ran as ours (nothing in it depended on the Americas); a national state.",
+   "tag": "A"
+  },
+  {
+   "id": "greece",
+   "name": "Greece",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "GRC"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Athens",
+    "lon": 23.73,
+    "lat": 37.98
+   },
+   "other_cities": [],
+   "population_m": 10.4,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe"
+   ],
+   "note": "The Ottoman retreat from the Balkans ran as ours (nothing in it depended on the Americas); a national state; member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "bulgaria",
+   "name": "Bulgaria",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "BGR"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Sofia",
+    "lon": 23.32,
+    "lat": 42.7
+   },
+   "other_cities": [],
+   "population_m": 6.49,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe"
+   ],
+   "note": "The Ottoman retreat from the Balkans ran as ours (nothing in it depended on the Americas); a national state; member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "romania",
+   "name": "Romania",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "ROU"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Bucharest",
+    "lon": 26.1,
+    "lat": 44.43
+   },
+   "other_cities": [],
+   "population_m": 18.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe"
+   ],
+   "note": "The Ottoman retreat from the Balkans ran as ours (nothing in it depended on the Americas); a national state; member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "moldova",
+   "name": "Moldova",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "MDA"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Chișinău",
+    "lon": 28.86,
+    "lat": 47.01
+   },
+   "other_cities": [],
+   "population_m": 2.47,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Ottoman retreat from the Balkans ran as ours (nothing in it depended on the Americas); a national state.",
+   "tag": "A"
+  },
+  {
+   "id": "macedonia",
+   "name": "Macedonia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "MKD"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Skopje",
+    "lon": 21.43,
+    "lat": 42.0
+   },
+   "other_cities": [],
+   "population_m": 2.02,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Ottoman retreat from the Balkans ran as ours (nothing in it depended on the Americas); a national state; never renamed (our 2019 Prespa compromise had no cause here).",
+   "tag": "AD"
+  },
+  {
+   "id": "ukraine",
+   "name": "Ukraine",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "UKR"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Kyiv",
+    "lon": 30.52,
+    "lat": 50.45
+   },
+   "other_cities": [],
+   "population_m": 41.3,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Free in 1991 as ours. Eastern Europe's 20th century ran close to ours (the empires fell in a great war fought, as ours, over Europe, with Columbia on the Atlantic side), so its national states stand on their language lines.",
+   "tag": "A"
+  },
+  {
+   "id": "russia",
+   "name": "Russia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "RUS",
+     "BLR"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Moscow",
+    "lon": 37.62,
+    "lat": 55.75
+   },
+   "other_cities": [],
+   "population_m": 147.0,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": 0.2,
+   "alliances": [],
+   "note": "Left Russian America in 1867 (part of the Northern Nations). The 1999 union with Belarus was completed in 2008, a contingency of a less Atlantic-facing Minsk. Nuclear-armed, not one of the three poles; no presence in the Gulf-Caribbean basin.",
+   "tag": "I"
+  },
+  {
+   "id": "malta",
+   "name": "Malta",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "MLT"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Valletta",
+    "lon": 14.51,
+    "lat": 35.9
+   },
+   "other_cities": [],
+   "population_m": 0.49,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe"
+   ],
+   "note": "Free in 1964 as ours; member of Atlantic Europe.",
+   "tag": "A"
+  },
+  {
+   "id": "cyprus",
+   "name": "Cyprus",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "CYP",
+     "CYN"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Nicosia",
+    "lon": 33.36,
+    "lat": 35.17
+   },
+   "other_cities": [],
+   "population_m": 1.83,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "atlantic_europe"
+   ],
+   "note": "One island state: the 1974 partition was a Cold War contingency that did not recur. Member of Atlantic Europe.",
+   "tag": "I"
+  },
+  {
+   "id": "turkey",
+   "name": "Turkey",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "TUR"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Ankara",
+    "lon": 32.85,
+    "lat": 39.93
+   },
+   "other_cities": [],
+   "population_m": 100.1,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Anatolian core of the Ottoman state, as ours (1923).",
+   "tag": "A"
+  },
+  {
+   "id": "georgia",
+   "name": "Georgia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "GEO"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tbilisi",
+    "lon": 44.79,
+    "lat": 41.72
+   },
+   "other_cities": [],
+   "population_m": 4.46,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "An old kingdom on its own language line; free in 1991.",
+   "tag": "A"
+  },
+  {
+   "id": "armenia",
+   "name": "Armenia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "ARM"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Yerevan",
+    "lon": 44.51,
+    "lat": 40.18
+   },
+   "other_cities": [],
+   "population_m": 3.55,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "An old nation; free in 1991.",
+   "tag": "A"
+  },
+  {
+   "id": "azerbaijan",
+   "name": "Azerbaijan",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "AZE"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Baku",
+    "lon": 49.87,
+    "lat": 40.41
+   },
+   "other_cities": [],
+   "population_m": 12.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Russian Transcaucasia, then a Soviet republic; independent in 1991 as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "syria",
+   "name": "Syria",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "SYR",
+     "LBN"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Damascus",
+    "lon": 36.29,
+    "lat": 33.51
+   },
+   "other_cities": [],
+   "population_m": 28.7,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The 1920 Arab Kingdom of Syria's frame kept Mount Lebanon: France, holding the Walloon south and stretched in Europe, took a smaller Levant mandate and never carved out a Lebanese state.",
+   "tag": "I"
+  },
+  {
+   "id": "israel",
+   "name": "Israel",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "ISR"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Jerusalem",
+    "lon": 35.21,
+    "lat": 31.77
+   },
+   "other_cities": [],
+   "population_m": 10.9,
+   "government": "Parliamentary republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Ottoman empire fell after the great war as in ours and its Arab provinces became mandates; this one kept our mandate-era frame (the 1947-49 partition of the Palestine mandate); contested.",
+   "tag": "A"
+  },
+  {
+   "id": "palestine",
+   "name": "Palestine",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "PSX"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Ramallah (seat of administration)",
+    "lon": 35.2,
+    "lat": 31.9
+   },
+   "other_cities": [],
+   "population_m": 5.62,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Ottoman empire fell after the great war as in ours and its Arab provinces became mandates; this one kept our mandate-era frame; the West Bank and Gaza as one entry; contested.",
+   "tag": "A"
+  },
+  {
+   "id": "jordan",
+   "name": "Jordan",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "JOR"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Amman",
+    "lon": 35.93,
+    "lat": 31.95
+   },
+   "other_cities": [],
+   "population_m": 12.1,
+   "government": "Constitutional monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Ottoman empire fell after the great war as in ours and its Arab provinces became mandates; this one kept our mandate-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "iraq",
+   "name": "Iraq",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "IRQ"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Baghdad",
+    "lon": 44.36,
+    "lat": 33.31
+   },
+   "other_cities": [],
+   "population_m": 47.2,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Ottoman empire fell after the great war as in ours and its Arab provinces became mandates; this one kept our mandate-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "persia",
+   "name": "Persia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "IRN"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tehran",
+    "lon": 51.39,
+    "lat": 35.69
+   },
+   "other_cities": [],
+   "population_m": 93.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "One of the great old states that persist; the 1935 request that foreigners say \"Iran\" was never made, so the world calls it Persia.",
+   "tag": "AD"
+  },
+  {
+   "id": "kuwait",
+   "name": "Kuwait",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "KWT"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Kuwait City",
+    "lon": 47.98,
+    "lat": 29.37
+   },
+   "other_cities": [],
+   "population_m": 5.05,
+   "government": "Emirate",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "A English-protected emirate since 1899 as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "saudi_arabia",
+   "name": "Saudi Arabia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "SAU"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Riyadh",
+    "lon": 46.72,
+    "lat": 24.71
+   },
+   "other_cities": [],
+   "population_m": 41.1,
+   "government": "Absolute monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Unified by the Saudi house (1932) as ours. A desalination peer: the League's Chicxulub engineers trained on Gulf plants and now export the heat-recovery design.",
+   "tag": "A"
+  },
+  {
+   "id": "bahrain",
+   "name": "Bahrain",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "BHR"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Manama",
+    "lon": 50.59,
+    "lat": 26.23
+   },
+   "other_cities": [],
+   "population_m": 1.97,
+   "government": "Monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "An island emirate under English protection, as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "qatar",
+   "name": "Qatar",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "QAT"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Doha",
+    "lon": 51.53,
+    "lat": 25.29
+   },
+   "other_cities": [],
+   "population_m": 3.4,
+   "government": "Emirate",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Stayed apart from its neighbours in 1971 as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "trucial_oman",
+   "name": "Trucial Oman",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "OMN",
+     "ARE"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Muscat",
+    "lon": 58.41,
+    "lat": 23.59
+   },
+   "other_cities": [],
+   "population_m": 17.7,
+   "government": "Federal sultanate",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "When England left the Gulf in 1971 the Trucial sheikhdoms federated with Muscat and Oman (an option discussed in our 1968-71 talks) instead of forming a separate union. Buyer of League hydrology kit.",
+   "tag": "I"
+  },
+  {
+   "id": "yemen",
+   "name": "Yemen",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "YEM"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Sana'a",
+    "lon": 44.21,
+    "lat": 15.35
+   },
+   "other_cities": [],
+   "population_m": 35.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Unified in 1990 as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "kazakhstan",
+   "name": "Kazakhstan",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "KAZ"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Astana",
+    "lon": 71.45,
+    "lat": 51.17
+   },
+   "other_cities": [],
+   "population_m": 22.2,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Russian Central Asia, then a Soviet republic; independent in 1991 as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "uzbekistan",
+   "name": "Uzbekistan",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "UZB"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tashkent",
+    "lon": 69.24,
+    "lat": 41.3
+   },
+   "other_cities": [],
+   "population_m": 40.3,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Russian Central Asia, then a Soviet republic; independent in 1991 as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "turkmenistan",
+   "name": "Turkmenistan",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "TKM"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Ashgabat",
+    "lon": 58.38,
+    "lat": 37.95
+   },
+   "other_cities": [],
+   "population_m": 7.13,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Russian Central Asia, then a Soviet republic; independent in 1991 as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "kyrgyzstan",
+   "name": "Kyrgyzstan",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "KGZ"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Bishkek",
+    "lon": 74.59,
+    "lat": 42.87
+   },
+   "other_cities": [],
+   "population_m": 7.75,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Russian Central Asia, then a Soviet republic; independent in 1991 as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "tajikistan",
+   "name": "Tajikistan",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "TJK"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Dushanbe",
+    "lon": 68.78,
+    "lat": 38.56
+   },
+   "other_cities": [],
+   "population_m": 11.2,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Russian Central Asia, then a Soviet republic; independent in 1991 as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "afghanistan",
+   "name": "Afghanistan",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "AFG"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Kabul",
+    "lon": 69.17,
+    "lat": 34.53
+   },
+   "other_cities": [],
+   "population_m": 43.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The buffer between the Russian and English empires, drawn by them as ours (1893).",
+   "tag": "A"
+  },
+  {
+   "id": "india",
+   "name": "India",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "IND",
+     "KAS"
+    ],
+    "minus_adm1": [
+     "IND-3257"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "New Delhi",
+    "lon": 77.21,
+    "lat": 28.61
+   },
+   "other_cities": [],
+   "population_m": 1450.0,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": 0.4,
+   "alliances": [],
+   "note": "Free in 1947, but without Bengal (see Bengal); holds Kashmir and the Siachen line. Cotton and generic medicine supplier; nuclear-armed.",
+   "tag": "AD"
+  },
+  {
+   "id": "bengal",
+   "name": "Bengal",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "BGD"
+    ],
+    "adm1": [
+     "IND-3257"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Calcutta",
+    "lon": 88.36,
+    "lat": 22.57
+   },
+   "other_cities": [],
+   "population_m": 291.0,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The 1947 United Bengal plan (attested proposal) carried: the Pacific war was fought through Burma and Bengal by England and China, and the province's leaders came out of it with the leverage to refuse partition. One Bengali state from Darjeeling to Chittagong.",
+   "tag": "I"
+  },
+  {
+   "id": "pakistan",
+   "name": "Pakistan",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "PAK"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Islamabad",
+    "lon": 73.05,
+    "lat": 33.68
+   },
+   "other_cities": [],
+   "population_m": 270.0,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The Muslim-majority west of the Raj, free in 1947; without East Bengal it was never a two-winged state.",
+   "tag": "AD"
+  },
+  {
+   "id": "nepal",
+   "name": "Nepal",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "NPL"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Kathmandu",
+    "lon": 85.32,
+    "lat": 27.72
+   },
+   "other_cities": [],
+   "population_m": 32.3,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "A Himalayan kingdom never colonised.",
+   "tag": "A"
+  },
+  {
+   "id": "bhutan",
+   "name": "Bhutan",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "BTN"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Thimphu",
+    "lon": 89.64,
+    "lat": 27.47
+   },
+   "other_cities": [],
+   "population_m": 0.86,
+   "government": "Constitutional monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "A Himalayan kingdom never colonised.",
+   "tag": "A"
+  },
+  {
+   "id": "ceylon",
+   "name": "Ceylon",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "LKA"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Colombo",
+    "lon": 79.86,
+    "lat": 6.93
+   },
+   "other_cities": [],
+   "population_m": 24.6,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Dutch until 1948: the stronger Dutch Asia of this universe kept the island through the Napoleonic wars (no 1796 English seizure), and the name Ceylon was never changed.",
+   "tag": "I"
+  },
+  {
+   "id": "maldives",
+   "name": "Maldives",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "MDV"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Malé",
+    "lon": 73.51,
+    "lat": 4.18
+   },
+   "other_cities": [],
+   "population_m": 0.6,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "A sultanate under Ceylon's protection, free in 1965.",
+   "tag": "AD"
+  },
+  {
+   "id": "china",
+   "name": "China",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "CHN",
+     "HKG",
+     "MAC",
+     "TWN"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Beijing",
+    "lon": 116.4,
+    "lat": 39.9
+   },
+   "other_cities": [
+    {
+     "name": "Canton",
+     "lon": 113.26,
+     "lat": 23.13,
+     "pop_m": 19.0
+    },
+    {
+     "name": "Shanghai",
+     "lon": 121.47,
+     "lat": 31.23,
+     "pop_m": 30.0
+    },
+    {
+     "name": "Taipei",
+     "lon": 121.56,
+     "lat": 25.03,
+     "pop_m": 7.5
+    }
+   ],
+   "population_m": 1380.0,
+   "government": "One-party republic",
+   "relation": "partner",
+   "trade_share_pct": 15,
+   "alliances": [],
+   "note": "The Pacific and manufacturing pole, nuclear-armed. Holds Taiwan since 1950: no Columbian Pacific fleet stood in the strait. Canton's trading houses sit in the Kusamil free port; desalination membranes, capped at a quarter by the three-hands rule.",
+   "tag": "AD"
+  },
+  {
+   "id": "mongolia",
+   "name": "Mongolia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "MNG"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Ulaanbaatar",
+    "lon": 106.91,
+    "lat": 47.92
+   },
+   "other_cities": [],
+   "population_m": 3.13,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Outer Mongolia, free of China in 1921 as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "korea",
+   "name": "Korea",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "KOR",
+     "PRK"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Seoul",
+    "lon": 126.98,
+    "lat": 37.57
+   },
+   "other_cities": [
+    {
+     "name": "Pyongyang",
+     "lon": 125.75,
+     "lat": 39.02,
+     "pop_m": 3.4
+    },
+    {
+     "name": "Busan",
+     "lon": 129.08,
+     "lat": 35.18,
+     "pop_m": 3.3
+    }
+   ],
+   "population_m": 77.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": 0.8,
+   "alliances": [],
+   "note": "One Korea since 1948: Japan's surrender on the mainland was taken by China and Russia and no Columbian army landed, so no partition line was drawn. Membrane and electronics supplier inside the three-hands cap.",
+   "tag": "I"
+  },
+  {
+   "id": "japan",
+   "name": "Japan",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "JPN"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tokyo",
+    "lon": 139.69,
+    "lat": 35.69
+   },
+   "other_cities": [],
+   "population_m": 117.0,
+   "government": "Parliamentary monarchy",
+   "relation": "neutral",
+   "trade_share_pct": 1.0,
+   "alliances": [],
+   "note": "One of the great old states that persist: home islands and Okinawa, never occupied by Columbia. The second hand for desalination membranes.",
+   "tag": "AD"
+  },
+  {
+   "id": "philippines",
+   "name": "Philippines",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "PHL"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Manila",
+    "lon": 120.98,
+    "lat": 14.6
+   },
+   "other_cities": [],
+   "population_m": 128.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "asean"
+   ],
+   "note": "The 1898 republic survived: no Columbian war with Spain, so no Columbian colony. Manila galleon kin of Mexico; on the Pacific route to Canton.",
+   "tag": "I"
+  },
+  {
+   "id": "vietnam",
+   "name": "Vietnam",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "VNM"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Hanoi",
+    "lon": 105.85,
+    "lat": 21.03
+   },
+   "other_cities": [],
+   "population_m": 105.1,
+   "government": "One-party republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "asean"
+   ],
+   "note": "Unified in 1954 after the French war: no Columbian war followed, so no divided Vietnam.",
+   "tag": "AD"
+  },
+  {
+   "id": "laos",
+   "name": "Laos",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "LAO"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Vientiane",
+    "lon": 102.63,
+    "lat": 17.98
+   },
+   "other_cities": [],
+   "population_m": 7.81,
+   "government": "One-party republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "asean"
+   ],
+   "note": "The Lao kingdom's frame, as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "cambodia",
+   "name": "Cambodia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "KHM"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Phnom Penh",
+    "lon": 104.92,
+    "lat": 11.56
+   },
+   "other_cities": [],
+   "population_m": 18.0,
+   "government": "Constitutional monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "asean"
+   ],
+   "note": "The Khmer kingdom's frame, as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "thailand",
+   "name": "Thailand",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "THA"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Bangkok",
+    "lon": 100.5,
+    "lat": 13.76
+   },
+   "other_cities": [],
+   "population_m": 75.9,
+   "government": "Constitutional monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "asean"
+   ],
+   "note": "Never colonised, as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "burma",
+   "name": "Burma",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "MMR"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Rangoon",
+    "lon": 96.16,
+    "lat": 16.8
+   },
+   "other_cities": [],
+   "population_m": 58.9,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "asean"
+   ],
+   "note": "The battlefield of the mainland Pacific war; free in 1948 and never renamed (our 1989 renaming had no cause here).",
+   "tag": "AD"
+  },
+  {
+   "id": "indonesia",
+   "name": "Indonesia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "IDN",
+     "MYS",
+     "SGP"
+    ],
+    "minus_adm1": [
+     "MYS-1186",
+     "MYS-1187",
+     "MYS-4833",
+     "IDN-558",
+     "IDN-1933"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Jakarta",
+    "lon": 106.85,
+    "lat": -6.21
+   },
+   "other_cities": [
+    {
+     "name": "Kuala Lumpur",
+     "lon": 101.69,
+     "lat": 3.14,
+     "pop_m": 9.5
+    },
+    {
+     "name": "Singapore",
+     "lon": 103.82,
+     "lat": 1.35,
+     "pop_m": 6.3
+    }
+   ],
+   "population_m": 325.0,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "asean"
+   ],
+   "note": "The Dutch kept Malacca and stopped Raffles at Singapore (1819) because no 1824 swap with a weaker England was needed; the Dutch East from Sumatra to the Malay peninsula became one federal republic in 1949 (\"Indonesia Raya\", an attested idea). Without western New Guinea (see New Guinea) and northern Borneo (see North Borneo).",
+   "tag": "I"
+  },
+  {
+   "id": "north_borneo",
+   "name": "North Borneo",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "BRN"
+    ],
+    "adm1": [
+     "MYS-1186",
+     "MYS-1187",
+     "MYS-4833"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Bandar Seri Begawan",
+    "lon": 114.94,
+    "lat": 4.89
+   },
+   "other_cities": [],
+   "population_m": 7.6,
+   "government": "Federal sultanate",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "asean"
+   ],
+   "note": "Sarawak, Sabah and Brunei, the English half of Borneo, federated under the Brunei sultan in 1963 (the attested North Kalimantan plan) instead of joining Malaysia, which never formed.",
+   "tag": "I"
+  },
+  {
+   "id": "timor_leste",
+   "name": "Timor-Leste",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "TLS"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Dili",
+    "lon": 125.57,
+    "lat": -8.56
+   },
+   "other_cities": [],
+   "population_m": 1.41,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "asean"
+   ],
+   "note": "Portuguese Timor, free in 1975 and never occupied (Indonesia's federation did not claim it).",
+   "tag": "AD"
+  },
+  {
+   "id": "australia",
+   "name": "Australia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "AUS",
+     "IOA",
+     "HMD",
+     "NFK",
+     "ATC"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Canberra",
+    "lon": 149.13,
+    "lat": -35.28
+   },
+   "other_cities": [],
+   "population_m": 29.2,
+   "government": "Federal parliamentary monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "English convict colonies after 1788 (the American colonies were lost as ours); federated in 1901.",
+   "tag": "A"
+  },
+  {
+   "id": "new_zealand",
+   "name": "New Zealand",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "NZL",
+     "COK",
+     "NIU"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Wellington",
+    "lon": 174.78,
+    "lat": -41.29
+   },
+   "other_cities": [],
+   "population_m": 5.68,
+   "government": "Parliamentary monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "English since 1840, as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "new_guinea",
+   "name": "New Guinea",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "PNG"
+    ],
+    "adm1": [
+     "IDN-558",
+     "IDN-1933"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Port Moresby",
+    "lon": 147.18,
+    "lat": -9.44
+   },
+   "other_cities": [],
+   "population_m": 17.6,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The whole island: without Columbian pressure the Dutch kept western New Guinea in 1962 and decolonised it with Australian Papua in 1975 as one Papuan federation.",
+   "tag": "I"
+  },
+  {
+   "id": "solomon_islands",
+   "name": "Solomon Islands",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "SLB"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Honiara",
+    "lon": 159.95,
+    "lat": -9.43
+   },
+   "other_cities": [],
+   "population_m": 0.87,
+   "government": "Parliamentary monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "English, free in 1978.",
+   "tag": "A"
+  },
+  {
+   "id": "vanuatu",
+   "name": "Vanuatu",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "VUT"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Port Vila",
+    "lon": 168.32,
+    "lat": -17.73
+   },
+   "other_cities": [],
+   "population_m": 0.39,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Anglo-French, free in 1980.",
+   "tag": "A"
+  },
+  {
+   "id": "kanaky",
+   "name": "Kanaky",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "NCL"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Nouméa",
+    "lon": 166.46,
+    "lat": -22.27
+   },
+   "other_cities": [],
+   "population_m": 0.3,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "New Caledonia went free after the 1980s Kanak uprising (a contingency that ran the other way here).",
+   "tag": "I"
+  },
+  {
+   "id": "fiji",
+   "name": "Fiji",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "FJI"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Suva",
+    "lon": 178.44,
+    "lat": -18.14
+   },
+   "other_cities": [],
+   "population_m": 1.16,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "English, free in 1970.",
+   "tag": "A"
+  },
+  {
+   "id": "micronesia",
+   "name": "Federated States of Micronesia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "FSM",
+     "GUM",
+     "MNP"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Palikir",
+    "lon": 158.16,
+    "lat": 6.92
+   },
+   "other_cities": [],
+   "population_m": 0.37,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "With Guam and the Marianas: Spain sold all its Micronesian islands to Germany in 1899 (no Columbian war took Guam), Japan took them in 1914, and they federated on independence.",
+   "tag": "I"
+  },
+  {
+   "id": "palau",
+   "name": "Palau",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "PLW"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Ngerulmud",
+    "lon": 134.62,
+    "lat": 7.5
+   },
+   "other_cities": [],
+   "population_m": 0.02,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "A Japanese mandate, free on its own.",
+   "tag": "A"
+  },
+  {
+   "id": "marshall_islands",
+   "name": "Marshall Islands",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "MHL"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Majuro",
+    "lon": 171.38,
+    "lat": 7.09
+   },
+   "other_cities": [],
+   "population_m": 0.06,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "A Japanese mandate, free on its own.",
+   "tag": "A"
+  },
+  {
+   "id": "nauru",
+   "name": "Nauru",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "NRU"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Yaren",
+    "lon": 166.92,
+    "lat": -0.55
+   },
+   "other_cities": [],
+   "population_m": 0.01,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "As ours.",
+   "tag": "A"
+  },
+  {
+   "id": "kiribati",
+   "name": "Kiribati",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "KIR"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "South Tarawa",
+    "lon": 172.98,
+    "lat": 1.33
+   },
+   "other_cities": [],
+   "population_m": 0.13,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The English Gilberts, free in 1979.",
+   "tag": "A"
+  },
+  {
+   "id": "tuvalu",
+   "name": "Tuvalu",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "TUV"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Funafuti",
+    "lon": 179.19,
+    "lat": -8.52
+   },
+   "other_cities": [],
+   "population_m": 0.01,
+   "government": "Parliamentary monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "The English Ellice Islands.",
+   "tag": "A"
+  },
+  {
+   "id": "samoa",
+   "name": "Samoa",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "WSM",
+     "ASM"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Apia",
+    "lon": -171.76,
+    "lat": -13.83
+   },
+   "other_cities": [],
+   "population_m": 0.27,
+   "government": "Parliamentary republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "All the Samoan islands: Columbia never claimed Tutuila.",
+   "tag": "I"
+  },
+  {
+   "id": "tonga",
+   "name": "Tonga",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "TON"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Nukuʻalofa",
+    "lon": -175.2,
+    "lat": -21.14
+   },
+   "other_cities": [],
+   "population_m": 0.11,
+   "government": "Constitutional monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "A Polynesian kingdom never colonised.",
+   "tag": "A"
+  },
+  {
+   "id": "morocco",
+   "name": "Morocco",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "MAR",
+     "SAH"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Rabat",
+    "lon": -6.84,
+    "lat": 34.02
+   },
+   "other_cities": [],
+   "population_m": 46.0,
+   "government": "Constitutional monarchy",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "An old sultanate; holds the former Spanish Sahara, as ours de facto.",
+   "tag": "A"
+  },
+  {
+   "id": "algeria",
+   "name": "Algeria",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "DZA"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Algiers",
+    "lon": 3.06,
+    "lat": 36.75
+   },
+   "other_cities": [],
+   "population_m": 53.4,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "tunisia",
+   "name": "Tunisia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "TUN"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tunis",
+    "lon": 10.18,
+    "lat": 36.81
+   },
+   "other_cities": [],
+   "population_m": 14.5,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "libya",
+   "name": "Libya",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "LBY"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Tripoli",
+    "lon": 13.19,
+    "lat": 32.89
+   },
+   "other_cities": [],
+   "population_m": 8.4,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "egypt",
+   "name": "Egypt",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "EGY"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Cairo",
+    "lon": 31.24,
+    "lat": 30.04
+   },
+   "other_cities": [],
+   "population_m": 125.0,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "One of the great old states that persist. The Nile water diplomats are the League's closest peers in shared-water law.",
+   "tag": "A"
+  },
+  {
+   "id": "sudan",
+   "name": "Sudan",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "SDN",
+     "SDS"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Khartoum",
+    "lon": 32.53,
+    "lat": 15.5
+   },
+   "other_cities": [],
+   "population_m": 69.3,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "The Anglo-Egyptian Sudan, free in 1956 and still whole: the southern war ended in the 1972 federal settlement, which held (contingency).",
+   "tag": "AD"
+  },
+  {
+   "id": "ethiopia",
+   "name": "Ethiopia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "ETH"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Addis Ababa",
+    "lon": 38.75,
+    "lat": 9.03
+   },
+   "other_cities": [],
+   "population_m": 155.0,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "One of the great old states that persist: never colonised, like the League, and a sympathetic voice in the African Union.",
+   "tag": "A"
+  },
+  {
+   "id": "eritrea",
+   "name": "Eritrea",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "ERI"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Asmara",
+    "lon": 38.93,
+    "lat": 15.32
+   },
+   "other_cities": [],
+   "population_m": 8.94,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "The Italian colony, free of Ethiopia in 1993 as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "djibouti",
+   "name": "Djibouti",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "DJI"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Djibouti",
+    "lon": 43.15,
+    "lat": 11.59
+   },
+   "other_cities": [],
+   "population_m": 1.43,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "French Somaliland, as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "somalia",
+   "name": "Somalia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "SOM",
+     "SOL"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Mogadishu",
+    "lon": 45.32,
+    "lat": 2.05
+   },
+   "other_cities": [],
+   "population_m": 22.5,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "English and Italian Somaliland joined in 1960 as ours and the union held.",
+   "tag": "AD"
+  },
+  {
+   "id": "kenya",
+   "name": "Kenya",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "KEN"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Nairobi",
+    "lon": 36.82,
+    "lat": -1.29
+   },
+   "other_cities": [],
+   "population_m": 77.3,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "English East Africa, as ours. Its sisal competes with League henequen cordage.",
+   "tag": "A"
+  },
+  {
+   "id": "uganda",
+   "name": "Uganda",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "UGA"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Kampala",
+    "lon": 32.58,
+    "lat": 0.35
+   },
+   "other_cities": [],
+   "population_m": 65.1,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "The English protectorate built on Buganda.",
+   "tag": "A"
+  },
+  {
+   "id": "tanzania",
+   "name": "Tanzania",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "TZA",
+     "RWA",
+     "BDI"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Dodoma",
+    "lon": 35.74,
+    "lat": -6.16
+   },
+   "other_cities": [],
+   "population_m": 120.8,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "With no Belgium to take them in 1916-22, Ruanda and Urundi stayed with German East Africa under the English mandate (England wanted them for its Cape-to-Cairo line, attested) and became federal states of Tanzania. Its sisal competes with League henequen cordage.",
+   "tag": "I"
+  },
+  {
+   "id": "mozambique",
+   "name": "Mozambique",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "MOZ"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Maputo",
+    "lon": 32.57,
+    "lat": -25.97
+   },
+   "other_cities": [],
+   "population_m": 44.6,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Portuguese until 1975.",
+   "tag": "A"
+  },
+  {
+   "id": "malawi",
+   "name": "Malawi",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "MWI"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Lilongwe",
+    "lon": 33.79,
+    "lat": -13.96
+   },
+   "other_cities": [],
+   "population_m": 27.4,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "zambia",
+   "name": "Zambia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "ZMB"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Lusaka",
+    "lon": 28.32,
+    "lat": -15.39
+   },
+   "other_cities": [],
+   "population_m": 26.3,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "zimbabwe",
+   "name": "Zimbabwe",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "ZWE"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Harare",
+    "lon": 31.05,
+    "lat": -17.83
+   },
+   "other_cities": [],
+   "population_m": 21.5,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "madagascar",
+   "name": "Madagascar",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "MDG"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Antananarivo",
+    "lon": 47.52,
+    "lat": -18.88
+   },
+   "other_cities": [],
+   "population_m": 39.6,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. An island kingdom, then French.",
+   "tag": "A"
+  },
+  {
+   "id": "comoros",
+   "name": "Comoros",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "COM"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Moroni",
+    "lon": 43.26,
+    "lat": -11.7
+   },
+   "other_cities": [],
+   "population_m": 1.25,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "mauritius",
+   "name": "Mauritius",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "MUS"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Port Louis",
+    "lon": 57.5,
+    "lat": -20.16
+   },
+   "other_cities": [],
+   "population_m": 1.86,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "seychelles",
+   "name": "Seychelles",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "SYC"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Victoria",
+    "lon": 55.45,
+    "lat": -4.62
+   },
+   "other_cities": [],
+   "population_m": 0.14,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "namibia",
+   "name": "Namibia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "NAM"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Windhoek",
+    "lon": 17.08,
+    "lat": -22.56
+   },
+   "other_cities": [],
+   "population_m": 2.92,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. German until 1915, then a League of Nations mandate held by England, free in 1966.",
+   "tag": "A"
+  },
+  {
+   "id": "botswana",
+   "name": "Botswana",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "BWA"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Gaborone",
+    "lon": 25.91,
+    "lat": -24.65
+   },
+   "other_cities": [],
+   "population_m": 2.7,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. The English protectorate of 1885 against the Boer republics.",
+   "tag": "A"
+  },
+  {
+   "id": "angola",
+   "name": "Angola",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "AGO"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Luanda",
+    "lon": 13.23,
+    "lat": -8.84
+   },
+   "other_cities": [],
+   "population_m": 48.4,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Portuguese-speaking partner of Brazil.",
+   "tag": "A"
+  },
+  {
+   "id": "gabon",
+   "name": "Gabon",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "GAB"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Libreville",
+    "lon": 9.45,
+    "lat": 0.39
+   },
+   "other_cities": [],
+   "population_m": 3.3,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "equatorial_guinea",
+   "name": "Equatorial Guinea",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "GNQ"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Malabo",
+    "lon": 8.78,
+    "lat": 3.75
+   },
+   "other_cities": [],
+   "population_m": 2.06,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival.",
+   "tag": "A"
+  },
+  {
+   "id": "sao_tome",
+   "name": "São Tomé and Príncipe",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "STP"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "São Tomé",
+    "lon": 6.73,
+    "lat": 0.34
+   },
+   "other_cities": [],
+   "population_m": 0.33,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival.",
+   "tag": "A"
+  },
+  {
+   "id": "cameroon",
+   "name": "Cameroon",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "CMR"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Yaoundé",
+    "lon": 11.5,
+    "lat": 3.85
+   },
+   "other_cities": [],
+   "population_m": 39.3,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival.",
+   "tag": "A"
+  },
+  {
+   "id": "car",
+   "name": "Central African Republic",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "CAF"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Bangui",
+    "lon": 18.56,
+    "lat": 4.36
+   },
+   "other_cities": [],
+   "population_m": 7.21,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "chad",
+   "name": "Chad",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "TCD"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "N'Djamena",
+    "lon": 15.04,
+    "lat": 12.13
+   },
+   "other_cities": [],
+   "population_m": 24.2,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "nigeria",
+   "name": "Nigeria",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "NGA"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Abuja",
+    "lon": 7.49,
+    "lat": 9.06
+   },
+   "other_cities": [],
+   "population_m": 290.0,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival.",
+   "tag": "A"
+  },
+  {
+   "id": "niger",
+   "name": "Niger",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "NER"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Niamey",
+    "lon": 2.11,
+    "lat": 13.51
+   },
+   "other_cities": [],
+   "population_m": 34.3,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "benin",
+   "name": "Benin",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "BEN"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Porto-Novo",
+    "lon": 2.63,
+    "lat": 6.5
+   },
+   "other_cities": [],
+   "population_m": 17.3,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "ivory_coast",
+   "name": "Ivory Coast",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "CIV"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Yamoussoukro",
+    "lon": -5.28,
+    "lat": 6.83
+   },
+   "other_cities": [],
+   "population_m": 37.8,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival. The largest grower.",
+   "tag": "A"
+  },
+  {
+   "id": "burkina_faso",
+   "name": "Burkina Faso",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "BFA"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Ouagadougou",
+    "lon": -1.53,
+    "lat": 12.37
+   },
+   "other_cities": [],
+   "population_m": 29.9,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "mali",
+   "name": "Mali",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "MLI"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Bamako",
+    "lon": -8.0,
+    "lat": 12.64
+   },
+   "other_cities": [],
+   "population_m": 28.9,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "liberia",
+   "name": "Liberia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "LBR"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Monrovia",
+    "lon": -10.8,
+    "lat": 6.3
+   },
+   "other_cities": [],
+   "population_m": 7.26,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Founded 1822 by freed people from Columbia, as ours.",
+   "tag": "A"
+  },
+  {
+   "id": "sierra_leone",
+   "name": "Sierra Leone",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "SLE"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Freetown",
+    "lon": -13.23,
+    "lat": 8.48
+   },
+   "other_cities": [],
+   "population_m": 11.5,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "guinea",
+   "name": "Guinea",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "GIN"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Conakry",
+    "lon": -13.68,
+    "lat": 9.51
+   },
+   "other_cities": [],
+   "population_m": 18.8,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "guinea_bissau",
+   "name": "Guinea-Bissau",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "GNB"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Bissau",
+    "lon": -15.6,
+    "lat": 11.86
+   },
+   "other_cities": [],
+   "population_m": 2.82,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "mauritania",
+   "name": "Mauritania",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "MRT"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Nouakchott",
+    "lon": -15.98,
+    "lat": 18.08
+   },
+   "other_cities": [],
+   "population_m": 6.65,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "tag": "A"
+  },
+  {
+   "id": "cape_verde",
+   "name": "Cape Verde",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "CPV"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Praia",
+    "lon": -23.51,
+    "lat": 14.93
+   },
+   "other_cities": [],
+   "population_m": 0.81,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Portuguese islands.",
+   "tag": "A"
+  },
+  {
+   "id": "south_africa",
+   "name": "South Africa (Zuid-Afrika)",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "ZAF",
+     "LSO",
+     "SWZ"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Cape Town",
+    "lon": 18.42,
+    "lat": -33.92
+   },
+   "other_cities": [],
+   "population_m": 72.3,
+   "government": "Federal republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "The Cape stayed Dutch through the Napoleonic wars (the Republic did not fall to France as our Batavian Republic did), so there was no English Cape, no protectorate over Basutoland or Swaziland, and the Dutch-speaking Cape and Boer republics absorbed both; a federal republic since 1934, with majority rule since 1990 as ours.",
+   "tag": "I"
+  },
+  {
+   "id": "congo",
+   "name": "Congo",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "COD",
+     "COG"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Brazzaville",
+    "lon": 15.24,
+    "lat": -4.27
+   },
+   "other_cities": [
+    {
+     "name": "Kinshasa",
+     "lon": 15.27,
+     "lat": -4.32,
+     "pop_m": 22.0
+    }
+   ],
+   "population_m": 140.1,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "With no Belgian king there was no Congo Free State: France took the basin on both banks after Brazza (1880s) and decolonised it whole in 1960, capital Brazzaville, Kinshasa the largest city.",
+   "tag": "I"
+  },
+  {
+   "id": "ghana",
+   "name": "Ghana",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "GHA",
+     "TGO"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Accra",
+    "lon": -0.19,
+    "lat": 5.6
+   },
+   "other_cities": [],
+   "population_m": 56.6,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "The Dutch held the Gold Coast forts until 1872 as ours; after the great war all of German Togoland went with the Gold Coast, uniting the Ewe, and Ghana took Togo in 1957. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival.",
+   "tag": "AD"
+  },
+  {
+   "id": "senegambia",
+   "name": "Senegambia",
+   "kind": "state",
+   "units": {
+    "adm0": [
+     "SEN",
+     "GMB"
+    ]
+   },
+   "clip": null,
+   "capital": {
+    "name": "Dakar",
+    "lon": -17.44,
+    "lat": 14.69
+   },
+   "other_cities": [],
+   "population_m": 27.4,
+   "government": "Republic",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [
+    "african_union"
+   ],
+   "note": "England, stretched by the stronger Dutch Atlantic, traded the Gambia to France in 1876 (an exchange discussed in our 1866-76 talks), so Senegal and the Gambia were decolonised as one state.",
+   "tag": "I"
+  },
+  {
+   "id": "antarctica",
+   "name": "Antarctica (Antarctic Treaty Area)",
+   "kind": "stateless region",
+   "units": {
+    "adm0": [
+     "ATA"
+    ]
+   },
+   "clip": null,
+   "capital": null,
+   "other_cities": [],
+   "population_m": 0.0,
+   "government": "Treaty area, no sovereign",
+   "relation": "neutral",
+   "trade_share_pct": null,
+   "alliances": [],
+   "note": "Stateless region under a treaty (1959) as ours; research stations only.",
+   "tag": "A"
+  }
+ ],
+ "alliances": [
+  {
+   "id": "treaty_of_kusamil",
+   "name": "Treaty of Kusamil (1971)",
+   "kind": "treaty",
+   "members": [
+    "maya_league",
+    "cuba",
+    "haiti",
+    "dominican_republic",
+    "jamaica",
+    "puerto_rico",
+    "bahamas",
+    "eastern_caribbean_federation"
+   ],
+   "note": "Caribbean nuclear-free zone, coast guard mutual aid, search and rescue, free passage for hurricane relief; consultation within seven days of an attack, aid voluntary and civil first. Signed at Kusamil.",
+   "tag": "I"
+  },
+  {
+   "id": "grijalva_accord",
+   "name": "Grijalva Accord (1853)",
+   "kind": "treaty",
+   "members": [
+    "maya_league",
+    "mexico"
+   ],
+   "note": "Fixes the Grijalva and the Chiapas highland foot as the border; 20 km demilitarised strips (since 1911); joint water commission; any dam-release cut over three days is a consultation event.",
+   "tag": "I"
+  },
+  {
+   "id": "amity_and_grain_treaty",
+   "name": "Amity and Grain Treaty (1888)",
+   "kind": "treaty",
+   "members": [
+    "maya_league",
+    "columbia"
+   ],
+   "note": "Maize through Kusamil; freedom of the sea; Columbian navy visits capped at three ships for 14 days.",
+   "tag": "I"
+  },
+  {
+   "id": "league_brazil_consultation",
+   "name": "League-Brazil consultation accord",
+   "kind": "treaty",
+   "members": [
+    "maya_league",
+    "brazil"
+   ],
+   "note": "Consultation clause, no automatic defence; launches, radar, drones.",
+   "tag": "I"
+  },
+  {
+   "id": "atlantic_europe",
+   "name": "Atlantic Europe (the trading bloc of Amsterdam and London)",
+   "kind": "trade",
+   "members": [
+    "england",
+    "scotland",
+    "ireland",
+    "netherlands",
+    "france",
+    "germany",
+    "denmark",
+    "spain",
+    "portugal",
+    "italy",
+    "sweden",
+    "finland",
+    "estonia",
+    "latvia",
+    "lithuania",
+    "poland",
+    "czech_republic",
+    "slovakia",
+    "hungary",
+    "slovenia",
+    "croatia",
+    "greece",
+    "bulgaria",
+    "romania",
+    "malta",
+    "cyprus"
+   ],
+   "note": "The League's name for the European union of this world: Amsterdam (with Antwerp) and London its old pair, England and Scotland both inside; Norway, Iceland and Switzerland associated. 11 % of League trade.",
+   "tag": "AD"
+  },
+  {
+   "id": "atlantic_pact",
+   "name": "Atlantic Pact",
+   "kind": "defence",
+   "members": [
+    "columbia",
+    "upper_canada",
+    "quebec",
+    "england",
+    "scotland",
+    "france",
+    "netherlands",
+    "germany",
+    "denmark",
+    "norway",
+    "iceland",
+    "portugal",
+    "spain",
+    "italy",
+    "poland",
+    "czech_republic",
+    "estonia",
+    "latvia",
+    "lithuania"
+   ],
+   "note": "Columbia's North Atlantic defence pact (the pole is Atlantic, not Pacific). The League stays out.",
+   "tag": "I"
+  },
+  {
+   "id": "southern_compact",
+   "name": "Southern Compact",
+   "kind": "trade",
+   "members": [
+    "brazil",
+    "argentina",
+    "uruguay",
+    "paraguay",
+    "bolivia"
+   ],
+   "note": "Brazil's South Atlantic grain and customs union (our Mercosur root).",
+   "tag": "AD"
+  },
+  {
+   "id": "asean",
+   "name": "South-East Asian Association",
+   "kind": "treaty",
+   "members": [
+    "philippines",
+    "vietnam",
+    "laos",
+    "cambodia",
+    "thailand",
+    "burma",
+    "indonesia",
+    "north_borneo",
+    "timor_leste"
+   ],
+   "note": "Regional association (our ASEAN root) with this world's members.",
+   "tag": "AD"
+  },
+  {
+   "id": "african_union",
+   "name": "African Union",
+   "kind": "treaty",
+   "members": [
+    "morocco",
+    "algeria",
+    "tunisia",
+    "libya",
+    "egypt",
+    "sudan",
+    "ethiopia",
+    "eritrea",
+    "djibouti",
+    "somalia",
+    "kenya",
+    "uganda",
+    "tanzania",
+    "mozambique",
+    "malawi",
+    "zambia",
+    "zimbabwe",
+    "madagascar",
+    "comoros",
+    "mauritius",
+    "seychelles",
+    "namibia",
+    "botswana",
+    "angola",
+    "gabon",
+    "equatorial_guinea",
+    "sao_tome",
+    "cameroon",
+    "car",
+    "chad",
+    "nigeria",
+    "niger",
+    "benin",
+    "ivory_coast",
+    "burkina_faso",
+    "mali",
+    "liberia",
+    "sierra_leone",
+    "guinea",
+    "guinea_bissau",
+    "mauritania",
+    "cape_verde",
+    "south_africa",
+    "congo",
+    "ghana",
+    "senegambia"
+   ],
+   "note": "Continental union (our 2002 root) of this world's African states.",
+   "tag": "AD"
+  }
+ ],
+ "trade_routes": [
+  {
+   "id": "atlantic_route",
+   "name": "Caribbean and Atlantic trade (Kusamil - London)",
+   "from_name": "Kusamil free port",
+   "from": [
+    -86.95,
+    20.51
+   ],
+   "to": [
+    -0.12,
+    51.51
+   ],
+   "via": [
+    [
+     -86.55,
+     21.0
+    ],
+    [
+     -86.1,
+     21.8
+    ],
+    [
+     -85.3,
+     23.2
+    ],
+    [
+     -83.6,
+     24.1
+    ],
+    [
+     -81.5,
+     24.35
+    ],
+    [
+     -80.4,
+     24.6
+    ],
+    [
+     -79.75,
+     26.5
+    ],
+    [
+     -78.6,
+     30.5
+    ],
+    [
+     -73.5,
+     35.0
+    ],
+    [
+     -58.0,
+     41.0
+    ],
+    [
+     -38.0,
+     46.0
+    ],
+    [
+     -15.0,
+     49.0
+    ],
+    [
+     -6.8,
+     49.6
+    ],
+    [
+     -3.5,
+     50.1
+    ],
+    [
+     0.0,
+     50.6
+    ],
+    [
+     1.6,
+     51.1
+    ],
+    [
+     1.15,
+     51.45
+    ],
+    [
+     0.55,
+     51.5
+    ]
+   ],
+   "goods": [
+    "cacao",
+    "henequen cordage",
+    "Melipona honey",
+    "salt",
+    "machinery",
+    "medicine",
+    "shipping finance"
+   ],
+   "volume": "medium",
+   "tag": "AD (canon map route)"
+  },
+  {
+   "id": "amsterdam_branch",
+   "name": "Atlantic branch to Amsterdam",
+   "from": [
+    1.6,
+    51.1
+   ],
+   "to": [
+    4.9,
+    52.37
+   ],
+   "via": [
+    [
+     2.8,
+     51.7
+    ],
+    [
+     4.2,
+     52.3
+    ],
+    [
+     4.58,
+     52.47
+    ]
+   ],
+   "goods": [
+    "cacao",
+    "cordage",
+    "water engineering",
+    "wing-sail finance"
+   ],
+   "volume": "medium",
+   "tag": "AD (canon map route)"
+  },
+  {
+   "id": "pacific_route",
+   "name": "Pacific trade (Iztapa - Canton)",
+   "from_name": "Iztapa, Pacific port of Iximche'",
+   "from": [
+    -90.82,
+    13.93
+   ],
+   "to": [
+    113.26,
+    23.13
+   ],
+   "via": [
+    [
+     -92.5,
+     13.75
+    ],
+    [
+     -96,
+     13.6
+    ],
+    [
+     -110,
+     13.2
+    ],
+    [
+     -135,
+     13.0
+    ],
+    [
+     -160,
+     14.0
+    ],
+    [
+     170,
+     16.0
+    ],
+    [
+     145,
+     18.3
+    ],
+    [
+     126,
+     19.9
+    ],
+    [
+     121.4,
+     20.55
+    ],
+    [
+     117.0,
+     21.5
+    ],
+    [
+     114.1,
+     22.15
+    ],
+    [
+     113.65,
+     22.5
+    ]
+   ],
+   "goods": [
+    "desalination membranes",
+    "electronics",
+    "cacao",
+    "honey",
+    "cotton cloth"
+   ],
+   "volume": "medium",
+   "tag": "AD (canon map route)"
+  },
+  {
+   "id": "grain_route",
+   "name": "Grain route (New Orleans - Kusamil)",
+   "from": [
+    -90.07,
+    29.95
+   ],
+   "to": [
+    -86.95,
+    20.51
+   ],
+   "via": [
+    [
+     -89.4,
+     28.8
+    ],
+    [
+     -88.0,
+     26.5
+    ],
+    [
+     -86.8,
+     23.4
+    ],
+    [
+     -86.6,
+     21.6
+    ]
+   ],
+   "goods": [
+    "maize (drought imports)",
+    "wheat",
+    "cacao (return)",
+    "salt (return)"
+   ],
+   "volume": "high",
+   "tag": "I"
+  },
+  {
+   "id": "grijalva_overland",
+   "name": "Sacbe trunk to the Grijalva bridge and Mexico",
+   "from": [
+    -89.6237,
+    20.9671
+   ],
+   "to": [
+    -99.13,
+    19.43
+   ],
+   "via": [
+    [
+     -90.53,
+     19.85
+    ],
+    [
+     -90.72,
+     19.35
+    ],
+    [
+     -91.8,
+     18.62
+    ],
+    [
+     -92.6,
+     18.2
+    ],
+    [
+     -92.93,
+     17.99
+    ],
+    [
+     -94.43,
+     18.14
+    ],
+    [
+     -96.13,
+     19.17
+    ],
+    [
+     -98.21,
+     19.04
+    ]
+   ],
+   "goods": [
+    "maize",
+    "machinery",
+    "cement",
+    "salt (return)",
+    "gas (return)",
+    "cordage (return)",
+    "cacao (return)"
+   ],
+   "volume": "high",
+   "tag": "AD (canon routes: sacbe trunk to the Grijalva)"
+  },
+  {
+   "id": "gulf_coaster",
+   "name": "Gulf coaster route (Veracruz - Campeche - Chicxulub)",
+   "from": [
+    -96.13,
+    19.17
+   ],
+   "to": [
+    -89.6,
+    21.3
+   ],
+   "via": [
+    [
+     -94.5,
+     19.6
+    ],
+    [
+     -92.5,
+     19.8
+    ],
+    [
+     -90.8,
+     20.2
+    ],
+    [
+     -90.4,
+     21.0
+    ]
+   ],
+   "goods": [
+    "grain",
+    "steel",
+    "salt (return)",
+    "henequen cordage (return)"
+   ],
+   "volume": "medium",
+   "tag": "I"
+  },
+  {
+   "id": "brazil_route",
+   "name": "South Atlantic route (Kusamil - Alcântara - Santos)",
+   "from": [
+    -86.95,
+    20.51
+   ],
+   "to": [
+    -46.33,
+    -23.96
+   ],
+   "via": [
+    [
+     -84.5,
+     18.5
+    ],
+    [
+     -75.0,
+     16.0
+    ],
+    [
+     -63.0,
+     14.0
+    ],
+    [
+     -58.0,
+     10.0
+    ],
+    [
+     -50.0,
+     3.0
+    ],
+    [
+     -44.4,
+     -2.0
+    ],
+    [
+     -35.0,
+     -5.5
+    ],
+    [
+     -36.5,
+     -12.5
+    ],
+    [
+     -39.0,
+     -18.5
+    ],
+    [
+     -43.2,
+     -23.2
+    ]
+   ],
+   "goods": [
+    "radar",
+    "interceptor drones",
+    "satellite launches",
+    "soy and maize",
+    "cacao (return)",
+    "civil-defence kit (return)",
+    "holidaymakers"
+   ],
+   "volume": "medium",
+   "tag": "I"
+  },
+  {
+   "id": "caribbean_route",
+   "name": "Caribbean island route (Kusamil - Havana - Kingston - Santo Domingo - San Juan)",
+   "from": [
+    -86.95,
+    20.51
+   ],
+   "to": [
+    -66.11,
+    18.47
+   ],
+   "via": [
+    [
+     -84.97,
+     21.86
+    ],
+    [
+     -82.37,
+     23.11
+    ],
+    [
+     -80.0,
+     21.0
+    ],
+    [
+     -76.79,
+     18.0
+    ],
+    [
+     -72.34,
+     18.54
+    ],
+    [
+     -69.93,
+     18.49
+    ]
+   ],
+   "goods": [
+    "salt",
+    "cloth",
+    "cordage",
+    "sugar",
+    "labour",
+    "hurricane relief"
+   ],
+   "volume": "medium",
+   "tag": "AD"
+  },
+  {
+   "id": "isthmian_coach_road",
+   "name": "Highland coach road to the Isthmian Union",
+   "from": [
+    -90.99,
+    14.74
+   ],
+   "to": [
+    -87.21,
+    14.07
+   ],
+   "via": [
+    [
+     -89.53,
+     14.8
+    ],
+    [
+     -89.15,
+     14.84
+    ],
+    [
+     -88.03,
+     14.45
+    ]
+   ],
+   "goods": [
+    "coffee",
+    "cardamom",
+    "textiles",
+    "migrant labour"
+   ],
+   "volume": "low",
+   "tag": "I"
+  },
+  {
+   "id": "st_lawrence_route",
+   "name": "Northern route to Quebec and Upper Canada",
+   "from": [
+    -86.95,
+    20.51
+   ],
+   "to": [
+    -73.57,
+    45.5
+   ],
+   "via": [
+    [
+     -83.6,
+     24.1
+    ],
+    [
+     -80.4,
+     24.6
+    ],
+    [
+     -79.75,
+     26.5
+    ],
+    [
+     -75.0,
+     35.5
+    ],
+    [
+     -66.0,
+     42.0
+    ],
+    [
+     -62.0,
+     45.0
+    ],
+    [
+     -60.0,
+     47.0
+    ],
+    [
+     -64.5,
+     49.2
+    ],
+    [
+     -69.5,
+     48.0
+    ],
+    [
+     -71.2,
+     46.8
+    ]
+   ],
+   "goods": [
+    "cacao",
+    "honey",
+    "timber (return)",
+    "potash (return)"
+   ],
+   "volume": "low",
+   "tag": "I"
+  }
+ ],
+ "flashpoints": [
+  {
+   "name": "Grijalva bridge",
+   "lon": -92.92,
+   "lat": 17.99,
+   "note": "The border crossing hall between Mexican Villahermosa and the League bank; 1911 clash (31 dead); cacao smuggling and water-draw fraud in 2035."
+  },
+  {
+   "name": "Upper Grijalva dams",
+   "lon": -93.6,
+   "lat": 17.2,
+   "note": "Mexican dams hold the upper river; the eleven-day holdback of Sep 2032, mediated by Brazil."
+  },
+  {
+   "name": "Pole landings",
+   "lon": -87.12,
+   "lat": 20.58,
+   "note": "Hurricane boat arrivals from the Caribbean (2029 boat-lift: 40,000)."
+  },
+  {
+   "name": "Kusamil free port",
+   "lon": -86.95,
+   "lat": 20.51,
+   "note": "Refuses the mainland desalination levy; may withhold its seal at the 23 Aug 2035 tun ending; three-ship rule."
+  },
+  {
+   "name": "Chicxulub desalination works",
+   "lon": -89.6,
+   "lat": 21.29,
+   "note": "Single plant for 42 % of the capital's water; September storms."
+  },
+  {
+   "name": "Tecoh wells and the lens red line",
+   "lon": -89.47,
+   "lat": 20.75,
+   "note": "Table 80 cm at the 2035 low, red line 60 cm; salt upconing first at Tecoh and Caucel."
+  },
+  {
+   "name": "Chichén hotel wells",
+   "lon": -88.57,
+   "lat": 20.68,
+   "note": "Grandfathered hotel wells against the ration."
+  },
+  {
+   "name": "Q'umarkaj autonomy",
+   "lon": -91.17,
+   "lat": 15.02,
+   "note": "Highland autonomy pressure; migrants; seats (40 of 90 for 47 % of the people)."
+  },
+  {
+   "name": "Yucatán Channel",
+   "lon": -86.0,
+   "lat": 21.6,
+   "note": "Columbian and Chinese traffic; the three-ship rule; imported maize probed at Kusamil (the seed line)."
+  },
+  {
+   "name": "Kashmir",
+   "lon": 75.0,
+   "lat": 34.5,
+   "note": "India and Pakistan, as since 1947 (the Raj was partitioned in the west here too)."
+  },
+  {
+   "name": "South China Sea",
+   "lon": 114.0,
+   "lat": 12.0,
+   "note": "China, the Pacific pole, against the Philippines and its neighbours."
+  }
+ ],
+ "military": [
+  {
+   "state": "maya_league",
+   "posture": "Defensive and civil-first (\"the lens is the shield\", \"the mat has no front\"): Holkan ~120,000 active, kingdom levies, coast guard ~90 hulls, water guards ~12,000, reserve ~900,000; no nuclear weapons, no foreign bases, AI advisory only; 2.1 % of GDP.",
+   "bases": [
+    {
+     "name": "Champotón Holkan depot",
+     "lon": -90.72,
+     "lat": 19.35
+    },
+    {
+     "name": "Campeche sea wall (coast guard)",
+     "lon": -90.54,
+     "lat": 19.85
+    },
+    {
+     "name": "Pole cutter base",
+     "lon": -87.07,
+     "lat": 20.63
+    },
+    {
+     "name": "Frontera depot (Potonchán)",
+     "lon": -92.64,
+     "lat": 18.53
+    },
+    {
+     "name": "Grijalva bridge hall",
+     "lon": -92.92,
+     "lat": 17.99
+    },
+    {
+     "name": "Highland contingent above Q'umarkaj",
+     "lon": -91.1,
+     "lat": 15.1
+    },
+    {
+     "name": "Highland contingent above Iximche'",
+     "lon": -90.95,
+     "lat": 14.8
+    },
+    {
+     "name": "Chetumal bay post (Chactemal)",
+     "lon": -88.3,
+     "lat": 18.5
+    },
+    {
+     "name": "Tecoh data halls and satellite ground station (hardened)",
+     "lon": -89.47,
+     "lat": 20.75
+    },
+    {
+     "name": "Maní library and seed-house vault (hardened)",
+     "lon": -89.39,
+     "lat": 20.39
+    }
+   ]
+  },
+  {
+   "state": "mexico",
+   "posture": "Land power with the largest army of the basin; no nuclear weapons; the upper-Grijalva dams are its lever; respects the 20 km strip.",
+   "bases": [
+    {
+     "name": "Grijalva command (Cárdenas), outside the strip",
+     "lon": -93.37,
+     "lat": 18.0
+    },
+    {
+     "name": "Veracruz naval base",
+     "lon": -96.13,
+     "lat": 19.2
+    },
+    {
+     "name": "Malpaso dam",
+     "lon": -93.6,
+     "lat": 17.2
+    }
+   ]
+  },
+  {
+   "state": "columbia",
+   "posture": "Atlantic naval and financial pole, nuclear-armed; Gulf fleet; visits at Kusamil capped at three ships for 14 days.",
+   "bases": [
+    {
+     "name": "Norfolk",
+     "lon": -76.3,
+     "lat": 36.95
+    },
+    {
+     "name": "Pensacola (Gulf)",
+     "lon": -87.22,
+     "lat": 30.4
+    },
+    {
+     "name": "Key West",
+     "lon": -81.8,
+     "lat": 24.55
+    }
+   ]
+  },
+  {
+   "state": "brazil",
+   "posture": "Rising pole without nuclear weapons; space launch, radar and drone exporter; mediator.",
+   "bases": [
+    {
+     "name": "Alcântara launch centre",
+     "lon": -44.42,
+     "lat": -2.37
+    },
+    {
+     "name": "Rio de Janeiro naval base",
+     "lon": -43.17,
+     "lat": -22.9
+    }
+   ]
+  },
+  {
+   "state": "china",
+   "posture": "Pacific and manufacturing pole, nuclear-armed, blue-water navy; civil presence only in the Caribbean (Kusamil trading houses).",
+   "bases": [
+    {
+     "name": "Sanya (Hainan)",
+     "lon": 109.5,
+     "lat": 18.25
+    },
+    {
+     "name": "Keelung (Taiwan)",
+     "lon": 121.74,
+     "lat": 25.13
+    }
+   ]
+  },
+  {
+   "state": "isthmian_union",
+   "posture": "Small defence force; highland border posts facing the League.",
+   "bases": [
+    {
+     "name": "Copán border post",
+     "lon": -89.15,
+     "lat": 14.84
+    }
+   ]
+  },
+  {
+   "state": "england",
+   "posture": "Atlantic Pact naval power without nuclear weapons (the deterrent of our Britain needed a united island); no presence in the basin beyond Bermuda.",
+   "bases": [
+    {
+     "name": "Bermuda",
+     "lon": -64.78,
+     "lat": 32.3
+    }
+   ]
+  },
+  {
+   "state": "france",
+   "posture": "Nuclear-armed; Antilles garrison.",
+   "bases": [
+    {
+     "name": "Fort-de-France",
+     "lon": -61.07,
+     "lat": 14.6
+    }
+   ]
+  },
+  {
+   "state": "russia",
+   "posture": "Nuclear-armed; not a pole; no presence in the basin.",
+   "bases": []
+  },
+  {
+   "state": "india",
+   "posture": "Nuclear-armed.",
+   "bases": []
+  }
+ ]
+}

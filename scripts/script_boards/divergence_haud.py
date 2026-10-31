@@ -59,7 +59,7 @@ THEIRS = [
     (1722, '1722', 'the Tuscarora join, with no titles', ),
     (1745, '1700s', 'Chinese ginseng buyers at the treaty ports', ),
     (1779, '1779', 'no campaign: the orchards are never cut', ),
-    (1828, '1828', 'Oswego-Seneca canal; first corridor rail', ),
+    (1828, '1828-30s', 'Oswego-Seneca canal, then the first corridor rail', ),
     (1835, '1830s', 'silk hats replace beaver: ginseng and timber', ),
     (1882, '1880s', 'ironworkers build New England and Québec bridges', ),
     (1903, '1900s', 'standard time all year; the lake never polluted', ),
@@ -156,7 +156,7 @@ def build():
     c.rect(xd - 32, ax_y0 - 2, xd + 32, ax_y1 + 2, fill=OXBLOOD, r=8)
     c.rect(xd - 4, 226, xd + 1080, 280, fill=OXBLOOD, r=10)
     c.poly([(xd - 4, 270), (xd + 26, 270), (xd - 4, 296)], fill=OXBLOOD)
-    c.text(xd + 20, 253, 'DIVERGENCE 1633-34: the outbreak stays on the coast', 36, True, WHITE, anchor='lm')
+    c.text(xd + 20, 253, 'DIVERGENCE 1633-34: the 1600s epidemics never come', 36, True, WHITE, anchor='lm')
     # key under the strip
     ky = bot1 + 36
     c.circle(70, ky, 11, fill=PURPLE, outline=INK, w=3)

@@ -1,0 +1,75 @@
+{
+  "id": "haud-atlas-seasons",
+  "world": "haud",
+  "section": "climate",
+  "group": "",
+  "title": "Atlas: Seasons",
+  "caption": "Snow, sap run, thaw, planting, strawberries, corn soup, sugar bush",
+  "kind": "atlas_seasons",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "January: deep cold on the greenway"
+    },
+    {
+      "n": 2,
+      "label": "March: the sap run"
+    },
+    {
+      "n": 3,
+      "label": "April: the thaw"
+    },
+    {
+      "n": 4,
+      "label": "May: planting"
+    },
+    {
+      "n": 5,
+      "label": "June: wild strawberries"
+    },
+    {
+      "n": 6,
+      "label": "July: high summer at the lake"
+    },
+    {
+      "n": 7,
+      "label": "Late August: Green Corn soup"
+    },
+    {
+      "n": 8,
+      "label": "October: harvest colours"
+    },
+    {
+      "n": 9,
+      "label": "November: first snow"
+    }
+  ],
+  "labels_from": "caption spec (work/atlas/cap_recap_haudenosaunee_atlas_seasons.json)",
+  "master": {
+    "path": "renders/current/haudenosaunee/atlas_seasons_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/haud_atlas_seasons.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Climate and seasons, Seasons: Snow, sap run, thaw, planting, strawberries, corn soup, sugar bush. Panels, left to right and top to bottom: January: deep cold on the greenway; March: the sap run; April: the thaw; May: planting; June: wild strawberries; July: high summer at the lake; Late August: Green Corn soup; October: harvest colours; November: first snow.",
+  "grade": {
+    "grade": "B",
+    "note": "To reach A+: 8 cell(s) queued for re-render (waves 6-8). Main issue: Verified on the crop: planting in furrow rows and a military-looking robot with a turtle plaque. r145_haud_49 ",
+    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26"
+  },
+  "tags": [
+    "haud",
+    "climate",
+    "atlas_seasons",
+    "photo-grid"
+  ]
+}

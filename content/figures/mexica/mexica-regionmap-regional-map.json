@@ -1,0 +1,38 @@
+{
+  "id": "mexica-regionmap-regional-map",
+  "world": "mexica",
+  "section": "geography",
+  "group": "Maps",
+  "title": "Regional map",
+  "caption": "The Valley of Mexico and neighbours",
+  "kind": "regionmap",
+  "form": "map",
+  "rows": 1,
+  "cols": 1,
+  "cells": [],
+  "labels_from": null,
+  "master": {
+    "path": "maps/out/mexica_map_regional.png",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "maps/mexica_regional.jpg",
+  "alt": "A map drawn in code from the Mexica world (Cemanahuac). Geography and map, Regional map: The Valley of Mexico and neighbours.",
+  "grade": {
+    "grade": "to redraw",
+    "note": "Being redrawn from the new world gazetteer (new map set).",
+    "after_fixes": null,
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "drawn in code",
+    "date": "2026-10-25"
+  },
+  "tags": [
+    "mexica",
+    "geography",
+    "regionmap",
+    "map"
+  ]
+}

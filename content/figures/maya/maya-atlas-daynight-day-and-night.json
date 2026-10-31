@@ -1,0 +1,75 @@
+{
+  "id": "maya-atlas-daynight-day-and-night",
+  "world": "maya",
+  "section": "city",
+  "group": "Day and night",
+  "title": "Atlas: Day and night",
+  "caption": "Pre-dawn water queue to the late-night sacbe",
+  "kind": "atlas_daynight",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "4:30 Pre-dawn water queue"
+    },
+    {
+      "n": 2,
+      "label": "5:20 Sunrise market"
+    },
+    {
+      "n": 3,
+      "label": "6:15 School run"
+    },
+    {
+      "n": 4,
+      "label": "10:40 Heat-hours rush"
+    },
+    {
+      "n": 5,
+      "label": "13:00 Heat hours"
+    },
+    {
+      "n": 6,
+      "label": "16:15 The second morning"
+    },
+    {
+      "n": 7,
+      "label": "18:30 Dusk"
+    },
+    {
+      "n": 8,
+      "label": "21:30 Night out"
+    },
+    {
+      "n": 9,
+      "label": "1:30 Late night"
+    }
+  ],
+  "labels_from": "encyclopedia",
+  "master": {
+    "path": "renders/current/maya/atlas_daynight_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/maya_atlas_day_and_night.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Maya world (The Maya League). The city, Day and night: Pre-dawn water queue to the late-night sacbe. Panels, left to right and top to bottom: 4:30 Pre-dawn water queue; 5:20 Sunrise market; 6:15 School run; 10:40 Heat-hours rush; 13:00 Heat hours; 16:15 The second morning; 18:30 Dusk; 21:30 Night out; 1:30 Late night.",
+  "grade": {
+    "grade": "B+",
+    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: Saturated orange sunrise with the sun disc behind towers, hills, generic striped tarps.",
+    "after_fixes": "A+ if every listed fix and pending cell lands clean (re-grade after install)",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26"
+  },
+  "tags": [
+    "maya",
+    "city",
+    "atlas_daynight",
+    "photo-grid"
+  ]
+}

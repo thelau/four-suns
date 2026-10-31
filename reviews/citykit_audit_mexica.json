@@ -1,0 +1,814 @@
+{
+ "world": "mexica",
+ "date": "2026-10-31",
+ "by": "Mexica keeper (city kit)",
+ "kit": "canon/mexica/city_kit.md",
+ "scope": "Every non-pending cell of the Mexica Bible that shows the capital's skyline or its towers (plus Mexica port cities on the same kit). Pending r145/r146 cells are excluded (not yet rendered); their scenes were revised to the kit in place. Studio plates, code-drawn boards and pre-1900 history cells are out of scope; the 1923 Federation Deco cell (arch_t2 p2) is a dated period building, not the 2035 kit.",
+ "method": "A+ cell grades (reviews/grades_aplus_mexica.json) for cells already queued in r147; for cells with no job, the keeper cropped each cell from bible/full/mexica_*.jpg at 480-960 px and checked base, body, crown, spacing, Island rule and landmark order against the kit.",
+ "verdict": "Not consistent today. The dominant drift is one form (chimney-thin shaft on a 2-4 tier stepped podium) caused by the prompt words 'talud base', 'tablero', 'setbacks' and 'shaft'; secondary drift: towers on the Island, towers standing in water, merlon or lattice crowns, one colour for all towers, volcano placement. After r145/r146/r147 and the six new jobs land, every capital skyline cell is rendered from the kit wording.",
+ "counts": {
+  "cells_listed": 99,
+  "match_now": 23,
+  "mismatch_now": 76,
+  "new_jobs": 6,
+  "covered_by_r147": 89
+ },
+ "pending_scenes_revised": {
+  "r145": "anchor_p1, cities_p1, scale_dusk_p1, scale_rush_p1, scale_infra_p1 and every r145 scene naming 'red shaft towers' (now 'broad square red towers'); Island scenes now keep towers off the Island",
+  "r146": "lake_water_p1, canton_p1/p2/p4/p6/p8, context_p1/p5/p6/p7/p9"
+ },
+ "cells": [
+  {
+   "cell": "ai_p3",
+   "file": "bible/full/mexica_ai_devices_and_media.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "A stepped pyramid with a tower on the horizon (second sacred zone).",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#ai_p3 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "ai_p6",
+   "file": "bible/full/mexica_ai_devices_and_media.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Tallest tower at right stands on a stepped pyramid podium (reads as a second sacred zone).",
+   "action": "NEW job appended: reviews/fixjobs_r147_mexica.json#ai_p6"
+  },
+  {
+   "cell": "ai_p9",
+   "file": "bible/full/mexica_ai_devices_and_media.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Glowing towers on stepped pyramid plinths; no assembly lines shown.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#ai_p9 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "arch35_p1",
+   "file": "bible/full/mexica_2035_by_building_type.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Italian cypress rows, towers on stepped podiums, maglev riding on a flat deck.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#arch35_p1 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "arch35_p2",
+   "file": "bible/full/mexica_2035_by_building_type.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#arch35_p2 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "arch35_p4",
+   "file": "bible/full/mexica_2035_by_building_type.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Altar is a shelf with glass vases, not a niche; a spire tower in the window.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#arch35_p4 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "arch35_p5",
+   "file": "bible/full/mexica_2035_by_building_type.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#arch35_p5 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "arch35_p6",
+   "file": "bible/full/mexica_2035_by_building_type.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#arch35_p6 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "arch35_p7",
+   "file": "bible/full/mexica_2035_by_building_type.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#arch35_p7 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "arch35_p8",
+   "file": "bible/full/mexica_2035_by_building_type.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "A poled boat as 2035 vessel and towers on stepped pyramid bases.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#arch35_p8 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "arch35_p9",
+   "file": "bible/full/mexica_2035_by_building_type.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Glowing towers on stepped pyramid bases and a lattice pylon.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#arch35_p9 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "arch_t2_p9",
+   "file": "bible/full/mexica_arch_timeline_part_2.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#arch_t2_p9 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_above_p2",
+   "file": "bible/full/mexica_atlas_from_above_and_afar.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Posed rooftop group, towers on stepped plinths, maglev on a flat deck.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_above_p2 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_above_p4",
+   "file": "bible/full/mexica_atlas_from_above_and_afar.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_above_p4 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_above_p5",
+   "file": "bible/full/mexica_atlas_from_above_and_afar.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_above_p5 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_above_p6",
+   "file": "bible/full/mexica_atlas_from_above_and_afar.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Piers on stepped plinths with fret, tiered towers behind, trains on a flat deck.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_above_p6 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_above_p8",
+   "file": "bible/full/mexica_atlas_from_above_and_afar.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "A poled boat, towers on stepped plinths and a maglev on a flat deck in the chinampa zone.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_above_p8 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_above_p9",
+   "file": "bible/full/mexica_atlas_from_above_and_afar.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_above_p9 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_daynight_p2",
+   "file": "bible/full/mexica_atlas_day_and_night.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_daynight_p2 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_daynight_p3",
+   "file": "bible/full/mexica_atlas_day_and_night.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Towers on large stepped plinths; the maglev rides a flat deck.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_daynight_p3 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_daynight_p5",
+   "file": "bible/full/mexica_atlas_day_and_night.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Towers on stepped pyramid bases in the centre.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_daynight_p5 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_daynight_p6",
+   "file": "bible/full/mexica_atlas_day_and_night.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_daynight_p6 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_daynight_p7",
+   "file": "bible/full/mexica_atlas_day_and_night.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Tiered wedding-cake towers across the water.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_daynight_p7 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_daynight_p8",
+   "file": "bible/full/mexica_atlas_day_and_night.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Glowing towers on stepped pyramid bases across the lake.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_daynight_p8 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_daynight_p9",
+   "file": "bible/full/mexica_atlas_day_and_night.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_daynight_p9 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_defence_p1",
+   "file": "bible/full/mexica_atlas_defence_and_civil_protection.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "One tower on a stepped plinth behind.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_defence_p1 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_defence_p2",
+   "file": "bible/full/mexica_atlas_defence_and_civil_protection.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Soldier wears a cream civilian vest, not the canon jaguar kit; towers on stepped plinths.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_defence_p2 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_defence_p3",
+   "file": "bible/full/mexica_atlas_defence_and_civil_protection.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Large stepped pyramid podiums under the towers on the far shore.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_defence_p3 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_defence_p7",
+   "file": "bible/full/mexica_atlas_defence_and_civil_protection.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Towers with stepped tiered crowns; officers in work dress rather than parade dress.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_defence_p7 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_defence_p8",
+   "file": "bible/full/mexica_atlas_defence_and_civil_protection.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Multicoloured tiered stepped building in the background.",
+   "action": "NEW job appended: reviews/fixjobs_r147_mexica.json#atlas_defence_p8"
+  },
+  {
+   "cell": "atlas_districts_p2",
+   "file": "bible/full/mexica_atlas_districts.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Grey glass high-rise at left, a glass storefront and a tower on a stepped plinth.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_districts_p2 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_districts_p4",
+   "file": "bible/full/mexica_atlas_districts.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Merlon-like stepped crowns; only original cell left in its grid once r145/r147 land.",
+   "action": "NEW job appended: reviews/fixjobs_r147_mexica.json#atlas_districts_p4"
+  },
+  {
+   "cell": "atlas_districts_p6",
+   "file": "bible/full/mexica_atlas_districts.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Caption says working tower belt but the cell shows a low colonial terraced hillside with no towers; Western backpacks.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_districts_p6 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_health_p1",
+   "file": "bible/full/mexica_atlas_health_and_education.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Multicoloured stepped hill-town terraces on the far shore (skyline rule).",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_health_p1 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_health_p2",
+   "file": "bible/full/mexica_atlas_health_and_education.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Multicoloured stepped terraces behind the court wall.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_health_p2 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_health_p4",
+   "file": "bible/full/mexica_atlas_health_and_education.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Dome-like capsule temazcals (canon: low vaults, never domes) and a multicoloured stepped hill town behind.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_health_p4 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_health_p5",
+   "file": "bible/full/mexica_atlas_health_and_education.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "A stepped-pyramid hill town fills the background at right.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_health_p5 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_health_p8",
+   "file": "bible/full/mexica_atlas_health_and_education.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "Volcanoes over the lake at dawn, no towers; geometry consistent with the precinct view (V3).",
+   "action": "keep"
+  },
+  {
+   "cell": "atlas_leisure_p4",
+   "file": "bible/full/mexica_atlas_sport_music_and_objects.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_leisure_p4 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_leisure_p6",
+   "file": "bible/full/mexica_atlas_sport_music_and_objects.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "No electronics visible (caption mismatch) and towers on stepped plinths.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_leisure_p6 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_people_p2",
+   "file": "bible/full/mexica_atlas_people_of_the_city.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Posed line-up; towers with tiered tops and a chimney-spire behind.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_people_p2 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_people_p4",
+   "file": "bible/full/mexica_atlas_people_of_the_city.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "Chinampa far shore of trees and low roofs; no towers (height cap respected).",
+   "action": "keep"
+  },
+  {
+   "cell": "atlas_people_p5",
+   "file": "bible/full/mexica_atlas_people_of_the_city.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_people_p5 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_people_p6",
+   "file": "bible/full/mexica_atlas_people_of_the_city.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_people_p6 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_people_p8",
+   "file": "bible/full/mexica_atlas_people_of_the_city.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Towers with pointed Kremlin-like finials behind (skyline rule).",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_people_p8 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_seasons_p1",
+   "file": "bible/full/mexica_atlas_seasons.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Towers on big stepped pyramid podiums.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_seasons_p1 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_seasons_p2",
+   "file": "bible/full/mexica_atlas_seasons.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Ornate tiered Kremlin-like red towers and pole bunting.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_seasons_p2 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_seasons_p3",
+   "file": "bible/full/mexica_atlas_seasons.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Ornate tiered red tower with a spire behind; a woman with long loose hair.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_seasons_p3 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_seasons_p4",
+   "file": "bible/full/mexica_atlas_seasons.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Towers on wide stepped garden podiums, merlon-like crowns.",
+   "action": "NEW job appended: reviews/fixjobs_r147_mexica.json#atlas_seasons_p4"
+  },
+  {
+   "cell": "atlas_seasons_p5",
+   "file": "bible/full/mexica_atlas_seasons.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_seasons_p5 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_seasons_p6",
+   "file": "bible/full/mexica_atlas_seasons.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Ornate tiered pagoda-like red towers behind.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_seasons_p6 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_tourists_p6",
+   "file": "bible/full/mexica_atlas_tourists_and_visitors.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Guide carries a long plain pole (canon: short turquoise-disc staff); towers on stepped plinths.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_tourists_p6 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_transport_p2",
+   "file": "bible/full/mexica_atlas_inside_the_transport.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Twin stepped pyramid towers on the horizon (second sacred zone).",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_transport_p2 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "atlas_transport_p8",
+   "file": "bible/full/mexica_atlas_inside_the_transport.jpg",
+   "place": "Acapolco",
+   "matches_kit_now": false,
+   "finding_now": "Towers on stepped plinths at right.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#atlas_transport_p8 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "cities_p2",
+   "file": "bible/full/mexica_cities.jpg",
+   "place": "Acapolco",
+   "matches_kit_now": false,
+   "finding_now": "Hillside towers are tiered wedding-cake terraces (skyline rule).",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#cities_p2 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "cities_p4",
+   "file": "bible/full/mexica_cities.jpg",
+   "place": "Coatzacualco",
+   "matches_kit_now": false,
+   "finding_now": "Shafts on stepped grey pyramid plinths and pencil-thin chimney towers.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#cities_p4 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "cities_p5",
+   "file": "bible/full/mexica_cities.jpg",
+   "place": "Zacatecco",
+   "matches_kit_now": false,
+   "finding_now": "Arched tunnel portal, colonial hillside houses and towers on stepped plinths.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#cities_p5 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "cities_p6",
+   "file": "bible/full/mexica_cities.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#cities_p6 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "digital_1_p2",
+   "file": "bible/full/mexica_digital_screens_in_public.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Skyline of multicoloured stepped temple towers with cross-like finials.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#digital_1_p2 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "digital_1_p7",
+   "file": "bible/full/mexica_digital_screens_in_public.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Two girls with hanging braids (banned) and a stepped temple through the window.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#digital_1_p7 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "digital_1_p8",
+   "file": "bible/full/mexica_digital_screens_in_public.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "An ornate stepped temple tower through the window.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#digital_1_p8 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "digital_1_p9",
+   "file": "bible/full/mexica_digital_screens_in_public.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Night skyline of ornate stepped and spired towers; a scribble mark on a dash disc.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#digital_1_p9 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "digital_2_p1",
+   "file": "bible/full/mexica_digital_devices_in_hands_and_homes.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Towers on stepped plinths across the lake.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#digital_2_p1 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "digital_2_p3",
+   "file": "bible/full/mexica_digital_devices_in_hands_and_homes.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "A multicoloured stepped temple through the window.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#digital_2_p3 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "digital_2_p4",
+   "file": "bible/full/mexica_digital_devices_in_hands_and_homes.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Towers on stepped plinths across the lake.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#digital_2_p4 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "digital_2_p5",
+   "file": "bible/full/mexica_digital_devices_in_hands_and_homes.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Towers on stepped plinths and a poled boat.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#digital_2_p5 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "digital_2_p6",
+   "file": "bible/full/mexica_digital_devices_in_hands_and_homes.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Ornate stepped temple and a pagoda through the window.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#digital_2_p6 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "display_1_p1",
+   "file": "bible/full/mexica_display_markets_and_commerce.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Towers on stepped pyramid plinths along the canal.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#display_1_p1 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "display_1_p4",
+   "file": "bible/full/mexica_display_markets_and_commerce.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Towers on stepped plinths and a canvas-sailed boat (ship rule).",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#display_1_p4 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "display_1_p5",
+   "file": "bible/full/mexica_display_markets_and_commerce.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Towers at right on terraced stepped bases.",
+   "action": "NEW job appended: reviews/fixjobs_r147_mexica.json#display_1_p5"
+  },
+  {
+   "cell": "display_1_p7",
+   "file": "bible/full/mexica_display_markets_and_commerce.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Stepped red terrace walls behind read as a pyramid.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#display_1_p7 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "display_1_p8",
+   "file": "bible/full/mexica_display_markets_and_commerce.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "A woman with a long hanging braid (banned) and stepped terraces behind.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#display_1_p8 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "display_2_p1",
+   "file": "bible/full/mexica_display_civic_state_and_religious_display.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "The top of a stepped pyramid peeks over the wall (second sacred zone).",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#display_2_p1 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "display_2_p2",
+   "file": "bible/full/mexica_display_civic_state_and_religious_display.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Panels show a three-armed triskelion with radio waves: not Ollin and three-fold; towers on stepped plinths.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#display_2_p2 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "display_2_p4",
+   "file": "bible/full/mexica_display_civic_state_and_religious_display.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "A multicoloured stepped temple behind and a handled mirror.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#display_2_p4 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "display_2_p6",
+   "file": "bible/full/mexica_display_civic_state_and_religious_display.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "A ring of towers on stepped pyramid bases around the lake.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#display_2_p6 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "economy_p1",
+   "file": "bible/full/mexica_economy_and_money.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Towers on stepped plinths; the train rides a flat deck.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#economy_p1 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "economy_p8",
+   "file": "bible/full/mexica_economy_and_money.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Round-arched wall niche (no arches) and a far spire.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#economy_p8 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "food_p4",
+   "file": "bible/full/mexica_food.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Italian cypress rows and tiered towers behind.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#food_p4 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "food_p8",
+   "file": "bible/full/mexica_food.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Western-height dining table and chairs (floor culture) and a tower on a stepped plinth.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#food_p8 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "geo_1_p1",
+   "file": "bible/full/mexica_geopolitics_leaders_and_offices.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Towers on stepped plinths behind the portico.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#geo_1_p1 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "geo_2_p1",
+   "file": "bible/full/mexica_geopolitics_state_visits_and_embassies.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "The state barge is a timber barge pushed by a poler; towers on stepped plinths.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#geo_2_p1 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "geo_2_p3",
+   "file": "bible/full/mexica_geopolitics_state_visits_and_embassies.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "White plastic megaphones instead of conch trumpets; ornate tiered towers behind.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#geo_2_p3 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "governance_p1",
+   "file": "bible/full/mexica_governance_and_law.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Italian cypress and stepped red terraces behind the speaker.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#governance_p1 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "governance_p3",
+   "file": "bible/full/mexica_governance_and_law.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#governance_p3 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "governance_p7",
+   "file": "bible/full/mexica_governance_and_law.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "European spired skyline and lattice pylons behind embassy row.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#governance_p7 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "governance_p8",
+   "file": "bible/full/mexica_governance_and_law.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Protest is standing (canon: seated); spired European towers and cypress on the horizon.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#governance_p8 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "interiors_p1",
+   "file": "bible/full/mexica_interiors.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#interiors_p1 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "interiors_p4",
+   "file": "bible/full/mexica_interiors.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "Window view shows a plain red block only; no stepped form.",
+   "action": "keep"
+  },
+  {
+   "cell": "interiors_p5",
+   "file": "bible/full/mexica_interiors.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Table model is a Maya El Castillo four-stair pyramid, a stepped pyramid in the window and a slab device in hand.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#interiors_p5 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "interiors_p6",
+   "file": "bible/full/mexica_interiors.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "A molinillo whisk (banned) and stepped pyramids in both windows.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#interiors_p6 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "interiors_p9",
+   "file": "bible/full/mexica_interiors.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Ornate stepped temple-like towers through the far window.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#interiors_p9 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "religion_p3",
+   "file": "bible/full/mexica_religion_and_ritual_calendar.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Lattice pylons and a far terraced hill town (skyline rule).",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#religion_p3 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "vehicles_p1",
+   "file": "bible/full/mexica_vehicles.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "Towers on stepped hill-town podiums behind the water-bus; hillside reads as a terraced hill town.",
+   "action": "NEW job appended: reviews/fixjobs_r147_mexica.json#vehicles_p1"
+  },
+  {
+   "cell": "vehicles_p2",
+   "file": "bible/full/mexica_vehicles.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "A stepped-pyramid hill town on the horizon and Italian cypress; canon puts serpent inclines on tower flanks.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#vehicles_p2 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "vehicles_p3",
+   "file": "bible/full/mexica_vehicles.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "Plain straight red blocks with roof gardens beside the Chapoltepec incline: the best existing example of T1/T2.",
+   "action": "keep"
+  },
+  {
+   "cell": "vehicles_p6",
+   "file": "bible/full/mexica_vehicles.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": true,
+   "finding_now": "No tower defect logged by the A+ pass; cell is re-rendered for another defect.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#vehicles_p6 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "vehicles_p7",
+   "file": "bible/full/mexica_vehicles.jpg",
+   "place": "Acapolco",
+   "matches_kit_now": false,
+   "finding_now": "Red needle spires on the headland (skyline rule).",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#vehicles_p7 (scene now carries the city-kit tower wording)"
+  },
+  {
+   "cell": "vehicles_p8",
+   "file": "bible/full/mexica_vehicles.jpg",
+   "place": "Tenochtitlan",
+   "matches_kit_now": false,
+   "finding_now": "A tiered terraced building at right and a poler in a brimmed straw hat.",
+   "action": "covered: reviews/fixjobs_r147_mexica.json#vehicles_p8 (scene now carries the city-kit tower wording)"
+  }
+ ]
+}

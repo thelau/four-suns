@@ -1,0 +1,134 @@
+---
+// One plate: large zoomable image, caption, the cell index (hover lights a panel, click zooms to it), the description
+// written for screen readers, grade with note, credits, and links back.
+import PFMeta from "../../../components/PFMeta.astro";
+import Base from "../../../layouts/Base.astro";
+import Picture from "../../../components/Picture.astro";
+import Icon from "../../../components/Icon.astro";
+import { figures, world, section as sectionOf, chapterOf, cellBoxes, worldFigures, neighbours, hasFigure } from "../../../lib/content";
+import { worldUrl, sectionUrl, figureUrl, apiFigure, imgUrl, sizesOf, ogImage, abs } from "../../../lib/urls";
+import { gradeClass, plateNo, formLabel, fmtDate } from "../../../lib/present";
+import { oneLine } from "../../../lib/markdown";
+
+export function getStaticPaths() {
+  return figures().map((f) => ({ params: { wid: f.world, fid: f.id }, props: { fid: f.id } }));
+}
+const { fid } = Astro.props as { fid: string };
+const f = figures().find((x) => x.id === fid)!;
+const w = world(f.world);
+const sec = f.section ? sectionOf(f.world, f.section) : null;
+const ch = f.section ? chapterOf(f.section) : null;
+const list = worldFigures(f.world);
+const { prev, next } = neighbours(list, list.findIndex((x) => x.id === fid));
+const boxes = cellBoxes(f);
+const pct = (v: number) => `${(v * 100).toFixed(4)}%`;
+const sz = sizesOf(f);
+const largest = sz.sizes[sz.sizes.length - 1];
+const n = plateNo(f);
+const title = `${f.title}${f.caption ? `: ${f.caption}` : ""}`;
+const back = sec ? { href: sectionUrl(f.world, sec.id), label: sec.title } : { href: worldUrl(f.world), label: `${w.name} overview` };
+const isInfobox = !f.section && Object.values(w.infobox_figures).includes(f.id);
+---
+<Base title={`${f.title} · ${w.name} · Plate ${n}`} description={oneLine(f.alt, 220)} world={f.world}
+  ogImage={{ ...ogImage(f), alt: f.alt }} ogType="article"
+  jsonld={{ "@context": "https://schema.org", "@type": "ImageObject", name: title, description: f.alt, contentUrl: abs(imgUrl(f.id, largest.w, "jpg")), width: largest.w, height: largest.h, url: abs(figureUrl(f)), isPartOf: abs(worldUrl(f.world)), creditText: f.credits.made_with }}>
+  <div class="wrap fp-head">
+    <ol class="crumbs">
+      <li><a href="/">Four Suns</a></li>
+      <li><a href={worldUrl(f.world)}>{w.name}</a></li>
+      {sec && <li><a href={sectionUrl(f.world, sec.id)}>{sec.title}</a></li>}
+      <li>Plate {n}</li>
+    </ol>
+  </div>
+
+  <section class="stage" aria-label="Image viewer" data-pagefind-ignore="all">
+    <div class="stage-in" style={`--ar:${(sz.width / sz.height).toFixed(5)}`} data-cellgroup={boxes.length ? f.id : undefined} data-rows={f.rows} data-cols={f.cols} data-zoomroot>
+      <div class="viewport" tabindex="0" role="group"
+        aria-label={`${f.title}. Zoomable image: press plus or minus to zoom, arrow keys to pan, 0 to fit.`} data-viewport data-cellsurface>
+        <div class="canvas" data-canvas>
+          <div style="position:relative" data-cellhost>
+            <Picture fig={f} sizes="(max-width: 1800px) calc(100vw - 32px), 1760px" eager priority />
+            {boxes.length > 0 && (
+              <span class="cells" aria-hidden="true">
+                {boxes.map((c) => <span class="cell" data-n={c.n} style={`left:${pct(c.x)};top:${pct(c.y)};width:${pct(c.w)};height:${pct(c.h)}`}><i>{c.n}</i></span>)}
+              </span>
+            )}
+          </div>
+        </div>
+      </div>
+      <div class="bar">
+        <div class="grp-b">
+          <button type="button" data-zoom="out" aria-label="Zoom out" disabled><Icon name="minus" /></button>
+          <span class="zl" data-zoomlabel aria-live="polite">100%</span>
+          <button type="button" data-zoom="in" aria-label="Zoom in"><Icon name="plus" /></button>
+          <button type="button" data-zoom="fit" aria-label="Fit the whole image" disabled><Icon name="reset" /> Fit</button>
+        </div>
+        <span class="hint">Click to zoom · drag to pan · pinch or ctrl-scroll · keys + − 0</span>
+        <a class="btn" href={imgUrl(f.id, largest.w, "jpg")} target="_blank" rel="noopener">Full size {largest.w} px <Icon name="external" /></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap fp-body" data-pagefind-body data-pagefind-filter={`world:${w.name}`}
+>
+    <PFMeta kicker={`${w.name} · Plate ${n}`} world={f.world} image={`/img/${f.id}/640.jpg`} />
+    <div data-cellgroup={boxes.length ? f.id : undefined}>
+      <span class="eyebrow" style="color:var(--a-ink)" data-pagefind-ignore>{w.name} · {ch?.title ?? "Fact board"} · Plate {n}</span>
+      <h1 style="margin-top:8px">{f.title}</h1>
+      {f.caption && <p class="fcap">{f.caption}</p>}
+
+      {boxes.length > 0 && (
+        <section class="fp-sec" aria-labelledby="panels-h">
+          <h2 id="panels-h">Panels, in reading order</h2>
+          <ol class="idx" style={`--cols:${f.cols === 2 ? 2 : Math.min(f.cols, 3)}`}>
+            {boxes.map((c) => (
+              <li><button type="button" data-n={c.n} data-zoomcell={c.n} aria-label={`Panel ${c.n}: ${c.label}. Zoom to this panel`}><span class="n" data-pagefind-ignore>{c.n}</span><span>{c.label}</span></button></li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      <section class="fp-sec" aria-labelledby="desc-h">
+        <h2 id="desc-h">Description</h2>
+        <p class="alt">{f.alt}</p>
+      </section>
+    </div>
+
+    <aside class="meta" aria-label="About this plate">
+      <div class={`band p-${w.pattern}`} aria-hidden="true"></div>
+      <dl>
+        {f.grade && (
+          <div>
+            <dt>Expert grade{f.grade.date ? `, ${fmtDate(f.grade.date)}` : ""}</dt>
+            <dd><span class:list={["g", gradeClass(f.grade.grade)]}>{f.grade.grade}</span></dd>
+            {f.grade.note && <dd>{f.grade.note}</dd>}
+            {f.grade.after_fixes && f.grade.after_fixes !== f.grade.grade && <dd class="muted">After fixes: {f.grade.after_fixes}</dd>}
+          </div>
+        )}
+        <div><dt>Made with</dt><dd>{f.credits.made_with}{f.credits.date ? `, ${fmtDate(f.credits.date)}` : ""}</dd></div>
+        <div><dt>Form</dt><dd>{formLabel[f.form] ?? f.form}{f.cells.length ? `, ${f.rows} × ${f.cols} panels` : ""}</dd></div>
+        {f.labels_from && <div><dt>Panel names from</dt><dd>{f.labels_from}</dd></div>}
+        <div><dt>Master</dt><dd>{f.master.width} × {f.master.height} px; shown up to {largest.w} px</dd></div>
+        {f.tags.length > 0 && <div><dt>Tags</dt><dd class="tags">{f.tags.map((t) => <span class="chip">{t}</span>)}</dd></div>}
+      </dl>
+      <div class="links" data-pagefind-ignore>
+        <a href={back.href}>← Back to {back.label}</a>
+        {isInfobox && sec === null && <a href={worldUrl(f.world)}>{w.name} infobox</a>}
+        <a href={apiFigure(f.id)}>This plate as JSON</a>
+      </div>
+    </aside>
+  </div>
+
+  <div class="wrap">
+    <nav class="pager" aria-label="Previous and next plate" data-pagefind-ignore>
+      {prev && <a class="prev" href={figureUrl(prev)}><span class="eyebrow">← Plate {plateNo(prev)}</span><b>{prev.title}</b><span class="s">{prev.caption}</span></a>}
+      {next && <a class="next" href={figureUrl(next)}><span class="eyebrow">Plate {plateNo(next)} →</span><b>{next.title}</b><span class="s">{next.caption}</span></a>}
+    </nav>
+  </div>
+</Base>
+<script>
+  import { initCells } from "../../../scripts/cells";
+  import { initZoom } from "../../../scripts/zoom";
+  initCells();
+  initZoom();
+</script>

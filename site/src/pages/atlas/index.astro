@@ -1,0 +1,29 @@
+---
+import Base from "../../layouts/Base.astro";
+import Picture from "../../components/Picture.astro";
+import { worlds, figure, hasFigure } from "../../lib/content";
+import { atlasUrl } from "../../lib/urls";
+const W = worlds();
+---
+<Base title="Atlas" description="Maps of the four worlds of Four Suns in 2035 and the plans of their capitals." current="atlas">
+  <div class="wrap" data-pagefind-body data-pagefind-meta="kicker:Atlas">
+    <header class="pagehead">
+      <ol class="crumbs" data-pagefind-ignore><li><a href="/">Four Suns</a></li><li>Reference</li></ol>
+      <h1>Atlas</h1>
+      <p class="lead">Each world has its own map: the four universes never coexist. The interactive atlas, drawn from the encyclopedia's own map data with no outside tiles, is the next part to be built; for now each world shows its code-drawn world map and the data the atlas will use.</p>
+    </header>
+    <div class="atlas-grid">
+      {W.map((w, i) => {
+        const m = hasFigure(w.infobox_figures.map) ? figure(w.infobox_figures.map!) : null;
+        return (
+          <a class={`atlas-card w-${w.id}`} href={atlasUrl(w.id)}>
+            {m && <Picture fig={m} sizes="(max-width: 760px) calc(100vw - 32px), 640px" alt="" eager={i < 2} />}
+            <div class={`band p-${w.pattern}`} aria-hidden="true"></div>
+            <b>{w.name}</b>
+            <span>{w.universe} · the world in 2035</span>
+          </a>
+        );
+      })}
+    </div>
+  </div>
+</Base>

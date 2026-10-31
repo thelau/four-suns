@@ -1,0 +1,75 @@
+{
+  "id": "haud-health-health-and-education",
+  "world": "haud",
+  "section": "health",
+  "group": "",
+  "title": "Atlas: Health and education",
+  "caption": "Clinics, schools and care",
+  "kind": "health",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "The clan clinic"
+    },
+    {
+      "n": 2,
+      "label": "Herbal garden pharmacy"
+    },
+    {
+      "n": 3,
+      "label": "A hospital ward"
+    },
+    {
+      "n": 4,
+      "label": "Language house for adopted families"
+    },
+    {
+      "n": 5,
+      "label": "University lab: the elm lines"
+    },
+    {
+      "n": 6,
+      "label": "Vaccination day"
+    },
+    {
+      "n": 7,
+      "label": "Elders' day house"
+    },
+    {
+      "n": 8,
+      "label": "The seventh-generation lesson"
+    },
+    {
+      "n": 9,
+      "label": "Mobile clinic tram"
+    }
+  ],
+  "labels_from": "caption spec (work/atlas/cap_recap_haudenosaunee_atlas_health.json)",
+  "master": {
+    "path": "renders/current/haudenosaunee/atlas_health_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/haud_atlas_health_and_education.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Health and education: Clinics, schools and care. Panels, left to right and top to bottom: The clan clinic; Herbal garden pharmacy; A hospital ward; Language house for adopted families; University lab: the elm lines; Vaccination day; Elders' day house; The seventh-generation lesson; Mobile clinic tram.",
+  "grade": {
+    "grade": "A-",
+    "note": "To reach A+: 6 cell(s) queued for re-render (waves 6-8). Main issue: A generic glass-walled lodge and grey sweatshirts with no clan-house cue.",
+    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26"
+  },
+  "tags": [
+    "haud",
+    "health",
+    "health",
+    "photo-grid"
+  ]
+}

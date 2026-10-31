@@ -1,0 +1,131 @@
+---
+// World overview: title, turning point, lead, infobox, the anchor image, the contents (chapters and sections), long texts.
+import PFMeta from "../../components/PFMeta.astro";
+import Base from "../../layouts/Base.astro";
+import Picture from "../../components/Picture.astro";
+import {
+  worlds, world, sections, worldChapters, sectionFigures, figure, hasFigure, longform, neighbours, yearLabel,
+} from "../../lib/content";
+import { worldUrl, sectionUrl, figureUrl, atlasUrl, apiWorld, ogImage, longformAnchor, abs } from "../../lib/urls";
+import { oneLine, mdInline } from "../../lib/markdown";
+
+export function getStaticPaths() {
+  return worlds().map((w) => ({ params: { wid: w.id } }));
+}
+const { wid } = Astro.params as { wid: string };
+const w = world(wid);
+const all = worlds();
+const { prev, next } = neighbours(all, all.findIndex((x) => x.id === wid));
+const chapters = worldChapters(wid);
+const fig = (id?: string) => (hasFigure(id) ? figure(id!) : null);
+const map = fig(w.infobox_figures.map), hero = fig(w.infobox_figures.hero), board = fig(w.infobox_figures.factboard);
+const infobox: [string, string][] = [...w.infobox, ["Central question", w.tension]];
+const lfHome = new Map<string, string>();
+for (const s of sections(wid)) for (const lid of s.longform) if (!lfHome.has(lid)) lfHome.set(lid, s.id);
+const lfs = w.longform.map((lid) => ({ lf: longform(wid, lid), sid: lfHome.get(lid) })).filter((x) => x.sid);
+const nSections = sections(wid).length;
+const nFigs = sections(wid).reduce((n, s) => n + sectionFigures(s).length, 0);
+const og = hero ? { ...ogImage(hero), alt: hero.alt } : undefined;
+---
+<Base title={`${w.name}: ${w.universe}`} description={oneLine(w.lead, 200)} world={wid} ogImage={og} ogType="article"
+  jsonld={{ "@context": "https://schema.org", "@type": "Article", headline: `${w.name} (${w.universe})`, description: oneLine(w.lead, 300), url: abs(worldUrl(wid)), isPartOf: abs("/") }}>
+  <div class="wrap" data-pagefind-body data-pagefind-filter={`world:${w.name}`}>
+    <PFMeta kicker={`${w.name} · World`} world={wid} image={hero ? `/img/${hero.id}/640.jpg` : undefined} />
+    <header class="whead">
+      <ol class="crumbs" data-pagefind-ignore><li><a href="/">Four Suns</a></li><li>Worlds</li></ol>
+      <h1 data-pagefind-meta="title">{w.name}</h1>
+      <p class="uni">{w.universe}</p>
+      <div class={`band p-${w.pattern}`} aria-hidden="true"></div>
+    </header>
+
+    <div class="wgrid">
+      <div>
+        <div class="turning">
+          <span class="yr">{yearLabel(w)}</span>
+          <span class="eyebrow">The turning point</span>
+          <p>{w.turning_point.text}</p>
+        </div>
+        <p class="lead" set:html={mdInline(w.lead)} />
+        <dl class="qa">
+          <div><dt>The idea</dt><dd>{w.core}</dd></div>
+          <div><dt>Capital, 2035</dt><dd>{w.capital}</dd></div>
+          {w.gaps.length > 0 && <div><dt>Still to make</dt><dd class="still">{w.gaps.join("; ")}</dd></div>}
+        </dl>
+        {hero && (
+          <figure class="hero">
+            <a href={figureUrl(hero)}><Picture fig={hero} sizes="(max-width: 900px) calc(100vw - 32px), (max-width: 1320px) 62vw, 860px" eager /></a>
+            <figcaption><span><b>{hero.title}</b>{hero.caption}</span><a href={figureUrl(hero)}>Open plate</a></figcaption>
+          </figure>
+        )}
+      </div>
+
+      <aside class="infobox" aria-labelledby="ib-h">
+        <div class={`band p-${w.pattern}`} aria-hidden="true"></div>
+        <h2 id="ib-h">{w.name}</h2>
+        <p class="sub">{w.universe} · 2035</p>
+        {map && (
+          <figure>
+            <a href={figureUrl(map)}><Picture fig={map} sizes="(max-width: 900px) calc(100vw - 32px), 380px" eager alt={map.alt} /></a>
+            <figcaption><a href={figureUrl(map)}>{map.title}</a></figcaption>
+          </figure>
+        )}
+        <dl>{infobox.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+        <div class="links" data-pagefind-ignore>
+          {board && <a href={figureUrl(board)}>{board.title}</a>}
+          <a href={atlasUrl(wid)}>Atlas</a>
+          <a href={apiWorld(wid)}>JSON</a>
+        </div>
+      </aside>
+    </div>
+
+
+    <section class="contents" id="contents" aria-labelledby="contents-h">
+      <header>
+        <h2 id="contents-h">Contents</h2>
+        <span class="eyebrow">{chapters.length} chapters · {nSections} sections · {nFigs} plates</span>
+      </header>
+      {chapters.map((c, ci) => (
+        <div class="chap">
+          <div class="ch-h">
+            <span class="ch-n">{String(ci + 1).padStart(2, "0")}</span>
+            <h3>{c.title}</h3>
+            {c.lead && <p class="ch-l">{c.lead}</p>}
+          </div>
+          <ol>
+            {c.items.map((s) => {
+              const figs = sectionFigures(s);
+              const lfn = s.longform.length;
+              const meta = [figs.length ? `${figs.length} plate${figs.length > 1 ? "s" : ""}` : "", lfn ? `${lfn} long text${lfn > 1 ? "s" : ""}` : ""].filter(Boolean).join(" · ");
+              return (
+                <li>
+                  <a class:list={["srow", { nothumb: !figs[0] }]} href={sectionUrl(wid, s.id)}>
+                    <span class="st">{s.title}</span>
+                    {s.body && <span class="sl">{oneLine(s.body, 240)}</span>}
+                    {meta && <span class="sm">{meta}</span>}
+                    <span class="thumbs" aria-hidden="true">{figs[0] && <Picture fig={figs[0]} sizes="128px" alt="" />}</span>
+                  </a>
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+      ))}
+    </section>
+
+    {lfs.length > 0 && (
+      <section class="contents" aria-labelledby="lf-h">
+        <header><h2 id="lf-h">Long texts</h2><span class="eyebrow">The written canon</span></header>
+        <div class="lflist">
+          {lfs.map(({ lf, sid }) => (
+            <a href={`${sectionUrl(wid, sid!)}#${longformAnchor(lf.id)}`}><b>{lf.title}</b><span>{lf.lead}</span></a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <nav class="pager" aria-label="Other worlds" data-pagefind-ignore>
+      {prev && <a class={`prev w-${prev.id}`} href={worldUrl(prev.id)}><span class="eyebrow">← Previous world</span><b>{prev.name}</b><span class="s">{prev.universe}</span></a>}
+      {next && <a class={`next w-${next.id}`} href={worldUrl(next.id)}><span class="eyebrow">Next world →</span><b>{next.name}</b><span class="s">{next.universe}</span></a>}
+    </nav>
+  </div>
+</Base>

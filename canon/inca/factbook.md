@@ -14,7 +14,7 @@ Template: `docs/13-world-factbook-template.md`, section A. Timeline wins (`docs/
 - **Founding myth:** Manco Qhapaq and Mama Oqllo from Lake Titicaca; the Ayar siblings who left Pacariqtambo and founded the navel [A]. Modern layer: the Empty Plaza, the story of a ruler who would not walk into a trap and a council that learned from it [I].
 
 ### 2. Geography and environment
-- **Area** 4.2 M km2 (geopolitics ruling; coast 0.6, sierra and altiplano 1.7, Antisuyu slope 1.0, southern valleys to the Maule 0.9) [I on A extent: Angasmayo to Maule]. Density 21/km2.
+- **Area** 2.4 M km2 (keeper ruling 31 Oct 2026, measured from the territory in `canon/inca/world_states.json`; the earlier 4.2 M could not fit the canon borders: Kitu to Putuqsi 1.4, the southern valleys to the Maule 1.0) [I on A extent: Angasmayo to Maule]. Density 38/km2.
 - **Terrain/climate:** Pacific desert coast under the Humboldt Current; the Andes (Ausangate 6,384 m, Salkantay, Huascaran), the Altiplano and Titicaca (3,812 m), Atacama in the south, montane cloud forest on the east slope [A]. Qosqo datum 3,400 m, two seasons (ch'irau dry May-Sept, puquy wet Nov-Mar) [A].
 - **Resources:** copper, silver (Putuqsi), tin, lithium (salt flats), gold in the ground and untouched except the single Qorikancha band, hydro, solar (Altiplano, UV 14), wind (coast and the flat puna plains, never ridges; keeper ruling 31 Oct), gas on the Antisuyu fringe, guano and anchovy, 4,000 potato varieties, quinoa, maize, camelid fibre [A resources, I policy].
 - **Water:** glacier-fed; the melt peak arrives c. 2035-2042 and then declines [I; in our world several Andean basins passed peak water in the 2000s and 2010s, A]. 560 bronze-gauged meltwater lakes; reservoirs 38 km3; water is a navy cord, never traded [I].
@@ -110,8 +110,8 @@ Template: `docs/13-world-factbook-template.md`, section A. Timeline wins (`docs/
 | Item | Value | Tag |
 |---|---|---|
 | Population | 90.0 M | I |
-| Area | 4.2 M km2 | I |
-| Density | 21 /km2 | I |
+| Area | 2.4 M km2 (ruling 31 Oct 2026) | I |
+| Density | 38 /km2 | I |
 | Urban share | 61% | I |
 | Qosqo / Rimaq / Kitu / Chukiwitu | 4.0 / 7.2 / 3.1 / 2.6 M | I |
 | Median age; fertility | 34 y; 1.9 | I |

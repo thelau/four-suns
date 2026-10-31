@@ -1,0 +1,75 @@
+{
+  "id": "haud-defence-defence-and-civil-protection",
+  "world": "haud",
+  "section": "defence",
+  "group": "",
+  "title": "Atlas: Defence and civil protection",
+  "caption": "Rescue, patrols, drills",
+  "kind": "defence",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Border post, Treaty Zone"
+    },
+    {
+      "n": 2,
+      "label": "Corridor emergency team"
+    },
+    {
+      "n": 3,
+      "label": "Flood-control crew"
+    },
+    {
+      "n": 4,
+      "label": "Lake rescue"
+    },
+    {
+      "n": 5,
+      "label": "Runners at the council ground"
+    },
+    {
+      "n": 6,
+      "label": "Civil defence drill"
+    },
+    {
+      "n": 7,
+      "label": "Runners keep the peace"
+    },
+    {
+      "n": 8,
+      "label": "Restitution"
+    },
+    {
+      "n": 9,
+      "label": "A runners' house"
+    }
+  ],
+  "labels_from": "caption spec (work/atlas/cap_recap_haudenosaunee_atlas_defence.json)",
+  "master": {
+    "path": "renders/current/haudenosaunee/atlas_defence_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/haud_atlas_defence_and_civil_protection.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Defence and civil protection: Rescue, patrols, drills. Panels, left to right and top to bottom: Border post, Treaty Zone; Corridor emergency team; Flood-control crew; Lake rescue; Runners at the council ground; Civil defence drill; Runners keep the peace; Restitution; A runners' house.",
+  "grade": {
+    "grade": "B+",
+    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: A thick bead frieze and painted floral livery on the boat and tram.",
+    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26"
+  },
+  "tags": [
+    "haud",
+    "defence",
+    "defence",
+    "photo-grid"
+  ]
+}

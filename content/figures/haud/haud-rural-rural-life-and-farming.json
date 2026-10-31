@@ -1,0 +1,75 @@
+{
+  "id": "haud-rural-rural-life-and-farming",
+  "world": "haud",
+  "section": "rural",
+  "group": "",
+  "title": "Atlas: Rural life and farming",
+  "caption": "Farms, greenhouses, markets",
+  "kind": "rural",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "A women's cooperative at dawn"
+    },
+    {
+      "n": 2,
+      "label": "Three Sisters at scale"
+    },
+    {
+      "n": 3,
+      "label": "Inside the sugarhouse"
+    },
+    {
+      "n": 4,
+      "label": "Beekeeping"
+    },
+    {
+      "n": 5,
+      "label": "The seed house"
+    },
+    {
+      "n": 6,
+      "label": "Orchard harvest"
+    },
+    {
+      "n": 7,
+      "label": "Greenhouse on data-hall heat"
+    },
+    {
+      "n": 8,
+      "label": "Braiding the harvest"
+    },
+    {
+      "n": 9,
+      "label": "Farm market at a corridor halt"
+    }
+  ],
+  "labels_from": "caption spec (work/atlas/cap_norm_haudenosaunee_atlas_rural.json)",
+  "master": {
+    "path": "renders/current/haudenosaunee/atlas_rural_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/haud_atlas_rural_life_and_farming.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Rural life and farming: Farms, greenhouses, markets. Panels, left to right and top to bottom: A women's cooperative at dawn; Three Sisters at scale; Inside the sugarhouse; Beekeeping; The seed house; Orchard harvest; Greenhouse on data-hall heat; Braiding the harvest; Farm market at a corridor halt.",
+  "grade": {
+    "grade": "A-",
+    "note": "To reach A+: 4 cell(s) queued for re-render (waves 6-8). Main issue: A steel hoop greenhouse in a snowy mountain valley (Onguiaahra is flat).",
+    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26"
+  },
+  "tags": [
+    "haud",
+    "rural",
+    "rural",
+    "photo-grid"
+  ]
+}

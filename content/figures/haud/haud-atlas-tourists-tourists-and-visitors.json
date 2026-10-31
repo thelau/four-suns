@@ -1,0 +1,75 @@
+{
+  "id": "haud-atlas-tourists-tourists-and-visitors",
+  "world": "haud",
+  "section": "tourism",
+  "group": "",
+  "title": "Atlas: Tourists and visitors",
+  "caption": "Arrival hall, council-ground edge, ferry, stalls, guesthouse, lookout, record house",
+  "kind": "atlas_tourists",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Arrival hall, Lake End"
+    },
+    {
+      "n": 2,
+      "label": "At the council ground's edge"
+    },
+    {
+      "n": 3,
+      "label": "On the lake ferry"
+    },
+    {
+      "n": 4,
+      "label": "Beadwork and maple stalls"
+    },
+    {
+      "n": 5,
+      "label": "A clan guesthouse"
+    },
+    {
+      "n": 6,
+      "label": "A guide and her group on the lookout"
+    },
+    {
+      "n": 7,
+      "label": "The record house from outside"
+    },
+    {
+      "n": 8,
+      "label": "Visitors on the greenway"
+    },
+    {
+      "n": 9,
+      "label": "Visiting fans at a lacrosse match"
+    }
+  ],
+  "labels_from": "caption spec (work/atlas/cap_recap_haudenosaunee_atlas_tourists.json)",
+  "master": {
+    "path": "renders/current/haudenosaunee/atlas_tourists_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/haud_atlas_tourists_and_visitors.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Tourism and visitors, Tourists and visitors: Arrival hall, council-ground edge, ferry, stalls, guesthouse, lookout, record house. Panels, left to right and top to bottom: Arrival hall, Lake End; At the council ground's edge; On the lake ferry; Beadwork and maple stalls; A clan guesthouse; A guide and her group on the lookout; The record house from outside; Visitors on the greenway; Visiting fans at a lacrosse match.",
+  "grade": {
+    "grade": "B",
+    "note": "To reach A+: 8 cell(s) queued for re-render (waves 6-8). Main issue: The guide is a man (caption says her), an X-braced open lookout tower, a wooded island and a dozen halls (vill",
+    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26"
+  },
+  "tags": [
+    "haud",
+    "tourism",
+    "atlas_tourists",
+    "photo-grid"
+  ]
+}

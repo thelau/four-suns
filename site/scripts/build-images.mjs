@@ -1,0 +1,116 @@
+// Four Suns site: image derivatives from the 4K masters named in content/figures/<wid>/<fid>.json.
+//
+// For every figure: AVIF + WebP + JPEG at 640 / 1280 / 1920 / 2880 px wide, written to site/.cache/img/<fid>/<w>.<ext>
+// (outside public/, so the masters and derivatives never pass through Vite). After `astro build`,
+// scripts/link-images.mjs hard-links .cache/img into dist/img; in `astro dev` a small middleware serves it.
+// Also writes src/generated/images.json: per figure, the derivative sizes and a dominant colour (the placeholder
+// behind the image while it loads).
+//
+// Incremental: a figure is skipped when all 12 files exist and are newer than its master. Use --force to redo all,
+// --quick to only write the manifest for files that exist (dev start-up), --only=<fid,fid> to limit.
+import { readFileSync, readdirSync, existsSync, mkdirSync, statSync, writeFileSync } from "node:fs";
+import { join, resolve, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import { cpus } from "node:os";
+import sharp from "sharp";
+
+const HERE = dirname(fileURLToPath(import.meta.url));
+const SITE = resolve(HERE, "..");
+const REPO = resolve(SITE, "..");
+const CONTENT = join(REPO, "content");
+const OUT = join(SITE, ".cache", "img");
+const MANIFEST = join(SITE, "src", "generated", "images.json");
+export const WIDTHS = [640, 1280, 1920, 2880];
+const FORMATS = {
+  avif: (s) => s.avif({ quality: 52, effort: 4, chromaSubsampling: "4:2:0" }),
+  webp: (s) => s.webp({ quality: 78, effort: 4, smartSubsample: true }),
+  jpg: (s) => s.jpeg({ quality: 80, mozjpeg: true, progressive: true }),
+};
+
+const args = process.argv.slice(2);
+const FORCE = args.includes("--force");
+const QUICK = args.includes("--quick");
+const ONLY = (args.find((a) => a.startsWith("--only=")) || "").slice(7).split(",").filter(Boolean);
+
+sharp.concurrency(2);
+sharp.cache(false);
+
+function figures() {
+  const out = [];
+  for (const wid of readdirSync(join(CONTENT, "figures")).sort()) {
+    const dir = join(CONTENT, "figures", wid);
+    if (!statSync(dir).isDirectory()) continue;
+    for (const f of readdirSync(dir).sort()) if (f.endsWith(".json")) out.push(JSON.parse(readFileSync(join(dir, f), "utf8")));
+  }
+  return out;
+}
+
+const hex = (r, g, b) => "#" + [r, g, b].map((v) => Math.round(v).toString(16).padStart(2, "0")).join("");
+
+async function one(fig, prev) {
+  const src = join(REPO, fig.master.path);
+  if (!existsSync(src)) throw new Error(`${fig.id}: master missing: ${fig.master.path}`);
+  const dir = join(OUT, fig.id);
+  mkdirSync(dir, { recursive: true });
+  const mt = statSync(src).mtimeMs;
+  const meta = await sharp(src).metadata();
+  const W = meta.width, H = meta.height;
+  const sizes = WIDTHS.filter((w) => w <= W).map((w) => ({ w, h: Math.round((H * w) / W) }));
+  const files = sizes.flatMap(({ w }) => Object.keys(FORMATS).map((ext) => join(dir, `${w}.${ext}`)));
+  const fresh = !FORCE && files.every((p) => existsSync(p) && statSync(p).mtimeMs >= mt);
+  let made = 0;
+  if (!fresh && !QUICK) {
+    for (const { w } of sizes) {
+      // one resize per width, then three encodes from the same buffer
+      const base = await sharp(src).rotate().resize({ width: w, kernel: "lanczos3" }).toColourspace("srgb").toBuffer();
+      await Promise.all(Object.entries(FORMATS).map(([ext, enc]) => enc(sharp(base)).toFile(join(dir, `${w}.${ext}`))));
+      made += 3;
+    }
+  }
+  let color = prev?.color;
+  if (!color || !fresh) {
+    const { dominant } = await sharp(src).resize(64).stats();
+    color = hex(dominant.r, dominant.g, dominant.b);
+  }
+  const bytes = {};
+  for (const ext of Object.keys(FORMATS)) {
+    bytes[ext] = Object.fromEntries(sizes.map(({ w }) => [w, existsSync(join(dir, `${w}.${ext}`)) ? statSync(join(dir, `${w}.${ext}`)).size : 0]));
+  }
+  return { entry: { width: W, height: H, sizes, color, bytes }, made };
+}
+
+async function main() {
+  const t0 = Date.now();
+  let all = figures();
+  if (ONLY.length) all = all.filter((f) => ONLY.includes(f.id));
+  const prev = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, "utf8")) : {};
+  const manifest = ONLY.length ? { ...prev } : {};
+  let made = 0, done = 0;
+  const queue = [...all];
+  const workers = Math.max(2, Math.min(6, Math.floor(cpus().length / 2)));
+  await Promise.all(
+    Array.from({ length: workers }, async () => {
+      while (queue.length) {
+        const fig = queue.shift();
+        const r = await one(fig, prev[fig.id]);
+        manifest[fig.id] = r.entry;
+        made += r.made;
+        done++;
+        if (r.made) process.stdout.write(`  [${done}/${all.length}] ${fig.id}\n`);
+      }
+    })
+  );
+  mkdirSync(dirname(MANIFEST), { recursive: true });
+  const sorted = Object.fromEntries(Object.keys(manifest).sort().map((k) => [k, manifest[k]]));
+  writeFileSync(MANIFEST, JSON.stringify(sorted, null, 1) + "\n");
+  const missing = QUICK ? Object.values(sorted).filter((e) => Object.values(e.bytes.jpg).some((b) => !b)).length : 0;
+  console.log(
+    `images: ${all.length} figures, ${made} files written, ${((Date.now() - t0) / 1000).toFixed(1)} s` +
+      (missing ? ` (${missing} figures have no derivatives yet: run npm run images)` : "")
+  );
+}
+
+main().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

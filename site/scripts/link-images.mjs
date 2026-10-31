@@ -1,0 +1,27 @@
+// After `astro build`: put the image derivatives (site/.cache/img) into dist/img as hard links, so the ~0.7 GB of
+// derivatives exist once on disk. Falls back to a copy when hard links are not possible (another volume).
+import { readdirSync, mkdirSync, linkSync, copyFileSync, existsSync, rmSync, statSync } from "node:fs";
+import { join, resolve, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const SITE = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const SRC = join(SITE, ".cache", "img");
+const DST = join(SITE, "dist", "img");
+if (!existsSync(SRC)) {
+  console.error("link-images: .cache/img is missing; run npm run images first");
+  process.exit(1);
+}
+rmSync(DST, { recursive: true, force: true });
+let n = 0, copied = 0, bytes = 0;
+for (const fid of readdirSync(SRC)) {
+  const s = join(SRC, fid);
+  if (!statSync(s).isDirectory()) continue;
+  mkdirSync(join(DST, fid), { recursive: true });
+  for (const f of readdirSync(s)) {
+    const a = join(s, f), b = join(DST, fid, f);
+    try { linkSync(a, b); } catch { copyFileSync(a, b); copied++; }
+    bytes += statSync(a).size;
+    n++;
+  }
+}
+console.log(`link-images: ${n} files (${(bytes / 1e6).toFixed(0)} MB) into dist/img${copied ? `, ${copied} copied` : ""}`);

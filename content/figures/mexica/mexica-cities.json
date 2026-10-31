@@ -1,0 +1,63 @@
+{
+  "id": "mexica-cities",
+  "world": "mexica",
+  "section": "geography",
+  "group": "Cities of the country",
+  "title": "Cities",
+  "caption": "Tenochtitlan, Acapolco, Cholollan, Coatzacualco, Zacatecco",
+  "kind": "cities",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 2,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Tenochtitlan, capital"
+    },
+    {
+      "n": 2,
+      "label": "Acapolco, Pacific port"
+    },
+    {
+      "n": 3,
+      "label": "Cholollan, federated city"
+    },
+    {
+      "n": 4,
+      "label": "Coatzacualco, Gulf industry"
+    },
+    {
+      "n": 5,
+      "label": "Zacatecco, northern silver city"
+    },
+    {
+      "n": 6,
+      "label": "Tenochtitlan at night"
+    }
+  ],
+  "labels_from": "encyclopedia",
+  "master": {
+    "path": "renders/current/mexica/cities_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/mexica_cities.jpg",
+  "alt": "A grid of six photographs, two across and three down, from the Mexica world (Cemanahuac). Geography and map, Cities: Tenochtitlan, Acapolco, Cholollan, Coatzacualco, Zacatecco. Panels, left to right and top to bottom: Tenochtitlan, capital; Acapolco, Pacific port; Cholollan, federated city; Coatzacualco, Gulf industry; Zacatecco, northern silver city; Tenochtitlan at night.",
+  "grade": {
+    "grade": "C",
+    "note": "To reach A+: 6 cell(s) queued for re-render (waves 6-8). Main issue: Hillside towers are tiered wedding-cake terraces (skyline rule).",
+    "after_fixes": null,
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26"
+  },
+  "tags": [
+    "mexica",
+    "geography",
+    "cities",
+    "photo-grid"
+  ]
+}

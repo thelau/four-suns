@@ -108,7 +108,7 @@ makes the world feel inevitable rather than decorated.
 | 4 | Household altar | Tower flat; a low stucco altar in a wall niche (clay figures, maize, marigolds, copal); an elder and a child set down tamales; no mirror on the altar | Daily faith at home, kept apart from the count (canon) |
 | 5 | New Fire 2027 (archive) | Wide, grainy night news photo; the city blacked out to the horizon; one fire on the bare hilltop; crowds on dark roofs with unlit torches | The 52-year event within living memory, eight years ago |
 | 6 | Priest school (calmecac) | A woman priest and teenage novices on reed mats round a flat screenfold codex (blank pages); a closed black mirror aside | Priesthood is a college with an exam and a term; the book is read, the mirror is shut |
-| 7 | Feast of the dead | Night; families at stone ash niches in their tower's talud base; marigold petals, candles, tamales, framed photos | The Day of the Dead successor, with no Catholic layer |
+| 7 | Feast of the dead | Night; families at stone ash niches in their tower's darker stone base; marigold petals, candles, tamales, framed photos | The Day of the Dead successor, with no Catholic layer |
 | 8 | Nemontemi: the empty days | Wide, overcast high view; the city still to the horizon; canals empty, water-buses moored in rows, rail idle | A 30-million city that stops for five days |
 | 9 | Tlaloc rite at Pantitlan | Grey dawn on the open saline lake; a ring of tall poles; electric composite launches; priests lower jade beads and rubber-spotted paper; an engineer with a palm mirror | A field rite: the priest and the water authority in the same boat |
 
@@ -206,7 +206,7 @@ makes the world feel inevitable rather than decorated.
 ### B3. The nine governance panels (row-major = caption order)
 | # | Caption | Staging | What it says |
 |---|---|---|---|
-| 1 | Huey Tlatoani addresses the city | Wide. A vast packed plaza; a low stucco terrace of a long talud-tablero palace; the grey-haired Huey Tlatoani in turquoise diadem and mantle speaks with open hands, no podium | A 500-year office, still public, still a "speaker" |
+| 1 | Huey Tlatoani addresses the city | Wide. A vast packed plaza; a low stucco forecourt of a long flat-roofed palace; the grey-haired Huey Tlatoani in turquoise diadem and mantle speaks with open hands, no podium | A 500-year office, still public, still a "speaker" |
 | 2 | Federal council (Tlatocan) | Horseshoe of woven icpalli; red-and-white Tlaxcallan and indigo-and-copper Purépecha delegations; the Cihuacoatl (woman, cream robe with black facings) stands to answer | A federation of unconquered members, and a head of government who answers to it |
 | 3 | Calpolli assembly | Evening tower roof garden; residents on benches and mats in a circle; an elder woman speaks; a wall mirror glows cream | Power starts in the neighbourhood that owns its towers |
 | 4 | Tecalli court hearing | Three indigo-robed judges behind a low carved table; an advocate for a seated woman; a court painter with a brush over a blank screenfold | The verdict is spoken and painted by people |

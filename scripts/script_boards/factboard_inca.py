@@ -360,19 +360,23 @@ def map_b(c, x, y, w, h):
         c.rect(rx, yy + 4, rx + 26, yy + 30, fill=col, outline=INK, w=2)
         c.text(rx + 40, yy + 17, nm, 28, False, INK, anchor='lm')
         c.text(rx + rw, yy + 17, fmt(v), 28, True, INK, anchor='rm')
-        yy += 46
-    yy += 14
+        yy += 41
+    yy += 8
     c.line([(rx, yy), (rx + rw, yy)], GRID, 2, curve=False)
     yy += 18
     c.text(rx, yy, 'QUARTERS (suyu)', 28, True, INK)
     yy += 44
-    for nm, col, tcell, pop in (('Chinchaysuyu', NAVY, 'T03_chinchaysuyu', 0.41), ('Antisuyu', GREEN, 'T04_antisuyu', 0.84),
-                                ('Kuntisuyu', OCHRE, 'T06_kuntisuyu', 0.73), ('Qullasuyu', RED, 'T05_qollasuyu', 1.93)):
+    # the Qosqo core (navel, 0.09 M) belongs to no quarter: listed so the five rows sum to 4.00 M (Opus nit, 31 Oct)
+    quarters = (('Chinchaysuyu', NAVY, 'T03_chinchaysuyu', 0.41), ('Antisuyu', GREEN, 'T04_antisuyu', 0.84),
+                ('Kuntisuyu', OCHRE, 'T06_kuntisuyu', 0.73), ('Qullasuyu', RED, 'T05_qollasuyu', 1.93),
+                ('Qosqo core', INK, 'T02_qosqo', 0.09))
+    assert abs(sum(q[3] for q in quarters) - 4.00) < 1e-9
+    for nm, col, tcell, pop in quarters:
         c.put(t(tcell), rx, yy - 2, 36, 36, trim=False)
         c.text(rx + 50, yy + 16, nm, 28, False, INK, anchor='lm')
         c.text(rx + rw, yy + 16, f'{pop:.2f} M', 28, True, INK, anchor='rm')
-        yy += 44
-    yy += 10
+        yy += 41
+    yy += 4
     c.line([(rx, yy), (rx + rw, yy)], GRID, 2, curve=False)
     yy += 18
     c.circle(rx + 18, yy + 18, 17, fill=PANEL, outline=OCHRE, w=4)
@@ -439,7 +443,7 @@ def panel_d(c, x, y, w, h):
 
 # ------------------------------------------------------------------ panel E
 def panel_e(c, x, y, w, h):
-    y0 = panel(c, x, y, w, h, 'HOW PEOPLE MOVE', PAL, sub='trips, per 1,000 †')
+    y0 = panel(c, x, y, w, h, 'HOW PEOPLE MOVE', PAL, sub='share of trips')
     cx, cy, ro, ri = x + 240, y0 + 270, 200, 112
     mids = donut(c, cx, cy, ro, ri, [(v, col) for _, v, col, _ in MODES], INK, PANEL)
     rm = (ro + ri) / 2
@@ -470,7 +474,7 @@ def panel_e(c, x, y, w, h):
     c.text(x + 470, yy + 30, '60 %', 56, True, INK)
     c.text(x + 470, yy + 98, 'of tonnes (cable 15 %)', 28, False, GREY)
     yy += 142
-    c.text(x + 28, yy, 'Tram 140 km  ·  rail 32 km, 18 stations  ·  9 gondola lines, 42 km', 28, False, GREY)
+    c.text(x + 28, yy, 'Tram 140 km  ·  rail 35 km, 18 stations  ·  9 gondola lines, 42 km', 28, False, GREY)
 
 
 # ------------------------------------------------------------------ panel F

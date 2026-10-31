@@ -1,0 +1,34 @@
+---
+// Responsive <picture>: AVIF, WebP, JPEG at 640/1280/1920/2880 w; width/height set so nothing shifts while loading;
+// the image's dominant colour fills the box until it arrives.
+import type { Figure } from "../lib/content";
+import { FORMATS, imgUrl, sizesOf, srcset } from "../lib/urls";
+interface Props {
+  fig: Figure;
+  sizes: string;
+  eager?: boolean;
+  alt?: string;
+  class?: string;
+  imgClass?: string;
+  /** below the fold only (default lazy unless eager) */
+  priority?: boolean;
+}
+const { fig, sizes, eager = false, alt, class: cls = "", imgClass = "", priority = false } = Astro.props;
+const s = sizesOf(fig);
+const mid = s.sizes.find((x) => x.w === 1280) || s.sizes[s.sizes.length - 1];
+---
+<picture class:list={["ph", cls]} style={s.color ? `--ph:${s.color}` : undefined}>
+  {FORMATS.slice(0, 2).map((f) => <source type={f.type} srcset={srcset(fig, f.ext)} sizes={sizes} />)}
+  <img
+    class={imgClass || undefined}
+    src={imgUrl(fig.id, mid.w, "jpg")}
+    srcset={srcset(fig, "jpg")}
+    sizes={sizes}
+    width={mid.w}
+    height={mid.h}
+    alt={alt ?? fig.alt}
+    loading={eager ? "eager" : "lazy"}
+    decoding="async"
+    fetchpriority={priority ? "high" : undefined}
+  />
+</picture>

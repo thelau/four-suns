@@ -1,0 +1,92 @@
+{
+ "world": "inca",
+ "universe": "Tawantinsuyu",
+ "year": 2035,
+ "focus": "tawantinsuyu",
+ "focus_fill": "#c9a23a",
+ "china_fill": "#c8452c",
+ "world_view": {
+  "center": [
+   150.0,
+   10
+  ],
+  "zoom": 1.4
+ },
+ "city": "Qosqo",
+ "city_view": {
+  "center": [
+   -71.9787,
+   -13.5167
+  ],
+  "zoom": 11.5
+ },
+ "layers": {
+  "states": {
+   "file": "states.geojson",
+   "bytes": 1611531
+  },
+  "subdivisions": {
+   "file": "subdivisions.geojson",
+   "bytes": 15683
+  },
+  "alliances": {
+   "file": "alliances.geojson",
+   "bytes": 556628
+  },
+  "routes": {
+   "file": "routes.geojson",
+   "bytes": 10677
+  },
+  "flashpoints": {
+   "file": "flashpoints.geojson",
+   "bytes": 2269
+  },
+  "military": {
+   "file": "military.geojson",
+   "bytes": 6463
+  },
+  "cities": {
+   "file": "cities.geojson",
+   "bytes": 29784
+  },
+  "city_districts": {
+   "file": "city_districts.geojson",
+   "bytes": 9641
+  },
+  "city_water": {
+   "file": "city_water.geojson",
+   "bytes": 2161
+  },
+  "city_sacred": {
+   "file": "city_sacred.geojson",
+   "bytes": 570
+  },
+  "city_landmarks": {
+   "file": "city_landmarks.geojson",
+   "bytes": 6671
+  },
+  "transit_lines": {
+   "file": "transit_lines.geojson",
+   "bytes": 11981
+  },
+  "transit_stations": {
+   "file": "transit_stations.geojson",
+   "bytes": 11626
+  }
+ },
+ "total_bytes": 2275685,
+ "use_colours": {
+  "housing": "#eebd8f",
+  "mixed": "#e59a6b",
+  "civic": "#a58bc4",
+  "industry": "#a7aeb6",
+  "sacred": "#d9b13f",
+  "park": "#a6cd92",
+  "farm": "#d3e2a4",
+  "port": "#8fb6d4"
+ },
+ "meta": {
+  "world_tolerance_deg": 0.03
+ },
+ "source": "canon/inca/world_states.json, canon/inca/city_plan.json; Natural Earth admin-1 10 m"
+}

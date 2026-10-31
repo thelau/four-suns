@@ -175,7 +175,7 @@ Chinese second line, 250 per 1,000 (25 %), because Chinese is taught from age 12
 | Figure | Knot numeral | Reader line | Justification | Tag |
 |---|---|---|---|---|
 | Trips per day | 800, hunu tag (wine) | 8,000,000 | 2.0 trips per person per day, a usual figure for a car-free city with short trips. | INVENTED |
-| Valley rail line | 32 (wine) and 18 (wine) | 32 km, 18 stations | Karmenqa to Rumiqolqa along the valley floor, a station about every 1.8 km. | INVENTED |
+| Valley rail line | 35 (wine) and 18 (wine) | 35 km, 18 stations | Karmenqa to Rumiqolqa along the valley floor, a station about every 2 km (32 km corrected 31 Oct 2026: the gate is 34 km from Karmenqa in a straight line). | INVENTED |
 | Tram network | 140 (wine) | 140 km | Every sightline avenue on the valley floor plus spurs up the Huancaro and Ch'oqo side valleys. | INVENTED |
 | Gondola network | 9 (wine) and 42 (wine) | 9 lines, 42 km | One line to each carved terrace district on the lesser hills; none crosses a ridgeline (canon). | INVENTED |
 | Trunk lines at Wanchaq | 4 (wine) | 4 lines | One per suyu, in the four quarter colours (script board canon). | INVENTED |

@@ -1,0 +1,37 @@
+---
+// One figure on a section page: the image (links to its figure page), a caption line and, for grids, the cell index.
+import type { Figure } from "../lib/content";
+import { cellBoxes } from "../lib/content";
+import { figureUrl } from "../lib/urls";
+import { gradeClass, plateNo } from "../lib/present";
+import Picture from "./Picture.astro";
+import Icon from "./Icon.astro";
+interface Props { fig: Figure; sizes: string; eager?: boolean; headingLevel?: number }
+const { fig, sizes, eager = false } = Astro.props;
+const boxes = cellBoxes(fig);
+const pct = (v: number) => `${(v * 100).toFixed(4)}%`;
+---
+<figure class="fig" data-cellgroup={boxes.length ? fig.id : undefined} data-rows={fig.rows} data-cols={fig.cols} id={`f-${fig.id}`}>
+  <a class="tile" href={figureUrl(fig)} data-cellhost data-cellsurface>
+    <Picture fig={fig} sizes={sizes} eager={eager} priority={eager} />
+    {boxes.length > 0 && (
+      <span class="cells" aria-hidden="true">
+        {boxes.map((c) => <span class="cell" data-n={c.n} style={`left:${pct(c.x)};top:${pct(c.y)};width:${pct(c.w)};height:${pct(c.h)}`}><i>{c.n}</i></span>)}
+      </span>
+    )}
+    <span class="open" aria-hidden="true" data-pagefind-ignore>Open plate <Icon name="arrow" /></span>
+  </a>
+  <figcaption>
+    <div class="fc-top">
+      <span class="pl" data-pagefind-ignore>Plate {plateNo(fig)}</span>
+      <span class="ft"><a href={figureUrl(fig)} tabindex="-1">{fig.title}</a></span>
+      {fig.grade && <span class:list={["chip grade", gradeClass(fig.grade.grade)]} title="Expert grade" data-pagefind-ignore>{fig.grade.grade}</span>}
+    </div>
+    {fig.caption && <p class="fcap">{fig.caption}</p>}
+    {boxes.length > 0 && (
+      <ol class="idx" style={`--cols:${Math.min(fig.cols, 3)}`} aria-label={`Panels of ${fig.title}, in reading order`}>
+        {boxes.map((c) => <li><span class="it" data-n={c.n}><span class="n" data-pagefind-ignore>{c.n}</span><span>{c.label}</span></span></li>)}
+      </ol>
+    )}
+  </figcaption>
+</figure>

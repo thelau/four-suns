@@ -27,9 +27,10 @@ def kx(km):
     return 1365 + km * 63
 
 
-STATIONS = [-15, -12.5, -10, -7.6, -5.3, -3.0, -1.1, 1.0, 3.2, 5.4, 7.8, 10.2, 12.6, 15]
+# km east of the council fire, from canon/haudenosaunee/city_plan.json (31 Oct 2026; earlier plate positions were drawn)
+STATIONS = [-12.7, -10.4, -7.9, -5.8, -4.1, -2.4, -0.5, 1.6, 3.8, 6.0, 8.3, 10.5, 12.8, 15.3]
 assert len(STATIONS) == 14
-LAKE_END, WESTERN = -1.1, -12.5
+LAKE_END, WESTERN = -2.4, -7.9
 
 
 def dashed_path(c, pts, col, w, dash=22, gap=14):
@@ -63,26 +64,28 @@ def map_panel(c, x, y, w, h):
     # ---- Onondaga Creek greenway (north-south, into Lake End)
     c.line([(1120, 1700), (1150, 1560), (1210, 1420), (1250, 1290)], GREENWAY, 12)
     # ---- ferry routes from the Lake End piers
-    dashed_path(c, [(1262, 1030), (1140, 800)], FERRY, 8)            # to the north shore
-    dashed_path(c, [(1222, 1040), (906, 712)], FERRY, 8)             # to the outlet
-    c.circle(1140, 800, 14, fill=WHITE, outline=FERRY, w=5)
-    c.circle(900, 700, 14, fill=WHITE, outline=FERRY, w=5)
-    c.halo_text(1180, 800, 'north shore', 34, False, FERRY, PANEL, 'lm', 4)
+    # piers sit ON the shore: the north-east shore (axis offset by the capsule radius) and the outlet at the north-west tip
+    dashed_path(c, [(1262, 1030), (1168, 808)], FERRY, 8)            # to the north shore
+    dashed_path(c, [(1222, 1040), (852, 624)], FERRY, 8)             # to the outlet
+    c.circle(1168, 808, 14, fill=WHITE, outline=FERRY, w=5)
+    c.circle(852, 624, 14, fill=WHITE, outline=FERRY, w=5)
+    c.halo_text(1200, 808, 'north shore', 34, False, FERRY, PANEL, 'lm', 4)
+    c.halo_text(826, 648, 'outlet', 34, False, FERRY, PANEL, 'rm', 4)
     # ---- trunk tram line 1: Outlet Rows - West Shore Works - Lake End - Salt Springs
-    l1 = [(690, 690), (1110, 1110), (1180, 1210), (1300, 1210), (1300, 1080), (1400, 1080), (1490, 990), (1490, 880)]
+    l1 = [(690, 690), (1110, 1110), (1150, 1210), (1214, 1210), (1214, 1080), (1400, 1080), (1490, 990), (1490, 880)]
     c.line(l1, WHITE, 26)
     c.line(l1, L1, 16)
     # ---- trunk tram line 2: Western Rows - Lake End - Council Fire - Long Market - Eastern Rows
-    l2 = [(kx(-14.6), 1262), (kx(14.6), 1262)]
+    l2 = [(kx(-12.9), 1262), (kx(15.5), 1262)]
     c.line(l2, WHITE, 26)
     c.line(l2, L2, 16)
     for (px, py) in (l1[0], l1[-1], l2[0], l2[-1]):
         c.circle(px, py, 14, fill=WHITE, outline=INK, w=5)
     # ---- corridor line: dashed out to the Doors, solid through the city
-    dashed_path(c, [(x + 60, CY), (kx(-15.6), CY)], NAVY, 14, 30, 18)
-    dashed_path(c, [(kx(15.6), CY), (x + w - 60, CY)], NAVY, 14, 30, 18)
-    c.line([(kx(-15.6), CY), (kx(15.6), CY)], WHITE, 34)
-    c.line([(kx(-15.6), CY), (kx(15.6), CY)], NAVY, 22)
+    dashed_path(c, [(x + 60, CY), (kx(-13.3), CY)], NAVY, 14, 30, 18)
+    dashed_path(c, [(kx(15.9), CY), (x + w - 60, CY)], NAVY, 14, 30, 18)
+    c.line([(kx(-13.3), CY), (kx(15.9), CY)], WHITE, 34)
+    c.line([(kx(-13.3), CY), (kx(15.9), CY)], NAVY, 22)
     for km in STATIONS:
         if km != LAKE_END:
             station(c, kx(km), CY, big=(km == WESTERN))
@@ -94,8 +97,8 @@ def map_panel(c, x, y, w, h):
     c.text(ix + 88, 1312, 'LAKE END', 44, True, INK, anchor='lm')
     c.text(ix + 88, 1358, 'interchange', 36, False, INK, anchor='lm')
     # ---- Western Rows station
-    c.text(kx(WESTERN) - 150, CY - 58, 'WESTERN ROWS', 40, True, INK, anchor='lm')
-    c.text(kx(WESTERN) - 150 + c.tw('WESTERN ROWS ', 40, True), CY - 56, 'station', 36, False, INK, anchor='lm')
+    c.text(kx(WESTERN) - 300, CY - 58, 'WESTERN ROWS', 40, True, INK, anchor='lm')
+    c.text(kx(WESTERN) - 300 + c.tw('WESTERN ROWS ', 40, True), CY - 56, 'station', 36, False, INK, anchor='lm')
     # ---- inset: the whole corridor, door to door
     ix0, ix1, iy = 1760, 2500, 540
     c.text(ix0 - 20, iy - 150, 'THE WHOLE CORRIDOR, ABOUT 330 KM', 34, True, GREY, anchor='lm')
@@ -150,7 +153,7 @@ def legend(c, x, y, w):
     yy = para(c, xs[0] + 90, yy, 'Corridor line, about 330 km from door to door; trains every 4 min each way at the peak', BODY, cw - 110)
     yy += 12
     station(c, xs[0] + 35, yy + 20)
-    yy = para(c, xs[0] + 90, yy, '14 stations inside the city (positions †)', BODY, cw - 110)
+    yy = para(c, xs[0] + 90, yy, '14 stations inside the city (positions from the city plan)', BODY, cw - 110)
     yy += 12
     c.rect(xs[0] + 10, yy, xs[0] + 60, yy + 44, fill=WHITE, outline=INK, w=5, r=14)
     para(c, xs[0] + 90, yy, 'Lake End interchange: rail, trams, ferries', BODY, cw - 110)
@@ -220,6 +223,14 @@ def station_panel(c, x, y, w, h):
         c.rect(tx - 34, base - 10, tx + 34, base, fill=(120, 116, 110))
         c.rect(tx - 26, base - 18, tx - 18, base - 10, fill=INK)
         c.rect(tx + 18, base - 18, tx + 26, base - 10, fill=INK)
+    # one contact wire per track, seen end-on: a cross-span between the vault ribs, a dropper and the wire
+    import math as _m
+    wy = base - 170
+    half = rx * _m.cos(_m.asin(min(1.0, 170 / ry)))
+    c.line([(cxm - half + 10, wy), (cxm + half - 10, wy)], INK, 2, curve=False)
+    for tx in tracks:
+        c.line([(tx, wy), (tx, wy + 26)], INK, 2, curve=False)
+        c.circle(tx, wy + 30, 6, fill=INK)
     for pxm in (gx0 + span * 0.25, gx0 + span * 0.75):
         c.rect(pxm - 60, base - 54, pxm + 60, base, fill=(226, 222, 212), outline=INK, w=2)
         for k in range(6):
@@ -232,8 +243,8 @@ def station_panel(c, x, y, w, h):
     c.text(gx1 + 125, base + 60, 'the side door', 34, False, INK, anchor='ma')
     c.text(cxm, base + 22, 'four tracks, level-boarding platforms', 34, False, INK, anchor='ma')
     yy = base + 120
-    para(c, x + 28, yy, 'Most city stations look like this: a long glulam barrel vault, open at both ends. Departures show '
-         'as rows of light-beads.', BODY, w - 56)
+    para(c, x + 28, yy, 'Most city stations look like this: a long glulam barrel vault, open at both ends, one contact wire over '
+         'each track. Departures show as rows of light-beads.', BODY, w - 56)
 
 
 def numbers_panel(c, x, y, w, h):
@@ -255,8 +266,8 @@ def build():
     interchange_panel(c, 2660, 236, 1140, 800)
     station_panel(c, 2660, 1056, 1140, 674)
     numbers_panel(c, 2660, 1750, 1140, 300)
-    footer(c, '† drawn for this plate: canon fixes the station count and the meeting of two trunk tram lines at Lake End, '
-              'not their exact routes.  Canon: haudenosaunee.md, atlas_ch1-4.md, atlas_ch5-7.md, atlas_factboard.md.')
+    footer(c, '† tram routes drawn for this plate; station positions follow canon/haudenosaunee/city_plan.json.'
+              '  Canon: haudenosaunee.md, atlas_ch1-4.md, atlas_ch5-7.md, atlas_factboard.md.')
     save(c, 'transit')
 
 

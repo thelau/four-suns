@@ -44,8 +44,9 @@ the glaciers of Apu Ausangate catch the last pink light.
 Note: Ausangate and its visibility from the valley are ATTESTED; the avenues and the valley line are INVENTED (canon ceque easement).
 
 ### 4. At skyline height: Wanchaq
-Seen from a drone at 70 metres, each stacked kancha tower is a set of stone courts open to the sky, with four to six
-one-room houses facing each court, one above the other. Terrace gardens step down the battered walls. The tallest towers,
+Seen from a drone at 70 metres, each sky kancha tower is a broad square block of fitted grey stone whose walls rise straight
+to a flat roof garden; every few floors a court open to the sky is cut into one face, four to six one-room houses facing it
+and trees on its parapet (city kit, canon/inca/city_kit.md). The tallest towers,
 of up to 20 storeys, stand in Wanchaq, the state-house district. Gondola lines run between them from tower to tower.
 Note: the kancha court is ATTESTED (Inca compound form); the stacked sky kancha is canon (INVENTED).
 
@@ -58,7 +59,7 @@ Note: the Qhapaq Ñan and its exit by Karmenqa are ATTESTED; the rack line (firs
 
 ### 6. Skyline from the southern rim
 From the terraces on the southern rim, a telephoto lens compresses the valley into one wall of towers. Saqsaywaman hill and
-the terrace districts of the far slope lie opposite, with bare brown ridges above them that are never built on. On clear
+the contour-row districts of the far slope lie opposite, with bare brown ridges above them that are never built on. On clear
 days the glaciers of Apu Salkantay show far to the north-west.
 Note: Salkantay is ATTESTED; the view is INVENTED.
 

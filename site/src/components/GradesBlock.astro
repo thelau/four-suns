@@ -1,0 +1,60 @@
+---
+// "Expert grades and canon notes": what is attested and what is invented, the published grades, the review notes,
+// what is still missing and the kit status (all from world.json and site.json).
+import { site, world } from "../lib/content";
+import { gradeClass } from "../lib/present";
+interface Props { wid: string }
+const w = world(Astro.props.wid);
+const S = site();
+const noteName = (k: string) => k.charAt(0).toUpperCase() + k.slice(1).replace(/_/g, " ");
+const gs = w.grades_summary || { items: [], fixes: [] };
+---
+<section aria-labelledby="canon-h">
+  <h2 class="subh" id="canon-h">Canon notes</h2>
+  <p class="prose muted" style="margin-bottom:16px">{S.canon_general.intro}</p>
+  <div class="notes">
+    {Object.entries(w.canon_notes).map(([k, v]) => <div><b>{noteName(k)}</b><p>{v}</p></div>)}
+  </div>
+  <p class="still">{S.canon_general.note}</p>
+</section>
+
+{gs.items.length > 0 && (
+  <section aria-labelledby="grades-h">
+    <h2 class="subh" id="grades-h">Expert grades</h2>
+    <table class="gtable">
+      <thead><tr><th scope="col">Item</th><th scope="col">Grade</th><th scope="col">Note</th></tr></thead>
+      <tbody>
+        {gs.items.map((g) => (
+          <tr><td>{g.item.replace(/^Variation: Variation \d+: /, "Variation: ")}</td><td><span class:list={["chip grade", gradeClass(g.grade)]}>{g.grade}</span></td><td>{g.note}</td></tr>
+        ))}
+      </tbody>
+    </table>
+    {gs.fixes?.length > 0 && (
+      <>
+        <h3 class="subh">Open fixes</h3>
+        <ul class="verdicts">{gs.fixes.map((f) => <li><span class="v fix">Fix</span><span>{f}</span></li>)}</ul>
+      </>
+    )}
+  </section>
+)}
+
+{w.review.length > 0 && (
+  <section aria-labelledby="review-h">
+    <h2 class="subh" id="review-h">Review notes</h2>
+    <ul class="verdicts">{w.review.map((r) => <li><span class={`v ${r.verdict}`}>{r.verdict === "good" ? "Good" : "Fix"}</span><span>{r.text}</span></li>)}</ul>
+  </section>
+)}
+
+{w.missing.length > 0 && (
+  <section aria-labelledby="missing-h">
+    <h2 class="subh" id="missing-h">Still missing</h2>
+    <ul class="verdicts">{w.missing.map((m) => <li><span class="v fix">{m.priority}</span><span><b>{m.item}.</b> {m.why}</span></li>)}</ul>
+  </section>
+)}
+
+{w.kit.length > 0 && (
+  <section aria-labelledby="kit-h">
+    <h2 class="subh" id="kit-h">Kit status</h2>
+    <ul class="kit">{w.kit.map((k) => <li class={k.done ? "y" : "n"}>{k.done ? "Done" : "To do"}: {k.item}</li>)}</ul>
+  </section>
+)}

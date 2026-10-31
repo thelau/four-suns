@@ -43,9 +43,9 @@ Note: the three causeways are ATTESTED (Tlacopan, Tepeyacac, Iztapalapa); the Te
 
 ### 4. At skyline height
 The tallest buildings are residential stacks of 20 to 40 storeys, grouped in clusters about a kilometre apart and
-standing on seismic base isolators. Their stepped setbacks and flat roofs carry gardens, and cable-car lines run from
+standing on seismic base isolators. Their recessed sky-garden floors and flat roofs carry gardens, and cable-car lines run from
 tower to tower between the clusters. By law no tower carries a shrine and none takes a pyramid shape.
-Note: the tower kit is canon (INVENTED); talud, tablero and tezontle are ATTESTED materials and forms.
+Note: the tower kit is canon (INVENTED); talud, tablero and tezontle are ATTESTED materials and forms; on towers the talud survives only as a darker flush stone base and the tablero as thin bands (city kit, 31 Oct 2026).
 
 ### 5. The sacred zone from the air
 The walled precinct of the Templo Mayor is the only sacred zone in the city. A single stepped pyramid carries two
@@ -89,12 +89,12 @@ old altepetl, the city-states the metropolis absorbed: Tlacopan and Tetzcoco, th
 Alliance; Azcapotzalco; Coyohuacan; Iztapalapa; Xochimilco; and the newer rings of the north. Because calpolli land
 cannot be bought or sold, there is no property market and no informal settlement. Districts differ by trade, age of
 building and income rather than by ownership. Wealth shows as space and gardens, not height, and the merchant class
-still keeps an old rule of outward plainness. Building follows one kit everywhere: talud bases, porous red tezontle and
-lime stucco, tablero bands, bronze louvres, planted setbacks and post-and-lintel openings. There are no arches.
+still keeps an old rule of outward plainness. Building follows one kit everywhere: straight walls on darker stone bases, porous red tezontle and
+lime stucco, thin colour bands, bronze louvres, recessed sky gardens and post-and-lintel openings. There are no arches.
 
 ### 1. Old core: the Island
 The oldest streets of the Island keep the 1519 pattern of a canal running beside a walkway, with boats moored at the
-doors. Houses of three to five storeys are built round courtyards, on talud bases, with tablero friezes and flat roofs.
+doors. Houses of three to five storeys are built round courtyards, on low stone bases, with painted friezes and flat roofs.
 Doorways are square-headed: Mesoamerican builders never adopted the round arch, and the old core shows it.
 Note: canal-and-street pairs and courtyard houses are ATTESTED (Cortes, Second Letter); the 2035 heights are INVENTED.
 
@@ -126,7 +126,7 @@ Note: Azcapotzalco as the Tepanec capital is ATTESTED; the port and the freight 
 ### 6. Working tower belt: Ecatepec
 Most of the migrants who came to the city between the 1950s and 2000s were housed in the tower belt along the northern
 shore, now the most populous district, with about 5.2 million people. Its 20- to 30-storey stacks stand close together,
-finished in plain stucco, with laundry and vegetable planters on every setback. New arrivals are enrolled in a calpolli
+finished in plain stucco, with laundry and vegetable planters on every sky-garden floor. New arrivals are enrolled in a calpolli
 and given a flat, so the belt is dense and plain, but it is not a shanty town.
 Note: INVENTED (housing rule follows from canon calpolli land).
 

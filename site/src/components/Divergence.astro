@@ -1,0 +1,50 @@
+---
+// The hub's signature figure: our timeline from 1500 to 2035, and the four worlds forking off it at their turning
+// points. Drawn at build time from world.json (turning_point.year), so a canon change moves the fork.
+import { worlds, infoRow, capitalName } from "../lib/content";
+import { worldUrl } from "../lib/urls";
+
+const W = 480, H = 336, x0 = 14, x1 = 286, y0 = 34, lab = 300;
+const Y0 = 1500, Y1 = 2035;
+const x = (y: number) => x0 + ((y - Y0) / (Y1 - Y0)) * (x1 - x0);
+const ws = worlds();
+// latest fork nearest our line, so no branch crosses another
+const byYear = [...ws].sort((a, b) => (b.turning_point.year ?? 0) - (a.turning_point.year ?? 0));
+const rows = byYear.map((w, i) => {
+  const yr = w.turning_point.year ?? 1500;
+  const xf = x(yr), yi = y0 + 64 * (i + 1);
+  const pop = (infoRow(w, "Population") || "").replace(/^About /, "").replace(/ \(capital\).*$/, "").replace(/;.*$/, "");
+  const cap = capitalName(w).replace(/\s*\(.*\)$/, "").replace(/,.*$/, "");
+  return { w, yr, xf, yi, cap, pop };
+});
+const ticks = [1500, 1600, 1700, 1800, 1900, 2035];
+---
+<figure class="divergence">
+  <svg viewBox={`0 0 ${W} ${H}`} role="group" aria-labelledby="dv-t dv-d">
+    <title id="dv-t">Four forks from our history</title>
+    <desc id="dv-d">{rows.map((r) => `${r.w.name} leaves our timeline in ${r.yr}`).join("; ")}. Each world is seen in 2035.</desc>
+    <g class="tick" aria-hidden="true">
+      {ticks.map((t) => (
+        <g>
+          <line x1={x(t)} x2={x(t)} y1={H - 26} y2={H - 20} />
+          <text x={x(t)} y={H - 6} text-anchor={t === 1500 ? "start" : t === 2035 ? "end" : "middle"}>{t}</text>
+        </g>
+      ))}
+      <line class="axis" x1={x0} x2={x1} y1={H - 26} y2={H - 26} />
+      <line class="axis" x1={x1} x2={x1} y1={y0 - 14} y2={H - 26} stroke-dasharray="2 4" />
+    </g>
+    <line class="ours" x1={x0} x2={x1} y1={y0} y2={y0} aria-hidden="true" />
+    <text class="lbl-ours" x={lab} y={y0 + 4} aria-hidden="true">OUR HISTORY</text>
+    {rows.map((r) => (
+      <a class={`br w-${r.w.id}`} href={worldUrl(r.w.id)} aria-label={`${r.w.name}: the world that forks in ${r.yr}. ${r.cap}, 2035.`}>
+        <path d={`M${r.xf} ${y0} C ${r.xf} ${(y0 + r.yi) / 2}, ${r.xf + 10} ${r.yi}, ${r.xf + 46} ${r.yi} L ${x1} ${r.yi}`} />
+        <circle class="fork" cx={r.xf} cy={y0} r="4.5" />
+        <text class="yr" x={r.xf + 52} y={r.yi - 9}>{r.yr}</text>
+        <circle class="end" cx={x1} cy={r.yi} r="6" />
+        <text class="nm" x={lab} y={r.yi - 3}>{r.w.name === "Haudenosaunee" ? "Haudenosaunee" : r.w.name}</text>
+        <text class="cap" x={lab} y={r.yi + 15}>{r.cap}{r.pop ? `, ${r.pop}` : ""}</text>
+      </a>
+    ))}
+  </svg>
+  <figcaption>Each world leaves our timeline at one turning point and is seen in 2035. Everything else follows from that single change.</figcaption>
+</figure>
