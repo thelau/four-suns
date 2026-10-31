@@ -189,3 +189,25 @@ Cities without any messaging read as stage sets. Do not add billboards or text: 
 - Models drift to Greek-key hems, braids on children, kimono robes, laptops/tablets, tall sailing ships, noren curtains and needle towers whenever a scene is loose. Name the replacement in the prompt (hook-ended stepped band, two raised twists, straight-sleeved wrap coat with side cord, screenfold/palm mirror, wing-sail catamaran, round plaque over split curtain). Per-panel jobs are in reviews/fixjobs_mexica.json.
 
 - Haud r144: vary light, season and building type per frame; never default to golden hour or the purple bead band alone; candid in-situ people rather than grey-backdrop catalogue; white pine (not turtle) on vehicles; bead-dot platform strips; oval palm-stones.
+
+## Haudenosaunee wave 7 register (31 Oct 2026)
+- Hem, cuff and placket bands on period plates: "beadwork band" alone renders rows of letter-like squiggles, and inpaint retouch only smears them. Name the geometry ("one repeating row of white bead diamonds and dots", "stepped blocks") plus "plain geometry with no letter-like marks", and re-render the panel.
+- Gustoweh: say every part ("fitted cloth cap on a splint frame, beaded headband, polished silver band circling the cap, soft white down crown, N eagle feathers by nation") and "not a war bonnet, not a headband alone", or the model gives a beaded headband with a feather.
+- Lacrosse panels: "young men and boys only" plus "no woman or girl holds a stick"; women and girls appear as spectators with empty hands.
+
+## Inca energy and mining (keeper ruling 31 Oct 2026, register r146)
+- Say where the works stand and what stays whole: "on the flat plain only; no turbine/work on any ridge or slope; the snow peak untouched; summit and upper slope unworked". Pylons appear by default around power scenes: write "the power leaves under a line of flat stone trench covers, no pylons" (canon: transmission buried).
+- Mines: "ONE low trapezoid adit, the cone whole above"; ban "statue, cross or idol at the portal" (the model brings the Potosi Tio and chapels). Copper: "electrowinning halls, no chimney, stack or smoke". Consent: "ties ONE knot in a long ochre cord; three plain brown cords hang with no knots".
+
+## Maya wave 7 register (31 Oct 2026)
+- Underground water places: say "DRY chamber above the water" and "pipes drop through a floor grate to dark water far below", or the model floods the gallery or adds a tunnel. Underwater frames: skip the core block (its horizon and tower lines pull a surface view) and name the halocline as "a shimmering layer like heat haze or oil in water that bends the lamp beams".
+- "Reservoir" in a karst world renders as a dam lake: write "shallow lime-plaster lined aguada basin, cracked clay floor, one small dark pool; no dam, no lake".
+- Mesh garments: "mesh cape" renders as crochet fishnet with a hood. Write "flat woven leno-gauze mesh, tiny square openings in a perfectly regular grid like fine mosquito netting; no hood; no crochet, knitted loops or round holes".
+- Ballgame balls render as grey stone or leather medicine balls: write "solid natural rubber, very dark brown-black with a faint waxy sheen, seamless, no panels or stitching", and give the hip yoke, or the look is just a man holding a ball.
+
+
+## Wave 7 (31 Oct 2026, Mexica keeper): member towns, the Canton quarter, lake ecology
+- The core block's tower line pulls Valley red tezontle shafts into member towns. For Tlaxcallan, Purepecha, Oaxaca, Huasteca, Gulf and Xoconochco panels set `core: false`, state the town's own stone, height and colour, and add "the ornament sheet does not apply to them: they wear their own patterns"; reference 1 = var_mex_var_region.
+- A Chinese quarter collapses into a generic Chinatown (lanterns, characters, moon gates, pagoda roofs, dragons). Mark it only with red-lacquered lintel gateways, lattice screens, kumquats and dress, and name every Chinatown item in the bans.
+- Wild axolotls: write "dark olive-brown and speckled, never pink" or the model draws the pink pet form.
+- Water levels and gauges: show the range as a salt-stain band and bronze rings, never a numbered staff (no-text rule).

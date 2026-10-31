@@ -6,13 +6,13 @@ Keeper: Haudenosaunee world, 26 Oct 2026. Tags: **[A]** attested real fact or in
 
 | Item | Value | Tag |
 |---|---|---|
-| Names | Haudenosaunee, "People of the Longhouse" (self-name); production name "the Longhouse Confederacy"; coast exonyms: "the Five Nations" (New England), "les Iroquois" (Québec; used by the Confederacy only with a smile) | A / I |
+| Names | Haudenosaunee, "People of the Longhouse" (self-name); production name "the Longhouse Confederacy"; coast exonyms: "the Six Nations" (New England, since the Tuscarora joined in 1722), "les Iroquois" (Québec; used by the Confederacy only with a smile) | A / I |
 | Constitution name | Kaianere'kó:wa, the Great Law of Peace (Mohawk form; Onondaga form left to a speaker) | A |
 | Capital | Onondaga, the council fire, 1.6 M (district 1.72 M) | I on A |
 | Major cities | Tkaronto ~1.3 M (treaty port, north shore, Carrying Place); Skahnéhtati ~0.7 M (Eastern Door, customs and freight, no foreign residence); Onguiaahra ~0.5 M (treaty port, Niagara, hydro and data halls); Ganondagan ~0.45 M (Western Door, Seneca); three upper-Susquehanna and Finger Lakes market towns of 100-300 k | I |
 | Emblem-equivalent | The Hiawatha-belt geometry band (five nations joined to a central tree) as pure ornament on council buildings; the white-pine rigid plaque on vehicles only. No flag, ever | A / I |
 | Anthem-equivalent | None. Public gatherings open with the Thanksgiving Address spoken by a named speaker, crews bareheaded and quiet; never broadcast, set to music or staged | A / I |
-| National day | None. Nearest: the Two Row renewal on Tkaronto harbour, first week of August (ferry and plain grey foreign ship side by side, no flags) | I on A (2013 campaign) |
+| National day | None. Nearest: the Two Row renewal on Tkaronto harbour each July (ferry and plain grey foreign ship side by side, no flags) | I on A (2013 campaign) |
 | Motto-equivalent | "Think of the seventh generation" (modern speakers' reading, not a clause; the review is the 2035 reading) | A / I |
 | Founding myth (public level) | The Peacemaker, Hiawatha and Jigonhsasee, Mother of Nations, join five nations under the Tree of Peace; date never pinned | A |
 | Divergence | 1600s epidemics never come; colonies stay coastal | I |
@@ -38,7 +38,7 @@ Keeper: Haudenosaunee world, 26 Oct 2026. Tags: **[A]** attested real fact or in
 |---|---|---|
 | Population | 10.0 M; growth +0.4 %/yr (fertility 1.8, adoption of neighbours' families); 1900 about 2.6 M, 1950 5.4 M, 2000 8.6 M | I |
 | Age structure | Median 36; under 20 25 %, 20-64 57 %, 65+ 18 % (Onondaga pyramid is the model) | I |
-| Urbanisation | 78 % in towns and cities over 20,000; five cities hold 4.55 M plus Onondaga 1.6 M = 6.2 M (62 %) | I |
+| Urbanisation | 78 % in towns and cities over 20,000; the five largest cities (Onondaga 1.6 M, Tkaronto 1.3 M, Skahnéhtati 0.7 M, Onguiaahra 0.5 M, Ganondagan 0.45 M) hold 4.55 M (45.5 %) | I |
 | Components | Mother's nation (Onondaga city): Onondaga 45, Mohawk 12.5, Seneca 12.5, Oneida 11 (Tuscarora counted within Oneida), Cayuga 10, adopted neighbours 6, adopted coastal 2.6, foreign residents 0.4 % | I |
 | Languages | Spoken, not spelled: five national languages; no syllabary. Home language Onondaga city: Onondaga 43, Mohawk 12.5, Seneca 12, Oneida 10.5, Cayuga 9.5, English 4, French 2, other Indigenous 5.5, others 1 %. Confederacy-wide home: five national 78 %, adopted peoples' languages 14 %, English 6 %, French 2 % | I |
 | Writing | 24 wampum pictograms (one cell = one word), clan silhouettes as WHO only, bead-string numerals; English line second and never alone. "Literacy": 99 % read cells and numerals; 61 % read the English line | I |
@@ -82,7 +82,7 @@ Keeper: Haudenosaunee world, 26 Oct 2026. Tags: **[A]** attested real fact or in
 | Energy | Electricity: hydro 62 %, wind 14, solar 12, biomass CHP 12; district heat from wood chips and data-hall waste heat; final energy 55 % electric; no nuclear; no private cars | I |
 | Infrastructure | Rail 330 km corridor plus branches (freight 70 % of tonnes by rail); free city trams; ports Tkaronto, Onguiaahra, Oswego; Onguiaahra data halls on river cooling; fibre to every clan house | I |
 | Finance | Tally house issues; nation savings houses lend only what they hold; no stock exchange; exchange desks at the ports and Salt Springs | I |
-| Key organisations | Mohawk ironwork cooperatives (the largest foreign earner), mass-timber works at West Shore, Onguiaahra hydro and data halls guild, ginseng cooperatives, Carrying-Place portage guild, Long Market cooperatives | I |
+| Key organisations | Mohawk ironwork cooperatives (T 5 B abroad, the second foreign earner after mass timber), mass-timber works at West Shore, Onguiaahra hydro and data halls guild, ginseng cooperatives, Carrying-Place portage guild, Long Market cooperatives | I |
 | Risks | Ginseng competition and quota; hydro dependency on coast demand; review fees falling if the backlog drives work abroad; port pressure on the two-row rule; ice storms | I |
 
 ## 6. Science, technology and AI
@@ -90,7 +90,7 @@ Keeper: Haudenosaunee world, 26 Oct 2026. Tags: **[A]** attested real fact or in
 | Item | Value | Tag |
 |---|---|---|
 | R&D | 2.1 % of GDP; strengths forestry, hydrology, mass timber, plant medicine with released knowledge, language technology, materials | I |
-| AI governance | Every AI crosses the fire (Elder, Younger, back, firekeepers); verdicts woven as belt segments (seven: clear, concern, not yet woven). Models reviewed to date: 41 of 312 submitted; median time 19 months. The AI is a record, not a voice; the clan-adoption proposal is unresolved | I |
+| AI governance | Every AI crosses the fire (Elder, Younger, back, firekeepers); verdicts woven as belt segments (seven: clear, concern, not yet woven). Models reviewed to date: 41 of 312 submitted; 56 were withdrawn by their makers while waiting, and 215 wait in the queue, the weather and land model among them; median time 19 months. The AI is a record, not a voice; the clan-adoption proposal is unresolved | I |
 | Key AI | The weather and land model (only machine that can see seven generations; itself waiting), the farm AI, the tally ledger (records only) | I |
 | Space | No programme; buys earth-observation data, sealed at the port; no launches | I |
 | Biotech | Resistant elm lines, seed houses (seed never sold), vaccines, plant-remedy research | I |

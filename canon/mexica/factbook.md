@@ -1,6 +1,6 @@
 # Mexica (Cemanahuac): country factbook, Levels 1 and 2 (26 Oct 2026)
 
-Template: `docs/13-world-factbook-template.md` section A. Spine: `docs/canon/mexica-timeline.md` (rulings there win). Rules: `docs/canon/mexica.md`. Foreign relations in depth: `canon/mexica/geopolitics.md` (another agent; it wins on treaties and doctrine, section 8 below is only a summary). Tags: **A** ATTESTED, **I** INVENTED, **AD** ADAPTED. All personal and institutional Nahuatl names are I and need a consultant check. Reader figures are Arabic digits; the in-world counting (flags, feathers, pouches) is for boards only.
+Template: `docs/13-world-factbook-template.md` section A. Spine: `docs/canon/mexica-timeline.md` (rulings there win). Rules: `docs/canon/mexica.md`. Foreign relations in depth: `canon/mexica/geopolitics.md` (it governs treaties and doctrine; section 8 below is only a summary). Tags: **A** ATTESTED, **I** INVENTED, **AD** ADAPTED. All personal and institutional Nahuatl names are I and need a consultant check. Reader figures are Arabic digits; the in-world counting (flags, feathers, pouches) is for boards only.
 
 ## 1. Identity
 | Row | Entry |
@@ -84,7 +84,7 @@ Template: `docs/13-world-factbook-template.md` section A. Spine: `docs/canon/mex
 |---|---|
 | R and D | 2.1 % of GDP (I); strengths: seismology, hydraulic engineering, vaccines, composites, calendar mathematics. |
 | AI | Federal AI bodiless, in the Texcoco dike halls; the pohua rule; calpolli consent and audit (canon). Nemontemi shutdown. |
-| Space | Tlacopan Space Office; **38 satellites** (quake, weather, navigation) launched from the Xoconochco coast near the equator (I); no crewed flight. |
+| Space | Tlacopan Space Office; **38 satellites** (quake, weather, navigation) launched from the Xoconochco coast, the Federation's lowest latitude at about 15 N (I); no crewed flight. |
 | Biotech | Vaccine leader; herbal laboratories; blood bank. |
 | Energy tech | Solar roofs, geothermal, lake-cooling, spirulina raceways on waste heat. |
 | Digital | Palm mirror ownership 96 % of age 8+; internet use 94 % (canon digital life). |
@@ -128,7 +128,7 @@ Soft power: chocolate, ulama, the tlahcuilolli aesthetic, vaccines. Embassies sh
 Huey Tlatoani **Ayauhcoatl Tecuhtli** (67, ex-dike engineer, elected 2027, term 2027-2040; ceremonial and commander-in-chief); Cihuacoatl **Citlalxochitl Tecolotl** (58, Tetzcoco, head of government); Speaker of the Tlatocan **Mazatl Ixtlilcuahuac** (61, Tlaxcaltec); Tlacochcalcatl (civilian defence minister) **Cuetzpalin Yaotl**; jaguar chief of staff **Ocelotzin Yaomitl**; eagle order commander **Cuauhpilli Citlali**; Tonalpouhqui of State **Chalchiuhtonal**; high priest **Xiuhtonal** (kept). Names per `docs/canon/mexica.md` Geopolitics. Houses, rising and falling figures, and the opposition are in `story-engine.md`. Ceremonial vs real: the Huey Tlatoani speaks and commands; the Cihuacoatl and the treasury decide.
 
 ## 10. Culture and daily life
-Food: nixtamalised maize, amaranth, chia, turkey, tamales, chocolate houses, pulque for elders (canon). Dress: wrap fronts, quilting, xicalcoliuhqui, calpolli colour pairs, year-bearer youth cycle. Calendar: 18 veintenas, drifted about four months; nemontemi 16-20 Oct. Festivals: New Fire (2079), Toxcatl in January, feasts of the dead in spring, Izcalli fire-drilling. Sport: ulama league, patolli halls, volador, canoe racing. Music: teponaztli and huehuetl with electronics, cuicacalli schools. Media and display: veintena wall, painted pictures, no ads to persons. Digital: palm mirror, screenfold, cloth screen. Humour: dry, about the mirror ("it counted the joke"). Taboos: portraits of the Huey Tlatoani, AI in a day-sign booth, a shrine outside the precinct, human or animal blood in rites. Architecture lineage: talud-tablero, tezontle, post-and-lintel, seismic isolators. Film and art: amoxtli painters, screenfold cinema. Tourism: domestic 80 %, foreign 20 %; 60 M visitor days a year (I).
+Food: nixtamalised maize, amaranth, chia, turkey, tamales, chocolate houses, pulque for elders (canon). Dress: wrap fronts, quilting, xicalcoliuhqui, calpolli colour pairs, year-bearer youth cycle. Calendar: 18 veintenas, drifted about four months; nemontemi 16-20 Oct. Festivals: New Fire (2079), Toxcatl in January, feasts of the dead in spring, Izcalli fire-drilling. Sport: ulama league, patolli halls, volador, canoe racing. Music: teponaztli and huehuetl with electronics, cuicacalli schools. Media and display: veintena wall, painted pictures, no ads to persons. Digital: palm mirror, screenfold, cloth screen. Humour: dry, about the mirror ("it counted the joke"). Taboos: portraits of the Huey Tlatoani, AI in a day-sign booth, a shrine outside the precinct, any killing in a rite, human or animal (the only blood offered is the nextlahualli drop and the donated unit). Architecture lineage: talud-tablero, tezontle, post-and-lintel, seismic isolators. Film and art: amoxtli painters, screenfold cinema. Tourism: domestic 80 %, foreign 20 %; 60 M visitor days a year (I).
 
 ## 11. History hooks
 The divergence: Cortes dies at Otumba (7 Jul 1520). Events that explain the present: the local smallpox of 1520 and the 1558 epidemic; the Silver Route (1537, 1570s); the Flower Treaty 1611 and the 1663 end of sacrifice; the 1819 elected tlalpilli; the 1923 reform; the 1975 floating cacao; the 1985 quake; 2027 New Fire. Grievances: Tlaxcallan's veto and who killed Cortes; the calendar drift; migrants vs calpolli rights; the province tribute rolls. Myths argued: Otumba, the 1428 burning of histories, whether the Fifth Sun may be counted.
@@ -146,8 +146,8 @@ The divergence: Cortes dies at Otumba (7 Jul 1520). Events that explain the pres
 | GDP-equivalent, per head | 3.9 T / 26,000 | I |
 | Gini | 0.31 | I |
 | Trade: China / Free Caribbean / Atlantic / Tawantinsuyu / Maynila / Maya | 31 / 12 / 11 / 9 / 7 / 6 % | I |
-| Military (jaguar / eagle serving) | 150,000 / 0.9 M | I |
-| Defence budget | 1.4 % GDP | I |
+| Military full-time (eagle / jaguar / flotilla / watch) | 380,000 / 210,000 / 25,000 / 18,000; reserve 4.2 M | I |
+| Defence budget | 2.3 % GDP | I |
 | Electricity | solar 38, gas 24, hydro 14, geo 9, wind 7, bio 5, nuclear 3 % | I |
 | Internet use / mirror ownership (8+) | 94 % / 96 % | I |
 | Languages (national) | Nahuatl 56, Oaxacan 9, Otomi-Mazahua 7, Purepecha 6, others 22 % | I |

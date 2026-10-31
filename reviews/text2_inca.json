@@ -1,0 +1,500 @@
+{
+ "world": "inca",
+ "date": "2026-10-31",
+ "patches": [
+  {
+   "path": "labels.inca|health",
+   "old": null,
+   "new": [
+    "Children's ward",
+    "Neurosurgery, heir to trepanation",
+    "Herbal pharmacy: coca and muña",
+    "Altitude clinic, Karmenqa",
+    "The midwife's birth house",
+    "Memorial of the epidemics",
+    "Ayllu school in a sky kancha",
+    "Learning to read the cords",
+    "Earthquake lab, Yachaywasi"
+   ],
+   "reason": "Figure index for renders/current/inca/atlas_health.jpg was empty; labels copied verbatim, in cell order, from the caption file that burnt the captions (work/atlas/cap_recap_inca_atlas_health.json). Single image of kind \"health\", so a kind-keyed label list is safe.",
+   "severity": "major"
+  },
+  {
+   "path": "labels.inca|rural",
+   "old": null,
+   "new": [
+    "Alpaca herd on the puna",
+    "Terrace sowing with the chakitaqlla",
+    "Moray crop station",
+    "Tipón: the water keeper",
+    "Waru waru raised fields",
+    "Potato seed bank",
+    "Alpaca shearing",
+    "Herd-marking festival",
+    "A puna school"
+   ],
+   "reason": "Figure index for renders/current/inca/atlas_rural.jpg was empty; labels copied verbatim, in cell order, from the caption file that burnt the captions (work/atlas/cap_recap_inca_atlas_rural.json). Single image of kind \"rural\", so a kind-keyed label list is safe.",
+   "severity": "major"
+  },
+  {
+   "path": "labels.inca|defence",
+   "old": null,
+   "new": [
+    "Defence House, Wanchaq",
+    "The relief-map room",
+    "Coast-guard foiler, Rimaq",
+    "Maule border post",
+    "Drone-defence unit",
+    "Checkerboard honour guard",
+    "Veterans' day, Haukaypata",
+    "Mountain rescue below the snow line",
+    "Earthquake drill"
+   ],
+   "reason": "Figure index for renders/current/inca/atlas_defence.jpg was empty; labels copied verbatim, in cell order, from the caption file that burnt the captions (work/atlas/cap_norm_inca_atlas_defence.json). Single image of kind \"defence\", so a kind-keyed label list is safe.",
+   "severity": "major"
+  },
+  {
+   "path": "labels.inca|leisure",
+   "old": null,
+   "new": [
+    "Siku band",
+    "Night act: quena and electronics",
+    "Chasqui relay stadium",
+    "Puna marathon, La Raya",
+    "Pichca at home",
+    "Ayllu dance",
+    "Recording studio",
+    "Runa Simi radio",
+    "Everyday objects"
+   ],
+   "reason": "Figure index for renders/current/inca/atlas_leisure.jpg was empty; labels copied verbatim, in cell order, from the caption file that burnt the captions (work/atlas/cap_norm_inca_atlas_leisure.json). Single image of kind \"leisure\", so a kind-keyed label list is safe.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.cards.25",
+   "old": null,
+   "new": {
+    "src": "life",
+    "title": "Display: Markets and commerce",
+    "section": "display",
+    "group": "",
+    "kind": "display",
+    "caption": "Markets and commerce: cloth, cord tags, picture panels",
+    "labels": [
+     "Katu market on cloth",
+     "Weavers' cooperative stall",
+     "Cord tag and selvage cell",
+     "Tambo shop-front bands",
+     "Food hall and street cooks",
+     "Potters' and metal row",
+     "Market warden's cord gate",
+     "Export pallets, Rimaq port",
+     "Courier relay at a tambo"
+    ]
+   },
+   "reason": "Figure index for renders/current/inca/display_1.jpg was empty. Kind \"display\" covers several images, so a kind-keyed labels[\"inca|display\"] would put one list on all of them; an explicit card (same src/title as build.py, same section/group/kind as the rule) carries this image's own labels, verbatim in cell order from work/atlas/cap_disp_inc_disp_market.json.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.cards.26",
+   "old": null,
+   "new": {
+    "src": "life",
+    "title": "Display: Civic, state and religious display",
+    "section": "display",
+    "group": "",
+    "kind": "display",
+    "caption": "Civic, state and sacred display, with no words or flags",
+    "labels": [
+     "Cord rack at a tower base",
+     "Cumbi hangings, Council day",
+     "Mural of work",
+     "Pututu call in the plaza",
+     "Earthquake drill",
+     "Situa clean-up day",
+     "Station of the four quarters",
+     "Plaza screen, Sapa Inca address",
+     "Huaca at a street corner"
+    ]
+   },
+   "reason": "Figure index for renders/current/inca/display_2.jpg was empty. Kind \"display\" covers several images, so a kind-keyed labels[\"inca|display\"] would put one list on all of them; an explicit card (same src/title as build.py, same section/group/kind as the rule) carries this image's own labels, verbatim in cell order from work/atlas/cap_norm_inca_display_2.json.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.cards.27",
+   "old": null,
+   "new": {
+    "src": "life",
+    "title": "Digital: Screens in public",
+    "section": "digital",
+    "group": "",
+    "kind": "digital",
+    "caption": "Public screens: light bands, woven-light walls, panes",
+    "labels": [
+     "Tram-stop light band",
+     "Plaza woven-light wall",
+     "Market payment bar",
+     "Classroom board",
+     "Hospital bedside pane",
+     "Tram cab console",
+     "Picture hall",
+     "Night row of panels",
+     "Evening at home, wall niche"
+    ]
+   },
+   "reason": "Figure index for renders/current/inca/digital_1.jpg was empty. Kind \"digital\" covers several images, so a kind-keyed labels[\"inca|digital\"] would put one list on all of them; an explicit card (same src/title as build.py, same section/group/kind as the rule) carries this image's own labels, verbatim in cell order from work/atlas/cap_norm_inca_digital_1.json.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.cards.28",
+   "old": null,
+   "new": {
+    "src": "life",
+    "title": "Digital: Devices in hands and homes",
+    "section": "digital",
+    "group": "",
+    "kind": "digital",
+    "caption": "Fold-cloths, cord bracelets and the llauto band",
+    "labels": [
+     "Tram commuters",
+     "The fold-cloth",
+     "Friends on the steps",
+     "Grandmother's call",
+     "Child's counting game",
+     "Bracelet at the gate",
+     "Llauto band at the wall",
+     "Study bench",
+     "Courier at night"
+    ]
+   },
+   "reason": "Figure index for renders/current/inca/digital_2.jpg was empty. Kind \"digital\" covers several images, so a kind-keyed labels[\"inca|digital\"] would put one list on all of them; an explicit card (same src/title as build.py, same section/group/kind as the rule) carries this image's own labels, verbatim in cell order from work/atlas/cap_norm_inca_digital_2.json.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.cards.29",
+   "old": null,
+   "new": {
+    "src": "life",
+    "title": "Geopolitics: Leaders and offices",
+    "section": "geopolitics",
+    "group": "",
+    "kind": "geo",
+    "caption": "The assent knot, the Council, the Defence House",
+    "labels": [
+     "Assent audience",
+     "Inkap rantin at the Council",
+     "Chair and Law Cord",
+     "Protocol office",
+     "Defence briefing",
+     "Panaca elders",
+     "Honour guard",
+     "Maule bridge post",
+     "Wool audit"
+    ]
+   },
+   "reason": "Figure index for renders/current/inca/geo_1.jpg was empty. Kind \"geo\" covers several images, so a kind-keyed labels[\"inca|geo\"] would put one list on all of them; an explicit card (same src/title as build.py, same section/group/kind as the rule) carries this image's own labels, verbatim in cell order from work/atlas/cap_geo_inc_geo_leaders.json.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.cards.30",
+   "old": null,
+   "new": {
+    "src": "life",
+    "title": "Geopolitics: State visits and embassies",
+    "section": "geopolitics",
+    "group": "",
+    "kind": "geo",
+    "caption": "A state visit, from Rimaq to the treaty cord",
+    "labels": [
+     "Arrival at Rimaq",
+     "Rack railway climb",
+     "Haukaypata reception",
+     "Coca and chicha",
+     "Gifts, ayni",
+     "Treaty cord",
+     "Embassy quarter",
+     "Joint rescue exercise",
+     "Press line"
+    ]
+   },
+   "reason": "Figure index for renders/current/inca/geo_2.jpg was empty. Kind \"geo\" covers several images, so a kind-keyed labels[\"inca|geo\"] would put one list on all of them; an explicit card (same src/title as build.py, same section/group/kind as the rule) carries this image's own labels, verbatim in cell order from work/atlas/cap_geo_inc_geo_visits.json.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.cards.31",
+   "old": null,
+   "new": {
+    "src": "ward",
+    "title": "Variation: youth and street",
+    "section": "dress",
+    "group": "Variations by region, age, trade and season",
+    "kind": "ward_var",
+    "caption": "Youth and street, nine personas, studio",
+    "labels": [
+     "Street-style boy, 17",
+     "Girl, 19, short black anacu",
+     "Relay-league fan, 22",
+     "Yachaywasi student, 21",
+     "Night-club regular, 25",
+     "Apu-protest youth, 24",
+     "Heritage revivalist, 20",
+     "Teen girl, 15, school trip",
+     "Courier boy, 16"
+    ]
+   },
+   "reason": "Figure index for renders/current/inca/var_inca_var_youth.jpg was empty. Kind \"ward_var\" covers several images, so a kind-keyed labels[\"inca|ward_var\"] would put one list on all of them; an explicit card (same src/title as build.py, same section/group/kind as the rule) carries this image's own labels, verbatim in cell order from work/atlas/cap_var_inca_var_youth.json.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.cards.32",
+   "old": null,
+   "new": {
+    "src": "ward",
+    "title": "Variation: workers and occupations",
+    "section": "dress",
+    "group": "Variations by region, age, trade and season",
+    "kind": "ward_var",
+    "caption": "Workers and occupations, nine personas, studio",
+    "labels": [
+     "Terrace farmer, baby on back",
+     "Highland family of four",
+     "Stonemason",
+     "Tram driver",
+     "Weaver",
+     "Wire-saw quarry worker",
+     "Storehouse keeper",
+     "Hospital nurse",
+     "Pacific coast fisher"
+    ]
+   },
+   "reason": "Figure index for renders/current/inca/var_inca_var_work.jpg was empty. Kind \"ward_var\" covers several images, so a kind-keyed labels[\"inca|ward_var\"] would put one list on all of them; an explicit card (same src/title as build.py, same section/group/kind as the rule) carries this image's own labels, verbatim in cell order from work/atlas/cap_var_inca_var_work.json.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.cards.33",
+   "old": null,
+   "new": {
+    "src": "ward",
+    "title": "Variation: the four Suyu and provinces",
+    "section": "dress",
+    "group": "Variations by region, age, trade and season",
+    "kind": "ward_var",
+    "caption": "The four suyu and provinces, nine personas, studio",
+    "labels": [
+     "Woman, Chinchaysuyu coast",
+     "Man, northern Chinchaysuyu",
+     "Woman, Chinchaysuyu highlands",
+     "Man, Antisuyu forest edge",
+     "Man, Antisuyu, feather cuffs",
+     "Woman, Qullasuyu",
+     "Man, southern Qullasuyu",
+     "Woman, Kuntisuyu",
+     "Man, Qosqo core"
+    ]
+   },
+   "reason": "Figure index for renders/current/inca/var_inca_var_suyu.jpg was empty. Kind \"ward_var\" covers several images, so a kind-keyed labels[\"inca|ward_var\"] would put one list on all of them; an explicit card (same src/title as build.py, same section/group/kind as the rule) carries this image's own labels, verbatim in cell order from work/atlas/cap_var_inca_var_suyu.json.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.cards.34",
+   "old": null,
+   "new": {
+    "src": "ward",
+    "title": "Variation: status, offices and clergy",
+    "section": "dress",
+    "group": "Variations by region, age, trade and season",
+    "kind": "ward_var",
+    "caption": "Status, offices and clergy, nine personas, studio",
+    "labels": [
+     "Panaca noble",
+     "Panaca noblewoman",
+     "Four Quarters council delegate",
+     "Ayllu kuraka with staff",
+     "Ayllu elder woman, 78",
+     "Sun priest",
+     "Huaca keeper of the ayllu",
+     "Judge with khipu",
+     "Tukuyrikuq auditor"
+    ]
+   },
+   "reason": "Figure index for renders/current/inca/var_inca_var_status.jpg was empty. Kind \"ward_var\" covers several images, so a kind-keyed labels[\"inca|ward_var\"] would put one list on all of them; an explicit card (same src/title as build.py, same section/group/kind as the rule) carries this image's own labels, verbatim in cell order from work/atlas/cap_var_inca_var_status.json.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.cards.35",
+   "old": null,
+   "new": {
+    "src": "ward",
+    "title": "Variation: weather and altitude",
+    "section": "dress",
+    "group": "Variations by region, age, trade and season",
+    "kind": "ward_var",
+    "caption": "Weather and altitude, nine personas, studio",
+    "labels": [
+     "Commuter, dry-season frost",
+     "Woman, rain-season hail",
+     "Woman, noon sun at UV 14",
+     "Qoyllur Rit'i pilgrim",
+     "Man, selva-edge heat",
+     "Woman, Rimaq coastal summer",
+     "Mountain-rescue volunteer",
+     "Night warden",
+     "Youth, dusty windy afternoon"
+    ]
+   },
+   "reason": "Figure index for renders/current/inca/var_inca_var_weather.jpg was empty. Kind \"ward_var\" covers several images, so a kind-keyed labels[\"inca|ward_var\"] would put one list on all of them; an explicit card (same src/title as build.py, same section/group/kind as the rule) carries this image's own labels, verbatim in cell order from work/atlas/cap_var_inca_var_weather.json.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.cards.36",
+   "old": null,
+   "new": {
+    "src": "ward",
+    "title": "Variation: visitors from trading partners",
+    "section": "dress",
+    "group": "Variations by region, age, trade and season",
+    "kind": "ward_var",
+    "caption": "Visitors from trading partners, nine personas, studio",
+    "labels": [
+     "Mapuche woman",
+     "Mapuche man",
+     "Highland woman, ochre mantle",
+     "Amazonian man",
+     "Island woman, barkcloth wrap",
+     "Chinese merchant",
+     "Brazilian man, 29",
+     "Polynesian woman, 36",
+     "Rimaq clerk"
+    ]
+   },
+   "reason": "Figure index for renders/current/inca/var_inca_var_visitors.jpg was empty. Kind \"ward_var\" covers several images, so a kind-keyed labels[\"inca|ward_var\"] would put one list on all of them; an explicit card (same src/title as build.py, same section/group/kind as the rule) carries this image's own labels, verbatim in cell order from work/atlas/cap_var_inca_var_visitors.json.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.cards.37",
+   "old": null,
+   "new": {
+    "src": "ward",
+    "title": "Variation: Children and elders, ages 3 to 85 (full body, same plate)",
+    "section": "dress",
+    "group": "Variations by region, age, trade and season",
+    "kind": "ward_var",
+    "caption": "Children and elders, ages 3 to 85, studio",
+    "labels": [
+     "Toddler, 3",
+     "Girl, 7",
+     "Boy, 10",
+     "Girl, 13, school bag",
+     "Grandmother, 70",
+     "Grandfather, 78",
+     "Elder woman, 85",
+     "Older man, 66",
+     "Pregnant woman, 32"
+    ]
+   },
+   "reason": "Figure index for renders/current/inca/var_inca_varx_children_elders.jpg was empty. Kind \"ward_var\" covers several images, so a kind-keyed labels[\"inca|ward_var\"] would put one list on all of them; an explicit card (same src/title as build.py, same section/group/kind as the rule) carries this image's own labels, verbatim in cell order from work/atlas/cap_varx_inca_varx_children_elders.json.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.cards.38",
+   "old": null,
+   "new": {
+    "src": "ward",
+    "title": "Variation: Urban adults 29 to 60 by trade, Qosqo (full body)",
+    "section": "dress",
+    "group": "Variations by region, age, trade and season",
+    "kind": "ward_var",
+    "caption": "Urban adults by trade, nine personas, studio",
+    "labels": [
+     "Clerk, 34",
+     "Teacher, 41",
+     "Physician, 50",
+     "Restaurant cook, 38",
+     "Shopkeeper, 45",
+     "Engineer, 36",
+     "Artist, 31",
+     "Bus-tram attendant, 55",
+     "Mother, 35, baby on back"
+    ]
+   },
+   "reason": "Figure index for renders/current/inca/var_inca_varx_urban_adults.jpg was empty. Kind \"ward_var\" covers several images, so a kind-keyed labels[\"inca|ward_var\"] would put one list on all of them; an explicit card (same src/title as build.py, same section/group/kind as the rule) carries this image's own labels, verbatim in cell order from work/atlas/cap_varx_inca_varx_urban_adults.json.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.cards.39",
+   "old": null,
+   "new": {
+    "src": "ward",
+    "title": "Variation: Digital life worn and carried, Qosqo 2035 (full body, each p",
+    "section": "dress",
+    "group": "Variations by region, age, trade and season",
+    "kind": "ward_var",
+    "caption": "Digital life worn and carried, nine personas, studio",
+    "labels": [
+     "Woman, 27, reading a fold-cloth",
+     "Man, 40, at an air display",
+     "Young woman with a fold-cloth",
+     "Elder woman, 74, fold-cloth",
+     "Courier, 24, at a reader post",
+     "Teen, 17, earspool call",
+     "Engineer, 33, voice input",
+     "Woman, 30, scanning a fold-cloth",
+     "Man, 58, at a mirror screen"
+    ]
+   },
+   "reason": "Figure index for renders/current/inca/var_inca_varx_digital.jpg was empty. Kind \"ward_var\" covers several images, so a kind-keyed labels[\"inca|ward_var\"] would put one list on all of them; an explicit card (same src/title as build.py, same section/group/kind as the rule) carries this image's own labels, verbatim in cell order from work/atlas/cap_varx_inca_varx_digital.json.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.cards.40",
+   "old": null,
+   "new": {
+    "src": "ward",
+    "title": "Variation: Festive, ritual, sport and night dress, Qosqo 2035 (full bod",
+    "section": "dress",
+    "group": "Variations by region, age, trade and season",
+    "kind": "ward_var",
+    "caption": "Festive, ritual, sport and night dress, studio",
+    "labels": [
+     "Inti Raymi celebrant, 30",
+     "Panaca noble, 55",
+     "Festival woman, 24, garlands",
+     "Relay-league runner, 22",
+     "Ball-game player, 19",
+     "Qoyllur Rit'i pilgrim, 35",
+     "Ukuku dancer",
+     "Night-out woman, 26",
+     "Wedding guest, 45"
+    ]
+   },
+   "reason": "Figure index for renders/current/inca/var_inca_varx_festive_sport.jpg was empty. Kind \"ward_var\" covers several images, so a kind-keyed labels[\"inca|ward_var\"] would put one list on all of them; an explicit card (same src/title as build.py, same section/group/kind as the rule) carries this image's own labels, verbatim in cell order from work/atlas/cap_varx_inca_varx_festive_sport.json.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.leads.story",
+   "old": null,
+   "new": "Can the Great Quipu count what no one has given, the inside of the mountain, and still be the Quipu? Eight blocs, from the Counters of the storehouse ministry to the Keepers of the Knot, five flashpoints led by an El Niño drought year and the Putuqsi consent vote, three 50-year futures to 2085 and twelve story seeds follow from that question.",
+   "reason": "The Story engine section opened with no lead; every other world has one. Facts from canon/inca/story-engine.md sections 3-6 and 8 (central tension verbatim; 8 factions, 5 ranked flashpoints, 3 scenarios to 2085, 12 seeds).",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.infobox.Nation",
+   "old": null,
+   "new": "About 90 million people on 4.2 million km², from the Angasmayo to the Maule; Rimaq (7.2 million) is the largest city, Qosqo (4 million) the capital",
+   "reason": "The infobox gave only the capital, so a reader could not see the size of the state or that Qosqo is not its largest city. Canon: inca-timeline gap 4 (90 M), factbook 2 and 12 (4.2 M km², Rimaq 7.2 M), timeline neighbours (Angasmayo to Maule).",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.to_make.overview",
+   "old": "Divergence timeline plate (1532 to 2035), drawn in code.",
+   "new": "The negotiated-mountain plate: Putuqsi mine mouth, a lithium salar with cairns, altiplano solar, gorge hydro, a glacier gauge and a wire-saw quarry (to render).",
+   "reason": "The divergence plate now exists (renders/current/inca/divergence.jpg, code-drawn 31 Oct). The one remaining content gap from reviews/text_inca.json is the energy and mining plate, which needs a render.",
+   "severity": "minor"
+  }
+ ],
+ "notes": [
+  "labels for health, rural, defence and leisure are kind-keyed (one image each). display, digital, geo and ward_var each cover 2 to 10 images, so their labels come as explicit cards appended at worlds.inca.cards.25 onward; apply in order (indices are sequential from the current list length, 25).",
+  "All label strings were checked against the burnt-in captions by viewing display_1, var_inca_var_suyu, var_inca_var_youth, var_inca_varx_digital and geo_1; every caption file version for each image agrees.",
+  "Plates for the new history and religion images: work/plates_inca.json (divergence, calendar)."
+ ]
+}

@@ -1,0 +1,598 @@
+{
+ "world": "maya",
+ "patches": [
+  {
+   "path": "worlds.maya.to_make.overview",
+   "old": "City fact board (population, districts, climate, languages), drawn in code.",
+   "new": "",
+   "reason": "Stale: the city fact board exists (renders/current/maya/factboard.jpg, canon/maya/city_factboard.png) and is shown in the infobox; the 'still to make' line reads as unfinished.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.maya.leads.story",
+   "old": null,
+   "new": "The story engine runs on one piece of arithmetic: the capital's lens loses about 60 million cubic metres of fresh water a year and has about 16 months of margin before the salt red line, while new desalination takes about 30 months to build. Around that clock stand eight blocs, from the Aquifer Commission's Ledger to the fatalist K'atun party, five flashpoints led by the water accord of 23 August 2035, three 50-year futures and twelve story seeds.",
+   "reason": "Missing key: the Story engine section is built with leads.get('story','') and has an empty lead for Maya (Mexica has one). Figures from canon/maya/story-engine.md and factbook.md. Add the key (old is null).",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.maya.leads.geopolitics",
+   "old": "The lens is the shield: a three-hands rule keeps any partner below a quarter of any strategic good, in a multipolar order of Columbia, China and a rising Brazil, with Mexico a land power. About 120,000 Holkan serve in kingdom contingents under a 360-day tun-service, and no nuclear weapons, since the shallow aquifer would make them self-destructive.",
+   "new": "The doctrine is 'the lens is the shield': the peninsula has no rivers, so an invader must drink from cenotes the Aquifer Commission can seal. A three-hands rule keeps any partner below a quarter of any strategic good, in a multipolar order of Columbia, China and a rising Brazil, with Mexico a land power. The Holkan, about 120,000 active, double as relief and fire battalions; kingdom contingents join them only when the council ties the mat by two thirds, and young people serve one 360-day tun-service at 18. There are no nuclear weapons, since the shallow aquifer would make them self-destructive.",
+   "reason": "Factual error against canon (maya.md Geopolitics, geopolitics.md): the Holkan are the ~120,000 regular force, not 'kingdom contingents' (those are levies of ~40% of active strength under the nakom only on a two-thirds vote), and the tun-service is a separate national service. Also the lead equated 'the lens is the shield' with the three-hands rule; they are two different doctrines.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.maya.leads.economy",
+   "old": "Cacao beans are small change and cotton mantles the large unit, as at contact. With no encomienda or hacienda, the League keeps salt, honey, cloth and canoe trade, and in the drought year a water ration.",
+   "new": "Kakaw (the cacao bean) and pati (the cotton mantle, 400 kakaw) are still the units, as at contact, but they are paid by a tap of a woven wristband; real beans survive only as small change. With no encomienda or hacienda, the League lives by salt, honey, cotton cloth, smallholder henequen, Chontalpa cacao, the Kusamil free port and Campeche Sound gas, and in the drought year every wristband also carries a free, unsellable water ration of 50 litres a day.",
+   "reason": "Stale/inaccurate: 'cotton mantles the large unit' and 'canoe trade' describe contact-period money and transport, not 2035 (canon: kakaw, pati, pik on a wristband, beans legal tender only under 20 kakaw; wing-sail coasters and the free port). The two-purse rule and the 50 l ration are the economy's drought signature.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.maya.leads.history",
+   "old": "The conquest of Yucatán fails and the kingdoms never fall. In our world Diego de Landa burned the Xiu books at Maní in 1562; here nothing burned, so the libraries remember their own collapse.",
+   "new": "The conquest of Yucatán fails and the kingdoms never fall. In 1546 the eastern revolt holds, the Spanish fall back to Campeche and then Tabasco, and the northern lords rebuild the Mayapán joint council, the multepal, as a League. In our world Diego de Landa burned the Maya books at Maní in 1562; here nothing burned, so the libraries remember their own collapse.",
+   "reason": "The history lead never gives the turning-point year (Mexica's does). Divergence per maya-timeline.md section 2. 'The Xiu books' narrowed to 'the Maya books': Landa burned codices gathered from the whole province, not one lineage's library.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.maya.leads.geography",
+   "old": "About 9 m above the sea on the dead-flat limestone plain of northern Yucatán, 35 km from the coast. The plain has no rivers; all water lies underground and is reached through cenotes.",
+   "new": "The old core stands about 9 m above the sea on the dead-flat limestone plain of northern Yucatán, 35 km inland; the city's northern districts reach the coast at Chicxulub. The plain has no rivers; all water lies underground and is reached through cenotes.",
+   "reason": "Contradiction: canon (atlas ch1-4) has the capital reaching the sea at Chicxulub (district 12: harbour, desalination); '35 km from the coast' is true only of the old core.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.leads.government",
+   "old": "A league of kingdoms with Postclassic offices such as the halach winik and the multepal council. In a drought year the water court and the draw-rights exchange sit at the centre of law.",
+   "new": "A league of ten kingdoms under the Council of the Mat, rebuilt on the Mayapán multepal: each kingdom sends its elected halach winik and councillors, and a speaker, the holpop, chairs from the k'atun seat city (Chichén until 2052). In a drought year the water court, the Aquifer Commission and the draw-rights exchange sit at the centre of law.",
+   "reason": "Vague and slightly wrong: the multepal is a form of joint rule, not an office. Adds the canon facts a producer needs (ten kingdoms, holpop, k'atun seat) from maya.md and factbook.md.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.leads.food",
+   "old": "A pib earth oven, tamal counters, melipona honey, cacao cafes and Kusamil catch; in the drought year, the drought kitchen.",
+   "new": "Food is cooked in the pib earth oven and sold at tamal counters; Melipona honey, cacao drunk from gourds in cacao cafés and the Kusamil catch fill the markets. In the drought year the kitchen runs on metered water: one-pot beans and chaya, tamales steamed in maize husks.",
+   "reason": "Fragment list with 'melipona' lower case (genus) and an undefined 'drought kitchen'; rewritten to describe the drought kitchen cell as rendered (meter by the sink, beans, chaya, husk tamales).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.leads.rural",
+   "old": "Outside the cities, the League is a land of villages on a flat limestone plain, each built round a cenote or a cistern, a plaza and a great ceiba. The milpa, the maize field shared with beans and squash, is still the centre of rural life and of the calendar. It is cut from the forest, burned, sown with a planting stick and left to the forest again after a few years.",
+   "new": "Outside the cities, the League is a land of villages on a flat limestone plain, each built round a cenote or a cistern, a plaza and a great ceiba. The milpa, the maize field shared with beans and squash, is still the centre of rural life and of the calendar. It is cut from the forest, burned, sown with a planting stick and left to the forest again after a few years. In 2035 the June seed lies in ash until the first rain on 1 July, and the August milpa stands stunted.",
+   "reason": "Drought continuity: the rural lead never mentions the 2035 drought, which the rural canon (leftovers ch8-11) and seasons grid centre on.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.leads.tourism",
+   "old": "Travel inside the League is old. Pilgrims crossed to the island of Ix Chel and traders walked the sacbeob centuries before the 2035 trains.",
+   "new": "Travel inside the League is old. Pilgrims crossed to the island of Ix Chel and traders walked the sacbeob centuries before the 2035 trains. In the drought year visitor numbers, about 4.5 million a year, are falling; each visitor wears a wristband that draws a small water ration, and no one may swim in a cenote.",
+   "reason": "Drought continuity and missing canon facts (factbook: ~4.5 M visitors, down in the drought; atlas ch5-7: visitor ha' wristbands, no swimming in any cenote).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.leads.language",
+   "old": "Ts'iib, the Classic and Postclassic logosyllabic script in unbroken use: about 400 logograms and 90 syllables, standardised for print and screens.",
+   "new": "Ts'íib, the Classic and Postclassic logosyllabic script in unbroken use: about 400 logograms and 90 syllables, standardised for print and screens.",
+   "reason": "Spelling consistency with canon (maya.md script section and factbook use ts'íib, the Yucatec form with the high-tone accent).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.infobox.Script",
+   "old": "Ts'iib (logosyllabic)",
+   "new": "Ts'íib (logosyllabic)",
+   "reason": "Spelling consistency with canon ts'íib.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.infobox.Ruling system",
+   "old": "A league of kingdoms with Postclassic institutions; water draw-rights decide the drought politics",
+   "new": "A league of ten kingdoms under the Council of the Mat, with Postclassic offices; water draw-rights decide the drought politics",
+   "reason": "Adds the canon count of member kingdoms (factbook, maya-timeline section 3); the infobox never says how many kingdoms the League has.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.lead",
+   "old": "The Maya League is the world in which the conquest of Yucatán fails and the kingdoms never fall. In 2035 its capital Ichkaansiho' is a garden city in forest of about 6 million people, in a drought year, with libraries that were never burned.",
+   "new": "The Maya League is the world in which the conquest of Yucatán fails and the kingdoms never fall. In 2035 its capital, Ichkaansiho', is a garden city of about 6 million people set in dry forest; the year is a drought year, and its libraries were never burned.",
+   "reason": "Awkward phrasing ('a garden city in forest of about 6 million people, in a drought year'); 'dry forest' keeps drought continuity.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.canon_notes.attested",
+   "old": "Ts'iib, the tzolk'in and haab' calendars, the Long Count, cenotes, sacbeob, Landa's burning of the books in 1562, Yucatec Maya, the cacao and mantle currency.",
+   "new": "The logosyllabic script, the tzolk'in and haab' calendars and the Long Count, cenotes and sacbeob, the Mayapán multepal, the 1557 Maní land treaty, Landa's burning of the books at Maní in 1562, the Terminal Classic droughts, Yucatec Maya, the cacao and cotton-mantle currency.",
+   "reason": "Adds the attested roots the League is built on (multepal, Maní treaty, Terminal Classic droughts); unbroken use of the script is invented, so the attested item is the script itself.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.canon_notes.invented",
+   "old": "The League as a 2035 state; the drought of 2035 and the heat hours; the sacbe metro; the 6 million population; the water court and draw-rights exchange; every 2035 law.",
+   "new": "The League as a 2035 state of ten kingdoms; the unbroken use of the script and the revived Long Count; the drought of 2035 and the heat hours; the sacbe metro; the 6 million population; the water court, the Aquifer Commission and the draw-rights exchange; every 2035 law.",
+   "reason": "The Long Count lapsed in Postclassic Yucatán (attested); its 2035 civic use is a League revival (maya-timeline ruling 5), so it must also appear on the invented side.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.cards.19.caption",
+   "old": "The League, the water court, the aquifer commission",
+   "new": "The League, the water court, the Aquifer Commission",
+   "reason": "Proper noun capitalised as everywhere else in canon.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.cards.4.labels.7",
+   "old": "1850s, highland delegate (K'iche')",
+   "new": "1850s, K'iche' highland delegate",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|ward_t1.7",
+   "old": "1850s, highland delegate (K'iche')",
+   "new": "1850s, K'iche' highland delegate",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.cards.22.labels.2",
+   "old": "Aerial dusk over the western plain",
+   "new": "Aerial dusk, western plain",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|atlas_above.2",
+   "old": "Aerial dusk over the western plain",
+   "new": "Aerial dusk, western plain",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_above_p2.2",
+   "old": "Aerial dusk over the western plain",
+   "new": "Aerial dusk, western plain",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_above_p5.2",
+   "old": "Aerial dusk over the western plain",
+   "new": "Aerial dusk, western plain",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_above_p6.2",
+   "old": "Aerial dusk over the western plain",
+   "new": "Aerial dusk, western plain",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_above_p9.2",
+   "old": "Aerial dusk over the western plain",
+   "new": "Aerial dusk, western plain",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.cards.23.labels.4",
+   "old": "Harbour and water works: Chicxulub",
+   "new": "Harbour, water works: Chicxulub",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|atlas_districts.4",
+   "old": "Harbour and water works: Chicxulub",
+   "new": "Harbour, water works: Chicxulub",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_districts_p6.4",
+   "old": "Harbour and water works: Chicxulub",
+   "new": "Harbour, water works: Chicxulub",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_districts_p5.4",
+   "old": "Harbour and water works: Chicxulub",
+   "new": "Harbour, water works: Chicxulub",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.cards.23.labels.6",
+   "old": "Middle-income towers and cenote park: Caucel",
+   "new": "Middle-income towers: Caucel",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter. The cenote park stays in canon (Caucel is the cenote-park district).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|atlas_districts.6",
+   "old": "Middle-income towers and cenote park: Caucel",
+   "new": "Middle-income towers: Caucel",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter. The cenote park stays in canon (Caucel is the cenote-park district).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_districts_p6.6",
+   "old": "Middle-income towers and cenote park: Caucel",
+   "new": "Middle-income towers: Caucel",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter. The cenote park stays in canon (Caucel is the cenote-park district).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_districts_p5.6",
+   "old": "Middle-income towers and cenote park: Caucel",
+   "new": "Middle-income towers: Caucel",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter. The cenote park stays in canon (Caucel is the cenote-park district).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.cards.23.labels.7",
+   "old": "High-income garden courts: Temozón",
+   "new": "High-income courts: Temozón",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|atlas_districts.7",
+   "old": "High-income garden courts: Temozón",
+   "new": "High-income courts: Temozón",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_districts_p6.7",
+   "old": "High-income garden courts: Temozón",
+   "new": "High-income courts: Temozón",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_districts_p5.7",
+   "old": "High-income garden courts: Temozón",
+   "new": "High-income courts: Temozón",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.cards.24.labels.8",
+   "old": "Visitors from Columbia and Brazil",
+   "new": "Columbian and Brazilian visitors",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|atlas_people.8",
+   "old": "Visitors from Columbia and Brazil",
+   "new": "Columbian and Brazilian visitors",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_people_p7.8",
+   "old": "Visitors from Columbia and Brazil",
+   "new": "Columbian and Brazilian visitors",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.cards.26.labels.0",
+   "old": "Sacbe metro carriage at a platform",
+   "new": "Sacbe metro at a platform",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|atlas_transport.0",
+   "old": "Sacbe metro carriage at a platform",
+   "new": "Sacbe metro at a platform",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_transport_p9.0",
+   "old": "Sacbe metro carriage at a platform",
+   "new": "Sacbe metro at a platform",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_transport_p1.0",
+   "old": "Sacbe metro carriage at a platform",
+   "new": "Sacbe metro at a platform",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_transport_p3.0",
+   "old": "Sacbe metro carriage at a platform",
+   "new": "Sacbe metro at a platform",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.cards.27.labels.2",
+   "old": "23-27 March: the Wayeb' empty days",
+   "new": "23-27 March: the Wayeb'",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|atlas_seasons.2",
+   "old": "23-27 March: the Wayeb' empty days",
+   "new": "23-27 March: the Wayeb'",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_seasons_p2.2",
+   "old": "23-27 March: the Wayeb' empty days",
+   "new": "23-27 March: the Wayeb'",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_seasons_p8.2",
+   "old": "23-27 March: the Wayeb' empty days",
+   "new": "23-27 March: the Wayeb'",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_seasons_p1.2",
+   "old": "23-27 March: the Wayeb' empty days",
+   "new": "23-27 March: the Wayeb'",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.cards.27.labels.8",
+   "old": "November: harvest of the dry milpa",
+   "new": "November: the dry milpa harvest",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|atlas_seasons.8",
+   "old": "November: harvest of the dry milpa",
+   "new": "November: the dry milpa harvest",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_seasons_p2.8",
+   "old": "November: harvest of the dry milpa",
+   "new": "November: the dry milpa harvest",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_seasons_p8.8",
+   "old": "November: harvest of the dry milpa",
+   "new": "November: the dry milpa harvest",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_seasons_p1.8",
+   "old": "November: harvest of the dry milpa",
+   "new": "November: the dry milpa harvest",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.cards.28.labels.0",
+   "old": "Visitors at Chichén: the Caracol and the Castillo",
+   "new": "Chichén: Caracol and Castillo",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter. Castillo and Caracol stay as production labels (canon naming note).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|atlas_tourists.0",
+   "old": "Visitors at Chichén: the Caracol and the Castillo",
+   "new": "Chichén: Caracol and Castillo",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter. Castillo and Caracol stay as production labels (canon naming note).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_tourists_p3.0",
+   "old": "Visitors at Chichén: the Caracol and the Castillo",
+   "new": "Chichén: Caracol and Castillo",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter. Castillo and Caracol stay as production labels (canon naming note).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_tourists_p8.0",
+   "old": "Visitors at Chichén: the Caracol and the Castillo",
+   "new": "Chichén: Caracol and Castillo",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter. Castillo and Caracol stay as production labels (canon naming note).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_tourists_p9.0",
+   "old": "Visitors at Chichén: the Caracol and the Castillo",
+   "new": "Chichén: Caracol and Castillo",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter. Castillo and Caracol stay as production labels (canon naming note).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|fix_tourists_p6.0",
+   "old": "Visitors at Chichén: the Caracol and the Castillo",
+   "new": "Chichén: Caracol and Castillo",
+   "reason": "Label over 32 characters (caption bar limit); same meaning, shorter. Castillo and Caracol stay as production labels (canon naming note).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.cards.19.labels.4",
+   "old": "Aquifer commission seal",
+   "new": "Aquifer Commission seal",
+   "reason": "Proper noun capitalised as in canon.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|governance.4",
+   "old": "Aquifer commission seal",
+   "new": "Aquifer Commission seal",
+   "reason": "Proper noun capitalised as in canon.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|gov_p3.4",
+   "old": "Aquifer commission seal",
+   "new": "Aquifer Commission seal",
+   "reason": "Proper noun capitalised as in canon.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|gov_p9.4",
+   "old": "Aquifer commission seal",
+   "new": "Aquifer Commission seal",
+   "reason": "Proper noun capitalised as in canon.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.cards.11.labels.5",
+   "old": "Ocean proa",
+   "new": "Outrigger cargo canoe",
+   "reason": "'Proa' is an Austronesian (Malay/Micronesian) term that reads foreign in a Gulf-Caribbean world; canon calls this vessel 'the trading outrigger' (solar awning, electric drive) and the cell shows an outrigger carrying cargo sacks under a solar awning.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|vehicles.5",
+   "old": "Ocean proa",
+   "new": "Outrigger cargo canoe",
+   "reason": "'Proa' is an Austronesian (Malay/Micronesian) term that reads foreign in a Gulf-Caribbean world; canon calls this vessel 'the trading outrigger' (solar awning, electric drive) and the cell shows an outrigger carrying cargo sacks under a solar awning.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.maya.cards.11.labels.6",
+   "old": "Highland bus",
+   "new": "Highland electric coach",
+   "reason": "Canon (atlas ch5-7, maya-timeline) and the transport grid ('Highland coach to Q'umarkaj') call it an electric coach; 'bus' reads generic.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|vehicles.6",
+   "old": "Highland bus",
+   "new": "Highland electric coach",
+   "reason": "Canon (atlas ch5-7, maya-timeline) and the transport grid ('Highland coach to Q'umarkaj') call it an electric coach; 'bus' reads generic.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.maya|ward_t2.1",
+   "old": "1930s, evening",
+   "new": "1930s, evening dress",
+   "reason": "Label reads unfinished; the cell is a long white evening ipil gown.",
+   "severity": "minor"
+  },
+  {
+   "path": "glossary.17.0",
+   "old": "Ts'iib",
+   "new": "Ts'íib",
+   "reason": "Spelling consistency with canon ts'íib.",
+   "severity": "minor"
+  },
+  {
+   "path": "glossary.13.2",
+   "old": "A period of about 20 years in the Long Count. The current one is K'atun 13 Ajaw (2032 to 2052); the Maya books treat history as returning cycles.",
+   "new": "A period of 7,200 days, just under 20 years, in the Long Count. The current one is K'atun 13 Ajaw (September 2032 to May 2052); the Maya books treat history as returning cycles.",
+   "reason": "Precision: a k'atun is 7,200 days (19.7 years); dates per canon (7 Sep 2032 to 25 May 2052).",
+   "severity": "minor"
+  },
+  {
+   "path": "glossary.12.2",
+   "old": "In a drought year, from 11:00 to 16:00 no one works outdoors and the markets close, which gives the city a heat-hours rush that our world does not have.",
+   "new": "On heat-leaf days (118 in 2035), from 11:00 to 16:00 no one works outdoors and the markets close; work moves to dawn and evening shifts, which gives the city a heat-hours rush that our world does not have.",
+   "reason": "Canon trigger is the heat leaf (heat index above about 40 °C, 118 days in 2035), not the whole drought year; adds the shift pattern.",
+   "severity": "minor"
+  }
+ ],
+ "md_edits": [
+  {
+   "file": "canon/maya/factbook.md",
+   "summary": "Removed the stale 'being written by another agent' production note; Copán phrased in-world ('outside the League', not 'outside the map', 3 places); gas royalties 0.8 % -> 0.7 % of GDP (5.2/715); land-power rank 'big three' -> 'big four' to match maya.md; Terminal Classic drought 830-889 -> 771-889 to match maya.md and story-engine; stray table pipes ('| I') at the end of prose sections 6, 7, 8, 10 replaced by '(I)'; 'Trade shares (flag)' -> 'Trade shares'. Backup work/norm_bak/maya_factbook_pre_textqa.md."
+  },
+  {
+   "file": "canon/maya/story-engine.md",
+   "summary": "Premise: 'k'atun 10, AD 771-889' (a k'atun is ~20 years) -> 'the Terminal Classic droughts of AD 771-889, shelved under k'atun 10.0' (library shelf-mark rule). Backup work/norm_bak/maya_story-engine_pre_textqa.md."
+  },
+  {
+   "file": "canon/maya/geopolitics.md",
+   "summary": "Panel list 'Office of Envoys' -> 'Mat of Envoys' (canon office name). Backup work/norm_bak/maya_geopolitics_pre_textqa.md."
+  },
+  {
+   "file": "docs/canon/maya-timeline.md",
+   "summary": "Attested-history fixes: Gaspar Pacheco moved from 1527-35 to his real 1543-45 Uaymil-Chetumal campaign; Montejo base corrected (Tabasco 1529-31, Campeche 1531, Ciudad Real at Chichén 1532-33, withdrawal 1534-35); 1536 Xiu pilgrims killed at Otzmal en route to Chichén, not at Chichén; T'Hó placed in Chakán province beside the Pech lands (Pech seat was Motul), Ichkanzio -> Ichkaansiho'; Xiu submission 1542 (not 'defect in 1541'); Cocom of Sotuta held out; Great Revolt provinces completed and crushed by the two younger Montejos; Cantarell described as oil with associated gas; 'others 3%' added so languages sum to 100; wireless-train ruling added to Transport; ruling 9 wording aligned. Backup work/norm_bak/maya-timeline_pre_textqa.md."
+  }
+ ],
+ "content_gaps": [
+  {
+   "section": "climate",
+   "what": "Aquifer lens cross-section and the 'clock vs build' chart: table 140 cm average, 80 cm 2035 low, red line 60 cm; lens 56/32/24 m (Ghyben-Herzberg 40:1); 60 Mm3/yr deficit vs 78 Mm3 margin (~16 months) against a 30-month desalination build.",
+   "how": "code-drawn",
+   "why": "The central arithmetic of the drought story exists only as numbers in factbook/story-engine; no image shows the lens, the red line or the clock a viewer must understand."
+  },
+  {
+   "section": "history",
+   "what": "Divergence plate 1517-1557: Montejo campaigns and withdrawal, the kuchkabalo'ob of 1541, the 1546 revolt that holds, the multepal at Ichkaansiho', the 1557 Maní charter map, the 1562 burning that never happens.",
+   "how": "code-drawn",
+   "why": "The history section has no image at all and the encyclopedia's own 'wanted' list asks for a divergence plate; the turning point is the premise of the world."
+  },
+  {
+   "section": "government",
+   "what": "Table of the ten member kingdoms with seat city, language, 2035 population, halach winik and seats (only five cities have figures; Iximche', Chactemal, Verapaz, Chontalpa and Champotón have none).",
+   "how": "text",
+   "why": "The League's federal shape drives the story engine (Coast, Highland, Gas and cacao blocs) but the numbers to stage a council or the 23 August accord are missing."
+  },
+  {
+   "section": "religion",
+   "what": "The 2035 civic calendar strip: equinox 20 Mar (3 K'an 17 Kumk'u), Wayeb' 23-27 Mar, 0 Pop 28 Mar (11 Eb'), heat peak 23 May, first rain 1 Jul, tun ending and water accord 23 Aug (3 Ajaw 8 Mol), storm in Ch'en, harvest, in Long Count, tzolk'in and haab'.",
+   "how": "code-drawn",
+   "why": "The world is 'calendar-run' but the dates that schedule the film are scattered over five files; one strip keeps every scene date in sync."
+  },
+  {
+   "section": "society",
+   "what": "Foreigners and migrants grid: Grijalva border hall, Kusamil free-port trading houses (Chinese, Columbian, Caribbean), Caribbean hurricane arrivals at Pole, Mexican residents, a language classroom, a mixed-family wedding.",
+   "how": "render",
+   "why": "Still a [should] in canon; the atlas people grid shows foreigners in Maya dress (opus findings c6, c9) and the traveller must be able to read who is foreign."
+  },
+  {
+   "section": "technology",
+   "what": "Key story locations: the cenote pump gallery under the city, divers and airborne-EM survey at the halocline, the Tecoh data hall on its saline loop, the council crisis room, rain at last on 1 July.",
+   "how": "render",
+   "why": "Canon [should] 'Key story locations' is unmade; the climax places of a drought story (story seeds 1, 12) have no reference frames."
+  }
+ ],
+ "outside_scope": [
+  {
+   "file": "bible/build.py (worlds data, maya)",
+   "path": "missing[5][2]",
+   "old": "The League's survival was military; a viewer will ask who keeps New Spain out in 2035",
+   "new": "The League's survival was military; a viewer will ask who guards the Grijalva border with Mexico in 2035",
+   "reason": "Stale: the neighbour is Mexico (decisions log 26 Oct); also the Defence grid now exists.",
+   "severity": "minor"
+  },
+  {
+   "file": "bible/build.py (worlds data, maya)",
+   "path": "review[2][1]",
+   "old": "Still to make: the library and codices (the premise), the glyph signage board, the AI tension and the ritual calendar.",
+   "new": "Made since: the library and codices, the glyph signage board, the AI tension and the ritual calendar now have grids.",
+   "reason": "Stale review note: script board, AI grid and religion grid are all in the encyclopedia.",
+   "severity": "minor"
+  },
+  {
+   "file": "bible/build.py (worlds data, maya)",
+   "path": "capital",
+   "old": "Ichkaansiho (the Maya name for Mérida), 6 million, a garden city in forest",
+   "new": "Ichkaansiho' (the Maya name for Mérida), 6 million, a garden city in forest",
+   "reason": "Missing glottal apostrophe; every other text writes Ichkaansiho'. Same typo at docs/canon/maya.md line 9.",
+   "severity": "minor"
+  }
+ ]
+}

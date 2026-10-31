@@ -3,7 +3,7 @@
 Template: docs/13-world-factbook-template.md, section B. Numbers come from `canon/maya/factbook.md`; offices and names from `canon/maya/geopolitics.md` (official) plus the faction leaders invented here. All names INVENTED, for consultant check. Tags: A attested, AD adapted, I invented. Nothing here contradicts docs/canon/maya-timeline.md.
 
 ## 1. Premise
-A civilisation that never burned its books, so it can read the story of its own collapse (the Terminal Classic drought, k'atun 10, AD 771-889), is living the same weather in K'atun 13 Ajaw. Distinctive: it has the memory and the measuring instruments. Fragile: it has one shared lens under 55,000 km2, a federation that decides by consensus, and a calendar that tempts it to read the future as fate.
+A civilisation that never burned its books, so it can read the story of its own collapse (the Terminal Classic droughts of AD 771-889, shelved under k'atun 10.0), is living the same weather in K'atun 13 Ajaw. Distinctive: it has the memory and the measuring instruments. Fragile: it has one shared lens under 55,000 km2, a federation that decides by consensus, and a calendar that tempts it to read the future as fate.
 
 ## 2. Deep forces (what a Seldon-style model tracks)
 | Force | State in 2035 | Direction |

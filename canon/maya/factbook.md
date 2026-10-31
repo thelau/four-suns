@@ -1,6 +1,6 @@
 # Maya League: factbook, Level 1 and Level 2 (keeper, 26 Oct 2026)
 
-Template: docs/13-world-factbook-template.md, section A. Source of truth stays docs/canon/maya.md and docs/canon/maya-timeline.md (rulings there win). Tags: **A** = ATTESTED (our world), **AD** = ADAPTED (real root, in-world form ours), **I** = INVENTED (this universe only; names flagged for consultant check). Scope marker: "League" = the confederation; "capital" = Ichkaansiho'. Military and foreign relations are kept compact here because `canon/maya/geopolitics.md` and the Geopolitics section of maya.md are being written by another agent (neither existed when this was written); where they differ on a partner, THEY win and this file is corrected.
+Template: docs/13-world-factbook-template.md, section A. Source of truth stays docs/canon/maya.md and docs/canon/maya-timeline.md (rulings there win). Tags: **A** = ATTESTED (our world), **AD** = ADAPTED (real root, in-world form ours), **I** = INVENTED (this universe only; names flagged for consultant check). Scope marker: "League" = the confederation; "capital" = Ichkaansiho'. Military and foreign relations are kept compact here; `canon/maya/geopolitics.md` and the Geopolitics section of maya.md are the source, and where they differ on a partner, they win.
 
 ## LEVEL 1
 
@@ -17,13 +17,13 @@ Template: docs/13-world-factbook-template.md, section A. Source of truth stays d
 ### 2. Geography and environment
 | Row | Entry | Tag |
 |---|---|---|
-| Area | ~345,000 km2 (Yucatán peninsula ~138,000; Tabasco 25,000; lowland Chiapas ~45,000; Belize 23,000; Guatemala 109,000, per the map). Copán (Honduras) is outside the map. | AD/I |
+| Area | ~345,000 km2 (Yucatán peninsula ~138,000; Tabasco 25,000; lowland Chiapas ~45,000; Belize 23,000; Guatemala 109,000, per the map). Copán lies outside the League, in the Isthmian Union. | AD/I |
 | Terrain | Northern plain flat to the horizon, karst, no rivers; Puuc hills (~100-300 m); Petén lakes and forest; K'iche' highlands to 4,200 m (volcanoes). | A |
 | Climate | North: Aw/BS, normal rain 953 mm at the capital, 1,200-1,500 south, 1,000-4,000 highlands; hurricane season Jun-Nov. 2035 (year 11 Eb'): 507 mm = 53 %; hottest day 44 C on 23 May; heat leaf on 118 days. | A/I |
 | Water | One shared freshwater lens floating on seawater under the north (~55,000 km2). Capital district (2,600 km2): table 140 cm above sea level on average, 80 cm at the 2035 low; lens 56 m average, 32 m at low (Ghyben-Herzberg 40:1). Normal recharge ~19 % of rain (181 mm, 471 Mm3/yr over the district); 2035 recharge ~8 % (41 mm, 105 Mm3/yr). Draw cap 780,000 m3/day (285 Mm3/yr): 58 % lens (165 Mm3/yr), 42 % desalinated at Chicxulub (120 Mm3/yr). 2035 lens deficit ≈ 60 Mm3/yr. Commission red line: table 60 cm (lens 24 m), below which pumps up-cone salt; margin 20 cm ≈ 78 Mm3 ≈ 16 months at the 2035 deficit. | I on A physics |
 | Resources | Salt, limestone (chukum), cacao (Chontalpa), henequen, honey, cotton, Campeche Sound gas (found 1971), solar (~5.5 kWh/m2/day), timber (ramón, mahogany reserves). | A/I |
 | Hazards | Drought (Terminal Classic memory), hurricanes, heat, forest fire (April burn), highland quakes and volcanoes, saltwater intrusion, sinkholes. | A |
-| Neighbours | North, east: sea. West: Mexico (successor of New Spain) along the Grijalva and the Chiapas highland foot. South: the Isthmian Union (Honduras to Costa Rica). Sea neighbours: Cuba and Caribbean states. Copán lies in the Isthmian Union, outside the map. | AD |
+| Neighbours | North, east: sea. West: Mexico (successor of New Spain) along the Grijalva and the Chiapas highland foot. South: the Isthmian Union (Honduras to Costa Rica). Sea neighbours: Cuba and Caribbean states. | AD |
 | Chokepoints | Yucatán Channel (Kusamil), the Grijalva bridge, the Chicxulub desalination plant, the Itzimná interchange, the Usumacinta headwaters. | I |
 | Land use | Forest and reserves 41 %, milpa and smallholder farming 28 %, henequen/cacao/orchards 8 %, built 4 %, pasture 11 %, wetland/other 8 %. | I |
 | Environment policy | Chaak share (12 % of the lens allowance reserved for forest and milpa), no-sink rule, 36 % garden-city rule, evaporative coolers banned in drought. | I |
@@ -60,6 +60,25 @@ Template: docs/13-world-factbook-template.md, section A. Source of truth stays d
 | Rights, censorship | Free speech; the only censored thing is an unsealed leaf passed as official (authenticity law); no leader portraits. | I |
 | Who decides | The Commission's reading, then the Chichén-held chair, then the capital's draw; money decides at the margin (Coast bloc). | I |
 
+
+### 4a. The ten member kingdoms (keeper, 31 Oct 2026)
+Only figures already in canon are entered; everything else is **not set** (do not invent in prompts; set it here first). Seat-city populations are the cities in section 1, not the kingdoms. Heads are from section 9 and story-engine.md section 4. Language tags: canon = stated in canon; A = our-world attested language of that place, added here.
+
+| # | Kingdom | Seat city | Main language | Seat city, 2035 | Kingdom, 2035 | Council seats | Head |
+|---|---|---|---|---|---|---|---|
+| 1 | Ichkaansiho' | Ichkaansiho' (T'Hó) | Yucatec (canon; capital homes Yucatec 50, Spanish 14, K'iche' 13 %) | 6.0 M | not set | not set | Aj Kib' Pech, halach winik |
+| 2 | Chichén | Chichén | Yucatec (A) | ~420,000 | not set | not set | Ix Sak Tz'unun Cupul, halach winik; the k'atun seat, so the holpop (Ix Sak Nikte' Chel Kan) is of Chichén |
+| 3 | Kusamil | Kusamil (Cozumel) | Yucatec (A); free-port trading houses | ~310,000 | not set | not set | Ix Kisim Pole, halach winik |
+| 4 | Chactemal | Chactemal (Chetumal) | Yucatec (A) | not set | not set | not set | not set |
+| 5 | Nojpetén | Nojpetén (island) | Itza' (canon) | ~190,000 | not set | not set | Aj Chan Pat Kan Ek' |
+| 6 | Q'umarkaj | Q'umarkaj | K'iche' (canon) | ~260,000 | not set | not set | Ajpop Kej B'alam |
+| 7 | Iximche' | Iximche' | Kaqchikel (canon) | not set | not set | not set | Ajpop Q'anil Sotz'il |
+| 8 | Verapaz | not set | Q'eqchi' (canon, maya-timeline.md) | not set | not set | not set | not set |
+| 9 | Chontalpa | not set | Chontal (canon: the cacao coast) | not set | not set | not set | Aj K'ayab' Canul, halach winik |
+| 10 | Champotón | Champotón | not set | not set | not set | not set | not set |
+
+Totals and rules: League 38.0 M on ~345,000 km2; council ~90 seats (each kingdom sends its halach winik or ajpop plus elected councillors). The five seat-city figures set so far sum to 7.18 M. When kingdom populations and seats are set, they must sum to 38.0 M and ~90. Maní (~60,000) is a League-held library town, not a kingdom; the five founding houses (Pech, Xiu, Cocom, Chel, Cupul) are lineages, not kingdoms.
+
 ### 5. Economy
 | Row | Entry | Tag |
 |---|---|---|
@@ -70,16 +89,16 @@ Template: docs/13-world-factbook-template.md, section A. Source of truth stays d
 | Labour, class | Heat-hour shifts, drought cooperatives (~600,000 members League-wide, strongest in Kanasín), weavers' and henequen cooperatives; unemployment 6 %. | I |
 | Energy mix | Solar 62 %, gas 24 %, coastal wind 8 %, hydro (Chixoy, Usumacinta) 5 %, biomass 1 %. Capital use ~1,900 kWh per head per year; desalination 3.5 kWh/m3 (≈ 48 MW continuous at Chicxulub). | I |
 | Infrastructure | 7 elevated metro lines (~240 km) plus regional trains on viaducts, no private cars, ports at Chicxulub and Kusamil, airports (League Air), data halls on saline loops. | I |
-| Taxes, tribute | Tax take 21 % of GDP. Desalination levy (tiered water tariff: first 50 l per person per day free; 51-80 l at 1 kakaw per 10 l; above 80 l at 5 kakaw per 10 l; hotels a flat 6 kakaw per 10 l, ~US$ 15 per m3). Cacao levy: 12 % of the Chontalpa crop (~38,000 t/yr), half in beans. Gas royalties ~US$ 5.2 B/yr (0.8 % of GDP, 60 % to desalination). | I |
+| Taxes, tribute | Tax take 21 % of GDP. Desalination levy (tiered water tariff: first 50 l per person per day free; 51-80 l at 1 kakaw per 10 l; above 80 l at 5 kakaw per 10 l; hotels a flat 6 kakaw per 10 l, ~US$ 15 per m3). Cacao levy: 12 % of the Chontalpa crop (~38,000 t/yr), half in beans. Gas royalties ~US$ 5.2 B/yr (0.7 % of GDP, 60 % to desalination). | I |
 | Reserve | Bean house: ~9,000 t of cacao (≈ 8.2 B beans ≈ 20 M pati) plus ~6 M white mantles (6 M pati) = ~26 M pati ≈ US$ 260 M, i.e. ~0.3 % of the ~8.6 B pati money stock. The cacao and cloth are a confidence reserve; real backing is the gas fund. The drought cuts the levy (2035 crop -22 %). | I |
 | Shares | Communal and cooperative 38 %, private houses 40 %, state/kingdom 22 % of output. Key bodies: weavers', henequen, salt and drought cooperatives; Chuburná trading houses; Chontalpa growers; desalination operators. | I |
 | Risks | Lens red line, desalination single point of failure, maize import dependence (~28 % of grain in 2035), bean-house trust, tourist ha' wristbands falling. | I |
 
 ### 7. Military and security (summary; `canon/maya/geopolitics.md` and the Geopolitics section of maya.md are the source)
-Doctrine "the lens is the shield" and "the mat has no front". Holkan regular force ~120,000 active (3.2 per 1,000), kingdom levies (~40 % of active strength) under the nakom only when the council ties the mat by two-thirds, coast guard (~90 hulls), water guards ~12,000 (answer to the Commission), civil protection; 360-day tun-service at 18-19, reserve ~900,000 to age 40; budget 2.1 % of GDP (~US$ 15 B). Nuclear: none, by the 1971 Treaty of Kusamil and because a strike on the lens destroys the shield. Six small satellites on Brazilian launches. Intelligence: the Ak'ab' House, civilian, night watch room. No foreign bases; no collective-defence treaty. Last shooting 1911 (Grijalva bridge); Sep 2032 Grijalva dam standoff (11 days, Brazil mediated). Ranking: first in hydrology and civil defence, last of the big three on land power. | I
+Doctrine "the lens is the shield" and "the mat has no front". Holkan regular force ~120,000 active (3.2 per 1,000), kingdom levies (~40 % of active strength) under the nakom only when the council ties the mat by two-thirds, coast guard (~90 hulls), water guards ~12,000 (answer to the Commission), civil protection; 360-day tun-service at 18-19, reserve ~900,000 to age 40; budget 2.1 % of GDP (~US$ 15 B). Nuclear: none, by the 1971 Treaty of Kusamil and because a strike on the lens destroys the shield. Six small satellites on Brazilian launches. Intelligence: the Ak'ab' House, civilian, night watch room. No foreign bases; no collective-defence treaty. Last shooting 1911 (Grijalva bridge); Sep 2032 Grijalva dam standoff (11 days, Brazil mediated). Ranking: first in hydrology and civil defence, last of the big four on land power. (I)
 
 ### 8. Foreign relations (summary; geopolitics.md is the source)
-Partners and strength (0-3): Columbia 3 (Amity and Grain Treaty 1888, three-ship rule), Mexico 2 (Grijalva Accord 1853, ~75 M people, upper-river dams), Brazil 2 (launches, radar, mediator), Caribbean states 2 (Treaty of Kusamil), China 1-2 (membranes, free-port houses), Isthmian Union 1 (south and highland border), Atlantic Europe 1, Upper Canada and Quebec 1. Doctrine "no one hand holds the jar": no partner above one quarter of any strategic good (three-hands rule). Order: three poles (Columbia, China, rising Brazil), Mexico a land power; the League joins no bloc. Soft power: codices, calendar, chocolate, hydrology kit, ballgame. Protocol: mats of equal height, white guest headband, gifts of cacao and a sealed water jar, no flags. | I
+Partners and strength (0-3): Columbia 3 (Amity and Grain Treaty 1888, three-ship rule), Mexico 2 (Grijalva Accord 1853, ~75 M people, upper-river dams), Brazil 2 (launches, radar, mediator), Caribbean states 2 (Treaty of Kusamil), China 1-2 (membranes, free-port houses), Isthmian Union 1 (south and highland border), Atlantic Europe 1, Upper Canada and Quebec 1. Doctrine "no one hand holds the jar": no partner above one quarter of any strategic good (three-hands rule). Order: three poles (Columbia, China, rising Brazil), Mexico a land power; the League joins no bloc. Soft power: codices, calendar, chocolate, hydrology kit, ballgame. Protocol: mats of equal height, white guest headband, gifts of cacao and a sealed water jar, no flags. (I)
 
 ### 9. Leaders and elites (public offices; all names I, for consultant check; as set in geopolitics.md)
 | Office | Holder |
@@ -94,13 +113,13 @@ Ceremonial vs real: the holpop chairs and signs; the Commission's reading and th
 ## LEVEL 2
 
 ### 6. Science, technology and AI
-R&D 1.3 % of GDP. AI: the memory system (cream leaf beside turquoise leaf, no body or face, prophecy only by a human day-keeper); data halls on saline loops, audited by the water court. Space: six small Earth-observation satellites (rain, storms, lens), launched on Brazilian rockets; the Caracol observatory is a working one. Biotech: seed house at Maní (four-colour maize, x-mejen nal), no sown imports (the "seed line"). Energy tech: solar crests, wing-sail ships, desalination heat recovery. Digital: ~91 % of adults carry a three-leaf screenfold; the State controls the sealed-leaf seal, the Commission the lens data (open to auditors), households their codex. | I/AD
+R&D 1.3 % of GDP. AI: the memory system (cream leaf beside turquoise leaf, no body or face, prophecy only by a human day-keeper); data halls on saline loops, audited by the water court. Space: six small Earth-observation satellites (rain, storms, lens), launched on Brazilian rockets; the Caracol observatory is a working one. Biotech: seed house at Maní (four-colour maize, x-mejen nal), no sown imports (the "seed line"). Energy tech: solar crests, wing-sail ships, desalination heat recovery. Digital: ~91 % of adults carry a three-leaf screenfold; the State controls the sealed-leaf seal, the Commission the lens data (open to auditors), households their codex. (I/AD)
 
 ### 10. Culture and daily life
-Food: pib, tamal, cacao in gourds, saka', balché, Melipona honey, chaya; dress: the variation system (core plus 9 axes) with the 2035 tun colour maize and indigo; festivals: Wayeb' 23-27 Mar, tun endings (23 Aug 2035), Ch'a Chaak, Kusamil canoe festival (late May), Ix Chel pilgrimage; sport: pitz at floodlit courts; music: conch, tunkul, marimba, synth-leaf bands; advertising: display_block (cloth lintels, water lamps, no text); humour and taboo: sink nothing in a cenote, never bargain with the ration; architecture: Puuc/Mayapán lineage, terraced garden towers; tourism ~4.5 M visitors per year, down in the drought. | AD/I
+Food: pib, tamal, cacao in gourds, saka', balché, Melipona honey, chaya; dress: the variation system (core plus 9 axes) with the 2035 tun colour maize and indigo; festivals: Wayeb' 23-27 Mar, tun endings (23 Aug 2035), Ch'a Chaak, Kusamil canoe festival (late May), Ix Chel pilgrimage; sport: pitz at floodlit courts; music: conch, tunkul, marimba, synth-leaf bands; advertising: display_block (cloth lintels, water lamps, no text); humour and taboo: sink nothing in a cenote, never bargain with the ration; architecture: Puuc/Mayapán lineage, terraced garden towers; tourism ~4.5 M visitors per year, down in the drought. (AD/I)
 
 ### 11. History hooks
-Divergence 1546 (revolt holds). Events that explain 2035: (1) 830-889 Terminal Classic drought and collapse (A); (2) 1441 fall of Mayapán, then 1546 multepal rebuilt (AD); (3) 1557 Maní map as charter (AD); (4) the 1562 burning that never happens (I); (5) 1700s variolation through Kusamil (I); (6) 1971 Campeche Sound gas (A, I); (7) 2000s lens fall and the Aquifer Commission (I); (8) 21 Dec 2012 bak'tun ending (A); (9) 7 Sep 2032 K'atun 13 Ajaw begins (I). Grievances: highland migration, Kusamil's desalination levy, Copán left outside the map. Myths argued: whether the k'atun returns (fate) or is a ledger lesson; whether Chichén or Kob'a holds 13 Ajaw (open canon question).
+Divergence 1546 (revolt holds). Events that explain 2035: (1) 771-889 Terminal Classic droughts and collapse (A); (2) 1441 fall of Mayapán, then 1546 multepal rebuilt (AD); (3) 1557 Maní map as charter (AD); (4) the 1562 burning that never happens (I); (5) 1700s variolation through Kusamil (I); (6) 1971 Campeche Sound gas (A, I); (7) 2000s lens fall and the Aquifer Commission (I); (8) 21 Dec 2012 bak'tun ending (A); (9) 7 Sep 2032 K'atun 13 Ajaw begins (I). Grievances: highland migration, Kusamil's desalination levy, Copán left outside the League. Myths argued: whether the k'atun returns (fate) or is a ledger lesson; whether Chichén or Kob'a holds 13 Ajaw (open canon question).
 
 ### 12. Data table
 | Item | Value | Tag |
@@ -126,7 +145,7 @@ Divergence 1546 (revolt holds). Events that explain 2035: (1) 830-889 Terminal C
 | Money | pati = 400 kakaw ≈ US$ 10; pik = 8,000 kakaw | AD |
 | Military | 120,000 active, ~900,000 reserve, 2.1 % of GDP | I |
 | Energy | solar 62, gas 24, wind 8, hydro 5, biomass 1 % | I |
-| Trade shares (flag) | Mexico 24, Columbia 22, China 15, Europe 11, Caribbean 9, Brazil 9, Isthmian 4, others 6 % | I |
+| Trade shares | Mexico 24, Columbia 22, China 15, Europe 11, Caribbean 9, Brazil 9, Isthmian 4, others 6 % | I |
 | Devices | 91 % of adults | I |
 | Languages (capital home) | Yucatec 50, Spanish 14, K'iche' 13, other Mayan 15, others 8 % | AD |
 | Heat | max 44 C (23 May); 118 heat-leaf days | I |

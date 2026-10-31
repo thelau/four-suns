@@ -24,7 +24,7 @@ Health care and schooling are part of the floor allotment: every person in Tawan
 without charge, and every child has a place in an ayllu school within ten minutes' walk of home. Life expectancy in Qosqo
 is 79 years. Two things shape medicine here. The first is altitude: the capital lies at 3,400 metres, so oxygen, heart and
 lung care and the welcome of visitors from the coast are everyday work. The second is continuity: no colonial church took
-over the hospitals, so Andean healing was never driven underground, and the state pharmacy still sells coca, muña and
+over the hospitals, so Andean healing was never driven underground, and the state pharmacy still dispenses coca, muña and
 cinchona bark beside modern drugs. Nurses and pharmacists wear plain pale green wrap tunics, and no clinic shows a cross or
 a plus sign. Schools teach in Runa Simi, add Chinese from the age of twelve, and teach every child to tie and read the
 knotted cords. This chapter follows care from birth to the operating theatre, and learning from the school court to the
@@ -46,7 +46,7 @@ Note: Andean trepanation and the Inca-period survival rate of about 75 to 83 per
 Titelbaum, World Neurosurgery, 2018); the tumi knife is ATTESTED; the theatre and the tumi-shaped scalpel are INVENTED.
 
 ### 3. Herbal pharmacy: coca and muña
-Every district has a state pharmacy with a stone counter and wall niches of clay jars. Beside modern medicines it sells coca
+Every district has a state pharmacy with a stone counter and wall niches of clay jars. Beside modern medicines it dispenses coca
 leaf for altitude and fatigue, muña for the stomach and the altitude, and red cinchona bark, the source of quinine, which
 the country also exports. Many pharmacists come from Kallawaya families of the Titicaca uplands, healers who travelled the
 Andes with their medicines.

@@ -59,3 +59,11 @@ Doc sections with the same content were appended to the Claude Docs 'Expert revi
 ## Expert re-grade and fix pass r26-r29 (25 Oct 2026)
 - Grades: Mexica cities B/A- (Templo Mayor canon fail) -> re-render; Inca cities B+/A-, arch_t2 B+/A-, context A-/B+; Maya arch_t2 B+/A- (banner poles read as flags), context A-/B+; Haudenosaunee cities A-/A- (p3, p5 foreground crowds). Scale shots A to A- everywhere.
 - All flagged panels re-rendered, pasted and published (Bible v20). Not yet QA'd after the paste.
+
+## QA4 to wave 6 (25-31 Oct 2026, Claude Code; Bible v21 to v63)
+- QA4/QA5 (r30-r37): every pasted panel through forensic image QA; Mexica dusk, Inca 1950s/1990s, Maya 1930s crosses fixed. Maps: Mexica southern states split, Haud fur-trade posts.
+- New content, each QA'd 2-3 rounds: script and signage boards in code; AI/devices, religion/calendar, governance, economy, interiors grids; encyclopedia atlas chapters (from above, districts, people, day/night, transport, seasons, tourists); health, rural, defence, leisure; geopolitics, digital life, public display; 40 wardrobe variation sheets; code-drawn city fact boards; factbooks, timelines, story engines.
+- Expert roster added 25 Oct (domain QA plus a world expert who adjudicates) and two guardians (presentation, believability).
+- Fix waves r141 to r144: believability (Sonnet guardians) Mexica 6.5 -> 7.9, Inca 6.5 -> 7.4, Maya 6.5 -> 7.6, Haud 7.0 -> 8.3. Laurent's catches fixed: rails missing under inclines, a maglev door onto no platform, a duplicated grid.
+- Opus second opinion (26 Oct evening): Opus reviewers checked every cell and scored Mexica 6.0, Inca 5.5, Maya 5.4, Haud 5.5. Blockers the Sonnet passes missed: train doors with no platform, Toronto's CN Tower, a Gothic church, an Aztec Sun Stone in the Maya world, turtle plaques on 27+ Haud vehicles, one generic photo reused in four Inca grids, captions contradicting images, full cenotes in the drought year. Root causes fixed in tooling (prompt header cut before the variation rules, a turtle-plaque line in the Haud header, reused scenes, pyramid boilerplate). Caption and text fixes published in v63.
+- Wave 6 (r145): 401 jobs (Mexica 85, Inca 98, Maya 123, Haud 95; 47 blockers) built and pre-flighted 31 Oct; renders on 1 Nov when the Krea limit resets. Judgment agents now run on Opus.

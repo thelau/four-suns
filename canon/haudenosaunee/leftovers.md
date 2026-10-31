@@ -98,7 +98,7 @@ Note: INVENTED.
 
 ## Chapter 9. Rural life and Three Sisters farming at scale
 
-The fields belong to the women. In our seventeenth century, observers described Haudenosaunee women working their fields
+The fields belong to the women. In the early eighteenth century, the Jesuit Lafitau described Haudenosaunee women working their fields
 together under a matron they had chosen. That form never ended here, because the men were never pushed onto the land and
 no Handsome Lake reform shifted farming to them. Clan mothers allot the land each spring as renewable use rights, and
 women-led cooperatives farm it. The Onondaga council district alone has about 420 km² of fields and 560 km² of forest and

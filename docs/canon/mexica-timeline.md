@@ -8,7 +8,7 @@ Single dated spine for the world. Source of truth for what happened and when; th
 - 1428 Itzcoatl, with Tetzcoco and Tlacopan, defeats Azcapotzalco: the Excan Tlatoloyan (Triple Alliance). Itzcoatl burns the older histories (the archive's oldest gap).
 - 1449 Nezahualcoyotl builds the albarradon (dike) after a flood. Tetzcoco is the law-and-letters city (Tloque Nahuaque, the code of Nezahualcoyotl).
 - 1486-1502 Ahuitzotl: conquest to Xoconochco (cacao), the Templo Mayor dedicated 1487, grackles brought to the Valley, the Pochteca as state traders.
-- 1502-1520 Motecuhzoma Xocoyotl (Moctezuma II). The last New Fire is lit on Huixachtlan in 1507 (2 Acatl). Flower wars with Tlaxcallan; Tlaxcallan, the Purepecha and Metztitlan remain unconquered. Tenochtitlan has ~200,000 people; the Tlatelolco market is described by Cortes and Bernal Diaz.
+- 1502-1520 Motecuhzoma Xocoyotl (Moctezuma II). The last New Fire is lit on Huixachtlan in 1507 (2 Acatl). Flower wars with Tlaxcallan; Tlaxcallan, the Purepecha and Metztitlan remain unconquered. Tenochtitlan has 200,000-250,000 people (see the population curve below); the Tlatelolco market is described by Cortes and Bernal Diaz.
 - 1519 Cortes lands, allies with Totonacs and Tlaxcallan, massacres Cholula (Oct), enters the city (8 Nov), holds the tlatoani.
 - Apr-May 1520 Narvaez arrives; a smallpox case is in his army at Cempoala. 22 May: the Toxcatl massacre in the precinct (Alvarado). 29-30 Jun: Motecuhzoma dies; the Noche Triste; Cuitlahuac becomes tlatoani.
 - **7 Jul 1520 Otumba (Otompan): the Mexica army meets the retreating Spanish. In our history Cortes survives. Here he dies, and the divergence begins.**
@@ -30,11 +30,11 @@ Single dated spine for the world. Source of truth for what happened and when; th
 - 1570s-80s [ADAPTED] Ming silver taxation (ATTESTED) makes the Silver Route permanent; Acapolco and Maynila grow; Maynila, with Sulu, becomes a sultanate [INVENTED].
 - 1580s [INVENTED] Metal-plated quilted armour (the "plated quilt" era); causeway gatehouses.
 - 1580s [INVENTED] The Gulf Route opens: Coatzacualco to Havana and Santo Domingo, carrying cacao, cochineal and cloth for island sugar and tobacco. It is the second Mexica sea route after the Silver Route.
-- 1600s [INVENTED] Zacatecco becomes a federated northern province; horses, arriving by the Caribbean, are used on the frontier by the jaguar order (until the 1930s). English settlement of the Atlantic coast begins (ATTESTED, unaffected), later the Atlantic Republic; British North in the St Lawrence lowland.
-- 1607-1620 [ATTESTED] English settlement of the Atlantic coast (Jamestown 1607, Plymouth 1620), unaffected by the divergence.
-- 1620s-1650s [INVENTED] With no Mexican silver, Spain cannot garrison the islands: Havana, Santo Domingo and San Juan shrink to port towns by the 1620s, the Crown withdraws its last officials by about 1640, and the island cabildos, maroon and Taino-descended communities and creole merchants run themselves (the island polities). Jamaica falls to England in 1655 [ATTESTED date].
+- 1600s [INVENTED] Zacatecco becomes a federated northern province; horses, arriving by the Caribbean, are used on the frontier by the jaguar order (until the 1930s).
 - 1604 and 1629 [ATTESTED floods in our Mexico City]; here the dike and lake engineering keep the lake alive instead of draining it [ADAPTED].
+- 1607-1620 [ATTESTED] English settlement of the Atlantic coast (Jamestown 1607, Plymouth 1620), unaffected by the divergence; it later becomes the Atlantic Republic, with British North in the St Lawrence lowland [INVENTED].
 - 1611 [INVENTED] New Fire: the Flower Treaty brings Tlaxcallan into the Federation as a member with a veto; the xochiyaoyotl ends. The Purepecha, Cholollan, Metztitlan and Yopitzinco are members by treaty; the 1519 tribute provinces (Oaxaca, Huasteca, Gulf coast, Xoconochco) become treaty provinces, their tribute rolls kept as legal originals, paying a contribution [INVENTED].
+- 1620s-1650s [INVENTED] With no Mexican silver, Spain cannot garrison the islands: Havana, Santo Domingo and San Juan shrink to port towns by the 1620s, the Crown withdraws its last officials by about 1640, and the island cabildos, maroon and Taino-descended communities and creole merchants run themselves (the island polities). Jamaica falls to England in 1655 [ATTESTED date].
 - 1640s [INVENTED] Chinese physicians bring variolation by insufflation (technique ATTESTED).
 - 1644 [ATTESTED] Ming to Qing; the Silver Route continues.
 - 1650s [INVENTED] China-trade silk mantles in fashion; merchant houses in lime stucco.
@@ -42,30 +42,35 @@ Single dated spine for the world. Source of truth for what happened and when; th
 - 1715 [INVENTED] New Fire: the quachtli standard fixed by the Tlacopan tribute office; the Templo Mayor reshelled. 1720s: stone dike and sluices.
 
 **1730s-1900: the engineered lake**
-- 1767 [INVENTED] Templo Mayor enlarged. 1760s: court robes of China-trade silk.
+- 1767 [INVENTED] New Fire: the Templo Mayor enlarged. 1760s: court robes of China-trade silk.
+- 1776-1783 [ADAPTED] The Atlantic colonies revolt against the Crown and win; the Atlantic Republic is proclaimed in 1776 and recognised in 1783, with a constitution in 1789. It stops at the Appalachian front (the mapped Allegheny line) because the interior nations are Mexica allies and the Republic has no Mexican-style silver to buy westward land. British North stays Crown (the St Lawrence lowland, Maritimes, Newfoundland). Frontier clashes with the Republic in the 1780s are the Federation's last war; the first Republic embassy opens in Tenochtitlan in 1796, by the Gulf Route [INVENTED].
 - ~1803-10 [ADAPTED] Vaccine arrives by the Gulf Route (our Balmis expedition is the parallel); vaccination day and the jade-bead cord begin to form.
-- 1776-1783 [ADAPTED] The Atlantic colonies revolt against the Crown and win; the Atlantic Republic is proclaimed in 1776 and recognised in 1783, with a constitution in 1789. It stops at the Appalachian front (the mapped Allegheny line) because the interior nations are Mexica allies and the Republic has no Mexican-style silver to buy westward land. British North stays Crown (the St Lawrence lowland, Maritimes, Newfoundland). First Republic embassy in Tenochtitlan 1796, by the Gulf Route [INVENTED].
-- 1804-1840 [ADAPTED] The Free Caribbean forms: the island polities rise against the English, French and Dutch ports (1791-1804 is the Haitian parallel), expel the last foreign garrisons by 1830, and sign the Compact of Havana in 1840, a confederation of the Greater Antilles, Bahamas, Jamaica and the Lesser Antilles [INVENTED]. Its languages are Taino-creole, French-creole and a Spanish residue; Spanish is a minority creole language (~0.5% of the capital's home languages).
+- 1804-1840 [ADAPTED] The Free Caribbean forms: the island polities rise against the English, French and Dutch ports (1791-1804 is the Haitian parallel), expel the last foreign garrisons by 1830, and sign the Compact of Havana in 1840, a confederation of the Greater Antilles, Bahamas, Jamaica and the Lesser Antilles [INVENTED]. Its languages are Taino-creole, French-creole and a Spanish residue; Spanish is a minority creole language (in Tenochtitlan ~0.5% of home languages, counted among the 'others').
 - 1819 [INVENTED] New Fire: sumptuary law lifted (except the Huey Tlatoani's turquoise and the eagle crest); the Huey Tlatoani, held for life until now, becomes elected for a 13-year tlalpilli (Ruling G5). 1820s: porters in maguey cloth.
-- 1860s [INVENTED] First railway; 1800s steam pumping stations. 1871 [INVENTED] New Fire: cacao pegged to a weight of Zacatecco silver; the Tlacopan treasury becomes the issuer.
+- 1860s [INVENTED] First railway; 1800s steam pumping stations. 1871 [INVENTED] New Fire: cacao pegged to a weight of Zacatecco silver; the Tlacopan treasury becomes the issuer, and the Silver Weights Convention is founded at Tlacopan.
 - 1880s-1930s [INVENTED] Men wear collar-length hair tied at the nape. 1890s: quail offerings end. Water hyacinth is banned in all scenes before the 1890s.
 
 **1900-2035: the modern federation**
 - 1900s [INVENTED] Rubber (native) and oil (Coatzacualco) industries; oil company HQ.
+- 1912 [INVENTED] Treaty of Chiapas with the Maya League (a 20 km demilitarised belt). 1921 [INVENTED] Concord of the Continent: non-aggression, shared quake and drought relief, no foreign bases.
 - 1923 [INVENTED] New Fire: death penalty and debt servitude abolished; "Federation Deco" towers.
 - 1930s-40s: draped cream dress; blood banking arrives and the nextlahualli is medicalised (1940s).
 - 1950s [INVENTED] Men adopt clipped sides and the warrior-lock topknot; migration to the tower belts (1950s-2000s); stepped garden housing in the 1960s; the university on the Xitle lava field.
-- 1975 [INVENTED] New Fire: the cacao floats from silver; the New Fire Hall at the foot of Huixachtlan.
+- 1957 [INVENTED] "Two Suns" treaty with Tawantinsuyu (copper for cacao; later the Pacific Compact with Maynila).
+- 1975 [INVENTED] New Fire: the cacao floats from silver; the New Fire Hall at the foot of Huixachtlan; the Law of the Fifth Sun bars nuclear weapons.
 - **1985 [ATTESTED, ADAPTED] The 19 Sept earthquake strikes this world too; base isolators and exoskeleton retrofits become the tower rule.**
+- 1988 [INVENTED] The Atlantic Republic offers its nuclear umbrella; the Federation refuses it.
 - 1991 [ADAPTED] Early-warning system (our SASMEX is the model). 1990s: steel-and-tezontle towers, club culture.
 - 2004-2021 [ADAPTED] Monocable gondolas (our Medellin, Cablebus) give the cable cars; 2010s digital cacao; federal AI in dike halls.
 - 2027 [INVENTED] New Fire (2 Acatl, ~Jul-Aug): blackout, fire on Huixachtlan. Huey Tlatoani's term 2027-2040.
+- 2029-2034 [INVENTED] Near misses, no war: the 2029 Gulf convoy incident, the 2031 Xoconochco labour clash, the 2033 ash-drill airspace scare, the 2034 intrusion into the dike halls (repelled).
 - 2035 [INVENTED] Pohua rule before the council; AI day-sign booths are the scandal. 19 Sep 2035 (4 Mazatl): Ximena's crossing.
 
 **Neighbours (relations, 2035)**
 - Tlaxcallan: member, rival, loudest AI critic. Purepecha: member, own ruler, copper mint at Tzintzuntzan. Cholollan, Metztitlan, Yopitzinco: members.
 - Maya League: autonomous trading partner (Xicalanco-era pochteca routes, ATTESTED); 2.5% of the capital's home languages.
 - Tawantinsuyu: independent Pacific partner (Andean residents, tocapu pieces, embassy gateway).
+- Allied Nations (the interior, under a defence guarantee) and the Northern Confederacies (an old ally, wampum-and-cord treaty; Onondaga hosts the Nauhcampa Round in turn).
 - China: strongest partner (Silver Route, silver settlement, 5.5% language). Maynila: Pacific end of the Silver Route.
 - Free Caribbean (Gulf Route): descendants of the island polities; Atlantic Republic and British North: English-speaking trade partners, embassy row. Brasil, Muisca Union, Guarani and others: distant, little contact.
 
@@ -91,4 +96,4 @@ Tenochtitlan 30 M (2,000 km2 built-up, 12 districts, no informal settlement, cal
 - **G7 Horses.** The 1600s "horse frontier" timeline panel contradicts "no horses". Ruling: horses are frontier and military animals from the 1600s to the 1930s only; never in farm, ranch or 2035 scenes. Clarified in mexica.md.
 - **G8 Xoconochco and Chiapas.** The map shades all Chiapas as the Maya League, but canon has Mexica cacao and quetzal sanctuaries at Xoconochco. Ruling: Xoconochco is a Mexica treaty province; DONE 26 Oct 2026: map1_mexica.py shades the Pacific coastal plain of Chiapas (Tonala to the Suchiate, below the Sierra Madre crest) as a treaty province; the rest of Chiapas stays Maya League.
 - **G9 Provinces and tribute.** Canon says members are not conquered but is silent on Oaxaca, Huasteca and Gulf peoples. Ruling: treaty provinces without a veto (above). Added to mexica.md. Drawn on both maps 26 Oct 2026 as one hatch, "Treaty provinces (no veto)": Oaxaca, the Gulf coast (Veracruz), the Huasteca and Xoconochco.
-- **G10 Population curve, Atlantic Republic, Free Caribbean, Spanish (ruled 26 Oct 2026):** the dated city curve is in section 2 (250,000 in 1519 to 30 M in 2035); the Atlantic Republic is proclaimed in 1776 and recognised in 1783; the Free Caribbean forms 1804-1840 (Compact of Havana, 1840) after the Spanish withdrawal of about 1640; Spanish survives only as a minority creole residue (~0.5% in the capital). Still open: the people_block's 40/40/20 crowd line is replaced by the 25/30/15/10/8/7/5 crowd rule for new prompts (unchanged). Stale spec.json vehicle labels were updated 26 Oct (Temple incline to Cable car, Lake hydrofoil to Causeway tram, Causeway maglev to Tetzcoco maglev); the vehicles plate still shows the old subjects until it is re-rendered.
+- **G10 Population curve, Atlantic Republic, Free Caribbean, Spanish (ruled 26 Oct 2026):** the dated city curve is in section 2 (250,000 in 1519 to 30 M in 2035); the Atlantic Republic is proclaimed in 1776 and recognised in 1783; the Free Caribbean forms 1804-1840 (Compact of Havana, 1840) after the Spanish withdrawal of about 1640; Spanish survives only as a minority creole residue (~0.5% in the capital). Still open: the people_block's 40/40/20 crowd line is replaced by the 25/30/15/10/8/7/5 crowd rule for new prompts (unchanged). Vehicles: the published plate no longer shows the banned subjects (panel 3 is a Chapoltepec hill incline, panel 8 a cable car, text QA 31 Oct 2026), and panel 5 is queued for re-render as the Tetzcoco straddle maglev; spec.json's 26 Oct labels (Cable car at 3, Causeway tram at 8) must be aligned to the plate, or the plate re-rendered to them.

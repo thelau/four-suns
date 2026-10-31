@@ -34,7 +34,7 @@ full review + fix pass. This file says exactly what is done, what is paused, and
 ## 2b. Still open (small)
 - Mexica scale_dusk / scale_rush / scale_infra: one small pseudo-text mark each (inpaint smeared; re-render with "no text on shrines, awnings, boats" if wanted).
 - Maya everyday p9 sneaker stripes; Mexica arch_t2 p6 faint streak; Inca arch_t2 1900s/1930s panels show 2035 clothes (note for next pass).
-- Append docs/05-review-history.md section to the Docs "Expert review" tab (Docs connector not used).
+- (Done 31 Oct) Docs "Expert review" tab brought up to date (section "Encyclopedia, fix waves and the Opus second opinion").
 
 ## 3. Open decisions for Laurent (ask ONE at a time, in this order, each with a recommendation; none blocks §4)
 - Mexica universe map: split "Brazil and Southern Republics" into named states (map panel can propose).
@@ -156,6 +156,8 @@ Tools: work/install_world.py, grid_patch.py, install_grid.py, install_var.py, in
 - Rendered and installed: Haudenosaunee 39 of 40, Mexica 12 of the 16 submitted. NOT rendered: Inca 38, Maya 38, Mexica 28 (batches 2-4 never started + 4 not submitted), Haud 1 (var_hau_var_age_fashion_5). Published v62 contains what was installed.
 - TO RESUME after the Krea limit resets (1 Nov 2026): `python3 work/resume_wave.py r144` builds work/r144x_<w>_<n> with only the missing jobs; render them with krea-renderer couriers (<=6 in flight, dedupe by key), `scripts/fetch_results.py work/r144x_<w>_<n>`, then `WAVE=r144x python work/fixjobs_tool.py install <w>`, install_var/varx, norm_all, recap_missing, sync_full, package_encyclopedia, publish files newer than work/pub_snapshot6.json (update snapshot after).
 
+**Render backlog (everything waiting for Krea): docs/15-render-backlog.md, kept up to date.**
+
 ## 2q. Opus second-opinion pass (26 Oct 2026, evening); published v63; WAVE 6 (r145) REPLACES the r144x queue
 - Laurent switched the orchestrator to Opus and asked to go through the work again. Four Opus reviewers looked at every cell of every grid (reviews/opus_<w>.json, crops in work/opus_review/<w>/). Scores: Mexica 6.0, Inca 5.5, Maya 5.4, Haud 5.5 (Sonnet guardians had said 7.9 / 7.4 / 7.6 / 8.3). Blockers Sonnet missed: train doors with no platform (Maya cities 6, Mexica geo_1 7, Inca atlas_transport 1), Toronto's CN Tower (Haud geo_2 1), a Gothic church (Mexica atlas_health 7), an Aztec Sun Stone in the Maya world, turtle plaques on 27+ Haud vehicles, one generic family photo in four Inca grids, captions that contradict their images, drought contradictions (full turquoise cenotes).
 - Root causes found and fixed in the tooling (work/fixjobs_tool.py): (1) the shared prompt header was cut before the people/variation blocks, so no fix wave since r141 carried the variation rules and every crowd copied the everyday studio sheet; (2) the Haud header said "plaques show a plain turtle"; (3) Sonnet registers reused one generic scene for several cells (Inca); (4) wave-5 boilerplate "one sacred white pyramid zone only" put a pyramid in 11 Mexica frames. The build now pastes canon/<folder>/core_block.txt (≤650 chars per world, written by the Opus world experts), attaches the nearest variation sheet (or ward_t1/ward_t2/occasions/none) as reference 1 via the job's "ref1", skips the core block for period cells, and applies "new_caption" on install.
@@ -163,3 +165,10 @@ Tools: work/install_world.py, grid_patch.py, install_grid.py, install_var.py, in
 - WAVE 6 registers: reviews/fixjobs_r145_<w>.json (Mexica 85, Inca 98, Maya 123, Haud 95 = 401 jobs; blockers 14/11/13/9). Built batches: work/r145_<w>_<n>/jobs.json. The r144x batches are SUPERSEDED: do not render them.
 - TO RESUME ON 1 NOV: render work/r145_<w>_* (krea-renderer couriers, ≤6 in flight, dedupe by key; blockers first: priority 1 jobs are spread across batches, so render all), fetch, `WAVE=r145 python work/fixjobs_tool.py install <w>`, `work/install_var.py <w> --replace` + `work/install_varx.py --replace` (var-sheet cells), norm_all, recap_missing, sync_full, package, publish files newer than work/pub_snapshot7.json. Then re-run the Opus reviewers (believability-guardian with model opus) on the changed cells only.
 - Note: the reviewers are not infallible (Maya atlas_seasons "uneven rows" was false); the world experts verified every cell before writing the registers.
+
+## 2r. 31 Oct 2026: text QA, code-drawn plates, render backlog; published v64
+- Opus text QA of every encyclopedia string per world: 265 patches applied with work/apply_text_patches.py (reviews/text_<w>.json, text2_inca/haud.json); label changes redrawn on 36 grids via work/fix_caption.py. Longform .md files (factbook, timeline, geopolitics, story engine) corrected by the world experts (backups work/norm_bak/*_pre_textqa.md). Stale build.py review/missing/capital text replaced. Inca: 16 explicit cards with figure-index labels, story lead, Nation row. Haud: 8 glossary entries.
+- 12 code-drawn plates (scripts/script_boards/<kind>_<w>.py; installed with work/install_plates.py from work/plates_<w>.json): divergence timeline and calendar for every world, Maya aquifer and drought clock, Haud council and transit diagrams, Mexica Federation fact board. Traveller crossings removed from the plates (travellers cancelled 25 Oct).
+- Wave 6 (r145) pre-flighted: 401 jobs OK. Docs "Expert review" tab brought up to date.
+- Render backlog: docs/15-render-backlog.md (new images first). Wave-7 registers being written: reviews/fixjobs_r146_<w>.json (new grids carry "new_image": true).
+- Published v64; snapshot work/pub_snapshot8.json. Scratchpad venv was wiped by temp cleanup and rebuilt (numpy, pillow, opencv, shapely, matplotlib).

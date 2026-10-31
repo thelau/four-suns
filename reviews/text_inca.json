@@ -1,0 +1,392 @@
+{
+ "world": "inca",
+ "date": "2026-10-31",
+ "patches": [
+  {
+   "path": "worlds.inca.infobox.Ruling system",
+   "old": "The Sapa Inca, the four suyu and ayllu councils; labour service (mit'a) instead of money",
+   "new": "The Sapa Inca (sacred, assent only), the elected Council of the Four Quarters and ayllu assemblies; labour service (mit'a) instead of money",
+   "reason": "The four suyu are quarters, not offices, and the line omits the body that actually governs. Canon (inca.md Religion and governance; factbook 4): the Sapa Inca only assents by the final knot; the elected Council of the Four Quarters makes law and elects the Inkap rantin.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.leads.government",
+   "old": "The state rests on the ancestors, who still own land and take part in politics after death, and on a ledger counted from the bottom up. Offices include the Sapa Inca, the four suyu and the ayllu councils.",
+   "new": "The state rests on the ancestors, whose estates are held in trust and who are consulted through coca readings, and on a ledger counted from the bottom up. The Sapa Inca is a sacred head of state who assents to laws by tying the final knot but governs nothing; the elected Council of the Four Quarters makes the law and chooses the head of government, the Inkap rantin; ayllu assemblies run every neighbourhood.",
+   "reason": "Old lead says the ancestors 'own land' (canon: dead kings' estates are public trusts) and lists 'the four suyu' as offices while leaving out the Council of the Four Quarters and the Inkap rantin, who hold real power (factbook 4, 9).",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.leads.economy",
+   "old": "No money. The state takes its revenue in labour (the mit'a) and repays in food, chicha and feasts; the Great Quipu sums storehouse credit, and transit is part of every citizen's allotment.",
+   "new": "No money. The state takes its revenue in labour, about 30 days of mit'a a year, and every household draws a floor allotment by right: staples, a home, water, transit, health and school. A completed mit'a unlocks the full allotment, and work in a trade earns day credit, one knot a day. The Great Quipu sums the knots that people tie.",
+   "reason": "'Repays in food, chicha and feasts' describes the 1532 economy, not 2035. Canon (inca.md Economy and interiors; factbook 5): floor allotment by right, full allotment on a completed mit'a, day credit, about 30 mit'a days a year.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.leads.language",
+   "old": "Two systems from real Inca practice: tocapu squares as ideograms in a closed set of 24, and the quipu for numbers and ledgers. No Latin letters or Arabic digits exist in this world.",
+   "new": "Two systems from real Inca practice: tocapu squares, used here as ideograms in a closed official set of 24, and the quipu for numbers and ledgers. Tawantinsuyu's public life uses no Latin letters or Arabic digits; Chinese appears only as a small second line at hubs, ports and on export packs.",
+   "reason": "'No Latin letters or Arabic digits exist in this world' is false inside the world's own canon: Spanish-descended Mexico and New Granada exist, and Chinese is a sanctioned second sign line (inca.md Script and signage). Also, tocapu as a closed set of 24 ideograms is invented; only the systems are attested.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.leads.defence",
+   "old": "In 1532 Atahualpa had just won a civil war with a large and experienced army, and his refusal to meet Pizarro at Cajamarca is the turning point of this world. How the empire then held off the Spanish belongs to the timeline chapters. This chapter shows the forces of 2035.",
+   "new": "In 1532 Atahualpa had just won a civil war with a large and experienced army. Pizarro's party, unable to force a meeting, was shadowed back to the coast, and Spain never crossed the desert and the passes in force. In 2035 Tawantinsuyu keeps a defence-only force of about 180,000 professionals and 130,000 conscripts on their year-long mit'a turn, much of it busy with rescue and civil protection. The Sapa Inca commands nothing, and a hand must tie the last knot before any weapon fires.",
+   "reason": "Old lead defers the story ('belongs to the timeline chapters. This chapter shows...'), which reads unfinished to a producer. New text uses timeline 1532 entry and geopolitics section 7 figures.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.leads.health",
+   "old": "Health care and schooling are part of the floor allotment: every person in Tawantinsuyu, citizen or guest, is treated without charge, and every child has a place in an ayllu school within ten minutes' walk of home. Life expectancy in Qosqo is 79 years. Two things shape medicine here: altitude, since oxygen, heart and lung care are everyday work at 3,400 metres, and continuity, since no colonial church took over the hospitals and the state pharmacy still sells coca, muña and cinchona bark beside modern drugs.",
+   "new": "Health care and schooling are part of the floor allotment: every person in Tawantinsuyu, citizen or guest, is treated without charge, and every child has a place in an ayllu school within ten minutes' walk of home. Life expectancy in Qosqo is 79 years. Two things shape medicine here: altitude, since oxygen, heart and lung care are everyday work at 3,400 metres, and continuity, since no colonial church took over the hospitals and the state pharmacy still dispenses coca, muña and cinchona bark beside modern drugs.",
+   "reason": "'Sells' contradicts the no-money economy and the same lead's free care. Canon wording also changed to 'dispense' in docs/canon/inca.md and canon/inca/leftovers.md.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.inca.leads.rural",
+   "old": "Of Tawantinsuyu's people, many still live and work outside the cities, and every urban ayllu keeps farms on several floors of the mountains, from the high puna to the warm valleys, linked by freight rail. This is the \"vertical archipelago\" of the Andes: wool and freeze-dried potatoes come down from the heights, maize, coca and fruit come up. The herds are camelids: alpacas for fibre and llamas for loads and meat.",
+   "new": "About two in five of Tawantinsuyu's 90 million people live and work outside the cities, and every ayllu, urban or rural, keeps farms on several floors of the mountains, from the high puna to the warm valleys, linked by freight rail. This is the \"vertical archipelago\" of the Andes: wool and freeze-dried potatoes come down from the heights, maize, coca and fruit come up. The herds are camelids: alpacas for fibre and llamas for loads and meat.",
+   "reason": "'Of Tawantinsuyu's people, many still live...' is vague and awkward; factbook gives an urban share of 61 %, so 39 % rural.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.inca.leads.climate",
+   "old": "Qosqo lies in the tropics at 3,400 metres. It has no summer and winter in the European sense: days are mild all year, with highs of 20 to 22 °C, and what changes is the rain and the cold of the nights.",
+   "new": "Qosqo lies in the tropics at 3,400 metres, so its year turns on rain, not on heat. Days are mild all year, with highs of 20 to 22 °C; what changes is the rain and the cold of the nights. The dry season, ch'irau (May to September), brings frost at dawn; the rains, puquy (November to March), bring afternoon hail.",
+   "reason": "Removes the European frame ('no summer and winter in the European sense') and names the world's own two seasons (inca.md atlas 5-7: ch'irau, puquy, afternoon hail).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.inca.leads.geography",
+   "old": "A trough about 30 km long, from the hill of Saqsaywaman in the north-west to the gateway wall of Rumiqolqa in the south-east. The great plaza of Haukaypata, the city's datum, lies at 3,399 m.",
+   "new": "Qosqo fills the Huatanay valley, a trough about 30 km long from the hill of Saqsaywaman in the north-west to the gateway wall of Rumiqolqa in the south-east. The great plaza of Haukaypata, the city's datum, lies at 3,399 m.",
+   "reason": "First sentence had no subject or verb.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.inca.leads.history",
+   "old": "In 1532 Atahualpa refuses to meet Pizarro. He had just won a civil war against Huascar, caused by a succession with no rule after smallpox killed Huayna Capac around 1527; that death happened in this world too.",
+   "new": "In 1532 Atahualpa refuses to meet Pizarro. He had just won a civil war against Huascar, caused by a succession with no fixed rule after smallpox killed Huayna Capac and his heir around 1527; that death happened in this world too. In 1533 the Cajamarca settlement keeps Huascar's line alive and gives the choice of every later Sapa Inca to the council of the royal houses.",
+   "reason": "Inca succession had customs but no fixed rule ('no rule' overstates); the heir Ninan Cuyochi died too (timeline section 1). Adds the first consequence of the divergence so the lead does not stop at 1532.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.inca.leads.society",
+   "old": "Qosqo has about 4 million people. Its median age is 36, and men and women are nearly equal in number.",
+   "new": "Qosqo has about 4 million people in twelve districts. Its median age is 36, men and women are nearly equal in number, and 82 % speak Runa Simi at home, followed by Aymara, Kichwa, Chinese and Amazonian languages. Spanish is only the home language of a few residents from Mexico and New Granada.",
+   "reason": "Lead was thin for a 'who lives here' section; figures from inca.md atlas 1-4 (Runa Simi 820 per 1,000, Spanish 8).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.inca.to_make.overview",
+   "old": "City fact board (population, districts, climate, languages), drawn in code.",
+   "new": "Divergence timeline plate (1532 to 2035), drawn in code.",
+   "reason": "Stale: the city fact board exists (renders/current/inca/factboard.jpg, bible/full/inca_city_fact_board.jpg) and is shown in the infobox. Note: build_enc.py reads the shared 'wanted' list, not worlds.inca.to_make, so this field is not displayed today.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.inca.canon_notes.attested",
+   "old": "Quipu and tocapu; the mit'a and storehouse (qollqa) economy; ceque lines; mallqui ancestors; Huayna Capac's death around 1527; the puma plan of Qosqo; Quechua (Runa Simi).",
+   "new": "Quipu and tocapu; the mit'a and storehouse (qollqa) economy; the 41 ceque lines (after Cobo); mallqui ancestors; the death of Huayna Capac around 1527 and the civil war that followed; Pizarro's 168 men at Cajamarca in November 1532; the puma image of Qosqo (Betanzos, 1551; debated by archaeologists); Quechua (Runa Simi).",
+   "reason": "The puma plan is attested only as a chronicler's image and is debated (atlas_ch1-4 note); add the Cajamarca facts the divergence rests on.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.inca.canon_notes.invented",
+   "old": "The Great Quipu as an AI ledger and the knot-giver rule; the 4 million population; 2035 transit as an allotment; the muon scanning of mountains; all 2035 offices and laws.",
+   "new": "The 1533 Cajamarca settlement and the Panaca Council; tocapu read as a closed set of 24 ideograms; the Great Quipu as an AI ledger and the knot-giver rule; the 4 million capital and 90 million nation; 2035 transit as an allotment; the muon scanning of mountains; all 2035 offices and laws.",
+   "reason": "Tocapu-as-ideograms (no proven reading exists) and the settlement were missing from the invented list, so readers could take them as attested.",
+   "severity": "minor"
+  },
+  {
+   "path": "glossary.9.2",
+   "old": "Turns of labour owed to the state, repaid with food, chicha and feasts. In this world it replaces money.",
+   "new": "Turns of labour owed to the state: about 30 days a year plus one year-long turn at 18, each counted as a red knot. With no money in this world, a completed mit'a unlocks the full allotment.",
+   "reason": "'Repaid with food, chicha and feasts' is the 1532 model; 2035 canon is a 30-day duty that unlocks the full allotment.",
+   "severity": "minor"
+  },
+  {
+   "path": "glossary.6.2",
+   "old": "A mountain that is an ancestor, not a storehouse. The Inca live as its guests: snow peaks are never built on or lit.",
+   "new": "A mountain that is an ancestor, not a storehouse. The Inca live as its guests: snow peaks and ridgelines are never built on, and no apu is lit at night.",
+   "reason": "Canon rule is no light on ANY apu and no building on ridgelines (inca.md atlas 1-4), not only snow peaks.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.inca.cards.18.labels.7",
+   "old": "Treaty: Mapuche and Amazon envoys",
+   "new": "Treaty: Mapuche, Amazon envoys",
+   "reason": "Label over 32 characters (33). Redraw the burnt-in caption with the same text (scripts/caption.py) so image and figure index agree.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.inca.cards.21.labels.4",
+   "old": "Approach: rack railway and royal road",
+   "new": "Approach: rack line, royal road",
+   "reason": "Label over 32 characters (37). Redraw the burnt-in caption with the same text (scripts/caption.py) so image and figure index agree.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.inca.cards.22.labels.7",
+   "old": "Saqsaywaman park and panaca terraces",
+   "new": "Saqsaywaman and panaca terraces",
+   "reason": "Label over 32 characters (36). Redraw the burnt-in caption with the same text (scripts/caption.py) so image and figure index agree.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.inca.cards.24.labels.3",
+   "old": "Students: Mapuche and Kitu classmates",
+   "new": "Mapuche and Kitu students",
+   "reason": "Label over 32 characters (37). Redraw the burnt-in caption with the same text (scripts/caption.py) so image and figure index agree.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.inca.cards.24.labels.7",
+   "old": "Visitors: China and the Philippines",
+   "new": "Chinese and Filipino visitors",
+   "reason": "Label over 32 characters (35). Redraw the burnt-in caption with the same text (scripts/caption.py) so image and figure index agree.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|governance.7",
+   "old": "Treaty: Mapuche and Amazon envoys",
+   "new": "Treaty: Mapuche, Amazon envoys",
+   "reason": "Label over 32 characters (33); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|gov_p7.7",
+   "old": "Treaty: Mapuche and Amazon envoys",
+   "new": "Treaty: Mapuche, Amazon envoys",
+   "reason": "Label over 32 characters (33); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|gov_p9.7",
+   "old": "Treaty: Mapuche and Amazon envoys",
+   "new": "Treaty: Mapuche, Amazon envoys",
+   "reason": "Label over 32 characters (33); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|atlas_above.4",
+   "old": "Approach: rack railway and royal road",
+   "new": "Approach: rack line, royal road",
+   "reason": "Label over 32 characters (37); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|atlas_districts.7",
+   "old": "Saqsaywaman park and panaca terraces",
+   "new": "Saqsaywaman and panaca terraces",
+   "reason": "Label over 32 characters (36); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|atlas_people.3",
+   "old": "Students: Mapuche and Kitu classmates",
+   "new": "Mapuche and Kitu students",
+   "reason": "Label over 32 characters (37); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|atlas_people.7",
+   "old": "Visitors: China and the Philippines",
+   "new": "Chinese and Filipino visitors",
+   "reason": "Label over 32 characters (35); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|atlas_transport.0",
+   "old": "Rack railway: carriage and rim halt",
+   "new": "Rack carriage at the rim halt",
+   "reason": "Label over 32 characters (35); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|fix_above_p2.4",
+   "old": "Approach: rack railway and royal road",
+   "new": "Approach: rack line, royal road",
+   "reason": "Label over 32 characters (37); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|fix_above_p4.4",
+   "old": "Approach: rack railway and royal road",
+   "new": "Approach: rack line, royal road",
+   "reason": "Label over 32 characters (37); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|fix_above_p8.4",
+   "old": "Approach: rack railway and royal road",
+   "new": "Approach: rack line, royal road",
+   "reason": "Label over 32 characters (37); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|fix_above_p9.4",
+   "old": "Approach: rack railway and royal road",
+   "new": "Approach: rack line, royal road",
+   "reason": "Label over 32 characters (37); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|fix_districts_p1.7",
+   "old": "Saqsaywaman park and panaca terraces",
+   "new": "Saqsaywaman and panaca terraces",
+   "reason": "Label over 32 characters (36); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|fix_districts_p4.7",
+   "old": "Saqsaywaman park and panaca terraces",
+   "new": "Saqsaywaman and panaca terraces",
+   "reason": "Label over 32 characters (36); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|fix_people_p4.3",
+   "old": "Students: Mapuche and Kitu classmates",
+   "new": "Mapuche and Kitu students",
+   "reason": "Label over 32 characters (37); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|fix_people_p4.7",
+   "old": "Visitors: China and the Philippines",
+   "new": "Chinese and Filipino visitors",
+   "reason": "Label over 32 characters (35); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|fix_people_p6.3",
+   "old": "Students: Mapuche and Kitu classmates",
+   "new": "Mapuche and Kitu students",
+   "reason": "Label over 32 characters (37); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|fix_people_p6.7",
+   "old": "Visitors: China and the Philippines",
+   "new": "Chinese and Filipino visitors",
+   "reason": "Label over 32 characters (35); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|fix_people_p9.3",
+   "old": "Students: Mapuche and Kitu classmates",
+   "new": "Mapuche and Kitu students",
+   "reason": "Label over 32 characters (37); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|fix_people_p9.7",
+   "old": "Visitors: China and the Philippines",
+   "new": "Chinese and Filipino visitors",
+   "reason": "Label over 32 characters (35); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|fix2_above_p8.4",
+   "old": "Approach: rack railway and royal road",
+   "new": "Approach: rack line, royal road",
+   "reason": "Label over 32 characters (37); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|fix_transport_p2.0",
+   "old": "Rack railway: carriage and rim halt",
+   "new": "Rack carriage at the rim halt",
+   "reason": "Label over 32 characters (35); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|fix_transport_p5.0",
+   "old": "Rack railway: carriage and rim halt",
+   "new": "Rack carriage at the rim halt",
+   "reason": "Label over 32 characters (35); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.inca|fix_transport_p8.0",
+   "old": "Rack railway: carriage and rim halt",
+   "new": "Rack carriage at the rim halt",
+   "reason": "Label over 32 characters (35); same change as the card label so re-captions on 1 Nov use it.",
+   "severity": "minor"
+  }
+ ],
+ "md_edits": [
+  {
+   "file": "docs/canon/inca-timeline.md",
+   "summary": "Topa Inca dates (Chimu c. 1470, under Pachacuti); khipu->quipu, Qhapaq Nan->Ñan; Huascar's capture: 'spring 1532' (northern-hemisphere frame) -> 1532, months before Cajamarca; Pizarro: 168 men, 62 horse, Cajamarca 15 Nov; mallqui fate corrected (Gonzalo Pizarro burned Viracocha's, Polo de Ondegardo took the rest to Lima in 1559), was 'seized and burned'; tram ruling extended with the 26 Oct no-wires-on-any-rail ruling; open item 12 updated (Polynesian Union settled). Backup work/norm_bak/inca-timeline_pre_textqa.md"
+  },
+  {
+   "file": "canon/inca/factbook.md",
+   "summary": "Chukiwitu glossed as Chucuito, the Lupaqa capital on Titicaca, NOT La Paz (matches maps/src/map2_inca.py); Sapa Inca 11th -> 21st reign (46-year average reign was implausible); Ayar siblings from Pacariqtambo; glacier peak water tagged INVENTED (in our world several Andean basins already peaked); geothermal 6% -> 5% (energy mix); 'others 2%' -> 2.5% so language shares total 100; khipu->quipu; 'bilateral' -> parallel descent; Inti Raymi as new year tagged invented; storehouse '3.2 Mt per quarter' -> about 1.25 Mt per month (30 Mt / 24); Qhapaq Ñan spelling. Backup work/norm_bak/inca_factbook_pre_textqa.md"
+  },
+  {
+   "file": "canon/inca/story-engine.md",
+   "summary": "Seed 5 title 'Twelve Months' -> 'Fourteen Months' (the count is 14); China's 29% is of trade, not exports (factbook partner shares); 'the young (median 34)' -> 'half the nation is under 34'. Backup work/norm_bak/inca_story-engine_pre_textqa.md"
+  },
+  {
+   "file": "docs/canon/inca.md",
+   "summary": "Keeper ruling: Yawar Titu is the 21st reign since 1533 (was 11th); state pharmacies 'dispense' (free) instead of 'sell'. Logged in docs/02-decisions-log.md (31 Oct). Backup work/norm_bak/inca_pre_textqa.md"
+  },
+  {
+   "file": "canon/inca/leftovers.md",
+   "summary": "'sells coca' -> 'dispenses coca' twice (no money). Backup work/norm_bak/inca_leftovers_pre_textqa.md"
+  },
+  {
+   "file": "canon/inca/geopolitics.md",
+   "summary": "Checked, no change needed."
+  }
+ ],
+ "content_gaps": [
+  {
+   "section": "energy / technology",
+   "what": "The 'negotiated mountain' plate: Putuqsi mine-mouth despacho, a lithium salar with cairns, altiplano solar, a gorge hydro station, a glacier-melt gauge station, a wire-saw quarry. Canon lists it as a 'must' and it is the visual counterpart of the central tension; today only one AI cell (salar consent) touches it.",
+   "how": "render",
+   "why": "The episode's question is about counting the inside of the mountain; nothing shows the energy and mining economy the count would feed (lithium 12 %, copper 48 % of exports)."
+  },
+  {
+   "section": "health, rural, defence, leisure, display, digital, geopolitics, dress variations",
+   "what": "Figure-index labels are missing for about 16 plates: no labels['inca|health'], 'inca|rural', 'inca|defence', 'inca|leisure', 'inca|display', 'inca|digital', 'inca|geo', 'inca|ward_var'. The text exists in work/r109/caption.json (health, rural, defence, leisure), work/r133/caption.json (digital) and the r122/r138/r120 caption files. Note 'Neurosurgery, heir to trepanation' is 33 characters.",
+   "how": "text",
+   "why": "The figure index for these plates is empty, so a reader cannot name the panels."
+  },
+  {
+   "section": "story",
+   "what": "worlds.inca.leads has no 'story' key, so the Story engine section opens with no lead. Proposed: \"Can the Great Quipu count what no one has given, the inside of the mountain, and still be the Quipu? Eight factions, five flashpoints and three futures to 2085 follow from that question.\"",
+   "how": "text",
+   "why": "Every other section has a lead; this one reads unfinished."
+  },
+  {
+   "section": "overview (infobox)",
+   "what": "Add a 'Nation' row: about 90 million people, 4.2 million km², from the Angasmayo to the Maule; Rimaq (7.2 M) is the largest city.",
+   "how": "text",
+   "why": "The infobox gives only the capital, so a reader cannot see the size of the state or that Qosqo is not its largest city."
+  },
+  {
+   "section": "history",
+   "what": "Divergence plate: 1532 to 2035 as a code-drawn cord timeline (Cajamarca refusal, 1533 settlement, 1540s Putuqsi consent, 1550s epidemics, c. 1570 China trade, c. 1899 Council, 1911, 2030 Great Quipu, 2035 consent withheld).",
+   "how": "code-drawn",
+   "why": "The history section has no image; the dates are already fixed in docs/canon/inca-timeline.md."
+  },
+  {
+   "section": "religion",
+   "what": "Moon-calendar board: the twelve moons with Guaman Poma's names, festivals (Qhapaq Raymi, Pukllay, Aymoray, Inti Raymi, Situa, Aya Marcay, Chusaq Plaza), farm work and the Pleiades, anchored at the solstices.",
+   "how": "code-drawn",
+   "why": "Canon makes the moon calendar law (timeline gap 9), yet no image shows how the year is reckoned."
+  }
+ ],
+ "notes_outside_enc": [
+  "bible/build.py worlds[inca].panel.grades 'Anchor': 'under a steep bronze roof' contradicts the 25 Oct ruling (very low bronze roof; inca.md Grades already says so).",
+  "bible/build.py worlds[inca].review 'fix': 'Still to make: the Great Quipu, the tocapu and quipu script board, religion ... and governance' is stale; all four plates exist.",
+  "bible/build.py worlds[inca].missing still lists rural life, music and sport, media and devices, night aerial, health and defence as to make; all now have plates. Only energy/mining (and partly regional diversity) remain.",
+  "Burnt-in captions (not enc text): var_inca_var_youth c1-c2 and the four varx sheets are truncated mid-word; var_inca_var_suyu spells 'Collasuyu'/'Cuntisuyu' (ruling: Qullasuyu, Kuntisuyu). Code fixes, not in r145.",
+  "canon/inca/atlas_ch1-4.md line 125 says 'Collasuyu road' (ruling: Qullasuyu); not shown in the encyclopedia."
+ ]
+}

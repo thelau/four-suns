@@ -14,7 +14,7 @@ A medium power that holds the doors. Doctrine is Two Row: two lanes, no steering
 6. Departure by rail with a short white-bead slat.
 
 ## The military, as a camera sees it
-Civil. Rail depots with drill halls; a reserve line under a barrel vault learning to lay a pump hose; an unarmed Firekeepers' Guard in charcoal long coats at the Council fire house door; a customs gantry with sensors at the Eastern Door; a small counter-drone mast on a hydro intake; stretchers and field kitchens in a rail car; unarmed Runners with pouches. No weapons drawn, no rank insignia, no parades, no fortress shapes. No nuclear arms or reactors by decision: the deterrent is the closed door.
+Civil. Rail depots with drill halls; a reserve line under a barrel vault learning to lay a pump hose; an unarmed Firekeepers' Guard in charcoal long coats at the Council fire house door; a customs gantry with sensors at the Eastern Door; a counter-drone net over a hydro intake; stretchers and field kitchens in a rail car; unarmed runners of the Runners' Service with pouches. No weapons drawn, no rank insignia, no parades, no fortress shapes. No nuclear arms or reactors by decision: the deterrent is the closed door.
 
 ## Never on screen
-Masks; condolence; raising or deposing a chief; the Thanksgiving Address; real belts and strings; Midwinter; feathers or gustoweh in these grids; flags; text; portraits of leaders; named real people.
+Anywhere: masks; condolence; raising or deposing a chief; real belts and strings; flags; text; portraits of leaders; named real people. In these geopolitics grids also: the Thanksgiving Address (never spoken at a state visit), Midwinter, feathers or gustoweh.

@@ -1,0 +1,55 @@
+{
+ "wave": "r146",
+ "world": "haud",
+ "date": "2026-10-31",
+ "render_from": "2026-11-01",
+ "core_block": "canon/haudenosaunee/core_block.txt",
+ "notes": "Wave 7: backlog C (docs/15-render-backlog.md); render after wave 6 is installed and the hosted everyday-sheet URL is updated (backlog D2), since every job uses it as ref 1. Period jobs (ward_t1 5, 6, 9) must be built without the 2035 core block. occasions cell 1 is the gustoweh fix; occasions cell 4 is already in wave 6 (r145_haud_81) but its scene names no silver band: if it returns without one, add it to the next wave. ward_t1 cells 1, 2, 4 and 7 checked on crops and not added (cell 4's skirt band is a scroll row, watch it in the next review); cells 3 and 8 seen at grid scale only. No section A gaps open for Haudenosaunee.",
+ "jobs": [
+  {
+   "id": "r146_haud_01",
+   "image": "atlas_daynight",
+   "panel": 5,
+   "priority": 2,
+   "scene": "15:30, after-school lacrosse on a mown field beside a greenway under high hazy cloud in early summer: young men and teenage boys only, running and cradling with wooden sticks with laced pockets, in loose colour-band jerseys of rust, indigo and sage without numerals, each with one small white crescent moon at the chest and a beaded diamond hem, dark shorts, beaded-tongue trainers; a small hard ball in flight. On a grassy bank three grandmothers in plum velvet, navy wool and cream calico shawls with beaded edges sit watching, a little girl beside them with empty hands; young elms and 3-storey barrel-vault blocks of dark elm-bark shingle with plain weathered timber gables beyond. No woman or girl holds a stick. No text, flags or logos.",
+   "ref1": "everyday",
+   "why": "Verified on the crop: a woman with braids plays (left) and a girl in a quilted vest holds a stick in the foreground; canon shows lacrosse, the Creator's Game, as a men's game (atlas ch. 1-4, panel 5). Also golden-hour default (lesson r144): high cloud instead. Ref 1 is the everyday sheet for its canon lacrosse jersey (crescent moon, diamond hem)."
+  },
+  {
+   "id": "r146_haud_02",
+   "image": "ward_t1",
+   "panel": 5,
+   "priority": 2,
+   "scene": "Studio full-length plate on mid-grey seamless, soft key light, matching the other eight plates: a 1700s Mohawk treaty envoy, man in his 40s, in a knee-length navy-blue stroud wrap coat closed by a red finger-woven sash; its front edge, wide cuffs and hem are bound with a red wool strip carrying one repeating row of white bead diamonds and dots, plain geometry with no letter-like marks; trade-silver armbands above the elbows, a linen shirt at the neck, blue stroud leggings with a white beaded side seam, plain smoked-hide moccasins; a gustoweh: fitted cap, beaded headband, a polished silver band, a soft white feather crown and three upright eagle feathers; three-quarter stance, one hand at the sash. Period dress only. No text, flags or logos.",
+   "ref1": "everyday",
+   "why": "Verified on the crop: the cuff, front and hem bands are rows of rune-like squiggles; the retouch (retouch.json) smeared them. NO TEXT rule; naming the band geometry fixes it. Feather count set to Mohawk (3 up) per the gustoweh canon. Period plate: build without the 2035 core block."
+  },
+  {
+   "id": "r146_haud_03",
+   "image": "ward_t1",
+   "panel": 6,
+   "priority": 2,
+   "scene": "Studio full-length plate on mid-grey seamless, soft key light, matching the other eight plates: a 1760s Onondaga council speaker, man in his 60s, in a long dark brown wool blanket matchcoat wrapped and belted over a linen shirt; its front edges, cuffs and hem carry broad bands of red and blue stroud set with rows of white bead diamonds and stepped blocks, plain geometry with no letter-like marks; a small trade-silver brooch at the throat; red stroud leggings with a beaded seam, smoked-hide moccasins; a gustoweh: fitted cap, beaded headband, a silver band, a soft white feather crown, two eagle feathers, one up and one down; hands folded, calm three-quarter stance. Period dress only. No text, flags or logos.",
+   "ref1": "everyday",
+   "why": "Verified on the crop: the gold front, cuff and hem bands read as cursive pseudo-script and the skirt panel adds more glyph rows; retouch smeared them. NO TEXT rule. Onondaga feather count (1 up 1 down) per canon. Period plate: build without the 2035 core block."
+  },
+  {
+   "id": "r146_haud_04",
+   "image": "ward_t1",
+   "panel": 9,
+   "priority": 2,
+   "scene": "Studio full-length plate on mid-grey seamless, soft key light, matching the other eight plates: an 1880s Mohawk ironworker who rivets the Confederacy's first steel rail bridges, man in his 30s, short hair under a flat wool cap; an open brown duck-canvas work jacket over a collarless blue work shirt, braces, dark wool work trousers, leather work boots, leather gloves; one beaded wristband of white and navy diamonds is his only ornament, the cloth otherwise plain with no stitched or printed marks; a long iron spud wrench held low at his side; steady stance, looking past the camera. Period dress only. No text, flags or logos.",
+   "ref1": "everyday",
+   "why": "Verified at zoom: the patchwork hem and placket bands of the quilted jacket form letter-like shapes ('DAY'); retouch smeared them. The plate also departs from the canon line for 1880s ironworkers (canvas work shirts, braces, caps, short hair with a beaded cuff or sash): scalp-lock cut and quilted patchwork jacket replaced. Period plate: build without the 2035 core block."
+  },
+  {
+   "id": "r146_haud_05",
+   "image": "occasions",
+   "panel": 1,
+   "priority": 2,
+   "scene": "Studio full-length plate on mid-grey seamless, soft key light, matching the other plates: a Mohawk man in his 40s in formal occasion dress: a knee-length black wool frock coat with wide raised floral bead bands down both fronts, at the cuffs and the hem, dark trousers, beaded moccasins; on his head a gustoweh shown clearly from the front: a fitted cloth cap on a splint frame, a beaded headband at the brow, above it a broad polished silver band with punched dots circling the whole cap, a crown of soft white down feathers, three upright eagle feathers set at the top; hands loosely clasped, frontal stance. Not a war bonnet, not a headband alone. No text, flags or logos.",
+   "ref1": "everyday",
+   "why": "Verified on the crop: the 'formal' man wears a beaded headband with one feather and a tuft, no fitted cap and no silver band, so the gustoweh canon (cap, beaded headband, silver band, soft-feather crown, feather count by nation) does not read. Mohawk 3 up keeps it distinct from cell 4, which wave 6 (r145_haud_81) re-renders as a Cayuga man with one angled feather."
+  }
+ ]
+}

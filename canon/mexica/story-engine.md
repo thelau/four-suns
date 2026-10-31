@@ -1,6 +1,6 @@
 # Mexica (Cemanahuac): story engine, section B (26 Oct 2026)
 
-Template: `docs/13-world-factbook-template.md` section B. Numbers come from `canon/mexica/factbook.md`; history from `docs/canon/mexica-timeline.md` (rulings there win); foreign relations summarised from `canon/mexica/geopolitics.md` (another agent; where it differs, it wins). Tags: **A** attested, **I** invented, **AD** adapted. All leader names are I, public offices only, flagged for a Nahuatl consultant. No flags or text in any resulting image.
+Template: `docs/13-world-factbook-template.md` section B. Numbers come from `canon/mexica/factbook.md`; history from `docs/canon/mexica-timeline.md` (rulings there win); foreign relations summarised from `canon/mexica/geopolitics.md` (where it differs, it wins). Tags: **A** attested, **I** invented, **AD** adapted. All leader names are I, public offices only, flagged for a Nahuatl consultant. No flags or text in any resulting image.
 
 ## 1. Premise in one line
 A lake civilisation of 150 million that never fell, built on one sentence, "the machine counts, a person reads", and on one fear, that the Fifth Sun ends in an earthquake; it is wealthy, plain and rehearsed, and fragile exactly where its two certainties meet, because the mirror that warns of the quake is the mirror it will not allow to read.
@@ -49,11 +49,11 @@ The Huey Tlatoani **Ayauhcoatl Tecuhtli** (67) belongs to no bloc: his 13-year o
 
 ## 6. The next 50 years (2035-2085): three scenarios
 **Drift, "the Long Count" (the base case).** 2036 the day-sign booths are licensed with a human reader at each; 2040 election, a compromise Huey Tlatoani, a Cihuacoatl for the fourth term; 2044 a moderate M 7.1 quake tests the alert, 41 dead, the rule is praised; 2050 population peaks at 155 M; 2058 silver price halves, the treasury sells reserve; 2066 a quiet reform lets the mirror read health scans only; 2079 the New Fire is kept, a smaller crowd, more screens. *Wins:* the Counters, the orders. *Loses:* the Dark Mirror, the Readers' influence. The calendar drifts to 4.5 months.
-**Rupture, "the Smoking Year".** 2037 a missed quake alert (the human reader hesitates) kills 90,000 in Iztapalapa; 2038 the Staff and the Counters pass the Reading Act over a Tlaxcallan veto using a procedural gap; 2040 Tlaxcallan declares a four-lord council autonomy and withdraws its troops from the Tlatocan; 2041-45 a cold standoff, lithium cut by Tawantinsuyu in sympathy, chips cut by China pending a settlement; 2052 the federal AI runs the courts; 2060 a dark-mirror insurrection takes the Tlatelolco exchange; 2079 the New Fire is held in two cities. *Wins:* the Staff and, briefly, the Counters. *Loses:* the Federation's cohesion, the Beads.
+**Rupture, "the Smoking Year".** 2037 a missed quake alert (the human reader hesitates) kills 90,000 in Iztapalapa; 2038 the Staff and the Counters pass the Reading Act over a Tlaxcallan veto using a procedural gap; 2040 Tlaxcallan declares a four-lord council autonomy, withdraws its delegates from the Tlatocan and its contingents from the orders; 2041-45 a cold standoff, lithium cut by Tawantinsuyu in sympathy, chips cut by China pending a settlement; 2052 the federal AI runs the courts; 2060 a dark-mirror insurrection takes the Tlatelolco exchange; 2079 the New Fire is held in two cities. *Wins:* the Staff and, briefly, the Counters. *Loses:* the Federation's cohesion, the Beads.
 **Renewal, "the Open Count".** 2038 after a close vote the Tlatocan writes the *Reading Rite*: the AI may propose, a named person signs, each act is painted in a public roll and audited by the calpolli; 2040 a woman from a member nation is elected Huey Tlatoani; 2046 Tlaxcallan and the Readers co-write the day-sign canon with the AI; 2052 a regional quake early-warning treaty with the Maya League and Tawantinsuyu; 2060 the lake salinity is reversed by the dike works; 2079 the New Fire is lit with a mirror and a drill together, and the Fifth Sun is declared "not ended but accounted". *Wins:* the Beads, the Readers, the Purepecha. *Loses:* the pochteca monopoly, the Dark Mirror's purity.
 
 ## 7. Cross-world pressure (neighbours on this world's own map)
-Only the polities on `bible/maps/mexica_map.jpg` exist here. The Haudenosaunee world is not on this map; its peoples are, at most, "northern confederacies" in the 3 % of the capital's "others".
+Only the polities on `bible/maps/mexica_map.jpg` exist here. The Longhouse Confederacy of the fourth film does not exist in this universe: the Haudenosaunee here are one of the Northern Confederacies, an old ally bound by a wampum-and-cord treaty, and Onondaga hosts the Nauhcampa Round in its turn. Their people in the capital fall within the 3 % of "others".
 | Neighbour | What it is for Mexica | Pressure |
 |---|---|---|
 | Maya League | Neighbour, Treaty of Chiapas 1912; 2035 is a drought year there (if Maya canon holds) | Water refugees through Xoconochco; border trade and a possible alert-sharing treaty |
@@ -62,6 +62,7 @@ Only the polities on `bible/maps/mexica_map.jpg` exist here. The Haudenosaunee w
 | Maynila | Pacific end of the route | Chips; Pacific shipping |
 | Free Caribbean | Gulf Route; sugar | The 2029 Gulf convoy incident; migrants |
 | Atlantic Republic, British North | Atlantic Republic is a pole of the tripolar order (rival, deep trade, squadron shadowing the Gulf Route) | Grain, finance; the Allegheny front and the Allied Nations buffer |
+| Allied Nations, Northern Confederacies | Interior allies under a defence guarantee; old northern ally with a wampum-and-cord treaty (Onondaga) | The buffer against the Atlantic Republic; Great Lakes timber; a Round host |
 
 ## 8. Story seeds (12)
 Each tagged with forces (D demography, W water/energy, T trade, X tech gap, B belief, I institutions, Q inequality, E external, H hazard) and carried by a symbol or ritual.

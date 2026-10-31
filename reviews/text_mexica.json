@@ -1,0 +1,666 @@
+{
+ "world": "mexica",
+ "date": "2026-10-31",
+ "patches": [
+  {
+   "path": "worlds.mexica.leads.health",
+   "old": "In our world, smallpox reached the Valley of Mexico in 1520 with the Narváez expedition and killed a large part of the population within months. In Cemanahuac it arrived about forty years later, on a Gulf trading ship in 1558. By then the Mexica had heard from Maya and Caribbean traders what the disease had done to the islands.",
+   "new": "In our world, smallpox reached the Valley of Mexico in 1520 with the Narváez expedition and killed a large part of the population within months. In Cemanahuac the 1520 outbreak burned out on the Totonac coast, and the disease reached the Valley only in 1558, on a Gulf trading ship. The Huey Tlatoani closed the causeways, the sick were nursed on the island of Tepetzinco, and about one in eight died. The memory still shapes medicine: every child is vaccinated in a public rite and given a jade-bead wrist cord, and every hospital has a water gate and an isolation court.",
+   "reason": "Contradicted timeline ruling G1: smallpox did arrive in 1520 with Narváez but burned out on the Totonac coast; only the Valley epidemic is 1558. 'Arrived about forty years later' was wrong. Adds the canon toll (one in eight), Tepetzinco and the 2035 consequences.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.mexica.leads.tourism",
+   "old": "Most of the city's visitors come from inside its own world. Families come from the Federation's other cities, such as Zacatecco in the north, Acapolco on the Pacific and Cholollan, and from the member nations, Tlaxcallan and the Purepecha.",
+   "new": "Four visitors in five come from inside the Federation: families from its other cities, such as Zacatecco in the north and Acapolco on the Pacific, and from the member nations, among them Tlaxcallan, the Purepecha and Cholollan. The rest come from the Maya League, Tawantinsuyu, China, Maynila and the Atlantic Republic. Visitors lodge in calpolli guest houses and are welcomed with flower garlands.",
+   "reason": "'From inside its own world' is confusing in a parallel-worlds film (every visitor is from its own world). Cholollan is a member nation, not just a Federation city. Factbook: domestic 80 %, foreign 20 %; atlas canon: calpolli guest houses, garlands.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.mexica.leads.overview",
+   "old": "Tenochtitlan lies at 2,240 m on the floor of the Basin of Mexico, with canals, stepped towers of red tezontle and no private cars. Exactly one sacred zone stands at its centre: the walled precinct of the Templo Mayor.",
+   "new": "Tenochtitlan lies at 2,240 m on the floor of the Basin of Mexico: a city of canals, straight shaft towers of red tezontle on talud bases, roof gardens and no private cars. Exactly one sacred zone stands at its centre: the walled precinct of the Templo Mayor.",
+   "reason": "'Stepped towers' contradicts the tower rule (straight square shafts, never wedding-cake or pyramid silhouettes; only the named temple is stepped) and is the phrase that keeps producing tiered towers when prompts are drafted from this text (opus_mexica: wedding-cake towers, ~20 stray pyramids).",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.mexica.leads.government",
+   "old": "A federation led by a Huey Tlatoani with a council, where land is held by calpolli and cannot be sold. The pohua rule applies throughout: the machine counts, a person reads.",
+   "new": "A federation of the three alliance cities, five member nations and four treaty provinces. The Huey Tlatoani, elected by the Tlatocan council for 13 years, is head of state and commands the orders; the Cihuacoatl runs the government. Land is held by calpolli and cannot be sold, and the pohua rule applies throughout: the machine counts, a person reads.",
+   "reason": "Omitted the Cihuacoatl, who is head of government in canon (mexica.md, factbook: 'who really decides'); a producer would cast the Huey Tlatoani as the executive. Member and province counts from mexica.md.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.mexica.leads.rural",
+   "old": "Tenochtitlan's 30 million people eat from the whole Federation. The chinampas of the southern lakes grow greens and flowers; most staple food comes from beyond them. The farming system is the one that existed in 1519, scaled up: milpa maize with beans and squash, amaranth and chia, maguey for sap and fibre, turkeys, and tribute crops from the hot lands.",
+   "new": "Tenochtitlan's 30 million people eat from the whole Federation. The chinampas of the southern lakes grow greens and flowers; most staple food comes from beyond them. The farming system is the one that existed in 1519, scaled up: milpa maize with beans and squash, amaranth and chia, maguey for sap and fibre, turkeys, and cacao, cotton and fruit from the hot lands.",
+   "reason": "Canon: members and treaty provinces pay a treaty contribution, not tribute (mexica.md, timeline 1611). 'Tribute crops' implies the 1519 tribute empire continues.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.mexica.leads.food",
+   "old": "Market hall, induction comal, chocolate bar, spirulina farm, canal delivery and pulque house: chinampa farms and canals feed the city.",
+   "new": "Food is nixtamalised maize, eaten by hand as blue, yellow and red tortillas and as tamales, with beans, squash, chillies, amaranth, chia and turkey. The lake gives spirulina (tecuitlatl), the chinampas greens and flowers, and barges and canal couriers carry the rest. Chocolate houses are the city's cafés, and pulque is for elders, by old law.",
+   "reason": "The lead was a list of panel names ('Market hall, induction comal, chocolate bar...') and read as unfinished. Rewritten from canon food rules (mexica.md: nixtamalised maize, by hand, staples, tecuitlatl, chocolate houses, pulque for elders).",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.mexica.leads.interiors",
+   "old": "One interior grammar from tower flat to hospital, with the kitchen, temazcal and school.",
+   "new": "One interior grammar, from tower flat to hospital, shaped by the earthquake: storage in lipped wall niches, low heavy fixed furniture, reed mats and woven icpalli seats, and a packed quake bag by every door. There is no television; the one household mirror sits in a kitchen niche, and every flat has a small electric temazcal.",
+   "reason": "Lead was a fragment and read as unfinished. Rewritten from canon interiors rules (mexica.md, Economy, money and interiors).",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.mexica.leads.geography",
+   "old": "A closed highland basin ringed by volcanoes. The saline Lake Texcoco survives behind a stone dike, and the fresh Xochimilco-Chalco lake behind a belt of chinampa farms.",
+   "new": "A closed highland basin ringed by volcanoes. The saline Lake Texcoco survives to the east behind a stone dike, and the fresh Xochimilco-Chalco lake to the south, edged by a belt of chinampa farms.",
+   "reason": "The fresh lake is not 'behind' the chinampas; the chinampas edge it. Adds the canon east/south orientation.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.leads.language",
+   "old": "Tlahcuilolli, 'painted writing': logograms plus phonetic rebus signs, one block per word. The board is drawn in code, because image models cannot write it.",
+   "new": "Tlahcuilolli, 'painted writing': logograms plus phonetic rebus signs, one block per word, with numerals in dots, flags, feathers and pouches. The script board is drawn in code, because image models cannot write it; no render contains writing.",
+   "reason": "'The board' had no referent. Adds the canon numeral system (never bars).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.leads.society",
+   "old": "About 30 million people live in Tenochtitlan. Their median age is 37 and their life expectancy 80, and there are 96 men for every 100 women.",
+   "new": "About 30 million people live in Tenochtitlan, a fifth of the Federation's 150 million. Their median age is 37 and their life expectancy 80, and there are 96 men for every 100 women. Two in three speak Nahuatl at home; Otomi, Chinese and the Oaxacan languages come next.",
+   "reason": "Adds the Federation total (factbook, decisions log 26 Oct: 150 M) and the fact-board language ranking (Nahuatl 67 %, Otomi 6 %, Chinese 5.5 %, Oaxacan 5 %); the infobox shows only the capital.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.leads.digital",
+   "old": "Digital life is as dense as ours but takes Mexica forms: the palm mirror in place of the phone, the screenfold for the tablet, woven cloth screens at home and trapezoid panels flush in tower walls. The machine counts and a person reads, so public screens target a place and an hour and never a face.",
+   "new": "Digital life is as dense as ours but takes Mexica forms: the palm mirror in place of the phone, the screenfold for the tablet, woven cloth screens at home and talud panels, wider at the base, flush in tower walls. The machine counts and a person reads, so public screens target a place and an hour and never a face.",
+   "reason": "'Trapezoid' is the Inca signature word in this encyclopedia; canon names the Mexica form after the talud wall (mexica.md Digital life, item 4).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.infobox.Climate",
+   "old": "Highland tropical, 2,240 m; dry Nov to May, rains to mid-Oct, 839 mm a year",
+   "new": "Highland tropical, 2,240 m; rains late May to mid-Oct, dry Nov to May; 839 mm a year",
+   "reason": "Rains had no start date; fact board: rainy season late May to mid-October (81 % of 839 mm).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.infobox.Ruling system",
+   "old": "Excan Tlatoloyan, the Mexica Federation; Huey Tlatoani and council (Tlatocan)",
+   "new": "Excan Tlatoloyan, the Mexica Federation; Huey Tlatoani (head of state), Cihuacoatl (head of government), Tlatocan council",
+   "reason": "Infobox omitted the Cihuacoatl, canon head of government.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.group_leads.city|Day and night",
+   "old": "These plates follow a single working day, Wednesday 5 September 2035. In the city's count it is 3 Acatl, the last day of the veintena Atemoztli, and so a wage day: wages are paid on the last day of every twenty-day veintena.",
+   "new": "These plates follow a single working day, 5 September 2035. In the city's count it is 3 Acatl, the last day of the veintena Atemoztli, and so a wage day: wages are paid on the last day of every twenty-day veintena.",
+   "reason": "A seven-day week with 'Wednesday' does not exist in a Cemanahuac without Christian Europe; the date stays as a reader convention. Verified: 5 Sep 2035 = 3 Acatl, last day of Atemoztli (17 Aug-5 Sep) on the canon year start of 21 Oct 2034.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.to_make.overview",
+   "old": "City fact board (population, districts, climate, languages), drawn in code.",
+   "new": "",
+   "reason": "Stale: the city fact board exists (renders/current/mexica/factboard.jpg, shown in the infobox). Note build_enc.py does not read this field; the live 'still to make' list comes from 'wanted'.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.cards.27.caption",
+   "old": "Visitors from Tlaxcallan, Purepecha, the Maya, the Andes, the Atlantic Republic and Maynila",
+   "new": "Visitors from Tlaxcallan, the Purepecha lands, the Maya League, Tawantinsuyu, the Atlantic Republic and Maynila",
+   "reason": "Use the in-world polity names used everywhere else ('the Maya', 'the Andes' are our-world shorthand; 'Purepecha' is a people, not a place).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.cards.10.labels.0",
+   "old": "Canal waterbus",
+   "new": "Canal water-bus",
+   "reason": "Spelling: every other text uses 'water-bus'.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|vehicles.0",
+   "old": "Canal waterbus",
+   "new": "Canal water-bus",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.cards.10.labels.2",
+   "old": "Chapultepec incline",
+   "new": "Chapoltepec incline",
+   "reason": "Canon spelling is Chapoltepec (script board, districts, fact board); panel verified at crop: a hill incline in park woodland, so the label fits.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|vehicles.2",
+   "old": "Chapultepec incline",
+   "new": "Chapoltepec incline",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.cards.11.labels.2",
+   "old": "Chocolate bar",
+   "new": "Chocolate house",
+   "reason": "'Chocolate bar' reads as confectionery; canon calls these chocolate houses, the city's cafés, and the queued r145 re-render is a chocolate-house counter.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|food.2",
+   "old": "Chocolate bar",
+   "new": "Chocolate house",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.cards.11.labels.8",
+   "old": "Noodle fusion",
+   "new": "Chinese-Mexica noodle stall",
+   "reason": "'Noodle fusion' is menu-speak; canon noodles are maize or amaranth from the Chinese-Mexica kitchen (queued re-render: blue-maize noodles in chile broth).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|food.8",
+   "old": "Noodle fusion",
+   "new": "Chinese-Mexica noodle stall",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.cards.16.labels.1",
+   "old": "AI day-sign reader",
+   "new": "AI day-sign booth",
+   "reason": "Under the pohua rule a machine may not 'read'; canon names the scandal device the AI day-sign booth. Crop verified: a tall mirror booth at a market.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|ai.1",
+   "old": "AI day-sign reader",
+   "new": "AI day-sign booth",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|ai_p5.1",
+   "old": "AI day-sign reader",
+   "new": "AI day-sign booth",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|ai_p7.1",
+   "old": "AI day-sign reader",
+   "new": "AI day-sign booth",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|ai_p8.1",
+   "old": "AI day-sign reader",
+   "new": "AI day-sign booth",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.cards.16.labels.5",
+   "old": "Kids on handhelds",
+   "new": "Children with palm mirrors",
+   "reason": "'Handhelds' is generic; canon phone form is the palm mirror. Crop verified: children holding round mirrors on cords.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|ai.5",
+   "old": "Kids on handhelds",
+   "new": "Children with palm mirrors",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|ai_p5.5",
+   "old": "Kids on handhelds",
+   "new": "Children with palm mirrors",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|ai_p7.5",
+   "old": "Kids on handhelds",
+   "new": "Children with palm mirrors",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|ai_p8.5",
+   "old": "Kids on handhelds",
+   "new": "Children with palm mirrors",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.cards.19.labels.4",
+   "old": "Pochteca exchange: the spoken close",
+   "new": "The spoken close, Tlatelolco",
+   "reason": "Label over 32 characters (35).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|economy.4",
+   "old": "Pochteca exchange: the spoken close",
+   "new": "The spoken close, Tlatelolco",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|eco_p1.4",
+   "old": "Pochteca exchange: the spoken close",
+   "new": "The spoken close, Tlatelolco",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|eco_p2.4",
+   "old": "Pochteca exchange: the spoken close",
+   "new": "The spoken close, Tlatelolco",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|eco_p3.4",
+   "old": "Pochteca exchange: the spoken close",
+   "new": "The spoken close, Tlatelolco",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|eco_p4.4",
+   "old": "Pochteca exchange: the spoken close",
+   "new": "The spoken close, Tlatelolco",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|eco_p6.4",
+   "old": "Pochteca exchange: the spoken close",
+   "new": "The spoken close, Tlatelolco",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|eco_p7.4",
+   "old": "Pochteca exchange: the spoken close",
+   "new": "The spoken close, Tlatelolco",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|eco_p8.4",
+   "old": "Pochteca exchange: the spoken close",
+   "new": "The spoken close, Tlatelolco",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.cards.19.labels.8",
+   "old": "Amanteca featherwork boutique",
+   "new": "Amanteca featherwork workshop",
+   "reason": "'Boutique' is Western retail wording; crop verified the cell is a workshop (artisans laying feather mosaic at benches).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|economy.8",
+   "old": "Amanteca featherwork boutique",
+   "new": "Amanteca featherwork workshop",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|eco_p1.8",
+   "old": "Amanteca featherwork boutique",
+   "new": "Amanteca featherwork workshop",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|eco_p2.8",
+   "old": "Amanteca featherwork boutique",
+   "new": "Amanteca featherwork workshop",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|eco_p3.8",
+   "old": "Amanteca featherwork boutique",
+   "new": "Amanteca featherwork workshop",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|eco_p4.8",
+   "old": "Amanteca featherwork boutique",
+   "new": "Amanteca featherwork workshop",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|eco_p6.8",
+   "old": "Amanteca featherwork boutique",
+   "new": "Amanteca featherwork workshop",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|eco_p7.8",
+   "old": "Amanteca featherwork boutique",
+   "new": "Amanteca featherwork workshop",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|eco_p8.8",
+   "old": "Amanteca featherwork boutique",
+   "new": "Amanteca featherwork workshop",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.cards.20.labels.1",
+   "old": "Kitchen: metate and induction comal",
+   "new": "Kitchen: metate, induction comal",
+   "reason": "Label over 32 characters (35).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|interiors.1",
+   "old": "Kitchen: metate and induction comal",
+   "new": "Kitchen: metate, induction comal",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|int_p4.1",
+   "old": "Kitchen: metate and induction comal",
+   "new": "Kitchen: metate, induction comal",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|int_p5.1",
+   "old": "Kitchen: metate and induction comal",
+   "new": "Kitchen: metate, induction comal",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|int_p6.1",
+   "old": "Kitchen: metate and induction comal",
+   "new": "Kitchen: metate, induction comal",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|int_p8.1",
+   "old": "Kitchen: metate and induction comal",
+   "new": "Kitchen: metate, induction comal",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|int_p9.1",
+   "old": "Kitchen: metate and induction comal",
+   "new": "Kitchen: metate, induction comal",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.cards.21.labels.7",
+   "old": "Dusk over the Xochimilco chinampas",
+   "new": "Xochimilco chinampas at dusk",
+   "reason": "Label over 32 characters (34).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|atlas_above.7",
+   "old": "Dusk over the Xochimilco chinampas",
+   "new": "Xochimilco chinampas at dusk",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix_above_p2.7",
+   "old": "Dusk over the Xochimilco chinampas",
+   "new": "Xochimilco chinampas at dusk",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix_above_p3.7",
+   "old": "Dusk over the Xochimilco chinampas",
+   "new": "Xochimilco chinampas at dusk",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix_above_p5.7",
+   "old": "Dusk over the Xochimilco chinampas",
+   "new": "Xochimilco chinampas at dusk",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix_above_p6.7",
+   "old": "Dusk over the Xochimilco chinampas",
+   "new": "Xochimilco chinampas at dusk",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix_above_p7.7",
+   "old": "Dusk over the Xochimilco chinampas",
+   "new": "Xochimilco chinampas at dusk",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix_above_p8.7",
+   "old": "Dusk over the Xochimilco chinampas",
+   "new": "Xochimilco chinampas at dusk",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix_above_p9.7",
+   "old": "Dusk over the Xochimilco chinampas",
+   "new": "Xochimilco chinampas at dusk",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix2_above_p3.7",
+   "old": "Dusk over the Xochimilco chinampas",
+   "new": "Xochimilco chinampas at dusk",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.cards.23.labels.7",
+   "old": "Atlantic Republic and Maynila residents",
+   "new": "Atlantic and Maynila residents",
+   "reason": "Label over 32 characters (39).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|atlas_people.7",
+   "old": "Atlantic Republic and Maynila residents",
+   "new": "Atlantic and Maynila residents",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix_people_p3.7",
+   "old": "Atlantic Republic and Maynila residents",
+   "new": "Atlantic and Maynila residents",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix_people_p9.7",
+   "old": "Atlantic Republic and Maynila residents",
+   "new": "Atlantic and Maynila residents",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix2_people_p3.7",
+   "old": "Atlantic Republic and Maynila residents",
+   "new": "Atlantic and Maynila residents",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.cards.26.labels.5",
+   "old": "End of the rains: the flower harvest",
+   "new": "End of the rains: flower harvest",
+   "reason": "Label over 32 characters (36).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|atlas_seasons.5",
+   "old": "End of the rains: the flower harvest",
+   "new": "End of the rains: flower harvest",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix_seasons_p3.5",
+   "old": "End of the rains: the flower harvest",
+   "new": "End of the rains: flower harvest",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix_seasons_p4.5",
+   "old": "End of the rains: the flower harvest",
+   "new": "End of the rains: flower harvest",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.mexica.cards.27.labels.5",
+   "old": "A guide and her group, Tlatelolco",
+   "new": "A guided group, Tlatelolco",
+   "reason": "Label over 32 characters (33).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|atlas_tourists.5",
+   "old": "A guide and her group, Tlatelolco",
+   "new": "A guided group, Tlatelolco",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix_tourists_p1.5",
+   "old": "A guide and her group, Tlatelolco",
+   "new": "A guided group, Tlatelolco",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix_tourists_p2.5",
+   "old": "A guide and her group, Tlatelolco",
+   "new": "A guided group, Tlatelolco",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix_tourists_p4.5",
+   "old": "A guide and her group, Tlatelolco",
+   "new": "A guided group, Tlatelolco",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix_tourists_p6.5",
+   "old": "A guide and her group, Tlatelolco",
+   "new": "A guided group, Tlatelolco",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.mexica|fix_tourists_p9.5",
+   "old": "A guide and her group, Tlatelolco",
+   "new": "A guided group, Tlatelolco",
+   "reason": "Keep label copy in sync with the card label (same change).",
+   "severity": "minor"
+  }
+ ],
+ "md_edits": [
+  {
+   "file": "canon/mexica/factbook.md",
+   "summary": "Data table military and budget rows aligned with section 7 and canon (380,000 eagle / 210,000 jaguar / 25,000 flotilla / 18,000 watch, reserve 4.2 M; 2.3 % of GDP; were 150,000 / 0.9 M and 1.4 %). Taboo line no longer bans 'human blood in rites', which contradicted the nextlahualli; now bans any killing in a rite. 'Near the equator' corrected to about 15 N. Removed the 'another agent' production note from the header."
+  },
+  {
+   "file": "canon/mexica/geopolitics.md",
+   "summary": "'A state nearly destroyed by an epidemic' corrected to the canon toll: one in eight of the Valley's people in 1558."
+  },
+  {
+   "file": "canon/mexica/story-engine.md",
+   "summary": "Section 7 contradicted canon (Northern Confederacies incl. Onondaga are an old ally and a Nauhcampa Round host): rewritten, and an Allied Nations / Northern Confederacies row added to the neighbours table. Rupture scenario: Tlaxcallan withdraws delegates and contingents (not 'troops from the Tlatocan'). Removed the 'another agent' note."
+  },
+  {
+   "file": "docs/canon/mexica-timeline.md",
+   "summary": "1519 population aligned with its own curve (200,000-250,000). 1600s and 1730s-1900 entries put in date order; duplicate English-settlement sentence merged. Added the canon geopolitical dates the spine lacked: 1780s frontier clashes (last war), 1871 Silver Weights Convention, 1912 Treaty of Chiapas, 1921 Concord, 1957 Two Suns treaty, 1975 Law of the Fifth Sun, 1988 umbrella refused, 2029-2034 near misses; 1767 marked as a New Fire. Neighbours list gains the Allied Nations and Northern Confederacies. Spanish 0.5 % clarified as Tenochtitlan. Stale G10 vehicles note corrected (the plate already shows a Chapoltepec incline and a cable car; spec.json labels disagree with the plate)."
+  },
+  {
+   "file": "docs/canon/mexica.md",
+   "summary": "Geopolitics 'about 165 M citizens' synced to the 26 Oct ruling of 150 M (decisions log, factbook, story engine)."
+  }
+ ],
+ "content_gaps": [
+  {
+   "section": "history",
+   "what": "Divergence timeline plate: Otumba 1520, the 1520 coastal outbreak, 1558 epidemic, Flower Treaty 1611, 1663 reform, 1819 elected tlalpilli, 1923, 1975, 1985, New Fire 2027, 2035, on one strip with New Fire ticks every 52 years",
+   "how": "code-drawn",
+   "why": "The history chapter is text only and 'A divergence timeline plate' is still listed as to make; a producer needs the spine at a glance."
+  },
+  {
+   "section": "religion",
+   "what": "Year 10 Acatl calendar wheel: the 18 veintenas and nemontemi laid on 21 Oct 2034-20 Oct 2035, marking Toxcatl in January, the spring feasts of the dead, Ochpaniztli in May, the 5 Sep wage day, Ximena's crossing in Tititl, and the rainy season",
+   "how": "code-drawn",
+   "why": "The drift is the world's most counter-intuitive fact and every dated scene depends on it; it now lives only in tables."
+  },
+  {
+   "section": "geography",
+   "what": "Lake, water and ecology grid: the Texcoco dike and locks, sluice pumps, Chapoltepec-successor aqueducts, the 1,400 km2 water forest, salt crust and saltworks, the 80 cm lake swing, Popocatepetl ash drill",
+   "how": "render",
+   "why": "Listed as a 'should' gap; the water system is the city's survival story and story seeds 4 and 7 turn on it."
+  },
+  {
+   "section": "overview",
+   "what": "Federation fact board (150 M people, 3.8 M km2, members and treaty provinces, GDP, energy mix, trade partners, forces), matching the city board",
+   "how": "code-drawn",
+   "why": "The infobox board is city-only; national numbers exist only in the factbook text."
+  },
+  {
+   "section": "geography",
+   "what": "Member nations and treaty provinces: Tlaxcallan (red-and-white, four-lord council hall), Tzintzuntzan and its yacata platforms and copper mint, Huaxyacac, a Huasteca river town, Xoconochco cacao groves and quetzal sanctuary",
+   "how": "render",
+   "why": "The cities plate shows only Mexica cities; the vetoes and the Red-and-White and Copper Crown factions drive the story engine but have no images."
+  },
+  {
+   "section": "society",
+   "what": "The Canton quarter: Chinese-Mexica houses in the tezontle kit with red lacquered gateways, a Silver Route trading house, a mixed family meal",
+   "how": "render",
+   "why": "China is the largest partner and 5.5 % of home languages, and Lin Wenzhao's quarter is a story faction, but it appears in only one people panel."
+  }
+ ],
+ "notes": [
+  "build_enc.py ignores worlds.mexica.to_make; the live list comes from 'wanted'. The current four-suns-encyclopedia.html is stale: display, digital and geo cards sit in 'The city / More views' and are still listed as gaps; a rebuild with the current rules fixes it.",
+  "Out of scope but found: build.py's Mexica 'capital' line still says 'canals and stepped towers' (shown in the infobox); spec.json vehicle labels (Cable car at 3, Causeway tram at 8) do not match the published plate (Chapoltepec incline at 3, cable car at 8), so align spec.json with the plate.",
+  "Canon conflict for later: mexica.md transport rule 'plain front with lamps only' vs atlas_ch1-4/ch5-7 'maglev noses shaped as serpent heads (canon)'. The enc text follows plain fronts, as do the r145 maglev jobs."
+ ]
+}

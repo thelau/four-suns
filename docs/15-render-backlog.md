@@ -1,0 +1,52 @@
+# Render backlog (Krea)
+
+Everything waiting for Krea, in one place. Krea's monthly limit resets on 1 Nov 2026. Update this file whenever an item is rendered, added or dropped.
+Pipeline: docs/04-workflow.md and STATUS.md §2q (krea-renderer couriers, ≤6 in flight, then fetch, install, publish).
+
+## A. New images still to generate (wave 7, r146: registers written, jobs built)
+
+Gaps the Opus world experts found on 31 Oct 2026. Registers: reviews/fixjobs_r146_<w>.json; grid list: work/new_grids_<w>.json; jobs: work/r146_<w>_<n>/jobs.json (pre-flighted 31 Oct: no duplicates, prompts 1,468-2,384 characters, all 23 reference URLs live).
+
+| World | New grid (section) | Shape | What it shows | Jobs | Priority |
+| --- | --- | --- | --- | --- | --- |
+| Inca | The negotiated mountain (technology) | 3x3 | Putuqsi mine-mouth offering, lithium salar to a cairn line, altiplano solar, Urubamba gorge hydro, glacier-melt gauges, Rumiqolqa wire-saw quarry, consent ceremony, copper refinery, puna wind | 9 | must |
+| Maya | Key story locations (city) | 3x2 | Dry pump gallery, Commission divers at the halocline, Tecoh data halls, night crisis session, the aguada at its lowest, first rain on 1 July | 6 | should |
+| Maya | Foreigners and migrants (society) | 3x3 | Grijalva border hall, Canton house at Kusamil, Columbian grain, hurricane arrivals at Pole, Mexican residents, highland migrants, Yucatec class, dawn canteen, mixed wedding | 9 | should |
+| Mexica | Lake, water and ecology (geography) | 3x3 | Dike from the air, sluices, aqueduct, water forest, saltworks, the lake swing, ash day at the Chalco intake, wild axolotls, storm flood gate | 9 | should |
+| Mexica | Member nations and treaty provinces (geopolitics) | 3x3 | Tlaxcallan, Tzintzuntzan, Huaxyacac, the Huasteca, Gulf-coast vanilla, Xoconochco cacao yard, quetzal sanctuary | 9 | should |
+| Mexica | The Canton quarter (society) | 3x3 | Chinese-Mexica Tlatelolco: lacquered gateways, courtyard houses, Silver Route houses, family and feasts, jaguar-lion dance | 9 | could |
+
+Haudenosaunee has no new grid open: its gaps were drawn in code. Already made in code on 31 Oct (no render needed): divergence timelines and calendars for all four worlds, the Maya aquifer and drought clock, the Haudenosaunee council and transit diagrams, the Mexica Federation fact board.
+
+## B. Wave 6 (r145): fix re-renders, built and pre-flighted
+
+401 jobs in work/r145_<w>_<n>/jobs.json (registers: reviews/fixjobs_r145_<w>.json). Pre-flight passed on 31 Oct: no duplicate keys, prompts 999-2,156 characters, all 52 reference URLs live, "no text" in every prompt, period cells without "2035".
+
+| World | Jobs | Blockers (priority 1) | Main blockers |
+| --- | --- | --- | --- |
+| Maya | 123 | 13 | train doors and platforms onto nothing, Aztec Sun Stone, full turquoise cenotes in the drought year, a duplicated woman, Western high-rises, a candle on the altar |
+| Inca | 98 | 11 | one family photo reused in five grids, glass towers in the core, train door over empty track, "from orbit" captions on street scenes, catenary wires |
+| Haudenosaunee | 95 | 9 | anchor with no city, turtle on a tram pillar, towers over the 5-storey cap, CN Tower, pseudo-text on boards and a door, a cabin hanging from one wire, Midwinter grove doors open |
+| Mexica | 85 | 14 | Gothic spires, a maglev door onto air, 11 cells with the boilerplate white pyramid, "from orbit" caption on a terrace group |
+
+The r144x batches are superseded: do not render them.
+
+## C. Cell fixes (wave 7, r146)
+
+| World | Image, cell | Problem | Status |
+| --- | --- | --- | --- |
+| Haudenosaunee | atlas_daynight 5 "15:30 Lacrosse practice" | a woman player; canon makes lacrosse a men's game | register written; build AFTER wave 6 (see D2) |
+| Haudenosaunee | ward_t1 5, 6, 9 | letter-like squiggles on cuffs and hems; cell 9 not 1880s dress | register written; build after wave 6 |
+| Haudenosaunee | occasions 1 | gustoweh has no silver band (a headband with a feather) | register written; build after wave 6 |
+| Maya | everyday 4 | heat cape reads as crochet (fishnet with a hood) | built |
+| Maya | everyday 9 | ballgame ball mottled like stone; no hip yoke | built |
+| Mexica | context 1, 5, 6, 7, 9 | poled rowboat and chimneys; mosaic parapet and glass strip; backpacks and hoodie; thin hip belts and brimmed hats; braids, box lanterns, kimono-like robe | built |
+
+Wave 7 totals: 58 jobs built (Mexica 32, Maya 17, Inca 9) plus 5 Haudenosaunee jobs to build after wave 6.
+
+## D. After rendering
+
+1. Install wave 6: `WAVE=r145 python3 work/fixjobs_tool.py install <w>`, then install_var/install_varx --replace, norm_all, recap_missing, sync_full, package, publish files newer than the latest work/pub_snapshot*.json (now pub_snapshot8.json, v64).
+2. Reference sheets: wave 6 re-renders a Haudenosaunee everyday cell, so update its hosted reference URL (renders/manifest.json references.hau_everyday_sheet_v2) before building the Haudenosaunee wave 7 batch. Wave 7 fixes Maya everyday cells 4 and 9: re-host that sheet too (manifest current_bible.maya.everyday) after installing them, before any later Maya render.
+3. Wave 7 (r146): build with `WAVE=r146 python3 work/fixjobs_tool.py build <w>`; install cell fixes with `WAVE=r146 python3 work/fixjobs_tool.py install <w>` and the new grids with `WAVE=r146 python3 work/install_newgrids.py <w>` (needs every panel of a grid; grid list in work/new_grids_<w>.json). Build the Haudenosaunee batch only AFTER step 2: all its jobs use the everyday sheet as reference 1.
+4. Re-run the Opus reviewers (believability-guardian, model opus) on the changed cells only; anything they find goes back into this file. Watch Haudenosaunee occasions cell 4 (wave 6): if the gustoweh still has no silver band, add it to the next wave.

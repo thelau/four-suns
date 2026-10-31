@@ -77,6 +77,7 @@ else:
         k=f"fj_{w}_{x['image']}_{x['panel']}"
         if k in res:
             if x['image'].startswith('var_'): continue  # variation sheets: work/install_var.py / install_varx.py
+            if x.get('new_image'): continue  # new grids: work/install_newgrids.py
             tt=titles(x['image'])
             if not tt: print('no title',x['image']); continue
             r_,c_=GRID.get(x['image'],(3,3)); groups.setdefault(x['image'],[]).append((res[k][0],k,x['panel']-1 if r_*c_>1 else 0))
@@ -87,5 +88,5 @@ else:
         r=subprocess.run(cmd,capture_output=True,text=True,env=env); print(img,len(fx),r.stdout.strip().splitlines()[-1:],r.stderr.strip()[-150:])
     for x in fj:
         k=f"fj_{w}_{x['image']}_{x['panel']}"
-        if x.get('new_caption') and k in res:
+        if x.get('new_caption') and k in res and not x.get('new_image'):
             subprocess.run([sys.executable,'work/fix_caption.py',folder,x['image'],f"{x['panel']}={x['new_caption']}"])

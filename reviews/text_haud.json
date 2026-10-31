@@ -1,0 +1,500 @@
+{
+ "world": "haud",
+ "date": "2026-10-31",
+ "patches": [
+  {
+   "path": "worlds.haud.group_leads.city|From above and afar",
+   "old": "Onondaga is the capital of the Haudenosaunee Confederacy and the seat of its council fire. Since before the Great Law, the Onondaga have been the firekeepers, at the centre of the five nations' figurative longhouse.",
+   "new": "Onondaga is the capital of the Haudenosaunee Confederacy and the seat of its council fire. Since the founding of the Great Law, the Onondaga have been the firekeepers, at the centre of the five nations' figurative longhouse.",
+   "reason": "Historical error: the Onondaga became firekeepers through the Great Law itself, not 'since before' it (timeline section 1; factbook A.1).",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.haud.leads.transport",
+   "old": "Corridor rail, lake ferries, electric lakers, canal barges and winter shuttles tie the long city together; the ironworkers' crane is the historic root.",
+   "new": "Corridor rail, city trams, lake ferries, battery lakers with rotor sails, family canal barges, the portage hydrofoil and winter shuttles tie the long city together, and there are no private cars. The historic root is the elm-bark canoe.",
+   "reason": "Contradicts the Vehicles card, whose ninth panel and caption make the elm-bark canoe the one historic root; the ironworkers' crane is a 2035 panel. Also adds the no-private-cars rule (canon, factboard '0 cars').",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.haud.leads.defence",
+   "old": "The Great Law of Peace is a constitution for ending war between nations. The Confederacy has never kept a standing army: in the old order warriors were volunteers led by war captains, and in 2035 there is no army at all. Its security rests on the Two Row principle with New England and Québec, on its neighbours' dependence on its carrying places and hydro power, and on a civil defence in which every adult serves.",
+   "new": "The Great Law of Peace is a constitution for ending war between nations. In the old order warriors were volunteers led by war captains, and in 2035 the Confederacy still keeps no standing combat army: a civil guard of about 22,000 runs rail, ports, hydro and signals, armed from clan armouries only on Council order. Its security rests on the Two Row principle with New England and Québec, on its neighbours' dependence on its carrying places and hydro power, and on a civil defence in which every adult serves.",
+   "reason": "'No army at all' contradicts timeline ruling 11, the Geopolitics lead and the factbook (no standing COMBAT army; ~22,000 civil-guard core; ~100,000 ready).",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.haud.leads.geopolitics",
+   "old": "Many canoes, no captain. The Confederacy's deterrent is the closed door: a core of about 22,000 civil guard and runners, no standing combat army, no foreign bases, no nuclear arms, and a Consultation Covenant instead of a defence pact with the coastal states.",
+   "new": "Many canoes, no captain. The Confederacy's deterrent is the closed door: a civil-guard core of about 22,000, no standing combat army, no foreign bases, no nuclear arms, and a Consultation Covenant instead of a defence pact with the coastal states.",
+   "reason": "The 22,000 core does not include the runners (district runners ~11,000 and the Runners' Service ~600 are a separate office; canon Geopolitics 5 and factbook A.7).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.leads.rural",
+   "old": "The fields belong to the women. In our seventeenth century, observers described Haudenosaunee women working their fields together under a matron they had chosen. That form never ended here, because the men were never pushed onto the land and no Handsome Lake reform shifted farming to them.",
+   "new": "The fields belong to the women. In the early eighteenth century, the Jesuit Lafitau described Haudenosaunee women working their fields together under a matron they had chosen. That form never ended here, because the men were never pushed onto the land and no Handsome Lake reform shifted farming to them.",
+   "reason": "Attested-claim error: the source is Lafitau 1724 (canon leftovers note: 'Lafitau 1724; Parker 1910'), an eighteenth-century account, not 'our seventeenth century'.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.haud.to_make.overview",
+   "old": "City fact board (population, districts, climate, languages), drawn in code.",
+   "new": "Re-render of the city anchor (the Eastern Rows to the horizon from a fourth-storey gallery), queued for 1 November.",
+   "reason": "Stale: the code-drawn city fact board exists (renders/current/haudenosaunee/factboard.jpg) and shows in the infobox. The real open overview item is the anchor re-render r145_haud_01.",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.haud.leads.climate",
+   "old": null,
+   "new": "Onondaga has four full seasons and a long lake-effect winter. In 2035 January averages 0 °C by day and -8 °C at night and July 29 and 17 °C; about 290 cm of snow falls in a winter and the lake is frozen for about six weeks. The year of work and ceremony follows the same seasons: sap in March, planting in May, strawberries in June, Green Corn in late summer, harvest in October.",
+   "reason": "Key is missing: the Climate section shows the Seasons plate with no lead text (Mexica, Maya and Inca all have one). Figures from canon City atlas ch. 1-4 and the factboard. (Key absent now: create it.)",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.haud.leads.tourism",
+   "old": null,
+   "new": "About 2.5 million visitor nights a year, and 80 % of them are Confederacy citizens from the other nations, coming to the council fire, the Long Market and inter-nation lacrosse. Foreign guests enter at a treaty port or the Eastern Door with a guest slab, stay at most 30 days in registered clan guesthouses, keep to the council ground's kerb and never enter the grove.",
+   "reason": "Key is missing: the Tourism section shows the Tourists and visitors plate with no lead. Facts from canon City atlas ch. 5-7. (Key absent now: create it.)",
+   "severity": "major"
+  },
+  {
+   "path": "worlds.haud.group_leads.transport|Inside the transport",
+   "old": null,
+   "new": "Onondaga makes 4.2 million trips a day without private cars: three in ten on foot, almost as many by tram, one in five by bicycle or cargo trike. The corridor line runs about 330 km from Skahnéhtati to Ganondagan, with 14 stations inside the city, and city trips by tram and train are free to citizens.",
+   "reason": "Key is missing (Maya has this group lead). Mode shares and corridor facts from the factboard and canon ch. 5-7. (Key absent now: create it.)",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.leads.story",
+   "old": null,
+   "new": "Can slow consensus survive exponential change? The forces, factions, flashpoints and seeds that drive the Longhouse Confederacy past 2035, with the seventh-generation review at the centre.",
+   "reason": "Key is missing; build_enc.py reads leads['story'] for the Story engine section, which otherwise opens with no text. (Key absent now: create it.)",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.leads.geography",
+   "old": "A linear city about 32 km long on the Confederacy's east-west corridor, on the shores of Onondaga Lake. Its ten districts are arranged like the parts of one longhouse, from the Eastern Door to the Western Door.",
+   "new": "The Confederacy holds about 128,000 km² of six-nation land, from the Eastern Door at Skahnéhtati to the Western Door at Ganondagan, with treaty ports at Tkaronto and Onguiaahra; with its adopted and allied nations it counts about 212,000 km². Its capital Onondaga is a band about 32 km long on the east-west corridor beside Onondaga Lake, laid out like one longhouse from the Western Rows to the Eastern Rows with the council fire at its centre.",
+   "reason": "The section shows the country (cities, world and regional maps) but the lead described only the capital, and it put the city's ends at the Eastern and Western Doors, which are the country's border cities (canon: Western Rows and Eastern Rows are the city's ends). Areas from the factbook.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.leads.government",
+   "old": "The Great Law of Peace. A matter goes from the Elder Brothers (Mohawk, Seneca) across the fire to the Younger Brothers (Oneida, Cayuga), and last to the Onondaga firekeepers; nothing is decided until everyone agrees.",
+   "new": "The Great Law of Peace. Fifty chief titles (Onondaga 14, Cayuga 10, Oneida 9, Mohawk 9, Seneca 8) are chosen, and can be removed, by clan mothers. A matter goes from the Elder Brothers (Mohawk, Seneca) across the fire to the Younger Brothers (Oneida, Cayuga), back, and last to the Onondaga firekeepers; nothing is decided until everyone agrees. The Tuscarora, the sixth nation since 1722, hold no titles of their own.",
+   "reason": "Adds the fifty titles and the clan mothers' power (core canon) and the 'back' step of the path (canon), and explains why the Dress lead says 'six nations' while the council has five.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.leads.language",
+   "old": "There is no phonetic script. The Confederacy writes with wampum: 24 bead pictograms on a 13 by 13 bead cell, strung into message belts. The five languages are spoken, not spelled.",
+   "new": "There is no phonetic script. The Confederacy writes with wampum: 24 bead pictograms on a 13 by 13 bead cell, strung into message belts. Mohawk, Oneida, Onondaga, Cayuga and Seneca, and Tuscarora among the sixth nation, are spoken, not spelled; English is a second line on signs, never alone.",
+   "reason": "'The five languages' clashes with 'six nations' elsewhere; names the languages and adds the English-line rule (script canon).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.leads.religion",
+   "old": "The Longhouse ceremonial cycle, shown only where it is public. Nothing private is depicted.",
+   "new": "The Longhouse way: the older thanksgiving cycle of Midwinter, Maple, Planting, Strawberry, Green Corn and Harvest, kept by faithkeepers whom the clan mothers appoint. Only its public moments are shown; nothing private is depicted.",
+   "reason": "Lead was a placeholder-thin sentence; this uses only the canon production name and public cycle (religion_governance), with no Onondaga-language term.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.leads.interiors",
+   "old": "The clan house hearth line, the store room, the clinic and the house council share one interior grammar.",
+   "new": "One floor of a longhouse block is one matrilineage's house: a central aisle with a stone hearth for every two families, whose compartments face each other across it, store rooms at the ends and a civic hearth hall on the ground floor. The clinic and the house council follow the same plan.",
+   "reason": "Lead only listed panel names; adds the attested one-hearth-per-two-families plan (canon Interiors).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.infobox.Climate",
+   "old": "Temperate with snowy winters; mean temperature 10 °C",
+   "new": "Humid continental with lake-effect snow; mean temperature about 10 °C",
+   "reason": "'Temperate' is loose for a 292 cm-snow climate; the factbook says humid continental. Mean 10 °C matches the factboard.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.cards.0.caption",
+   "old": "Onondaga, 2035: October on the longhouse spine",
+   "new": "Onondaga, 2035: the longhouse city",
+   "reason": "The 1 Nov anchor (r145_haud_01) is an overcast view of the Eastern Rows with no October cue; a season-neutral caption fits both the current and the queued frame.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.canon_notes.attested",
+   "old": "The Great Law of Peace, the five nations, clan mothers, wampum belts, the Onondaga firekeepers, the Three Sisters, the Thanksgiving Address, adoption into a clan.",
+   "new": "The Great Law of Peace, the five nations and the Tuscarora's joining in 1722, the fifty chief titles, clan mothers, wampum belts, the Two Row principle, the Onondaga firekeepers, the Three Sisters, the Thanksgiving Address, adoption into a clan.",
+   "reason": "Adds attested items the tab relies on (Tuscarora 1722, the fifty titles, Two Row).",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.cards.1.labels.3",
+   "old": "1650s, Grand Council hall, interior",
+   "new": "1650s, Grand Council, interior",
+   "reason": "35 chars, over the 32 limit. Card label (what the encyclopedia shows).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|arch_t1.3",
+   "old": "1650s, Grand Council hall, interior",
+   "new": "1650s, Grand Council, interior",
+   "reason": "35 chars, over the 32 limit. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.cards.2.labels.6",
+   "old": "2027, Seventh Generation chamber, interior",
+   "new": "2027, Seventh-generation chamber",
+   "reason": "42 chars, over the limit; hyphenated as everywhere else. Matches the r145_haud_28 scene ('the seventh-generation chamber, interior'). Card label (what the encyclopedia shows).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|arch_t2.6",
+   "old": "2027, Seventh Generation chamber, interior",
+   "new": "2027, Seventh-generation chamber",
+   "reason": "42 chars, over the limit; hyphenated as everywhere else. Matches the r145_haud_28 scene ('the seventh-generation chamber, interior'). Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.cards.6.labels.6",
+   "old": "2035, seventh generation juror",
+   "new": "2035, seventh-generation juror",
+   "reason": "Compound adjective hyphenated as in every other use. Card label (what the encyclopedia shows).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|occasions.6",
+   "old": "2035, seventh generation juror",
+   "new": "2035, seventh-generation juror",
+   "reason": "Compound adjective hyphenated as in every other use. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|ward_t2.6",
+   "old": "2027, seventh generation juror",
+   "new": "2027, seventh-generation juror",
+   "reason": "Compound adjective hyphenated as in every other use. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.cards.22.labels.1",
+   "old": "Morning tram stop, eastern rows",
+   "new": "Morning tram stop, Eastern Rows",
+   "reason": "Eastern Rows is a district name (canon, factboard); the r145_haud_45 scene is set there. Card label (what the encyclopedia shows).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|atlas_people.1",
+   "old": "Morning tram stop, eastern rows",
+   "new": "Morning tram stop, Eastern Rows",
+   "reason": "Eastern Rows is a district name (canon, factboard); the r145_haud_45 scene is set there. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.cards.22.labels.6",
+   "old": "Quebec and New England households",
+   "new": "Québec and New England spouses",
+   "reason": "33 chars; spelling Québec as elsewhere; the cell (r145_haud_46) shows coastal-born spouses adopted into clan houses, not foreign households (foreigners may not reside outside Salt Springs). Card label (what the encyclopedia shows).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|atlas_people.6",
+   "old": "Quebec and New England households",
+   "new": "Québec and New England spouses",
+   "reason": "33 chars; spelling Québec as elsewhere; the cell (r145_haud_46) shows coastal-born spouses adopted into clan houses, not foreign households (foreigners may not reside outside Salt Springs). Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.cards.24.labels.0",
+   "old": "Onondaga Lake and the corridor from orbit",
+   "new": "The lake and corridor from orbit",
+   "reason": "41 chars, over the limit. Card label (what the encyclopedia shows).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|atlas_above.0",
+   "old": "Onondaga Lake and the corridor from orbit",
+   "new": "The lake and corridor from orbit",
+   "reason": "41 chars, over the limit. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_above_p7.0",
+   "old": "Onondaga Lake and the corridor from orbit",
+   "new": "The lake and corridor from orbit",
+   "reason": "41 chars, over the limit. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.cards.24.labels.7",
+   "old": "The pine grove and the council ground",
+   "new": "Pine grove and council ground",
+   "reason": "37 chars, over the limit. Card label (what the encyclopedia shows).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|atlas_above.7",
+   "old": "The pine grove and the council ground",
+   "new": "Pine grove and council ground",
+   "reason": "37 chars, over the limit. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_above_p7.7",
+   "old": "The pine grove and the council ground",
+   "new": "Pine grove and council ground",
+   "reason": "37 chars, over the limit. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.cards.24.labels.8",
+   "old": "Night skyline from the southern hills",
+   "new": "Night from the southern hills",
+   "reason": "37 chars; and 'skyline' contradicts the canon that Onondaga has no skyline (story engine: 'a skyline is absent'). The r145 scene is a night view of the rows. Card label (what the encyclopedia shows).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|atlas_above.8",
+   "old": "Night skyline from the southern hills",
+   "new": "Night from the southern hills",
+   "reason": "37 chars; and 'skyline' contradicts the canon that Onondaga has no skyline (story engine: 'a skyline is absent'). The r145 scene is a night view of the rows. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_above_p7.8",
+   "old": "Night skyline from the southern hills",
+   "new": "Night from the southern hills",
+   "reason": "37 chars; and 'skyline' contradicts the canon that Onondaga has no skyline (story engine: 'a skyline is absent'). The r145 scene is a night view of the rows. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.cards.25.labels.3",
+   "old": "University on the south hill",
+   "new": "University, South Hill",
+   "reason": "South Hill is the district's name (canon district 5, factboard). Card label (what the encyclopedia shows).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|atlas_districts.3",
+   "old": "University on the south hill",
+   "new": "University, South Hill",
+   "reason": "South Hill is the district's name (canon district 5, factboard). Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_districts_p2.3",
+   "old": "University on the south hill",
+   "new": "University, South Hill",
+   "reason": "South Hill is the district's name (canon district 5, factboard). Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_districts_p5.3",
+   "old": "University on the south hill",
+   "new": "University, South Hill",
+   "reason": "South Hill is the district's name (canon district 5, factboard). Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_districts_p6.3",
+   "old": "University on the south hill",
+   "new": "University, South Hill",
+   "reason": "South Hill is the district's name (canon district 5, factboard). Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_districts_p8.3",
+   "old": "University on the south hill",
+   "new": "University, South Hill",
+   "reason": "South Hill is the district's name (canon district 5, factboard). Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.cards.25.labels.4",
+   "old": "Harbour and ferry quarter, Lake End",
+   "new": "Lake End harbour and ferries",
+   "reason": "35 chars, over the limit. Card label (what the encyclopedia shows).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|atlas_districts.4",
+   "old": "Harbour and ferry quarter, Lake End",
+   "new": "Lake End harbour and ferries",
+   "reason": "35 chars, over the limit. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_districts_p2.4",
+   "old": "Harbour and ferry quarter, Lake End",
+   "new": "Lake End harbour and ferries",
+   "reason": "35 chars, over the limit. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_districts_p5.4",
+   "old": "Harbour and ferry quarter, Lake End",
+   "new": "Lake End harbour and ferries",
+   "reason": "35 chars, over the limit. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_districts_p6.4",
+   "old": "Harbour and ferry quarter, Lake End",
+   "new": "Lake End harbour and ferries",
+   "reason": "35 chars, over the limit. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_districts_p8.4",
+   "old": "Harbour and ferry quarter, Lake End",
+   "new": "Lake End harbour and ferries",
+   "reason": "35 chars, over the limit. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.cards.25.labels.5",
+   "old": "Mass-timber works, west shore",
+   "new": "Mass-timber works, West Shore",
+   "reason": "West Shore Works is the district name (canon district 9). Card label (what the encyclopedia shows).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|atlas_districts.5",
+   "old": "Mass-timber works, west shore",
+   "new": "Mass-timber works, West Shore",
+   "reason": "West Shore Works is the district name (canon district 9). Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_districts_p2.5",
+   "old": "Mass-timber works, west shore",
+   "new": "Mass-timber works, West Shore",
+   "reason": "West Shore Works is the district name (canon district 9). Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_districts_p5.5",
+   "old": "Mass-timber works, west shore",
+   "new": "Mass-timber works, West Shore",
+   "reason": "West Shore Works is the district name (canon district 9). Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_districts_p6.5",
+   "old": "Mass-timber works, west shore",
+   "new": "Mass-timber works, West Shore",
+   "reason": "West Shore Works is the district name (canon district 9). Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_districts_p8.5",
+   "old": "Mass-timber works, west shore",
+   "new": "Mass-timber works, West Shore",
+   "reason": "West Shore Works is the district name (canon district 9). Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "worlds.haud.cards.25.labels.6",
+   "old": "Market street",
+   "new": "Long Market",
+   "reason": "The cell is the covered market street, which canon names Long Market (district 4); 'Market street' reads generic. Card label (what the encyclopedia shows).",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|atlas_districts.6",
+   "old": "Market street",
+   "new": "Long Market",
+   "reason": "The cell is the covered market street, which canon names Long Market (district 4); 'Market street' reads generic. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_districts_p2.6",
+   "old": "Market street",
+   "new": "Long Market",
+   "reason": "The cell is the covered market street, which canon names Long Market (district 4); 'Market street' reads generic. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_districts_p5.6",
+   "old": "Market street",
+   "new": "Long Market",
+   "reason": "The cell is the covered market street, which canon names Long Market (district 4); 'Market street' reads generic. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_districts_p6.6",
+   "old": "Market street",
+   "new": "Long Market",
+   "reason": "The cell is the covered market street, which canon names Long Market (district 4); 'Market street' reads generic. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  },
+  {
+   "path": "labels.haud|fix_districts_p8.6",
+   "old": "Market street",
+   "new": "Long Market",
+   "reason": "The cell is the covered market street, which canon names Long Market (district 4); 'Market street' reads generic. Mirror of the card label, kept in sync for caption code.",
+   "severity": "minor"
+  }
+ ],
+ "md_edits": [
+  {
+   "file": "canon/haudenosaunee/factbook.md",
+   "summary": "Two Row renewal moved from 'first week of August' to July (canon calendar); urbanisation double count fixed (five largest cities hold 4.55 M, 45.5 %, not 6.2 M); review queue reconciled (41 reviewed, 56 withdrawn, 215 waiting, so the story engine's '214 others' holds); ironwork no longer 'the largest foreign earner' (mass timber T 6 B > ironwork T 5 B in its own trade row); coast exonym 'Five Nations' -> 'Six Nations' after 1722."
+  },
+  {
+   "file": "canon/haudenosaunee/story-engine.md",
+   "summary": "'41 of 312 models passed' -> reviewed; 'every 8' -> every 8 months; Long Beam no longer 'largest foreign earner', '18,000 crews' -> ironworkers; Seed Houses no longer claim the Onondaga district's 420 km² of fields."
+  },
+  {
+   "file": "canon/haudenosaunee/geopolitics.md",
+   "summary": "Counter-drone 'mast' -> net (masts banned in frame, ruling2); 'Runners' lower-cased as an office; 'Never on screen' split into always-banned items vs items barred only in geopolitics grids (the Address and Midwinter are shown elsewhere under canon)."
+  },
+  {
+   "file": "docs/canon/haudenosaunee-timeline.md",
+   "summary": "Tadodaho glossed as the chair, not the firekeepers; Fort Orange (1624, before the divergence) now explained as given up for the Eastern Door; Oswego canal attested error fixed (1828 canal had 18 locks; seven is the 1917 rebuild count); 1900s growth no longer 'inland rural' against 78 % urban; Tkaronto renewal dated July."
+  },
+  {
+   "file": "canon/haudenosaunee/leftovers.md",
+   "summary": "Rural prose source: 'In our seventeenth century, observers' -> 'In the early eighteenth century, the Jesuit Lafitau' (its own note cites Lafitau 1724). Not a longform file but the source of the encyclopedia's rural lead."
+  }
+ ],
+ "content_gaps": [
+  {
+   "section": "transport",
+   "what": "Onondaga transit line map: the corridor line with its 14 city stations, tram lines, ferry routes, Lake End hub and the Western Rows station type",
+   "how": "code-drawn",
+   "why": "The vehicles and inside-the-transport plates show vehicles but not the network; a producer cannot place a commute or a chase without it."
+  },
+  {
+   "section": "government",
+   "what": "Council diagram: seating of the fifty titles (14/10/9/9/8) round the fire, clan mothers behind, the children's front bench, and a matter's path (Elder Brothers, Younger Brothers, back, firekeepers) beside the seven-segment review belt",
+   "how": "code-drawn",
+   "why": "The central tension is the review crossing the fire; it is described in five places but never drawn, and every council scene needs the blocking."
+  },
+  {
+   "section": "history",
+   "what": "One timeline strip, about 1450 to 2035, attested and invented events in two lanes with the divergence marked (1633-34 outbreak stays on the coast, 1722 Tuscarora, 1828 canal, 1880s ironwork, 2020s review)",
+   "how": "code-drawn",
+   "why": "The History section is text only; the architecture and dress timelines do not show the political chain of consequences."
+  },
+  {
+   "section": "religion",
+   "what": "Year wheel combining the ceremonial cycle, farm work, treaty renewals (Two Row in July, the Chain in September, Midwinter closed week) and the story's anchor days (8 Apr new moon, 8 May atlas day)",
+   "how": "code-drawn",
+   "why": "The calendar is split across religion, geopolitics and the atlas; the director needs one schedule for the shoot."
+  },
+  {
+   "section": "overview",
+   "what": "Glossary entries for terms the tab uses but never defines: Two Row (Kaswentha), treaty port, the tally, clan mother, runners, gustoweh, Eastern and Western Doors, Lake End",
+   "how": "text",
+   "why": "The shared glossary has only five Haudenosaunee entries; a reader hits these terms in nearly every section."
+  }
+ ],
+ "notes": [
+  "Not patched (outside enc_sections/longform): var-sheet in-image captions truncated mid-phrase (var_nations 3, var_place_class 6, var_contact_subcultures 2/3/5, var_work 4), per reviews/opus_haud.json; build.py card subtitles.",
+  "arch_t2 panel 1 label left alone: r145_haud_26 already carries new_caption '1930s, Tram depot'.",
+  "Image note for the re-render queue: atlas_daynight 5 '15:30 Lacrosse practice' shows a young woman with a stick; canon shows lacrosse as a men's game.",
+  "worlds.haud.to_make is not read by bible/build_enc.py (it uses E['wanted']); patched anyway so the data stays true."
+ ]
+}

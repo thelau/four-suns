@@ -1,0 +1,117 @@
+{
+ "wave": "r146 (wave 7), Inca",
+ "date": "2026-10-31",
+ "render_from": "2026-11-01",
+ "core_block": "canon/inca/core_block.txt",
+ "wrapper": "Every 2035 scene is pasted after canon/inca/core_block.txt; jobs marked core:false are historic panels (pre-2035) and take neither the core block nor the 2035 blocks. Reference 1 = the ref1 sheet ('take only plate style and garment grammar, do not copy its people'); reference 2 = canon/inca/ornament_ref.png. Add occasion_block only to festive/night/ceremony scenes and geo_block to Sapa Inca, delegation and defence scenes. Never add a blanket 'no poles, wires or cables' line; gondola scenes state the haul rope. New grid 'mountain' (section technology): nine single 16:9 panels assembled into a 3x3 by scripts/assemble.py; captions from new_caption; grid meta in work/new_grids_inca.json. Panel 7 is a ceremony: add occasion_block.",
+ "sources": [
+  "docs/15-render-backlog.md A (Inca, The negotiated mountain)",
+  "docs/canon/inca.md (Great Quipu, Religion, Economy, Atlas ch5-7, Negotiated mountain 31 Oct)",
+  "canon/inca/ai_tension.md",
+  "canon/inca/factbook.md",
+  "canon/inca/story-engine.md",
+  "docs/canon/inca-timeline.md"
+ ],
+ "backlog_C_inca": "none open",
+ "jobs": [
+  {
+   "id": "I7-001",
+   "image": "mountain",
+   "panel": 1,
+   "priority": 1,
+   "scene": "Documentary photograph, frosty dawn at 4,200 m on the red-brown flank of the Putuqsi hill: ONE low trapezoid adit portal of fitted andesite with a flat stone lintel; the cone of the hill rises whole above it, summit and upper slopes unworked. Before the portal a huacacamayoc of 65 in layered dark brown wool with several small chuspa bags sets a folded cloth bundle of coca, maize, seeds, red shell and wool on a small stone hearth; a thin line of smoke rises. Three miners stand bareheaded, lamp helmets held at the hip: a broad woman of 45 in a navy work jacket with one tocapu chest band, a lean man of 30 in a navy quilted wrap coat, a grey man of 58 in a charcoal wrap jacket and knit leg wraps. A short battery ore train of small low wagons stands centred on its visible narrow rails, which run out of the portal and on down the slope; ochre cord tags on the wagons. Below, the stone town of flat-roofed andesite courts in thin haze, every roof flat, no spire. No statue, cross or idol at the portal.",
+   "ref1": "var_inca_var_work",
+   "why": "Backlog A must (canon): Putuqsi worked since the 1540s under a bounded consent; offering first (despacho as burned cloth); lamp helmets allowed only for miners; one adit, summit whole; no El Tio, crosses or spires (Christian-free world).",
+   "new_image": true,
+   "new_caption": "Putuqsi mine mouth, despacho"
+  },
+  {
+   "id": "I7-002",
+   "image": "mountain",
+   "panel": 2,
+   "priority": 1,
+   "scene": "Documentary photograph, hard noon on a white high salt flat at 3,660 m, cracked hexagonal salt crust, deep blue sky. In the near half, four long rectangular brine ponds with low earth berms graded pale blue, green-blue and straw yellow; a low pump house of fitted grey stone with a flat matte bronze lid. The ponds stop at a straight row of waist-high stone apacheta cairns, coca leaves on each; beyond the cairns the white salt runs untouched to a snow-streaked volcano on the horizon, with no road, track or work on it. An Aymara woman of 55 in a striped awayu carrying cloth, tasselled braids and an ear-flap chullo lays three coca leaves on a cairn; a plant worker of 30 in navy workwear and soft brimless cap turns a bronze valve; a youth of 19 in a rust wrap jacket loads white sacks with ochre cord tags onto a low rounded pale electric carrier with no cab, standing on the salt. Glare, heat shimmer, real scale. No text, flags or logos.",
+   "ref1": "var_inca_var_suyu",
+   "why": "Backlog A must: lithium sold under one ochre consent knot; bounded evaporation ponds end at a cairn row (ai_tension engineer note); volcano untouched; Aymara dress per canon (awayu, tasselled braids, ear-flap chullo, no bowler or pollera). Distinct from ai panel 9 (the ceremony): this is the working salar.",
+   "new_image": true,
+   "new_caption": "Lithium salar, cairn limit"
+  },
+  {
+   "id": "I7-003",
+   "image": "mountain",
+   "panel": 3,
+   "priority": 1,
+   "scene": "Documentary photograph, hard mid-morning light at 3,850 m on the flat altiplano above Lake Titicaca. Long rows of dark solar panels on single-axis trackers, raised to head height on low fitted-andesite footings, run across the plain; ichu grass between the rows, a herd of llamas and alpacas grazing under them. An old dry-stone field wall crosses the array and the rows stop short around a huaca boulder left in place, coca leaves on it. A technician of 40, a woman in navy workwear and soft brimless cap, wipes a panel with a long-handled brush; a herder of 62 in a striped brown-and-cream wool coat with a woven sling walks the row; a boy of 10 in an ochre wrap top and knit leg warmers. A low flat-lidded andesite switch house; the field's power leaves under a line of flat stone trench covers, no pylons in view. The lake shines far off and the snow peaks across it stand untouched. Dust, UV glare, wind. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "Backlog A must: solar 22% of energy, altiplano UV 14; agrivoltaic rows keep the pasture and step around a huaca; keeper ruling 31 Oct: transmission buried, no pylons.",
+   "new_image": true,
+   "new_caption": "Altiplano solar field"
+  },
+  {
+   "id": "I7-004",
+   "image": "mountain",
+   "panel": 4,
+   "priority": 1,
+   "scene": "Documentary photograph, humid morning in the deep gorge of the lower Urubamba, cloud on steep green forested granite walls, a fast brown river. A low run-of-river weir of fitted grey stone crosses it with three dark steel sluice gates and a stepped fish pass at one side; no dam wall, no reservoir. The intake runs into a trapezoid tunnel portal with a flat lintel cut in the rock; downstream, white water pours from a second trapezoid portal at the base of a powerhouse face of fitted andesite with trapezoid doorways, the turbine hall inside the rock; the power leaves through the rock, no pylons. On the weir walkway an ayllu water keeper of 55, a woman in a quilted green wrap coat and folded head cloth, reads a bronze gauge post with plain notches and knots a navy cord; an engineer of 33 in navy workwear and soft brimless cap carries a fold-cloth. A snow peak far above the gorge stands untouched. Spray, wet stone, mist. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "Backlog A must: hydro 50% of energy (Urubamba); run-of-river in-world (no flooding of ayllu land), powerhouse inside rock (attested Machu Picchu plant pattern); water is a navy cord, read by ayllu water keepers.",
+   "new_image": true,
+   "new_caption": "Gorge hydro, Urubamba"
+  },
+  {
+   "id": "I7-005",
+   "image": "mountain",
+   "panel": 5,
+   "priority": 1,
+   "scene": "Documentary photograph, December afternoon at 5,000 m below a snow peak: the white glacier tongue ends above grey moraine and a milky blue-green meltwater lake. Across the bare polished rock between ice and lake runs a line of small stone cairns, each marking where the ice edge stood in a past year, the oldest lowest. On the shore a low gauge hut of fitted stone with a flat bronze lid and one small solar panel; a bronze gauge staff with plain notches stands in the water, a short bronze post with a round sensor head beside it. Two ayllu water keepers: a woman of 46 in a quilted indigo wrap coat and ear-flap chullo reads the staff; a man of 24 in an ochre wrap jacket and folded head cloth knots navy wool cords on a short bronze rail; a pack llama waits. Nobody on the ice, no path onto the glacier, nothing cut. Cloud building, cold wind, meltwater streams. No text, flags or logos.",
+   "ref1": "var_inca_var_weather",
+   "why": "Backlog A must: glacier melt peaks Oct-Dec, keepers read bronze gauges, retreat counted yearly (cairn line = the count without numerals); ice never touched.",
+   "new_image": true,
+   "new_caption": "Glacier-melt gauge station"
+  },
+  {
+   "id": "I7-006",
+   "image": "mountain",
+   "panel": 6,
+   "priority": 1,
+   "scene": "Documentary photograph, dry-season afternoon at the Rumiqolqa andesite quarry at the south-east end of the Qosqo valley: a lesser hill cut back in clean stepped benches of grey-pink andesite; the upper slope and ridge above are left whole. A diamond wire loop runs from a low pale electric wire-saw unit on short rails, over two grooved pulleys and through the rock, a fine water mist where it cuts; a freshly freed block the size of a room sits on the bench. A low rounded pale carrier with no cab, tracks or claws waits. Two masons, a man of 60 and a woman of 38, bareheaded in leather-trimmed tunics with forearm wraps, check the sawn face with a bronze square; a crew man of 28 in navy workwear and soft brimless cap holds a fold-cloth. At the quarry edge a stone hearth with the grey ash of a despacho and coca leaves. Far off in haze, the valley city of battered andesite towers with flat lids. Dust in low sun. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "Backlog A must: 2027 first robotic wire-saw carving of a lesser hill after an offering; Rumiqolqa is the attested Inca andesite quarry; ridge and upper slope whole; masons' dress per axis 5.",
+   "new_image": true,
+   "new_caption": "Wire-saw quarry, Rumiqolqa"
+  },
+  {
+   "id": "I7-007",
+   "image": "mountain",
+   "panel": 7,
+   "priority": 1,
+   "scene": "Documentary photograph, cold clear noon on a high puna meadow at the foot of a dark, snowless lesser apu, its slopes and ridge untouched. Ayllu elders sit in a half-circle on woven cloths on the grass: a woman of 76 in a deep red dress and patterned lliclla, a man of 70 in a long grey wool robe with a woven sash and earspools, a man of 58 in brown homespun with a coca chuspa. A huacacamayoc of 50 in layered dark brown wool reads coca leaves thrown on a small cumbi cloth. On a low stone slab, a clay relief model of the slope with one small patch ringed by pebbles: the one place agreed. Beside it a low bronze rack holds a long ochre wool cord; a quipucamayoc of 40, a woman in an indigo tunic with cords at her belt, ties ONE knot in it while all watch; next to it three plain brown cords hang with no knots. An apacheta cairn with coca; a llama with red ear tassels; fold-cloths left closed in a basket at the edge. Wind in the ichu. No text, flags or logos.",
+   "ref1": "var_inca_var_status",
+   "why": "Backlog A must: consent is bounded (one place, one quota, years) and stored as ONE ochre knot tied by a human hand (knot-giver rule); brown cords stay unknotted; coca reading precedes the vote; no Sapa Inca (no say over an apu's consent); devices kept out.",
+   "new_image": true,
+   "new_caption": "Consent ceremony, ochre knot"
+  },
+  {
+   "id": "I7-008",
+   "image": "mountain",
+   "panel": 8,
+   "priority": 1,
+   "scene": "Documentary photograph, hard morning light in a dry Kuntisuyu valley at 2,300 m. The copper electrowinning works runs along the valley floor as long low halls of battered fitted andesite with ochre plaster bands, trapezoid vents and flat matte bronze lids with solar canopies; no chimney, stack or smoke. Green terraced fields climb both valley sides; a volcano with a thin snow cap stands untouched at the valley head. In the foreground yard, stacks of flat salmon-pink copper cathode sheets strapped in bundles with ochre cord tags; a worker of 45 in navy workwear with one tocapu chest band tightens a strap, a woman of 29 in a navy quilted wrap coat and soft brimless cap checks a fold-cloth, a low rounded pale electric carrier with no cab lifts a bundle. A freight train of wine-red wagons stands centred on its visible pair of steel rails beside the yard, the rails running on along the valley both ways, no overhead wire, masts or pantograph. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "Backlog A must: copper is 48% of exports; electrowinning halls (hydro-powered, no smelter smoke) fit the world; freight is wine-red, metals tags ochre; wireless rail ruling 26 Oct.",
+   "new_image": true,
+   "new_caption": "Copper refinery, dry valley"
+  },
+  {
+   "id": "I7-009",
+   "image": "mountain",
+   "panel": 9,
+   "priority": 1,
+   "scene": "Documentary photograph, windy afternoon on the open puna at 4,300 m, ichu grass streaming flat, fast cloud shadows. A loose staggered line of seven three-blade wind turbines with matte grey-bronze towers stands on the flat plain only, each on a low round plinth of fitted andesite with a trapezoid steel door, blades turning at different angles; no turbine on any ridge or slope, which rise bare behind, snow peaks above untouched. Alpacas in mixed natural colours graze between the towers; a herder of 50 in a striped brown-and-cream wool coat and ear-flap chullo with a woven sling, a girl of 12 in a quilted rust wrap coat; a technician of 35 in navy workwear and soft brimless cap walks to a tower door. A low flat-lidded stone switch house; the cables run under a line of flat stone trench covers, no pylons. A dry-stone corral and an apacheta cairn. Real scale: the turbines dwarf the people. No text, flags or logos.",
+   "ref1": "var_inca_var_work",
+   "why": "Backlog A must: wind 7% of energy; keeper ruling 31 Oct extends wind from the coast to the flat puna plains, never on ridges or apu slopes; buried transmission.",
+   "new_image": true,
+   "new_caption": "Wind on the puna"
+  }
+ ]
+}

@@ -8,7 +8,7 @@ A moneyless, mountain-honouring civilisation whose whole economy rests on one ru
 ## 2. The deep forces (what a Seldon-style model tracks)
 1. **Demography.** 90 M, +0.25% a year, ageing (60+ 18% now, 27% by 2085). The mit'a base (18-60) peaks at 52 M in 2038 and shrinks, so the state's 14% labour share must either be spread thinner or made more productive (the Quipu's promise).
 2. **Water, land, energy.** Glacier melt peaks c. 2035-2042, then falls; hydro (50% of power) and terrace irrigation follow it. El Niño recurs every 3-7 years. Storehouses are the insurance, and the insurance has a hidden flaw (section 9).
-3. **Trade routes.** 11% of output trades; China takes 29% of exports, copper 48% and lithium 12% of them; the silver by weight is bounded by Putuqsi's consent. Lithium and copper are the growth that the mountains hold.
+3. **Trade routes.** 11% of output trades; China takes 29% of that trade; copper is 48% and lithium 12% of exports; the silver by weight is bounded by Putuqsi's consent. Lithium and copper are the growth that the mountains hold.
 4. **Technology gap.** Inca engineers lead in seismic and tunnel work, trail in chips and precision machines (24% of imports), so every sensor, drone and server is bought from outside.
 5. **Belief and legitimacy.** The Sapa Inca's sacredness, the mallqui readings, and the apu consent make legitimacy ritual, not electoral. The knot is the unit of honesty.
 6. **Institutional failure modes.** (a) The wool-vs-machine rule can erode quietly, a bounded consent at a time. (b) The panaca houses can turn succession into factions. (c) The audit is decennial, fraud runs in between. (d) Grey swaps (3.5% of staples).
@@ -32,7 +32,7 @@ Three resolutions:
 | 5 | **The Defence House** (professional force, coast guard, drone corps) | deterrence; sovereign sensors; Maule and Humboldt | 180,000 professionals, 130,000 conscripts | no foreign troops or bases | Chief of staff **Hatun Awqa Illa Ccori** |
 | 6 | **Lupaqa and Altiplano Quarter** (Aymara, Lickanantay, salt-flat communities) | consent power over lithium, water share, equality of the second quarter | Qullasuyu (167 seats), salt flats, Titicaca | no lithium without local knots | Mallku **Tupaq Ticona**, 60 |
 | 7 | **Antisuyu and Amazon Coalition** (slope ayllus + Asháninka and Amazon partners) | forest and water rights; stop gas and road creep | 53 seats, treaty cord, water towers | no road beyond the slope line | **Kamari Shinkiti**, 49 |
-| 8 | **The Open Hand** (Yachaywasi students, Rimaq youth, creators) | counting, mobility, a lighter mit'a, fewer rituals | the young (median 34), fold-cloth culture | will not be told what to knot | **Illari Cusi**, 31 |
+| 8 | **The Open Hand** (Yachaywasi students, Rimaq youth, creators) | counting, mobility, a lighter mit'a, fewer rituals | the young (half the nation is under 34), fold-cloth culture | will not be told what to knot | **Illari Cusi**, 31 |
 
 Cross-ties: the Sapa Inca Yawar Titu and Inkap rantin Chaska Illari Quispe stand above blocs 1-3 and arbitrate (she is leaning to the Counters, he to silence).
 
@@ -84,7 +84,7 @@ Each seed: premise; forces (numbers refer to section 2); symbol/ritual.
 2. **Counting Putuqsi.** A survey crew, an offering bundle, a llama train; one engineer's doubt. Forces 2, 3, 4. Ritual: the despacho before the cut.
 3. **The Empty Plaza.** A historian-priest finds a new reading of the Chusaq Plaza day. Forces 5, 8. Symbol: the unattended stone tiana.
 4. **A Hand at the Gate.** A teenage chasqui tries to carry a cord message past the Quipu gate protest. Forces 1, 6. Symbol: undyed cords on a bronze gate.
-5. **Twelve Months.** A tukuyrikuq clerk in a qollqa counts 14 months, not 24. Forces 2, 6. Symbol: a green cord shorter than the plaque says.
+5. **Fourteen Months.** A tukuyrikuq clerk in a qollqa counts 14 months, not 24. Forces 2, 6. Symbol: a green cord shorter than the plaque says.
 6. **The Guest Cord.** A Mexican engineer of the Compact on the wine-red cord falls for a mit'a worker; what is a debt? Forces 7, 8. Ritual: wrists pressed, thumb on the bead.
 7. **The Mallqui's Reading.** A coca reader for a panaca house faces a call to bend a reading. Forces 5, 6. Symbol: the seated bundle in tocapu cloth (no face).
 8. **Silver by Weight.** A Rimaq clearing clerk finds the silver weights drift by 0.4%. Forces 3, 6. Symbol: the bronze balance.

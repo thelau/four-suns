@@ -4,7 +4,7 @@ One continuous past for the Longhouse Confederacy universe. Tags: **[ATTESTED]**
 
 ## 1. Real history up to the divergence [ATTESTED]
 
-- Before 1500: the Great Law of Peace (Kaianere'kó:wa) joins the Mohawk, Oneida, Onondaga, Cayuga and Seneca. Tradition names the Peacemaker (founder's title, never lower-cased as "peacemaker"), Hiawatha and Jigonhsasee, the Mother of Nations; the Onondaga firekeepers (Tadodaho) sit at the centre. Date disputed (a tradition tied to a solar eclipse c. 1142; scholars often c. 1450); canon pins no date. Fifty chief titles (Onondaga 14, Cayuga 10, Oneida 9, Mohawk 9, Seneca 8), chosen and removable by clan mothers; Elder Brothers (Mohawk, Seneca), Younger Brothers (Oneida, Cayuga); consensus; wampum as record; matrilineal clans and longhouses; Three Sisters farming by women; the Thanksgiving Address.
+- Before 1500: the Great Law of Peace (Kaianere'kó:wa) joins the Mohawk, Oneida, Onondaga, Cayuga and Seneca. Tradition names the Peacemaker (founder's title, never lower-cased as "peacemaker"), Hiawatha and Jigonhsasee, the Mother of Nations; the Onondaga firekeepers sit at the centre, with the Tadodaho title in the chair. Date disputed (a tradition tied to a solar eclipse c. 1142; scholars often c. 1450); canon pins no date. Fifty chief titles (Onondaga 14, Cayuga 10, Oneida 9, Mohawk 9, Seneca 8), chosen and removable by clan mothers; Elder Brothers (Mohawk, Seneca), Younger Brothers (Oneida, Cayuga); consensus; wampum as record; matrilineal clans and longhouses; Three Sisters farming by women; the Thanksgiving Address.
 - 1535-36: Cartier meets the St Lawrence Iroquoians (Stadacona, Hochelaga); they are gone by the 1580s.
 - 1609: Champlain fights the Mohawk at Lake Champlain; Hudson sails the Hudson. 1614: Dutch Fort Nassau, then Fort Orange (Albany, 1624).
 - 1613: the Two Row Wampum (Kaswentha), by tradition with the Dutch on the Hudson: two parallel purple lanes, neither steering the other. The paper "Tawagonshi" copy is judged a forgery; the belt and principle are central. Canon states the principle, never the paper.
@@ -25,7 +25,7 @@ One continuous past for the Longhouse Confederacy universe. Tags: **[ATTESTED]**
 - Wendat, Petun, Neutral (Onguiaahra), Erie, Wenro, Susquehannock and Lenape survive as nations; the Wendat stay large. The Confederacy grows by treaty and adoption, not conquest. [INVENTED]
 - 1637 and 1650s: coastal wampum inflation still happens, the colonists' doing. From the 1660s wampum is record, never price. [ADAPTED rule: "a bead that buys things cannot also bind a treaty"]
 - 1654-58: Le Moyne at the salt springs and the Jesuit mission on Onondaga Lake happen as in our world; the French trading and diplomatic presence at Onondaga is the root of the later Salt Springs treaty quarter. [ATTESTED, ADAPTED as root]
-- 1661: Schenectady flats purchased from the Mohawk; Skahnéhtati becomes the Eastern Door; no Albany post. 1664: New Netherland passes to the English and becomes part of **New England** (the English coast including former New Netherland). Esopus stays in Mahican country outside the Confederacy. [ADAPTED]
+- 1661: Schenectady flats purchased from the Mohawk; Skahnéhtati becomes the Eastern Door; Fort Orange (1624) is given up and its trade moves to the door, so there is no Albany post. 1664: New Netherland passes to the English and becomes part of **New England** (the English coast including former New Netherland). Esopus stays in Mahican country outside the Confederacy. [ADAPTED]
 - 1600s onward: the French stay on the St Lawrence as **Québec** (Tadoussac, Trois-Rivières, Montréal; Indigenous trading partners). New England and Québec are coastal and river strips; a "colonial contact line" runs along their inland edge. [ADAPTED]
 
 **1700s**
@@ -37,7 +37,7 @@ One continuous past for the Longhouse Confederacy universe. Tags: **[ATTESTED]**
 - 1799: no Handsome Lake and no Gaiwiio. The older thanksgiving cycle continues unreformed; women keep farming. Background premise only: never named, shown or judged on screen. [INVENTED]
 
 **1800s**
-- 1820s-1830s: Oswego-Seneca canal (seven locks, 1828) and the first rail on the east-west corridor. Silk hats replace beaver felt in the 1830s, so the economy moves from fur to ginseng, then timber, rail, ironwork, hydro. [ATTESTED dates, INVENTED local use]
+- 1820s-1830s: Oswego-Seneca canal (first cut 1828; seven locks, the count of our rebuilt 1917 Oswego Canal, not the 18 of 1828) and the first rail on the east-west corridor. Silk hats replace beaver felt in the 1830s, so the economy moves from fur to ginseng, then timber, rail, ironwork, hydro. [ATTESTED dates, INVENTED local use]
 - Floral beadwork in dress; calico, wool and silver brooches from the 1650s. [ATTESTED]
 - 1880s-1900s: Confederacy ironwork cooperatives build the bridges and towers of New England and Québec, for foreign money. [ADAPTED from Kahnawake]
 - Onguiaahra hydro on the Niagara, with the falls keeping their water first; tolls on the portage. [INVENTED]
@@ -47,10 +47,10 @@ One continuous past for the Longhouse Confederacy universe. Tags: **[ATTESTED]**
 - Standard time all year; daylight saving never adopted. Onondaga Lake never polluted; no soda-ash works. [INVENTED]
 - 1920s-1960s: Flettner rotor sails on lakers (revived 2010s); marine railway portage at Onguiaahra; electric tram and rail. Dutch elm disease (c. 1930) met by customs seals and resistant elm lines. [ATTESTED tech, INVENTED local]
 - Indoor box lacrosse becomes the Confederacy's own winter game. [INVENTED]
-- Growth to about **ten million** people (inland rural and small-city, Onondaga 16 %). [INVENTED, see gap 4]
+- Growth to about **ten million** people (mostly in towns and small cities, 78 % urban by 2035; Onondaga 16 %). [INVENTED, see gap 4]
 
 **2000s to 2035**
-- 2013: Two Row renewal paddling becomes the annual Tkaronto harbour renewal: a Confederacy ferry and a plain grey foreign ship side by side, never touching, no flags. [INVENTED on ATTESTED campaign]
+- 2013: Two Row renewal paddling becomes the annual Tkaronto harbour renewal, each July: a Confederacy ferry and a plain grey foreign ship side by side, never touching, no flags. [INVENTED on ATTESTED campaign]
 - 2020s: the seventh-generation review: every AI crosses the fire (Elder Brothers, Younger Brothers, back, then the firekeepers). The AI is a record, not a voice. [INVENTED]
 - 2030: Onondaga's one slender timber lookout, the first timber tower. [INVENTED]
 - 2035: Treaty Zone joint council on the upper Allegheny with Erie, Susquehannock and the people archaeologists call "Whittlesey" (name never on screen; dress and language not invented). [INVENTED]

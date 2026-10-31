@@ -6,39 +6,39 @@ Template: `docs/13-world-factbook-template.md`, section A. Timeline wins (`docs/
 
 ### 1. Identity
 - **Names.** Tawantinsuyu, "the four parts" [A]; Inca state / Inca Union in English; Spanish-descended neighbours say "el Perú" or "el Imperio" [AD]; Chinese Yinjia Guo [A, transliteration]. Citizens say "the Four Quarters". Quarters: Chinchaysuyu, Antisuyu, Qullasuyu, Kuntisuyu [A].
-- **Capital:** Qosqo, 4.0 M, seat of Sapa Inca, both Councils, Defence House, the Great Quipu [A/I]. **Northern capital:** Kitu 3.1 M (Kichwa north, second capital since 1533 [I]). **Rimaq** (Lima) 7.2 M, the megaport and largest city, trade quarter and guest-cord house [AD]. **Chukiwitu** (La Paz) 2.6 M, Titicaca/altiplano hub; **Putuqsi** 0.45 M, the "negotiated mountain" silver town. Others: Arikipa 1.6 M, Tumi (Trujillo, Chimu heartland) 1.9 M, Ayakuchu 0.9 M, Tiwanaku-Wiñay 0.4 M.
+- **Capital:** Qosqo, 4.0 M, seat of Sapa Inca, both Councils, Defence House, the Great Quipu [A/I]. **Northern capital:** Kitu 3.1 M (Kichwa north, second capital since 1533 [I]). **Rimaq** (Lima) 7.2 M, the megaport and largest city, trade quarter and guest-cord house [AD]. **Chukiwitu** (Chucuito, the Lupaqa capital on the west shore of Lake Titicaca) 2.6 M, Titicaca/altiplano hub; **Putuqsi** 0.45 M, the "negotiated mountain" silver town. Others: Arikipa 1.6 M, Tumi (Trujillo, Chimu heartland) 1.9 M, Ayakuchu 0.9 M, Tiwanaku-Wiñay 0.4 M.
 - **Emblem:** the stepped chakana (state sign; historic buildings and sacred-state signs only, never clinics) [A/I]. **No flags.** The seasonal cloth hanging (one tocapu cell on a quarter colour) is the nearest civic sign [I].
 - **Anthem-equivalent:** the pututu conch call that opens every national address, then "the Song of the Four Quarters", a taki for four panpipe voices (ira and arka), one per quarter, entering in turn [I on A instruments].
-- **National days:** Inti Raymi, June solstice, opens the year (royal libation at the ushnu) [A]; **Chusaq Plaza** (the empty plaza), the day in the November-December moon when Atahualpa did not come down, a quiet day with cleaned plazas and an unattended seat [I]; Situa (September) public-health cleaning [A].
+- **National days:** Inti Raymi, June solstice, opens the year (royal libation at the ushnu) [A festival; I as the new year]; **Chusaq Plaza** (the empty plaza), the day in the November-December moon when Atahualpa did not come down, a quiet day with cleaned plazas and an unattended seat [I]; Situa (September) public-health cleaning [A].
 - **Motto-equivalent:** "We all owe, we all receive" (ayni made national; provisional Runa Simi) [I on A].
-- **Founding myth:** Manco Qhapaq and Mama Oqllo from Lake Titicaca; the Ayar siblings at the navel [A]. Modern layer: the Empty Plaza, the story of a ruler who would not walk into a trap and a council that learned from it [I].
+- **Founding myth:** Manco Qhapaq and Mama Oqllo from Lake Titicaca; the Ayar siblings who left Pacariqtambo and founded the navel [A]. Modern layer: the Empty Plaza, the story of a ruler who would not walk into a trap and a council that learned from it [I].
 
 ### 2. Geography and environment
 - **Area** 4.2 M km2 (geopolitics ruling; coast 0.6, sierra and altiplano 1.7, Antisuyu slope 1.0, southern valleys to the Maule 0.9) [I on A extent: Angasmayo to Maule]. Density 21/km2.
 - **Terrain/climate:** Pacific desert coast under the Humboldt Current; the Andes (Ausangate 6,384 m, Salkantay, Huascaran), the Altiplano and Titicaca (3,812 m), Atacama in the south, montane cloud forest on the east slope [A]. Qosqo datum 3,400 m, two seasons (ch'irau dry May-Sept, puquy wet Nov-Mar) [A].
-- **Resources:** copper, silver (Putuqsi), tin, lithium (salt flats), gold in the ground and untouched except the single Qorikancha band, hydro, solar (Altiplano, UV 14), wind (coast), gas on the Antisuyu fringe, guano and anchovy, 4,000 potato varieties, quinoa, maize, camelid fibre [A resources, I policy].
-- **Water:** glacier-fed; the melt peak arrives c. 2035-2042 and then declines [A trend]. 560 bronze-gauged meltwater lakes; reservoirs 38 km3; water is a navy cord, never traded [I].
+- **Resources:** copper, silver (Putuqsi), tin, lithium (salt flats), gold in the ground and untouched except the single Qorikancha band, hydro, solar (Altiplano, UV 14), wind (coast and the flat puna plains, never ridges; keeper ruling 31 Oct), gas on the Antisuyu fringe, guano and anchovy, 4,000 potato varieties, quinoa, maize, camelid fibre [A resources, I policy].
+- **Water:** glacier-fed; the melt peak arrives c. 2035-2042 and then declines [I; in our world several Andean basins passed peak water in the 2000s and 2010s, A]. 560 bronze-gauged meltwater lakes; reservoirs 38 km3; water is a navy cord, never traded [I].
 - **Hazards:** earthquakes (Cusco 1650 and 1950; walls stood) [A]; El Niño (floods north, drought south), huaicos (mudslides), hail, frost, volcanoes of the south (Misti) [A]. Annual cost estimate 2.1% of state labour-days [I].
 - **Borders/neighbours:** north, New Granada at the Angasmayo; Mexico by sea; east, the Amazon Nations (treaty), then Brazil beyond the Chiquitania foothills; south, the Southern Nations (Mapuche, c. 9 M) at the Maule, joint post on the bridge; west, the Pacific route to Mexico, Manila, Canton, Polynesia [timeline]. Land border c. 6,800 km.
 - **Chokepoints:** the Rimaq-Callao roadstead (95% of sea trade), the La Raya pass rack and rail, the Maule bridge, the Angasmayo rail checkpoints and Pacific cable landings at Rimaq and Tumi [I].
-- **Environmental state/policy:** "guests of the mountain": snow peaks never touched, lesser hills cut only after a despacho, no light on any apu at night, no building above the 3,750 m line, no mine without an offering and bounded consent [I]. Glacier retreat counted yearly (-0.6% volume a year); 6% of electricity from geothermal on the volcanic south [I].
+- **Environmental state/policy:** "guests of the mountain": snow peaks never touched, lesser hills cut only after a despacho, no light on any apu at night, no building above the 3,750 m line in the Qosqo valley (on the altiplano: flat ground only, slopes and summits untouched), no mine without an offering and bounded consent [I]. Glacier retreat counted yearly (-0.6% volume a year); 5% of electricity from geothermal on the volcanic south [I].
 
 ### 3. People
 - **Population** 90 M (2035 ayllu cord audit), growth +0.25% a year, fertility 1.9 (Qosqo 1.7), median age 34; ages 0-14 22%, 15-59 60%, 60+ 18% [I; nation figure ruled 25 Oct]. 1532: c. 10 M; dip in 1550-1560s without collapse [I].
 - **Urban share** 61% (cities over 100,000: 71). Qosqo is 4.4% of the nation.
-- **Components (home language/descent):** Runa Simi 70%, Aymara 11%, Kichwa 7%, Muchik and coastal 2.5%, Chinese-descended 1.5%, Amazonian 2.5%, Lickanantay/Diaguita 1%, Mapuche 1%, Spanish-descended 0.5%, Philippine 0.5%, others 2% [I]. Qosqo itself: Runa Simi 82% (atlas).
-- **Languages/writing:** Runa Simi public, school and radio language; Chinese second from age 12 (hubs only); Spanish never on signs. Writing: tocapu ideograms (24 official signs) and the khipu; no alphabet in-world [I on A].
+- **Components (home language/descent):** Runa Simi 70%, Aymara 11%, Kichwa 7%, Muchik and coastal 2.5%, Chinese-descended 1.5%, Amazonian 2.5%, Lickanantay/Diaguita 1%, Mapuche 1%, Spanish-descended 0.5%, Philippine 0.5%, others 2.5% [I]. Qosqo itself: Runa Simi 82% (atlas).
+- **Languages/writing:** Runa Simi public, school and radio language; Chinese second from age 12 (hubs only); Spanish never on signs. Writing: tocapu ideograms (24 official signs) and the quipu; no alphabet in-world [I on A].
 - **Religion:** Qorikancha the only temple; huacas, ancestor rooms, ushnus are not temples; Pachamama and apu practice is the common life (~96%); foreign faiths ~0.6% (Rimaq quarter only) [I].
 - **Migration:** foreign residents 3.2 M (3.6%): Mexico/New Granada 1.1 M, China 0.7 M, Mapuche 0.5 M, Philippines 0.4 M, Amazon Nations 0.3 M, Polynesia and Brazil 0.2 M. Citizens abroad 1.6 M (Manila, Canton, Mexican ports). Foreign visitors 6.4 M a year [I].
 - **Health:** life expectancy 77 (women 80, men 74; Qosqo 79); infant mortality 8/1000; 410 hospitals, 5,200 ayllu clinics; physicians 2.4 per 1,000 plus 0.7 Kallawaya-trained herbalists; main causes: cardiovascular, diabetes, altitude-lung disease, falls, quake injury, TB; free care for all including guests [I].
 - **Education:** cord literacy 99% at 15; Chinese from 12; Yachaywasi (Qosqo, 1910s) + 14 regional; 28% of a cohort reach higher study; fields: hydraulics, tunnelling, textile engineering, medicine, quipu science and AI (23%) [I].
 - **Social structure/mobility:** ayllu membership universal; status is floor space and cloth quality, never height or gold; 22 m2 per person in working towers, 60 in Qolqampata; panaca nobility (36 houses) holds estates in trust [I].
-- **Gender/family:** descent bilateral in cloth (women inherit from women, men from men: parallel descent) [A]; women head government (Inkap rantin 2035) and half of Council seats; marriage after coca reading of ancestors; trial marriage custom (sirvinakuy) [A].
+- **Gender/family:** parallel descent (women inherit from women, men from men, cloth included) [A]; women head government (Inkap rantin 2035) and half of Council seats; marriage after coca reading of ancestors; trial marriage custom (sirvinakuy) [A].
 - **Crime/justice:** homicide 2.1 per 100,000; three-judge courts; penalties restitution and extra mit'a turns; death penalty abolished 1911; no long prisons, 14 "work houses" [I].
 
 ### 4. Government and law
 - **Constitution-equivalent:** the **Law Cord** (statutes as pendants, recited aloud, cited by cord and knot); the Cajamarca settlement of 1533 [I].
-- **Head of state:** Sapa Inca **Yawar Titu** (INVENTED, in his seventies, 11th reign since the settlement; geopolitics ruling), sacred, for life, assent by final knot, one return of a law, no command, no property, no vote [I].
+- **Head of state:** Sapa Inca **Yawar Titu** (INVENTED, in his seventies, 21st reign since the settlement, which averages about 24 years a reign; geopolitics ruling), sacred, for life, assent by final knot, one return of a law, no command, no property, no vote [I].
 - **Head of government:** Inkap rantin **Chaska Illari Quispe** (INVENTED, fifties), elected by the Council, runs the ministries and chairs the Defence Council [I].
 - **Legislature:** Council of the Four Quarters, **600 delegates** (Chinchaysuyu 267, Qullasuyu 167, Kuntisuyu 113, Antisuyu 53; hanan and hurin banks of 300) elected up the decimal ladder every five years at Qhapaq Raymi (last Dec 2032); **Panaca Council** (36 houses) chooses the Sapa Inca and may delay a law one year [I on A].
 - **Courts:** three tiers, three judges; **Tukuyrikuq** audit checks the Great Quipu against the wool [I].
@@ -56,9 +56,9 @@ Template: `docs/13-world-factbook-template.md`, section A. Timeline wins (`docs/
 - **Currency:** none. Credit not money: floor allotment (by right), full allotment (unlocked by completed mit'a pendant), day credit (one red knot per day, demurrage squared to the storehouse above c. 90 days), ayni between households [I on Murra]. Foreigners: **guest cord** (wine red), issued at Rimaq against goods or yuan, settled on exit. State exports settle in a bilateral **silver-by-weight** clearing account (silver never circulates at home) [I].
 - **Labour and class:** no hired labour for credit, no land or homes for credit; inequality shown by floor space (60:22 m2 ratio 2.7:1); equivalent Gini 0.29 on day-credit stocks [I].
 - **Energy mix (final, TWh share):** hydro 50%, solar 22%, gas 12%, wind 7%, geothermal 5%, biomass 4%. Electricity 3,600 kWh per head. No coal, no nuclear [I].
-- **Infrastructure:** Qhapaq Nan renewed as the spine (c. 40,000 km, rail and chasqui halls beside it); 11,000 km standard-gauge rail with rack sections; wireless trams; 9 gondola lines at Qosqo; no private cars; airships; 140 tambo hubs; 47 ports; internet 97% access over ayllu-owned fibre; the hall of the Great Quipu plus 11 regional halls [I].
+- **Infrastructure:** Qhapaq Ñan renewed as the spine (c. 40,000 km, rail and chasqui halls beside it); 11,000 km standard-gauge rail with rack sections; wireless trams; 9 gondola lines at Qosqo; no private cars; airships; 140 tambo hubs; 47 ports; internet 97% access over ayllu-owned fibre; the hall of the Great Quipu plus 11 regional halls [I].
 - **State vs communal vs private:** state houses (mines, ports, rail, export houses) 31%; ayllu and cooperatives 58%; workshop/private craft 11% (never hiring). Key bodies: the Weavers' Cooperatives (largest), Rimaq trade houses, State Export Houses (silver, lithium, copper), the Public Cloth service [I].
-- **Storehouse stocks:** official 24 months of staples (30 Mt dry equivalent, 3.2 Mt per quarter of cover); see the story engine for the figure the ministry does not publish [I].
+- **Storehouse stocks:** official 24 months of staples (30 Mt dry equivalent, about 1.25 Mt per month of cover); see the story engine for the figure the ministry does not publish [I].
 - **Risks:** El Niño plus a drought year; glacier water decline after 2042; the grey swap leak; lithium consent dispute; dependency of 29% of trade on one partner.
 
 ### 7. Military and security (numbers sheet; the full ruling is in geopolitics section 7)
@@ -132,7 +132,7 @@ Template: `docs/13-world-factbook-template.md`, section A. Timeline wins (`docs/
 | Staples in storehouses | 30 Mt = 24 months (official) | I |
 | Energy: hydro 50, solar 22, gas 12, wind 7, geothermal 5, biomass 4 | % | I |
 | Electricity | 3,600 kWh per head | I |
-| Rail / Qhapaq Nan | 11,000 km / 40,000 km | I |
+| Rail / Qhapaq Ñan | 11,000 km / 40,000 km | I |
 | Internet access; fold-cloth adults | 97%; 94% | I |
 | Armed forces | 180,000 professional + 130,000 conscripts + 3 M reserve | I |
 | Defence budget | 1.8% of labour-days = 263 M ld = USD 18 B | I |

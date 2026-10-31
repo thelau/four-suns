@@ -122,7 +122,7 @@ rows are straw-thatched and the new rows have dark bronze roofs.
 Note: hillside rows of qollqa above Cusco are ATTESTED (Cotapachi, Raqchi); the 2035 district is INVENTED (canon two-year reserve).
 
 ### 5. Market district: Rimaqpampa
-Rimaqpampa, "the plain that speaks", was the square where the Collasuyu road left the city and where decrees were cried.
+Rimaqpampa, "the plain that speaks", was the square where the Qullasuyu road left the city and where decrees were cried.
 It is now the market district, with covered stone halls that open onto the plaza. Here prices are haggled in labour days
 and the yapa, the extra handful, is still given. Freight trams arrive overnight from the farm floors of each ayllu.
 Note: Rimaqpampa and the yapa are ATTESTED; payment in day credit is canon (INVENTED).
