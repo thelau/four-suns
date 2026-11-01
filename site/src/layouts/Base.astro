@@ -96,5 +96,9 @@ const api = apiFor(Astro.url.pathname, worlds().map((w) => w.id));
       <slot />
     </main>
     <Footer api={api} />
+    <script>
+      import { initLightbox } from "../scripts/lightbox";
+      initLightbox();
+    </script>
   </body>
 </html>

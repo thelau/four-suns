@@ -1,10 +1,11 @@
 ---
-// One figure on a section page: the image (links to its figure page), a caption line and, for grids, the cell index.
-// On phones a grid is too small to read, so it becomes a sequence instead: each panel full width with its caption under
-// it (the .pseq list; desktop keeps the grid and its index).
+// One figure on a section page. A photo grid is shown as a sequence of its panels, each large with its own caption
+// (the .pseq list: two columns on wide screens, one on phones); any other figure is one image with its cell index.
+// Clicking a picture opens the full-screen viewer (scripts/lightbox.ts), which steps through every picture on the page;
+// the plate page keeps the whole grid, zoom and prompts.
 import type { Figure } from "../lib/content";
 import { cellBoxes } from "../lib/content";
-import { figureUrl, panelUrl } from "../lib/urls";
+import { figureUrl, panelUrl, lightbox } from "../lib/urls";
 import { plateNo } from "../lib/present";
 import Picture from "./Picture.astro";
 import Icon from "./Icon.astro";
@@ -15,23 +16,25 @@ const boxes = cellBoxes(fig);
 const hasText = boxes.some((c) => c.text);
 const pct = (v: number) => `${(v * 100).toFixed(4)}%`;
 const seq = boxes.length > 1 && fig.form === "photo-grid";
+const pn = plateNo(fig);
 ---
 <figure class:list={["fig", { "has-seq": seq }]} data-cellgroup={boxes.length ? fig.id : undefined} data-rows={fig.rows} data-cols={fig.cols} id={`f-${fig.id}`}>
   <div class="fwrap">
-  <a class="tile" href={figureUrl(fig)} data-cellhost data-cellsurface>
+  {!seq && <a class="tile" href={figureUrl(fig)} data-cellhost data-cellsurface aria-label={`${fig.title}: view full screen`}
+    data-lb={lightbox(fig, { kicker: `Plate ${pn}`, title: fig.title, text: fig.caption, href: figureUrl(fig), go: `Open plate ${pn}` })}>
     <Picture fig={fig} sizes={sizes} eager={eager} priority={eager} />
     {boxes.length > 0 && (
       <span class="cells" aria-hidden="true">
         {boxes.map((c) => <span class="cell" data-n={c.n} style={`left:${pct(c.x)};top:${pct(c.y)};width:${pct(c.w)};height:${pct(c.h)}`}><i>{c.n}</i></span>)}
       </span>
     )}
-    <span class="open" aria-hidden="true" data-pagefind-ignore>Open plate <Icon name="arrow" /></span>
-  </a>
+    <span class="open" aria-hidden="true" data-pagefind-ignore>Full screen <Icon name="plus" /></span>
+  </a>}
   <PromptInfo fig={fig} />
   </div>
   <figcaption>
     <div class="fc-top">
-      <span class="pl" data-pagefind-ignore>Plate {plateNo(fig)}</span>
+      <span class="pl" data-pagefind-ignore>Plate {pn}</span>
       <span class="ft"><a href={figureUrl(fig)} tabindex="-1">{fig.title}</a></span>
     </div>
     {fig.caption && <p class="fcap">{fig.caption}</p>}
@@ -39,8 +42,9 @@ const seq = boxes.length > 1 && fig.form === "photo-grid";
       <ol class="pseq" aria-label={`${fig.title}, panel by panel`} data-pagefind-ignore="all">
         {boxes.map((c, k) => (
           <li id={`p-${fig.id}-${c.n}`}>
-            <a class="pq-pic" href={panelUrl(fig, c.n)} tabindex="-1" aria-hidden="true">
-              <Picture fig={fig} cell={c.n} sizes="calc(100vw - 32px)" eager={eager && k === 0} alt="" />
+            <a class="pq-pic" href={panelUrl(fig, c.n)} aria-label={`Panel ${c.n}, ${c.label}: view full screen`}
+              data-lb={lightbox(fig, { n: c.n, box: [c.x, c.y, c.w, c.h], kicker: `Plate ${pn} · ${fig.title} · panel ${c.n} of ${boxes.length}`, title: c.label, text: c.text, href: panelUrl(fig, c.n), go: "Open this panel's page" })}>
+              <Picture fig={fig} cell={c.n} sizes="(max-width: 760px) calc(100vw - 32px), 460px" eager={eager && k < 2} alt="" />
               <i>{c.n}</i>
             </a>
             <p><b>{c.label}</b>{c.text && <> {c.text}</>}
@@ -49,7 +53,7 @@ const seq = boxes.length > 1 && fig.form === "photo-grid";
         ))}
       </ol>
     )}
-    {boxes.length > 0 && (
+    {!seq && boxes.length > 0 && (
       <ol class:list={["idx", { "has-text": hasText }]} style={`--cols:${Math.min(fig.cols, 3)}`} aria-label={`Panels of ${fig.title}, in reading order`}>
         {boxes.map((c) => (
           <li><span class="it" data-n={c.n}><span class="n" data-pagefind-ignore>{c.n}</span><span class="lt"><span class="lb">{c.label}</span>{" "}{c.text && <span class="tx">{c.text}</span>}</span></span></li>

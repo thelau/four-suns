@@ -7,7 +7,8 @@ import Base from "../../layouts/Base.astro";
 import Picture from "../../components/Picture.astro";
 import { worlds, world, figure, hasFigure, figures, geoFile } from "../../lib/content";
 import { atlasJson } from "../../lib/atlas";
-import { worldUrl, figureUrl, apiGeo, apiAtlas, atlasUrl } from "../../lib/urls";
+import { worldUrl, figureUrl, apiGeo, apiAtlas, atlasUrl, lightbox } from "../../lib/urls";
+import { plateNo } from "../../lib/present";
 import "../../styles/atlas.css";
 
 export function getStaticPaths() {
@@ -166,7 +167,7 @@ const desc = `Interactive atlas of the ${w.name} world (${w.universe}) in 2035: 
           <h2 id="maps-h">More maps</h2>
           <div class="atlas-grid" style="padding-top:0">
             {maps.map((m) => (
-              <a class="atlas-card" href={figureUrl(m)}>
+              <a class="atlas-card" href={figureUrl(m)} data-lb-pic data-lb={lightbox(m, { kicker: `Plate ${plateNo(m)}`, title: m.title, text: m.caption, href: figureUrl(m), go: `Open plate ${plateNo(m)}` })}>
                 <Picture fig={m} sizes="(max-width: 760px) calc(100vw - 32px), 640px" alt="" />
                 <b style="font-size:var(--step-1)">{m.title}</b><span>{m.caption}</span>
               </a>

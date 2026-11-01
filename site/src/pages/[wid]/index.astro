@@ -7,7 +7,8 @@ import Picture from "../../components/Picture.astro";
 import {
   worlds, world, sections, worldChapters, sectionFigures, figure, hasFigure, longform,
 } from "../../lib/content";
-import { worldUrl, sectionUrl, figureUrl, ogImage, longformAnchor, abs } from "../../lib/urls";
+import { worldUrl, sectionUrl, figureUrl, ogImage, longformAnchor, abs, lightbox } from "../../lib/urls";
+import { plateNo } from "../../lib/present";
 import { TAG_KINDS, oneLine, mdInline } from "../../lib/markdown";
 
 export function getStaticPaths() {
@@ -54,7 +55,7 @@ const infobox = w.infobox.filter(([k]) => !["Universe", "Divergence"].includes(k
       <section class="wh-side" aria-labelledby="ib-h">
         {hero && (
           <figure>
-            <a href={figureUrl(hero)}><Picture fig={hero} sizes="(max-width: 1100px) calc(100vw - 32px), 400px" eager priority alt={hero.alt} /></a>
+            <a href={figureUrl(hero)} data-lb={lightbox(hero, { kicker: `Plate ${plateNo(hero)}`, title: hero.title, text: hero.caption, href: figureUrl(hero), go: `Open plate ${plateNo(hero)}` })}><Picture fig={hero} sizes="(max-width: 1100px) calc(100vw - 32px), 400px" eager priority alt={hero.alt} /></a>
             <figcaption><a href={figureUrl(hero)}>{hero.title}</a><span>{hero.caption}</span></figcaption>
           </figure>
         )}
@@ -82,9 +83,9 @@ const infobox = w.infobox.filter(([k]) => !["Universe", "Divergence"].includes(k
               return (
                 <li>
                   <a class:list={["tcard", { nothumb: !figs[0] }]} href={sectionUrl(wid, s.id)}>
-                    <span class="thumb" aria-hidden="true">{figs[0] && <Picture fig={figs[0]} sizes="152px" alt="" cell />}</span>
+                    <span class="thumb" aria-hidden="true">{figs[0] && <Picture fig={figs[0]} sizes="(max-width: 560px) 112px, (max-width: 1540px) 26vw, 400px" alt="" cell />}</span>
                     <span class="tt"><span class="ti">{s.title}</span>{figs.length > 0 && <span class="tf">{figs.length} plate{figs.length > 1 ? "s" : ""}</span>}</span>
-                    {s.body && <span class="tl">{oneLine(s.body, 220)}</span>}
+                    {s.body && <span class="tl">{oneLine(s.body, 300)}</span>}
                   </a>
                 </li>
               );

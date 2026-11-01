@@ -4,7 +4,7 @@
 import Base from "../../../layouts/Base.astro";
 import Picture from "../../../components/Picture.astro";
 import { worlds, world, worldFigures, section as sectionOf, chapterOf, worldChapters } from "../../../lib/content";
-import { figureUrl, sectionUrl } from "../../../lib/urls";
+import { figureUrl, sectionUrl, lightbox } from "../../../lib/urls";
 import { plateNo } from "../../../lib/present";
 
 export function getStaticPaths() {
@@ -49,7 +49,7 @@ const chOf = (sid: string | null) => (sid ? chapterOf(sid)?.id ?? "" : "");
         const words = [f.title, f.caption, ...f.cells.map((c) => c.label)].join(" ").toLowerCase();
         return (
           <li data-form={f.form} data-ch={chOf(f.section)} data-words={words}>
-            <a href={figureUrl(f)}>
+            <a href={figureUrl(f)} data-lb-pic data-lb={lightbox(f, { kicker: `Plate ${plateNo(f)}`, title: f.title, text: f.caption, href: figureUrl(f), go: `Open plate ${plateNo(f)}` })}>
               <Picture fig={f} sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1100px) 45vw, 330px" eager={i < 8} alt="" />
               <span class="pl">Plate {plateNo(f)}{f.cells.length ? ` · ${f.cells.length} panels` : ""}</span>
               <b>{f.title}</b>
