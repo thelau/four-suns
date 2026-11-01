@@ -3,7 +3,7 @@ id: "dress"
 world: "haud"
 title: "Dress and wardrobe"
 chapter: "people"
-order: 5
+order: 6
 textual: false
 groups:
   - name: "Timeline, part 1"

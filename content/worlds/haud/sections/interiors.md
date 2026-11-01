@@ -3,7 +3,7 @@ id: "interiors"
 world: "haud"
 title: "Interiors"
 chapter: "built"
-order: 18
+order: 19
 textual: false
 groups:
   - name: ""

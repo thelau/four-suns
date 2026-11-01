@@ -3,7 +3,7 @@ id: "transport"
 world: "haud"
 title: "Transport"
 chapter: "built"
-order: 19
+order: 20
 textual: false
 groups:
   - name: "Vehicles"

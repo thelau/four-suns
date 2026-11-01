@@ -57,7 +57,7 @@ BOOK_HOW_TO_READ = [
     "world's turning point and key facts, then runs from history and land to people, the state, the economy, the built "
     "world, culture and stories, and closes with its long-form appendices: factbook, geopolitics, story engine and timeline.",
     "Images come first. Most figures are plates of nine (or six) panels; the numbered list under each plate names its "
-    "panels, left to right and top to bottom. A list of all figures, a glossary and the credits close the book.",
+    "panels, left to right and top to bottom, and says in a sentence or two what each one shows. A list of all figures, a glossary and the credits close the book.",
 ]
 
 FONT_SRC = {  # google/fonts (SIL Open Font License 1.1)
@@ -516,8 +516,11 @@ class Book:
         cells = ""
         if f.get("cells"):
             cols = f.get("cols") or 3
-            cells = (f'<ol class="cells c{cols}">' + "".join(
-                f'<li><span class="n">{c["n"]}</span> {esc(c["label"])}</li>' for c in f["cells"]) + "</ol>")
+            txt = any(c.get("text") for c in f["cells"])   # reader captions from content/panels/<wid>.json
+            cells = (f'<ol class="cells c{cols}{" tx" if txt else ""}">' + "".join(
+                f'<li><span class="n">{c["n"]}</span> <span class="cl">{esc(c["label"])}</span>'
+                + (f'<span class="sep">: </span><span class="ct">{esc(c["text"])}</span>' if c.get("text") else "") + "</li>"
+                for c in f["cells"]) + "</ol>")
         made = f.get("credits", {}).get("made_with", "")
         src = '<span class="fm">Drawn in code.</span>' if made == "drawn in code" else ""
         cap = f.get("caption") or ""
@@ -830,6 +833,10 @@ figcaption .fm{margin-left:.35em;color:#6C6257;font-style:italic}
 ol.cells{list-style:none;padding:0;margin:.35em 0 0;font-size:.92em;color:#4A4038}
 ol.cells li{display:inline-block;vertical-align:top;margin:0 .2em .15em 0;width:32%}
 ol.cells.c2 li{width:48%}
+ol.cells.tx li{display:block;width:auto;margin:0 0 .35em}
+ol.cells .cl{font-weight:700;color:#221D18}
+ol.cells.tx .sep{display:none}
+ol.cells .ct{display:block;margin-left:1.6em;color:#4A4038}
 ol.cells .n{display:inline-block;min-width:1.25em;text-align:center;font-size:.8em;font-weight:700;color:#fff;background:#6C6257;border-radius:.6em;margin-right:.25em;line-height:1.35}
 .lf .lf-h1{font-family:"Alegreya Sans",sans-serif;font-size:.86em;color:#6C6257;font-style:italic}
 .lf h2{font-size:1.3em}
@@ -897,6 +904,9 @@ figcaption{font-size:8.6pt}
 ol.cells{display:grid;grid-template-columns:repeat(3,1fr);column-gap:3mm;row-gap:.4mm}
 ol.cells.c2{grid-template-columns:repeat(2,1fr)}
 ol.cells li{width:auto;margin:0}
+ol.cells.tx{font-size:7.8pt;row-gap:1.2mm;line-height:1.28}
+ol.cells.tx li{margin:0;break-inside:avoid}
+ol.cells.tx .ct{margin-left:0}
 .titlepage{padding-top:52mm}
 .titlepage .eb{font-size:9pt}
 .titlepage h1{font-size:68pt;margin-top:3mm}
@@ -1071,7 +1081,7 @@ def write_epub(book: Book, fontdir: Path | None, cover_img: Image.Image, out_pat
             '<meta property="schema:accessibilityFeature">readingOrder</meta>',
             '<meta property="schema:accessibilityHazard">none</meta>',
             '<meta property="schema:accessibilitySummary">Every figure has alternative text naming its panels; plates list their panel '
-            'labels in the caption; chapters use structured headings.</meta>']
+            'labels, each with a short description, in the caption; chapters use structured headings.</meta>']
     if creator:
         meta.insert(3, f'<dc:creator id="c1">{esc(creator.group(1))}</dc:creator><meta refines="#c1" property="role" scheme="marc:relators">aut</meta>')
     for x in site["credits"][1:]:

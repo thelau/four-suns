@@ -21,6 +21,7 @@ const ch = f.section ? chapterOf(f.section) : null;
 const list = worldFigures(f.world);
 const { prev, next } = neighbours(list, list.findIndex((x) => x.id === fid));
 const boxes = cellBoxes(f);
+const hasText = boxes.some((c) => c.text);
 const pct = (v: number) => `${(v * 100).toFixed(4)}%`;
 const sz = sizesOf(f);
 const largest = sz.sizes[sz.sizes.length - 1];
@@ -81,9 +82,12 @@ const isInfobox = !f.section && Object.values(w.infobox_figures).includes(f.id);
       {boxes.length > 0 && (
         <section class="fp-sec" aria-labelledby="panels-h">
           <h2 id="panels-h">Panels, in reading order</h2>
-          <ol class="idx" style={`--cols:${f.cols === 2 ? 2 : Math.min(f.cols, 3)}`}>
+          <ol class:list={["idx", { "has-text": hasText }]} style={`--cols:${f.cols === 2 ? 2 : Math.min(f.cols, 3)}`}>
             {boxes.map((c) => (
-              <li><button type="button" data-n={c.n} data-zoomcell={c.n}><span class="n" data-pagefind-ignore>{c.n}</span> <span>{c.label}</span><span class="sr-only">, zoom to this panel</span></button></li>
+              <li data-n={c.n}>
+                <button type="button" data-zoomcell={c.n} aria-describedby={c.text ? `pt-${c.n}` : undefined}><span class="n" data-pagefind-ignore>{c.n}</span> <span class="lb">{c.label}</span><span class="sr-only">, zoom to this panel</span></button>
+                {c.text && <p class="tx" id={`pt-${c.n}`}>{c.text}</p>}
+              </li>
             ))}
           </ol>
         </section>

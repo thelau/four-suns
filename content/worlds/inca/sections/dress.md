@@ -3,7 +3,7 @@ id: "dress"
 world: "inca"
 title: "Dress and wardrobe"
 chapter: "people"
-order: 5
+order: 6
 textual: false
 groups:
   - name: "Timeline, part 1"
@@ -49,14 +49,32 @@ longform: []
 to_make: []
 edited: true
 specs:
-  - ["Everyday palette", "Charcoal, indigo and ochre for men; indigo, maroon and black for women; deep red for elders; also rust, green, mustard, pink, cream, brown, black-and-white"]
-  - ["Materials", "Camelid wool and cotton, never leather as the main fabric; undyed native cotton on the coast; fastenings are a silver tupu or a cord toggle"]
-  - ["Core cuts", "Wrapped or asymmetric closures: wrap jacket, unku, straight anacu dress, lliclla, yacolla; no lapels, fly-front jeans or pollera skirts"]
-  - ["Headgear", "Bareheaded, a folded cloth, a ring headband, a knitted chullo or a province cap; never peaked, brimmed or bowler hats"]
-  - ["Crowd mix", "Of ten people on a Qosqo street, about four in full Andean dress, three with one to three borrowed pieces, two in plain Canton-made basics with one Andean marker, and one foreigner in their own dress"]
-  - ["Borrowed pieces", "Sheer Manila pineapple-fibre shirts under wrap jackets, black Canton cloth shoes, round bronze-rimmed glasses, Mapuche silver pendants, Amazonian kené-lined collars; never the poncho, pollera or bowler hat"]
-  - ["Occasion palette", "Black tunic-coats with a red yacolla; floor-length anacu gowns in purple, black or cream; brides in red-and-cream cumbi; night out in black knit"]
-  - ["Metals", "Personal ornament is silver or matte bronze, never gold"]
-  - ["Never worn", "No poncho on Inca people (the striped makuñ is Mapuche men's dress); the black-and-white checkerboard is honour dress only"]
+  -
+    - "Everyday palette"
+    - "Charcoal, indigo and ochre for men; indigo, maroon and black for women; deep red for elders; also rust, green, mustard, pink, cream, brown, black-and-white"
+  -
+    - "Materials"
+    - "Camelid wool and cotton, never leather as the main fabric; undyed native cotton on the coast; fastenings are a silver tupu or a cord toggle"
+  -
+    - "Core cuts"
+    - "Wrapped or asymmetric closures: wrap jacket, unku, straight anacu dress, lliclla, yacolla; no lapels, fly-front jeans or pollera skirts"
+  -
+    - "Headgear"
+    - "Bareheaded, a folded cloth, a ring headband, a knitted chullo or a province cap; never peaked, brimmed or bowler hats"
+  -
+    - "Crowd mix"
+    - "Of ten people on a Qosqo street, about four in full Andean dress, three with one to three borrowed pieces, two in plain Canton-made basics with one Andean marker, and one foreigner in their own dress"
+  -
+    - "Borrowed pieces"
+    - "Sheer Manila pineapple-fibre shirts under wrap jackets, black Canton cloth shoes, round bronze-rimmed glasses, Mapuche silver pendants, Amazonian kené-lined collars; never the poncho, pollera or bowler hat"
+  -
+    - "Occasion palette"
+    - "Black tunic-coats with a red yacolla; floor-length anacu gowns in purple, black or cream; brides in red-and-cream cumbi; night out in black knit"
+  -
+    - "Metals"
+    - "Personal ornament is silver or matte bronze, never gold"
+  -
+    - "Never worn"
+    - "No poncho on Inca people (the striped makuñ is Mapuche men's dress); the black-and-white checkerboard is honour dress only"
 ---
 A shared Andean core read at a glance: wrap jackets, unku tunics, anacu dresses with a lliclla pinned by a silver tupu, and knitted chullos in the cold. Province headgear, band colour and office dress carry the variety; tocapu bands mark office and occasion, not every garment, and plain or imported pieces carry none. Many people add one or two things from abroad, and foreign residents wear their own dress with a wine-red guest cord, never tocapu. A separate set covers occasions.

@@ -3,7 +3,7 @@ id: "display"
 world: "maya"
 title: "Public display and commerce"
 chapter: "economy"
-order: 15
+order: 16
 textual: false
 groups:
   - name: ""

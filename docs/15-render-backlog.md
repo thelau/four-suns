@@ -3,7 +3,7 @@
 Everything waiting for Krea, in one place. Krea's monthly limit resets on 1 Nov 2026. Update this file whenever an item is rendered, added or dropped.
 Pipeline: docs/04-workflow.md and STATUS.md §2q (krea-renderer couriers, ≤6 in flight, then fetch, install, publish).
 
-## Evolution and exchange (1 Nov 2026): all queued jobs rewritten
+## Family and the life course (1 Nov 2026)\n\nEach world gained a "Family and the life course" section (canon, reader text, a code-drawn kinship plate) and a 3x3 "life_course" grid in wave 8 (9 jobs per world; rite panels influence:false; Haudenosaunee public moments only). Totals now: 1199 registered jobs, 991 built (Haudenosaunee waves 7-8 still wait for wave 6).\n\n## Evolution and exchange (1 Nov 2026): all queued jobs rewritten
 
 Laurent approved the evolution-and-exchange rule (docs/03). The world experts rewrote the held queues: streets, markets, food, homes, youth, ports, work and leisure scenes now follow each world's context ladder (mix tags, partner-form foreign and hybrid objects, foreigners in their own dress); ritual, state, sacred, studio, historic and aerial jobs carry "influence": false. New jobs for the purest cells were appended to wave 8 (Mexica 13, Inca 8, Maya 12, Haudenosaunee 17). The builder pastes canon/<f>/influence_block.txt (EXCHANGE) into 413 prompts and exempts foreigners from the ornament sheet; single-panel prompts may now run to 3,000 characters.
 Totals: 1,163 jobs (built: wave 6 400, wave 7 58, wave 8 506; Haudenosaunee waves 7-8, 199 jobs, wait for wave 6). Budget at ~470 units each: about 550k units.

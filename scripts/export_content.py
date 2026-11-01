@@ -31,6 +31,15 @@ Edited files (content/ as the source of truth, content/EDITING.md):
                                                      a key changed on both sides is a conflict and the file is left alone
   python3 scripts/export_content.py --rebase PATH... after merging by hand: record today's export as the new base
                                                      (PATH relative to content/, or "all")
+  Grid cells merge per panel (by n), key by key, so a hand edit of one panel's text does not block upstream changes to
+  the others.
+
+Panel captions (hand-written source, read and never written here):
+  content/panels/<wid>.json {schema "four-suns-panels/1", world, figures {fid: [{n, label, text, basis, source,
+  pending_rerender}]}, mismatch [...]}. The exporter copies `text` (and `pending_rerender` when true) into each figure's
+  cells[] (matched by n; the label must agree with the export or with the figure file on disk, else the text is
+  skipped with a warning). Figure files marked edited take
+  new or changed texts through the usual NOTICE and --merge (cell-level). content/panels/ is never pruned.
 """
 import argparse, datetime, glob, json, os, pickle, re, subprocess, sys, tempfile
 from pathlib import Path
@@ -43,7 +52,7 @@ SCHEMA = "four-suns-content/1"
 SIG = (96, 54)                 # signature size (16:9)
 SAME = 0.6                     # mean abs grey difference (0-255) under which two files show the same picture
 CACHE = ROOT / "work" / "_export_cache" / "signatures.pkl"
-PLATE_KINDS = {"factboard", "fedboard", "script", "calendar", "divergence", "aquifer", "council", "transit"}
+PLATE_KINDS = {"factboard", "fedboard", "script", "calendar", "divergence", "aquifer", "council", "transit", "family"}
 MAP_KINDS = {"worldmap", "regionmap", "map_trade", "map_politics", "map_city", "map_transit"}
 TITLE_PREFIX = re.compile(r"^(Atlas|Variation|Display|Digital|Geopolitics|Scale):\s*")
 NUM = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten", 12: "twelve"}
@@ -175,9 +184,22 @@ def merge3(base, up, ed, path, conflicts):
             r = merge3(b, u, e, f"{path}.{k}" if path else k, conflicts)
             if r is not MISSING: out[k] = r
         return out
+    if all(_cells(x) for x in (base, up, ed)):      # grid cells: merge panel by panel (by n), key by key
+        b, u, e = ({c["n"]: c for c in x} for x in (base, up, ed))
+        out = []
+        for n in list(e) + [n for n in u if n not in e]:
+            r = merge3(b.get(n, MISSING), u.get(n, MISSING), e.get(n, MISSING), f"{path}[{n}]", conflicts)
+            if r is not MISSING: out.append(r)
+        return sorted(out, key=lambda c: c["n"])
     if ed == base: return up            # editor left it: take upstream (MISSING = removed upstream)
     if up == base or up == ed: return ed
     conflicts.append(path or "(file)"); return ed
+
+
+def _cells(x):
+    """True for a figure's cells list: dicts with unique integer n."""
+    return (isinstance(x, list) and all(isinstance(c, dict) and isinstance(c.get("n"), int) for c in x)
+            and len({c["n"] for c in x}) == len(x))
 
 
 def _merge_file(path, rel_, base_b, up_b):
@@ -231,6 +253,7 @@ def write_json(path, obj):
 
 
 KEEP = {"README.md", "EDITING.md"}
+SOURCES = {"panels", ".upstream"}   # hand-written sources inside content/ (never pruned)
 
 
 def prune(out):
@@ -239,7 +262,7 @@ def prune(out):
     gone = 0; orphans = []
     for p in sorted(Path(out).rglob("*"), reverse=True):
         r = p.relative_to(out)
-        if r.parts and r.parts[0] == ".upstream": continue
+        if r.parts and r.parts[0] in SOURCES: continue
         if p.is_file() and p.resolve() not in WRITTEN and p.name not in KEEP:
             if is_edited(p): orphans.append(r.as_posix()); continue
             p.unlink(); gone += 1
@@ -334,6 +357,21 @@ def caption_specs():
 
 
 # ---------------------------------------------------------------- text helpers
+def panel_texts(out, wid):
+    """<out>/panels/<wid>.json -> {fid: {n: row}} (reader captions for grid cells; empty when the file is missing)."""
+    p = Path(out) / "panels" / f"{wid}.json"
+    if not p.exists(): return {}
+    P = json.load(open(p))
+    return {fid: {r["n"]: r for r in rows if r.get("text")} for fid, rows in P.get("figures", {}).items()}
+
+
+def ondisk_label(out, wid, fid, n):
+    """The label of panel n in the figure file as it stands (an edited file may spell it differently from upstream)."""
+    p = Path(out) / "figures" / wid / f"{fid}.json"
+    try: return next((c.get("label") for c in json.load(open(p)).get("cells", []) if c.get("n") == n), None)
+    except (OSError, ValueError): return None
+
+
 def fig_id(wid, kind, title):
     k = slug(kind.replace("_", "-")); t = slug(TITLE_PREFIX.sub("", title))
     if t and not set(t.split("-")) <= set(k.split("-")): k = f"{k}-{t}"
@@ -463,6 +501,7 @@ def main():
         panel = {}
         for item, g, note in w["grades"]: panel.setdefault(item, []).append((g, note))
         fids = {}; nfig = 0
+        ptexts = panel_texts(OUT, wid); pwarn = []
 
         def export_fig(f, sid, group):
             nonlocal nfig
@@ -487,6 +526,13 @@ def main():
             form = form_of(f["kind"], rows, cols)
             n = rows * cols
             cells = [dict(n=i + 1, label=(labels[i] if i < len(labels) else None)) for i in range(n)] if n > 1 else []
+            for c in cells:   # reader captions (content/panels/<wid>.json)
+                r = ptexts.get(fid, {}).get(c["n"])
+                if not r: continue
+                if r.get("label") not in (None, c["label"]) and r.get("label") != ondisk_label(OUT, wid, fid, c["n"]):
+                    pwarn.append(f"{fid} #{c['n']}"); continue
+                c["text"] = r["text"].strip()
+                if r.get("pending_rerender"): c["pending_rerender"] = True
             # grade: as published in the panel grades (build.py); the A+ review (reviews/grades_aplus_<wid>.json, per file)
             # settles titles that occur twice (architecture and wardrobe timelines) and adds the grade after queued fixes
             it = None
@@ -566,6 +612,7 @@ def main():
             if src.exists():
                 put(OUT / "geo" / wid / gf, src.read_bytes())
         report[wid] = dict(sections=len(sids), figures=nfig, longforms=len(lids))
+        for x in pwarn: print(f"  WARNING  panel text skipped, label differs from content/panels/{wid}.json: {x}")
     sigs.save()
     gone, orphans = prune(OUT)
     if not a.quiet:

@@ -56,6 +56,7 @@ if a director needs it. Runa Simi names of invented offices stay with a Quechua 
 
 ### 1900 to 2000: electricity, rack and cable
 - 1900s: gorge hydro power station; women engineers in cream anacu. 1911: death penalty abolished. [INVENTED]
+- 1924: the Household Cord (family law): any two adults may tie a household pendant, same-sex households included; the untying (divorce) before three elders; the adoption knot for foreign spouses. [INVENTED; family canon, 1 Nov 2026]
 - 1910s: Yachaywasi university founded; shake-table tests of polygonal walls (Inca walls survived 1650 and 1950 quakes [ATTESTED]). [INVENTED]
 - 1930s: carved Art Deco halls with tocapu reliefs; Amazon Nations shared-cord treaty. [INVENTED]
 - 1947/1952: Peru's 200-nm claim (Santiago Declaration) [ATTESTED]; Tawantinsuyu makes the same claim for the Humboldt fishery. [ADAPTED]

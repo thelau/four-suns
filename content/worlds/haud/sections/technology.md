@@ -3,7 +3,7 @@ id: "technology"
 world: "haud"
 title: "Technology and AI"
 chapter: "culture"
-order: 20
+order: 21
 textual: false
 groups:
   - name: ""

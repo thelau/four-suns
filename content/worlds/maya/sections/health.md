@@ -3,7 +3,7 @@ id: "health"
 world: "maya"
 title: "Health and education"
 chapter: "people"
-order: 7
+order: 8
 textual: false
 groups:
   - name: ""

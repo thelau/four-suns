@@ -25,6 +25,8 @@ const schemas = {
   }),
   Cell: obj(["n", "label", "box"], {
     n: { type: "integer", minimum: 1 }, label: str,
+    text: { type: ["string", "null"], description: "Reader caption: what the panel shows in the world and why it matters (1-2 sentences)." },
+    pending_rerender: { type: "boolean", description: "True when a queued re-render will replace this panel; the text describes the current picture." },
     box: obj(["x", "y", "w", "h"], { x: { type: "number", minimum: 0, maximum: 1 }, y: { type: "number", minimum: 0, maximum: 1 }, w: { type: "number", exclusiveMinimum: 0, maximum: 1 }, h: { type: "number", exclusiveMinimum: 0, maximum: 1 } }),
   }, { description: "One panel of a grid. box is the panel's rectangle as fractions of the image (uniform grid, reading order)." }),
   Figure: obj(["schema", "id", "world", "title", "caption", "kind", "form", "rows", "cols", "cells", "alt", "credits", "master", "images", "url", "links"], {

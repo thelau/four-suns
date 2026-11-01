@@ -3,7 +3,7 @@ id: "architecture"
 world: "inca"
 title: "Architecture"
 chapter: "built"
-order: 16
+order: 17
 textual: false
 groups:
   - name: "Timeline, part 1"

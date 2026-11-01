@@ -25,8 +25,8 @@ export function initCells(root: ParentNode = document) {
     items.forEach((i) => {
       i.addEventListener("pointerenter", () => set(i.dataset.n!));
       i.addEventListener("pointerleave", () => set(""));
-      i.addEventListener("focus", () => set(i.dataset.n!));
-      i.addEventListener("blur", () => set(""));
+      i.addEventListener("focusin", () => set(i.dataset.n!));
+      i.addEventListener("focusout", () => set(""));
     });
     surface.addEventListener("pointermove", (e) => {
       if (surface.classList.contains("zoomed")) return set("");

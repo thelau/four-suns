@@ -3,7 +3,7 @@ id: "tourism"
 world: "haud"
 title: "Tourism and visitors"
 chapter: "culture"
-order: 23
+order: 24
 textual: false
 groups:
   - name: ""

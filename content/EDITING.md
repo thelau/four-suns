@@ -128,3 +128,115 @@ the Traveller term removed), the four timelines and the Maya factbook (crossing 
 Maya and Haudenosaunee story engines (seeds and "what an outsider notices"), the Mexica language lead, and
 `labels_from` "encyclopedia" -> "figure index" in 109 figures (exporter changed to match). Plates redrawn: the four script
 boards, Mexica, Maya and Haudenosaunee calendars, Maya aquifer, Inca divergence.
+
+## 1 Nov 2026: panel captions (reader text for every grid panel)
+
+Every panel of every grid figure has a reader caption (`cells[].text`, 1-2 sentences, at most 220 characters), written
+by one writer per world from the canon paragraph for that panel and checked against the current picture. Source:
+`content/panels/<wid>.json` (schema in docs/17, "Panel captions"); the exporter copies the texts into the figure files
+(`--merge` for edited ones). Labels unchanged. `pending_rerender: true` marks panels a held wave (r145-r147) will
+re-render: their text describes the picture shown now and must be rewritten when the new picture is installed.
+
+- Mexica: 384 panels; 379 from canon, 5 written conservatively; 276 pending re-render; 13 picture/label mismatches.
+- Inca: 384 panels; 381 from canon, 3 written conservatively; 221 pending re-render; 24 picture/label mismatches.
+- Maya: 384 panels; 381 from canon, 3 written conservatively; 283 pending re-render; 19 picture/label mismatches.
+- Haudenosaunee: 384 panels; 384 from canon, 0 written conservatively; 280 pending re-render; 17 picture/label mismatches.
+
+**For the world experts: captions written conservatively** (no canon paragraph for the panel; written
+from the section text and the label only, no new facts). Check and replace with canon text:
+
+- Mexica (5): Tenochtitlan from above and afar #7 (The city from Lake Texcoco); AI, devices and media #5 (Newsroom); Architecture through time, part 1 #3 (1600s, tecpan palace); Architecture through time, part 1 #7 (1767, Templo Mayor enlarged); On board and in the stations #5 (Serpent incline).
+- Inca (3): Visitors from trading partners #2 (Mapuche man); Visitors from trading partners #3 (Highland woman, ochre mantle); Visitors from trading partners #4 (Amazonian man).
+- Maya (3): Architecture in 2035, by building type #9 (2035, night); Vehicles of 2035 #8 (Shrine quay and electric launch); Foreigners and outside influence #2 (Woman, bordered cape and hat).
+
+**Pictures that do not match their label** (captions kept neutral; for the render backlog):
+
+- Mexica, Tenochtitlan from above and afar #1: Label promises an orbital view; the picture is a group of people on a terrace above the chinampas with the volcanoes behind.
+- Mexica, Tenochtitlan from above and afar #3: Label is the Tetzcoco causeway (maglev, cycleway, open lake); the picture is a crowded pedestrian street of terraced towers leading to a white pyramid.
+- Mexica, Tenochtitlan from above and afar #4: Label is skyline height; the picture is a low-rise canal street with cable cars overhead, no tower tops.
+- Mexica, Tenochtitlan from above and afar #7: Label is the city from Lake Texcoco (dike, open lake); the picture is a canal quay at dusk with terraced towers and a white pyramid.
+- Mexica, AI, devices and media #5: Label is a newsroom; the picture is a classroom of students threading beads at carved desks.
+- Mexica, Architecture through time, part 1 #7: Label is the 1767 enlargement of the Templo Mayor; the picture shows a canal market colonnade with no temple.
+- Mexica, Architecture in 2035, by building type #1: Label is housing; the foreground is a long low louvred hall (a dike hall in its scene) with residential towers only in the distance.
+- Mexica, Districts of Tenochtitlan #6: Label is the working tower belt (20-30 storey stacks); the picture shows low terraced buildings, laundry and a playing green with no towers.
+- Mexica, Tourists and visitors #3: Label is pilgrims at Cholollan (the Tlachihualtepetl mound on a dry plain); the picture is a terrace path above a lake with chinampas, no mound in view.
+- Mexica, On board and in the stations #5: Label is the serpent incline (stepped-floor funicular on a tower flank); the picture is a level guideway along a canal seen from a cab.
+- Mexica, Defence and civil protection #2: Label is a jaguar-order soldier at a mountain post; the picture shows a volunteer in a civilian cream quilted vest over a coverall, not the ochre-and-brown armour vest.
+- Mexica, Economy and money #2: Label is paying in cacao; the picture shows tortillas on a comal and waiting customers, with no pay-disc, beans, mirror or cloth note in use.
+- Mexica, Religion and ritual calendar #8: Label is the nemontemi shutdown (an empty, still city); the picture shows a procession of elders with censers on the precinct terrace.
+- Inca, Architecture in 2035, by building type #6: Two women and a tunneller in a lamp helmet by a long wall; no children or school life.
+- Inca, Architecture in 2035, by building type #7: A low glass-fronted pavilion with no tracks, platforms or vehicles; does not read as a transit hub.
+- Inca, Qosqo from above and afar #1: Eye-level street scene with terraced walks and people; no orbital view of the valley.
+- Inca, Qosqo from above and afar #2: Street-level tram in a market street; no aerial view and no puma plan.
+- Inca, Qosqo from above and afar #8: Tapered towers along a stream; the Qorikancha precinct is not visible.
+- Inca, Qosqo by day and night #1: Daylight family on stone steps; no freight, no pre-dawn darkness.
+- Inca, Qosqo by day and night #6: Tram boarding at a platform; no gondola.
+- Inca, Qosqo by day and night #7: Daylight weavers in a court; no Huatanay channel, not dusk.
+- Inca, Districts of Qosqo #1: Wet plaza ringed by tall modern towers; none of the old core's narrow Inca lanes or two-storey courts.
+- Inca, Districts of Qosqo #5: Same tram-platform composition as Wanchaq and Larapa; no market halls or stalls.
+- Inca, People of Qosqo #4: Four Qosqo students on steps; no Mapuche or Kitu dress markers (küpam, trarilonko, long single braid).
+- Inca, People of Qosqo #7: Porters in rust cotton carrying a bundle; no cushma robes or achiote face lines.
+- Inca, People of Qosqo #8: Mixed group at a tram stop; no Chinese or Filipino visitors identifiable.
+- Inca, Tourists and visitors #3: A lakeshore fishing beach with reed boats; Moray's circular terraces are not shown.
+- Inca, On board and in the stations #7: An open lake quay with striped-sail catamarans; no port hall, no guest-cord desk.
+- Inca, Screens in public #1: A mainline train at a heavy-rail platform; no tram stop, and the light band is only a tocapu strip on the canopy.
+- Inca, Civic, state and religious display #1: A tram shelter with a woven harvest panel; no cord rack.
+- Inca, Civic, state and religious display #3: A geometric tocapu tapestry; no painted mural of work scenes.
+- Inca, Food in 2035 #8: The family eats outdoors on a cloth among stone ruins, not inside a home.
+- Inca, Health and education #1: A family outdoors on stone steps with a nurse; no ward, beds or children in care.
+- Inca, Sport, music and objects #1: A family group walking on a street; no panpipes and no band.
+- Inca, Rural life and farming #1: A family group in a town square; no alpacas and no puna.
+- Inca, Visitors from trading partners #2: A young man in a blue robe with Inca tocapu bands; no Mapuche makuñ, trarilonko or silver.
+- Inca, Visitors from trading partners #4: A woman in a dark stand-collar jacket with a leather case (the Chinese merchant persona); no Amazonian man.
+- Maya, Architecture through time, part 1 #5: Current picture is a c.1900 railway station front with track and a hand barrow; no Chenes earth-monster doorway, and rail is out of period for the 1700s.
+- Maya, Architecture through time, part 1 #9: Blocks are white like salt (installed r141 salt-shed scene), not dark chicle; no river landing.
+- Maya, Architecture through time, part 2 #9: Installed r142 market-street scene: the background hero is a huge stepped pyramid tower before blue mountains, not the flat-roofed 2035 garden towers of the label.
+- Maya, Architecture in 2035, by building type #7: Installed r141 scene is a family on a terrace at sunset; no train, viaduct or station is visible.
+- Maya, Architecture in 2035, by building type #9: Bright daytime water queue at a cenote; the label says night and no lit walkway or pylon is shown.
+- Maya, Ichkaansiho' from above and afar #9: Installed r142 bus deck on a bridge over a full cenote; no rail and no long low hall with three viaducts, so it reads as a bus station, not the Itzimná interchange.
+- Maya, Districts of Ichkaansiho' #3: Six people pose on the stairs of a terraced platform with stepped towers behind; no office street or plaza, so it can read as a second sacred zone.
+- Maya, People of Ichkaansiho' #1: Installed r142 dockers on a quay with a hilly coastal city, cranes and high-rises behind; Kanasín is the flat inland low-income district.
+- Maya, People of Ichkaansiho' #6: Everyone wears Maya ipil and embroidered shirts; no guayabera or striped rebozo, so the family reads as Maya, not Mexican.
+- Maya, People of Ichkaansiho' #9: Most visitors wear Maya white ipils and headbands; no Columbian pale suits or Brazilian printed cotton.
+- Maya, Tourists and visitors #9: A poled plank boat under a stick canopy at an orange sunset: no electric drive, solar canopy, hammocks or flamingos.
+- Maya, Dress in daily life, 2035 #7: Partly: players kick the ball with their feet in trainers; no stone rings or hip yokes, so it reads as football rather than pitz.
+- Maya, Defence and civil protection #4: Installed r141 scene is a golden-hour outdoor terrace with a ziggurat and mountains behind, not a night watch room with wall leaves.
+- Maya, Leaders and offices #5: Partly: a daytime open terrace with a mountain range behind, not the night watch room of the label.
+- Maya, Leaders and offices #8: Installed r141 Aquifer Commission engineers on a roof terrace: no coast guard (white with black bands), no sea or cutter; a holster-like pouch reads armed.
+- Maya, State visits and embassies #9: Partly: the escort vessels are wooden lateen sailing ships with carved prows, not white-and-black wing-sail coast-guard cutters.
+- Maya, Governance and law #3: Installed r141 tun-ending binding scene on a roof: no open popolna, no batab, no bean count into two covered gourds.
+- Maya, Religion and ritual calendar #8: Partly: players in jerseys and trainers kick the ball with their feet, rings lie on the floor and no hip yokes are worn, so it reads as futsal rather than the hip-struck rain match.
+- Maya, Vehicles of 2035 #4: Installed r142 four-wheel enclosed cart-taxi (reads as a minibus), not the three-wheeled tricycle taxi of the label.
+- Haudenosaunee, AI, devices and media #2: Shows a station platform with a decorative bead mural and a train, not the seven-segment review wall in the council hall.
+- Haudenosaunee, AI, devices and media #5: Evening tram stop with a family holding palm-stones; no council broadcast panel is visible.
+- Haudenosaunee, AI, devices and media #7: Three Sisters field with people and a cart, but no field robot is visible.
+- Haudenosaunee, Architecture through time, part 2 #1: Labelled 'Steel tower' but shows a stone obelisk, a glass-vaulted hall, a tram and a streamlined car at dusk; no steel tower.
+- Haudenosaunee, Onondaga from above and afar #1: Labelled 'from orbit' but shows a low-to-mid oblique aerial in which the city reads as a short line of small buildings, not a 32 km band.
+- Haudenosaunee, Onondaga from above and afar #3: Labelled summer greenways but shows a muddy autumn lane of one-storey bark huts with a military-style truck; no greenway or leaf.
+- Haudenosaunee, Onondaga from above and afar #4: Labelled 'At roof height' but shows a ground-level tram platform.
+- Haudenosaunee, Onondaga from above and afar #8: Labelled pine grove and council ground but shows a paved plaza, a hall and a tram; no pine grove.
+- Haudenosaunee, Districts of Onondaga #2: Shows residents by a fountain in front of residential galleries with washing; nothing marks a business district or treaty quarter, and no foreigners.
+- Haudenosaunee, People of Onondaga #7: Labelled Québec and New England spouses, but every walker wears Haudenosaunee beaded wraps and ribbon skirts; nobody reads as coastal-born.
+- Haudenosaunee, Five cities #2: A family on a night quay beside a ferry; nothing identifies Tkaronto (no sandbar spit, no treaty-port frontage).
+- Haudenosaunee, Five cities #3: A family on a station platform; no river city or customs door that would identify Skahnéhtati.
+- Haudenosaunee, Five cities #4: A family husking corn beside a wooden heritage streetcar at a stop; no town of Ganondagan is shown.
+- Haudenosaunee, Five cities #5: A hull on a rail cradle at a lakeshore; no falls, gorge or city that would identify Onguiaahra.
+- Haudenosaunee, Sport, music and objects #6: Labelled snow snake, but children ride a sled down an ice slide; no snow snake poles are thrown.
+- Haudenosaunee, Sport, music and objects #7: Labelled recording studio, but musicians perform outdoors on a snowy gallery above the rows; no studio.
+- Haudenosaunee, Sport, music and objects #8: Labelled everyday objects, but shows three musicians with drums and a fiddle rather than a flat-lay of objects.
+
+**Canon contradictions the writers met** (captions avoid both readings; for the continuity editor):
+
+- Mexica: interiors table says no screen on any living-room wall, Digital life puts a woven cloth screen there; the
+  Tlatocan speaker is canon Mazatl Ixtlilcuahuac (Tlaxcaltec man, 61) but the current pictures show a young woman; the
+  architecture lead says "broad straight residential stacks" while most current pictures still show slender shafts.
+- Inca: the 1 Nov rule bars stand collars on Inca officials, but the held envoy-to-China scene and the Rimaq clerk persona
+  give Inca men one; religion_governance.md governance #9 puts a woman's face on the plaza screen, the later ruling allows
+  only the Sapa Inca's face (the current picture shows a woman).
+- Maya: atlas_ch5-7.md ch5 intro still has "a single contact wire above each track" (wireless ruling of 26 Oct);
+  atlas_ch1-4.md ch3 §5 "Her father wears..." probably means her husband; Kusamil has "no garden towers" (ch7 §3) but the
+  cities and tourists grids show towers there.
+- Haudenosaunee: ai_tension.md still has "palm slabs of dark glass" (digital.md: oval palm-stones); spec.json/fixpass.json
+  canon_changes still say "one slender open-lattice timber lookout" (city_kit.md: closed, shingle-clad tower); digital.md
+  keeps screens out of bedrooms, interiors panel 5 has a glowing device on a sleeping platform; the atlas has forest-green
+  corridor trains, many fix scenes and pictures rust-and-cream.

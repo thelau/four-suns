@@ -3,7 +3,7 @@ id: "transport"
 world: "inca"
 title: "Transport"
 chapter: "built"
-order: 19
+order: 20
 textual: false
 groups:
   - name: "Vehicles"

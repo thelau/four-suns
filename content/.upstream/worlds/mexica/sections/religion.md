@@ -3,7 +3,7 @@ id: "religion"
 world: "mexica"
 title: "Religion and calendar"
 chapter: "people"
-order: 9
+order: 10
 textual: false
 groups:
   - name: ""

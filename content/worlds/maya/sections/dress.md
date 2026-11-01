@@ -3,7 +3,7 @@ id: "dress"
 world: "maya"
 title: "Dress and wardrobe"
 chapter: "people"
-order: 5
+order: 6
 textual: false
 groups:
   - name: "Timeline, part 1"
@@ -48,14 +48,32 @@ longform: []
 to_make: []
 edited: true
 specs:
-  - ["Core", "Handwoven cotton; a stepped-triangle, lattice or plumeria band; a woven wristband with a jade bead; plain unmarked footwear"]
-  - ["Palette", "White and ecru (the Yucatec ground), soft turquoise, achiote red, indigo, maize yellow; red, black, purple and brown grounds in other regions"]
-  - ["Tun colour 2035", "Maize yellow with indigo, set each year by the weavers' cooperatives; it shows in yokes and cloths"]
-  - ["Women, capital", "Short boxy ipil tops with colour-blocked yokes over wrap trousers or an indigo wrap skirt; highland women in red-purple brocade and ikat"]
-  - ["Men", "Loose white shirts with embroidered bands, wide white trousers with a woven side stripe, sandals or trainers; office staff add a linen jacket"]
-  - ["Crowd mix", "In a street of ten, about 3 in full Maya dress, 3 or 4 with borrowed pieces, 1 or 2 in plain imported basics and 1 or 2 foreigners in their own dress; at most a third in the white-and-turquoise Yucatec style; no two neighbours alike"]
-  - ["Borrowed", "Columbian canvas work coats and indigo twill, Caribbean madras on the coast, Brazilian jerseys and trainers, Atlantic-cut linen jackets for traders"]
-  - ["Never worn", "No rebozo or guayabera on Maya, no lace, roses, baseball caps or logos; feathers only for office holders, grooms and ritual"]
-  - ["Occasions", "Floor-length white ipil gowns with brocade yokes; men in white tied mantles with jade pectorals; black ipil dresses at night; plumeria garlands at weddings"]
+  -
+    - "Core"
+    - "Handwoven cotton; a stepped-triangle, lattice or plumeria band; a woven wristband with a jade bead; plain unmarked footwear"
+  -
+    - "Palette"
+    - "White and ecru (the Yucatec ground), soft turquoise, achiote red, indigo, maize yellow; red, black, purple and brown grounds in other regions"
+  -
+    - "Tun colour 2035"
+    - "Maize yellow with indigo, set each year by the weavers' cooperatives; it shows in yokes and cloths"
+  -
+    - "Women, capital"
+    - "Short boxy ipil tops with colour-blocked yokes over wrap trousers or an indigo wrap skirt; highland women in red-purple brocade and ikat"
+  -
+    - "Men"
+    - "Loose white shirts with embroidered bands, wide white trousers with a woven side stripe, sandals or trainers; office staff add a linen jacket"
+  -
+    - "Crowd mix"
+    - "In a street of ten, about 3 in full Maya dress, 3 or 4 with borrowed pieces, 1 or 2 in plain imported basics and 1 or 2 foreigners in their own dress; at most a third in the white-and-turquoise Yucatec style; no two neighbours alike"
+  -
+    - "Borrowed"
+    - "Columbian canvas work coats and indigo twill, Caribbean madras on the coast, Brazilian jerseys and trainers, Atlantic-cut linen jackets for traders"
+  -
+    - "Never worn"
+    - "No rebozo or guayabera on Maya, no lace, roses, baseball caps or logos; feathers only for office holders, grooms and ritual"
+  -
+    - "Occasions"
+    - "Floor-length white ipil gowns with brocade yokes; men in white tied mantles with jade pectorals; black ipil dresses at night; plumeria garlands at weddings"
 ---
 One Maya core bent by place and calling: handwoven cotton, a stepped-triangle, lattice or plumeria band and a woven wristband with a jade bead. Yucatec boxy ipil tops and wrap trousers sit beside Chichén long ipils, Kusamil indigo and highland K'iche' brocade; white is only the Yucatec ground. Dress for occasions is shown separately. Borrowed pieces come from the League's trading partners and are worn on a Maya core: Columbian canvas work coats and indigo twill trousers, madras yokes on the coast, plain Brazilian jerseys and trainers. Foreign residents and visitors wear their own dress, and no Maya wears the rebozo or the guayabera.

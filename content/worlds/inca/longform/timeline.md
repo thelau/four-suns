@@ -59,6 +59,7 @@ Runa Simi names of invented offices are provisional until reviewed by a Quechua 
 ### 1900 to 2000: electricity, rack and cable
 - 1900s: a gorge hydro power station; women engineers in cream anacu. 1911: the death penalty is abolished. [I]
 - 1910s: the Yachaywasi university is founded; shake-table tests of polygonal walls (Inca walls survived the 1650 and 1950 earthquakes [A]). [I]
+- 1924: the Household Cord, a family law: any two adults may tie a household, same-sex households included; a marriage is untied before three elders; foreign spouses join by the adoption knot. [I]
 - 1930s: carved Art Deco halls with tocapu reliefs; the shared-cord treaty with the Amazon Nations. [I]
 - 1947/1952: Peru's 200-nautical-mile claim (the Santiago Declaration) [A]; Tawantinsuyu makes the same claim for the Humboldt fishery. [AD]
 - 1950s: terraced hospitals with a stepped chakana (on historic buildings only); the first envoy to China, in a camel-wool wrap coat. 1960s kancha housing blocks. 1970s alpaca knitwear. 1980s a carved concert hall. 1990s a steel cable bridge beside Q'eswachaka; cavern clubs. [I]

@@ -768,3 +768,362 @@ Canon written: docs/canon/haudenosaunee.md section "Exchange and influence (1 No
 
 - Haud exchange (1 Nov 2026): name the partner and the form ("New England boiled-wool coat with one beaded collar", "Québec hooded wool capot tied with a finger-woven sash", "Cantonese ginseng buyer in his own dark silk-lined quilted jacket"); never "modern", "streetwear", "bomber" or "Chinese". Guests get "no beadwork and no purple-and-white border anywhere". Hockey: "plain wooden sticks and a black puck, knit toques, no helmets or numbers". One fiddle per grid; no horn rattles; no frybread.
 - Keep foreign objects out of the shared influence_block (they would land in every frame, as the lookout tower did from the TAIL): the block names garments only; teapots, coffee pots, crates and food are named per scene.
+
+## 1 Nov 2026: family and the life course, per-world rulings (world experts)
+
+### mexica
+
+Context: reviews/coverage_audit.md names Family and the life course the largest gap in all four worlds (naming, kinship, coming of age, marriage, old age, death). Canon: docs/canon/mexica.md "Family and the life course (1 Nov 2026)". Reader text: content/worlds/mexica/sections/family.md. Plate: renders/current/mexica/family.jpg (scripts/script_boards/family_mexica.py). Grid register: reviews/fixjobs_r147_mexica.json image `life_course` (9 new jobs, not rendered); grid entry in work/new_grids_mexica.json. Tags: A attested, AD adapted from attested practice, I invented. No consent implied; Nahuatl forms await the Nahuatl consultant.
+
+- 1 Nov 2026 — Mexica kinship: descent is bilateral [A]; both sides use the same kin words (-col, -cih, -tah, -nan, -pil, -ixhuiuh, -namic, -montah, -monnan) [A]; the tlacamecayotl ("rope") is the two-sided lineage recited at weddings and funerals [AD]. No clans and no single-sex surname line.
+- 1 Nov 2026 — Mexica household: the calli is a set of linked flats on one tower floor joined by an inner door, allocated by the calpolli, the vertical successor of the joint patio compound [AD/I]. Capital average 3.4 people; three or more generations in about 3 homes in 10 [I].
+- 1 Nov 2026 — Mexica residence and membership: a couple chooses either spouse's calpolli, which must offer a flat within one veintena of the union being painted (the flat right) [I]; a child belongs to its household's calpolli [AD]; no land or flat is inherited (common land), goods split equally between daughters and sons [AD].
+- 1 Nov 2026 — Mexica names: four parts on the register: given name (tocaitl), day name (tonalli), birth calpolli (kept for life), birth year by its bearer. Example "Xochitl, Nahui Mazatl (4 Deer), of Huitznahuac, born 10 Acatl"; spoken "Xochitl Huitznahuac" [I from A elements]. Birth-order names Tiacapan, Tlaco, Xoco survive [A]. One adult name may be taken at the cutting of the lock; the day name never changes [AD]. -tzin for respect; elders addressed as grandmother or grandfather [A].
+- 1 Nov 2026 — Mexica day name: by default the birth day, counted on the register; most families have a tonalpouhqui read it and may move the naming within the same trecena [A]. The personal feast is the return of the day sign every 260 days; solar birthdays are kept by Chinese-Mexica and Atlantic families [I].
+- 1 Nov 2026 — Mexica mixed and foreign names: Chinese-Mexica families put a Chinese family name first, from either parent (usually the father's) ("Lin Xochitl, 7 Ehecatl, of Tlatelolco"); Maynila, Andean and Atlantic families keep their own forms; every citizen child gets a registered day name without any rite; guest-faith name-givings happen beside the register, never instead [I].
+- 1 Nov 2026 — Mexica birth: three in five births in hospital wards, two in five in midwife-run temazcal clinics [I]; the cord goes to the hearth (a clay box in the kitchen niche) or to the field (buried by the eagle order at Otumba), chosen by the family for any child [A→2035]; naming day at dawn with a bath on a reed mat, miniature tools chosen by the family, children calling the name through the corridors [A→2035]; parental leave 260 days shared, 80 reserved for each parent [I].
+- 1 Nov 2026 — Mexica ear-piercing Izcalli: every fourth Izcalli, in Acatl years (2035 is one: 26 Sep-15 Oct), children born since the last are pierced for spools and given a sponsor pair [A→2035]; no pulque for children.
+- 1 Nov 2026 — Mexica schooling stages: calpolli children's house 1-6 [I]; telpochcalli 6-15 [start age I]; first palm mirror at 8, given by a grandparent at the school gate [I rite]; cuicacalli from 12 [A]; district calmecac 15-18 by exam or a guild apprenticeship [AD]. The Codex Mendoza punishments are abolished.
+- 1 Nov 2026 — Mexica coming of age: 16 the vote, 18 majority and the service year (canon); from about ten any child may wear the cuexpalli, a short nape tuft tied with a red cord (never a braid); at the end of the service year an elder cuts it with bronze shears and burns it in the calpolli hall [A→2035]. The captive condition ended with the flower wars (1611) [I].
+- 1 Nov 2026 — Mexica marriage: elder women go-betweens (cihuatlanque) carry the ask, refused once by custom [A]; a human reader picks the day; the wedding at dusk on a new reed mat by a brazier, mantle tied to huipil, four mouthfuls of tamal, the union painted on the calpolli register, four days at home [A→2035]. No bouquet, veil, rings or cake. Matchmaking mirrors may count but compatibility scores are unlawful (pohua rule) [I].
+- 1 Nov 2026 — Mexica who may marry: any two adults from 18; plural marriage abolished at the New Fire of 1819; same-sex unions tied since the New Fire of 1975 (both in mantles, corners tied) [I]. Median first union: women 29, men 31 [I].
+- 1 Nov 2026 — Mexica mixed unions: about one capital union in five crosses a language or nation line, one in ten with a Chinese-Mexica partner [I]; Chinese-Mexica weddings keep the mantle tie and the red huipil and add the tea rite to both sets of elders; Maynila families hold the nikah first; partner rites never replace the painted record [I].
+- 1 Nov 2026 — Mexica divorce ("unknotting"): either partner asks the calpolli elders, 80 days to reconcile, the tecalli registers and the tlacuilo paints the knot undone; goods halved, the flat stays with the parent who keeps the children; about one union in four [A divorce, AD/I process].
+- 1 Nov 2026 — Mexica adulthood: coatequitl, about nine days a year of calpolli work for every adult to 65, separate from the reserve's 12 days [A word, I quota].
+- 1 Nov 2026 — Mexica old age: elder in law at 52, when one's birth year-bearer returns (a bundle of 52 reeds; pulque allowed; elders' council; speaker of the huehuetlahtolli) [A→2035]; work ends about 65 with a calpolli stipend; elders live on floors 3-8 because lifts stop in a quake, none alone above the eighth floor; care at home, by calpolli nurses and in elders' day-halls; no separate care homes [I].
+- 1 Nov 2026 — Mexica death: cremation for most, burial for deaths by water, lightning and childbirth [A] in walled gardens on the Tepeyacac hills shared with guest faiths that forbid cremation [I]. The wake: niche mirror veiled four days, seated cotton-and-amate bundle, the vaccination jade bead in the mouth, a clay dog at the feet, copal, the elder's speech [A→2035].
+- 1 Nov 2026 — Mexica epidemic memory in funerals: cremation within a day and a half, no reader picks a funeral day; a hand-washing water jar at the door of the house of the dead; contagious deaths cremated the same day and a clay disc added to the Tepetzinco wall [I].
+- 1 Nov 2026 — Mexica cremation and mourning: the calpolli fire house is lit from the calpolli's Izcalli lamp; ashes and bead go into a clay jar in the tower-base niche (canon); 80 days of undyed, unornamented mourning, a meal on the 80th day, offerings for four years until the dead "arrive" [A→2035].
+- 1 Nov 2026 — Mexica data after death: the mirror archive is readable by the family for four years, then erased unless willed to the Tetzcoco amoxcalli; no mirror may speak in the voice or show the face of the dead [I].
+- 1 Nov 2026 — Mexica remembrance: Miccailhuitontli (children) and Huey Miccailhuitl (adults) in spring at the niches [A→2035]; mixed families add incense and oranges (canon); the 19 September drill remembers the quake dead.
+- 1 Nov 2026 — Mexica life-course render rules: rites carry `influence: false` and name their own exchange items; bundles in cream cotton with amate bands, face covered, never skulls, coffins or crosses; bronze shears, no blades; mourners in undyed grey-brown cloth at dose 0; banned: white gown, veil, bouquet, rings, cake, christening font, sugar skulls, Catrina, papel picado.
+- 1 Nov 2026 — Mexica section order: `family` sits in the people chapter after `society` (front matter order 4.5; site.json and world.json section lists still to be updated by the site coordinator).
+
+### inca
+
+Trigger: reviews/coverage_audit.md ranks "Family and the life course" as the biggest gap in all four worlds (Inca: naming
+K/M, kinship T/M, coming of age T/T, marriage T/T, old age T/C, death K/T), and the Inca audit notes that the expert
+decisions (descent, kin terms, name structure, rites, divorce, same-sex unions, residence, care of the old, mourning) had to
+come before any text or image. Canon: docs/canon/inca.md, section "Family and the life course (keeper ruling 1 Nov 2026)".
+Timeline: one entry added to docs/canon/inca-timeline.md (1924, the Household Cord). Reader text:
+content/worlds/inca/sections/family.md. Plate: scripts/script_boards/family_inca.py -> renders/current/inca/family.jpg
+(meta work/plates_family_inca.json). Grid: `life_course`, jobs I8-137..I8-145 in reviews/fixjobs_r147_inca.json, meta in
+work/new_grids_inca.json (not rendered). Tags: [A] attested, [AD] adapted, [I] invented.
+
+## Rulings
+
+- 2026-11-01 RULING (principle): kinship is a core closure under the evolution-and-exchange rule (Meiji/Thai analogy in
+  the canon). Family life borrows THINGS from the partners (Canton porcelain and monitors, Manila rattan cradles and
+  baskets, New Granada coffee at wakes, Mexican marigolds and blankets, Mapuche silver) but never RULES: descent, naming,
+  rites and the treatment of the dead stay Andean. Rites sit on the ceremony rung (75/20/5), homes on the home rung (70/22/8).
+- 2026-11-01 RULING (descent) [A]: parallel descent, as the factbook already said, applied to ayllu membership: daughters
+  belong to the mother's line and ayllu, sons to the father's. Consequence drawn: a brother and sister belong to different
+  ayllus, and the urban household holds "two lines under one roof" (about 6 marriages in 10 cross ayllus [I]; historic ayllus
+  were largely endogamous [AD]). "Every citizen belongs to one ayllu" (governance canon) is kept: one ayllu each, for life.
+- 2026-11-01 RULING (inheritance) [A base, I scale]: cloth, looms and the selvage cell down the women's line; tools and
+  herd ear-tassel colours down the men's line; field use-rights and a niche place down both. Homes stay allotted (economy
+  canon: no property market) and day credit squares to the ayllu storehouse at death (consistent with the Aymoray demurrage).
+- 2026-11-01 RULING (residence) [I]: the couple chooses a "house ayllu" (where the home is allotted and the household cord
+  hangs); about half choose the woman's. Mit'a is still called on each adult's OWN ayllu roster. Household cord kept by the
+  eldest woman (fits the canon grandmother who ties the first cream knot and the ai-grid elder at the cord reader).
+- 2026-11-01 RULING (kin terms) [A]: Cusco Quechua sex-of-speaker terms (ñaña, tura, wawqi, pana; wawa, churi, ususi; kaka).
+  Spellings to the Quechua consultant.
+- 2026-11-01 RULING (names) [I on A]: child name (rutuchikuy) + adult name (15) + line name (same-sex parent; never changes;
+  never a spouse's). Fits every canon name (Chaska Illari Quispe, Wayra Cusi Huaman, Mama Ruwaq Sisa Choque). Address Mama
+  or Tayta + adult name; Qhapaq, Coya, Ñusta, Auqui are court and panaca titles; the Sapa Inca drops the line name.
+- 2026-11-01 RULING (no alphabet) [I]: names are spoken, never spelled; a person on the cord is a cream pendant (place =
+  birth order, colour pair = ayllu) and the name is kept as recorded voice (same device as the courts' recorded speech).
+  Renders never show names (NO TEXT RULE unchanged).
+- 2026-11-01 RULING (foreign and mixed families) [I]: foreigners keep their own names and order; the line follows the
+  same-sex parent, foreign lines included (Kusi Mei Lin; Amaru Ñamku Painemal; a Mexican mother's first surname). A child
+  whose same-sex parent is foreign enters the citizen parent's ayllu by an adoption knot at the rutuchikuy.
+- 2026-11-01 RULING (birth) [canon + A]: birth-house canon kept; added placenta burial [A], chumpi swaddling and the
+  lliclla carry [A], the quirau cradle (Guaman Poma) [A]; the unnamed baby is a subsidiary on the mother's pendant until the
+  rutuchikuy (squares with the canon "first cream knot at the rutuchikuy"). Both parents credited to the first haircut on a
+  three-day trade week [I].
+- 2026-11-01 RULING (age) [I]: no birthdays; age is counted in solstices and everyone adds a year at Inti Raymi (follows the
+  calendar ruling that the in-world year starts at the June solstice). The rutuchikuy day is the personal day.
+- 2026-11-01 RULING (schooling) [I on canon]: wawa wasi nurseries 1-6 [AD, Peru's Wawa Wasi], yachay wasi 6-12, district
+  school 12-15 (Chinese from 12), upper school or trade apprenticeship 15-18, then the long turn; Aymoray week off for the
+  fields. Toys: clay llamas, tops, child's loom, sling, counting games, and Canton paper kites in the August wind (exchange).
+- 2026-11-01 RULING (coming of age): kikuchikuy kept private and in the mother's line [A]; warachikuy [A as the noble boys'
+  rite of Qhapaq Raymi, AD as universal for girls and boys at 15]: a dawn race DOWN Anahuarque from a cairn line on the lower
+  slope (Molina's race hill; the summit untouched, keeping "guests of the mountain"), first adult sash, small plain bronze
+  earspools, adult name, own first knot (the knot-giver rule's coming of age). Voice in the ayllu assembly from 15; vote,
+  marriage and household from 18 with the long turn.
+- 2026-11-01 RULING (gender) [A + I]: qariwarmi ("man-woman" ritual specialists in colonial accounts; Horswell 2005) keep a
+  recognised place: a young person may take the rite, line and dress of the other sex at warachikuy.
+- 2026-11-01 RULING (trial marriage) [A]: sirvinakuy is legal and common (median start 24), tied as a subsidiary cord on
+  the host household's pendant; parting is an untying without fault; no illegitimacy.
+- 2026-11-01 RULING (wedding) [A elements]: the sandal on the bride's right foot (Garcilaso), a tunic woven in her line for
+  the groom, the paired qiru, the household pendant tied by both ("four hands, one knot"); canon occasion dress unchanged.
+  Median age 28.
+- 2026-11-01 RULING (Household Cord, 1924) [I]: any two adults may form a household; same-sex households recognised; a child
+  of the other sex takes the line of the nearest same-sex kin who ties its first knot (a son of two mothers his kaka's line).
+  Date added to docs/canon/inca-timeline.md (between the 1911 abolition and the 1930s).
+- 2026-11-01 RULING (mixed marriages) [I]: about 1 Qosqo wedding in 12 has a foreign or treaty-nation spouse (1 in 4 in
+  Rimaq); the tied pendant is the legal act and the foreign rite is added, never substituted; the guest cord until an
+  adoption knot after three years (then a household-coloured bracelet), squaring with the economy canon "citizens only".
+- 2026-11-01 RULING (divorce) [I]: the untying before three elders; each keeps their line's cloth and tools; the home stays
+  with the house-ayllu partner; children stay together until 15; about 1 marriage in 6 untied; remarriage free.
+- 2026-11-01 RULING (old age) [A terms, I ages]: Guaman Poma's age grades as the 2035 vocabulary (wawa to puñuq); at 60
+  exempt and credited for life, so no pension is needed; care at home by credited kin with visiting ayllu nurses; no care
+  homes; elders without kin live in an ayllu elders' court served on mit'a turns.
+- 2026-11-01 RULING (death) [canon + A]: funeral canon kept; added the night wake with pichqa (canon leisure) and coca, New
+  Granada coffee as a home borrowing; the fifth-day clothes-washing at the Huatanay river steps [A, Andean custom]; hair cut
+  by the widowed [A, Cobo]; black for a year to Aya Marcay; husband and wife in different walls (follows from parallel
+  descent); after four generations the bones go to the ayllu machay ossuary [A], which also answers niche-wall capacity in a
+  city of 4 million.
+- 2026-11-01 RULING (remembrance) [I on canon]: the ayllu "line cord" in the ancestor room (a pendant per member, a black
+  knot at death, coiled into the founder's niche after four generations); Aya Marcay meals at the niche walls; the founder
+  mallqui offered chicha in the room and never carried into the street (canon).
+- 2026-11-01 REJECT: godparenthood (compadrazgo), church weddings, rings, white gowns, veils, bouquets, cakes, birthday
+  candles, wreaths, coffins, hearses and the cremation of citizens: colonial or Western forms with no path into this world.
+  Mexican and Rimaq-Chinese families keep their own rites in Rimaq's quarter (canon: foreign faiths only there).
+- 2026-11-01 REJECT: inheritance of homes or day credit (contradicts the economy canon: allotted homes, demurrage).
+- 2026-11-01 REJECT: care homes and pensions as such (no money; the full allotment for life and credited carers do that work).
+- 2026-11-01 ADAPT (render): every rite job carries `"influence": false` and writes its few foreign guests (the Mapuche
+  mother-in-law, the Mexican in-law with marigolds) or hybrid pieces (a pineapple-fibre shirt on a cousin, a porcelain gift)
+  into the scene itself, at the ceremony-rung dose. Occasion dress is written into scenes 4, 6 and 9 (the tool does not paste
+  the occasion_block). Longest built prompt 2,951 characters (panel 1), 2,994 with the proposed tail.
+
+## Not edited (shared files), for the orchestrator
+
+- `content/site.json`: add `family` to the `people` chapter's section ids, after `society` (the section file uses
+  `order: 4.5`, so it sorts between society (4) and dress (5) wherever world.json does not list it).
+- `content/worlds/inca/world.json` `sections` list: insert `family` after `society` (the site's page order follows it).
+- docs/02-decisions-log.md and docs/08-prompt-lessons.md: one line each pointing here, if the round logs them.
+- Install the plate with the usual plate installer (work/plates_family_inca.json) and the grid meta when rendered.
+
+### maya
+
+Keeper of the Maya League, closing the coverage audit's largest gap (reviews/coverage_audit.md: naming, kinship, coming of age, marriage, old age, death; Maya "Family, lineage and names" must-have).
+Sources read: CLAUDE.md, reviews/coverage_taxonomy.md (Family and the life course), reviews/coverage_audit.md (Maya), docs/canon/maya.md (incl. Exchange and influence, 1 Nov 2026), docs/canon/maya-timeline.md, canon/maya/factbook.md section 3, atlas_ch1-4.md ch. 3, religion_governance.md (funeral, Wayeb', discipline notes), leftovers.md (midwife, scribe school), economy_interiors.md (two-purse rule), digital.md, docs/03-production-rules.md (evolution and exchange).
+Roots used (our world, ATTESTED): Landa, Relación (naal names, ch'ib'al exogamy, caputzihil, the ah atanzah go-between, bride service, easy divorce, maize and jade bead for the dead, burial under the house, the Wayeb' as ill-omened); colonial Yucatec notarial records (women keep their patronyms; Restall, The Maya World); Classic parentage statements (y-al, u-mijiin); modern Yucatec practice (hetzmek, Hanal Pixán, the red thread on children's wrists, the plate for souls without kin); K'iche' day names and the 260-day return; Jordan 1978 (hammock birth). Every Yucatec term and personal name is for consultant check.
+
+Written: docs/canon/maya.md "Family and the life course (1 Nov 2026)" (plus an index bullet in "Canon changes" and a must-have in "Still to make"; family_block); content/worlds/maya/sections/family.md; scripts/script_boards/family_maya.py -> renders/current/maya/family.jpg; work/plates_family_maya.json; reviews/fixjobs_r147_maya.json (life_course_p1-9); work/new_grids_maya.json (life_course).
+Not edited (shared): content/site.json (the people chapter's section list needs "family" after "society"; the file carries order 4.5 so the site sorts it there meanwhile), docs/02, docs/03, docs/08, canon/maya/spec.json (family_block lives in maya.md only until the builder learns it).
+
+## Rulings (JSON)
+
+```json
+[
+ {"panel": "canon gap: kinship and descent",
+  "finding": "No descent rule; the factbook has only 'matrilineal naming courtesy (two surnames)', which mislabels the attested system.",
+  "ruling": "ADAPT",
+  "in_world_reason": "Landa's Yucatec reckoning is double: a named patrilineage (ch'ib'al) that gives the surname and forbids marriage inside it, and the mother's line carried as the naal. Unconquered, it survives intact; 490 years of a literate state with women in every office make property bilateral.",
+  "corrected_scene_sentence_for_prompt": "three generations of one line in one flat, the grandmother keeping the family codex at the home altar",
+  "canon_rule_added": "maya.md Family: double descent, exogamy by custom, bilateral property, the 'line goes to the house that raises the child' rule (1974), ch'ib'al lineage books at Maní and lineage houses."},
+ {"panel": "canon gap: names and naming; factbook 'two surnames'",
+  "finding": "Canon names (Ix Sak Nikte' Chel Kan, Ix Tun Chan Cocom) have no stated structure.",
+  "ruling": "ADAPT",
+  "in_world_reason": "Landa's model (child of a Chel father and a Chan mother = Na Chan Chel) gives prefix + personal name + Na + mother's line + father's line; short written forms drop Na, so every existing canon name already fits with the ch'ib'al last.",
+  "corrected_scene_sentence_for_prompt": "(plate only) Ix Muyal Na Kú Pat, calendar name 8 Imix",
+  "canon_rule_added": "maya.md Family: name structure, short forms, calendar name, nickname (coco k'aaba'), no change at marriage, drought names, kin terms and address."},
+ {"panel": "naming in foreign and mixed families",
+  "finding": "22 % of capital homes speak a non-Mayan language; no rule for how their children are named.",
+  "ruling": "ADAPT",
+  "in_world_reason": "Exchange rule: the structure is core, the surnames trade. A foreign father's surname becomes a new League ch'ib'al in one generation (the Lau of Chuburná since the 1880s); a foreign mother's becomes the naal; the Spanish two-surname order is the League order mirrored, which both registries accept.",
+  "corrected_scene_sentence_for_prompt": "(plate only) Aj Kan Mateo Na Chi Ramírez in the League register, Mateo Kan Ramírez Chi in Mexico's",
+  "canon_rule_added": "maya.md Family: Foreign and mixed families."},
+ {"panel": "household and residence",
+  "finding": "Household 3.4 and 'three generations in a flat' exist; residence, the houselot and the ration link do not.",
+  "ruling": "ADAPT",
+  "in_world_reason": "The Yucatec houselot becomes the kin floor of a courtyard block; Landa's five-to-six-year bride service compresses to one tun; the free ration is pooled per household, so in a drought families move back together.",
+  "corrected_scene_sentence_for_prompt": "a newly married couple in their service tun, living in the bride's family's flat",
+  "canon_rule_added": "maya.md Family: kin floors (kin-claim rule), service tun, household as water unit."},
+ {"panel": "birth and the hetzmek",
+  "finding": "Our-world hetzmek carries Catholic compadrazgo (padrino, madrina).",
+  "ruling": "ADAPT",
+  "in_world_reason": "The hip-carrying rite at three or four months is Maya in root; without a Church the sponsor is a chosen co-parent, never a godparent. The egg stays as an old import counted local; the drought era adds a dip rod to the nine objects.",
+  "corrected_scene_sentence_for_prompt": "a woman sponsor carries a three-month-old girl astride her hip round a low table laid with nine objects: a maize ear, a gourd of saka', a spindle, a small blunt machete, a scribe's brush, a cream fig-bark leaf, a dip rod, three cacao beans and a seed",
+  "canon_rule_added": "maya.md Family: registration, own ha' purse from birth, placenta burial away from cenotes, Wayeb' births, hetzmek objects and wristband."},
+ {"panel": "childhood and schooling: 'scribe school'",
+  "finding": "Canon has a Maní scribe school (apprentices) and generic primary classrooms; the brief asks for scribe schools for children.",
+  "ruling": "ADAPT",
+  "in_world_reason": "With the books never burned, the temple schools that taught writing were opened to all children in the 1700s; the primary school keeps the name. Maní stays the professional school that makes paper and k'atun copies.",
+  "corrected_scene_sentence_for_prompt": "children of six to ten on woven mats copy signs with brushes onto blank cream leaves ruled with thin red frames; pages show no signs",
+  "canon_rule_added": "maya.md Family: scribe school 6-14, youth house 14-18 (Landa's bachelors' house), curriculum incl. reading the meter by eight."},
+ {"panel": "coming of age: caputzihil",
+  "finding": "No coming-of-age rite in canon.",
+  "ruling": "ACCEPT (Landa's rite, kept)",
+  "in_world_reason": "Landa's caputzihil (four elders with a cord, virgin water, the white bead and red shell removed) needs no Christian replacement here. The drought turns zuhuy ha' into a little roof rain each family kept from the first rain, touched, never poured.",
+  "corrected_scene_sentence_for_prompt": "four elders hold a long white cotton cord as a square round a group of twelve-year-olds; an h-men touches each brow with rainwater from a small gourd; a mother unties a small red shell from a girl's waist cord",
+  "canon_rule_added": "maya.md Family: caputzihil form and what changes (own ha' purse, codex line, ward voice, name); majority at 18; tun-service send-off."},
+ {"panel": "marriage: go-between, wedding",
+  "finding": "Canon has wedding dress only (plumeria garland, quetzal collar for grooms).",
+  "ruling": "ADAPT",
+  "in_world_reason": "Landa's ah atanzah survives as the person who carries a love match into the families' terms; the ledger rule's principle (a human voice for what matters) bars machines from the role. The couple seated on one new mat makes each household a small multepal; the codex entry by the batab's scribe is the legal act.",
+  "corrected_scene_sentence_for_prompt": "the bride and groom sit together on one new woven mat in the bride's family's courtyard, plumeria garlands, the bride's mother laying a white woven mantle over the groom's shoulder",
+  "canon_rule_added": "maya.md Family: go-between duties, one-mat wedding, partnership, same-sex marriage (2006), divorce at the batab's office."},
+ {"panel": "mixed marriages",
+  "finding": "Intermarriage is a canon channel (Mexico) but has no rules.",
+  "ruling": "ADAPT",
+  "in_world_reason": "About one capital marriage in six is mixed; the League rite is the legal one and the partner's own rite follows inside that community; canon already allows a foreign spouse to wear Maya ceremonial dress, never the reverse.",
+  "corrected_scene_sentence_for_prompt": "the bride's Mexican grandmother in a plain cotton dress and a striped rebozo sits among the guests",
+  "canon_rule_added": "maya.md Family: Mixed marriages."},
+ {"panel": "old age and care",
+  "finding": "Elders appear only as dress; no pension, care or role.",
+  "ruling": "ADAPT",
+  "in_world_reason": "A drought year's killer is heat, and the ration is the League's welfare instrument, so care is a water supplement plus a cash elder share, given at home first; elders' memory of earlier dry years is useful evidence to the Commission.",
+  "corrected_scene_sentence_for_prompt": "during the heat hours a granddaughter lays a damp cloth on her grandmother's brow as she rests in a white hammock, a gourd of salted water and a filled water jar beside her",
+  "canon_rule_added": "maya.md Family: elder share (60, about 70 pati), heat supplement 10 l (over-70s, infants), ward elder courts, drought testimony."},
+ {"panel": "death and burial (Landa: burial under the house floor) vs canon cremation",
+  "finding": "The brief names burial under the house floor; canon fixed cremation and the urn niche on 25 Oct.",
+  "ruling": "REJECT (burial) / ACCEPT (as root)",
+  "in_world_reason": "A karst aquifer 8 m down cannot take graves; the urn niche under the home altar is the tower form of the house-floor burial. Heat forces cremation within the day; electric cremators on the day's solar, because wood burning is banned in a fire year.",
+  "corrected_scene_sentence_for_prompt": "at dawn a family in white walks along a shaded colonnade carrying home a lidded red-slip urn wrapped in white cotton",
+  "canon_rule_added": "maya.md Family: vigil, maize and jade bead, district crematory halls, four-generation niche, lineage houses."},
+ {"panel": "mourning period",
+  "finding": "Only 'mourners in white' existed; our-world Yucatec novenas are Catholic.",
+  "ruling": "ADAPT",
+  "in_world_reason": "The calendar itself measures grief: deep mourning ends when the death day's sign returns (20 days), light mourning when the whole day returns (260 days), when the dead become ancestors in the codex. No novena.",
+  "corrected_scene_sentence_for_prompt": "a white thread tied over the woven wristband of a mourner",
+  "canon_rule_added": "maya.md Family: one winal, one tzolk'in."},
+ {"panel": "AI and the dead (futurist)",
+  "finding": "In our 2035 a model can imitate the dead; canon is silent.",
+  "ruling": "ADAPT",
+  "in_world_reason": "The ledger rule already gives prophecy only to a human; by the same logic no machine may speak, write or appear as a dead person. Recordings may be kept, never generated.",
+  "corrected_scene_sentence_for_prompt": "no screen, mirror or leaf on the altar shows a face",
+  "canon_rule_added": "maya.md Family: no voice for the dead."},
+ {"panel": "Hanal Pixán vs religion_governance.md ('Hanal Pixán on All Saints cannot exist')",
+  "finding": "The brief asks for Hanal Pixán; canon removed its All Saints date.",
+  "ruling": "ADAPT",
+  "in_world_reason": "The feeding of the souls at the house altar is a Maya root; only its date is the Church's. Here it follows the new maize, on three good days the day-keepers name: in 2035 late, 0-2 Keh (3-5 Nov), because the milpa was sown after the 1 July rain. Each soul first receives a gourd of water from the ration, drunk the next morning. The canon line stands: no All Saints dating.",
+  "corrected_scene_sentence_for_prompt": "on the low limestone home altar a cut-open pib-baked tamal on chaya leaves, gourds of water and saka', cacao in red-slip cups, four-colour maize, plumeria and a few small yellow x-pujuk flowers, copal smoke; never candles, crosses, sugar skulls, marigold arches or framed photographs",
+  "canon_rule_added": "maya.md Family: Hanal Pixán dates, three days, foods, water gourd, League maize only, red thread, bans."},
+ {"panel": "other communities' death rites",
+  "finding": "Mexican, Cantonese and Caribbean residents die in the League too.",
+  "ruling": "ADAPT",
+  "in_world_reason": "The cremation law binds everyone (aquifer), the rite does not: Mexican families keep the Day of the Dead on 1-2 Nov in their own homes and church niche wall, Cantonese families a plain ancestor tablet beside the urn, Caribbean families a nine-night wake at Chicxulub.",
+  "corrected_scene_sentence_for_prompt": "(text only; not rendered in the life-course grid)",
+  "canon_rule_added": "maya.md Family: Other communities."},
+ {"panel": "grid register: influence flags",
+  "finding": "Ritual panels must not receive the EXCHANGE block; home and work panels should.",
+  "ruling": "ACCEPT",
+  "in_world_reason": "Ceremony rung 70/20/10 is reached by casting one guest in own dress inside the scene; the EXCHANGE block would over-mix a rite. Birth house, school, go-between's visit and elder care sit on the home/workplace rungs.",
+  "corrected_scene_sentence_for_prompt": "influence false on hetzmek, caputzihil, wedding, funeral and Hanal Pixán; true with mix tags on birth, school, go-between and elder care",
+  "canon_rule_added": "reviews/fixjobs_r147_maya.json life_course_p1-9."}
+]
+```
+
+## Open for advisers (consultant check)
+
+Yucatec spellings (ch'ib'al, naal, paal k'aaba', coco k'aaba', ah atanzah, zuhuy ha', x-pujuk, kin terms); the y-al / u-mijiin reading; whether Landa's caputzihil age (about twelve for girls, later for boys) should differ by sex in 2035; the 1974, 2006 and 1880s dates; the elder share amount; white as mourning colour (already flagged 25 Oct).
+
+### haud
+
+Keeper of the Longhouse Confederacy, closing the coverage audit's largest gap (reviews/coverage_audit.md: naming, kinship, coming of age, marriage, old age, death; Haud. kinship C/T, naming T/M, death T/M).
+Sources read: CLAUDE.md, reviews/coverage_taxonomy.md (Family and the life course), reviews/coverage_audit.md, docs/canon/haudenosaunee.md (incl. Exchange and influence, Names and terms, Religion and governance, Economy and interiors, atlas chapters), docs/11-simulated-review-haud.md, docs/canon/haudenosaunee-timeline.md, canon/haudenosaunee/atlas_ch1-4.md, atlas_factboard.md, economy_interiors.md, leftovers.md, factbook.md, docs/03-production-rules.md, content/README.md, content/EDITING.md.
+Roots used (our world, ATTESTED): matrilineal clans and clan exogamy; matrilocal longhouses with one hearth per two families; clan mothers chosen by the clan's women; names as clan property, one living holder, given at Midwinter or Green Corn and returned at death (Lafitau 1724, Morgan 1851, Parker 1916, Fenton, Tooker); the "Iroquois" kin-term type (Morgan 1871); marriage arranged by the mothers with marriage bread to the groom's mother; divorce by the in-marrying partner going home; burial; the ten-day mourning and tenth-day feast; adoption.
+**Cultural protocol:** structure and the public, social side only. Never described or shown: naming, puberty observances, the words at weddings and funerals, the condolence, funeral rites, the tenth-day feast's content, medicine societies. Kin words and offices in English only; no Onondaga form guessed. Every item tagged "adviser review" needs a living Haudenosaunee adviser; this simulated keeper ruling is not consent.
+
+Written: docs/canon/haudenosaunee.md "Family and the life course" (+ index bullet in "Canon changes", a must-have in "Still to make", family_block); content/worlds/haud/sections/family.md (order 4.5); scripts/script_boards/family_haud.py -> renders/current/haudenosaunee/family.jpg; work/plates_family_haud.json; reviews/fixjobs_r147_haud.json (r147_haud_195-203, image life_course); work/new_grids_haud.json (life_course).
+Not edited (shared): content/site.json (the people chapter's section list needs "family" after "society"; the file carries order 4.5 meanwhile), docs/02, docs/03, docs/08, canon/haudenosaunee/spec.json (family_block lives in the canon .md until the builder learns it), CLAUDE.md.
+
+## Rulings (JSON)
+
+```json
+[
+ {"panel": "canon gap: kinship and descent",
+  "finding": "Canon had matrilineal descent and clan exogamy scattered (atlas ch. 3, factbook, interiors) with no statement of how far the clan reaches, what the father's side owes, or who inherits.",
+  "ruling": "ADAPT",
+  "in_world_reason": "With no 1630s collapse the clan never shrank to a remnant: matrilineal descent, clans that cross the five nations and clan exogamy stay whole. Exogamy stays custom, not statute (the Great Law runs on clan mothers, not codes). The father's clan keeps its attested duties (gifts, help at death). Personal property passes by spoken or recorded wish, default to a woman's children and a man's mother's house.",
+  "corrected_scene_sentence_for_prompt": "one clan-house floor is one mother's line: a grandmother, her daughters and their children, husbands married in from other clans",
+  "canon_rule_added": "haudenosaunee.md Family: descent, clans across nations, moiety sides (adviser review), exogamy as custom, property default, the mother's brother."},
+ {"panel": "household and residence",
+  "finding": "One floor = one matrilineage was canon; residence share, compartment size and who allots were not.",
+  "ruling": "ADAPT",
+  "in_world_reason": "Matrilocal residence is custom, so it bends where the house is full: about two couples in three in the wife's mother's house, the rest in the husband's mother's house or university halls; compartments rent-free and allotted by the house's clan mother (land and housing are never bought, canon). Mean compartment 3.9 people on the fact board's 58 per floor.",
+  "corrected_scene_sentence_for_prompt": "two families who share one stone hearth on the aisle eat together, elm-bark screens open",
+  "canon_rule_added": "haudenosaunee.md Family: residence shares, clan mother's household duties (compartments, hearth rota, name stock, marriages, adoptees, quarrels)."},
+ {"panel": "kin words",
+  "finding": "No kin terms; the brief forbids guessing Onondaga forms.",
+  "ruling": "ACCEPT (English glosses only)",
+  "in_world_reason": "The 'Iroquois' terminology (mother's sister = mother, father's brother = father, parallel cousins = siblings, cross cousins = cousins) is the textbook case (Morgan) and needs no native word to state. The words in each language are left to speakers.",
+  "corrected_scene_sentence_for_prompt": "(plate only) WHAT A CHILD CALLS THEM: aunt, father, father, mother, mother, uncle; cousin, brother and sister",
+  "canon_rule_added": "haudenosaunee.md Family: kin words as English glosses; address by kin word or office."},
+ {"panel": "names and naming",
+  "finding": "Naming was only on the never-shown list; no rule for what a name is in 2035, how the ledger records it with no script, or what the canon's English working names (Edith Longmarsh) are.",
+  "ruling": "ADAPT",
+  "in_world_reason": "Names stay clan property (one living holder, given at the first Midwinter or Green Corn, returned at death, not spoken in mourning). No surnames: a person is name + clan + nation + house; the ledger holds the name as sound only (no script, canon). The 1880s ironwork crews needed a name the coast could write: the English or French 'line name', a coat for the coast, never used at home. This also explains the canon's English working names.",
+  "corrected_scene_sentence_for_prompt": "(plate only) A clan name, held by the clan; no surname; a line name for the coast",
+  "canon_rule_added": "haudenosaunee.md Family: names belong to the clan; the line name [I]; no naming content described (adviser review)."},
+ {"panel": "adoptees and coastal-born spouses",
+  "finding": "Adoption was canon for citizenship; no rule for the adoptee's place in kin, residence, children's clan or names.",
+  "ruling": "ADAPT",
+  "in_world_reason": "Exchange rule's 'hold at the door, review, adopt' applied to people as it always was: a clan mother adopts into a clan other than the spouse's, becomes 'mother'; the name comes at the next Midwinter or Green Corn (never shown); the birth name survives as the line name. A coastal-born wife's children take her new clan. Because citizenship passes only through the mother, an ironworker's children by a foreign wife become citizens when she or they are adopted: a real story lever for the returnee families.",
+  "corrected_scene_sentence_for_prompt": "a Québec-born mother in her own plain blue linen dress, her only Haudenosaunee piece a new beaded device pouch on a strap",
+  "canon_rule_added": "haudenosaunee.md Family: adoptee naming structure, line name, citizenship through the mother, couples married abroad."},
+ {"panel": "birth and infancy",
+  "finding": "Midwife birth with the mother's mother present and cradleboards were canon; no gift, leave or registration rules.",
+  "ruling": "ADAPT",
+  "in_world_reason": "The father's side gives the cradleboard (its attested gift duties; adviser review); the house welcomes the baby with a hearth-hall meal (social, no rite); a year's paid leave for mothers and four months for fathers from the cooperative share, the grandmothers on the aisle doing the rest; the clan mother tells the record house.",
+  "corrected_scene_sentence_for_prompt": "the father's mother sets down a new carved cradleboard with a beaded wrap while the mother's mother holds the newborn",
+  "canon_rule_added": "haudenosaunee.md Family: cradleboard gift, leave, registration."},
+ {"panel": "childhood and schooling",
+  "finding": "School, language houses, children's houses and the Address were canon; discipline and play were not stated together.",
+  "ruling": "ACCEPT",
+  "in_world_reason": "Ethnography records children taught without striking (teasing, stories, the uncle); kept as is. Brief asked for 'a language school': ordinary schools already teach in the nation's language (canon), so the panel is the language house where adoptees and coastal-born parents learn orally.",
+  "corrected_scene_sentence_for_prompt": "a teacher of 70 holds up a braid of white flint corn, speaking, to adopted children on a rush mat; no books, papers, boards or screens",
+  "canon_rule_added": "haudenosaunee.md Family: childhood and schooling summary; no corporal punishment."},
+ {"panel": "coming of age",
+  "finding": "Audit asked for a coming-of-age rite; the attested puberty observances (a boy's fast, a girl's seclusion) are Longhouse and family matters.",
+  "ruling": "REJECT (no rite described or rendered) / ADAPT (public steps)",
+  "in_world_reason": "Inventing or staging a puberty rite would claim knowledge that is the families' to keep. The public life course gets civic steps instead: schooling ends and a voice at the house council at 16, adulthood at 18 (civil defence, contracts, a first allotment of hills, a first crew season). The grid shows a youth lacrosse team, not a rite.",
+  "corrected_scene_sentence_for_prompt": "boys of 12 to 15 run a passing drill with wooden lacrosse sticks; their coach, the boys' uncle, calls out",
+  "canon_rule_added": "haudenosaunee.md Family: coming of age (adviser review), 16 and 18."},
+ {"panel": "marriage and wedding",
+  "finding": "Canon had wedding dress and the marriage-bread basket only.",
+  "ruling": "ADAPT",
+  "in_world_reason": "Attested: marriages arranged by the two mothers, marriage bread to the groom's mother answered by meat from his house. 2035: couples choose, both mothers and both clan mothers agree; elders speak to the couple (words not described); the feast in the hearth hall is social. Groom bare-headed: the gustoweh is for council business only. The record house enters it on the clan mothers' word.",
+  "corrected_scene_sentence_for_prompt": "the bride in a cream wool overdress with raised white beadwork offers a round marriage-bread loaf from a black-ash basket to the groom's mother",
+  "canon_rule_added": "haudenosaunee.md Family: marriage, ages (29/31), about 9,000 a year in Onondaga."},
+ {"panel": "same-sex unions, gender beyond two roles",
+  "finding": "Canon silent; our-world Haudenosaunee communities differ.",
+  "ruling": "ADAPT (adviser review)",
+  "in_world_reason": "Consensus governance leaves it to each house: most houses have married same-sex couples since the late 20th century, the Mothers' Table having left it to them. No in-world term is coined for people outside the two roles; how each nation names them is for advisers.",
+  "corrected_scene_sentence_for_prompt": "(text only)",
+  "canon_rule_added": "haudenosaunee.md Family: same-sex marriage by house; gender line."},
+ {"panel": "divorce",
+  "finding": "Interiors canon recorded the historic form only.",
+  "ruling": "ACCEPT (attested form kept, 2035 procedure added)",
+  "in_world_reason": "The partner who married in goes home with personal things; the children stay in their mother's house. 2035 adds one reconciliation attempt by the clan mothers and a ledger entry; about one marriage in four ends; the father keeps duties and visits.",
+  "corrected_scene_sentence_for_prompt": "(text only)",
+  "canon_rule_added": "haudenosaunee.md Family: divorce."},
+ {"panel": "mixed marriages",
+  "finding": "2.6 % coastal adoptees 'mostly through marriage' had no rules.",
+  "ruling": "ADAPT",
+  "in_world_reason": "About one marriage in five has a partner born outside the six nations (neighbours most, about one in fifteen from the coast). Coastal husbands live in the wife's house in their own coats (F tag) and attend a language house; coastal wives are adopted and housed by their new clan; a guest-faith couple may also marry in a port house hall (two calendars, canon).",
+  "corrected_scene_sentence_for_prompt": "the bride's sister's Québec-born husband in his own plain grey wool coat",
+  "canon_rule_added": "haudenosaunee.md Family: mixed marriages."},
+ {"panel": "adulthood and ironwork abroad",
+  "finding": "18,000 ironworkers abroad were canon as economy, not as family life.",
+  "ruling": "ADAPT",
+  "in_world_reason": "Seasons of three to six months; wages exchanged at the desks (two-row money rule); the house keeps the worker's place, the mother's brothers and grandmothers fill the gap; the homecoming meal is the public moment, and the returnee carries coffee, canvas and coast slang. Women are a growing minority on the crews (canon: women skilled in the works).",
+  "corrected_scene_sentence_for_prompt": "an ironworker of 45 home from a season on the coast, canvas duffel on his shoulder, tan canvas work jacket with a beaded cuff, no harness or hard hat; his mother-in-law carries a steaming enamel coffee pot",
+  "canon_rule_added": "haudenosaunee.md Family: adulthood and work."},
+ {"panel": "old age and care",
+  "finding": "Elders in clan houses and day houses were canon; no pension.",
+  "ruling": "ADAPT",
+  "in_world_reason": "Welfare is mostly in kind inside the clan (canon), so the cash part is small: an elder share of about 1,500 tallies a month from 65, paid from the land share, on top of free housing, care and trams. House nurses on the aisle; no institutions.",
+  "corrected_scene_sentence_for_prompt": "a carer in a navy wrap tunic with a beaded collar helps a man of 88 up from a ladder-back chair; toddlers from the children's house next door",
+  "canon_rule_added": "haudenosaunee.md Family: elder share."},
+ {"panel": "death, burial and mourning",
+  "finding": "Death rites were on the never-shown list with no public facts at all; the audit rated the topic T/M.",
+  "ruling": "ADAPT (public side only; adviser review)",
+  "in_world_reason": "Burial, never cremation, within about three days in clan burial grounds in the forest belt beyond the rows: clan land is never sold, so graves are never moved; the grounds are never rendered (the grove stays the city's one sacred zone). By attested custom the other side or the father's clan does the practical work. Ten days of mourning, beadwork put aside, socials stopped; the tenth-day feast ends it for most and its content is not described; a year feast may close it. The name returns to the clan. A title-holder's death leads to the condolence, never shown. 'Record, not voice' extends to the dead: no machine speaks as them.",
+  "corrected_scene_sentence_for_prompt": "seen from far behind, a long quiet line of mourners in plain dark coats with no beadwork walks along a gravel greenway toward the forest edge, six men carrying a plain unvarnished wooden casket at shoulder height; no faces, no graves, no ritual objects",
+  "canon_rule_added": "haudenosaunee.md Family: death and mourning; no voice for the dead."},
+ {"panel": "grid register: life_course panels 1-9 and influence flags",
+  "finding": "Wedding feast, first Green Corn and the funeral walk sit beside rites; home, school, sport and care sit on everyday rungs.",
+  "ruling": "ACCEPT",
+  "in_world_reason": "Rite-adjacent panels (4 wedding feast, 7 first Green Corn, 9 funeral walk) carry influence:false and cast the ceremony-rung mix by hand (one coastal in-law and one fiddle at the wedding; a Québec-born adoptee in her own dress at Green Corn; nothing foreign at the funeral). Panels 1, 2, 3, 5, 6, 8 carry the EXCHANGE block with rung and mix tags; their scenes are trimmed so prompts stay under 3,000 characters.",
+  "corrected_scene_sentence_for_prompt": "influence false on panels 4, 7, 9; true with rung home/work/youth on 1, 2, 3, 5, 6, 8",
+  "canon_rule_added": "reviews/fixjobs_r147_haud.json r147_haud_195-203."}
+]
+```
+
+## Open for advisers (living Haudenosaunee review required)
+
+Clan lists per nation and the moiety sides; whether the father's clan's duties and the other side's funeral work are stated rightly; the not-speaking of the dead's name; the age a name is given and whether a 2035 baby waits for the first Midwinter or Green Corn; whether same-sex marriage by house and the gender line are acceptable framings; mourning dress (beadwork put aside); the tenth-day and year feasts as mentioned (not described); whether a distant funeral walk may be shown at all; the "line name" as an invention; kin words in each language.

@@ -634,3 +634,143 @@ Source and reasoning: `reviews/influence_inca.md`, `reviews/influence_summary.md
 
 **influence_block (paste after the variation_block in street, market, home, youth, food, port, work and leisure prompts; stored in canon/inca/influence_block.txt and spec.json; fixjobs_tool pastes it as EXCHANGE unless a job carries `"influence": false`):**
 "Tawantinsuyu trades across the Pacific: Canton machines sit inside Andean skins. Mix by place: ritual and puna nearly all Andean, streets about a third hybrid or foreign, youth and Rimaq most mixed; many people and things carry no ornament. Inca add one or two partner pieces: a sheer Manila pineapple-fibre shirt under a wrap jacket, black Canton cloth shoes, round bronze-rim glasses, a Mapuche silver pendant, a soft black-lacquered Canton fold-cloth. Things: Canton porcelain, tall glasses of green tea, an iron wok beside a clay pot, Mexican cacao cups, Manila rattan. Foreigners keep their own dress and patterns, never tocapu, plus a wine-red guest cord."
+
+## Family and the life course (keeper ruling 1 Nov 2026; binding)
+Rulings log: `reviews/family_rulings_inca.md`. Plate: `renders/current/inca/family.jpg` (`scripts/script_boards/family_inca.py`).
+Grid: `life_course` (jobs I8-137 to I8-145 in `reviews/fixjobs_r147_inca.json`; not rendered). Reader text:
+`content/worlds/inca/sections/family.md`. Tags: [A] attested, [AD] adapted, [I] invented. Runa Simi terms in normalised or
+chroniclers' spelling, to the Quechua consultant. **Principle:** kinship is a core closure (Meiji/Thai analogy, section
+"Exchange and influence"): family life borrows THINGS (porcelain, rattan, coffee at wakes, marigolds) but never RULES;
+descent, naming, rites and the dead stay Andean. Rites sit on the ceremony rung (75/20/5), homes on the home rung.
+
+**1. Household and ayllu.**
+- **Ayllu [A]:** a kin corporation with a founder (the mallqui in its ancestor room), hanan/hurin halves and shared
+  fields; in cities a neighbourhood corporation of a few kancha courts (canon). Every citizen belongs to ONE ayllu for life.
+- **Parallel descent [A: Lounsbury, Zuidema, Silverblatt 1987]:** daughters belong to their mother's line and ayllu, sons
+  to their father's. A brother and sister belong to different lines; a household of two ayllus is the urban norm ("two
+  lines under one roof"; about 6 marriages in 10 cross ayllus [AD: historic ayllus were largely endogamous]).
+- **What passes down a line [A base, I scale]:** women's line: cloth, looms and the line's selvage cell; men's line: tools
+  and the herd's ear-tassel colours; both: use-rights to ayllu fields and a place in the line's niche wall. Homes are
+  allotted, never inherited; day credit is never inherited (it squares to the ayllu storehouse, as at Aymoray).
+- **Residence [I]:** at marriage the couple chooses one partner's ayllu as the **house ayllu**, where the home is allotted
+  and the household cord hangs (about half choose the woman's). Most households live round one sky kancha court; three
+  generations in about 4 households in 10; average household 3.9 people in Qosqo. A married child takes a free room in the
+  parents' court or in another court of the house ayllu.
+- **Household cord [I on canon]:** one cord on the kitchen reader bar; each member a cream pendant at a fixed place under
+  the colour pair of their own ayllu; kept by the eldest woman of the house.
+- **Mit'a [canon]:** each adult 18-60 owes about 30 days, called on his or her OWN ayllu's roster even when living in the
+  partner's, tied as red knots on the household cord; the full allotment opens when every adult's turn is tied. Credited:
+  both parents from birth to the child's rutuchikuy (with a three-day trade week) [I], carers, the sick, everyone over 60.
+- **Kin terms [A, Cusco Quechua; the speaker's sex matters]:** mama, tayta; a woman's child wawa (qhari wawa, warmi wawa);
+  a man's son churi, daughter ususi; a woman's sister ñaña, brother tura; a man's brother wawqi, sister pana; mother's
+  brother kaka. Ayllu members of the parents' generation are addressed mama or tayta.
+
+**2. Naming [I on A: a child name at the first haircut, a new name at coming of age (Garcilaso, Cobo, Molina)].**
+- **Structure:** CHILD NAME (rutuchikuy) + ADULT NAME (taken at 15; the everyday name) + LINE NAME (from the same-sex parent;
+  never changes, never taken from a spouse). Example: Pillpintu Illari Quispe (child name "butterfly", adult name "dawn",
+  her mother's line). Until 15 a child is called by child name and line (Puma Huaman). Everyday form: adult name and line
+  (Illari Quispe). Canon names fit the rule (Chaska Illari Quispe, Wayra Cusi Huaman).
+- **Address:** Mama or Tayta + adult name for anyone past about 40, elders and office-holders (Mama Ruwaq, Tayta Anka).
+  Qhapaq, Coya, Ñusta and Auqui are panaca and court titles only; the Sapa Inca takes a reign name and drops the line name
+  (Yawar Titu) [AD].
+- **Spoken, never spelled [I]:** with no alphabet, a person on the cord is a cream pendant (place = birth order, colour pair
+  = ayllu); the name itself is kept as recorded voice in the household reader and the Great Quipu. Renders never show names.
+- **Foreign and mixed families [I]:** foreigners keep their own names and order; in Runa Simi speech the line name goes last
+  (Lin Mei is said Mei Lin). The line follows the same-sex parent, foreign lines included: a daughter of a Rimaq-Chinese
+  mother is Kusi Mei Lin; a son of a Mapuche father is Amaru Ñamku Painemal; a daughter of a Mexican mother takes her
+  mother's first surname. A child whose same-sex parent is foreign is taken into the citizen parent's ayllu by an
+  **adoption knot** at the rutuchikuy and keeps the foreign line name.
+
+**3. Birth [canon + A].** Ayllu birth house, upright birth holding a rope, midwife with a bronze Pinard horn, the father and
+a grandmother present (canon); a Canton-made monitor in a bronze case beside the horn; hospital only if needed. The family
+buries the placenta in the court planter or on the ayllu terrace [A]. The baby is swaddled with a chumpi band, carried in
+the lliclla and sleeps in a wooden quirau cradle [A, Guaman Poma]; a Manila rattan cradle in many mixed homes. Until the
+rutuchikuy the baby has no name and is a subsidiary on the mother's pendant.
+
+**4. First haircut and naming [A; 2035 detail I].** Rutuchikuy at about one year in the household court: the eldest of
+the child's line cuts first (the mother's mother for a girl, the father's father for a boy), then each relative cuts one
+lock with small bronze shears and lays a gift on the cloth (folded cloth, a clay llama, a Canton porcelain bowl from Rimaq
+kin, a silver tupu for a girl); the hair is kept in a small cloth bundle in a niche; the child name is spoken; the
+grandmother ties the child's own pendant and first cream knot (canon). Foreign kin cut a lock too, in their own dress.
+**No birthdays:** age is counted in solstices, everyone adds a year at Inti Raymi; the rutuchikuy day is the personal day.
+
+**5. Childhood and schooling [I on canon].** Ayllu wawa wasi day nurseries (1-6) in a sky kancha [AD: Peru's Wawa Wasi
+programme]; grandparents keep small children in the court; yachay wasi 6-12 (Runa Simi, school garden, yupana and cords);
+district school 12-15 (Chinese from 12, cord literacy); 15-18 upper school or a trade-house apprenticeship; then the long
+turn. No uniforms or backpacks (woven shoulder bags); children's fold-cloths in a wool sleeve. Schools close for Aymoray
+week and children help on the ayllu fields. Toys: clay llamas, tops, a child's backstrap loom, a small sling for herders'
+children, counting games on the cloth, and Canton paper kites flown on the terraces in the August wind.
+
+**6. Coming of age.**
+- **Kikuchikuy [A]:** girls at first menstruation, private, in the mother's line: two days at home with the women of the
+  line, then a bath, a first full-length anacu and lliclla with the line's selvage cell and her own silver tupu; the women
+  of her line propose her adult name.
+- **Warachikuy [A as the noble boys' rite of Qhapaq Raymi; AD as universal]:** at Qhapaq Raymi (December) all
+  15-year-olds, girls and boys: a dawn footrace down the stone path of Anahuarque hill [A, Molina] from a cairn line on
+  its lower slope (the summit untouched), kin of their line tie on their first adult woven chumpi sash, ears are pierced
+  for small plain bronze earspools (never shown bleeding), the adult name is announced to the ayllu, and the youth ties
+  his or her own first knot on a bracelet with its own bead (the knot-giver rule comes of age). From 15: a voice in the
+  ayllu assembly.
+- **18 [canon]:** the year-long mit'a turn, the Council vote, marriage and an own household; families tie a red send-off
+  cord at the station.
+- **Qariwarmi [A: colonial accounts of "man-woman" ritual specialists; Horswell 2005]:** a young person may take the rite,
+  line and dress of the other sex at warachikuy; recognised by the Household Cord [I].
+
+**7. Marriage and partnership.**
+- **Meeting:** ayllu dances, the long turn, the Yachaywasi, cavern clubs. Families consult the mallqui by coca reading in
+  the ancestor room before a wedding (canon).
+- **Sirvinakuy, the trial household [A: Andean trial marriage, documented into the 20th century]:** from 18, one to three
+  years in a room of one family's court; tied as a subsidiary cord hanging from the host household's pendant; parting is
+  an untying without fault or shame; children born in it are full members of their lines (no illegitimacy) [I].
+  Median start 24.
+- **Wedding [A elements: the sandal (Garcilaso), cloth exchange, the paired qiru]:** in the house ayllu's court, kurakas
+  of both ayllus present, occasion dress (canon bride and groom); the groom puts a woven sandal on the bride's right
+  foot, she gives him a tunic woven in her line, they drink from a pair of qiru and together tie the new household
+  pendant at the reader ("four hands, one knot"); ayni helpers plaster the room and open the pachamanca. Median age 28.
+  Never rings, white gown, veil, bouquet, cake, priest or written vows.
+- **Household Cord of 1924 [I; also in docs/canon/inca-timeline.md]:** any two adults may tie a household pendant;
+  same-sex households are recognised. A child of the other sex takes the line of the nearest same-sex kin who ties its
+  first knot: a son of two mothers his kaka's (mother's brother) line, a daughter of two fathers her father's sister's.
+- **Mixed marriages [I]:** about 1 Qosqo wedding in 12 has a foreign or treaty-nation spouse (1 in 4 in Rimaq). The tied
+  pendant is the legal act; the foreign family's own rite (tea served to the elders by Rimaq-Chinese kin, Mapuche gift
+  exchange, a Mexican blessing in Rimaq's quarter) is added, never substituted. The foreign spouse keeps the wine-red guest
+  cord until an adoption knot into the house ayllu after three years, then a household-coloured bracelet.
+- **Untying (divorce) [I]:** before three elders (one from each ayllu, the house kuraka); each keeps their line's cloth and
+  tools; the home stays with the house-ayllu partner; children stay together in one home the elders choose until 15. About
+  1 marriage in 6 is untied. Remarriage is free; the widowed remarry after the year of mourning.
+
+**8. Adulthood and work.** Hatun runa [A, Guaman Poma's full adult householder] from 18 to 60: a trade for day credit,
+about 30 days of mit'a, ayni between households. Complementarity of the pair (yanantin [A]) without gendered trades in law;
+women hold half the Council seats (canon). Care work is credited.
+
+**9. Old age and care.** Age grades after Guaman Poma's ten "streets" [A terms; 2035 ages I]: wawa 0-1, lluqaq 1-5, pukllaq
+5-9, pawau pallaq (girls) and tuqllaq (boys) 9-12, sipas and maqta 12-18, hatun runa 18-60, paya and machu 60-80, puñuq
+(sleeping elders) 80+. At 60: exempt and credited for life, full allotment for life (no pension is needed). Roles: ayllu
+assembly and court elders, coca readers, keepers of the household cord, teachers of weaving and cords, the eldest cut at a
+rutuchikuy. Care is at home in the family court, by kin credited as carers, with ayllu nurses (pale green) visiting; there
+are no care homes: elders without kin live in the ayllu's **elders' court**, a sky kancha served on mit'a turns [I]. Dress
+per canon (deep red for women elders, grey robes for ayllu elders); elders F0-F1 (glasses, porcelain, Mexican
+melodramas on the fold-cloth).
+
+**10. Death and funerals [canon + A].** Kin of the dead person's line wash and dress the body, seat it flexed and wrap it
+in the line's cloth [A]. Wake at home through the night: pichqa with the five-faced die [A], coca, and in many homes New
+Granada coffee. On the second or third day kin in black carry the seated bundle on a litter to the ayllu's niche wall on a
+lesser-hill terrace; the dead person's pendant is cut from the household cord and laid in the niche (canon); fitted stone
+closes it. Husband and wife lie in different walls, each with their line [I]. On the fifth day the clothes-washing at the
+river steps of the Huatanay channel ends the first mourning [A, Andean pichqa custom]; widows and widowers cut their hair
+there [A, Cobo]; close kin wear black for a year, to the next Aya Marcay. No coffin, cross, wreath, hearse or funeral trade
+(ayllu niche keepers serve on mit'a); citizens are never cremated. After four generations the bones are gathered into the
+ayllu's machay, an ossuary chamber in the hill [A: machay burial caves]. Foreign residents: their own rite in Rimaq's
+quarter or repatriation; an adopted foreign spouse lies in the house ayllu's wall.
+
+**11. Mallqui and remembrance [canon + I].** Only ayllu founders and royal ancestors stay unsealed as mallqui (canon), seen
+only as seated bundles in tocapu cloth, consulted by coca reading. Each ayllu keeps a **line cord** in its ancestor room:
+every member is a pendant, death ties a black knot on it, and after four generations the pendants are coiled into the
+founder's niche ("joining the founder"). **Aya Marcay** (the November moon of the dead [A, Guaman Poma]): families eat with
+the dead at the niche walls; in the ancestor room the founder's bundle is offered chicha from a qiru; mallqui never leave
+the room. Mexican families' marigolds beside the kantuta and Rimaq-Chinese ancestor tablets beside the cords (canon).
+
+**12. Prompt rules.** Rites (rutuchikuy, warachikuy, wedding, funeral, Aya Marcay) carry `"influence": false` and state
+their few foreign guests in the scene. Babies swaddled; no blood at birth or ear piercing; a funeral shows only a seated
+wrapped bundle, never a face, a lying body or a coffin; mallqui wrapped only. Never birthday cakes, candles, rings, white
+gowns, veils, bouquets, wreaths, crosses or hearses. Names are never written.

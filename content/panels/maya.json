@@ -1,0 +1,3261 @@
+{
+ "schema": "four-suns-panels/1",
+ "world": "maya",
+ "figures": {
+  "maya-ai-ai-devices-and-media": [
+   {
+    "n": 1,
+    "label": "Maní central library",
+    "text": "Readers sit at long stone tables beneath a stepped corbel vault lined with bays of boxed screenfolds. Nobody burned Maní's books in 1562, so the old Xiu seat keeps the League's central library.",
+    "basis": "canon",
+    "source": "canon/maya/ai_tension.md panel 1; argument; decision 6",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Collapse chronicle lab",
+    "text": "A conservator unfolds a screenfold between jaguar-spotted covers under a slim scanning arm. The 9th-century collapse survives as copies of copies, and the machine scan is only ever the third copy.",
+    "basis": "canon",
+    "source": "canon/maya/ai_tension.md panel 2; decisions 5-6",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Scribe school",
+    "text": "Children copy with fine brushes at stone desks while their teachers watch. The chronicles are recopied by hand at every k'atun ending, so memory here is work people keep doing.",
+    "basis": "canon",
+    "source": "canon/maya/ai_tension.md panel 3; leftovers.md §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "K'atun forecast in council",
+    "text": "Councillors sit on stone benches round a sunken square while an engineer stands by a tall cream-and-turquoise hinged leaf. Only a human aj k'iin may prophesy; the machine may only compare.",
+    "basis": "canon",
+    "source": "canon/maya/ai_tension.md panel 4; decision 1",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Water-ledger room",
+    "text": "Water-authority clerks work at long limestone tables before a wall of tall leaves in cream, turquoise and maize. This is the measuring half of every pair: today's aquifer level and ration.",
+    "basis": "canon",
+    "source": "canon/maya/ai_tension.md panel 5; decision 4",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Cenote-cooled data halls",
+    "text": "Low limestone halls with solar roofs ring a deep cenote at the city edge, its water dark far below. The AI's closed loop draws saline water from under the fresh lens, so it never drinks the city's supply.",
+    "basis": "canon",
+    "source": "canon/maya/ai_tension.md panel 6; decision 7",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Aquifer drone survey",
+    "text": "Two technicians at a stone well-head read a cream leaf as ring-shaped drones hover over the dry scrub. Survey flights watch the thin freshwater lens floating on seawater: the ledger is measured, not prophesied.",
+    "basis": "canon",
+    "source": "canon/maya/ai_tension.md panel 7; hydrologist note; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Home codex, family call",
+    "text": "On a tower-flat terrace a grandmother opens the family codex box at the altar ledge while her granddaughter sits on the parapet with her phone. Every household keeps its own chronicle of births, harvests and rains.",
+    "basis": "canon",
+    "source": "canon/maya/ai_tension.md panel 8; decision 8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Public calendar wall",
+    "text": "At blue dusk crowds pass a long wall of tall glowing leaves in cream, turquoise, red and maize. The city reads the k'atun and the water ration together, every day.",
+    "basis": "canon",
+    "source": "canon/maya/ai_tension.md panel 9; decision 4",
+    "pending_rerender": true
+   }
+  ],
+  "maya-arch-t1-timeline-part-1": [
+   {
+    "n": 1,
+    "label": "Before 1530, Postclassic hall",
+    "text": "Vendors on mats sell maize, fruit and cloth under a flat roof on round columns painted turquoise and red, beside a small shrine niche. The pillared halls of Mayapán set the pattern the League kept.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl1 panel 1; docs/canon/maya-timeline.md c.1220-1441",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "1580s, sea port",
+    "text": "Trading boats with woven palm-mat sails unload under cargo awnings below a painted cliff shrine. With the Spanish pushed back to Campeche and Tabasco, the coast trades with all comers.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl1 panel 2; docs/canon/maya-timeline.md 1546-47, 1600s",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "1600s, vaulted palace",
+    "text": "A stepped corbel vault rises over a long painted gallery as courtiers in white cross the floor. The round arch arrived with Spain in the 1540s, and League builders never took it up.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl1 panel 3; docs/canon/maya-timeline.md Architecture, ruling 8",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "1650s, codex library",
+    "text": "Scribes paint at stone tables while screenfolds in jaguar-spotted covers wait in the wall niches. Nobody burned Maní's books in 1562, so a century later they are still read and copied.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl1 panel 4; docs/canon/maya-timeline.md 1557, 1562",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "1700s, monster-mouth facade",
+    "text": "Townspeople with bundles and hand barrows pass under a wide timber lintel into a stuccoed hall with glazed lattice windows, its pillars banded in turquoise, red and stepped triangles.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl1 panel 5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "1720s, ballcourt",
+    "text": "Players in padded hip yokes strike a dark rubber ball while spectators crowd the benches of a freshly plastered court. The same game, pitz, still fills floodlit courts in 2035.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl1 panel 6; leftovers.md (league ballgame)",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "1800s, waterworks",
+    "text": "Women haul water by rope from a stone well-head beside open settling basins and painted cistern walls. Northern Yucatán has no rivers, so every town lives on wells, cisterns and chultuns.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl1 panel 7; ai_tension.md hydrologist note",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "1870s, sacbe station",
+    "text": "A steam locomotive banded in turquoise and red stepped triangles pulls in beside a platform of square pillars. The station sits on a raised sacbe, the white road the League's lines still follow.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl1 panel 8; fixjobs r145 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "1900s, chicle trading house",
+    "text": "Porters in straw hats shoulder stacked blocks and push a loaded flat wagon towards the waiting train, under a long shed of turquoise and red pillars. Rail carried the forest and coast trade to the ports.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl1 panel 9",
+    "pending_rerender": true
+   }
+  ],
+  "maya-arch-t2-timeline-part-2": [
+   {
+    "n": 1,
+    "label": "1930s, League tower",
+    "text": "A stepped tower of receding stone tiers, banded in turquoise and red, rises over a palm-lined square where a streetcar waits. The League's first tall buildings took Maya massing, not the Western skyscraper.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl2 panel 1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "1950s, airport",
+    "text": "A four-engine propeller airliner waits beside a long terminal on square pillars, its roof edged in lattice and stepped-triangle bands. Even the new air age kept the Puuc frieze and the square pillar.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl2 panel 2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "1960s, garden housing",
+    "text": "Stepped concrete terraces spill planting over lattice screens and stepped-triangle balcony bands as a mother walks her child past. Puuc lattice carries straight into modern concrete housing.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl2 panel 3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "1980s, observatory",
+    "text": "Astronomers set up telescopes on the gallery of a round tower above the forest, its dome banded in stepped triangles. The form recalls the round Caracol at Chichén.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl2 panel 4; docs/canon/maya-timeline.md 900-1200",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "1990s, transit hall",
+    "text": "A boxy electric train in turquoise and red bands waits in a hall of banded pillars and lattice screens. The League's electric rail network grew from the 1980s onward.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl2 panel 5; docs/canon/maya-timeline.md 1980s-2010s",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "2012, Long Count plaza",
+    "text": "Crowds in calendar-day dress fill a plaza of carved stelae hung with garlands on 21 December 2012. The League celebrated the bak'tun ending, 13.0.0.0.0, with the Long Count it had revived.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl2 panel 6; docs/canon/maya-timeline.md 2012, 1980s-2010s",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "2027, cenote civic centre",
+    "text": "Before the drought the water stood high and blue beneath the colonnade that wraps this cenote, its frieze in stepped triangles. By 2035 the same water lies metres down behind wide pale rings.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl2 panel 7; docs/canon/maya.md canon changes (drought)",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "2030, rain catchment",
+    "text": "A round catchment tank, banded in turquoise and red, holds water far below its stained tide line while cracked mud spreads at its foot. The tanks were running low years before the drought of 2035.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl2 panel 8; docs/canon/maya-timeline.md 2035",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "2035, garden towers",
+    "text": "Shoppers and small electric cargo carts share a shaded market street of painted awnings and stepped-triangle fascias. Street life runs along the colonnaded ground floors.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch_tl2 panel 9; fixjobs r142 scene",
+    "pending_rerender": true
+   }
+  ],
+  "maya-arch35-2035-by-building-type": [
+   {
+    "n": 1,
+    "label": "2035, housing",
+    "text": "From a hammock balcony a woman looks across terraced garden towers rising out of bare dry-season trees. The capital's 6,400 towers stand in clusters, with over a third of the land left to forest and park.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch35 panel 1; docs/canon/maya-timeline.md 2035 snapshot",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "2035, workplace",
+    "text": "Staff cross the long colonnade of an office on banded square pillars, under a frieze of stepped triangles and a roof crested with solar lattice. Working buildings carry the Puuc frieze too.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch35 panel 2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "2035, League council",
+    "text": "The speaker stands at a long stone table round a stepped sunken square while councillors read cream folding leaves. The multepal, joint rule by lords seated together, was rebuilt in 1546-47.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch35 panel 3; fixjobs r141 scene; docs/canon/maya-timeline.md 1546-47",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "2035, library",
+    "text": "A conservator in white gloves lays out folded leaves on a stone table under a lattice-lit corbel vault while a clerk reads at a lectern. In the League the library is the city's grandest building.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch35 panel 4; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "2035, market",
+    "text": "Vendors sell maize, chillies, greens and jars of honey under a colonnade of banded pillars as shoppers pass with woven bags. Honey from stingless Melipona bees is a staple of the League's trade.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch35 panel 5; docs/canon/maya-timeline.md economy",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "2035, school",
+    "text": "Pupils sit with their books round a deep stone cistern in a colonnaded school courtyard. Lessons run from 06:30 to noon, ahead of the heat hours that close the outdoors.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch35 panel 6; docs/canon/maya-timeline.md 2035 snapshot",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "2035, transit",
+    "text": "Waiting out the heat, a family sits on mats with a water jar on a high terrace as the towers of the dry plain catch the dusk.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch35; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "2035, cenote",
+    "text": "People queue with jerrycans at a pump house on the rim of a civic cenote, its water far below a wide pale ring of rock. In 2035 every resident's ration is 50 litres a day.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json arch35 panel 8; docs/canon/maya.md Economy (ha' ration)",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "2035, night",
+    "text": "Neighbours line up with water jugs along a shaded walk beside an open cenote, under a pavilion with a stepped-triangle frieze.",
+    "basis": "conservative",
+    "source": "canon/maya/fixpass.json arch35 panel 9 (label only)",
+    "pending_rerender": true
+   }
+  ],
+  "maya-atlas-above-from-above-and-afar": [
+   {
+    "n": 1,
+    "label": "The northern plain from orbit",
+    "text": "From orbit the north-west of the peninsula is a flat straw-grey and olive plain pocked with sinkholes, edged by a thin lagoon and pink salt pans. No rivers cross it: all its fresh water lies underground.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch1 §1; ai_tension.md hydrologist note",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Aerial dawn",
+    "text": "A banded train runs along a white viaduct past a terraced garden tower hung with hammocks, above dry grey forest. The city starts work early, because the heat hours close the outdoors at 11:00.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch1 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Aerial dusk, western plain",
+    "text": "As dusk falls over the western plain, lit terraces glow and a viaduct curves away towards Celestún and the Gulf. Strips of forest separate the tower clusters.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch1 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "At skyline height",
+    "text": "On a tower terrace a woman hangs indigo cloth beside a hammock and drought-hardy pots, with more towers fading into the haze. Terraces, hammocks and potted planting mark every garden tower.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch1 §4; fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Approach by sacbe and road",
+    "text": "A banded train runs on the straight white viaduct while water tankers and electric cart-taxis use the road beside it. The line follows the ancient sacbeob, raised white roads; there are no private cars.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch1 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Skyline from the dry plain",
+    "text": "A family stands in dry stubble on the plain south of the city, a dry sinkhole behind them and towers along the horizon. In 2035 the failed milpa and the city's thirst share one view.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch1 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Night skyline",
+    "text": "At twilight the terraces light up and a viaduct crosses the dark forest strips between towers. Night is the busy time for building and port work, since the heat hours empty the middle of the day.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch1 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "The sacred zone from the air",
+    "text": "People cross the broad dusty plaza before the old T'Hó platform and its colonnade of banded square pillars. This is the city's one sacred zone; no other temple stands anywhere in Ichkaansiho'.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch1 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Itzimná interchange from above",
+    "text": "Electric buses and small cart-taxis in turquoise and red pull in under a canopy with a stepped-triangle fascia as passengers cross on foot. Itzimná, north of the old core, is the city's main hub.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch1 §9; fixjobs r142 scene",
+    "pending_rerender": true
+   }
+  ],
+  "maya-atlas-daynight-day-and-night": [
+   {
+    "n": 1,
+    "label": "4:30 Pre-dawn water queue",
+    "text": "A woman in a headlamp fills a clay jar at a wall of taps while neighbours wait with jars and a jerrycan. Each tap draws on the ha' purse, a free ration of 50 litres a day that can never be sold.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "5:20 Sunrise market",
+    "text": "Vendors lay out maize and beans as the sun rises behind the market stalls of K'iwik. Most of the day's fresh food is sold before the heat closes the halls at 11:00.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "6:15 School run",
+    "text": "Parents and a grandmother walk children to school along a raised white walkway in the early light. Lessons run from 06:30 to 12:00, the only school day the heat allows.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "10:40 Heat-hours rush",
+    "text": "Commuters read pale folding leaves on a platform beside a banded train. In the 45 minutes before eleven, about 15% of the day's trips are made as the dawn shift heads home or indoors.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §4; fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "13:00 Heat hours",
+    "text": "People doze in hammocks between banded pillars while a health worker in white checks on them. Every workplace must keep hammock space for the heat hours, when outdoor work stops.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §5; leftovers.md (health workers)",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "16:15 The second morning",
+    "text": "Shoppers are back in a textile lane hung with brocade and woven cloth once the heat hours end. This is the busiest hour of the day, and the evening shift starts at 17:00.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "18:30 Dusk",
+    "text": "A family rests on a limestone step as the sun goes down over the dry forest. Evenings belong to the outdoors: terraces fill, hammocks go up and the dusk market peaks.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "21:30 Night out",
+    "text": "Women in short black ipil dresses with turquoise stepped-triangle hems and men in black embroidered shirts stroll a lit plaza. Night-out dress grows from the ipil, not from a generic party frock.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §8; docs/canon/maya.md occasion_block",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "1:30 Late night",
+    "text": "A night crew in reflective overalls and headlamps stands by a white utility truck below a lit viaduct as a late train passes. In the drought, building is a night trade.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §9; fixjobs r142 scene",
+    "pending_rerender": true
+   }
+  ],
+  "maya-atlas-districts": [
+   {
+    "n": 1,
+    "label": "Old core: T'Hó",
+    "text": "Neighbours walk a colonnaded street of banded pillars in the old core, which keeps the scale of the pre-conquest town. Many of its courtyards still hold a chultun, a bottle-shaped cistern cut into the rock.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Market district: K'iwik",
+    "text": "A vendor sells maize and beans in a pillared market hall while a man waits with a drum. K'iwik is the city's food district, where small change is still paid in cacao beans.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Business district: Chuburná",
+    "text": "Office staff in linen jackets gather on broad stone steps below a lattice parapet, towers rising behind. The League's trading houses keep their offices in Chuburná, the tallest cluster in the city.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "University quarter: Cholul",
+    "text": "Students talk on stone benches under a leafless ceiba in a university court. The sacred tree of the Maya world stands bare through the dry season.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Harbour, water works: Chicxulub",
+    "text": "Technicians in indigo coveralls talk on the waterfront as salt workers carry baskets past. At Chicxulub the capital meets the sea, and desalination supplies about two-fifths of its water.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Low-income towers: Kanasín",
+    "text": "A family gathers on a tower terrace in Kanasín, a water jar at hand. In the densest district many blocks lose mains pressure in the drought rota, so residents fill their jars at shared taps.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Middle-income towers: Caucel",
+    "text": "A family stands on the rim of a cenote park in Caucel while neighbours queue at the tap pavilion behind. Swimming and offerings are forbidden, because every cenote opens onto the lens the city drinks.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §7; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "High-income courts: Temozón",
+    "text": "A well-off family in fine brocade and jade stands in a walled garden court while a gardener tends the beds. In Temozón wealth shows as shade, courts and private cisterns rather than height.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §8, chapter intro",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "The dry edge: Tecoh",
+    "text": "A farming family and a man in indigo coveralls stand at the southern edge, bare grey forest stretching to a viaduct on the horizon. Here the last towers end and the drought farmland begins.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch2 §9",
+    "pending_rerender": true
+   }
+  ],
+  "maya-atlas-people-people-of-the-city": [
+   {
+    "n": 1,
+    "label": "Dawn shift: Kanasín",
+    "text": "Workers of every age start the early shift: a woman hauls a rope, two men stack woven sacks and an elder keeps count. The dawn shift runs from 05:00 to 11:00, before the heat closes outdoor work.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch3 §1; fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Trading-house family: Chuburná",
+    "text": "A merchant family holds red-slip cups of cacao beside baskets of pods. Wealth shows quietly: a jade pendant, fine brocade on the ipil, and never imported porcelain.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch3 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Three generations, one hammock",
+    "text": "An elder in a long ipil and coral beads shares one wide hammock with her family and a baby. Households like this keep their own chronicle of births, rains and deaths on the home altar.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch3 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Students: Cholul",
+    "text": "Students push bicycles across the university plaza in embroidered shirts and an ikat dress. Lectures are given in Yucatec, with Spanish and K'iche' taught as second languages.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch3 §4; fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "K'iche' family from Q'umarkaj",
+    "text": "A K'iche' mother in a red-purple brocade huipil and ikat corte stands beside a man in a short black jacket and red head cloth. Highland families keep their dress in the lowland heat as a mark of origin.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch3 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Mexican residents",
+    "text": "Three generations share a drink from clay cups on a woven mat in a shaded colonnade. Many families in the capital are mixed.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch3 §6; fixjobs r143 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Caribbean dockworkers: Chicxulub",
+    "text": "Caribbean dockers in madras-check head ties and reflective workwear carry coils of rope along the quay. Their families came on the trade route through Kusamil and have worked the harbour for generations.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch3 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Kusamil islanders",
+    "text": "Islanders from Kusamil stand on a seaside quay, the women in ipils and red bead necklaces, the man in a faded indigo jacket. Their island lives on its own water and refuses the mainland's desalination levy.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch3 §8; fixjobs r143 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Columbian and Brazilian visitors",
+    "text": "People stroll a colonnaded harbour front, one woman in a bright madras wrap. Visitors pay the same water rules as residents, their daily ration carried on a woven turquoise wristband.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch1-4.md ch3 §9",
+    "pending_rerender": true
+   }
+  ],
+  "maya-atlas-seasons": [
+   {
+    "n": 1,
+    "label": "January: the cool norte",
+    "text": "In the cool norte people walk an old-core colonnade in quilted jackets and knotted woven shoulder cloths. Dawn drops to about 18 °C, but in the drought the cold front brings almost no rain.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch6 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "20 March: the equinox serpent",
+    "text": "Crowds sit on the steps and look up as triangles of light run down the great stair on the afternoon of the spring equinox. In the League it is a civic calendar day.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch6 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "23-27 March: the Wayeb'",
+    "text": "Plain red shutters close every shop on an old-core street as a water tanker passes and a woman carries a jar. For the five Wayeb' days the League shuts; only water, health care and transit keep running.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch6 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "April: the burn, late dry season",
+    "text": "A farmer, a man in a reflective jacket and a boy watch the sky at the edge of a dry plot as a crew works behind. Farmers burn the milpa slash in April, and in a drought year fire crews watch the edges.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch6 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "May: the heat peak, white sky",
+    "text": "Workers in white arm sleeves and mesh heat capes rest on the rocks of a cenote park, looking up at the sky. May is the hottest month; on 23 May 2035 the city reached 44 °C.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch6 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "June: the rains fail",
+    "text": "A farmer stands in a cracked, empty field as a dust devil crosses behind him. In June 2035 clouds build every afternoon but give little rain, and the seed lies in dry soil.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch6 §6",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "1 July: the first soaking rain",
+    "text": "Neighbours stand in the downpour on a cenote rim, faces turned up to the sky. The first soaking rain of 2035 falls on 1 July, 2 Manik' 15 Sek, five weeks late.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch6 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "September: hurricane season sky",
+    "text": "Workers in reflective coveralls lash down shade-sail poles with rope as a mother holds her daughter close. Hurricane season peaks in September, and in 2035 a tropical storm passes south of the city.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch6 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "November: the dry milpa harvest",
+    "text": "A farming family carries baskets of small ears from a field of dry, doubled-over maize. The 2035 milpa gives short stalks and small ears, and the League imports maize through Kusamil.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch6 §9",
+    "pending_rerender": true
+   }
+  ],
+  "maya-atlas-tourists-tourists-and-visitors": [
+   {
+    "n": 1,
+    "label": "Chichén: Caracol and Castillo",
+    "text": "A local guide in a long ipil talks with visiting families on the plaza at Chichén, the round Caracol and stepped pyramids behind. The observatory city is also the K'atun seat.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch7 §1, chapter intro",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "The Ix Chel shrine, Kusamil",
+    "text": "An islander guide in red shell beads explains the pilgrimage to a Caribbean visitor in a madras head tie and a holidaying couple. Visitors stay at the foot of the Ix Chel shrines; only pilgrims go further.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch7 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "The Kusamil ferry quay",
+    "text": "Arrivals from the solar hydrofoil gather on the limestone quay: a trader in a white mandarin-collar jacket, a family and a woman in brocade. The boat crosses about 20 km of strait from Pole.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch7 §3, ch5 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "A cenote park on the Ring",
+    "text": "A guide in a red brocade blouse talks with visitors on the rim of a cenote, its dark water far below. On the Ring of Cenotes nobody swims, and guides explain the lens the whole north drinks.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch7 §4; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "A courtyard guesthouse",
+    "text": "The host pours saka', the maize drink, into a gourd for a guest in a courtyard hung with hammocks. Guests' wristbands draw on the visitor ration, so the household's own water stays untouched.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch7 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "A guide and her group, T'Hó",
+    "text": "A guide holding a short staff stands with her group of holidaymakers in summer dresses and short sleeves. Licensed guides lead with a staff, never a flag.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch7 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Textile and honey stalls",
+    "text": "A weaver works a backstrap loom beside a stall of honey jars where a Caribbean visitor stops. Cloth and Melipona honey are drought earners: weaving needs no water, and the bees forage on dry-season flowers.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch7 §7; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Arrival hall, Chichén",
+    "text": "A woman in a turquoise ipil greets a family as arrivals walk through a pillared hall with their bags. Regional trains from the capital, about 120 km west, stop here outside Chichén's sacred zone.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch7 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Tour hammock-boat, Celestún",
+    "text": "Visitors sit together under a shade canopy on a slow boat across the Celestún estuary as the sun goes down.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch7 §9",
+    "pending_rerender": true
+   }
+  ],
+  "maya-atlas-transport-inside-the-transport": [
+   {
+    "n": 1,
+    "label": "Sacbe metro at a platform",
+    "text": "Passengers sit on ikat-woven side benches as the carriage runs high above the dry plain. No line runs underground, because the freshwater lens lies only about 8 m below the street.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch5 §1, chapter intro; fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Itzimná interchange concourse",
+    "text": "Crowds cross a long hall of banded square pillars and climb wide stairs to the platforms. Itzimná is the busiest room in the city during the heat-hours rush, between 10:15 and 11:00.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch5 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Tricycle taxi",
+    "text": "From the seat of a tricycle taxi, a colonnaded street runs on beside a white viaduct. Tricycles make about 9% of the capital's trips, mostly short hops from a station to a door.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch5 §3; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Water convoy tanker cab",
+    "text": "From the driver's seat, a convoy of water tankers runs ahead along a white road in the low light. About 2,400 tanker runs a day carry desalinated water from Chicxulub to lidded district tanks.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch5 §4; fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Kusamil hydrofoil cabin",
+    "text": "Passengers ride on woven seats beside wide windows as the hydrofoil crosses to Kusamil. Island women in red shell beads travel home beside pilgrims bound for the shrine of Ix Chel.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch5 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Wing-sail coaster deck",
+    "text": "Crew handle coils of henequen rope and sacks of salt beneath two tall rigid wing sails. Coastal freight between Chicxulub, Campeche and Kusamil travels on coasters like this.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch5 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Highland coach to Q'umarkaj",
+    "text": "A white coach banded in stepped triangles climbs a hill road with a volcano behind. The viaducts stop where the K'iche' highlands begin, and electric coaches take over to Q'umarkaj.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch5 §7; fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Festival canoe, Kusamil channel",
+    "text": "A white canoe with a carved prow and a canopy of plumeria garlands carries its crew across the channel. Once a year the festival fleet crosses to Kusamil in memory of the trading canoes of 1502.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch5 §8; fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Night sacbe train",
+    "text": "Passengers wait on a warmly lit platform beside a banded train. The last trains run after midnight for the night crews: nurses, builders, port and desalination staff.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch5 §9; fixjobs r142 scene",
+    "pending_rerender": true
+   }
+  ],
+  "maya-cities": [
+   {
+    "n": 1,
+    "label": "Ichkaansiho', capital",
+    "text": "Families walk a broad paved avenue lined with garden towers as a tricycle taxi passes and neighbours draw water at a wall of taps. Ichkaansiho', capital of the League, holds about 6 million people.",
+    "basis": "canon",
+    "source": "canon/maya/factbook.md cities table 1; docs/canon/maya-timeline.md 2035 snapshot",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Chichén, observatory city",
+    "text": "A round observatory banded in turquoise and red stands on its broad stepped platform as people climb the steps. Chichén, about 420,000 strong, holds the K'atun seat until 2052.",
+    "basis": "canon",
+    "source": "canon/maya/factbook.md cities table 2; atlas_ch5-7.md ch7 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Kusamil, shrine and port",
+    "text": "Dockers unload sacks from a solar-sailed coaster beside a stepped stone day board wrapped in white cloth and plumeria. Kusamil is the League's free port and the island of Ix Chel.",
+    "basis": "canon",
+    "source": "canon/maya/factbook.md cities table 3; economy_interiors.md panel 9; display.md §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Nojpetén, island city",
+    "text": "A causeway carries market traffic across the lake to Nojpetén's island of temples and small towers. The Itza capital never fell, and about 190,000 people live in the island city.",
+    "basis": "canon",
+    "source": "canon/maya/factbook.md cities table 5; docs/canon/maya-timeline.md neighbours",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Q'umarkaj, highland city",
+    "text": "K'iche' women in red-purple brocade shop among market stalls as an electric bus waits below a stepped temple platform. Q'umarkaj was rebuilt after the highland revolts of the 1550s and joined the League.",
+    "basis": "canon",
+    "source": "canon/maya/factbook.md cities table 6; docs/canon/maya-timeline.md 1541-1560s",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Sacbe at night",
+    "text": "Night passengers step aboard a banded train at a viaduct platform. The seven elevated lines run late for the crews who work through the night under the heat-hours rule.",
+    "basis": "canon",
+    "source": "canon/maya/atlas_ch5-7.md ch5 intro, §9; fixjobs r142 scene",
+    "pending_rerender": true
+   }
+  ],
+  "maya-context-2035-in-context": [
+   {
+    "n": 1,
+    "label": "Water queue",
+    "text": "Neighbours in a white ipil, an ikat skirt and plain brown and indigo cotton queue with jerrycans while a water officer keeps order. Each draw comes off the free ration of 50 litres a day.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_ctx panel 1; atlas_ch1-4.md ch4 §1; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Sacbe train",
+    "text": "A white train banded in turquoise and red runs along its viaduct over the grey dry-season forest. Every line in the League's lowlands runs raised, never underground.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_ctx panel 2; atlas_ch5-7.md ch5 intro",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Hammock afternoon",
+    "text": "Three generations wait out the heat in hammocks on a tower terrace: a grandmother in a long ipil and coral beads, her daughter in a yoked top, a teenager in a black top and trainers.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_ctx panel 3; docs/canon/maya.md people_block",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Market",
+    "text": "A vendor in a maize-yellow ipil sells honey and beans to a K'iche' shopper in red brocade. Highland brocade and lowland embroidery meet at every market in the capital.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_ctx panel 4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Library",
+    "text": "Students in embroidered tops study at long limestone tables in a library reading room, screenfold leaves open before them. Reading rooms keep stone tables and woven seats, never office furniture.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_ctx panel 5; docs/canon/maya.md Memory system (devices)",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Dry cenote",
+    "text": "Neighbours lean on a lattice parapet above a cenote as a surveyor in a pale work jacket takes notes. In 2035 the water lies far down inside wide pale rings of bare rock.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_ctx panel 6; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Ballgame",
+    "text": "Players in sleeveless tops and padded belts chase a dark rubber ball before packed stands. Pitz, the ballgame, is the League's evening sport at floodlit district courts.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_ctx panel 7; leftovers.md (league ballgame)",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Dusk",
+    "text": "Friends in red, white, indigo and black sit on mats on a rooftop at dusk, lanterns lit between them. Evenings belong to the outdoors once the heat breaks.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_ctx panel 8; atlas_ch1-4.md ch4 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Night",
+    "text": "A couple stroll a lit colonnade market at night, he in a black embroidered shirt, she in purple brocade. The markets reopen at dusk under the towers.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_ctx panel 9; atlas_ch1-4.md ch4 §6, §8",
+    "pending_rerender": true
+   }
+  ],
+  "maya-defence-defence-and-civil-protection": [
+   {
+    "n": 1,
+    "label": "League border post on the Grijalva",
+    "text": "Officers check arrivals at a pillared post on the Grijalva bridge as coaches wait to cross the low river. Visitors from Mexico are issued their water ration here, on a wristband.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md §1 (defence)",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Water guards on night patrol",
+    "text": "Two water guards check an inspection hatch by torchlight beside their electric patrol cart as a lit train passes on the viaduct. At night they hunt for illegal taps and broken valve seals.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md §2 (defence); fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Hurricane shelter",
+    "text": "A volunteer in a yellow jacket hands a water jar to a boy in a corbel-vaulted hall hung with rows of hammocks. When a storm is forecast, schools become shelters behind red storm shutters.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md §3 (defence); fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Night watch room: cyber, seismic, aquifer",
+    "text": "Officers in white, maize and red ikat confer round a stone table spread with a woven map mat.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md §4 (defence); fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Unarmed guards at the water court",
+    "text": "Two unarmed guards in white mantles and plaited headbands flank the water court's corbelled entrance as citizens climb the steps. Their authority comes from the court, not from force.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md §5 (defence); fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Veterans' house",
+    "text": "Veterans in quilted vests share drinks beneath old quilted cotton armour hung in a wall niche. Soaked in salt to stiffen it, such armour stopped arrows so well that the Spanish adopted it.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md §6 (defence)",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Coast-guard wing-sail cutter",
+    "text": "Crew in white inspect a fishing boat's catch alongside a white cutter with a single rigid wing sail. Most coast-guard work on the shallow Campeche Bank is fisheries control.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md §7 (defence)",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Holkan dawn drill",
+    "text": "Recruits in headbands run a stretcher drill at dawn while others roll out hoses from a water trailer. The Holkan trains for the work it really does: hurricane relief, fire and shelter.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md §8 (defence); docs/canon/maya.md atlas ch8-11",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Grain inspection, Kusamil",
+    "text": "Inspectors drive steel probes into a heap of imported maize on the Kusamil quay while an elder fills sample tins. Imported grain may be eaten but never sown, keeping foreign seed out of the fields.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md §9 (defence); fixjobs r143 scene",
+    "pending_rerender": true
+   }
+  ],
+  "maya-digital-carried-kit-and-digital-life": [
+   {
+    "n": 1,
+    "label": "Woman reading a screenfold leaf",
+    "text": "A woman in an indigo ipil holds open a cream folding leaf showing a bird, a woven pouch on her shoulder. Pocket devices fold like codices and travel in a pouch, never a trouser pocket.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_H 1; docs/canon/maya.md Digital life (pocket leaf)",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Man paying at a tap-pad post",
+    "text": "A man in an ecru shirt with red bands pays at a tap-pad post with his woven wristband. The band is wallet, door key, metro pass and ID at once, with no watch face.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_H 2; docs/canon/maya.md Digital life (wristband)",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Teen boy, 17, ear-spool",
+    "text": "A teenager in a black crop shirt wears jade-green ear-spools, a woven pouch at his hip. The ear-spool, an ancient ornament, is the only head-worn device anyone wears.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_H 3; docs/canon/maya.md Digital life (ear-spool)",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "Schoolgirl, 12, school leaf",
+    "text": "A schoolgirl of twelve in a maize-yellow top holds her bright-rimmed school leaf, a flower on its face. Children from eight use school leaves with picture games and picture timers.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_H 4; docs/canon/maya.md Digital life (kids and elders)",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "Cacao-bean seller, 45",
+    "text": "A seller in a brown over-shirt holds a dish of cacao beans, folded cotton tiles at her feet. Prices are shown in goods, not numerals: real beans for small change, a folded tile for one pati.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_H 5; docs/canon/maya.md Public display §1",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "Shopkeeper with cloth lintel",
+    "text": "A shopkeeper in a tan jerkin holds up a cloth lintel strip in maize and indigo. Shops mark themselves with a hung cloth in their guild's band, and the weavers' colour for 2035 is maize with indigo.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_H 6; docs/canon/maya.md Public display §1",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "Crier with tun drum and conch",
+    "text": "A crier in a white shirt and red beads carries a tun drum and a conch shell. At dawn markets criers announce draw cuts and market days for the town head.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_H 7; docs/canon/maya.md Public display §2 (voices)",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "Clerk, 29, seal on a leaf",
+    "text": "A clerk in a stone-grey jacket over a cream ipil holds up a small picture leaf. Official leaves must carry a red-and-jade seal square; an unsealed one counts as rumour.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_H 8; docs/canon/maya.md Public display §2 (leaf walls)",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Elder with a large picture leaf",
+    "text": "An elder in a long ecru ipil holds up a large single leaf of big pictures: a bird, the sun, growing plants. Elders use big-icon leaves and voice, often held at arm's length by a window.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_H 9; docs/canon/maya.md Digital life (kids and elders)",
+    "pending_rerender": false
+   }
+  ],
+  "maya-digital-devices-in-hands-and-homes": [
+   {
+    "n": 1,
+    "label": "The pocket screenfold",
+    "text": "A woman holds open her pocket screenfold, its jade-green cover stamped with a stepped motif and its leaves showing only pictures. Matte e-paper reads in drought sun and folds shut against limestone dust.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Digital life (pocket leaf); canon/maya/digital.md",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Sacbe stop crowd",
+    "text": "Commuters at a sacbe stop read folding leaves drawn from woven shoulder pouches. At any stop about six in ten people are looking at a pocket leaf.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Digital life (density); display.md §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Pop-mat family evening",
+    "text": "A family sits on a mat before a woven pop-mat screen hung from a rod, a moving picture glowing on it. The mat, seat of every power, is also the household's television and family-call wall.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Digital life (pop mat)",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Mirror and home codex",
+    "text": "A woman holds up a folded leaf beside a polished obsidian mirror in a stepped stucco frame. The mirror, the Maya seeing-object, wakes to hold the household assistant.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Digital life (mirror display); fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "School screenfold",
+    "text": "A girl with jade ear-spools reads a bright-rimmed school screenfold of animal pictures as her grandmother leans in. From eight, children carry school leaves of picture games.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Digital life (tablet; kids and elders)",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Drone yoke in the milpa",
+    "text": "An agronomist in a white mesh heat cape flies a survey drone over failed maize with a hand-held control. Field crews steer drones by a cord yoke or a wrist cuff worn over the cape.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Digital life (drone and field control)",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Salon mirror",
+    "text": "A hairdresser braids a seated client's hair before a polished obsidian mirror in a stepped stucco frame. In salons and bathrooms the mirror is also a screen, dark until woken.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Digital life (mirror display); fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Paying with the wristband",
+    "text": "A customer touches her woven wristband to a round stone reader while the seller holds up a leaf showing a jar. The tap is silent, and no price is ever shown as a numeral.",
+    "basis": "canon",
+    "source": "canon/maya/display.md §9; docs/canon/maya.md Public display §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Ear-spool and wristband",
+    "text": "A young man wears a round jade ear-spool and a woven wristband, his leaf folded shut in a pouch on his shoulder cord. The ear-spool carries sound; the band pays, opens doors and boards trains.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Digital life (ear-spool, wristband)",
+    "pending_rerender": true
+   }
+  ],
+  "maya-digital-screens-in-public": [
+   {
+    "n": 1,
+    "label": "Metro platform leaf wall",
+    "text": "Commuters read their folding leaves on a platform beside a wall painted with a tram and a stepped frieze. Platform notices speak in pictures, never in writing.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 2 §3; docs/canon/maya.md Public display",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Sacbe stop at heat-hour",
+    "text": "Passers-by read a cream leaf set in a shaded stone case at a roadside stop on the dry plain. In the heat hours public leaves dim to pictures only, and people keep to the shade.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Digital life (heat hours); fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Heat-hour cinema courtyard",
+    "text": "An audience on benches and in hammocks watches a screening on a stretched white cotton sheet in a shaded colonnade. Heat-hour cinemas fill the afternoons when nobody may work outdoors.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Digital life (cloth and sheet)",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "Classroom five-leaf tablets",
+    "text": "Pupils work at a long stone table, each with a five-leaf tablet standing zig-zag like a small folding screen. A tall wall leaf behind shows a storm spiral, one of the city's picture warnings.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Digital life (tablet, classrooms); Public display §2",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "Hospital bedside leaf",
+    "text": "A health worker checks a patient beside a hinged wall leaf showing a heartbeat line and a green jar. Bedside monitors are hinged leaves, like every other screen in the League.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Digital life (hospital monitor)",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Aquifer water table",
+    "text": "Staff gather round a waist-high limestone water table whose inlay shows the aquifer lens in layered blue, olive and ochre. The Commission thinks in stone, and draws the lens as a landscape.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Digital life (slab-in-stone)",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Market pop-mat screen",
+    "text": "Shoppers in a lamplit market pass beneath a woven pop-mat screen showing a basket of maize. Moving pictures are allowed indoors and in shade, at a low, warm glow.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Digital life (screens: where, how bright)",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Podium arcade at dusk",
+    "text": "Families stroll a long arcade of banded pillars hung with painted cloth pictures of a bird, a coast and a woman. Display belongs to the colonnaded ground floors; the towers above carry none.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 1 §8; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Bus cab dash",
+    "text": "From the driver's seat, a woven dash with a round gauge and a leaf-shaped display faces a road beside a white viaduct and its train. Dashes speak in pictures, such as a jar filling for charge.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Digital life (vehicle dash); fixjobs r142 scene",
+    "pending_rerender": true
+   }
+  ],
+  "maya-display-civic-state-and-religious-display": [
+   {
+    "n": 1,
+    "label": "Cenote rim: water lamp, gauge and tap wall",
+    "text": "People with clay jars queue at a tap wall of painted dial meters beside a banded stone gauge and a round water lamp. The lamp's colour, jade, maize or red, tells the street the week's water allocation.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 2 §1; docs/canon/maya.md Public display §2 (water lamp)",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "The League mural wall",
+    "text": "Guild painters on a scaffold finish a mural of many-coloured woven strands and a hand passing a jar to another. The mat stands for the kingdoms; the jar says that water is lent.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 2 §2",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Metro platform: sealed leaf wall",
+    "text": "A woman waits on a platform beneath picture leaves of a jar, a sun with a maize leaf and a storm spiral. The jar tracks the water supply, the sun warns of heat and the spiral of storms.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 2 §3; docs/canon/maya.md Public display §2 (leaf walls)",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Dawn crier and drum",
+    "text": "The batab's crier beats a drum at the market as townspeople gather, a jar painted on the wall behind him. At dawn he announces the day's draw cut.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 2 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Wayeb': the dark street",
+    "text": "Red shutters stay down along the old-core street and the day board stands wrapped in undyed cloth. For the five days of the Wayeb' the city's displays go dark.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 2 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Ch'a Chaak pole altar",
+    "text": "An h-men in white raises a smoking copal censer beside a pole hung with offerings as boys crouch at its foot. The Ch'a Chaak rain altar goes up in a district plaza and comes down by evening.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 2 §6; docs/canon/maya.md Public display §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Storm warning: red crest lamps",
+    "text": "Red lamps glow on the tower crests and drummers beat on a roof as the crowd below looks up. Storm warnings travel by light and sound, with a picture-only storm leaf beside them.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 2 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Water court: jars and red hands",
+    "text": "Empty red-slip jars line the water court steps beneath red hand prints while protesters sit silent in plain cotton. Protest is tolerated here, on the court's own steps, and nowhere else.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 2 §8; docs/canon/maya.md Public display §2 (protest)",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Edge of the sacred zone",
+    "text": "Pilgrims carry baskets of maize and fruit towards the sacred platform as an aj k'iin burns copal. At the zone's edge awnings, posts and leaves stop; beyond it nothing is sold or shown.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 2 §9; docs/canon/maya.md Public display §3",
+    "pending_rerender": true
+   }
+  ],
+  "maya-display-markets-and-commerce": [
+   {
+    "n": 1,
+    "label": "Dawn market hall and the market-day ring",
+    "text": "A white post wearing a lit red cloth ring, painted with a maize ear and a jar, stands in a dawn market hall. The ring's colour names the market day in a five-day cycle.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 1 §1; docs/canon/maya.md Public display §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Cacao stall: seals, cords, cut test",
+    "text": "A trader cuts a cacao bean over a stone tray beside crates stamped with a round red seal and baskets tied with coloured cords. The seal tells the beans' origin, the cord their grade.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 1 §2; docs/canon/maya.md Public display §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Honey and the meliponary seal",
+    "text": "A honey seller tends clay jars sealed with wax and stamped with a round red seal of five hills, a dish of cacao beans set out as the price. Five hills is the sign of Ichkaansiho'.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 1 §3; docs/canon/maya.md Public display §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Weavers' cooperative bay, tun colour",
+    "text": "Weavers work backstrap looms beneath hanks of dyed thread and a lintel band in maize and indigo. That pairing is the 2035 tun colour, chosen each year by the weavers' cooperatives.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 1 §4; docs/canon/maya.md Wardrobe variation axis 4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Sacbe stop: day board and market post",
+    "text": "Commuters pass a stone day board, a blank red cartouche on a lobed pedestal, at a busy stop. The calendar and the market share every sacbe stop.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 1 §5; docs/canon/maya.md Public display §2 (calendar)",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Kusamil free port: foreign packing",
+    "text": "Dock clerks sort cloth bundles and grey crates beneath a gate marked with a swallow roundel. Only in the Kusamil free port may foreign goods keep their own packing; mainland shops re-wrap them.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 1 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Dusk shop lane under cloth awnings",
+    "text": "Cloth awnings in red, maize and indigo shade a lamplit lane where each shop is marked by one painted picture: a jar, a shell, a spindle. No brand names or logos appear anywhere.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 1 §7; docs/canon/maya.md Public display §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Tower podium shopfronts",
+    "text": "Shop bays line a colonnaded ground floor, each marked by one painted picture, with roundels on the pillars and a lamp glowing below. Commerce stays in these bays; the floors above carry no display.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 1 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Paying with the wristband: price tiles",
+    "text": "A buyer presses a woven wristband to a round stone reader beside a dish of cacao beans and folded cotton tiles. The tap is silent; the price sits beside it in beans and cloth, never in numerals.",
+    "basis": "canon",
+    "source": "canon/maya/display.md grid 1 §9",
+    "pending_rerender": true
+   }
+  ],
+  "maya-economy-economy-money-and-work": [
+   {
+    "n": 1,
+    "label": "Paying in kakaw, bean change",
+    "text": "A shopper reaches to a small stone reader with her wristband as the elder vendor tips cacao-bean change from a gourd. Real beans stay legal tender at markets for sums under 20 kakaw.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md economy grid 1; money rules (bean change)",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Draw-rights exchange",
+    "text": "Traders round a sunken square call bids with raised hands: a flat hand for a bar of five, a finger for a dot. Water is priced only here, by open cry, for firms and cities.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md economy grid 2; money rules (draw-rights exchange)",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "North-coast salt at dawn",
+    "text": "Workers in mesh heat capes rake salt into ridges on the pink brine pans as flamingos stand in the shallows. Salt is one of the few trades that gains from a drought.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md economy grid 3; atlas_ch1-4.md ch2 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Weavers' cooperative, pati cloth",
+    "text": "Weavers work at looms in a pillared hall beside stacked bolts of plain white cloth. The cooperatives sell this pati cloth to the bean house, whose reserve backs the League's money.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md economy grid 4; money rules (treasury)",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Night shift, heat hours",
+    "text": "Builders in headbands set stone blocks on a rooftop under work lamps, the city lit around them. With outdoor work banned in the heat hours, building moves to the night shift.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md economy grid 5; money rules (heat hours)",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Henequen drought cooperative",
+    "text": "Cooperative members cut henequen leaves as pale gold fibre dries on lines beside an electric decorticator. The native agave grows where maize fails, so the drought cooperatives move into it.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md economy grid 6; leftovers.md (henequen rope walk)",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Cacao levy, Chontalpa",
+    "text": "Growers split cacao pods into a box of fermenting beans under thin, yellowing shade trees while sacks are weighed behind. Chontalpa pays part of its League levy in beans.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md economy grid 7; money rules (treasury)",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Visitor water wristbands",
+    "text": "A clerk in an ipil ties a woven water wristband onto a visitor's wrist beside a clay jar and gourd cups. Visitors get the same 50-litre daily ration as residents; hotels buy draw rights for the rest.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md economy grid 8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Kusamil free port",
+    "text": "A cargo ship with tall rigid wing sails lies at a white quay as dockers and islanders cross. Kusamil's free port is heir to the canoe trade that Columbus met in 1502.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md economy grid 9; atlas_ch5-7.md ch5 §8",
+    "pending_rerender": true
+   }
+  ],
+  "maya-everyday-2035-everyday": [
+   {
+    "n": 1,
+    "label": "2035, office, woman",
+    "text": "A white ipil with a turquoise plumeria yoke over wide linen trousers and flat sandals: everyday office wear in the capital. Dress here grows from Maya weaving, not from Spanish colonial costume.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_every panel 1",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "2035, office, man",
+    "text": "An off-white linen jacket over a shirt with achiote-red bands, wide trousers with a woven side stripe and leather sandals. Office staff add the jacket; the bands and stripe stay Maya.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_every panel 2; docs/canon/maya.md people_block",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "2035, street",
+    "text": "A young woman in a short ipil top with a maize and turquoise yoke, an indigo wrap skirt and white trainers. Maize with indigo is the tun colour of 2035, worn first by the young.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_every panel 3; docs/canon/maya.md Wardrobe variation axis 4",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "2035, heat",
+    "text": "A white open-mesh hooded heat cape over white clothes, with a water flask on a strap. Outdoor workers wear it through the hottest weeks of a year that peaks at 44 °C.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_every panel 4; atlas_ch5-7.md ch6 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "2035, water engineer",
+    "text": "A water engineer in an off-white field jacket and trousers with reflective bands, a white sun hood and boots, holding a measuring staff. The Aquifer Commission measures the lens every tun.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_every panel 5; docs/canon/maya-timeline.md (Aquifer Commission)",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "2035, elder",
+    "text": "A grandmother in a long white ipil with a deep red and indigo hem of plumeria and birds, and strands of red coral beads. Elders keep the longest, fullest garments of all.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_every panel 6; docs/canon/maya.md Wardrobe variation axis 4",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "2035, child",
+    "text": "A boy of seven in a small white top with turquoise embroidery, white shorts and sandals. Children wear a small version of the same embroidered core as their parents.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_every panel 7; docs/canon/maya.md people_block",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "2035, highland market",
+    "text": "A K'iche' woman in a red-purple brocade huipil, ikat corte and woven belt, her braids tied with ribbon. About one woman in five in the capital comes from the highland K'iche'.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_every panel 8; docs/canon/maya.md people_block",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "2035, ballgame",
+    "text": "A young player in a white top with a turquoise stepped band, a black hip yoke and white shorts, holding a solid rubber ball. In pitz the ball is struck with the hip.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_every panel 9; atlas_ch1-4.md ch4 §6",
+    "pending_rerender": true
+   }
+  ],
+  "maya-food": [
+   {
+    "n": 1,
+    "label": "Pib oven",
+    "text": "Two cooks lift a leaf-wrapped bundle of achiote-red meat out of a stone-lined earth pit, hot stones smoking beside it. The pib is wrapped in chaya leaves, never banana leaves.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json food panel 1; docs/canon/maya.md canon changes (food)",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Tamal counter",
+    "text": "A cook hands a tamal across a counter with a stepped-triangle front as a young customer pays with his wristband. A tamal costs about two k'aal, or 40 kakaw.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json food panel 2; economy_interiors.md money rules (units)",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Melipona honey",
+    "text": "A man in a hood opens a horizontal log hive to show its round wax honey pots. Melipona bees are stingless, so they are tended bare-handed.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json food panel 3; docs/canon/maya.md canon changes (food)",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Cacao café",
+    "text": "A woman pours cacao from a height into a painted gourd to raise the foam. Cacao is served in gourds or red-slip cups, never in Talavera ware.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json food panel 4; docs/canon/maya.md canon changes (food)",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Market",
+    "text": "A vendor sells nance, mamey, squash and greens to a K'iche' shopper in brocade. The roof over the stalls is a solar canopy on banded turquoise pillars.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json food panel 5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Kusamil catch",
+    "text": "A cook in a red-embroidered ipil grills fish over coals beside a heap of conch shells. Kusamil lives on the sea, its free-port trade and its own desalinated water.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json food panel 6; economy_interiors.md money rules (Kusamil)",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Drought kitchen",
+    "text": "A cook stirs a one-pot stew of beans and chaya beneath a wall-mounted water meter. In the drought every litre in the kitchen is metered.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json food panel 7; figure section lead",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Home meal",
+    "text": "A family shares a meal on mats beside the hammocks, the father still in his reflective workwear. Homes keep mats, hammocks and low stools, never Western dining furniture.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json food panel 8; docs/canon/maya.md canon changes (interiors)",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Night market",
+    "text": "Friends in black ipil dresses with jade necklaces and plumeria in their hair share drinks and venison skewers at the night market. Atole and skewers sell late into the night.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json food panel 9",
+    "pending_rerender": true
+   }
+  ],
+  "maya-geo-leaders-and-offices": [
+   {
+    "n": 1,
+    "label": "League council: the speaker on the mat",
+    "text": "The speaker, in a white mantle and jade pectoral, sits on a raised mat while councillors of many kingdoms sit round the sunken square. The holpop chairs and signs but never commands.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md governance panel 1; docs/canon/maya.md Geopolitics (leaders)",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Binding the headband",
+    "text": "An elder ties a white headband round the brow of a kneeling officer as witnesses look on. In the League an office is the mat and the headband, never a face or a portrait.",
+    "basis": "canon",
+    "source": "canon/maya/geopolitics.md (visit as theatre); docs/canon/maya.md geo_block; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Aquifer Commission chair at the water table",
+    "text": "The Aquifer Commission chair, in grey with a jade-green cord at her belt, traces the map on a stone water table for her staff. She reads the lens each tun and sets every city's draw.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Geopolitics (Aquifer Commission chair); fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Office of Envoys: letter cases",
+    "text": "Scribes write at a long stone table beside closed jaguar-wood letter cases, a lattice screen behind them. The Mat of Envoys keeps the cases and the calendar of foreign visits.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Geopolitics (Mat of Envoys)",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Military command: the nakom and the night watch room",
+    "text": "The nakom, in a quilted vest with a red stepped band and a white headband, leans over a stone relief map with his advisers. Elected for three years, he commands only when the council ties the mat.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Geopolitics (nakom); fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "K'iche' ajpop and day-keeper",
+    "text": "A K'iche' woman in brocade and a man in a black tunic with a long red woven scarf kneel by a smoking copal bowl. In the highland kingdom of Q'umarkaj the ruler, the ajpop, consults an ajq'ij, a reader of the days.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Geopolitics (ajpop); Wardrobe variation axis 3; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Bean house keeper and the cut test",
+    "text": "Treasury staff split cacao pods and test beans among tall clay jars in the corbel-vaulted bean house. Its reserve of cacao and white cloth stands behind the kakaw and the pati.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Geopolitics (bean house keeper); economy_interiors.md money rules (treasury); fixjobs r141 scene",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "Coast guard and unarmed drone operations",
+    "text": "Three crew in navy overalls and headlamps watch an unarmed drone over a mosaic water-map basin on a terrace. The League flies many drones, all unarmed: survey, fire, relief and rescue.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Geopolitics (technology: drones); fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "The empty seat: mat and headband",
+    "text": "A white headband with a single jade bead rests on an empty woven mat beside a closed wooden case. The office is the mat and the headband; no portrait, flag or anthem stands for it.",
+    "basis": "canon",
+    "source": "canon/maya/geopolitics.md (who speaks; visit as theatre); docs/canon/maya.md geo_block",
+    "pending_rerender": false
+   }
+  ],
+  "maya-geo-state-visits-and-embassies": [
+   {
+    "n": 1,
+    "label": "Arrival by sacbe viaduct",
+    "text": "Delegates step down from a train onto the platform and are greeted by their hosts. State visitors arrive by rail on the sacbe viaducts; there are no motorcades, because there are no cars.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Geopolitics (state-visit protocol: arrival); fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Kusamil free port landing",
+    "text": "Caribbean visitors in madras head ties step off a solar hydrofoil onto the quay, met by port clerks in indigo. Caribbean, Columbian and Atlantic guests come by sea to the Kusamil free port.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Geopolitics (state-visit protocol: arrival)",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Reception on the civic plaza mats",
+    "text": "Hosts and foreign guests sit in long rows under a cloth awning, each delegation in its own dress. Receptions are held on the civic plaza, never in the sacred zone.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Geopolitics (state-visit protocol: reception); fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "The guest headband",
+    "text": "An elder ties a white guest headband round a visitor's brow as onlookers watch. The guest is tied in public by the host, because the office is the headband, not the face.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Geopolitics (state-visit protocol: reception); fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Gifts: cacao and a jar of water",
+    "text": "A host in a white headband passes a gourd of cacao and a sealed water jar to a Caribbean minister, as envoys in pale guayaberas bring folded cloth in return.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Geopolitics (state-visit protocol: gifts); canon/maya/geopolitics.md",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Day-keepers exchange the calendar reading",
+    "text": "A Chinese envoy in a long indigo robe kneels on a mat opposite a League aj k'iin. Each side reads the date in its own calendar, and treaties are sealed only on a day both agree.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Geopolitics (exchange of calendar readings); fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Embassy quarter gate",
+    "text": "A League clerk welcomes a visiting family at a limestone gate marked by a stepped roundel. The envoy courts of Temozón fly no foreign flags and keep the city's own architecture.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Geopolitics (embassy quarter); fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Press with leaves and a crier",
+    "text": "Reporters behind a woven rope hold cream leaves at chest height while a crier beats a drum. There is no flash and no live video; the sealed leaf is the official release.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Geopolitics (press); fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Honour guard and coast guard escort",
+    "text": "Guards in white mantles and headbands stand with plain staffs on a stone quay as sailing vessels pass offshore. Honours are paid without weapons.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Geopolitics (military posture; geo_block); fixjobs r142 scene",
+    "pending_rerender": true
+   }
+  ],
+  "maya-governance-governance-and-law": [
+   {
+    "n": 1,
+    "label": "League council of the mat",
+    "text": "The speaker sits on a woven mat dais beside a cream and a turquoise leaf, the pair the law requires, as councillors listen from the benches. Each kingdom sends its halach winik and elected councillors.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md governance grid 1; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Seating a halach winik",
+    "text": "An elder ties a white headband on a newly elected woman ruler seated on a mat, a jade pectoral and green feather collar at her throat, as the crowd raises open hands. Seating and binding make the election lawful.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md governance grid 2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Batab's town assembly",
+    "text": "A man in a white tunic and a woman in a turquoise-yoked ipil hold a jar over a stone block as townspeople stand in a row on a rooftop.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md governance grid 3; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Water court hearing",
+    "text": "Three judges in white with indigo borders sit on a raised stone bench under a cream and a turquoise leaf as a farmer speaks. No claim is heard here without the paired leaf of memory and measurement.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md governance grid 4",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "Aquifer Commission seal",
+    "text": "Two inspectors in reflective jackets loop a jade-green cord seal through a valve in the dry forest. A sealed valve is the visible face of rationing.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md governance grid 5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Water accord on a codex",
+    "text": "City delegates kneel along a long stone table and press jade seals onto their places on the accord. In the drought the water accord is renewed every tun, one leaf for each member city.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md governance grid 6; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Kakaw treasury, cacao levy",
+    "text": "An auditor cuts cacao beans open on a slate in a corbel-vaulted store of red jars, sacks and bolts of white cloth. The cut test checks each lot for fermentation and mould.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md governance grid 7",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "Envoys at the League",
+    "text": "Two visiting envoys hand a carved wooden case to a League leader in a white mantle with stepped borders. Gifts and closed letter cases, never flags, carry the League's diplomacy.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md governance grid 8; fixjobs r143 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Empty-jar protest",
+    "text": "Hundreds of empty clay jars stand in rows on wide steps as farmers sit among them in silence at dusk. They protest with objects, not signs, demanding the Chaak share of the water.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md governance grid 9",
+    "pending_rerender": true
+   }
+  ],
+  "maya-health-health-and-education": [
+   {
+    "n": 1,
+    "label": "A heat post on the street",
+    "text": "A nurse cools a heat-struck man with water in the shade of a colonnade as an elder brings a clay jar, an electric ambulance parked behind. The capital counted 118 heat-leaf days in 2035.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch8 §1; fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Hospital ward",
+    "text": "A nurse checks an elderly patient on a low bed under a turquoise blanket, a drip hanging from a pole and lattice screens letting the air through. Wards are built to move air, so they need little cooling.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch8 §2; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "An h-men's consultation",
+    "text": "An elder healer takes a young man's pulse at the wrist beside shelves of herb jars as copal smoke rises from a bowl. Healers were never driven underground here, and clinics refer patients to them.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch8 intro, §3; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Midwife and hammock birth",
+    "text": "A midwife massages a woman labouring in a hammock as her husband holds a gourd of water and a nurse waits with a towel. Ix Chel, goddess of weaving, the moon and childbirth, is the midwives' patron.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch8 §4; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Cenote water safety lab",
+    "text": "A technician lowers a sample bottle on a cord towards the dark water while a colleague tests samples on the rim. Limestone filters almost nothing, so a bad sample shuts a cenote's pumps the same day.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch8 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Vaccination day at the epidemic memorial",
+    "text": "Families queue for vaccination before a memorial wall of jade-green discs, one for each town and family line lost to the epidemics. Each generation is protected at the place that remembers why.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch8 §6",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "Scribe school: making the leaves",
+    "text": "Apprentices roll and brush sheets of bark paper beside racks of drying leaves. Every k'atun copy in the libraries is written on fig-bark paper coated with lime gesso and made by hand.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch8 §7; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "University: the lens seminar, Cholul",
+    "text": "A lecturer points to a tall glass tank as students watch from stone steps. It models the fresh lens floating on salt water: for each metre the water table falls, the lens thins by about forty.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch8 §8; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Library classroom",
+    "text": "Children sit on mats while their teacher unfolds a screenfold chronicle. They learn that the ninth-century collapse was recorded by people who lived through it.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch8 §9; fixjobs r141 scene",
+    "pending_rerender": true
+   }
+  ],
+  "maya-interiors": [
+   {
+    "n": 1,
+    "label": "Tower flat, east-wall altar",
+    "text": "A household gathers in a bright tower flat with a lattice window, a low ledge of maize and gourds along the wall. Homes are limestone, chukum floors, mats, stools and hammocks, never Western furniture.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md interiors grid 1; docs/canon/maya.md canon changes (interiors)",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Hammock room at night",
+    "text": "A mother and her children sleep in hammocks slung across a pillared room as moonlight falls through a lattice screen. In a heat year, the night is when people live.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md interiors grid 2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Kitchen: comal and cistern",
+    "text": "A woman turns tortillas on a comal while a man grinds maize at a stone metate and an elder works the hand pump of a lidded cistern. In 2035 men share the grinding too.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md interiors grid 3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Trading-house office, dawn",
+    "text": "Clerks sort folded leaves at long stone tables as the sun rises, a maize-yellow wall leaf glowing behind them. Maize on a leaf is the heat warning, so the trading house works the dawn shift.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md interiors grid 4; docs/canon/maya.md Memory system (screen colours)",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Temple hall, sacred zone",
+    "text": "An officiant in a white mantle and jade pectoral tends a smoking copal brazier while women on mats lay out maize and plumeria. The dim colonnaded hall stands in the capital's one sacred zone.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md interiors grid 5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Night reading room",
+    "text": "Readers sit at long stone tables with screenfolds open on low lecterns, boxed codices kept flat in jade-green niches. Neighbourhood libraries stay open late through the heat season.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md interiors grid 6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Heat clinic",
+    "text": "A nurse lays a cool cloth on a man resting in a hammock, a drip on its stand beside him and herb jars in the niches. Clinics carry no cross, and health care keeps working even through the Wayeb'.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md interiors grid 7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Classroom: beans and sticks",
+    "text": "Children on mats count with beans and short sticks round low tables as their teacher kneels beside them. Bar-and-dot arithmetic starts with seeds and sticks: a dot is one, a bar is five.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md interiors grid 8; docs/canon/maya.md Script (numerals)",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Market hall at dawn",
+    "text": "Vendors sit on mats with four-colour maize, chillies and greens in a flat-roofed hall of banded pillars. Selling from mats on the ground is how Yucatec markets worked at contact, and still do.",
+    "basis": "canon",
+    "source": "canon/maya/economy_interiors.md interiors grid 9",
+    "pending_rerender": true
+   }
+  ],
+  "maya-leisure-sport-music-and-objects": [
+   {
+    "n": 1,
+    "label": "The ballgame: a league match",
+    "text": "Players in black strike a dark rubber ball down a plastered court lined with spectators, a stone ring set high on each wall. League matches start after the heat hours, under lights.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch11 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Fans in the stands",
+    "text": "Fans of every age lift knotted woven cloths in turquoise and red, and a grandmother holds a gourd. No flags or logo scarves appear in the stands.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch11 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Marimba and conch concert",
+    "text": "Musicians play a long wooden marimba, a conch trumpet and drums for a seated evening crowd. The marimba came to the League with the Caribbean trade through Kusamil, like the hammock.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch11 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Festival drums",
+    "text": "Drummers and conch players lead a procession as women in embroidered ipils dance alongside. On calendar festival days the streets fill with slit drums, turtle shells and conch.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch11 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Hammock evening",
+    "text": "A grandfather tells stories to two children in a wide hammock on a tower terrace as a woman works a hammock frame. Many families still knot their own hammocks of cotton or henequen cord.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch11 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Night-out courtyard: balché in gourds",
+    "text": "A man pours from a red-slip jar into gourds for friends at low stone tables in a courtyard bar, a marimba playing behind. Balché is honey fermented with the bark of the balche' tree.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch11 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Bul, the maize-kernel race game",
+    "text": "A grandmother drops marked maize kernels on a mat as a girl and an elder watch the count. Bul is a race game: four kernels blackened on one side decide each move.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch11 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Everyday objects",
+    "text": "A beaded wristband, a cream folding leaf, a red clay jar, a gourd cup, a net bag and a few cacao beans lie on a woven mat. The wristband carries both purses: money and the water ration.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch11 §8; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Kusamil festival of the canoes",
+    "text": "At dusk on the beach, islanders hang plumeria garlands on the canoe crews as a conch sounds. The late-May festival of the canoes opens a night of music on Kusamil.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch11 §9",
+    "pending_rerender": true
+   }
+  ],
+  "maya-occasions-2035-occasions": [
+   {
+    "n": 1,
+    "label": "2035, formal work",
+    "text": "A long white ipil with a turquoise brocade yoke over wide white trousers, a plumeria in the hair. Formal work dress lengthens the ipil; it never turns into a Western suit.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_occ panel 1; docs/canon/maya.md Wardrobe variation (never a Western suit)",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "2035, wedding",
+    "text": "A bride in a white ipil and plumeria crown holds a plumeria garland, never a bouquet; the groom wears a white mantle, a jade pectoral and a green feather collar, a privilege of grooms and office holders.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_occ panel 2; docs/canon/maya.md occasion_block",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "2035, festival",
+    "text": "A densely embroidered multicolour ipil of birds, maize and plumeria, worn with coral beads and a plumeria in the hair. Calendar festival days bring out the multicolour ipil.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_occ panel 3; docs/canon/maya.md occasion_block",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "2035, ceremony",
+    "text": "A councillor in a white mantle with a painted red and turquoise stepped border, a jade pectoral and a plaited headband. Office is worn as cloth and jade, never as a striped mantle or feather headdress.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_occ panel 4; docs/canon/maya.md canon changes (councillor)",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "2035, night out",
+    "text": "A short black ipil dress with a square neck, a brocade yoke and a hem of turquoise stepped triangles, worn with platform sandals. Even club nights keep the ipil's cut.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_occ panel 5; docs/canon/maya.md canon changes (night out)",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "2035, airline crew",
+    "text": "League Air crew wear a turquoise tailored ipil tunic with a white embroidered bird yoke over wide trousers. The uniform goes back to the airline's first crews in the 1950s.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_occ panel 6, ward_tl2 panel 3",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "2035, elder at ceremony",
+    "text": "A grandmother in a long white ipil with a deep red hem of plumeria and birds, an indigo shoulder cloth and coral beads. The cloth is backstrap-woven and knotted, never a draped rebozo.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_occ panel 7; docs/canon/maya.md canon changes (shoulder cloth)",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "2035, child at festival",
+    "text": "A girl of seven in a small multicolour bird ipil and white shorts, a plumeria behind her ear and a gourd rattle in her hand, dressed for a festival day.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_occ panel 8",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "2035, K'iche' formal",
+    "text": "A K'iche' woman in a ceremonial red-purple brocade huipil, ikat corte and wide woven belt, her hair wrapped in a coil of woven ribbon. Highland guests wear their own brocade to League occasions.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_occ panel 9; docs/canon/maya.md occasion_block",
+    "pending_rerender": false
+   }
+  ],
+  "maya-religion-religion-and-ritual-calendar": [
+   {
+    "n": 1,
+    "label": "Equinox serpent, Chichén",
+    "text": "Crowds fill the plaza before the painted, stepped Castillo as triangles of light form on its stair on the equinox afternoon. In the League the equinox became a civic calendar day.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md religion grid 1; atlas_ch5-7.md ch6 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Ch'a Chaak, failed milpa",
+    "text": "An h-men sets gourds and maize breads on a field altar as four boys crouch at its legs, beside dead maize and an idle solar pump. In the Ch'a Chaak rite the boys croak like frogs to call the rain.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md religion grid 2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Sacred Cenote offering",
+    "text": "An officiant swings a copal censer at the rim of the Sacred Cenote while a woman lays plumeria on the ledge. Nothing goes into the water any more: the whole north drinks from one lens.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md religion grid 3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Day-keeper consultation",
+    "text": "An ajq'ij counts red tz'ite' seeds and crystals on a woven cloth for a young couple in the market shade. The machine may compute the day, but only a human reads it.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md religion grid 4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Wayeb' closed days",
+    "text": "Red shutters close every shop along a wide avenue as a lone water tanker passes. Through the Wayeb' offices, courts, schools and markets shut, and the city draws the least water of its year.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md religion grid 5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Tun-ending stone binding",
+    "text": "Officiants in white mantles wrap a tall plain stela in white cloth tied with red cord as a crowd watches. The tun ending of 23 August 2035 is marked by k'altun, the ancient binding of the stone.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md religion grid 6; calendar facts",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Ix Chel pilgrims, Kusamil",
+    "text": "Women pilgrims step off the solar hydrofoil carrying folded woven cloths, a small Ix Chel shrine on the shore. Each pilgrim offers the goddess of weaving a cloth she wove herself.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md religion grid 7; fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Rain match, ballcourt",
+    "text": "Players chase a dark rubber ball across a stuccoed court as packed stands look on. When the rains fail, the capital plays a rain match in the court of its sacred zone.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md religion grid 8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Funeral at the home altar",
+    "text": "Mourners sit on mats as a son sets a lidded red-slip urn into the altar niche, four colours of maize and copal laid before it. The League cremates its dead, since graves would foul the shallow aquifer.",
+    "basis": "canon",
+    "source": "canon/maya/religion_governance.md religion grid 9; docs/canon/maya-timeline.md 1900s",
+    "pending_rerender": true
+   }
+  ],
+  "maya-rural-rural-life-and-farming": [
+   {
+    "n": 1,
+    "label": "The milpa in August",
+    "text": "An agronomist pushes a soil probe into the milpa as the farmer watches, the maize stunted and the squash withering. Together they decide whether to resow with a fast variety or give the plot up.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch9 §1",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "House garden and meliponary",
+    "text": "A woman lifts round wax honey pots from a horizontal log hive in her walled house garden. The stingless xunan kab bee gives honey for food and for medicine.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch9 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Henequen rope walk, drought cooperative",
+    "text": "Cooperative members twist pale gold henequen fibre into cord on wheels along an open-sided shed at dawn. The cord goes into hammocks, rigging, the Commission's jade-green seals and composite hulls.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch9 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Cenote well team",
+    "text": "A woman lowers a weighted line into a stone-ringed well as two crew members bring a hose and a ladder. As the lens falls, village well teams lower the pump intakes and log the level for the Commission.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch9 §4; fixjobs r141 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Aquifer survey over the forest",
+    "text": "A drone tows a hoop-shaped sensor low over the grey forest while two villagers study a leaf. The sensor maps where fresh water ends and salt water begins underground.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch9 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Village cistern",
+    "text": "The batab's deputy dips a rod into the village cistern as women queue with clay jars at the hand pump, the pond beyond dried to cracked clay. The cistern has been almost empty since April.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch9 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Seed house, Maní",
+    "text": "An elder of the seed house pours kernels into a young man's hand beneath bundles of red, white, yellow and black maize. The Maní seed house sends short-cycle x-mejen nal to villages sowing late.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch9 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Dry forest and the ramón harvest",
+    "text": "Families gather ramón nuts into sacks under bare trees and red-barked gumbo-limbo as a white-tailed deer looks on. In a drought year the dry forest becomes a larder.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch9 §8, chapter intro",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Village market at dusk",
+    "text": "Vendors sit on mats with chillies and cacao under a great ceiba as a cargo tricycle passes at dusk. Village markets open beneath the plaza ceiba, the sacred tree of many Yucatec towns.",
+    "basis": "canon",
+    "source": "canon/maya/leftovers.md ch9 §9; fixjobs r141 scene",
+    "pending_rerender": true
+   }
+  ],
+  "maya-vehicles": [
+   {
+    "n": 1,
+    "label": "Sacbe metro",
+    "text": "A white train banded in turquoise and red runs on a viaduct of square piers across the dry plain. Seven elevated metro lines of about 240 km carry three trips in ten in the capital.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json vehicles panel 1; atlas_ch5-7.md ch5 intro; fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Kusamil hydrofoil",
+    "text": "The Kusamil hydrofoil rides high on its foils under a solar roof. It crosses about 20 km of strait from Pole against the channel's strong northward current.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json vehicles panel 2; atlas_ch5-7.md ch5 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Wing-sail coaster",
+    "text": "A white-hulled coaster with a carved prow carries bales and baskets on deck under two tall painted sails. Coastal freight between Chicxulub, Campeche and Kusamil travels this way.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json vehicles panel 3; atlas_ch5-7.md ch5 §6; fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Tricycle taxi",
+    "text": "A small electric taxi with lattice side screens and a solar roof carries passengers along a white coast road, its body banded in turquoise and red.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json vehicles panel 4; fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Water convoy",
+    "text": "An electric tanker draws water at a pump station on a cenote rim while women fill jerrycans at the taps. Tanker convoys keep the outer districts supplied when the mains lose pressure.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json vehicles panel 5; atlas_ch5-7.md ch5 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Outrigger cargo canoe",
+    "text": "A white outrigger canoe under a patterned sail and a solar awning carries its crew and cargo baskets over shallow green water.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json vehicles panel 6; fixjobs r142 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Highland electric coach",
+    "text": "K'iche' women in brocade board a white electric coach on a highland road, a volcano rising behind. Coaches take over where the viaducts end, at the foot of the highlands.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json vehicles panel 7; atlas_ch5-7.md ch5 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Shrine quay and electric launch",
+    "text": "A small painted shrine pavilion stands on a stone quay where a solar-roofed electric launch lies moored.",
+    "basis": "conservative",
+    "source": "label and figure section lead only",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Festival canoe",
+    "text": "A white festival canoe with a carved prow and a garlanded canopy carries its crew standing in white with plumeria. Electric pods below the waterline drive it on the yearly crossing to Kusamil.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json vehicles panel 8; atlas_ch5-7.md ch5 §8",
+    "pending_rerender": true
+   }
+  ],
+  "maya-ward-t1-timeline-part-1": [
+   {
+    "n": 1,
+    "label": "1530s, lord of a province",
+    "text": "A provincial lord in a white cotton mantle with a painted border, a jade collar and ear spools, and a tall headdress of green quetzal plumes. In the 1530s such lords drove Montejo out of the north.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl1 panel 1; docs/canon/maya-timeline.md 1527-1535",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "1530s, noblewoman",
+    "text": "A noblewoman in a brocaded huipil of birds and geometric bands over a striped wrap skirt, jade beads at her neck and ribbon in her hair. Jade and fine brocade marked rank then, as they still do.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl1 panel 2; atlas_ch1-4.md ch2 §8",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "1580s, sea trader",
+    "text": "A sea trader in a quilted cotton vest and loincloth holds a long paddle and a net bag of cacao pods. With the conquest turned back, the canoe trade along the coast carried on.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl1 panel 3; docs/canon/maya-timeline.md 1546-47, 1600s",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "1650s, silk ipil",
+    "text": "A woman in a huipil of trade silk and cotton, brocaded with birds, over a banded wrap skirt. Silk arrived by sea trade and was woven into Maya forms.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl1 panel 4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "1700s, codex painter",
+    "text": "A codex painter in a white cotton mantle carries a screenfold under his arm and a brush in his hand, his paint pot on a low stool. The scribes' trade never broke, because no one burned the books.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl1 panel 5; docs/canon/maya-timeline.md 1557, 1562",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "1760s, court mantle",
+    "text": "A courtier in a long white mantle bordered with solid turquoise stepped triangles, a jade collar at his neck. The stepped triangle runs through League ornament from the court to the street.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl1 panel 6; docs/canon/maya.md Ornament",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "1820s, ballplayer",
+    "text": "A ballplayer in a padded hip yoke, a knee guard and a loincloth holds the dark rubber ball. Pitz players still wear the hip yoke in 2035.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl1 panel 7; leftovers.md ch11 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "1850s, K'iche' highland delegate",
+    "text": "A K'iche' highland delegate in a brocade huipil and ikat corte, jade beads at her neck. Q'umarkaj joined the League in the 1550s and sends its own to the council.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl1 panel 8; docs/canon/maya-timeline.md 1541-1560s",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "1880s, sea merchant",
+    "text": "A sea merchant in a white cotton tunic and trousers, a jade pendant, a palm hat and a woven bag with a stepped-triangle band. In 1888 the League signed its Amity and Grain Treaty with Columbia.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl1 panel 9; docs/canon/maya.md Geopolitics (relationship table)",
+    "pending_rerender": false
+   }
+  ],
+  "maya-ward-t2-timeline-part-2": [
+   {
+    "n": 1,
+    "label": "1900s, chicle harvester",
+    "text": "A chicle harvester in a rough cotton shirt and trousers and a palm hat, a coil of rope on his shoulder, climbing spurs strapped to his legs and a water gourd in his hand.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl2 panel 1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "1930s, evening dress",
+    "text": "A long white ipil gown with a plumeria yoke and a hem of turquoise stepped triangles, a plumeria in the hair. Evening dress of the 1930s lengthened the ipil into a gown.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl2 panel 2",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "1950s, League airline crew",
+    "text": "League Air's early crews wore a turquoise ipil tunic with a white embroidered yoke, a belted 1950s waist, wide trousers and a small cap. The 2035 crew still wear the tunic.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl2 panel 3, ward_occ panel 6",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "1970s, cropped ipil",
+    "text": "A cropped ipil top with plumeria embroidery over an indigo wrap skirt and platform sandals. League fashion moves by cut and length, never by new motifs.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl2 panel 4; docs/canon/maya.md Wardrobe variation axis 4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "1990s, club night",
+    "text": "A young man in a black tank top with a turquoise stepped band, loose white trousers and sandals. Black for the night with a single Maya band became club wear, and still is.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl2 panel 5; docs/canon/maya.md Wardrobe variation axis 8",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "2012, Bak'tun celebration",
+    "text": "A brocaded multicolour ipil of birds and maize over a plain underskirt, with a jade collar and plumeria, for 21 December 2012. The League greeted the bak'tun ending in calendar-day dress.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl2 panel 6; docs/canon/maya-timeline.md 2012",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "2027, drought volunteer",
+    "text": "A drought volunteer in field clothes with turquoise stepped bands under a white mesh heat cape, a ledger tablet under his arm. The lens had been falling since the 2000s.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl2 panel 7; docs/canon/maya-timeline.md (Aquifer Commission)",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "2030, AI librarian",
+    "text": "An embroidered linen jacket over a white ipil and wide trousers, a screenfold codex in hand. Librarians keep the hand copies as well as the machine scan, which is never the only copy.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl2 panel 8; ai_tension.md decision 6",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "2035, heat wear",
+    "text": "A white open-mesh hooded heat cape over white clothes and sandals. The mesh shades the body and lets the air through in a year that peaks at 44 °C.",
+    "basis": "canon",
+    "source": "canon/maya/fixpass.json ward_tl2 panel 9; atlas_ch5-7.md ch6 §5",
+    "pending_rerender": true
+   }
+  ],
+  "maya-ward-var-age-fashion-cycles-and-subcultures": [
+   {
+    "n": 1,
+    "label": "Little girl, 3",
+    "text": "A three-year-old in a tiny white romper with a turquoise stepped-triangle hem and a bead bracelet. Even the youngest wear a woven band and a stepped border.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_E 1; docs/canon/maya.md Wardrobe variation (core)",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Schoolboy, 9",
+    "text": "A schoolboy of nine in a white shirt with an embroidered band, shorts and sandals, a net school bag on his shoulder. School runs from 06:30 to noon, ahead of the heat.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_E 2; docs/canon/maya-timeline.md 2035 snapshot",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Teen girl, 15",
+    "text": "A girl of fifteen in a cropped ipil top with a maize yoke, high-waisted jeans and white trainers. Teenagers mix most freely, and maize with indigo is this year's tun colour.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_E 3; docs/canon/maya.md Wardrobe variation axis 4",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Student, 21",
+    "text": "A student of 21 in an oversized white shirt with a single stepped-triangle hem line over indigo cargo trousers and plain trainers: the university look of 2035.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_E 4; docs/canon/maya.md Wardrobe variation axis 4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Pitz fan, 26",
+    "text": "A pitz fan in white with a black cloth belt holds up a turquoise woven cloth. Fans raise cloths in their district's colours, never flags or logo scarves.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_E 5; leftovers.md ch11 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Club-night woman, 27",
+    "text": "A woman of 27 in a short black ipil dress with a square neck, a brocade yoke and a turquoise stepped hem, on platform sandals: club-night dress in the capital.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_E 6; docs/canon/maya.md occasion_block",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Jar-sitter, 32",
+    "text": "A jar-sitter of 32 in plain undyed, unembroidered cotton holds an empty red-slip water jar. Water-court protesters sit in silence with their jars, never with banners.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_E 7; docs/canon/maya.md Wardrobe variation axis 8",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "K'atun-party elder, 66",
+    "text": "An elder of the k'atun party in an ash-grey tunic with a deep red border and a knotted counting cord. These fatalists refuse the tun colour and say the drought's return is written.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_E 8; docs/canon/maya.md Wardrobe variation axis 8; ai_tension.md decision 9",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Grandmother, 78",
+    "text": "A grandmother of 78 in a very long white ipil with a deep multicolour flower hem, coral beads and a plain cane. Elders are the League's most traditional dressers.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_E 9; docs/canon/maya.md Wardrobe variation axis 4",
+    "pending_rerender": false
+   }
+  ],
+  "maya-ward-var-dark-and-coloured-grounds-of-the-capital": [
+   {
+    "n": 1,
+    "label": "Clerk, 30, red ipil",
+    "text": "A clerk of 30 in a short boxy achiote-red ipil with a turquoise stepped yoke over an indigo wrap. White is only the Yucatec ground; the capital also dresses in red, black, indigo and brown.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_G 1; docs/canon/maya.md Wardrobe variation (core)",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Teacher, 44",
+    "text": "A teacher of 44 in a black cotton shirt with a red woven band down the front, over ecru trousers. Black is one of the old grounds of Maya cloth.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_G 2; docs/canon/maya.md Wardrobe variation (core)",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Mother, 36, indigo wrap skirt",
+    "text": "A mother of 36 in a maize-yellow ipil top with a plumeria band over an indigo wrap skirt, the two tun colours of 2035 worn together.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_G 3; docs/canon/maya.md Wardrobe variation axis 4",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "Porter, 28",
+    "text": "A porter of 28 in a natural brown cotton over-shirt, tan trousers and plain trainers. Some city workers wear plain basics, with only the woven wristband marking the Maya core.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_G 4; docs/canon/maya.md people_block (crowd mix)",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Tailor, 55",
+    "text": "A tailor of 55 in an ecru gauze tunic with rows of stepped triangles at the hem. Fine cloth and extra hem rows, not Western luxury, show a craftsman's standing.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_G 5; docs/canon/maya.md Wardrobe variation axis 3",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Grandmother, 70, brocade ipil",
+    "text": "A grandmother of 70 in a dark purple brocade ipil over an ikat underskirt, with strands of coral beads and no white anywhere in her dress.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_G 6",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "Teen girl, 16",
+    "text": "A girl of sixteen in a colour-blocked maize and indigo cropped ipil, jeans and bright trainers. The young take up each year's tun colour first.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_G 7; docs/canon/maya.md Wardrobe variation axis 4",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "K'atun-party elder, 66",
+    "text": "An elder in an ash-grey tunic with a deep red stepped border, the dress of the k'atun party. Its members refuse the tun colour as a mark of their fatalism.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_G 8; docs/canon/maya.md Wardrobe variation axis 8",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Student, 21",
+    "text": "A student of 21 in a black oversized shirt with one stepped-triangle hem over indigo cargo trousers. Students swap the white shirt for black and keep the band.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_G 9; docs/canon/maya.md Wardrobe variation axis 4",
+    "pending_rerender": false
+   }
+  ],
+  "maya-ward-var-foreigners-and-outside-influence": [
+   {
+    "n": 1,
+    "label": "Mexican visitor",
+    "text": "A Mexican visitor in a pale guayabera, a straw hat and tan trousers. The guayabera marks a foreigner: in a Yucatán that was never a colony, it never became local dress.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_F 1; atlas_ch1-4.md ch3 §6",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Woman, bordered cape and hat",
+    "text": "A woman in a cream cape with stepped-triangle borders over a long skirt, a palm hat on her head and a single long braid.",
+    "basis": "conservative",
+    "source": "label and group lead only (current figure)",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Kusamil woman, Caribbean cut",
+    "text": "A Kusamil woman in a head cloth and a wrap dress of rust and indigo with stepped borders. In the island's creole port, Caribbean cuts are worn on a Maya core.",
+    "basis": "canon",
+    "source": "docs/canon/maya.md Exchange and influence (context ladder: creole ports); var_F group",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Caribbean visitor",
+    "text": "A Caribbean visitor in a madras head tie, a white shirt and wide trousers. The madras head tie marks someone from the islands, on the old trade route through Kusamil.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_F 4; atlas_ch1-4.md ch3 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Chinese trader",
+    "text": "A Chinese trader in a long indigo robe with a stand collar and a sash. Canton's trading houses keep their offices at the Kusamil free port.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_F 5; docs/canon/maya.md Geopolitics (China)",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Kusamil port clerk",
+    "text": "A Kusamil port clerk in a white ipil with indigo borders, cropped wide trousers and a plain indigo head tie. The cropped trouser is a Caribbean cut taken into island dress.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_F 6; docs/canon/maya.md Wardrobe variation axis 9",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Capital youth, 19",
+    "text": "A young man of 19 in a white shirt with an embroidered band, wide denim shorts and maize-yellow trainers. Young people mix the most, and a quarter of what they wear is plainly foreign.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_F 7; docs/canon/maya.md Exchange and influence (context ladder: youth)",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Border-country woman",
+    "text": "A border-country woman in an ipil blouse with a turquoise yoke, an indigo twill skirt, a leather belt and a wide palm hat. Near Campeche and the Grijalva, Mexican twill and leather join Maya dress.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_F 8; docs/canon/maya.md Wardrobe variation axis 9",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Kusamil trader",
+    "text": "A Kusamil trader in a white cotton jacket with a mandarin collar and a stepped-triangle hem, a jade pendant at his neck. Free-port merchants borrow the Chinese collar and keep the Maya band.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_F 9; atlas_ch5-7.md ch7 intro",
+    "pending_rerender": false
+   }
+  ],
+  "maya-ward-var-occupation-and-heat-season-dress": [
+   {
+    "n": 1,
+    "label": "Henequen rope-walker",
+    "text": "A rope-walker in a tan fibre-cotton jerkin over a white shirt, a neck cloth and rolled trousers, a coil of henequen cord on his shoulder. Henequen workers are known by their tan jerkins.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_D 1; docs/canon/maya.md Wardrobe variation axis 5",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Desalination technician",
+    "text": "A desalination technician in a cream cotton coverall with a turquoise stepped band at the yoke, safety glasses and steel-toed shoes. The coast's desalination halls supply about two-fifths of the capital's water.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_D 2; atlas_ch1-4.md ch2 §5",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Milpa farmer, woman",
+    "text": "A milpa farmer in a natural brown over-shirt above a white ipil, a wide palm hat and cloth wrapped on her forearms. Farmers keep natural brown cotton for field work.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_D 3; docs/canon/maya.md Wardrobe variation axis 5",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "Tricycle-taxi driver",
+    "text": "A tricycle-taxi driver in a white shirt with an embroidered band, knee shorts with a stepped hem and a damp neck cloth. Tricycle taxis carry about one trip in eleven in the capital.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_D 4; atlas_ch5-7.md ch5 intro",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "Sacbe metro conductor",
+    "text": "A sacbe metro conductor in a white tailored tunic with turquoise bands and wide trousers. Turquoise is the colour of transit, on uniforms as on the stations.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_D 5; docs/canon/maya.md Script and signage (grounds)",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "Dawn market vendor",
+    "text": "A dawn market vendor of about sixty in a long ipil and a woven apron, a basket of greens on her arm and her braid wrapped with cloth. The markets open at dawn and close for the heat.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_D 6; atlas_ch1-4.md ch2 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Night-shift builder",
+    "text": "A night-shift builder in a dark indigo coverall with reflective strips, a headlamp band and boots. In a drought year building is night work.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_D 7; atlas_ch1-4.md ch4 §9",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "Woman, January norte",
+    "text": "A woman in a white ipil under a cream jacket, a knotted backstrap-woven cloth over one shoulder against the January norte. The shoulder cloth is knotted, never draped like a rebozo.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_D 8; docs/canon/maya.md Wardrobe variation axis 5",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Woman, 44 °C heat peak",
+    "text": "A woman in a sleeveless short ipil top, white arm sleeves, wide pale trousers, a palm hat and a damp neck cloth: dress for a 44 °C day, the peak of 23 May 2035.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_D 9; atlas_ch5-7.md ch6 §5",
+    "pending_rerender": false
+   }
+  ],
+  "maya-ward-var-office-calling-religion-and-wealth": [
+   {
+    "n": 1,
+    "label": "Halach winik, woman",
+    "text": "A woman halach winik in a long white gown with a white headband bound at the brow, a jade pectoral and jade ear-spools. Kingdom rulers are elected, women included, and the headband is the office.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_C 1; docs/canon/maya.md Geopolitics (halach winik)",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Batab, town head",
+    "text": "A batab, the town head, in a long white shirt with a red woven band down the front and wide white trousers. At town assemblies he oversees the bean count, the town's legal vote.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_C 2; religion_governance.md governance grid 3",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Water-court judge",
+    "text": "A water-court judge in a long white mantle with a painted indigo border. Indigo marks water jurisdiction; the court uses no robes, gavels or wigs.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_C 3; religion_governance.md governance grid 4",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "Court guard, woman",
+    "text": "A court guard in a white shirt and trousers banded in indigo, her hands empty. Court guards carry no weapons; their authority comes from the court itself.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_C 4; leftovers.md ch10 §5",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "Aquifer engineer, woman",
+    "text": "An Aquifer Commission engineer in a stone-grey linen jacket and field boots, a jade-green cord seal at her belt and a measuring rod in hand. The same cord seals every rationed valve.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_C 5; religion_governance.md governance grid 5",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "H-men healer",
+    "text": "An h-men healer in white cotton with red at his neck, a woven bag at his side and a clear crystal in his hand. The sastun crystal is the Yucatec healer's tool.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_C 6; religion_governance.md religion grid 4",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "Ajq'ij day-keeper",
+    "text": "A K'iche' ajq'ij in a black cotton blouse with a red wool sash and a red head cloth, holding a pouch of red seeds. She counts tz'ite' seeds to read the days.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_C 7; religion_governance.md religion grid 4",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "Health worker",
+    "text": "A health worker in a white tunic with a narrow band of green herb sprigs at the yoke. The League marks medicine with a herb sprig, never a cross.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_C 8; leftovers.md ch8 intro",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Wealthy woman, Temozón courts",
+    "text": "A wealthy woman of Temozón in a gauze-thin ipil with a brocade yoke and three hem rows, a jade necklace at her throat. Wealth shows as fine cloth and jade, not Western luxury.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_C 9; docs/canon/maya.md Wardrobe variation axis 3",
+    "pending_rerender": false
+   }
+  ],
+  "maya-ward-var-residents-by-district-and-income": [
+   {
+    "n": 1,
+    "label": "Mother, Kanasín",
+    "text": "A mother from Kanasín in a red ipil top and an indigo wrap skirt, a water jar on her hip. In the densest district, many blocks fill their jars at shared taps in the drought.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_J 1; atlas_ch1-4.md ch2 §6",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Father, Caucel",
+    "text": "A father from Caucel in a brown cotton shirt with a turquoise stepped band and ecru trousers. Caucel is the city's largest middle-income district, built round cenote parks.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_J 2; atlas_ch1-4.md ch2 §7",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Wealthy woman, Temozón",
+    "text": "A wealthy woman of Temozón in a gauze-thin cotton ipil with three hem rows and a purple silk-cotton brocade belt. In the walled garden courts of the north, wealth is worn as fineness.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_J 3; atlas_ch1-4.md ch2 §8",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "Office worker, Chuburná",
+    "text": "An office worker from Chuburná in a stone-grey linen jacket, indigo trousers and a jade pendant. The League's trading houses keep their offices in this business district.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_J 4; atlas_ch1-4.md ch2 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Student, Cholul",
+    "text": "A student at Cholul in an oversized black shirt with a stepped hem and cargo trousers, a bag over her shoulder. Students come to the university from every member kingdom.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_J 5; atlas_ch1-4.md ch2 §4",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "Harbour man, Chicxulub",
+    "text": "A harbour man from Chicxulub in a salt-bleached off-white coat over indigo cotton. On the coast, bleached cloth, indigo and cropped trousers suit dock work.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_J 6; docs/canon/maya.md Wardrobe variation axis 2",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Trader, K'iwik",
+    "text": "A K'iwik trader in a tan jerkin with a cloth ring on a cord, a dish of cacao beans under his arm. In the market district, prices are laid out in beans, never written as numbers.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_J 7; docs/canon/maya.md Public display §1",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "Farmer, Tecoh",
+    "text": "A farmer from Tecoh in a natural brown over-shirt and a dark red wrap skirt. At the city's dry southern edge, the 2035 milpa failed.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_J 8; atlas_ch1-4.md ch2 §9",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Elder, T'Hó old core",
+    "text": "An elder of the old core in a long ecru tunic with a jade-green stepped band, his hair tied back. T'Hó keeps the scale of the pre-conquest town, and its elders the long tunic.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_J 9; atlas_ch1-4.md ch2 §1",
+    "pending_rerender": false
+   }
+  ],
+  "maya-ward-var-season-weather-and-calendar-dress": [
+   {
+    "n": 1,
+    "label": "Woman, 40, January norte",
+    "text": "A woman of 40 in a quilted indigo cotton jacket, a knotted backstrap-woven cloth over her shoulder. The January norte brings the coolest dawns of the year, around 18 °C.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_I 1; atlas_ch5-7.md ch6 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Man, 35, Wayeb' undyed dress",
+    "text": "A man of 35 in plain undyed, unembroidered cotton for the Wayeb'. Through the five closed days everyone sets aside colour and embroidery, and devices stay folded shut.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_I 2; docs/canon/maya.md Wardrobe variation axis 5; Digital life (Wayeb')",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Milpa burner, wet neck cloth",
+    "text": "A milpa burner in a reflective jacket, a wet neck cloth and dusty brown trousers. During the April burn of a drought year, cooperative crews watch the fire lines.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_I 3; atlas_ch5-7.md ch6 §4",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "Woman, 27, heat peak",
+    "text": "A woman of 27 in a sleeveless short ipil, white arm sleeves, a damp neck cloth and wide pale trousers: what the city wears on heat-leaf days.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_I 4; docs/canon/maya.md Wardrobe variation axis 5",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "Man, 50, failed-rain dust",
+    "text": "A man of 50 in a long ecru shirt, an indigo cloth tied over his mouth and nose against the dust. In June 2035 the rains failed and dust devils crossed the fields.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_I 5; atlas_ch5-7.md ch6 §6",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "Young woman, first rain",
+    "text": "A young woman in a soaked red ipil, laughing, her hair wet through. The first soaking rain of 2035 came on 1 July, five weeks late.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_I 6; atlas_ch5-7.md ch6 §7",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "Storm crew, 30",
+    "text": "A storm crew worker in an indigo coverall with reflective strips, tan gloves and a coil of rope. In hurricane season crews lash down the shade sails as storms cross the plain.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_I 7; atlas_ch5-7.md ch6 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Harvest woman, 48",
+    "text": "A harvest woman of 48 in a brown over-shirt and an indigo skirt, a woven bag of maize ears on her shoulder. The 2035 milpa gave short stalks and small ears.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_I 8; atlas_ch5-7.md ch6 §9",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Elder woman, tun-ending day",
+    "text": "An elder in a densely embroidered ipil of maize yellow and indigo, the tun colours of 2035, with a red wristband. The tun ends on 23 August 2035, when the water accord is renewed.",
+    "basis": "canon",
+    "source": "work/r134/maya_sheet_extra_jobs.json may_varx_I 9; religion_governance.md calendar facts; canon/maya/geopolitics.md",
+    "pending_rerender": false
+   }
+  ],
+  "maya-ward-var-the-mayan-language-groups-of-the-league": [
+   {
+    "n": 1,
+    "label": "K'iche' woman, Q'umarkaj",
+    "text": "A K'iche' woman of Q'umarkaj in a red-purple brocade huipil, an ikat corte, a woven belt and a folded tzute head cloth. K'iche' is the home language of 13% of the capital.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_B 1; docs/canon/maya-timeline.md (language)",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Kaqchikel man",
+    "text": "A Kaqchikel man in striped red, white and indigo trousers, a dark wool knee cloth, a red sash and a short dark jacket. Iximche', the Kaqchikel kingdom, is a member of the League.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_B 2; docs/canon/maya-timeline.md 1541-1560s",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Ixil woman",
+    "text": "An Ixil woman in a dense red huipil brocaded with birds, a long woven ribbon coiled into a halo on her head. Each highland people keeps its own garment, often on a red or dark ground.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_B 3; docs/canon/maya.md variation_block",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "Q'eqchi' woman",
+    "text": "A Q'eqchi' woman in a short huipil with a banded yoke over a dark indigo wrap skirt, ribbon wound in her hair. Verapaz, the Q'eqchi' land, joined the League without war.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_B 4; docs/canon/maya-timeline.md 1541-1560s",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "Mam man",
+    "text": "A Mam man in a blue and white striped shirt, red-striped white trousers, a red sash and a straw hat. Mam families live on both sides of the League's southern border.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_B 5; docs/canon/maya.md Geopolitics (Isthmian Union)",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "Tzotzil man",
+    "text": "A Tzotzil man in a long black wool tunic to the knee with a red sash and sandals. In a capital crowd about four in ten highland and other non-Yucatec men still wear their region's garment.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_B 6; docs/canon/maya.md Wardrobe variation axis 6",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "Tzeltal woman",
+    "text": "A Tzeltal woman in a red and white brocade huipil of diamonds and stepped triangles over a dark wrap skirt. About eight in ten non-Yucatec women in the capital wear their region's dress.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_B 7; docs/canon/maya.md Wardrobe variation axis 6",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "Ch'ol woman",
+    "text": "A Ch'ol woman in a white blouse with a very wide yoke of embroidery and ribbon rows over a long dark blue skirt. Regional dress is reworked in League motifs, never copied from one village.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_B 8; docs/canon/maya.md Wardrobe variation axis 1",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Itza man, Nojpetén",
+    "text": "An Itza man of Nojpetén in a long plain white tunic to the shin, a jade-green neck band, a seed necklace and long loose hair. The island kingdom of the Itza never fell.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_B 9; docs/canon/maya-timeline.md neighbours",
+    "pending_rerender": false
+   }
+  ],
+  "maya-ward-var-yucatec-lowland-kingdom-city-and-coast": [
+   {
+    "n": 1,
+    "label": "Capital woman, Ichkaansiho'",
+    "text": "A tower-dweller of the capital in a short boxy ipil top with a colour-blocked turquoise and maize yoke, indigo wrap trousers and trainers: the everyday Ichkaansiho' look.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_A 1; docs/canon/maya.md Wardrobe variation axis 1",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Civic clerk, Ichkaansiho'",
+    "text": "A civic clerk of the capital in a knee-length ecru tunic-jacket with a red woven side band over narrow cream trousers. Civil dress keeps natural cotton and a woven band.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_A 2",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Chichén guide, 52",
+    "text": "A Chichén guide in a long white ipil with a diagonal row of seven maize and turquoise triangles at the yoke, a palm hat and a staff topped by a woven-mat square. Guides lead with the mat, never a flag.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_A 3; atlas_ch5-7.md ch7 §6",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "Kusamil islander woman",
+    "text": "A Kusamil islander in a white ipil with deep indigo borders and shell buttons, red shell beads and an indigo head cloth: the island's signature dress.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_A 4; atlas_ch1-4.md ch3 §8",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "Kusamil boatman",
+    "text": "A Kusamil boatman in a short-sleeved indigo jacket, white trousers cropped at the calf, a cord belt and red shell beads. On the coast, shorter cuts suit boat and dock work.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_A 5; docs/canon/maya.md Wardrobe variation axis 2",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "Salt-pan worker, Celestún",
+    "text": "A salt-pan worker from Celestún in a salt-bleached off-white work coat with a stepped-triangle collar, a wide palm hat, gaiters and boots. Salt is one of the few trades a drought helps.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_A 6; atlas_ch1-4.md ch2 §5",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "Scribe of Mani",
+    "text": "A scribe of Maní in an ecru tunic with a jade-green band at the yoke, carrying a lidded basket. Jade-green is the colour of the library and the League.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_A 7; docs/canon/maya.md Wardrobe variation axis 3; Memory system (screen colours)",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Village elder woman, 67",
+    "text": "A village elder of 67 in a long white ipil with a deep red hem of flowers and birds over a white underskirt with a woven band, and coral beads. Village women keep the long ipil and the full yoke.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_A 8; docs/canon/maya.md Wardrobe variation axis 6",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Campeche borderland man",
+    "text": "A man of the Campeche borderland in a palm hat, a white shirt with an embroidered placket, a leather belt, indigo twill trousers and work boots. Twill and leather are the border country's borrowings.",
+    "basis": "canon",
+    "source": "work/r120/maya_sheet_jobs.json may_var_A 9; docs/canon/maya.md Wardrobe variation axis 9",
+    "pending_rerender": false
+   }
+  ]
+ },
+ "mismatch": [
+  {
+   "fid": "maya-arch-t1-timeline-part-1",
+   "n": 5,
+   "note": "Current picture is a c.1900 railway station front with track and a hand barrow; no Chenes earth-monster doorway, and rail is out of period for the 1700s."
+  },
+  {
+   "fid": "maya-arch-t1-timeline-part-1",
+   "n": 9,
+   "note": "Blocks are white like salt (installed r141 salt-shed scene), not dark chicle; no river landing."
+  },
+  {
+   "fid": "maya-arch-t2-timeline-part-2",
+   "n": 9,
+   "note": "Installed r142 market-street scene: the background hero is a huge stepped pyramid tower before blue mountains, not the flat-roofed 2035 garden towers of the label."
+  },
+  {
+   "fid": "maya-arch35-2035-by-building-type",
+   "n": 7,
+   "note": "Installed r141 scene is a family on a terrace at sunset; no train, viaduct or station is visible."
+  },
+  {
+   "fid": "maya-arch35-2035-by-building-type",
+   "n": 9,
+   "note": "Bright daytime water queue at a cenote; the label says night and no lit walkway or pylon is shown."
+  },
+  {
+   "fid": "maya-atlas-above-from-above-and-afar",
+   "n": 9,
+   "note": "Installed r142 bus deck on a bridge over a full cenote; no rail and no long low hall with three viaducts, so it reads as a bus station, not the Itzimná interchange."
+  },
+  {
+   "fid": "maya-atlas-districts",
+   "n": 3,
+   "note": "Six people pose on the stairs of a terraced platform with stepped towers behind; no office street or plaza, so it can read as a second sacred zone."
+  },
+  {
+   "fid": "maya-atlas-people-people-of-the-city",
+   "n": 1,
+   "note": "Installed r142 dockers on a quay with a hilly coastal city, cranes and high-rises behind; Kanasín is the flat inland low-income district."
+  },
+  {
+   "fid": "maya-atlas-people-people-of-the-city",
+   "n": 6,
+   "note": "Everyone wears Maya ipil and embroidered shirts; no guayabera or striped rebozo, so the family reads as Maya, not Mexican."
+  },
+  {
+   "fid": "maya-atlas-people-people-of-the-city",
+   "n": 9,
+   "note": "Most visitors wear Maya white ipils and headbands; no Columbian pale suits or Brazilian printed cotton."
+  },
+  {
+   "fid": "maya-atlas-tourists-tourists-and-visitors",
+   "n": 9,
+   "note": "A poled plank boat under a stick canopy at an orange sunset: no electric drive, solar canopy, hammocks or flamingos."
+  },
+  {
+   "fid": "maya-context-2035-in-context",
+   "n": 7,
+   "note": "Partly: players kick the ball with their feet in trainers; no stone rings or hip yokes, so it reads as football rather than pitz."
+  },
+  {
+   "fid": "maya-defence-defence-and-civil-protection",
+   "n": 4,
+   "note": "Installed r141 scene is a golden-hour outdoor terrace with a ziggurat and mountains behind, not a night watch room with wall leaves."
+  },
+  {
+   "fid": "maya-geo-leaders-and-offices",
+   "n": 5,
+   "note": "Partly: a daytime open terrace with a mountain range behind, not the night watch room of the label."
+  },
+  {
+   "fid": "maya-geo-leaders-and-offices",
+   "n": 8,
+   "note": "Installed r141 Aquifer Commission engineers on a roof terrace: no coast guard (white with black bands), no sea or cutter; a holster-like pouch reads armed."
+  },
+  {
+   "fid": "maya-geo-state-visits-and-embassies",
+   "n": 9,
+   "note": "Partly: the escort vessels are wooden lateen sailing ships with carved prows, not white-and-black wing-sail coast-guard cutters."
+  },
+  {
+   "fid": "maya-governance-governance-and-law",
+   "n": 3,
+   "note": "Installed r141 tun-ending binding scene on a roof: no open popolna, no batab, no bean count into two covered gourds."
+  },
+  {
+   "fid": "maya-religion-religion-and-ritual-calendar",
+   "n": 8,
+   "note": "Partly: players in jerseys and trainers kick the ball with their feet, rings lie on the floor and no hip yokes are worn, so it reads as futsal rather than the hip-struck rain match."
+  },
+  {
+   "fid": "maya-vehicles",
+   "n": 4,
+   "note": "Installed r142 four-wheel enclosed cart-taxi (reads as a minibus), not the three-wheeled tricycle taxi of the label."
+  }
+ ]
+}

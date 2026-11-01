@@ -44,7 +44,10 @@ export const GET = () => {
         if (g.lead) out.push(g.lead);
         for (const f of figs) {
           out.push(`[Plate ${plateNo(f)}] ${f.title}${f.caption ? `: ${f.caption}` : ""}`);
-          if (f.cells.length) out.push(`  Panels: ${f.cells.map((c) => `${c.n}. ${c.label}`).join("; ")}`);
+          if (f.cells.length) {
+            out.push("  Panels:");
+            for (const c of f.cells) out.push(`    ${c.n}. ${c.label}${c.text ? `: ${c.text}` : ""}`);
+          }
         }
         out.push("");
       }

@@ -3,7 +3,7 @@ id: "rural"
 world: "haud"
 title: "Rural life and farming"
 chapter: "economy"
-order: 14
+order: 15
 textual: false
 groups:
   - name: ""

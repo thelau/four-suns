@@ -25,7 +25,7 @@ content/   structured, versioned, human-editable (JSON + Markdown)
 - `content/worlds/<wid>/world.json`: id, name, universe, turning_point {year, text}, capital, core, tension, accent, pattern, lead, infobox [[k, v]], canon_notes {attested, invented, ...}, people_note, review, grades_summary.
 - `content/worlds/<wid>/sections/<sid>.md`: YAML front matter {id, title, chapter, order, groups: [{name, lead, figures: [fid, ...]}]} + the section lead and any prose (Markdown).
 - `content/worlds/<wid>/longform/<lid>.md`: factbook, timeline, geopolitics, story engine (front matter {id, title, lead}).
-- `content/figures/<wid>/<fid>.json`: id, world, section, group, title, caption, kind, rows, cols, cells [{n, label}], master {path (repo-relative 4K source), width, height}, alt (written for screen readers: what the image shows, built from caption + cell labels), grade {grade, note}, credits {made_with: "GPT Image via Krea" | "drawn in code", date}, tags.
+- `content/figures/<wid>/<fid>.json`: id, world, section, group, title, caption, kind, rows, cols, cells [{n, label, text}], master {path (repo-relative 4K source), width, height}, alt (written for screen readers: what the image shows, built from caption + cell labels), grade {grade, note}, credits {made_with: "GPT Image via Krea" | "drawn in code", date}, tags.
 - `content/geo/<wid>/`: world_states.json and city_plan.json (copies of canon) + the cartographer's GeoJSON export.
 - Every id is a stable slug; URLs and API paths derive from ids, never from titles.
 
@@ -40,6 +40,28 @@ Fields added or made precise while exporting the live Artifact encyclopedia (the
 - `longform/<lid>.md`: ids are `factbook`, `geopolitics`, `story`, `timeline` (the old Artifact's `lf-` prefix dropped); front matter + `world`, `sources` (canon files, joined with a blank line when several); body = the canon Markdown verbatim.
 - `figures/<wid>/<fid>.json`: `fid` = `<wid>-<kind>[-<title slug>]` (title without its "Atlas:/Variation:/Display:/Digital:/Geopolitics:/Scale:" prefix; omitted when it only repeats the kind), e.g. `inca-arch-t1-timeline-part-1`, `inca-atlas-seasons`. `section`/`group` are null for the infobox-only fact board. + `form` (photo | photo-grid | plate | map; plates and maps are "drawn in code"), `labels_from` ("figure index" (was "encyclopedia" until 1 Nov 2026), or "caption spec (<file>)" when the labels exist only as captions drawn into the image), `bible_url` (the file the current encyclopedia shows; phase-1 bridge, dropped in phase 2). `rows`/`cols` come from the caption spec of the master (cities: 2 across, 3 down); `cells` is empty for single frames. `master` = the best 4K file with the same content (renders/current, canon plates, maps/out PNGs), chosen by content match: largest, then not the bible copy, then newest, then lossless. `grade` = {grade, note (as published), after_fixes, date, source}.
 - `geo/<wid>/`: world_states.json and city_plan.json. The cartographer's GeoJSON export stays in `atlas/data/<folder>/` and is read by the site build directly (served as `/api/v1/geo/<wid>/<layer>.geojson` with the manifest `atlas.json`; see site/README.md, Atlas).
+
+### Panel captions (1 Nov 2026)
+
+- `figures/<wid>/<fid>.json` `cells[]` is now `{n, label, text, pending_rerender?}`. `text` is the reader caption of the
+  panel: 1-2 sentences, at most 220 characters, British English, saying what the panel shows in the world and why it
+  matters, written from the canon paragraph for that panel (atlas chapters, leftovers, economy_interiors,
+  religion_governance, ai_tension, digital, display, geopolitics, variation-sheet specs, spec.json, the fix-job scenes
+  that made the current picture). `pending_rerender: true` (present only when true) marks a panel that a held render
+  wave will replace; its text describes the picture shown now. Labels are unchanged (they are drawn into the images).
+- Source: `content/panels/<wid>.json` (hand-written, never generated or pruned): `{schema: "four-suns-panels/1", world,
+  figures: {fid: [{n, label, text, basis: "canon" | "conservative", source, pending_rerender}]}, mismatch: [{fid, n,
+  note}]}`. `basis: "conservative"` = no canon paragraph exists for that panel; written from the section text and the
+  label only, and listed for the world expert in content/EDITING.md. `source` points at the canon passage; `mismatch`
+  lists panels whose current picture does not match its label (for the render backlog). `basis`, `source` and
+  `mismatch` stay in the sidecar; only `text` and `pending_rerender` reach the figure files.
+- The exporter copies the texts into the cells (matched by n; a label that differs from both the export and the figure file skips the text with a warning). Edited
+  figure files take new or changed texts through the usual NOTICE and `--merge`, which now merges `cells` panel by panel
+  (by n) and key by key, so a hand edit of one panel's text in a figure file survives and does not block the others.
+- Outputs: the figure page lists each panel's label with its text (the list item lights its panel on hover or focus; the
+  label button zooms to it and is described by the text); section pages show the same list under every plate; the API
+  figure JSON carries `cells[].text` and `cells[].pending_rerender` (OpenAPI `Cell`); llms-full.txt lists
+  "n. label: text" per panel; the EPUB/PDF figcaptions give each numbered label its text.
 
 ### Reader edition (31 Oct): edited files and added keys
 

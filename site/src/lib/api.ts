@@ -54,7 +54,7 @@ export function figureJson(f: Figure) {
     form: f.form,
     rows: f.rows,
     cols: f.cols,
-    cells: cellBoxes(f).map((c) => ({ n: c.n, label: c.label, box: { x: +c.x.toFixed(6), y: +c.y.toFixed(6), w: +c.w.toFixed(6), h: +c.h.toFixed(6) } })),
+    cells: cellBoxes(f).map((c) => ({ n: c.n, label: c.label, text: c.text ?? null, pending_rerender: !!c.pending_rerender, box: { x: +c.x.toFixed(6), y: +c.y.toFixed(6), w: +c.w.toFixed(6), h: +c.h.toFixed(6) } })),
     labels_from: f.labels_from,
     alt: f.alt,
     grade: f.grade,

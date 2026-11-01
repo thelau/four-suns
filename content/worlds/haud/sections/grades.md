@@ -3,7 +3,7 @@ id: "grades"
 world: "haud"
 title: "Expert grades and canon notes"
 chapter: "stories"
-order: 25
+order: 26
 textual: true
 groups: []
 longform: []

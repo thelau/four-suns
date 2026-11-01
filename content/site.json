@@ -1,394 +1,402 @@
 {
-  "schema": "four-suns-content/1",
-  "title": "Four Suns",
-  "subtitle": "Civilisation design",
-  "author": "Laurent",
-  "creators": [
-    {
-      "name": "Laurent",
-      "role": "Creator of Four Suns, a civilisation design for four parallel worlds"
-    }
-  ],
-  "eyebrow": "Civilisation design for four parallel worlds",
-  "intro": "Four Suns is a world-building project documenting four parallel worlds, each seen in 2035. In each one, exactly one Indigenous civilisation was never conquered, because of one turning point in history; everything else in that world follows from that single change. The four worlds never coexist and each has its own map. This civilisation design documents each world in depth, from its maps and cities to its dress, food, transport and daily life.",
-  "how_to_read": [
-    "Pick a world. Each world has its own page: one article with a contents list on the left (a Contents menu at the top on a phone), an infobox with the key facts, and links to the previous and next world.",
-    "Images come first. Most tiles are plates of nine (or six) panels; tap one to open the full-resolution image, and open the figure index for the panel names.",
-    "No image contains writing. Every caption, label and sign you read is set in type afterwards, so a world's script appears only on its script board.",
-    "A section appears only when its images exist; a short 'still to make' line lists what is planned but not yet made."
-  ],
-  "how_to_read_web": [
-    "Pick a world. Each world has its own page: one article with a contents list on the left (a Contents menu at the top on a phone), an infobox with the key facts, and links to the previous and next world.",
-    "Images come first. Most tiles are plates of nine (or six) panels; tap one to open the full-resolution image, and open the figure index for the panel names.",
-    "No image contains writing. Every caption, label and sign you read is set in type afterwards, so a world's script appears only on its script board.",
-    "A section appears only when its images exist; a short 'still to make' line lists what is planned but not yet made."
-  ],
-  "how_to_read_book": [
-    "The book follows the website. After this introduction come the four worlds, one part each. A part opens with the world's turning point and key facts, then runs from history and land to people, the state, the economy, the built world, culture and stories, and closes with its long-form appendices: factbook, geopolitics, story engine and timeline.",
-    "Images come first. Most figures are plates of nine (or six) panels; the numbered list under each plate names its panels, left to right and top to bottom. A list of all figures, a glossary and the credits close the book.",
-    "No image contains writing. Every caption, label and sign you read is set in type afterwards, so a world's script appears only on its script board.",
-    "A section appears only when its images exist; a short 'still to make' line lists what is planned but not yet made."
-  ],
-  "credits": [
-    {
-      "name": "Project",
-      "text": "Four Suns is a world-building project by Laurent: a civilisation design for four parallel worlds, documenting what each one looks like and how it works in 2035."
-    },
-    {
-      "name": "Images",
-      "text": "Made with GPT Image through Krea from the written canon of each world, then checked by panels of specialists and by forensic image review. No image contains writing: every caption, label, sign and script is drawn in code."
-    },
-    {
-      "name": "Maps",
-      "text": "Drawn in code from Natural Earth data (public domain) with shapely and matplotlib."
-    },
-    {
-      "name": "Fact boards and script boards",
-      "text": "Drawn in code from the canon figures of each world."
-    },
-    {
-      "name": "Sources",
-      "text": "Each world separates what is attested (real history, geography and living practice) from what is adapted or invented for 2035, in its canon notes and expert grades. Names in Indigenous languages are the project's best reading of the sources and are left to language consultants."
-    },
-    {
-      "name": "Type",
-      "text": "Alegreya and Alegreya Sans (Huerta Tipográfica) and IBM Plex Mono (IBM), all under the SIL Open Font License. On the website they are served by Google Fonts; in the book they are embedded."
-    }
-  ],
-  "images_note": "Images are shown as display copies of 4K originals; open any image to see it at full resolution. The figure index under a plate names its panels, left to right and top to bottom. No image contains writing: every sign and caption is drawn in code.",
-  "canon_general": {
-    "intro": "Every statement in this civilisation design is one of three kinds. The canon notes at the end of each world list examples.",
-    "kinds": [
-      {
-        "name": "Attested",
-        "text": "Real history, geography or living practice, for example the Basin of Mexico, the quipu, the 260-day calendar and wampum belts."
-      },
-      {
-        "name": "Adapted",
-        "text": "A real root whose 2035 form follows from the turning point, for example calpolli land, still held in common, now served by cable cars."
-      },
-      {
-        "name": "Invented",
-        "text": "A 2035 institution or number that follows from the turning point but never existed, for example city populations and the AI rules. These are fiction and are checked with consultants."
-      }
-    ],
-    "note": "Names in Indigenous languages are the project's best reading of the sources and are left to language consultants. Nothing here replaces advice from the peoples concerned."
+ "schema": "four-suns-content/1",
+ "title": "Four Suns",
+ "subtitle": "Civilisation design",
+ "author": "Laurent",
+ "creators": [
+  {
+   "name": "Laurent",
+   "role": "Creator of Four Suns, a civilisation design for four parallel worlds"
+  }
+ ],
+ "eyebrow": "Civilisation design for four parallel worlds",
+ "intro": "Four Suns is a world-building project documenting four parallel worlds, each seen in 2035. In each one, exactly one Indigenous civilisation was never conquered, because of one turning point in history; everything else in that world follows from that single change. The four worlds never coexist and each has its own map. This civilisation design documents each world in depth, from its maps and cities to its dress, food, transport and daily life.",
+ "how_to_read": [
+  "Pick a world. Each world has its own page: one article with a contents list on the left (a Contents menu at the top on a phone), an infobox with the key facts, and links to the previous and next world.",
+  "Images come first. Most tiles are plates of nine (or six) panels; tap one to open the full-resolution image, and open the figure index for the panel names.",
+  "No image contains writing. Every caption, label and sign you read is set in type afterwards, so a world's script appears only on its script board.",
+  "A section appears only when its images exist; a short 'still to make' line lists what is planned but not yet made."
+ ],
+ "how_to_read_web": [
+  "Pick a world. Each world has its own page: one article with a contents list on the left (a Contents menu at the top on a phone), an infobox with the key facts, and links to the previous and next world.",
+  "Images come first. Most tiles are plates of nine (or six) panels; tap one to open the full-resolution image, and open the figure index for the panel names.",
+  "No image contains writing. Every caption, label and sign you read is set in type afterwards, so a world's script appears only on its script board.",
+  "A section appears only when its images exist; a short 'still to make' line lists what is planned but not yet made."
+ ],
+ "how_to_read_book": [
+  "The book follows the website. After this introduction come the four worlds, one part each. A part opens with the world's turning point and key facts, then runs from history and land to people, the state, the economy, the built world, culture and stories, and closes with its long-form appendices: factbook, geopolitics, story engine and timeline.",
+  "Images come first. Most figures are plates of nine (or six) panels; the numbered list under each plate names its panels, left to right and top to bottom. A list of all figures, a glossary and the credits close the book.",
+  "No image contains writing. Every caption, label and sign you read is set in type afterwards, so a world's script appears only on its script board.",
+  "A section appears only when its images exist; a short 'still to make' line lists what is planned but not yet made."
+ ],
+ "credits": [
+  {
+   "name": "Project",
+   "text": "Four Suns is a world-building project by Laurent: a civilisation design for four parallel worlds, documenting what each one looks like and how it works in 2035."
   },
-  "worlds": [
-    "mexica",
-    "inca",
-    "maya",
-    "haud"
-  ],
-  "chapters": [
-    {
-      "id": "overview",
-      "title": "Overview",
-      "lead": "",
-      "sections": [
-        "overview"
-      ]
-    },
-    {
-      "id": "history",
-      "title": "History and divergence",
-      "lead": "Real history up to the turning point, then the dated chain of consequences to 2035.",
-      "sections": [
-        "history"
-      ]
-    },
-    {
-      "id": "land",
-      "title": "Land and climate",
-      "lead": "Geography, maps and the seasons.",
-      "sections": [
-        "geography",
-        "climate"
-      ]
-    },
-    {
-      "id": "people",
-      "title": "People and daily life",
-      "lead": "Who lives here, how they dress, eat, learn, heal, worship and write.",
-      "sections": [
-        "society",
-        "dress",
-        "food",
-        "health",
-        "language",
-        "religion"
-      ]
-    },
-    {
-      "id": "state",
-      "title": "State, power and defence",
-      "lead": "Government and law, geopolitics, leaders and the armed forces.",
-      "sections": [
-        "government",
-        "geopolitics",
-        "defence"
-      ]
-    },
-    {
-      "id": "economy",
-      "title": "Economy and the land",
-      "lead": "Trade, work, farms, markets and how a world advertises itself.",
-      "sections": [
-        "economy",
-        "rural",
-        "display"
-      ]
-    },
-    {
-      "id": "built",
-      "title": "Cities and the built world",
-      "lead": "Architecture through time, the city from above and street level, interiors and transport.",
-      "sections": [
-        "architecture",
-        "city",
-        "interiors",
-        "transport"
-      ]
-    },
-    {
-      "id": "culture",
-      "title": "Technology, culture and visitors",
-      "lead": "Science, AI and devices; sport, music and leisure; the people who come to visit.",
-      "sections": [
-        "technology",
-        "digital",
-        "leisure",
-        "tourism"
-      ]
-    },
-    {
-      "id": "stories",
-      "title": "Stories and reference",
-      "lead": "The forces that generate this world's future, and the expert notes behind every image.",
-      "sections": [
-        "story",
-        "grades"
-      ]
-    }
-  ],
-  "sections": [
-    {
-      "id": "overview",
-      "title": "Overview",
-      "chapter": "overview",
-      "groups": [
-        "City anchor"
-      ],
-      "textual": false
-    },
-    {
-      "id": "history",
-      "title": "History and divergence",
-      "chapter": "history",
-      "groups": [],
-      "textual": true
-    },
-    {
-      "id": "geography",
-      "title": "Geography and map",
-      "chapter": "land",
-      "groups": [
-        "Maps",
-        "Cities of the country"
-      ],
-      "textual": false
-    },
-    {
-      "id": "climate",
-      "title": "Climate and seasons",
-      "chapter": "land",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "society",
-      "title": "Demographics and society",
-      "chapter": "people",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "dress",
-      "title": "Dress and wardrobe",
-      "chapter": "people",
-      "groups": [
-        "Timeline, part 1",
-        "Timeline, part 2",
-        "Everyday, 2035",
-        "Occasions, 2035",
-        "In context, 2035",
-        "Variations by region, age, trade and season"
-      ],
-      "textual": false
-    },
-    {
-      "id": "food",
-      "title": "Food",
-      "chapter": "people",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "health",
-      "title": "Health and education",
-      "chapter": "people",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "language",
-      "title": "Language and writing",
-      "chapter": "people",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "religion",
-      "title": "Religion and calendar",
-      "chapter": "people",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "government",
-      "title": "Government and law",
-      "chapter": "state",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "geopolitics",
-      "title": "Geopolitics, leaders and military",
-      "chapter": "state",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "defence",
-      "title": "Defence and civil protection",
-      "chapter": "state",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "economy",
-      "title": "Economy",
-      "chapter": "economy",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "rural",
-      "title": "Rural life and farming",
-      "chapter": "economy",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "display",
-      "title": "Public display and commerce",
-      "chapter": "economy",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "architecture",
-      "title": "Architecture",
-      "chapter": "built",
-      "groups": [
-        "Timeline, part 1",
-        "Timeline, part 2",
-        "2035 by building type"
-      ],
-      "textual": false
-    },
-    {
-      "id": "city",
-      "title": "The city",
-      "chapter": "built",
-      "groups": [
-        "From above and afar",
-        "Districts",
-        "Day and night",
-        "Scale shots"
-      ],
-      "textual": false
-    },
-    {
-      "id": "interiors",
-      "title": "Interiors",
-      "chapter": "built",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "transport",
-      "title": "Transport",
-      "chapter": "built",
-      "groups": [
-        "Vehicles",
-        "Inside the transport"
-      ],
-      "textual": false
-    },
-    {
-      "id": "technology",
-      "title": "Technology and AI",
-      "chapter": "culture",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "digital",
-      "title": "Digital life and devices",
-      "chapter": "culture",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "leisure",
-      "title": "Sport, music and leisure",
-      "chapter": "culture",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "tourism",
-      "title": "Tourism and visitors",
-      "chapter": "culture",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "story",
-      "title": "Story engine and seeds",
-      "chapter": "stories",
-      "groups": [],
-      "textual": false
-    },
-    {
-      "id": "grades",
-      "title": "Expert grades and canon notes",
-      "chapter": "stories",
-      "groups": [],
-      "textual": true
-    }
-  ],
-  "generated": {
-    "by": "scripts/export_content.py",
-    "date": "2026-10-31",
-    "sources": [
-      "bible/build.py",
-      "bible/enc_sections.json",
-      "renders/current/",
-      "canon/",
-      "docs/canon/"
-    ]
+  {
+   "name": "Images",
+   "text": "Made with GPT Image through Krea from the written canon of each world, then checked by panels of specialists and by forensic image review. No image contains writing: every caption, label, sign and script is drawn in code."
   },
-  "edited": true
+  {
+   "name": "Maps",
+   "text": "Drawn in code from Natural Earth data (public domain) with shapely and matplotlib."
+  },
+  {
+   "name": "Fact boards and script boards",
+   "text": "Drawn in code from the canon figures of each world."
+  },
+  {
+   "name": "Sources",
+   "text": "Each world separates what is attested (real history, geography and living practice) from what is adapted or invented for 2035, in its canon notes and expert grades. Names in Indigenous languages are the project's best reading of the sources and are left to language consultants."
+  },
+  {
+   "name": "Type",
+   "text": "Alegreya and Alegreya Sans (Huerta Tipográfica) and IBM Plex Mono (IBM), all under the SIL Open Font License. On the website they are served by Google Fonts; in the book they are embedded."
+  }
+ ],
+ "images_note": "Images are shown as display copies of 4K originals; open any image to see it at full resolution. The figure index under a plate names its panels, left to right and top to bottom. No image contains writing: every sign and caption is drawn in code.",
+ "canon_general": {
+  "intro": "Every statement in this civilisation design is one of three kinds. The canon notes at the end of each world list examples.",
+  "kinds": [
+   {
+    "name": "Attested",
+    "text": "Real history, geography or living practice, for example the Basin of Mexico, the quipu, the 260-day calendar and wampum belts."
+   },
+   {
+    "name": "Adapted",
+    "text": "A real root whose 2035 form follows from the turning point, for example calpolli land, still held in common, now served by cable cars."
+   },
+   {
+    "name": "Invented",
+    "text": "A 2035 institution or number that follows from the turning point but never existed, for example city populations and the AI rules. These are fiction and are checked with consultants."
+   }
+  ],
+  "note": "Names in Indigenous languages are the project's best reading of the sources and are left to language consultants. Nothing here replaces advice from the peoples concerned."
+ },
+ "worlds": [
+  "mexica",
+  "inca",
+  "maya",
+  "haud"
+ ],
+ "chapters": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "lead": "",
+   "sections": [
+    "overview"
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History and divergence",
+   "lead": "Real history up to the turning point, then the dated chain of consequences to 2035.",
+   "sections": [
+    "history"
+   ]
+  },
+  {
+   "id": "land",
+   "title": "Land and climate",
+   "lead": "Geography, maps and the seasons.",
+   "sections": [
+    "geography",
+    "climate"
+   ]
+  },
+  {
+   "id": "people",
+   "title": "People and daily life",
+   "lead": "Who lives here, how they name, marry and bury, dress, eat, learn, heal, worship and write.",
+   "sections": [
+    "society",
+    "family",
+    "dress",
+    "food",
+    "health",
+    "language",
+    "religion"
+   ]
+  },
+  {
+   "id": "state",
+   "title": "State, power and defence",
+   "lead": "Government and law, geopolitics, leaders and the armed forces.",
+   "sections": [
+    "government",
+    "geopolitics",
+    "defence"
+   ]
+  },
+  {
+   "id": "economy",
+   "title": "Economy and the land",
+   "lead": "Trade, work, farms, markets and how a world advertises itself.",
+   "sections": [
+    "economy",
+    "rural",
+    "display"
+   ]
+  },
+  {
+   "id": "built",
+   "title": "Cities and the built world",
+   "lead": "Architecture through time, the city from above and street level, interiors and transport.",
+   "sections": [
+    "architecture",
+    "city",
+    "interiors",
+    "transport"
+   ]
+  },
+  {
+   "id": "culture",
+   "title": "Technology, culture and visitors",
+   "lead": "Science, AI and devices; sport, music and leisure; the people who come to visit.",
+   "sections": [
+    "technology",
+    "digital",
+    "leisure",
+    "tourism"
+   ]
+  },
+  {
+   "id": "stories",
+   "title": "Stories and reference",
+   "lead": "The forces that generate this world's future, and the expert notes behind every image.",
+   "sections": [
+    "story",
+    "grades"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Overview",
+   "chapter": "overview",
+   "groups": [
+    "City anchor"
+   ],
+   "textual": false
+  },
+  {
+   "id": "history",
+   "title": "History and divergence",
+   "chapter": "history",
+   "groups": [],
+   "textual": true
+  },
+  {
+   "id": "geography",
+   "title": "Geography and map",
+   "chapter": "land",
+   "groups": [
+    "Maps",
+    "Cities of the country"
+   ],
+   "textual": false
+  },
+  {
+   "id": "climate",
+   "title": "Climate and seasons",
+   "chapter": "land",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "society",
+   "title": "Demographics and society",
+   "chapter": "people",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "family",
+   "title": "Family and the life course",
+   "chapter": "people",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "dress",
+   "title": "Dress and wardrobe",
+   "chapter": "people",
+   "groups": [
+    "Timeline, part 1",
+    "Timeline, part 2",
+    "Everyday, 2035",
+    "Occasions, 2035",
+    "In context, 2035",
+    "Variations by region, age, trade and season"
+   ],
+   "textual": false
+  },
+  {
+   "id": "food",
+   "title": "Food",
+   "chapter": "people",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "health",
+   "title": "Health and education",
+   "chapter": "people",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "language",
+   "title": "Language and writing",
+   "chapter": "people",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "religion",
+   "title": "Religion and calendar",
+   "chapter": "people",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "government",
+   "title": "Government and law",
+   "chapter": "state",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "geopolitics",
+   "title": "Geopolitics, leaders and military",
+   "chapter": "state",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "defence",
+   "title": "Defence and civil protection",
+   "chapter": "state",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "economy",
+   "title": "Economy",
+   "chapter": "economy",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "rural",
+   "title": "Rural life and farming",
+   "chapter": "economy",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "display",
+   "title": "Public display and commerce",
+   "chapter": "economy",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "architecture",
+   "title": "Architecture",
+   "chapter": "built",
+   "groups": [
+    "Timeline, part 1",
+    "Timeline, part 2",
+    "2035 by building type"
+   ],
+   "textual": false
+  },
+  {
+   "id": "city",
+   "title": "The city",
+   "chapter": "built",
+   "groups": [
+    "From above and afar",
+    "Districts",
+    "Day and night",
+    "Scale shots"
+   ],
+   "textual": false
+  },
+  {
+   "id": "interiors",
+   "title": "Interiors",
+   "chapter": "built",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "transport",
+   "title": "Transport",
+   "chapter": "built",
+   "groups": [
+    "Vehicles",
+    "Inside the transport"
+   ],
+   "textual": false
+  },
+  {
+   "id": "technology",
+   "title": "Technology and AI",
+   "chapter": "culture",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "digital",
+   "title": "Digital life and devices",
+   "chapter": "culture",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "leisure",
+   "title": "Sport, music and leisure",
+   "chapter": "culture",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "tourism",
+   "title": "Tourism and visitors",
+   "chapter": "culture",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "story",
+   "title": "Story engine and seeds",
+   "chapter": "stories",
+   "groups": [],
+   "textual": false
+  },
+  {
+   "id": "grades",
+   "title": "Expert grades and canon notes",
+   "chapter": "stories",
+   "groups": [],
+   "textual": true
+  }
+ ],
+ "generated": {
+  "by": "scripts/export_content.py",
+  "date": "2026-10-31",
+  "sources": [
+   "bible/build.py",
+   "bible/enc_sections.json",
+   "renders/current/",
+   "canon/",
+   "docs/canon/"
+  ]
+ },
+ "edited": true
 }

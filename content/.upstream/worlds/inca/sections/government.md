@@ -3,7 +3,7 @@ id: "government"
 world: "inca"
 title: "Government and law"
 chapter: "state"
-order: 10
+order: 11
 textual: false
 groups:
   - name: ""

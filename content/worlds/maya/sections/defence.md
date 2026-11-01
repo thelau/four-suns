@@ -3,7 +3,7 @@ id: "defence"
 world: "maya"
 title: "Defence and civil protection"
 chapter: "state"
-order: 12
+order: 13
 textual: false
 groups:
   - name: ""

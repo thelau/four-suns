@@ -3,7 +3,7 @@ id: "food"
 world: "haud"
 title: "Food"
 chapter: "people"
-order: 6
+order: 7
 textual: false
 groups:
   - name: ""

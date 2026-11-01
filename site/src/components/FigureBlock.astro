@@ -9,6 +9,7 @@ import Icon from "./Icon.astro";
 interface Props { fig: Figure; sizes: string; eager?: boolean; headingLevel?: number }
 const { fig, sizes, eager = false } = Astro.props;
 const boxes = cellBoxes(fig);
+const hasText = boxes.some((c) => c.text);
 const pct = (v: number) => `${(v * 100).toFixed(4)}%`;
 ---
 <figure class="fig" data-cellgroup={boxes.length ? fig.id : undefined} data-rows={fig.rows} data-cols={fig.cols} id={`f-${fig.id}`}>
@@ -29,8 +30,10 @@ const pct = (v: number) => `${(v * 100).toFixed(4)}%`;
     </div>
     {fig.caption && <p class="fcap">{fig.caption}</p>}
     {boxes.length > 0 && (
-      <ol class="idx" style={`--cols:${Math.min(fig.cols, 3)}`} aria-label={`Panels of ${fig.title}, in reading order`}>
-        {boxes.map((c) => <li><span class="it" data-n={c.n}><span class="n" data-pagefind-ignore>{c.n}</span><span>{c.label}</span></span></li>)}
+      <ol class:list={["idx", { "has-text": hasText }]} style={`--cols:${Math.min(fig.cols, 3)}`} aria-label={`Panels of ${fig.title}, in reading order`}>
+        {boxes.map((c) => (
+          <li><span class="it" data-n={c.n}><span class="n" data-pagefind-ignore>{c.n}</span><span class="lt"><span class="lb">{c.label}</span>{c.text && <span class="tx">{c.text}</span>}</span></span></li>
+        ))}
       </ol>
     )}
   </figcaption>

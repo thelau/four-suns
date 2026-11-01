@@ -3,7 +3,7 @@ id: "geopolitics"
 world: "inca"
 title: "Geopolitics, leaders and military"
 chapter: "state"
-order: 11
+order: 12
 textual: false
 groups:
   - name: ""

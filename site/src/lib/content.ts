@@ -48,7 +48,9 @@ export interface Section {
   body: string; // the section lead, Markdown
 }
 export interface Longform { id: string; world: string; title: string; lead: string; sources: string[]; body: string }
-export interface Cell { n: number; label: string }
+/** one panel of a grid: label (drawn into the image), reader caption (content/panels/<wid>.json, 1-2 sentences),
+ *  pending_rerender: a held re-render will replace the picture; the text describes the current one */
+export interface Cell { n: number; label: string; text?: string; pending_rerender?: boolean }
 export interface Figure {
   id: string; world: string; section: string | null; group: string | null; title: string; caption: string;
   kind: string; form: "photo" | "photo-grid" | "plate" | "map"; rows: number; cols: number; cells: Cell[];

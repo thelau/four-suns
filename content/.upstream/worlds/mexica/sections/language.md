@@ -3,7 +3,7 @@ id: "language"
 world: "mexica"
 title: "Language and writing"
 chapter: "people"
-order: 8
+order: 9
 textual: false
 groups:
   - name: ""

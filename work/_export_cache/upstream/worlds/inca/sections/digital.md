@@ -3,7 +3,7 @@ id: "digital"
 world: "inca"
 title: "Digital life and devices"
 chapter: "culture"
-order: 21
+order: 22
 textual: false
 groups:
   - name: ""

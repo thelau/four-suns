@@ -14,6 +14,7 @@ prints a NOTICE when the sources have moved on, so the editor can merge (`--merg
 
 ```
 python3 scripts/export_content.py          # rewrites content/ from today's sources (about 15 s; files are rewritten only when they change)
+python3 scripts/export_content.py --merge  # after editing content/panels/<wid>.json: carries the panel texts into edited figure files
 python3 scripts/check_content_parity.py    # content/ vs bible/pub/<wid>.html and a fresh render of today's sources; must PASS
                                            # (edited files are compared through their upstream copy and listed, not counted)
 ```
@@ -33,7 +34,8 @@ A signature cache for the master matching lives in `work/_export_cache/` (dispos
 | `worlds/<wid>/world.json` | One world: name, universe, turning point {year, text}, capital, core, tension, accent, pattern, lead, infobox rows, infobox figures (map, fact board, hero), section order, long-form ids, canon notes (attested / invented), the 2035 dress code (`people_note`), review notes, grades summary, still to make, kit status. |
 | `worlds/<wid>/sections/<sid>.md` | One section: YAML front matter {id, world, title, chapter, order, textual, groups [{name, lead, row, figures [fid]}], longform [lid], to_make} and the section lead as Markdown. |
 | `worlds/<wid>/longform/<lid>.md` | The long texts: `factbook`, `geopolitics`, `story` (story engine), `timeline`. Front matter {id, world, title, lead, sources}; body = the canon Markdown verbatim. |
-| `figures/<wid>/<fid>.json` | One image: section, group, title, caption, kind, form (photo, photo-grid, plate, map), rows, cols, cells [{n, label}], master {path, width, height} (the 4K file, repo-relative), bible_url (what the current encyclopedia shows), alt text, grade, credits {made_with, date}, tags. |
+| `figures/<wid>/<fid>.json` | One image: section, group, title, caption, kind, form (photo, photo-grid, plate, map), rows, cols, cells [{n, label, text, pending_rerender?}] (text = the reader caption of the panel, from `panels/`), master {path, width, height} (the 4K file, repo-relative), bible_url (what the current encyclopedia shows), alt text, grade, credits {made_with, date}, tags. |
+| `panels/<wid>.json` | Hand-written source of the panel captions: {schema, world, figures {fid: [{n, label, text, basis (canon or conservative), source, pending_rerender}]}, mismatch}. The exporter copies text and pending_rerender into the figure cells (edited figures through NOTICE and `--merge`, which merges cells panel by panel); never generated or pruned. See docs/17, "Panel captions". |
 | `geo/<wid>/` | `world_states.json` and `city_plan.json`, copied from canon (the cartographer's GeoJSON export will join them). |
 
 Worlds: `mexica`, `inca`, `maya`, `haud` (canon folder `haudenosaunee`). Ids are stable slugs (world + kind + title), so URLs

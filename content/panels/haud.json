@@ -1,0 +1,3251 @@
+{
+ "schema": "four-suns-panels/1",
+ "world": "haud",
+ "figures": {
+  "haud-ai-ai-devices-and-media": [
+   {
+    "n": 1,
+    "label": "Grand Council in session",
+    "text": "Chiefs in feathered gustoweh face one another on long benches across a small hearth fire under a skylit barrel vault. A matter crosses the fire in order, and nothing is decided until everyone agrees.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/ai_tension.md panel 1, decision 10",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Seventh-generation wall",
+    "text": "Riders on a station platform consult oval palm-stones beside a long wall of bead patterns. Before any AI may run on such devices it must pass the seventh-generation review, recorded as a belt of seven segments.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/ai_tension.md decisions 4-5",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Clan mothers' caucus",
+    "text": "Five women of several ages lean over an elm table, an oval device lying flat between them. Clan mothers choose and remove chiefs, and only they could adopt an AI into a clan; so far they have not.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/ai_tension.md panel 3, decision 2",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Data longhouses, Onguiaahra",
+    "text": "Long, low barrel-roofed data halls line the Niagara beside the hydro intakes that power them. River water cools the machines, and their waste heat warms greenhouses of seedlings and winter greens.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/ai_tension.md panel 4, decision 6",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Council live on the street",
+    "text": "A family walks along an evening tram stop with palm-stones in hand as a green tram waits. Every word of the Council's political sessions is broadcast, and streets like this one are where people follow it.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/ai_tension.md panel 5, decision 8",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Youth council",
+    "text": "On wide timber steps a young man in a beaded bomber holds up his palm-stone while teenagers and an elder listen. The young push for faster decisions, and some for adopting an AI into a clan.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/ai_tension.md panel 6, decision 2",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Three Sisters field robots",
+    "text": "A woman and a girl check an oval device among corn and squash while others tend the hills, a green cart of squash behind. Women-led cooperatives keep the Three Sisters planting and control the field machines.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/ai_tension.md panel 7, decision 9",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Weather and land hall",
+    "text": "Staff gather at a long elm table over a map of lakes and shores, palm-stones in hand. The land and weather model is the AI everyone trusts, yet it too waits on the seven-generation review.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/ai_tension.md panel 8, decision 7",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Weaving the verdict",
+    "text": "A woman weaves a band of shell beads on a wooden loom as another watches, a wall of bead rows behind. A segment is woven by hand only once the council agrees; the screen merely mirrors the belt.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/ai_tension.md panel 9, decision 4",
+    "pending_rerender": true
+   }
+  ],
+  "haud-arch-t1-timeline-part-1": [
+   {
+    "n": 1,
+    "label": "Before 1530, Longhouse town",
+    "text": "Bark longhouses with rounded roofs stand inside a palisade above a lake, smoke rising from the roof holes. Every later building in this world keeps their barrel profile.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/fixpass.json hau_arch_tl1 panel 1; canon_changes roof grammar",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "1580s, Palisade entrance",
+    "text": "A runner with a scalp lock sprints through the gap in a double palisade, met by two elders. Hilltop towns of this age were fenced with sharpened posts, the longhouses and corn inside.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/fixpass.json hau_arch_tl1 panel 2; fixjobs r147 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "1600s, Council longhouse",
+    "text": "Delegates in deerskin crowd the end door of a long bark longhouse by the lake. With no epidemics in the 1630s, towns like this never emptied and the Confederacy kept the inland trade.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_tl1 panel 3; docs/canon/haudenosaunee-timeline.md 1600s",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "1650s, Grand Council, interior",
+    "text": "By firelight alone, chiefs in gustoweh sit along both sides of a bark council house while one stands to speak. Firekeepers hold the centre; Elder and Younger Brothers face each other across the fire.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_tl1 panel 4; canon_changes council seating",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "1700s, Treaty port hall",
+    "text": "Confederacy speakers in stroud receive traders under a bark barrel vault, sailing ships and canoes in the harbour beyond. The ports kept the coastal powers at the door while inland trade stayed in Confederacy hands.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_tl1 panel 5; docs/canon/haudenosaunee-timeline.md 1600s",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "1720s, Lake port",
+    "text": "Plank warehouses under bark barrel vaults line a timber pier stacked with casks and bales, canoes alongside. Carrying places like this made the Confederacy the middleman of the inland trade.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_tl1 panel 6; docs/canon/haudenosaunee-timeline.md 1600s",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "1800s, Canal lock",
+    "text": "A stone lock with timber gates lifts boats beside a barrel-roofed lock house in autumn. The Oswego-Seneca canal, first cut in 1828 with seven locks, moved the economy from fur towards timber and rail.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_tl1 panel 7; docs/canon/haudenosaunee-timeline.md 1800s",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "1870s, Railway hall",
+    "text": "A steam train stands in a long timber railway hall vaulted like a longhouse, smoke drifting up to the vents. Rail reached the east-west corridor in the canal era, and even its stations kept the barrel roof.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_tl1 panel 8; docs/canon/haudenosaunee-timeline.md 1800s",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "1900s, Steel bridge",
+    "text": "Ironworkers in canvas and beaded caps rivet a steel arch high above an autumn gorge. From the 1880s Confederacy ironwork cooperatives built the bridges of New England and Québec for foreign money.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_tl1 panel 9; docs/canon/haudenosaunee-timeline.md 1800s",
+    "pending_rerender": true
+   }
+  ],
+  "haud-arch-t2-timeline-part-2": [
+   {
+    "n": 1,
+    "label": "1930s, Steel tower",
+    "text": "A crowd in beaded coats and shawls gathers by the tram line at dusk, a glass-vaulted hall behind. Electric trams and rail spread between the 1920s and the 1960s, and new halls still kept the vault.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee-timeline.md 1900s; canon_changes roof grammar",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "1950s, Lacrosse arena",
+    "text": "Players in purple and cream jerseys fight for the ball in a timber arena packed to the rafters. Indoor box lacrosse became the Confederacy's own winter game.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_tl2 panel 2; docs/canon/haudenosaunee-timeline.md 1900s",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "1960s, Long hall",
+    "text": "A long hall of board-marked concrete curves over in a single barrel, a row of small windows along its flank. Even in the concrete age the vault stayed the only roof allowed.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_tl2 panel 3; canon_changes roof grammar",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "1980s, Treaty archive",
+    "text": "Visitors walk up to the treaty archive, a low concrete hall under a shallow vault with a purple-and-white bead band along its front.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_tl2 panel 4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "1990s, Glulam hall",
+    "text": "Curved glulam ribs spring from the floor to a ridge skylight over a crowd in beaded bombers and wool coats. Engineered timber gave the old bent-pole vault a far wider span.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_tl2 panel 5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "2012, Tkaronto lakeport hall",
+    "text": "A dark shingled barrel hall stands on a pier at Tkaronto, a green-and-oxblood ferry moored alongside. The treaty port is one of only two places where foreigners may live.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_tl2 panel 6; docs/canon/haudenosaunee-timeline.md section 3",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "2027, Seventh-generation chamber",
+    "text": "Council members sit round a low fire in a round timber chamber under a glowing wall of purple and white beads. Since the 2020s every AI must cross this fire before it may run.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_tl2 panel 7; docs/canon/haudenosaunee-timeline.md 2000s",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "2030, First timber tower",
+    "text": "A slender timber lookout rises among pines beside a barrel hall, skywalkers in tan jackets below. Onondaga allows itself one tower only, and this is the one.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee-timeline.md 2030; fixpass.json hau_arch_tl2 panel 8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "2035, Onondaga",
+    "text": "Barrel-roofed blocks run in parallel rows to the lake, greenways and tram lines between them. Onondaga is a 32 km band of three-to-five-storey blocks that reads as one longhouse.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee-timeline.md cross-cutting architecture",
+    "pending_rerender": true
+   }
+  ],
+  "haud-arch35-2035-by-building-type": [
+   {
+    "n": 1,
+    "label": "2035, Housing",
+    "text": "A woman in an olive wool coat stands on a gallery beside a laundry line, firewood and a repair ladder, looking out over the lake. In the clan-house blocks each floor belongs to one matrilineage.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee-timeline.md cross-cutting architecture; fixjobs r144/r145 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "2035, Workplace",
+    "text": "Three workers pass a small shunter at a timber block where a crew mends the gallery from a ladder, firewood stacked below. Workplaces keep the same low barrel-vault grammar as homes; there are no office towers.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_2035 panel 2; fixjobs r144 scene",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "2035, Grand Council",
+    "text": "Councillors and citizens walk towards the long, low Grand Council hall at blue hour, a tram drawing up alongside. The seat of government carries a bead band but no tower and no banner.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_2035 panel 3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "2035, Clan house",
+    "text": "A family walks in through the arched timber entrance of a clan house, a carved turtle above the door. Clan animals name who lives within, never a direction or a brand.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_2035 panel 4; docs/canon/haudenosaunee.md clan symbols",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "2035, Market",
+    "text": "Shoppers move between stalls of braided white corn, squash and jars of maple syrup under a long glulam vault. The covered market keeps the barrel roof and ridge light of the longhouse.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_2035 panel 5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "2035, School",
+    "text": "Children and a teacher in rubber boots cross a rain-soaked yard from a barrel-roofed school, tall corn in the garden beds beside it. Lessons are in the nation's own language, with English second.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_2035 panel 6; docs/canon/haudenosaunee-timeline.md language",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "2035, Transit",
+    "text": "Passengers in long beaded coats board a green tram on a snowy lakeside platform, a ferry waiting at the pier. City trams and rail are free, and nobody owns a private car.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_2035 panel 7; docs/canon/haudenosaunee-timeline.md transport",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "2035, White pine grove",
+    "text": "A grandmother in black velvet and floral beadwork walks a forest path with a teenager in a beaded bomber. Each city keeps one grove of old white pines as its single sacred zone.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_2035 panel 8; docs/canon/haudenosaunee-timeline.md architecture",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "2035, Night",
+    "text": "Lit galleries of long barrel-roofed blocks glow along a wet lakeside promenade, a ferry moored beyond. The city reads large by its extent, never by its height.",
+    "basis": "canon",
+    "source": "fixpass.json hau_arch_2035 panel 9; canon/haudenosaunee/ai_tension.md panel 5",
+    "pending_rerender": true
+   }
+  ],
+  "haud-atlas-above-from-above-and-afar": [
+   {
+    "n": 1,
+    "label": "The lake and corridor from orbit",
+    "text": "From high above, a line of barrel-roofed rows follows the lake shore and the corridor between autumn fields and forest. The east-west lowland south of the lake is the old trail of the Confederacy.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch1 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Winter: snow on the rows",
+    "text": "Snow blows across a tram platform as riders in quilted coats board and a man wheels a covered cargo trike. Lake-effect storms bring Onondaga nearly three metres of snow in an average winter.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch1 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Summer: the greenways in leaf",
+    "text": "People, handcarts and stacked firewood crowd an unpaved lane between low bark-roofed rows near the lake. In summer the city's rows are divided by greenways and cooperative Three Sisters plots.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch1 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "At roof height",
+    "text": "A family waits on a lakeside platform as a rust-and-cream tram arrives, cyclists passing on the path alongside. Tram streets run below the deck galleries of the long timber blocks.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch1 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Approach by corridor rail",
+    "text": "A rust-and-cream corridor train runs along a concrete viaduct above low vaulted halls near the lake. Most visitors arrive this way, on the line from Skahnéhtati, the Eastern Door.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch1 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "From the lake ferry",
+    "text": "Passengers wheel bicycles aboard a catamaran ferry with tall rotor sails at a misty pier. Ferries cross the lake and run down the Seneca River, the old water route to Lake Ontario.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch1 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Lake End interchange from above",
+    "text": "Two trams stand under a curved glulam canopy at a lakeside platform. Lake End joins the corridor rail, the trunk tram lines and the ferry piers, and about 400,000 people pass through on a weekday.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch1 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Pine grove and council ground",
+    "text": "A woman looks out over an open ground before a long vaulted hall, a tram passing below. The Grand Council hall is a civic building, kept apart from the pine grove that is the city's one sacred zone.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch1 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Night from the southern hills",
+    "text": "A family stands at a rail above the water while the city's lit rows spread along the far shore at dusk. Onondaga's night skyline is horizontal, without towers or beacons.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch1 §9",
+    "pending_rerender": true
+   }
+  ],
+  "haud-atlas-daynight-day-and-night": [
+   {
+    "n": 1,
+    "label": "3:50 Pre-dawn at the market dock",
+    "text": "Porters unload sacks and crates from a freight car at the Long Market dock under the lamps before dawn. Freight trams run all night on the market tracks so the first stalls can open at six.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "4:50 Sunrise on the lake",
+    "text": "Two women and a man in rain capes and quilted coats walk a wet pier at first light, a small green ferry beyond. In early May the sun is up at 4:49, and the first ferry leaves Lake End for the outlet.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "7:40 School morning",
+    "text": "Children with backpacks walk through the gate of a barrel-roofed school on a wet morning. Each school day opens with the Thanksgiving Address, devices face-down in a basket while it is spoken.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "12:10 Midday in the hearth hall",
+    "text": "Workers and elders share bowls of corn soup at long tables beside a stone hearth. The ground floor of every block is a civic hearth hall, and at noon this is where the street eats.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "15:30 Lacrosse practice",
+    "text": "Young men run and pass with wooden sticks on a greenway field while grandmothers watch from the bank. Lacrosse is the Creator's Game, played for the Creator's enjoyment.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "17:10 Evening rush, Lake End",
+    "text": "Commuters stream along a platform under the timber vault beside a green corridor train. Under standard time the working day starts early, so the rush peaks at ten past five.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "19:30 Dusk over the rows",
+    "text": "A couple walks home along a wet tram street at blue hour as an indigo tram glides past. The sun sets at 7:13, and soon the ridge skylights light up in long dotted lines across the rows.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "21:30 Night out: a social dance",
+    "text": "Young women in short beaded dresses and platform boots dance to a singer with a water drum in a vaulted hall. The social dances are public, and on a night out nobody wears headwear or feathers.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "1:30 Late night",
+    "text": "Two night-shift workers walk home past a rust-and-cream tram while a red fox slips along the platform edge. Night trams run every twenty minutes along the main rows.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §9",
+    "pending_rerender": true
+   }
+  ],
+  "haud-atlas-districts": [
+   {
+    "n": 1,
+    "label": "Council ground edge",
+    "text": "A man digs a drainage trench in the muddy lawn beside the long council hall while neighbours pass with laundry and firewood. The council ground is open to all, though visitors keep to its kerb.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §1; atlas_ch5-7.md §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Salt Springs treaty quarter",
+    "text": "Four residents talk beside a stone fountain below gallery blocks hung with washing. The east shore by the salt springs is the densest district, where offices and lodgings stack on every floor.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §2; atlas_factboard.md district 3",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Clan-house rows",
+    "text": "Families gather on the boardwalk of a long gallery block while a neighbour mends a bicycle, washing hung above. Each floor of these rows is one clan house, its plaque by the door naming the clan.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "University, South Hill",
+    "text": "Students walk and sit in groups on a lawn quad between long barrel-roofed halls in autumn. The university teaches about 45,000 students from the five nations and their neighbours, in Onondaga first.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Lake End harbour and ferries",
+    "text": "Friends talk on a timber pier as a café server brings cups, ferries moored behind them. The whole Lake End shore is a public quay, and nobody owns a waterfront.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Mass-timber works, West Shore",
+    "text": "Workers bolt glulam posts on a muddy yard stacked with timber, a crane and kilns along the shore. The west-shore works turn managed forests into the ribs and panels that build the whole city.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Long Market",
+    "text": "Shoppers stroll the covered market street past hanging corn braids and stalls of bread and produce. Each stall is known by an elm slat and a small clan plaque naming its maker house.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md §1; atlas_factboard.md district 4",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Onondaga Creek greenway",
+    "text": "Walkers and a cyclist meet on the path beside Onondaga Creek, a glulam footbridge behind them. The creek runs free to the lake through the city's one north-south greenway.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Edge of the corridor",
+    "text": "Women carry sap buckets at the edge of a maple sugar bush, with fields and a train on the viaduct beyond. The city stops abruptly here, because land allotted by the clan mothers cannot be built on.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §9",
+    "pending_rerender": true
+   }
+  ],
+  "haud-atlas-people-people-of-the-city": [
+   {
+    "n": 1,
+    "label": "A clan house at its door",
+    "text": "Women and children of one clan house stand before their door, a baby in a cradleboard beside them. A clan house is one matrilineage, and the children belong to their mother's clan.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch3 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Morning tram stop, Eastern Rows",
+    "text": "Commuters in ribbon skirts, wool jackets and beaded edges wait in a long line at a glass tram shelter. Nearly a third of trips in the city are made on foot, and more than a quarter by tram.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch3 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Elders",
+    "text": "An elder woman in a grey shawl laughs with an elder man in a rust wrap and woven sash. About one in ten people here is over 70, and elders keep their place in their own clan houses.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch3 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "University students",
+    "text": "Four students pause on wide timber steps outside a long barrel-roofed hall in autumn. People in their twenties are the city's largest age group, and most speak two Haudenosaunee languages.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch3 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Shift change at the timber works",
+    "text": "Workers in leather aprons, coveralls and ear defenders gather in a timber works hall at the change of shift. Women hold skilled and supervising roles in the works, as they do in the fields.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch3 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Abenaki and Mahican families",
+    "text": "A family in dark wool with white curving beadwork and silver ornaments stands by the lake. The Abenaki and Mahican, eastern neighbours, keep envoy houses in the treaty quarter.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch3 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Québec and New England spouses",
+    "text": "Families in red and grey wool coats walk a lakeside path in autumn. Spouses born in Québec and New England keep their own coats and cooking, and add one gift piece from the clan.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch3 §7; pack section lead (exchange and influence)",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Chinese ginseng buyers",
+    "text": "A buyer turns a dried ginseng root in his fingers while two women of the cooperative look on. Wild-simulated ginseng from the maple woods has been sold to China since the 1700s.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch3 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "An Anishinaabe-Onondaga family",
+    "text": "A father wears a floral-beaded Anishinaabe shoulder bag beside his wife and children on the pier. Married into a Turtle clan house, he was adopted into the Wolf clan; his children are Turtle.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch3 §9",
+    "pending_rerender": true
+   }
+  ],
+  "haud-atlas-seasons": [
+   {
+    "n": 1,
+    "label": "January: deep cold on the greenway",
+    "text": "A family in quilted parkas walks a snowy path beside the half-frozen creek, steam rising from the heat vents. Midwinter opens in mid-January, about five days after the first new moon after the solstice.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch5 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "March: the sap run",
+    "text": "Workers carry pails among maples linked by blue tubing, steam pouring from the sugarhouse behind. Sap runs when nights freeze and days thaw, which here means March.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch5 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "April: the thaw",
+    "text": "A family stands at the edge of bare, wet plots beside a swollen river, seedling trays and a hoe in hand. The snow goes in April, and the plots lie waiting for the last frost.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch5 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "May: planting",
+    "text": "Women of three generations hoe the soil while a girl sets seed, a cooperative field robot waiting behind. Planting starts after the last frost: corn first, then beans and squash once it is up.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch5 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "June: wild strawberries",
+    "text": "Children and grandmothers pick wild strawberries into black-ash baskets on a sunny riverbank. In the days after the Strawberry ceremony, a strawberry drink is served on the greenways.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch5 §5",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "July: high summer at the lake",
+    "text": "Swimmers jump from a timber dock while families sit on the grass and a ferry passes. No soda-ash works ever fouled Onondaga Lake, so its public quays are swimming places.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch5 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Late August: Green Corn soup",
+    "text": "Households cook corn soup in a kettle over an open fire and eat at long tables beside corn taller than a person. The Green Corn ceremony is held inside the longhouse; the meal is shared outside.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch5 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "October: harvest colours",
+    "text": "Women and a boy husk flint corn on benches beneath racks of hanging braids, the maples red behind them. White, red and blue cobs are braided by their husks and hung to dry.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch5 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "November: first snow",
+    "text": "A family waits at a timber tram shelter as the first snow dusts the ground and the last yellow leaves hang on. About 20 cm of snow falls in an average November.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch5 §9",
+    "pending_rerender": true
+   }
+  ],
+  "haud-atlas-tourists-tourists-and-visitors": [
+   {
+    "n": 1,
+    "label": "Arrival hall, Lake End",
+    "text": "A host in a plum wrap coat welcomes a foreign family in plain grey wool under the timber vault at Lake End. Foreign guests carry undyed guest pouches, because their own phones are sealed at the border.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch6 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "At the council ground's edge",
+    "text": "A Confederacy host shakes hands with a guest in grey wool at the council ground, a girl in cream between them. Visitors keep to the low stone kerb and enter only when invited.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch6 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "On the lake ferry",
+    "text": "Hosts and guests talk at the rail of a ferry deck in the lake wind. For a visitor the ferry is the cheapest view of the city, its low rows filling the shore from end to end.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch6 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Beadwork and maple stalls",
+    "text": "A visitor tastes maple sugar while a woman studies a beaded bag at a cooperative stall. A guest pays by laying a guest slab beside the stallholder's device; foreign money stays at the exchange desk.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch6 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "A clan guesthouse",
+    "text": "An elder in a cream apron ladles soup at a stone hearth for guests in plain wool. In a clan guesthouse the guest is fed corn soup before any talk of rooms.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch6 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "A guide and her group on the lookout",
+    "text": "A guide points out over the lake and the rows to a group of visitors, the timber lookout rising beyond. Guides are named by clan houses and hold up no flag or umbrella.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch6 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "The record house from outside",
+    "text": "Two visitors in blue and purple jackets talk with a host outside the record house. Every law and treaty of the Confederacy is kept inside, and visitors see the house only from outside.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch6 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Visitors on the greenway",
+    "text": "Visiting families ride hired cargo trikes and bicycles along the greenway under autumn leaves. In October the Onondaga Creek greenway is the city's favourite walk, from the southern hills to the lake.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch6 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Visiting fans at a lacrosse match",
+    "text": "Fans fill the timber stands as young men in red and navy jerseys play lacrosse on a greenway field. Seneca and Mohawk fans ride the corridor rail to watch their young men take on the Onondaga.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch6 §9",
+    "pending_rerender": true
+   }
+  ],
+  "haud-atlas-transport-inside-the-transport": [
+   {
+    "n": 1,
+    "label": "Corridor rail: carriage and platform",
+    "text": "A grandmother, a girl and a mother carrying a child look out from the door of a green corridor carriage. The line runs about 330 km from the Eastern Door to the Western Door, free to citizens within the city.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Lake ferry cabin",
+    "text": "A family sits on cushioned benches by tall windows as the ferry crosses at dusk. Electric catamarans cross the 7.6 km lake from Lake End to the north shore in about fifteen minutes.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Bridge of an electric laker",
+    "text": "A captain in a navy quilted wrap steers from the bridge, two tall rotor sails rising from the deck ahead. The rotors spin in the wind and save the battery laker about a fifth of its power.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Canal barge wheelhouse",
+    "text": "A woman skipper holds the wheel as her barge waits in a lock, a boy beside her. Many barges are family-run, and the skipper is often a woman, since women hold the harvest the barges carry.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Portage hydrofoil on the marine railway",
+    "text": "Crew guide a dark hull on a wheeled cradle along rails beside a timber hall at the water's edge. At Onguiaahra vessels ride a marine railway round the falls, and the portage tolls earn foreign money.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Winter shuttle",
+    "text": "Passengers in beaded knit caps ride a shuttle cabin along a groomed snowy lane, skis racked at the front. Tracked electric shuttles run on the greenways from December to March.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Freight locomotive cab",
+    "text": "A driver and an older instructor in a beaded cap watch the line from a freight cab crossing a viaduct. Seven tonnes of freight in ten go by rail, because the Confederacy has no lorries.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Tram interior",
+    "text": "Riders of all ages sit and stand under hand straps in a timber-lined tram. Trams run in every east-west street, second only to walking, and are free to citizens.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Western Rows station",
+    "text": "Passengers wait on a pale platform under a glulam canopy beside a green corridor train, purple-and-white bead dots along the edge. The corridor line has fourteen stations inside the city.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §9",
+    "pending_rerender": true
+   }
+  ],
+  "haud-cities": [
+   {
+    "n": 1,
+    "label": "Onondaga, capital",
+    "text": "A mother and daughter walk a wet lakeside platform as a cyclist passes an indigo tram. Onondaga, the capital and council fire, holds 1.6 million people along 32 km of the east-west corridor.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md capital; canon/haudenosaunee/factbook.md urbanisation",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Tkaronto, treaty port",
+    "text": "A family walks a wet quay at night beside a moored ferry, cranes lit across the harbour. Tkaronto, about 1.3 million people, is the shared treaty port where foreigners may trade and live.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/factbook.md major cities; docs/canon/haudenosaunee.md treaty ports",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Skahnéhtati, Eastern Door",
+    "text": "A family walks a station platform beside a dark train, maples hung with sap buckets by the water. Skahnéhtati, about 0.7 million people, is the Eastern Door: customs and freight, with no foreign residence.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/factbook.md major cities",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Ganondagan, Western Door",
+    "text": "A family husks corn beside a wooden tram at a lakeside stop while an elder carries a basket. Ganondagan, about 0.45 million people, is the Seneca Western Door at the far end of the corridor.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/factbook.md major cities; docs/canon/haudenosaunee.md directions",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Onguiaahra, treaty city",
+    "text": "Crew guide a green hull on a wheeled cradle along rails at the water's edge while a family watches. Onguiaahra, a treaty city of about 0.5 million on the Niagara, lives on hydro, data halls and portage tolls.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/factbook.md major cities; atlas_ch5-7.md ch7 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "The corridor at night",
+    "text": "Passengers board a lit tram at dusk from a platform edged in purple-and-white bead dots. Rail, tram, greenway, power and heat run the length of the corridor from the Eastern Door to the Western Door.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md city plan (line 300)",
+    "pending_rerender": true
+   }
+  ],
+  "haud-context-2035-in-context": [
+   {
+    "n": 1,
+    "label": "Morning rail",
+    "text": "Commuters of every age wait behind a strip of purple-and-white bead dots as a dark train stands at the platform. No two share the same beaded edge, which is the one habit the city's dress keeps.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/spec.json prompts_canon street panel 1; variation_block",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Lake ferry",
+    "text": "Four women in quilted wraps and shawls ride the open deck while the pilot steers from the wheelhouse behind. Ferry crews wear the navy quilted wrap jacket of the service.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon street panel 2; atlas_ch5-7.md ch7 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Corn harvest",
+    "text": "Three women in kerchiefs and rust wool pick dried corn into baskets and crates. Farm cooperatives dress heavier than the city, in calico, kerchiefs and work boots, closer to the heritage cut.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon street panel 3; docs/canon/haudenosaunee.md wardrobe variation (urban vs farm)",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Skywalkers",
+    "text": "Three ironworkers in harnesses and beaded-band hard hats take a coffee break on a high steel beam. Some 18,000 Mohawk ironworkers are on coastal building sites at any time.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon street panel 4; pack section lead (exchange and influence)",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Market",
+    "text": "A woman in a black floral-beaded overdress buys a jar of maple syrup at a family stall. Stalls are known by an elm board naming the maker house, never by a brand.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon street panel 5; docs/canon/haudenosaunee.md public display",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Lacrosse",
+    "text": "Players in jerseys marked only by a small crescent moon race across a timber arena before full stands. Box lacrosse fans wear team scarves in plain colour bands, with no numbers or logos.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon street panel 6; docs/canon/haudenosaunee.md subcultures",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "School garden",
+    "text": "Children in quilted jackets plant seedlings in a school garden while a boy holds up a slate and a teacher looks on. Children dress as their parents choose, often in clan-house colours.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon street panel 7; docs/canon/haudenosaunee.md wardrobe variation (age)",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Dusk",
+    "text": "A family walks into a pine wood at dusk, a grandmother in plum velvet beside a child in a ribboned tunic. Elders keep to velvet, ribbon, shawls and family-made beadwork.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon street panel 8; docs/canon/haudenosaunee.md wardrobe variation (elders)",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "First snow",
+    "text": "Two women in long quilted coats with beaded edges walk a snowy path past a tram shelter. In winter the coats reach the knee, worn with knit caps, mitts on a cord and snow boots.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon street panel 9; docs/canon/haudenosaunee.md wardrobe variation (season)",
+    "pending_rerender": true
+   }
+  ],
+  "haud-defence-defence-and-civil-protection": [
+   {
+    "n": 1,
+    "label": "Border post, Treaty Zone",
+    "text": "Runners in sashed jackets greet a returning trader and a family at a small post beside a bridge. There is no gate; crossings are recorded side by side, device to device.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md defence §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Corridor emergency team",
+    "text": "A crew in dark quilted jackets carries a stretcher along a wet platform beside a stopped train. Freezing rain is the corridor's worst hazard, and response crews work from the rail itself.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md defence §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Flood-control crew",
+    "text": "Crew in oxblood jackets and helmets bolt aluminium barrier panels beside a river running brown and high. When the weather and land hall forecasts a crest, residents and crews raise them together.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md defence §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Lake rescue",
+    "text": "Rescue crew in oxblood vests haul a person from the water onto a low green boat at a timber wharf. Lake End keeps fast electric rescue boats built to lift people aboard without a crane.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md defence §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Runners at the council ground",
+    "text": "Two runners in quilted jackets and white sashes with purple diamonds stand at the kerb, facing outward. While the Grand Council sits they keep visitors at the kerb, and they carry no weapons.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md defence §5, §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Civil defence drill",
+    "text": "Runners carry a stretcher across the snow to a waiting tram while residents practise first aid. Each winter every clan-house block drills against the lake-effect blizzards, a heated tram standing by.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md defence §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Runners keep the peace",
+    "text": "Squash lies spilled between two cargo trikes as a pair of runners hears out both riders. Most of a runner's work is talking, and runners carry no weapons and no restraints.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md defence §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Restitution",
+    "text": "A young man mends the gallery rail of the household he wronged while its clan mother and a runner look on. A peacemaker court can order restitution in goods, labour or care; there are no prisons.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md defence §8; docs/canon/haudenosaunee-timeline.md section 3",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "A runners' house",
+    "text": "An elder speaks with a runner on the benches of a hearth hall beside an open fire. A runners' house has no cells and no counter; runners take reported wrongs to the peacemakers.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md defence §9",
+    "pending_rerender": true
+   }
+  ],
+  "haud-digital-devices-in-hands-and-homes": [
+   {
+    "n": 1,
+    "label": "The palm-stone and the pouch",
+    "text": "An oval palm-stone with a beaded rim comes out of its beaded pouch, a lake view on its domed glass. The pouch culture came first, and a flat rectangle would never have nested in it.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Digital life table (palm-stone); canon/haudenosaunee/digital.md",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Family screen at the hearth",
+    "text": "Three generations sit with bowls by the hearth beneath an arch-topped screen showing a forest waterfall. Each home has one family screen on the hearth wall, watched together; bedrooms have none.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/digital.md Home",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Remote work",
+    "text": "A woman works from a window seat with her palm-stone, a scroll-panel unrolled on the sill as a tram passes outside. Most clerical, design and translation work here is done from home.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/digital.md Home",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Children at lessons",
+    "text": "A teacher leads a class of children at slates beneath a wall screen showing a single photograph of a river. Lessons use one picture at a time, and the teacher leads.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/digital.md Home (school)",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "The elder's call",
+    "text": "An elder holds her palm-stone to her ear, a picture of a grandchild's hands on its glass. Elders favour voice calls and large pictograms, often with a grandchild as helper.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/digital.md Kids and elders",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "Cargo trike dash",
+    "text": "From the saddle of a green cargo trike, beaded gloves grip the bars either side of a round dark-glass dash as a tram waits ahead. Vehicle dashes are dark glass with arcs and bead-diamond lamps.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/digital.md Specific systems",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Field robots",
+    "text": "A field hand reads a scroll-panel showing the plot while low round solar robots work the crop behind him. The farm machines answer to the women's cooperatives that hold the fields.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/digital.md Specific systems; ai_tension.md decision 9",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Beaded wrist band",
+    "text": "A beaded wrist cuff carries a small glass window tracing a pulse, a beaded earring beside it. Wearables stop at the wrist and the ear; nobody wears display glasses.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/digital.md Specific systems (wearables)",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Teen on the gallery",
+    "text": "Four teenagers lean on a timber gallery above the tram street, a palm-stone on the table between them. A child's first device comes from the clan house at about eight, with no ads and no feed.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/digital.md Personal devices",
+    "pending_rerender": true
+   }
+  ],
+  "haud-digital-digital-life-and-display-kit": [
+   {
+    "n": 1,
+    "label": "Woman, 30, palm-stone pouch",
+    "text": "A woman in a navy wrap coat wears her palm-stone in a beaded pouch on a strap across the body. The pouch, not the device, is the real object, and it carries one tiny clan plaque.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Digital life table; canon/haudenosaunee/digital.md Personal devices",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Boy, 10, rolled school slate",
+    "text": "A boy in a quilted olive tunic carries his school slate rolled in a black-ash tube. Rolled screens travel between home, school and field without hinges.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Digital life table (scroll-panel)",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Man, 45, wrist cuff, ear bead",
+    "text": "A man in a rust corduroy coat wears a beaded wrist cuff and a bead in one ear. The ear bead carries sound and the cuff a small glass window; nobody wears display glasses.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/digital.md Specific systems (wearables)",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "Young woman, 22, scroll-panel",
+    "text": "A young woman in a plum quilted vest carries a scroll-panel in its tube at her hip. Drawn out and clipped to an elm board, the rolled sheet becomes a wide screen, arch-topped when open.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Digital life table (scroll-panel)",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "Elder, 72, reading a palm-stone",
+    "text": "An elder in an oxblood wrap studies the palm-stone in his hand, its beaded pouch at his belt. Elders favour voice calls and large pictograms, and many carry family-made pouches.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/digital.md Kids and elders",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Market warden, 60, vouch slat",
+    "text": "A market warden in a sage wool coat holds an elm vouch slat with a white bead strip. Named by clan mothers each season, wardens weigh and taste, then hang the slat on a stall they trust.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Public display (market wardens)",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "Board-keeper, 40, bead tokens",
+    "text": "A man in a navy wrap jacket carries an elm board hung with bead-diamond tokens. Each row's community board carries notices as hung tokens and pictogram slats, changed by whoever is asking.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Public display (reading boards)",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "Farmer, 34, field palm-stone",
+    "text": "A farmer in a cream smock, kerchief and rubber boots carries a field palm-stone at her belt beside a scroll tube. Her hands are in the soil, so field devices ride on the belt in rugged cases.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Digital life table (field control)",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Teen girl, 15, wrist cuff",
+    "text": "A girl of fifteen in a grey wrap dress over an ochre shirt wears a beaded wrist cuff and an ear bead. Anything that shapes attention passes the seventh-generation review: no ads, no feed, no streaks.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/digital.md Limits",
+    "pending_rerender": false
+   }
+  ],
+  "haud-digital-screens-in-public": [
+   {
+    "n": 1,
+    "label": "Tram stop at rush hour",
+    "text": "A family with palm-stones waits on a lakeside platform behind a strip of purple-and-white bead dots. When a device is working, a row of white light-beads lights along its edge, one by one.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/digital.md Personal devices; ai_tension.md decision 3",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Market payment",
+    "text": "A customer holds out her palm-stone to pay an elder at a craft stall, an arch-topped panel showing a single jar above. Payment is two devices side by side, edges parallel, never touching.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 1 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Hearth-hall wall screen",
+    "text": "Neighbours on benches watch a wide arch-topped panel holding one calm lake photograph. Public panels show everyone the same picture and hold each scene for half a minute or so.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/digital.md Public; display.md grid 2 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Quay board in rain",
+    "text": "Runners in white diamond sashes hurry along a rain-swept quay past a white-on-red wave sign. Warnings come in white on red, with lamps and runners calling at doors: urgent, never panicked.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 2 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Station platform",
+    "text": "Passengers check their palm-stones on a wet platform beside a low panel of coloured bead diamonds. Departures show as rows of light-beads and services as bead cells, never as words.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §9; digital.md Public",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Treaty-port avenue",
+    "text": "Shoppers stop at partner shopfronts whose screens show a jacket and a shoe, behind a line of bead dots in the paving. Paid for by a levy in foreign money, these screens never face inland.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 2 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Hospital corridor",
+    "text": "A daughter sits at an elder's bedside beneath an oval monitor on a swinging arm. A relative stays at every hospital bed, and the arm keeps the bedside free for them.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Digital life table (hospital monitor); digital.md Specific systems",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "School gate",
+    "text": "Two girls with backpacks walk out through a timber school gate beneath an arch-topped panel showing a sun. School notices are pictograms and bead cells, the same picture for every passer-by.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/digital.md Public",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Dusk on the block front",
+    "text": "A young man and his grandmother read their palm-stones on a bench below an arch-topped panel at dusk. Public panels are dimmed from dusk along the residential rows.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/digital.md Public",
+    "pending_rerender": true
+   }
+  ],
+  "haud-display-civic-state-and-religious-display": [
+   {
+    "n": 1,
+    "label": "The tram-stop panel",
+    "text": "A woman waits at a tram stop beside a large matte panel and an elm reading board hung with bead tokens. Stops carry the city's notices in bead cells and pictures, never in words.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 2 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "The block-front board",
+    "text": "A family stops at a framed lake photograph on the boardwalk wall while walkers pass. Neighbours hang a bead token on their block's elm board to ask, offer or announce.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 2 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "The reading",
+    "text": "A woman reader speaks to a standing crowd from the step of a hearth hall, children at the front. Named by the clan mothers, she reads out the day's decisions with empty hands.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 2 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Flood warning on the quay",
+    "text": "Two runners in diamond sashes walk the quay past a white-on-red wave sign at sunset. Warnings combine white-on-red wave cells, amber pole lamps and runners calling at doors.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 2 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "A glowing panel, slow images",
+    "text": "A mother and son look up at a large panel holding one still photograph of a lake. Every photograph stays for half a minute, and a dotted white bead frame marks any image that is synthetic.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 2 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Vaccination day notice",
+    "text": "A nurse with an armful of cream packets talks with elders on a bench outside a hearth hall. Once a year each clan house holds vaccination day, and care messages never use fear.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 2 §6; leftovers.md health §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "The port gate",
+    "text": "Shoppers walk under a purple-and-white beaded gate towards bright foreign screens on the port. A line of bead dots in the paving divides the quiet elm side from the partners' screens.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 2 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "The treaty port avenue",
+    "text": "A family strolls a waterfront avenue past shopfront panels showing a rain jacket and a boat motor. Partner shopfronts pay a levy in foreign money, and no flags or words appear.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 2 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Opening a new stop",
+    "text": "A speaker addresses neighbours beside a framed photograph at the opening of a tram stop. New public works open with the Thanksgiving Address, the crowd quiet and devices in a basket.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 2 §9",
+    "pending_rerender": true
+   }
+  ],
+  "haud-display-markets-and-commerce": [
+   {
+    "n": 1,
+    "label": "Long Market arcade",
+    "text": "A fiddler plays beneath the long glulam vault of the market arcade, corn braids hanging at every stall. Each stall is known by an elm slat and a plaque naming its maker house; there are no loudspeakers.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 1 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "The maple stall",
+    "text": "A stallholder pours a taste of maple syrup for a customer beneath a turtle plaque. Unprinted jars carry a cream band of three bead diamonds, and the customer tastes before buying.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 1 §2",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Corn, beans and squash",
+    "text": "A woman bags flour by hand at a stall heaped with corn, beans and squash in black-ash baskets. The heaps and a hung corn braid are the stall's whole advertisement.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 1 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "The craft cooperative",
+    "text": "Two beadworkers sit at a stall of baskets and bead strings beneath a rigid wolf plaque, the house's signature. Payment is two devices laid side by side, edges parallel, never touching.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 1 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "A jar with its band",
+    "text": "A hand holds a jar of maple syrup wrapped in a cream band of purple bead diamonds, a white bead seal on its tag. The warden's seal is the whole guarantee.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 1 §5",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "The market warden",
+    "text": "An elder tastes soup beside a steaming kettle, a white bead slat hanging on the stall post. Market wardens, named by the clan mothers, hang the slat and can take it down; there are no star ratings.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 1 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Cargo trike courier",
+    "text": "A courier unloads boxes from a cargo trike painted in one cooperative's colour with a diamond row. The hatch carries a colour thread and a small rigid plaque, never a brand.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 1 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "The quay at loading",
+    "text": "Porters carry crates marked with bead diamonds along a timber quay towards a moored ferry. Goods carry maker marks in bead cells, not printed labels.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 1 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Winter market at dusk",
+    "text": "Shoppers in winter wool pass a soup stall at dusk, steam rising beside a panel showing a single steaming bowl. Winter evening markets sell corn soup, maple poured on snow and beaded mitts.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 1 §9; leftovers.md leisure §9",
+    "pending_rerender": true
+   }
+  ],
+  "haud-economy-economy-and-money": [
+   {
+    "n": 1,
+    "label": "Paying side by side, in tallies",
+    "text": "A young man lays his oval device beside an elder vendor's on the elm counter, edges not touching. Everyday money is the tally, a number on dark glass; the beads all around are never money.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md economy panel 1, section 1",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Exchange desk, Tkaronto port",
+    "text": "A clerk seals a visitor's foreign phone in a clear pouch while buyers grade dried ginseng on trays behind him. Foreign money and foreign devices stop at the treaty-port desk.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md economy panel 2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Woods-grown ginseng",
+    "text": "A cooperative crew lifts forked ginseng roots from the leaf litter under autumn maples while a grandmother sorts them. Ginseng has gone to China since the 1700s, the oldest export after fur.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md economy panel 3, section 1",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Mass-timber works",
+    "text": "A pale overhead gantry shapes a curved glulam rib beside stacks of cross-laminated panels. The ribs are the old bent-pole frame in 2035 timber, and they build the whole city.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md economy panel 4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Turbine hall, Onguiaahra",
+    "text": "Engineers and visitors walk a row of round green generators under a glulam vault. The Onguiaahra turbines sell power to New England and Québec, but the falls keep their water first.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md economy panel 5, section 1 (hydro)",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Carrying-place freight toll",
+    "text": "A freight train rolls past a timber toll booth and barrier at a carrying place in the rain. Tolls on the old portages remain one of the Confederacy's main earners of foreign money.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md economy panel 6; factbook.md key organisations",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Clan mothers allot the fields",
+    "text": "Three clan mothers in black velvet walk a bare field boundary, one setting an oxblood stake, cooperative women behind. Clan mothers allot the fields, and the land is never sold.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md economy panel 7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Export contract woven as a belt",
+    "text": "Coastal envoys in dark suits face Confederacy staff across an elm table while a weaver works a bead loom behind. The contract is woven as a new plain-diamond belt; the envoys keep their own paper.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md economy panel 8; atlas_ch1-4.md ch3 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Mohawk ironworkers abroad",
+    "text": "Ironworkers in harnesses and beaded-band hard hats share a flask high above a foggy coastal harbour. The Confederacy builds long and the coast builds high, so its ironworkers earn foreign money there.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md economy panel 9, section 1 (ironwork)",
+    "pending_rerender": true
+   }
+  ],
+  "haud-everyday-2035-everyday": [
+   {
+    "n": 1,
+    "label": "2035, office, woman",
+    "text": "A woman wears a fitted charcoal wool jacket over a navy placket beaded with sun, crescent moon and stars. Plackets carry only small suns, moons and stars, never animals or scenes.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/spec.json prompts_canon everyday_fix panel 1; docs/canon/haudenosaunee.md wardrobe core",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "2035, office, man",
+    "text": "A man wears an asymmetric charcoal wrap jacket with a woven border band, dark trousers and suede moccasin shoes. A wrap or placket closure on the outer layer is the core everyone keeps.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon everyday_fix panel 2; docs/canon/haudenosaunee.md wardrobe core",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "2035, street",
+    "text": "A young man wears a quilted olive bomber with floral beadwork over cargo trousers and trainers. The olive bomber was the 2032 youth cycle, still worn by people in their early twenties.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon everyday_fix panel 3; docs/canon/haudenosaunee.md wardrobe (age cycles)",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "2035, winter",
+    "text": "A woman wears a long quilted olive coat with scattered floral beadwork and a hood over a ribbon-hemmed skirt. Lake-effect winters call for quilted coats to the knee and beaded snow boots.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon everyday_fix panel 4; docs/canon/haudenosaunee.md wardrobe (season)",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "2035, skywalker",
+    "text": "An ironworker stands on a beam in a quilted tan jacket, harness and hard hat with a beaded band. Gear like this belongs to the work site and stays there.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon everyday_fix panel 5; people_block (work gear on work sites only)",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "2035, clan mother",
+    "text": "A clan mother wears a black velvet overdress with raised floral beadwork over a ribbon skirt. Clan mothers keep the most heritage cut of all: velvet, silver brooches and family-made beadwork.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon everyday_fix panel 6; docs/canon/haudenosaunee.md wardrobe (class and office)",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "2035, child",
+    "text": "A girl wears a quilted charcoal tunic with red ribbon bands over black leggings and beaded moccasin boots. Children's dress is set by their parents, often in clan-house colours.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon everyday_fix panel 7; docs/canon/haudenosaunee.md wardrobe (age)",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "2035, ferry pilot",
+    "text": "A ferry pilot on deck wears a navy quilted wrap-front jacket with a plain beaded diamond border and a beaded knit cap. Tram and ferry crews share this navy quilted wrap.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon everyday_fix panel 8; docs/canon/haudenosaunee.md wardrobe (occupation)",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "2035, lacrosse",
+    "text": "A player in a navy jersey marked only with a small crescent moon and beaded diamond hems holds a wooden stick. Lacrosse jerseys carry no numbers and no logos.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon everyday_fix panel 9",
+    "pending_rerender": true
+   }
+  ],
+  "haud-food": [
+   {
+    "n": 1,
+    "label": "Corn soup",
+    "text": "A cook ladles white hominy soup with kidney beans into wooden bowls for a queue in a timber hall. Corn soup is the everyday dish of a table that follows the Three Sisters and the seasons.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/spec.json prompts food panel 1; pack section lead",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Sugar bush",
+    "text": "A man runs tubing between maples while a girl stands before a steaming barrel-vaulted sugarhouse in the snow. Sap runs in March, and the sugarhouse boils it down to syrup.",
+    "basis": "canon",
+    "source": "spec.json prompts food panel 2; atlas_ch5-7.md ch5 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Harvest table",
+    "text": "An elder in velvet and her family set out squash, beans and venison in wooden bowls on a long table. At harvest the clan-house stores fill with corn braids, bean barrels and squash, kept by the women.",
+    "basis": "canon",
+    "source": "spec.json prompts food panel 3; economy_interiors.md interiors panel 4",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Lake fish",
+    "text": "A fisher in a beaded olive bomber grills lake fish on wooden planks over coals at the shore. Fish and venison join corn, beans, squash and maple on the Haudenosaunee table.",
+    "basis": "canon",
+    "source": "spec.json prompts food panel 4; factbook.md food",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Boiled cornbread",
+    "text": "Dense loaves of corn flour studded with whole red beans sit beside a bowl of maple syrup, one loaf cut open. Cornbread with beans cooked inside is eaten in every hearth hall.",
+    "basis": "canon",
+    "source": "spec.json prompts food panel 5; atlas_ch1-4.md ch2 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Wild strawberries",
+    "text": "A woman in a red calico overdress with black ribbon bands hands a girl a bowl of tiny wild strawberries, jugs of drink beside her. After the Strawberry ceremony the drink is served in public.",
+    "basis": "canon",
+    "source": "spec.json prompts food panel 6; atlas_ch5-7.md ch5 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Market hall",
+    "text": "Shoppers move through a glulam market hall hung with braids of white flint corn, squash and beans heaped below. A hung corn braid marks a stall from afar.",
+    "basis": "canon",
+    "source": "spec.json prompts food panel 7; display.md grid 1 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Home meal",
+    "text": "A family of three eats from wooden bowls at a timber table by a lake window. Corn soup, cornbread with beans, squash and maple are staples; rice and wheat bread are not.",
+    "basis": "canon",
+    "source": "spec.json prompts food panel 8; factbook.md food",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Night food hall",
+    "text": "Friends and elders share soup at long tables under the lit vault of a night food hall. Tea from the Southern Sea Republic and coffee from the coast are everyday drinks beside it.",
+    "basis": "canon",
+    "source": "spec.json prompts food panel 9; pack section lead",
+    "pending_rerender": true
+   }
+  ],
+  "haud-geo-leaders-and-offices": [
+   {
+    "n": 1,
+    "label": "The Council fire house at dawn",
+    "text": "People walk through morning mist to the long barrel-roofed Council fire house, a lookout beyond the pines. The fire house and the Grand Council hall are one building, on the council ground outside the grove.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/world_gazetteer.md note 4; geopolitics.md visit §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "The clan mothers confer",
+    "text": "Five clan mothers in velvet and calico talk over cups on a bench in a timber hall. They name and remove the chiefs, and are consulted before any treaty is read for the seventh generation.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Geopolitics §4 (clan mothers)",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Across the fire",
+    "text": "Chiefs sit on long benches along both sides of a central fire under a skylit vault, children on the front bench. Matters cross the fire in order: Elder Brothers, Younger Brothers, back, then the firekeepers.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md governance panel 1; docs/canon/haudenosaunee.md Geopolitics §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "The Council speaker",
+    "text": "A speaker in a charcoal long coat with a beaded collar addresses the fire with an open hand. The Council speaker carries the Council's reply to envoys; the Council itself has no president.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Geopolitics §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "A port warden's desk",
+    "text": "A warden sets a short white-bead slat on an elm desk beside a beaded turtle, a ferry beyond the window. Port wardens, named by the port nation's clan mothers, enforce the money rule and the quarantine.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Geopolitics §4 (treaty-port wardens)",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "The envoy boards the rail",
+    "text": "An envoy with a beaded shoulder bag steps aboard a green and oxblood train marked with a white-pine plaque. Envoys carry a short white-bead slat as credentials, and no weapon.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Geopolitics §4 (envoys); geopolitics.md visit §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "The Firekeepers' Guard",
+    "text": "Two guards in plain charcoal long coats with beaded collars stand at a hall door as a girl runs past. The Firekeepers' Guard, about 800 strong, is unarmed in public.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Geopolitics §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Reserve drill in the rail depot",
+    "text": "Reserve crews in tan quilted jackets lay hoses on a depot floor beside a train, a drone case open nearby. All adults from 18 to 50 serve six weeks every two years in civil defence.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Geopolitics §5; geopolitics.md military",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "The Runners at dusk",
+    "text": "Three runners jog a greenway path at dusk, beaded pouches on their shoulders, lit vaults behind them. The Runners' Service carries messages and keeps the peace without weapons.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee-timeline.md ruling 12; geopolitics.md military",
+    "pending_rerender": true
+   }
+  ],
+  "haud-geo-state-visits-and-embassies": [
+   {
+    "n": 1,
+    "label": "Ferry and ship side by side",
+    "text": "Hosts talk on a quay while a green rotor-sail ferry and a plain grey cargo ship lie in the harbour. A visiting vessel moors beside the Confederacy ferry, never touching, and no flags fly.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Geopolitics §6 (arrival)",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Arrival by corridor rail",
+    "text": "A delegation steps down from a green and oxblood carriage onto a plain platform, where a host in a charcoal long coat waits. Visitors travel to Onondaga by corridor rail in the guest car.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Geopolitics §6 (arrival)",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Reception under the vault",
+    "text": "Hosts and guests sit on facing benches across a stone-ringed fire under the vault, children on the front bench. At a reception a child from the gallery offers the guests water.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Geopolitics §6 (reception)",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "The treaty read",
+    "text": "A reader in a charcoal coat reads from a framed wall plaque of purple and white bead cells while visitors listen. At a state visit the treaty is read aloud and the visitors answer in their own words.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Geopolitics §6 (reading); geopolitics.md visit §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Gifts hand to hand",
+    "text": "A beaded jar passes from hand to hand over an ash basket and a folded bolt of purple cloth. Hosts give maple, corn flour, beaded pouches and ash baskets; guests bring tea, silk, a book or a tool.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Geopolitics §6 (gifts)",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "The shared meal",
+    "text": "Hosts and guests laugh around a long table with one large bowl at its centre. The shared meal follows the Dish with One Spoon: corn soup, the Three Sisters, venison and maple.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Geopolitics §6 (shared meal)",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "The embassy street",
+    "text": "A woman looks into a lantern-lit shopfront on a quiet port street at dusk. On the embassy street foreign screens stop at a line of bead dots in the paving, and no foreign flag ever flies.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Geopolitics §6 (embassy quarter)",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "The Eastern Door gate",
+    "text": "Customs staff in navy wraps watch a freight train pass beneath an inspection gantry. At the Eastern Door, New England wants a second track, and the clan mothers of Mohawk country say no.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Geopolitics §7 (flashpoint 2)",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "The hydro intake",
+    "text": "Two wardens in charcoal coats stand on the intake quay beside a long vaulted hall, the falls running white beyond. However much power New England asks for, the falls keep their water first.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md Geopolitics §7 (flashpoint 5)",
+    "pending_rerender": true
+   }
+  ],
+  "haud-governance-governance-and-law": [
+   {
+    "n": 1,
+    "label": "Grand Council, across the fire",
+    "text": "Chiefs and clan mothers sit on long benches down both sides of a stone-hearth fire, the firekeepers' bench at the far end. Fifty titles sit in council, and nothing is decided until everyone agrees.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md governance panel 1; pack section lead",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "A clan mother names a chief",
+    "text": "An elder clan mother stands with her hand on a seated man's shoulder while women of the clan look on. The clan mother chooses the chief from the men of the lineage that holds the title.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md governance panel 2, §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Faces yet to come",
+    "text": "Children fill the front bench of the council gallery as a chief speaks across the fire, palm open. The bench keeps the faces yet to come in the speakers' line of sight.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md governance panel 3, §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Peacemaker court",
+    "text": "Two families face each other in a timber room while a young man stands with head bowed, blankets and a corn basket on the mat. Peacemaker courts settle wrongs between clans by restitution in goods.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md governance panel 4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Wampum record house",
+    "text": "An archivist in white gloves lays a new purple-and-white diamond belt flat in an elm drawer. The Onondaga keep the Confederacy's laws and treaties here as woven records.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md governance panel 5; atlas_ch5-7.md ch6 §7",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "Two Row renewal, Tkaronto",
+    "text": "Onlookers on a wooded rise watch two vessels with rotor sails move side by side across the harbour, never touching. Each July the Two Row renewal pairs a Confederacy ferry with a plain foreign ship.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md governance panel 6; docs/canon/haudenosaunee-timeline.md 2013",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Portage tolls, Onguiaahra",
+    "text": "Wardens talk with a barge crew beside a green and oxblood barge in a canal lock, falls mist far off. Portage and port tolls are paid in foreign money at the ledger.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md governance panel 7; economy_interiors.md tolls",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Adopted into a clan",
+    "text": "A clan mother hands a beaded pouch to a newcomer family in plain foreign coats while women of the clan embrace them. Only clan mothers can adopt, and this welcome follows the adoption.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md governance panel 8",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Treaty Zone council, Allegheny",
+    "text": "Delegations sit on benches round a fire in an open pavilion above a river valley while a woman speaks. On the upper Allegheny the Confederacy holds a joint council with the Erie, the Susquehannock and a third people.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md governance panel 9; leftovers.md defence §1",
+    "pending_rerender": true
+   }
+  ],
+  "haud-health-health-and-education": [
+   {
+    "n": 1,
+    "label": "The clan clinic",
+    "text": "A midwife in a navy wrap tunic walks a grandmother, baby in a cradleboard, and the young mother down the aisle. Clinics are laid out like a clan house, rooms opening in pairs off a central aisle.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md health §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Herbal garden pharmacy",
+    "text": "A herbalist picks leaves from a raised bed while a young woman waits with a cloth bag. District pharmacies grow the plants they dispense and hand out remedies beside standard drugs.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md health §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "A hospital ward",
+    "text": "A nurse stands in a long glulam ward where relatives sit by beds set in pairs across the aisle. A relative from the patient's clan sits at every bed, and the hospital feeds them.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md health §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Language house for adopted families",
+    "text": "An elder holds up an ear of corn for a family at a round table set with beans and squash. Language houses teach spouses and adopted families by ear, starting with the things on the table.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md health §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "University lab: the elm lines",
+    "text": "Three researchers tend trays of elm seedlings on a lab bench beside a microscope. The House of Learning breeds the disease-resistant elm lines on which much of the city's building depends.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md health §5",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "Vaccination day",
+    "text": "A nurse presses a small skin patch onto a boy's arm as he sits on his grandmother's lap. Once a year each clan house holds vaccination day in its hearth hall, the Confederacy's oldest health rule.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md health §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Elders' day house",
+    "text": "Two elders sort beans in wooden bowls beside toddlers while a carer pours a drink. Elders who need daytime care spend it in a house built beside a children's house, keeping the little ones company.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md health §7",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "The seventh-generation lesson",
+    "text": "Older pupils on facing benches pass a question across a small hearth while the youngest sit in front. They learn the Great Law by practising it, talking until they agree as the councils do.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md health §8",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Mobile clinic tram",
+    "text": "A nurse helps an elder board a green clinic tram at a halt beside the rows. The clinic tram runs a weekly circuit to the edge of the fields and stops for half a day.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md health §9",
+    "pending_rerender": true
+   }
+  ],
+  "haud-interiors": [
+   {
+    "n": 1,
+    "label": "Clan house: the hearth line",
+    "text": "Families sit by stone hearths along the central aisle of a clan-house floor while children run beneath the skylit vault. Each hearth serves two families, whose compartments face each other across it.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md interiors panel 1; pack section lead",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Grandmother's compartment",
+    "text": "A grandmother sews floral beadwork on velvet on the lower platform while two children sleep on the shelf above. The two-tier sleeping platform has passed from the old longhouse into the 2035 block.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md interiors panel 2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Two families, one hearth",
+    "text": "Two families cook corn soup in a kettle at a shared hearth while a man pounds corn in a tall wooden mortar. One hearth for two families is the old longhouse rule, kept in every block.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md interiors panel 3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Store room: corn and beans",
+    "text": "A clan mother and a granddaughter check racks of braided corn, bean barrels and baskets in the store room. Women control the food, and the house-end store is the household's wealth in kind.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md interiors panel 4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Teenager's alcove",
+    "text": "A teenage girl lies on her alcove platform with her palm-stone, a lacrosse stick hung on the wall. A teenager's space is a bay of the clan-house platform, her things on pegs and no posters.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md interiors panel 5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Cooperative office, cradleboard",
+    "text": "Cooperative workers bend over beadwork at a long elm table, a baby in a cradleboard propped nearby. Infants come to work with their mothers in this matrilineal economy.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md interiors panel 6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Clinic: three generations",
+    "text": "A midwife scans a pregnant woman on a low platform bed while her mother and grandmother sit close by. Birth belongs to the mother's line, and the mother's mother is there.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md interiors panel 7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Immersion class, model longhouse",
+    "text": "Children fit bent saplings into a board to build a small model longhouse while an elder kneels with them. Immersion classes teach in the nation's language, and here the lesson is the house itself.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md interiors panel 8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "House council, hearth hall",
+    "text": "Residents sit on benches by the hearth of the ground-floor hall while a young father with a cradleboard stands to speak. The hearth hall is a civic room where the house holds its own council.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/economy_interiors.md interiors panel 9",
+    "pending_rerender": true
+   }
+  ],
+  "haud-leisure-sport-music-and-objects": [
+   {
+    "n": 1,
+    "label": "Box lacrosse practice",
+    "text": "Young men in cream and navy jerseys drill passes with wooden sticks across a timber rink before full stands. In winter lacrosse moves indoors, to the faster, harder box game.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md leisure §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Fiddle and water drum",
+    "text": "A fiddler and a young man with a hand drum play for neighbours on a snowy timber porch by the tram line. At weekend gatherings fiddle tunes and social songs take turns.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md leisure §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "A family social dance",
+    "text": "Grandmothers, parents and children circle hand in hand across the floor of a vaulted hall. Families dance the public social dances on Sunday afternoons, in everyday dress.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md leisure §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Ice fishing",
+    "text": "A family crouches at a hole in the lake ice while a fiddler and a drummer play beside them. When the lake freezes, grandparents teach the children to jig for yellow perch.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md leisure §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Snowshoeing in the sugar bush",
+    "text": "A family on snowshoes walks through a winter sugar bush, a child pulled behind on a sled. Snowshoes of bent ash and rawhide are still made in the clan houses and worn beside composite ones.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md leisure §5",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "Snow snake",
+    "text": "Two laughing children ride a sled down an iced trough in the snow while elders look on. Snow snake, the old winter game, sends long polished hardwood poles down troughs of ice.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md leisure §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Recording studio",
+    "text": "A young woman sings and a man plays the fiddle beside an elder in velvet on a snowy gallery. Public studios record young musicians for free: social songs, fiddle tunes and new music.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md leisure §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Everyday objects",
+    "text": "Three musicians with a fiddle and two hand drums sit on fur-draped benches, beadwork laid out on the table. A day's things include a device in a beaded pouch, a maple tap and a faceless corn-husk doll.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md leisure §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Winter market",
+    "text": "A woman ladles from a steaming kettle for a father and daughter while skaters circle on the ice behind. Winter evening markets sell corn soup, maple poured on snow and beaded mitts.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md leisure §9",
+    "pending_rerender": true
+   }
+  ],
+  "haud-occasions-2035-occasions": [
+   {
+    "n": 1,
+    "label": "2035, formal",
+    "text": "A man wears a knee-length black wool frock coat with wide raised floral bead bands and a feathered gustoweh. The gustoweh is worn only for public council business and occasions, its feathers naming the nation.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/spec.json occasion_block; prompts_canon occasions panel 1; docs/canon/haudenosaunee-timeline.md dress",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "2035, evening",
+    "text": "A woman wears a long midnight-blue overdress beaded with stars and crescent moons over a ribbon-hemmed skirt and beaded leggings. Evening dress takes its stars from the sky world.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon occasions panel 2; occasion_block",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "2035, wedding",
+    "text": "A bride wears a cream wool overdress with raised white floral beadwork over a cream ribbon skirt. There is no veil and no lace; by custom the bride carries a basket of marriage bread.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon occasions panel 3; occasion_block; fixpass.json canon_changes (wedding)",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "2035, council day",
+    "text": "On council day a man wears a black frock coat with beaded bands, a gustoweh and a woven sash. Feathers differ by nation: Onondaga one up and one down, Mohawk three upright, Seneca one.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon occasions panel 4; occasion_block (gustoweh)",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "2035, night out",
+    "text": "A young woman wears a short black overdress beaded with constellations, black leggings, platform boots and two braids. It is the night-out look of the social-dance youth.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon occasions panel 5; occasion_block (night out)",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "2035, designer",
+    "text": "A designer wears an oversized quilted cream coat with two black crescent appliqués over wide black trousers. Cooperative makers are the city's avant-garde: bold, but always wrapped.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon occasions panel 6; docs/canon/haudenosaunee.md wardrobe (subcultures)",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "2035, seventh-generation juror",
+    "text": "A juror wears a plain charcoal ankle-length coat with a small beaded floral collar and no badge. Jurors and council staff dress plainly, marked only by the collar and a small silver brooch.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon occasions panel 7; occasion_block (jurors)",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "2035, strawberry season",
+    "text": "A woman wears a red calico overdress with black ribbon bands over a white skirt, a beaded collar and white moccasins. This is the dress of the Strawberry season in June.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon occasions panel 8; occasion_block (Strawberry season)",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "2035, longhouse architect",
+    "text": "An architect in a charcoal wrap coat with a woven border holds a bent-timber model of a barrel-roofed longhouse. Every building keeps the barrel vault and the three-to-five-storey cap.",
+    "basis": "canon",
+    "source": "spec.json prompts_canon occasions panel 9; docs/canon/haudenosaunee-timeline.md architecture",
+    "pending_rerender": false
+   }
+  ],
+  "haud-religion-religion-and-ritual-calendar": [
+   {
+    "n": 1,
+    "label": "Midwinter, grove longhouse",
+    "text": "Families carry lidded kettles through deep snow towards the one-storey bark longhouse among the old pines. Midwinter begins the new year in mid-January; the ceremony inside is private.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md religion panel 1; atlas_ch5-7.md ch5 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Maple thanks, first sap",
+    "text": "An elder hands children first sap in wooden cups beside blue tubing and a steaming sugarhouse. The Maple thanks are given when the sap first runs in March.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md religion panel 2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Planting, the women's seed",
+    "text": "A woman hands out seed corn from a bowl while women plant the bare May earth. Planting remains women's work, and in this world the men never took over the fields.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md religion panel 3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Strawberry drink, greenway",
+    "text": "A girl in red calico ladles strawberry drink from a barrel for a queue of neighbours by the tram line. In the days after the ceremony, the drink is offered to all comers on the greenways.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md religion panel 4; atlas_ch5-7.md ch5 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Green Corn feast",
+    "text": "Families eat corn soup from kettles over outdoor fires at long tables beside a lit clan-house block. The Green Corn rites are held inside; the feast outside is open to all.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md religion panel 5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Harvest, braided corn",
+    "text": "Hundreds of white, red and blue flint-corn braids hang from the galleries of a four-storey block while women braid below. At harvest the galleries become drying racks.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md religion panel 6",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Thanksgiving Address, school",
+    "text": "Children stand in a circle with eyes lowered as a girl speaks, devices face-down in a basket at their feet. Schools open each day with the Thanksgiving Address.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md religion panel 7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Great Law recitation, day 4",
+    "text": "Hundreds of listeners on benches follow an elder who speaks from memory beside a long fire under the vault. Public recitations of the Great Law run over several days.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md religion panel 8",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Address before the turbines",
+    "text": "An elder woman speaks with an open palm towards the river while a work crew stands quietly, hard hats in hand. New public works are opened with the Thanksgiving Address.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/religion_governance.md religion panel 9",
+    "pending_rerender": true
+   }
+  ],
+  "haud-rural-rural-life-and-farming": [
+   {
+    "n": 1,
+    "label": "A women's cooperative at dawn",
+    "text": "A grandmother points out over the fields to girls and a young mother while green field robots wait in the grass. The field matron, chosen by the members, assigns the day's hills; decisions stay with the women.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md rural §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Three Sisters at scale",
+    "text": "Cooperative land runs to the horizon in thousands of hills of corn, beans and squash, cut by hedgerows. Robots weed and scout between the hills; the women pick and judge.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md rural §2",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Inside the sugarhouse",
+    "text": "Two women stir syrup in a long steaming evaporator pan beside steel membrane concentrators. In March the sap comes down the tubing and is finished here under the ridge vent.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md rural §3",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "Beekeeping",
+    "text": "A beekeeper lifts a frame beside barrel-roofed hives and timber blocks of hollow stems for native bees. The squash bee has followed the crop for thousands of years.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md rural §4",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "The seed house",
+    "text": "A man and a girl sort beans of many colours in elm trays beneath hanging corn braids in a stone vault. Seed is exchanged between cooperatives and never sold.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md rural §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Orchard harvest",
+    "text": "Pickers on low electric platforms fill black-ash baskets with apples between the orchard rows. Here the orchards planted in the 1700s were never cut down.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md rural §6",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "Greenhouse on data-hall heat",
+    "text": "A woman tends trays of seedlings in a long greenhouse while snow covers the land outside. Waste heat from the Onguiaahra data halls keeps it warm all winter, raising seedlings and greens.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md rural §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Braiding the harvest",
+    "text": "A girl, her mother and her grandmother braid flint corn by the husks. Hung on the galleries where the air moves freely, the braids keep through the winter.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md rural §8",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Farm market at a corridor halt",
+    "text": "Shoppers browse squash, corn and apples under bark-roofed pavilions beside a corridor train. Cooperatives sell their surplus here; buyers pay side by side and carry it home by cargo trike.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/leftovers.md rural §9",
+    "pending_rerender": true
+   }
+  ],
+  "haud-vehicles": [
+   {
+    "n": 1,
+    "label": "Corridor rail",
+    "text": "Passengers wait on a lakeside platform as a forest-green low-floor train draws in under a single wire. The corridor line runs about 330 km, and within the city trips are free to citizens.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §1; spec.json prompts vehicles panel 1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Lake ferry",
+    "text": "A forest-green electric catamaran with a sensor mast waits at a timber pier while passengers walk out to board. Ferries cross the 7.6 km lake in about fifteen minutes.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §2; spec.json prompts vehicles panel 2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Electric laker",
+    "text": "A long forest-green laker crosses open water under two tall rotor sails. Spinning in the wind, the rotors save the battery freighter about a fifth of its power.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §3",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Canal barge",
+    "text": "Crew in oilcloth and navy wraps handle lines beside a family barge moored at a lock quay. The electric barges swap their batteries at the canal's locks.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §4",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Portage hydrofoil",
+    "text": "A green and oxblood hydrofoil flies on its foils across open water, a marine-railway slip on the shore. It rides a cradle round the falls with passengers aboard and foils only on deep water.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §5",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Winter shuttle",
+    "text": "A tracked electric shuttle carries passengers along a groomed lane through snowy woods. Running from December to March, the shuttles carry about a tenth of all trips in January.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §6",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "Freight train",
+    "text": "A family waits on a platform as a green electric locomotive hauls freight wagons past. Seven tonnes of freight in ten move by rail, because the Confederacy has no lorries.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch5-7.md ch7 §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Ironworkers' crane",
+    "text": "Ironworkers in harnesses guide a mass-timber module from a crane hook onto a steel frame high above a town. Mohawk ironwork cooperatives earn foreign money on the coast's building sites.",
+    "basis": "canon",
+    "source": "spec.json prompts vehicles panel 8; economy_interiors.md section 1 (ironwork)",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "1600s root: elm-bark canoe",
+    "text": "Two paddlers guide an elm-bark canoe across a still lake at dawn past a village of bark longhouses. The stitched bark canoe of the 1600s is the forerunner of every vessel on these waters.",
+    "basis": "canon",
+    "source": "spec.json prompts vehicles panel 9; pack section lead",
+    "pending_rerender": true
+   }
+  ],
+  "haud-ward-t1-timeline-part-1": [
+   {
+    "n": 1,
+    "label": "1530s, man",
+    "text": "A man of the 1530s wears a feather cape over deerskin with quilled bands, leggings and moccasins. Before trade cloth, dress was skin worked with porcupine quill and moosehair.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/fixpass.json canon_changes (historic dress)",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "1530s, clan mother",
+    "text": "A clan mother of the 1530s wears a deerskin dress and skirt banded with geometric quillwork. Clan mothers already chose and removed the chiefs, as they still do.",
+    "basis": "canon",
+    "source": "fixpass.json canon_changes (historic dress); docs/canon/haudenosaunee-timeline.md before 1500",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "1580s, council runner",
+    "text": "A council runner of the 1580s wears a breechcloth and leggings, his hair in a scalp lock. Runners carried messages between the towns, as the Runners' Service still does.",
+    "basis": "canon",
+    "source": "fixpass.json canon_changes (historic dress); leftovers.md defence §7 note",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "1650s, trade cloth",
+    "text": "A woman of the 1650s wears a red stroud skirt and a cloth mantle with silver brooches at the shoulders. From the 1650s red and blue trade cloth, linen and silver joined the old skins.",
+    "basis": "canon",
+    "source": "fixpass.json canon_changes (historic dress); docs/canon/haudenosaunee-timeline.md 1800s",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "1700s, envoy",
+    "text": "An envoy of the 1700s wears a blue stroud wrap coat with silver armbands, leggings and a feathered headband. Envoys of this century renewed the Dish with One Spoon at Montreal in 1701.",
+    "basis": "canon",
+    "source": "fixjobs r146 scene; docs/canon/haudenosaunee-timeline.md 1700s",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "1760s, council speaker",
+    "text": "A council speaker of the 1760s wears a long brown blanket matchcoat banded with stroud and beadwork. Blanket matchcoats over linen shirts were standard dress from the 1650s on.",
+    "basis": "canon",
+    "source": "fixjobs r146 scene; fixpass.json canon_changes (historic dress)",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "1800s, moosehair embroidery",
+    "text": "A woman of the 1800s wears a long tan dress embroidered with floral sprays. Floral work spread through Haudenosaunee dress in the 1800s and still marks it today.",
+    "basis": "canon",
+    "source": "fixpass.json canon_changes (historic dress); docs/canon/haudenosaunee-timeline.md 1800s",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "1820s, lacrosse player",
+    "text": "A lacrosse player of the 1820s wears a breechcloth and leggings, his wooden stick strung with a netted pocket. Lacrosse is the Creator's Game, played for the Creator's enjoyment.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch2 §5",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "1880s, bridge builder",
+    "text": "A bridge builder of the 1880s wears a quilted jacket with a beaded panel, work trousers and gloves. From the 1880s Confederacy ironwork cooperatives built the bridges of New England and Québec.",
+    "basis": "canon",
+    "source": "fixjobs r146 scene; docs/canon/haudenosaunee-timeline.md 1800s",
+    "pending_rerender": true
+   }
+  ],
+  "haud-ward-t2-timeline-part-2": [
+   {
+    "n": 1,
+    "label": "1900s, clan mother",
+    "text": "A clan mother of the 1900s wears a black velvet overdress with raised floral beadwork over a blue skirt. Velvet and floral beadwork have stayed the dress of elders ever since.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee-timeline.md 1800s (floral beadwork); docs/canon/haudenosaunee.md wardrobe (elders)",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "1930s, evening",
+    "text": "A woman of the 1930s wears a long navy dress scattered with beaded stars, a crescent moon at the yoke. Sky-world stars still mark evening dress a century later.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/spec.json occasion_block; prompts_canon occasions panel 2",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "1950s, skywalker",
+    "text": "A skywalker of the 1950s wears a quilted canvas jacket, a tool belt and a white hard hat, a spud wrench in hand. Ironwork on the coast's bridges and towers had become the Mohawk trade abroad.",
+    "basis": "canon",
+    "source": "fixpass.json canon_changes (historic dress); economy_interiors.md section 1 (ironwork)",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "1970s, ribbon work",
+    "text": "A woman of the 1970s wears a white blouse over a long red skirt banded with ribbon and an appliquéd star. Ribbon-hemmed skirts are still part of everyday dress in 2035.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/spec.json people_block",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "1990s, bomber",
+    "text": "A young man of the 1990s wears a black quilted bomber with floral beadwork on the shoulders over cargo trousers. The beaded bomber came back as the youth look of 2032.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md wardrobe (age and youth fashion cycles)",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "2012, summer gathering",
+    "text": "For a summer gathering, a woman wears a calico dress with ribbon bands and a beaded collar over leggings and moccasins. Summer dress means ribbon shirts, calico and light linen.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md wardrobe (season)",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "2027, seventh-generation juror",
+    "text": "A juror of 2027 wears a long charcoal wool coat with a beaded hem band, a slate in hand. The seventh-generation review of every AI began in the 2020s.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee-timeline.md 2000s; occasion_block (jurors)",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "2030, lake ferry pilot",
+    "text": "A lake ferry pilot of 2030 wears a navy quilted wrap-front jacket with a beaded diamond border, a beaded knit cap and rubber boots. Ferry and tram crews still wear this wrap in 2035.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md wardrobe (occupation); spec.json prompts_canon everyday_fix panel 8",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "2035, office",
+    "text": "A woman of 2035 wears a dark tunic jacket with a beaded hem band, slim trousers and beaded moccasin boots. Office dress keeps the core: a wrap or placket closure and one beaded edge.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md wardrobe core",
+    "pending_rerender": true
+   }
+  ],
+  "haud-ward-var-age-youth-fashion-cycles-and-elders": [
+   {
+    "n": 1,
+    "label": "Boy, 5",
+    "text": "A five-year-old wears a rust corduroy wrap tunic with a ribbon band, striped leggings and snow boots. Young children's clothes are chosen by their parents, often in clan-house colours.",
+    "basis": "canon",
+    "source": "work/r120/haud_sheet_jobs.json hau_var_age_fashion cell 1; docs/canon/haudenosaunee.md wardrobe (age)",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Girl, 11",
+    "text": "An eleven-year-old wears an indigo school pinafore with a beaded hem over a cream sweater, her hair in braids. School pinafores come in the colours of the clan house.",
+    "basis": "canon",
+    "source": "hau_var_age_fashion cell 2; docs/canon/haudenosaunee.md wardrobe (age)",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Boy, 13",
+    "text": "A thirteen-year-old wears wide cord trousers, a quilted sage vest over a ribbon shirt and a hand-beaded knit cap. Teens follow fashion cycles that turn over every two or three years.",
+    "basis": "canon",
+    "source": "hau_var_age_fashion cell 3; docs/canon/haudenosaunee.md wardrobe (youth cycles)",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "Teen girl, 16, trend peak",
+    "text": "A sixteen-year-old wears a cropped plum quilted vest, a long ribbon-edge scarf, wide corduroy and an oversized beaded knit cap. This is the 2035 youth cycle at its height.",
+    "basis": "canon",
+    "source": "hau_var_age_fashion cell 4; docs/canon/haudenosaunee.md wardrobe (youth cycles)",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "University student, 21",
+    "text": "A student of 21 wears an olive quilted bomber with floral beading over a black tee and cargo trousers. The bomber was the 2032 cycle, still worn by people in their early twenties.",
+    "basis": "canon",
+    "source": "hau_var_age_fashion cell 5; docs/canon/haudenosaunee.md wardrobe (youth cycles)",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Cooperative maker, 26",
+    "text": "A maker of 26 wears an asymmetric clay-dyed linen wrap dress in terracotta and indigo with a bold bead collar. Cooperative makers are the avant-garde: bold, but always wrapped.",
+    "basis": "canon",
+    "source": "hau_var_age_fashion cell 6; docs/canon/haudenosaunee.md wardrobe (subcultures)",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "New father with cradleboard",
+    "text": "A young father in a rust wool wrap jacket carries his baby in a cradleboard on his back. Cradleboard infants are carried by both parents.",
+    "basis": "canon",
+    "source": "hau_var_age_fashion cell 7; docs/canon/haudenosaunee.md wardrobe (age)",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "Woman, 52",
+    "text": "A woman of 52 wears a long camel cardigan-wrap from the 2029 cycle over a navy ribbon skirt. In middle age dress turns practical, with one good beaded piece.",
+    "basis": "canon",
+    "source": "hau_var_age_fashion cell 8; docs/canon/haudenosaunee.md wardrobe (age)",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Elder man, 80",
+    "text": "A man of 80 wears a grey wool vest over a calico ribbon shirt, his grandmother's beaded cap, a silver brooch and a cane. Heirloom pieces are worn mixed with new clothes.",
+    "basis": "canon",
+    "source": "hau_var_age_fashion cell 9; docs/canon/haudenosaunee.md wardrobe (class and office)",
+    "pending_rerender": false
+   }
+  ],
+  "haud-ward-var-four-seasons-in-lake-effect-country": [
+   {
+    "n": 1,
+    "label": "Woman, January parka",
+    "text": "A woman wears a knee-length oxblood quilted parka with a beaded edge, a beaded knit cap, mitts and snow boots. Winter parkas reach the knee and are made without fur.",
+    "basis": "canon",
+    "source": "work/r120/haud_sheet_jobs.json hau_var_seasons cell 1; docs/canon/haudenosaunee.md wardrobe (season)",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Winter-shuttle commuter, skis",
+    "text": "A commuter in a navy quilted wrap parka and scarf stands beside his skis. The winter shuttles carry skis in racks along the groomed greenways.",
+    "basis": "canon",
+    "source": "hau_var_seasons cell 2; atlas_ch5-7.md ch7 §6",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Ice-fishing elder, snowshoes",
+    "text": "An elder in a long hooded indigo wool coat holds a pair of bent-ash snowshoes. Snowshoes of ash and rawhide are still made in the clan houses.",
+    "basis": "canon",
+    "source": "hau_var_seasons cell 3; leftovers.md leisure §5",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "Girl, 9, March mud season",
+    "text": "A nine-year-old wears a yellow oilcloth coat with a ribbon edge, a wool shawl and rubber boots. In the mud season of March and April, oilcloth, rubber and wool come out.",
+    "basis": "canon",
+    "source": "hau_var_seasons cell 4; docs/canon/haudenosaunee.md wardrobe (season)",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "Woman farmer, April",
+    "text": "A farmer wears a tan canvas coat with a beaded collar, a wool shawl and muddy rubber boots. Farm cooperatives dress heavier, and closer to the heritage cut, than the city.",
+    "basis": "canon",
+    "source": "hau_var_seasons cell 5; docs/canon/haudenosaunee.md wardrobe (urban vs farm)",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "Man, 20s, July",
+    "text": "A young man wears a sleeveless beaded vest over a blue and white ribbon shirt, light linen trousers and moccasin shoes. Summer dress is ribbon shirts, linen and calico.",
+    "basis": "canon",
+    "source": "hau_var_seasons cell 6; docs/canon/haudenosaunee.md wardrobe (season)",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "Woman, July, basket bag",
+    "text": "A woman wears a light calico overdress with a ribbon edge, a sun kerchief and sandals, a woven basket bag in hand. July in Onondaga is hot and humid, with afternoon storms.",
+    "basis": "canon",
+    "source": "hau_var_seasons cell 7; atlas_ch5-7.md ch5 §6",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "Man, October harvest",
+    "text": "A man wears a rust corduroy jacket with beaded cuffs and canvas trousers, a bundle of braided corn tied to his bag. Harvest season brings corduroy, canvas and layered wool.",
+    "basis": "canon",
+    "source": "hau_var_seasons cell 8; docs/canon/haudenosaunee.md wardrobe (season)",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Teen boy, November first snow",
+    "text": "A teenage boy wears a sage wool wrap coat, a knit cap and scarf, and trainers with beaded tongues. The first lasting snow usually falls in November.",
+    "basis": "canon",
+    "source": "hau_var_seasons cell 9; atlas_ch5-7.md ch5 §9",
+    "pending_rerender": false
+   }
+  ],
+  "haud-ward-var-guests-port-workers-and-neighbours": [
+   {
+    "n": 1,
+    "label": "Québec guest, woman, 40",
+    "text": "A guest from Québec wears a red wool coat tied with a woven sash and a grey scarf, an undyed pouch on a strap. Guests carry undyed pouches, because their own phones are sealed at the border.",
+    "basis": "canon",
+    "source": "fixjobs r145 scene; atlas_ch5-7.md ch6 §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "New England guest, man, 55",
+    "text": "A New England guest wears a grey wool coat over a waistcoat, an undyed pouch on a strap. Foreign guests stay at most 30 days, in registered clan guesthouses.",
+    "basis": "canon",
+    "source": "fixjobs r145 scene; pack tourism section lead",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Chinese ginseng buyer, 50",
+    "text": "A ginseng buyer wears a grey quilted jacket with a stand collar and carries an undyed pouch. Cantonese buyers from the Southern Sea Republic have come for the roots since the 1700s.",
+    "basis": "canon",
+    "source": "fixjobs r145 scene; atlas_ch1-4.md ch3 §8",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Anishinaabe neighbour, woman",
+    "text": "An Anishinaabe woman wears a green wool coat with a floral beaded bag slung across her body. The bag, descended from Great Lakes bandolier bags, is her nation's own marker.",
+    "basis": "canon",
+    "source": "fixjobs r147 scene; atlas_ch1-4.md ch3 §9",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Wendat neighbour, man",
+    "text": "A Wendat man wears a dark wool wrap coat and tall moccasins. The Wendat, never dispersed in this world, renew their Brightened Path with the Confederacy every five years at Tkaronto.",
+    "basis": "canon",
+    "source": "fixjobs r147 scene; docs/canon/haudenosaunee.md Geopolitics §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Lenape elder woman",
+    "text": "A Lenape elder wears a cream shawl over a purple dress with a banded hem. The Lenape survive as a nation, and the Confederacy witnesses their land-return talks with New England.",
+    "basis": "canon",
+    "source": "fixjobs r147 scene; docs/canon/haudenosaunee.md Geopolitics §2, §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Port worker, Tkaronto",
+    "text": "A Tkaronto port worker wears a navy quilted wrap jacket, a grey scarf and work trousers. At the treaty ports outside influence on dress runs high.",
+    "basis": "canon",
+    "source": "fixjobs r147 scene; docs/canon/haudenosaunee.md wardrobe (coastal influence)",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Abenaki-descended man",
+    "text": "An Abenaki-descended man wears a rust wool wrap jacket with a beaded collar band and cuffs. Abenaki adoptees keep their own double-curve beadwork as a marker.",
+    "basis": "canon",
+    "source": "fixjobs r147 scene; docs/canon/haudenosaunee.md wardrobe (adopted communities)",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Mahican woman, 52",
+    "text": "A Mahican woman wears a dark wool coat closed with rows of round silver brooches over a purple skirt. Trade silver is the Mahican marker, and the Mahican still hold the Hudson valley.",
+    "basis": "canon",
+    "source": "fixjobs r147 scene; atlas_ch1-4.md ch3 §6",
+    "pending_rerender": true
+   }
+  ],
+  "haud-ward-var-occupations": [
+   {
+    "n": 1,
+    "label": "Field matron, 55",
+    "text": "A woman wears a sage canvas smock with beaded sleeve bands, a sun kerchief and rubber boots, a slate in a beaded pouch. The field matron is chosen by her cooperative's members and assigns the day's work.",
+    "basis": "canon",
+    "source": "work/r120/haud_sheet_jobs.json hau_var_work cell 1; leftovers.md rural §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 2,
+    "label": "Sugar-bush worker",
+    "text": "A worker wears an oilcloth apron over a wool wrap jacket and rubber boots, a steaming steel sap bucket in hand. Sap runs in March, when the nights freeze and the days thaw.",
+    "basis": "canon",
+    "source": "hau_var_work cell 2; atlas_ch5-7.md ch5 §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Mass-timber millwright",
+    "text": "A woman stands by a glulam rib in a leather apron, ear defenders round her neck and a beaded band on her cap. Women hold skilled and supervising roles in the timber works.",
+    "basis": "canon",
+    "source": "hau_var_work cell 3; atlas_ch1-4.md ch3 §5",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "Hydro technician, Onguiaahra",
+    "text": "A technician wears a grey-blue coverall with a beaded cuff band, his hair under a cloth cap, and a device pouch. The Onguiaahra turbines sell power to New England and Québec.",
+    "basis": "canon",
+    "source": "hau_var_work cell 4; economy_interiors.md section 1 (hydro)",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Clan clinic midwife",
+    "text": "A midwife wears a navy wrap tunic with a beaded collar over a skirt with a floral beaded hem. Clinic dress carries no emblem and no cross.",
+    "basis": "canon",
+    "source": "hau_var_work cell 5; economy_interiors.md interiors panel 7",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "Runner, unarmed peacekeeper",
+    "text": "A woman wears a charcoal quilted wrap jacket with a white finger-woven sash of purple diamonds over one shoulder. Runners keep the peace with no badge and no weapon.",
+    "basis": "canon",
+    "source": "hau_var_work cell 6; leftovers.md defence §7",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "Tram driver",
+    "text": "A driver wears a navy quilted wrap jacket with a beaded border, bareheaded, a thermos in hand. Tram and ferry crews share this navy quilted wrap.",
+    "basis": "canon",
+    "source": "hau_var_work cell 7; docs/canon/haudenosaunee.md wardrobe (occupation)",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "Beadwork master",
+    "text": "A master beadworker wears a plain linen apron over a black velvet smock, a half-finished beaded piece in her hands. Every garment is a one-off, beaded at home or by women's cooperatives.",
+    "basis": "canon",
+    "source": "hau_var_work cell 8; docs/canon/haudenosaunee.md wardrobe (principle)",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "House of Learning lecturer",
+    "text": "A lecturer wears a brown wool wrap coat with a wide beaded collar and a satchel on a beaded strap. The House of Learning teaches in Onondaga, with English as the second language.",
+    "basis": "canon",
+    "source": "hau_var_work cell 9; atlas_ch1-4.md ch2 §4",
+    "pending_rerender": false
+   }
+  ],
+  "haud-ward-var-office-mastery-and-public-trades": [
+   {
+    "n": 1,
+    "label": "Clan mother, 68",
+    "text": "An elder in a plum velvet dress wears a grey shawl with beaded bands and silver brooches. Clan mothers keep the heritage cut: velvet, silver and family-made beadwork.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md wardrobe (class and office)",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Council staff, 50",
+    "text": "A staff member wears a long navy coat with a wide beaded collar band and a small round silver brooch. Council staff are marked by the beaded collar and the brooch, never by a badge.",
+    "basis": "canon",
+    "source": "fixjobs r147 scene; spec.json occasion_block (council staff)",
+    "pending_rerender": true
+   },
+   {
+    "n": 3,
+    "label": "Runner, 28",
+    "text": "A young woman wears a charcoal wrap jacket with a white finger-woven sash of purple diamonds tied at the waist. The sash marks a runner, who carries neither weapon nor restraints.",
+    "basis": "canon",
+    "source": "fixjobs r147 scene; docs/canon/haudenosaunee.md wardrobe (class and office); leftovers.md defence §7",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Market warden, 66",
+    "text": "An elder in an ochre wool coat carries a tray of elm slats on a strap. Named by the clan mothers each season, wardens taste and weigh, then hang a vouch slat on a stall they trust.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 1 §6; docs/canon/haudenosaunee.md public display (market wardens)",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "Midwife and clinic nurse",
+    "text": "A woman wears a navy wrap tunic with a beaded collar over navy trousers and moccasin shoes. Births are led by midwives, and clinic dress carries no emblem and no cross.",
+    "basis": "canon",
+    "source": "fixjobs r147 scene; leftovers.md health §1",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Master beadworker, 58",
+    "text": "A beadworker in reading glasses wears a cream blouse dense with floral beadwork under a work apron. Master beadworkers wear their own work, the densest in the city.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md wardrobe (class and office)",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "Cooperative maker, 26",
+    "text": "A young man wears a long linen wrap coat with a rust sleeve and a bold beaded panel down the front. Cooperative makers are the avant-garde, in clay-dyed linen and the boldest beadwork.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md wardrobe (subcultures)",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "Public reader, 60",
+    "text": "A grey-haired man in a long sage wool coat with a beaded edge speaks with an open hand. Readers named by the clan mothers announce the day's decisions from the hearth-hall step.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/display.md grid 2 §3",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Tram crew, 45",
+    "text": "A crew member wears a navy quilted wrap jacket with a beaded edge, work trousers and rubber boots. City trams are free to citizens and run every few minutes at the peak.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md wardrobe (occupation); atlas_ch5-7.md ch7 §8",
+    "pending_rerender": false
+   }
+  ],
+  "haud-ward-var-rows-farm-and-office": [
+   {
+    "n": 1,
+    "label": "Clan mother, 68",
+    "text": "An elder wears a black velvet overdress with raised floral beadwork, silver brooches, a ribbon skirt and a fringed shawl. With no rich or poor dress, standing shows through office, mastery and heirlooms.",
+    "basis": "canon",
+    "source": "work/r120/haud_sheet_jobs.json hau_var_place_class cell 1; docs/canon/haudenosaunee.md wardrobe (class and office)",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Council juror, 50",
+    "text": "A juror wears a plain charcoal long coat with a beaded edge and a small silver brooch, and no badge. Jurors and council staff share this plain, sober register.",
+    "basis": "canon",
+    "source": "hau_var_place_class cell 2; spec.json occasion_block (jurors)",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Salt Springs co-op head, 45",
+    "text": "A cooperative head wears a tailored dark-teal wool wrap suit with a wide beaded collar and cuffs. Cooperative heads and Salt Springs staff dress in tailored wool with wider beadwork.",
+    "basis": "canon",
+    "source": "hau_var_place_class cell 3; docs/canon/haudenosaunee.md wardrobe (class and office)",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "Long Market vendor, 40",
+    "text": "A stallholder wears a striped apron over a rust shirt and quilted vest, a beaded band on his cap. The Long Market is the covered market street east of the council fire.",
+    "basis": "canon",
+    "source": "hau_var_place_class cell 4; atlas_factboard.md district 4",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "South Hill student, 20",
+    "text": "A student wears an ochre knit sweater with a beaded hem, a long corduroy skirt and a canvas satchel. Urban rows such as South Hill show the most colour and the most outside influence.",
+    "basis": "canon",
+    "source": "hau_var_place_class cell 5; docs/canon/haudenosaunee.md wardrobe (urban vs farm)",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Creek Valley resident, 35",
+    "text": "A cyclist wears an indigo windcloth wrap jacket with beaded strips, cargo trousers and trainers, his hair braided. Cyclists favour wrap-front windcloth jackets with beaded reflector strips.",
+    "basis": "canon",
+    "source": "hau_var_place_class cell 6; docs/canon/haudenosaunee.md wardrobe (subcultures)",
+    "pending_rerender": true
+   },
+   {
+    "n": 7,
+    "label": "Farm cooperative woman, 50",
+    "text": "A farmer wears a sage canvas smock over a ribbon skirt, a sun kerchief and work boots, a hoe in hand. The fields belong to the women's cooperatives.",
+    "basis": "canon",
+    "source": "hau_var_place_class cell 7; pack rural section lead",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "Hired farm hand, 25",
+    "text": "A young man wears a canvas vest over a dark shirt with beaded edges, work trousers and boots. Men work in the cooperatives as hired hands; the decisions stay with the women.",
+    "basis": "canon",
+    "source": "hau_var_place_class cell 8; leftovers.md rural §1",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Woods ginseng grower, 60s",
+    "text": "A grower wears a long dark olive waxed coat with a hood, rubber boots and a beaded belt pouch, a small spade in hand. Ginseng is grown under maple and basswood, on a harvest quota.",
+    "basis": "canon",
+    "source": "hau_var_place_class cell 9; economy_interiors.md section 1 (ginseng)",
+    "pending_rerender": false
+   }
+  ],
+  "haud-ward-var-the-six-nations-and-adopted-communities": [
+   {
+    "n": 1,
+    "label": "Mohawk woman, 40s",
+    "text": "A woman wears an indigo wrap coat with an oxblood edge, a raised floral beadwork collar, two silver brooches and a ribbon skirt. Mohawk dress favours oxblood, indigo, trade silver and the finest floral work.",
+    "basis": "canon",
+    "source": "work/r120/haud_sheet_jobs.json hau_var_nations cell 1; docs/canon/haudenosaunee.md wardrobe (nation)",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Oneida man, 30s",
+    "text": "A man wears a forest-green felted wrap jacket with cream stepped bands over a linen shirt. Oneida trim runs to green and cream, with ribbon appliqué in stepped bands.",
+    "basis": "canon",
+    "source": "hau_var_nations cell 2; docs/canon/haudenosaunee.md wardrobe (nation)",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Onondaga clan matriarch, 70s",
+    "text": "An elder with a cane wears a plain charcoal long cardigan-coat with a thin purple edge over a cream calico dress. The Onondaga, the hosts and firekeepers, dress soberly, with restrained beadwork.",
+    "basis": "canon",
+    "source": "hau_var_nations cell 3; docs/canon/haudenosaunee.md wardrobe (nation)",
+    "pending_rerender": false
+   },
+   {
+    "n": 4,
+    "label": "Cayuga man, 50s",
+    "text": "A man wears a navy quilted vest over an ochre shirt, a finger-woven sash with beaded ends tied as a belt. Cayuga dress pairs navy with ochre and gold beads and finger-woven sashes.",
+    "basis": "canon",
+    "source": "hau_var_nations cell 4; docs/canon/haudenosaunee.md wardrobe (nation)",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "Seneca woman, 20s",
+    "text": "A young woman wears a short red wrap jacket with white geometric bands, wide corduroy trousers and a beaded knit cap. Seneca youth, from the Western Door, are the most experimental dressers.",
+    "basis": "canon",
+    "source": "hau_var_nations cell 5; docs/canon/haudenosaunee.md wardrobe (nation)",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "Tuscarora man, 60s",
+    "text": "A man wears a striped ribbon shirt under a tan waistcoat, a cornhusk-textured bag on his shoulder. The Tuscarora, sixth nation since 1722, favour sage, tan and rust, and wear no feathers.",
+    "basis": "canon",
+    "source": "hau_var_nations cell 6; docs/canon/haudenosaunee.md wardrobe (nation)",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "Abenaki-descended woman, 30s",
+    "text": "A woman wears a soft grey wool wrap coat with double-curve beadwork on the cuffs and a silver brooch. Adopted Abenaki families keep the double-curve motif as their own marker.",
+    "basis": "canon",
+    "source": "hau_var_nations cell 7; docs/canon/haudenosaunee.md wardrobe (adopted communities)",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "Québec-born adopted spouse",
+    "text": "A man wears a dark green wool jacket with a red arrow sash at the waist and a wool toque, a beaded collar at his neck. Coastal-born spouses keep their own clothes and add one gift piece from the clan house.",
+    "basis": "canon",
+    "source": "hau_var_nations cell 8; docs/canon/haudenosaunee.md wardrobe (adopted communities)",
+    "pending_rerender": true
+   },
+   {
+    "n": 9,
+    "label": "Mahican-descended girl, 15",
+    "text": "A girl of fifteen wears a mustard quilted vest over a plum knit, a ribbon skirt and a silver trade brooch. Children of adopted families dress like their clan-house peers, keeping one family marker.",
+    "basis": "canon",
+    "source": "hau_var_nations cell 9; docs/canon/haudenosaunee.md wardrobe (adopted communities)",
+    "pending_rerender": false
+   }
+  ],
+  "haud-ward-var-three-clan-households-family-not-uniform": [
+   {
+    "n": 1,
+    "label": "Teal house grandmother, 70s",
+    "text": "A grandmother with a cane wears a plum velvet wrap jacket edged in teal beadwork, a silver brooch at her chest. Each clan house has its own colour thread in its edge beadwork.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md wardrobe (clan household)",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "Teal house son, 45",
+    "text": "A man of the same house wears a rust wrap jacket with a teal-edged band, dark trousers and rubber boots. Siblings and cousins share a thread, so a family reads as related, not matching.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md wardrobe (clan household)",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Teal house daughter, 17",
+    "text": "A teenager wears a quilted sage vest, wide corduroy trousers and a long beaded sash. She follows the 2035 youth cycle of cropped vests and wide corduroy while keeping her house's thread.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md wardrobe (clan household; youth cycles)",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Amber house mother and baby",
+    "text": "A mother carries her baby in a cradleboard on her back, in a cream wrap jacket over a navy skirt with an amber-toned beaded hem. Beadwork is made at home or by cooperatives, so every garment is a one-off.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md wardrobe (principle)",
+    "pending_rerender": true
+   },
+   {
+    "n": 5,
+    "label": "Amber house father and son",
+    "text": "A father in a navy wrap jacket with amber-edged bands holds the hand of his small son in a cream tunic. Children belong to their mother's clan house, and its thread runs through their clothes.",
+    "basis": "canon",
+    "source": "canon/haudenosaunee/atlas_ch1-4.md ch3 §1; docs/canon/haudenosaunee.md wardrobe (clan household)",
+    "pending_rerender": false
+   },
+   {
+    "n": 6,
+    "label": "Amber house aunt, 55",
+    "text": "A woman of 55 wears an oxblood wool wrap coat with an amber-edged band and a small beaded pouch. In middle age dress turns practical, with one good beaded piece.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md wardrobe (age)",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "Rose house grandfather, 75",
+    "text": "An elder with a cane wears a mustard corduroy wrap coat with rose edging and a finger-woven sash. The house thread runs through every generation, from grandparent to grandchild.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md wardrobe (clan household)",
+    "pending_rerender": false
+   },
+   {
+    "n": 8,
+    "label": "Rose house girl, 10",
+    "text": "A ten-year-old wears a quilted rose jacket over a cream dress with a rose beaded hem. Each house keeps a signature motif of diamonds, hexagons or flowers, never a clan animal on cloth.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md wardrobe (clan household)",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Rose house uncle, 33",
+    "text": "A man of 33 wears a sage quilted vest edged in rose over a chambray shirt and cargo trousers. Relatives share a thread, but never a uniform.",
+    "basis": "canon",
+    "source": "docs/canon/haudenosaunee.md wardrobe (clan household)",
+    "pending_rerender": false
+   }
+  ],
+  "haud-ward-var-treaty-port-guests-influence-and-subcultures": [
+   {
+    "n": 1,
+    "label": "Québec trader, Tkaronto",
+    "text": "A trader wears a grey wool mackinaw with a red arrow sash, a wool toque and tall boots, an undyed pouch on a strap. Québec traders deal at Tkaronto, a treaty port where foreigners may trade and live.",
+    "basis": "canon",
+    "source": "work/r120/haud_sheet_jobs.json hau_var_contact_subcultures cell 1; docs/canon/haudenosaunee.md treaty ports",
+    "pending_rerender": false
+   },
+   {
+    "n": 2,
+    "label": "New England envoy, guest",
+    "text": "An envoy wears a dove-grey boiled-wool coat with a white collar over a waistcoat and long skirt, an undyed pouch in hand. New England is the largest neighbour, at once partner and rival.",
+    "basis": "canon",
+    "source": "hau_var_contact_subcultures cell 2; docs/canon/haudenosaunee.md Geopolitics §2",
+    "pending_rerender": false
+   },
+   {
+    "n": 3,
+    "label": "Chinese ginseng buyer",
+    "text": "A buyer wears a dark quilted jacket with a stand collar and grey trousers, an undyed pouch on a strap. The five-year ginseng contract with the Southern Sea Republic is renewed in spring 2035.",
+    "basis": "canon",
+    "source": "hau_var_contact_subcultures cell 3; docs/canon/haudenosaunee.md Geopolitics §2",
+    "pending_rerender": true
+   },
+   {
+    "n": 4,
+    "label": "Anishinaabe visitor",
+    "text": "A visitor wears a dark wool coat and a floral beaded bag on a long strap over a ribbon skirt. The Anishinaabe are Dish with One Spoon partners, renewed each year at Harvest in Onondaga.",
+    "basis": "canon",
+    "source": "hau_var_contact_subcultures cell 4; docs/canon/haudenosaunee.md Geopolitics §2",
+    "pending_rerender": false
+   },
+   {
+    "n": 5,
+    "label": "Port worker, Onguiaahra",
+    "text": "A port worker wears a charcoal wool jacket tied with a red Québec-style sash, a knit cap and rubber boots. About a fifth of a street wears a partner-made coat or sash adopted with a local edge.",
+    "basis": "canon",
+    "source": "hau_var_contact_subcultures cell 5; pack dress section lead",
+    "pending_rerender": true
+   },
+   {
+    "n": 6,
+    "label": "Oneida heritage revivalist",
+    "text": "A woman wears an old-style calico overdress with ribbon bands, leggings and beaded moccasins, a long braid down her back. Heritage revivalists wear the old cut as everyday dress.",
+    "basis": "canon",
+    "source": "hau_var_contact_subcultures cell 6; docs/canon/haudenosaunee.md wardrobe (subcultures)",
+    "pending_rerender": false
+   },
+   {
+    "n": 7,
+    "label": "Box-lacrosse fan",
+    "text": "A fan wears an indigo-and-white banded scarf, a quilted vest and a beaded knit cap. Box-lacrosse supporters wear plain colour bands, with no numbers or logos.",
+    "basis": "canon",
+    "source": "hau_var_contact_subcultures cell 7; docs/canon/haudenosaunee.md wardrobe (subcultures)",
+    "pending_rerender": true
+   },
+   {
+    "n": 8,
+    "label": "Social-dance youth, 22",
+    "text": "A young woman wears a short black beaded overdress over leggings, platform boots and long braids. This is night-out dress for the water-drum social dances.",
+    "basis": "canon",
+    "source": "hau_var_contact_subcultures cell 8; atlas_ch1-4.md ch2 §8",
+    "pending_rerender": false
+   },
+   {
+    "n": 9,
+    "label": "Cargo-trike courier, 28",
+    "text": "A courier wears a bright ochre windcloth wrap jacket with beaded strips, cargo trousers and beaded lace shoes. One city trip in five is made by bicycle or cargo trike.",
+    "basis": "canon",
+    "source": "hau_var_contact_subcultures cell 9; pack transport group lead",
+    "pending_rerender": false
+   }
+  ]
+ },
+ "mismatch": [
+  {
+   "fid": "haud-ai-ai-devices-and-media",
+   "n": 2,
+   "note": "Shows a station platform with a decorative bead mural and a train, not the seven-segment review wall in the council hall."
+  },
+  {
+   "fid": "haud-ai-ai-devices-and-media",
+   "n": 5,
+   "note": "Evening tram stop with a family holding palm-stones; no council broadcast panel is visible."
+  },
+  {
+   "fid": "haud-ai-ai-devices-and-media",
+   "n": 7,
+   "note": "Three Sisters field with people and a cart, but no field robot is visible."
+  },
+  {
+   "fid": "haud-arch-t2-timeline-part-2",
+   "n": 1,
+   "note": "Labelled 'Steel tower' but shows a stone obelisk, a glass-vaulted hall, a tram and a streamlined car at dusk; no steel tower."
+  },
+  {
+   "fid": "haud-atlas-above-from-above-and-afar",
+   "n": 1,
+   "note": "Labelled 'from orbit' but shows a low-to-mid oblique aerial in which the city reads as a short line of small buildings, not a 32 km band."
+  },
+  {
+   "fid": "haud-atlas-above-from-above-and-afar",
+   "n": 3,
+   "note": "Labelled summer greenways but shows a muddy autumn lane of one-storey bark huts with a military-style truck; no greenway or leaf."
+  },
+  {
+   "fid": "haud-atlas-above-from-above-and-afar",
+   "n": 4,
+   "note": "Labelled 'At roof height' but shows a ground-level tram platform."
+  },
+  {
+   "fid": "haud-atlas-above-from-above-and-afar",
+   "n": 8,
+   "note": "Labelled pine grove and council ground but shows a paved plaza, a hall and a tram; no pine grove."
+  },
+  {
+   "fid": "haud-atlas-districts",
+   "n": 2,
+   "note": "Shows residents by a fountain in front of residential galleries with washing; nothing marks a business district or treaty quarter, and no foreigners."
+  },
+  {
+   "fid": "haud-atlas-people-people-of-the-city",
+   "n": 7,
+   "note": "Labelled Québec and New England spouses, but every walker wears Haudenosaunee beaded wraps and ribbon skirts; nobody reads as coastal-born."
+  },
+  {
+   "fid": "haud-cities",
+   "n": 2,
+   "note": "A family on a night quay beside a ferry; nothing identifies Tkaronto (no sandbar spit, no treaty-port frontage)."
+  },
+  {
+   "fid": "haud-cities",
+   "n": 3,
+   "note": "A family on a station platform; no river city or customs door that would identify Skahnéhtati."
+  },
+  {
+   "fid": "haud-cities",
+   "n": 4,
+   "note": "A family husking corn beside a wooden heritage streetcar at a stop; no town of Ganondagan is shown."
+  },
+  {
+   "fid": "haud-cities",
+   "n": 5,
+   "note": "A hull on a rail cradle at a lakeshore; no falls, gorge or city that would identify Onguiaahra."
+  },
+  {
+   "fid": "haud-leisure-sport-music-and-objects",
+   "n": 6,
+   "note": "Labelled snow snake, but children ride a sled down an ice slide; no snow snake poles are thrown."
+  },
+  {
+   "fid": "haud-leisure-sport-music-and-objects",
+   "n": 7,
+   "note": "Labelled recording studio, but musicians perform outdoors on a snowy gallery above the rows; no studio."
+  },
+  {
+   "fid": "haud-leisure-sport-music-and-objects",
+   "n": 8,
+   "note": "Labelled everyday objects, but shows three musicians with drums and a fiddle rather than a flat-lay of objects."
+  }
+ ]
+}
