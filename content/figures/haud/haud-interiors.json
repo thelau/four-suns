@@ -3,8 +3,8 @@
   "world": "haud",
   "section": "interiors",
   "group": "",
-  "title": "Interiors",
-  "caption": "The clan house hearth line, store room, clinic, house council",
+  "title": "Interiors, 2035",
+  "caption": "Hearth line, store room, clinic and house council",
   "kind": "interiors",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "House council, hearth hall"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/haudenosaunee/interiors_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/haud_interiors.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Interiors: The clan house hearth line, store room, clinic, house council. Panels, left to right and top to bottom: Clan house: the hearth line; Grandmother's compartment; Two families, one hearth; Store room: corn and beans; Teenager's alcove; Cooperative office, cradleboard; Clinic: three generations; Immersion class, model longhouse; House council, hearth hall.",
+  "alt": "Interiors, 2035. Hearth line, store room, clinic and house council. One floor of a longhouse block is one matrilineage's house: a central aisle with a stone hearth for every two families, whose compartments face each other across it, store rooms at the ends and a civic hearth hall on the ground floor. (Nine photographs from the Haudenosaunee world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B+",
-    "note": "To reach A+: 7 cell(s) queued for re-render (waves 6-8). Main issue: Red, white and blue streamers hang from every rib (US-bunting read, same defect as cells 1, 3 and 9).",
-    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "note": "7 panels to be remade before A+. Main issue: Red, white and blue streamers hang from every rib (US-bunting read, same defect as panels 1, 3 and 9).",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "haud",
     "interiors",
     "interiors",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

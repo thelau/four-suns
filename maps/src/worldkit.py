@@ -59,6 +59,26 @@ S_SEA = Style(family=SERIF, style='italic', weight=400, px=32, color=WATER_INK, 
 S_INSET_T = Style(weight=800, px=29, color=INK, caps=True, track=0.12, halo_w=0)
 S_NUM = Style(family=MONO, weight=500, px=24, color=INK2, halo_w=0, floor=22)
 
+SEAS = [('Caribbean Sea', -75, 14.5), ('Gulf of Mexico', -90.5, 25.0), ('Coral Sea', 156, -17),
+        ('South China Sea', 114.0, 13.0, None, 55), ('Arabian Sea', 63, 13), ('Bay of Bengal', 88.5, 13.5),
+        ('Mediterranean Sea', 18, 34.2), ('Tasman Sea', 161, -38), ('Philippine Sea', 134, 15),
+        ('Sea of Japan', 134.5, 40.5, None, 40), ('Hudson Bay', -86, 59.0), ('Gulf of Guinea', 2, 0.5),
+        ('Black Sea', 34, 43.3), ('Caspian Sea', 50.8, 42.0, None, -75), ('Red Sea', 38.4, 20.0, None, -62),
+        ('Persian Gulf', 51.0, 27.2, None, -32), ('Bering Sea', -178, 57.5), ('Labrador Sea', -54, 58),
+        ('North Sea', 3.5, 56), ('Baltic Sea', 19.5, 57.5), ('Gulf of Alaska', -145, 55), ('Sargasso Sea', -60, 28)]
+
+
+def default_oceans(lon0, pacific_alt=None):
+    """ocean names placed for a given central meridian"""
+    def ok(lon):
+        rel = (lon - lon0 + 180) % 360 - 180
+        return abs(rel) < 170
+    cands = [('Pacific Ocean', -150, 8, pacific_alt), ('Pacific Ocean', 168, 28, None), ('Pacific Ocean', -125, -30, None),
+             ('Atlantic Ocean', -35, 25, None), ('Atlantic Ocean', -18, -30, None), ('Indian Ocean', 78, -24, None),
+             ('Arctic Ocean', lon0 + 0.1, 81, None), ('Southern Ocean', lon0 + 0.1, -56, None)]
+    return [c for c in cands if ok(c[1])]
+
+
 # ------------------------------------------------------------------ per-world configuration
 CFG = {
     'inca': dict(
@@ -69,12 +89,13 @@ CFG = {
         oceans=[('Pacific Ocean', -150, 8, 'Mama Qocha'), ('Pacific Ocean', 168, 30, None),
                 ('Atlantic Ocean', -32, 22, None), ('Atlantic Ocean', -18, -33, None), ('Indian Ocean', 78, -24, None),
                 ('Arctic Ocean', 150, 81, None), ('Southern Ocean', 150, -56, None)],
-        seas=[('Caribbean Sea', -75, 14.5), ('Gulf of Mexico', -90.5, 25.5), ('Coral Sea', 156, -17),
-              ('South China Sea', 113.5, 14.5), ('Arabian Sea', 64, 15), ('Bay of Bengal', 89, 15),
-              ('Mediterranean Sea', 18, 34.2), ('Tasman Sea', 161, -38), ('Philippine Sea', 133, 18),
-              ('Sea of Japan', 135, 40.5), ('Hudson Bay', -86, 59.5), ('Gulf of Guinea', 3, 1.5),
-              ('Black Sea', 34, 43.3), ('Caspian Sea', 50.5, 41.8), ('Red Sea', 38.2, 20.5), ('Persian Gulf', 51.8, 26.8),
-              ('Bering Sea', -178, 57.5), ('Labrador Sea', -55, 59), ('North Sea', 3.5, 56), ('Baltic Sea', 19.5, 57.5)],
+        seas=[('Caribbean Sea', -75, 14.5), ('Gulf of Mexico', -90.5, 25.0), ('Coral Sea', 156, -17),
+              ('South China Sea', 114.0, 13.0, None, 55), ('Arabian Sea', 63, 13), ('Bay of Bengal', 88.5, 13.5),
+              ('Mediterranean Sea', 18, 34.2), ('Tasman Sea', 161, -38), ('Philippine Sea', 134, 15),
+              ('Sea of Japan', 134.5, 40.5, None, 40), ('Hudson Bay', -86, 59.0), ('Gulf of Guinea', 2, 0.5),
+              ('Black Sea', 34, 43.3), ('Caspian Sea', 50.8, 42.0, None, -75), ('Red Sea', 38.4, 20.0, None, -62),
+              ('Persian Gulf', 51.0, 27.2, None, -32),
+              ('Bering Sea', -178, 57.5), ('Labrador Sea', -54, 58), ('North Sea', 3.5, 56), ('Baltic Sea', 19.5, 57.5)],
         insets=[
             dict(id='europe', title='Europe and the Mediterranean', ll=(-11.0, 34.8, 50.5, 60.2), proj=('laea', 19, 48),
                  frame=(30, 34, 1170, 800), label_scale=0.9),
@@ -105,8 +126,8 @@ CFG = {
                                  'São Francisco', 'Negro', 'Purus', 'Juruá', 'Magdalena', 'Tocantins', 'Xingu'],
                     oceans=[('Pacific Ocean', -86, -24, 'Mama Qocha'), ('Atlantic Ocean', -36, -32, None)],
                     seas=[('Caribbean Sea', -73.5, 13.5)],
-                    key_note='Suyu boundaries are drawn provisionally from provinces of our world until the '
-                             'gazetteer fixes them.'),
+                    subdiv_key='The four suyu (quarters), tinted in their quarter colours',
+                    subdiv_line='Suyu boundary', key_note=''),
         capital_pop_m=4.0,
         city_terrace_m=3750,
         city_dek='Four million people on the Huatanay valley floor, from the Karmenqa rim to the Rumiqolqa gate. '
@@ -118,6 +139,7 @@ CFG = {
                        title='The puma core and Saqsaywaman'),
         bloc_colours={'pacific_compact': '#e9cf86', 'atlantic_concert': '#b8cbe0', 'canton_circle': '#f0b9a6',
                       'monsoon_concord': '#bfdcc5'},
+        china_id='china',
         overland_routes=['maule_road', 'chiquitania_line', 'northern_rail', 'amazon_river'],
         region_sea_routes=['silver_route', 'acapulco_route', 'te_ara_moana'],
         # Provisional cartographic split of the four suyu (the gazetteer has no suyu units yet): adm1 units plus
@@ -140,7 +162,124 @@ CFG = {
             dict(name='Kuntisuyu', colour='#c08a1e', adm1=['PER-570', 'PER-574', 'PER-575'],
                  sector=dict(unit='PER-571', centre=[-71.9787, -13.5167], b0=185, b1=250)),
         ]},
+        landmark_key='Landmark · huaca or protected site · peak',
         trade_note='Partner shares of Tawantinsuyu trade, per cent (factbook). The state is moneyless: trade clears by weight on the Compact ledger.',
+        cord_label='Treaty cord (renewed by knot)',
+    ),
+    'mexica': dict(
+        universe='Cemanahuac universe', focus_fill='#3f8f6f', focus_edge='#22543f', focus_ink='#1d4433',
+        china_id='china',
+        world=dict(lon0=150.0, lat=(-58.5, 84.0)), focus_label_side=None, focus_label_gap=40,
+        oceans=default_oceans(150.0), seas=SEAS,
+        insets=[
+            dict(id='europe', title='Europe and the Mediterranean', ll=(-11.0, 34.8, 50.5, 60.2), proj=('laea', 19, 48),
+                 frame=(30, 34, 1170, 800), label_scale=0.9),
+            dict(id='meso', title='Mesoamerica and the Antilles', ll=(-106.0, 7.0, -59.0, 24.5),
+                 proj=('laea', -84, 16), frame=(2800, 34, 1010, 510), label_scale=0.9),
+        ],
+        world_key_x=1250, world_key_w=720,
+        world_note=('One change: on 7 July 1520 Cortés dies at Otumba and the smallpox burns out on the coast. '
+                    'No New Spain: the silver of the Americas still flows, but westward and by weight, from '
+                    'Zacatecco to China; Spain keeps only the islands and Panama and leaves by about 1640.'),
+        short={'excan_tlatoloyan': 'Mexica Federation'},
+        region=dict(ll=(-121.0, 12.0, -84.0, 37.5), proj=('laea', -102, 25), title='Cemanahuac in 2035',
+                    dek='The Mexica Federation from the Gulf to the Pacific shore, among the nations of the north '
+                        'and the kingdoms of the south.',
+                    heart=dict(ll=(-104.5, 16.0, -94.0, 22.6), frame=(2760, 1100, 1040, 920),
+                               title='The heartland: the Valley and the four directions',
+                               places=[('Lake Texcoco', -99.0, 19.5)]),
+                    title_panel=True,
+                    river_names=['Río Bravo', 'Colorado', 'Lerma', 'Balsas', 'Grijalva', 'Usumacinta', 'Pecos',
+                                 'Gila', 'Yaqui', 'Fuerte', 'Conchos', 'Nazas', 'Pánuco', 'Papaloapan'],
+                    oceans=[('Pacific Ocean', -112, 17, None), ('Gulf of Mexico', -91.5, 25.5, None)],
+                    seas=[('Caribbean Sea', -84.5, 15.5), ('Gulf of California', -110.5, 26.5, None, -55)],
+                    key_note=''),
+        overland_routes=['northern_rail', 'tehuantepec_bridge'],
+        region_sea_routes=['silver_route', 'two_suns_route', 'hawaii_lane', 'gulf_route', 'atlantic_lane', 'maya_coast'],
+        blocs=[('concord', '#b9dccb'), ('atlantic_bloc', '#b8cbe0'), ('european_concert', '#cdd8e8'),
+               ('straits_council', '#f0c8b6'), ('delhi_council', '#d7e6c0'), ('arabian_sea_league', '#ecdcb4'),
+               ('southeastern_council', '#d9d2e8')],
+        trade_note='Partner shares of the Federation\'s trade, per cent. Silver moves by weight on the Silver Route.',
+        city_dek='Thirty million people around the lake: the island city of 1519 at the centre, the four causeways, '
+                 'the dike and the chinampa shore, between the volcanoes and the water forest.',
+        transit_dek='Four rail lines, the Tetzcoco causeway maglev, causeway trams, the water routes and the Ehecatl '
+                    'cable line.',
+        city_core=dict(size=(1020, 880), title='The island core and the Templo Mayor'),
+    ),
+    'maya': dict(
+        universe='Maya League universe', focus_fill='#3f7fae', focus_edge='#22506f', focus_ink='#1d3f58',
+        china_id='china',
+        world=dict(lon0=-25.0, lat=(-58.5, 84.0)), focus_label_side=None,
+        oceans=default_oceans(-25.0), seas=SEAS,
+        insets=[
+            dict(id='europe', title='Europe and the Mediterranean', ll=(-11.0, 34.8, 50.5, 60.2), proj=('laea', 19, 48),
+                 frame=(2640, 34, 1170, 800), label_scale=0.9),
+            dict(id='meso', title='The League, the isthmus and the Antilles', ll=(-100.0, 7.0, -59.0, 24.5),
+                 proj=('laea', -80, 16), frame=(30, 34, 1010, 510), label_scale=0.9),
+        ],
+        world_key_x=1080, world_key_w=720,
+        world_note=('One change: in 1546 the Xiu and the Pech change side and the eastern revolt holds; Spain falls '
+                    'back to Campeche, then Tabasco, and the lords seat the multepal at Ichkaansiho\'. Silver still '
+                    'flows, but past a hostile shore and a free port of interlopers at Kusamil.'),
+        short={},
+        region=dict(ll=(-99.0, 8.5, -72.0, 27.0), proj=('laea', -86, 18), title='The League and its seas in 2035',
+                    dek='Ten member kingdoms from the Grijalva to Kusamil, between the Gulf, the Caribbean and the '
+                        'isthmus.',
+                    heart=dict(ll=(-93.4, 13.6, -86.4, 21.9), frame=(2760, 1100, 1040, 920),
+                               title='The League: its ten kingdoms', places=[]),
+                    subdiv_key='The ten member kingdoms of the League', subdiv_line='Kingdom boundary', title_panel=True,
+                    river_names=['Usumacinta', 'Grijalva', 'Motagua', 'Hondo', 'Belize', 'Coco', 'Patuca',
+                                 'Ulúa', 'San Juan', 'Papaloapan', 'Coatzacoalcos', 'Lempa'],
+                    oceans=[('Pacific Ocean', -94, 11, None), ('Caribbean Sea', -78.5, 15, None)],
+                    seas=[('Gulf of Mexico', -91, 24.5)],
+                    key_note=''),
+        overland_routes=['grijalva_overland', 'isthmian_coach_road'],
+        region_sea_routes=['atlantic_route', 'pacific_route', 'grain_route', 'gulf_coaster', 'brazil_route',
+                           'caribbean_route', 'st_lawrence_route'],
+        blocs=[('treaty_of_kusamil', '#bfe0e6'), ('atlantic_pact', '#b8cbe0'), ('atlantic_europe', '#d4deea'),
+               ('southern_compact', '#d7e6c0'), ('asean', '#f0c8b6'), ('african_union', '#ece2c4')],
+        trade_note='Partner shares of League trade, per cent.',
+        city_dek='Six million people in a garden city on the limestone plain: tower clusters among forest corridors '
+                 'and cenote parks, round the T\'Hó platform. 2035 is a drought year.',
+        transit_dek='Seven sacbe metro lines on white viaducts twelve metres up, and the regional trains that share '
+                    'their decks.',
+        city_core=dict(size=(1020, 880), title="The T'Hó platform and the core"),
+    ),
+    'haudenosaunee': dict(
+        universe='Longhouse Confederacy universe', focus_fill='#2f6b4f', focus_edge='#1d4533', focus_ink='#173a2a',
+        china_id='southern_sea_republic',
+        world=dict(lon0=-25.0, lat=(-58.5, 84.0)), focus_label_side=None,
+        oceans=default_oceans(-25.0), seas=SEAS,
+        insets=[
+            dict(id='europe', title='Europe and the Mediterranean', ll=(-11.0, 34.8, 50.5, 60.2), proj=('laea', 19, 48),
+                 frame=(2640, 34, 1170, 800), label_scale=0.9),
+            dict(id='lakes', title='The Great Lakes and the northeast', ll=(-93.0, 36.0, -60.0, 50.5),
+                 proj=('laea', -77, 43), frame=(30, 34, 1010, 510), label_scale=0.9),
+        ],
+        world_key_x=1080, world_key_w=720,
+        world_note=('One change: the epidemics of the 1600s never come and the colonies stay coastal. No Beaver '
+                    'Wars, no continental United States, no Raj and no Opium Wars: three poles and no superpower, '
+                    'and the Confederacy holds the doors.'),
+        short={},
+        region=dict(ll=(-96.0, 35.0, -57.0, 52.5), proj=('laea', -77, 43), title='The Longhouse and its neighbours',
+                    dek='The Confederacy holds the doors between the Atlantic coast, the Great Lakes and the St '
+                        'Lawrence.',
+                    heart=dict(ll=(-80.6, 41.4, -72.6, 45.7), frame=(2760, 1100, 1040, 920),
+                               title='The Longhouse: the Mohawk to the Niagara', places=[]),
+                    title_panel=True,
+                    river_names=['St. Lawrence', 'Hudson', 'Ohio', 'Susquehanna', 'Mohawk', 'Delaware', 'Ottawa',
+                                 'Allegheny', 'Connecticut', 'Mississippi', 'Niagara'],
+                    oceans=[('Atlantic Ocean', -64, 38, None)], seas=[('Gulf of St Lawrence', -62.5, 48.2)],
+                    key_note=''),
+        overland_routes=['eastern_door_rail', 'niagara_power'],
+        region_sea_routes=['lakes_route', 'oswego_laker', 'atlantic_route', 'mississippi_route', 'hudson_bay_route'],
+        blocs=[('atlantic_concord', '#b8cbe0'), ('indian_ocean_league', '#d7e6c0'),
+               ('southern_sea_partners', '#f0c8b6'), ('pacific_rim', '#ece2c4')],
+        trade_note='Partner shares of Confederacy trade, per cent.',
+        city_dek='A linear city of 1.6 million on the shore of a small Onondaga Lake: longhouse blocks three to five '
+                 'storeys high, about 32 km end to end.',
+        transit_dek='The corridor line, two trams and the lake ferries.',
+        city_core=dict(size=(1020, 880), title='The Council ground and the lake end'),
     ),
 }
 
@@ -151,35 +290,41 @@ class World:
         self.f = f
         self.cfg = CFG[f]
         self.W, self.C = G.load_world(f)
-        subs = {}
-        for sid, divs in self.cfg.get('subdivisions', {}).items():
-            subs[sid] = [dict(name=d['name'], adm1=d.get('adm1', []), ring=_sector_ring(d['sector'])
-                              if d.get('sector') else d.get('ring')) for d in divs]
-        R = G.state_geoms(f, subs)
+        has_data_subs = any(s.get('subdivisions') for s in self.W['states']) or \
+            any(s.get('kind') == 'member kingdom' for s in self.W['states'])
+        extra = {}
+        if not has_data_subs:
+            for sid, divs in self.cfg.get('subdivisions', {}).items():
+                extra[sid] = [dict(name=d['name'], colour=d.get('colour'), adm1=d.get('adm1', []),
+                                   ring=_sector_ring(d['sector']) if d.get('sector') else d.get('ring'))
+                              for d in divs]
+        R = G.state_geoms(f, extra)
         A1 = G.load_admin1()
-        # sectors apply only inside their unit
-        for sid, divs in self.cfg.get('subdivisions', {}).items():
-            for d, out in zip(divs, R['subdivisions'].get(sid, [])):
-                if d.get('sector'):
-                    unit = A1[d['sector']['unit']][2]
-                    base = unary_union([A1[c][2] for c in d.get('adm1', [])]) if d.get('adm1') else Polygon()
-                    sec = Polygon(_sector_ring(d['sector'])).intersection(unit)
-                    out['geom'] = G._mp(unary_union([base, sec]).intersection(R['states'][sid]).buffer(0))
-                out['colour'] = d.get('colour')
+        if not has_data_subs:     # provisional sectors apply only inside their unit
+            for sid, divs in self.cfg.get('subdivisions', {}).items():
+                for d, out in zip(divs, R['subdivisions'].get(sid, [])):
+                    if d.get('sector'):
+                        unit = A1[d['sector']['unit']][2]
+                        base = unary_union([A1[c][2] for c in d.get('adm1', [])]) if d.get('adm1') else Polygon()
+                        sec = Polygon(_sector_ring(d['sector'])).intersection(unit)
+                        out['geom'] = G._mp(unary_union([base, sec]).intersection(R['states'][sid]).buffer(0))
         self.geoms = {k: _clean(v) for k, v in R['states'].items()}
         self.subdiv = R['subdivisions']
-        self.states = {s['id']: s for s in self.W['states']}
-        self.order = [s['id'] for s in self.W['states']]
-        self.focus = self.cfg['focus']
+        self.provisional_subdiv = not has_data_subs
+        self.states = {s['id']: s for s in self.W['states'] if s.get('kind') != 'member kingdom'}
+        self.kingdoms = {s['id']: s for s in self.W['states'] if s.get('kind') == 'member kingdom'}
+        self.order = [s['id'] for s in self.W['states'] if s.get('kind') != 'member kingdom']
+        self.focus = [s['id'] for s in self.W['states'] if s['kind'] == 'focus'][0]
         self.adj = G.adjacency(self.geoms)
         self.colour = self._colour()
+        ROUTE_STATES.clear(); ROUTE_STATES.update(self.states)
 
     def _colour(self):
         col = {}
         for sid, s in self.states.items():
             if sid == self.focus:
                 col[sid] = self.cfg['focus_fill']
-            elif sid == 'china':
+            elif sid == self.cfg.get('china_id', 'china'):
                 col[sid] = CHINA
             elif s['kind'] == 'stateless region':
                 col[sid] = STATELESS
@@ -210,9 +355,9 @@ class World:
         if s.get('capital'):
             c = s['capital']
             out.append(dict(name=c['name'], lon=c['lon'], lat=c['lat'], cap=True, sid=sid,
-                            pop=s.get('population_m', 0)))
+                            pop=c.get('pop_m') or 0, state_pop=s.get('population_m', 0)))
         for c in s.get('other_cities', []):
-            out.append(dict(name=c['name'], lon=c['lon'], lat=c['lat'], cap=False, sid=sid, pop=c.get('pop_m', 0)))
+            out.append(dict(name=c['name'], lon=c['lon'], lat=c['lat'], cap=False, sid=sid, pop=c.get('pop_m') or 0))
         return out
 
 
@@ -374,9 +519,14 @@ def _wrap(s, style, width):
     return out
 
 
-def footer(ax, P, lines_, x=W - 40, y=26, ha='right', halo=None):
+def footer(ax, P, lines_, x=W - 40, y=26, ha='right', halo=None, width=None):
     gs = []
     st = S_FOOT(halo=halo, halo_w=4, color=INK2) if halo else S_FOOT
+    if width:
+        wrapped = []
+        for ln in lines_:
+            wrapped += _wrap(ln, st, width)
+        lines_ = wrapped
     for i, ln in enumerate(lines_[::-1]):
         _, g = text(ax, x, y + i * 32, ln, st, ha=ha, z=90)
         gs.append(g)
@@ -398,15 +548,33 @@ class Key:
     def note(self, t):
         self.rows.append(('note', t)); return self
 
+    def _colw(self):
+        return (self.width - 56) / self.cols
+
+    def _split(self):
+        items = [r for r in self.rows if r[0] not in ('note',)]
+        notes = [r for r in self.rows if r[0] == 'note']
+        if self.cols == 1:
+            return [items], notes
+        hs = [self._row_h(r) for r in items]
+        tot, acc, cut = sum(hs), 0, len(items)
+        for i, h_ in enumerate(hs):
+            acc += h_
+            if acc >= tot / 2:
+                cut = i + 1
+                break
+        return [items[:cut], items[cut:]], notes
+
+    def _row_h(self, r):
+        if r[0] == 'head':
+            return 50
+        return 44 * max(1, len(_wrap(r[1], S_KEY, self._colw() - 122)))
+
     def height(self):
-        h = 70
-        for r in self.rows:
-            if r[0] == 'head':
-                h += 50
-            elif r[0] == 'note':
-                h += 32 * len(_wrap(r[1], S_KEYS, self.width - 60))
-            else:
-                h += 44 * max(1, len(_wrap(r[1], S_KEY, self.width - 150)))
+        cols, notes = self._split()
+        h = 70 + max(sum(self._row_h(r) for r in c) for c in cols)
+        for r in notes:
+            h += 36 * len(_wrap(r[1], S_KEYS, self.width - 60)) + 6
         return h + 16
 
     def draw(self, ax, P, x, y_top, bg='#ffffff', alpha=0.94):
@@ -415,27 +583,32 @@ class Key:
         ax.add_patch(FancyBboxPatch((x, y0), self.width, h, boxstyle='round,pad=0,rounding_size=14', fc=bg,
                                     ec='#d6d1c6', lw=1.5 * PT, zorder=85, alpha=alpha))
         P.add_rect(x - 6, y0 - 6, x + self.width + 6, y_top + 6, 'key')
-        yy = y_top - 30
-        text(ax, x + 28, yy, self.title, S_KEYH, ha='left', va='top', z=86)
-        yy -= 52
-        for r in self.rows:
-            if r[0] == 'head':
-                yy -= 8
-                text(ax, x + 28, yy, r[1], S_KEYH(px=23, color=INK2), ha='left', va='top', z=86)
-                yy -= 42
-                continue
-            if r[0] == 'note':
-                for ln in _wrap(r[1], S_KEYS, self.width - 60):
-                    text(ax, x + 28, yy, ln, S_KEYS, ha='left', va='top', z=86)
-                    yy -= 32
-                continue
-            kind, label, kw = r
-            sx, sy = x + 28, yy - 16
-            _swatch(ax, kind, sx, sy, **kw)
-            lns = _wrap(label, S_KEY, self.width - 150)
-            for i, ln in enumerate(lns):
-                text(ax, x + 128, yy - 2 - i * 44, ln, S_KEY, ha='left', va='top', z=86)
-            yy -= 44 * len(lns)
+        text(ax, x + 28, y_top - 30, self.title, S_KEYH, ha='left', va='top', z=86)
+        cols, notes = self._split()
+        cw = self._colw()
+        ymin = y_top
+        for ci, col in enumerate(cols):
+            yy = y_top - 82
+            cx = x + 28 + ci * cw
+            for r in col:
+                if r[0] == 'head':
+                    yy -= 8
+                    text(ax, cx, yy, r[1], S_KEYH(px=23, color=INK2), ha='left', va='top', z=86)
+                    yy -= 42
+                    continue
+                kind, label, kw = r
+                _swatch(ax, kind, cx, yy - 16, **kw)
+                lns = _wrap(label, S_KEY, cw - 122)
+                for i, ln in enumerate(lns):
+                    text(ax, cx + 100, yy - 2 - i * 44, ln, S_KEY, ha='left', va='top', z=86)
+                yy -= 44 * len(lns)
+            ymin = min(ymin, yy)
+        yy = ymin - 4
+        for r in notes:
+            for ln in _wrap(r[1], S_KEYS, self.width - 60):
+                text(ax, x + 28, yy, ln, S_KEYS, ha='left', va='top', z=86)
+                yy -= 36
+            yy -= 6
         return y0
 
 
@@ -565,7 +738,7 @@ def graticule(ax, view, step=30, clipper=None, color=GRAT, lw=1.0, lat=(-90, 90)
 def label_states(P, wd, pxg, view, ids=None, scale=1.0, focus_px=72, outside=True, only_inside=False,
                  region_clip=None, tag_prefix='', fills=None, ink=None, min_px=None, land=None, full=None,
                  dists=(0, 12, 24, 40, 60, 85, 120, 160, 210, 270), out_sizes=(28, 25), overseas_ids=(), avoid=None,
-                 max_angle=70, coast_first=False, small_first=False):
+                 max_angle=70, coast_first=False, small_first=False, spill_ids=None, pair_caps=False):
     """Name every state in `ids` (default: all): inside its shape if it fits, else a rotated label beside an
     elongated shape, else outside with a leader (preferring sea). Returns the ids that could not be placed."""
     ids = ids or list(pxg)
@@ -575,7 +748,11 @@ def label_states(P, wd, pxg, view, ids=None, scale=1.0, focus_px=72, outside=Tru
         s = wd.states[sid]
         a = pxg[sid].area if sid in pxg else 0
         # small shapes choose first (they have few places that fit); great powers and the focus lead
-        return (0 if sid == wd.focus else 1 if s['kind'] == 'great power' else 2, a if small_first else -a)
+        if small_first:   # big shapes first (largest first), then small ones (smallest first, they have few spots)
+            big_ = a > 12000
+            return (0 if sid == wd.focus else 1 if s['kind'] == 'great power' else 2 if big_ else 3,
+                    -a if big_ else a)
+        return (0 if sid == wd.focus else 1 if s['kind'] == 'great power' else 2, -a)
 
     def style_for(sid, pg):
         s = wd.states[sid]
@@ -591,7 +768,7 @@ def label_states(P, wd, pxg, view, ids=None, scale=1.0, focus_px=72, outside=Tru
         fc = fills.get(sid, '#e6e1d6')
         if ink and sid in ink:
             st = st(color=ink[sid])
-        elif _lum(fc) < 0.45:
+        elif _lum(fc) < 0.52:
             st = st(color='#ffffff')
         return st
 
@@ -604,7 +781,7 @@ def label_states(P, wd, pxg, view, ids=None, scale=1.0, focus_px=72, outside=Tru
             if pg.is_empty:
                 continue
         geo[sid] = pg
-        nm = wd.states[sid]['name']
+        nm = map_name(wd, sid)
         st = style_for(sid, pg)
         if sid in overseas_ids:
             failed.append(sid)       # overseas pieces: small italic label outside
@@ -621,21 +798,44 @@ def label_states(P, wd, pxg, view, ids=None, scale=1.0, focus_px=72, outside=Tru
         if r is None and sid != wd.focus:
             r = P.area(pg, short or nm, st(px=st.min_px), tag_prefix + sid, max_lines=3, max_angle=max_angle,
                        need=0.93)
-        if r is None and small_first and sid != wd.focus and pg.area < 20000:
+        cap_ = wd.states[sid].get('capital')
+        if r is None and (small_first or sid == wd.focus) and (sid == wd.focus or pg.area >= 9000) and cap_ and \
+                any(t_ == tag_prefix + 'sym:' + sid for g_, t_ in P.obs) and \
+                not any(r_['tag'] == f"{tag_prefix}cap:{sid}:{cap_['name']}" for r_ in P.log):
+            # a big state whose capital sits where its name would go: STATE over Capital beside the symbol
+            cx_, cy_ = view.xy(cap_['lon'], cap_['lat'])
+
+            if pg.buffer(4).contains(Point(cx_, cy_)):
+                if P.point_pair(cx_, cy_, nm, st(px=max(st.min_px, 28 * scale)), cap_['name'], S_CAP(px=28 * scale),
+                                tag_prefix + sid, r=10 * scale,
+                                dists=(0, 8, 16, 30, 45, 60, 80) if sid == wd.focus else (0, 8, 16),
+                                ignore=(tag_prefix + 'sym:' + sid,),
+                                penalty=(land.difference(pg.buffer(1)) if land is not None else None), pen_w=900,
+                                tag2=f"{tag_prefix}cap:{sid}:{cap_['name']}"):
+                    r = True
+        if r is None and small_first and sid != wd.focus and pg.area < 9000 and \
+                (spill_ids is None or sid in spill_ids):
             for txt_ in [t_ for t_ in (short, nm) if t_]:
                 cpt = shapely.ops.polylabel(max(_parts_poly(pg), key=lambda p_: p_.area), tolerance=1)
                 for buf_, need_ in ((10, 0.6), (36, 0.45)):
                     r = P.area(pg.buffer(buf_), txt_, st(px=st.min_px, halo='#ffffff', halo_w=4.5), tag_prefix + sid,
-                               max_lines=2, need=need_, rotate=False, max_off=30, centre=(cpt.x, cpt.y))
+                               max_lines=2, need=need_, rotate=False, max_off=45, centre=(cpt.x, cpt.y),
+                               forbid=pxg[wd.focus].buffer(-3) if wd.focus in pxg else None)
                     if r is not None:
                         break
                 if r is not None:
                     break
         if r is None:
             failed.append(sid)
+    focus_forbid = None
+    if wd.focus in pxg and wd.focus in geo:
+        focus_forbid = geo[wd.focus].buffer(-2)
+    elif wd.focus in pxg:
+        focus_forbid = pxg[wd.focus].buffer(-2)
     if outside and not only_inside:
         still = []
-        for sid in sorted(failed, key=lambda k: (k != wd.focus, geo[k].area)):
+        for sid in sorted(failed, key=lambda k: (k != wd.focus, geo[k].area <= 12000,
+                                                 -geo[k].area if geo[k].area > 12000 else geo[k].area)):
             s = wd.states[sid]
             pg = geo[sid]
             others = land.difference(pg.buffer(2)) if land is not None else None
@@ -655,16 +855,32 @@ def label_states(P, wd, pxg, view, ids=None, scale=1.0, focus_px=72, outside=Tru
                              min_aspect=2.0, max_len_frac=1.5, pen_w=3000)
                 if r is not None:
                     continue
-            nm_out = s['name'] if len(s['name']) <= 24 else wd.cfg.get('short', {}).get(sid, s['name'])
+            nm_out = map_name(wd, sid)
             main = max([p for p in getattr(pg, 'geoms', [pg]) if p.geom_type == 'Polygon'], key=lambda p: p.area)
             c = shapely.ops.polylabel(main, tolerance=1.0) if main.area > 30 else main.centroid
             rr = max(3.0, min(14.0, math.sqrt(main.area) / 3))
+            # small state with a drawn capital: one block, STATE over Capital, at the capital
+            cap_ = s.get('capital')
+            if pair_caps and cap_ and not overseas and any(t_ == tag_prefix + 'sym:' + sid for g_, t_ in P.obs) \
+                    and not any(r_['tag'] == f"{tag_prefix}cap:{sid}:{cap_['name']}" for r_ in P.log):
+                cx_, cy_ = view.xy(cap_['lon'], cap_['lat'])
+                if pg.buffer(6).contains(Point(cx_, cy_)):
+                    stn = S_STATE(px=28 * scale, halo='#ffffff', halo_w=4.0)
+                    stc = S_CAP(px=28 * scale)
+                    okp = P.point_pair(cx_, cy_, map_name(wd, sid), stn, cap_['name'], stc, tag_prefix + sid,
+                                       forbid=None if sid == wd.focus else focus_forbid,
+                                       r=10 * scale, ignore=(tag_prefix + sid, tag_prefix + 'sym:' + sid),
+                                       penalty=others, tag2=f"{tag_prefix}cap:{sid}:{cap_['name']}",
+                                       leader_ignore=(tag_prefix + 'sym:' + sid,))
+                    if okp:
+                        continue
             sto = S_STATE(px=28 * scale, halo='#ffffff', halo_w=4.0) if s['kind'] != 'stateless region' else \
                 S_STATELESS(px=27 * scale, halo='#ffffff', halo_w=4.0)
             if overseas:
-                nm_out = s['name']
+                nm_out = map_name(wd, sid)
                 sto = S_STATELESS(px=26 * scale, color=INK2, halo='#ffffff', halo_w=4.0)
             r = P.point(c.x, c.y, nm_out, sto, tag_prefix + sid, r=rr, dists=list(dists),
+                        forbid=None if sid == wd.focus else focus_forbid,
                         ignore=(tag_prefix + sid,), max_lines=2, penalty=others,
                         anchor_dot=main.area < 400, sizes=[p_ * scale for p_ in out_sizes], dist_w=2.2, pen_w=420,
                         leader_ignore=[t_ for g_, t_ in P.obs if t_.startswith(tag_prefix + 'sym:' + sid)])
@@ -676,7 +892,7 @@ def label_states(P, wd, pxg, view, ids=None, scale=1.0, focus_px=72, outside=Tru
                             leader_ignore=[t_ for g_, t_ in P.obs if t_.startswith(tag_prefix + 'sym:' + sid)])
             if r is None:   # last resort: centred on the shape, spilling over its borders, with a halo
                 stl = sto(halo='#ffffff', halo_w=4.5)
-                for txt_ in [t_ for t_ in (sh_, s['name']) if t_]:
+                for txt_ in [t_ for t_ in (sh_, map_name(wd, sid)) if t_]:
                     r = P.area(pg.buffer(max(8.0, sto.px)), txt_, stl(px=sto.px * scale, min_px=25 * scale),
                                tag_prefix + sid, max_lines=2, need=0.6, rotate=False, prefer=(c.x, c.y))
                     if r is not None:
@@ -699,9 +915,11 @@ def label_states(P, wd, pxg, view, ids=None, scale=1.0, focus_px=72, outside=Tru
 def coast_label(P, pg, land, name, style, tag, side='west', gap=34, sizes=None):
     """Curved label following the coast of a shape on one side, in the sea, at `gap` px from the shore."""
     main = max([p for p in getattr(pg, 'geoms', [pg]) if p.geom_type == 'Polygon'], key=lambda p: p.area)
-    for px in sizes or [style.px, style.px * 0.85, style.px * 0.72]:
+    combos = [(px_, g_) for px_ in (sizes or [style.px, style.px * 0.85, style.px * 0.72, style.px * 0.6])
+              for g_ in (gap, gap * 0.7)]
+    for px, gap_ in combos:
         st = style(px=px)
-        off = gap + st.px * 0.5
+        off = gap_ + st.px * 0.5
         ring = main.buffer(off, join_style='round').simplify(off * 0.5).buffer(off * 0.6).buffer(-off * 0.6)
         ring = max([p for p in getattr(ring, 'geoms', [ring])], key=lambda p: p.area) if ring.geom_type != 'Polygon' else ring
         xy = np.asarray(ring.exterior.coords)
@@ -761,6 +979,22 @@ def _long_len(g):
     return max(math.hypot(cc[1][0] - cc[0][0], cc[1][1] - cc[0][1]), math.hypot(cc[2][0] - cc[1][0], cc[2][1] - cc[1][1]))
 
 
+def map_name(wd, sid):
+    """the name as printed on a map: the keeper's full name, shortened only where it carries a gloss
+    (a parenthesis, or ' and the ...' in a long name). Config `short` overrides. The atlas keeps full names."""
+    s = wd.states[sid]
+    nm = s['name']
+    if sid in wd.cfg.get('map_names', {}):
+        return wd.cfg['map_names'][sid]
+    if '(' in nm and not nm.startswith('('):
+        base = nm.split(' (')[0].strip()
+        if len(base) >= 4:
+            nm = base
+    if len(nm) > 24 and ' and the ' in nm:
+        nm = nm.split(' and the ')[0]
+    return nm
+
+
 def _lum(hexc):
     r, g, b = (int(hexc[i:i + 2], 16) / 255 for i in (1, 3, 5))
     return 0.2126 * r + 0.7152 * g + 0.0722 * b
@@ -816,7 +1050,8 @@ def place_capitals(ax, P, wd, view, ids, labels=True, min_pop=0.0, scale=1.0, cl
         if r is None and retry_leader:
             r = P.point(x, y, c['name'], st, f'{tag_prefix}cap:{sid}:{c["name"]}', r=(13 if sid == wd.focus else 9) * scale,
                         ignore=(f'{tag_prefix}sym:{sid}', f'{tag_prefix}sym:{sid}:{c["name"]}'), max_lines=1, z=72,
-                        dists=[30, 45, 60], penalty=pen, leader_ignore=[f'{tag_prefix}sym:{sid}'])
+                        dists=[30, 45, 60, 80, 105], penalty=pen, leader_ignore=[f'{tag_prefix}sym:{sid}'],
+                        dist_w=1.5, pen_w=300)
         if r is None:
             miss.append(c['name'])
     return miss
@@ -827,6 +1062,7 @@ def ocean_labels(P, view, items, style=S_OCEAN, sub=None, land=None, max_land=0.
     for it in items:
         name, lon, lat = it[0], it[1], it[2]
         alt = it[3] if len(it) > 3 else None
+        ang = it[4] if len(it) > 4 else 0.0
         x, y = view.xy(lon, lat)
         lines_ = [style.label(name).runs[0].text]
         ok = False
@@ -835,11 +1071,11 @@ def ocean_labels(P, view, items, style=S_OCEAN, sub=None, land=None, max_land=0.
                            for t_ in np.linspace(0, 2 * math.pi, 12, endpoint=False)]
         for dx, dy in offs:
             lab = style.label(name)
-            g = lab.boxes(x + dx, y + dy, 0, pad=10)
-            if land is not None and g.intersection(land).area > max_land * g.area:
+            g = lab.boxes(x + dx, y + dy, ang, pad=10)
+            if land is not None and lab.boxes(x + dx, y + dy, ang).intersection(land).area > max_land * g.area:
                 continue
             if P.free(g):
-                P.put(lab, x + dx, y + dy, 0, style, 'ocean:' + name, z=40, kind='ocean')
+                P.put(lab, x + dx, y + dy, ang, style, 'ocean:' + name, z=40, kind='ocean')
                 if alt:
                     st2 = Style(family=SERIF, style='italic', px=style.px * 0.62, color=WATER_INK, track=0.04,
                                 halo_w=0)
@@ -960,17 +1196,18 @@ def label_inset(ax, P_main, wd, iv, ipx, iland, frame_box, ins, scale=0.92, caps
                 skip.add(k)          # only the edge of a state named on the main map
     ids_in = [k for k in ids_in if k not in skip]
     f_in = label_states(P2, wd, clipped, iv, ids=ids_in, scale=scale, outside=True, min_px=27, land=iland,
-                        overseas_ids=overseas, max_angle=40, small_first=True)
+                        overseas_ids=overseas, max_angle=40, small_first=True, pair_caps=True)
     if f_in:   # last resort for the crowded ones: smaller type, farther out
         f_in = label_states(P2, wd, clipped, iv, ids=f_in, scale=scale, outside=True, min_px=26, land=iland,
                             overseas_ids=overseas, max_angle=60, out_sizes=(26,),
                             dists=(0, 12, 24, 40, 60, 85, 120, 160, 210, 270, 340))
     if caps:
+        lpx2 = dict(clipped); lpx2['_all'] = iland
         place_capitals(ax, P2, wd, iv, ids_in, labels=True, min_pop=cap_min_pop, clip_geom=frame_box.buffer(-10),
-                       symbols=False, scale=0.95)
+                       symbols=False, scale=0.95, land_px=lpx2, retry_leader=True)
     ocean_labels(P2, iv, [s_ for s_ in wd.cfg['seas'] if _in_ll(s_, ins['ll'])], style=S_SEA(px=26), land=iland)
     P_main.log.extend([dict(r, tag='inset:' + r['tag']) for r in P2.log])
-    return f_in, ids_in
+    return f_in, ids_in, P2, clipped
 
 
 def map_world(wd, out):
@@ -1006,67 +1243,184 @@ def map_world(wd, out):
     place_capitals(ax, P, wd, view, [s_ for s_ in ids_all if not covered(s_)], labels=False, clip_geom=vis)
     lpx = dict(pxg); lpx['_all'] = land
     place_capitals(ax, P, wd, view, [wd.focus], labels=True, clip_geom=vis, symbols=False)
-    failed = label_states(P, wd, pxg, view, ids=ids_all, outside=False)
+    focus_done = []
+    if cfg.get('focus_label_side'):
+        st_f = S_GREAT(px=72, min_px=40, color=cfg['focus_ink'], track=0.16, halo_w=0)
+        if coast_label(P, pxg[wd.focus], land, wd.name(wd.focus), st_f, wd.focus, cfg['focus_label_side'],
+                       gap=cfg.get('focus_label_gap', 34)):
+            focus_done = [wd.focus]
+    failed = label_states(P, wd, pxg, view, ids=[k for k in ids_all if k not in focus_done], outside=False,
+                          small_first=True, spill_ids={k for k in ids_all if not covered(k)}, land=land)
+    miss_oc = ocean_labels(P, view, cfg['oceans'], land=land)
+    miss_sea = ocean_labels(P, view, [s_ for s_ in cfg['seas'] if not inset_cover.contains(Point(*view.xy(s_[1], s_[2])))],
+                            style=S_SEA, land=land)
     key_ids = [s_ for s_ in ids_all if not covered(s_) and wd.states[s_].get('relation') != 'neutral']
     vip = [k for k in key_ids if k not in failed or (wd.states[k].get('trade_share_pct') or 0) >= 5
            or wd.states[k]['kind'] == 'great power']
     place_capitals(ax, P, wd, view, vip, labels=True, clip_geom=vis, symbols=False, land_px=lpx, retry_leader=True)
     later = [s_ for s_ in failed if not covered(s_)]
     f2 = label_states(P, wd, pxg, view, ids=later, outside=True, land=land, avoid=inset_cover,
-                      dists=(0, 12, 24, 40, 60, 85, 120, 160)) if later else []
+                      dists=(0, 12, 24, 40, 60, 85), pair_caps=True) if later else []
     if f2:
         f2 = label_states(P, wd, pxg, view, ids=f2, outside=True, land=land, avoid=inset_cover,
                           dists=(0, 12, 24, 40, 60, 85, 120, 160, 210, 260))
     key_ids = [s_ for s_ in ids_all if not covered(s_) and wd.states[s_].get('relation') != 'neutral']
     place_capitals(ax, P, wd, view, key_ids, labels=True, clip_geom=vis, symbols=False, land_px=lpx, retry_leader=True)
-    miss_oc = ocean_labels(P, view, cfg['oceans'], land=land)
     miss_cap = place_capitals(ax, P, wd, view, [s_ for s_ in ids_all if not covered(s_)], labels=True, min_pop=0,
                               always=(wd.focus,), clip_geom=vis, symbols=False, land_px=lpx, retry_leader=True)
-    miss_sea = ocean_labels(P, view, [s_ for s_ in cfg['seas'] if not inset_cover.contains(Point(*view.xy(s_[1], s_[2])))],
-                            style=S_SEA, land=land)
     # bottom band: insets + key
     inset_missing = []
+    index = []
+    index += index_marks(ax, P, wd, pxg, f2, len(index) + 1, z=75)
     for ins, rp in in_views:
         iv, ipx, iland, fb = draw_inset(ax, wd, ins, wd.colour)
-        f_in, _ = label_inset(ax, P, wd, iv, ipx, iland, fb, ins, scale=ins.get('label_scale', 0.92))
+        f_in, _, P2, clipped_ = label_inset(ax, P, wd, iv, ipx, iland, fb, ins, scale=ins.get('label_scale', 0.92))
         inset_missing += f_in
+        index += index_marks(ax, P2, wd, clipped_, f_in, len(index) + 1, z=75)
     key = Key('Key', width=cfg.get('world_key_w', 800))
     key.add('fill', wd.name(wd.focus) + ', the focus state', fc=cfg['focus_fill'], ec=cfg['focus_edge'], lw=2.4)
-    key.add('fill', 'China (vermilion on every map)', fc=CHINA)
+    key.add('fill', china_key(wd), fc=CHINA)
     key.add('fills', 'Other states, federations, confederacies', fcs=PALETTE[:5])
     key.add('fill', 'Stateless region or treaty reserve', fc=STATELESS)
     key.add('symbol', 'Capital (' + wd.states[wd.focus]['capital']['name'] + ': square)',
             fn=lambda a, x, y, z: (sym_capital(a, x - 22, y, z), sym_focus_capital(a, x + 22, y, z, r=11)))
     key.add('line', 'Area of an inset', color='#5d5a53', lw=1.6, dashes=(4, 3))
-    kx = cfg.get('world_key_x', 1580)
+    left_edge = max([i_['frame'][0] + i_['frame'][2] for i_ in cfg['insets'] if i_['frame'][0] < W / 2] + [0]) + 50
+    right_edge = min([i_['frame'][0] for i_ in cfg['insets'] if i_['frame'][0] >= W / 2] + [W]) - 50
+    kx = left_edge
     ybot = key.draw(ax, P, kx, view.frame[1] - 20)
     nx = kx + key.width + 40
-    nw = cfg['insets'][-1]['frame'][0] - nx - 40
+    nw = right_edge - nx
     yy = view.frame[1] - 34
-    text(ax, nx, yy, 'This universe', S_KEYH, ha='left', va='top', z=86)
-    yy -= 50
-    for ln in _wrap(cfg.get('world_note', ''), S_KEYS(px=26), nw):
-        text(ax, nx, yy, ln, S_KEYS(px=26), ha='left', va='top', z=86)
-        yy -= 36
-    yy -= 30
-    text(ax, nx, yy, 'Most populous', S_KEYH(px=23, color=INK2), ha='left', va='top', z=86)
-    yy -= 44
-    top = sorted(wd.states.values(), key=lambda s_: -s_['population_m'])[:8]
-    colw = nw / 2
-    for i, s_ in enumerate(top):
-        cx_ = nx + (i // 4) * colw
-        cy_ = yy - (i % 4) * 34
-        nm_ = s_['name'] if len(s_['name']) <= 16 else cfg.get('short', {}).get(s_['id'], s_['name'])
-        text(ax, cx_, cy_, nm_, S_KEYS(px=25, color=INK), ha='left', va='top', z=86)
-        text(ax, cx_ + colw - 30, cy_, f"{s_['population_m']:,.0f} M", S_KEYS(px=25), ha='right', va='top', z=86)
+    if len(index) <= 12:
+        text(ax, nx, yy, 'This universe', S_KEYH, ha='left', va='top', z=86)
+        yy -= 50
+        for ln in _wrap(cfg.get('world_note', ''), S_KEYS(px=28), nw):
+            text(ax, nx, yy, ln, S_KEYS(px=28), ha='left', va='top', z=86)
+            yy -= 36
+        yy -= 30
+    if index:
+        text(ax, nx, yy, 'Numbered on the map', S_KEYH(px=23, color=INK2), ha='left', va='top', z=86)
+        yy -= 44
+        rows_fit = max(1, int((yy - 96) // 34))
+        ncol = max(1, math.ceil(len(index) / rows_fit))
+        if ncol > 3:
+            rows_fit = math.ceil(len(index) / 3); ncol = 3
+        colw = nw / ncol
+        for i, (n_, sid_) in enumerate(index):
+            cx_ = nx + (i // rows_fit) * colw
+            cy_ = yy - (i % rows_fit) * 34
+            cap_ = (wd.states[sid_].get('capital') or {}).get('name')
+            t_ = f"{n_}  {map_name(wd, sid_)}" + (f" · {cap_.split(' (')[0]}" if cap_ else '')
+            text(ax, cx_, cy_, _fit(t_, S_KEYS(px=28, color=INK), colw - 16), S_KEYS(px=28, color=INK), ha='left',
+                 va='top', z=86)
+    else:
+        text(ax, nx, yy, 'Most populous', S_KEYH(px=23, color=INK2), ha='left', va='top', z=86)
+        yy -= 44
+        top = sorted(wd.states.values(), key=lambda s_: -s_['population_m'])[:6]
+        colw = nw / 2
+        for i, s_ in enumerate(top):
+            cx_ = nx + (i // 3) * colw
+            cy_ = yy - (i % 3) * 36
+            nm_ = map_name(wd, s_['id'])
+            text(ax, cx_, cy_, nm_, S_KEYS(px=28, color=INK), ha='left', va='top', z=86)
+            text(ax, cx_ + colw - 30, cy_, f"{s_['population_m']:,.0f} M", S_KEYS(px=28), ha='right', va='top', z=86)
     sb_y = ybot - 6 if ybot - 6 > 120 else 120
-    scale_bar(ax, kx + 30, 110, 6371.0 / view.s, max_px=520, label_units='km at the equator')
-    footer(ax, P, [f"{view.proj.name}, 84°N to 58°S. Antarctica (Antarctic Treaty Zone, stateless) lies below the frame.",
-                   f"Relief and sea depth: AWS Terrain Tiles · base geography: Natural Earth · data: Four Suns world "
-                   f"gazetteer (canon/{wd.f}/world_states.json)"], x=kx, y=22, ha='left')
+    scale_bar(ax, kx + 30, 150, 6371.0 / view.s, max_px=420, label_units='km (equator)')
+    footer(ax, P, [f"Equal Earth, {abs(wc_lon0(wd)):.0f}°{'E' if wc_lon0(wd) >= 0 else 'W'}, 84°N to 58°S · Antarctic Treaty Zone below the frame",
+                   f"Relief: AWS Terrain Tiles · base: Natural Earth · data: canon/{wd.f}/world_states.json"],
+           x=kx, y=14, ha='left', width=right_edge - kx)
     print('world: unplaced main', f2, 'inset', inset_missing, 'cap', miss_cap, 'ocean', miss_oc + miss_sea)
     qc_report(P, 'world')
     save(fig, out)
+
+
+def wc_lon0(wd):
+    return wd.cfg['world']['lon0']
+
+
+def index_panel(ax, P, wd, idx, w=760):
+    """small panel listing numbered states, placed in the first free spot along the bottom or the sides"""
+    if not idx:
+        return
+    ncol = 1 if len(idx) <= 8 else 2
+    w = w if ncol == 1 else 1100
+    rows = math.ceil(len(idx) / ncol)
+    h = 70 + 36 * rows
+    cands = [(600, 40), (900, 40), (1400, 40), (2000, 40), (40, H - h - 300), (W - w - 40, H - h - 60)]
+    cands += [(x_, y_) for y_ in range(40, H - h - 40, 60) for x_ in range(40, W - w - 40, 80)]
+    land_ = getattr(P, 'land_px', None)
+    best = None
+    for x0, y0 in cands:
+        r = box(x0, y0, x0 + w, y0 + h)
+        if P.free(r):
+            cov = r.intersection(land_).area / r.area if land_ is not None else 0
+            if best is None or cov < best[0]:
+                best = (cov, x0, y0)
+            if cov < 0.02:
+                break
+    x0, y0 = (best[1], best[2]) if best else (600, 40)
+    ax.add_patch(FancyBboxPatch((x0, y0), w, h, boxstyle='round,pad=0,rounding_size=14', fc='#ffffff', ec='#d6d1c6',
+                                lw=1.5 * PT, zorder=85, alpha=0.95))
+    P.add_rect(x0 - 6, y0 - 6, x0 + w + 6, y0 + h + 6, 'key')
+    text(ax, x0 + 28, y0 + h - 26, 'Marked on the map' if any(not str(n_).isdigit() for n_, _ in idx) else 'Numbered on the map', S_KEYH(px=23, color=INK2), ha='left', va='top', z=86)
+    cw = (w - 56) / ncol
+    for i, (n_, sid_) in enumerate(idx):
+        c_, r_ = divmod(i, rows)
+        t_ = f"{n_}  {map_name(wd, sid_)}"
+        text(ax, x0 + 28 + c_ * cw, y0 + h - 70 - r_ * 36, _fit(t_, S_KEYS(px=28, color=INK), cw - 16),
+             S_KEYS(px=28, color=INK), ha='left', va='top', z=86)
+
+
+def _mark(n, alpha):
+    if not alpha:
+        return str(n)
+    s_ = ''
+    n -= 1
+    while True:
+        s_ = chr(65 + n % 26) + s_
+        n = n // 26 - 1
+        if n < 0:
+            return s_
+
+
+def index_marks(ax, P, wd, pxg, ids, start, z=75, alpha=False):
+    """numbered marks for states with no room for a name; returns [(n, sid)] for the index"""
+    out = []
+    n = start
+    for sid in ids:
+        if sid not in pxg or pxg[sid].is_empty:
+            continue
+        main = max(_parts_poly(pxg[sid]), key=lambda p_: p_.area)
+        c = shapely.ops.polylabel(main, tolerance=1.0) if main.area > 30 else main.centroid
+        placed = None
+        for rr in (0, 18, 30, 44, 60, 80, 100, 125):
+            for t_ in (np.linspace(0, 2 * math.pi, 12, endpoint=False) if rr else [0]):
+                x, y = c.x + rr * math.cos(t_), c.y + rr * math.sin(t_)
+                if P.free(Point(x, y).buffer(17)):
+                    placed = (x, y, rr)
+                    break
+            if placed:
+                break
+        if not placed:
+            continue
+        x, y, rr = placed
+        if rr:
+            polyline(ax, [(c.x, c.y), (x, y)], '#2a2825', 1.6, z=z + P.zoff - 0.1)
+        ax.add_patch(Circle((x, y), 15, fc='#ffffff', ec='#2a2825', lw=2.2 * PT, zorder=z + P.zoff))
+        mk = _mark(n, alpha)
+        text(ax, x, y, mk, Style(weight=800, px=20 if len(mk) < 2 else 17, color=INK, halo_w=0, floor=0),
+             ha='center', va='center', z=z + P.zoff + 0.1)
+        P.add(Point(x, y).buffer(17), f'idx:{sid}')
+        out.append((mk, sid))
+        n += 1
+    return out
+
+
+def china_key(wd):
+    cid = wd.cfg.get('china_id', 'china')
+    nm = wd.name(cid) if cid in wd.states else 'China'
+    return f"{nm} (vermilion on every map)"
 
 
 def _in_ll(item, ll):
@@ -1092,6 +1446,19 @@ def draw_rivers(ax, view, ll, max_rank=6, clipper=None, z=2.45, scale=1.0, names
         lines(ax, pg, RIVER, lw, z=z, clip=clipper)
         out.append((nm, rank, pg))
     return out
+
+
+def label_lakes(P, view, ll, min_px_area=2500):
+    st = Style(family=SERIF, style='italic', px=32, min_px=28, color='#3f6f93', halo_w=0, track=0.02)
+    bx = box(*ll)
+    for name, rank, lk in G.load_lakes('10m'):
+        if not name or not lk.intersects(bx):
+            continue
+        g = view.geom(lk, simplify_px=0.5)
+        if g.is_empty or g.area < min_px_area:
+            continue
+        nm = name if name.lower().startswith(('lake', 'lac', 'laguna', 'lago')) else name
+        P.area(g, nm, st, 'lake:' + name, max_lines=2, need=0.97, max_angle=45)
 
 
 def label_rivers(P, rivers, names, style):
@@ -1124,17 +1491,39 @@ def overland_routes(wd):
     return out
 
 
-def route_ll(r):
-    pts = [tuple(r.get('from_point'))] if r.get('from_point') else []
-    pts += [tuple(p) for p in r.get('via', [])]
-    if r.get('to_point'):
-        pts.append(tuple(r['to_point']))
-    # drop consecutive duplicates
+ROUTE_STATES = {}
+
+
+def route_ll(r, states=None):
+    """route waypoints: from (point, or the state's from_point / capital), via, to (point or state)."""
+    states = states if states is not None else ROUTE_STATES
+
+    def end(k, pk):
+        if r.get(pk):
+            return [tuple(r[pk])]
+        v = r.get(k)
+        if isinstance(v, (list, tuple)) and len(v) == 2 and isinstance(v[0], (int, float)):
+            return [tuple(v)]
+        if isinstance(v, str) and v in states and states[v].get('capital'):
+            c = states[v]['capital']
+            return [(c['lon'], c['lat'])]
+        return []
+    pts = end('from', 'from_point') + [tuple(p) for p in r.get('via', [])] + end('to', 'to_point')
     out = []
     for p in pts:
         if not out or (abs(out[-1][0] - p[0]) > 1e-6 or abs(out[-1][1] - p[1]) > 1e-6):
             out.append(p)
     return out
+
+
+def is_focus_route(wd, r):
+    if wd.focus in (r.get('from'), r.get('to')):
+        return True
+    pts = route_ll(r, wd.states)
+    if not pts:
+        return False
+    fg = wd.geoms[wd.focus].buffer(0.6)
+    return fg.contains(Point(*pts[0])) or fg.contains(Point(*pts[-1]))
 
 
 def sym_scaled_city(ax, x, y, pop, z=70):
@@ -1177,8 +1566,8 @@ def map_region(wd, out):
                 polyline(ax, xy, '#a8862c', 4.0, z=3.0, dashes=(6, 4))
                 route_px.append((r, xy))
     # furniture
-    title_block(ax, P, 52, H - 46, f"{cfg['universe']} · regional map", rc['title'],
-                rc.get('dek'), width=1050)
+    tb = title_block(ax, P, 52, H - 46, f"{cfg['universe']} · regional map", rc['title'], rc.get('dek'), width=1050,
+                     panel=bool(rc.get('title_panel', False)))
     hz = rc['heart']
     inset_w, inset_h = hz['frame'][2], hz['frame'][3]
     P.add_rect(hz['frame'][0] - 12, hz['frame'][1] - 12, hz['frame'][0] + inset_w + 12, hz['frame'][1] + inset_h + 66, 'inset')
@@ -1186,27 +1575,35 @@ def map_region(wd, out):
     rp = view.geom(ll_box_ring(*hz['ll']), clip=False)
     lines(ax, rp.boundary, '#4a4640', 1.8, z=30, dashes=(4, 3))
     draw_heart_inset(ax, P, wd, hz, sub_px)
-    city_chart(ax, P, wd, rc.get('chart_frame', (2760, 120, 1040, 640)))
+    n_c = len([c for c in wd.cities(wd.focus) if c['pop'] or c['cap']])
+    ch_h = min(660, 150 + 46 * n_c)
+    city_chart(ax, P, wd, rc.get('chart_frame', (2760, 110, 1040, ch_h)))
     # key
     key = Key('Key', width=720)
     key.add('fill', wd.name(wd.focus), fc=cfg['focus_fill'], ec=cfg['focus_edge'], lw=2.4)
-    key.add('fills', 'The four suyu (quarters), tinted in their quarter colours',
-            fcs=[_mix(cfg['focus_fill'], d.get('colour') or cfg['focus_fill'], 0.13) for d in wd.subdiv.get(wd.focus, [])])
-    key.add('line', 'Suyu boundary', color='#4a3608', lw=2.4, dashes=(3.2, 2.2))
+    if wd.subdiv.get(wd.focus):
+        key.add('fills', rc.get('subdiv_key', 'Subdivisions of ' + wd.name(wd.focus)),
+                fcs=[subdiv_fill(wd, i, d) for i, d in enumerate(wd.subdiv.get(wd.focus, []))][:6])
+        key.add('line', rc.get('subdiv_line', 'Internal boundary'), color='#4a3608', lw=2.4, dashes=(3.2, 2.2))
     key.add('fills', 'Neighbouring states', fcs=PALETTE[:5])
-    key.add('symbol', 'Capital (Qosqo: square) · city by size',
+    key.add('symbol', f"Capital ({wd.states[wd.focus]['capital']['name']}: square) · city by size",
             fn=lambda a, x, y, z: (sym_focus_capital(a, x - 30, y, z, r=11), sym_capital(a, x + 6, y, z),
                                    sym_scaled_city(a, x + 36, y, 1.0, z=z)))
     key.add('symbol', 'Trunk rail and road corridor', fn=lambda a, x, y, z: draw_corridor(a, [(x - 40, y), (x + 40, y)], z=z))
-    key.add('symbol', 'River freight road', fn=lambda a, x, y, z: draw_corridor(a, [(x - 40, y), (x + 40, y)], river=True, z=z))
-    key.add('line', 'Sea lane of the Compact', color='#a8862c', lw=4, dashes=(6, 4))
+    if any('river' in r['id'] for r in overland_routes(wd)):
+        key.add('symbol', 'River freight road', fn=lambda a, x, y, z: draw_corridor(a, [(x - 40, y), (x + 40, y)], river=True, z=z))
+    key.add('line', 'Sea lane', color='#a8862c', lw=4, dashes=(6, 4))
     key.add('line', 'River', color=RIVER, lw=2.4)
-    key.note(rc.get('key_note', ''))
+    if wd.provisional_subdiv and wd.subdiv.get(wd.focus):
+        key.note('Internal boundaries are provisional until the gazetteer fixes them.')
+    elif rc.get('key_note'):
+        key.note(rc['key_note'])
     ky = key.height() + 120
     key.draw(ax, P, 46, ky)
-    scale_bar(ax, 76, 70, view.km_per_px(), max_px=480, label_units='km')
+    scale_bar(ax, 76, 70, view.km_per_px(), max_px=480, label_units='km', P=P)
     footer(ax, P, [f"{view.proj.name}. Relief: AWS Terrain Tiles (SRTM/GMTED) · base geography: Natural Earth.",
-                   f"Data: Four Suns world gazetteer (canon/{wd.f}/world_states.json). {rc.get('foot', '')}"])
+                   f"Data: Four Suns world gazetteer (canon/{wd.f}/world_states.json). {rc.get('foot', '')}"],
+           halo='#ffffff', y=14)
     # cities: only states that belong to the region (main body in the frame) or overseas islands in it
     bx = box(*rc['ll'])
     ids = [k for k, g in pxg.items() if not g.intersection(box(0, 0, W, H)).is_empty
@@ -1259,11 +1656,15 @@ def map_region(wd, out):
         g = wd.geoms[k]
         if not max(g.geoms, key=lambda p: p.area).intersects(bx) and any(bx.contains(p) for p in g.geoms):
             overseas.add(k)
-    lab_ids = [k for k in allc if k in ids or k in overseas]
+    lab_ids = [k for k in allc if (k in ids and allc[k].area > 0.15 * pxg[k].area) or k in overseas]
     lab_ids = [k for k in lab_ids if not any(r_['tag'] == k for r_ in P.log)]
     failed = label_states(P, wd, allc, view, ids=lab_ids, scale=1.15, outside=True, land=land,
                           overseas_ids=overseas, focus_px=50, max_angle=75, min_px=29)
     label_cities(lambda t: not (t[0] == wd.focus or t[1]['cap']))
+    if failed:
+        P.land_px = land
+        idx = index_marks(ax, P, wd, allc, failed, 1, z=75)
+        index_panel(ax, P, wd, idx)
     for r, xy in route_px:
         nm = r['name'].split(' (')[0]
         river = 'river' in r['id']
@@ -1273,6 +1674,7 @@ def map_region(wd, out):
         P.along(xy, nm, st, 'rlabel:' + r['id'], offset=18, max_turn=30)
     label_rivers(P, rivers, rc.get('river_names', []), Style(family=SERIF, style='italic', px=26, color='#3f6f93',
                                                              halo=OCEAN, halo_w=3))
+    label_lakes(P, view, rc['ll'])
     ocean_labels(P, view, rc.get('oceans', []), style=S_OCEAN(px=48), land=land)
     ocean_labels(P, view, rc.get('seas', []), style=S_SEA(px=32), land=land)
     print('region: unplaced', failed)
@@ -1292,13 +1694,24 @@ def line_px_ll(view, pts, step=0.25):
     return G.line_px(view, pts, step=step, smooth=2)
 
 
+def city_population_m(wd):
+    C = wd.C or {}
+    v = (C.get('canon_checks') or {}).get('total_pop_k')
+    if v:
+        return v / 1000
+    v = (C.get('totals') or {}).get('population') or (C.get('figures') or {}).get('population_city')
+    if v:
+        return v / 1e6
+    return sum(d.get('pop_k', 0) for d in C.get('districts', [])) / 1000 or None
+
+
 def city_chart(ax, P, wd, frame):
     """bar chart: the focus state's cities by population (capital first)."""
     x0, y0, w, h = frame
     cs = wd.cities(wd.focus)
     cs = sorted(cs, key=lambda c: -(c['pop'] or 0))
     cap = wd.states[wd.focus]['capital']['name']
-    cpop = wd.cfg.get('capital_pop_m')
+    cpop = wd.states[wd.focus]['capital'].get('pop_m') or wd.cfg.get('capital_pop_m') or city_population_m(wd)
     rows = [(c['name'], c['pop'] if c['name'] != cap else (cpop or c['pop'])) for c in cs if c['pop'] or c['name'] == cap]
     rows = sorted(rows, key=lambda r: -r[1])
     ax.add_patch(FancyBboxPatch((x0, y0), w, h, boxstyle='round,pad=0,rounding_size=14', fc='#ffffff', ec='#d6d1c6',
@@ -1331,12 +1744,31 @@ def draw_corridor(ax, xy, river=False, z=3.1, clip=None):
         polyline(ax, xy, '#ffffff', 1.6, z=z + 0.1, dashes=(4, 4), clip=clip)
 
 
+def subdiv_fill(wd, i, d, mix=0.13):
+    base = wd.cfg['focus_fill']
+    if d.get('colour'):
+        return _mix(base, d['colour'], mix)
+    tints = [('#ffffff', 0.0), ('#ffffff', 0.22), ('#000000', 0.12), ('#ffffff', 0.4), ('#000000', 0.22)]
+    c, t = tints[d.get('_tint', i) % len(tints)]
+    return _mix(base, c, t)
+
+
+def assign_tints(wd):
+    divs = wd.subdiv.get(wd.focus, [])
+    if not divs or all(d.get('colour') for d in divs):
+        return
+    gs = [d['geom'].buffer(0.02) for d in divs]
+    for i, d in enumerate(divs):
+        used = {divs[j].get('_tint') for j in range(len(divs)) if j != i and gs[i].intersects(gs[j])}
+        d['_tint'] = next(k for k in range(10) if k not in used)
+
+
 def draw_subdivisions(ax, view, wd, clipper, z=2.2, mix=0.13):
     out = []
-    base = wd.cfg['focus_fill']
-    for d in wd.subdiv.get(wd.focus, []):
+    assign_tints(wd)
+    for i, d in enumerate(wd.subdiv.get(wd.focus, [])):
         g = view.geom(d['geom'].simplify(0.003, preserve_topology=True), simplify_px=0.5)
-        c = _mix(base, d.get('colour') or base, mix)
+        c = subdiv_fill(wd, i, d, mix)
         fill(ax, g, c, ec=c, lw=0.6, z=z, clip=clipper)
         out.append((d, g))
     return out
@@ -1483,7 +1915,7 @@ def map_trade(wd, out):
     for k in wd.states:
         if k == wd.focus:
             fills[k] = cfg['focus_fill']
-        elif k == 'china':
+        elif k == cfg.get('china_id', 'china'):
             fills[k] = CHINA
         elif wd.states[k]['kind'] == 'stateless region':
             fills[k] = STATELESS
@@ -1492,8 +1924,11 @@ def map_trade(wd, out):
     pxg, land, gp = world_base(ax, P, wd, view, fills, border_lw=1.2)
     title_block(ax, P, 46, H - 40, f"{cfg['universe']} · economy", 'Trade lanes in 2035', None)
     P.add_rect(0, 0, W, view.frame[1] - 2, 'band')
+    place_capitals(ax, P, wd, view, [wd.focus], labels=False)
+    label_selected(P, wd, pxg, view, [wd.focus], lambda k: map_name(wd, k),
+                   lambda k: S_GREAT(px=40, min_px=30, color=cfg['focus_ink']), land)
     # routes
-    focus_routes = [r for r in wd.W['trade_routes'] if wd.focus in (r['from'], r['to'])]
+    focus_routes = [r for r in wd.W['trade_routes'] if is_focus_route(wd, r)]
     other = [r for r in wd.W['trade_routes'] if r not in focus_routes]
     ordered = focus_routes + other
     rpx = []
@@ -1522,12 +1957,12 @@ def map_trade(wd, out):
                 done.add(i)
                 break
     # capital symbols of partners and the focus
-    ids_lab = [wd.focus] + sorted(shares, key=lambda k: -shares[k])
-    ends = {r['to'] for r in other} | {r['from'] for r in other}
+    ids_lab = sorted(shares, key=lambda k: -shares[k])
+    ends = {r['to'] for r in other if isinstance(r['to'], str)} | {r['from'] for r in other if isinstance(r['from'], str)}
     ids_lab += [k for k in ends if k not in ids_lab and isinstance(k, str)]
     place_capitals(ax, P, wd, view, [k for k in ids_lab if k in pxg], labels=False)
     miss = label_selected(P, wd, pxg, view, ids_lab,
-                          lambda k: wd.name(k) + (f"\n{shares[k]:g} %" if k in shares else ''),
+                          lambda k: map_name(wd, k) + (f"\n{shares[k]:g} %" if k in shares else ''),
                           lambda k: (S_GREAT(px=40, min_px=28, color=cfg['focus_ink']) if k == wd.focus else
                                      S_STATE(px=32, min_px=27, color='#ffffff' if _lum(fills[k]) < 0.5 else INK)),
                           land)
@@ -1539,7 +1974,7 @@ def map_trade(wd, out):
     key = Key('Key', width=640)
     key.add('fill', wd.name(wd.focus), fc=cfg['focus_fill'], ec=cfg['focus_edge'], lw=2.4)
     key.add('fills', f"Partner's share of trade, {min(shares.values()):g} to {vmax:g} per cent", fcs=TEAL)
-    key.add('fill', 'China (vermilion on every map)', fc=CHINA)
+    key.add('fill', china_key(wd), fc=CHINA)
     key.add('width', 'Lane volume: low, medium, high', lws=[VOL_W['low'], VOL_W['medium'], VOL_W['high']],
             color='#8a6714')
     key.add('line', 'Lane of ' + wd.name(wd.focus), color='#8a6714', lw=6)
@@ -1549,6 +1984,9 @@ def map_trade(wd, out):
     footer(ax, P, [f"{view.proj.name}. Lanes follow the gazetteer's waypoints; widths show the gazetteer's volume class.",
                    f"Data: Four Suns world gazetteer (canon/{wd.f}/world_states.json): trade routes and partner shares."],
            x=40, y=12, ha='left')
+    P.land_px = land
+    idx = index_marks(ax, P, wd, pxg, miss, 1, z=75, alpha=True)
+    index_panel(ax, P, wd, idx)
     print('trade: unplaced', miss)
     qc_report(P, 'trade')
     save(fig, out)
@@ -1623,8 +2061,14 @@ def map_politics(wd, out):
     fig, ax = new_canvas(PAPER)
     P = Placer(ax)
     view = world_view(wd)
-    blocs = [a for a in wd.W['alliances'] if a['kind'] in ('trade', 'defence') and len(a['members']) < 40]
-    pal = cfg.get('bloc_colours', {})
+    cid = cfg.get('china_id', 'china')
+    if cfg.get('blocs'):
+        pal = dict(cfg['blocs'])
+        byid = {a['id']: a for a in wd.W['alliances']}
+        blocs = [byid[i] for i, _ in cfg['blocs'] if i in byid]
+    else:
+        blocs = [a for a in wd.W['alliances'] if a['kind'] in ('trade', 'defence') and len(a['members']) < 40]
+        pal = cfg.get('bloc_colours', {})
     member, assoc = {}, {}
     for a in blocs:
         for m in a['members']:
@@ -1636,7 +2080,7 @@ def map_politics(wd, out):
     for k, s_ in wd.states.items():
         if k == wd.focus:
             fills[k] = cfg['focus_fill']
-        elif k == 'china':
+        elif k == cid:
             fills[k] = CHINA
         elif s_['kind'] == 'stateless region':
             fills[k] = STATELESS
@@ -1644,9 +2088,9 @@ def map_politics(wd, out):
             fills[k] = pal.get(member[k], '#cccccc')
         else:
             fills[k] = NEUTRAL_LAND
-        if k in assoc and k not in member and k != 'china':
+        if k in assoc and k not in member and k != cid:
             hatch[k] = ('////', _darker(pal.get(assoc[k], '#999999'), 0.85))
-        elif k in assoc and k == 'china':
+        elif k in assoc and k == cid:
             hatch[k] = ('////', '#f0c6a8')
     pxg, land, gp = world_base(ax, P, wd, view, fills, hatch=hatch, border_lw=1.2)
     # relation outlines (inner)
@@ -1657,22 +2101,25 @@ def map_politics(wd, out):
             lines(ax, inner.boundary if not inner.is_empty else pxg[k].boundary, rc_, 4.2, z=2.7)
     title_block(ax, P, 46, H - 40, f"{cfg['universe']} · geopolitics", 'Blocs, treaties and flashpoints', None)
     P.add_rect(0, 0, W, view.frame[1] - 2, 'band')
+    place_capitals(ax, P, wd, view, [wd.focus], labels=False)
+    label_selected(P, wd, pxg, view, [wd.focus], lambda k: map_name(wd, k),
+                   lambda k: S_GREAT(px=40, min_px=30, color=cfg['focus_ink']), land)
     # treaty cords of the focus state
     qx, qy = view.xy(wd.states[wd.focus]['capital']['lon'], wd.states[wd.focus]['capital']['lat'])
     for a in wd.W['alliances']:
-        if a['kind'] == 'treaty' and len(a['members']) == 2 and wd.focus in a['members']:
-            other = [m for m in a['members'] if m != wd.focus][0]
-            c = wd.states[other]['capital']
-            xy = G.line_px(view, [(wd.states[wd.focus]['capital']['lon'], wd.states[wd.focus]['capital']['lat']),
-                                  (c['lon'], c['lat'])], step=0.5, smooth=0)[0]
-            # bow the cord
-            p0, p1 = xy[0], xy[-1]
-            mid = (p0 + p1) / 2 + np.array([-(p1 - p0)[1], (p1 - p0)[0]]) * 0.18
-            t = np.linspace(0, 1, 40)[:, None]
-            curve = (1 - t) ** 2 * p0 + 2 * (1 - t) * t * mid + t ** 2 * p1
-            polyline(ax, curve, '#ffffff', 7, z=22)
-            polyline(ax, curve, '#3f7d4e', 3.6, z=22.1, dashes=(1.2, 1.6))
-            P.add(LineString(curve).buffer(4), 'cord:' + a['id'])
+      if a['kind'] == 'treaty' and 2 <= len(a['members']) <= 8 and wd.focus in a['members']:
+        for other in [m for m in a['members'] if m != wd.focus and m in wd.states and wd.states[m].get('capital')]:
+                c = wd.states[other]['capital']
+                xy = G.line_px(view, [(wd.states[wd.focus]['capital']['lon'], wd.states[wd.focus]['capital']['lat']),
+                                      (c['lon'], c['lat'])], step=0.5, smooth=0)[0]
+                # bow the cord
+                p0, p1 = xy[0], xy[-1]
+                mid = (p0 + p1) / 2 + np.array([-(p1 - p0)[1], (p1 - p0)[0]]) * 0.18
+                t = np.linspace(0, 1, 40)[:, None]
+                curve = (1 - t) ** 2 * p0 + 2 * (1 - t) * t * mid + t ** 2 * p1
+                polyline(ax, curve, '#ffffff', 7, z=22)
+                polyline(ax, curve, '#3f7d4e', 3.6, z=22.1, dashes=(1.2, 1.6))
+                P.add(LineString(curve).buffer(4), 'cord:' + a['id'])
     # flashpoints
     fl = wd.W.get('flashpoints', [])
     fl_pts = []
@@ -1715,46 +2162,59 @@ def map_politics(wd, out):
 
     def txt(k):
         r_ = wd.states[k].get('relation')
-        return wd.name(k) + (f"\n{rel_word.get(r_, '')}" if r_ and r_ not in ('self', 'neutral') else '')
+        return map_name(wd, k) + (f"\n{rel_word.get(r_, '')}" if r_ and r_ not in ('self', 'neutral') else '')
 
     def sty(k):
         if k == wd.focus:
             return S_GREAT(px=40, min_px=28, color=cfg['focus_ink'])
         c_ = '#ffffff' if _lum(fills[k]) < 0.5 else INK
         return S_STATE(px=30, min_px=26, color=c_)
-    miss = label_selected(P, wd, pxg, view, [wd.focus] + rel_ids + big, txt, sty, land)
+    miss = label_selected(P, wd, pxg, view, rel_ids + big, txt, sty, land)
     others = [k for k in pxg if k not in rel_ids + big + [wd.focus] and k in member]
-    label_selected(P, wd, pxg, view, sorted(others, key=lambda k: -pxg[k].area), lambda k: wd.name(k),
+    label_selected(P, wd, pxg, view, sorted(others, key=lambda k: -pxg[k].area), lambda k: map_name(wd, k),
                    lambda k: S_STATE(px=27, min_px=26, color='#ffffff' if _lum(fills[k]) < 0.5 else INK2), land,
                    inside_only=True)
     ocean_labels(P, view, cfg['oceans'], land=land)
     # band: flashpoints | key | postures
     by, bh = 84, view.frame[1] - 104
-    fw = 1500
+    fw = 1380
     flash_list(ax, P, fl, (40, by, fw, bh))
-    key = Key('Key', width=760)
+    key = Key('Key', width=1060, cols=2)
     key.add('fill', wd.name(wd.focus), fc=cfg['focus_fill'], ec=cfg['focus_edge'], lw=2.4)
     for a in blocs:
         if a['id'] in pal:
             key.add('fill', a['name'].split(' (')[0] + f" ({len(a['members'])})", fc=pal[a['id']])
     key.add('fill', 'Associate, observer or dialogue partner', fc='#ffffff', ec='#8a8a8a', hatch='////')
-    key.add('fill', 'China (vermilion on every map)', fc=CHINA)
+    key.add('fill', china_key(wd), fc=CHINA)
     key.add('symbol', 'Relation to ' + wd.name(wd.focus) + ': ally, partner, rival',
             fn=lambda a_, x, y, z: [a_.add_patch(Rectangle((x - 40 + i * 28, y - 11), 22, 22, fc='none', ec=c_,
                                                         lw=4 * PT, zorder=z)) for i, c_ in
                                     enumerate([REL_COL['ally'], REL_COL['partner'], REL_COL['rival']])])
-    key.add('symbol', 'Treaty cord (bilateral, renewed by knot)',
+    key.add('symbol', cfg.get('cord_label', 'Treaty with ' + map_name(wd, wd.focus)),
             fn=lambda a_, x, y, z: polyline(a_, [(x - 40, y), (x + 40, y)], '#3f7d4e', 3.6, z=z, dashes=(1.2, 1.6)))
     key.add('symbol', 'Flashpoint (numbered) · military base',
             fn=lambda a_, x, y, z: (sym_flash(a_, x - 18, y, z=z, r=13, n=1), sym_base(a_, x + 28, y, z=z, r=7)))
     key.draw(ax, P, 40 + fw + 40, view.frame[1] - 20)
-    posture_list(ax, P, wd, (40 + fw + 40 + 760 + 40, by, W - (40 + fw + 40 + 760 + 40) - 40, bh))
-    footer(ax, P, [f"{view.proj.name}. Hatun Tinkuy, the world assembly, seats every state and is not shown.",
+    posture_list(ax, P, wd, (40 + fw + 40 + 1060 + 40, by, W - (40 + fw + 40 + 1060 + 40) - 40, bh))
+    big_tr = [a['name'].split(' (')[0] for a in wd.W['alliances'] if len(a['members']) >= 40]
+    footer(ax, P, [f"{view.proj.name}." + (f" Not shown: {', '.join(big_tr)} ({'seats every state' if any(len(a['members']) >= len(wd.states) - 5 for a in wd.W['alliances']) else 'a continental body'})." if big_tr else ''),
                    f"Data: Four Suns world gazetteer (canon/{wd.f}/world_states.json): alliances, flashpoints, military."],
            x=40, y=12, ha='left')
+    P.land_px = land
+    idx = index_marks(ax, P, wd, pxg, miss, 1, z=75, alpha=True)
+    index_panel(ax, P, wd, idx)
     print('politics: unplaced', miss)
     qc_report(P, 'politics')
     save(fig, out)
+
+
+def _fit(t, st, w):
+    lab = st.label(t)
+    if lab.w <= w:
+        return t
+    while len(t) > 8 and st.label(t + '…').w > w:
+        t = t[:-1]
+    return t.rstrip(' ,;:(') + '…'
 
 
 def flash_list(ax, P, fl, frame):
@@ -1764,10 +2224,10 @@ def flash_list(ax, P, fl, frame):
     P.add_rect(x0 - 6, y0 - 6, x0 + w + 6, y0 + h + 6, 'key')
     text(ax, x0 + 28, y0 + h - 28, 'Flashpoints', S_KEYH, ha='left', va='top', z=86)
     n = len(fl)
-    cols = 2
-    per = math.ceil(n / cols)
-    top = y0 + h - 80
-    rh = (top - y0 - 10) / per
+    top = y0 + h - 84
+    rh = 78
+    per = max(1, int((top - y0 - 10) // rh))
+    cols = math.ceil(n / per)
     cw = (w - 56) / cols
     for i, f in enumerate(fl, 1):
         c, r = divmod(i - 1, per)
@@ -1775,13 +2235,10 @@ def flash_list(ax, P, fl, frame):
         cy = top - r * rh
         sym_flash(ax, cx + 16, cy - 16, z=86, r=16, n=i)
         nm = f['name'].split(':')[0]
-        text(ax, cx + 42, cy - 2, nm, S_KEY(px=24, weight=700), ha='left', va='top', z=86)
-        note = f['note'].split(';')[0]
-        lines_ = _wrap(note, S_KEYS(px=21), cw - 60)
-        for j, ln in enumerate(lines_[:2]):
-            if j == 1 and len(lines_) > 2:
-                ln = ln.rstrip('.,') + '…'
-            text(ax, cx + 42, cy - 32 - j * 26, ln, S_KEYS(px=21), ha='left', va='top', z=86)
+        text(ax, cx + 42, cy - 2, _fit(nm, S_KEY(px=29, weight=700), cw - 56), S_KEY(px=29, weight=700), ha='left',
+             va='top', z=86)
+        note = f.get('note', '').split(';')[0]
+        text(ax, cx + 42, cy - 38, _fit(note, S_KEYS(px=28), cw - 56), S_KEYS(px=28), ha='left', va='top', z=86)
 
 
 def posture_list(ax, P, wd, frame):
@@ -1808,7 +2265,7 @@ def posture_list(ax, P, wd, frame):
 
 # ================================================================== MAP 5: the capital
 USE_COL = {'housing': '#eebd8f', 'mixed': '#e59a6b', 'civic': '#a58bc4', 'industry': '#a7aeb6', 'sacred': '#d9b13f',
-           'park': '#a6cd92', 'farm': '#d3e2a4', 'port': '#8fb6d4'}
+           'park': '#a6cd92', 'farm': '#d3e2a4', 'port': '#a3bdb3'}
 USE_LABEL = {'housing': 'Housing', 'mixed': 'Mixed: housing, work, markets', 'civic': 'Civic and state',
              'industry': 'Freight, stores, industry', 'sacred': 'Sacred', 'park': 'Park', 'farm': 'Farmland',
              'port': 'Port'}
@@ -1833,24 +2290,34 @@ def city_view(wd, frame=(0, 0, W, H), pad_km=1.6, ll=None, scale=None):
 
 
 def terrain(ax, view, z, step=2, clip=None, zorder=0.5, contours=True, special=None, tint=True, frame=None,
-            label_contours=True, P=None, alpha=1.0, valid_min=1500.0, shade=1.0):
+            label_contours=True, P=None, alpha=1.0, valid_min=-50.0, shade=1.0):
     el, ok, ext = G.dem_grid(view, min(z, 15), step=step, frame=frame)
     el = _fill_voids(el, valid_min)
     if tint:
-        stops = [(2800, (0.925, 0.914, 0.875)), (3300, (0.918, 0.902, 0.851)), (3750, (0.886, 0.863, 0.800)),
-                 (4300, (0.835, 0.808, 0.741)), (5000, (0.792, 0.765, 0.706)), (5600, (0.95, 0.95, 0.95))]
+        lo, hi = float(np.percentile(el, 3)), float(np.percentile(el, 99.5))
+        hi = max(hi, lo + 60)
+        cols = [(0.925, 0.914, 0.875), (0.918, 0.902, 0.851), (0.886, 0.863, 0.800), (0.835, 0.808, 0.741),
+                (0.792, 0.765, 0.706)]
+        stops = [(lo + (hi - lo) * f, c) for f, c in zip((0, 0.2, 0.45, 0.7, 1.0), cols)]
+        if hi > 5200:
+            stops.append((max(hi, 5600), (0.95, 0.95, 0.95)))
         e = np.clip(el, stops[0][0], stops[-1][0])
         rgb = np.zeros(el.shape + (3,), np.float32)
         for (e0, c0), (e1, c1) in zip(stops[:-1], stops[1:]):
             m = (e >= e0) & (e <= e1)
             t = ((e - e0) / (e1 - e0))[m][:, None]
             rgb[m] = np.array(c0) * (1 - t) + np.array(c1) * t
+        if lo < 50:      # coastal city: the sea is water, not low land
+            sea = el <= 0.5
+            rgb[sea] = np.array([int(OCEAN[i:i + 2], 16) / 255 for i in (1, 3, 5)])
         im = ax.imshow(np.dstack([rgb, np.full(el.shape, alpha, np.float32)]), extent=ext, origin='lower',
                        zorder=zorder, interpolation='bilinear')
         if clip is not None:
             im.set_clip_path(clip)
     km = view.km_per_px()
-    hs = G.hillshade(_smooth(el, 2), km * 1000 * step, exag=1.0)
+    rng = float(np.percentile(el, 99) - np.percentile(el, 1))
+    exg = 1.0 if rng > 600 else 2.5 if rng > 150 else 6.0
+    hs = G.hillshade(_smooth(el, 2), km * 1000 * step, exag=exg)
     flat = math.sin(math.radians(45))
     dark = np.clip((flat - hs) / flat, 0, 1) ** 0.9
     light = np.clip((hs - flat) / (1 - flat), 0, 1)
@@ -1997,8 +2464,22 @@ def map_city(wd, out):
     view = city_view(wd)
     full = Rectangle((0, 0), W, H, fc='none', ec='none'); ax.add_patch(full)
     el, ext = terrain(ax, view, 14, step=2, contours=False)
-    sm, xs, ys, cidx = draw_contours(ax, el, ext, interval=100, index=500, zorder=0.7,
-                                     special=(cfg.get('city_terrace_m', 3750), '#9c3b2c', 2.6))
+    rng = float(np.percentile(el, 99) - np.percentile(el, 1))
+    ci = 5 if rng < 80 else 10 if rng < 200 else 25 if rng < 500 else 50 if rng < 1200 else 100
+    cidx_every = ci * 5
+    terr = cfg.get('city_terrace_m')
+    sm, xs, ys, cidx = draw_contours(ax, el, ext, interval=ci, index=cidx_every, zorder=0.7,
+                                     special=(terr, '#9c3b2c', 2.6) if terr else None)
+    # open land, structures, greenways (when the plan has them)
+    OPEN_COL = {'farm': '#dfe6b8', 'park': '#bfd9a6', 'forest': '#a9c99a', 'chinampa': '#cfe3a8', 'hills': '#e3dccb'}
+    for o in C.get('open_land', []):
+        u_ = (o.get('use') or '').lower()
+        col = next((v for k, v in OPEN_COL.items() if k in u_), '#dde3c8')
+        fill(ax, view.geom(Polygon(o['ring']), simplify_px=0.3), col, ec='#ffffff', lw=1.2, z=1.6, alpha=0.75)
+    for g_ in C.get('greenways', []):
+        gl = view.geom(LineString(g_['path']), clip=False)
+        wpx = max(6.0, (g_.get('width_m') or 150) / 1000 / view.km_per_px())
+        fill(ax, gl.buffer(wpx / 2), '#a6cd92', ec='none', z=2.15, alpha=0.9)
     # districts
     dist_px = []
     for d in C['districts']:
@@ -2012,6 +2493,14 @@ def map_city(wd, out):
     for w_ in C.get('water', []):
         g = view.geom(Polygon(w_['ring']), simplify_px=0.2)
         fill(ax, g, WATER, ec=WATER_EDGE, lw=1.4, z=2.6)
+    struct_px = []
+    for st_ in C.get('structures', []):
+        gl = view.geom(LineString(st_['path']), clip=False)
+        for l_ in getattr(gl, 'geoms', [gl]):
+            xy_ = np.asarray(l_.coords)
+            polyline(ax, xy_, '#ffffff', 7.0, z=2.7)
+            polyline(ax, xy_, '#5b544b', 3.6, z=2.72)
+            struct_px.append((st_, xy_))
     # sacred zone
     sz = C['sacred_zone']
     sg = view.geom(Polygon(sz['ring']), simplify_px=0.2)
@@ -2020,23 +2509,31 @@ def map_city(wd, out):
     # panels first (obstacles)
     title_block(ax, P, 56, H - 50, f"{cfg['universe']} · the capital", f"{C['city']} in {C.get('year', 2035)}",
                 cfg.get('city_dek'), width=1100, panel=True)
-    core_ll = cfg['city_core']['ll']
+    core_ll = cfg['city_core'].get('ll') or auto_core_ll(C, cfg['city_core'].get('size', (1000, 860)))
     core_w, core_h = cfg['city_core'].get('size', (1000, 860))
     occ = built.buffer(20)
-    cands = [(W - core_w - 40, H - core_h - 100), (40, 40), (W - core_w - 40, 40), (40, H - core_h - 330),
-             (1300, 40), (2000, H - core_h - 100)]
+    cands = [(W - core_w - 40, H - core_h - 100), (40, 100), (W - core_w - 40, 100), (40, H - core_h - 330),
+             (1300, 100), (2000, H - core_h - 100)]
     cx0, cy0 = pick_corner(occ, core_w, core_h + 60, cands)
     core_frame = (cx0, cy0, core_w, core_h)
     P.add_rect(cx0 - 12, cy0 - 12, cx0 + core_w + 12, cy0 + core_h + 66, 'inset')
     key = Key('Key', width=740)
     for u in sorted({d['use'] for d in C['districts']}):
         key.add('fill', USE_LABEL.get(u, u.title()), fc=USE_COL.get(u, '#ddd'), ec='#ffffff')
-    key.add('fill', 'Sacred zone (' + sz['name'] + ')', fc='#d9b13f', ec='#5a4410', hatch='xxx')
+    key.add('fill', 'Sacred zone (' + sz['name'].split(' (')[0] + ')', fc='#d9b13f', ec='#5a4410', hatch='xxx')
     key.add('fill', 'Water channel and lake', fc=WATER, ec=WATER_EDGE)
-    key.add('line', 'Contour, 100 m (index every 500 m)', color='#8c7a5f', lw=1.6)
-    key.add('line', f"{cfg.get('city_terrace_m', 3750):,} m terrace line: nothing built above", color='#9c3b2c',
-            lw=2.6, dashes=(4, 3))
-    key.add('symbol', 'Landmark · huaca or protected site · peak',
+    if C.get('open_land'):
+        key.add('fills', 'Open land: farms, parks, forest', fcs=['#dfe6b8', '#cfe3a8', '#bfd9a6', '#a9c99a'])
+    if C.get('greenways'):
+        key.add('fill', 'Greenway', fc='#a6cd92', ec='#ffffff')
+    if C.get('structures'):
+        key.add('symbol', 'Dike, causeway or aqueduct',
+                fn=lambda a_, x, y, z: (polyline(a_, [(x - 40, y), (x + 40, y)], '#ffffff', 7, z=z),
+                                        polyline(a_, [(x - 40, y), (x + 40, y)], '#5b544b', 3.6, z=z)))
+    key.add('line', f'Contour, {ci} m (index every {cidx_every} m)', color='#8c7a5f', lw=1.6)
+    if terr:
+        key.add('line', f"{terr:,} m terrace line: nothing built above", color='#9c3b2c', lw=2.6, dashes=(4, 3))
+    key.add('symbol', cfg.get('landmark_key', 'Landmark · protected or heritage site · peak'),
             fn=lambda a_, x, y, z: (a_.add_patch(Circle((x - 30, y), 7, fc='#2a2825', ec='#ffffff', zorder=z)),
                                     a_.add_patch(RegularPolygon((x + 4, y), 4, radius=9, orientation=math.pi / 4,
                                                                 fc='#5d7f4a', ec='#ffffff', zorder=z)),
@@ -2044,18 +2541,18 @@ def map_city(wd, out):
                                                                 ec='#ffffff', zorder=z))))
     key.note('District labels: typical roof height and population (thousands).')
     kh = key.height()
-    kx, ky = pick_corner(occ, key.width, kh + 140, [(40, 40), (40, H - kh - 470), (W - key.width - 40, 40),
-                                              (1300, 40)], avoid=[box(cx0, cy0, cx0 + core_w, cy0 + core_h + 60)])
+    kx, ky = pick_corner(occ, key.width, kh + 140, [(40, 100), (40, H - kh - 470), (W - key.width - 40, 100),
+                                              (1300, 100)], avoid=[box(cx0, cy0, cx0 + core_w, cy0 + core_h + 60)])
     key.draw(ax, P, kx, ky + kh)
     # heights chart
-    hw, hh_ = 1000, 600
-    hx, hy = pick_corner(occ, hw, hh_, [(W - hw - 40, 40), (40, 40), (1300, 40), (2300, 40), (W - hw - 40, H - hh_ - 100)],
+    hw, hh_ = 1000, 150 + 40 * len(C['districts'])
+    hx, hy = pick_corner(occ, hw, hh_, [(W - hw - 40, 100), (40, 100), (1300, 100), (2300, 100), (W - hw - 40, H - hh_ - 100)],
                          avoid=[box(cx0, cy0, cx0 + core_w, cy0 + core_h + 60), box(kx, ky, kx + key.width, ky + kh + 140)])
     heights_chart(ax, P, C, (hx, hy, hw, hh_))
     scale_panel(ax, P, view, kx, ky + kh + 16, key.width)
-    footer(ax, P, [f"{view.proj.name}. Terrain: AWS Terrain Tiles (SRTM 30 m), contours every 100 m.",
-                   f"Plan: Four Suns city plan (canon/{wd.f}/city_plan.json). Ring edges are +/- 200 m."],
-           halo='#ffffff')
+    footer(ax, P, [f"{view.proj.name}. Terrain: AWS Terrain Tiles (SRTM 30 m), contours every {ci} m.",
+                   f"Plan: Four Suns city plan (canon/{wd.f}/city_plan.json)."],
+           halo='#ffffff', y=14)
     # labels: water, sacred zone, landmarks (not in the core), districts, contours
     in_core = box(*core_ll)
     lms = [l for l in C['landmarks'] if not l.get('outside_plan') or
@@ -2099,7 +2596,10 @@ def map_city(wd, out):
         g = view.geom(Polygon(w_['ring']), simplify_px=0.2)
         stw = Style(family=SERIF, style='italic', px=26, color='#2f5f80', halo='#ffffff', halo_w=4)
         if g.area > 2000 and g.minimum_rotated_rectangle.area < 3 * g.area:
-            P.point(*g.centroid.coords[0], w_['name'], stw, 'w:' + w_['name'], r=g.length / 8, dists=[0, 12, 24])
+            if P.area(g, w_['name'].split(' (')[0], stw(px=34, min_px=28, halo_w=0), 'w:' + w_['name'], max_lines=2,
+                      need=0.97) is None:
+                P.point(*g.centroid.coords[0], w_['name'].split(' (')[0], stw, 'w:' + w_['name'], r=8,
+                        dists=[0, 12, 24])
         else:
             spine = _spine(g)
             if spine is not None:
@@ -2123,6 +2623,24 @@ def map_city(wd, out):
     draw_core_inset(ax, P, wd, core_frame, core_ll)
     qc_report(P, 'city')
     save(fig, out)
+
+
+def auto_core_ll(C, size):
+    """the core inset: landmarks and the sacred zone within 3 km of the centre, padded to the inset's aspect."""
+    c = C['centre']
+    kx = 111.32 * math.cos(math.radians(c['lat'])); ky = 110.57
+    pts = [(l['lon'], l['lat']) for l in C['landmarks']
+           if math.hypot((l['lon'] - c['lon']) * kx, (l['lat'] - c['lat']) * ky) < 3.0]
+    pts += [tuple(p) for p in C['sacred_zone']['ring']]
+    xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
+    w_km = max(3.2, (max(xs) - min(xs)) * kx * 1.35); h_km = max(2.6, (max(ys) - min(ys)) * ky * 1.35)
+    asp = size[0] / size[1]
+    if w_km / h_km < asp:
+        w_km = h_km * asp
+    else:
+        h_km = w_km / asp
+    cx, cy = (max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2
+    return (cx - w_km / 2 / kx, cy - h_km / 2 / ky, cx + w_km / 2 / kx, cy + h_km / 2 / ky)
 
 
 def _spine(g):
@@ -2192,7 +2710,7 @@ def heights_chart(ax, P, C, frame):
                                 lw=1.5 * PT, zorder=85, alpha=0.95))
     P.add_rect(x0 - 6, y0 - 6, x0 + w + 6, y0 + h + 6, 'key')
     text(ax, x0 + 28, y0 + h - 28, 'District roof heights', S_KEYH, ha='left', va='top', z=86)
-    cap = C.get('canon_checks', {}).get('max_height_m')
+    cap = (C.get('canon_checks') or {}).get('max_height_m') or (C.get('caps') or {}).get('tower_crest_m_max')
     text(ax, x0 + 28, y0 + h - 68, f"Typical roof height, metres{f' (cap {cap} m)' if cap else ''}; bar colour = main use",
          S_KEYS(px=23), ha='left', va='top', z=86)
     ds = sorted(C['districts'], key=lambda d: -d['height_m'])
@@ -2339,33 +2857,43 @@ def map_transit(wd, out):
     built = unary_union([view.geom(Polygon(d['ring'])) for d in C['districts']]).buffer(30)
     sx, sy = pick_corner(built, sch_w, sch_h + 60, [(W - sch_w - 40, H - sch_h - 100), (40, 40), (W - sch_w - 40, 40)])
     P.add_rect(sx - 12, sy - 12, sx + sch_w + 12, sy + sch_h + 66, 'inset')
+    rail = [l for l in lines_ if l['mode'] in ('rail', 'maglev') and not l.get('freight')]
+    use_schematic = network_is_tree(rail) if cfg.get('transit_inset', 'auto') == 'auto' else cfg['transit_inset'] == 'schematic'
+    core_ll = None if use_schematic else transit_core_ll(C, sta, (sch_w, sch_h))
     key = Key('Key', width=740)
-    key.add('symbol', 'Rail: valley spine and the four suyu trunk lines',
-            fn=lambda a_, x, y, z: [polyline(a_, [(x - 40, y - 8 + i * 8), (x + 40, y - 8 + i * 8)], c_, 5, z=z)
-                                    for i, c_ in enumerate(['#7a2638', '#1f3a6b', '#a3322a'])])
-    key.add('symbol', 'Wireless tram (principal routes)',
-            fn=lambda a_, x, y, z: polyline(a_, [(x - 40, y), (x + 40, y)], '#b5523b', 5, z=z))
-    key.add('symbol', 'Gondola (cable car)',
-            fn=lambda a_, x, y, z: polyline(a_, [(x - 40, y), (x + 40, y)], '#6f86b5', 3.6, z=z, dashes=(3, 1.6)))
-    key.add('symbol', 'Freight ropeway',
-            fn=lambda a_, x, y, z: polyline(a_, [(x - 40, y), (x + 40, y)], '#7a2638', 2.4, z=z, dashes=(1, 1.4)))
-    key.add('symbol', 'Interchange · rail station · tram or cable stop',
+    MODE_TXT = {'rail': 'Rail and metro line', 'maglev': 'Maglev', 'tram': 'Tram', 'ferry': 'Water route or ferry',
+                'cable': 'Cable car', 'bus': 'Bus line'}
+    modes_seen = []
+    for l in lines_:
+        m = 'freight' if l.get('freight') else l['mode']
+        if m not in modes_seen:
+            modes_seen.append(m)
+    for m in modes_seen:
+        cols = [l.get('colour', '#555') for l in lines_ if (('freight' if l.get('freight') else l['mode']) == m)][:3]
+        txt = 'Freight ropeway' if m == 'freight' else MODE_TXT.get(m, m.title())
+        key.add('symbol', txt, fn=lambda a_, x, y, z, cols=cols, m=m: [line_symbol(a_, [(x - 40, y - 8 + i * 8), (x + 40, y - 8 + i * 8)], c_, m, z)
+                                                                     for i, c_ in enumerate(cols)])
+    key.add('symbol', 'Interchange · station · stop',
             fn=lambda a_, x, y, z: (a_.add_patch(Circle((x - 30, y), 13, fc='#ffffff', ec='#2a2825', lw=3.2 * PT, zorder=z)),
                                     a_.add_patch(Circle((x + 6, y), 8.5, fc='#ffffff', ec='#7a2638', lw=3.2 * PT, zorder=z)),
                                     a_.add_patch(Circle((x + 34, y), 5, fc='#ffffff', ec='#b5523b', lw=2.4 * PT, zorder=z))))
     key.add('fill', 'Built-up district · sacred zone', fc='#f3efe7', ec='#d9d2c4')
-    key.note(C['transit'].get('note', '')[:240].rsplit(';', 1)[0] + '.' if C['transit'].get('note') else '')
+    note = first_sentences(C['transit'].get('note', ''), 230)
+    if note:
+        key.note(note)
     kh = key.height()
-    kx, ky = pick_corner(built, key.width, kh + 140, [(40, 40), (W - key.width - 40, 40), (1300, 40)],
+    kx, ky = pick_corner(built, key.width, kh + 140, [(40, 100), (W - key.width - 40, 100), (1300, 100)],
                          avoid=[box(sx, sy, sx + sch_w, sy + sch_h + 60)])
     key.draw(ax, P, kx, ky + kh)
     scale_panel(ax, P, view, kx, ky + kh + 16, key.width)
-    tw, th = 1180, 640
-    tx, ty = pick_corner(built, tw, th, [(kx + key.width + 40, 40), (W - tw - 40, 40), (1300, 40)],
+    tw = 1180
+    th = 110 + 44 * math.ceil(len(lines_) / 2)
+    tx, ty = pick_corner(built, tw, th, [(kx + key.width + 40, 100), (W - tw - 40, 100), (1300, 100)],
                          avoid=[box(sx, sy, sx + sch_w, sy + sch_h + 60), box(kx, ky, kx + key.width, ky + kh + 140)])
     lines_table_city(ax, P, C, lines_, (tx, ty, tw, th), view)
-    footer(ax, P, [f"{view.proj.name}. Lines are drawn station to station on the real valley; offsets separate lines "
-                   f"sharing a corridor.", f"Network: Four Suns city plan (canon/{wd.f}/city_plan.json)."], halo='#ffffff')
+    footer(ax, P, [f"{view.proj.name}. Lines are drawn station to station on the real site; offsets separate lines "
+                   f"sharing a corridor.", f"Network: Four Suns city plan (canon/{wd.f}/city_plan.json)."], halo='#ffffff',
+           y=14)
     # draw lines (cable first, rail last on top)
     drawn = []
     for l in sorted(lines_, key=lambda l: -MODE_ORDER.get(l['mode'], 9)):
@@ -2391,11 +2919,15 @@ def map_transit(wd, out):
         if l.get('freight'):
             polyline(ax, pxy, '#ffffff', 5, z=3.0)
             polyline(ax, pxy, col, 2.6, z=3.05, dashes=(1, 1.4))
+        elif mode == 'ferry':
+            polyline(ax, pxy, '#ffffff', w_ + 3, z=3.0)
+            polyline(ax, pxy, col, w_, z=3.05, dashes=(5, 2.5))
         elif mode == 'cable':
             polyline(ax, pxy, '#ffffff', w_ + 3, z=3.0)
             polyline(ax, pxy, col, w_, z=3.05, dashes=(3, 1.6))
         else:
-            polyline(ax, pxy, '#ffffff', w_ + 5, z=3.2 + (0.2 if mode == 'rail' else 0))
+            casing = '#ffffff' if _lum(col) < 0.75 else '#8a857c'
+            polyline(ax, pxy, casing, w_ + (5 if casing == '#ffffff' else 3), z=3.2 + (0.2 if mode == 'rail' else 0))
             polyline(ax, pxy, col, w_, z=3.25 + (0.2 if mode == 'rail' else 0))
         P.add(ls.buffer(w_ / 2 + 2), 'line:' + l['id'])
         drawn.append((l, pxy, ls))
@@ -2422,15 +2954,21 @@ def map_transit(wd, out):
         e = sta[k]
         return (-(len(set(e['lines'])) >= 2), 0 if 'rail' in e['modes'] else 1 if 'tram' in e['modes'] else 2, k)
     miss = []
+    core_box = box(*core_ll) if core_ll else None
+    if core_ll:
+        cp = view.geom(ll_box_ring(*core_ll), clip=False)
+        lines(ax, cp.boundary, '#2a2825', 2.0, z=30, dashes=(4, 3))
     for k in sorted(sta, key=prio):
         e = sta[k]
         x, y = st_px[k]
+        if core_box is not None and core_box.contains(Point(e['lon'], e['lat'])):
+            continue
         big = len(set(e['lines'])) >= 2
         st = Style(weight=700 if big else 600 if 'rail' in e['modes'] else 500, px=27 if big else 26 if 'rail' in e['modes'] else 25,
                    color='#2a2825' if ('rail' in e['modes'] or big) else '#4a4540', halo='#ffffff', halo_w=4.5)
         soft = tuple('line:' + l_['id'] for l_ in lines_ if l_['mode'] in ('tram', 'cable'))
         r_ = P.point(x, y, k, st, 'stl:' + k, r=14 if big else 10, ignore=('st:' + k,) + soft, max_lines=2,
-                     dists=[0, 6, 14, 26, 40, 60, 85, 120] if big else [0, 6, 14, 26, 40],
+                     dists=[0, 6, 14, 26, 40, 60, 85, 120] if big else [0, 6, 14, 26, 40, 60, 85],
                      leader_ignore=['st:' + k] + [t_ for g_, t_ in P.obs if t_.startswith('line:')])
         if r_ is None:
             miss.append(k)
@@ -2442,10 +2980,134 @@ def map_transit(wd, out):
         col = l.get('colour', '#333')
         st = Style(weight=700, px=24, color=_darker(col, 0.8), halo='#ffffff', halo_w=4, style='italic')
         P.along(pxy, nm, st, 'ln:' + l['id'], offset=MODE_W.get(l['mode'], 4) + 16, max_turn=25)
-    draw_schematic(ax, P, wd, lines_, (sx, sy, sch_w, sch_h))
+    if use_schematic:
+        draw_schematic(ax, P, wd, lines_, (sx, sy, sch_w, sch_h))
+    else:
+        draw_transit_core(ax, P, wd, lines_, slot, sta, (sx, sy, sch_w, sch_h), core_ll)
     print('transit: unlabelled stations', miss)
     qc_report(P, 'transit')
     save(fig, out)
+
+
+def line_symbol(ax, xy, col, mode, z):
+    if mode == 'freight':
+        polyline(ax, xy, col, 2.4, z=z, dashes=(1, 1.4))
+    elif mode == 'cable':
+        polyline(ax, xy, col, 3.6, z=z, dashes=(3, 1.6))
+    elif mode == 'ferry':
+        polyline(ax, xy, col, 4.0, z=z, dashes=(5, 2.5))
+    else:
+        polyline(ax, xy, col, min(6, MODE_W.get(mode, 4)), z=z)
+
+
+def first_sentences(t, n):
+    if not t:
+        return ''
+    out = ''
+    for sent in t.replace('; ', '. ').split('. '):
+        cand = (out + ' ' + sent.strip()).strip()
+        if len(cand) > n:
+            break
+        out = cand if cand.endswith('.') else cand + '.'
+    return out or (t[:n].rsplit(' ', 1)[0] + '…')
+
+
+def network_is_tree(rail):
+    """True when the rail lines form a spine with branches (each other line meets the spine and no other line
+    off the spine): then a generated schematic reads well."""
+    if len(rail) < 2 or len(rail) > 7:
+        return False
+    spine = max(rail, key=lambda l: len(l['stations']))
+    sn = {s_['name'] for s_ in spine['stations']}
+    others = [l for l in rail if l is not spine]
+    for l in others:
+        if not ({s_['name'] for s_ in l['stations']} & sn):
+            return False
+    for i, a in enumerate(others):
+        na = {s_['name'] for s_ in a['stations']} - sn
+        for b in others[i + 1:]:
+            if na & ({s_['name'] for s_ in b['stations']} - sn):
+                return False
+    return True
+
+
+def transit_core_ll(C, sta, size):
+    c = C['centre']
+    kx = 111.32 * math.cos(math.radians(c['lat'])); ky = 110.57
+    d = sorted(((math.hypot((e['lon'] - c['lon']) * kx, (e['lat'] - c['lat']) * ky), e) for e in sta.values()), key=lambda t: t[0])
+    pick = [e for r, e in d[:max(12, len(d) // 3)] if r < 6.0]
+    xs = [e['lon'] for e in pick] + [c['lon']]; ys = [e['lat'] for e in pick] + [c['lat']]
+    w_km = max(2.0, (max(xs) - min(xs)) * kx * 1.25); h_km = max(1.8, (max(ys) - min(ys)) * ky * 1.25)
+    asp = size[0] / size[1]
+    if w_km / h_km < asp:
+        w_km = h_km * asp
+    else:
+        h_km = w_km / asp
+    cx, cy = (max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2
+    return (cx - w_km / 2 / kx, cy - h_km / 2 / ky, cx + w_km / 2 / kx, cy + h_km / 2 / ky)
+
+
+def draw_transit_core(ax, P, wd, lines_, slot, sta, frame, ll):
+    """zoomed real-geography inset of the dense centre, where every station is named"""
+    C = wd.C
+    z = 89
+    fx, fy, fw, fh = frame
+    inset_frame_only(ax, frame, wd.cfg.get('transit_core_title', 'The centre, every station'), z=z - 1)
+    iv = city_view(wd, frame=frame, pad_km=0.0, ll=ll)
+    cl = clip_rect(ax, frame)
+    ax.add_patch(Rectangle((fx, fy), fw, fh, fc='#fbfaf6', ec='none', zorder=z - 0.5))
+    for d in C['districts']:
+        fill(ax, iv.geom(Polygon(d['ring']), simplify_px=0.3), '#f3efe7', ec='#d9d2c4', lw=2.0, z=z, clip=cl)
+    for w_ in C.get('water', []):
+        fill(ax, iv.geom(Polygon(w_['ring']), simplify_px=0.2), WATER, ec=WATER_EDGE, lw=1.0, z=z + 0.1, clip=cl)
+    fill(ax, iv.geom(Polygon(C['sacred_zone']['ring']), simplify_px=0.2), '#e7cf7d', ec='#8a6a17', lw=1.6,
+         z=z + 0.15, clip=cl)
+    fb = box(fx, fy, fx + fw, fy + fh)
+    P2 = Placer(ax, frame=fb.buffer(-8), zoff=40)
+    for l in sorted(lines_, key=lambda l: -MODE_ORDER.get(l['mode'], 9)):
+        mode = l['mode']
+        w_ = MODE_W.get(mode, 4.0) * 1.2
+        ll_ = line_geom_ll(l)
+        X, Y = iv.proj.fwd(np.array([p[0] for p in ll_]), np.array([p[1] for p in ll_]))
+        x, y = iv.px(X, Y)
+        ls = LineString(np.column_stack([x, y]))
+        off = slot[l['id']] * (w_ + 3.5)
+        if off:
+            try:
+                o = ls.offset_curve(off, join_style='round')
+                if o.geom_type == 'LineString' and not o.is_empty:
+                    ls = o
+            except Exception:
+                pass
+        pxy = np.asarray(ls.coords)
+        m = 'freight' if l.get('freight') else mode
+        polyline(ax, pxy, '#ffffff', w_ + 4, z=z + 0.3, clip=cl)
+        line_symbol(ax, pxy, l.get('colour', '#555'), m, z + 0.35)
+        ax.lines[-1].set_clip_path(cl)
+        ax.lines[-1].set_linewidth(w_ * PT)
+        P2.add(ls.buffer(w_ / 2 + 1), 'line:' + l['id'])
+    pts = []
+    for k, e in sta.items():
+        x, y = iv.xy(e['lon'], e['lat'])
+        if not fb.buffer(-12).contains(Point(x, y)):
+            continue
+        big = len(set(e['lines'])) >= 2
+        r = 14 if big else 9
+        ax.add_patch(Circle((x, y), r, fc='#ffffff', ec='#2a2825', lw=3.2 * PT, zorder=z + 40))
+        P2.add(Point(x, y).buffer(r + 3), 'st:' + k)
+        pts.append((k, e, x, y, big))
+    soft = tuple('line:' + l['id'] for l in lines_)
+    miss = []
+    for k, e, x, y, big in sorted(pts, key=lambda t: (not t[4], t[0])):
+        st = Style(weight=700 if big else 500, px=29 if big else 28, color=INK, halo='#ffffff', halo_w=4.5)
+        r_ = P2.point(x, y, k, st, 'stl:' + k, r=15 if big else 10, ignore=('st:' + k,) + soft, max_lines=2,
+                      dists=[0, 6, 14, 26, 40, 60, 85, 110], leader_ignore=['st:' + k] + list(soft))
+        if r_ is None:
+            miss.append(k)
+    sbx = scale_bar(ax, fx + 24, fy + 24, iv.km_per_px(), max_px=240, label_units='km')
+    if miss:
+        print('transit core: unlabelled', miss)
+    P.log.extend([dict(r, tag='inset:' + r['tag']) for r in P2.log])
 
 
 def lines_table_city(ax, P, C, lines_, frame, view):

@@ -51,7 +51,7 @@ SEA = mix(TURQ, INDIGO, 0.35)
 def build():
     c = Canvas(CREAM, 'arial')
     title_band(c, 'chen', 'THE LENS AND THE CLOCK',
-               "The aquifer under Ichkaansiho', year 11 Eb' (2035): the arithmetic the drought story runs on")
+               "The aquifer under Ichkaansiho', year 11 Eb' (2035): the arithmetic the drought turns on")
     section(c, 40, 214, 2290, 1826)
     clock(c, 2350, 214, 1450, 1826)
     footer(c, 'Figures: Aquifer Commission ledger as in canon/maya/factbook.md and story-engine.md (INVENTED values on '
@@ -387,7 +387,7 @@ def clock(c, x, y, w, h):
     # the three roads (story-engine.md, section 3)
     ry = ay + 5 * 66 + 34
     c.line([(x + 28, ry - 18), (x + w - 28, ry - 18)], GRID, 2, curve=False)
-    c.text(x + 40, ry, 'Three ways the story can resolve', BODY, True, GREY)
+    c.text(x + 40, ry, 'Three ways the crisis can resolve', BODY, True, GREY)
     roads = [(INDIGO, 'Compel', 'the Commission cuts every draw by its reading'),
              (JADE, 'Cohere', 'the highlands, which have the rain, join as equals'),
              (RED, 'Fracture', 'the League splits along the lens and the mountain')]

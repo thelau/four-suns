@@ -14,5 +14,6 @@ groups:
 longform:
   - "factbook"
 to_make: []
+edited: true
 ---
-Onondaga sits on small Onondaga Lake, 7.6 km long, as dozens of parallel east-west rows of three to five storeys under continuous barrel roofs. It reads as large through extent and density, never height.
+Onondaga sits on the small Onondaga Lake, 7.6 km long, as dozens of parallel east-west rows of three to five storeys under continuous barrel roofs. Its size shows in extent and density, never in height.

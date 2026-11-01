@@ -3,10 +3,12 @@
 import PFMeta from "../../components/PFMeta.astro";
 import Base from "../../layouts/Base.astro";
 import Picture from "../../components/Picture.astro";
+import WorldRail from "../../components/WorldRail.astro";
 import {
   worlds, world, sections, worldChapters, sectionFigures, figure, hasFigure, longform, neighbours, yearLabel,
 } from "../../lib/content";
 import { worldUrl, sectionUrl, figureUrl, atlasUrl, apiWorld, ogImage, longformAnchor, abs } from "../../lib/urls";
+import { TAG_KINDS } from "../../lib/markdown";
 import { oneLine, mdInline } from "../../lib/markdown";
 
 export function getStaticPaths() {
@@ -26,6 +28,9 @@ const lfs = w.longform.map((lid) => ({ lf: longform(wid, lid), sid: lfHome.get(l
 const nSections = sections(wid).length;
 const nFigs = sections(wid).reduce((n, s) => n + sectionFigures(s).length, 0);
 const og = hero ? { ...ogImage(hero), alt: hero.alt } : undefined;
+// "What is real, what is invented": the world's canon notes (short), linking to the grades section and About
+const real = [["A", "attested", w.canon_notes.attested], ["I", "invented", w.canon_notes.invented]].filter(([, , t]) => t) as [string, string, string][];
+const kind = (c: string) => TAG_KINDS.find((k) => k.code === c)!;
 ---
 <Base title={`${w.name}: ${w.universe}`} description={oneLine(w.lead, 200)} world={wid} ogImage={og} ogType="article"
   jsonld={{ "@context": "https://schema.org", "@type": "Article", headline: `${w.name} (${w.universe})`, description: oneLine(w.lead, 300), url: abs(worldUrl(wid)), isPartOf: abs("/") }}>
@@ -37,6 +42,7 @@ const og = hero ? { ...ogImage(hero), alt: hero.alt } : undefined;
       <p class="uni">{w.universe}</p>
       <div class={`band p-${w.pattern}`} aria-hidden="true"></div>
     </header>
+    <WorldRail wid={wid} currentTitle="Contents" menuOnly />
 
     <div class="wgrid">
       <div>
@@ -51,6 +57,13 @@ const og = hero ? { ...ogImage(hero), alt: hero.alt } : undefined;
           <div><dt>Capital, 2035</dt><dd>{w.capital}</dd></div>
           {w.gaps.length > 0 && <div><dt>Still to make</dt><dd class="still">{w.gaps.join("; ")}</dd></div>}
         </dl>
+        {real.length > 0 && (
+          <aside class="realnote" aria-labelledby="real-h">
+            <h2 id="real-h">What is real, what is invented</h2>
+            <ul>{real.map(([c, n, t]) => <li><abbr class={`tag-b ${kind(c).cls}`} title={kind(c).name}>{c}</abbr> <b>{kind(c).name}:</b> {t}</li>)}</ul>
+            <p><a href={`${sectionUrl(wid, "grades")}#canon-h`}>The full canon notes</a> · <a href="/about/#canon-h">How the canon is marked</a></p>
+          </aside>
+        )}
         {hero && (
           <figure class="hero">
             <a href={figureUrl(hero)}><Picture fig={hero} sizes="(max-width: 900px) calc(100vw - 32px), (max-width: 1320px) 62vw, 860px" eager /></a>

@@ -196,8 +196,8 @@ CALL = [  # (day offset at anchor, title, body, style)
      'the next is in 2079.', 'feast'),
     (WAGE + 0.5, '5 Sep 2035 = 3 Acatl', 'Last day of Atemoztli, "the descent of the water", in the wettest weeks: '
      'a wage day.', 'story'),
-    (CROSS + 0.5, '19 Sep 2035 = 4 Mazatl', "In Tititl, about four weeks before the nemontemi: the earthquake day "
-     "the story turns on.", 'story'),
+    (CROSS + 0.5, '19 Sep 2035 = 4 Mazatl', "In Tititl, about four weeks before the nemontemi: the anniversary of the "
+     "1985 and 2017 quakes, when the city rehearses its own end.", 'story'),
     (350, 'Izcalli, 26 Sep-15 Oct', 'Midnight fire-drilling in every calpolli hall; the lake at its yearly high; '
      'marigolds in bloom.', 'feast'),
     (362.5, 'Nemontemi, 16-20 Oct', 'Five empty days: markets, schools and offices shut, non-essential AI dark. '
@@ -273,7 +273,7 @@ def side_panel(c):
         ('note', None, 'Wage day: the last day of every veintena, 18 a year'),
         ('dot', INK, 'Count feast: falls where the count puts it'),
         ('dot', TURQ, 'Season: follows the sun and the weather'),
-        ('dot', RED, 'Story date'),
+        ('dot', RED, 'Key date'),
     ]
     for kind, col, lab in rows:
         if kind == 'sw':

@@ -50,10 +50,10 @@ FIG_EDGE, FIG_Q = 1600, 82
 
 INK, PAPER, CREAM, RED = "#1B1714", "#F2ECE2", "#EFE6D4", "#9C2F22"
 
-# Book-specific reading notes. content/site.json how_to_read items 1 and 2 describe the website (contents menu, tap a tile);
-# the book replaces those two and keeps items 3 onwards verbatim.
+# Book-specific reading notes, used only when content/site.json has no how_to_read_book: how_to_read items 1 and 2
+# describe the website (contents menu, tap a tile); the book replaces those two and keeps items 3 onwards verbatim.
 BOOK_HOW_TO_READ = [
-    "The book follows the encyclopedia. After this introduction come the four worlds, one part each. A part opens with the "
+    "The book follows the website. After this introduction come the four worlds, one part each. A part opens with the "
     "world's turning point and key facts, then runs from history and land to people, the state, the economy, the built "
     "world, culture and stories, and closes with its long-form appendices: factbook, geopolitics, story engine and timeline.",
     "Images come first. Most figures are plates of nine (or six) panels; the numbered list under each plate names its "
@@ -504,7 +504,7 @@ class Book:
             self.title, self.subtitle = site["title"], site["eyebrow"]
         else:
             w = worlds[0]
-            self.title, self.subtitle = f"{site['title']}: {w['name']}", f"{w['universe']}, in 2035"
+            self.title, self.subtitle = f"{site['title']}: {w['name']}", f"Civilisation design: {w['universe']}, in 2035"
         self.ident = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, f"https://four-suns/ebook/{bid}"))
 
     # ---------------------------------------------------------------- pieces
@@ -578,7 +578,7 @@ class Book:
             yr = f'<span class="yr">{tp["year"]}</span>' if tp.get("year") else ""
             o.append(f'<div class="turn">{yr}<p><span class="eb">Turning point</span> {esc(tp["text"])}</p></div>')
         if sid == "dress" and w.get("people_note"):
-            o.append(f'<aside class="box dress"><p class="eb">The 2035 dress code written into every render</p><p>{esc(w["people_note"])}</p></aside>')
+            o.append(f'<aside class="box dress"><p class="eb">The 2035 dress code</p><p>{esc(w["people_note"])}</p></aside>')
         if sid == "grades":
             o.append(self.grades_block(w))
         groups = s.get("groups") or []
@@ -606,7 +606,7 @@ class Book:
                               for w in self.worlds)
         if self.whole:
             tp = (f'<section epub:type="titlepage" class="titlepage"><p class="eb">{esc(site["eyebrow"])}</p><h1>{esc(site["title"])}</h1>'
-                  f'<p class="sub">{esc(site["subtitle"])}</p><ul class="tworlds">{worlds_line}</ul>'
+                  f'<p class="sub">Four parallel worlds, seen in 2035</p><ul class="tworlds">{worlds_line}</ul>'
                   f'<p class="by">{esc(site["credits"][0]["text"])}</p></section>')
         else:
             w = self.worlds[0]
@@ -627,7 +627,7 @@ class Book:
                  + f'</dl><p class="note">{esc(cg["note"])}</p></section>')
         self.add("introduction.xhtml", "Introduction", intro, "front-matter", etype="introduction", head=(site["title"], "Introduction"))
         self.toc.append(("Introduction", "introduction", []))
-        how = BOOK_HOW_TO_READ + site["how_to_read"][2:]
+        how = site.get("how_to_read_book") or (BOOK_HOW_TO_READ + site["how_to_read"][2:])  # content/ book variant first
         self.add("how-to-read.xhtml", "How to read this book",
                  '<section epub:type="preamble" id="how-to-read"><h1>How to read this book</h1><ol class="how">'
                  + "".join(f"<li>{esc(x)}</li>" for x in how) + "</ol></section>", "front-matter", head=(site["title"], "How to read this book"))
@@ -743,7 +743,7 @@ class Book:
         o += [f"<dt>{esc(x['name'])}</dt><dd>{esc(x['text'])}</dd>" for x in site["credits"]]
         o.append("</dl><h2>This edition</h2>")
         o.append(f'<p>{n} figures. Images in this book are copies of the 4K masters at {FIG_EDGE} pixels on the long edge.</p>')
-        o.append(f'<p>Built by <code>scripts/build_ebook.py</code> from the encyclopedia content ({esc(site["schema"])}, generated '
+        o.append(f'<p>Built by <code>scripts/build_ebook.py</code> from the Four Suns content ({esc(site["schema"])}, generated '
                  f'{esc(site["generated"]["date"])}). Text set in Alegreya, Alegreya Sans and IBM Plex Mono, used under the SIL Open Font License 1.1.</p>')
         o.append("</section>")
         self.add("credits.xhtml", "Credits", "".join(o), "back", etype="colophon", head=(site["title"], "Credits"), cls="credits")
@@ -1051,6 +1051,8 @@ def write_epub(book: Book, fontdir: Path | None, cover_img: Image.Image, out_pat
     # OPF
     site = c.site
     creator = re.search(r"\bby ([A-Z][\w'-]+(?: [A-Z][\w'-]+)*)", site["credits"][0]["text"])
+    if site.get("author"):  # content/site.json author field (falls back to the "by <Name>" in the first credit)
+        creator = re.match(r"(.+)", site["author"])
     date = site["generated"]["date"]
     meta = [f'<dc:identifier id="bookid">{book.ident}</dc:identifier>',
             f'<dc:title id="t1">{esc(book.title)}</dc:title><meta refines="#t1" property="title-type">main</meta>',
@@ -1059,7 +1061,7 @@ def write_epub(book: Book, fontdir: Path | None, cover_img: Image.Image, out_pat
             f"<dc:date>{date}</dc:date>",
             f'<meta property="dcterms:modified">{date}T00:00:00Z</meta>',
             f"<dc:description>{esc(site['intro'])}</dc:description>",
-            "<dc:subject>Alternate history</dc:subject><dc:subject>World-building</dc:subject><dc:subject>Film production design</dc:subject>",
+            "<dc:subject>Alternate history</dc:subject><dc:subject>World-building</dc:subject><dc:subject>Civilisation design</dc:subject>",
             '<meta name="cover" content="cover-image"/>',
             '<meta property="schema:accessMode">textual</meta><meta property="schema:accessMode">visual</meta>',
             '<meta property="schema:accessModeSufficient">textual,visual</meta>',

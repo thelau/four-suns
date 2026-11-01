@@ -6,10 +6,10 @@ os.chdir('/Users/laurentthevenet/Documents/four-suns')
 mode,w=sys.argv[1:3]
 folder={'mexica':'mexica','inca':'inca','maya':'maya','haud':'haudenosaunee'}[w]
 TPL={'mexica':('work/r116a/jobs.json','fx2_mex_lea_rural_8'),'inca':('work/r113a/jobs.json','fx_inc_lea_defence_1'),'maya':('work/r113b/jobs.json','fx_may_lea_health_3'),'haud':('work/r114/jobs.json','fx_hau_lea_defence_1')}[w]
-TAIL={'mexica':"no brass scales, tablets, slab phones, backpacks, horses, cattle, brimmed hats, Greek key, towers on stepped or tiered bases, wedding-cake or chimney-thin towers, crenellated or spired tops, glass or pink slab towers, lattice pylons, Western churches",
-'inca':"banners, flags, pitched, gabled or hipped roofs, tile roofs, church towers, spires, tapering or wedding-cake towers, castle keeps, glass or concrete slab blocks, brick houses, lattice pylons, brimmed hats, horses, tablets, slab phones, Greek key",
-'maya':"tapering or ledged towers, glass slabs, lone towers in forest, orange sky, lush green, round Roman arches, cobalt, brimmed hats, rebozo on Maya women, tablets, slab phones, horses, baroque ornament",
-'haud':"flags or banners, X-braced or open-frame structures, buildings over five storeys, brick walls, pitched, gabled or domed roofs, painted roofs or walls, wide bead friezes, wall fireplaces, antique trams or carriages, sunset glow, animal plaques on vehicles, yellow platform lines, cars, trucks, tablets, slab phones, brimmed hats, ball caps, tree or animal prints"}[w]
+TAIL={'mexica':"no brass scales, tablets, slab phones, laptops, logos, horses, cattle, brimmed hats, Greek key, brick, towers on stepped or tiered bases, wedding-cake or chimney-thin towers, spired or domed tops, glass or pink slab towers, lattice pylons",
+'inca':"banners, flags, crosses, pitched, gabled or hipped roofs, tile roofs, church towers, spires, tapering or wedding-cake towers, castle keeps, glass or concrete slab blocks, brick houses, lattice pylons, brimmed, bowler or peaked hats, pollera skirts, horses, tablets, slab phones, Greek key",
+'maya':"tapering or ledged towers, glass slabs, lone towers, orange sky, lush green, Roman arches, cobalt paint, baseball caps, hoodies, rebozo or guayabera on Maya, Maya bands on foreigners, crosses, candles, slab phones or tablets, horses in streets, brand marks, baroque ornament",
+'haud':"flags or banners, X-braced or open-frame structures, buildings over five storeys, brick walls, pitched, gabled or domed roofs, painted roofs or walls, wide bead friezes, wall fireplaces, antique trams or carriages, sunset glow, animal plaques on vehicles, yellow platform lines, cars, trucks, tablets, slab phones, brimmed hats, ball caps, tree or animal prints, matching bead borders on everyone, Haudenosaunee beadwork on guests"}[w]
 GRID={'cities':(3,2),'anchor':(1,1),'scale_dusk':(1,1),'scale_rush':(1,1),'scale_infra':(1,1)}
 def titles(stem):
     econ={'mexica':'Economy and money','inca':'Economy without money','maya':'Economy, money and work','haud':'Economy and money'}[w]
@@ -33,6 +33,9 @@ if mode=='build':
     head=head.replace('plaques show a plain turtle never antlers','vehicle plaques show the white pine only, never a turtle, never antlers')
     if 'CLOTHING RULE:' in head: head=head[:head.index('CLOTHING RULE:')]
     CORE=open(f'canon/{folder}/core_block.txt').read().strip() if os.path.exists(f'canon/{folder}/core_block.txt') else ''
+    # evolution and exchange (1 Nov 2026): the ornament sheet governs locally made ornament only; foreigners keep their own patterns
+    head=head.replace('Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours.','Reference image 2 is the ornament sheet: it governs locally made ornament only; imported and plain items carry none, and foreign residents and guests wear their own patterns, never these motifs.')
+    INFL=open(f'canon/{folder}/influence_block.txt').read().strip() if os.path.exists(f'canon/{folder}/influence_block.txt') else ''
     MB=json.load(open('renders/manifest.json'))
     SHEETURL={k:v['url'] for k,v in MB['current_bible'].get(folder,MB['current_bible'].get(w,{})).items() if isinstance(v,dict) and v.get('url') and k in ('ward_t1','ward_t2','occasions','everyday')}
     if w=='haud': SHEETURL['everyday']=MB['references']['hau_everyday_sheet_v2']
@@ -52,7 +55,8 @@ if mode=='build':
         if w=='maya' and re.search(r"highland|Q'umarkaj|pine ridge|mountain",x['scene'],re.I): core=core.replace('dead-flat straight horizon; ','')
         h=re.sub(r'\s*[^.]*2035[^.]*\.\s*',' ',head,count=1) if historic else head
         skipcore=historic or x.get('no_core') or x.get('core') is False
-        pr=h+(('CORE: '+core+' ') if (core and not skipcore) else '')+'SCENE: '+x['scene'].strip()+' ONE single continuous photograph of one scene, never a collage. NO TEXT RULE: no letters, numbers, glyphs, logos or flags. NEVER: text, '+(TAIL.replace('antique trams or carriages, ','') if historic else TAIL)+'.'
+        infl=INFL if (INFL and not historic and x.get('influence') is not False and x['image']!='city_kit') else ''
+        pr=h+(('CORE: '+core+' ') if (core and not skipcore) else '')+(('EXCHANGE: '+infl+' ') if infl else '')+'SCENE: '+x['scene'].strip()+' ONE single continuous photograph of one scene, never a collage. NO TEXT RULE: no letters, numbers, glyphs, logos or flags. NEVER: text, '+(TAIL.replace('antique trams or carriages, ','') if historic else TAIL)+'.'
         if r1=='none':
             j['input']['image_urls']=j['input']['image_urls'][1:]
             pr=re.sub(r'Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only\. Reference image 2 is the ornament sheet','Reference image 1 is the ornament sheet',pr)
@@ -67,7 +71,7 @@ if mode=='build':
             j['input']['image_urls'].append(KIT)
             pr=pr.replace('SCENE: ',f'Reference image {len(j["input"]["image_urls"])} is the city kit sheet: copy building forms only. SCENE: ',1)
         j['input']['prompt']=pr; J.append(j)
-        if len(pr)>2400: print('long prompt',k,len(pr))
+        if len(pr)>3000: print('long prompt',k,len(pr))
     n=0
     for i in range(0,len(J),8):
         d=f'work/{os.environ.get('WAVE','r141')}_{w}_{i//8}'; os.makedirs(d,exist_ok=True); json.dump(J[i:i+8],open(d+'/jobs.json','w'),indent=1); n+=1

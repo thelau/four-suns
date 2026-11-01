@@ -195,7 +195,7 @@ def load_content():
 # ---------------------------------------------------------------- expected (from content/) and observed (from a page), same shape
 def fig_view(f):
     return dict(url=f["bible_url"], title=f["title"], caption=f["caption"],
-                labels=[c["label"] for c in f["cells"]] if f.get("labels_from") == "encyclopedia" else [])
+                labels=[c["label"] for c in f["cells"]] if f.get("labels_from") in ("figure index", "encyclopedia") else [])
 
 
 def expect_world(site, w):

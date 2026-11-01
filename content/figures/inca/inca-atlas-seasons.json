@@ -3,7 +3,7 @@
   "world": "inca",
   "section": "climate",
   "group": "",
-  "title": "Atlas: Seasons",
+  "title": "Seasons",
   "caption": "Frost, rain, melt, sowing and harvest in the Andean year",
   "kind": "atlas_seasons",
   "form": "photo-grid",
@@ -47,29 +47,31 @@
       "label": "May: the maize harvest"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/inca/atlas_seasons_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/inca_atlas_seasons.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Inca world (Tawantinsuyu). Climate and seasons, Seasons: Frost, rain, melt, sowing and harvest in the Andean year. Panels, left to right and top to bottom: Early June: Qoyllur Rit'i; June solstice: Inti Raymi frost; July: the dry terraces; September: potato sowing; October: the first rain; December: the glacier melt; January: height of the rains; February: Pukllay, the rain play; May: the maize harvest.",
+  "alt": "Seasons. Frost, rain, melt, sowing and harvest in the Andean year. Qosqo lies in the tropics at 3,400 metres, so its year turns on rain, not on heat. Days are mild all year, with highs of 20 to 22 °C; what changes is the rain and the cold of the nights. (Nine photographs from the Inca world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B+",
-    "note": "To reach A+: 5 cell(s) queued for re-render (waves 6-8). Main issue: One ukuku wears a horned headdress with a dark mask-like face (canon: no masks).",
+    "note": "5 panels to be remade before A+. Main issue: One ukuku wears a horned headdress with a dark mask-like face (canon: no masks).",
     "after_fixes": "A+",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "inca",
     "climate",
     "atlas_seasons",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

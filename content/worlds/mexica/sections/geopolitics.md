@@ -13,6 +13,7 @@ groups:
       - "mexica-geo-leaders-and-offices"
       - "mexica-geo-state-visits-and-embassies"
       - "mexica-fedboard-federation-fact-board"
+      - "mexica-map-politics-blocs-treaties-and-flashpoints"
 longform:
   - "geopolitics"
 to_make: []

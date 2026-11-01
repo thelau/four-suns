@@ -32,7 +32,7 @@ groups:
     figures:
       - "mexica-context-2035-in-context"
   - name: "Variations by region, age, trade and season"
-    lead: "A strong core with four dials: colour, ornament dose, cut drift and wear. People differ by calpolli, class, age, trade, season, confederate nation and trading partner, and the worlds never converge on one global look."
+    lead: "A strong shared core, varied in four ways: colour, amount of ornament, cut and wear. People differ by calpolli, class, age, trade, season and member nation, and by what they borrow from the Federation's trading partners; foreign residents keep their own dress."
     row: false
     figures:
       - "mexica-ward-var-variation-1-youth-and-street"
@@ -47,5 +47,18 @@ groups:
       - "mexica-ward-var-night-out-and-leisure"
 longform: []
 to_make: []
+edited: true
+specs:
+  - ["Everyday palette", "Cream, charcoal, indigo, red ochre and turquoise, with at most two accent colours per garment; the 2035 youth accent is reed green and turquoise"]
+  - ["Materials", "Cotton, maguey fibre, rabbit-hair and feather-down quilting, natural rubber; jade, turquoise, copper, bronze, obsidian. No sheep's wool or denim"]
+  - ["Cuts", "Wrap fronts and square-neck huipil tunics, standing or flat collars, wide wrap trousers or skirts, cropped quilted jackets; no lapels, ties or brimmed hats"]
+  - ["Ornament", "Xicalcoliuhqui, chevron, eye and step-triangle bands, from a single hem band to full trim with jade and feather mosaic"]
+  - ["Hair", "Men: clipped sides with a small topknot, or a crop; women: a high bun or two raised twists, never hanging braids; ear spools and lip plugs"]
+  - ["Footwear and rain", "Chunky trainers or thick-soled strap sandals; rubber boots for rain and work; clear natural-rubber capes in the rains"]
+  - ["Occasion palette", "Cream, black, red and turquoise: long cream wrap coats, black column dresses with turquoise collars, red lacquered rubber for nights out"]
+  - ["Borrowed pieces", "Canton stand collars with frog toggles, padded jackets, satin and cloth shoes; Andean vicuna scarves; Maynila woven sashes and printed cotton. About a third of street clothing mixes Mexica and foreign pieces"]
+  - ["Reserved pieces", "Only the Huey Tlatoani's turquoise and the eagle crest; every other garment has been open to all since the sumptuary law was lifted in 1819"]
 ---
-A strong shared core, worn many ways: wrap fronts, square-neck tunics, diamond-quilted cotton and wide wrap trousers, with a jade or turquoise fastening. Colour, ornament dose, cut and wear change with calpolli, class, age, trade and season, so no two people match. A separate set covers festive and ceremonial occasions.
+A strong shared core, worn many ways: wrap fronts, square-neck tunics, diamond-quilted cotton and wide wrap trousers, with a jade or turquoise fastening. Colour, amount of ornament, cut and wear change with calpolli, class, age, trade and season, so no two people match. A separate set covers festive and ceremonial occasions.
+
+Dress also borrows. A Canton stand collar with frog toggles and a silk lining turns the wrap jacket into the Silver Route jacket worn in offices; plain padded Canton jackets, satin, cloth shoes and rain shells carry no ornament at all; Andean vicuna scarves and Maynila woven sashes are common. Lapels, ties, jeans, baseball caps and brimmed hats stay out of Mexica wardrobes. Foreign residents wear their own clothes and patterns, never the Mexica fret.

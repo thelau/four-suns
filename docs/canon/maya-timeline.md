@@ -65,7 +65,7 @@ Ichkaansiho' (Merida), 6,000,000 on 1,000 km2, 6,400 garden towers in 820 cluste
 4. K'atun seat Chichen vs Kob'a: unverified. RULING: Chichen stays [provisional]; Laurent decides after epigrapher; mechanism unaffected.
 5. Long Count in 2035 vs Postclassic short count: RULING: revival [INVENTED], noted in maya.md.
 6. Landa, Redfield and others are cited as "attested" sources: RULING: in-world they are not authors; they are our world's sources only.
-7. Montejo's Tabasco base (1530-33) and the map's Tabasco/lowland Chiapas inside the League: RULING: Tabasco recovered with the failure; the Grijalva boundary stands.
+7. Montejo's Tabasco base (1529-31, as in section 1: named alcalde mayor of Tabasco in 1529, base at Xicalango in 1530, moved to Campeche in 1531 [A]) and the map's eastern Tabasco and lowland Chiapas inside the League: RULING (31 Oct 2026): only the Chontalpa east of the Grijalva (~14,900 km2) is recovered with the failure; the west bank (Villahermosa) stays with New Spain, then Mexico, and the Grijalva boundary stands.
 8. Round arches: Spain brought them in the 1540s: RULING: banned in League buildings; foreign-run buildings only, unrendered.
 9. Ichkaansiho' as 6 M capital though T'Ho was a small town on the Pech border in 1540: RULING: meeting place of the multepal from 1546, grown by trade, gas and migration; no change to numbers.
 10. Hammock and marimba come via Caribbean/African routes: consistent, because Spain still colonised the Caribbean in this universe.

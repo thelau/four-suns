@@ -434,19 +434,27 @@ ow('GEO', 'georgia', 'Georgia', 'Tbilisi', 44.79, 41.72, 'Republic', 'An old kin
 ow('ARM', 'armenia', 'Armenia', 'Yerevan', 44.51, 40.18, 'Republic', 'An old nation; free in 1991.')
 ow('AZE', 'azerbaijan', 'Azerbaijan', 'Baku', 49.87, 40.41, 'Republic', CENT.replace('Russian Central Asia', 'Russian '
    'Transcaucasia') + '.')
-ow(['SYR', 'LBN'], 'syria', 'Syria', 'Damascus', 36.29, 33.51, 'Republic',
-   'The 1920 Arab Kingdom of Syria\'s frame kept Mount Lebanon: France, holding the Walloon south and stretched in '
-   'Europe, took a smaller Levant mandate and never carved out a Lebanese state.', tag='I')
+ow(['SYR', 'LBN', 'JOR'], 'syria', 'Syria', 'Damascus', 36.29, 33.51, 'Republic',
+   'The 1920 Arab Kingdom of Syria\'s frame held on both flanks. France, holding the Walloon south and stretched in '
+   'Europe, took a smaller Levant mandate and never carved out a Lebanese state; England, stretched by the Dutch '
+   'Atlantic, never paid for an emirate for Abdullah at the 1921 Cairo conference, so Transjordan, which Faisal\'s '
+   'government had run from Damascus in 1918-20, stayed Syrian. Amman is its southern city.', tag='I',
+   cities=[('Amman', 35.93, 31.95, 3.0), ('Beirut', 35.50, 33.89, 2.6)])
 ow('ISR', 'israel', 'Israel', 'Jerusalem', 35.21, 31.77, 'Parliamentary republic',
-   MIDE + ' (the 1947-49 partition of the Palestine mandate); contested.')
+   'The Palestine mandate went to England as ours, because it flanked the Suez road to an India that England ruled '
+   'in this world too; its 1947-49 partition and wars ran as ours. Contested.')
 ow('PSX', 'palestine', 'Palestine', 'Ramallah (seat of administration)', 35.20, 31.90, 'Republic',
-   MIDE + '; the West Bank and Gaza as one entry; contested.')
-ow('JOR', 'jordan', 'Jordan', 'Amman', 35.93, 31.95, 'Constitutional monarchy', MIDE + '.')
-ow('IRQ', 'iraq', 'Iraq', 'Baghdad', 44.36, 33.31, 'Federal republic', MIDE + '.')
+   'The Arab part of the same English mandate (see Israel), the West Bank and Gaza as one entry. With Transjordan '
+   'inside Syria the West Bank was held from Damascus in 1949-67 instead of from Amman. Contested.', tag='AD')
+ow('IRQ', 'iraq', 'Iraq', 'Baghdad', 44.36, 33.31, 'Federal republic',
+   'The English mandate over the three Ottoman vilayets of Baghdad, Basra and Mosul, as ours: Basra oil and the Gulf '
+   'road to India were English interests here too, and the 1926 Mosul award held. Its lines are Ottoman provincial '
+   'ones, not American ones.')
 ow('IRN', 'persia', 'Persia', 'Tehran', 51.39, 35.69, 'Republic',
    'One of the great old states that persist; the 1935 request that foreigners say "Iran" was never made, so the world '
    'calls it Persia.', tag='AD')
-ow('KWT', 'kuwait', 'Kuwait', 'Kuwait City', 47.98, 29.37, 'Emirate', 'A English-protected emirate since 1899 as ours.')
+ow('KWT', 'kuwait', 'Kuwait', 'Kuwait City', 47.98, 29.37, 'Emirate', 'Mubarak\'s 1899 bond with England, signed to keep the Baghdad railway\'s terminus out of the Gulf, held it '
+   'apart from Basra as ours: England\'s India road ran through the Gulf in this world too.')
 ow('SAU', 'saudi_arabia', 'Saudi Arabia', 'Riyadh', 46.72, 24.71, 'Absolute monarchy',
    'Unified by the Saudi house (1932) as ours. A desalination peer: the League\'s Chicxulub engineers trained on Gulf '
    'plants and now export the heat-recovery design.')
@@ -455,7 +463,9 @@ ow('QAT', 'qatar', 'Qatar', 'Doha', 51.53, 25.29, 'Emirate', 'Stayed apart from 
 ow(['OMN', 'ARE'], 'trucial_oman', 'Trucial Oman', 'Muscat', 58.41, 23.59, 'Federal sultanate',
    'When England left the Gulf in 1971 the Trucial sheikhdoms federated with Muscat and Oman (an option discussed in '
    'our 1968-71 talks) instead of forming a separate union. Buyer of League hydrology kit.', tag='I')
-ow('YEM', 'yemen', 'Yemen', "Sana'a", 44.21, 15.35, 'Republic', 'Unified in 1990 as ours.')
+ow('YEM', 'yemen', 'Yemen', "Sana'a", 44.21, 15.35, 'Republic',
+   'Aden was England\'s India-road coaling port (1839-1967) as ours, which split the south from the imamate; the two '
+   'Yemens unified in 1990 as ours.')
 for c, i, n, cap, lo, la in [('KAZ', 'kazakhstan', 'Kazakhstan', 'Astana', 71.45, 51.17),
                              ('UZB', 'uzbekistan', 'Uzbekistan', 'Tashkent', 69.24, 41.30),
                              ('TKM', 'turkmenistan', 'Turkmenistan', 'Ashgabat', 58.38, 37.95),
@@ -542,6 +552,22 @@ ow(['WSM', 'ASM'], 'samoa', 'Samoa', 'Apia', -171.76, -13.83, 'Parliamentary rep
 ow('TON', 'tonga', 'Tonga', "Nukuʻalofa", -175.20, -21.14, 'Constitutional monarchy', 'A Polynesian kingdom never colonised.')
 # --- Africa
 AFRICA_IDS = []
+# Upper Volta's 1932 partition stands (ruling 1 Nov 2026): provinces of our Burkina Faso by the cercles of 1932
+UPPER_VOLTA = {
+    'ivory_coast': ['BFA-2815', 'BFA-2816', 'BFA-2813', 'BFA-2814', 'BFA-2828', 'BFA-2812', 'BFA-2819', 'BFA-2820',
+                    'BFA-2821', 'BFA-2825', 'BFA-2811', 'BFA-2824', 'BFA-2826', 'BFA-2829', 'BFA-2827', 'BFA-2799',
+                    'BFA-2800', 'BFA-2834', 'BFA-2836', 'BFA-2835', 'BFA-2837', 'BFA-5989', 'BFA-2833', 'BFA-2832',
+                    'BFA-2830', 'BFA-2831'],          # Ouagadougou, Koudougou, Kaya, Tenkodogo, Bobo-Dioulasso, Gaoua
+    'mali': ['BFA-2823', 'BFA-2822', 'BFA-2818', 'BFA-2817', 'BFA-2804', 'BFA-2802', 'BFA-2801', 'BFA-2803',
+             'BFA-2807', 'BFA-2808'],                 # Ouahigouya, Dedougou
+    'niger': ['BFA-2184', 'BFA-2878', 'BFA-2183', 'BFA-2874', 'BFA-2875', 'BFA-2876', 'BFA-2877', 'BFA-2805',
+              'BFA-2806'],                            # Fada N'Gourma, Dori
+}
+# entries whose note gives its own reason (West and Central Africa, 1 Nov 2026) instead of the AFR line
+OWN_REASON = {'nigeria', 'benin', 'mali', 'niger', 'ivory_coast', 'sierra_leone', 'guinea', 'guinea_bissau', 'mauritania',
+              'cameroon', 'car', 'chad', 'gabon'}
+# our Burkina Faso's people by receiver (provincial census shares, 2019)
+UPPER_VOLTA_SHARE = {'ivory_coast': 0.66, 'mali': 0.18, 'niger': 0.16}
 
 
 def af(codes, i, n, cap, lo, la, g, note, tag='A', **kw):
@@ -586,26 +612,50 @@ for c, i, n, cap, lo, la, g, x in [
         ('BWA', 'botswana', 'Botswana', 'Gaborone', 25.91, -24.65, 'Republic', ' The English protectorate of 1885 '
          'against the Boer republics.'),
         ('AGO', 'angola', 'Angola', 'Luanda', 13.23, -8.84, 'Republic', ' Portuguese-speaking partner of Brazil.'),
-        ('GAB', 'gabon', 'Gabon', 'Libreville', 9.45, 0.39, 'Republic', ''),
+        ('GAB', 'gabon', 'Gabon', 'Libreville', 9.45, 0.39, 'Republic', ' French Gabon (Libreville, 1849); it kept '
+         'its frame in 1960 when French Equatorial Africa split.'),
         ('GNQ', 'equatorial_guinea', 'Equatorial Guinea', 'Malabo', 8.78, 3.75, 'Republic', CACAO),
         ('STP', 'sao_tome', 'São Tomé and Príncipe', 'São Tomé', 6.73, 0.34, 'Republic', CACAO),
-        ('CMR', 'cameroon', 'Cameroon', 'Yaoundé', 11.50, 3.85, 'Republic', CACAO),
-        ('CAF', 'car', 'Central African Republic', 'Bangui', 18.56, 4.36, 'Republic', ''),
-        ('TCD', 'chad', 'Chad', "N'Djamena", 15.04, 12.13, 'Republic', ''),
-        ('NGA', 'nigeria', 'Nigeria', 'Abuja', 7.49, 9.06, 'Federal republic', CACAO),
-        ('NER', 'niger', 'Niger', 'Niamey', 2.11, 13.51, 'Republic', ''),
-        ('BEN', 'benin', 'Benin', 'Porto-Novo', 2.63, 6.50, 'Republic', ''),
-        ('CIV', 'ivory_coast', 'Ivory Coast', 'Yamoussoukro', -5.28, 6.83, 'Republic', CACAO + ' The largest grower.'),
-        ('BFA', 'burkina_faso', 'Burkina Faso', 'Ouagadougou', -1.53, 12.37, 'Republic', ''),
-        ('MLI', 'mali', 'Mali', 'Bamako', -8.00, 12.64, 'Republic', ''),
+        ('CMR', 'cameroon', 'Cameroon', 'Yaoundé', 11.50, 3.85, 'Republic', ' German Kamerun, French after the great '
+         'war except an English strip whose south rejoined in 1961, as ours.' + CACAO),
+        ('CAF', 'car', 'Central African Republic', 'Bangui', 18.56, 4.36, 'Republic', ' Ubangi-Shari; with the Congo '
+         'French on both banks the Ubangi was an internal French line, and the colony kept its frame in 1960.'),
+        ('TCD', 'chad', 'Chad', "N'Djamena", 15.04, 12.13, 'Republic', ' French Chad, where French West and '
+         'Equatorial Africa met after Rabih\'s defeat (1900), as ours.'),
+        ('NGA', 'nigeria', 'Nigeria', 'Abuja', 7.49, 9.06, 'Federal republic', ' England joined Lagos, the Niger '
+         'delta and the conquered Sokoto caliphate in 1914 as ours; the 1898 line with France and the 1961 Cameroons '
+         'plebiscites ran as ours.' + CACAO),
+        ('NER', 'niger', 'Niger', 'Niamey', 2.11, 13.51, 'Republic', ' French Niger, with the Gourma (Fada '
+         'N\'Gourma) and the Dori country of the old Upper Volta (see Ivory Coast); its desert lines are French internal '
+         'ones.'),
+        ('BEN', 'benin', 'Benin', 'Porto-Novo', 2.63, 6.50, 'Republic', ' Dahomey, conquered by France in 1892-94 as '
+         'ours; its narrow strip was fixed between German Togo and English Lagos, and with all Togoland English (see '
+         'Ghana) its western neighbour is Ghana.'),
+        ('CIV', 'ivory_coast', 'Ivory Coast', 'Yamoussoukro', -5.28, 6.83, 'Republic', ' France, stretched in Europe '
+         'by its Walloon provinces and saving on its African administration, dissolved Upper Volta in 1932 as ours but '
+         'never restored it (our 1947 restoration answered the Mossi chiefs\' petition, which here failed): the Mossi '
+         'plateau and the Bobo country stayed in the Ivory Coast, the Yatenga and the Mouhoun went to French Sudan (Mali), '
+         'the Gourma and Dori to Niger. Ouagadougou is its second city, joined to Abidjan by the old railway.' + CACAO +
+         ' The largest grower.'),
+        ('MLI', 'mali', 'Mali', 'Bamako', -8.00, 12.64, 'Republic', ' French Sudan, with the Yatenga and the Mouhoun '
+         'country of the old Upper Volta (see Ivory Coast); its 1959 federation with Senegambia broke in 1960 as ours.'),
         ('LBR', 'liberia', 'Liberia', 'Monrovia', -10.80, 6.30, 'Republic', ' Founded 1822 by freed people from '
          'Columbia, as ours.'),
-        ('SLE', 'sierra_leone', 'Sierra Leone', 'Freetown', -13.23, 8.48, 'Republic', ''),
-        ('GIN', 'guinea', 'Guinea', 'Conakry', -13.68, 9.51, 'Republic', ''),
-        ('GNB', 'guinea_bissau', 'Guinea-Bissau', 'Bissau', -15.60, 11.86, 'Republic', ''),
-        ('MRT', 'mauritania', 'Mauritania', 'Nouakchott', -15.98, 18.08, 'Republic', ''),
+        ('SLE', 'sierra_leone', 'Sierra Leone', 'Freetown', -13.23, 8.48, 'Republic', ' Freetown (1787), the English '
+         'anti-slavery naval base, and its 1896 protectorate, as ours: England kept its West African station even when '
+         'stretched elsewhere.'),
+        ('GIN', 'guinea', 'Guinea', 'Conakry', -13.68, 9.51, 'Republic', ' French Guinea, drawn against Portuguese '
+         'Guinea (1886) and Sierra Leone (1889-95) by conventions the Atlantic drift did not touch; it voted alone for '
+         'independence in 1958 as ours.'),
+        ('GNB', 'guinea_bissau', 'Guinea-Bissau', 'Bissau', -15.60, 11.86, 'Republic', ' Portuguese Guinea, the '
+         'Cacheu and Bissau trading coast of the 1500s; Portugal, restored in 1640 as ours, kept it, and the 1886 '
+         'convention with France fixed its lines.'),
+        ('MRT', 'mauritania', 'Mauritania', 'Nouakchott', -15.98, 18.08, 'Republic', ' The Moorish emirates, joined '
+         'to French West Africa from Saint-Louis in 1903-20 as ours; France drew its Saharan lines inside its own empire '
+         'and they held in 1960.'),
         ('CPV', 'cape_verde', 'Cape Verde', 'Praia', -23.51, 14.93, 'Republic', ' Portuguese islands.')]:
-    af(c, i, n, cap, lo, la, g, AFR + '.' + x)
+    af(c, i, n, cap, lo, la, g, x.strip() if i in OWN_REASON else AFR + '.' + x, adm1=UPPER_VOLTA.get(i, []),
+       tag='AD' if i in UPPER_VOLTA else 'A')
 af(['ZAF', 'LSO', 'SWZ'], 'south_africa', 'South Africa (Zuid-Afrika)', 'Cape Town', 18.42, -33.92, 'Federal republic',
    'The Cape stayed Dutch through the Napoleonic wars (the Republic did not fall to France as our Batavian Republic '
    'did), so there was no English Cape, no protectorate over Basutoland or Swaziland, and the Dutch-speaking Cape and '
@@ -620,6 +670,10 @@ af(['GHA', 'TGO'], 'ghana', 'Ghana', 'Accra', -0.19, 5.60, 'Republic',
 af(['SEN', 'GMB'], 'senegambia', 'Senegambia', 'Dakar', -17.44, 14.69, 'Republic',
    'England, stretched by the stronger Dutch Atlantic, traded the Gambia to France in 1876 (an exchange discussed in '
    'our 1866-76 talks), so Senegal and the Gambia were decolonised as one state.', tag='I')
+# the old Upper Volta's cities (ruling 1 Nov 2026)
+for o in OW:
+    if o['id'] == 'ivory_coast':
+        o['cities'] = [('Abidjan', -4.03, 5.32, 8.0), ('Ouagadougou', -1.53, 12.37, 4.5), ('Bobo-Dioulasso', -4.29, 11.18, 1.5)]
 # --- Antarctica
 OW.append(dict(codes=['ATA'], id='antarctica', name='Antarctica (Antarctic Treaty Area)', cap=None, gov='Treaty area, no '
                'sovereign', note='Stateless region under a treaty (1959) as ours; research stations only.', rel='neutral',
@@ -630,9 +684,12 @@ for o in OW:
     for c in o['codes']:
         p = adm0[c]
         pop += float(p['POP_EST']) / 1e6 * GROWTH.get(p['SUBREGION'], 1.0)
+    if o['id'] in UPPER_VOLTA_SHARE:
+        p = adm0['BFA']
+        pop += float(p['POP_EST']) / 1e6 * GROWTH.get(p['SUBREGION'], 1.0) * UPPER_VOLTA_SHARE[o['id']]
     if o['id'] in POP_OVERRIDE:
         pop = POP_OVERRIDE[o['id']]
-    pop = round(pop, 2) if pop < 10 else round(pop, 1)
+    pop = round(pop, 4) if pop < 0.1 else round(pop, 2) if pop < 10 else round(pop, 1)
     st(o['id'], o['name'], o['kind'], U(o['codes'], o['adm1'], o['minus']), o['cap'] if o['cap'] else None, pop,
        o['gov'], o['rel'], o['note'], o['tag'], trade=o['trade'], cities=o['cities'])
 
@@ -794,8 +851,12 @@ MIL = [
     dict(state='india', posture='Nuclear-armed.', bases=[]),
 ]
 
+from capital_pops import CAP_POP   # ruling 1 Nov 2026
+for s_ in STATES:
+    if s_.get('capital'):
+        s_['capital']['pop_m'] = CAP_POP[s_['id']]
 top = [s for s in STATES if s.get('parent') is None]
-world_pop = round(sum(s['population_m'] for s in top), 0)
+world_pop = round(sum(s['population_m'] for s in top), 1)
 assigned_trade = round(sum(s['trade_share_pct'] or 0 for s in top), 1)
 out = dict(
     universe='The Maya League', year=2035, keeper='world expert of the Maya League (keeper ruling 31 Oct 2026)',
@@ -813,6 +874,11 @@ out = dict(
                   '1707 union; no Belgium and so no Belgian Congo; a Dutch Cape, Ceylon and Malacca; an Atlantic-only '
                   'Columbia in the Pacific war) plus named contingencies; every entry says why its border moved or held '
                   '(see world_gazetteer.md section 1).',
+        upper_volta='Our Burkina Faso (BFA) belongs to no state as adm0: every one of its provinces is given whole as adm1 to the '
+                    'Ivory Coast, Mali or Niger (the 1932 partition, ruling 1 Nov 2026), and its people are shared by '
+                    'provincial census shares (0.66, 0.18, 0.16).',
+        capital_pop='capital.pop_m and other_cities.pop_m: built-up population of the city in 2035, millions (capitals: '
+                    'work/gazetteer_maya/capital_pops.py, ruling 1 Nov 2026).',
         populations='2035, millions. Americas set by the keeper (League, Mexico 75 M as canon); Old World = Natural '
                     'Earth POP_EST x a 2019-2035 growth factor per UN subregion, with overrides for the largest states.'),
     world_population_m=world_pop,

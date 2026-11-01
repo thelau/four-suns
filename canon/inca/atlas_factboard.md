@@ -65,7 +65,7 @@ ceque lines as thin bronze rays from it, and T22 APU on every protected peak and
 | Figure | Knot numeral (cord) | Reader line | Justification | Tag |
 |---|---|---|---|---|
 | Population | 400, hunu tag (cream) | 4,000,000 | Canon. The household cords counted at the ten-year wool audit of 2035, which falls in the census year (canon tukuyrikuq audit). | canon |
-| Built-up area | 160 (brown) | 160 km² | The Huatanay floor from Saqsaywaman to Rumiqolqa (about 30 km by 2-4 km), plus the side valleys of Huancaro and Ch'oqo and the terraced lower slopes up to the 3,750 m line. | INVENTED (valley ATTESTED) |
+| Built-up area | 160 (brown) | 160 km² | The Huatanay floor from Saqsaywaman to Rumiqolqa (about 30 km by 2-4 km), plus the side valleys of Huancaro and Ch'oqo and the terraced lower slopes up to the 3,750 m line. A statistical figure (ruling 1 Nov 2026): the buildings stand on about 150 km² below the line; the other 9.5 km² are the terrace gardens that the core, Qolqampata and Kayaukachi-Chakillchaka count as district land above it. | INVENTED (valley ATTESTED) |
 | Density, built-up land | 25,000 (cream) | 25,000 per km² | Towers average 10 storeys at about 30 % site cover (courts open to the sky, ceque gaps), a floor-area ratio of 3. Three quarters of it is housing, at 30 m² a person, which gives about 75,000 per km² of residential land. Residential land is a third of the built area once avenues, plazas, qollqa, rail and terraces are counted. Inner Paris and Manhattan are in the same range. | INVENTED |
 | Capital district area | 900 (brown) | 900 km² | The valley, its slopes and the rim up to the ridgelines, about the size of our Cusco and Quispicanchi valley districts together. | INVENTED |
 | Density, whole district | 4,444 (cream) | 4,444 per km² | 4 million over 900 km², protected mountain and farmland included. | INVENTED |
@@ -86,17 +86,20 @@ ceque lines as thin bronze rays from it, and T22 APU on every protected peak and
 
 ### C. The twelve districts (map tile B)
 
-Columns: suyu, population, built-up area, density, floor space per person (the clearest measure of class in a city where
+Columns: suyu, population, district area, density, floor space per person (the clearest measure of class in a city where
 homes are allotted, not bought). Knot numerals on the board are cream for people, brown for area and density. The rows add
-up to 4,000,000 people and 160 km².
+up to 4,000,000 people and 160 km². District areas are statistical areas (ruling 1 Nov 2026): in the steep head of the
+valley three districts count their unbuilt terrace gardens above the 3,750 m building line as district land, so the city
+plan (canon/inca/city_plan.json) draws their built footprint smaller: core 4.5 km² built + 1.5 terraces, Qolqampata 3.8 +
+5.2, Kayaukachi-Chakillchaka 9.2 + 2.8. Densities are per km² of district land.
 
 | # | District | Suyu | Population | km² | Density /km² | m² per person | Justification |
 |---|---|---|---|---|---|---|---|
-| 1 | Hanan and Hurin Qosqo (the puma core, Qorikancha) | centre | 90,000 | 6 | 15,000 | 30 | The 1532 grid at its 1532 heights (two storeys round courts), so the lowest density on the valley floor. |
-| 2 | Saqsaywaman and Qolqampata | Chinchaysuyu | 110,000 | 9 | 12,222 | 60 | The puma's head and the panaca terraces below it: low compounds in deep gardens, the city's highest-status district. The park is counted outside the built area. |
+| 1 | Hanan and Hurin Qosqo (the puma core, Qorikancha) | centre | 90,000 | 6 | 15,000 | 30 | The 1532 grid at its 1532 heights (two storeys round courts), so the lowest density on the valley floor. Of its 6 km², 1.5 are terrace gardens above the building line. |
+| 2 | Saqsaywaman and Qolqampata | Chinchaysuyu | 110,000 | 9 | 12,222 | 60 | The puma's head and the panaca terraces below it: low compounds in deep gardens, the city's highest-status district. The park is counted outside the built area. Of its 9 km², 5.2 are panaca terrace gardens above the building line; the houses stand on 3.8. |
 | 3 | Toqokachi and the Yachaywasi | Antisuyu | 220,000 | 10 | 22,000 | 32 | The university quarter and the weaving courts on the north-east slope; student halls raise the density. |
 | 4 | Karmenqa and the north-west rim | Chinchaysuyu | 300,000 | 12 | 25,000 | 28 | The rack-railway terminus and the Chinchaysuyu road exit; carved terrace districts climb to the rim. |
-| 5 | Kayaukachi and Chakillchaka | Kuntisuyu | 330,000 | 12 | 27,500 | 32 | Middle-income towers on the south-west slope, among the oldest suburbs of the Inca city (ATTESTED names). |
+| 5 | Kayaukachi and Chakillchaka | Kuntisuyu | 330,000 | 12 | 27,500 | 32 | Middle-income towers on the south-west slope, among the oldest suburbs of the Inca city (ATTESTED names). Of its 12 km², 2.8 are terrace gardens above the building line. |
 | 6 | Wanchaq | Qullasuyu | 260,000 | 10 | 26,000 | 30 | The state houses and the main interchange: the tallest towers, but much of the floor space is work space. |
 | 7 | Rimaqpampa and the Huatanay channel | Qullasuyu | 330,000 | 11 | 30,000 | 32 | The market district and the middle-income waterfront towers of 10-14 storeys. |
 | 8 | Larapa | Antisuyu | 620,000 | 16 | 38,750 | 22 | The working tower district on the north bank: plain 18-20 storey towers built for puna and Antisuyu arrivals; the densest district. |

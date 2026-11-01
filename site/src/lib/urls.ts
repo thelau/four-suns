@@ -1,13 +1,18 @@
 // Every URL in the site, the API and the text exports comes from here.
 import { images, type Figure } from "./content";
 
-/** Absolute origin used in the API, sitemap, llms.txt and Open Graph. Set SITE_URL when the host is decided. */
-export const SITE_URL = (process.env.SITE_URL || "http://localhost:4321").replace(/\/$/, "");
+/**
+ * Origin for the API, sitemap, llms.txt, canonical and Open Graph URLs. Empty unless SITE_URL is set at build time:
+ * then every URL is root-relative ("/api/v1/index.json"), so the build works on any host or port without a rebuild.
+ * Set SITE_URL (e.g. https://foursuns.example) when the host is decided to get absolute URLs everywhere at once.
+ */
+export const SITE_URL = (process.env.SITE_URL || "").replace(/\/$/, "");
 export const API = "/api/v1";
 /** Search engines and bots: closed until Laurent decides access (docs/17-web-encyclopedia.md, open decision 1). */
 export const PUBLIC_INDEXING = process.env.PUBLIC_INDEXING === "true";
 
-export const abs = (path: string) => SITE_URL + path;
+/** a site path as published: absolute when SITE_URL is set, root-relative otherwise */
+export const abs = (path: string) => SITE_URL + (path || "/");
 
 export const worldUrl = (wid: string) => `/${wid}/`;
 export const sectionUrl = (wid: string, sid: string) => `/${wid}/${sid}/`;
@@ -20,6 +25,11 @@ export const apiWorld = (wid: string) => `${API}/worlds/${wid}.json`;
 export const apiSection = (wid: string, sid: string) => `${API}/worlds/${wid}/sections/${sid}.json`;
 export const apiFigure = (fid: string) => `${API}/figures/${fid}.json`;
 export const apiGeo = (wid: string, name: string) => `${API}/geo/${wid}/${name}.json`;
+/** one GeoJSON layer of the atlas export, and the world's atlas manifest (views, palette, layer URLs, derived stats) */
+export const apiGeoLayer = (wid: string, layer: string) => `${API}/geo/${wid}/${layer}.geojson`;
+export const apiAtlas = (wid: string) => `${API}/geo/${wid}/atlas.json`;
+/** map label glyphs, made locally by scripts/build-glyphs.mjs */
+export const GLYPHS = "/glyphs/{fontstack}/{range}.pbf";
 
 export const FORMATS = [
   { ext: "avif", type: "image/avif" },

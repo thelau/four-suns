@@ -28,7 +28,38 @@ groups:
       - "haud-scale-dusk-view"
       - "haud-scale-rush-hour"
       - "haud-scale-infrastructure"
+  - name: ""
+    lead: ""
+    row: false
+    figures:
+      - "haud-map-city-onondaga-in-2035"
 longform: []
 to_make: []
+edited: true
+specs:
+  -
+    - "Population and area"
+    - "1.6 million on 180 km² built-up (8,900 per km²); the council district holds 1.72 million on 1,250 km²"
+  -
+    - "Form"
+    - "One band 32 km long along the east-west corridor, read as one longhouse: Western Rows, the council fire at the lake's south-east end, Eastern Rows"
+  -
+    - "Districts"
+    - "Ten census districts; 26,000 clan houses in 6,500 blocks; districts differ by use, not income (no property market, luxury district or slum)"
+  -
+    - "Height bands"
+    - "Council Fire 3 storeys (14 m); Lake End 5 (20 m); Salt Springs 5 (22 m); the Rows, Long Market and South Hill 4 (16-18 m); West Shore Works up to 3"
+  -
+    - "Sacred zone"
+    - "One: the 40 ha white-pine grove east of the council ground (pines 45-50 m) with its one-storey bark ceremonial longhouse; visitors never enter"
+  -
+    - "Street pattern"
+    - "Blocks in parallel rows about 30 m apart: an east-west tram street with greenway alternates with a garden court of Three Sisters hills; lanes every 150 m"
+  -
+    - "Lake and edges"
+    - "Onondaga Lake, 7.6 by 1.6 km, no islands, the whole shore a public park; the rows end abruptly at cooperative fields, orchards and sugar bush"
+  -
+    - "Foreign residents"
+    - "About 6,000, all in the Salt Springs treaty quarter on the east shore (envoy and export-contract households); culture still enters every district through adopted spouses, returning ironworkers, students and import cooperatives"
 ---
-Onondaga, the council fire seen from orbit to street level, by district, by hour and at its true scale.
+Onondaga, the council fire seen from orbit to street level, by district, by hour and at its true scale. Its foreigners live in one quarter, but its streets show the coast everywhere: a Québec café on the creek greenway, import stalls in the Long Market, New England coats on the tram platforms.

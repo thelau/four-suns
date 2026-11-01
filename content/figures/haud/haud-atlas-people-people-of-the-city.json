@@ -3,7 +3,7 @@
   "world": "haud",
   "section": "society",
   "group": "",
-  "title": "Atlas: People of the city",
+  "title": "People of Onondaga",
   "caption": "Clan houses, neighbours and visitors",
   "kind": "atlas_people",
   "form": "photo-grid",
@@ -47,29 +47,31 @@
       "label": "An Anishinaabe-Onondaga family"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/haudenosaunee/atlas_people_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/haud_atlas_people_of_the_city.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Demographics and society, People of the city: Clan houses, neighbours and visitors. Panels, left to right and top to bottom: A clan house at its door; Morning tram stop, Eastern Rows; Elders; University students; Shift change at the timber works; Abenaki and Mahican families; Québec and New England spouses; Chinese ginseng buyers; An Anishinaabe-Onondaga family.",
+  "alt": "People of Onondaga. Clan houses, neighbours and visitors. Onondaga has 1.6 million people, and almost all of them are citizens of the Confederacy. Citizenship comes through a mother's clan or through adoption by a clan mother. (Nine photographs from the Haudenosaunee world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B+",
-    "note": "To reach A+: 7 cell(s) queued for re-render (waves 6-8). Main issue: The clan house is a one-storey round domed hut and the family is lined up facing camera.",
-    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "note": "7 panels to be remade before A+. Main issue: The clan house is a one-storey round domed hut and the family is lined up facing camera.",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-31"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "haud",
     "society",
     "atlas_people",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

@@ -295,7 +295,7 @@ class Placer:
 
     # ---- area label inside a polygon (pixel geometry)
     def area(self, poly, text, style, tag, sizes=None, max_lines=2, rotate=True, need=0.985, z=60, ignore=(),
-             commit=True, prefer=None, max_angle=70, max_off=None, centre=None):
+             commit=True, prefer=None, max_angle=70, max_off=None, centre=None, forbid=None):
         if poly is None or poly.is_empty:
             return None
         poly = poly.buffer(0)
@@ -331,6 +331,8 @@ class Placer:
                         inside = fpg.intersection(poly).area / fpg.area
                         if inside < need:
                             continue
+                        if forbid is not None and fpg.intersects(forbid):
+                            continue
                         if not self.free(lab.boxes(x, y, ang, pad=px * 0.18), ignore):
                             continue
                         score = (min(d, 1.6 * lab.h) - 0.12 * math.hypot(x - vc[0], y - vc[1])
@@ -354,7 +356,7 @@ class Placer:
     def point(self, x, y, text, style, tag, r=6.0, order=None, z=62, ignore=(), lines=None, max_lines=2,
               leader=False, dists=None, sizes=None, avoid_tags=None, commit=True, prefer_sea=None,
               penalty=None, leader_min=28, anchor_dot=False, first_fit=True, leader_ignore=(), dist_w=1.0,
-              pen_w=650):
+              pen_w=650, forbid=None):
         """Try the 8 classic positions (order = preference), then further out (dists) with a leader line.
         penalty: geometry the label should avoid covering (e.g. other states' land): cost per covered fraction."""
         order = order or ['r', 'l', 'tr', 'br', 'tl', 'bl', 't', 'b']
@@ -369,6 +371,8 @@ class Placer:
                     for pi, pos in enumerate(order):
                         cx, cy, hal = _offset(pos, x, y, r + dd + px * 0.22, lab)
                         fpg = lab.boxes(cx, cy, 0, pad=px * 0.16, halign=hal)
+                        if forbid is not None and fpg.intersects(forbid):
+                            continue
                         if not self.free(fpg, ignore):
                             if _DBG and _DBG in tag:
                                 print('   PDBG box', tag, dd, pos, self.hits(fpg, ignore)[:4], self.frame.contains(fpg))
@@ -410,6 +414,65 @@ class Placer:
                         self.ax.add_patch(Circle((x, y), 3.2, fc=style.color, ec='none', zorder=z - 1 + self.zoff))
             return dict(lab=lab, x=cx, y=cy, pos=pos, lead=lead)
         return None
+
+    # ---- a two-part label (e.g. STATE over Capital) next to a point, left-aligned or right-aligned as a block
+    def point_pair(self, x, y, text1, st1, text2, st2, tag, r=8.0, dists=(0, 10, 24, 40, 60), z=62, ignore=(),
+                   penalty=None, pen_w=420, dist_w=2.0, leader_ignore=(), tag2=None, forbid=None):
+        best = None
+        variants = splits(text1.upper() if st1.caps else text1, 2)
+        for dd in dists:
+            for vi, ls in enumerate(variants):
+                l1 = st1.label(text1, lines=ls)
+                l2 = st2.label(text2)
+                gap = 0.12 * st1.px
+                bw, bh = max(l1.w, l2.w), l1.h + gap + l2.h
+                for pi, pos in enumerate(['r', 'l', 'tr', 'br', 'tl', 'bl', 't', 'b']):
+                    d = r + dd + st1.px * 0.22
+                    dx = {'r': 1, 'l': -1, 't': 0, 'b': 0, 'tr': 0.72, 'br': 0.72, 'tl': -0.72, 'bl': -0.72}[pos]
+                    dy = {'r': 0, 'l': 0, 't': 1, 'b': -1, 'tr': 0.72, 'br': -0.72, 'tl': 0.72, 'bl': -0.72}[pos]
+                    cx = x + dx * d + (bw / 2 if dx > 0 else -bw / 2 if dx < 0 else 0)
+                    cy = y + dy * d + (bh / 2 if dy > 0 else -bh / 2 if dy < 0 else 0)
+                    hal = 'left' if dx > 0 else 'right' if dx < 0 else 'center'
+                    # line centres inside the block
+                    if hal == 'left':
+                        c1x, c2x = cx - bw / 2 + l1.w / 2, cx - bw / 2 + l2.w / 2
+                    elif hal == 'right':
+                        c1x, c2x = cx + bw / 2 - l1.w / 2, cx + bw / 2 - l2.w / 2
+                    else:
+                        c1x = c2x = cx
+                    c1y = cy + bh / 2 - l1.h / 2
+                    c2y = cy - bh / 2 + l2.h / 2
+                    g = unary_union([l1.boxes(c1x, c1y, 0, pad=st1.px * 0.15),
+                                     l2.boxes(c2x, c2y, 0, pad=st2.px * 0.15)])
+                    if forbid is not None and g.intersects(forbid):
+                        continue
+                    if not self.free(g, ignore):
+                        continue
+                    lead = None
+                    if dd >= 28:
+                        q = shapely.ops.nearest_points(g.boundary, Point(x, y))[0]
+                        lead = LineString([(x, y), (q.x, q.y)])
+                        if lead.length > r + 2:
+                            lead = shapely.ops.substring(lead, r + 1.5, lead.length)
+                        if self.hits(lead.buffer(1.2), ignore=tuple(ignore) + (tag,) + tuple(leader_ignore)):
+                            continue
+                    cost = dd * dist_w + pi * 4 + vi * 10
+                    if penalty is not None:
+                        cost += pen_w * g.intersection(penalty).area / max(1, g.area)
+                    if best is None or cost < best[0]:
+                        best = (cost, l1, l2, c1x, c1y, c2x, c2y, lead)
+            if best is not None and best[0] < (dd + 1) * dist_w + 40:
+                break
+        if best is None:
+            return None
+        _, l1, l2, c1x, c1y, c2x, c2y, lead = best
+        self.put(l1, c1x, c1y, 0, st1, tag, z=z, kind='point')
+        self.put(l2, c2x, c2y, 0, st2, tag2 or (tag + ':cap'), z=z, kind='point')
+        if lead is not None:
+            xs, ys = lead.xy
+            self.ax.plot(xs, ys, color=st1.color, lw=1.5 * PT, zorder=z - 1 + self.zoff, alpha=0.85)
+            self.add(lead.buffer(1.5), tag + ':leader')
+        return True
 
     # ---- rotated label parallel to an elongated shape, on it or just beside it
     def beside(self, poly, text, style, tag, sizes=None, z=60, ignore=(), offsets=None, penalty=None,

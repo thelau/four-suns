@@ -220,7 +220,7 @@ research figure) — the League's AI and day-keepers are reading exactly this ma
 | Top of the sacred platform | `3b2d` | 17 m | An 8 m platform, the scale of the great T'Hó mounds the Spanish quarried in our world. | INVENTED (mounds ATTESTED) |
 | Summit temple roof | `1d / 2b` | 30 m | One small temple on a 9 m stepped base on the platform; nothing in the core may stand taller within 500 m. | INVENTED |
 | Sacbe viaduct deck | `2b2d` | 12 m above the street | Clears the 3-6 storey blocks' lower floors and the bus roads below. | INVENTED |
-| Tallest tower crest | `1b / sh` | about 100 m above the plain | 25 storeys (the canon cap) at about 3.7 m plus a 7 m lattice crest; the tallest stand in Chuburná. | canon / INVENTED (height) |
+| Tallest tower top | `4d / 1b1d` | about 86 m above the plain | 25 storeys (the canon cap) at 3.3 m (83 m) plus the one-storey pierced roof screen, as in the city kit; the tallest stand in Chuburná. (Was about 100 m: 3.7 m storeys and a 7 m lattice crest, superseded by the city kit of 31 Oct 2026; continuity ruling 1 Nov 2026. The drawn fact board still shows 100 m until it is redrawn.) | canon / INVENTED (height) |
 | Ground at the Tecoh edge | `1d / sh` | about 16.5 m | 30 km south of T'Hó on the rising plain (1 m per 4 km above T'Hó's 9 m). | ATTESTED approx. |
 | Ring of Cenotes, radius | `4d / 1b` | about 85 km from Chicxulub | The arc of sinkholes over the buried rim of the Chicxulub crater (about 180 km wide); it passes about 40 km south-east of T'Hó at Homún and Cuzamá. | ATTESTED approx. |
 | Puuc ridge (Sierrita de Ticul), crest | `1b2d / 2b` | about 150 m | The only hills of the north, about 90 km south; the dry-plain views never show them. | ATTESTED approx. |

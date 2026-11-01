@@ -5,8 +5,8 @@ import {
   hasFigure, longform, glossary, cellBoxes, neighbours, type Figure,
 } from "./content";
 import {
-  abs, API, worldUrl, sectionUrl, figureUrl, apiWorld, apiSection, apiFigure, apiGeo, imgUrl, sizesOf, FORMATS, atlasUrl,
-  glossaryUrl, longformAnchor,
+  abs, SITE_URL, API, worldUrl, sectionUrl, figureUrl, apiWorld, apiSection, apiFigure, apiGeo, imgUrl, sizesOf, FORMATS, atlasUrl,
+  glossaryUrl, longformAnchor, apiAtlas,
 } from "./urls";
 import { mdToText } from "./markdown";
 import { plateNo } from "./present";
@@ -91,6 +91,7 @@ export function sectionJson(wid: string, sid: string) {
     textual: s.textual,
     lead: { markdown: s.body, text: mdToText(s.body) },
     special,
+    specs: s.specs.map(([label, value]) => ({ label, value })),
     groups: s.groups.map((g) => ({
       name: g.name,
       lead: g.lead,
@@ -146,6 +147,7 @@ export function worldJson(wid: string) {
       atlas: abs(atlasUrl(wid)),
       world_states: abs(apiGeo(wid, "world_states")),
       city_plan: abs(apiGeo(wid, "city_plan")),
+      atlas_data: abs(apiAtlas(wid)),
     },
   };
 }
@@ -158,8 +160,9 @@ export function indexJson() {
     version: API_VERSION,
     content_schema: S.schema,
     generated: S.generated.date,
-    base_url: abs(""),
-    title: `${S.title} ${S.subtitle}`,
+    base_url: SITE_URL || null,
+    urls: SITE_URL ? "absolute" : "root-relative: resolve them against the URL you fetched this file from",
+    title: `${S.title}: ${S.subtitle}`,
     description: S.eyebrow,
     intro: S.intro,
     access: "Not yet public: robots.txt disallows crawling until hosting, access and terms are decided.",
@@ -189,6 +192,8 @@ export function indexJson() {
       glossary: abs(`${API}/glossary.json`),
       world_states: abs(`${API}/geo/{world}/world_states.json`),
       city_plan: abs(`${API}/geo/{world}/city_plan.json`),
+      atlas: abs(`${API}/geo/{world}/atlas.json`),
+      atlas_layer: abs(`${API}/geo/{world}/{layer}.geojson`),
       openapi: abs("/openapi.json"),
       llms: abs("/llms.txt"),
       llms_full: abs("/llms-full.txt"),

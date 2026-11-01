@@ -3,7 +3,7 @@
   "world": "mexica",
   "section": "climate",
   "group": "",
-  "title": "Atlas: Seasons",
+  "title": "Seasons",
   "caption": "The Valley of Mexico through the year",
   "kind": "atlas_seasons",
   "form": "photo-grid",
@@ -47,29 +47,31 @@
       "label": "Nemontemi: the empty days"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/mexica/atlas_seasons_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/mexica_atlas_seasons.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Mexica world (Cemanahuac). Climate and seasons, Seasons: The Valley of Mexico through the year. Panels, left to right and top to bottom: January dawn: the dry cold; Toxcatl in the cold season; May heat: the lake at its lowest; First rains; Peak rains: an afternoon storm; End of the rains: flower harvest; October: the lake at its highest; Izcalli: the yearly fire; Nemontemi: the empty days.",
+  "alt": "Seasons. The Valley of Mexico through the year. The Valley of Mexico lies at 2,240 metres in the tropics, so its seasons are of rain and dryness rather than of summer and winter. Nahuatl names two: tonalco, the time of sun, and xopan, the green time. (Nine photographs from the Mexica world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "C+",
-    "note": "To reach A+: 8 cell(s) queued for re-render (waves 6-8). Main issue: Towers on big stepped pyramid podiums.",
+    "note": "8 panels to be remade before A+. Main issue: Towers on big stepped pyramid podiums.",
     "after_fixes": null,
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-31"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "mexica",
     "climate",
     "atlas_seasons",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

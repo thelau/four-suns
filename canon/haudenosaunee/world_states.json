@@ -6,6 +6,19 @@
  "spec": "docs/16-world-gazetteer-spec.md",
  "prose": "canon/haudenosaunee/world_gazetteer.md",
  "world_population_m": 8543.4,
+ "conventions": {
+  "units": "adm0 = ADM0_A3 in maps/data/ne_50m_admin_0_countries.geojson; adm1 = adm1_code in maps/data/ne_10m_admin_1_states_provinces.geojson; minus_adm1 removes provinces from that state's adm0.",
+  "clip": "Haudenosaunee dialect: clip is a list of GeoJSON Polygon coordinates (each a list of rings, outer ring first; together a MultiPolygon), with no 'from'. The state takes the land of every unit of the countries in its 'clip_within' (USA, CAN) inside the clip, minus the large lakes (the Great Lakes are water). Clips apply in file order and a later clip never takes land an earlier one took. Clips extend a little into the sea so coasts come from the land data. Inca and Mexica use clip = [{from, ring}] instead; Maya uses units.adm1_parts. All three are read by the shared resolver maps/src/wkgeo.py resolve(), which scripts/validate_gazetteer.py uses.",
+  "orphans": "10m units with no 50m country (Baykonur, Dhekelia, Akrotiri, Gibraltar, small atolls) go to the state they touch most (resolver rule).",
+  "enclaves": "Onguiaahra, the Niagara treaty port, is part of the haudenosaunee clip: a Confederacy enclave (about 170 km2) inside the Neutral bank, held by the carrying-place treaty (ruling 1 Nov 2026).",
+  "posts": "A trading or fur post held by one state in another's country is a point, not territory: it is listed in other_cities of the state whose land it stands on, with post: true and held_by: <state id> (Esopus, Cushnoc, Susquehanna Flats held by new_england; York and Moose posts held by quebec under Cree law).",
+  "bases": "A military base on another state's land carries host: <state id>; the validator checks it against the host's territory (Tkaronto carrying-place fort, Allegheny joint post, Simon's Town).",
+  "capital_pop": "capital.pop_m and other_cities.pop_m: built-up population of the city in 2035, millions (work/gazetteer_haud/capital_pops.py).",
+  "population": "millions, 2035",
+  "tags": "A attested, AD adapted, I invented",
+  "relation": "to the Haudenosaunee Confederacy",
+  "trade_share_pct": "share of the Confederacy's trade by value (factbook partner row: New England 41, Québec 28, Wendat and allied nations 12, Southern Sea Republic 10; the 'others 9' split by the keeper on 1 Nov 2026); sums to 100"
+ },
  "territory_rule": "A state's land = (union of its adm0 units and adm1 units) minus its minus_adm1 units. adm0 = ADM0_A3 in maps/data/ne_50m_admin_0_countries.geojson; adm1 = adm1_code in maps/data/ne_10m_admin_1_states_provinces.geojson. Every country uses its 50m outline; an adm1 unit is its 10m shape clipped to its country's 50m outline, so split countries tile without cross-border slivers. States with a \"clip\" (GeoJSON MultiPolygon coordinates, lon/lat) take the land of the units in \"clip_within\" (USA, CAN) inside the clip, applied in file order, a later clip never taking land already taken; clips extend a little into the sea so coasts come from the land data. The Great Lakes are water.",
  "split_units": {
   "USA": "lower 48 and Alaska fully partitioned by the North American clip states; Hawaii by adm1 USA-3517",
@@ -36,10 +49,6 @@
    "clip": [
     [
      [
-      [
-       -75.831,
-       44.464
-      ],
       [
        -75.798,
        44.491
@@ -687,9 +696,17 @@
       [
        -75.831,
        44.464
+      ],
+      [
+       -75.798,
+       44.491
       ]
      ],
      [
+      [
+       -76.111,
+       44.277
+      ],
       [
        -76.081,
        44.295
@@ -713,10 +730,110 @@
       [
        -76.111,
        44.277
+      ]
+     ]
+    ],
+    [
+     [
+      [
+       -78.943,
+       42.947
       ],
       [
-       -76.081,
-       44.295
+       -78.947,
+       42.952
+      ],
+      [
+       -79.011,
+       42.991
+      ],
+      [
+       -78.933,
+       42.956
+      ],
+      [
+       -78.943,
+       42.947
+      ]
+     ]
+    ],
+    [
+     [
+      [
+       -78.99,
+       43.17
+      ],
+      [
+       -78.98,
+       43.09
+      ],
+      [
+       -79.0,
+       43.045
+      ],
+      [
+       -79.025,
+       43.043
+      ],
+      [
+       -79.032,
+       43.013
+      ],
+      [
+       -79.035,
+       43.041
+      ],
+      [
+       -79.1,
+       43.035
+      ],
+      [
+       -79.14,
+       43.05
+      ],
+      [
+       -79.15,
+       43.11
+      ],
+      [
+       -79.12,
+       43.17
+      ],
+      [
+       -79.05,
+       43.19
+      ],
+      [
+       -78.99,
+       43.17
+      ]
+     ]
+    ],
+    [
+     [
+      [
+       -79.096,
+       43.302
+      ],
+      [
+       -79.083,
+       43.305
+      ],
+      [
+       -79.072,
+       43.305
+      ],
+      [
+       -79.061,
+       43.283
+      ],
+      [
+       -79.076,
+       43.279
+      ],
+      [
+       -79.096,
+       43.302
       ]
      ]
     ]
@@ -724,7 +841,8 @@
    "capital": {
     "name": "Onondaga",
     "lon": -76.15,
-    "lat": 43.05
+    "lat": 43.05,
+    "pop_m": 1.6
    },
    "other_cities": [
     {
@@ -760,12 +878,18 @@
     "march_renewals",
     "ginseng_contract"
    ],
-   "note": "The six nations (Mohawk, Oneida, Onondaga, Cayuga, Seneca; Tuscarora provisional since 1722) on the Mohawk-to-Niagara core. The 1600s epidemics never came, so the Confederacy kept the inland trade and holds the doors: the Eastern Door, the two carrying places and the Niagara. Onguiaahra, the treaty city on the Niagara, is counted here; with the adopted nations and Tkaronto the Confederacy counts 10.0 M.",
+   "note": "The six nations (Mohawk, Oneida, Onondaga, Cayuga, Seneca; Tuscarora provisional since 1722) on the Mohawk-to-Niagara core. The 1600s epidemics never came, so the Confederacy kept the inland trade and holds the doors: the Eastern Door, the two carrying places and the Niagara. Onguiaahra, the treaty city on the Niagara, is a Confederacy enclave on the Neutral bank, held by the carrying-place treaty, and is counted here; with the adopted nations and Tkaronto the Confederacy counts 10.0 M.",
    "tag": "AD",
    "clip_within": [
     "USA",
     "CAN"
-   ]
+   ],
+   "core_label": "six-nation core",
+   "whole_label": "whole Confederacy",
+   "population_whole_m": 10.0,
+   "area_whole_km2": 167000,
+   "area_core_km2": 84000,
+   "whole_note": "Whole Confederacy = the six-nation core 7.6 M (about 84,000 km2, the Onguiaahra enclave included) + the adopted and allied nations 1.1 M (about 83,000 km2, haud_adopted) + Tkaronto, the shared treaty port, 1.3 M (about 200 km2); areas measured from the borders in this file (continuity ruling, 1 Nov 2026; the factbook had 128,000 and 212,000 km2, which the mapped borders cannot hold)."
   },
   {
    "id": "haud_adopted",
@@ -1519,16 +1643,21 @@
      ]
     ]
    ],
-   "capital": null,
+   "capital": {
+    "name": "Logstown (Ohio council town)",
+    "lon": -80.2,
+    "lat": 40.6,
+    "pop_m": 0.15
+   },
    "other_cities": [],
    "population_m": 1.1,
-   "government": "own nation councils; joined to the Confederacy by adoption and treaty and heard at the fire through their sponsoring nations",
+   "government": "own nation councils; joined to the Confederacy by adoption and treaty and heard at the fire through their sponsoring nations; their joint council meets at Logstown, the multi-nation town of the upper Ohio (attested 1740s)",
    "relation": "self",
    "trade_share_pct": null,
    "alliances": [
     "dish_with_one_spoon"
    ],
-   "note": "Towns joined by adoption and treaty on the north shore of Lake Ontario, the upper Susquehanna and the upper Ohio; they keep their own names and councils and are counted in the ten million. Hatched on the maps; widened on 31 Oct 2026 to the factbook's ~84,000 km2.",
+   "note": "Towns joined by adoption and treaty on the north shore of Lake Ontario, the upper Susquehanna and the upper Ohio; they keep their own names and councils and are counted in the ten million. Their joint council sits at Logstown on the Ohio, the town where Seneca, Shawnee and Lenape lived under a Confederacy speaker in the 1740s. Hatched on the maps; widened on 31 Oct 2026 to the factbook's ~84,000 km2.",
    "tag": "I",
    "clip_within": [
     "USA",
@@ -1662,7 +1791,8 @@
    "capital": {
     "name": "Tkaronto",
     "lon": -79.38,
-    "lat": 43.65
+    "lat": 43.65,
+    "pop_m": 1.3
    },
    "other_cities": [],
    "population_m": 1.3,
@@ -1995,7 +2125,8 @@
    "capital": {
     "name": "Allegheny joint post",
     "lon": -79.05,
-    "lat": 41.85
+    "lat": 41.85,
+    "pop_m": 0.02
    },
    "other_cities": [],
    "population_m": 0.25,
@@ -2025,10 +2156,6 @@
    "clip": [
     [
      [
-      [
-       -78.725,
-       42.969
-      ],
       [
        -78.619,
        42.982
@@ -2128,6 +2255,10 @@
       [
        -78.725,
        42.969
+      ],
+      [
+       -78.619,
+       42.982
       ]
      ]
     ],
@@ -2571,6 +2702,78 @@
        -78.891,
        43.694
       ]
+     ],
+     [
+      [
+       -79.066,
+       43.106
+      ],
+      [
+       -78.981,
+       43.087
+      ],
+      [
+       -78.98,
+       43.09
+      ],
+      [
+       -78.99,
+       43.17
+      ],
+      [
+       -79.05,
+       43.19
+      ],
+      [
+       -79.12,
+       43.17
+      ],
+      [
+       -79.15,
+       43.11
+      ],
+      [
+       -79.14,
+       43.05
+      ],
+      [
+       -79.1,
+       43.035
+      ],
+      [
+       -79.035,
+       43.041
+      ],
+      [
+       -79.043,
+       43.064
+      ],
+      [
+       -79.073,
+       43.093
+      ],
+      [
+       -79.066,
+       43.106
+      ]
+     ],
+     [
+      [
+       -78.993,
+       43.061
+      ],
+      [
+       -79.014,
+       43.052
+      ],
+      [
+       -79.0,
+       43.045
+      ],
+      [
+       -78.993,
+       43.061
+      ]
      ]
     ],
     [
@@ -2625,15 +2828,16 @@
    "capital": {
     "name": "Grand River council town",
     "lon": -80.1,
-    "lat": 43.2
+    "lat": 43.2,
+    "pop_m": 0.35
    },
    "other_cities": [],
    "population_m": 3.2,
    "government": "confederacy of town councils",
    "relation": "partner",
-   "trade_share_pct": null,
+   "trade_share_pct": 1,
    "alliances": [],
-   "note": "The Neutral (Wendat exonym Attawandaron), broken in 1651 in our world, hold the land from the Niagara to the Detroit River and the east bank of the Niagara round Onguiaahra, the shared treaty city (whose 0.5 M are counted with the Confederacy).",
+   "note": "The Neutral (Wendat exonym Attawandaron), broken in 1651 in our world, hold the land from the Niagara to the Detroit River and the east bank of the Niagara round Onguiaahra, the treaty-port enclave the Confederacy governs by the carrying-place treaty (its 0.5 M are counted with the Confederacy).",
    "tag": "I",
    "clip_within": [
     "USA",
@@ -2803,7 +3007,8 @@
    "capital": {
     "name": "Wenro council town",
     "lon": -78.4,
-    "lat": 43.12
+    "lat": 43.12,
+    "pop_m": 0.08
    },
    "other_cities": [],
    "population_m": 0.45,
@@ -2993,7 +3198,8 @@
    "capital": {
     "name": "Erie lakeshore town",
     "lon": -79.75,
-    "lat": 42.2
+    "lat": 42.2,
+    "pop_m": 0.15
    },
    "other_cities": [],
    "population_m": 0.9,
@@ -3198,7 +3404,12 @@
      ]
     ]
    ],
-   "capital": null,
+   "capital": {
+    "name": "Cuyahoga River council town",
+    "lon": -81.68,
+    "lat": 41.45,
+    "pop_m": 0.12
+   },
    "other_cities": [],
    "population_m": 0.7,
    "government": "own councils (self-name, dress and language deliberately not invented; left to consultants)",
@@ -3207,7 +3418,7 @@
    "alliances": [
     "treaty_zone_council"
    ],
-   "note": "The south-shore peoples archaeologists call Whittlesey; that name is a production label and is never on screen. A bench in the Treaty Zone joint council.",
+   "note": "The south-shore peoples archaeologists call Whittlesey; that name is a production label and is never on screen. A bench in the Treaty Zone joint council. Their council town at the Cuyahoga mouth carries an English production name; its own name is left to consultants.",
    "tag": "I",
    "clip_within": [
     "USA",
@@ -3695,17 +3906,27 @@
    "capital": {
     "name": "Conestoga",
     "lon": -76.37,
-    "lat": 39.97
+    "lat": 39.97,
+    "pop_m": 0.3
    },
-   "other_cities": [],
+   "other_cities": [
+    {
+     "name": "Susquehanna Flats (trading post)",
+     "lon": -76.07,
+     "lat": 39.55,
+     "pop_m": 0.05,
+     "post": true,
+     "held_by": "new_england"
+    }
+   ],
    "population_m": 2.2,
    "government": "nation council",
    "relation": "partner",
-   "trade_share_pct": null,
+   "trade_share_pct": 1,
    "alliances": [
     "treaty_zone_council"
    ],
-   "note": "Broken in the 1670s in our world, they hold the lower Susquehanna from the Chesapeake head to the adopted towns of the upper valley, with a bench in the Treaty Zone.",
+   "note": "Broken in the 1670s in our world, they hold the lower Susquehanna from the Chesapeake head to the adopted towns of the upper valley, with a bench in the Treaty Zone. Susquehanna Flats at the river mouth is New England's trading post in their country.",
    "tag": "I",
    "clip_within": [
     "USA",
@@ -4617,13 +4838,14 @@
    "capital": {
     "name": "Shackamaxon",
     "lon": -75.13,
-    "lat": 39.97
+    "lat": 39.97,
+    "pop_m": 0.6
    },
    "other_cities": [],
    "population_m": 3.4,
    "government": "nation council of the three phratries",
    "relation": "partner",
-   "trade_share_pct": null,
+   "trade_share_pct": 1,
    "alliances": [],
    "note": "The Delaware valley; the ocean coast went to the English strip, and the 2035 land-return talks with New England are witnessed by the Confederacy.",
    "tag": "I",
@@ -4863,7 +5085,8 @@
    "capital": {
     "name": "Schodack",
     "lon": -73.73,
-    "lat": 42.53
+    "lat": 42.53,
+    "pop_m": 0.12
    },
    "other_cities": [
     {
@@ -4871,13 +5094,14 @@
      "lon": -74.02,
      "lat": 41.93,
      "pop_m": 0.02,
-     "post": true
+     "post": true,
+     "held_by": "new_england"
     }
    ],
    "population_m": 1.3,
    "government": "nation council",
    "relation": "partner",
-   "trade_share_pct": null,
+   "trade_share_pct": 1,
    "alliances": [
     "march_renewals"
    ],
@@ -5561,9 +5785,19 @@
    "capital": {
     "name": "Missisquoi",
     "lon": -73.1,
-    "lat": 44.92
+    "lat": 44.92,
+    "pop_m": 0.1
    },
-   "other_cities": [],
+   "other_cities": [
+    {
+     "name": "Cushnoc (trading post)",
+     "lon": -69.78,
+     "lat": 44.31,
+     "pop_m": 0.05,
+     "post": true,
+     "held_by": "new_england"
+    }
+   ],
    "population_m": 1.6,
    "government": "nation council",
    "relation": "partner",
@@ -5572,7 +5806,7 @@
     "march_renewals",
     "wabanaki_confederacy"
    ],
-   "note": "The northern Appalachians from Lake Champlain to the Kennebec, with the coast north of the English strip; renewals with the Confederacy each March at the sap run, and a member of the Wabanaki Confederacy.",
+   "note": "The northern Appalachians from Lake Champlain to the Kennebec, with the coast north of the English strip; renewals with the Confederacy each March at the sap run, and a member of the Wabanaki Confederacy. Cushnoc on the Kennebec is New England's trading post in its country.",
    "tag": "I",
    "clip_within": [
     "USA",
@@ -6542,7 +6776,8 @@
    "capital": {
     "name": "Penobscot River council town",
     "lon": -68.66,
-    "lat": 44.94
+    "lat": 44.94,
+    "pop_m": 0.08
    },
    "other_cities": [],
    "population_m": 0.9,
@@ -9542,7 +9777,8 @@
    "capital": {
     "name": "Mniku",
     "lon": -60.79,
-    "lat": 45.67
+    "lat": 45.67,
+    "pop_m": 0.04
    },
    "other_cities": [],
    "population_m": 1.3,
@@ -13020,7 +13256,8 @@
    "capital": {
     "name": "St. John's",
     "lon": -52.71,
-    "lat": 47.56
+    "lat": 47.56,
+    "pop_m": 0.22
    },
    "other_cities": [],
    "population_m": 0.55,
@@ -16188,7 +16425,8 @@
    "capital": {
     "name": "Moisie River council town",
     "lon": -66.2,
-    "lat": 50.25
+    "lat": 50.25,
+    "pop_m": 0.03
    },
    "other_cities": [],
    "population_m": 0.3,
@@ -63149,14 +63387,6 @@
     [
      [
       [
-       -77.655,
-       56.368
-      ],
-      [
-       -77.657,
-       56.386
-      ],
-      [
        -77.604,
        56.497
       ],
@@ -63219,6 +63449,14 @@
       [
        -77.655,
        56.368
+      ],
+      [
+       -77.657,
+       56.386
+      ],
+      [
+       -77.604,
+       56.497
       ]
      ]
     ],
@@ -64445,10 +64683,6 @@
     [
      [
       [
-       -78.292,
-       57.435
-      ],
-      [
        -78.271,
        57.424
       ],
@@ -64547,6 +64781,10 @@
       [
        -78.292,
        57.435
+      ],
+      [
+       -78.271,
+       57.424
       ]
      ]
     ],
@@ -83855,18 +84093,6 @@
     [
      [
       [
-       -168.92,
-       65.888
-      ],
-      [
-       -168.846,
-       65.871
-      ],
-      [
-       -168.797,
-       65.813
-      ],
-      [
        -168.788,
        65.792
       ],
@@ -83913,11 +84139,39 @@
       [
        -168.92,
        65.888
+      ],
+      [
+       -168.846,
+       65.871
+      ],
+      [
+       -168.797,
+       65.813
+      ],
+      [
+       -168.788,
+       65.792
       ]
      ]
     ],
     [
      [
+      [
+       -172.95,
+       60.724
+      ],
+      [
+       -172.876,
+       60.716
+      ],
+      [
+       -172.821,
+       60.666
+      ],
+      [
+       -172.81,
+       60.647
+      ],
       [
        -172.801,
        60.608
@@ -84101,22 +84355,6 @@
       [
        -172.95,
        60.724
-      ],
-      [
-       -172.876,
-       60.716
-      ],
-      [
-       -172.821,
-       60.666
-      ],
-      [
-       -172.81,
-       60.647
-      ],
-      [
-       -172.801,
-       60.608
       ]
      ]
     ]
@@ -89209,14 +89447,6 @@
     [
      [
       [
-       -80.98,
-       54.409
-      ],
-      [
-       -80.973,
-       54.387
-      ],
-      [
        -80.988,
        54.28
       ],
@@ -89263,6 +89493,14 @@
       [
        -80.98,
        54.409
+      ],
+      [
+       -80.973,
+       54.387
+      ],
+      [
+       -80.988,
+       54.28
       ]
      ]
     ],
@@ -89326,15 +89564,33 @@
    "capital": {
     "name": "Waskaganish",
     "lon": -78.75,
-    "lat": 51.48
+    "lat": 51.48,
+    "pop_m": 0.03
    },
-   "other_cities": [],
+   "other_cities": [
+    {
+     "name": "York Post",
+     "lon": -92.43,
+     "lat": 57.0,
+     "pop_m": 0.005,
+     "post": true,
+     "held_by": "quebec"
+    },
+    {
+     "name": "Moose Post",
+     "lon": -80.6,
+     "lat": 51.27,
+     "pop_m": 0.005,
+     "post": true,
+     "held_by": "quebec"
+    }
+   ],
    "population_m": 2.2,
    "government": "confederacy of Eeyou, Mushkegowuk, Woodland Cree and Atikamekw councils",
    "relation": "partner",
    "trade_share_pct": null,
    "alliances": [],
-   "note": "The boreal country round James Bay and Hudson Bay to the Rockies. Cree law governs Québec's two fur doors (York and Moose posts), and with the Anishinaabe the Cree vetoed the 2035 deep-port plan.",
+   "note": "The boreal country round James Bay and Hudson Bay to the Rockies. Cree law governs Québec's two fur doors (York and Moose posts, listed here where they stand and held by Québec), and with the Anishinaabe the Cree vetoed the 2035 deep-port plan.",
    "tag": "AD",
    "clip_within": [
     "USA",
@@ -97202,7 +97458,8 @@
    "capital": {
     "name": "Great Slave Lake council ground",
     "lon": -117.0,
-    "lat": 61.2
+    "lat": 61.2,
+    "pop_m": 0.04
    },
    "other_cities": [],
    "population_m": 0.9,
@@ -97230,14 +97487,6 @@
    "clip": [
     [
      [
-      [
-       179.458,
-       52.091
-      ],
-      [
-       179.581,
-       52.141
-      ],
       [
        179.673,
        52.141
@@ -97293,15 +97542,19 @@
       [
        179.458,
        52.091
+      ],
+      [
+       179.581,
+       52.141
+      ],
+      [
+       179.673,
+       52.141
       ]
      ]
     ],
     [
      [
-      [
-       179.228,
-       51.263
-      ],
       [
        178.884,
        51.422
@@ -97393,19 +97646,15 @@
       [
        179.228,
        51.263
+      ],
+      [
+       178.884,
+       51.422
       ]
      ]
     ],
     [
      [
-      [
-       178.435,
-       52.089
-      ],
-      [
-       178.542,
-       52.11
-      ],
       [
        178.603,
        52.093
@@ -97461,23 +97710,19 @@
       [
        178.435,
        52.089
+      ],
+      [
+       178.542,
+       52.11
+      ],
+      [
+       178.603,
+       52.093
       ]
      ]
     ],
     [
      [
-      [
-       177.674,
-       52.228
-      ],
-      [
-       177.707,
-       52.217
-      ],
-      [
-       177.778,
-       52.155
-      ],
       [
        177.782,
        52.06
@@ -97565,19 +97810,23 @@
       [
        177.674,
        52.228
+      ],
+      [
+       177.707,
+       52.217
+      ],
+      [
+       177.778,
+       52.155
+      ],
+      [
+       177.782,
+       52.06
       ]
      ]
     ],
     [
      [
-      [
-       173.728,
-       52.24
-      ],
-      [
-       173.663,
-       52.237
-      ],
       [
        173.581,
        52.264
@@ -97653,19 +97902,19 @@
       [
        173.728,
        52.24
+      ],
+      [
+       173.663,
+       52.237
+      ],
+      [
+       173.581,
+       52.264
       ]
      ]
     ],
     [
      [
-      [
-       172.635,
-       53.12
-      ],
-      [
-       172.673,
-       53.127
-      ],
       [
        172.807,
        53.133
@@ -97789,6 +98038,14 @@
       [
        172.635,
        53.12
+      ],
+      [
+       172.673,
+       53.127
+      ],
+      [
+       172.807,
+       53.133
       ]
      ]
     ],
@@ -105817,10 +106074,6 @@
     [
      [
       [
-       -169.618,
-       56.725
-      ],
-      [
        -169.59,
        56.733
       ],
@@ -105935,6 +106188,10 @@
       [
        -169.618,
        56.725
+      ],
+      [
+       -169.59,
+       56.733
       ]
      ]
     ],
@@ -106401,14 +106658,6 @@
     [
      [
       [
-       -171.257,
-       52.335
-      ],
-      [
-       -171.312,
-       52.339
-      ],
-      [
        -171.347,
        52.349
       ],
@@ -106463,6 +106712,14 @@
       [
        -171.257,
        52.335
+      ],
+      [
+       -171.312,
+       52.339
+      ],
+      [
+       -171.347,
+       52.349
       ]
      ]
     ],
@@ -108051,14 +108308,19 @@
      ]
     ]
    ],
-   "capital": null,
+   "capital": {
+    "name": "Kuskokwim council ground (Mamterilleq)",
+    "lon": -161.76,
+    "lat": 60.79,
+    "pop_m": 0.03
+   },
    "other_cities": [],
    "population_m": 0.35,
-   "government": "regional councils",
+   "government": "regional councils; the joint council meets at Mamterilleq on the Kuskokwim",
    "relation": "neutral",
    "trade_share_pct": null,
    "alliances": [],
-   "note": "South-western Alaska, Kodiak and the Aleutians; with no Russian America the Unangan were never forced into the sea-otter hunt.",
+   "note": "South-western Alaska, Kodiak and the Aleutians; with no Russian America the Unangan were never forced into the sea-otter hunt. Mamterilleq, the Yup'ik fish-camp town where our Bethel stands, hosts the joint council.",
    "tag": "AD",
    "clip_within": [
     "USA",
@@ -109230,7 +109492,8 @@
    "capital": {
     "name": "The Forks",
     "lon": -97.13,
-    "lat": 49.89
+    "lat": 49.89,
+    "pop_m": 0.55
    },
    "other_cities": [],
    "population_m": 3.0,
@@ -109258,30 +109521,6 @@
    "clip": [
     [
      [
-      [
-       -113.35,
-       48.3
-      ],
-      [
-       -114.1,
-       49.0
-      ],
-      [
-       -114.7,
-       49.6
-      ],
-      [
-       -115.2,
-       50.2
-      ],
-      [
-       -116.3,
-       51.3
-      ],
-      [
-       -114.5,
-       51.6
-      ],
       [
        -113.0,
        51.7
@@ -109329,6 +109568,30 @@
       [
        -113.35,
        48.3
+      ],
+      [
+       -114.1,
+       49.0
+      ],
+      [
+       -114.7,
+       49.6
+      ],
+      [
+       -115.2,
+       50.2
+      ],
+      [
+       -116.3,
+       51.3
+      ],
+      [
+       -114.5,
+       51.6
+      ],
+      [
+       -113.0,
+       51.7
       ]
      ]
     ]
@@ -109336,7 +109599,8 @@
    "capital": {
     "name": "Bow River council ground",
     "lon": -114.07,
-    "lat": 51.05
+    "lat": 51.05,
+    "pop_m": 0.25
    },
    "other_cities": [],
    "population_m": 1.4,
@@ -109698,7 +109962,8 @@
    "capital": {
     "name": "Bighorn valley council ground",
     "lon": -107.9,
-    "lat": 45.3
+    "lat": 45.3,
+    "pop_m": 0.05
    },
    "other_cities": [],
    "population_m": 0.9,
@@ -110176,7 +110441,8 @@
    "capital": {
     "name": "Bdote",
     "lon": -93.2,
-    "lat": 44.87
+    "lat": 44.87,
+    "pop_m": 0.7
    },
    "other_cities": [],
    "population_m": 4.5,
@@ -110718,7 +110984,8 @@
    "capital": {
     "name": "Teejop",
     "lon": -89.4,
-    "lat": 43.07
+    "lat": 43.07,
+    "pop_m": 0.45
    },
    "other_cities": [],
    "population_m": 4.5,
@@ -111840,7 +112107,8 @@
    "capital": {
     "name": "Cahokia",
     "lon": -90.06,
-    "lat": 38.65
+    "lat": 38.65,
+    "pop_m": 1.1
    },
    "other_cities": [],
    "population_m": 6.5,
@@ -113104,7 +113372,8 @@
    "capital": {
     "name": "Kekionga",
     "lon": -85.14,
-    "lat": 41.08
+    "lat": 41.08,
+    "pop_m": 0.5
    },
    "other_cities": [],
    "population_m": 5.5,
@@ -114182,7 +114451,8 @@
    "capital": {
     "name": "Chillicothe",
     "lon": -82.98,
-    "lat": 39.33
+    "lat": 39.33,
+    "pop_m": 0.4
    },
    "other_cities": [],
    "population_m": 6.8,
@@ -114210,42 +114480,6 @@
    "clip": [
     [
      [
-      [
-       -87.2,
-       36.3
-      ],
-      [
-       -86.8,
-       36.17
-      ],
-      [
-       -86.0,
-       36.3
-      ],
-      [
-       -85.3,
-       36.6
-      ],
-      [
-       -83.6,
-       36.6
-      ],
-      [
-       -82.5,
-       37.0
-      ],
-      [
-       -81.3,
-       37.3
-      ],
-      [
-       -80.0,
-       37.2
-      ],
-      [
-       -80.8,
-       36.5
-      ],
       [
        -81.7,
        36.0
@@ -114313,6 +114547,42 @@
       [
        -87.2,
        36.3
+      ],
+      [
+       -86.8,
+       36.17
+      ],
+      [
+       -86.0,
+       36.3
+      ],
+      [
+       -85.3,
+       36.6
+      ],
+      [
+       -83.6,
+       36.6
+      ],
+      [
+       -82.5,
+       37.0
+      ],
+      [
+       -81.3,
+       37.3
+      ],
+      [
+       -80.0,
+       37.2
+      ],
+      [
+       -80.8,
+       36.5
+      ],
+      [
+       -81.7,
+       36.0
       ]
      ]
     ]
@@ -114320,7 +114590,8 @@
    "capital": {
     "name": "Chota",
     "lon": -84.13,
-    "lat": 35.53
+    "lat": 35.53,
+    "pop_m": 0.2
    },
    "other_cities": [],
    "population_m": 7.0,
@@ -114400,10 +114671,6 @@
     ],
     [
      [
-      [
-       -77.581,
-       39.8
-      ],
       [
        -77.3,
        39.55
@@ -114599,6 +114866,10 @@
       [
        -77.581,
        39.8
+      ],
+      [
+       -77.3,
+       39.55
       ]
      ],
      [
@@ -114700,7 +114971,8 @@
    "capital": {
     "name": "Catawba River towns",
     "lon": -80.9,
-    "lat": 34.93
+    "lat": 34.93,
+    "pop_m": 0.3
    },
    "other_cities": [],
    "population_m": 5.5,
@@ -115912,7 +116184,8 @@
    "capital": {
     "name": "Charleston",
     "lon": -79.93,
-    "lat": 32.78
+    "lat": 32.78,
+    "pop_m": 1.2
    },
    "other_cities": [
     {
@@ -118141,7 +118414,8 @@
    "capital": {
     "name": "San Agustín",
     "lon": -81.31,
-    "lat": 29.9
+    "lat": 29.9,
+    "pop_m": 1.0
    },
    "other_cities": [
     {
@@ -118770,7 +119044,8 @@
    "capital": {
     "name": "Tuckabatchee",
     "lon": -85.77,
-    "lat": 32.53
+    "lat": 32.53,
+    "pop_m": 0.25
    },
    "other_cities": [],
    "population_m": 8.5,
@@ -119618,7 +119893,8 @@
    "capital": {
     "name": "Nanih Waiya",
     "lon": -89.05,
-    "lat": 32.96
+    "lat": 32.96,
+    "pop_m": 0.05
    },
    "other_cities": [],
    "population_m": 3.6,
@@ -119646,66 +119922,6 @@
    "clip": [
     [
      [
-      [
-       -89.176,
-       37.036
-      ],
-      [
-       -89.179,
-       37.062
-      ],
-      [
-       -89.157,
-       37.093
-      ],
-      [
-       -89.123,
-       37.124
-      ],
-      [
-       -89.089,
-       37.175
-      ],
-      [
-       -89.044,
-       37.209
-      ],
-      [
-       -89.002,
-       37.223
-      ],
-      [
-       -88.956,
-       37.228
-      ],
-      [
-       -88.907,
-       37.22
-      ],
-      [
-       -88.633,
-       37.115
-      ],
-      [
-       -88.561,
-       37.077
-      ],
-      [
-       -88.522,
-       37.067
-      ],
-      [
-       -88.484,
-       37.072
-      ],
-      [
-       -88.451,
-       37.103
-      ],
-      [
-       -88.45,
-       37.1
-      ],
       [
        -88.2,
        36.6
@@ -120257,6 +120473,66 @@
       [
        -89.176,
        37.036
+      ],
+      [
+       -89.179,
+       37.062
+      ],
+      [
+       -89.157,
+       37.093
+      ],
+      [
+       -89.123,
+       37.124
+      ],
+      [
+       -89.089,
+       37.175
+      ],
+      [
+       -89.044,
+       37.209
+      ],
+      [
+       -89.002,
+       37.223
+      ],
+      [
+       -88.956,
+       37.228
+      ],
+      [
+       -88.907,
+       37.22
+      ],
+      [
+       -88.633,
+       37.115
+      ],
+      [
+       -88.561,
+       37.077
+      ],
+      [
+       -88.522,
+       37.067
+      ],
+      [
+       -88.484,
+       37.072
+      ],
+      [
+       -88.451,
+       37.103
+      ],
+      [
+       -88.45,
+       37.1
+      ],
+      [
+       -88.2,
+       36.6
       ]
      ]
     ]
@@ -120264,7 +120540,8 @@
    "capital": {
     "name": "Long Town",
     "lon": -88.75,
-    "lat": 34.25
+    "lat": 34.25,
+    "pop_m": 0.08
    },
    "other_cities": [],
    "population_m": 1.6,
@@ -121073,6 +121350,10 @@
      ],
      [
       [
+       -89.425,
+       30.143
+      ],
+      [
        -89.439,
        30.137
       ],
@@ -121083,10 +121364,6 @@
       [
        -89.425,
        30.143
-      ],
-      [
-       -89.439,
-       30.137
       ]
      ],
      [
@@ -121172,7 +121449,8 @@
    "capital": {
     "name": "Grand Village of the Natchez",
     "lon": -91.38,
-    "lat": 31.54
+    "lat": 31.54,
+    "pop_m": 0.15
    },
    "other_cities": [],
    "population_m": 3.0,
@@ -122464,7 +122742,8 @@
    "capital": {
     "name": "Nacogdoches",
     "lon": -94.65,
-    "lat": 31.6
+    "lat": 31.6,
+    "pop_m": 0.3
    },
    "other_cities": [],
    "population_m": 6.0,
@@ -122492,18 +122771,6 @@
    "clip": [
     [
      [
-      [
-       -96.2,
-       37.3
-      ],
-      [
-       -96.5,
-       38.3
-      ],
-      [
-       -96.6,
-       39.1
-      ],
       [
        -95.7,
        39.05
@@ -124075,6 +124342,18 @@
       [
        -96.2,
        37.3
+      ],
+      [
+       -96.5,
+       38.3
+      ],
+      [
+       -96.6,
+       39.1
+      ],
+      [
+       -95.7,
+       39.05
       ]
      ]
     ]
@@ -124082,7 +124361,8 @@
    "capital": {
     "name": "Osage River council town",
     "lon": -93.8,
-    "lat": 38.0
+    "lat": 38.0,
+    "pop_m": 0.15
    },
    "other_cities": [],
    "population_m": 4.8,
@@ -124190,7 +124470,8 @@
    "capital": {
     "name": "Etzanoa",
     "lon": -97.04,
-    "lat": 37.06
+    "lat": 37.06,
+    "pop_m": 0.2
    },
    "other_cities": [],
    "population_m": 2.2,
@@ -124218,26 +124499,6 @@
    "clip": [
     [
      [
-      [
-       -105.4,
-       39.6
-      ],
-      [
-       -105.6,
-       40.6
-      ],
-      [
-       -106.2,
-       41.6
-      ],
-      [
-       -106.6,
-       42.6
-      ],
-      [
-       -105.2,
-       42.7
-      ],
       [
        -103.8,
        42.6
@@ -124649,6 +124910,26 @@
       [
        -105.4,
        39.6
+      ],
+      [
+       -105.6,
+       40.6
+      ],
+      [
+       -106.2,
+       41.6
+      ],
+      [
+       -106.6,
+       42.6
+      ],
+      [
+       -105.2,
+       42.7
+      ],
+      [
+       -103.8,
+       42.6
       ]
      ]
     ]
@@ -124656,7 +124937,8 @@
    "capital": {
     "name": "Loup River towns",
     "lon": -98.4,
-    "lat": 41.25
+    "lat": 41.25,
+    "pop_m": 0.15
    },
    "other_cities": [],
    "population_m": 3.2,
@@ -126318,7 +126600,8 @@
    "capital": {
     "name": "Yellow House council ground",
     "lon": -101.85,
-    "lat": 33.58
+    "lat": 33.58,
+    "pop_m": 0.2
    },
    "other_cities": [],
    "population_m": 4.5,
@@ -126346,38 +126629,6 @@
    "clip": [
     [
      [
-      [
-       -106.542,
-       31.654
-      ],
-      [
-       -108.095,
-       31.657
-      ],
-      [
-       -108.095,
-       31.328
-      ],
-      [
-       -108.13,
-       31.243
-      ],
-      [
-       -108.215,
-       31.207
-      ],
-      [
-       -110.888,
-       31.207
-      ],
-      [
-       -110.977,
-       31.246
-      ],
-      [
-       -111.004,
-       31.327
-      ],
       [
        -110.888,
        31.327
@@ -127237,6 +127488,38 @@
       [
        -106.542,
        31.654
+      ],
+      [
+       -108.095,
+       31.657
+      ],
+      [
+       -108.095,
+       31.328
+      ],
+      [
+       -108.13,
+       31.243
+      ],
+      [
+       -108.215,
+       31.207
+      ],
+      [
+       -110.888,
+       31.207
+      ],
+      [
+       -110.977,
+       31.246
+      ],
+      [
+       -111.004,
+       31.327
+      ],
+      [
+       -110.888,
+       31.327
       ]
      ]
     ]
@@ -127244,7 +127527,8 @@
    "capital": {
     "name": "Gila headwaters council ground",
     "lon": -108.2,
-    "lat": 33.2
+    "lat": 33.2,
+    "pop_m": 0.02
    },
    "other_cities": [],
    "population_m": 1.4,
@@ -127272,18 +127556,6 @@
    "clip": [
     [
      [
-      [
-       -115.541,
-       32.531
-      ],
-      [
-       -115.623,
-       32.555
-      ],
-      [
-       -115.668,
-       32.627
-      ],
       [
        -115.671,
        32.641
@@ -127423,6 +127695,18 @@
       [
        -115.541,
        32.531
+      ],
+      [
+       -115.623,
+       32.555
+      ],
+      [
+       -115.668,
+       32.627
+      ],
+      [
+       -115.671,
+       32.641
       ]
      ]
     ]
@@ -127430,7 +127714,8 @@
    "capital": {
     "name": "Gila River villages",
     "lon": -111.8,
-    "lat": 33.07
+    "lat": 33.07,
+    "pop_m": 0.35
    },
    "other_cities": [],
    "population_m": 2.0,
@@ -127458,26 +127743,6 @@
    "clip": [
     [
      [
-      [
-       -107.7,
-       35.7
-      ],
-      [
-       -107.1,
-       36.2
-      ],
-      [
-       -106.6,
-       36.8
-      ],
-      [
-       -106.4,
-       37.0
-      ],
-      [
-       -105.3,
-       37.1
-      ],
       [
        -105.2,
        36.3
@@ -127521,6 +127786,26 @@
       [
        -107.7,
        35.7
+      ],
+      [
+       -107.1,
+       36.2
+      ],
+      [
+       -106.6,
+       36.8
+      ],
+      [
+       -106.4,
+       37.0
+      ],
+      [
+       -105.3,
+       37.1
+      ],
+      [
+       -105.2,
+       36.3
       ]
      ]
     ]
@@ -127528,7 +127813,8 @@
    "capital": {
     "name": "Ohkay Owingeh",
     "lon": -106.07,
-    "lat": 36.05
+    "lat": 36.05,
+    "pop_m": 0.06
    },
    "other_cities": [],
    "population_m": 2.4,
@@ -127556,18 +127842,6 @@
    "clip": [
     [
      [
-      [
-       -111.6,
-       36.5
-      ],
-      [
-       -111.2,
-       37.3
-      ],
-      [
-       -110.5,
-       37.6
-      ],
       [
        -109.5,
        37.65
@@ -127623,6 +127897,18 @@
       [
        -111.6,
        36.5
+      ],
+      [
+       -111.2,
+       37.3
+      ],
+      [
+       -110.5,
+       37.6
+      ],
+      [
+       -109.5,
+       37.65
       ]
      ]
     ]
@@ -127630,7 +127916,8 @@
    "capital": {
     "name": "Window Rock council chamber",
     "lon": -109.05,
-    "lat": 35.68
+    "lat": 35.68,
+    "pop_m": 0.03
    },
    "other_cities": [],
    "population_m": 1.6,
@@ -128012,7 +128299,8 @@
    "capital": {
     "name": "Pyramid Lake",
     "lon": -119.55,
-    "lat": 40.0
+    "lat": 40.0,
+    "pop_m": 0.03
    },
    "other_cities": [],
    "population_m": 2.2,
@@ -130207,16 +130495,21 @@
      ]
     ]
    ],
-   "capital": null,
+   "capital": {
+    "name": "Delta council ground",
+    "lon": -121.7,
+    "lat": 38.1,
+    "pop_m": 0.4
+   },
    "other_cities": [],
    "population_m": 11.0,
-   "government": "some eighty small nations with a seasonal league council; no capital",
+   "government": "some eighty small nations with a seasonal league council, which meets at the Delta council ground",
    "relation": "neutral",
    "trade_share_pct": null,
    "alliances": [
     "pacific_rim"
    ],
-   "note": "With no 1769 missions (canon: no Spanish outpost on the Pacific coast) and no gold rush, California's many small nations remain; acorn and salmon economies became orchard and fishery cooperatives.",
+   "note": "With no 1769 missions (canon: no Spanish outpost on the Pacific coast) and no gold rush, California's many small nations remain; acorn and salmon economies became orchard and fishery cooperatives. The league council meets each autumn at the Delta council ground, where the Miwok, Yokuts, Patwin and Ohlone lands meet at the Sacramento-San Joaquin delta.",
    "tag": "AD",
    "clip_within": [
     "USA",
@@ -130236,18 +130529,6 @@
    "clip": [
     [
      [
-      [
-       -113.2,
-       46.1
-      ],
-      [
-       -113.7,
-       45.4
-      ],
-      [
-       -114.8,
-       45.2
-      ],
       [
        -116.0,
        44.8
@@ -130375,6 +130656,18 @@
       [
        -113.2,
        46.1
+      ],
+      [
+       -113.7,
+       45.4
+      ],
+      [
+       -114.8,
+       45.2
+      ],
+      [
+       -116.0,
+       44.8
       ]
      ]
     ]
@@ -130382,7 +130675,8 @@
    "capital": {
     "name": "Celilo Falls",
     "lon": -120.97,
-    "lat": 45.65
+    "lat": 45.65,
+    "pop_m": 0.12
    },
    "other_cities": [],
    "population_m": 2.8,
@@ -135207,6 +135501,10 @@
      ],
      [
       [
+       -136.144,
+       58.285
+      ],
+      [
        -136.138,
        58.265
       ],
@@ -135233,10 +135531,6 @@
       [
        -136.144,
        58.285
-      ],
-      [
-       -136.138,
-       58.265
       ]
      ]
     ],
@@ -136181,16 +136475,21 @@
      ]
     ]
    ],
-   "capital": null,
+   "capital": {
+    "name": "Fraser mouth league house",
+    "lon": -123.2,
+    "lat": 49.23,
+    "pop_m": 0.9
+   },
    "other_cities": [],
    "population_m": 6.5,
-   "government": "league of house-group nations (Tlingit, Haida, Tsimshian, Kwakwaka'wakw, Nuu-chah-nulth, Coast Salish, Chinook); no capital",
+   "government": "league of house-group nations (Tlingit, Haida, Tsimshian, Kwakwaka'wakw, Nuu-chah-nulth, Coast Salish, Chinook); the league house stands at the Fraser mouth",
    "relation": "neutral",
    "trade_share_pct": null,
    "alliances": [
     "pacific_rim"
    ],
-   "note": "Cedar towns from Yakutat to the Klamath; trans-Pacific trade with the Southern Sea Republic runs through the Salish Sea.",
+   "note": "Cedar towns from Yakutat to the Klamath; trans-Pacific trade with the Southern Sea Republic runs through the Salish Sea, and the league house and the Pacific port stand together at the Fraser mouth (Musqueam country).",
    "tag": "AD",
    "clip_within": [
     "USA",
@@ -138622,7 +138921,8 @@
    "capital": {
     "name": "Boston",
     "lon": -71.06,
-    "lat": 42.36
+    "lat": 42.36,
+    "pop_m": 5.5
    },
    "other_cities": [
     {
@@ -138636,20 +138936,6 @@
      "lon": -76.3,
      "lat": 36.9,
      "pop_m": 2.5
-    },
-    {
-     "name": "Cushnoc (trading post)",
-     "lon": -69.78,
-     "lat": 44.31,
-     "pop_m": 0.05,
-     "post": true
-    },
-    {
-     "name": "Susquehanna Flats (trading post)",
-     "lon": -76.07,
-     "lat": 39.55,
-     "pop_m": 0.05,
-     "post": true
     }
    ],
    "population_m": 30.0,
@@ -138661,7 +138947,7 @@
     "consultation_covenant",
     "atlantic_concord"
    ],
-   "note": "The English coast from the Kennebec to the Chesapeake, including former New Netherland (1664); no frontier beyond the colonial contact line. Largest army in the Americas; 40 % of its grid imports cross Confederacy doors; Chain renewal due September 2035.",
+   "note": "The English coast from the Merrimack mouth to the Chesapeake, including former New Netherland (1664); no frontier beyond the colonial contact line, where it keeps three trading posts in its neighbours' country (Cushnoc on the Kennebec, Esopus on the Hudson, Susquehanna Flats; listed under those nations). Largest army in the Americas; 40 % of its grid imports cross Confederacy doors; Chain renewal due September 2035.",
    "tag": "I",
    "clip_within": [
     "USA",
@@ -139841,7 +140127,8 @@
    "capital": {
     "name": "Québec",
     "lon": -71.21,
-    "lat": 46.81
+    "lat": 46.81,
+    "pop_m": 1.0
    },
    "other_cities": [
     {
@@ -139861,21 +140148,8 @@
      "lon": -69.72,
      "lat": 48.15,
      "pop_m": 0.02,
-     "post": true
-    },
-    {
-     "name": "York Post",
-     "lon": -92.43,
-     "lat": 57.0,
-     "pop_m": 0.005,
-     "post": true
-    },
-    {
-     "name": "Moose Post",
-     "lon": -80.6,
-     "lat": 51.27,
-     "pop_m": 0.005,
-     "post": true
+     "post": true,
+     "held_by": "quebec"
     }
    ],
    "population_m": 9.0,
@@ -139887,7 +140161,7 @@
     "consultation_covenant",
     "atlantic_concord"
    ],
-   "note": "The French St Lawrence strip from Montréal to the Gaspé, never conquered in 1759 because the Ohio war never began; best navy on the river, and the two Hudson Bay fur doors held under Cree and Anishinaabe law.",
+   "note": "The French St Lawrence strip from Montréal to the Gaspé, never conquered in 1759 because the Ohio war never began; best navy on the river, and the two Hudson Bay fur doors (York and Moose posts) held under Cree and Anishinaabe law: points, not territory, listed under the Cree nations where they stand.",
    "tag": "AD",
    "clip_within": [
     "USA",
@@ -140149,7 +140423,8 @@
    "capital": {
     "name": "Ossossané",
     "lon": -79.95,
-    "lat": 44.6
+    "lat": 44.6,
+    "pop_m": 0.2
    },
    "other_cities": [],
    "population_m": 2.5,
@@ -140180,6 +140455,34 @@
    "clip": [
     [
      [
+      [
+       -80.17,
+       44.516
+      ],
+      [
+       -80.146,
+       44.463
+      ],
+      [
+       -80.144,
+       44.397
+      ],
+      [
+       -80.152,
+       44.336
+      ],
+      [
+       -80.166,
+       44.292
+      ],
+      [
+       -80.171,
+       44.279
+      ],
+      [
+       -80.2,
+       44.225
+      ],
       [
        -80.24,
        44.175
@@ -140359,34 +140662,6 @@
       [
        -80.17,
        44.516
-      ],
-      [
-       -80.146,
-       44.463
-      ],
-      [
-       -80.144,
-       44.397
-      ],
-      [
-       -80.152,
-       44.336
-      ],
-      [
-       -80.166,
-       44.292
-      ],
-      [
-       -80.171,
-       44.279
-      ],
-      [
-       -80.2,
-       44.225
-      ],
-      [
-       -80.24,
-       44.175
       ]
      ]
     ]
@@ -140394,7 +140669,8 @@
    "capital": {
     "name": "Blue Mountains council town",
     "lon": -80.35,
-    "lat": 44.35
+    "lat": 44.35,
+    "pop_m": 0.04
    },
    "other_cities": [],
    "population_m": 0.35,
@@ -143399,14 +143675,6 @@
     [
      [
       [
-       -85.732,
-       45.62
-      ],
-      [
-       -85.727,
-       45.667
-      ],
-      [
        -85.718,
        45.703
       ],
@@ -143485,6 +143753,14 @@
       [
        -85.732,
        45.62
+      ],
+      [
+       -85.727,
+       45.667
+      ],
+      [
+       -85.718,
+       45.703
       ]
      ]
     ],
@@ -143588,13 +143864,14 @@
    "capital": {
     "name": "Bawating",
     "lon": -84.35,
-    "lat": 46.5
+    "lat": 46.5,
+    "pop_m": 0.25
    },
    "other_cities": [],
    "population_m": 4.0,
    "government": "Council of Three Fires (Ojibwe, Odawa, Potawatomi) with the Algonquin and Nipissing",
    "relation": "partner",
-   "trade_share_pct": null,
+   "trade_share_pct": 2,
    "alliances": [
     "dish_with_one_spoon"
    ],
@@ -143621,7 +143898,8 @@
    "capital": {
     "name": "Honolulu",
     "lon": -157.86,
-    "lat": 21.31
+    "lat": 21.31,
+    "pop_m": 0.9
    },
    "other_cities": [],
    "population_m": 1.6,
@@ -143650,7 +143928,8 @@
    "capital": {
     "name": "Mexico City",
     "lon": -99.13,
-    "lat": 19.43
+    "lat": 19.43,
+    "pop_m": 24.0
    },
    "other_cities": [
     {
@@ -143693,7 +143972,8 @@
    "capital": {
     "name": "Guatemala City",
     "lon": -90.51,
-    "lat": 14.63
+    "lat": 14.63,
+    "pop_m": 3.6
    },
    "other_cities": [],
    "population_m": 23,
@@ -143720,7 +144000,8 @@
    "capital": {
     "name": "Tegucigalpa",
     "lon": -87.2,
-    "lat": 14.07
+    "lat": 14.07,
+    "pop_m": 1.9
    },
    "other_cities": [],
    "population_m": 12,
@@ -143747,7 +144028,8 @@
    "capital": {
     "name": "San Salvador",
     "lon": -89.19,
-    "lat": 13.69
+    "lat": 13.69,
+    "pop_m": 1.2
    },
    "other_cities": [],
    "population_m": 6.6,
@@ -143774,7 +144056,8 @@
    "capital": {
     "name": "Managua",
     "lon": -86.25,
-    "lat": 12.13
+    "lat": 12.13,
+    "pop_m": 1.3
    },
    "other_cities": [],
    "population_m": 7.6,
@@ -143801,7 +144084,8 @@
    "capital": {
     "name": "San José",
     "lon": -84.09,
-    "lat": 9.93
+    "lat": 9.93,
+    "pop_m": 1.6
    },
    "other_cities": [],
    "population_m": 5.4,
@@ -143829,7 +144113,8 @@
    "capital": {
     "name": "Bogotá",
     "lon": -74.07,
-    "lat": 4.71
+    "lat": 4.71,
+    "pop_m": 12.5
    },
    "other_cities": [
     {
@@ -143865,7 +144150,8 @@
    "capital": {
     "name": "Caracas",
     "lon": -66.9,
-    "lat": 10.48
+    "lat": 10.48,
+    "pop_m": 3.2
    },
    "other_cities": [],
    "population_m": 33,
@@ -143892,7 +144178,8 @@
    "capital": {
     "name": "Quito",
     "lon": -78.47,
-    "lat": -0.18
+    "lat": -0.18,
+    "pop_m": 2.4
    },
    "other_cities": [],
    "population_m": 20,
@@ -143919,7 +144206,8 @@
    "capital": {
     "name": "Lima",
     "lon": -77.04,
-    "lat": -12.05
+    "lat": -12.05,
+    "pop_m": 12.5
    },
    "other_cities": [],
    "population_m": 37,
@@ -143946,7 +144234,8 @@
    "capital": {
     "name": "La Paz",
     "lon": -68.15,
-    "lat": -16.5
+    "lat": -16.5,
+    "pop_m": 2.2
    },
    "other_cities": [],
    "population_m": 14,
@@ -143973,7 +144262,8 @@
    "capital": {
     "name": "Asunción",
     "lon": -57.58,
-    "lat": -25.26
+    "lat": -25.26,
+    "pop_m": 3.6
    },
    "other_cities": [],
    "population_m": 8,
@@ -144000,7 +144290,8 @@
    "capital": {
     "name": "Santiago",
     "lon": -70.65,
-    "lat": -33.45
+    "lat": -33.45,
+    "pop_m": 7.6
    },
    "other_cities": [],
    "population_m": 23,
@@ -144029,7 +144320,8 @@
    "capital": {
     "name": "Buenos Aires",
     "lon": -58.38,
-    "lat": -34.6
+    "lat": -34.6,
+    "pop_m": 18.0
    },
    "other_cities": [
     {
@@ -144063,7 +144355,8 @@
    "capital": {
     "name": "Brasília",
     "lon": -47.88,
-    "lat": -15.79
+    "lat": -15.79,
+    "pop_m": 5.2
    },
    "other_cities": [
     {
@@ -144082,7 +144375,7 @@
    "population_m": 240,
    "government": "federal republic",
    "relation": "neutral",
-   "trade_share_pct": null,
+   "trade_share_pct": 1,
    "alliances": [],
    "note": "Portuguese America, as ours in its borders (settled before 1633); larger, because European emigration of the 1800s had no North American frontier to go to.",
    "tag": "AD"
@@ -144103,7 +144396,8 @@
    "capital": {
     "name": "Georgetown",
     "lon": -58.16,
-    "lat": 6.8
+    "lat": 6.8,
+    "pop_m": 0.25
    },
    "other_cities": [],
    "population_m": 0.85,
@@ -144130,7 +144424,8 @@
    "capital": {
     "name": "Paramaribo",
     "lon": -55.2,
-    "lat": 5.85
+    "lat": 5.85,
+    "pop_m": 0.3
    },
    "other_cities": [],
    "population_m": 0.7,
@@ -144157,7 +144452,8 @@
    "capital": {
     "name": "Havana",
     "lon": -82.37,
-    "lat": 23.11
+    "lat": 23.11,
+    "pop_m": 2.1
    },
    "other_cities": [],
    "population_m": 10.7,
@@ -144184,7 +144480,8 @@
    "capital": {
     "name": "Port-au-Prince",
     "lon": -72.34,
-    "lat": 18.54
+    "lat": 18.54,
+    "pop_m": 4.0
    },
    "other_cities": [],
    "population_m": 13.5,
@@ -144211,7 +144508,8 @@
    "capital": {
     "name": "Santo Domingo",
     "lon": -69.93,
-    "lat": 18.47
+    "lat": 18.47,
+    "pop_m": 4.2
    },
    "other_cities": [],
    "population_m": 12.3,
@@ -144247,7 +144545,8 @@
    "capital": {
     "name": "Port of Spain",
     "lon": -61.52,
-    "lat": 10.65
+    "lat": 10.65,
+    "pop_m": 0.6
    },
    "other_cities": [
     {
@@ -144281,7 +144580,8 @@
    "capital": {
     "name": "Nassau",
     "lon": -77.35,
-    "lat": 25.05
+    "lat": 25.05,
+    "pop_m": 0.3
    },
    "other_cities": [],
    "population_m": 0.45,
@@ -144347,7 +144647,8 @@
    "capital": {
     "name": "London",
     "lon": -0.13,
-    "lat": 51.51
+    "lat": 51.51,
+    "pop_m": 10.5
    },
    "other_cities": [
     {
@@ -144416,7 +144717,8 @@
    "capital": {
     "name": "Dublin",
     "lon": -6.26,
-    "lat": 53.35
+    "lat": 53.35,
+    "pop_m": 1.6
    },
    "other_cities": [
     {
@@ -144463,7 +144765,8 @@
    "capital": {
     "name": "Paris",
     "lon": 2.35,
-    "lat": 48.86
+    "lat": 48.86,
+    "pop_m": 11.5
    },
    "other_cities": [
     {
@@ -144508,7 +144811,8 @@
    "capital": {
     "name": "Amsterdam",
     "lon": 4.9,
-    "lat": 52.37
+    "lat": 52.37,
+    "pop_m": 2.6
    },
    "other_cities": [
     {
@@ -144544,7 +144848,8 @@
    "capital": {
     "name": "Brussels",
     "lon": 4.35,
-    "lat": 50.85
+    "lat": 50.85,
+    "pop_m": 2.2
    },
    "other_cities": [],
    "population_m": 12,
@@ -144573,7 +144878,8 @@
    "capital": {
     "name": "Luxembourg",
     "lon": 6.13,
-    "lat": 49.61
+    "lat": 49.61,
+    "pop_m": 0.14
    },
    "other_cities": [],
    "population_m": 0.7,
@@ -144614,7 +144920,8 @@
    "capital": {
     "name": "Berlin",
     "lon": 13.4,
-    "lat": 52.52
+    "lat": 52.52,
+    "pop_m": 4.3
    },
    "other_cities": [
     {
@@ -144645,7 +144952,7 @@
    "population_m": 99,
    "government": "federal republic",
    "relation": "neutral",
-   "trade_share_pct": null,
+   "trade_share_pct": 1,
    "alliances": [
     "atlantic_concord"
    ],
@@ -144677,7 +144984,8 @@
    "capital": {
     "name": "Warsaw",
     "lon": 21.01,
-    "lat": 52.23
+    "lat": 52.23,
+    "pop_m": 1.8
    },
    "other_cities": [],
    "population_m": 20,
@@ -144748,7 +145056,8 @@
    "capital": {
     "name": "Vienna",
     "lon": 16.37,
-    "lat": 48.21
+    "lat": 48.21,
+    "pop_m": 3.2
    },
    "other_cities": [
     {
@@ -144821,7 +145130,8 @@
    "capital": {
     "name": "Bucharest",
     "lon": 26.1,
-    "lat": 44.43
+    "lat": 44.43,
+    "pop_m": 1.8
    },
    "other_cities": [
     {
@@ -144866,7 +145176,8 @@
    "capital": {
     "name": "Belgrade",
     "lon": 20.46,
-    "lat": 44.79
+    "lat": 44.79,
+    "pop_m": 1.4
    },
    "other_cities": [],
    "population_m": 6.4,
@@ -144896,7 +145207,8 @@
    "capital": {
     "name": "Sofia",
     "lon": 23.32,
-    "lat": 42.7
+    "lat": 42.7,
+    "pop_m": 1.3
    },
    "other_cities": [],
    "population_m": 8.0,
@@ -144925,7 +145237,8 @@
    "capital": {
     "name": "Cetinje",
     "lon": 18.92,
-    "lat": 42.39
+    "lat": 42.39,
+    "pop_m": 0.02
    },
    "other_cities": [],
    "population_m": 0.6,
@@ -144954,7 +145267,8 @@
    "capital": {
     "name": "Tirana",
     "lon": 19.82,
-    "lat": 41.33
+    "lat": 41.33,
+    "pop_m": 0.7
    },
    "other_cities": [],
    "population_m": 2.6,
@@ -144983,7 +145297,8 @@
    "capital": {
     "name": "Athens",
     "lon": 23.73,
-    "lat": 37.98
+    "lat": 37.98,
+    "pop_m": 3.1
    },
    "other_cities": [],
    "population_m": 9.9,
@@ -145017,7 +145332,8 @@
    "capital": {
     "name": "Rome",
     "lon": 12.5,
-    "lat": 41.9
+    "lat": 41.9,
+    "pop_m": 4.4
    },
    "other_cities": [
     {
@@ -145053,7 +145369,8 @@
    "capital": {
     "name": "Bern",
     "lon": 7.45,
-    "lat": 46.95
+    "lat": 46.95,
+    "pop_m": 0.45
    },
    "other_cities": [],
    "population_m": 9.3,
@@ -145080,7 +145397,8 @@
    "capital": {
     "name": "Vaduz",
     "lon": 9.52,
-    "lat": 47.14
+    "lat": 47.14,
+    "pop_m": 0.006
    },
    "other_cities": [],
    "population_m": 0.04,
@@ -145107,7 +145425,8 @@
    "capital": {
     "name": "Monaco",
     "lon": 7.42,
-    "lat": 43.73
+    "lat": 43.73,
+    "pop_m": 0.04
    },
    "other_cities": [],
    "population_m": 0.04,
@@ -145134,7 +145453,8 @@
    "capital": {
     "name": "Andorra la Vella",
     "lon": 1.52,
-    "lat": 42.51
+    "lat": 42.51,
+    "pop_m": 0.023
    },
    "other_cities": [],
    "population_m": 0.08,
@@ -145161,7 +145481,8 @@
    "capital": {
     "name": "San Marino",
     "lon": 12.45,
-    "lat": 43.94
+    "lat": 43.94,
+    "pop_m": 0.004
    },
    "other_cities": [],
    "population_m": 0.03,
@@ -145188,7 +145509,8 @@
    "capital": {
     "name": "Vatican",
     "lon": 12.45,
-    "lat": 41.9
+    "lat": 41.9,
+    "pop_m": 0.0008
    },
    "other_cities": [],
    "population_m": 0.001,
@@ -145215,7 +145537,8 @@
    "capital": {
     "name": "Valletta",
     "lon": 14.51,
-    "lat": 35.9
+    "lat": 35.9,
+    "pop_m": 0.4
    },
    "other_cities": [],
    "population_m": 0.55,
@@ -145245,7 +145568,8 @@
    "capital": {
     "name": "Madrid",
     "lon": -3.7,
-    "lat": 40.42
+    "lat": 40.42,
+    "pop_m": 7.0
    },
    "other_cities": [
     {
@@ -145287,7 +145611,8 @@
    "capital": {
     "name": "Lisbon",
     "lon": -9.14,
-    "lat": 38.72
+    "lat": 38.72,
+    "pop_m": 3.0
    },
    "other_cities": [],
    "population_m": 10,
@@ -145319,7 +145644,8 @@
    "capital": {
     "name": "Copenhagen",
     "lon": 12.57,
-    "lat": 55.68
+    "lat": 55.68,
+    "pop_m": 1.5
    },
    "other_cities": [
     {
@@ -145355,7 +145681,8 @@
    "capital": {
     "name": "Oslo",
     "lon": 10.75,
-    "lat": 59.91
+    "lat": 59.91,
+    "pop_m": 1.2
    },
    "other_cities": [],
    "population_m": 5.9,
@@ -145384,7 +145711,8 @@
    "capital": {
     "name": "Stockholm",
     "lon": 18.07,
-    "lat": 59.33
+    "lat": 59.33,
+    "pop_m": 1.8
    },
    "other_cities": [],
    "population_m": 11,
@@ -145414,7 +145742,8 @@
    "capital": {
     "name": "Helsinki",
     "lon": 24.94,
-    "lat": 60.17
+    "lat": 60.17,
+    "pop_m": 1.4
    },
    "other_cities": [],
    "population_m": 5.6,
@@ -145443,7 +145772,8 @@
    "capital": {
     "name": "Reykjavík",
     "lon": -21.94,
-    "lat": 64.15
+    "lat": 64.15,
+    "pop_m": 0.15
    },
    "other_cities": [],
    "population_m": 0.4,
@@ -145472,7 +145802,8 @@
    "capital": {
     "name": "Tallinn",
     "lon": 24.75,
-    "lat": 59.44
+    "lat": 59.44,
+    "pop_m": 0.45
    },
    "other_cities": [],
    "population_m": 1.3,
@@ -145501,7 +145832,8 @@
    "capital": {
     "name": "Riga",
     "lon": 24.1,
-    "lat": 56.95
+    "lat": 56.95,
+    "pop_m": 0.6
    },
    "other_cities": [],
    "population_m": 1.8,
@@ -145532,7 +145864,8 @@
    "capital": {
     "name": "Vilnius",
     "lon": 25.28,
-    "lat": 54.69
+    "lat": 54.69,
+    "pop_m": 0.55
    },
    "other_cities": [],
    "population_m": 2.4,
@@ -145561,7 +145894,8 @@
    "capital": {
     "name": "Minsk",
     "lon": 27.56,
-    "lat": 53.9
+    "lat": 53.9,
+    "pop_m": 2.1
    },
    "other_cities": [],
    "population_m": 9.0,
@@ -145599,7 +145933,8 @@
    "capital": {
     "name": "Kyiv",
     "lon": 30.52,
-    "lat": 50.45
+    "lat": 50.45,
+    "pop_m": 3.2
    },
    "other_cities": [
     {
@@ -145643,7 +145978,8 @@
    "capital": {
     "name": "Moscow",
     "lon": 37.62,
-    "lat": 55.76
+    "lat": 55.76,
+    "pop_m": 13.0
    },
    "other_cities": [
     {
@@ -145683,7 +146019,8 @@
    "capital": {
     "name": "Tbilisi",
     "lon": 44.8,
-    "lat": 41.72
+    "lat": 41.72,
+    "pop_m": 1.1
    },
    "other_cities": [],
    "population_m": 3.7,
@@ -145710,7 +146047,8 @@
    "capital": {
     "name": "Yerevan",
     "lon": 44.51,
-    "lat": 40.18
+    "lat": 40.18,
+    "pop_m": 1.1
    },
    "other_cities": [],
    "population_m": 2.9,
@@ -145737,7 +146075,8 @@
    "capital": {
     "name": "Baku",
     "lon": 49.87,
-    "lat": 40.41
+    "lat": 40.41,
+    "pop_m": 2.6
    },
    "other_cities": [],
    "population_m": 10.8,
@@ -145764,7 +146103,8 @@
    "capital": {
     "name": "Istanbul",
     "lon": 28.98,
-    "lat": 41.01
+    "lat": 41.01,
+    "pop_m": 17.0
    },
    "other_cities": [
     {
@@ -145799,7 +146139,8 @@
    "capital": {
     "name": "Nicosia",
     "lon": 33.37,
-    "lat": 35.17
+    "lat": 35.17,
+    "pop_m": 0.35
    },
    "other_cities": [],
    "population_m": 1.6,
@@ -145828,7 +146169,8 @@
    "capital": {
     "name": "Tehran",
     "lon": 51.39,
-    "lat": 35.69
+    "lat": 35.69,
+    "pop_m": 10.5
    },
    "other_cities": [],
    "population_m": 95,
@@ -145857,7 +146199,8 @@
    "capital": {
     "name": "Baghdad",
     "lon": 44.37,
-    "lat": 33.31
+    "lat": 33.31,
+    "pop_m": 8.5
    },
    "other_cities": [],
    "population_m": 55,
@@ -145888,7 +146231,8 @@
    "capital": {
     "name": "Damascus",
     "lon": 36.29,
-    "lat": 33.51
+    "lat": 33.51,
+    "pop_m": 4.5
    },
    "other_cities": [
     {
@@ -145928,7 +146272,8 @@
    "capital": {
     "name": "Riyadh",
     "lon": 46.72,
-    "lat": 24.69
+    "lat": 24.69,
+    "pop_m": 9.0
    },
    "other_cities": [],
    "population_m": 41,
@@ -145957,7 +146302,8 @@
    "capital": {
     "name": "Kuwait",
     "lon": 47.98,
-    "lat": 29.37
+    "lat": 29.37,
+    "pop_m": 3.4
    },
    "other_cities": [],
    "population_m": 5.2,
@@ -145986,7 +146332,8 @@
    "capital": {
     "name": "Manama",
     "lon": 50.58,
-    "lat": 26.23
+    "lat": 26.23,
+    "pop_m": 0.7
    },
    "other_cities": [],
    "population_m": 1.8,
@@ -146015,7 +146362,8 @@
    "capital": {
     "name": "Doha",
     "lon": 51.53,
-    "lat": 25.29
+    "lat": 25.29,
+    "pop_m": 2.6
    },
    "other_cities": [],
    "population_m": 3.2,
@@ -146052,7 +146400,8 @@
    "capital": {
     "name": "Muscat",
     "lon": 58.41,
-    "lat": 23.59
+    "lat": 23.59,
+    "pop_m": 1.9
    },
    "other_cities": [
     {
@@ -146100,7 +146449,8 @@
    "capital": {
     "name": "Sanaa",
     "lon": 44.21,
-    "lat": 15.35
+    "lat": 15.35,
+    "pop_m": 5.0
    },
    "other_cities": [],
    "population_m": 42,
@@ -146133,7 +146483,8 @@
    "capital": {
     "name": "Kabul",
     "lon": 69.18,
-    "lat": 34.53
+    "lat": 34.53,
+    "pop_m": 9.0
    },
    "other_cities": [
     {
@@ -146186,7 +146537,8 @@
    "capital": {
     "name": "Lahore",
     "lon": 74.34,
-    "lat": 31.55
+    "lat": 31.55,
+    "pop_m": 19.0
    },
    "other_cities": [
     {
@@ -146244,7 +146596,8 @@
    "capital": {
     "name": "Delhi",
     "lon": 77.21,
-    "lat": 28.61
+    "lat": 28.61,
+    "pop_m": 45.0
    },
    "other_cities": [
     {
@@ -146281,7 +146634,7 @@
    "population_m": 1680,
    "government": "federal union of the Mughal successor states",
    "relation": "neutral",
-   "trade_share_pct": null,
+   "trade_share_pct": 1,
    "alliances": [
     "indian_ocean_league"
    ],
@@ -146307,7 +146660,8 @@
    "capital": {
     "name": "Kathmandu",
     "lon": 85.32,
-    "lat": 27.72
+    "lat": 27.72,
+    "pop_m": 3.0
    },
    "other_cities": [],
    "population_m": 46,
@@ -146334,7 +146688,8 @@
    "capital": {
     "name": "Thimphu",
     "lon": 89.64,
-    "lat": 27.47
+    "lat": 27.47,
+    "pop_m": 0.15
    },
    "other_cities": [],
    "population_m": 0.8,
@@ -146361,7 +146716,8 @@
    "capital": {
     "name": "Kandy",
     "lon": 80.63,
-    "lat": 7.29
+    "lat": 7.29,
+    "pop_m": 0.5
    },
    "other_cities": [
     {
@@ -146397,7 +146753,8 @@
    "capital": {
     "name": "Malé",
     "lon": 73.51,
-    "lat": 4.18
+    "lat": 4.18,
+    "pop_m": 0.25
    },
    "other_cities": [],
    "population_m": 0.6,
@@ -146426,7 +146783,8 @@
    "capital": {
     "name": "Semey",
     "lon": 80.23,
-    "lat": 50.41
+    "lat": 50.41,
+    "pop_m": 0.5
    },
    "other_cities": [
     {
@@ -146463,7 +146821,8 @@
    "capital": {
     "name": "Tashkent",
     "lon": 69.24,
-    "lat": 41.3
+    "lat": 41.3,
+    "pop_m": 4.0
    },
    "other_cities": [
     {
@@ -146507,7 +146866,8 @@
    "capital": {
     "name": "Canton",
     "lon": 113.26,
-    "lat": 23.13
+    "lat": 23.13,
+    "pop_m": 22.0
    },
    "other_cities": [
     {
@@ -146563,7 +146923,8 @@
    "capital": {
     "name": "Kashgar",
     "lon": 75.99,
-    "lat": 39.47
+    "lat": 39.47,
+    "pop_m": 1.2
    },
    "other_cities": [],
    "population_m": 27,
@@ -146590,7 +146951,8 @@
    "capital": {
     "name": "Lhasa",
     "lon": 91.17,
-    "lat": 29.65
+    "lat": 29.65,
+    "pop_m": 0.4
    },
    "other_cities": [],
    "population_m": 4.2,
@@ -146619,7 +146981,8 @@
    "capital": {
     "name": "Urga",
     "lon": 106.92,
-    "lat": 47.92
+    "lat": 47.92,
+    "pop_m": 1.9
    },
    "other_cities": [],
    "population_m": 4.1,
@@ -146649,7 +147012,8 @@
    "capital": {
     "name": "Seoul",
     "lon": 126.98,
-    "lat": 37.57
+    "lat": 37.57,
+    "pop_m": 11.0
    },
    "other_cities": [
     {
@@ -146687,7 +147051,8 @@
    "capital": {
     "name": "Tokyo",
     "lon": 139.69,
-    "lat": 35.69
+    "lat": 35.69,
+    "pop_m": 35.0
    },
    "other_cities": [
     {
@@ -146721,7 +147086,8 @@
    "capital": {
     "name": "Shuri",
     "lon": 127.72,
-    "lat": 26.22
+    "lat": 26.22,
+    "pop_m": 0.6
    },
    "other_cities": [],
    "population_m": 1.5,
@@ -146757,7 +147123,8 @@
    "capital": {
     "name": "Mandalay",
     "lon": 96.08,
-    "lat": 21.97
+    "lat": 21.97,
+    "pop_m": 3.5
    },
    "other_cities": [
     {
@@ -146799,7 +147166,8 @@
    "capital": {
     "name": "Bangkok",
     "lon": 100.5,
-    "lat": 13.76
+    "lat": 13.76,
+    "pop_m": 12.5
    },
    "other_cities": [],
    "population_m": 70,
@@ -146828,7 +147196,8 @@
    "capital": {
     "name": "Hanoi",
     "lon": 105.85,
-    "lat": 21.03
+    "lat": 21.03,
+    "pop_m": 8.5
    },
    "other_cities": [],
    "population_m": 107,
@@ -146855,7 +147224,8 @@
    "capital": {
     "name": "Vientiane",
     "lon": 102.63,
-    "lat": 17.97
+    "lat": 17.97,
+    "pop_m": 1.0
    },
    "other_cities": [],
    "population_m": 8.6,
@@ -146884,7 +147254,8 @@
    "capital": {
     "name": "Phnom Penh",
     "lon": 104.92,
-    "lat": 11.56
+    "lat": 11.56,
+    "pop_m": 3.2
    },
    "other_cities": [],
    "population_m": 19,
@@ -146918,7 +147289,8 @@
    "capital": {
     "name": "Kuala Lumpur",
     "lon": 101.69,
-    "lat": 3.14
+    "lat": 3.14,
+    "pop_m": 9.0
    },
    "other_cities": [
     {
@@ -146963,7 +147335,8 @@
    "capital": {
     "name": "Bandar Seri Begawan",
     "lon": 114.94,
-    "lat": 4.9
+    "lat": 4.9,
+    "pop_m": 0.6
    },
    "other_cities": [
     {
@@ -147002,7 +147375,8 @@
    "capital": {
     "name": "Jolo",
     "lon": 121.0,
-    "lat": 6.05
+    "lat": 6.05,
+    "pop_m": 0.15
    },
    "other_cities": [
     {
@@ -147040,7 +147414,8 @@
    "capital": {
     "name": "Manila",
     "lon": 120.98,
-    "lat": 14.6
+    "lat": 14.6,
+    "pop_m": 18.0
    },
    "other_cities": [],
    "population_m": 126,
@@ -147073,7 +147448,8 @@
    "capital": {
     "name": "Jakarta",
     "lon": 106.85,
-    "lat": -6.21
+    "lat": -6.21,
+    "pop_m": 13.5
    },
    "other_cities": [
     {
@@ -147110,7 +147486,8 @@
    "capital": {
     "name": "Hollandia",
     "lon": 140.7,
-    "lat": -2.53
+    "lat": -2.53,
+    "pop_m": 0.4
    },
    "other_cities": [],
    "population_m": 6.0,
@@ -147137,7 +147514,8 @@
    "capital": {
     "name": "Dili",
     "lon": 125.57,
-    "lat": -8.56
+    "lat": -8.56,
+    "pop_m": 0.4
    },
    "other_cities": [],
    "population_m": 1.6,
@@ -147166,7 +147544,8 @@
    "capital": {
     "name": "Cairo",
     "lon": 31.24,
-    "lat": 30.04
+    "lat": 30.04,
+    "pop_m": 28.5
    },
    "other_cities": [
     {
@@ -147206,7 +147585,8 @@
    "capital": {
     "name": "Tripoli",
     "lon": 13.19,
-    "lat": 32.89
+    "lat": 32.89,
+    "pop_m": 1.4
    },
    "other_cities": [],
    "population_m": 7.9,
@@ -147233,7 +147613,8 @@
    "capital": {
     "name": "Tunis",
     "lon": 10.18,
-    "lat": 36.81
+    "lat": 36.81,
+    "pop_m": 2.6
    },
    "other_cities": [],
    "population_m": 13,
@@ -147260,7 +147641,8 @@
    "capital": {
     "name": "Algiers",
     "lon": 3.06,
-    "lat": 36.75
+    "lat": 36.75,
+    "pop_m": 3.9
    },
    "other_cities": [],
    "population_m": 52,
@@ -147287,7 +147669,8 @@
    "capital": {
     "name": "Nouakchott",
     "lon": -15.98,
-    "lat": 18.08
+    "lat": 18.08,
+    "pop_m": 2.1
    },
    "other_cities": [],
    "population_m": 6.3,
@@ -147314,7 +147697,8 @@
    "capital": {
     "name": "Conakry",
     "lon": -13.71,
-    "lat": 9.51
+    "lat": 9.51,
+    "pop_m": 3.8
    },
    "other_cities": [],
    "population_m": 19,
@@ -147341,7 +147725,8 @@
    "capital": {
     "name": "Abidjan",
     "lon": -4.01,
-    "lat": 5.36
+    "lat": 5.36,
+    "pop_m": 7.8
    },
    "other_cities": [],
    "population_m": 39,
@@ -147368,7 +147753,8 @@
    "capital": {
     "name": "N'Djamena",
     "lon": 15.05,
-    "lat": 12.11
+    "lat": 12.11,
+    "pop_m": 2.6
    },
    "other_cities": [],
    "population_m": 26,
@@ -147398,7 +147784,8 @@
    "capital": {
     "name": "Rabat",
     "lon": -6.84,
-    "lat": 34.02
+    "lat": 34.02,
+    "pop_m": 2.5
    },
    "other_cities": [],
    "population_m": 41,
@@ -147428,7 +147815,8 @@
    "capital": {
     "name": "Laayoune",
     "lon": -13.2,
-    "lat": 27.15
+    "lat": 27.15,
+    "pop_m": 0.4
    },
    "other_cities": [],
    "population_m": 0.8,
@@ -147459,7 +147847,8 @@
    "capital": {
     "name": "Dakar",
     "lon": -17.44,
-    "lat": 14.69
+    "lat": 14.69,
+    "pop_m": 6.0
    },
    "other_cities": [
     {
@@ -147520,7 +147909,8 @@
    "capital": {
     "name": "Sokoto",
     "lon": 5.24,
-    "lat": 13.06
+    "lat": 13.06,
+    "pop_m": 5.0
    },
    "other_cities": [
     {
@@ -147581,7 +147971,8 @@
    "capital": {
     "name": "Lagos",
     "lon": 3.38,
-    "lat": 6.52
+    "lat": 6.52,
+    "pop_m": 24.0
    },
    "other_cities": [
     {
@@ -147621,7 +148012,8 @@
    "capital": {
     "name": "Bissau",
     "lon": -15.6,
-    "lat": 11.86
+    "lat": 11.86,
+    "pop_m": 0.8
    },
    "other_cities": [],
    "population_m": 2.7,
@@ -147648,7 +148040,8 @@
    "capital": {
     "name": "Freetown",
     "lon": -13.23,
-    "lat": 8.48
+    "lat": 8.48,
+    "pop_m": 2.0
    },
    "other_cities": [],
    "population_m": 11,
@@ -147675,7 +148068,8 @@
    "capital": {
     "name": "Monrovia",
     "lon": -10.8,
-    "lat": 6.3
+    "lat": 6.3,
+    "pop_m": 2.4
    },
    "other_cities": [],
    "population_m": 7.4,
@@ -147702,7 +148096,8 @@
    "capital": {
     "name": "Praia",
     "lon": -23.51,
-    "lat": 14.93
+    "lat": 14.93,
+    "pop_m": 0.2
    },
    "other_cities": [],
    "population_m": 0.6,
@@ -147729,7 +148124,8 @@
    "capital": {
     "name": "São Tomé",
     "lon": 6.73,
-    "lat": 0.34
+    "lat": 0.34,
+    "pop_m": 0.1
    },
    "other_cities": [],
    "population_m": 0.3,
@@ -147758,7 +148154,8 @@
    "capital": {
     "name": "Accra",
     "lon": -0.19,
-    "lat": 5.6
+    "lat": 5.6,
+    "pop_m": 4.4
    },
    "other_cities": [
     {
@@ -147794,7 +148191,8 @@
    "capital": {
     "name": "Lomé",
     "lon": 1.22,
-    "lat": 6.13
+    "lat": 6.13,
+    "pop_m": 3.0
    },
    "other_cities": [],
    "population_m": 12.5,
@@ -147821,7 +148219,8 @@
    "capital": {
     "name": "Yaoundé",
     "lon": 11.5,
-    "lat": 3.85
+    "lat": 3.85,
+    "pop_m": 6.5
    },
    "other_cities": [],
    "population_m": 37,
@@ -147848,7 +148247,8 @@
    "capital": {
     "name": "Bangui",
     "lon": 18.56,
-    "lat": 4.39
+    "lat": 4.39,
+    "pop_m": 1.5
    },
    "other_cities": [],
    "population_m": 7.6,
@@ -147875,7 +148275,8 @@
    "capital": {
     "name": "Malabo",
     "lon": 8.78,
-    "lat": 3.75
+    "lat": 3.75,
+    "pop_m": 0.5
    },
    "other_cities": [],
    "population_m": 2.3,
@@ -147902,7 +148303,8 @@
    "capital": {
     "name": "Libreville",
     "lon": 9.45,
-    "lat": 0.39
+    "lat": 0.39,
+    "pop_m": 1.2
    },
    "other_cities": [],
    "population_m": 3.1,
@@ -147929,7 +148331,8 @@
    "capital": {
     "name": "Brazzaville",
     "lon": 15.28,
-    "lat": -4.27
+    "lat": -4.27,
+    "pop_m": 3.2
    },
    "other_cities": [],
    "population_m": 8,
@@ -147956,7 +148359,8 @@
    "capital": {
     "name": "Kinshasa",
     "lon": 15.27,
-    "lat": -4.33
+    "lat": -4.33,
+    "pop_m": 26.0
    },
    "other_cities": [],
    "population_m": 150,
@@ -147983,7 +148387,8 @@
    "capital": {
     "name": "Luanda",
     "lon": 13.23,
-    "lat": -8.84
+    "lat": -8.84,
+    "pop_m": 14.0
    },
    "other_cities": [],
    "population_m": 50,
@@ -148010,7 +148415,8 @@
    "capital": {
     "name": "Maputo",
     "lon": 32.57,
-    "lat": -25.97
+    "lat": -25.97,
+    "pop_m": 2.0
    },
    "other_cities": [],
    "population_m": 46,
@@ -148039,7 +148445,8 @@
    "capital": {
     "name": "Antananarivo",
     "lon": 47.51,
-    "lat": -18.88
+    "lat": -18.88,
+    "pop_m": 6.0
    },
    "other_cities": [],
    "population_m": 40,
@@ -148068,7 +148475,8 @@
    "capital": {
     "name": "Moroni",
     "lon": 43.26,
-    "lat": -11.7
+    "lat": -11.7,
+    "pop_m": 0.12
    },
    "other_cities": [],
    "population_m": 1.1,
@@ -148097,7 +148505,8 @@
    "capital": {
     "name": "Port Louis",
     "lon": 57.5,
-    "lat": -20.16
+    "lat": -20.16,
+    "pop_m": 0.15
    },
    "other_cities": [],
    "population_m": 1.3,
@@ -148126,7 +148535,8 @@
    "capital": {
     "name": "Victoria",
     "lon": 55.45,
-    "lat": -4.62
+    "lat": -4.62,
+    "pop_m": 0.03
    },
    "other_cities": [],
    "population_m": 0.1,
@@ -148155,7 +148565,8 @@
    "capital": {
     "name": "Windhoek",
     "lon": 17.08,
-    "lat": -22.56
+    "lat": -22.56,
+    "pop_m": 0.7
    },
    "other_cities": [],
    "population_m": 3.3,
@@ -148182,7 +148593,8 @@
    "capital": {
     "name": "Gaborone",
     "lon": 25.91,
-    "lat": -24.65
+    "lat": -24.65,
+    "pop_m": 0.45
    },
    "other_cities": [],
    "population_m": 3.0,
@@ -148209,7 +148621,8 @@
    "capital": {
     "name": "Maseru",
     "lon": 27.48,
-    "lat": -29.31
+    "lat": -29.31,
+    "pop_m": 0.4
    },
    "other_cities": [],
    "population_m": 2.5,
@@ -148236,7 +148649,8 @@
    "capital": {
     "name": "Mbabane",
     "lon": 31.14,
-    "lat": -26.32
+    "lat": -26.32,
+    "pop_m": 0.1
    },
    "other_cities": [],
    "population_m": 1.4,
@@ -148263,7 +148677,8 @@
    "capital": {
     "name": "Addis Ababa",
     "lon": 38.75,
-    "lat": 9.03
+    "lat": 9.03,
+    "pop_m": 9.0
    },
    "other_cities": [],
    "population_m": 165,
@@ -148292,7 +148707,8 @@
    "capital": {
     "name": "Asmara",
     "lon": 38.93,
-    "lat": 15.32
+    "lat": 15.32,
+    "pop_m": 1.0
    },
    "other_cities": [],
    "population_m": 4.6,
@@ -148319,7 +148735,8 @@
    "capital": {
     "name": "Djibouti",
     "lon": 43.15,
-    "lat": 11.59
+    "lat": 11.59,
+    "pop_m": 0.8
    },
    "other_cities": [],
    "population_m": 1.3,
@@ -148347,7 +148764,8 @@
    "capital": {
     "name": "Mogadishu",
     "lon": 45.34,
-    "lat": 2.04
+    "lat": 2.04,
+    "pop_m": 4.5
    },
    "other_cities": [],
    "population_m": 31,
@@ -148387,7 +148805,8 @@
    "capital": {
     "name": "Dar es Salaam",
     "lon": 39.28,
-    "lat": -6.79
+    "lat": -6.79,
+    "pop_m": 14.0
    },
    "other_cities": [
     {
@@ -148437,7 +148856,8 @@
    "capital": {
     "name": "Harare",
     "lon": 31.05,
-    "lat": -17.83
+    "lat": -17.83,
+    "pop_m": 3.5
    },
    "other_cities": [
     {
@@ -148479,7 +148899,8 @@
    "capital": {
     "name": "Cape Town",
     "lon": 18.42,
-    "lat": -33.92
+    "lat": -33.92,
+    "pop_m": 5.3
    },
    "other_cities": [
     {
@@ -148513,7 +148934,8 @@
    "capital": {
     "name": "Pietermaritzburg",
     "lon": 30.39,
-    "lat": -29.6
+    "lat": -29.6,
+    "pop_m": 0.8
    },
    "other_cities": [
     {
@@ -148553,7 +148975,8 @@
    "capital": {
     "name": "Pretoria",
     "lon": 28.19,
-    "lat": -25.75
+    "lat": -25.75,
+    "pop_m": 3.6
    },
    "other_cities": [
     {
@@ -148587,7 +149010,8 @@
    "capital": {
     "name": "Bloemfontein",
     "lon": 26.21,
-    "lat": -29.12
+    "lat": -29.12,
+    "pop_m": 0.6
    },
    "other_cities": [],
    "population_m": 3.0,
@@ -148618,7 +149042,8 @@
    "capital": {
     "name": "Canberra",
     "lon": 149.13,
-    "lat": -35.28
+    "lat": -35.28,
+    "pop_m": 0.6
    },
    "other_cities": [
     {
@@ -148660,7 +149085,8 @@
    "capital": {
     "name": "Wellington",
     "lon": 174.78,
-    "lat": -41.29
+    "lat": -41.29,
+    "pop_m": 0.5
    },
    "other_cities": [],
    "population_m": 6.5,
@@ -148699,7 +149125,8 @@
    "capital": {
     "name": "Rabaul",
     "lon": 152.18,
-    "lat": -4.2
+    "lat": -4.2,
+    "pop_m": 0.25
    },
    "other_cities": [
     {
@@ -148747,7 +149174,8 @@
    "capital": {
     "name": "Port Moresby",
     "lon": 147.18,
-    "lat": -9.44
+    "lat": -9.44,
+    "pop_m": 0.6
    },
    "other_cities": [],
    "population_m": 4.5,
@@ -148774,7 +149202,8 @@
    "capital": {
     "name": "Honiara",
     "lon": 159.95,
-    "lat": -9.43
+    "lat": -9.43,
+    "pop_m": 0.15
    },
    "other_cities": [],
    "population_m": 0.9,
@@ -148801,7 +149230,8 @@
    "capital": {
     "name": "Port Vila",
     "lon": 168.32,
-    "lat": -17.73
+    "lat": -17.73,
+    "pop_m": 0.08
    },
    "other_cities": [],
    "population_m": 0.4,
@@ -148828,7 +149258,8 @@
    "capital": {
     "name": "Suva",
     "lon": 178.44,
-    "lat": -18.14
+    "lat": -18.14,
+    "pop_m": 0.2
    },
    "other_cities": [],
    "population_m": 1.0,
@@ -148855,7 +149286,8 @@
    "capital": {
     "name": "Nuku'alofa",
     "lon": -175.2,
-    "lat": -21.14
+    "lat": -21.14,
+    "pop_m": 0.03
    },
    "other_cities": [],
    "population_m": 0.1,
@@ -148882,7 +149314,8 @@
    "capital": {
     "name": "Tarawa",
     "lon": 172.98,
-    "lat": 1.45
+    "lat": 1.45,
+    "pop_m": 0.08
    },
    "other_cities": [],
    "population_m": 0.15,
@@ -148909,7 +149342,8 @@
    "capital": {
     "name": "Funafuti",
     "lon": 179.19,
-    "lat": -8.52
+    "lat": -8.52,
+    "pop_m": 0.007
    },
    "other_cities": [],
    "population_m": 0.012,
@@ -148937,7 +149371,8 @@
    "capital": {
     "name": "Apia",
     "lon": -171.76,
-    "lat": -13.83
+    "lat": -13.83,
+    "pop_m": 0.04
    },
    "other_cities": [],
    "population_m": 0.27,
@@ -148969,7 +149404,8 @@
    "capital": {
     "name": "Kolonia",
     "lon": 158.21,
-    "lat": 6.96
+    "lat": 6.96,
+    "pop_m": 0.04
    },
    "other_cities": [],
    "population_m": 0.45,
@@ -150348,7 +150784,7 @@
  "military": [
   {
    "state": "haudenosaunee",
-   "posture": "No standing combat army: a ~22,000 civil-guard core armed from clan armouries only on Council order, six nation contingents (~18,000 ready), ~100,000 ready and ~850,000 mobilisable; corridor rail as the civil-defence spine; no nuclear arms or reactors; the closed door is the deterrent.",
+   "posture": "No standing combat army: a ~22,000 civil-guard core armed from clan armouries only on Council order, six nation contingents (~18,000 in the ready lines), ~100,000 ready with the first-call reserve and ~850,000 mobilisable; corridor rail as the civil-defence spine; no nuclear arms or reactors; the closed door is the deterrent.",
    "bases": [
     {
      "name": "Eastern Door works",
@@ -150358,7 +150794,8 @@
     {
      "name": "Tkaronto carrying-place fort",
      "lon": -79.38,
-     "lat": 43.64
+     "lat": 43.64,
+     "host": "tkaronto"
     },
     {
      "name": "Onguiaahra carrying-place fort",
@@ -150383,7 +150820,8 @@
     {
      "name": "Allegheny joint post",
      "lon": -79.05,
-     "lat": 41.85
+     "lat": 41.85,
+     "host": "treaty_zone"
     },
     {
      "name": "Lake End corridor rail depot",
@@ -150515,7 +150953,8 @@
     {
      "name": "Simon's Town (by treaty with the Cape)",
      "lon": 18.43,
-     "lat": -34.19
+     "lat": -34.19,
+     "host": "cape"
     }
    ]
   },

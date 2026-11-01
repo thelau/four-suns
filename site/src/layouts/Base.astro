@@ -36,8 +36,10 @@ interface Props {
   jsonld?: Record<string, unknown>;
   /** pages that should not be indexed by Pagefind */
   noSearch?: boolean;
+  /** where "Skip to content" lands: the article itself on pages with a contents rail (default: main) */
+  skipTo?: string;
 }
-const { title, description, world, current, ogImage, ogType = "website", jsonld } = Astro.props;
+const { title, description, world, current, ogImage, ogType = "website", jsonld, skipTo = "content" } = Astro.props;
 const S = site();
 const fullTitle = title === S.title ? `${S.title} · ${S.eyebrow}` : `${title} · ${S.title}`;
 const is404 = /^\/404\/?$/.test(Astro.url.pathname);
@@ -80,7 +82,7 @@ const canonical = abs(Astro.url.pathname);
     </script>
   </head>
   <body>
-    <a class="skip" href="#content">Skip to content</a>
+    <a class="skip" href={`#${skipTo}`}>Skip to content</a>
     <Header world={world} current={current} />
     <main id="content" tabindex="-1">
       <slot />

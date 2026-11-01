@@ -751,7 +751,7 @@ def app_phone(pen, x, y, w, h):
 def app_great_quipu(pen, x, y, w, h):
     tile_frame(pen, x, y, w, h, '3  THE GREAT QUIPU (AI ledger console)',
                'Pendants = accounts in category colours; top cords = live sums. Brown dashed cords = inside the mountain: '
-               'NOT knotted, consent withheld. That gap is the episode\'s tension.')
+               'NOT knotted, consent withheld. That gap is the state\'s central tension.')
     px, py, pw, ph = x, y + 40, w, h - 112
     pen.rect(px, py, px + pw, py + ph, fill=BRONZE, radius=6)
     pen.rect(px + 10, py + 10, px + pw - 10, py + ph - 10, fill=(10, 12, 16))

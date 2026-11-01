@@ -1,8 +1,8 @@
 // Four Suns site: image derivatives from the 4K masters named in content/figures/<wid>/<fid>.json.
 //
-// For every figure: AVIF + WebP + JPEG at 640 / 1280 / 1920 / 2880 px wide, written to site/.cache/img/<fid>/<w>.<ext>
+// For every figure: AVIF + WebP + JPEG at 640 / 1280 / 1920 / 2880 px wide, written to site/.cache.nosync/img/<fid>/<w>.<ext>
 // (outside public/, so the masters and derivatives never pass through Vite). After `astro build`,
-// scripts/link-images.mjs hard-links .cache/img into dist/img; in `astro dev` a small middleware serves it.
+// scripts/link-images.mjs hard-links .cache.nosync/img into dist.nosync/img; in `astro dev` a small middleware serves it.
 // Also writes src/generated/images.json: per figure, the derivative sizes and a dominant colour (the placeholder
 // behind the image while it loads).
 //
@@ -18,7 +18,7 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const SITE = resolve(HERE, "..");
 const REPO = resolve(SITE, "..");
 const CONTENT = join(REPO, "content");
-const OUT = join(SITE, ".cache", "img");
+const OUT = join(SITE, ".cache.nosync", "img");
 const MANIFEST = join(SITE, "src", "generated", "images.json");
 export const WIDTHS = [640, 1280, 1920, 2880];
 const FORMATS = {

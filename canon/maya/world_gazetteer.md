@@ -2,7 +2,7 @@
 
 Keeper of the Maya League (world expert), ruling of 31 Oct 2026. Spec: `docs/16-world-gazetteer-spec.md`. Machine files: `canon/maya/world_states.json` (states, kingdoms, alliances, trade routes, flashpoints, military) and `canon/maya/city_plan.json` (Ichkaansiho'). Builders and validator: `work/gazetteer_maya/` (`build_world_states.py`, `build_city_plan.py`, `build_gazetteer_md.py`, `validate.py`; run with a Python that has shapely). Canon sources: `docs/canon/maya-timeline.md` (rulings win), `docs/canon/maya.md`, `canon/maya/geopolitics.md`, `canon/maya/factbook.md`, `canon/maya/story-engine.md`, the atlas files and `maps/src/map3_maya.py`.
 
-Tags: **A** attested (exists so in our world), **AD** adapted (real root, form of this universe), **I** invented (this universe only). Every land area belongs to one of 174 states or regions; the League is further divided into its ten member kingdoms. **World population 2035: 8.51 billion** (sum of the entries; our world's 2035 is about 8.8 billion, the gap is mostly Mexico, which holds the land of our Mexico and our US south-west with 75 M people instead of about 235 M).
+Tags: **A** attested (exists so in our world), **AD** adapted (real root, form of this universe), **I** invented (this universe only). Every land area belongs to one of 172 states or regions; the League is further divided into its ten member kingdoms. **World population 2035: 8.51 billion** (sum of the entries; our world's 2035 is about 8.8 billion, the gap is mostly Mexico, which holds the land of our Mexico and our US south-west with 75 M people instead of about 235 M).
 
 ## 1. Butterfly logic
 
@@ -24,9 +24,9 @@ Tags: **A** attested (exists so in our world), **AD** adapted (real root, form o
 
 **7. A stronger Dutch Asia (1650s-1820s).** The richer Republic is not overrun by France in 1795 as our Batavian Republic was, so England never seizes the Cape (1806) or Ceylon (1796), and with no need for the 1824 swap the Dutch keep Malacca and stop Raffles at Singapore. Results in 2035: a Dutch-speaking Cape that absorbed Basutoland and Swaziland (no English protectorates) and federated with the Boer republics as South Africa (Zuid-Afrika, capital Cape Town); Ceylon (Dutch until 1948, never renamed); Indonesia as one federal republic from Sumatra to the Malay peninsula and Singapore; northern Borneo under the Brunei sultan as North Borneo; and the Dutch keeping western New Guinea in 1962 (no Columbian pressure), then decolonising it with Australian Papua as one New Guinea.
 
-**8. Africa's scramble with different players (1870s-1960s).** With no Belgium, France takes the Congo basin on both banks after Brazza and decolonises it whole (Congo, capital Brazzaville); Ruanda and Urundi stay with German East Africa and pass with it to an English mandate, so they are federal states of Tanzania. England, stretched by the Dutch Atlantic, trades the Gambia to France in 1876 (an exchange our 1866-76 talks discussed): Senegambia. All of German Togoland goes with the Gold Coast after the great war: Ghana takes Togo. The Sudan's 1972 federal settlement holds, so there is no South Sudan. West African cacao (Ivory Coast, Ghana, Nigeria, Cameroon) is Chontalpa's rival and East African sisal competes with henequen. Elsewhere the colonial frames hold, and the entries say so.
+**8. Africa's scramble with different players (1870s-1960s).** With no Belgium, France takes the Congo basin on both banks after Brazza and decolonises it whole (Congo, capital Brazzaville); Ruanda and Urundi stay with German East Africa and pass with it to an English mandate, so they are federal states of Tanzania. England, stretched by the Dutch Atlantic, trades the Gambia to France in 1876 (an exchange our 1866-76 talks discussed): Senegambia. All of German Togoland goes with the Gold Coast after the great war: Ghana takes Togo. The Sudan's 1972 federal settlement holds, so there is no South Sudan. France, stretched in Europe by its Walloon provinces, saves on its African administration: it dissolves Upper Volta in 1932 as ours but never restores it (our 1947 restoration answered the Mossi chiefs' petition, which here fails), so the Mossi plateau and Bobo-Dioulasso stay in the Ivory Coast, the Yatenga and the Mouhoun in Mali, the Gourma and Dori in Niger; there is no Burkina Faso (ruling 1 Nov 2026). West African cacao (Ivory Coast, Ghana, Nigeria, Cameroon) is Chontalpa's rival and East African sisal competes with henequen. Elsewhere in West Africa the lines are the Anglo-French and Franco-Portuguese conventions of 1886-1898 and France's own internal lines, which nothing in the League's story touched; each entry gives its reason.
 
-**9. The Middle East and South Asia (1918-1971).** The Ottoman empire falls in the great war as ours (it was a European war, with Columbia on the Atlantic side), but the settlements differ where the players do: France, holding Wallonia and stretched in Europe, takes a smaller Levant mandate and never carves out Lebanon (Syria keeps Mount Lebanon); when England leaves the Gulf in 1971 the Trucial sheikhdoms join Muscat and Oman as Trucial Oman; Persia never asks the world to say Iran. The Pacific war is fought through Burma and Bengal by England and China, and in 1947 the United Bengal plan carries: the Raj leaves India, Pakistan (the west only) and Bengal, which reaches from Darjeeling to Chittagong. Cyprus is one federal state (no 1974 partition). Israel and Palestine stand on the 1947-49 lines and are contested, as ours.
+**9. The Middle East and South Asia (1918-1971).** The Ottoman empire falls in the great war as ours (it was a European war, with Columbia on the Atlantic side), but the settlements differ where the players do: France, holding Wallonia and stretched in Europe, takes a smaller Levant mandate and never carves out Lebanon (Syria keeps Mount Lebanon), and England, stretched by the Dutch Atlantic, never pays for an emirate for Abdullah at the 1921 Cairo conference, so Transjordan, which Faisal's government ran from Damascus in 1918-20, stays Syrian (ruling 1 Nov 2026). England keeps the mandates that guard its India road, Palestine and Iraq (the Ottoman vilayets of Baghdad, Basra and Mosul), and Kuwait's 1899 bond and Aden as ours; when England leaves the Gulf in 1971 the Trucial sheikhdoms join Muscat and Oman as Trucial Oman; Persia never asks the world to say Iran. The Pacific war is fought through Burma and Bengal by England and China, and in 1947 the United Bengal plan carries: the Raj leaves India, Pakistan (the west only) and Bengal, which reaches from Darjeeling to Chittagong. Cyprus is one federal state (no 1974 partition). Israel and Palestine stand on the 1947-49 lines and are contested, as ours.
 
 **10. Eurasia and the rest of Europe.** Germany unifies in 1871 and again in 1990; Central and Eastern Europe's nation-states, the Soviet breakup of 1991 and the Balkan states follow their language lines as ours, because those were made in Europe's own wars. Two contingencies run differently: Russia and Belarus complete their 1999 union in 2008, and Macedonia was never renamed. Nuclear weapons: Columbia and China (canon), Russia, France and India; England, Pakistan, Mexico, Brazil and the League have none, and the Treaty of Kusamil keeps the Caribbean basin nuclear-free.
 
@@ -150,15 +150,15 @@ Area 311,000 km² on the canon map line (validator: 311,100): Yucatán peninsula
 
 **Italy** (state; capital Rome; 58.5 M; republic; relation to the League: neutral; Atlantic Pact). Unified in 1861-70 as ours: the Risorgimento was a European affair. Member of Atlantic Europe. [A]
 
-**San Marino** (state; capital San Marino; 30k; republic; relation to the League: neutral). An old kingdom or nation on its own language line, which the Atlantic drift did not move (the oldest republic). [A]
+**San Marino** (state; capital San Marino; 33k; republic; relation to the League: neutral). An old kingdom or nation on its own language line, which the Atlantic drift did not move (the oldest republic). [A]
 
-**Vatican City** (state; capital Vatican City; 0k; elective monarchy (the Holy See); relation to the League: neutral). As ours (1929); the Church never entered the League (no missions, no cross in Maya religion). [A]
+**Vatican City** (state; capital Vatican City; 1k; elective monarchy (the Holy See); relation to the League: neutral). As ours (1929); the Church never entered the League (no missions, no cross in Maya religion). [A]
 
-**Andorra** (state; capital Andorra la Vella; 70k; co-principality; relation to the League: neutral). An old kingdom or nation on its own language line, which the Atlantic drift did not move (since 1278). [A]
+**Andorra** (state; capital Andorra la Vella; 75k; co-principality; relation to the League: neutral). An old kingdom or nation on its own language line, which the Atlantic drift did not move (since 1278). [A]
 
 **Switzerland** (state; capital Bern; 8.7 M; federal republic; relation to the League: neutral). The confederation as ours (1291-1848). Associated with Atlantic Europe. [A]
 
-**Liechtenstein** (state; capital Vaduz; 40k; principality; relation to the League: neutral). An old kingdom or nation on its own language line, which the Atlantic drift did not move (since 1719). [A]
+**Liechtenstein** (state; capital Vaduz; 38k; principality; relation to the League: neutral). An old kingdom or nation on its own language line, which the Atlantic drift did not move (since 1719). [A]
 
 **Austria** (state; capital Vienna; 9 M; federal republic; relation to the League: neutral). Eastern Europe's 20th century ran close to ours (the empires fell in a great war fought, as ours, over Europe, with Columbia on the Atlantic side), so its national states stand on their language lines. [A]
 
@@ -226,19 +226,17 @@ Area 311,000 km² on the canon map line (validator: 311,100): Yucatán peninsula
 
 **Azerbaijan** (state; capital Baku; 12 M; republic; relation to the League: neutral). Russian Transcaucasia, then a Soviet republic; independent in 1991 as ours. [A]
 
-**Syria** (state; capital Damascus; 28.7 M; republic; relation to the League: neutral). The 1920 Arab Kingdom of Syria's frame kept Mount Lebanon: France, holding the Walloon south and stretched in Europe, took a smaller Levant mandate and never carved out a Lebanese state. [I]
+**Syria** (state; capital Damascus; 40.8 M; republic; relation to the League: neutral). The 1920 Arab Kingdom of Syria's frame held on both flanks. France, holding the Walloon south and stretched in Europe, took a smaller Levant mandate and never carved out a Lebanese state; England, stretched by the Dutch Atlantic, never paid for an emirate for Abdullah at the 1921 Cairo conference, so Transjordan, which Faisal's government had run from Damascus in 1918-20, stayed Syrian. Amman is its southern city. [I]
 
-**Israel** (state; capital Jerusalem; 10.9 M; parliamentary republic; relation to the League: neutral). The Ottoman empire fell after the great war as in ours and its Arab provinces became mandates; this one kept our mandate-era frame (the 1947-49 partition of the Palestine mandate); contested. [A]
+**Israel** (state; capital Jerusalem; 10.9 M; parliamentary republic; relation to the League: neutral). The Palestine mandate went to England as ours, because it flanked the Suez road to an India that England ruled in this world too; its 1947-49 partition and wars ran as ours. Contested. [A]
 
-**Palestine** (state; capital Ramallah (seat of administration); 5.6 M; republic; relation to the League: neutral). The Ottoman empire fell after the great war as in ours and its Arab provinces became mandates; this one kept our mandate-era frame; the West Bank and Gaza as one entry; contested. [A]
+**Palestine** (state; capital Ramallah (seat of administration); 5.6 M; republic; relation to the League: neutral). The Arab part of the same English mandate (see Israel), the West Bank and Gaza as one entry. With Transjordan inside Syria the West Bank was held from Damascus in 1949-67 instead of from Amman. Contested. [AD]
 
-**Jordan** (state; capital Amman; 12.1 M; constitutional monarchy; relation to the League: neutral). The Ottoman empire fell after the great war as in ours and its Arab provinces became mandates; this one kept our mandate-era frame. [A]
-
-**Iraq** (state; capital Baghdad; 47.2 M; federal republic; relation to the League: neutral). The Ottoman empire fell after the great war as in ours and its Arab provinces became mandates; this one kept our mandate-era frame. [A]
+**Iraq** (state; capital Baghdad; 47.2 M; federal republic; relation to the League: neutral). The English mandate over the three Ottoman vilayets of Baghdad, Basra and Mosul, as ours: Basra oil and the Gulf road to India were English interests here too, and the 1926 Mosul award held. Its lines are Ottoman provincial ones, not American ones. [A]
 
 **Persia** (state; capital Tehran; 93 M; republic; relation to the League: neutral). One of the great old states that persist; the 1935 request that foreigners say "Iran" was never made, so the world calls it Persia. [AD]
 
-**Kuwait** (state; capital Kuwait City; 5 M; emirate; relation to the League: neutral). A English-protected emirate since 1899 as ours. [A]
+**Kuwait** (state; capital Kuwait City; 5 M; emirate; relation to the League: neutral). Mubarak's 1899 bond with England, signed to keep the Baghdad railway's terminus out of the Gulf, held it apart from Basra as ours: England's India road ran through the Gulf in this world too. [A]
 
 **Saudi Arabia** (state; capital Riyadh; 41.1 M; absolute monarchy; relation to the League: neutral). Unified by the Saudi house (1932) as ours. A desalination peer: the League's Chicxulub engineers trained on Gulf plants and now export the heat-recovery design. [A]
 
@@ -248,7 +246,7 @@ Area 311,000 km² on the canon map line (validator: 311,100): Yucatán peninsula
 
 **Trucial Oman** (state; capital Muscat; 17.7 M; federal sultanate; relation to the League: neutral). When England left the Gulf in 1971 the Trucial sheikhdoms federated with Muscat and Oman (an option discussed in our 1968-71 talks) instead of forming a separate union. Buyer of League hydrology kit. [I]
 
-**Yemen** (state; capital Sana'a; 35 M; republic; relation to the League: neutral). Unified in 1990 as ours. [A]
+**Yemen** (state; capital Sana'a; 35 M; republic; relation to the League: neutral). Aden was England's India-road coaling port (1839-1967) as ours, which split the south from the imamate; the two Yemens unified in 1990 as ours. [A]
 
 **Kazakhstan** (state; capital Astana; 22.2 M; republic; relation to the League: neutral). Russian Central Asia, then a Soviet republic; independent in 1991 as ours. [A]
 
@@ -328,19 +326,19 @@ Area 311,000 km² on the canon map line (validator: 311,100): Yucatán peninsula
 
 **Palau** (state; capital Ngerulmud; 20k; republic; relation to the League: neutral). A Japanese mandate, free on its own. [A]
 
-**Marshall Islands** (state; capital Majuro; 60k; republic; relation to the League: neutral). A Japanese mandate, free on its own. [A]
+**Marshall Islands** (state; capital Majuro; 65k; republic; relation to the League: neutral). A Japanese mandate, free on its own. [A]
 
-**Nauru** (state; capital Yaren; 10k; republic; relation to the League: neutral). As ours. [A]
+**Nauru** (state; capital Yaren; 14k; republic; relation to the League: neutral). As ours. [A]
 
 **Kiribati** (state; capital South Tarawa; 130k; republic; relation to the League: neutral). The English Gilberts, free in 1979. [A]
 
-**Tuvalu** (state; capital Funafuti; 10k; parliamentary monarchy; relation to the League: neutral). The English Ellice Islands. [A]
+**Tuvalu** (state; capital Funafuti; 13k; parliamentary monarchy; relation to the League: neutral). The English Ellice Islands. [A]
 
 **Samoa** (state; capital Apia; 270k; parliamentary republic; relation to the League: neutral). All the Samoan islands: Columbia never claimed Tutuila. [I]
 
 **Tonga** (state; capital Nukuʻalofa; 110k; constitutional monarchy; relation to the League: neutral). A Polynesian kingdom never colonised. [A]
 
-**Antarctica (Antarctic Treaty Area)** (stateless region; 0k; treaty area, no sovereign; relation to the League: neutral). Stateless region under a treaty (1959) as ours; research stations only. [A]
+**Antarctica (Antarctic Treaty Area)** (stateless region; 4k; treaty area, no sovereign; relation to the League: neutral). Stateless region under a treaty (1959) as ours; research stations only. [A]
 
 ### Africa
 
@@ -392,39 +390,37 @@ Area 311,000 km² on the canon map line (validator: 311,100): Yucatán peninsula
 
 **Angola** (state; capital Luanda; 48.4 M; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Portuguese-speaking partner of Brazil. [A]
 
-**Gabon** (state; capital Libreville; 3.3 M; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. [A]
+**Gabon** (state; capital Libreville; 3.3 M; republic; relation to the League: neutral). French Gabon (Libreville, 1849); it kept its frame in 1960 when French Equatorial Africa split. [A]
 
 **Equatorial Guinea** (state; capital Malabo; 2.1 M; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival. [A]
 
 **São Tomé and Príncipe** (state; capital São Tomé; 330k; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival. [A]
 
-**Cameroon** (state; capital Yaoundé; 39.3 M; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival. [A]
+**Cameroon** (state; capital Yaoundé; 39.3 M; republic; relation to the League: neutral). German Kamerun, French after the great war except an English strip whose south rejoined in 1961, as ours. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival. [A]
 
-**Central African Republic** (state; capital Bangui; 7.2 M; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. [A]
+**Central African Republic** (state; capital Bangui; 7.2 M; republic; relation to the League: neutral). Ubangi-Shari; with the Congo French on both banks the Ubangi was an internal French line, and the colony kept its frame in 1960. [A]
 
-**Chad** (state; capital N'Djamena; 24.2 M; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. [A]
+**Chad** (state; capital N'Djamena; 24.2 M; republic; relation to the League: neutral). French Chad, where French West and Equatorial Africa met after Rabih's defeat (1900), as ours. [A]
 
-**Nigeria** (state; capital Abuja; 290 M; federal republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival. [A]
+**Nigeria** (state; capital Abuja; 290 M; federal republic; relation to the League: neutral). England joined Lagos, the Niger delta and the conquered Sokoto caliphate in 1914 as ours; the 1898 line with France and the 1961 Cameroons plebiscites ran as ours. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival. [A]
 
-**Niger** (state; capital Niamey; 34.3 M; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. [A]
+**Niger** (state; capital Niamey; 39 M; republic; relation to the League: neutral). French Niger, with the Gourma (Fada N'Gourma) and the Dori country of the old Upper Volta (see Ivory Coast); its desert lines are French internal ones. [AD]
 
-**Benin** (state; capital Porto-Novo; 17.3 M; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. [A]
+**Benin** (state; capital Porto-Novo; 17.3 M; republic; relation to the League: neutral). Dahomey, conquered by France in 1892-94 as ours; its narrow strip was fixed between German Togo and English Lagos, and with all Togoland English (see Ghana) its western neighbour is Ghana. [A]
 
-**Ivory Coast** (state; capital Yamoussoukro; 37.8 M; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival. The largest grower. [A]
+**Ivory Coast** (state; capital Yamoussoukro; 57.5 M; republic; relation to the League: neutral). France, stretched in Europe by its Walloon provinces and saving on its African administration, dissolved Upper Volta in 1932 as ours but never restored it (our 1947 restoration answered the Mossi chiefs' petition, which here failed): the Mossi plateau and the Bobo country stayed in the Ivory Coast, the Yatenga and the Mouhoun went to French Sudan (Mali), the Gourma and Dori to Niger. Ouagadougou is its second city, joined to Abidjan by the old railway. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival. The largest grower. [AD]
 
-**Burkina Faso** (state; capital Ouagadougou; 29.9 M; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. [A]
-
-**Mali** (state; capital Bamako; 28.9 M; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. [A]
+**Mali** (state; capital Bamako; 34.3 M; republic; relation to the League: neutral). French Sudan, with the Yatenga and the Mouhoun country of the old Upper Volta (see Ivory Coast); its 1959 federation with Senegambia broke in 1960 as ours. [AD]
 
 **Liberia** (state; capital Monrovia; 7.3 M; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Founded 1822 by freed people from Columbia, as ours. [A]
 
-**Sierra Leone** (state; capital Freetown; 11.5 M; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. [A]
+**Sierra Leone** (state; capital Freetown; 11.5 M; republic; relation to the League: neutral). Freetown (1787), the English anti-slavery naval base, and its 1896 protectorate, as ours: England kept its West African station even when stretched elsewhere. [A]
 
-**Guinea** (state; capital Conakry; 18.8 M; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. [A]
+**Guinea** (state; capital Conakry; 18.8 M; republic; relation to the League: neutral). French Guinea, drawn against Portuguese Guinea (1886) and Sierra Leone (1889-95) by conventions the Atlantic drift did not touch; it voted alone for independence in 1958 as ours. [A]
 
-**Guinea-Bissau** (state; capital Bissau; 2.8 M; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. [A]
+**Guinea-Bissau** (state; capital Bissau; 2.8 M; republic; relation to the League: neutral). Portuguese Guinea, the Cacheu and Bissau trading coast of the 1500s; Portugal, restored in 1640 as ours, kept it, and the 1886 convention with France fixed its lines. [A]
 
-**Mauritania** (state; capital Nouakchott; 6.7 M; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. [A]
+**Mauritania** (state; capital Nouakchott; 6.7 M; republic; relation to the League: neutral). The Moorish emirates, joined to French West Africa from Saint-Louis in 1903-20 as ours; France drew its Saharan lines inside its own empire and they held in 1960. [A]
 
 **Cape Verde** (state; capital Praia; 810k; republic; relation to the League: neutral). African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Portuguese islands. [A]
 
@@ -446,7 +442,7 @@ Area 311,000 km² on the canon map line (validator: 311,100): Yucatán peninsula
 - **Atlantic Pact** (defence; I): Columbia's North Atlantic defence pact (the pole is Atlantic, not Pacific). The League stays out. Members: Columbia, Upper Canada, Quebec, England, Scotland, France, Netherlands, Germany, Denmark, Norway, Iceland, Portugal, Spain, Italy, Poland, Czech Republic, Estonia, Latvia, Lithuania.
 - **Southern Compact** (trade; AD): Brazil's South Atlantic grain and customs union (our Mercosur root). Members: Brazil, Argentina, Uruguay, Paraguay, Bolivia.
 - **South-East Asian Association** (treaty; AD): Regional association (our ASEAN root) with this world's members. Members: Philippines, Vietnam, Laos, Cambodia, Thailand, Burma, Indonesia, North Borneo, Timor-Leste.
-- **African Union** (treaty; AD): Continental union (our 2002 root) of this world's African states. Members: Morocco, Algeria, Tunisia, Libya, Egypt, Sudan, Ethiopia, Eritrea, Djibouti, Somalia, Kenya, Uganda, Tanzania, Mozambique, Malawi, Zambia, Zimbabwe, Madagascar, Comoros, Mauritius, Seychelles, Namibia, Botswana, Angola, Gabon, Equatorial Guinea, São Tomé and Príncipe, Cameroon, Central African Republic, Chad, Nigeria, Niger, Benin, Ivory Coast, Burkina Faso, Mali, Liberia, Sierra Leone, Guinea, Guinea-Bissau, Mauritania, Cape Verde, South Africa (Zuid-Afrika), Congo, Ghana, Senegambia.
+- **African Union** (treaty; AD): Continental union (our 2002 root) of this world's African states. Members: Morocco, Algeria, Tunisia, Libya, Egypt, Sudan, Ethiopia, Eritrea, Djibouti, Somalia, Kenya, Uganda, Tanzania, Mozambique, Malawi, Zambia, Zimbabwe, Madagascar, Comoros, Mauritius, Seychelles, Namibia, Botswana, Angola, Gabon, Equatorial Guinea, São Tomé and Príncipe, Cameroon, Central African Republic, Chad, Nigeria, Niger, Benin, Ivory Coast, Mali, Liberia, Sierra Leone, Guinea, Guinea-Bissau, Mauritania, Cape Verde, South Africa (Zuid-Afrika), Congo, Ghana, Senegambia.
 
 The League joins no bloc (the three-hands rule: no partner above a quarter of any strategic good). Shares of League trade per canon (Mexico 24, Columbia 22, China 15, Atlantic Europe 11 split among members, Caribbean 9 split among the island states, Brazil 9, Isthmian Union 4, others 6 of which 0.5 unassigned). Assigned total 99.5.
 
@@ -492,7 +488,7 @@ The League joins no bloc (the three-hands rule: no partner above a quarter of an
 
 ## 8. The capital: Ichkaansiho' city plan (`canon/maya/city_plan.json`)
 
-On the real site of Mérida: the T'Hó platform on the Plaza Grande (plaza datum 9 m above sea), the coast 35 km north at Chicxulub, Tecoh 30 km south-south-east. Twelve census districts with the canon figures exactly (6,000,000 people on 1,000 km²), drawn as idealised sectors round the old core plus two corridors along the north and south sacbe; the 36 % of forest and cenote parks lies inside them and the gaps between the fingers are the milpa, henequen and Chaak-share forest of the 2,600 km² capital district. Heights are typical roofs within the canon caps (25 storeys, crests ~100 m; nothing overtops the summit temple within 500 m of the platform).
+On the real site of Mérida: the T'Hó platform on the Plaza Grande (plaza datum 9 m above sea), the coast 35 km north at Chicxulub, Tecoh 30 km south-south-east. Twelve census districts with the canon figures exactly (6,000,000 people on 1,000 km²), drawn as idealised sectors round the old core plus two corridors along the north and south sacbe; the 36 % of forest and cenote parks lies inside them and the gaps between the fingers are the milpa, henequen and Chaak-share forest of the 2,600 km² capital district. Heights are typical roofs within the canon caps (25 storeys, roof screens about 86 m; nothing overtops the summit temple within 500 m of the platform).
 
 | District | People | km² | Typical roof | Form |
 |---|---|---|---|---|
@@ -522,7 +518,7 @@ On the real site of Mérida: the T'Hó platform on the Plaza Grande (plaza datum
 - Regional trains on the same decks: Chichén and the Kusamil ferry (Itzimná interchange - K'iwik markets - Teya - Tixkokob - Izamal - Chichén arrival hall - Pole (hydrofoil to Kusamil)); Maní (Itzimná interchange - T'Hó civic - Tecoh gate - Tecoh cenote halls - Maní (library and seed house)); the coast (Itzimná interchange - Temozón - Chicxulub - Chicxulub harbour); Campeche spine (to Nojpetén and the highlands) (Itzimná interchange - T'Hó west gate - Umán north - Umán - Maxcanú - Campeche).
 Itzimná interchange takes three viaducts and four metro lines (L1-L4) plus the regional trains to Chichén, Maní and the coast, as canon says; the Yax ring crosses the radials at shared stations.
 
-**Landmarks.** T'Hó platform and summit temple (21 m); Colonnaded hall of the platform (14 m); Ballcourt of the rain match (7 m); Civic plaza (state receptions) (0 m); League council hall (15 m); Water court (12 m); Draw-rights exchange (10 m); Aquifer Commission house and crisis room (12 m); Bean house (treasury reserve) (10 m); Itzimná interchange (14 m); K'iwik market halls (9 m); Chuburná trading-house towers (100 m); Cholul university and ceiba court (14 m); Temozón envoy courts (embassy quarter) (45 m); Kanasín tap walls (drought rota) (4 m); Umán works (cordage, composite hulls, solar) (18 m); Umán freight gate (12 m); Tecoh data halls (memory system) (10 m); Tecoh satellite ground station (12 m); Tecoh monitoring wells (3 m); Chicxulub desalination halls (18 m); Chicxulub wastewater works (12 m); Chicxulub pier root (6 m); Chicxulub pier head (ship berths) (10 m).
+**Landmarks.** T'Hó platform and summit temple (21 m); Colonnaded hall of the platform (14 m); Ballcourt of the rain match (7 m); Civic plaza (state receptions) (0 m); League council hall (15 m); Water court (12 m); Draw-rights exchange (10 m); Aquifer Commission house and crisis room (12 m); Bean house (treasury reserve) (10 m); Itzimná interchange (14 m); K'iwik market halls (9 m); Chuburná trading-house towers (86 m); Cholul university and ceiba court (14 m); Temozón envoy courts (embassy quarter) (45 m); Kanasín tap walls (drought rota) (4 m); Umán works (cordage, composite hulls, solar) (18 m); Umán freight gate (12 m); Tecoh data halls (memory system) (10 m); Tecoh satellite ground station (12 m); Tecoh monitoring wells (3 m); Chicxulub desalination halls (18 m); Chicxulub wastewater works (12 m); Chicxulub pier root (6 m); Chicxulub pier head (ship berths) (10 m).
 
 ## 9. Everything invented here (beyond earlier canon)
 

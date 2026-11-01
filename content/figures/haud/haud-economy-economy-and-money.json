@@ -47,29 +47,31 @@
       "label": "Mohawk ironworkers abroad"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/haudenosaunee/economy_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/haud_economy_and_money.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Economy and money: Tallies, wampum as record, tolls, the treaty-port desk. Panels, left to right and top to bottom: Paying side by side, in tallies; Exchange desk, Tkaronto port; Woods-grown ginseng; Mass-timber works; Turbine hall, Onguiaahra; Carrying-place freight toll; Clan mothers allot the fields; Export contract woven as a belt; Mohawk ironworkers abroad.",
+  "alt": "Economy and money. Tallies, wampum as record, tolls, the treaty-port desk. Wampum is the Confederacy's information technology but not money; tallies, tolls and treaty ports carry trade. Land belongs to the clans and is never sold, so there is no property market and no luxury district. (Nine photographs from the Haudenosaunee world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B+",
-    "note": "To reach A+: 8 cell(s) queued for re-render (waves 6-8). Main issue: A tram runs inside the turbine hall beside a yellow floor line; a rectangular tablet.",
-    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "note": "8 panels to be remade before A+. Main issue: A tram runs inside the turbine hall beside a yellow floor line; a rectangular tablet.",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "haud",
     "economy",
     "economy",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

@@ -100,7 +100,7 @@ DIARY = [((1, 1), (1, 31), ['Kusamil', 'Basin Council']), ((4, 1), (4, 30), ['Gr
 def build():
     c = Canvas(CREAM, 'arial')
     title_band(c, 'tun', "THE CIVIC YEAR 11 EB'",
-               "The Maya League's 2035 calendar in Long Count, Tzolk'in and Haab', as the film schedules it")
+               "The Maya League's 2035 calendar in Long Count, Tzolk'in and Haab', with its key days")
     # small key in the title band
     kx = 2700
     sign(c, 'day_04_kan', kx, 52, 64, 64)

@@ -23,5 +23,15 @@ groups:
       - "haud-arch35-2035-by-building-type"
 longform: []
 to_make: []
+edited: true
+specs:
+  - ["Row block", "About 90 % of all building: 15-18 m wide and 120-160 m long, long axis east-west; one floor is one clan house of about 60 people"]
+  - ["Height", "3 to 5 storeys of 3.3 m, ridges 14-22 m; no building over 5 storeys; only the one tower and the grove pines rise above the ridges"]
+  - ["Walls", "Grey Onondaga limestone ground floor, weathered grey-brown mass timber above, rows of tall windows; a deck gallery on every upper floor of the south face"]
+  - ["Roof", "One low rounded barrel roof rising about one storey (4-5 m), dark elm-bark-textured shingle, smoke-hole skylights along the ridge; never pitched, hipped or flat"]
+  - ["Colour and ornament", "Unpainted grey stone, grey-brown timber and dark shingle; one thin purple-and-white bead line along each arched gable end, nothing else on the wall"]
+  - ["Grand Council hall", "About 110 m long, 26 m wide, 14 m to the ridge: low grey limestone walls under one great rounded roof, both ends rounded, doors east and west"]
+  - ["The tower", "The city's only one (2030): 70 m on the Lake End quay, closed square mass timber clad in grey shingle, a glazed room under a small rounded roof at its head"]
+  - ["Utility halls", "Heat plant, lock-houses, turbine halls and workshops may have flat or low roofs, 3 storeys at most; no brick, chimney stacks, spires or clock towers"]
 ---
 Long narrow longhouse blocks of only three to five storeys under continuous barrel roofs of elm-bark-textured shingle, with smoke-hole skylights along the ridge, mass timber, stone and deck galleries.

@@ -3,8 +3,8 @@
   "world": "inca",
   "section": "dress",
   "group": "Variations by region, age, trade and season",
-  "title": "Variation: visitors from trading partners",
-  "caption": "Visitors from trading partners, nine personas, studio",
+  "title": "Visitors from trading partners",
+  "caption": "Mapuche, Amazonian, Chinese, Brazilian, Polynesian",
   "kind": "ward_var",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "Rimaq clerk"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/inca/var_inca_var_visitors_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/inca_variation_visitors_from_trading_partners.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Inca world (Tawantinsuyu). Dress and wardrobe, visitors from trading partners: Visitors from trading partners, nine personas, studio. Panels, left to right and top to bottom: Mapuche woman; Mapuche man; Highland woman, ochre mantle; Amazonian man; Island woman, barkcloth wrap; Chinese merchant; Brazilian man, 29; Polynesian woman, 36; Rimaq clerk.",
+  "alt": "Visitors from trading partners. Mapuche, Amazonian, Chinese, Brazilian, Polynesian. The more centralised the state, the more variation is readable at a glance: province headgear, band colour and office dress rather than free fashion. Foreign influence stays small and strongest in the port. (Nine photographs from the Inca world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B",
-    "note": "To reach A+: 7 cell(s) queued for re-render (waves 6-8). Main issue: Cloak and skirt carry Inca tocapu bands (foreigners keep their own weave); no guest cord.",
+    "note": "7 panels to be remade before A+. Main issue: Cloak and skirt carry Inca tocapu bands (foreigners keep their own weave); no guest cord.",
     "after_fixes": "A+",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "inca",
     "dress",
     "ward_var",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

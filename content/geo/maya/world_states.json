@@ -14,6 +14,8 @@
   "geometry": "state = (union(adm0) - union(minus_adm1)) + union(adm1) + union(unit ∩ ring for adm1_parts); adm0 = ADM0_A3 in maps/data/ne_50m_admin_0_countries.geojson; adm1 = adm1_code in maps/data/ne_10m_admin_1_states_provinces.geojson. A split unit sits in minus_adm1 of its adm0 owner and as complementary adm1_parts in the receiving states. clip is unused (null).",
   "kingdoms": "kind \"member kingdom\" with parent \"maya_league\": the ten kingdoms partition the League and are excluded from the world unit and population totals.",
   "old_world": "Old-World drift (keeper, 31 Oct 2026, replaces the convergence rule): the 1546 divergence reaches the Old World along named chains (Kusamil and the stronger Dutch Atlantic; the Darien colony and no 1707 union; no Belgium and so no Belgian Congo; a Dutch Cape, Ceylon and Malacca; an Atlantic-only Columbia in the Pacific war) plus named contingencies; every entry says why its border moved or held (see world_gazetteer.md section 1).",
+  "upper_volta": "Our Burkina Faso (BFA) belongs to no state as adm0: every one of its provinces is given whole as adm1 to the Ivory Coast, Mali or Niger (the 1932 partition, ruling 1 Nov 2026), and its people are shared by provincial census shares (0.66, 0.18, 0.16).",
+  "capital_pop": "capital.pop_m and other_cities.pop_m: built-up population of the city in 2035, millions (capitals: work/gazetteer_maya/capital_pops.py, ruling 1 Nov 2026).",
   "populations": "2035, millions. Americas set by the keeper (League, Mexico 75 M as canon); Old World = Natural Earth POP_EST x a 2019-2035 growth factor per UN subregion, with overrides for the largest states."
  },
  "world_population_m": 8512.0,
@@ -260,7 +262,8 @@
    "capital": {
     "name": "Ichkaansiho'",
     "lon": -89.6237,
-    "lat": 20.9671
+    "lat": 20.9671,
+    "pop_m": 6.0
    },
    "other_cities": [
     {
@@ -423,7 +426,8 @@
    "capital": {
     "name": "Ichkaansiho'",
     "lon": -89.6237,
-    "lat": 20.9671
+    "lat": 20.9671,
+    "pop_m": 6.0
    },
    "other_cities": [],
    "population_m": 8.6,
@@ -495,7 +499,8 @@
    "capital": {
     "name": "Chichén",
     "lon": -88.57,
-    "lat": 20.68
+    "lat": 20.68,
+    "pop_m": 0.42
    },
    "other_cities": [],
    "population_m": 1.7,
@@ -563,7 +568,8 @@
    "capital": {
     "name": "Kusamil",
     "lon": -86.95,
-    "lat": 20.51
+    "lat": 20.51,
+    "pop_m": 0.31
    },
    "other_cities": [],
    "population_m": 1.5,
@@ -639,7 +645,8 @@
    "capital": {
     "name": "Chactemal",
     "lon": -88.3,
-    "lat": 18.5
+    "lat": 18.5,
+    "pop_m": 0.24
    },
    "other_cities": [],
    "population_m": 1.4,
@@ -783,7 +790,8 @@
    "capital": {
     "name": "Nojpetén",
     "lon": -89.89,
-    "lat": 16.93
+    "lat": 16.93,
+    "pop_m": 0.19
    },
    "other_cities": [],
    "population_m": 1.9,
@@ -817,7 +825,8 @@
    "capital": {
     "name": "Q'umarkaj",
     "lon": -91.17,
-    "lat": 15.02
+    "lat": 15.02,
+    "pop_m": 0.26
    },
    "other_cities": [],
    "population_m": 7.8,
@@ -855,7 +864,8 @@
    "capital": {
     "name": "Iximche'",
     "lon": -90.99,
-    "lat": 14.74
+    "lat": 14.74,
+    "pop_m": 0.33
    },
    "other_cities": [],
    "population_m": 7.3,
@@ -885,7 +895,8 @@
    "capital": {
     "name": "Kob'an",
     "lon": -90.37,
-    "lat": 15.47
+    "lat": 15.47,
+    "pop_m": 0.21
    },
    "other_cities": [],
    "population_m": 3.0,
@@ -1123,7 +1134,8 @@
    "capital": {
     "name": "Potonchán",
     "lon": -92.6,
-    "lat": 18.45
+    "lat": 18.45,
+    "pop_m": 0.38
    },
    "other_cities": [],
    "population_m": 3.4,
@@ -1203,7 +1215,8 @@
    "capital": {
     "name": "Champotón",
     "lon": -90.72,
-    "lat": 19.35
+    "lat": 19.35,
+    "pop_m": 0.15
    },
    "other_cities": [],
    "population_m": 1.4,
@@ -1473,7 +1486,8 @@
    "capital": {
     "name": "Mexico City",
     "lon": -99.13,
-    "lat": 19.43
+    "lat": 19.43,
+    "pop_m": 12.0
    },
    "other_cities": [
     {
@@ -1552,7 +1566,8 @@
    "capital": {
     "name": "Washington",
     "lon": -77.04,
-    "lat": 38.91
+    "lat": 38.91,
+    "pop_m": 6.5
    },
    "other_cities": [
     {
@@ -1660,7 +1675,8 @@
    "capital": {
     "name": "Toronto",
     "lon": -79.38,
-    "lat": 43.65
+    "lat": 43.65,
+    "pop_m": 6.5
    },
    "other_cities": [
     {
@@ -1726,7 +1742,8 @@
    "capital": {
     "name": "Québec",
     "lon": -71.21,
-    "lat": 46.81
+    "lat": 46.81,
+    "pop_m": 0.9
    },
    "other_cities": [
     {
@@ -1834,7 +1851,8 @@
    "capital": {
     "name": "Sitka (council seat)",
     "lon": -135.33,
-    "lat": 57.05
+    "lat": 57.05,
+    "pop_m": 0.02
    },
    "other_cities": [],
    "population_m": 0.35,
@@ -1858,7 +1876,8 @@
    "capital": {
     "name": "Honolulu",
     "lon": -157.86,
-    "lat": 21.31
+    "lat": 21.31,
+    "pop_m": 0.7
    },
    "other_cities": [],
    "population_m": 1.1,
@@ -1882,7 +1901,8 @@
    "capital": {
     "name": "Havana",
     "lon": -82.37,
-    "lat": 23.11
+    "lat": 23.11,
+    "pop_m": 2.1
    },
    "other_cities": [
     {
@@ -1915,7 +1935,8 @@
    "capital": {
     "name": "Port-au-Prince",
     "lon": -72.34,
-    "lat": 18.54
+    "lat": 18.54,
+    "pop_m": 4.0
    },
    "other_cities": [],
    "population_m": 13.0,
@@ -1941,7 +1962,8 @@
    "capital": {
     "name": "Santo Domingo",
     "lon": -69.93,
-    "lat": 18.49
+    "lat": 18.49,
+    "pop_m": 4.2
    },
    "other_cities": [],
    "population_m": 12.0,
@@ -1968,7 +1990,8 @@
    "capital": {
     "name": "Kingston",
     "lon": -76.79,
-    "lat": 18.0
+    "lat": 18.0,
+    "pop_m": 0.7
    },
    "other_cities": [],
    "population_m": 3.0,
@@ -1994,7 +2017,8 @@
    "capital": {
     "name": "San Juan",
     "lon": -66.11,
-    "lat": 18.47
+    "lat": 18.47,
+    "pop_m": 2.0
    },
    "other_cities": [],
    "population_m": 3.3,
@@ -2021,7 +2045,8 @@
    "capital": {
     "name": "Nassau",
     "lon": -77.35,
-    "lat": 25.05
+    "lat": 25.05,
+    "pop_m": 0.3
    },
    "other_cities": [],
    "population_m": 0.47,
@@ -2058,7 +2083,8 @@
    "capital": {
     "name": "Port of Spain",
     "lon": -61.52,
-    "lat": 10.66
+    "lat": 10.66,
+    "pop_m": 0.6
    },
    "other_cities": [],
    "population_m": 2.5,
@@ -2087,7 +2113,8 @@
    "capital": {
     "name": "San Salvador",
     "lon": -89.19,
-    "lat": 13.69
+    "lat": 13.69,
+    "pop_m": 1.4
    },
    "other_cities": [
     {
@@ -2131,7 +2158,8 @@
    "capital": {
     "name": "Bogotá",
     "lon": -74.07,
-    "lat": 4.71
+    "lat": 4.71,
+    "pop_m": 12.5
    },
    "other_cities": [],
    "population_m": 60.0,
@@ -2155,7 +2183,8 @@
    "capital": {
     "name": "Caracas",
     "lon": -66.9,
-    "lat": 10.49
+    "lat": 10.49,
+    "pop_m": 3.2
    },
    "other_cities": [],
    "population_m": 31.0,
@@ -2179,7 +2208,8 @@
    "capital": {
     "name": "Georgetown",
     "lon": -58.16,
-    "lat": 6.8
+    "lat": 6.8,
+    "pop_m": 0.25
    },
    "other_cities": [],
    "population_m": 0.9,
@@ -2203,7 +2233,8 @@
    "capital": {
     "name": "Paramaribo",
     "lon": -55.2,
-    "lat": 5.85
+    "lat": 5.85,
+    "pop_m": 0.3
    },
    "other_cities": [],
    "population_m": 0.66,
@@ -2227,7 +2258,8 @@
    "capital": {
     "name": "Quito",
     "lon": -78.47,
-    "lat": -0.18
+    "lat": -0.18,
+    "pop_m": 2.4
    },
    "other_cities": [],
    "population_m": 19.5,
@@ -2251,7 +2283,8 @@
    "capital": {
     "name": "Lima",
     "lon": -77.04,
-    "lat": -12.05
+    "lat": -12.05,
+    "pop_m": 12.5
    },
    "other_cities": [],
    "population_m": 36.5,
@@ -2275,7 +2308,8 @@
    "capital": {
     "name": "Sucre",
     "lon": -65.26,
-    "lat": -19.03
+    "lat": -19.03,
+    "pop_m": 0.35
    },
    "other_cities": [],
    "population_m": 13.5,
@@ -2301,7 +2335,8 @@
    "capital": {
     "name": "Santiago",
     "lon": -70.67,
-    "lat": -33.45
+    "lat": -33.45,
+    "pop_m": 7.5
    },
    "other_cities": [],
    "population_m": 20.0,
@@ -2325,7 +2360,8 @@
    "capital": {
     "name": "Buenos Aires",
     "lon": -58.38,
-    "lat": -34.6
+    "lat": -34.6,
+    "pop_m": 17.0
    },
    "other_cities": [],
    "population_m": 48.5,
@@ -2351,7 +2387,8 @@
    "capital": {
     "name": "Asunción",
     "lon": -57.58,
-    "lat": -25.26
+    "lat": -25.26,
+    "pop_m": 3.6
    },
    "other_cities": [],
    "population_m": 7.9,
@@ -2377,7 +2414,8 @@
    "capital": {
     "name": "Montevideo",
     "lon": -56.16,
-    "lat": -34.9
+    "lat": -34.9,
+    "pop_m": 1.8
    },
    "other_cities": [],
    "population_m": 3.4,
@@ -2403,7 +2441,8 @@
    "capital": {
     "name": "Brasília",
     "lon": -47.88,
-    "lat": -15.79
+    "lat": -15.79,
+    "pop_m": 5.2
    },
    "other_cities": [
     {
@@ -2498,7 +2537,8 @@
    "capital": {
     "name": "London",
     "lon": -0.12,
-    "lat": 51.51
+    "lat": 51.51,
+    "pop_m": 10.0
    },
    "other_cities": [],
    "population_m": 64.5,
@@ -2556,7 +2596,8 @@
    "capital": {
     "name": "Edinburgh",
     "lon": -3.19,
-    "lat": 55.95
+    "lat": 55.95,
+    "pop_m": 0.6
    },
    "other_cities": [],
    "population_m": 5.6,
@@ -2583,7 +2624,8 @@
    "capital": {
     "name": "Dublin",
     "lon": -6.26,
-    "lat": 53.35
+    "lat": 53.35,
+    "pop_m": 1.4
    },
    "other_cities": [],
    "population_m": 5.09,
@@ -2620,7 +2662,8 @@
    "capital": {
     "name": "Amsterdam",
     "lon": 4.9,
-    "lat": 52.37
+    "lat": 52.37,
+    "pop_m": 2.6
    },
    "other_cities": [],
    "population_m": 26.5,
@@ -2661,7 +2704,8 @@
    "capital": {
     "name": "Paris",
     "lon": 2.35,
-    "lat": 48.86
+    "lat": 48.86,
+    "pop_m": 11.5
    },
    "other_cities": [],
    "population_m": 73.0,
@@ -2688,7 +2732,8 @@
    "capital": {
     "name": "Berlin",
     "lon": 13.4,
-    "lat": 52.52
+    "lat": 52.52,
+    "pop_m": 4.0
    },
    "other_cities": [],
    "population_m": 83.0,
@@ -2717,7 +2762,8 @@
    "capital": {
     "name": "Copenhagen",
     "lon": 12.57,
-    "lat": 55.68
+    "lat": 55.68,
+    "pop_m": 1.5
    },
    "other_cities": [],
    "population_m": 6.1,
@@ -2744,7 +2790,8 @@
    "capital": {
     "name": "Madrid",
     "lon": -3.7,
-    "lat": 40.42
+    "lat": 40.42,
+    "pop_m": 6.8
    },
    "other_cities": [],
    "population_m": 45.7,
@@ -2771,7 +2818,8 @@
    "capital": {
     "name": "Lisbon",
     "lon": -9.14,
-    "lat": 38.72
+    "lat": 38.72,
+    "pop_m": 3.0
    },
    "other_cities": [],
    "population_m": 9.96,
@@ -2798,7 +2846,8 @@
    "capital": {
     "name": "Rome",
     "lon": 12.5,
-    "lat": 41.9
+    "lat": 41.9,
+    "pop_m": 4.4
    },
    "other_cities": [],
    "population_m": 58.5,
@@ -2825,10 +2874,11 @@
    "capital": {
     "name": "San Marino",
     "lon": 12.45,
-    "lat": 43.94
+    "lat": 43.94,
+    "pop_m": 0.004
    },
    "other_cities": [],
-   "population_m": 0.03,
+   "population_m": 0.0328,
    "government": "Republic",
    "relation": "neutral",
    "trade_share_pct": null,
@@ -2849,10 +2899,11 @@
    "capital": {
     "name": "Vatican City",
     "lon": 12.45,
-    "lat": 41.9
+    "lat": 41.9,
+    "pop_m": 0.0008
    },
    "other_cities": [],
-   "population_m": 0.0,
+   "population_m": 0.0008,
    "government": "Elective monarchy (the Holy See)",
    "relation": "neutral",
    "trade_share_pct": null,
@@ -2873,10 +2924,11 @@
    "capital": {
     "name": "Andorra la Vella",
     "lon": 1.52,
-    "lat": 42.51
+    "lat": 42.51,
+    "pop_m": 0.023
    },
    "other_cities": [],
-   "population_m": 0.07,
+   "population_m": 0.0748,
    "government": "Co-principality",
    "relation": "neutral",
    "trade_share_pct": null,
@@ -2897,7 +2949,8 @@
    "capital": {
     "name": "Bern",
     "lon": 7.45,
-    "lat": 46.95
+    "lat": 46.95,
+    "pop_m": 0.45
    },
    "other_cities": [],
    "population_m": 8.66,
@@ -2921,10 +2974,11 @@
    "capital": {
     "name": "Vaduz",
     "lon": 9.52,
-    "lat": 47.14
+    "lat": 47.14,
+    "pop_m": 0.006
    },
    "other_cities": [],
-   "population_m": 0.04,
+   "population_m": 0.0384,
    "government": "Principality",
    "relation": "neutral",
    "trade_share_pct": null,
@@ -2945,7 +2999,8 @@
    "capital": {
     "name": "Vienna",
     "lon": 16.37,
-    "lat": 48.21
+    "lat": 48.21,
+    "pop_m": 2.1
    },
    "other_cities": [],
    "population_m": 8.97,
@@ -2969,7 +3024,8 @@
    "capital": {
     "name": "Oslo",
     "lon": 10.75,
-    "lat": 59.91
+    "lat": 59.91,
+    "pop_m": 1.2
    },
    "other_cities": [],
    "population_m": 5.51,
@@ -2995,7 +3051,8 @@
    "capital": {
     "name": "Stockholm",
     "lon": 18.07,
-    "lat": 59.33
+    "lat": 59.33,
+    "pop_m": 1.8
    },
    "other_cities": [],
    "population_m": 10.6,
@@ -3022,7 +3079,8 @@
    "capital": {
     "name": "Helsinki",
     "lon": 24.94,
-    "lat": 60.17
+    "lat": 60.17,
+    "pop_m": 1.4
    },
    "other_cities": [],
    "population_m": 5.72,
@@ -3048,7 +3106,8 @@
    "capital": {
     "name": "Reykjavík",
     "lon": -21.94,
-    "lat": 64.15
+    "lat": 64.15,
+    "pop_m": 0.15
    },
    "other_cities": [],
    "population_m": 0.37,
@@ -3074,7 +3133,8 @@
    "capital": {
     "name": "Tallinn",
     "lon": 24.75,
-    "lat": 59.44
+    "lat": 59.44,
+    "pop_m": 0.45
    },
    "other_cities": [],
    "population_m": 1.37,
@@ -3101,7 +3161,8 @@
    "capital": {
     "name": "Riga",
     "lon": 24.11,
-    "lat": 56.95
+    "lat": 56.95,
+    "pop_m": 0.6
    },
    "other_cities": [],
    "population_m": 1.97,
@@ -3128,7 +3189,8 @@
    "capital": {
     "name": "Vilnius",
     "lon": 25.28,
-    "lat": 54.69
+    "lat": 54.69,
+    "pop_m": 0.55
    },
    "other_cities": [],
    "population_m": 2.87,
@@ -3155,7 +3217,8 @@
    "capital": {
     "name": "Warsaw",
     "lon": 21.01,
-    "lat": 52.23
+    "lat": 52.23,
+    "pop_m": 1.85
    },
    "other_cities": [],
    "population_m": 35.3,
@@ -3182,7 +3245,8 @@
    "capital": {
     "name": "Bratislava",
     "lon": 17.11,
-    "lat": 48.15
+    "lat": 48.15,
+    "pop_m": 0.45
    },
    "other_cities": [],
    "population_m": 5.07,
@@ -3208,7 +3272,8 @@
    "capital": {
     "name": "Budapest",
     "lon": 19.04,
-    "lat": 47.5
+    "lat": 47.5,
+    "pop_m": 1.75
    },
    "other_cities": [],
    "population_m": 9.09,
@@ -3234,7 +3299,8 @@
    "capital": {
     "name": "Prague",
     "lon": 14.42,
-    "lat": 50.08
+    "lat": 50.08,
+    "pop_m": 1.35
    },
    "other_cities": [],
    "population_m": 9.92,
@@ -3261,7 +3327,8 @@
    "capital": {
     "name": "Ljubljana",
     "lon": 14.51,
-    "lat": 46.06
+    "lat": 46.06,
+    "pop_m": 0.3
    },
    "other_cities": [],
    "population_m": 2.03,
@@ -3287,7 +3354,8 @@
    "capital": {
     "name": "Zagreb",
     "lon": 15.98,
-    "lat": 45.81
+    "lat": 45.81,
+    "pop_m": 0.7
    },
    "other_cities": [],
    "population_m": 3.95,
@@ -3313,7 +3381,8 @@
    "capital": {
     "name": "Sarajevo",
     "lon": 18.41,
-    "lat": 43.86
+    "lat": 43.86,
+    "pop_m": 0.35
    },
    "other_cities": [],
    "population_m": 3.2,
@@ -3337,7 +3406,8 @@
    "capital": {
     "name": "Belgrade",
     "lon": 20.46,
-    "lat": 44.82
+    "lat": 44.82,
+    "pop_m": 1.4
    },
    "other_cities": [],
    "population_m": 6.74,
@@ -3361,7 +3431,8 @@
    "capital": {
     "name": "Podgorica",
     "lon": 19.26,
-    "lat": 42.44
+    "lat": 42.44,
+    "pop_m": 0.2
    },
    "other_cities": [],
    "population_m": 0.6,
@@ -3385,7 +3456,8 @@
    "capital": {
     "name": "Pristina",
     "lon": 21.17,
-    "lat": 42.66
+    "lat": 42.66,
+    "pop_m": 0.25
    },
    "other_cities": [],
    "population_m": 1.74,
@@ -3409,7 +3481,8 @@
    "capital": {
     "name": "Tirana",
     "lon": 19.82,
-    "lat": 41.33
+    "lat": 41.33,
+    "pop_m": 0.7
    },
    "other_cities": [],
    "population_m": 2.77,
@@ -3433,7 +3506,8 @@
    "capital": {
     "name": "Athens",
     "lon": 23.73,
-    "lat": 37.98
+    "lat": 37.98,
+    "pop_m": 3.1
    },
    "other_cities": [],
    "population_m": 10.4,
@@ -3459,7 +3533,8 @@
    "capital": {
     "name": "Sofia",
     "lon": 23.32,
-    "lat": 42.7
+    "lat": 42.7,
+    "pop_m": 1.3
    },
    "other_cities": [],
    "population_m": 6.49,
@@ -3485,7 +3560,8 @@
    "capital": {
     "name": "Bucharest",
     "lon": 26.1,
-    "lat": 44.43
+    "lat": 44.43,
+    "pop_m": 1.8
    },
    "other_cities": [],
    "population_m": 18.0,
@@ -3511,7 +3587,8 @@
    "capital": {
     "name": "Chișinău",
     "lon": 28.86,
-    "lat": 47.01
+    "lat": 47.01,
+    "pop_m": 0.5
    },
    "other_cities": [],
    "population_m": 2.47,
@@ -3535,7 +3612,8 @@
    "capital": {
     "name": "Skopje",
     "lon": 21.43,
-    "lat": 42.0
+    "lat": 42.0,
+    "pop_m": 0.6
    },
    "other_cities": [],
    "population_m": 2.02,
@@ -3559,7 +3637,8 @@
    "capital": {
     "name": "Kyiv",
     "lon": 30.52,
-    "lat": 50.45
+    "lat": 50.45,
+    "pop_m": 3.1
    },
    "other_cities": [],
    "population_m": 41.3,
@@ -3584,7 +3663,8 @@
    "capital": {
     "name": "Moscow",
     "lon": 37.62,
-    "lat": 55.75
+    "lat": 55.75,
+    "pop_m": 13.0
    },
    "other_cities": [],
    "population_m": 147.0,
@@ -3608,7 +3688,8 @@
    "capital": {
     "name": "Valletta",
     "lon": 14.51,
-    "lat": 35.9
+    "lat": 35.9,
+    "pop_m": 0.4
    },
    "other_cities": [],
    "population_m": 0.49,
@@ -3635,7 +3716,8 @@
    "capital": {
     "name": "Nicosia",
     "lon": 33.36,
-    "lat": 35.17
+    "lat": 35.17,
+    "pop_m": 0.35
    },
    "other_cities": [],
    "population_m": 1.83,
@@ -3661,7 +3743,8 @@
    "capital": {
     "name": "Ankara",
     "lon": 32.85,
-    "lat": 39.93
+    "lat": 39.93,
+    "pop_m": 6.0
    },
    "other_cities": [],
    "population_m": 100.1,
@@ -3685,7 +3768,8 @@
    "capital": {
     "name": "Tbilisi",
     "lon": 44.79,
-    "lat": 41.72
+    "lat": 41.72,
+    "pop_m": 1.1
    },
    "other_cities": [],
    "population_m": 4.46,
@@ -3709,7 +3793,8 @@
    "capital": {
     "name": "Yerevan",
     "lon": 44.51,
-    "lat": 40.18
+    "lat": 40.18,
+    "pop_m": 1.1
    },
    "other_cities": [],
    "population_m": 3.55,
@@ -3733,7 +3818,8 @@
    "capital": {
     "name": "Baku",
     "lon": 49.87,
-    "lat": 40.41
+    "lat": 40.41,
+    "pop_m": 2.6
    },
    "other_cities": [],
    "population_m": 12.0,
@@ -3751,22 +3837,37 @@
    "units": {
     "adm0": [
      "SYR",
-     "LBN"
+     "LBN",
+     "JOR"
     ]
    },
    "clip": null,
    "capital": {
     "name": "Damascus",
     "lon": 36.29,
-    "lat": 33.51
+    "lat": 33.51,
+    "pop_m": 4.0
    },
-   "other_cities": [],
-   "population_m": 28.7,
+   "other_cities": [
+    {
+     "name": "Amman",
+     "lon": 35.93,
+     "lat": 31.95,
+     "pop_m": 3.0
+    },
+    {
+     "name": "Beirut",
+     "lon": 35.5,
+     "lat": 33.89,
+     "pop_m": 2.6
+    }
+   ],
+   "population_m": 40.8,
    "government": "Republic",
    "relation": "neutral",
    "trade_share_pct": null,
    "alliances": [],
-   "note": "The 1920 Arab Kingdom of Syria's frame kept Mount Lebanon: France, holding the Walloon south and stretched in Europe, took a smaller Levant mandate and never carved out a Lebanese state.",
+   "note": "The 1920 Arab Kingdom of Syria's frame held on both flanks. France, holding the Walloon south and stretched in Europe, took a smaller Levant mandate and never carved out a Lebanese state; England, stretched by the Dutch Atlantic, never paid for an emirate for Abdullah at the 1921 Cairo conference, so Transjordan, which Faisal's government had run from Damascus in 1918-20, stayed Syrian. Amman is its southern city.",
    "tag": "I"
   },
   {
@@ -3782,7 +3883,8 @@
    "capital": {
     "name": "Jerusalem",
     "lon": 35.21,
-    "lat": 31.77
+    "lat": 31.77,
+    "pop_m": 1.2
    },
    "other_cities": [],
    "population_m": 10.9,
@@ -3790,7 +3892,7 @@
    "relation": "neutral",
    "trade_share_pct": null,
    "alliances": [],
-   "note": "The Ottoman empire fell after the great war as in ours and its Arab provinces became mandates; this one kept our mandate-era frame (the 1947-49 partition of the Palestine mandate); contested.",
+   "note": "The Palestine mandate went to England as ours, because it flanked the Suez road to an India that England ruled in this world too; its 1947-49 partition and wars ran as ours. Contested.",
    "tag": "A"
   },
   {
@@ -3806,7 +3908,8 @@
    "capital": {
     "name": "Ramallah (seat of administration)",
     "lon": 35.2,
-    "lat": 31.9
+    "lat": 31.9,
+    "pop_m": 0.4
    },
    "other_cities": [],
    "population_m": 5.62,
@@ -3814,32 +3917,8 @@
    "relation": "neutral",
    "trade_share_pct": null,
    "alliances": [],
-   "note": "The Ottoman empire fell after the great war as in ours and its Arab provinces became mandates; this one kept our mandate-era frame; the West Bank and Gaza as one entry; contested.",
-   "tag": "A"
-  },
-  {
-   "id": "jordan",
-   "name": "Jordan",
-   "kind": "state",
-   "units": {
-    "adm0": [
-     "JOR"
-    ]
-   },
-   "clip": null,
-   "capital": {
-    "name": "Amman",
-    "lon": 35.93,
-    "lat": 31.95
-   },
-   "other_cities": [],
-   "population_m": 12.1,
-   "government": "Constitutional monarchy",
-   "relation": "neutral",
-   "trade_share_pct": null,
-   "alliances": [],
-   "note": "The Ottoman empire fell after the great war as in ours and its Arab provinces became mandates; this one kept our mandate-era frame.",
-   "tag": "A"
+   "note": "The Arab part of the same English mandate (see Israel), the West Bank and Gaza as one entry. With Transjordan inside Syria the West Bank was held from Damascus in 1949-67 instead of from Amman. Contested.",
+   "tag": "AD"
   },
   {
    "id": "iraq",
@@ -3854,7 +3933,8 @@
    "capital": {
     "name": "Baghdad",
     "lon": 44.36,
-    "lat": 33.31
+    "lat": 33.31,
+    "pop_m": 8.5
    },
    "other_cities": [],
    "population_m": 47.2,
@@ -3862,7 +3942,7 @@
    "relation": "neutral",
    "trade_share_pct": null,
    "alliances": [],
-   "note": "The Ottoman empire fell after the great war as in ours and its Arab provinces became mandates; this one kept our mandate-era frame.",
+   "note": "The English mandate over the three Ottoman vilayets of Baghdad, Basra and Mosul, as ours: Basra oil and the Gulf road to India were English interests here too, and the 1926 Mosul award held. Its lines are Ottoman provincial ones, not American ones.",
    "tag": "A"
   },
   {
@@ -3878,7 +3958,8 @@
    "capital": {
     "name": "Tehran",
     "lon": 51.39,
-    "lat": 35.69
+    "lat": 35.69,
+    "pop_m": 10.5
    },
    "other_cities": [],
    "population_m": 93.0,
@@ -3902,7 +3983,8 @@
    "capital": {
     "name": "Kuwait City",
     "lon": 47.98,
-    "lat": 29.37
+    "lat": 29.37,
+    "pop_m": 3.4
    },
    "other_cities": [],
    "population_m": 5.05,
@@ -3910,7 +3992,7 @@
    "relation": "neutral",
    "trade_share_pct": null,
    "alliances": [],
-   "note": "A English-protected emirate since 1899 as ours.",
+   "note": "Mubarak's 1899 bond with England, signed to keep the Baghdad railway's terminus out of the Gulf, held it apart from Basra as ours: England's India road ran through the Gulf in this world too.",
    "tag": "A"
   },
   {
@@ -3926,7 +4008,8 @@
    "capital": {
     "name": "Riyadh",
     "lon": 46.72,
-    "lat": 24.71
+    "lat": 24.71,
+    "pop_m": 9.0
    },
    "other_cities": [],
    "population_m": 41.1,
@@ -3950,7 +4033,8 @@
    "capital": {
     "name": "Manama",
     "lon": 50.59,
-    "lat": 26.23
+    "lat": 26.23,
+    "pop_m": 0.7
    },
    "other_cities": [],
    "population_m": 1.97,
@@ -3974,7 +4058,8 @@
    "capital": {
     "name": "Doha",
     "lon": 51.53,
-    "lat": 25.29
+    "lat": 25.29,
+    "pop_m": 2.6
    },
    "other_cities": [],
    "population_m": 3.4,
@@ -3999,7 +4084,8 @@
    "capital": {
     "name": "Muscat",
     "lon": 58.41,
-    "lat": 23.59
+    "lat": 23.59,
+    "pop_m": 1.9
    },
    "other_cities": [],
    "population_m": 17.7,
@@ -4023,7 +4109,8 @@
    "capital": {
     "name": "Sana'a",
     "lon": 44.21,
-    "lat": 15.35
+    "lat": 15.35,
+    "pop_m": 5.0
    },
    "other_cities": [],
    "population_m": 35.0,
@@ -4031,7 +4118,7 @@
    "relation": "neutral",
    "trade_share_pct": null,
    "alliances": [],
-   "note": "Unified in 1990 as ours.",
+   "note": "Aden was England's India-road coaling port (1839-1967) as ours, which split the south from the imamate; the two Yemens unified in 1990 as ours.",
    "tag": "A"
   },
   {
@@ -4047,7 +4134,8 @@
    "capital": {
     "name": "Astana",
     "lon": 71.45,
-    "lat": 51.17
+    "lat": 51.17,
+    "pop_m": 1.8
    },
    "other_cities": [],
    "population_m": 22.2,
@@ -4071,7 +4159,8 @@
    "capital": {
     "name": "Tashkent",
     "lon": 69.24,
-    "lat": 41.3
+    "lat": 41.3,
+    "pop_m": 3.3
    },
    "other_cities": [],
    "population_m": 40.3,
@@ -4095,7 +4184,8 @@
    "capital": {
     "name": "Ashgabat",
     "lon": 58.38,
-    "lat": 37.95
+    "lat": 37.95,
+    "pop_m": 1.2
    },
    "other_cities": [],
    "population_m": 7.13,
@@ -4119,7 +4209,8 @@
    "capital": {
     "name": "Bishkek",
     "lon": 74.59,
-    "lat": 42.87
+    "lat": 42.87,
+    "pop_m": 1.4
    },
    "other_cities": [],
    "population_m": 7.75,
@@ -4143,7 +4234,8 @@
    "capital": {
     "name": "Dushanbe",
     "lon": 68.78,
-    "lat": 38.56
+    "lat": 38.56,
+    "pop_m": 1.4
    },
    "other_cities": [],
    "population_m": 11.2,
@@ -4167,7 +4259,8 @@
    "capital": {
     "name": "Kabul",
     "lon": 69.17,
-    "lat": 34.53
+    "lat": 34.53,
+    "pop_m": 7.5
    },
    "other_cities": [],
    "population_m": 43.0,
@@ -4195,7 +4288,8 @@
    "capital": {
     "name": "New Delhi",
     "lon": 77.21,
-    "lat": 28.61
+    "lat": 28.61,
+    "pop_m": 40.0
    },
    "other_cities": [],
    "population_m": 1450.0,
@@ -4222,7 +4316,8 @@
    "capital": {
     "name": "Calcutta",
     "lon": 88.36,
-    "lat": 22.57
+    "lat": 22.57,
+    "pop_m": 20.0
    },
    "other_cities": [],
    "population_m": 291.0,
@@ -4246,7 +4341,8 @@
    "capital": {
     "name": "Islamabad",
     "lon": 73.05,
-    "lat": 33.68
+    "lat": 33.68,
+    "pop_m": 3.2
    },
    "other_cities": [],
    "population_m": 270.0,
@@ -4270,7 +4366,8 @@
    "capital": {
     "name": "Kathmandu",
     "lon": 85.32,
-    "lat": 27.72
+    "lat": 27.72,
+    "pop_m": 2.6
    },
    "other_cities": [],
    "population_m": 32.3,
@@ -4294,7 +4391,8 @@
    "capital": {
     "name": "Thimphu",
     "lon": 89.64,
-    "lat": 27.47
+    "lat": 27.47,
+    "pop_m": 0.15
    },
    "other_cities": [],
    "population_m": 0.86,
@@ -4318,7 +4416,8 @@
    "capital": {
     "name": "Colombo",
     "lon": 79.86,
-    "lat": 6.93
+    "lat": 6.93,
+    "pop_m": 2.5
    },
    "other_cities": [],
    "population_m": 24.6,
@@ -4342,7 +4441,8 @@
    "capital": {
     "name": "Malé",
     "lon": 73.51,
-    "lat": 4.18
+    "lat": 4.18,
+    "pop_m": 0.25
    },
    "other_cities": [],
    "population_m": 0.6,
@@ -4369,7 +4469,8 @@
    "capital": {
     "name": "Beijing",
     "lon": 116.4,
-    "lat": 39.9
+    "lat": 39.9,
+    "pop_m": 25.0
    },
    "other_cities": [
     {
@@ -4412,7 +4513,8 @@
    "capital": {
     "name": "Ulaanbaatar",
     "lon": 106.91,
-    "lat": 47.92
+    "lat": 47.92,
+    "pop_m": 2.0
    },
    "other_cities": [],
    "population_m": 3.13,
@@ -4437,7 +4539,8 @@
    "capital": {
     "name": "Seoul",
     "lon": 126.98,
-    "lat": 37.57
+    "lat": 37.57,
+    "pop_m": 11.0
    },
    "other_cities": [
     {
@@ -4474,7 +4577,8 @@
    "capital": {
     "name": "Tokyo",
     "lon": 139.69,
-    "lat": 35.69
+    "lat": 35.69,
+    "pop_m": 36.0
    },
    "other_cities": [],
    "population_m": 117.0,
@@ -4498,7 +4602,8 @@
    "capital": {
     "name": "Manila",
     "lon": 120.98,
-    "lat": 14.6
+    "lat": 14.6,
+    "pop_m": 18.6
    },
    "other_cities": [],
    "population_m": 128.0,
@@ -4524,7 +4629,8 @@
    "capital": {
     "name": "Hanoi",
     "lon": 105.85,
-    "lat": 21.03
+    "lat": 21.03,
+    "pop_m": 8.5
    },
    "other_cities": [],
    "population_m": 105.1,
@@ -4550,7 +4656,8 @@
    "capital": {
     "name": "Vientiane",
     "lon": 102.63,
-    "lat": 17.98
+    "lat": 17.98,
+    "pop_m": 1.0
    },
    "other_cities": [],
    "population_m": 7.81,
@@ -4576,7 +4683,8 @@
    "capital": {
     "name": "Phnom Penh",
     "lon": 104.92,
-    "lat": 11.56
+    "lat": 11.56,
+    "pop_m": 3.2
    },
    "other_cities": [],
    "population_m": 18.0,
@@ -4602,7 +4710,8 @@
    "capital": {
     "name": "Bangkok",
     "lon": 100.5,
-    "lat": 13.76
+    "lat": 13.76,
+    "pop_m": 12.5
    },
    "other_cities": [],
    "population_m": 75.9,
@@ -4628,7 +4737,8 @@
    "capital": {
     "name": "Rangoon",
     "lon": 96.16,
-    "lat": 16.8
+    "lat": 16.8,
+    "pop_m": 7.0
    },
    "other_cities": [],
    "population_m": 58.9,
@@ -4663,7 +4773,8 @@
    "capital": {
     "name": "Jakarta",
     "lon": 106.85,
-    "lat": -6.21
+    "lat": -6.21,
+    "pop_m": 14.0
    },
    "other_cities": [
     {
@@ -4707,7 +4818,8 @@
    "capital": {
     "name": "Bandar Seri Begawan",
     "lon": 114.94,
-    "lat": 4.89
+    "lat": 4.89,
+    "pop_m": 0.4
    },
    "other_cities": [],
    "population_m": 7.6,
@@ -4733,7 +4845,8 @@
    "capital": {
     "name": "Dili",
     "lon": 125.57,
-    "lat": -8.56
+    "lat": -8.56,
+    "pop_m": 0.4
    },
    "other_cities": [],
    "population_m": 1.41,
@@ -4763,7 +4876,8 @@
    "capital": {
     "name": "Canberra",
     "lon": 149.13,
-    "lat": -35.28
+    "lat": -35.28,
+    "pop_m": 0.5
    },
    "other_cities": [],
    "population_m": 29.2,
@@ -4789,7 +4903,8 @@
    "capital": {
     "name": "Wellington",
     "lon": 174.78,
-    "lat": -41.29
+    "lat": -41.29,
+    "pop_m": 0.45
    },
    "other_cities": [],
    "population_m": 5.68,
@@ -4817,7 +4932,8 @@
    "capital": {
     "name": "Port Moresby",
     "lon": 147.18,
-    "lat": -9.44
+    "lat": -9.44,
+    "pop_m": 0.9
    },
    "other_cities": [],
    "population_m": 17.6,
@@ -4841,7 +4957,8 @@
    "capital": {
     "name": "Honiara",
     "lon": 159.95,
-    "lat": -9.43
+    "lat": -9.43,
+    "pop_m": 0.15
    },
    "other_cities": [],
    "population_m": 0.87,
@@ -4865,7 +4982,8 @@
    "capital": {
     "name": "Port Vila",
     "lon": 168.32,
-    "lat": -17.73
+    "lat": -17.73,
+    "pop_m": 0.08
    },
    "other_cities": [],
    "population_m": 0.39,
@@ -4889,7 +5007,8 @@
    "capital": {
     "name": "Nouméa",
     "lon": 166.46,
-    "lat": -22.27
+    "lat": -22.27,
+    "pop_m": 0.2
    },
    "other_cities": [],
    "population_m": 0.3,
@@ -4913,7 +5032,8 @@
    "capital": {
     "name": "Suva",
     "lon": 178.44,
-    "lat": -18.14
+    "lat": -18.14,
+    "pop_m": 0.2
    },
    "other_cities": [],
    "population_m": 1.16,
@@ -4939,7 +5059,8 @@
    "capital": {
     "name": "Palikir",
     "lon": 158.16,
-    "lat": 6.92
+    "lat": 6.92,
+    "pop_m": 0.01
    },
    "other_cities": [],
    "population_m": 0.37,
@@ -4963,10 +5084,11 @@
    "capital": {
     "name": "Ngerulmud",
     "lon": 134.62,
-    "lat": 7.5
+    "lat": 7.5,
+    "pop_m": 0.0003
    },
    "other_cities": [],
-   "population_m": 0.02,
+   "population_m": 0.0198,
    "government": "Republic",
    "relation": "neutral",
    "trade_share_pct": null,
@@ -4987,10 +5109,11 @@
    "capital": {
     "name": "Majuro",
     "lon": 171.38,
-    "lat": 7.09
+    "lat": 7.09,
+    "pop_m": 0.03
    },
    "other_cities": [],
-   "population_m": 0.06,
+   "population_m": 0.0647,
    "government": "Republic",
    "relation": "neutral",
    "trade_share_pct": null,
@@ -5011,10 +5134,11 @@
    "capital": {
     "name": "Yaren",
     "lon": 166.92,
-    "lat": -0.55
+    "lat": -0.55,
+    "pop_m": 0.001
    },
    "other_cities": [],
-   "population_m": 0.01,
+   "population_m": 0.0138,
    "government": "Republic",
    "relation": "neutral",
    "trade_share_pct": null,
@@ -5035,7 +5159,8 @@
    "capital": {
     "name": "South Tarawa",
     "lon": 172.98,
-    "lat": 1.33
+    "lat": 1.33,
+    "pop_m": 0.08
    },
    "other_cities": [],
    "population_m": 0.13,
@@ -5059,10 +5184,11 @@
    "capital": {
     "name": "Funafuti",
     "lon": 179.19,
-    "lat": -8.52
+    "lat": -8.52,
+    "pop_m": 0.007
    },
    "other_cities": [],
-   "population_m": 0.01,
+   "population_m": 0.0126,
    "government": "Parliamentary monarchy",
    "relation": "neutral",
    "trade_share_pct": null,
@@ -5084,7 +5210,8 @@
    "capital": {
     "name": "Apia",
     "lon": -171.76,
-    "lat": -13.83
+    "lat": -13.83,
+    "pop_m": 0.04
    },
    "other_cities": [],
    "population_m": 0.27,
@@ -5108,7 +5235,8 @@
    "capital": {
     "name": "Nukuʻalofa",
     "lon": -175.2,
-    "lat": -21.14
+    "lat": -21.14,
+    "pop_m": 0.03
    },
    "other_cities": [],
    "population_m": 0.11,
@@ -5133,7 +5261,8 @@
    "capital": {
     "name": "Rabat",
     "lon": -6.84,
-    "lat": 34.02
+    "lat": 34.02,
+    "pop_m": 2.5
    },
    "other_cities": [],
    "population_m": 46.0,
@@ -5159,7 +5288,8 @@
    "capital": {
     "name": "Algiers",
     "lon": 3.06,
-    "lat": 36.75
+    "lat": 36.75,
+    "pop_m": 3.9
    },
    "other_cities": [],
    "population_m": 53.4,
@@ -5185,7 +5315,8 @@
    "capital": {
     "name": "Tunis",
     "lon": 10.18,
-    "lat": 36.81
+    "lat": 36.81,
+    "pop_m": 2.6
    },
    "other_cities": [],
    "population_m": 14.5,
@@ -5211,7 +5342,8 @@
    "capital": {
     "name": "Tripoli",
     "lon": 13.19,
-    "lat": 32.89
+    "lat": 32.89,
+    "pop_m": 1.4
    },
    "other_cities": [],
    "population_m": 8.4,
@@ -5237,7 +5369,8 @@
    "capital": {
     "name": "Cairo",
     "lon": 31.24,
-    "lat": 30.04
+    "lat": 30.04,
+    "pop_m": 28.5
    },
    "other_cities": [],
    "population_m": 125.0,
@@ -5264,7 +5397,8 @@
    "capital": {
     "name": "Khartoum",
     "lon": 32.53,
-    "lat": 15.5
+    "lat": 15.5,
+    "pop_m": 9.0
    },
    "other_cities": [],
    "population_m": 69.3,
@@ -5290,7 +5424,8 @@
    "capital": {
     "name": "Addis Ababa",
     "lon": 38.75,
-    "lat": 9.03
+    "lat": 9.03,
+    "pop_m": 9.0
    },
    "other_cities": [],
    "population_m": 155.0,
@@ -5316,7 +5451,8 @@
    "capital": {
     "name": "Asmara",
     "lon": 38.93,
-    "lat": 15.32
+    "lat": 15.32,
+    "pop_m": 1.0
    },
    "other_cities": [],
    "population_m": 8.94,
@@ -5342,7 +5478,8 @@
    "capital": {
     "name": "Djibouti",
     "lon": 43.15,
-    "lat": 11.59
+    "lat": 11.59,
+    "pop_m": 0.8
    },
    "other_cities": [],
    "population_m": 1.43,
@@ -5369,7 +5506,8 @@
    "capital": {
     "name": "Mogadishu",
     "lon": 45.32,
-    "lat": 2.05
+    "lat": 2.05,
+    "pop_m": 4.5
    },
    "other_cities": [],
    "population_m": 22.5,
@@ -5395,7 +5533,8 @@
    "capital": {
     "name": "Nairobi",
     "lon": 36.82,
-    "lat": -1.29
+    "lat": -1.29,
+    "pop_m": 8.3
    },
    "other_cities": [],
    "population_m": 77.3,
@@ -5421,7 +5560,8 @@
    "capital": {
     "name": "Kampala",
     "lon": 32.58,
-    "lat": 0.35
+    "lat": 0.35,
+    "pop_m": 6.3
    },
    "other_cities": [],
    "population_m": 65.1,
@@ -5449,7 +5589,8 @@
    "capital": {
     "name": "Dodoma",
     "lon": 35.74,
-    "lat": -6.16
+    "lat": -6.16,
+    "pop_m": 0.9
    },
    "other_cities": [],
    "population_m": 120.8,
@@ -5475,7 +5616,8 @@
    "capital": {
     "name": "Maputo",
     "lon": 32.57,
-    "lat": -25.97
+    "lat": -25.97,
+    "pop_m": 2.0
    },
    "other_cities": [],
    "population_m": 44.6,
@@ -5501,7 +5643,8 @@
    "capital": {
     "name": "Lilongwe",
     "lon": 33.79,
-    "lat": -13.96
+    "lat": -13.96,
+    "pop_m": 2.2
    },
    "other_cities": [],
    "population_m": 27.4,
@@ -5527,7 +5670,8 @@
    "capital": {
     "name": "Lusaka",
     "lon": 28.32,
-    "lat": -15.39
+    "lat": -15.39,
+    "pop_m": 4.3
    },
    "other_cities": [],
    "population_m": 26.3,
@@ -5553,7 +5697,8 @@
    "capital": {
     "name": "Harare",
     "lon": 31.05,
-    "lat": -17.83
+    "lat": -17.83,
+    "pop_m": 2.4
    },
    "other_cities": [],
    "population_m": 21.5,
@@ -5579,7 +5724,8 @@
    "capital": {
     "name": "Antananarivo",
     "lon": 47.52,
-    "lat": -18.88
+    "lat": -18.88,
+    "pop_m": 6.0
    },
    "other_cities": [],
    "population_m": 39.6,
@@ -5605,7 +5751,8 @@
    "capital": {
     "name": "Moroni",
     "lon": 43.26,
-    "lat": -11.7
+    "lat": -11.7,
+    "pop_m": 0.12
    },
    "other_cities": [],
    "population_m": 1.25,
@@ -5631,7 +5778,8 @@
    "capital": {
     "name": "Port Louis",
     "lon": 57.5,
-    "lat": -20.16
+    "lat": -20.16,
+    "pop_m": 0.15
    },
    "other_cities": [],
    "population_m": 1.86,
@@ -5657,7 +5805,8 @@
    "capital": {
     "name": "Victoria",
     "lon": 55.45,
-    "lat": -4.62
+    "lat": -4.62,
+    "pop_m": 0.03
    },
    "other_cities": [],
    "population_m": 0.14,
@@ -5683,7 +5832,8 @@
    "capital": {
     "name": "Windhoek",
     "lon": 17.08,
-    "lat": -22.56
+    "lat": -22.56,
+    "pop_m": 0.7
    },
    "other_cities": [],
    "population_m": 2.92,
@@ -5709,7 +5859,8 @@
    "capital": {
     "name": "Gaborone",
     "lon": 25.91,
-    "lat": -24.65
+    "lat": -24.65,
+    "pop_m": 0.45
    },
    "other_cities": [],
    "population_m": 2.7,
@@ -5735,7 +5886,8 @@
    "capital": {
     "name": "Luanda",
     "lon": 13.23,
-    "lat": -8.84
+    "lat": -8.84,
+    "pop_m": 14.0
    },
    "other_cities": [],
    "population_m": 48.4,
@@ -5761,7 +5913,8 @@
    "capital": {
     "name": "Libreville",
     "lon": 9.45,
-    "lat": 0.39
+    "lat": 0.39,
+    "pop_m": 1.2
    },
    "other_cities": [],
    "population_m": 3.3,
@@ -5771,7 +5924,7 @@
    "alliances": [
     "african_union"
    ],
-   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "note": "French Gabon (Libreville, 1849); it kept its frame in 1960 when French Equatorial Africa split.",
    "tag": "A"
   },
   {
@@ -5787,7 +5940,8 @@
    "capital": {
     "name": "Malabo",
     "lon": 8.78,
-    "lat": 3.75
+    "lat": 3.75,
+    "pop_m": 0.5
    },
    "other_cities": [],
    "population_m": 2.06,
@@ -5813,7 +5967,8 @@
    "capital": {
     "name": "São Tomé",
     "lon": 6.73,
-    "lat": 0.34
+    "lat": 0.34,
+    "pop_m": 0.1
    },
    "other_cities": [],
    "population_m": 0.33,
@@ -5839,7 +5994,8 @@
    "capital": {
     "name": "Yaoundé",
     "lon": 11.5,
-    "lat": 3.85
+    "lat": 3.85,
+    "pop_m": 6.5
    },
    "other_cities": [],
    "population_m": 39.3,
@@ -5849,7 +6005,7 @@
    "alliances": [
     "african_union"
    ],
-   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival.",
+   "note": "German Kamerun, French after the great war except an English strip whose south rejoined in 1961, as ours. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival.",
    "tag": "A"
   },
   {
@@ -5865,7 +6021,8 @@
    "capital": {
     "name": "Bangui",
     "lon": 18.56,
-    "lat": 4.36
+    "lat": 4.36,
+    "pop_m": 1.5
    },
    "other_cities": [],
    "population_m": 7.21,
@@ -5875,7 +6032,7 @@
    "alliances": [
     "african_union"
    ],
-   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "note": "Ubangi-Shari; with the Congo French on both banks the Ubangi was an internal French line, and the colony kept its frame in 1960.",
    "tag": "A"
   },
   {
@@ -5891,7 +6048,8 @@
    "capital": {
     "name": "N'Djamena",
     "lon": 15.04,
-    "lat": 12.13
+    "lat": 12.13,
+    "pop_m": 2.6
    },
    "other_cities": [],
    "population_m": 24.2,
@@ -5901,7 +6059,7 @@
    "alliances": [
     "african_union"
    ],
-   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "note": "French Chad, where French West and Equatorial Africa met after Rabih's defeat (1900), as ours.",
    "tag": "A"
   },
   {
@@ -5917,7 +6075,8 @@
    "capital": {
     "name": "Abuja",
     "lon": 7.49,
-    "lat": 9.06
+    "lat": 9.06,
+    "pop_m": 6.2
    },
    "other_cities": [],
    "population_m": 290.0,
@@ -5927,7 +6086,7 @@
    "alliances": [
     "african_union"
    ],
-   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival.",
+   "note": "England joined Lagos, the Niger delta and the conquered Sokoto caliphate in 1914 as ours; the 1898 line with France and the 1961 Cameroons plebiscites ran as ours. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival.",
    "tag": "A"
   },
   {
@@ -5937,24 +6096,36 @@
    "units": {
     "adm0": [
      "NER"
+    ],
+    "adm1": [
+     "BFA-2184",
+     "BFA-2878",
+     "BFA-2183",
+     "BFA-2874",
+     "BFA-2875",
+     "BFA-2876",
+     "BFA-2877",
+     "BFA-2805",
+     "BFA-2806"
     ]
    },
    "clip": null,
    "capital": {
     "name": "Niamey",
     "lon": 2.11,
-    "lat": 13.51
+    "lat": 13.51,
+    "pop_m": 2.6
    },
    "other_cities": [],
-   "population_m": 34.3,
+   "population_m": 39.0,
    "government": "Republic",
    "relation": "neutral",
    "trade_share_pct": null,
    "alliances": [
     "african_union"
    ],
-   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
-   "tag": "A"
+   "note": "French Niger, with the Gourma (Fada N'Gourma) and the Dori country of the old Upper Volta (see Ivory Coast); its desert lines are French internal ones.",
+   "tag": "AD"
   },
   {
    "id": "benin",
@@ -5969,7 +6140,8 @@
    "capital": {
     "name": "Porto-Novo",
     "lon": 2.63,
-    "lat": 6.5
+    "lat": 6.5,
+    "pop_m": 0.5
    },
    "other_cities": [],
    "population_m": 17.3,
@@ -5979,7 +6151,7 @@
    "alliances": [
     "african_union"
    ],
-   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "note": "Dahomey, conquered by France in 1892-94 as ours; its narrow strip was fixed between German Togo and English Lagos, and with all Togoland English (see Ghana) its western neighbour is Ghana.",
    "tag": "A"
   },
   {
@@ -5989,50 +6161,72 @@
    "units": {
     "adm0": [
      "CIV"
+    ],
+    "adm1": [
+     "BFA-2815",
+     "BFA-2816",
+     "BFA-2813",
+     "BFA-2814",
+     "BFA-2828",
+     "BFA-2812",
+     "BFA-2819",
+     "BFA-2820",
+     "BFA-2821",
+     "BFA-2825",
+     "BFA-2811",
+     "BFA-2824",
+     "BFA-2826",
+     "BFA-2829",
+     "BFA-2827",
+     "BFA-2799",
+     "BFA-2800",
+     "BFA-2834",
+     "BFA-2836",
+     "BFA-2835",
+     "BFA-2837",
+     "BFA-5989",
+     "BFA-2833",
+     "BFA-2832",
+     "BFA-2830",
+     "BFA-2831"
     ]
    },
    "clip": null,
    "capital": {
     "name": "Yamoussoukro",
     "lon": -5.28,
-    "lat": 6.83
+    "lat": 6.83,
+    "pop_m": 0.45
    },
-   "other_cities": [],
-   "population_m": 37.8,
+   "other_cities": [
+    {
+     "name": "Abidjan",
+     "lon": -4.03,
+     "lat": 5.32,
+     "pop_m": 8.0
+    },
+    {
+     "name": "Ouagadougou",
+     "lon": -1.53,
+     "lat": 12.37,
+     "pop_m": 4.5
+    },
+    {
+     "name": "Bobo-Dioulasso",
+     "lon": -4.29,
+     "lat": 11.18,
+     "pop_m": 1.5
+    }
+   ],
+   "population_m": 57.5,
    "government": "Republic",
    "relation": "neutral",
    "trade_share_pct": null,
    "alliances": [
     "african_union"
    ],
-   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival. The largest grower.",
-   "tag": "A"
-  },
-  {
-   "id": "burkina_faso",
-   "name": "Burkina Faso",
-   "kind": "state",
-   "units": {
-    "adm0": [
-     "BFA"
-    ]
-   },
-   "clip": null,
-   "capital": {
-    "name": "Ouagadougou",
-    "lon": -1.53,
-    "lat": 12.37
-   },
-   "other_cities": [],
-   "population_m": 29.9,
-   "government": "Republic",
-   "relation": "neutral",
-   "trade_share_pct": null,
-   "alliances": [
-    "african_union"
-   ],
-   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
-   "tag": "A"
+   "note": "France, stretched in Europe by its Walloon provinces and saving on its African administration, dissolved Upper Volta in 1932 as ours but never restored it (our 1947 restoration answered the Mossi chiefs' petition, which here failed): the Mossi plateau and the Bobo country stayed in the Ivory Coast, the Yatenga and the Mouhoun went to French Sudan (Mali), the Gourma and Dori to Niger. Ouagadougou is its second city, joined to Abidjan by the old railway. Its cacao (brought from São Tomé and Fernando Pó in the 1800s, attested) is the League's Atlantic rival. The largest grower.",
+   "tag": "AD"
   },
   {
    "id": "mali",
@@ -6041,24 +6235,37 @@
    "units": {
     "adm0": [
      "MLI"
+    ],
+    "adm1": [
+     "BFA-2823",
+     "BFA-2822",
+     "BFA-2818",
+     "BFA-2817",
+     "BFA-2804",
+     "BFA-2802",
+     "BFA-2801",
+     "BFA-2803",
+     "BFA-2807",
+     "BFA-2808"
     ]
    },
    "clip": null,
    "capital": {
     "name": "Bamako",
     "lon": -8.0,
-    "lat": 12.64
+    "lat": 12.64,
+    "pop_m": 5.3
    },
    "other_cities": [],
-   "population_m": 28.9,
+   "population_m": 34.3,
    "government": "Republic",
    "relation": "neutral",
    "trade_share_pct": null,
    "alliances": [
     "african_union"
    ],
-   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
-   "tag": "A"
+   "note": "French Sudan, with the Yatenga and the Mouhoun country of the old Upper Volta (see Ivory Coast); its 1959 federation with Senegambia broke in 1960 as ours.",
+   "tag": "AD"
   },
   {
    "id": "liberia",
@@ -6073,7 +6280,8 @@
    "capital": {
     "name": "Monrovia",
     "lon": -10.8,
-    "lat": 6.3
+    "lat": 6.3,
+    "pop_m": 2.4
    },
    "other_cities": [],
    "population_m": 7.26,
@@ -6099,7 +6307,8 @@
    "capital": {
     "name": "Freetown",
     "lon": -13.23,
-    "lat": 8.48
+    "lat": 8.48,
+    "pop_m": 2.0
    },
    "other_cities": [],
    "population_m": 11.5,
@@ -6109,7 +6318,7 @@
    "alliances": [
     "african_union"
    ],
-   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "note": "Freetown (1787), the English anti-slavery naval base, and its 1896 protectorate, as ours: England kept its West African station even when stretched elsewhere.",
    "tag": "A"
   },
   {
@@ -6125,7 +6334,8 @@
    "capital": {
     "name": "Conakry",
     "lon": -13.68,
-    "lat": 9.51
+    "lat": 9.51,
+    "pop_m": 3.8
    },
    "other_cities": [],
    "population_m": 18.8,
@@ -6135,7 +6345,7 @@
    "alliances": [
     "african_union"
    ],
-   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "note": "French Guinea, drawn against Portuguese Guinea (1886) and Sierra Leone (1889-95) by conventions the Atlantic drift did not touch; it voted alone for independence in 1958 as ours.",
    "tag": "A"
   },
   {
@@ -6151,7 +6361,8 @@
    "capital": {
     "name": "Bissau",
     "lon": -15.6,
-    "lat": 11.86
+    "lat": 11.86,
+    "pop_m": 0.8
    },
    "other_cities": [],
    "population_m": 2.82,
@@ -6161,7 +6372,7 @@
    "alliances": [
     "african_union"
    ],
-   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "note": "Portuguese Guinea, the Cacheu and Bissau trading coast of the 1500s; Portugal, restored in 1640 as ours, kept it, and the 1886 convention with France fixed its lines.",
    "tag": "A"
   },
   {
@@ -6177,7 +6388,8 @@
    "capital": {
     "name": "Nouakchott",
     "lon": -15.98,
-    "lat": 18.08
+    "lat": 18.08,
+    "pop_m": 2.1
    },
    "other_cities": [],
    "population_m": 6.65,
@@ -6187,7 +6399,7 @@
    "alliances": [
     "african_union"
    ],
-   "note": "African borders were drawn in a scramble whose players differ from ours only where noted (no Belgium, a Dutch Cape, a French Gambia); this one kept its colonial-era frame.",
+   "note": "The Moorish emirates, joined to French West Africa from Saint-Louis in 1903-20 as ours; France drew its Saharan lines inside its own empire and they held in 1960.",
    "tag": "A"
   },
   {
@@ -6203,7 +6415,8 @@
    "capital": {
     "name": "Praia",
     "lon": -23.51,
-    "lat": 14.93
+    "lat": 14.93,
+    "pop_m": 0.2
    },
    "other_cities": [],
    "population_m": 0.81,
@@ -6231,7 +6444,8 @@
    "capital": {
     "name": "Cape Town",
     "lon": 18.42,
-    "lat": -33.92
+    "lat": -33.92,
+    "pop_m": 5.5
    },
    "other_cities": [],
    "population_m": 72.3,
@@ -6258,7 +6472,8 @@
    "capital": {
     "name": "Brazzaville",
     "lon": 15.24,
-    "lat": -4.27
+    "lat": -4.27,
+    "pop_m": 3.2
    },
    "other_cities": [
     {
@@ -6292,7 +6507,8 @@
    "capital": {
     "name": "Accra",
     "lon": -0.19,
-    "lat": 5.6
+    "lat": 5.6,
+    "pop_m": 4.4
    },
    "other_cities": [],
    "population_m": 56.6,
@@ -6319,7 +6535,8 @@
    "capital": {
     "name": "Dakar",
     "lon": -17.44,
-    "lat": 14.69
+    "lat": 14.69,
+    "pop_m": 5.0
    },
    "other_cities": [],
    "population_m": 27.4,
@@ -6344,7 +6561,7 @@
    "clip": null,
    "capital": null,
    "other_cities": [],
-   "population_m": 0.0,
+   "population_m": 0.0045,
    "government": "Treaty area, no sovereign",
    "relation": "neutral",
    "trade_share_pct": null,
@@ -6538,7 +6755,6 @@
     "niger",
     "benin",
     "ivory_coast",
-    "burkina_faso",
     "mali",
     "liberia",
     "sierra_leone",

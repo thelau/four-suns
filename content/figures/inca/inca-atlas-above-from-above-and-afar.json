@@ -3,7 +3,7 @@
   "world": "inca",
   "section": "city",
   "group": "From above and afar",
-  "title": "Atlas: From above and afar",
+  "title": "Qosqo from above and afar",
   "caption": "Qosqo from orbit to the street",
   "kind": "atlas_above",
   "form": "photo-grid",
@@ -47,29 +47,31 @@
       "label": "Wanchaq interchange from above"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/inca/atlas_above_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/inca_atlas_from_above_and_afar.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Inca world (Tawantinsuyu). The city, From above and afar: Qosqo from orbit to the street. Panels, left to right and top to bottom: The Qosqo valley from orbit; The puma plan from the air; Aerial dusk down the valley; At skyline height: Wanchaq; Approach: rack line, royal road; Skyline from the southern rim; Night skyline, moonlit glacier; The Qorikancha from the air; Wanchaq interchange from above.",
+  "alt": "Qosqo from above and afar. Qosqo from orbit to the street. Qosqo, \"the navel\", is the capital of Tawantinsuyu and home to about 4 million people. (Nine photographs from the Inca world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "A",
-    "note": "To reach A+: 8 cell(s) queued for re-render (waves 6-8). Main issue: city-kit consistency (skyline or tower grammar)",
+    "note": "8 panels to be remade before A+. Main issue: The skyline and towers do not match the rest of the city.",
     "after_fixes": "A+",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-31"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "inca",
     "city",
     "atlas_above",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

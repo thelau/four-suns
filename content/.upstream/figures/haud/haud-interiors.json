@@ -1,0 +1,76 @@
+{
+  "id": "haud-interiors",
+  "world": "haud",
+  "section": "interiors",
+  "group": "",
+  "title": "Interiors",
+  "caption": "The clan house hearth line, store room, clinic, house council",
+  "kind": "interiors",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Clan house: the hearth line"
+    },
+    {
+      "n": 2,
+      "label": "Grandmother's compartment"
+    },
+    {
+      "n": 3,
+      "label": "Two families, one hearth"
+    },
+    {
+      "n": 4,
+      "label": "Store room: corn and beans"
+    },
+    {
+      "n": 5,
+      "label": "Teenager's alcove"
+    },
+    {
+      "n": 6,
+      "label": "Cooperative office, cradleboard"
+    },
+    {
+      "n": 7,
+      "label": "Clinic: three generations"
+    },
+    {
+      "n": 8,
+      "label": "Immersion class, model longhouse"
+    },
+    {
+      "n": 9,
+      "label": "House council, hearth hall"
+    }
+  ],
+  "labels_from": "figure index",
+  "master": {
+    "path": "renders/current/haudenosaunee/interiors_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/haud_interiors.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Interiors: The clan house hearth line, store room, clinic, house council. Panels, left to right and top to bottom: Clan house: the hearth line; Grandmother's compartment; Two families, one hearth; Store room: corn and beans; Teenager's alcove; Cooperative office, cradleboard; Clinic: three generations; Immersion class, model longhouse; House council, hearth hall.",
+  "grade": {
+    "grade": "B+",
+    "note": "To reach A+: 7 cell(s) queued for re-render (waves 6-8). Main issue: Red, white and blue streamers hang from every rib (US-bunting read, same defect as cells 1, 3 and 9).",
+    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
+  },
+  "tags": [
+    "haud",
+    "interiors",
+    "interiors",
+    "photo-grid"
+  ]
+}

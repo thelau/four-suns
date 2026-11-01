@@ -3,7 +3,7 @@
   "world": "mexica",
   "section": "city",
   "group": "Districts",
-  "title": "Atlas: Districts",
+  "title": "Districts of Tenochtitlan",
   "caption": "Old core, business, university, harbour, towers, edge",
   "kind": "atlas_districts",
   "form": "photo-grid",
@@ -47,29 +47,31 @@
       "label": "City edge: Cuauhtitlan"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/mexica/atlas_districts_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/mexica_atlas_districts.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Mexica world (Cemanahuac). The city, Districts: Old core, business, university, harbour, towers, edge. Panels, left to right and top to bottom: Old core: the Island; Business district: Tlatelolco; Market streets; University quarter: Coyohuacan; Freight port: Azcapotzalco; Working tower belt: Ecatepec; Waterfront towers: Iztapalapa; Chapoltepec park and terraces; City edge: Cuauhtitlan.",
+  "alt": "Districts of Tenochtitlan. Old core, business, university, harbour, towers, edge. Tenochtitlan is divided into twelve census districts and about 3,000 calpolli, neighbourhood communities of 5,000 to 20,000 people that hold their land in common. (Nine photographs from the Mexica world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B",
-    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: Grey glass high-rise at left, a glass storefront and a tower on a stepped plinth.",
+    "note": "9 panels to be remade before A+. Main issue: Grey glass high-rise at left, a glass storefront and a tower on a stepped plinth.",
     "after_fixes": null,
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "mexica",
     "city",
     "atlas_districts",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

@@ -1,0 +1,76 @@
+{
+  "id": "maya-vehicles",
+  "world": "maya",
+  "section": "transport",
+  "group": "Vehicles",
+  "title": "Vehicles",
+  "caption": "2035, with one historic root",
+  "kind": "vehicles",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Sacbe metro"
+    },
+    {
+      "n": 2,
+      "label": "Kusamil hydrofoil"
+    },
+    {
+      "n": 3,
+      "label": "Wing-sail coaster"
+    },
+    {
+      "n": 4,
+      "label": "Tricycle taxi"
+    },
+    {
+      "n": 5,
+      "label": "Water convoy"
+    },
+    {
+      "n": 6,
+      "label": "Outrigger cargo canoe"
+    },
+    {
+      "n": 7,
+      "label": "Highland electric coach"
+    },
+    {
+      "n": 8,
+      "label": "Shrine quay and electric launch"
+    },
+    {
+      "n": 9,
+      "label": "Festival canoe"
+    }
+  ],
+  "labels_from": "figure index",
+  "master": {
+    "path": "renders/current/maya/vehicles_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/maya_vehicles.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Maya world (The Maya League). Vehicles (Transport): 2035, with one historic root. Panels, left to right and top to bottom: Sacbe metro; Kusamil hydrofoil; Wing-sail coaster; Tricycle taxi; Water convoy; Outrigger cargo canoe; Highland electric coach; Shrine quay and electric launch; Festival canoe.",
+  "grade": {
+    "grade": "B",
+    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: Orange sky with a sun disc (banned grade) and isolated spiky towers on an empty plain.",
+    "after_fixes": "A+ if every listed fix and pending cell lands clean (re-grade after install)",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
+  },
+  "tags": [
+    "maya",
+    "transport",
+    "vehicles",
+    "photo-grid"
+  ]
+}

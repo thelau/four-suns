@@ -2,9 +2,7 @@
 
 Template: docs/13-world-factbook-template.md, section A. Source of truth stays docs/canon/maya.md and docs/canon/maya-timeline.md (rulings there win). Tags: **A** = ATTESTED (our world), **AD** = ADAPTED (real root, in-world form ours), **I** = INVENTED (this universe only; names flagged for consultant check). Scope marker: "League" = the confederation; "capital" = Ichkaansiho'. Military and foreign relations are kept compact here; `canon/maya/geopolitics.md` and the Geopolitics section of maya.md are the source, and where they differ on a partner, they win.
 
-## LEVEL 1
-
-### 1. Identity
+## 1. Identity
 | Row | Entry | Tag |
 |---|---|---|
 | Names | In-world: the League, Multepal ("joint rule", after Mayapán); Yucatec "u multepalil Maya'ob"; production exonym "Maya League". Seal = Pop woven mat. | AD/I |
@@ -14,7 +12,7 @@ Template: docs/13-world-factbook-template.md, section A. Source of truth stays d
 | Motto | "The mat is wide" (everyone sits on the mat; Yucatec rendering left to a consultant). | I |
 | Founding myth | 1546: the eastern revolt holds, the lords sit on one mat at Ichkaansiho'; 1557 Maní map is the charter. Older myth: Mayapán's multepal restored. | AD |
 
-### 2. Geography and environment
+## 2. Geography and environment
 | Row | Entry | Tag |
 |---|---|---|
 | Area | ~311,000 km2 on the canon map line (Yucatán peninsula ~139,000; Tabasco east of the Grijalva ~14,900; lowland Chiapas ~26,500; Belize ~23,000; Guatemala ~108,700). Corrected 31 Oct 2026 from ~345,000, which assumed all of Tabasco and ~45,000 of Chiapas (canon/maya/world_gazetteer.md). Copán lies outside the League, in the Isthmian Union. | AD/I |
@@ -28,7 +26,7 @@ Template: docs/13-world-factbook-template.md, section A. Source of truth stays d
 | Land use | Forest and reserves 41 %, milpa and smallholder farming 28 %, henequen/cacao/orchards 8 %, built 4 %, pasture 11 %, wetland/other 8 %. | I |
 | Environment policy | Chaak share (12 % of the lens allowance reserved for forest and milpa), no-sink rule, 36 % garden-city rule, evaporative coolers banned in drought. | I |
 
-### 3. People
+## 3. People
 | Row | Entry | Tag |
 |---|---|---|
 | Population | 38.0 M (League, 2035, as geopolitics.md); growth 0.9 %/yr; capital 6.0 M (5.72 M census 7 Sep 2032, +1.6 %/yr). Capital share 16 %, an unusually primate city built by trade, gas and drought migration. | I |
@@ -44,7 +42,7 @@ Template: docs/13-world-factbook-template.md, section A. Source of truth stays d
 | Gender, family | Women eligible for every office (Classic precedent: Lady Six Sky); households 3.4; hammock births with husband present; matrilineal naming courtesy (two surnames). | A/I |
 | Crime, justice | Low violent crime (~2.1 homicides per 100,000); main offences: water theft, valve tampering, bean forgery; water court for rights, town batab for the rest; remedies fines in kakaw and draw cuts; no prisons for water offences, work cooperatives. | I |
 
-### 4. Government and law
+## 4. Government and law
 | Row | Entry | Tag |
 |---|---|---|
 | Constitution-equivalent | The Maní charter (1557 map, rewritten each k'atun ending) plus the tun-renewed water accord. | AD |
@@ -53,15 +51,14 @@ Template: docs/13-world-factbook-template.md, section A. Source of truth stays d
 | Legislature | League council: 10 member kingdoms (Ichkaansiho', Chichén, Kusamil, Chactemal, Nojpetén, Q'umarkaj, Iximche', Verapaz, Chontalpa, Champotón) each send a halach winik plus elected councillors (~90 seats); consensus, two-thirds fallback. | I |
 | Courts | Water court (three judges), town courts, the council as constitutional court on charter disputes. | I |
 | Local | Halach winik (province, elected by towns, white headband), batab (town head, bean-count vote in two gourds). | AD |
-| Parties | No parties as such: four standing currents (see story-engine.md, section 4): Ledger, K'atun, Coast, Highland. | I |
+| Parties | No parties as such: four standing currents seek council seats: Ledger, K'atun, Coast, Highland. With the Mat (the council centre), the Chaak share, Gas and cacao, and the Holkan and Ak'ab' House, which are institutions and interest blocs rather than currents, they make the eight power blocs of story-engine.md, section 4 (ruling 31 Oct 2026). | I |
 | Selection | Elections for batab and halach winik every 3 years (women eligible), councillors elected 5 years; holpop by seat rotation. | I |
 | Civil service | Scribal-school trained; Aquifer Commission staff in stone-grey linen. | I |
 | Corruption, checks | Cut-test auditors, three-copy accords, open-cry rule, valve seals; known weakness: draw-right favours and meter tampering. | I |
 | Rights, censorship | Free speech; the only censored thing is an unsealed leaf passed as official (authenticity law); no leader portraits. | I |
 | Who decides | The Commission's reading, then the Chichén-held chair, then the capital's draw; money decides at the margin (Coast bloc). | I |
 
-
-### 4a. The ten member kingdoms (keeper, 31 Oct 2026; figures set with the world gazetteer)
+## 4a. The ten member kingdoms (keeper, 31 Oct 2026; figures set with the world gazetteer)
 Seat-city populations are the cities in section 1 plus the gazetteer; kingdom populations, seats and borders are set in `canon/maya/world_states.json` (kind "member kingdom") and explained in `canon/maya/world_gazetteer.md` section 2. Heads are from section 9 and story-engine.md section 4; heads still "not set" must not be invented in prompts. Language tags: canon = stated in canon; A = our-world attested language of that place.
 
 | # | Kingdom | Seat city | Main language | Seat city, 2035 | Kingdom, 2035 | Council seats | Head |
@@ -79,7 +76,7 @@ Seat-city populations are the cities in section 1 plus the gazetteer; kingdom po
 
 Totals and rules: League 38.0 M on ~311,000 km2; council 90 seats, degressive: each kingdom at least 5, none above 18 (a fifth of the mat), the rest by population (the highland kingdoms hold 40 seats for 47 % of the people). Maní (~60,000) is a League-held library town, not a kingdom; the five founding houses (Pech, Xiu, Cocom, Chel, Cupul) are lineages, not kingdoms. Other League cities: Campeche ~250,000 (Champotón kingdom), Pole ~50,000 (hydrofoil port, Kusamil kingdom), Iztapa (Pacific port, Iximche' kingdom).
 
-### 5. Economy
+## 5. Economy
 | Row | Entry | Tag |
 |---|---|---|
 | GDP-equivalent | US$ 715 B (PPP-like, at pati 1 = US$ 10) = 71.5 B pati; per capita US$ 18,800 (1,880 pati); capital US$ 26,000 per head, producing 22 % of the League. Growth 2034 +3.1 %, 2035 forecast -0.8 % (drought). | I |
@@ -94,13 +91,16 @@ Totals and rules: League 38.0 M on ~311,000 km2; council 90 seats, degressive: e
 | Shares | Communal and cooperative 38 %, private houses 40 %, state/kingdom 22 % of output. Key bodies: weavers', henequen, salt and drought cooperatives; Chuburná trading houses; Chontalpa growers; desalination operators. | I |
 | Risks | Lens red line, desalination single point of failure, maize import dependence (~28 % of grain in 2035), bean-house trust, tourist ha' wristbands falling. | I |
 
-### 7. Military and security (summary; `canon/maya/geopolitics.md` and the Geopolitics section of maya.md are the source)
+## 6. Science, technology and AI
+R&D 1.3 % of GDP. AI: the memory system (cream leaf beside turquoise leaf, no body or face, prophecy only by a human day-keeper); data halls on saline loops, audited by the water court. Space: six small Earth-observation satellites (rain, storms, lens), launched on Brazilian rockets; the Caracol observatory is a working one. Biotech: seed house at Maní (four-colour maize, x-mejen nal), no sown imports (the "seed line"). Energy tech: solar crests, wing-sail ships, desalination heat recovery. Digital: ~91 % of adults carry a three-leaf screenfold; the State controls the sealed-leaf seal, the Commission the lens data (open to auditors), households their codex. (I/AD)
+
+## 7. Military and security (summary; `canon/maya/geopolitics.md` and the Geopolitics section of maya.md are the source)
 Doctrine "the lens is the shield" and "the mat has no front". Holkan regular force ~120,000 active (3.2 per 1,000), kingdom levies (~40 % of active strength) under the nakom only when the council ties the mat by two-thirds, coast guard (~90 hulls), water guards ~12,000 (answer to the Commission), civil protection; 360-day tun-service at 18-19, reserve ~900,000 to age 40; budget 2.1 % of GDP (~US$ 15 B). Nuclear: none, by the 1971 Treaty of Kusamil and because a strike on the lens destroys the shield. Six small satellites on Brazilian launches. Intelligence: the Ak'ab' House, civilian, night watch room. No foreign bases; no collective-defence treaty. Last shooting 1911 (Grijalva bridge); Sep 2032 Grijalva dam standoff (11 days, Brazil mediated). Ranking: first in hydrology and civil defence, last of the big four on land power. (I)
 
-### 8. Foreign relations (summary; geopolitics.md is the source)
+## 8. Foreign relations (summary; geopolitics.md is the source)
 Partners and strength (0-3): Columbia 3 (Amity and Grain Treaty 1888, three-ship rule), Mexico 2 (Grijalva Accord 1853, ~75 M people, upper-river dams), Brazil 2 (launches, radar, mediator), Caribbean states 2 (Treaty of Kusamil), China 1-2 (membranes, free-port houses), Isthmian Union 1 (south and highland border), Atlantic Europe 1, Upper Canada and Quebec 1. Doctrine "no one hand holds the jar": no partner above one quarter of any strategic good (three-hands rule). Order: three poles (Columbia, China, rising Brazil), Mexico a land power; the League joins no bloc. Soft power: codices, calendar, chocolate, hydrology kit, ballgame. Protocol: mats of equal height, white guest headband, gifts of cacao and a sealed water jar, no flags. (I)
 
-### 9. Leaders and elites (public offices; all names I, for consultant check; as set in geopolitics.md)
+## 9. Leaders and elites (public offices; all names I, for consultant check; as set in geopolitics.md)
 | Office | Holder |
 |---|---|
 | Holpop (speaker, civilian), of Chichén | Ix Sak Nikte' Chel Kan, 61 |
@@ -110,18 +110,13 @@ Partners and strength (0-3): Columbia 3 (Amity and Grain Treaty 1888, three-ship
 | Mat of Envoys / Nakom / Bean house / Water court | Ix Tun Chan Cocom / Aj Chan Tuz Cupul / Aj Tzuk B'alam / Ix Itzam Chel |
 Ceremonial vs real: the holpop chairs and signs; the Commission's reading and the capital's draw decide. The five founding houses (Pech, Xiu, Cocom, Chel, Cupul) are lineages that supply office-holders across kingdoms, not separate states. Opposition voices (this file, I): Ah Kin Chan Cocom, day-keeper of the K'atun party; Ix Chan Be' Uc, speaker of the jar-sitters; Ix Muk Chuy Pat, Kusamil free-port house. Rising: Ix Yaxche' Xiu; falling: the older Pech line.
 
-## LEVEL 2
-
-### 6. Science, technology and AI
-R&D 1.3 % of GDP. AI: the memory system (cream leaf beside turquoise leaf, no body or face, prophecy only by a human day-keeper); data halls on saline loops, audited by the water court. Space: six small Earth-observation satellites (rain, storms, lens), launched on Brazilian rockets; the Caracol observatory is a working one. Biotech: seed house at Maní (four-colour maize, x-mejen nal), no sown imports (the "seed line"). Energy tech: solar crests, wing-sail ships, desalination heat recovery. Digital: ~91 % of adults carry a three-leaf screenfold; the State controls the sealed-leaf seal, the Commission the lens data (open to auditors), households their codex. (I/AD)
-
-### 10. Culture and daily life
+## 10. Culture and daily life
 Food: pib, tamal, cacao in gourds, saka', balché, Melipona honey, chaya; dress: the variation system (core plus 9 axes) with the 2035 tun colour maize and indigo; festivals: Wayeb' 23-27 Mar, tun endings (23 Aug 2035), Ch'a Chaak, Kusamil canoe festival (late May), Ix Chel pilgrimage; sport: pitz at floodlit courts; music: conch, tunkul, marimba, synth-leaf bands; advertising: display_block (cloth lintels, water lamps, no text); humour and taboo: sink nothing in a cenote, never bargain with the ration; architecture: Puuc/Mayapán lineage, terraced garden towers; tourism ~4.5 M visitors per year, down in the drought. (AD/I)
 
-### 11. History hooks
+## 11. History hooks
 Divergence 1546 (revolt holds). Events that explain 2035: (1) 771-889 Terminal Classic droughts and collapse (A); (2) 1441 fall of Mayapán, then 1546 multepal rebuilt (AD); (3) 1557 Maní map as charter (AD); (4) the 1562 burning that never happens (I); (5) 1700s variolation through Kusamil (I); (6) 1971 Campeche Sound gas (A, I); (7) 2000s lens fall and the Aquifer Commission (I); (8) 21 Dec 2012 bak'tun ending (A); (9) 7 Sep 2032 K'atun 13 Ajaw begins (I). Grievances: highland migration, Kusamil's desalination levy, Copán left outside the League. Myths argued: whether the k'atun returns (fate) or is a ledger lesson; whether Chichén or Kob'a holds 13 Ajaw (open canon question).
 
-### 12. Data table
+## 12. Data table
 | Item | Value | Tag |
 |---|---|---|
 | Population (League / capital) | 38.0 M / 6.0 M | I |

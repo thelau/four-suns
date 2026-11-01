@@ -6,6 +6,7 @@ import Base from "../../layouts/Base.astro";
 import WorldRail from "../../components/WorldRail.astro";
 import FigureBlock from "../../components/FigureBlock.astro";
 import GradesBlock from "../../components/GradesBlock.astro";
+import TagKey from "../../components/TagKey.astro";
 import {
   worlds, world, sections, readingOrder, chapterOf, figure, hasFigure, longform, neighbours, yearLabel, sectionFigures,
 } from "../../lib/content";
@@ -35,11 +36,11 @@ const MAIN = "(max-width: 1080px) calc(100vw - 32px), min(980px, calc(100vw - 35
 const HALF = "(max-width: 760px) calc(100vw - 32px), (max-width: 1080px) 50vw, 480px";
 let first = true;
 ---
-<Base title={`${s.title} · ${w.name}`} description={desc} world={wid} ogImage={og} ogType="article"
+<Base title={`${s.title} · ${w.name}`} description={desc} world={wid} ogImage={og} ogType="article" skipTo="article"
   jsonld={{ "@context": "https://schema.org", "@type": "Article", headline: `${w.name}: ${s.title}`, description: desc, url: abs(sectionUrl(wid, sid)), isPartOf: abs(worldUrl(wid)) }}>
   <div class="wrap article">
     <WorldRail wid={wid} sid={sid} currentTitle={s.title} />
-    <article class="sec-main" data-pagefind-body data-pagefind-filter={`world:${w.name}`}>
+    <article class="sec-main" id="article" tabindex="-1" data-pagefind-body data-pagefind-filter={`world:${w.name}`}>
       <PFMeta kicker={`${w.name} · ${ch?.title ?? "Section"}`} world={wid} image={figs[0] ? `/img/${figs[0].id}/640.jpg` : undefined} />
       <header class="shead">
         <ol class="crumbs" data-pagefind-ignore>
@@ -65,6 +66,13 @@ let first = true;
         </section>
       )}
       {sid === "grades" && <GradesBlock wid={wid} />}
+      {s.specs.length > 0 && (
+        <section class="block specs" aria-labelledby="specs-h">
+          <h2 class="eyebrow" id="specs-h">Specifications</h2>
+          <dl>{s.specs.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+          <p class="specs-src">From the {w.name} canon. <a href={`${sectionUrl(wid, "grades")}#canon-h`}>What is real, what is invented</a></p>
+        </section>
+      )}
 
       {s.groups.map((g) => {
         const gf = g.figures.filter(hasFigure).map(figure);
@@ -85,13 +93,14 @@ let first = true;
 
       {s.to_make.length > 0 && <p class="tomake"><b>To make:</b> {s.to_make.join(" · ")}</p>}
 
-      {lfs.map(({ lf, html, headings, docTitle }) => (
+      {lfs.map(({ lf, html, headings, docTitle, tagged, keyed }, li) => (
         <section class="lf" id={longformAnchor(lf.id)} aria-labelledby={`${longformAnchor(lf.id)}-h`}>
           <header>
             <span class="eyebrow">Long text</span>
             <h2 id={`${longformAnchor(lf.id)}-h`}>{lf.title}</h2>
             {lf.lead && <p class="lead">{lf.lead}</p>}
             {docTitle && <p class="doc-title">{docTitle}</p>}
+            {tagged && !keyed && lfs.findIndex((x) => x.tagged) === li && <TagKey />}
           </header>
           {headings.filter((h) => h.depth === 3).length > 2 && (
             <details class="lf-toc" data-pagefind-ignore>

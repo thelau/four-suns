@@ -1147,7 +1147,7 @@ def note(d, xy, s, size=19, col=PAL['mid']):
 
 
 # ======================================================================= the board
-# 2035 spring equinox, the crossing (GMT 584283 correlation): 13.1.2.10.4  3 K'an 17 Kumk'u
+# 2035 spring equinox (GMT 584283 correlation): 13.1.2.10.4  3 K'an 17 Kumk'u
 LC_2035 = [13, 1, 2, 10, 4]
 TZ_2035 = (3, 'kan')
 HB_2035 = (17, 'kumku')
@@ -1376,7 +1376,7 @@ def panel_haab(img, d, x, y, w, h):
 
 def panel_date(img, d, x, y, w, h):
     cx, cy = card(img, d, x, y, w, h, '7  Writing a date')
-    text(d, (cx, cy - 6), '20 March 2035, spring equinox (the crossing)', 19, PAL['ink'], True)
+    text(d, (cx, cy - 6), '20 March 2035, the spring equinox', 19, PAL['ink'], True)
     yy = cy + 30
     S = 50
     labels = ["bak'tun", "k'atun", 'tun', 'winal', "k'in"]

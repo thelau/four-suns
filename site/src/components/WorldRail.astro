@@ -2,14 +2,14 @@
 // The world's contents beside a section page (sticky on desktop, a "Contents" menu on phones and tablets).
 import { world, worldChapters, worlds, neighbours } from "../lib/content";
 import { worldUrl, sectionUrl, atlasUrl } from "../lib/urls";
-interface Props { wid: string; sid?: string; currentTitle: string }
-const { wid, sid, currentTitle } = Astro.props;
+interface Props { wid: string; sid?: string; currentTitle: string; /** world overview: only the compact sticky "Contents" menu */ menuOnly?: boolean }
+const { wid, sid, currentTitle, menuOnly = false } = Astro.props;
 const w = world(wid);
 const chapters = worldChapters(wid);
 const all = worlds();
 const { prev, next } = neighbours(all, all.findIndex((x) => x.id === wid));
 ---
-<aside class="rail" aria-label={`${w.name} contents`} data-pagefind-ignore="all">
+{!menuOnly && <aside class="rail" aria-label={`${w.name} contents`} data-pagefind-ignore="all">
   <a class="home" href={worldUrl(wid)}><span class="eyebrow">{w.universe}</span><b>{w.name}</b></a>
   <nav aria-label={`${w.name} sections`}>
     <ol>
@@ -27,13 +27,13 @@ const { prev, next } = neighbours(all, all.findIndex((x) => x.id === wid));
     {prev && <a href={worldUrl(prev.id)}>← {prev.name}</a>}
     {next && <a href={worldUrl(next.id)}>{next.name} →</a>}
   </div>
-</aside>
-<details class="railm" data-pagefind-ignore="all">
-  <summary><span class="eyebrow">{w.name}</span><span class="cur">{currentTitle}</span></summary>
+</aside>}
+<details class:list={["railm", { "on-world": menuOnly }]} data-pagefind-ignore="all">
+  <summary><span class="eyebrow">{w.name}</span><span class="cur">{currentTitle}</span><span class="sr-only">: open the list of sections</span></summary>
   <div class="menu">
-    <nav aria-label={`${w.name} sections`}>
+    <nav aria-label={`${w.name} sections, menu`}>
       <ol>
-        <li><ol><li><a href={worldUrl(wid)}>{w.name}: overview and contents</a></li></ol></li>
+        {!menuOnly && <li><ol><li><a href={worldUrl(wid)}>{w.name}: overview and contents</a></li></ol></li>}
         {chapters.map((c) => (
           <li>
             <span class="ch">{c.title}</span>

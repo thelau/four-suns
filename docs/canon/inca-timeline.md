@@ -37,7 +37,7 @@ if a director needs it. Runa Simi names of invented offices stay with a Quechua 
 - 1650: the Cusco earthquake; fitted andesite walls stand [ATTESTED in our world]; here no cathedral or colonial church exists to collapse. [ADAPTED]
 - 1650s: Chinese silk worn at court (aksu of imported silk, tocapu borders). [INVENTED]
 - 1700s: quipu archives in trapezoid niches; Q'eswachaka rope bridge rebuilt each year [ATTESTED, continuing]; 1760s court unku of red, cream and black. [INVENTED]
-- Instruments: no strings or brass enter Inca-made music; panpipe, quena, drum and pututu hold, while foreign guitars exist abroad. [INVENTED]
+- Instruments: no strings or brass enter Inca-made state, ritual and ayllu music; panpipe, quena, drum and pututu hold. Mexican, New Granadan and Filipino string and brass bands play in Rimaq's quarters, and from the 2020s Qosqo youth break the closure in a cavern-club string underground (Ryukyu sanshin, small Inca-made three-string instruments). [INVENTED; amended 1 Nov 2026]
 
 ### 1800 to 1900: steel, steam and the Council
 - 1800s: narrow wrapped leggings and first trousers; 1820s tunnel masters, first steel tools; 1840s trapezoid tunnel portals with offering niches. [INVENTED]
@@ -63,8 +63,8 @@ if a director needs it. Runa Simi names of invented offices stay with a Quechua 
 - **Government [INVENTED on attested bases]:** sacred Sapa Inca for life, assent by final knot, one return of a law; Panaca Council (about 36 houses); Council of the Four Quarters makes law; Inkap rantin (a woman in 2035) heads government; outsider tokrikoq; tukuyrikuq audit; three-judge courts; the wool prevails over the machine.
 - **Mit'a and money [ATTESTED base, INVENTED scale]:** about 30 days a year plus a year-long turn at 18; labour days counted in red knots; floor and full allotment, day credit, ayni; no coin, no interest, no land or hired labour for credit; guest cord for foreigners; silver by weight to China.
 - **Religion and calendar:** Qorikancha is the only temple; huacas, ancestor rooms, niches and the ushnu are not temples; Qoyllur Rit'i pre-Christian form; twelve moons corrected at the ushnu and sukanka pillars; Inti Raymi (June), Qhapaq Raymi (Dec), Situa (Sep), Aymoray (May). No church was ever built; foreign faiths live in Rimaq's trade quarter only.
-- **Language:** Runa Simi public and school language (82 %); Aymara, Kichwa, Muchik survive; Chinese from age 12; Spanish only a home language of residents from Mexico and New Granada, never on signs.
-- **Demography [INVENTED]:** Qosqo about 130,000 in 1532 [ATTESTED estimate] to 4,000,000 by 2035 (12 districts, 160 km2 built up); the nation about 90 million (see gap 4).
+- **Language:** Runa Simi public and school language (home language of 70 % nationally, 82 % in Qosqo; ruling 31 Oct 2026, factbook); Aymara, Kichwa, Muchik survive; Chinese from age 12; Spanish only a home language of residents from Mexico and New Granada, never on signs.
+- **Demography [INVENTED]:** Qosqo about 130,000 in 1532 [ATTESTED estimate] to 4,000,000 by 2035 (12 districts on 160 km2 of district land, about 150 km2 of it built); the nation about 90 million (see gap 4).
 - **Architecture and dress:** from pre-1532 kancha to stacked sky kancha towers; roofs steep straw only on heritage, flat or very low bronze in the new; dress follows the wardrobe timeline from unku and aksu to the 2035 wrap jacket and anacu.
 - **Neighbours:**
   - North: New Granada and Mexico (Spanish-descended successor states), border at the Angasmayo; Alleghania and Rupert's Land far north.
@@ -87,6 +87,6 @@ Qosqo holds 4 million in the Huatanay valley, 6 to 20 storey fitted-andesite sky
 7. **Spelling of the quarters** (Qullasuyu, Qollasuyu, Collasuyu, Cuntisuyu). RULING: Chinchaysuyu, Antisuyu, Qullasuyu, Kuntisuyu (as drawn on the factboard). Text corrected; scripts untouched.
 8. **Antisuyu vs "Amazon Nations".** RULING: Antisuyu is the montane eastern slope inside Tawantinsuyu; the Amazon Nations are lowland peoples beyond it, linked by the shared cord.
 9. **Calendar vs 2035 dates.** Canon uses 21 June with no numerals in-world. RULING: the moon calendar anchored to the solstices is law; the 365-day Gregorian count is held only for foreign exchange and by outsiders; "21 June" is the traveller's label.
-10. **No strings/brass vs 450 years of contact.** RULING: a deliberate cultural closure on Inca-made music (like Japan and guns), foreign instruments abroad only; kept.
+10. **No strings/brass vs 450 years of contact.** RULING: a deliberate cultural closure on Inca-made music (like Japan and guns), foreign instruments abroad only; kept. AMENDED 1 Nov 2026 (evolution and exchange): the closure binds state, ritual and ayllu music only; closures leak, so strings and brass live in Rimaq's foreign quarters and in a youth string underground, the 2035 scandal.
 11. **Maule frontier "never crossed" vs archaeology (Maipo-Cachapoal).** RULING: keep the Maule (Garcilaso's line, map) and say so in notes.
 12. **Open:** Polynesian dress (the state was settled on 25 Oct as the Polynesian Union, see the geopolitics section of `docs/canon/inca.md`), quarter names for Rimaq's guest quarter, Runa Simi names (consultant). Not changed.

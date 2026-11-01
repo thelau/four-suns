@@ -1,0 +1,76 @@
+{
+  "id": "haud-food",
+  "world": "haud",
+  "section": "food",
+  "group": "",
+  "title": "Food",
+  "caption": "2035, street to home",
+  "kind": "food",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Corn soup"
+    },
+    {
+      "n": 2,
+      "label": "Sugar bush"
+    },
+    {
+      "n": 3,
+      "label": "Harvest table"
+    },
+    {
+      "n": 4,
+      "label": "Lake fish"
+    },
+    {
+      "n": 5,
+      "label": "Boiled cornbread"
+    },
+    {
+      "n": 6,
+      "label": "Wild strawberries"
+    },
+    {
+      "n": 7,
+      "label": "Market hall"
+    },
+    {
+      "n": 8,
+      "label": "Home meal"
+    },
+    {
+      "n": 9,
+      "label": "Night food hall"
+    }
+  ],
+  "labels_from": "figure index",
+  "master": {
+    "path": "renders/current/haudenosaunee/food_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/haud_food.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Food: 2035, street to home. Panels, left to right and top to bottom: Corn soup; Sugar bush; Harvest table; Lake fish; Boiled cornbread; Wild strawberries; Market hall; Home meal; Night food hall.",
+  "grade": {
+    "grade": "B",
+    "note": "To reach A+: 7 cell(s) queued for re-render (waves 6-8). Main issue: Two cloned men in identical charcoal wrap jackets with the same face.",
+    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-24",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
+  },
+  "tags": [
+    "haud",
+    "food",
+    "food",
+    "photo-grid"
+  ]
+}

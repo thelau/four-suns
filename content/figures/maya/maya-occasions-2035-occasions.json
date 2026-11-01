@@ -3,8 +3,8 @@
   "world": "maya",
   "section": "dress",
   "group": "Occasions, 2035",
-  "title": "2035, occasions",
-  "caption": "Nine occasion looks, studio",
+  "title": "Dress for occasions, 2035",
+  "caption": "Nine looks for occasions, studio portraits",
   "kind": "occasions",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "2035, K'iche' formal"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/maya/occasions_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/maya_2035_occasions.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Maya world (The Maya League). Dress and wardrobe, 2035, occasions: Nine occasion looks, studio. Panels, left to right and top to bottom: 2035, formal work; 2035, wedding; 2035, festival; 2035, ceremony; 2035, night out; 2035, airline crew; 2035, elder at ceremony; 2035, child at festival; 2035, K'iche' formal.",
+  "alt": "Dress for occasions, 2035. Nine looks for occasions, studio portraits. (Nine photographs from the Maya world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "A",
-    "note": "To reach A+: 1 cell(s) queued for re-render (waves 6-8). Main issue: The indigo ikat cloth hangs loose over one shoulder and reads as a jaspe rebozo (canon: knotted backstrap-wove",
-    "after_fixes": "A+ if every listed fix and pending cell lands clean (re-grade after install)",
+    "note": "1 panel to be remade before A+. Main issue: The indigo ikat cloth hangs loose over one shoulder and reads as a jaspe rebozo (canon: knotted backstrap-woven shoulder cloth).",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-24"
+    "date": "2026-10-24",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "maya",
     "dress",
     "occasions",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

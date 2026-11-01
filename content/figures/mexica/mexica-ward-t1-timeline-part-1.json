@@ -3,8 +3,8 @@
   "world": "mexica",
   "section": "dress",
   "group": "Timeline, part 1",
-  "title": "Timeline, part 1",
-  "caption": "1520s to 1820s",
+  "title": "Dress through time, part 1",
+  "caption": "From the 1520s to the 1820s",
   "kind": "ward_t1",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "1820s, porter"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/mexica/ward_t1_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/mexica_ward_timeline_part_1.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Mexica world (Cemanahuac). Dress and wardrobe, Timeline, part 1: 1520s to 1820s. Panels, left to right and top to bottom: 1520s, noble; 1520s, married woman; 1530s, quilted armour; 1580s, plated quilt; 1600s, horse frontier; 1650s, silk trade; 1700s, court woman; 1760s, court robe; 1820s, porter.",
+  "alt": "Dress through time, part 1. From the 1520s to the 1820s. (Nine photographs from the Mexica world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B+",
-    "note": "To reach A+: 3 cell(s) queued for re-render (waves 6-8). Main issue: Holds a spiked European metal mace instead of a macuahuitl.",
+    "note": "3 panels to be remade before A+. Main issue: Holds a spiked European metal mace instead of a macuahuitl.",
     "after_fixes": null,
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-24"
+    "date": "2026-10-24",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "mexica",
     "dress",
     "ward_t1",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

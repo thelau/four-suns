@@ -47,29 +47,31 @@
       "label": "Treaty Zone council, Allegheny"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/haudenosaunee/governance_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/haud_governance_and_law.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Government and law, Governance and law: Grand Council, clan mothers, Two Row, the Treaty Zone. Panels, left to right and top to bottom: Grand Council, across the fire; A clan mother names a chief; Faces yet to come; Peacemaker court; Wampum record house; Two Row renewal, Tkaronto; Portage tolls, Onguiaahra; Adopted into a clan; Treaty Zone council, Allegheny.",
+  "alt": "Governance and law. Grand Council, clan mothers, Two Row, the Treaty Zone. (Nine photographs from the Haudenosaunee world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B+",
-    "note": "To reach A+: 7 cell(s) queued for re-render (waves 6-8). Main issue: Officials at a raised end table read as a tribunal; a big vertical belt on the end wall; clan mothers in front",
-    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "note": "7 panels to be remade before A+. Main issue: Officials at a raised end table read as a tribunal; a big vertical belt on the end wall; clan mothers in front of chiefs.",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "haud",
     "government",
     "governance",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

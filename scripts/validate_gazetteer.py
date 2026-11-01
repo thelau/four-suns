@@ -15,6 +15,9 @@ from collections import defaultdict
 from shapely.geometry import shape, Point, Polygon, LineString
 from shapely.ops import unary_union
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'maps', 'src'))
+import wkgeo  # noqa: E402  (the map kit's shared territory resolver)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'maps', 'data')
 ERR, WARN = [], []
@@ -74,7 +77,9 @@ def load_ne():
 
 def validate_world(path, g0, pop0, g1, c1):
     W = json.load(open(path, encoding='utf-8'))
-    states = W['states']
+    # member kingdoms (Maya) subdivide their parent; they are checked against it, not as world states
+    kingdoms = [s for s in W['states'] if s.get('kind') == 'member kingdom']
+    states = [s for s in W['states'] if s.get('kind') != 'member kingdom']
     ids = [s['id'] for s in states]
     if len(ids) != len(set(ids)):
         err('duplicate state ids')
@@ -113,10 +118,25 @@ def validate_world(path, g0, pop0, g1, c1):
             if code in minus and minus[code] == s['id']:
                 err(f"{s['id']}: adm1 {code} both removed and added"); continue
             owner1[code] = s['id']
+    split_codes = {pt['code'] for s in states for pt in (s['units'].get('adm1_parts') or [])}
     for m, sid in minus.items():
-        if m not in owner1:
+        if m not in owner1 and m not in split_codes:
             err(f'minus_adm1 {m} (removed by {sid}) is claimed by no state')
     # coverage
+    part_codes = {pt['code'] for s in states for pt in (s['units'].get('adm1_parts') or [])}
+    for pt_code in part_codes:
+        if pt_code not in c1:
+            err(f'adm1_parts unit {pt_code} not in Natural Earth 10m')
+        else:
+            owner1.setdefault(pt_code, '(split by adm1_parts)')
+    within = {a3 for s in states for a3 in (s.get('clip_within') or [])}
+    for code, a3 in c1.items():
+        if a3 in within and code not in owner1:
+            owner1[code] = '(clip_within)'
+    for code, a3 in c1.items():
+        if code not in owner1 and a3 not in g0:
+            warn(f'adm1 {code} ({a3}) has no 50m country; the resolver gives it to the state it touches most')
+            owner1[code] = '(orphan)'
     for c in g0:
         if c in owner0:
             continue
@@ -130,35 +150,52 @@ def validate_world(path, g0, pop0, g1, c1):
     for code in c1:
         if code not in owner1:
             err(f'adm1 {code} ({c1[code]}) has no owner')
-    # geometry per state
-    geoms = {}
+    # geometry per state: the shared resolver of the map kit (maps/src/wkgeo.py, every dialect)
+    geoms, _own = wkgeo.resolve(W)
     for s in states:
-        parts = [g0[c] for c in s['units'].get('adm0', []) if c in g0]
-        parts += [g1[c] for c in s['units'].get('adm1', []) if c in g1]
-        geom = unary_union(parts) if parts else Polygon()
-        mins = [g1[c] for c in s['units'].get('minus_adm1', []) if c in g1]
-        if mins:
-            geom = geom.difference(unary_union(mins).buffer(0.01))
-        geoms[s['id']] = geom
-    for s in states:
-        for k, cl in enumerate(s.get('clip') or []):
-            what = f"{s['id']} clip {k} from {cl.get('from')}"
-            poly = ring_ok(cl.get('ring'), what)
-            src = cl.get('from')
-            if src not in owner1:
-                err(f'{what}: from-unit unknown or unowned'); continue
-            if owner1[src] == s['id']:
-                err(f'{what}: from-unit is already this state\'s'); continue
-            if poly is None:
+        cl = s.get('clip') or []
+        if cl and isinstance(cl, list) and isinstance(cl[0], dict):
+            for k, c in enumerate(cl):
+                what = f"{s['id']} clip {k} from {c.get('from')}"
+                poly = ring_ok(c.get('ring'), what)
+                src = c.get('from')
+                if src not in owner1:
+                    err(f'{what}: from-unit unknown or unowned'); continue
+                if owner1[src] == s['id']:
+                    err(f'{what}: from-unit is already this state\'s'); continue
+                if poly is None:
+                    continue
+                piece = g1[src].intersection(poly)
+                a_piece, a_unit = sinus_area_km2(piece), sinus_area_km2(g1[src])
+                if a_piece <= 0 or a_piece >= a_unit * 0.999:
+                    err(f'{what}: clip takes {a_piece:.0f} of {a_unit:.0f} km2 (must be a real part)')
+                else:
+                    print(f'  clip {what}: takes {a_piece:,.0f} km2 of {a_unit:,.0f} km2 ({100 * a_piece / a_unit:.0f} %)')
+        elif cl and not s.get('clip_within'):
+            err(f"{s['id']}: polygon clip without clip_within")
+    overlaps, gaps = wkgeo.check_tiling(geoms, min_km2=100.0)
+    for a_, k1, k2 in overlaps:
+        err(f'states {k1} and {k2} overlap by {a_:,} km2')
+    for a_, x_, y_ in gaps:
+        err(f'{a_:,} km2 of land near {x_}, {y_} belongs to no state')
+    print(f'  tiling: {len(overlaps)} overlaps and {len(gaps)} gaps over 100 km2 (shared resolver)')
+    # member kingdoms tile their parent
+    if kingdoms:
+        subs = wkgeo._subdivision_geoms(W, wkgeo.load_admin1(), _own, geoms)
+        for par, divs in subs.items():
+            kg = [d for d in divs if d.get('kingdom')]
+            if not kg:
                 continue
-            piece = g1[src].intersection(poly)
-            a_piece, a_unit = sinus_area_km2(piece), sinus_area_km2(g1[src])
-            if a_piece <= 0 or a_piece >= a_unit * 0.999:
-                err(f'{what}: clip takes {a_piece:.0f} of {a_unit:.0f} km2 (must be a real part)')
-            else:
-                print(f'  clip {what}: takes {a_piece:,.0f} km2 of {a_unit:,.0f} km2 ({100 * a_piece / a_unit:.0f} %)')
-            geoms[s['id']] = unary_union([geoms[s['id']], piece])
-            geoms[owner1[src]] = geoms[owner1[src]].difference(poly)
+            A = sinus_area_km2(geoms[par])
+            tot = sum(sinus_area_km2(d['geom']) for d in kg)
+            for i, d in enumerate(kg):
+                for e in kg[i + 1:]:
+                    ov = sinus_area_km2(d['geom'].intersection(e['geom']))
+                    if ov > 100:
+                        err(f"kingdoms {d['id']} and {e['id']} overlap by {ov:,.0f} km2")
+            if abs(tot - A) / A > 0.01:
+                err(f'{par}: member kingdoms cover {tot:,.0f} of {A:,.0f} km2')
+            print(f'  {par}: {len(kg)} member kingdoms cover {100 * tot / A:.1f} % of its land')
     # capitals
     for s in states:
         cap = s.get('capital')
@@ -212,9 +249,67 @@ def validate_world(path, g0, pop0, g1, c1):
         if m['state'] not in ids:
             err(f"military: {m['state']} is not a state")
         for b in m.get('bases', []):
-            d = geoms.get(m['state'], Polygon()).distance(Point(b['lon'], b['lat']))
+            host = b.get('host', m['state'])     # a base on another state's land names its host (1 Nov 2026)
+            if host not in ids:
+                err(f"military {m['state']}: base {b['name']} host {host} is not a state"); continue
+            d = geoms.get(host, Polygon()).distance(Point(b['lon'], b['lat']))
             if d > 0.5:
-                err(f"military {m['state']}: base {b['name']} {d:.2f} deg outside")
+                err(f"military {m['state']}: base {b['name']} {d:.2f} deg outside {host}")
+    # subdivisions (e.g. the four suyu): units owned by the state, clips partition split units, pieces tile the state
+    for s in states:
+        subs = s.get('subdivisions') or []
+        if not subs:
+            continue
+        sid = s['id']
+        own_units = {c for c, o in owner1.items() if o == sid}
+        listed, clipped = [], []
+        sgeoms = []
+        for d in subs:
+            parts = []
+            for c in d.get('adm1', []):
+                if c not in g1:
+                    err(f"{sid}/{d['id']}: adm1 {c} not in Natural Earth"); continue
+                if owner1.get(c) != sid:
+                    err(f"{sid}/{d['id']}: adm1 {c} belongs to {owner1.get(c)}, not {sid}")
+                listed.append(c); parts.append(g1[c])
+            for k, cl in enumerate(d.get('clip') or []):
+                poly = ring_ok(cl.get('ring'), f"{sid}/{d['id']} clip {k}")
+                src = cl.get('from')
+                if owner1.get(src) != sid:
+                    err(f"{sid}/{d['id']}: clip from {src}, which is not {sid}'s"); continue
+                clipped.append(src)
+                if poly is not None:
+                    parts.append(g1[src].intersection(poly))
+            g = unary_union(parts).intersection(geoms[sid]) if parts else Polygon()
+            sgeoms.append((d['id'], g))
+        dup = {c for c in listed if listed.count(c) > 1} | (set(listed) & set(clipped))
+        if dup:
+            err(f"{sid}: subdivision units listed twice or both listed and clipped: {sorted(dup)}")
+        miss = own_units - set(listed) - set(clipped)
+        if miss:
+            err(f"{sid}: units in no subdivision: {sorted(miss)}")
+        A = sinus_area_km2(geoms[sid])
+        tot_a = 0
+        for i, (ia, ga) in enumerate(sgeoms):
+            a_ = sinus_area_km2(ga); tot_a += a_
+            for ib, gb in sgeoms[i + 1:]:
+                ov = sinus_area_km2(ga.intersection(gb))
+                if ov > 0.002 * min(a_, sinus_area_km2(gb)) + 50:
+                    err(f"{sid}: subdivisions {ia} and {ib} overlap by {ov:,.0f} km2")
+        if abs(tot_a - A) / A > 0.01:
+            err(f"{sid}: subdivisions cover {tot_a:,.0f} of {A:,.0f} km2")
+        ps = round(sum(d.get('population_m', 0) for d in subs), 2)
+        if abs(ps - s['population_m']) > 0.05:
+            err(f"{sid}: subdivision populations sum to {ps}, state {s['population_m']}")
+        for (i_, g_), d in zip(sgeoms, subs):
+            print(f"  subdivision {sid}/{i_}: {sinus_area_km2(g_) / 1e6:.2f} M km2, {d.get('population_m')} M, seats {d.get('seats')}")
+    for s in states:
+        cap = s.get('capital')
+        if cap and 'pop_m' not in cap:
+            warn(f"{s['id']}: capital without pop_m")
+        for oc in s.get('other_cities', []):
+            if 'pop_m' not in oc:
+                warn(f"{s['id']}: city {oc['name']} without pop_m")
     # report
     print(f"world_states: {len(states)} states, world population {tot:,.1f} M, trade shares {ts}")
     focus = [s for s in states if s['kind'] == 'focus']
@@ -253,11 +348,14 @@ def validate_city(path):
     for d in C['districts']:
         a = km2(polys[d['id']]) if d['id'] in polys else 0
         tgt = d.get('area_km2')
+        if tgt and d.get('terrace_km2'):      # statistical area = built footprint + unbuilt terrace gardens (Inca, 1 Nov 2026)
+            tgt = round(tgt - d['terrace_km2'], 1)
         flag = ''
         if tgt and abs(a - tgt) / tgt > 0.15:
             flag = '  <-- off canon area by more than 15 %'
             warn(f"district {d['id']} {d['name']}: drawn {a:.1f} km2 vs canon {tgt}")
-        print(f"  {d['id']:>4} {d['name'][:38]:<38} pop {d['pop_k']:>4} k  drawn {a:5.1f} km2  canon {tgt}  h {d['height_m']} m{flag}")
+        basis = f"canon {d.get('area_km2')} (built {tgt} + terraces {d['terrace_km2']})" if d.get('terrace_km2') else f'canon {tgt}'
+        print(f"  {d['id']:>4} {d['name'][:38]:<38} pop {d['pop_k']:>4} k  drawn {a:5.1f} km2  {basis}  h {d['height_m']} m{flag}")
         cap = chk.get('max_height_m')
         if cap and d['height_m'] > cap:
             err(f"district {d['id']}: height {d['height_m']} m above cap {cap}")
@@ -297,6 +395,9 @@ def validate_city(path):
         for s in line['stations']:
             if not (-180 <= s['lon'] <= 180 and -90 <= s['lat'] <= 90):
                 err(f"line {line['id']}: bad station {s['name']}")
+            lim = chk.get('max_station_elev_m')
+            if lim and s.get('elev_m') and s['elev_m'] > lim and 'portal' not in s['name'].lower():
+                err(f"line {line['id']}: station {s['name']} at {s['elev_m']} m, above the {lim} m line")
     for m, n in chk.get('mode_counts', {}).items():
         if modes.get(m, 0) != n:
             err(f'{modes.get(m, 0)} {m} lines, canon {n}')

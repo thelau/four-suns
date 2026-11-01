@@ -3,7 +3,7 @@
   "world": "mexica",
   "section": "society",
   "group": "",
-  "title": "Atlas: People of the city",
+  "title": "People of Tenochtitlan",
   "caption": "Demographics by neighbourhood, class and origin",
   "kind": "atlas_people",
   "form": "photo-grid",
@@ -47,29 +47,31 @@
       "label": "Chinese-Mexica family"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/mexica/atlas_people_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/mexica_atlas_people_of_the_city.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Mexica world (Cemanahuac). Demographics and society, People of the city: Demographics by neighbourhood, class and origin. Panels, left to right and top to bottom: Shift start: a working calpolli; Quiet wealth: Tlacopan; Four generations; Chinampa crew, Xochimilco; Students: a Purepecha classmate; Tlaxcaltec family; Maya and Andean traders; Atlantic and Maynila residents; Chinese-Mexica family.",
+  "alt": "People of Tenochtitlan. Demographics by neighbourhood, class and origin. About 30 million people live in Tenochtitlan, a fifth of the whole Federation's 150 million. Their median age is 37 and their life expectancy 80, and there are 96 men for every 100 women. (Nine photographs from the Mexica world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B",
-    "note": "To reach A+: 6 cell(s) queued for re-render (waves 6-8). Main issue: Posed line-up; towers with tiered tops and a chimney-spire behind.",
+    "note": "6 panels to be remade before A+. Main issue: Posed line-up; towers with tiered tops and a chimney-spire behind.",
     "after_fixes": null,
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-31"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "mexica",
     "society",
     "atlas_people",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

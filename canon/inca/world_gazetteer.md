@@ -21,7 +21,7 @@ One change: in November 1532 Atahualpa does not walk into the plaza at Cajamarca
 ## Blocs and treaties
 
 - **Pacific Compact (Mama Qocha Compact)** (trade): Tawantinsuyu, Polynesian Union, Mexico, Philippines, Aotearoa, Fiji, Melanesian Federation, Micronesian Federation, Ryukyu, El Salvador, Nicaragua, Costa Rica; associate: New Granada; dialogue partner: China. Founded 1987 with the nuclear-free zone treaty; route, clearing ledger by weight, maritime safety, consultation within 3 days; no mutual defence. Tawantinsuyu, the Polynesian Union, Mexico, the Philippines and eight smaller coast states: about 380 M people, 40 % of world sea trade by weight.
-- **Pacific nuclear-free zone treaty (1987)** (treaty): Tawantinsuyu, Polynesian Union, Mexico, Philippines, Aotearoa, Fiji, Melanesian Federation, Micronesian Federation, Ryukyu, El Salvador, Nicaragua, Costa Rica. The Compact's founding act, after the attested 1985 Rarotonga model.
+- **Pacific nuclear-free zone treaty (1987)** (treaty): Tawantinsuyu, Polynesian Union, Mexico, Philippines, Aotearoa, Fiji, Melanesian Federation, Micronesian Federation, Ryukyu, El Salvador, Nicaragua, Costa Rica, Southern Nations, Guatemala, Honduras, New Granada, Australia, New Holland. Signed at Rimaq in 1987 by the founders of the Compact, on the attested 1985 Rarotonga model; the Southern Nations, Guatemala and Honduras joined at signature, New Granada with its Compact association (1991), Australia and New Holland in 1994. The zone covers its members' land, sea and exclusive zones. Alleghania, Rupert's Land and China never signed; their ships enter members' ports only after declaring no nuclear arms aboard. Membership is wider than the Compact.
 - **Maule Cord** (treaty): Tawantinsuyu, Southern Nations. 1810s, renewed each generation (last 2021, next 2051); joint post on the Maule bridge; watch knot, not automatic war.
 - **Amazon Cord** (treaty): Tawantinsuyu, Amazon Nations; observer: Brazil. 1930s; no road, mine or army on Nation lands without consent; help on request.
 - **Atlantic Concert** (defence): Alleghania, Rupert's Land, Québec, Britain, Ireland, France, United Netherlands, Portugal, Iceland, Denmark, Norway; observer: Brazil. The Atlantic bloc led by Alleghania; Brazil leans in.
@@ -29,6 +29,15 @@ One change: in November 1532 Atahualpa does not walk into the plaza at Cajamarca
 - **Monsoon Concord** (trade): Union of India, Lanka, Maldives, Nepal, Bhutan, Gulf Union, Oman, East African Federation, Mauritius. Indian Ocean trade concord; its Andean trade passes through Canton.
 - **Hatun Tinkuy (world assembly)**: every state; seat Manila. Delegations seated by drawing a coloured cord, no head chair; meets October to November.
 - Compact population check: 380 M (canon about 380 M). The eight smaller coast states named here for the first time: Aotearoa, Fiji, the Melanesian Federation, the Micronesian Federation, Ryukyu, El Salvador, Nicaragua and Costa Rica.
+
+## The four suyu (subdivisions of Tawantinsuyu)
+
+The four suyu as 2035 Council quarters (keeper ruling 31 Oct 2026). Populations are seat-proportional (600 seats for 90 M). The 1899 Council kept the 1532 directions from Haukaypata but gave Kuntisuyu the whole Pacific slope south of Nazca to the Maule valley (in 1532 the Chilean valleys counted as Qullasuyu) so that the quarters weigh nearer to each other, and made Antisuyu the whole montane eastern slope. Qosqo itself is not a fifth unit: the four boundaries meet at Haukaypata and each Qosqo district belongs to a suyu (city_plan.json); the core counts as "centre" only inside the city. Split provinces (Cusco, Junín, Puno, La Paz, Cochabamba) are cut by clips.
+
+- **Chinchaysuyu** (267 seats, 40.05 M): The north-west quarter from Qosqo to the Angasmayo: the coast of Rimaq and Tumi, the Kitu highlands; 267 of the 600 Council seats. Cities: Rimaq, Kitu, Tumi.
+- **Antisuyu** (53 seats, 7.95 M): The montane eastern slope inside the state, from the Ecuadorian cloud forest to the Bolivian Yungas and the Chapare (canon: Antisuyu is the slope, the lowlands are the Amazon Nations); 53 seats.
+- **Qullasuyu** (167 seats, 25.05 M): The south-east quarter: Titicaca and the altiplano, the silver and lithium country, the Andean valleys of the old north-west and Cuyo, and the Chilean valleys of O'Higgins and the Maule; 167 seats. Cities: Chukiwitu, Putuqsi, Tiwanaku-Wiñay.
+- **Kuntisuyu** (113 seats, 16.95 M): The south-west quarter of the Pacific slope, from Nazca and Arikipa down the Atacama coast to the Mapocho valley; 113 seats. Cities: Arikipa, Ayakuchu.
 
 ## Trade routes (Inca trade shares from the factbook)
 
@@ -50,7 +59,7 @@ Partner shares of Inca trade (sum 100): China 29, Mexico 12, Southern Nations 9,
 
 ## Flashpoints
 
-- **Putuqsi: the negotiated mountain**: 2035 consent vote on counting the inside of the mountain; China and Brazil press for survey rights and lithium offtake.
+- **Putuqsi: the negotiated mountain**: 2035 consent vote on counting the inside of the mountain; China and Brazil press for survey rights at Putuqsi and for lithium offtake from the salt flats.
 - **The Maule line**: Glacier meltwater and the joint basin authority; the 2034 water annex was left untied nine months.
 - **Madre de Dios (Amazon Cord)**: Brazilian gold miners; 2027 clash, border sealed on the Nations' request.
 - **Angasmayo rail checkpoints**: Coca leaf stays leaf in Inca law; cocaine seizures on the northern rail.
@@ -325,7 +334,7 @@ Partner shares of Inca trade (sum 100): China 29, Mexico 12, Southern Nations 9,
 
 ## Qosqo city plan (summary of `city_plan.json`)
 
-Twelve districts on the real Huatanay valley, from the north-west rim above Karmenqa to the Rumiqolqa gate, tiling the built-up area (158 km2 drawn; canon 160) for 4,000,000 people. Heights: the puma core keeps its 1532 two storeys (7 m), Qolqampata 3-5 storeys, the tallest towers (18-20 storeys, about 66 m) in Wanchaq and Larapa; nothing above the 3,750 m line or on a ridgeline. One sacred zone: the Qorikancha precinct and its maize garden. Transit: the wine-coloured valley line (18 stations), four trunk lines in the suyu colours meeting at Wanchaq (the navy Chinchaysuyu line with its rack section over the north-west rim), six principal tram routes of the 140 km network, nine gondola lines and the qollqa freight ropeway. No overhead wires on any rail.
+Twelve districts on the real Huatanay valley, from the north-west rim above Karmenqa to the Rumiqolqa gate, tiling the built footprint (149 km2 drawn; with the 9.5 km2 of terrace gardens that three districts count as their land, the canon 160 km2 of city land) for 4,000,000 people. Heights: the puma core keeps its 1532 two storeys (7 m), Qolqampata 3-5 storeys, the tallest towers (18-20 storeys, about 66 m) in Wanchaq and Larapa; nothing above the 3,750 m line or on a ridgeline. One sacred zone: the Qorikancha precinct and its maize garden. Transit: the wine-coloured valley line (18 stations), four trunk lines in the suyu colours meeting at Wanchaq (the navy Chinchaysuyu line with its rack section over the north-west rim), six principal tram routes of the 140 km network, nine gondola lines and the qollqa freight ropeway. No overhead wires on any rail.
 
 ## Everything invented here (new with this gazetteer, 31 Oct 2026)
 
@@ -333,6 +342,7 @@ Twelve districts on the real Huatanay valley, from the north-west rim above Karm
 - The Polynesian Union's extent beyond the four places canon names (Tahiti, Rapa Nui, Mangareva, the Marquesas): Hawai'i, Samoa, Tonga, the Cooks, Niue, Tuvalu, Wallis, Pitcairn and Tokelau.
 - Seats: Southern Nations at Temuko; Amazon Nations' council at Iquitos; Indigenous Nations of the North at Sǫmbak'è (Yellowknife); Alleghania at Philadelphia; Rupert's Land at Winnipeg; Brazil at Rio de Janeiro; Russia at St Petersburg; Burma at Mandalay; Ryukyu at Shuri.
 - Borders: the Atuel line in Mendoza and the Salado line in Buenos Aires province for the Southern Nations; Nariño inside Tawantinsuyu (the Angasmayo read as the Mayo river); Ecuador's Orellana and Pastaza and Peru's Loreto, Ucayali and Madre de Dios in the Amazon Nations; Pando in Brazil; Santa Cruz in the Guarani Republic; Rapa Nui in the Polynesian Union.
+- Suyu boundaries (sector bearings from Haukaypata 245/315/100/170 degrees and the cut lines in Junín, Puno, La Paz and Cochabamba); the nuclear-free zone's non-Compact members; capital and city populations outside Tawantinsuyu.
 - Blocs: the eight smaller Compact coast states (named above); the Monsoon Concord; the Atlantic Concert's member list; the Canton Trade Circle's member list.
 - Routes and places: the Acapulco route, the sea road to Te Moana Nui, the Canton-Monsoon lane, the Maule road, the Chiquitania line, the northern rail, the Amazon river road, the New Granadan isthmus canal (1921).
 - Military bases outside canon: Brazil's Madeira and Acre-Pando commands, New Granada's Popayán command, Mexico's Acapulco fleet, Alleghania's Puget Sound base.
@@ -344,3 +354,6 @@ Twelve districts on the real Huatanay valley, from the north-west rim above Karm
 2. **Valley line 35 km, 18 stations** (was 32 km): Karmenqa to the Rumiqolqa gate is 34 km in a straight line on the real valley.
 3. **Brazil is drawn at its canon size** (230 M, Madeira, Madre de Dios border through Pando), not as the Atlantic coastal strip of the old map; the Amazon Nations shrink to the western Amazon lowlands (2.9 M km2 for 6 M people), and Paraguay and the Argentine north-east become the Guarani Republic.
 4. **No more grey "other states"**: every Natural Earth unit has one owner (validated).
+5. **The four suyu** are drawn as Council quarters with seat-proportional populations (Chinchaysuyu 40.05 M, Qullasuyu 25.05, Kuntisuyu 16.95, Antisuyu 7.95); Kuntisuyu holds the whole Pacific slope south of Nazca to the Maule valley, Antisuyu the whole montane eastern slope; Cusco, Junín, Puno, La Paz and Cochabamba are split by clips. Qosqo is not a fifth unit.
+6. **Pacific nuclear-free zone treaty** membership is wider than the Compact: the twelve Compact members plus the Southern Nations, Guatemala, Honduras, New Granada (1991), Australia and New Holland (1994).
+7. **Qosqo against the terrain** (30 m DEM): every district ring is clipped to land below the 3,750 m line and the protected sites (Saqsaywaman park, Q'enqo, Tipón, Piquillaqta, Huacarpay lake); the built footprint is about 150 km2. The fact board's larger areas for the core, Qolqampata and Kayaukachi-Chakillchaka count their unbuilt terrace gardens above the line (terraces are allowed there, buildings are not); populations stand. The fact board's district areas are statistical areas: for those three districts city_plan.json records terrace_km2 (1.5, 5.2 and 2.8 km2), so that area_km2 = drawn_km2 + terrace_km2, and the board's "built-up area" of 160 km2 is the same statistical figure (ruling 1 Nov 2026). No exception is made for cable stops: every station stays below the line (highest 3,715 m). The Karmenqa terminus, Kayaukachi, Pumaqchupan (now on its landmark) and the Rumiqolqa gate (on the valley neck at about 3,070 m) were moved onto the real ground.

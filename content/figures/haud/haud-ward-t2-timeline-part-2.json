@@ -3,8 +3,8 @@
   "world": "haud",
   "section": "dress",
   "group": "Timeline, part 2",
-  "title": "Timeline, part 2",
-  "caption": "1900s to 2035",
+  "title": "Dress through time, part 2",
+  "caption": "From the 1900s to 2035",
   "kind": "ward_t2",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "2035, office"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/haudenosaunee/ward_t2_captioned.jpg",
     "width": 3840,
     "height": 2172
   },
   "bible_url": "full/haud_ward_timeline_part_2.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Dress and wardrobe, Timeline, part 2: 1900s to 2035. Panels, left to right and top to bottom: 1900s, clan mother; 1930s, evening; 1950s, skywalker; 1970s, ribbon work; 1990s, bomber; 2012, summer gathering; 2027, seventh-generation juror; 2030, lake ferry pilot; 2035, office.",
+  "alt": "Dress through time, part 2. From the 1900s to 2035. (Nine photographs from the Haudenosaunee world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B",
-    "note": "To reach A+: 4 cell(s) queued for re-render (waves 6-8). Main issue: A smeared code retouch blurs both trainers, visible at cell size.",
-    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "note": "4 panels to be remade before A+. Main issue: A smeared correction blurs both trainers, visible at panel size.",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-31"
+    "date": "2026-10-25",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "haud",
     "dress",
     "ward_t2",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

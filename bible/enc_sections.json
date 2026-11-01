@@ -3208,8 +3208,8 @@
   ]
  ],
  "intro": {
-  "eyebrow": "A visual encyclopedia of four parallel worlds",
-  "premise": "Four Suns is an anthology film about four parallel universes, each seen in 2035. In each one, exactly one Indigenous civilisation was never conquered, because of one turning point in history; everything else in that world follows from that single change. The four worlds never coexist and each has its own map. This encyclopedia documents what each world looks like, from its maps and cities to its dress, food, transport and daily life.",
+  "eyebrow": "Civilisation design for four parallel worlds",
+  "premise": "Four Suns is a world-building project documenting four parallel worlds, each seen in 2035. In each one, exactly one Indigenous civilisation was never conquered, because of one turning point in history; everything else in that world follows from that single change. The four worlds never coexist and each has its own map. This civilisation design documents each world in depth, from its maps and cities to its dress, food, transport and daily life.",
   "how": [
    "Pick a world. Each world has its own page: one article with a contents list on the left (a Contents menu at the top on a phone), an infobox with the key facts, and links to the previous and next world.",
    "Images come first. Each tile is a plate of nine (or six) panels; tap it for the full-resolution render, and open the figure index for the panel names.",
@@ -3375,7 +3375,7 @@
   ]
  ],
  "canon_general": {
-  "intro": "Every statement in this encyclopedia is one of three kinds. The notes for each world, below and at the end of each world page, list examples.",
+  "intro": "Every statement in this civilisation design is one of three kinds. The notes for each world, below and at the end of each world page, list examples.",
   "kinds": [
    [
     "Attested",
@@ -3387,10 +3387,10 @@
    ],
    [
     "Invented",
-    "A 2035 institution or number that follows from the turning point and never existed, for example city populations and the AI rules. These are fiction and are checked with consultants before filming."
+    "A 2035 institution or number that follows from the turning point and never existed, for example city populations and the AI rules. These are fiction and are checked with consultants."
    ]
   ],
-  "note": "Names in Indigenous languages are the production team's best reading of the sources and are left to language consultants. Nothing here replaces advice from the peoples concerned."
+  "note": "Names in Indigenous languages are the project's best reading of the sources and are left to language consultants. Nothing here replaces advice from the peoples concerned."
  },
  "worlds": {
   "mexica": {
@@ -3399,7 +3399,8 @@
     "Universe": "Cemanahuac",
     "Divergence": "1520: Cortés dies at Otumba; smallpox arrives late",
     "Capital": "Tenochtitlan",
-    "Population": "About 30 million (capital)",
+    "Population": "Capital about 30 million; nation about 150 million (whole Federation; federal core 111.4 million)",
+    "Area": "2.75 million km² (whole Federation; federal core 2.46 million km²)",
     "Climate": "Highland tropical, 2,240 m; rains late May to mid-Oct, dry Nov to May; 839 mm a year",
     "Script": "Tlahcuilolli (painted writing)",
     "Ruling system": "Excan Tlatoloyan, the Mexica Federation; Huey Tlatoani (head of state), Cihuacoatl (head of government), Tlatocan council"
@@ -3584,7 +3585,7 @@
      "section": "geography",
      "group": "Maps",
      "kind": "worldmap",
-     "caption": "This universe in 2035, global",
+     "caption": "201 states, Pacific-centred; the Federation in jade",
      "labels": null
     },
     {
@@ -3593,7 +3594,7 @@
      "section": "geography",
      "group": "Maps",
      "kind": "regionmap",
-     "caption": "The Valley of Mexico and neighbours",
+     "caption": "The Federation, its neighbours and the Valley",
      "labels": null
     },
     {
@@ -3924,6 +3925,42 @@
      "kind": "fedboard",
      "caption": "150 M people, members, economy, energy, trade, forces",
      "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Trade lanes in 2035",
+     "section": "economy",
+     "group": "",
+     "kind": "map_trade",
+     "caption": "Silver Route to Maynila and China; partner shares",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Blocs, treaties and flashpoints",
+     "section": "geopolitics",
+     "group": "",
+     "kind": "map_politics",
+     "caption": "The Concord of the Continent and eleven flashpoints",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Tenochtitlan in 2035",
+     "section": "city",
+     "group": "",
+     "kind": "map_city",
+     "caption": "Districts by use and height around the lake",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Getting around Tenochtitlan",
+     "section": "transport",
+     "group": "",
+     "kind": "map_transit",
+     "caption": "Rail, maglev, causeway trams, water routes, cables",
+     "labels": null
     }
    ],
    "to_make": {
@@ -3931,7 +3968,7 @@
    },
    "canon_notes": {
     "attested": "The Basin of Mexico and its lakes and volcanoes; the Templo Mayor; calpolli; cacao and cotton as currency; the tlahcuilolli script; Nahuatl; the Triple Alliance; the veintena calendar.",
-    "invented": "The 30 million population and the city's extent; the 1663 reform; the pohua rule as a law of the state; 2035 federal institutions; every number on the fact board; the AI mirrors."
+    "invented": "The 30 million capital and the city's extent; the Federation's 150 million (111.4 million in the federal core) on 2.75 million km²; the 1663 reform; the pohua rule as a law of the state; 2035 federal institutions; every number on the fact board; the AI mirrors."
    },
    "longform": [
     {
@@ -3980,11 +4017,11 @@
     "Universe": "Tawantinsuyu",
     "Divergence": "1532: Atahualpa refuses to meet Pizarro at Cajamarca",
     "Capital": "Qosqo (Cusco)",
-    "Population": "About 4 million (capital)",
+    "Population": "Capital about 4 million; nation about 90 million (Rimaq, the largest city and megaport, about 7.2 million)",
+    "Area": "2.4 million km², from the Angasmayo to the Maule",
     "Climate": "Highland tropical, 3,400 m; dry May to Sep, rains Nov to Mar, 733 mm a year",
     "Script": "Tocapu squares and the quipu",
-    "Ruling system": "The Sapa Inca (sacred, assent only), the elected Council of the Four Quarters and ayllu assemblies; labour service (mit'a) instead of money",
-    "Nation": "About 90 million people on 2.4 million km², from the Angasmayo to the Maule; Rimaq (7.2 million) is the largest city, Qosqo (4 million) the capital"
+    "Ruling system": "The Sapa Inca (sacred, assent only), the elected Council of the Four Quarters and ayllu assemblies; labour service (mit'a) instead of money"
    },
    "leads": {
     "overview": "Qosqo, 'the navel', is the capital of Tawantinsuyu. It fills a narrow valley with courtyard towers on sight-line avenues and terraced hills, and no light is ever shone on the ridges above.",
@@ -4166,7 +4203,7 @@
      "section": "geography",
      "group": "Maps",
      "kind": "worldmap",
-     "caption": "This universe in 2035, global",
+     "caption": "114 states, Pacific-centred; Tawantinsuyu in gold",
      "labels": null
     },
     {
@@ -4175,7 +4212,7 @@
      "section": "geography",
      "group": "Maps",
      "kind": "regionmap",
-     "caption": "The Andes from Kitu to the Maule",
+     "caption": "The four suyu, treaty nations, cities and corridors",
      "labels": null
     },
     {
@@ -4744,6 +4781,42 @@
      "kind": "calendar",
      "caption": "Festivals, farm work and sky, from Inti Raymi to Aymoray",
      "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Trade lanes in 2035",
+     "section": "economy",
+     "group": "",
+     "kind": "map_trade",
+     "caption": "Silver Route and Compact lanes; partner shares of trade",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Blocs, treaties and flashpoints",
+     "section": "geopolitics",
+     "group": "",
+     "kind": "map_politics",
+     "caption": "Pacific Compact and the other blocs; ten flashpoints",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Qosqo in 2035",
+     "section": "city",
+     "group": "",
+     "kind": "map_city",
+     "caption": "Twelve districts by use and height on the Huatanay",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Getting around Qosqo",
+     "section": "transport",
+     "group": "",
+     "kind": "map_transit",
+     "caption": "Valley line, suyu trunks, trams, gondolas; schematic",
+     "labels": null
     }
    ],
    "to_make": {
@@ -4751,7 +4824,7 @@
    },
    "canon_notes": {
     "attested": "Quipu and tocapu; the mit'a and storehouse (qollqa) economy; the 41 ceque lines (after Cobo); mallqui ancestors; the death of Huayna Capac around 1527 and the civil war that followed; Pizarro's 168 men at Cajamarca in November 1532; the puma image of Qosqo (Betanzos, 1551; debated by archaeologists); Quechua (Runa Simi).",
-    "invented": "The 1533 Cajamarca settlement and the Panaca Council; tocapu read as a closed set of 24 ideograms; the Great Quipu as an AI ledger and the knot-giver rule; the 4 million capital and 90 million nation; 2035 transit as an allotment; the muon scanning of mountains; all 2035 offices and laws."
+    "invented": "The 1533 Cajamarca settlement and the Panaca Council; tocapu read as a closed set of 24 ideograms; the Great Quipu as an AI ledger and the knot-giver rule; the 4 million capital and the 90 million nation on 2.4 million km²; 2035 transit as an allotment; the muon scanning of mountains; all 2035 offices and laws."
    },
    "longform": [
     {
@@ -4800,7 +4873,8 @@
     "Universe": "The Maya League",
     "Divergence": "The conquest of the Yucatán fails; the kingdoms never fall",
     "Capital": "Ichkaansiho' (Mérida)",
-    "Population": "About 6 million (capital)",
+    "Population": "Capital about 6 million; nation about 38 million (the League's ten kingdoms)",
+    "Area": "About 311,000 km² (the League's ten kingdoms)",
     "Climate": "Tropical lowland; dry Nov to May, rains Jun to Oct; 2035 is a drought year",
     "Script": "Ts'íib (logosyllabic)",
     "Ruling system": "A league of ten kingdoms under the Council of the Mat, with Postclassic offices; water draw-rights decide the drought politics"
@@ -5004,7 +5078,7 @@
      "section": "geography",
      "group": "Maps",
      "kind": "worldmap",
-     "caption": "This universe in 2035, global",
+     "caption": "174 states, Atlantic-centred; the League in blue",
      "labels": null
     },
     {
@@ -5013,7 +5087,7 @@
      "section": "geography",
      "group": "Maps",
      "kind": "regionmap",
-     "caption": "The Maya League and neighbours",
+     "caption": "Ten member kingdoms between the Gulf and Caribbean",
      "labels": null
     },
     {
@@ -5344,6 +5418,42 @@
      "kind": "calendar",
      "caption": "2035 dates in Long Count, Tzolk'in and Haab'",
      "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Trade lanes in 2035",
+     "section": "economy",
+     "group": "",
+     "kind": "map_trade",
+     "caption": "Atlantic, Pacific and grain routes; partner shares",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Blocs, treaties and flashpoints",
+     "section": "geopolitics",
+     "group": "",
+     "kind": "map_politics",
+     "caption": "Treaty of Kusamil, Atlantic blocs, eleven flashpoints",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Ichkaansiho' in 2035",
+     "section": "city",
+     "group": "",
+     "kind": "map_city",
+     "caption": "Garden-city districts by use and height",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Getting around Ichkaansiho'",
+     "section": "transport",
+     "group": "",
+     "kind": "map_transit",
+     "caption": "Sacbe metro and regional lines on viaducts",
+     "labels": null
     }
    ],
    "to_make": {
@@ -5351,7 +5461,7 @@
    },
    "canon_notes": {
     "attested": "The logosyllabic script, the tzolk'in and haab' calendars and the Long Count, cenotes and sacbeob, the Mayapán multepal, the 1557 Maní land treaty, Landa's burning of the books at Maní in 1562, the Terminal Classic droughts, Yucatec Maya, the cacao and cotton-mantle currency.",
-    "invented": "The League as a 2035 state of ten kingdoms; the unbroken use of the script and the revived Long Count; the drought of 2035 and the heat hours; the sacbe metro; the 6 million population; the water court, the Aquifer Commission and the draw-rights exchange; every 2035 law."
+    "invented": "The League as a 2035 state of ten kingdoms; the unbroken use of the script and the revived Long Count; the drought of 2035 and the heat hours; the sacbe metro; the 6 million capital and the League's 38 million on about 311,000 km²; the water court, the Aquifer Commission and the draw-rights exchange; every 2035 law."
    },
    "longform": [
     {
@@ -5400,7 +5510,8 @@
     "Universe": "The Longhouse Confederacy",
     "Divergence": "The epidemics of the 1600s never come; colonies stay coastal",
     "Capital": "Onondaga, the council fire",
-    "Population": "1.6 million (capital); about 10 million (Confederacy)",
+    "Population": "Capital about 1.6 million; nation about 10 million (whole Confederacy with the adopted and allied nations and Tkaronto; six-nation core 7.6 million)",
+    "Area": "About 167,000 km² (whole Confederacy; six-nation core about 84,000 km²)",
     "Climate": "Humid continental with lake-effect snow; mean temperature about 10 °C",
     "Script": "Wampum (bead pictograms)",
     "Ruling system": "The Great Law of Peace: consensus councils and clan mothers"
@@ -5408,7 +5519,7 @@
    "leads": {
     "overview": "Onondaga sits on small Onondaga Lake, 7.6 km long, as dozens of parallel east-west rows of three to five storeys under continuous barrel roofs. It reads as large through extent and density, never height.",
     "history": "The epidemics of the 1600s never come and the colonies stay on the coast, so the Confederacy grows to about ten million people. Onondaga, home of the firekeepers, becomes the capital.",
-    "geography": "The Confederacy holds about 128,000 km² of six-nation land, from the Eastern Door at Skahnéhtati to the Western Door at Ganondagan, with treaty ports at Tkaronto and Onguiaahra; with its adopted and allied nations it counts about 212,000 km². Its capital Onondaga is a band about 32 km long on the east-west corridor beside Onondaga Lake, laid out like one longhouse from the Western Rows to the Eastern Rows with the council fire at its centre.",
+    "geography": "The Confederacy's six-nation core holds about 84,000 km², from the Eastern Door at Skahnéhtati to the Western Door at Ganondagan, with the treaty port of Onguiaahra; with its adopted and allied nations and the shared treaty port of Tkaronto, the whole Confederacy counts about 167,000 km². Its capital Onondaga is a band about 32 km long on the east-west corridor beside Onondaga Lake, laid out like one longhouse from the Western Rows to the Eastern Rows with the council fire at its centre.",
     "government": "The Great Law of Peace. Fifty chief titles (Onondaga 14, Cayuga 10, Oneida 9, Mohawk 9, Seneca 8) are chosen, and can be removed, by clan mothers. A matter goes from the Elder Brothers (Mohawk, Seneca) across the fire to the Younger Brothers (Oneida, Cayuga), back, and last to the Onondaga firekeepers; nothing is decided until everyone agrees. The Tuscarora, the sixth nation since 1722, hold no titles of their own.",
     "economy": "Wampum is the Confederacy's information technology but not money; tallies, tolls and treaty ports carry trade. Land belongs to the clans and is never sold, so there is no property market and no luxury district.",
     "religion": "The Longhouse way: the older thanksgiving cycle of Midwinter, Maple, Planting, Strawberry, Green Corn and Harvest, kept by faithkeepers whom the clan mothers appoint. Only its public moments are shown; nothing private is depicted.",
@@ -5604,7 +5715,7 @@
      "section": "geography",
      "group": "Maps",
      "kind": "worldmap",
-     "caption": "This universe in 2035, global",
+     "caption": "215 states, Atlantic-centred; the Confederacy in green",
      "labels": null
     },
     {
@@ -5613,7 +5724,7 @@
      "section": "geography",
      "group": "Maps",
      "kind": "regionmap",
-     "caption": "The Confederacy and the Great Lakes",
+     "caption": "The Confederacy, its doors and its neighbours",
      "labels": null
     },
     {
@@ -5896,6 +6007,42 @@
      "kind": "calendar",
      "caption": "Ceremonies, land work and treaty renewals in 2035",
      "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Trade lanes in 2035",
+     "section": "economy",
+     "group": "",
+     "kind": "map_trade",
+     "caption": "Lakes, Atlantic and ginseng routes; partner shares",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Blocs, treaties and flashpoints",
+     "section": "geopolitics",
+     "group": "",
+     "kind": "map_politics",
+     "caption": "Three poles, the Confederacy's treaties, flashpoints",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Onondaga in 2035",
+     "section": "city",
+     "group": "",
+     "kind": "map_city",
+     "caption": "A linear city on Onondaga Lake by use and height",
+     "labels": null
+    },
+    {
+     "src": "life",
+     "title": "Getting around Onondaga",
+     "section": "transport",
+     "group": "",
+     "kind": "map_transit",
+     "caption": "The corridor line, trams and lake ferries",
+     "labels": null
     }
    ],
    "to_make": {
@@ -5903,7 +6050,7 @@
    },
    "canon_notes": {
     "attested": "The Great Law of Peace, the five nations and the Tuscarora's joining in 1722, the fifty chief titles, clan mothers, wampum belts, the Two Row principle, the Onondaga firekeepers, the Three Sisters, the Thanksgiving Address, adoption into a clan.",
-    "invented": "The 10 million population and the 1.6 million capital; the longhouse city and its height cap; the seventh-generation review of AI; all 2035 institutions. Nothing here replaces advice from faithkeepers, clan mothers and chiefs."
+    "invented": "The 1.6 million capital; the Confederacy's 10 million (7.6 million in the six-nation core, the rest in the adopted and allied nations and Tkaronto) on about 167,000 km²; the longhouse city and its height cap; the seventh-generation review of AI; all 2035 institutions. Nothing here replaces advice from faithkeepers, clan mothers and chiefs."
    },
    "longform": [
     {

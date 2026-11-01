@@ -72,7 +72,7 @@ Cross-ties: the Sapa Inca Yawar Titu and Inkap rantin Chaska Illari Quispe stand
 
 ## 7. Cross-world pressure (only this world's own neighbours exist)
 No Mexica, Maya or Haudenosaunee polity exists here. The neighbours are those of the geopolitics ruling (`docs/canon/inca.md`, 'Geopolitics, 25 Oct 2026'); how each presses the engine:
-- **China:** largest customer and chip supplier; with **Brazil** presses for survey rights and lithium offtake at Putuqsi, which would give foreigners the count the knot-giver rule forbids. Leverage on China: silver, lithium, copper by weight.
+- **China:** largest customer and chip supplier; with **Brazil** presses for survey rights at Putuqsi and for lithium offtake from the salt flats, which would give foreigners the count the knot-giver rule forbids. Leverage on China: silver, lithium, copper by weight.
 - **Mexico and the Pacific Compact** (Philippines, Polynesian Union, coast states): warm partners; the Compact's clearing ledger and nuclear-free treaty bind Tawantinsuyu to consultation; a failed Quipu would damage the ledger the Compact trusts. Polynesia: sea kin and navigators.
 - **Southern Nations (Mapuche) and Amazon Nations:** treaty equals whose own politics pull on the engine (Maule water annex; forest guards asking for Inca drones); a shared-cord model for the Open Ring scenario.
 - **New Granada:** border rivalry and the coca leaf-versus-cocaine rail; **Alleghania** (Atlantic Concert) the distant rival for the Pacific route.

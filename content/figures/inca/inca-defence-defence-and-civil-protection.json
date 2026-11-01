@@ -3,8 +3,8 @@
   "world": "inca",
   "section": "defence",
   "group": "",
-  "title": "Atlas: Defence and civil protection",
-  "caption": "Rescue, coast guard, drills",
+  "title": "Defence and civil protection",
+  "caption": "Rescue, coast guard and drills",
   "kind": "defence",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "Earthquake drill"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/inca/atlas_defence_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/inca_atlas_defence_and_civil_protection.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Inca world (Tawantinsuyu). Defence and civil protection: Rescue, coast guard, drills. Panels, left to right and top to bottom: Defence House, Wanchaq; The relief-map room; Coast-guard foiler, Rimaq; Maule border post; Drone-defence unit; Checkerboard honour guard; Veterans' day, Haukaypata; Mountain rescue below the snow line; Earthquake drill.",
+  "alt": "Defence and civil protection. Rescue, coast guard and drills. In 1532 Atahualpa had just won a civil war with a large and experienced army. Pizarro's party, unable to force a meeting, was shadowed back to the coast, and Spain never crossed the desert and the passes in force. (Nine photographs from the Inca world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B+",
-    "note": "To reach A+: 7 cell(s) queued for re-render (waves 6-8). Main issue: A stock navy tunneller in a lamp helmet at the planning table.",
+    "note": "7 panels to be remade before A+. Main issue: A stock navy tunneller in a lamp helmet at the planning table.",
     "after_fixes": "A+",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "inca",
     "defence",
     "defence",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

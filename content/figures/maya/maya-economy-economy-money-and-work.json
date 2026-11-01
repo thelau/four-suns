@@ -47,29 +47,31 @@
       "label": "Kusamil free port"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/maya/economy_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/maya_economy_money_and_work.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Maya world (The Maya League). Economy, money and work: Kakaw, the water ration, salt, the free port. Panels, left to right and top to bottom: Paying in kakaw, bean change; Draw-rights exchange; North-coast salt at dawn; Weavers' cooperative, pati cloth; Night shift, heat hours; Henequen drought cooperative; Cacao levy, Chontalpa; Visitor water wristbands; Kusamil free port.",
+  "alt": "Economy, money and work. Kakaw, the water ration, salt, the free port. Kakaw (the cacao bean) and pati (the cotton mantle, 400 kakaw) are still the units, as at contact, but they are paid by a tap of a woven wristband; real beans survive only as small change. (Nine photographs from the Maya world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B",
-    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: Saturated orange-pink sunset grade with festoon bulbs (dusk grade ban).",
-    "after_fixes": "A+ if every listed fix and pending cell lands clean (re-grade after install)",
+    "note": "9 panels to be remade before A+. Main issue: Saturated orange-pink sunset grade with festoon bulbs (dusk grade ban).",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-25"
+    "date": "2026-10-25",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "maya",
     "economy",
     "economy",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

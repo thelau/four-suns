@@ -18,6 +18,7 @@ from shapely.geometry import shape, Polygon, box
 from shapely.ops import unary_union
 import map1_mexica as M
 from states_mexica import STATES, ALLIANCES, ROUTES, FLASHPOINTS, MILITARY, META
+from capital_pops import CAP_POP
 
 DATA = os.path.join(ROOT, 'maps', 'data')
 A1 = json.load(open(os.path.join(DATA, 'ne_10m_admin_1_states_provinces.geojson'), encoding='utf-8'))
@@ -145,13 +146,53 @@ def rings_for(region, src_code, taken):
     return out, piece
 
 
+def unit_owners():
+    """adm1_code -> state id, the same rule as maps/src/wkgeo.py (adm0 minus minus_adm1, then explicit adm1)."""
+    res = {s['id']: resolve(s['units']) for s in STATES}
+    minus = {m for u in res.values() for m in u['minus_adm1']}
+    own = {}
+    for sid, u in res.items():
+        for c in u['adm0']:
+            for k, a3 in CTRY.items():
+                if a3 == c and k not in minus:
+                    own[k] = sid
+    for sid, u in res.items():
+        for k in u['adm1']:
+            own[k] = sid
+    return own
+
+
+def fence(rings, src, owner_land, prev):
+    """Trim a clip's rings (fix of 1 Nov 2026): the resolver removes the whole ring from the unit's owner, so a ring
+    that spills over the unit edge cut the owner's neighbouring land (gaps in Nebraska and San Marcos), and two
+    receivers' buffered rings from one unit overlapped (Hidalgo, Louisiana). Each ring now stops at the owner's other
+    units and at earlier rings from the same unit."""
+    out = []
+    for r in rings:
+        poly = Polygon(r).buffer(0).difference(owner_land).difference(prev).buffer(0)
+        for p in getattr(poly, 'geoms', [poly]):
+            if p.geom_type != 'Polygon' or p.is_empty or p.intersection(GEOM[src]).area < 1e-5:
+                continue
+            ring = [[round(x, 4), round(y, 4)] for x, y in p.exterior.coords]
+            ring[-1] = ring[0]
+            out.append(ring)
+    return out
+
+
 def main():
     by_id = {s['id']: s for s in STATES}
+    own = unit_owners()
     taken = {}
+    prev = {}
     for sid, (c, n), region in CLIPS:
         src = code(c, n)
         rings, piece = rings_for(region, src, taken.get(src, Polygon()))
         taken[src] = unary_union([taken.get(src, Polygon()), piece])
+        o = own.get(src)
+        box_ = unary_union([Polygon(r) for r in rings]).buffer(0.05) if rings else Polygon()
+        owner_land = unary_union([GEOM[k] for k, v in own.items() if v == o and k != src and GEOM[k].intersects(box_)])
+        rings = fence(rings, src, owner_land, prev.get(src, Polygon()))
+        prev[src] = unary_union([prev.get(src, Polygon())] + [Polygon(r).buffer(0) for r in rings])
         s = by_id[sid]
         s.setdefault('clip', [])
         for r in rings:
@@ -161,6 +202,14 @@ def main():
         s = dict(s)
         s['units'] = resolve(s['units'])
         s['clip'] = s.get('clip') or None
+        if s.get('capital'):
+            s['capital'] = dict(s['capital'], pop_m=CAP_POP[s['id']])   # ruling 1 Nov 2026 (capital_pops.py)
+        if s['id'] == 'excan_tlatoloyan':   # core vs whole, read by the site (continuity editor, 1 Nov 2026)
+            s.update(core_label='federal core', whole_label='whole Federation', population_whole_m=150.0,
+                     area_whole_km2=2750000, area_core_km2=2460000,
+                     whole_note='Whole Federation = federal core 111.4 M (2.46 M km2) + five member nations 13.8 M '
+                                '(0.08 M km2) + four treaty provinces 24.8 M (0.21 M km2); the members and provinces are '
+                                'their own states in this file, with parent excan_tlatoloyan (continuity ruling, 1 Nov 2026).')
         states.append(s)
     total = round(sum(s['population_m'] for s in states), 1)
     W = dict(META)

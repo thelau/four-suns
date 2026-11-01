@@ -1,4 +1,4 @@
-// llms-full.txt: all the prose of the encyclopedia as plain text, in reading order (worlds, chapters, sections,
+// llms-full.txt: all the prose of Four Suns as plain text, in reading order (worlds, chapters, sections,
 // plate captions and panel names, long texts), then the glossary and credits.
 import { site, worlds, readingOrder, chapterOf, hasFigure, figure, longform, glossary, world } from "../lib/content";
 import { abs, worldUrl, sectionUrl } from "../lib/urls";
@@ -10,9 +10,9 @@ const rule = (t: string, ch = "=") => `${t}\n${ch.repeat(Math.min(78, t.length))
 export const GET = () => {
   const S = site();
   const out: string[] = [];
-  out.push(rule(`${S.title} ${S.subtitle}`.toUpperCase()), S.eyebrow + ".", "", S.intro, "", `Source: ${abs("/")}`, "");
+  out.push(rule(`${S.title}: ${S.subtitle}`.toUpperCase()), S.eyebrow + ".", "", S.intro, "", `Source: ${abs("/")}`, "");
   out.push(rule("How to read", "-"), ...S.how_to_read.map((t, i) => `${i + 1}. ${t}`), "");
-  out.push(rule("Attested, evolved, invented", "-"), S.canon_general.intro, "", ...S.canon_general.kinds.map((k) => `${k.name}: ${k.text}`), "", S.canon_general.note, "");
+  out.push(rule("Attested, adapted, invented", "-"), S.canon_general.intro, "", ...S.canon_general.kinds.map((k) => `${k.name}: ${k.text}`), "", S.canon_general.note, "");
 
   for (const w of worlds()) {
     out.push("", rule(`${w.name.toUpperCase()} (${w.universe})`), `${abs(worldUrl(w.id))}`, "");
@@ -26,6 +26,7 @@ export const GET = () => {
       if (ch && ch.title !== lastCh) { lastCh = ch.title; out.push("", rule(`${w.name}: ${ch.title}`, "-")); if (ch.lead) out.push(ch.lead); out.push(""); }
       out.push(`## ${s.title}`, abs(sectionUrl(w.id, s.id)), "");
       if (s.body) out.push(mdToText(s.body), "");
+      if (s.specs.length) out.push("Specifications:", ...s.specs.map(([k, v]) => `- ${k}: ${v}`), "");
       if (s.id === "history") out.push(`Turning point: ${w.turning_point.text}`, "");
       if (s.id === "dress" && w.people_note) out.push(`The 2035 dress code: ${w.people_note}`, "");
       if (s.id === "grades") {

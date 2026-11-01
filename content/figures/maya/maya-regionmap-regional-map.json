@@ -4,7 +4,7 @@
   "section": "geography",
   "group": "Maps",
   "title": "Regional map",
-  "caption": "The Maya League and neighbours",
+  "caption": "Ten member kingdoms between the Gulf and Caribbean",
   "kind": "regionmap",
   "form": "map",
   "rows": 1,
@@ -12,22 +12,23 @@
   "cells": [],
   "labels_from": null,
   "master": {
-    "path": "maps/out/maya_map_regional.png",
+    "path": "renders/current/maya/map_region.jpg",
     "width": 3840,
     "height": 2160
   },
-  "bible_url": "maps/maya_regional.jpg",
-  "alt": "A map drawn in code from the Maya world (The Maya League). Geography and map, Regional map: The Maya League and neighbours.",
+  "bible_url": "full/maya_regional_map.jpg",
+  "alt": "A map drawn in code from the Maya world (The Maya League). Regional map (Geography and map): Ten member kingdoms between the Gulf and Caribbean.",
   "grade": {
     "grade": "to redraw",
     "note": "Being redrawn from the new world gazetteer (new map set).",
     "after_fixes": null,
-    "date": "2026-10-31",
+    "date": null,
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "drawn in code",
-    "date": "2026-10-24"
+    "date": "2026-10-31",
+    "date_basis": "drawn in code: date the file was last drawn"
   },
   "tags": [
     "maya",

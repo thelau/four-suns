@@ -1,14 +1,14 @@
-// After `astro build`: put the image derivatives (site/.cache/img) into dist/img as hard links, so the ~0.7 GB of
+// After `astro build`: put the image derivatives (site/.cache.nosync/img) into dist.nosync/img as hard links, so the ~0.7 GB of
 // derivatives exist once on disk. Falls back to a copy when hard links are not possible (another volume).
 import { readdirSync, mkdirSync, linkSync, copyFileSync, existsSync, rmSync, statSync } from "node:fs";
 import { join, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const SITE = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const SRC = join(SITE, ".cache", "img");
-const DST = join(SITE, "dist", "img");
+const SRC = join(SITE, ".cache.nosync", "img");
+const DST = join(SITE, "dist.nosync", "img");
 if (!existsSync(SRC)) {
-  console.error("link-images: .cache/img is missing; run npm run images first");
+  console.error("link-images: .cache.nosync/img is missing; run npm run images first");
   process.exit(1);
 }
 rmSync(DST, { recursive: true, force: true });
@@ -24,4 +24,4 @@ for (const fid of readdirSync(SRC)) {
     n++;
   }
 }
-console.log(`link-images: ${n} files (${(bytes / 1e6).toFixed(0)} MB) into dist/img${copied ? `, ${copied} copied` : ""}`);
+console.log(`link-images: ${n} files (${(bytes / 1e6).toFixed(0)} MB) into dist.nosync/img${copied ? `, ${copied} copied` : ""}`);

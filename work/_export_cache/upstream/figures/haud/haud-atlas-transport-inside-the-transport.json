@@ -1,0 +1,76 @@
+{
+  "id": "haud-atlas-transport-inside-the-transport",
+  "world": "haud",
+  "section": "transport",
+  "group": "Inside the transport",
+  "title": "Atlas: Inside the transport",
+  "caption": "Corridor rail, ferry, laker, barge, hydrofoil, shuttle, loco, tram, station",
+  "kind": "atlas_transport",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Corridor rail: carriage and platform"
+    },
+    {
+      "n": 2,
+      "label": "Lake ferry cabin"
+    },
+    {
+      "n": 3,
+      "label": "Bridge of an electric laker"
+    },
+    {
+      "n": 4,
+      "label": "Canal barge wheelhouse"
+    },
+    {
+      "n": 5,
+      "label": "Portage hydrofoil on the marine railway"
+    },
+    {
+      "n": 6,
+      "label": "Winter shuttle"
+    },
+    {
+      "n": 7,
+      "label": "Freight locomotive cab"
+    },
+    {
+      "n": 8,
+      "label": "Tram interior"
+    },
+    {
+      "n": 9,
+      "label": "Western Rows station"
+    }
+  ],
+  "labels_from": "caption spec (work/atlas/cap_recap_haudenosaunee_atlas_transport.json)",
+  "master": {
+    "path": "renders/current/haudenosaunee/atlas_transport_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/haud_atlas_inside_the_transport.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Inside the transport: Corridor rail, ferry, laker, barge, hydrofoil, shuttle, loco, tram, station. Panels, left to right and top to bottom: Corridor rail: carriage and platform; Lake ferry cabin; Bridge of an electric laker; Canal barge wheelhouse; Portage hydrofoil on the marine railway; Winter shuttle; Freight locomotive cab; Tram interior; Western Rows station.",
+  "grade": {
+    "grade": "B",
+    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: A turtle plaque on the neighbouring ferry's wheelhouse; a posed family facing camera at sunset.",
+    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
+  },
+  "tags": [
+    "haud",
+    "transport",
+    "atlas_transport",
+    "photo-grid"
+  ]
+}

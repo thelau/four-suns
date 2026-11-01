@@ -3,8 +3,8 @@
   "world": "inca",
   "section": "transport",
   "group": "Vehicles",
-  "title": "Vehicles",
-  "caption": "2035, with one historic root",
+  "title": "Vehicles of 2035",
+  "caption": "Transport in 2035, with one historic forerunner",
   "kind": "vehicles",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "1530s root: llama caravan"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/inca/vehicles_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/inca_vehicles.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Inca world (Tawantinsuyu). Transport, Vehicles: 2035, with one historic root. Panels, left to right and top to bottom: Rack railway; Gondola; Cable freight; Chasqui relay; Titicaca catamaran; Pentamaran freighter; Coastal foiler; High airship; 1530s root: llama caravan.",
+  "alt": "Vehicles of 2035. Transport in 2035, with one historic forerunner. (Nine photographs from the Inca world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B",
-    "note": "To reach A+: 7 cell(s) queued for re-render (waves 6-8). Main issue: Background is our-world Cusco brick sprawl with slab blocks.",
+    "note": "7 panels to be remade before A+. Main issue: Background is our-world Cusco brick sprawl with slab blocks.",
     "after_fixes": "A+",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "inca",
     "transport",
     "vehicles",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

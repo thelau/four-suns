@@ -71,7 +71,7 @@ EUROPE = ['england', 'scotland', 'ireland', 'netherlands', 'france', 'germany', 
           'iceland', 'estonia', 'latvia', 'lithuania', 'poland', 'czech_republic', 'slovakia', 'hungary', 'slovenia',
           'croatia', 'bosnia', 'serbia', 'montenegro', 'kosovo', 'macedonia', 'albania', 'greece', 'bulgaria', 'romania',
           'moldova', 'ukraine', 'russia', 'malta', 'cyprus']
-WASIA = ['turkey', 'georgia', 'armenia', 'azerbaijan', 'syria', 'israel', 'palestine', 'jordan', 'iraq', 'persia',
+WASIA = ['turkey', 'georgia', 'armenia', 'azerbaijan', 'syria', 'israel', 'palestine', 'iraq', 'persia',
          'kuwait', 'saudi_arabia', 'bahrain', 'qatar', 'trucial_oman', 'yemen', 'kazakhstan', 'uzbekistan',
          'turkmenistan', 'kyrgyzstan', 'tajikistan', 'afghanistan']
 SASIA = ['india', 'bengal', 'pakistan', 'nepal', 'bhutan', 'ceylon', 'maldives']
@@ -181,13 +181,21 @@ w("**8. Africa's scramble with different players (1870s-1960s).** With no Belgiu
   "East Africa and pass with it to an English mandate, so they are federal states of Tanzania. England, stretched by "
   "the Dutch Atlantic, trades the Gambia to France in 1876 (an exchange our 1866-76 talks discussed): Senegambia. All of "
   "German Togoland goes with the Gold Coast after the great war: Ghana takes Togo. The Sudan's 1972 federal settlement "
-  "holds, so there is no South Sudan. West African cacao (Ivory Coast, Ghana, Nigeria, Cameroon) is Chontalpa's rival "
-  "and East African sisal competes with henequen. Elsewhere the colonial frames hold, and the entries say so.")
+  "holds, so there is no South Sudan. France, stretched in Europe by its Walloon provinces, saves on its African "
+  "administration: it dissolves Upper Volta in 1932 as ours but never restores it (our 1947 restoration answered the "
+  "Mossi chiefs' petition, which here fails), so the Mossi plateau and Bobo-Dioulasso stay in the Ivory Coast, the "
+  "Yatenga and the Mouhoun in Mali, the Gourma and Dori in Niger; there is no Burkina Faso (ruling 1 Nov 2026). West "
+  "African cacao (Ivory Coast, Ghana, Nigeria, Cameroon) is Chontalpa's rival and East African sisal competes with "
+  "henequen. Elsewhere in West Africa the lines are the Anglo-French and Franco-Portuguese conventions of 1886-1898 and "
+  "France's own internal lines, which nothing in the League's story touched; each entry gives its reason.")
 w('')
 w("**9. The Middle East and South Asia (1918-1971).** The Ottoman empire falls in the great war as ours (it was a "
   "European war, with Columbia on the Atlantic side), but the settlements differ where the players do: France, holding "
   "Wallonia and stretched in Europe, takes a smaller Levant mandate and never carves out Lebanon (Syria keeps Mount "
-  "Lebanon); when England leaves the Gulf in 1971 the Trucial sheikhdoms join Muscat and Oman as Trucial Oman; Persia "
+  "Lebanon), and England, stretched by the Dutch Atlantic, never pays for an emirate for Abdullah at the 1921 Cairo "
+  "conference, so Transjordan, which Faisal's government ran from Damascus in 1918-20, stays Syrian (ruling 1 Nov 2026). "
+  "England keeps the mandates that guard its India road, Palestine and Iraq (the Ottoman vilayets of Baghdad, Basra "
+  "and Mosul), and Kuwait's 1899 bond and Aden as ours; when England leaves the Gulf in 1971 the Trucial sheikhdoms join Muscat and Oman as Trucial Oman; Persia "
   "never asks the world to say Iran. The Pacific war is fought through Burma and Bengal by England and China, and in "
   "1947 the United Bengal plan carries: the Raj leaves India, Pakistan (the west only) and Bengal, which reaches from "
   "Darjeeling to Chittagong. Cyprus is one federal state (no 1974 partition). Israel and Palestine stand on the "
@@ -266,7 +274,7 @@ w("On the real site of Mérida: the T'Hó platform on the Plaza Grande (plaza da
   "on 1,000 km²), drawn as idealised sectors round the old core plus two corridors along the north and south sacbe; the "
   "36 % of forest and cenote parks lies inside them and the gaps between the fingers are the milpa, henequen and "
   "Chaak-share forest of the 2,600 km² capital district. Heights are typical roofs within the canon caps (25 storeys, "
-  "crests ~100 m; nothing overtops the summit temple within 500 m of the platform).")
+  "roof screens about 86 m; nothing overtops the summit temple within 500 m of the platform).")
 w('')
 w('| District | People | km² | Typical roof | Form |')
 w('|---|---|---|---|---|')

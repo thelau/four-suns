@@ -1,0 +1,76 @@
+{
+  "id": "haud-digital-screens-in-public",
+  "world": "haud",
+  "section": "digital",
+  "group": "",
+  "title": "Digital: Screens in public",
+  "caption": "Screens, devices and media in 2035: forms native to this world",
+  "kind": "digital",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Tram stop at rush hour"
+    },
+    {
+      "n": 2,
+      "label": "Market payment"
+    },
+    {
+      "n": 3,
+      "label": "Hearth-hall wall screen"
+    },
+    {
+      "n": 4,
+      "label": "Quay board in rain"
+    },
+    {
+      "n": 5,
+      "label": "Station platform"
+    },
+    {
+      "n": 6,
+      "label": "Treaty-port avenue"
+    },
+    {
+      "n": 7,
+      "label": "Hospital corridor"
+    },
+    {
+      "n": 8,
+      "label": "School gate"
+    },
+    {
+      "n": 9,
+      "label": "Dusk on the block front"
+    }
+  ],
+  "labels_from": "caption spec (work/atlas/cap_dig_hau_digital_public.json)",
+  "master": {
+    "path": "renders/current/haudenosaunee/digital_1_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/haud_digital_screens_in_public.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Screens in public (Digital life and devices): Screens, devices and media in 2035: forms native to this world. Panels, left to right and top to bottom: Tram stop at rush hour; Market payment; Hearth-hall wall screen; Quay board in rain; Station platform; Treaty-port avenue; Hospital corridor; School gate; Dusk on the block front.",
+  "grade": {
+    "grade": "B",
+    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: A hard hat and ball cap off site, rectangular phones, steel cross-arm masts, runners in shorts.",
+    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
+  },
+  "tags": [
+    "haud",
+    "digital",
+    "digital",
+    "photo-grid"
+  ]
+}

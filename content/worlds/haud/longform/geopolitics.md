@@ -9,7 +9,7 @@ edited: true
 ---
 # Haudenosaunee (the Longhouse Confederacy): geopolitics, leaders and military, 2035
 
-The figures and tables are in the factbook. This chapter describes how the Confederacy's foreign relations and defence look in daily life. Personal names are invented and belong to public offices; offices are shown, not people, and no real living person appears. This account has not yet been reviewed by the Grand Council, faithkeepers or consultants, and that review is still needed.
+The figures and tables are in the factbook. This chapter describes how the Confederacy's foreign relations and defence look in daily life. Personal names are invented and belong to public offices; no real living person appears. This account has not yet been reviewed by the Grand Council, faithkeepers or consultants, and that review is still needed.
 
 ## The one-minute picture
 A medium power that holds the doors. Doctrine is Two Row: two lanes, no steering, no foreign troops or flags, no entanglement; Dish with One Spoon for shared lands and waters; Covenant Chain kept bright by meeting; seventh generation as the test of every treaty. The 2035 order has three poles (Southern Sea Republic, Atlantic Concord, Indian Ocean League) and no superpower; the Confederacy calls it "many canoes, no captain".

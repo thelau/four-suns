@@ -94,6 +94,15 @@ P(f"- Compact population check: {sum(s['population_m'] for s in cp):.0f} M (cano
   'named here for the first time: Aotearoa, Fiji, the Melanesian Federation, the Micronesian Federation, Ryukyu, El Salvador, '
   'Nicaragua and Costa Rica.')
 P('')
+P('## The four suyu (subdivisions of Tawantinsuyu)')
+P('')
+T = S['tawantinsuyu']
+P(T['subdivisions_note'])
+P('')
+for d in T['subdivisions']:
+    cities = (' Cities: ' + ', '.join(d['cities']) + '.') if d['cities'] else ''
+    P(f"- **{d['name']}** ({d['seats']} seats, {d['population_m']} M): {d['note']}{cities}")
+P('')
 P('## Trade routes (Inca trade shares from the factbook)')
 P('')
 for r in W['trade_routes']:
@@ -129,7 +138,7 @@ for cont in order:
 P('## Qosqo city plan (summary of `city_plan.json`)')
 P('')
 P('Twelve districts on the real Huatanay valley, from the north-west rim above Karmenqa to the Rumiqolqa gate, tiling the '
-  f"built-up area ({sum(d['drawn_km2'] for d in C['districts']):.0f} km2 drawn; canon 160) for 4,000,000 people. Heights: the "
+  f"built footprint ({sum(d['drawn_km2'] for d in C['districts']):.0f} km2 drawn; with the 9.5 km2 of terrace gardens that three districts count as their land, the canon 160 km2 of city land) for 4,000,000 people. Heights: the "
   'puma core keeps its 1532 two storeys (7 m), Qolqampata 3-5 storeys, the tallest towers (18-20 storeys, about 66 m) in '
   'Wanchaq and Larapa; nothing above the 3,750 m line or on a ridgeline. One sacred zone: the Qorikancha precinct and its maize '
   'garden. Transit: the wine-coloured valley line (18 stations), four trunk lines in the suyu colours meeting at Wanchaq '
@@ -153,6 +162,7 @@ inv = [
     'Borders: the Atuel line in Mendoza and the Salado line in Buenos Aires province for the Southern Nations; Nariño inside '
     'Tawantinsuyu (the Angasmayo read as the Mayo river); Ecuador\'s Orellana and Pastaza and Peru\'s Loreto, Ucayali and Madre de Dios '
     'in the Amazon Nations; Pando in Brazil; Santa Cruz in the Guarani Republic; Rapa Nui in the Polynesian Union.',
+    'Suyu boundaries (sector bearings from Haukaypata 245/315/100/170 degrees and the cut lines in Junín, Puno, La Paz and Cochabamba); the nuclear-free zone\'s non-Compact members; capital and city populations outside Tawantinsuyu.',
     'Blocs: the eight smaller Compact coast states (named above); the Monsoon Concord; the Atlantic Concert\'s member list; '
     'the Canton Trade Circle\'s member list.',
     'Routes and places: the Acapulco route, the sea road to Te Moana Nui, the Canton-Monsoon lane, the Maule road, the Chiquitania line, '
@@ -179,5 +189,18 @@ P('3. **Brazil is drawn at its canon size** (230 M, Madeira, Madre de Dios borde
   'of the old map; the Amazon Nations shrink to the western Amazon lowlands (2.9 M km2 for 6 M people), and Paraguay and the '
   'Argentine north-east become the Guarani Republic.')
 P('4. **No more grey "other states"**: every Natural Earth unit has one owner (validated).')
+P('5. **The four suyu** are drawn as Council quarters with seat-proportional populations (Chinchaysuyu 40.05 M, Qullasuyu 25.05, '
+  'Kuntisuyu 16.95, Antisuyu 7.95); Kuntisuyu holds the whole Pacific slope south of Nazca to the Maule valley, Antisuyu the whole '
+  'montane eastern slope; Cusco, Junín, Puno, La Paz and Cochabamba are split by clips. Qosqo is not a fifth unit.')
+P('6. **Pacific nuclear-free zone treaty** membership is wider than the Compact: the twelve Compact members plus the Southern Nations, '
+  'Guatemala, Honduras, New Granada (1991), Australia and New Holland (1994).')
+P('7. **Qosqo against the terrain** (30 m DEM): every district ring is clipped to land below the 3,750 m line and the protected '
+  'sites (Saqsaywaman park, Q\'enqo, Tipón, Piquillaqta, Huacarpay lake); the built footprint is about 150 km2. The fact board\'s '
+  'larger areas for the core, Qolqampata and Kayaukachi-Chakillchaka count their unbuilt terrace gardens above the line '
+  '(terraces are allowed there, buildings are not); populations stand. The fact board\'s district areas are statistical areas: '
+  'for those three districts city_plan.json records terrace_km2 (1.5, 5.2 and 2.8 km2), so that area_km2 = drawn_km2 + '
+  'terrace_km2, and the board\'s "built-up area" of 160 km2 is the same statistical figure (ruling 1 Nov 2026). No exception is made for cable stops: every station stays '
+  'below the line (highest 3,715 m). The Karmenqa terminus, Kayaukachi, Pumaqchupan (now on its landmark) and the Rumiqolqa gate '
+  '(on the valley neck at about 3,070 m) were moved onto the real ground.')
 open(ROOT + '/canon/inca/world_gazetteer.md', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
 print(len('\n'.join(out).split()), 'words')

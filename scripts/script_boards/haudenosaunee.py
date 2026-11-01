@@ -834,7 +834,7 @@ def draw_clans(pen):
     ny = ry + 5 * 38 + 8
     pen.wrap(x0, ny, 'Clans are matrilineal and cross nation lines. Uses: clan-house plaques on longhouse blocks, maker marks of '
              'women-led cooperatives, signatures and council seating. Historic lists differ between communities and sources; '
-             'confirm with Haudenosaunee cultural advisers before filming. Tuscarora not shown (canon).', 18, 1530, fill=GREY,
+             'to be confirmed with Haudenosaunee cultural advisers. Tuscarora not shown (canon).', 18, 1530, fill=GREY,
              lh=1.25)
 
 
@@ -1309,7 +1309,7 @@ def write_spec(files):
             'register': 'Smooth silhouettes on rigid plaques (cream ground, purple figure, bead-dot border), after painted clan emblems on longhouse ends and pictographic treaty signatures.',
             'meaning_rule': 'Clan symbols name WHO: clan-house plaques on longhouse blocks, maker marks of women-led cooperatives, signatures, council seating, the profile on a device. Never a direction, line, hazard, mascot or commercial logo.',
             'symbols': clans,
-            'nation_lists_note': 'Best-attested historic lists (Mohawk and Oneida: Turtle, Wolf, Bear; Onondaga: all nine; Cayuga: Turtle, Wolf, Bear, Snipe, Heron; Seneca: eight, no Eel). Lists differ between communities and sources; confirm with Haudenosaunee advisers before filming. Tuscarora not shown (canon). The Deer clan figure keeps its antlers as a clan animal; the antlers of office are never shown (simulated adviser review, 25 Oct).',
+            'nation_lists_note': 'Best-attested historic lists (Mohawk and Oneida: Turtle, Wolf, Bear; Onondaga: all nine; Cayuga: Turtle, Wolf, Bear, Snipe, Heron; Seneca: eight, no Eel). Lists differ between communities and sources; to be confirmed with Haudenosaunee advisers. Tuscarora not shown (canon). The Deer clan figure keeps its antlers as a clan animal; the antlers of office are never shown (simulated adviser review, 25 Oct).',
         },
         'numerals': {
             'name': 'bead-string numerals',

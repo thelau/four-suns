@@ -10,6 +10,8 @@ export function initZoom() {
   const bOut = document.querySelector<HTMLButtonElement>('[data-zoom="out"]');
   const bIn = document.querySelector<HTMLButtonElement>('[data-zoom="in"]');
   const bFit = document.querySelector<HTMLButtonElement>('[data-zoom="fit"]');
+  const bFs = document.querySelector<HTMLButtonElement>("[data-fullscreen]");
+  const stage = root.closest<HTMLElement>(".stage") || root;
   const MAX = 6;
   let s = 1, tx = 0, ty = 0, upgraded = false;
 
@@ -44,6 +46,26 @@ export function initZoom() {
   const centre = () => { const { w, h } = size(); return [w / 2, h / 2] as const; };
   const fit = () => { s = 1; tx = 0; ty = 0; apply(true); };
 
+  // full screen: the browser's own (desktop, Android) or, where an element cannot go full screen (iPhone), the stage
+  // fixed over the page; either way the viewport takes the whole screen and pinch / drag work as before
+  const isFs = () => stage.classList.contains("is-fs");
+  const setFs = (on: boolean) => {
+    if (on === isFs()) return;
+    const cx = (-tx + vp.clientWidth / 2) / (vp.clientWidth * s), cy = (-ty + vp.clientHeight / 2) / (vp.clientHeight * s);
+    stage.classList.toggle("is-fs", on);
+    document.documentElement.classList.toggle("zoom-fs", on);
+    bFs?.setAttribute("aria-pressed", String(on));
+    const lab = bFs?.querySelector("[data-fs-label]");
+    if (lab) lab.textContent = on ? "Exit full screen" : "Full screen";
+    if (on && stage.requestFullscreen && !document.fullscreenElement) stage.requestFullscreen({ navigationUI: "hide" }).catch(() => {});
+    if (!on && document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    // keep the same point of the image in the middle once the viewport has its new size
+    requestAnimationFrame(() => { const { w, h } = size(); tx = w / 2 - cx * w * s; ty = h / 2 - cy * h * s; apply(false); });
+    if (on) vp.focus({ preventScroll: true });
+  };
+  bFs?.addEventListener("click", () => setFs(!isFs()));
+  document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement && isFs()) setFs(false); });
+
   bIn?.addEventListener("click", () => zoomAt(s * 1.6, ...centre()));
   bOut?.addEventListener("click", () => zoomAt(s / 1.6, ...centre()));
   bFit?.addEventListener("click", fit);
@@ -52,11 +74,16 @@ export function initZoom() {
   document.querySelectorAll<HTMLButtonElement>("[data-zoomcell]").forEach((b) =>
     b.addEventListener("click", () => {
       const i = Number(b.dataset.zoomcell) - 1, r = Math.floor(i / cols), c = i % cols;
-      const { w, h } = size();
-      s = Math.min(cols, rows) * 0.98;
-      tx = -(c / cols) * w * s + (w - (w / cols) * s) / 2;
-      ty = -(r / rows) * h * s + (h - (h / rows) * s) / 2;
-      apply(true);
+      const go = () => {
+        const { w, h } = size();
+        s = Math.min(cols, rows) * 0.98;
+        tx = -(c / cols) * w * s + (w - (w / cols) * s) / 2;
+        ty = -(r / rows) * h * s + (h - (h / rows) * s) / 2;
+        apply(true);
+      };
+      // on a phone the panel opens full screen (the stage in the page is postcard-sized)
+      if (matchMedia("(max-width: 700px)").matches && !isFs()) { setFs(true); requestAnimationFrame(() => requestAnimationFrame(go)); return; }
+      go();
       vp.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     })
   );
@@ -116,6 +143,8 @@ export function initZoom() {
     if (e.key === "+" || e.key === "=") { e.preventDefault(); zoomAt(s * 1.6, ...centre()); }
     else if (e.key === "-" || e.key === "_") { e.preventDefault(); zoomAt(s / 1.6, ...centre()); }
     else if (e.key === "0" || (e.key === "Escape" && s > 1)) { e.preventDefault(); fit(); }
+    else if (e.key === "Escape" && isFs()) { e.preventDefault(); setFs(false); }
+    else if (e.key === "f" || e.key === "F") { e.preventDefault(); setFs(!isFs()); }
     else if (s > 1 && e.key.startsWith("Arrow")) {
       e.preventDefault();
       if (e.key === "ArrowLeft") tx += step; if (e.key === "ArrowRight") tx -= step;

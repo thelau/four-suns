@@ -3,7 +3,7 @@
   "world": "mexica",
   "section": "city",
   "group": "Day and night",
-  "title": "Atlas: Day and night",
+  "title": "Tenochtitlan by day and night",
   "caption": "Pre-dawn to late night",
   "kind": "atlas_daynight",
   "form": "photo-grid",
@@ -47,29 +47,31 @@
       "label": "2:30 Late night"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/mexica/atlas_daynight_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/mexica_atlas_day_and_night.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Mexica world (Cemanahuac). The city, Day and night: Pre-dawn to late night. Panels, left to right and top to bottom: 4:30 Pre-dawn barges; 6:20 Dawn on the roof garden; 7:45 School run; 13:30 Midday meal; 16:30 Afternoon downpour; 18:00 Evening rush; 19:00 Dusk; 22:30 Night out; 2:30 Late night.",
+  "alt": "Tenochtitlan by day and night. Pre-dawn to late night. These plates follow a single working day, 5 September 2035. In the city's count it is 3 Acatl, the last day of the veintena Atemoztli, and so a wage day: wages are paid on the last day of every twenty-day veintena. (Nine photographs from the Mexica world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "C",
-    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: A raw fur pelt cape (no fur; September is warm and wet) and grey generic towers.",
+    "note": "9 panels to be remade before A+. Main issue: A raw fur pelt cape (no fur; September is warm and wet) and grey generic towers.",
     "after_fixes": null,
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "mexica",
     "city",
     "atlas_daynight",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

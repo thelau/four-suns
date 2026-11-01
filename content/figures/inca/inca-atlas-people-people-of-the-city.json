@@ -3,7 +3,7 @@
   "world": "inca",
   "section": "society",
   "group": "",
-  "title": "Atlas: People of the city",
+  "title": "People of Qosqo",
   "caption": "Demographics by neighbourhood, class and origin",
   "kind": "atlas_people",
   "form": "photo-grid",
@@ -47,29 +47,31 @@
       "label": "Retired elders at dice"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/inca/atlas_people_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/inca_atlas_people_of_the_city.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Inca world (Tawantinsuyu). Demographics and society, People of the city: Demographics by neighbourhood, class and origin. Panels, left to right and top to bottom: Shift change at Qayra; A royal-descent family; Four generations; Mapuche and Kitu students; A coastal family from Rimaq; Aymara traders; Amazonian families in Larapa; Chinese and Filipino visitors; Retired elders at dice.",
+  "alt": "People of Qosqo. Demographics by neighbourhood, class and origin. Qosqo has about 4 million people in twelve districts. Its median age is 36, men and women are nearly equal in number, and 82% speak Runa Simi at home, followed by Aymara, Kichwa, Chinese and Amazonian languages. (Nine photographs from the Inca world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B+",
-    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: Woman wears a tall Colca cylinder cap (Qullasuyu marker = flat cap tied under the chin); gold hoops on woman a",
+    "note": "9 panels to be remade before A+. Main issue: Woman wears a tall Colca cylinder cap (Qullasuyu marker = flat cap tied under the chin); gold hoops on woman and girl; our-world brick sprawl behind.",
     "after_fixes": "A+",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-31"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "inca",
     "society",
     "atlas_people",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

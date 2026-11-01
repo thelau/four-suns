@@ -61,10 +61,11 @@ const isInfobox = !f.section && Object.values(w.infobox_figures).includes(f.id);
           <button type="button" data-zoom="out" aria-label="Zoom out" disabled><Icon name="minus" /></button>
           <span class="zl" data-zoomlabel aria-live="polite">100%</span>
           <button type="button" data-zoom="in" aria-label="Zoom in"><Icon name="plus" /></button>
-          <button type="button" data-zoom="fit" aria-label="Fit the whole image" disabled><Icon name="reset" /> Fit</button>
+          <button type="button" data-zoom="fit" disabled><Icon name="reset" /> Fit<span class="sr-only"> the whole image</span></button>
+          <button type="button" data-fullscreen aria-pressed="false"><span data-fs-label>Full screen</span></button>
         </div>
-        <span class="hint">Click to zoom · drag to pan · pinch or ctrl-scroll · keys + − 0</span>
-        <a class="btn" href={imgUrl(f.id, largest.w, "jpg")} target="_blank" rel="noopener">Full size {largest.w} px <Icon name="external" /></a>
+        <span class="hint">Click to zoom · drag to pan · pinch or ctrl-scroll · keys + − 0 · F full screen</span>
+        <a class="btn" href={imgUrl(f.id, largest.w, "jpg")} target="_blank" rel="noopener">Open the {largest.w} px copy <Icon name="external" /></a>
       </div>
     </div>
   </section>
@@ -82,7 +83,7 @@ const isInfobox = !f.section && Object.values(w.infobox_figures).includes(f.id);
           <h2 id="panels-h">Panels, in reading order</h2>
           <ol class="idx" style={`--cols:${f.cols === 2 ? 2 : Math.min(f.cols, 3)}`}>
             {boxes.map((c) => (
-              <li><button type="button" data-n={c.n} data-zoomcell={c.n} aria-label={`Panel ${c.n}: ${c.label}. Zoom to this panel`}><span class="n" data-pagefind-ignore>{c.n}</span><span>{c.label}</span></button></li>
+              <li><button type="button" data-n={c.n} data-zoomcell={c.n}><span class="n" data-pagefind-ignore>{c.n}</span> <span>{c.label}</span><span class="sr-only">, zoom to this panel</span></button></li>
             ))}
           </ol>
         </section>

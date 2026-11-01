@@ -77,7 +77,7 @@ collar band; never round arches. Below the 21 m summit-temple roof, so they may 
 |---|---|
 | d01 T'Hó (old core, 25 km²) | G2 courtyard houses 2-4 and blocks 3-6, G3 civic halls; NO towers. The summit temple (21 m above the plaza) is the tallest thing; the nearest towers are about 3 km away. |
 | d02 K'iwik (markets) | 4-6 storey G2 blocks over G3 market halls; no towers. |
-| d03 Chuburná (business) | The tallest G1 clusters, mostly at the 25-storey cap (roof screens ~100 m above the street); trading houses in the plainest pale-grey stucco. |
+| d03 Chuburná (business) | The tallest G1 clusters, mostly at the 25-storey cap (roof screens about 86 m above the street: 83 m of tower plus the one-storey screen); trading houses in the plainest pale-grey stucco. |
 | d04 Itzimná (interchange) | G1 averaging 17 storeys clustered on the stations; the long low Itzimná hall with three viaducts through it. |
 | d05 Cholul (university) | G3 halls and 4-6 storey G2 student blocks; the ceiba court; no towers. |
 | d06 Temozón (high income, envoy courts) | G1 10-14 storeys spaced wide in walled garden courts; private cisterns. |

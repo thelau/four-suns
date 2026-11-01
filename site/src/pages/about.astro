@@ -17,11 +17,11 @@ const endpoints = [
   [`${API}/geo/mexica/city_plan.json`, "The capital's plan: districts, water, the sacred zone, landmarks."],
   ["/openapi.json", "OpenAPI 3.1 description of all of the above, with JSON Schemas."],
   ["/llms.txt", "A short index for language models, with links."],
-  ["/llms-full.txt", "All the prose of the encyclopedia as plain text, in reading order."],
+  ["/llms-full.txt", "All the prose of Four Suns as plain text, in reading order."],
   ["/sitemap.xml", "Every page."],
 ];
 ---
-<Base title="About and credits" description="How the Four Suns encyclopedia was made: credits, what is attested and what is invented, and the data for bots." current="about">
+<Base title="About and credits" description="How the Four Suns civilisation design was made: credits, what is attested and what is invented, and the data for bots." current="about">
   <div class="wrap" data-pagefind-body data-pagefind-meta="kicker:About">
     <header class="pagehead">
       <ol class="crumbs" data-pagefind-ignore><li><a href="/">Four Suns</a></li><li>Reference</li></ol>
@@ -35,7 +35,7 @@ const endpoints = [
         <dl class="deflist">{S.credits.map((c) => <div><dt>{c.name}</dt><dd>{c.text}</dd></div>)}</dl>
       </section>
       <section aria-labelledby="canon-h">
-        <h2 id="canon-h">Attested, evolved, invented</h2>
+        <h2 id="canon-h">Attested, adapted, invented</h2>
         <p class="prose" style="margin-bottom:14px">{S.canon_general.intro}</p>
         <dl class="deflist">{S.canon_general.kinds.map((k) => <div><dt>{k.name}</dt><dd>{k.text}</dd></div>)}</dl>
         <p class="note" style="margin-top:18px">{S.canon_general.note}</p>
@@ -47,7 +47,7 @@ const endpoints = [
         <h2 id="img-h">The images</h2>
         <div class="prose">
           <p>Every plate is made from a 4K master. The site serves copies at 640, 1280, 1920 and 2880 pixels wide, as AVIF, WebP and JPEG, and your browser picks the smallest that is sharp on your screen. Open any plate to zoom into it; the full-size copy is 2880 pixels wide.</p>
-          <p>No render contains writing. Every caption, label, sign and script is drawn in code, so the script boards are the only place a world's writing appears.</p>
+          <p>No image contains writing. Every caption, label, sign and script is drawn in code, so the script boards are the only place a world's writing appears.</p>
         </div>
       </section>
 

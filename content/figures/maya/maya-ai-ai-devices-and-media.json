@@ -47,29 +47,31 @@
       "label": "Public calendar wall"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/maya/ai_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/maya_ai_devices_and_media.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Maya world (The Maya League). Technology and AI, AI, devices and media: The library and the water ledger. Panels, left to right and top to bottom: Maní central library; Collapse chronicle lab; Scribe school; K'atun forecast in council; Water-ledger room; Cenote-cooled data halls; Aquifer drone survey; Home codex, family call; Public calendar wall.",
+  "alt": "AI, devices and media. The library and the water ledger. The central tension is a new drought: can remembering a collapse prevent the next one? The library at Maní keeps the chronicle and the prophecy together, and the AI is tied to the water ledger. (Nine photographs from the Maya world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B+",
-    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: Volumes on the lecterns read as bound books with a centre gutter; a tiered tower and a stepped pyramid seen th",
-    "after_fixes": "A+ if every listed fix and pending cell lands clean (re-grade after install)",
+    "note": "9 panels to be remade before A+. Main issue: Volumes on the lecterns read as bound books with a centre gutter; a tiered tower and a stepped pyramid seen through the end door (second-temple read at Maní).",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "maya",
     "technology",
     "ai",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

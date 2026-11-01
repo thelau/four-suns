@@ -3,8 +3,8 @@
   "world": "haud",
   "section": "climate",
   "group": "",
-  "title": "Atlas: Seasons",
-  "caption": "Snow, sap run, thaw, planting, strawberries, corn soup, sugar bush",
+  "title": "Seasons",
+  "caption": "Snow, sap run, planting, strawberries and corn soup",
   "kind": "atlas_seasons",
   "form": "photo-grid",
   "rows": 3,
@@ -54,22 +54,24 @@
     "height": 2160
   },
   "bible_url": "full/haud_atlas_seasons.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Climate and seasons, Seasons: Snow, sap run, thaw, planting, strawberries, corn soup, sugar bush. Panels, left to right and top to bottom: January: deep cold on the greenway; March: the sap run; April: the thaw; May: planting; June: wild strawberries; July: high summer at the lake; Late August: Green Corn soup; October: harvest colours; November: first snow.",
+  "alt": "Seasons. Snow, sap run, planting, strawberries and corn soup. Onondaga has four full seasons and a long lake-effect winter. In 2035 January averages 0 °C by day and -8 °C at night and July 29 °C and 17 °C; about 290 cm of snow falls in a winter and the lake is frozen for about six weeks. (Nine photographs from the Haudenosaunee world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B",
-    "note": "To reach A+: 8 cell(s) queued for re-render (waves 6-8). Main issue: Verified on the crop: planting in furrow rows and a military-looking robot with a turtle plaque. r145_haud_49 ",
-    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "note": "8 panels to be remade before A+. Main issue: Planting in furrow rows and a military-looking robot with a turtle plaque.",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "haud",
     "climate",
     "atlas_seasons",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

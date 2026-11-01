@@ -3,8 +3,8 @@
   "world": "haud",
   "section": "transport",
   "group": "Inside the transport",
-  "title": "Atlas: Inside the transport",
-  "caption": "Corridor rail, ferry, laker, barge, hydrofoil, shuttle, loco, tram, station",
+  "title": "On board and in the stations",
+  "caption": "Corridor rail, ferries, lakers, trams and stations",
   "kind": "atlas_transport",
   "form": "photo-grid",
   "rows": 3,
@@ -54,22 +54,24 @@
     "height": 2160
   },
   "bible_url": "full/haud_atlas_inside_the_transport.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Inside the transport: Corridor rail, ferry, laker, barge, hydrofoil, shuttle, loco, tram, station. Panels, left to right and top to bottom: Corridor rail: carriage and platform; Lake ferry cabin; Bridge of an electric laker; Canal barge wheelhouse; Portage hydrofoil on the marine railway; Winter shuttle; Freight locomotive cab; Tram interior; Western Rows station.",
+  "alt": "On board and in the stations. Corridor rail, ferries, lakers, trams and stations. Onondaga makes 4.2 million trips a day without private cars: three in ten on foot, almost as many by tram, one in five by bicycle or cargo trike. (Nine photographs from the Haudenosaunee world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B",
-    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: A turtle plaque on the neighbouring ferry's wheelhouse; a posed family facing camera at sunset.",
-    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "note": "9 panels to be remade before A+. Main issue: A turtle plaque on the neighbouring ferry's wheelhouse; a posed family facing camera at sunset.",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "haud",
     "transport",
     "atlas_transport",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

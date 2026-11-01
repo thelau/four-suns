@@ -69,7 +69,7 @@ def export(f, out_root=None):
     out = out_root or os.path.join(G.ROOT, 'atlas', 'data', f)
     os.makedirs(out, exist_ok=True)
     sizes = {}
-    states = {s['id']: s for s in W['states']}
+    states = wd.states
 
     def state_props(s):
         p = {k: s.get(k) for k in ('id', 'name', 'name_local', 'kind', 'continent', 'population_m', 'government',
@@ -82,7 +82,7 @@ def export(f, out_root=None):
     # budget-driven tolerance for the world layer
     for tol in (0.02, 0.03, 0.045, 0.06):
         simp = simplify_states(wd.geoms, tol)
-        feats = [feat(simp[s['id']], state_props(s), 4) for s in W['states']]
+        feats = [feat(simp[s['id']], state_props(s), 4) for s in W['states'] if s['id'] in wd.states]
         n = len(json.dumps({'type': 'FeatureCollection', 'features': feats}, ensure_ascii=False,
                            separators=(',', ':')).encode())
         if n < BUDGET * 0.6:
@@ -94,9 +94,11 @@ def export(f, out_root=None):
     feats = []
     for sid, divs in wd.subdiv.items():
         for d in divs:
+            p_ = {'state': sid, 'id': d.get('id'), 'name': d['name'], 'colour': d.get('colour'),
+                  'population_m': d.get('population_m'), 'seats': d.get('seats'), 'note': d.get('note'),
+                  'provisional': bool(d.get('provisional'))}
             feats.append(feat(d['geom'].simplify(tol, preserve_topology=True),
-                              {'state': sid, 'name': d['name'], 'colour': d.get('colour'),
-                               'provisional': sid not in [s['id'] for s in W['states'] if s.get('subdivisions')]}, 4))
+                              {k: v for k, v in p_.items() if v is not None}, 4))
     if feats:
         sizes['subdivisions'] = write(os.path.join(out, 'subdivisions.geojson'), feats)
 
@@ -118,10 +120,10 @@ def export(f, out_root=None):
         pts = K.route_ll(r)
         line = G.densify_ll(pts, 2.0)
         props = {k: r.get(k) for k in ('id', 'name', 'from', 'to', 'goods', 'volume', 'note')}
-        props['focus'] = wd.focus in (r.get('from'), r.get('to'))
+        props['focus'] = K.is_focus_route(wd, r)
         share = None
         for end in (r.get('from'), r.get('to')):
-            if end != wd.focus and isinstance(end, str):
+            if isinstance(end, str) and end != wd.focus:
                 share = states.get(end, {}).get('trade_share_pct')
         props['partner_share_pct'] = share
         feats.append(feat(LineString(line), {k: v for k, v in props.items() if v is not None}, 3))
@@ -138,11 +140,10 @@ def export(f, out_root=None):
     sizes['military'] = write(os.path.join(out, 'military.geojson'), feats)
 
     feats = []
-    for s in W['states']:
+    for s in [wd.states[k] for k in wd.order]:
         for c in wd.cities(s['id']):
             feats.append(feat(Point(c['lon'], c['lat']), dict(name=c['name'], state=s['id'], capital=c['cap'],
-                                                             pop_m=c['pop'] if not c['cap'] else
-                                                             (wd.cfg.get('capital_pop_m') if s['id'] == wd.focus else None),
+                                                             pop_m=c['pop'] or None,
                                                              focus=s['id'] == wd.focus), 4))
     for ft in feats:
         ft['properties'] = {k: v for k, v in ft['properties'].items() if v is not None}

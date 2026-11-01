@@ -3,8 +3,8 @@
   "world": "inca",
   "section": "architecture",
   "group": "Timeline, part 2",
-  "title": "Timeline, part 2",
-  "caption": "1900s to 2035",
+  "title": "Architecture through time, part 2",
+  "caption": "From the 1900s to 2035",
   "kind": "arch_t2",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "2035, stacked kancha towers"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/inca/arch_t2_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/inca_arch_timeline_part_2.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Inca world (Tawantinsuyu). Architecture, Timeline, part 2: 1900s to 2035. Panels, left to right and top to bottom: 1900s, gorge power station; 1930s, carved deco; 1950s, hospital; 1960s, kancha housing; 1980s, concert hall; 1990s, cable bridge; 2012, Inti Raymi plaza; 2027, robot carving; 2035, stacked kancha towers.",
+  "alt": "Architecture through time, part 2. From the 1900s to 2035. (Nine photographs from the Inca world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B",
-    "note": "To reach A+: 8 cell(s) queued for re-render (waves 6-8). Main issue: Former retouch: a small dark gabled-roof house at the top-right edge (pitched roofs banned); code inpaint fail",
+    "note": "8 panels to be remade before A+. Main issue: A small dark gabled-roof house at the top-right edge (pitched roofs banned).",
     "after_fixes": "A+",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "inca",
     "architecture",
     "arch_t2",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

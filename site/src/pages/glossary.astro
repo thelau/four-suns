@@ -6,7 +6,7 @@ import { worldUrl } from "../lib/urls";
 const terms = glossary();
 const byId = new Map(terms.map((t) => [t.id, t]));
 const groups = [
-  { id: "general", name: "General", universe: "Terms used across the encyclopedia", pattern: "", wid: null as string | null },
+  { id: "general", name: "General", universe: "Terms used across all four worlds", pattern: "", wid: null as string | null },
   ...worlds().map((w) => ({ id: w.id, name: w.name, universe: w.universe, pattern: w.pattern, wid: w.id as string | null })),
 ]
   .map((g) => ({ ...g, terms: terms.filter((t) => (t.world ?? null) === g.wid).sort((a, b) => a.term.localeCompare(b.term)) }))
@@ -17,7 +17,7 @@ const groups = [
     <header class="pagehead">
       <ol class="crumbs" data-pagefind-ignore><li><a href="/">Four Suns</a></li><li>Reference</li></ol>
       <h1>Glossary</h1>
-      <p class="lead">The words each world uses for its own institutions, objects and ideas. Names in Indigenous languages are the production team's best reading of the sources and are left to language consultants.</p>
+      <p class="lead">The words each world uses for its own institutions, objects and ideas. Names in Indigenous languages are our best reading of the sources and will be reviewed by language consultants and the peoples concerned.</p>
     </header>
     <div class="gfilter" data-pagefind-ignore>
       <label class="sr-only" for="gq">Filter terms</label>
@@ -36,9 +36,9 @@ const groups = [
           <span class="eyebrow">{g.universe}</span>
           {g.wid && <a href={worldUrl(g.wid)} data-pagefind-ignore>Go to {g.name}</a>}
         </header>
-        <dl class="terms">
+        <dl class="terms" data-pagefind-ignore>
           {g.terms.map((t) => (
-            <div class="term" id={t.id} data-term={`${t.term} ${t.definition}`.toLowerCase()}>
+            <div class="term" id={t.id} data-term={`${t.term} ${t.definition}`.toLowerCase()} data-name={t.term.toLowerCase()}>
               <dt><a href={`#${t.id}`}>{t.term}</a></dt>
               <dd>{t.definition}</dd>
               {t.see_also.length > 0 && (
@@ -49,7 +49,7 @@ const groups = [
         </dl>
       </section>
     ))}
-    <p class="empty" id="gempty" hidden>No term matches. Try fewer letters, or search the whole encyclopedia with the search box.</p>
+    <p class="empty" id="gempty" hidden>No term matches. Try fewer letters, or search the whole site with the search box.</p>
   </div>
 </Base>
 <script>
@@ -67,6 +67,9 @@ const groups = [
       s.querySelectorAll<HTMLElement>("[data-term]").forEach((t) => {
         const on = (!gw || s.dataset.gsec === gw) && (!v || t.dataset.term!.includes(v));
         t.hidden = !on;
+        // the term itself first, then terms whose name contains it, then terms that only mention it
+        const nm = t.dataset.name || "";
+        t.style.order = !v ? "" : nm === v ? "-3" : nm.split(/\s+/).includes(v) ? "-2" : nm.includes(v) ? "-1" : "";
         if (on) k++;
       });
       s.hidden = k === 0;

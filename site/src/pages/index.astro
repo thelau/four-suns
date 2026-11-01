@@ -2,7 +2,7 @@
 import Base from "../layouts/Base.astro";
 import Picture from "../components/Picture.astro";
 import Divergence from "../components/Divergence.astro";
-import { site, worlds, figure, hasFigure, infoRow, capitalName, yearLabel, figures } from "../lib/content";
+import { site, worlds, figure, hasFigure, infoRow, capitalName, yearLabel, figures, peopleOf } from "../lib/content";
 import { worldUrl, atlasUrl, ogImage, abs } from "../lib/urls";
 
 const S = site();
@@ -19,7 +19,7 @@ const howTo = [
 const jsonld = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: `${S.title} ${S.subtitle}`,
+  name: `${S.title}: ${S.subtitle}`,
   url: abs("/"),
   description: S.intro,
   potentialAction: { "@type": "SearchAction", target: abs("/search/?q={query}"), "query-input": "required name=query" },
@@ -52,7 +52,7 @@ const jsonld = {
             <p class="turn">{w.turning_point.text}</p>
             <dl>
               <div><dt>Capital</dt><dd>{capitalName(w)}</dd></div>
-              <div><dt>Population</dt><dd>{(infoRow(w, "Population") || "").replace(/;.*/, "")}</dd></div>
+              <div><dt>People</dt><dd>{peopleOf(w).nation && <>Nation about {peopleOf(w).nation}<br /></>}{peopleOf(w).capital && <>Capital about {peopleOf(w).capital}</>}</dd></div>
               <div><dt>Script</dt><dd>{infoRow(w, "Script")}</dd></div>
             </dl>
             <div class="acts">
@@ -67,11 +67,11 @@ const jsonld = {
 
     <section class="hub-foot">
       <div>
-        <h2>How to read this encyclopedia</h2>
+        <h2>How to read Four Suns</h2>
         <ol class="howto">{howTo.map((t) => <li><span>{t}</span></li>)}</ol>
       </div>
       <nav aria-labelledby="ref-h">
-        <h2 id="ref-h">Reference</h2>
+        <h2 id="ref-h">Reference pages</h2>
         <ul class="refs">
           <li><a href="/glossary/"><b>Glossary</b><span>The words each world uses, from calpolli to wampum.</span></a></li>
           <li><a href={atlasUrl()}><b>Atlas</b><span>Maps of the four worlds and their capitals.</span></a></li>

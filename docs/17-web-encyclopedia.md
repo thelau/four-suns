@@ -1,4 +1,6 @@
-# Four Suns web encyclopedia (plan, 31 Oct 2026)
+# Four Suns website: civilisation design for four parallel worlds (plan, 31 Oct 2026)
+
+Naming, 1 Nov 2026 (Laurent): "I would not call it an encyclopedia but like a civilization design." Reader-facing name: **Four Suns**, descriptor **"Civilisation design for four parallel worlds"** (British spelling); never "encyclopedia" in reader text. The file name stays. Travellers and the film framing are dropped from all reader-facing material (same day).
 
 Laurent, 31 Oct: "I don't think an artifact on claude.ai is the right format anymore … we should build our own web-based
 encyclopedia, knowing we may make it available as a service, to bots, but also something you could put an ebook together
@@ -29,21 +31,29 @@ content/   structured, versioned, human-editable (JSON + Markdown)
 
 ### Schema v1 as built (31 Oct, phase 1: scripts/export_content.py, checked by scripts/check_content_parity.py)
 
-Fields added or made precise while exporting the live encyclopedia (the list above stays the summary; this is the contract):
+Fields added or made precise while exporting the live Artifact encyclopedia (the predecessor) (the list above stays the summary; this is the contract):
 
 - `site.json`: + `schema` ("four-suns-content/1"), `subtitle`, `eyebrow`, `images_note`, `canon_general` {intro, kinds [{name, text}], note} (the reference page's canon notes), `credits` as [{name, text}], `worlds` (order), `sections` also carry `groups` (default group order) and `textual`; `generated` {by, date, sources}.
 - `glossary.json`: + `id` (`<wid>-<term slug>`); `world` is the world id or null (general); `see_also` = ids of other terms (same world or general) named in the definition.
 - `world.json`: + `order`, `infobox_figures` {map, factboard, hero} (figure ids), `sections` (section ids in page order), `longform` (ids), `canon_folder`. `turning_point.year` is an int or null. `infobox` does NOT include "Central question": renderers append ["Central question", tension]. `grades_summary` = {items [{item, grade, note}], fixes [...]} as published; also `review` [{verdict: good|drift, text}], `missing` [{priority, item, why}], `kit` [{item, done}], `gaps` (the "still to make" line under the lead), `to_make_notes` {section: text} (editor notes from enc_sections, not shown today).
 - `sections/<sid>.md` front matter: + `world`, `textual`, `longform` [lid] (long-form texts attached under the section), `to_make` [text]; each group has `row` (true = maps/scale shots shown side by side). A group named "" is the section's single untitled group. Body = the section lead (Markdown). Special blocks are rendered from world.json: history = turning point box, dress = `people_note`, grades = canon notes + grades + review + missing + kit.
-- `longform/<lid>.md`: ids are `factbook`, `geopolitics`, `story`, `timeline` (the encyclopedia's `lf-` prefix dropped); front matter + `world`, `sources` (canon files, joined with a blank line when several); body = the canon Markdown verbatim.
-- `figures/<wid>/<fid>.json`: `fid` = `<wid>-<kind>[-<title slug>]` (title without its "Atlas:/Variation:/Display:/Digital:/Geopolitics:/Scale:" prefix; omitted when it only repeats the kind), e.g. `inca-arch-t1-timeline-part-1`, `inca-atlas-seasons`. `section`/`group` are null for the infobox-only fact board. + `form` (photo | photo-grid | plate | map; plates and maps are "drawn in code"), `labels_from` ("encyclopedia", or "caption spec (<file>)" when the labels exist only as captions drawn into the image), `bible_url` (the file the current encyclopedia shows; phase-1 bridge, dropped in phase 2). `rows`/`cols` come from the caption spec of the master (cities: 2 across, 3 down); `cells` is empty for single frames. `master` = the best 4K file with the same content (renders/current, canon plates, maps/out PNGs), chosen by content match: largest, then not the bible copy, then newest, then lossless. `grade` = {grade, note (as published), after_fixes, date, source}.
-- `geo/<wid>/`: world_states.json and city_plan.json today; the cartographer's GeoJSON export is still to come.
+- `longform/<lid>.md`: ids are `factbook`, `geopolitics`, `story`, `timeline` (the old Artifact's `lf-` prefix dropped); front matter + `world`, `sources` (canon files, joined with a blank line when several); body = the canon Markdown verbatim.
+- `figures/<wid>/<fid>.json`: `fid` = `<wid>-<kind>[-<title slug>]` (title without its "Atlas:/Variation:/Display:/Digital:/Geopolitics:/Scale:" prefix; omitted when it only repeats the kind), e.g. `inca-arch-t1-timeline-part-1`, `inca-atlas-seasons`. `section`/`group` are null for the infobox-only fact board. + `form` (photo | photo-grid | plate | map; plates and maps are "drawn in code"), `labels_from` ("figure index" (was "encyclopedia" until 1 Nov 2026), or "caption spec (<file>)" when the labels exist only as captions drawn into the image), `bible_url` (the file the current encyclopedia shows; phase-1 bridge, dropped in phase 2). `rows`/`cols` come from the caption spec of the master (cities: 2 across, 3 down); `cells` is empty for single frames. `master` = the best 4K file with the same content (renders/current, canon plates, maps/out PNGs), chosen by content match: largest, then not the bible copy, then newest, then lossless. `grade` = {grade, note (as published), after_fixes, date, source}.
+- `geo/<wid>/`: world_states.json and city_plan.json. The cartographer's GeoJSON export stays in `atlas/data/<folder>/` and is read by the site build directly (served as `/api/v1/geo/<wid>/<layer>.geojson` with the manifest `atlas.json`; see site/README.md, Atlas).
+
+### Reader edition (31 Oct): edited files and added keys
+
+content/ is now edited by hand to publication quality (content/EDITING.md). A file carrying `edited: true` is never
+overwritten by the exporter (bases in content/.upstream/, notices on upstream change, `--merge` / `--rebase`). Keys added,
+none renamed: `edited` (every edited file; on each glossary entry), `site.json` `author`, `creators` [{name, role}],
+`how_to_read_web` and `how_to_read_book` (`how_to_read` stays = the web variant), figure `credits.date_basis` (the date is
+when the picture last changed, not the export date). General glossary terms have `world: null` and ids `general-<term>`.
 
 ## site/ (Astro, static output)
 
 Routes: `/` hub · `/<wid>/` world overview with chapter nav · `/<wid>/<sid>/` one page per section · `/<wid>/figures/<fid>/` one page per image (zoomable 4K, cell labels, grade, alt text) · `/atlas/` and `/atlas/<wid>/` (MapLibre GL, our own GeoJSON, no outside tiles) · `/glossary/` · `/about/` · search (Pagefind, built at compile time).
 Images: responsive AVIF/WebP derivatives (640/1280/1920/2880) from the 4K masters at build; masters never shipped inline.
-Design: carry over the encyclopedia's design system (bible/enc_assets/enc.css tokens, fonts, world accents, light/dark).
+Design: carry over the old Artifact encyclopedia's design system (bible/enc_assets/enc.css tokens, fonts, world accents, light/dark).
 Accessibility: alt text on every image, keyboard nav, contrast checked in both themes.
 
 ## API for bots (static first)

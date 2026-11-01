@@ -11,6 +11,18 @@ import shapely
 from shapely.geometry import mapping
 from shapely.ops import unary_union
 import na_partition as P
+from shapely.geometry import Polygon
+from capital_pops import CAP_POP
+
+# Onguiaahra treaty-port enclave (ruling 1 Nov 2026): the Niagara gorge from above the falls to the escarpment, both
+# banks, with the intakes, the data halls, the carrying-place fort and the marine railway; Confederacy land by the
+# carrying-place treaty inside the Neutral bank. About 170 km2 of land.
+ONGUIAAHRA = Polygon([(-79.14, 43.05), (-79.10, 43.035), (-79.00, 43.045), (-78.98, 43.09), (-78.99, 43.17),
+                      (-79.05, 43.19), (-79.12, 43.17), (-79.15, 43.11), (-79.14, 43.05)])
+
+# the Confederacy's 'others 9 %' (factbook partner row) split by the keeper, 1 Nov 2026
+TRADE_OTHERS = {'anishinaabe': 2, 'neutral': 1, 'susquehannock': 1, 'lenape': 1, 'mahican': 1, 'india': 1,
+                'germany': 1, 'brazil': 1}
 
 ADM1 = json.load(open(os.path.join(ROOT, 'maps/data/ne_10m_admin_1_states_provinces.geojson')))['features']
 NI = sorted(f['properties']['adm1_code'] for f in ADM1
@@ -26,7 +38,8 @@ def st(id, name, kind, cap, pop, gov, rel, tag, note, adm0=(), adm1=(), minus=()
         units=dict(adm0=list(adm0), adm1=list(adm1), minus_adm1=list(minus)),
         clip=clip,
         capital=(dict(name=cap[0], lon=cap[1], lat=cap[2]) if cap else None),
-        other_cities=[dict(name=c[0], lon=c[1], lat=c[2], pop_m=c[3], **({'post': True} if len(c) > 4 and c[4] else {}))
+        other_cities=[dict(name=c[0], lon=c[1], lat=c[2], pop_m=c[3],
+                           **({'post': True, 'held_by': c[4]} if len(c) > 4 and c[4] else {}))
                       for c in cities],
         population_m=pop, government=gov, relation=rel, trade_share_pct=trade, alliances=list(alli), note=note, tag=tag))
 
@@ -39,13 +52,13 @@ NAm = [
  ('haudenosaunee', 'Haudenosaunee Confederacy', 'focus', ('Onondaga', -76.15, 43.05), 7.6,
   'Grand Council of fifty titles under the Great Law: consensus across the fire, clan mothers choose and remove the chiefs; no head of state, no tax on persons',
   'self', 'AD',
-  'The six nations (Mohawk, Oneida, Onondaga, Cayuga, Seneca; Tuscarora provisional since 1722) on the Mohawk-to-Niagara core. The 1600s epidemics never came, so the Confederacy kept the inland trade and holds the doors: the Eastern Door, the two carrying places and the Niagara. Onguiaahra, the treaty city on the Niagara, is counted here; with the adopted nations and Tkaronto the Confederacy counts 10.0 M.',
+  'The six nations (Mohawk, Oneida, Onondaga, Cayuga, Seneca; Tuscarora provisional since 1722) on the Mohawk-to-Niagara core. The 1600s epidemics never came, so the Confederacy kept the inland trade and holds the doors: the Eastern Door, the two carrying places and the Niagara. Onguiaahra, the treaty city on the Niagara, is a Confederacy enclave on the Neutral bank, held by the carrying-place treaty, and is counted here; with the adopted nations and Tkaronto the Confederacy counts 10.0 M.',
   [('Skahnéhtati (Eastern Door)', -73.94, 42.81, 0.7), ('Onguiaahra (treaty port)', -79.07, 43.08, 0.5),
    ('Ganondagan (Western Door)', -77.413, 42.961, 0.45)], CONF, None, 'Haudenosaunee'),
- ('haud_adopted', 'Adopted and allied nations', 'confederacy', None, 1.1,
-  'own nation councils; joined to the Confederacy by adoption and treaty and heard at the fire through their sponsoring nations',
+ ('haud_adopted', 'Adopted and allied nations', 'confederacy', ('Logstown (Ohio council town)', -80.2, 40.6), 1.1,
+  'own nation councils; joined to the Confederacy by adoption and treaty and heard at the fire through their sponsoring nations; their joint council meets at Logstown, the multi-nation town of the upper Ohio (attested 1740s)',
   'self', 'I',
-  'Towns joined by adoption and treaty on the north shore of Lake Ontario, the upper Susquehanna and the upper Ohio; they keep their own names and councils and are counted in the ten million. Hatched on the maps; widened on 31 Oct 2026 to the factbook\'s ~84,000 km2.',
+  'Towns joined by adoption and treaty on the north shore of Lake Ontario, the upper Susquehanna and the upper Ohio; they keep their own names and councils and are counted in the ten million. Their joint council sits at Logstown on the Ohio, the town where Seneca, Shawnee and Lenape lived under a Confederacy speaker in the 1740s. Hatched on the maps; widened on 31 Oct 2026 to the factbook\'s ~84,000 km2.',
   [], ['dish_with_one_spoon'], None, None),
  ('tkaronto', 'Tkaronto (shared treaty port)', 'confederacy', ('Tkaronto', -79.38, 43.65), 1.3,
   'joint port council: the Mohawk treaty-port warden (named by Mohawk clan mothers, seven-year term) with Wendat and Anishinaabe benches',
@@ -64,7 +77,7 @@ NAm = [
   [], [], None, None),
  ('neutral', 'Neutral Confederacy', 'confederacy', ('Grand River council town', -80.1, 43.2), 3.2,
   'confederacy of town councils', 'partner', 'I',
-  'The Neutral (Wendat exonym Attawandaron), broken in 1651 in our world, hold the land from the Niagara to the Detroit River and the east bank of the Niagara round Onguiaahra, the shared treaty city (whose 0.5 M are counted with the Confederacy).',
+  'The Neutral (Wendat exonym Attawandaron), broken in 1651 in our world, hold the land from the Niagara to the Detroit River and the east bank of the Niagara round Onguiaahra, the treaty-port enclave the Confederacy governs by the carrying-place treaty (its 0.5 M are counted with the Confederacy).',
   [], [], None, None),
  ('wenro', 'Wenro', 'state', ('Wenro council town', -78.4, 43.12), 0.45, 'nation council', 'partner', 'I',
   'The Wenro, who fled to the Wendat in 1639 in our world, stay between the Seneca and the Niagara; close kin of both neighbours.',
@@ -72,22 +85,22 @@ NAm = [
  ('erie', 'Erie', 'state', ('Erie lakeshore town', -79.75, 42.2), 0.9, 'nation council', 'partner', 'I',
   'The south-shore nation destroyed in 1654 in our world keeps a lakeshore band from the Buffalo mouth to Presque Isle and a bench in the Treaty Zone.',
   [], ['treaty_zone_council'], None, None),
- ('whittlesey', 'Whittlesey peoples (uncertain)', 'state', None, 0.7,
+ ('whittlesey', 'Whittlesey peoples (uncertain)', 'state', ('Cuyahoga River council town', -81.68, 41.45), 0.7,
   'own councils (self-name, dress and language deliberately not invented; left to consultants)', 'partner', 'I',
-  'The south-shore peoples archaeologists call Whittlesey; that name is a production label and is never on screen. A bench in the Treaty Zone joint council.',
+  'The south-shore peoples archaeologists call Whittlesey; that name is a production label and is never on screen. A bench in the Treaty Zone joint council. Their council town at the Cuyahoga mouth carries an English production name; its own name is left to consultants.',
   [], ['treaty_zone_council'], None, None),
  ('susquehannock', 'Susquehannock', 'state', ('Conestoga', -76.37, 39.97), 2.2, 'nation council', 'partner', 'I',
-  'Broken in the 1670s in our world, they hold the lower Susquehanna from the Chesapeake head to the adopted towns of the upper valley, with a bench in the Treaty Zone.',
-  [], ['treaty_zone_council'], None, None),
+  'Broken in the 1670s in our world, they hold the lower Susquehanna from the Chesapeake head to the adopted towns of the upper valley, with a bench in the Treaty Zone. Susquehanna Flats at the river mouth is New England\'s trading post in their country.',
+  [('Susquehanna Flats (trading post)', -76.07, 39.55, 0.05, 'new_england')], ['treaty_zone_council'], None, None),
  ('lenape', 'Lenape', 'state', ('Shackamaxon', -75.13, 39.97), 3.4, 'nation council of the three phratries', 'partner', 'I',
   'The Delaware valley; the ocean coast went to the English strip, and the 2035 land-return talks with New England are witnessed by the Confederacy.',
   [], [], None, None),
  ('mahican', 'Mahican', 'state', ('Schodack', -73.73, 42.53), 1.3, 'nation council', 'partner', 'I',
   'The Hudson valley from the Mohawk mouth to the Highlands. Fort Orange was given up in 1661 and its trade moved to the Eastern Door, so there is no Albany; Esopus is a coastal-state post in their country. Renewals with the Confederacy each March.',
-  [('Esopus (trading post)', -74.02, 41.93, 0.02, True)], ['march_renewals'], None, None),
+  [('Esopus (trading post)', -74.02, 41.93, 0.02, 'new_england')], ['march_renewals'], None, None),
  ('abenaki', 'Abenaki', 'state', ('Missisquoi', -73.1, 44.92), 1.6, 'nation council', 'partner', 'I',
-  'The northern Appalachians from Lake Champlain to the Kennebec, with the coast north of the English strip; renewals with the Confederacy each March at the sap run, and a member of the Wabanaki Confederacy.',
-  [], ['march_renewals', 'wabanaki_confederacy'], None, None),
+  'The northern Appalachians from Lake Champlain to the Kennebec, with the coast north of the English strip; renewals with the Confederacy each March at the sap run, and a member of the Wabanaki Confederacy. Cushnoc on the Kennebec is New England\'s trading post in its country.',
+  [('Cushnoc (trading post)', -69.78, 44.31, 0.05, 'new_england')], ['march_renewals', 'wabanaki_confederacy'], None, None),
  ('wabanaki', 'Wabanaki nations (Penobscot, Passamaquoddy, Wolastoqiyik)', 'confederacy',
   ('Penobscot River council town', -68.66, 44.94), 0.9, 'council of three nations', 'neutral', 'AD',
   'From the Kennebec to the Saint John valley. With the Abenaki and the Mi\'kmaq they keep the Wabanaki Confederacy (attested from the 1680s), which here outlived the colonial wars.',
@@ -108,14 +121,15 @@ NAm = [
   [], [], None, None),
  ('cree', 'Cree nations', 'confederacy', ('Waskaganish', -78.75, 51.48), 2.2,
   'confederacy of Eeyou, Mushkegowuk, Woodland Cree and Atikamekw councils', 'partner', 'AD',
-  'The boreal country round James Bay and Hudson Bay to the Rockies. Cree law governs Québec\'s two fur doors (York and Moose posts), and with the Anishinaabe the Cree vetoed the 2035 deep-port plan.',
-  [], [], None, None),
+  'The boreal country round James Bay and Hudson Bay to the Rockies. Cree law governs Québec\'s two fur doors (York and Moose posts, listed here where they stand and held by Québec), and with the Anishinaabe the Cree vetoed the 2035 deep-port plan.',
+  [('York Post', -92.43, 57.0, 0.005, 'quebec'), ('Moose Post', -80.6, 51.27, 0.005, 'quebec')], [], None, None),
  ('dene', 'Dene nations (Denendeh)', 'confederacy', ('Great Slave Lake council ground', -117.0, 61.2), 0.9,
   'confederacy of Athabaskan nations', 'neutral', 'AD',
   'Interior Alaska, the Yukon, the Mackenzie and the northern Rockies. No Russian or British post was built (canon: none on the Pacific coast), so there is no Alaska-Yukon line.',
   [], [], None, None),
- ('yupik_unangan', "Yup'ik and Unangan nations", 'confederacy', None, 0.35, 'regional councils', 'neutral', 'AD',
-  'South-western Alaska, Kodiak and the Aleutians; with no Russian America the Unangan were never forced into the sea-otter hunt.',
+ ('yupik_unangan', "Yup'ik and Unangan nations", 'confederacy', ('Kuskokwim council ground (Mamterilleq)', -161.76, 60.79), 0.35,
+  'regional councils; the joint council meets at Mamterilleq on the Kuskokwim', 'neutral', 'AD',
+  'South-western Alaska, Kodiak and the Aleutians; with no Russian America the Unangan were never forced into the sea-otter hunt. Mamterilleq, the Yup\'ik fish-camp town where our Bethel stands, hosts the joint council.',
   [], [], None, None),
  ('iron_confederacy', 'Iron Confederacy (Nehiyaw-Pwat)', 'confederacy', ('The Forks', -97.13, 49.89), 3.0,
   'alliance council of Plains Cree, Assiniboine and Saulteaux', 'neutral', 'AD',
@@ -197,30 +211,28 @@ NAm = [
  ('great_basin', 'Great Basin nations (Shoshone, Paiute, Ute)', 'confederacy', ('Pyramid Lake', -119.55, 40.0), 2.2,
   'council of Shoshone, Paiute, Bannock, Goshute and Ute bands', 'neutral', 'AD',
   'From the Sierra Nevada to the Rockies, with the Utes on the Colorado plateau.', [], [], None, None),
- ('california', 'California nations', 'confederacy', None, 11.0,
-  'some eighty small nations with a seasonal league council; no capital', 'neutral', 'AD',
-  'With no 1769 missions (canon: no Spanish outpost on the Pacific coast) and no gold rush, California\'s many small nations remain; acorn and salmon economies became orchard and fishery cooperatives.',
+ ('california', 'California nations', 'confederacy', ('Delta council ground', -121.7, 38.1), 11.0,
+  'some eighty small nations with a seasonal league council, which meets at the Delta council ground', 'neutral', 'AD',
+  'With no 1769 missions (canon: no Spanish outpost on the Pacific coast) and no gold rush, California\'s many small nations remain; acorn and salmon economies became orchard and fishery cooperatives. The league council meets each autumn at the Delta council ground, where the Miwok, Yokuts, Patwin and Ohlone lands meet at the Sacramento-San Joaquin delta.',
   [], ['pacific_rim'], None, None),
  ('plateau', 'Plateau nations', 'confederacy', ('Celilo Falls', -120.97, 45.65), 2.8,
   'council of Nimiipuu, Yakama, Syilx, Secwépemc, Ktunaxa and Salish nations', 'neutral', 'AD',
   'From the Cascades to the Rockies; Celilo Falls, the great salmon market of the Columbia, was never drowned by a dam.',
   [], [], None, None),
- ('northwest_coast', 'Northwest Coast nations', 'confederacy', None, 6.5,
-  'league of house-group nations (Tlingit, Haida, Tsimshian, Kwakwaka\'wakw, Nuu-chah-nulth, Coast Salish, Chinook); no capital',
+ ('northwest_coast', 'Northwest Coast nations', 'confederacy', ('Fraser mouth league house', -123.2, 49.23), 6.5,
+  'league of house-group nations (Tlingit, Haida, Tsimshian, Kwakwaka\'wakw, Nuu-chah-nulth, Coast Salish, Chinook); the league house stands at the Fraser mouth',
   'neutral', 'AD',
-  'Cedar towns from Yakutat to the Klamath; trans-Pacific trade with the Southern Sea Republic runs through the Salish Sea.',
+  'Cedar towns from Yakutat to the Klamath; trans-Pacific trade with the Southern Sea Republic runs through the Salish Sea, and the league house and the Pacific port stand together at the Fraser mouth (Musqueam country).',
   [], ['pacific_rim'], None, None),
  ('new_england', 'New England', 'state', ('Boston', -71.06, 42.36), 30.0,
   'federal republic of the coastal states (independent from the English crown in the later 1700s; date open)', 'partner', 'I',
-  'The English coast from the Kennebec to the Chesapeake, including former New Netherland (1664); no frontier beyond the colonial contact line. Largest army in the Americas; 40 % of its grid imports cross Confederacy doors; Chain renewal due September 2035.',
-  [('New York', -74.0, 40.71, 9.0), ('Chesapeake', -76.3, 36.9, 2.5), ('Cushnoc (trading post)', -69.78, 44.31, 0.05, True),
-   ('Susquehanna Flats (trading post)', -76.07, 39.55, 0.05, True)],
+  'The English coast from the Merrimack mouth to the Chesapeake, including former New Netherland (1664); no frontier beyond the colonial contact line, where it keeps three trading posts in its neighbours\' country (Cushnoc on the Kennebec, Esopus on the Hudson, Susquehanna Flats; listed under those nations). Largest army in the Americas; 40 % of its grid imports cross Confederacy doors; Chain renewal due September 2035.',
+  [('New York', -74.0, 40.71, 9.0), ('Chesapeake', -76.3, 36.9, 2.5)],
   ['covenant_chain', 'consultation_covenant', 'atlantic_concord'], 41, None),
  ('quebec', 'Québec', 'state', ('Québec', -71.21, 46.81), 9.0,
   'republic (French-speaking river state, independent from France; date open)', 'partner', 'AD',
-  'The French St Lawrence strip from Montréal to the Gaspé, never conquered in 1759 because the Ohio war never began; best navy on the river, and the two Hudson Bay fur doors held under Cree and Anishinaabe law.',
-  [('Montréal', -73.57, 45.5, 3.4), ('Trois-Rivières', -72.54, 46.34, 0.4), ('Tadoussac (post)', -69.72, 48.15, 0.02, True),
-   ('York Post', -92.43, 57.0, 0.005, True), ('Moose Post', -80.6, 51.27, 0.005, True)],
+  'The French St Lawrence strip from Montréal to the Gaspé, never conquered in 1759 because the Ohio war never began; best navy on the river, and the two Hudson Bay fur doors (York and Moose posts) held under Cree and Anishinaabe law: points, not territory, listed under the Cree nations where they stand.',
+  [('Montréal', -73.57, 45.5, 3.4), ('Trois-Rivières', -72.54, 46.34, 0.4), ('Tadoussac (post)', -69.72, 48.15, 0.02, 'quebec')],
   ['montreal_peace', 'consultation_covenant', 'atlantic_concord'], 28, None),
  ('wendat', 'Wendat Confederacy', 'confederacy', ('Ossossané', -79.95, 44.6), 2.5, 'confederacy of four Wendat nations', 'partner', 'I',
   'Huronia between Georgian Bay and Lake Simcoe, never dispersed in 1649; a close relative and a rival on the northern fur line, sharing Tkaronto. Trade share given is for the Wendat and allied nations together.',
@@ -740,11 +752,11 @@ FLASH = [
 
 MIL = [
     dict(state='haudenosaunee',
-         posture='No standing combat army: a ~22,000 civil-guard core armed from clan armouries only on Council order, six nation contingents (~18,000 ready), ~100,000 ready and ~850,000 mobilisable; corridor rail as the civil-defence spine; no nuclear arms or reactors; the closed door is the deterrent.',
-         bases=[dict(name='Eastern Door works', lon=-73.94, lat=42.81), dict(name='Tkaronto carrying-place fort', lon=-79.38, lat=43.64),
+         posture='No standing combat army: a ~22,000 civil-guard core armed from clan armouries only on Council order, six nation contingents (~18,000 in the ready lines), ~100,000 ready with the first-call reserve and ~850,000 mobilisable; corridor rail as the civil-defence spine; no nuclear arms or reactors; the closed door is the deterrent.',
+         bases=[dict(name='Eastern Door works', lon=-73.94, lat=42.81), dict(name='Tkaronto carrying-place fort', lon=-79.38, lat=43.64, host='tkaronto'),
                 dict(name='Onguiaahra carrying-place fort', lon=-79.07, lat=43.1), dict(name='Niagara intakes', lon=-79.05, lat=43.13),
                 dict(name='Council hill (Firekeepers\' Guard)', lon=-76.15, lat=43.05), dict(name='Salt Springs quarter (wardens)', lon=-76.2, lat=43.09),
-                dict(name='Allegheny joint post', lon=-79.05, lat=41.85), dict(name='Lake End corridor rail depot', lon=-76.177, lat=43.063)]),
+                dict(name='Allegheny joint post', lon=-79.05, lat=41.85, host='treaty_zone'), dict(name='Lake End corridor rail depot', lon=-76.177, lat=43.063)]),
     dict(state='new_england', posture='Largest army in the Americas (~450,000, conscription; garrison doctrine along the contact line); may not cross Confederacy land armed.',
          bases=[dict(name='Boston', lon=-71.0, lat=42.35), dict(name='New York Harbour', lon=-74.05, lat=40.65), dict(name='Chesapeake', lon=-76.3, lat=36.95)]),
     dict(state='quebec', posture='Best navy on the river: St Lawrence and Gulf flotillas; small army.',
@@ -755,10 +767,25 @@ MIL = [
          bases=[dict(name='Bombay', lon=72.83, lat=18.93), dict(name='Vizagapatam', lon=83.3, lat=17.7)]),
     dict(state='germany', posture='Largest Concord army; Baltic fleet.', bases=[dict(name='Kiel', lon=10.14, lat=54.32), dict(name='Königsberg', lon=20.5, lat=54.71)]),
     dict(state='france', posture='Concord Mediterranean fleet; Sahel and Nile presence by treaty.', bases=[dict(name='Toulon', lon=5.93, lat=43.12), dict(name='Brest', lon=-4.49, lat=48.39)]),
-    dict(state='britain', posture='Ocean navy smaller than ours; Atlantic and Cape stations.', bases=[dict(name='Portsmouth', lon=-1.1, lat=50.8), dict(name='Simon\'s Town (by treaty with the Cape)', lon=18.43, lat=-34.19)]),
+    dict(state='britain', posture='Ocean navy smaller than ours; Atlantic and Cape stations.', bases=[dict(name='Portsmouth', lon=-1.1, lat=50.8), dict(name='Simon\'s Town (by treaty with the Cape)', lon=18.43, lat=-34.19, host='cape')]),
     dict(state='russia', posture='Large inward-facing army; Pacific fleet at Petropavlovsk (no Vladivostok).', bases=[dict(name='Petropavlovsk', lon=158.65, lat=53.02), dict(name='Kronstadt', lon=29.77, lat=59.99)]),
     dict(state='mexico', posture='Constitutional army of ~150,000, smaller than New England\'s.', bases=[dict(name='Veracruz', lon=-96.13, lat=19.2)]),
 ]
+
+
+CONVENTIONS = {
+    'units': "adm0 = ADM0_A3 in maps/data/ne_50m_admin_0_countries.geojson; adm1 = adm1_code in maps/data/ne_10m_admin_1_states_provinces.geojson; minus_adm1 removes provinces from that state's adm0.",
+    'clip': "Haudenosaunee dialect: clip is a list of GeoJSON Polygon coordinates (each a list of rings, outer ring first; together a MultiPolygon), with no 'from'. The state takes the land of every unit of the countries in its 'clip_within' (USA, CAN) inside the clip, minus the large lakes (the Great Lakes are water). Clips apply in file order and a later clip never takes land an earlier one took. Clips extend a little into the sea so coasts come from the land data. Inca and Mexica use clip = [{from, ring}] instead; Maya uses units.adm1_parts. All three are read by the shared resolver maps/src/wkgeo.py resolve(), which scripts/validate_gazetteer.py uses.",
+    'orphans': "10m units with no 50m country (Baykonur, Dhekelia, Akrotiri, Gibraltar, small atolls) go to the state they touch most (resolver rule).",
+    'enclaves': "Onguiaahra, the Niagara treaty port, is part of the haudenosaunee clip: a Confederacy enclave (about 170 km2) inside the Neutral bank, held by the carrying-place treaty (ruling 1 Nov 2026).",
+    'posts': "A trading or fur post held by one state in another's country is a point, not territory: it is listed in other_cities of the state whose land it stands on, with post: true and held_by: <state id> (Esopus, Cushnoc, Susquehanna Flats held by new_england; York and Moose posts held by quebec under Cree law).",
+    'bases': "A military base on another state's land carries host: <state id>; the validator checks it against the host's territory (Tkaronto carrying-place fort, Allegheny joint post, Simon's Town).",
+    'capital_pop': "capital.pop_m and other_cities.pop_m: built-up population of the city in 2035, millions (work/gazetteer_haud/capital_pops.py).",
+    'population': "millions, 2035",
+    'tags': "A attested, AD adapted, I invented",
+    'relation': "to the Haudenosaunee Confederacy",
+    'trade_share_pct': "share of the Confederacy's trade by value (factbook partner row: New England 41, Québec 28, Wendat and allied nations 12, Southern Sea Republic 10; the 'others 9' split by the keeper on 1 Nov 2026); sums to 100",
+}
 
 
 def na_clips(geoms):
@@ -793,6 +820,15 @@ def coords(g):
 if __name__ == '__main__':
     geoms, conf = P.build(verbose=False)
     assert not conf, conf
+    ong = ONGUIAAHRA.intersection(P.NA)
+    for k in geoms:
+        geoms[k] = geoms[k].difference(ONGUIAAHRA).buffer(0)
+    geoms['haudenosaunee'] = unary_union([geoms['haudenosaunee'], ong]).buffer(0)
+    for s in STATES:
+        if s['capital']:
+            s['capital']['pop_m'] = CAP_POP[s['id']]
+        if s['id'] in TRADE_OTHERS:
+            s['trade_share_pct'] = TRADE_OTHERS[s['id']]
     clips = na_clips(geoms)
     for s in STATES:
         if s['clip'] == 'NA':
@@ -806,6 +842,7 @@ if __name__ == '__main__':
         spec='docs/16-world-gazetteer-spec.md',
         prose='canon/haudenosaunee/world_gazetteer.md',
         world_population_m=total,
+        conventions=CONVENTIONS,
         territory_rule=('A state\'s land = (union of its adm0 units and adm1 units) minus its minus_adm1 units. adm0 = ADM0_A3 in '
                         'maps/data/ne_50m_admin_0_countries.geojson; adm1 = adm1_code in maps/data/ne_10m_admin_1_states_provinces.geojson. '
                         'Every country uses its 50m outline; an adm1 unit is its 10m shape clipped to its country\'s 50m outline, so split '
@@ -817,6 +854,15 @@ if __name__ == '__main__':
         groupings=dict(confederacy_ten_million=dict(members=['haudenosaunee', 'haud_adopted', 'tkaronto'], population_m=conf10,
                                                     note='canon "about ten million"; Onguiaahra (0.5 M) counted in the core')),
         states=STATES, alliances=ALLIANCES, trade_routes=ROUTES, flashpoints=FLASH, military=MIL)
+    for s in doc['states']:   # core vs whole, read by the site (continuity editor, 1 Nov 2026)
+        if s['id'] == 'haudenosaunee':
+            s.update(core_label='six-nation core', whole_label='whole Confederacy', population_whole_m=10.0,
+                     area_whole_km2=167000, area_core_km2=84000,
+                     whole_note='Whole Confederacy = the six-nation core 7.6 M (about 84,000 km2, the Onguiaahra enclave '
+                                'included) + the adopted and allied nations 1.1 M (about 83,000 km2, haud_adopted) + Tkaronto, '
+                                'the shared treaty port, 1.3 M (about 200 km2); areas measured from the borders in this file '
+                                '(continuity ruling, 1 Nov 2026; the factbook had 128,000 and 212,000 km2, which the mapped '
+                                'borders cannot hold).')
     out = os.path.join(ROOT, 'canon/haudenosaunee/world_states.json')
     with open(out, 'w', encoding='utf-8') as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)

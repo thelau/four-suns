@@ -2,9 +2,7 @@
 
 Template: `docs/13-world-factbook-template.md`, section A. Timeline wins (`docs/canon/inca-timeline.md`); detail in `docs/canon/inca.md` and `canon/inca/*.md`. Tags: **[A]** ATTESTED (real history or living Andean practice), **[I]** INVENTED (fiction from the 1532 divergence), **[AD]** ADAPTED (a real thing changed because Spain never took the Andes). All personal names are INVENTED, public offices only, flagged for the Quechua consultant (Runa Simi forms are provisional). Geopolitics: the section 'Geopolitics, 25 Oct 2026' in `docs/canon/inca.md` (prose `canon/inca/geopolitics.md`) owns doctrine, partners, leaders, protocol and the military; rows 4, 7, 8 and 9 here adopt its figures and only add numbers. Money: none. Units are **labour-days (ld)** counted in red knots, **storehouse stocks** (tonnes, months of cover) and **cord accounts**. Convention [I]: for foreigners, 1 ld = about USD 70 nominal (the guest-cord window rate); this is the only place a price exists.
 
-## LEVEL 1
-
-### 1. Identity
+## 1. Identity
 - **Names.** Tawantinsuyu, "the four parts" [A]; Inca state / Inca Union in English; Spanish-descended neighbours say "el Perú" or "el Imperio" [AD]; Chinese Yinjia Guo [A, transliteration]. Citizens say "the Four Quarters". Quarters: Chinchaysuyu, Antisuyu, Qullasuyu, Kuntisuyu [A].
 - **Capital:** Qosqo, 4.0 M, seat of Sapa Inca, both Councils, Defence House, the Great Quipu [A/I]. **Northern capital:** Kitu 3.1 M (Kichwa north, second capital since 1533 [I]). **Rimaq** (Lima) 7.2 M, the megaport and largest city, trade quarter and guest-cord house [AD]. **Chukiwitu** (Chucuito, the Lupaqa capital on the west shore of Lake Titicaca) 2.6 M, Titicaca/altiplano hub; **Putuqsi** 0.45 M, the "negotiated mountain" silver town. Others: Arikipa 1.6 M, Tumi (Trujillo, Chimu heartland) 1.9 M, Ayakuchu 0.9 M, Tiwanaku-Wiñay 0.4 M.
 - **Emblem:** the stepped chakana (state sign; historic buildings and sacred-state signs only, never clinics) [A/I]. **No flags.** The seasonal cloth hanging (one tocapu cell on a quarter colour) is the nearest civic sign [I].
@@ -13,7 +11,7 @@ Template: `docs/13-world-factbook-template.md`, section A. Timeline wins (`docs/
 - **Motto-equivalent:** "We all owe, we all receive" (ayni made national; provisional Runa Simi) [I on A].
 - **Founding myth:** Manco Qhapaq and Mama Oqllo from Lake Titicaca; the Ayar siblings who left Pacariqtambo and founded the navel [A]. Modern layer: the Empty Plaza, the story of a ruler who would not walk into a trap and a council that learned from it [I].
 
-### 2. Geography and environment
+## 2. Geography and environment
 - **Area** 2.4 M km2 (keeper ruling 31 Oct 2026, measured from the territory in `canon/inca/world_states.json`; the earlier 4.2 M could not fit the canon borders: Kitu to Putuqsi 1.4, the southern valleys to the Maule 1.0) [I on A extent: Angasmayo to Maule]. Density 38/km2.
 - **Terrain/climate:** Pacific desert coast under the Humboldt Current; the Andes (Ausangate 6,384 m, Salkantay, Huascaran), the Altiplano and Titicaca (3,812 m), Atacama in the south, montane cloud forest on the east slope [A]. Qosqo datum 3,400 m, two seasons (ch'irau dry May-Sept, puquy wet Nov-Mar) [A].
 - **Resources:** copper, silver (Putuqsi), tin, lithium (salt flats), gold in the ground and untouched except the single Qorikancha band, hydro, solar (Altiplano, UV 14), wind (coast and the flat puna plains, never ridges; keeper ruling 31 Oct), gas on the Antisuyu fringe, guano and anchovy, 4,000 potato varieties, quinoa, maize, camelid fibre [A resources, I policy].
@@ -23,7 +21,7 @@ Template: `docs/13-world-factbook-template.md`, section A. Timeline wins (`docs/
 - **Chokepoints:** the Rimaq-Callao roadstead (95% of sea trade), the La Raya pass rack and rail, the Maule bridge, the Angasmayo rail checkpoints and Pacific cable landings at Rimaq and Tumi [I].
 - **Environmental state/policy:** "guests of the mountain": snow peaks never touched, lesser hills cut only after a despacho, no light on any apu at night, no building above the 3,750 m line in the Qosqo valley (on the altiplano: flat ground only, slopes and summits untouched), no mine without an offering and bounded consent [I]. Glacier retreat counted yearly (-0.6% volume a year); 5% of electricity from geothermal on the volcanic south [I].
 
-### 3. People
+## 3. People
 - **Population** 90 M (2035 ayllu cord audit), growth +0.25% a year, fertility 1.9 (Qosqo 1.7), median age 34; ages 0-14 22%, 15-59 60%, 60+ 18% [I; nation figure ruled 25 Oct]. 1532: c. 10 M; dip in 1550-1560s without collapse [I].
 - **Urban share** 61% (cities over 100,000: 71). Qosqo is 4.4% of the nation.
 - **Components (home language/descent):** Runa Simi 70%, Aymara 11%, Kichwa 7%, Muchik and coastal 2.5%, Chinese-descended 1.5%, Amazonian 2.5%, Lickanantay/Diaguita 1%, Mapuche 1%, Spanish-descended 0.5%, Philippine 0.5%, others 2.5% [I]. Qosqo itself: Runa Simi 82% (atlas).
@@ -36,7 +34,7 @@ Template: `docs/13-world-factbook-template.md`, section A. Timeline wins (`docs/
 - **Gender/family:** parallel descent (women inherit from women, men from men, cloth included) [A]; women head government (Inkap rantin 2035) and half of Council seats; marriage after coca reading of ancestors; trial marriage custom (sirvinakuy) [A].
 - **Crime/justice:** homicide 2.1 per 100,000; three-judge courts; penalties restitution and extra mit'a turns; death penalty abolished 1911; no long prisons, 14 "work houses" [I].
 
-### 4. Government and law
+## 4. Government and law
 - **Constitution-equivalent:** the **Law Cord** (statutes as pendants, recited aloud, cited by cord and knot); the Cajamarca settlement of 1533 [I].
 - **Head of state:** Sapa Inca **Yawar Titu** (INVENTED, in his seventies, 21st reign since the settlement, which averages about 24 years a reign; geopolitics ruling), sacred, for life, assent by final knot, one return of a law, no command, no property, no vote [I].
 - **Head of government:** Inkap rantin **Chaska Illari Quispe** (INVENTED, fifties), elected by the Council, runs the ministries and chairs the Defence Council [I].
@@ -49,7 +47,7 @@ Template: `docs/13-world-factbook-template.md`, section A. Timeline wins (`docs/
 - **Rights/censorship:** speech by plaza and pregonero, no state censorship of private speech; public display rules (no ads, no portraits, no sacred display outside Qorikancha); public screens carry a "tied-by" knot (soft traceability) [I].
 - **Who really decides:** the Council writes law; the storehouse ministry sets the allotment table (via the Quipu's count); the apu-keepers and mallqui readers hold the veto over mountains; the Sapa Inca holds none of it [I].
 
-### 5. Economy
+## 5. Economy
 - **Output:** 14.6 bn worked labour-days in 2035 (52 M adults aged 18-60 at about 280 days). Split: mit'a and state works 14% (2.0 bn: 1.56 bn of the 30-day duty + 0.43 bn from the 18-year-old turn), ayllu and household production plus ayni 38%, trades for day credit 48%. At the guest rate: **GDP-equivalent about USD 1.0 T**, USD 11,300 per head nominal (USD 19,000 on an allotment-purchasing basis) [I]. Real growth 2.8% (output per labour-day).
 - **Produced:** food and cloth (largest), copper, textiles, hydropower, machines at Qosqo and Rimaq works, shipbuilding for foilers, airships (mast-moored), medicine from native plants, services [I].
 - **Trade** (USD 112 B total = 11% of GDP-equivalent): exports USD 60 B: copper 48%, lithium 12%, silver 7% (2,600 t, by weight), camelid fibre and cloth 9%, quinoa/chuño/kiwicha 8%, anchovy/squid meal 8% (to the 200-nm limit), guest-cord services 8%. Imports USD 52 B: chips and precision machines 24%, special steel and tools 22%, ship/airship parts 12%, chemicals/fertiliser 10%, medicines 8%, silk/porcelain/glass 6%, other 18%. Partner shares: China 29%, Mexico 12%, Brazil 9%, Southern Nations 9%, Manila hub (Philippines) 8%, Amazon Nations 7%, New Granada 7%, Alleghania and Rupert's Land 3%, Polynesia 4%, India/Gulf via Canton 12% [I]. Routes: Rimaq-Acapulco-Manila-Canton; overland Maule and Chiquitania routes.
@@ -61,7 +59,13 @@ Template: `docs/13-world-factbook-template.md`, section A. Timeline wins (`docs/
 - **Storehouse stocks:** official 24 months of staples (30 Mt dry equivalent, about 1.25 Mt per month of cover); see the story engine for the figure the ministry does not publish [I].
 - **Risks:** El Niño plus a drought year; glacier water decline after 2042; the grey swap leak; lithium consent dispute; dependency of 29% of trade on one partner.
 
-### 7. Military and security (numbers sheet; the full ruling is in geopolitics section 7)
+## 6. Science, technology and AI
+- **R&D** 2.6% of labour-days; strengths: hydraulics, tunnelling, seismic engineering (shake tables at Yachaywasi), textile and fibre science, high-altitude medicine, freeze-dried foods, muon survey [I].
+- **AI:** the **Great Quipu** (since 2030; "knot-giver rule": sums only knots a person ties, never ties its own) in a hill-cut hall at Qosqo with 11 regional halls; free-air cooled, hydro-powered; no face or body [I]. Governance: the tukuyrikuq audits; the wool prevails.
+- **Space:** twelve small satellites (weather, earth observation, relay) launched from an equatorial coast pad near the northern border; ground stations on the lower puna, never on an apu [I; geopolitics]. **Cyber:** the cord layer: vital records exist as wool in niches, the Great Quipu is not connected to foreign networks, failure mode is hand tying [I].
+- **Digital:** fold-cloth is the phone (94% of adults); cord bracelets; llauto-band AR; no personalised feeds. **Data:** owned by the ayllu cords; the state sums only what ayllus tie [I].
+
+## 7. Military and security (numbers sheet; the full ruling is in geopolitics section 7)
 - **Doctrine:** "Guests of the mountain, keepers of the road": defend, never expand; terrain denial by reversible demolition of tunnels and viaducts; no foreign troops or bases, no Inca troops abroad except rescue; no first use; a hand ties the last knot before any weapon fires [I; geopolitics].
 - **Forces:** 180,000 professionals in Highland Guard, Sea Guard, Wayra Guard (drone defence, airships, ground stations) and Civil Protection Corps; **130,000 conscripts** a year on the year-long mit'a turn (a tenth of a 1.3 M cohort; a quarter more choose civil protection); reserve about 3 M. Eighth largest in the world, second in the Americas south of the Rio Grande [I].
 - **Command:** Defence Council chaired by the Inkap rantin; war needs a Law Cord and the Sapa Inca's assent knot; she may order defensive action for 7 days alone. The Sapa Inca commands nothing [I].
@@ -73,26 +77,18 @@ Template: `docs/13-world-factbook-template.md`, section A. Timeline wins (`docs/
 - **Recent wars/near-misses:** Pasto skirmishes 1840s; Putumayo standoff 2019 (11 days); Madre de Dios clash 2027; survey-drone affair at Ausangate 2031; Maule water annex delay 2034 [I].
 - **Rank:** defensive depth first in the Americas; conventional projection last of the great states [I].
 
-### 8. Foreign relations (summary; the partner table, protocol and order are in geopolitics)
+## 8. Foreign relations (summary; the partner table, protocol and order are in geopolitics)
 - **Order:** multipolar with a Pacific keystone. Tawantinsuyu is the keystone of the **Pacific Compact** (Mama Qocha; secretariat Rimaq; with the Polynesian Union, Mexico, the Philippines and eight coast states, c. 380 M people, 40% of sea trade by weight; China a dialogue partner). The largest economy is China; the Atlantic Concert (Alleghania) is the other bloc; world assembly Hatun Tinkuy at Manila [I].
 - **Partners:** China (largest trade, silver-by-weight clearing, chips); Mexico (warm Compact partner); Polynesian Union (sea kin, 1987 treaty); Philippines (hub); Southern Nations (Maule Cord, last 2021, next 2051); Amazon Nations (Amazon Cord, 1930s); New Granada (border rivalry, coca); Brazil (cold rival); Alleghania (distant rival) [geopolitics].
 - **Embassies:** 40 missions in the Wanchaq/Willkamayu quarter, identified by woven hangings not flags; state visits by the 10-step sequence (guest cord, k'intu, gift weight, barefoot audience, devices in the niche rack) [I].
 - **Soft power:** cloth, relay sport, Qoyllur Rit'i, earthquake engineering, mountain rescue, quinoa [I]. Sanctions: none; leverage is silver, lithium, copper, the Rimaq clearing ledger.
 
-### 9. Leaders and elites (invented, public offices only; the office table is in geopolitics section 4)
+## 9. Leaders and elites (invented, public offices only; the office table is in geopolitics section 4)
 - Sapa Inca **Yawar Titu**; Qoya **Mama Ocllo Sisa**; Inkap rantin **Chaska Illari Quispe**; Council chair **Sumaq Waman** (Qullasuyu); Minister of the Outer Roads **Kusi Rimay Paucar**; Defence minister **Tupaq Mayta**, chief of staff **Hatun Awqa Illa Ccori**; Minister of the Mountain Consent **Nina Quyllur Mamani**; chief tukuyrikuq **Wayra Cusi Huaman**; Willaq Umu **Amaru Yupanki**; Compact secretary **Mayu Sinchi**.
 - Added here (not in geopolitics): Minister of Storehouses **Tarpuy Tito Qollqa** (61); director of the Great Quipu hall **Rukana Ayala** (47); speaker of the Panaca Council **Tayta Anka Wallpa** (76); head of the Guest Cord house at Rimaq **Wari Kusi Chen** (55); convenor of the ayllu quipucamayoc **Mama Ruwaq Sisa Choque** (70); Lupaqa mallku **Tupaq Ticona** (60); Antisuyu delegate **Kamari Shinkiti** (49); Rising: **Illari Cusi** (31, Rimaq-born cord engineer). Falling: Tayta Anka Wallpa (health).
 - Ceremonial vs real power: ceremonial = Sapa Inca, Qoya, Willaq Umu; real = Inkap rantin, Council chair, Storehouses, Mountain Consent minister, the apu-keepers.
 
-## LEVEL 2
-
-### 6. Science, technology and AI
-- **R&D** 2.6% of labour-days; strengths: hydraulics, tunnelling, seismic engineering (shake tables at Yachaywasi), textile and fibre science, high-altitude medicine, freeze-dried foods, muon survey [I].
-- **AI:** the **Great Quipu** (since 2030; "knot-giver rule": sums only knots a person ties, never ties its own) in a hill-cut hall at Qosqo with 11 regional halls; free-air cooled, hydro-powered; no face or body [I]. Governance: the tukuyrikuq audits; the wool prevails.
-- **Space:** twelve small satellites (weather, earth observation, relay) launched from an equatorial coast pad near the northern border; ground stations on the lower puna, never on an apu [I; geopolitics]. **Cyber:** the cord layer: vital records exist as wool in niches, the Great Quipu is not connected to foreign networks, failure mode is hand tying [I].
-- **Digital:** fold-cloth is the phone (94% of adults); cord bracelets; llauto-band AR; no personalised feeds. **Data:** owned by the ayllu cords; the state sums only what ayllus tie [I].
-
-### 10. Culture and daily life
+## 10. Culture and daily life
 - **Food:** potatoes in hundreds of forms, chuño, quinoa, maize and chicha in paired qiru, cuy, ch'arki, ají, coastal ceviche (Rimaq), pachamanca earth ovens; state dining halls free to all [A/I].
 - **Dress:** wrap jacket, anacu, few large tocapu cells, regulated by suyu with youth remixes; guest cord wine red (wardrobe canon). Display, digital habits and architecture: see display.md, digital.md, inca.md. Tourism: 6.4 M foreign visitors, citizens' own travel larger.
 - **Calendar/festivals:** 12 moons at the ushnu; Inti Raymi (June), Situa (September), Qhapaq Raymi (December), Aymoray (May), Pukllay (February), Aya Marcay (November, veterans/dead), Chusaq Plaza [A/I].
@@ -100,12 +96,12 @@ Template: `docs/13-world-factbook-template.md`, section A. Timeline wins (`docs/
 - **Music/media:** panpipe, quena, drum, conch and electronics; no strings or brass (a deliberate cultural closure like Japan and guns); radio opens with the pututu; pictorial public screens [I].
 - **Humour:** loose-knot jokes (a liar "ties a loose knot"), the "yapa" for every promise, gentle satire of ministers who count too much. **Taboo:** counting a mountain's inside uninvited, lighting an apu at night, gold on a person, touching a mallqui without coca, selling water.
 
-### 11. History hooks
+## 11. History hooks
 - Events that explain the present: (1) **1532 the Empty Plaza**; (2) **1533 Cajamarca settlement**, Huascar's line kept alive; (3) **1540s Putuqsi bounded consent**, the origin of bounded consent and the weight-silver; (4) **1550s-60s epidemics** met with the cord census and tambo quarantine; (5) **c. 1570 China silver trade**, Rimaq the port; (6) **c. 1899 the elected Council**; (7) **1947/52 the 200-nm sea claim**; (8) **2027-2030 robotic carving and the Great Quipu**; (9) **2035 consent withheld**.
 - Grievances: Kitu vs Qosqo (the second capital that never became the first); the Aymara and Lupaqa feeling second; descendants of Putuqsi miners; Mapuche claims on the Maipo-Cachapoal line; the Huascar and Atahualpa panaca houses.
 - Myths argued: why did Atahualpa refuse? (prudence, a dream, a mallqui's coca reading, or fear of the sickness he had seen); what did the voice say to Huayna Capac at Putuqsi, "do not dig" or "it is for others"?
 
-### 12. Data table (2035; knot-counted values in brackets are labour-days)
+## 12. Data table (2035; knot-counted values in brackets are labour-days)
 
 | Item | Value | Tag |
 |---|---|---|

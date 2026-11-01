@@ -1,0 +1,76 @@
+{
+  "id": "maya-atlas-districts",
+  "world": "maya",
+  "section": "city",
+  "group": "Districts",
+  "title": "Atlas: Districts",
+  "caption": "Old core, markets, business, university, harbour, towers",
+  "kind": "atlas_districts",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Old core: T'Hó"
+    },
+    {
+      "n": 2,
+      "label": "Market district: K'iwik"
+    },
+    {
+      "n": 3,
+      "label": "Business district: Chuburná"
+    },
+    {
+      "n": 4,
+      "label": "University quarter: Cholul"
+    },
+    {
+      "n": 5,
+      "label": "Harbour, water works: Chicxulub"
+    },
+    {
+      "n": 6,
+      "label": "Low-income towers: Kanasín"
+    },
+    {
+      "n": 7,
+      "label": "Middle-income towers: Caucel"
+    },
+    {
+      "n": 8,
+      "label": "High-income courts: Temozón"
+    },
+    {
+      "n": 9,
+      "label": "The dry edge: Tecoh"
+    }
+  ],
+  "labels_from": "figure index",
+  "master": {
+    "path": "renders/current/maya/atlas_districts_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/maya_atlas_districts.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Maya world (The Maya League). Districts (The city): Old core, markets, business, university, harbour, towers. Panels, left to right and top to bottom: Old core: T'Hó; Market district: K'iwik; Business district: Chuburná; University quarter: Cholul; Harbour, water works: Chicxulub; Low-income towers: Kanasín; Middle-income towers: Caucel; High-income courts: Temozón; The dry edge: Tecoh.",
+  "grade": {
+    "grade": "A-",
+    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: A row of four women in identical indigo dresses behind (uniform clone read).",
+    "after_fixes": "A+ if every listed fix and pending cell lands clean (re-grade after install)",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
+  },
+  "tags": [
+    "maya",
+    "city",
+    "atlas_districts",
+    "photo-grid"
+  ]
+}

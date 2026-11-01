@@ -3,8 +3,8 @@
   "world": "inca",
   "section": "dress",
   "group": "Variations by region, age, trade and season",
-  "title": "Variation: digital life",
-  "caption": "Digital life worn and carried, nine personas, studio",
+  "title": "Digital life",
+  "caption": "Fold-cloths, earspools and mirror screens",
   "kind": "ward_var",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "Man, 58, at a mirror screen"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/inca/var_inca_varx_digital_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/inca_variation_digital_life_worn_and_carried_qosqo_2035_full_body_each_p.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Inca world (Tawantinsuyu). Dress and wardrobe, digital life: Digital life worn and carried, nine personas, studio. Panels, left to right and top to bottom: Woman, 27, reading a fold-cloth; Man, 40, at an air display; Young woman with a fold-cloth; Elder woman, 74, fold-cloth; Courier, 24, at a reader post; Teen, 17, earspool call; Engineer, 33, voice input; Woman, 30, scanning a fold-cloth; Man, 58, at a mirror screen.",
+  "alt": "Digital life. Fold-cloths, earspools and mirror screens. The more centralised the state, the more variation is readable at a glance: province headgear, band colour and office dress rather than free fashion. Foreign influence stays small and strongest in the port. (Nine photographs from the Inca world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B+",
-    "note": "To reach A+: 2 cell(s) queued for re-render (waves 6-8). Main issue: Generic sci-fi HUD hologram (concentric rings, UI boxes) and a glowing temple implant; canon AR = llauto band ",
+    "note": "2 panels to be remade before A+. Main issue: Generic sci-fi HUD hologram (concentric rings, UI boxes) and a glowing temple implant; canon AR = llauto band with a glass bead, screens show only cords and tocapu.",
     "after_fixes": "A+",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "inca",
     "dress",
     "ward_var",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

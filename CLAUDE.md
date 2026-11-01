@@ -40,7 +40,7 @@ Goal: **hyper-realistic, consistent, slop-free visual world-building** ("the who
 - **Ask questions one at a time** (one decision per message, with a recommendation).
 - He likes Claude's own analysis of renders too: look at the images yourself before reporting.
 - **Keep the Visual Bible updated** after every round that changes images ("update the artifact once good").
-- Quality bar: no slop, nothing that reads as a 1500s original or as generic Western; everything in sync across the world.
+- Quality bar: no slop, nothing that reads as a 1500s original; each world is a trading society that mixes local, hybrid and borrowed culture from its own partners (identity test, docs/03, 1 Nov 2026); everything in sync across the world.
 - He wants concise progress reports: grades, what is production-ready, what is still open.
 
 ## Production rules (full list: docs/03-production-rules.md)
@@ -48,7 +48,7 @@ Goal: **hyper-realistic, consistent, slop-free visual world-building** ("the who
    (`scripts/caption.py`). Image models kept producing wrong Chinese/Latin/Maya text, so this is permanent.
 2. **Evolution rule**: heritage survives as rules, proportions, materials and ornament on 2035 density and technology.
    Exactly ONE sacred zone per city. Vessels show ≥2 post-1980 technologies; never raw logs, reeds, thatch or paddles as the
-   2035 vessel. Test: strip the paint, nothing should read as a 1500s original nor as generic Western.
+   2035 vessel. Identity test (1 Nov 2026): a stranger names the world in three seconds; every borrowed element traces to a partner on this world's map; nothing from OUR world's post-divergence history; nothing reads as a 1500s original.
 3. **People sync** (updated 26 Oct: also paste the world's `variation_block` and `device_block`/`screen_block`; the people_block is only the core, and its old 'charcoal by default' style lines are capped by the variation rules; see docs/14-parallel-worlds-principle.md): every 2035 prompt pastes the world's `people_block` (and `occasion_block` only for festive/night/ceremony
    panels) from `docs/canon/<world>.md`, and attaches the world's **everyday wardrobe sheet** as reference image 1.
 4. **Ornament sync**: attach the world's code-drawn **ornament sheet** (`canon/<world>/ornament_ref.png`) as reference image 2.

@@ -4,25 +4,31 @@
  "date": "2026-10-26",
  "render_from": "2026-11-01",
  "core_block": "canon/haudenosaunee/core_block.txt",
- "notes": "Period jobs (arch_t1 5, arch_t2 1/4, vehicles 9, ward_t2 3) must be built without the 2035 core block. var_hau_var_age_fashion_5 (r144_haud_40) dropped: the cell is a correct studio plate. Install path lacks titles for everyday, occasions and var_hau_* sheets. City kit (31 Oct, keeper): 50 scenes rewritten to canon/haudenosaunee/city_kit.md (core block and TAIL changed too); the work/r145_haud_* batches built on 26 Oct are stale and must be rebuilt before rendering.",
+ "notes": "Period jobs (arch_t1 5, arch_t2 1/4, vehicles 9, ward_t2 3) must be built without the 2035 core block. var_hau_var_age_fashion_5 (r144_haud_40) dropped: the cell is a correct studio plate. Install path lacks titles for everyday, occasions and var_hau_* sheets. City kit (31 Oct, keeper): 50 scenes rewritten to canon/haudenosaunee/city_kit.md (core block and TAIL changed too); the work/r145_haud_* batches built on 26 Oct are stale and must be rebuilt before rendering. Exchange rule (1 Nov 2026, Haudenosaunee keeper): scenes rewritten per the context ladder (field 'rung'); influence:false on ritual, state, sacred, studio, skyline and vehicle jobs; rebuilt 1 Nov.",
  "jobs": [
   {
    "id": "r145_haud_01",
    "image": "anchor",
    "panel": 1,
    "priority": 1,
-   "scene": "Onondaga, city anchor, flat overcast late afternoon, from a fourth-storey deck gallery in Long Market looking west along a tram street: long 4-storey timber blocks with deck galleries under low rounded roofs run in parallel rows into the haze, every ridge level, laundry and thin flue smoke. At the street's far end the grey lake and on its quay one tall closed square timber tower clad in grey shingle, a glazed room at its head, the only thing above the rows. Below, a green low-floor tram on two steel rails under one contact wire, pantograph touching, doors level with a platform edged in purple-and-white bead dots. Cargo trikes, elms on a greenway, a dense crowd: a Mohawk woman in oxblood, Seneca teens in red and white ribbon, a Cayuga elder in navy and ochre, a courier in rust. People under one fifth of frame height.",
+   "scene": "Onondaga, flat overcast late afternoon, from a fourth-storey Long Market gallery looking west along a tram street: long 4-storey timber blocks with deck galleries under low rounded roofs run in parallel rows into the haze, every ridge level. At the far end the grey lake and on its quay one tall closed square shingle-clad timber tower with a glazed top room. Below, a green tram on two steel rails under one contact wire at a bead-dot platform; a dense crowd under one fifth of frame height: a Mohawk woman in oxblood, a Québec couple in grey capots and toques, a returnee in a New England canvas jacket, students in plain knits.",
    "ref1": "var_hau_var_place_class",
-   "why": "Verified: no city (one platform at sunset), turtle on the tram pillar, grey tactile strip. The hero frame must prove a 1.6 M city by extent (urban scale rule)."
+   "why": "Verified: no city (one platform at sunset), turtle on the tram pillar, grey tactile strip. The hero frame must prove a 1.6 M city by extent (urban scale rule).",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_02",
    "image": "scale_rush",
    "panel": 1,
    "priority": 1,
-   "scene": "Evening rush on an east-west tram street of the Western Rows, wet overcast dusk, lamps on low timber posts just lit: on both sides 4-storey blocks with straight timber walls over grey stone, lit windows and deck galleries, each under a low rounded roof of dark elm-bark shingle; the blocks run lengthwise along the street and repeat to the vanishing point, every ridge at one height, nothing taller anywhere. A modern rust-and-cream low-floor tram stands on two steel rails flush in the paving under one contact wire, pantograph touching it. A dense crowd of commuters: Onondaga clerks in cream with a thin purple edge, Oneida women in green and cream, Mohawk men in oxblood, students in sage corduroy, a courier on a cargo trike, hoods up against the drizzle.",
+   "scene": "Evening rush on an east-west tram street of the Western Rows, wet overcast dusk, lamps on low timber posts: on both sides 4-storey blocks with straight timber walls over grey stone and deck galleries under low rounded roofs of dark elm-bark shingle repeat to the vanishing point, every ridge level. A rust-and-cream tram on two steel rails under one contact wire. A dense crowd: Onondaga clerks in cream with a thin purple edge, a man in a plain grey New England coat with a beaded collar, a Québec-born woman in her own hooded capot and sash, students in plain navy knits, a courier on a cargo trike, hoods up.",
    "ref1": "var_hau_var_place_class",
-   "why": "Verified: glazed towers of 8-10 storeys behind the rows break the 5-storey cap; painted bicycle pictogram; backpack-and-jeans crowd."
+   "why": "Verified: glazed towers of 8-10 storeys behind the rows break the 5-storey cap; painted bicycle pictogram; backpack-and-jeans crowd.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_03",
@@ -31,7 +37,8 @@
    "priority": 1,
    "scene": "Summer, a drone photograph at 120 m at hazy harsh noon over a tree-lined greenway in the Rows: elms in full leaf, a tram line on two steel rails with one contact wire beside a separate cycle path; on both sides long 4-storey blocks with deck galleries, their low rounded barrel roofs of dark elm-bark shingle and ridge skylights seen from above as parallel lines; garden courts of knee-high Three Sisters hills between the blocks, laundry on galleries, cargo trikes, children and elders in light ribbon shirts and calico, the lake beach at the end of the street.",
    "ref1": "var_hau_var_seasons",
-   "why": "Verified: wave 5 made a muddy one-storey hut lane with a military 6x6 truck; reads as a refugee camp, not summer greenways."
+   "why": "Verified: wave 5 made a muddy one-storey hut lane with a military 6x6 truck; reads as a refugee camp, not summer greenways.",
+   "influence": false
   },
   {
    "id": "r145_haud_04",
@@ -39,7 +46,8 @@
    "panel": 9,
    "priority": 1,
    "scene": "Night view from the South Hill looking north-west in steady rain: wet haze over thousands of lit windows in long parallel 3- and 4-storey rows under low rounded roofs, ridge skylights glowing in long level lines down to the dark lake; on the right the pine grove an unlit black mass above the roofs; the pale concrete corridor viaduct crossing the city with one lit train on its two rails under its contact wire; street lamps on low timber posts; low cloud overhead; the only lights are windows, lamps and the train.",
-   "why": "Verified: a cabin hangs from a single wire across the sky with no towers or stations (floating-vehicle defect); turtle on the train; caption says skyline but frame is a platform."
+   "why": "Verified: a cabin hangs from a single wire across the sky with no towers or stations (floating-vehicle defect); turtle on the train; caption says skyline but frame is a platform.",
+   "influence": false
   },
   {
    "id": "r145_haud_05",
@@ -48,25 +56,32 @@
    "priority": 1,
    "scene": "2035, housing, grey-blue midday: a Cayuga woman in a long olive wool coat with an ochre beaded edge stands on the fourth-storey deck gallery of a clan-house block, beside a laundry line, stacked firewood and a repair ladder; across the tram street below, the next block shows the whole form: four storeys of straight timber walls over a grey stone ground floor, rows of windows and deck galleries, a low rounded barrel roof of patched dark elm-bark shingle with ridge skylights; beyond, parallel blocks of the same height repeat to the horizon, every ridge level.",
    "ref1": "var_hau_varx_clan_houses",
-   "why": "Verified: steel lattice fire tower, cross-arm poles and a view over one-storey Quonset huts; no 3-5 storey housing at all."
+   "why": "Verified: steel lattice fire tower, cross-arm poles and a view over one-storey Quonset huts; no 3-5 storey housing at all.",
+   "influence": false
   },
   {
    "id": "r145_haud_06",
    "image": "arch35",
    "panel": 9,
    "priority": 1,
-   "scene": "2035, wet night on the lake-side street: a modern rust-and-cream low-floor tram on two steel rails under one contact wire, its destination glass dark and blank; warm windows in rows on long 5-storey timber blocks under low rounded roofs, one thin bead line on each gable end; reflections on wet paving, a lit ferry at the quay, couples and friends walking in rust, indigo, cream and sage coats.",
+   "scene": "2035, wet night on the lake-side street: a rust-and-cream low-floor tram on two steel rails under one contact wire, its destination glass dark and blank; warm windows in long 5-storey timber blocks under low rounded roofs, one thin bead line on each gable end; a ground-floor café with enamel coffee pots and white café-au-lait bowls on its elm counter; wet paving, a lit ferry at the quay; friends walking: one in a Québec wool capot with a woven sash, one in a plain grey New England coat, one in a rust wrap with a beaded edge.",
    "ref1": "var_hau_var_place_class",
-   "why": "Verified: pseudo-text glyphs on the tram destination boards (no-text rule); ogee pier gables and fairy-light bead friezes."
+   "why": "Verified: pseudo-text glyphs on the tram destination boards (no-text rule); ogee pier gables and fairy-light bead friezes.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_07",
    "image": "atlas_health",
    "panel": 1,
    "priority": 1,
-   "scene": "The clan clinic: a bright corridor inside a 3-storey barrel-vault block on a grey morning, elm walls and a glulam vault overhead; each door carries only a small purple-on-white bead square with a leaf shape; a midwife in a navy wrap tunic with a beaded collar greets a grandmother in black velvet carrying a cradleboard and a young mother in rust.",
+   "scene": "The clan clinic: a bright corridor inside a 3-storey barrel-vault block on a grey morning, elm walls and a glulam vault; each door carries only a small purple-on-white bead square with a leaf shape; a midwife in a navy wrap tunic with a beaded collar greets a grandmother in black velvet carrying a cradleboard, a young mother in rust and her New England-born husband in his own plain grey wool coat; on a side bench a white porcelain teapot in a beaded cosy and enamel mugs; a rush-seat chair with a beaded cushion.",
    "ref1": "var_hau_varx_office_trades",
-   "why": "Reviewer verified pseudo-Latin text on the purple door sign (permanent no-text rule)."
+   "why": "Reviewer verified pseudo-Latin text on the purple door sign (permanent no-text rule).",
+   "rung": "work",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_08",
@@ -75,7 +90,8 @@
    "priority": 1,
    "scene": "Two Row renewal at Tkaronto harbour on an overcast morning: a forest-green Confederacy ferry with rotor sails and a plain grey foreign cargo ship move side by side a hand's breadth apart, never touching, inside the harbour closed by one long curved sandbar spit; on the near shore long 3-storey port blocks with straight timber walls under low rounded roofs, a thin Two Row line on each gable end; envoys in their own coats and Confederacy delegates in mixed colours watch from the quay; the far shore is low forest only.",
    "ref1": "var_hau_var_contact_subcultures",
-   "why": "Verified: our-world Toronto skyline with the CN Tower behind the ships (post-divergence import, canon says no Toronto skyline); ships not side by side."
+   "why": "Verified: our-world Toronto skyline with the CN Tower behind the ships (post-divergence import, canon says no Toronto skyline); ships not side by side.",
+   "influence": false
   },
   {
    "id": "r145_haud_09",
@@ -84,7 +100,8 @@
    "priority": 1,
    "scene": "Midwinter at dusk in snow, seen from outside the grove of old white pines: the one-storey bark ceremonial longhouse stands among the trunks with its doors closed and thin smoke rising from the roof holes; families wait quietly on the path at the grove's edge with covered soup pails, in parkas and beaded knit caps.",
    "ref1": "var_hau_var_seasons",
-   "why": "Verified: doors open and people walking in. Canon (adviser review): Midwinter only from outside the grove with the doors closed. Protocol issue, so raised to blocker."
+   "why": "Verified: doors open and people walking in. Canon (adviser review): Midwinter only from outside the grove with the doors closed. Protocol issue, so raised to blocker.",
+   "influence": false
   },
   {
    "id": "r145_haud_10",
@@ -93,16 +110,20 @@
    "priority": 2,
    "scene": "Winter dusk over Onondaga from the glazed top room of the timber tower on the Lake End quay, 65 m up, looking east-south-east, low cloud and blue light, light snow on the roofs: right below, the long rounded glulam vault of Lake End interchange, open at both ends, two tram lines each on its own pair of rails with one contact wire; beyond, hundreds of long 3- and 4-storey blocks under low rounded roofs with lit windows run in parallel rows to the horizon, every ridge level; in the middle distance the long low Grand Council hall on its snowy lawn and, behind it, the dark crowns of the white-pine grove, the only thing above the roofs; the South Hill with campus blocks on the right; a few small walkers on the greenway.",
    "ref1": "var_hau_var_seasons",
-   "why": "Verified: turtle plaque on the station vault; orange sunset grade; wooded island in Onondaga Lake (canon: no islands)."
+   "why": "Verified: turtle plaque on the station vault; orange sunset grade; wooded island in Onondaga Lake (canon: no islands).",
+   "influence": false
   },
   {
    "id": "r145_haud_11",
    "image": "scale_infra",
    "panel": 1,
    "priority": 2,
-   "scene": "Lake End port and rail yard on a flat grey morning: a corridor train on a pale concrete viaduct with a low solid parapet, one contact wire per track on slim glulam poles, pantograph touching; freight wagons on two steel rails entering the long rounded glulam vault of the station; two different catamaran ferries with rotor sails at the timber quay; a stacked glulam yard and a small electric forklift; crews in work blue and rust, a family with bicycles; along the shore 5-storey blocks under low rounded roofs, every ridge level; the lake one unbroken sheet of open water, its far shore lined with the same rows.",
+   "scene": "Lake End port and rail yard on a flat grey morning: a corridor train on a pale concrete viaduct with a low solid parapet, one contact wire per track on slim glulam poles, pantograph touching; freight wagons on two steel rails entering the long rounded glulam vault of the station; two different catamaran ferries with rotor sails at the timber quay; glulam stacks, plain foreign crates and jute coffee sacks on a small electric forklift; crews in work blue, one in a Québec toque, one in a New England canvas jacket with a beaded cuff; 5-storey blocks under low rounded roofs along the shore; open water.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: two pine islands in Onondaga Lake, a pitched-roof lookout cab on the vault, sunset grade, backpack crowd. Raised from minor: a scale hero frame breaking roof and geography canon."
+   "why": "Verified: two pine islands in Onondaga Lake, a pitched-roof lookout cab on the vault, sunset grade, backpack crowd. Raised from minor: a scale hero frame breaking roof and geography canon.",
+   "rung": "port",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_12",
@@ -110,16 +131,20 @@
    "panel": 1,
    "priority": 2,
    "scene": "Orbital natural-colour satellite photograph looking straight down at Onondaga Lake in late spring, thin haze: the small lake of open water; a 32 km band of city along the east-west corridor reads as a fine grey-brown grain of thousands of parallel barrel-vault rows with green greenway lines between them; patchwork fields, sugar bush and dark forest around; Onondaga Creek winding free into the lake; no people or vehicles visible.",
-   "why": "Verified: a low oblique of about thirty huts by a canal; a 1.6 M city reads as a hamlet; caption says 'from orbit' (ruling2: orbital plate)."
+   "why": "Verified: a low oblique of about thirty huts by a canal; a 1.6 M city reads as a hamlet; caption says 'from orbit' (ruling2: orbital plate).",
+   "influence": false
   },
   {
    "id": "r145_haud_13",
    "image": "atlas_above",
    "panel": 2,
    "priority": 2,
-   "scene": "Snow squall over the Eastern Rows, seen from a fourth-storey deck gallery: the snow-covered low rounded roofs of dozens of 4-storey blocks run in parallel lines into falling snow, narrow ridge skylights glowing amber, thin flue smoke; in the street below a modern indigo low-floor tram on two snow-edged rails under one contact wire; walkers hunched in rust and indigo parkas with beaded knit caps, a father pulling a child on a sled; flat white-grey light.",
+   "scene": "Snow squall over the Eastern Rows, seen from a fourth-storey deck gallery: the snow-covered low rounded roofs of dozens of 4-storey blocks run in parallel lines into falling snow, narrow ridge skylights glowing amber; on the gallery rail an enamel coffee pot in a beaded cosy and two tin mugs; in the street below an indigo low-floor tram on two snow-edged rails under one contact wire; walkers in rust and indigo parkas, a man in a Québec hooded capot with a woven sash, a returnee in a plain New England wool coat pulling a child on a sled; flat white-grey light.",
    "ref1": "var_hau_var_seasons",
-   "why": "Verified: frame is a tram platform, not the rows; X-braced lattice tower behind."
+   "why": "Verified: frame is a tram platform, not the rows; X-braced lattice tower behind.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_14",
@@ -128,7 +153,8 @@
    "priority": 2,
    "scene": "Drone view at roof height in hazy afternoon light: the camera skims along a barrel-vault ridge of dark elm-bark shingle in uneven weathered courses with a few repair patches, narrow ridge skylights and solar strips on the flanks; parallel ridges of the same height repeat to the horizon; four storeys below, a rust-and-cream tram on its rails under one contact wire and a greenway with small walkers.",
    "ref1": "var_hau_var_place_class",
-   "why": "Verified: caption 'At roof height' but image is a ground-level platform."
+   "why": "Verified: caption 'At roof height' but image is a ground-level platform.",
+   "influence": false
   },
   {
    "id": "r145_haud_15",
@@ -136,7 +162,8 @@
    "panel": 5,
    "priority": 2,
    "scene": "Approach by corridor rail at harsh noon, seen from a field below: a rust-and-cream corridor train runs on two steel rails along a pale concrete viaduct with a low solid parapet, one contact wire on slim glulam poles standing between track and parapet, pantograph touching the wire; the deck carries only the tracks. Below, Three Sisters hills a pace apart, then the first barrel-vault rows of the Western Rows, 3 to 5 storeys with windows and galleries, stretching east.",
-   "why": "Verified: pedestrians on an unparapeted viaduct deck beside a moving train; white US bucket truck; windowless bunker vaults."
+   "why": "Verified: pedestrians on an unparapeted viaduct deck beside a moving train; white US bucket truck; windowless bunker vaults.",
+   "influence": false
   },
   {
    "id": "r145_haud_16",
@@ -145,7 +172,8 @@
    "priority": 2,
    "scene": "Lake End interchange seen from a drone at 120 m on an overcast morning: one long tall rounded vault of dark elm-bark shingle on exposed curved glulam arches, a glazed strip along its ridge, open at both ends; four tracks each on two steel rails with its own contact wire, tram loops and junction switches beside it; the timber ferry quay alongside with two different catamaran ferries; crowds flowing between platforms, quay and greenway; 5-storey blocks under low rounded roofs all around, every ridge level.",
    "ref1": "var_hau_var_place_class",
-   "why": "Verified: ground-level platform, not 'from above'; pantographs push into a canopy with no wire."
+   "why": "Verified: ground-level platform, not 'from above'; pantographs push into a canopy with no wire.",
+   "influence": false
   },
   {
    "id": "r145_haud_17",
@@ -154,7 +182,8 @@
    "priority": 2,
    "scene": "Aerial in lake mist at dawn: the one grove of tall old white pines, twice the height of the roofs, with long level branch tiers, a single one-storey bark ceremonial longhouse with closed doors and thin smoke in its clearing; west of the grove the open mown council ground edged by low stone kerbs and on it the Grand Council hall, one long low building whose single great rounded roof of dark elm-bark shingle rises from low grey stone walls, both ends rounded with the roof curving down over them, ridge skylights, tall timber doors at each end; a few visitors keep to the kerb path; 3-storey blocks under low rounded roofs surround the scene in parallel rows.",
    "ref1": "var_hau_var_nations",
-   "why": "Verified: no grove, a paved plaza with a tram and fairy-light bead friezes."
+   "why": "Verified: no grove, a paved plaza with a tram and fairy-light bead friezes.",
+   "influence": false
   },
   {
    "id": "r145_haud_18",
@@ -163,34 +192,44 @@
    "priority": 2,
    "scene": "Inside the seventh-generation review hall in soft grey daylight: a long wall of seven large bead segments, four white (clear), one hollow white outline (concern), two dark (not yet woven); citizens of different ages read it holding oval beaded palm-stones; a keeper in a plain charcoal long coat with a beaded collar stands aside with a scroll-panel; elm-bark wall panels and a glulam barrel vault above.",
    "ref1": "var_hau_varx_digital_display",
-   "why": "Verified: station platform with a decorative mural instead of the seven-segment wall; turtle plaque on the train."
+   "why": "Verified: station platform with a decorative mural instead of the seven-segment wall; turtle plaque on the train.",
+   "influence": false
   },
   {
    "id": "r145_haud_19",
    "image": "ai",
    "panel": 5,
    "priority": 2,
-   "scene": "A tram shelter in the Eastern Rows on a drizzly evening: an arch-topped matte panel set into the elm shelter wall shows a calm still photograph of the council fire with seated chiefs; a Seneca grandmother, an Oneida nurse in navy and a teen in sage glance at it while waiting; an indigo tram arrives on two steel rails under one contact wire on slim glulam poles, pantograph touching it, doors level with a platform edged in two rows of purple-and-white bead dots.",
+   "scene": "A tram shelter in the Eastern Rows on a drizzly evening: an arch-topped matte panel in the elm shelter wall shows a calm still photograph of the council fire; waiting: a Seneca grandmother in red and white, an Oneida nurse in navy, a teen in a plain grey knit with an ear bead, a Wendat student with a moosehair-embroidered bag, a returnee in a New England canvas jacket with a beaded cuff holding a tin coffee mug; an indigo tram arrives on two steel rails under one contact wire, pantograph touching, doors level with a platform edged in two rows of purple-and-white bead dots.",
    "ref1": "var_hau_varx_digital_display",
-   "why": "Verified: turtle on the tram nose; family holds palm-stones like trays; no council broadcast visible."
+   "why": "Verified: turtle on the tram nose; family holds palm-stones like trays; no council broadcast visible.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_20",
    "image": "ai",
    "panel": 7,
    "priority": 2,
-   "scene": "A women's cooperative field in overcast late spring: knee-high Three Sisters hills a pace apart, each a mound with young corn, bean shoots and squash leaves; three low rounded grey field robots weed between the hills, each with a small white-pine plaque; a field matron in a canvas smock with beaded sleeve bands checks a scroll-panel clipped to her belt; women of two generations at work; beyond the field edge the city's 4-storey rows under low rounded roofs begin abruptly.",
+   "scene": "A women's cooperative field in overcast late spring: knee-high Three Sisters hills a pace apart with young corn, bean shoots and squash leaves; three low rounded grey field robots weed between the hills, each with a small white-pine plaque; a field matron in a canvas smock with beaded sleeve bands checks a scroll-panel on her belt; women of two generations at work, one in a plain New England canvas coat, one in a Québec wool toque; an enamel coffee pot and tin mugs on a crate at the field edge; beyond, the city's 4-storey rows under low rounded roofs begin abruptly.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: no robot visible, crops in rows (canon: hills a pace apart)."
+   "why": "Verified: no robot visible, crops in rows (canon: hills a pace apart).",
+   "rung": "farm",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_21",
    "image": "arch35",
    "panel": 2,
    "priority": 2,
-   "scene": "2035, workplace, flat grey light: a three-storey flat-roofed mass-timber workshop with big sliding doors stands beside 4-storey barrel-vault blocks; a yard track of two steel rails runs inside; a small green shunter on the rails with a white-pine plaque; a repair crew in work blue on a ladder, laundry on the upper gallery of the next block, three workers in indigo, rust and sage aprons carrying glulam beams.",
+   "scene": "2035, workplace, flat grey light: a three-storey flat-roofed mass-timber workshop with big sliding doors beside 4-storey barrel-vault blocks; a yard track of two steel rails runs inside, a small green shunter with a white-pine plaque; a plain grey imported CNC gantry inside the door; three workers carry a glulam beam: one in an indigo apron with a beaded cuff, one in a plain New England canvas jacket, one in a Québec toque; a returnee with a tin coffee mug on a ladder; laundry on the next block's gallery.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: turtle plaque on the shunting loco (wave 5 kept it)."
+   "why": "Verified: turtle plaque on the shunting loco (wave 5 kept it).",
+   "rung": "work",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_22",
@@ -199,25 +238,32 @@
    "priority": 2,
    "scene": "2035, the Grand Council hall from outside at blue hour: one long low building whose single great rounded roof of dark elm-bark shingle rises from low grey stone walls, both ends rounded with the roof curving down over them, ridge skylights, tall timber doors at each end; one thin Hiawatha-belt line above the lit east door; councillors and clan mothers arrive on foot across the open mown ground in mixed colours, a few men in gustoweh; the hall stands alone on its ground, 3-storey rows far behind, the dark crowns of the pine grove beyond on the right.",
    "ref1": "var_hau_var_nations",
-   "why": "Verified: turtle on the tram nose; a tram platform dominates so the hall reads as a station; bead friezes across the facade."
+   "why": "Verified: turtle on the tram nose; a tram platform dominates so the hall reads as a station; bead friezes across the facade.",
+   "influence": false
   },
   {
    "id": "r145_haud_23",
    "image": "arch35",
    "panel": 4,
    "priority": 2,
-   "scene": "2035, a clan house: the ground-floor entrance of a 4-storey clan-house block in soft overcast, straight timber walls over grey stone, deck galleries above, a carved elm door-board with one small smooth clan plaque beside the door; three generations come home with baskets: a grandmother in black velvet with floral beadwork, a mother in plum wool, a boy in a rust quilted tunic.",
+   "scene": "2035, a clan house: the ground-floor entrance of a 4-storey clan-house block in soft overcast, straight timber walls over grey stone, deck galleries above, a carved elm door-board with one small smooth clan plaque; three generations come home: a grandmother in black velvet with floral beadwork carrying a black-ash basket, a mother in plum wool with a tin of imported tea, her Québec-born husband in his own grey capot and sash with one beaded collar, a boy in a plain navy knit holding a bag of apples.",
    "ref1": "var_hau_varx_clan_houses",
-   "why": "Verified: a one-storey vault with a large carved sea turtle and a mall-like glass lobby; the clan house is the 3-5 storey block. Raised from minor: core built-form rule."
+   "why": "Verified: a one-storey vault with a large carved sea turtle and a mall-like glass lobby; the clan house is the 3-5 storey block. Raised from minor: core built-form rule.",
+   "rung": "home",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_24",
    "image": "arch35",
    "panel": 6,
    "priority": 2,
-   "scene": "2035, the school in grey rain: a 3-storey school block with straight timber walls, tall windows and a low rounded barrel roof of dark elm-bark shingle; a teacher in a sage oilcloth coat and children in hooded coats of rust, navy and plum with beaded edges and rubber boots cross a puddled yard past a raised corn bed; low timber post lamps; the street beyond carries only walkers and bicycles.",
+   "scene": "2035, the school in grey rain: a 3-storey school block with straight timber walls, tall windows and a low rounded barrel roof of dark elm-bark shingle; a teacher in a sage oilcloth coat and children in hooded coats of rust, navy and plum, some beaded, some plain New England wool, one in a Québec toque, cross a puddled yard past a raised corn bed; a father in a canvas work jacket with a beaded cuff; low timber post lamps; walkers and bicycles only.",
    "ref1": "var_hau_var_age_fashion",
-   "why": "Verified: US school-bus body with a turtle roundel; twin-head lamp mast."
+   "why": "Verified: US school-bus body with a turtle roundel; twin-head lamp mast.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_25",
@@ -226,7 +272,8 @@
    "priority": 2,
    "scene": "1700s, a treaty port hall of bark over a timber barrel vault, lit by its open end and a hearth: Confederacy speakers in red and blue stroud matchcoats, linen shirts and silver brooches, long hair or scalp locks; New England and Quebec traders in long 1700s coats and tricorns with queued hair; a plain wampum belt on a cloth-covered table; wall bands of plain purple-and-white diamonds; sailing ships and canoes in the harbour beyond; weathered period faces.",
    "ref1": "everyday",
-   "why": "Reviewer verified modern spectacles and 20th-century haircuts; the hanging band forms pseudo-letters. Period scene: build without the 2035 core block."
+   "why": "Reviewer verified modern spectacles and 20th-century haircuts; the hanging band forms pseudo-letters. Period scene: build without the 2035 core block.",
+   "influence": false
   },
   {
    "id": "r145_haud_26",
@@ -236,7 +283,8 @@
    "scene": "1930s Onondaga on an overcast day: a timber tram depot under a long barrel vault of elm-bark shingle; a streamlined 1930s tram in green and cream stands on two steel rails under one contact wire, a small white-pine plaque on its side; motormen in canvas jackets, pedestrians in 1930s ribbon-worked wool coats, shawls and velvet overdresses; the street carries only walkers and bicycles.",
    "ref1": "everyday",
    "new_caption": "1930s, Tram depot",
-   "why": "Verified: caption 'Steel tower' but the image is a stone obelisk with a turtle roundel and a US streamlined car on the tram rails. No 1930s steel tower exists in canon; caption changed to the attested electric-tram era. Period scene: build without the 2035 core block."
+   "why": "Verified: caption 'Steel tower' but the image is a stone obelisk with a turtle roundel and a US streamlined car on the tram rails. No 1930s steel tower exists in canon; caption changed to the attested electric-tram era. Period scene: build without the 2035 core block.",
+   "influence": false
   },
   {
    "id": "r145_haud_27",
@@ -245,7 +293,8 @@
    "priority": 2,
    "scene": "1980s, the treaty archive on a grey day: a long concrete-and-timber barrel-vault hall with plain ribbed concrete walls and a thin purple-and-white bead line at the gable only; archivists carry boxes in 1980s ribbon shirts and wool coats, a clan mother in velvet at the door.",
    "ref1": "everyday",
-   "why": "Verified: large Tree-of-Life relief on the facade (tree emblem on walls banned). Period scene: build without the 2035 core block."
+   "why": "Verified: large Tree-of-Life relief on the facade (tree emblem on walls banned). Period scene: build without the 2035 core block.",
+   "influence": false
   },
   {
    "id": "r145_haud_28",
@@ -254,7 +303,8 @@
    "priority": 2,
    "scene": "2027, the seventh-generation chamber, interior: a round timber chamber with a low fire at the centre; a keeper reads findings from an unrolled scroll-panel while a seven-segment bead wall glows softly behind; Elder Brothers seated on one side of the fire, Younger Brothers on the other, Onondaga firekeepers at the centre, clan mothers in velvet present; men in plain charcoal long coats with beaded collars, hands resting empty on their knees.",
    "ref1": "var_hau_var_nations",
-   "why": "Verified: a woman holds long bead strings at the fire (strings never shown); men in Western suits and ties."
+   "why": "Verified: a woman holds long bead strings at the fire (strings never shown); men in Western suits and ties.",
+   "influence": false
   },
   {
    "id": "r145_haud_29",
@@ -263,231 +313,306 @@
    "priority": 2,
    "scene": "2030, opening day of Onondaga's first timber tower on the Lake End quay under flat cloud: one tall closed square timber tower clad in grey shingle from the ground to the top, a glazed room under a small rounded roof at its head; a solid mass-timber tower about seven times as tall as it is wide, its shingled walls running straight to the ground with a few narrow window slits, about four times as high as the 5-storey blocks under low rounded roofs that line the shore beside it; families in wool coats with beaded edges gather at its foot on the quay; the open lake beside.",
    "ref1": "var_hau_var_nations",
-   "why": "Verified: open X-braced lattice tower with a pyramid roof (ruling2: solid-clad square timber, no bracing)."
+   "why": "Verified: open X-braced lattice tower with a pyramid roof (ruling2: solid-clad square timber, no bracing).",
+   "influence": false
   },
   {
    "id": "r145_haud_30",
    "image": "atlas_daynight",
    "panel": 2,
    "priority": 2,
-   "scene": "4:50, sunrise in lake mist: a forest-green catamaran ferry with two rotor sails pulls away from the Lake End quay, its hulls afloat in open water, a small white-pine plaque on the bow; first pink light in the mist; two fishers in rust and indigo oilcloth with rods on the timber pier; 5-storey blocks under low rounded roofs dark along the shore.",
+   "scene": "4:50, sunrise in lake mist: a forest-green catamaran ferry with two rotor sails pulls away from the Lake End quay, a small white-pine plaque on the bow; first pink light in the mist; on the timber pier two fishers, a returnee elder in a New England canvas coat with a beaded cuff pouring coffee from an enamel pot in a beaded cosy into tin mugs, and a woman in rust oilcloth with a rod; 5-storey blocks under low rounded roofs dark along the shore.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: a boat hull with a wheelhouse sits on rail bogies on a pier track with a turtle on its side (boat-train chimera); no sunrise."
+   "why": "Verified: a boat hull with a wheelhouse sits on rail bogies on a pier track with a turtle on its side (boat-train chimera); no sunrise.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_31",
    "image": "atlas_daynight",
    "panel": 7,
    "priority": 2,
-   "scene": "19:30, blue dusk with low cloud over a row street: a modern indigo-and-cream low-floor tram on two steel rails under one contact wire, pantograph touching it, a small white-pine plaque on its nose; a couple in a cream wool coat and a rust wrap walk on wet paving past 4-storey timber blocks with lit windows and deck galleries under low rounded roofs.",
+   "scene": "19:30, blue dusk with low cloud over a row street: an indigo-and-cream low-floor tram on two steel rails under one contact wire, pantograph touching, a small white-pine plaque on its nose; a couple on wet paving, she in a cream wool coat with a beaded edge, he in his own Québec hooded capot tied with a woven sash; past a lit ground-floor import stall of porcelain bowls and cast-iron pans under a rigid clan plaque; 4-storey timber blocks with lit deck galleries under low rounded roofs.",
    "ref1": "var_hau_var_place_class",
-   "why": "Verified: turtle roundel on the tram nose (wave 5 kept it)."
+   "why": "Verified: turtle roundel on the tram nose (wave 5 kept it).",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_32",
    "image": "atlas_daynight",
    "panel": 9,
    "priority": 2,
-   "scene": "1:30, late night rain at an open timber tram shelter: a modern rust-and-cream low-floor tram on two steel rails under one contact wire, doors level with the bead-dot platform edge, a small white-pine plaque on its nose; two night-shift walkers in rust and indigo hoods; a fox crossing the wet verge; dark 4-storey blocks under low rounded roofs with a few lit windows.",
+   "scene": "1:30, late night rain at an open timber tram shelter: a rust-and-cream low-floor tram on two steel rails under one contact wire, doors level with the bead-dot platform edge, a small white-pine plaque on its nose; two night-shift workers, one in a plain grey New England oilcloth hood, one in an indigo hood with a beaded edge, share tea from a flask into porcelain cups; a fox on the wet verge; dark 4-storey blocks under low rounded roofs with a few lit windows.",
    "ref1": "var_hau_var_seasons",
-   "why": "Verified: turtle on the tram nose (wave 5 kept it)."
+   "why": "Verified: turtle on the tram nose (wave 5 kept it).",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_33",
    "image": "atlas_defence",
    "panel": 2,
    "priority": 2,
-   "scene": "The corridor emergency team on an overcast day beside a stopped corridor train standing on its two steel rails under one contact wire: a crew in navy quilted wraps with white beaded trim carry a stretcher and rope kit along the platform, whose bead-dot edge is level with the train doors; passengers wait calmly behind; a white-pine plaque is the train's only emblem.",
+   "scene": "The corridor emergency team on an overcast day beside a stopped corridor train on its two steel rails under one contact wire: a crew in navy quilted wraps with white beaded trim carry a stretcher and rope kit along the platform, its bead-dot edge level with the doors; a white-pine plaque is the train's only emblem; passengers wait calmly behind: an elder in velvet, a Québec traveller in her own red wool coat and toque, a New England engineer in plain grey wool, a teen in a plain knit.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: turtle plaque on the train door (wave 5 failed)."
+   "why": "Verified: turtle plaque on the train door (wave 5 failed).",
+   "rung": "work",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_34",
    "image": "atlas_defence",
    "panel": 3,
    "priority": 2,
-   "scene": "Flood-control crew on a swollen creek bank in steady rain: workers in oxblood oilcloth and hard hats set aluminium flood barriers and sandbags; a low electric flatbed work cart with only a white-pine plaque stands beside them; residents in sage and navy watch; 4-storey barrel-vault blocks behind the levee.",
+   "scene": "Flood-control crew on a swollen creek bank in steady rain: workers in oxblood oilcloth and hard hats set aluminium flood barriers and sandbags; a low electric flatbed work cart with only a white-pine plaque; residents watch and pour tea from an enamel kettle into tin mugs: a man in a Québec capot, a woman in sage with a beaded edge, a youth in a plain New England canvas coat; 4-storey barrel-vault blocks behind the levee.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: turtle plaque on the work truck door."
+   "why": "Verified: turtle plaque on the work truck door.",
+   "rung": "work",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_35",
    "image": "atlas_defence",
    "panel": 6,
    "priority": 2,
-   "scene": "Civil defence drill in snow: residents of all ages walk calmly out of a 4-storey clan-house block to a heated shelter; runners in white finger-woven sashes with purple diamonds guide them; two medics carry a practice stretcher; a tram waits on its rails under one contact wire with only a white-pine plaque.",
+   "scene": "Civil defence drill in snow: residents of all ages walk calmly out of a 4-storey clan-house block to a heated shelter, in parkas with beaded hood edges, plain New England wool coats and one Québec capot; a returnee carries a tin coffee pot; runners in white finger-woven sashes with purple diamonds guide them; two medics carry a practice stretcher; a tram waits on its rails under one contact wire with only a white-pine plaque.",
    "ref1": "var_hau_var_seasons",
-   "why": "Verified: turtle plaque on the tram side."
+   "why": "Verified: turtle plaque on the tram side.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_36",
    "image": "atlas_defence",
    "panel": 7,
    "priority": 2,
-   "scene": "Runners keep the peace in the Long Market on a grey afternoon: a load of squash has spilled between two cargo trikes; two unarmed runners in white finger-woven sashes with purple diamonds listen to both riders while neighbours help gather the squash; stalls along the deck galleries of 3-storey blocks; shoppers in rust, plum and sage.",
+   "scene": "Runners keep the peace in the Long Market on a grey afternoon: a crate of imported porcelain bowls and a load of squash have spilled between two cargo trikes; two unarmed runners in white finger-woven sashes with purple diamonds listen to both riders, a returnee in a New England canvas jacket with a beaded cuff and a Seneca woman in red; neighbours help gather; stalls along the deck galleries of 3-storey blocks, one hung with cast-iron pans under a clan plaque; shoppers in rust, plum, a Québec toque, plain grey wool.",
    "ref1": "var_hau_var_nations",
-   "why": "Verified at zoom (not in the review): turtle plaque on a dark vehicle behind the market."
+   "why": "Verified at zoom (not in the review): turtle plaque on a dark vehicle behind the market.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_37",
    "image": "atlas_districts",
    "panel": 1,
    "priority": 2,
-   "scene": "Council ground edge on a wet working day: two men dig a drainage trench in a muddy lawn, a patched tarp over stacked firewood, a woman in a plum coat carries a laundry basket, a girl pushes a cargo trike; behind them the Grand Council hall, one long low building whose single great rounded roof of dark elm-bark shingle rises from low grey stone walls, both ends rounded with the roof curving down over them, ridge skylights, tall timber doors at each end; people in work blue, rust and cream.",
+   "scene": "Council ground edge on a wet working day: two men dig a drainage trench in a muddy lawn, one in a plain New England canvas jacket, one in work blue with a beaded cuff; a patched tarp over stacked firewood; a woman in a plum coat carries a laundry basket; a girl pushes a cargo trike with jute coffee sacks; behind them the Grand Council hall, one long low building whose single great rounded roof of dark elm-bark shingle rises from low grey stone walls, both ends rounded, ridge skylights, tall timber doors at each end.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: white US pickup (no private cars, US truck form); same platform-and-train composition as cells 2-3."
+   "why": "Verified: white US pickup (no private cars, US truck form); same platform-and-train composition as cells 2-3.",
+   "rung": "work",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_38",
    "image": "atlas_districts",
    "panel": 2,
    "priority": 2,
-   "scene": "The Salt Springs treaty quarter on a flat grey morning: a stone square framed by 5-storey office blocks with straight timber walls over grey stone ground floors and low rounded barrel roofs, a thin Two Row line on each gable end, the old stone well-house of the salt spring in the middle; cooperative staff in tailored cream and charcoal wool with wide beaded collars walk with Quebec envoys in wool coats and arrow sashes and a New England couple in plain grey, each guest with an undyed guest pouch.",
+   "scene": "The Salt Springs treaty quarter on a flat grey morning: a stone square framed by 5-storey office blocks under low rounded barrel roofs, some with Québec grey fieldstone ground floors, some with New England shingle walls and white window trim; a thin Two Row line on each gable end; the old stone well-house in the middle; cooperative heads in tailored wool with wide beaded collars walk with Québec envoys in their own wool coats and arrow sashes, a New England couple in plain grey and a Cantonese attaché in a dark silk-lined stand-collar jacket, guests with undyed pouches.",
    "ref1": "var_hau_var_contact_subcultures",
-   "why": "Verified: a residential gallery and fountain beside a train; nothing reads as the treaty and business quarter; repeats the cell 1/3 composition."
+   "why": "Verified: a residential gallery and fountain beside a train; nothing reads as the treaty and business quarter; repeats the cell 1/3 composition.",
+   "rung": "salt_springs",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_39",
    "image": "atlas_districts",
    "panel": 6,
    "priority": 2,
-   "scene": "Mass-timber works on the west shore in cool overcast: glulam stacks, a timber gantry crane over the yard, a three-storey flat-roof fabrication shed and a stone-footed drying kiln beside 4-storey barrel-vault housing; millwrights in leather aprons and ear defenders mend a frame; a low electric flatbed cart with only a white-pine plaque carries beams.",
+   "scene": "Mass-timber works on the west shore in cool overcast: glulam stacks, a timber gantry crane, a three-storey flat-roof fabrication shed and a stone-footed drying kiln beside 4-storey barrel-vault housing; millwrights in leather aprons and ear defenders mend a frame, one in a Québec toque, one a returnee in a New England canvas jacket with a beaded cuff; an enamel coffee pot on a stand; a plain grey imported saw unit on a pallet; a low electric flatbed cart with only a white-pine plaque carries beams.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: navy US pickup with a star door emblem and badge in front of the works."
+   "why": "Verified: navy US pickup with a star door emblem and badge in front of the works.",
+   "rung": "work",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_40",
    "image": "atlas_health",
    "panel": 9,
    "priority": 2,
-   "scene": "A mobile clinic tram at a rural halt in overcast light: a green modern low-floor tram on two steel rails under one contact wire on slim glulam poles, pantograph touching it, doors level with a platform edged in two rows of purple-and-white bead dots, a small white-pine plaque its only emblem; a nurse in a navy wrap tunic helps an elder in black velvet aboard while parents with children queue; fields, and behind them the edge of the city's 4-storey rows under low rounded roofs.",
+   "scene": "A mobile clinic tram at a rural halt in overcast light: a green low-floor tram on two steel rails under one contact wire on slim glulam poles, pantograph touching, doors level with a platform edged in two rows of purple-and-white bead dots, a small white-pine plaque its only emblem; a nurse in a navy wrap tunic helps an elder in black velvet aboard; queuing: a farm mother in calico, a hired hand in a plain New England canvas coat, a Québec-born father in his own grey capot with one beaded collar; fields and the edge of the rows behind.",
    "ref1": "var_hau_varx_office_trades",
-   "why": "Verified: animal plaque on the clinic tram."
+   "why": "Verified: animal plaque on the clinic tram.",
+   "rung": "farm",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_41",
    "image": "atlas_leisure",
    "panel": 2,
    "priority": 2,
-   "scene": "Fiddle and water drum at an afternoon family social in a hearth hall: a young woman in plum calico plays the fiddle, an older Cayuga man in navy beats a small water drum, a little wooden keg with a hide head, with a slim curved stick; families on two-tier benches clap, children dance in socks; winter window light, elm-bark screens.",
+   "scene": "Fiddle and water drum at an afternoon family social in a hearth hall: a young woman in plum calico plays the fiddle, an older Cayuga man in navy beats a small water drum (a little wooden keg with a hide head) with a slim curved stick; a Québec-born in-law in his own grey wool vest step-dances with children in socks; families on two-tier benches clap; on a side table a porcelain teapot in a beaded cosy, enamel coffee pots and a plate of apple slices; winter window light, elm-bark screens.",
    "ref1": "var_hau_var_nations",
-   "why": "Verified at zoom (not in the review): turtle plaque on the tram behind; the same fiddler and Plains frame drums recur across the grid."
+   "why": "Verified at zoom (not in the review): turtle plaque on the tram behind; the same fiddler and Plains frame drums recur across the grid.",
+   "rung": "home",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_42",
    "image": "atlas_leisure",
    "panel": 6,
    "priority": 2,
-   "scene": "Snow snake on a frozen greenway on a grey winter afternoon: a man in a rust parka hurls a long polished wooden pole, the snow snake, low along a straight narrow trough of ice cut into a packed snow bank; the snake skims far down the trough while families in parkas and beaded knit caps watch its distance; 4-storey blocks under low rounded roofs behind.",
+   "scene": "Snow snake on a frozen greenway on a grey winter afternoon: a man in a rust parka hurls a long polished wooden pole low along a narrow trough of ice cut into a packed snow bank; families in parkas and beaded knit caps watch, a Québec visitor in her own toque and wool coat among them, a returnee with a tin coffee mug; beyond, on the frozen creek, teenagers play Québec hockey with plain wooden sticks and a black puck, no helmets, no numbers; 4-storey blocks under low rounded roofs behind.",
    "ref1": "var_hau_var_seasons",
-   "why": "Verified: children on a toboggan; a snow snake is a polished pole thrown along an iced trough."
+   "why": "Verified: children on a toboggan; a snow snake is a polished pole thrown along an iced trough.",
+   "rung": "youth",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_43",
    "image": "atlas_leisure",
    "panel": 7,
    "priority": 2,
-   "scene": "Inside a public music studio in a barrel-vault block, winter window light: a young woman sings into a microphone on a stand, an older man plays a small water drum, elm-bark acoustic panels line the walls, a technician in a sage cardigan sits at a curved dark-glass mixing console with bead-cabochon lights; headphones and cables.",
+   "scene": "Inside a public music studio in a barrel-vault block, winter window light: a young woman sings into a microphone on a stand; an older man plays a small water drum; a Québec-born man plays a button accordion; a youth in a plain grey knit works a flat electronic drum pad; a technician in a sage cardigan with a beaded cuff sits at a curved dark-glass mixing console with bead-cabochon lights; elm-bark acoustic panels; an enamel coffee pot and tin mugs on a stool; no fiddle.",
    "ref1": "var_hau_var_age_fashion",
-   "why": "Verified: singers and a fiddler outdoors on a snowy balcony; caption 'Recording studio'."
+   "why": "Verified: singers and a fiddler outdoors on a snowy balcony; caption 'Recording studio'.",
+   "rung": "youth",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_44",
    "image": "atlas_leisure",
    "panel": 8,
    "priority": 2,
-   "scene": "Overhead flat-lay on an elm table in soft daylight: an oval palm-stone in its beaded pouch, a black-ash splint basket, an undyed hide tally pouch with a clan bead edge, a braid of dried corn, a beaded knit cap, a short polished snow snake, a carved black-ash scroll-panel tube, a pair of moccasins with beaded vamps.",
-   "why": "Verified: three musicians with Plains frame drums; caption 'Everyday objects'."
+   "scene": "Overhead flat-lay on an elm table in soft daylight: an oval palm-stone in its beaded pouch, a black-ash splint basket, an undyed hide tally pouch with a clan bead edge, a braid of dried corn, a beaded knit cap, a short polished snow snake, a carved black-ash scroll-panel tube, moccasins with beaded vamps, and beside them a white porcelain tea cup, a Québec enamel café-au-lait bowl, a plain wooden hockey puck and a Québec wool toque.",
+   "why": "Verified: three musicians with Plains frame drums; caption 'Everyday objects'.",
+   "influence": false,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_45",
    "image": "atlas_people",
    "panel": 2,
    "priority": 2,
-   "scene": "Morning tram stop in the Eastern Rows, overcast: commuters wait in a loose uneven crowd behind two rows of purple-and-white bead dots at the platform edge: an Oneida woman in green and cream, a Mohawk man in oxblood with a silver brooch, a Seneca student in red and white ribbon, a Cayuga elder in navy and ochre, a courier with a bicycle; a modern low-floor tram arrives on two steel rails under one contact wire; 4-storey blocks with deck galleries under low rounded roofs behind.",
-   "ref1": "var_hau_var_nations",
-   "why": "Verified: yellow tactile strip; jeans and logo-like trainers."
+   "scene": "Morning tram stop in the Eastern Rows, overcast: commuters in a loose uneven crowd behind two rows of purple-and-white bead dots: an Oneida woman in green and cream, a returnee in a New England canvas jacket with a beaded cuff and a tin coffee mug, a Seneca student in red and white ribbon, a man in a plain navy knit and canvas trousers, a Québec-born woman in her own hooded capot and sash, a Cayuga elder in navy and ochre, a courier with a bicycle; a low-floor tram arrives on two steel rails under one contact wire; 4-storey blocks under low rounded roofs behind.",
+   "ref1": "var_hau_var_contact_subcultures",
+   "why": "Verified: yellow tactile strip; jeans and logo-like trainers.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_46",
    "image": "atlas_people",
    "panel": 7,
    "priority": 2,
-   "scene": "Quebec and New England households at the ground-floor door of a 4-storey clan-house block on a grey autumn day: a Quebec-born husband in a red wool mackinaw with an arrow sash beside his clan wife in plum; a New England-born wife in plain grey boiled wool beside her clan husband in rust; each coastal-born adult wears one beaded collar from the clan house; their children dress like clan-house peers in quilted tunics with ribbon bands.",
+   "scene": "Québec and New England households at the ground-floor door of a 4-storey clan-house block on a grey autumn day: a Québec-born husband in his own grey hooded capot with a red arrow sash beside his clan wife in plum; a New England-born wife in plain grey boiled wool and leather boots beside her clan husband in rust; each coastal-born adult wears one beaded collar from the clan house and no other beadwork; the children dress like clan-house peers; he carries a meat pie in an enamel dish, she a basket of apples.",
    "ref1": "var_hau_var_contact_subcultures",
-   "why": "Verified: everyone in Confederacy beaded wraps; canon: coastal-born spouses keep their own cut plus one gift piece."
+   "why": "Verified: everyone in Confederacy beaded wraps; canon: coastal-born spouses keep their own cut plus one gift piece.",
+   "rung": "home",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_47",
    "image": "atlas_rural",
    "panel": 1,
    "priority": 2,
-   "scene": "A women's cooperative at an overcast dawn: the field matron and her crew in canvas smocks with beaded sleeve bands and kerchiefs walk out past a long barrel-vault seed house; low grey field robots with only a white-pine plaque wait at the field edge among knee-high Three Sisters hills a pace apart; mist over the fields.",
+   "scene": "A women's cooperative at an overcast dawn: the field matron and her crew walk out past a long barrel-vault seed house, in canvas smocks with beaded sleeve bands and kerchiefs, one in a plain New England canvas coat, one in a Québec toque; a hired hand carries an enamel coffee pot and tin mugs; low grey field robots with only a white-pine plaque wait among knee-high Three Sisters hills a pace apart; mist over the fields.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: gambrel barn with dormers (banned form); turtle plaques on the robots; golden dawn."
+   "why": "Verified: gambrel barn with dormers (banned form); turtle plaques on the robots; golden dawn.",
+   "rung": "farm",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_48",
    "image": "atlas_rural",
    "panel": 9,
    "priority": 2,
-   "scene": "Farm market at a corridor halt on a grey autumn day: black-ash baskets of corn, beans and squash on trestles along the arcade of a long low market hall with a rounded roof, cooperative women selling, shoppers in rust, sage and plum; behind, a modern corridor train stands on two steel rails under one contact wire on slim glulam poles, pantograph touching it, doors level with a platform edged in two rows of purple-and-white bead dots, a small white-pine plaque its only emblem.",
+   "scene": "Farm market at a corridor halt on a grey autumn day: black-ash baskets of corn, beans, squash and apples and Anishinaabe wild rice in birch-bark trays on trestles along the arcade of a long low hall with a rounded roof; jugs of cider; cooperative women selling; shoppers in rust and sage, one in a plain New England wool coat, a Québec visitor in a toque; behind, a corridor train on two steel rails under one contact wire, doors level with a platform edged in two rows of purple-and-white bead dots, a small white-pine plaque its only emblem.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: turtle on the robot cart and the train."
+   "why": "Verified: turtle on the robot cart and the train.",
+   "rung": "farm",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_50",
    "image": "atlas_tourists",
    "panel": 2,
    "priority": 2,
-   "scene": "Visitors at the council ground's kerb on an overcast day: a guide in a red finger-woven sash talks with a Seneca family from Ganondagan and two foreign travellers in their own plain wool coats with undyed guest pouches; beyond the open lawn the Grand Council hall, one long low building whose single great rounded roof of dark elm-bark shingle rises from low grey stone walls, both ends rounded with the roof curving down over them, ridge skylights, tall timber doors at each end; only walkers in view.",
+   "scene": "Visitors at the council ground's kerb on an overcast day: a guide in a red finger-woven sash talks with a Seneca family from Ganondagan, a Québec couple in their own wool coats and toques, a New England woman in plain grey boiled wool and a Cantonese man in a dark silk-lined stand-collar jacket, guests with undyed guest pouches and no beadwork; beyond the open lawn the Grand Council hall, one long low building whose single great rounded roof of dark elm-bark shingle rises from low grey stone walls, both ends rounded, ridge skylights; only walkers.",
    "ref1": "var_hau_var_contact_subcultures",
-   "why": "Verified: black US pickup with a turtle plaque at the council ground."
+   "why": "Verified: black US pickup with a turtle plaque at the council ground.",
+   "rung": "tourism",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_51",
    "image": "atlas_tourists",
    "panel": 3,
    "priority": 2,
-   "scene": "On the lake ferry in grey wind: visitors at the deck rail, a Quebec couple in wool toques, a Wendat family in plain wool, a guide in a red finger-woven sash; the wheelhouse plain white and green with dark glass; the ferry's only emblem a small white-pine plaque on the outer hull; Onondaga Lake open and choppy, 5-storey blocks under low rounded roofs along the shore, every ridge level.",
+   "scene": "On the lake ferry in grey wind: at the deck rail a Québec couple in their own wool toques and capots, a Wendat family in plain wool with moosehair-embroidered bags, a guide in a red finger-woven sash, a New England student in a plain grey coat with a cup of coffee; the wheelhouse plain white and green with dark glass; the ferry's only emblem a small white-pine plaque on the outer hull; the lake open and choppy, 5-storey blocks under low rounded roofs along the shore, every ridge level.",
    "ref1": "var_hau_var_contact_subcultures",
-   "why": "Verified: turtle plaque on the ferry wheelhouse."
+   "why": "Verified: turtle plaque on the ferry wheelhouse.",
+   "rung": "tourism",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_52",
    "image": "atlas_transport",
    "panel": 1,
    "priority": 2,
-   "scene": "Corridor rail, carriage and platform, flat daylight: inside an open modern carriage with pale elm-veneer walls, wide windows, grey felt seats in pairs and a flat lit ceiling strip, aluminium grab poles; the open sliding door shows the carriage floor exactly level with a pale concrete platform edged in two rows of purple-and-white bead dots; a grandmother in velvet, a girl in ochre and a mother in sage step straight in; the next track on two steel rails outside.",
+   "scene": "Corridor rail, carriage and platform, flat daylight: inside an open modern carriage with pale elm-veneer walls, wide windows, grey felt seats in pairs, a flat lit ceiling strip, aluminium grab poles; the open door shows the floor exactly level with a pale platform edged in two rows of purple-and-white bead dots; a grandmother in velvet, a girl in a plain navy knit and a Québec-born father in his own grey capot step in; a seated returnee in a New England canvas jacket with a beaded cuff drinks tea from a porcelain cup; the next track on two steel rails outside.",
    "ref1": "var_hau_var_nations",
-   "why": "Verified: Orient-Express brass Pullman interior, yellow tactile strip, turtle plaque."
+   "why": "Verified: Orient-Express brass Pullman interior, yellow tactile strip, turtle plaque.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_53",
    "image": "atlas_transport",
    "panel": 4,
    "priority": 2,
-   "scene": "Canal barge wheelhouse on the Oswego-Seneca canal in grey light: a woman pilot in a navy quilted wrap jacket steers with a small joystick at a curved dark-glass strip dashboard with bead-cabochon lamps, her son in sage beside her; plain elm panelling; through the windows a stone lock chamber and a lock-house.",
+   "scene": "Canal barge wheelhouse on the Oswego-Seneca canal in grey light: a woman pilot in a navy quilted wrap jacket steers with a small joystick at a curved dark-glass strip dashboard with bead-cabochon lamps; her son in a plain New England canvas coat beside her; an enamel coffee pot in a gimbal and a porcelain cup in a beaded cosy; plain elm panelling; through the windows a stone lock chamber, a lock-house and a Québec barge in plain grey-blue livery waiting.",
    "ref1": "var_hau_var_work",
-   "why": "Verified at zoom: turtle plaque inside the wheelhouse (vessel)."
+   "why": "Verified at zoom: turtle plaque inside the wheelhouse (vessel).",
+   "rung": "work",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_54",
    "image": "atlas_transport",
    "panel": 7,
    "priority": 2,
-   "scene": "Freight locomotive cab on the corridor, overcast: a driver in a navy quilted wrap jacket and a trainee in rust sit at a curved dark-glass strip dashboard with bead-cabochon lamps and rounded controls; plain grey cab walls; through the windscreen two steel rails run straight ahead along a pale concrete viaduct with one contact wire on slim glulam poles, the lake on one side.",
+   "scene": "Freight locomotive cab on the corridor, overcast: a driver in a navy quilted wrap jacket and a trainee in a plain New England canvas jacket with a beaded cuff at a curved dark-glass strip dashboard with bead-cabochon lamps; a tin coffee flask and a porcelain cup in a beaded cosy on the ledge; plain grey cab walls; through the windscreen two steel rails run straight ahead along a pale concrete viaduct with one contact wire on slim glulam poles; on the next track a New England freight train in plain grey livery.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: turtle plaque on the cab pillar."
+   "why": "Verified: turtle plaque on the cab pillar.",
+   "rung": "work",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_55",
    "image": "atlas_transport",
    "panel": 9,
    "priority": 2,
-   "scene": "Western Rows through station under a glulam barrel vault open at both ends, overcast: a forest-green corridor train stands on two steel rails, its floor exactly level with a pale platform edged in two rows of purple-and-white bead dots; passengers step straight in with bags; one contact wire per track, pantograph touching; a white-pine plaque is the train's only emblem; travellers in plum, sage, rust and navy.",
+   "scene": "Western Rows through station under a glulam barrel vault open at both ends, overcast: a forest-green corridor train on two steel rails, its floor level with a pale platform edged in two rows of purple-and-white bead dots; one contact wire per track, pantograph touching; a white-pine plaque its only emblem; travellers step in: a woman in plum with a beaded edge, a man in a plain grey New England coat, a Québec student in her own toque, a Seneca elder; a coffee cart with enamel pots and porcelain cups on the platform.",
    "ref1": "var_hau_var_place_class",
-   "why": "Verified: turtle on the train door; the sill sits above the platform and a woman climbs steps."
+   "why": "Verified: turtle on the train door; the sill sits above the platform and a woman climbs steps.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_56",
@@ -496,25 +621,30 @@
    "priority": 2,
    "scene": "Onondaga, the capital, a wide panorama from the South Hill looking north-west on a flat overcast day, the city across the middle band: thousands of long 3- and 4-storey blocks under low rounded roofs in parallel rows, ridge skylights in level lines, greenways and tram lines between; right of centre and nearer, the dark crowns of the white-pine grove above the roofs and the long low Grand Council hall on its lawn beside it; in the centre, 7 km off at the lake's near end, the long Lake End vault and one tall closed square timber tower clad in grey shingle from the ground to the top, a glazed room under a small rounded roof at its head; beyond, the narrow open lake with rows along both shores; the pale corridor viaduct running left into haze; two small walkers on the hill path in a foreground corner.",
    "ref1": "var_hau_var_nations",
-   "why": "Verified: a family on a platform, no city; barrel blocks behind rise to 8-9 storeys."
+   "why": "Verified: a family on a platform, no city; barrel blocks behind rise to 8-9 storeys.",
+   "influence": false
   },
   {
    "id": "r145_haud_57",
    "image": "cities",
    "panel": 2,
    "priority": 2,
-   "scene": "Tkaronto, treaty port, a wide panorama on a misty grey morning, the port across the middle band: a harbour closed by one long curved sandbar spit; long 3- to 5-storey port blocks with straight timber walls under low rounded roofs, a thin Two Row line on each gable end; Confederacy ferries and foreign cargo ships at separate quays; behind a bead-dot line the partner frontage with bright picture screens; crowds of port workers and guests; the far shore low forest.",
+   "scene": "Tkaronto, treaty port, a wide panorama on a misty grey morning, the port across the middle band: a harbour closed by one long curved sandbar spit; long 3- to 5-storey port blocks under low rounded roofs, a thin Two Row line on each gable end, their walls mixed: Québec grey fieldstone ground floors, New England shingle walls with white window trim, plain timber; Confederacy ferries and plain grey foreign cargo ships at separate quays; behind a bead-dot line the partner frontage with bright picture screens; crowds of port workers and guests; a Wendat hall with a long bark-grey vault beside a Haudenosaunee one; the far shore low forest.",
    "ref1": "var_hau_var_contact_subcultures",
-   "why": "Verified: family at a night pier; nothing shows Tkaronto (no sandbar spit, no treaty port); steel cranes."
+   "why": "Verified: family at a night pier; nothing shows Tkaronto (no sandbar spit, no treaty port); steel cranes.",
+   "influence": false,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_58",
    "image": "cities",
    "panel": 3,
    "priority": 2,
-   "scene": "Skahnéhtati, the Eastern Door, a wide panorama on a cold river-mist morning, the city across the middle band: 4-storey timber rows under low rounded roofs on both banks of the broad Mohawk River, every ridge level, a concrete box-girder bridge, the freight gate where an electric freight train stands on two steel rails under one contact wire beside a long timber customs hall; customs staff in navy quilted wraps, travellers with luggage.",
+   "scene": "Skahnéhtati, the Eastern Door, a wide panorama on a cold river-mist morning, the city across the middle band: 4-storey timber rows under low rounded roofs on both banks of the broad Mohawk River, every ridge level, a concrete box-girder bridge, the freight gate where a forest-green electric freight train and a New England freight train in plain grey livery stand side by side on their own tracks under one contact wire each, beside a long timber customs hall; customs staff in navy quilted wraps, travellers with luggage.",
    "ref1": "var_hau_varx_office_trades",
-   "why": "Verified: family on a platform beside a train; no river city, no customs door."
+   "why": "Verified: family on a platform beside a train; no river city, no customs door.",
+   "influence": false,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_59",
@@ -523,16 +653,19 @@
    "priority": 2,
    "scene": "Ganondagan, the Western Door, a wide panorama on a harvest afternoon under high cloud, the town across the middle band: 3- and 4-storey timber blocks under low rounded roofs in parallel rows among rolling Seneca hills, orchards and fields of knee-high Three Sisters hills a pace apart, drying racks of corn; a green low-floor tram on two steel rails under one contact wire at a small halt; farm families in red and white ribbon work and sage.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: a family husking corn on a platform beside a wooden clerestory heritage streetcar (banned import); no town."
+   "why": "Verified: a family husking corn on a platform beside a wooden clerestory heritage streetcar (banned import); no town.",
+   "influence": false
   },
   {
    "id": "r145_haud_60",
    "image": "cities",
    "panel": 5,
    "priority": 2,
-   "scene": "Onguiaahra, treaty city, a wide panorama in grey falls spray, the city across the middle band: the great falls and gorge; on the rim, timber barrel-vault intake halls and a Neutral hall beside a Haudenosaunee one; a marine railway climbs the escarpment on wide-gauge double rails, a green hydrofoil seated in two padded cradle arms on a wheeled carriage, its T-foils folded up, crew standing on the side walkway; the haul cable ends at a winch house at the top.",
+   "scene": "Onguiaahra, treaty city, a wide panorama in grey falls spray, the city across the middle band: the great falls and gorge; on the rim, timber barrel-vault intake halls, a Neutral hall beside a Haudenosaunee one, and the long vault of the Southern Sea buyers' compound with red-lacquered timber screens along its ground floor; a marine railway climbs the escarpment on wide-gauge double rails, a green hydrofoil seated in two padded cradle arms on a wheeled carriage, its T-foils folded up; the haul cable ends at a winch house at the top.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: hull on log rollers on a flatcar, crew standing in the track gauge in front of the cradle; no falls or city."
+   "why": "Verified: hull on log rollers on a flatcar, crew standing in the track gauge in front of the cradle; no falls or city.",
+   "influence": false,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_61",
@@ -540,124 +673,164 @@
    "panel": 6,
    "priority": 2,
    "scene": "The corridor at night, a wide panorama in rain, the line across the middle band: the pale concrete corridor viaduct with a low solid parapet threads between lit 4-storey rows under low rounded roofs, every ridge level; a lit modern rust-and-cream train runs on its two steel rails under one contact wire, pantograph touching; reflections on the wet greenway below; small walkers under low timber post lamps.",
-   "why": "Verified: turtle plaque on the tram (wave 5 failed); sixth platform-family composition."
+   "why": "Verified: turtle plaque on the tram (wave 5 failed); sixth platform-family composition.",
+   "influence": false
   },
   {
    "id": "r145_haud_62",
    "image": "context",
    "panel": 1,
    "priority": 2,
-   "scene": "Morning rail in flat grey light: commuters wait in a loose uneven crowd behind two rows of bead dots at a raised platform edge, some reading oval palm-stones, a child tugging her mother's plum coat, a man in a rust windcloth jacket with a bicycle, a student in sage corduroy; a tram arrives on two steel rails under one contact wire, its doors level with the platform.",
+   "scene": "Morning rail in flat grey light: commuters wait in a loose uneven crowd behind two rows of bead dots at a raised platform edge: a child tugging her mother's plum coat with a beaded edge, a man in a plain New England canvas jacket with a bicycle, a student in sage corduroy with a beaded cuff, a Québec-born woman in her own hooded wool capot and sash, an elder with tea in a porcelain cup, a youth in a plain navy knit; a tram arrives on two steel rails under one contact wire, its doors level with the platform.",
    "ref1": "var_hau_var_place_class",
-   "why": "Verified: seven people lined up facing camera, a harnessed ironworker off-site and a woman lacrosse player (canon: men's game) on a commuter platform."
+   "why": "Verified: seven people lined up facing camera, a harnessed ironworker off-site and a woman lacrosse player (canon: men's game) on a commuter platform.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_63",
    "image": "context",
    "panel": 7,
    "priority": 2,
-   "scene": "School garden in October overcast: children and a teacher harvest corn and squash from knee-high Three Sisters hills behind a 3-storey school block with straight timber walls and a low rounded roof; a boy in a rust quilted tunic holds a slim curved glass school slate in a beaded sleeve; braided corn hangs on a rack; girls in plum and ochre.",
+   "scene": "School garden in October overcast: children and a teacher harvest corn and squash from knee-high Three Sisters hills behind a 3-storey school block with straight timber walls and a low rounded roof; a boy in a rust quilted tunic holds a slim curved glass school slate in a beaded sleeve; a girl in a plain New England knit sweater, another in a Québec toque; braided corn and a basket of apples on a rack; a father in a canvas work coat with a beaded cuff helps.",
    "ref1": "var_hau_var_age_fashion",
-   "why": "Verified: single-storey bark longhouse behind a pole fence reads as a 1600s village; the boy holds a rectangular slab tablet."
+   "why": "Verified: single-storey bark longhouse behind a pole fence reads as a 1600s village; the boy holds a rectangular slab tablet.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_64",
    "image": "digital_1",
    "panel": 1,
    "priority": 2,
-   "scene": "Tram stop at rush hour under a glulam canopy, overcast: a dense crowd of commuters waits behind two rows of purple-and-white bead dots; a woman in rust reads an oval beaded palm-stone with a row of white light-beads along its lower edge; a tram arrives on two steel rails under one contact wire on slim glulam poles, pantograph touching it, doors level with a platform edged in two rows of purple-and-white bead dots, a small white-pine plaque its only emblem.",
+   "scene": "Tram stop at rush hour under a glulam canopy, overcast: a dense crowd waits behind two rows of purple-and-white bead dots: a woman in rust reads an oval beaded palm-stone with a row of white light-beads along its edge; a man in a plain grey New England coat with a beaded collar, a Québec-born man in a hooded capot with a woven sash, students in plain knits; a tram arrives on two steel rails under one contact wire on slim glulam poles, pantograph touching, doors level with the platform, a small white-pine plaque its only emblem.",
    "ref1": "var_hau_varx_digital_display",
-   "why": "Verified: turtle on the train nose; four posed people, not rush hour."
+   "why": "Verified: turtle on the train nose; four posed people, not rush hour.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_65",
    "image": "digital_1",
    "panel": 9,
    "priority": 2,
-   "scene": "Blue overcast dusk on a block front: a young man in sage and his grandmother in black velvet sit on an elm bench reading their palm-stones; an arch-topped warm-white panel in the elm wall shows a lake photograph; 4-storey blocks with lit deck galleries and low rounded roofs line the street to its end, every ridge at one height.",
+   "scene": "Blue overcast dusk on a block front: a young man in a plain New England canvas jacket with a beaded cuff and his grandmother in black velvet sit on an elm bench reading their palm-stones, tea in porcelain cups between them; an arch-topped warm-white panel in the elm wall shows a lake photograph; a ground-floor import stall of cast-iron pans under a rigid clan plaque; 4-storey blocks with lit deck galleries under low rounded roofs to the street's end, every ridge level.",
    "ref1": "var_hau_varx_digital_display",
-   "why": "Verified: glazed towers of about 8-10 storeys behind."
+   "why": "Verified: glazed towers of about 8-10 storeys behind.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_66",
    "image": "digital_2",
    "panel": 3,
    "priority": 2,
-   "scene": "Remote work at a gallery window in soft daylight: a woman in a plum wool wrap works with a scroll-panel clipped to an elm board, her palm-stone beside it; outside, a modern green low-floor tram on two steel rails under one contact wire, carrying only a white-pine plaque, passes 4-storey timber blocks with deck galleries under low rounded roofs of elm-bark shingle.",
+   "scene": "Remote work at a gallery window in soft daylight: a woman in a plum wool wrap works with a scroll-panel clipped to an elm board, her palm-stone beside it, a porcelain teapot in a beaded cosy and a Québec enamel café-au-lait bowl on the table, a striped wool blanket on her rush-seat chair; outside, a green low-floor tram on two steel rails under one contact wire, carrying only a white-pine plaque, passes 4-storey timber blocks with deck galleries under low rounded roofs.",
    "ref1": "var_hau_varx_digital_display",
-   "why": "Verified: turtle on the tram nose; brick-like blocks of 6-7 storeys."
+   "why": "Verified: turtle on the tram nose; brick-like blocks of 6-7 storeys.",
+   "rung": "home",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_67",
    "image": "digital_2",
    "panel": 6,
    "priority": 2,
-   "scene": "Cargo trike dash, the rider's view on a grey morning: gloved hands with beaded cuffs on the handlebars, a round dark-glass dash with bead-cabochon lamps, the cargo box ahead; the greenway runs beside a tram line where a modern green low-floor tram on two steel rails under one contact wire, carrying only a white-pine plaque, approaches; 4-storey blocks under low rounded roofs along the street.",
+   "scene": "Cargo trike dash, the rider's view on a grey morning: hands in plain New England leather work gloves with beaded cuffs on the handlebars, a round dark-glass dash with bead-cabochon lamps, the cargo box ahead loaded with jute coffee sacks and a crate of porcelain bowls with a small rigid clan plaque; the greenway runs beside a tram line where a green low-floor tram on two steel rails under one contact wire, carrying only a white-pine plaque, approaches; 4-storey blocks under low rounded roofs.",
    "ref1": "var_hau_varx_digital_display",
-   "why": "Verified at zoom: turtle on the tram nose."
+   "why": "Verified at zoom: turtle on the tram nose.",
+   "rung": "work",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_68",
    "image": "digital_2",
    "panel": 9,
    "priority": 2,
-   "scene": "Teens on a third-storey gallery on a lake-mist evening: four friends in the 2035 youth cycle, cropped quilted vests, wide corduroy trousers, long ribbon-edge scarves and oversized beaded knit caps, share a palm-stone on a small elm table; below, a green tram on its rails under one contact wire, carrying only a white-pine plaque; 5-storey blocks under low rounded roofs along the shore.",
+   "scene": "Teens on a third-storey gallery on a lake-mist evening: four friends share a palm-stone on a small elm table with tea in porcelain cups: a girl in a cropped quilted vest and wide corduroy, a boy in a New England flight jacket with floral beadwork, a girl in a Québec hooded capot with a finger-woven sash, a boy in a plain grey knit with an ear bead; oversized beaded knit caps on two; below, a green tram on its rails under one contact wire, carrying only a white-pine plaque; 5-storey blocks under low rounded roofs along the shore.",
    "ref1": "var_hau_var_age_fashion",
-   "why": "Verified at zoom (not in the review): turtle on the tram below."
+   "why": "Verified at zoom (not in the review): turtle on the tram below.",
+   "rung": "youth",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_69",
    "image": "display_1",
    "panel": 4,
    "priority": 2,
-   "scene": "The craft cooperative stall in warm interior light: a beadworker in plum velvet and a buyer in a rust coat hold their oval palm-stones side by side, rims a finger apart, to pay; beaded earrings, cuffs and black-ash baskets on the counter; a wolf clan plaque on the door-board.",
+   "scene": "The craft cooperative stall in warm interior light: a beadworker in plum velvet and a buyer in a plain grey New England wool coat with a beaded collar hold their oval palm-stones side by side, rims a finger apart, to pay; on the counter beaded earrings, cuffs and black-ash baskets, and beaded boxes and pincushions made for Québec and Southern Sea visitors; a porcelain teapot for customers; a wolf clan plaque on the door-board.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: two Western card terminals with keypads; canon pays palm-stone beside palm-stone."
+   "why": "Verified: two Western card terminals with keypads; canon pays palm-stone beside palm-stone.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_70",
    "image": "display_1",
    "panel": 9,
    "priority": 2,
-   "scene": "Winter market at dusk in snow inside the Long Market rows: stalls along the deck galleries of 3-storey blocks, maple taffy poured on snow, a steaming kettle of corn soup, lanterns on low timber posts, shoppers in parkas and beaded knit caps; above the stalls only the low rounded roofs, their level ridges and falling snow.",
+   "scene": "Winter market at dusk in snow inside the Long Market rows: stalls along the deck galleries of 3-storey blocks, maple taffy poured on snow, a steaming kettle of corn soup beside a Québec stall of crêpes and pea soup, enamel coffee pots, cider jugs; lanterns on low timber posts; shoppers in parkas and beaded knit caps, Québec visitors in their own toques and red wool coats, a man in a plain New England coat; above the stalls only the low rounded roofs, their level ridges and falling snow.",
    "ref1": "var_hau_var_seasons",
-   "why": "Verified: pyramid-capped clock or minaret towers and pitched snowy roofs (Alpine Christmas market)."
+   "why": "Verified: pyramid-capped clock or minaret towers and pitched snowy roofs (Alpine Christmas market).",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_71",
    "image": "display_2",
    "panel": 1,
    "priority": 2,
-   "scene": "A tram stop on a grey day: one contact wire on slim glulam poles with short bracket arms above one track of two steel rails; an arch-topped matte panel showing a single lake photograph set into the elm shelter wall; a rust-and-cream tram arrives, doors level with the bead-dot platform edge; two women waiting in sage and plum.",
+   "scene": "A tram stop on a grey day: one contact wire on slim glulam poles with short bracket arms above one track of two steel rails; an arch-topped matte panel showing a single lake photograph set into the elm shelter wall; a rust-and-cream tram arrives, doors level with the bead-dot platform edge; waiting: a woman in sage with a beaded edge, a woman in a plain grey New England coat with an enamel mug of coffee, a Wendat student with a moosehair-embroidered bag, a man in a Québec toque.",
    "ref1": "var_hau_var_place_class",
-   "why": "Verified: tangled multi-wire catenary on steel cross-arm masts."
+   "why": "Verified: tangled multi-wire catenary on steel cross-arm masts.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_72",
    "image": "display_2",
    "panel": 2,
    "priority": 2,
-   "scene": "The block-front board on the Lake End boardwalk, overcast: an arch-topped panel framed in the elm wall shows a lake photograph; a family in rust, cream and sage looks at it; walkers pass along the deck galleries of 5-storey blocks; the boardwalk opens to the lake with benches and low timber post lamps only.",
+   "scene": "The block-front board on the Lake End boardwalk, overcast: an arch-topped panel framed in the elm wall shows a lake photograph; a family looks at it: a mother in rust with a beaded edge, a father in his own Québec grey capot with one beaded collar, a child in a plain navy knit; a coffee kiosk with enamel pots and porcelain cups; walkers on the deck galleries of 5-storey blocks; the boardwalk opens to the lake with benches and low timber post lamps only.",
    "ref1": "var_hau_var_place_class",
-   "why": "Verified at zoom (not in the review): turtle roundel on a white cab or kiosk on the pier."
+   "why": "Verified at zoom (not in the review): turtle roundel on a white cab or kiosk on the pier.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_73",
    "image": "display_2",
    "panel": 9,
    "priority": 2,
-   "scene": "Opening a new tram stop on an overcast morning: neighbours gather while an Onondaga speaker in a cream wool coat talks beside an arch-topped panel showing a photograph of the line; a green tram waits on two steel rails under one contact wire on slim glulam poles, pantograph touching it, doors level with a platform edged in two rows of purple-and-white bead dots, a small white-pine plaque its only emblem.",
+   "scene": "Opening a new tram stop on an overcast morning: neighbours gather while an Onondaga speaker in a cream wool coat talks beside an arch-topped panel showing a photograph of the line; in the crowd a returnee in a New England canvas jacket with a beaded cuff, a Québec-born woman in her own capot, youths in plain knits, women pouring tea from a porcelain urn; a green tram waits on two steel rails under one contact wire, pantograph touching, doors level with a platform edged in two rows of purple-and-white bead dots, a small white-pine plaque its only emblem.",
    "ref1": "var_hau_var_nations",
-   "why": "Verified at zoom (not in the review): turtle plaque on the tram."
+   "why": "Verified at zoom (not in the review): turtle plaque on the tram.",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_74",
    "image": "economy",
    "panel": 6,
    "priority": 2,
-   "scene": "Carrying-place freight toll in grey rain: a round timber toll booth with a small barrel-vault cap and a lift barrier beside a rail crossing; a freight train waits on two steel rails under one contact wire, a small white-pine plaque on the locomotive; an electric flatbed cart with crates; toll clerks in navy oilcloth with beaded cuffs talk with drivers.",
+   "scene": "Carrying-place freight toll in grey rain: a round timber toll booth with a small barrel-vault cap and a lift barrier beside a rail crossing; a freight train waits on two steel rails under one contact wire, a small white-pine plaque on the locomotive; New England drivers in their own plain grey oilcloth and wool beside an electric flatbed cart of plain foreign crates and jute coffee sacks; toll clerks in navy oilcloth with beaded cuffs check them, one holding a tin coffee mug.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: black US pickup with a turtle door plaque, turtle on the trailer, prison-like guard tower."
+   "why": "Verified: black US pickup with a turtle door plaque, turtle on the trailer, prison-like guard tower.",
+   "rung": "port",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_75",
@@ -666,52 +839,67 @@
    "priority": 2,
    "scene": "Across the fire: the Grand Council in a long bark-and-glulam barrel vault by firelight and skylight, the fire in the centre of the floor; Elder Brothers on low benches along one side, Younger Brothers along the other, the Onondaga firekeepers on the centre bench, clan mothers in velvet present; everyone on one floor level; a public gallery behind a timber rail at the far end.",
    "ref1": "var_hau_var_nations",
-   "why": "Verified: three men at a raised judges' bench read as a Western tribunal; seating not across the fire."
+   "why": "Verified: three men at a raised judges' bench read as a Western tribunal; seating not across the fire.",
+   "influence": false
   },
   {
    "id": "r145_haud_76",
    "image": "geo_2",
    "panel": 8,
    "priority": 2,
-   "scene": "The Eastern Door freight gate at Skahnéhtati on a grey day: an electric freight locomotive on two steel rails under one contact wire, a small white-pine plaque its only emblem, rolls slowly through a timber customs gantry with sensors; customs staff in navy quilted wraps with beaded trim stand on the platform.",
+   "scene": "The Eastern Door freight gate at Skahnéhtati on a grey day: a forest-green electric locomotive with a small white-pine plaque and, on the parallel track, a New England freight train in its own plain grey livery with no marks, both on two steel rails under one contact wire, side by side and not touching; a timber customs gantry with sensors; customs staff in navy quilted wraps with beaded trim beside the New England crew in plain grey wool and leather boots; containers stay on their own train.",
    "ref1": "var_hau_varx_office_trades",
-   "why": "Verified: turtle on the freight loco nose."
+   "why": "Verified: turtle on the freight loco nose.",
+   "rung": "port",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_77",
    "image": "governance",
    "panel": 7,
    "priority": 2,
-   "scene": "Portage tolls at Onguiaahra in overcast light: a family electric barge in forest green and oxblood with only a small white-pine plaque waits at the stone toll quay; toll keepers in navy wraps check a palm-stone with the barge woman in rust; the falls' spray beyond.",
+   "scene": "Portage tolls at Onguiaahra in overcast light: a family electric barge in forest green and oxblood with only a small white-pine plaque and a Québec barge in its own plain grey-blue livery wait at the stone toll quay; toll keepers in navy wraps with beaded cuffs check a palm-stone with the barge woman in rust; the Québec skipper in a wool toque and plain grey coat; jute coffee sacks and plain crates on his deck; the falls' spray beyond.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: turtle plaque on the barge hull."
+   "why": "Verified: turtle plaque on the barge hull.",
+   "rung": "port",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_78",
    "image": "interiors",
    "panel": 1,
    "priority": 2,
-   "scene": "Clan house, the hearth line: one floor of a clan house, a long apartment with low square stone hearths set in the floor on the centre line every few bays, each under a slim steel hood whose flue rises to a ridge skylight; two-tier timber platforms and elm-bark sliding screens on both sides; corn braids, baskets and storage bins on the bare elm ribs; families of three generations at the hearths in mixed colours.",
+   "scene": "Clan house, the hearth line: one floor of a clan house, a long apartment with low square stone hearths set in the floor on the centre line every few bays, each under a slim steel hood whose flue rises to a ridge skylight; two-tier timber platforms and elm-bark sliding screens on both sides; corn braids and baskets on the bare elm ribs; three generations at the hearths, one father in a plain grey New England wool vest; an enamel coffee pot on an induction ring, a porcelain teapot in a beaded cosy, two rush-seat chairs, a striped wool blanket.",
    "ref1": "var_hau_varx_clan_houses",
-   "why": "Verified: red, white and blue streamers hang from the vault ribs (read as US bunting)."
+   "why": "Verified: red, white and blue streamers hang from the vault ribs (read as US bunting).",
+   "rung": "home",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_79",
    "image": "interiors",
    "panel": 3,
    "priority": 2,
-   "scene": "Two families, one hearth, late-afternoon window light: two households cook together at a low square stone hearth set in the floor on the room's centre line, a small flame under a slim steel hood whose flue rises straight to the ridge skylight; a grandmother stirring corn soup, a man pounding corn in a wooden mortar, children carrying bowls; two-tier platforms, elm-bark screens, corn braids and baskets on the bare elm ribs.",
+   "scene": "Two families, one hearth, late-afternoon window light: two households cook at a low square stone hearth set in the floor on the room's centre line, a small flame under a slim steel hood whose flue rises to the ridge skylight; a grandmother stirs corn soup with salt pork, a Québec-born son-in-law in a plain wool shirt cooks crêpes in a cast-iron pan on the induction ring, a man pounds corn in a wooden mortar, children carry bowls; an enamel coffee pot, a porcelain teapot in a beaded cosy; two-tier platforms, elm-bark screens, corn braids on the elm ribs.",
    "ref1": "var_hau_varx_clan_houses",
-   "why": "Verified: red, white and blue streamers on the ribs."
+   "why": "Verified: red, white and blue streamers on the ribs.",
+   "rung": "home",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_80",
    "image": "interiors",
    "panel": 9,
    "priority": 2,
-   "scene": "House council in the hearth hall, late-afternoon window light: the speaker stands at a low square stone hearth set in the floor on the centre line, under a slim steel hood; the household of all ages listens from two-tier platforms, elm-bark screens behind them, corn braids and storage baskets on the bare elm ribs.",
+   "scene": "House council in the hearth hall, late-afternoon window light: the speaker stands at a low square stone hearth set in the floor on the centre line, under a slim steel hood; the household of all ages listens from two-tier platforms, among them a Québec-born son-in-law in his own grey wool vest with one beaded collar; elm-bark screens behind them, corn braids and storage baskets on the bare elm ribs.",
    "ref1": "var_hau_varx_clan_houses",
-   "why": "Verified: red, white and blue streamers on the ribs; a cap indoors."
+   "why": "Verified: red, white and blue streamers on the ribs; a cap indoors.",
+   "influence": false,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_81",
@@ -720,16 +908,19 @@
    "priority": 2,
    "scene": "Studio full-length plate on mid-grey seamless, soft key light, matching the other plates: a Cayuga man in his 60s on council day in a navy knee-length wool frock coat with gold-ochre raised beadwork bands, a finger-woven sash, a Cayuga gustoweh with one angled feather, beaded moccasins, a folded scroll-panel in hand, three-quarter stance.",
    "ref1": "everyday",
-   "why": "Verified: near-duplicate of cell 1 (same man, coat, gustoweh, pose). Reviewer's charcoal long coat would duplicate the juror in cell 7, so a Cayuga council-day coat instead."
+   "why": "Verified: near-duplicate of cell 1 (same man, coat, gustoweh, pose). Reviewer's charcoal long coat would duplicate the juror in cell 7, so a Cayuga council-day coat instead.",
+   "influence": false
   },
   {
    "id": "r145_haud_82",
    "image": "religion",
    "panel": 4,
    "priority": 2,
-   "scene": "Strawberry drink on the greenway at June noon, after the ceremony: women of a cooperative ladle the hospitality strawberry drink from a wooden barrel into cups for a queue of neighbours in summer ribbon shirts and calico skirts; children with cups; elms in leaf and 4-storey blocks under low rounded roofs behind.",
+   "scene": "Strawberry drink on the greenway at June noon, after the ceremony: women of a cooperative ladle the hospitality strawberry drink from a wooden barrel into cups for a queue of neighbours in summer ribbon shirts and calico skirts, a New England-born in-law in a plain grey linen shirt among them; children with cups; elms in leaf and 4-storey blocks under low rounded roofs behind.",
    "ref1": "var_hau_var_seasons",
-   "why": "Verified at zoom (not in the review): turtle plaque on the tram behind the queue."
+   "why": "Verified at zoom (not in the review): turtle plaque on the tram behind the queue.",
+   "influence": false,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_83",
@@ -738,7 +929,8 @@
    "priority": 2,
    "scene": "Hero photograph of the corridor tram in clear neutral daylight: a forest-green low-floor tram stands on two steel rails in a grass track bed, one contact wire overhead on slim glulam poles, pantograph touching it, doors level with a pale platform edged in two rows of purple-and-white bead dots; a small white-pine plaque its only emblem; a few passengers behind the edge in rust, indigo and sage.",
    "ref1": "var_hau_var_nations",
-   "why": "Verified: turtle on the tram nose (wave 5 kept it)."
+   "why": "Verified: turtle on the tram nose (wave 5 kept it).",
+   "influence": false
   },
   {
    "id": "r145_haud_84",
@@ -747,7 +939,8 @@
    "priority": 2,
    "scene": "1600s, a calm lake at dawn: a stitched elm-bark canoe paddled by a man in a deerskin shirt and leggings with porcupine-quill edging and a woman in a deerskin dress with a red trade-cloth wrap; a palisaded village of bark longhouses with smoke on the shore.",
    "ref1": "everyday",
-   "why": "Verified: the woman wears the 2035 sun-moon-star placket jacket in a 1600s scene. Period scene: build without the 2035 core block."
+   "why": "Verified: the woman wears the 2035 sun-moon-star placket jacket in a 1600s scene. Period scene: build without the 2035 core block.",
+   "influence": false
   },
   {
    "id": "r145_haud_85",
@@ -756,7 +949,8 @@
    "priority": 2,
    "scene": "Studio full-length plate on mid-grey seamless: a 1950s Mohawk skywalker in a canvas work shirt with plain buttons, braces, work trousers, a leather tool belt, a white hard hat with a beaded band, short hair.",
    "ref1": "everyday",
-   "why": "Verified: a turtle on a sheriff-star medallion on the chest (garment-emblem and star-badge rules). Period plate: build without the 2035 core block."
+   "why": "Verified: a turtle on a sheriff-star medallion on the chest (garment-emblem and star-badge rules). Period plate: build without the 2035 core block.",
+   "influence": false
   },
   {
    "id": "r145_haud_86",
@@ -765,43 +959,53 @@
    "priority": 2,
    "scene": "Studio full-length plate on mid-grey seamless, soft key light, matching the other eight plates: a 2035 Mohawk skywalker, man, 40, in a quilted tan jacket, full-body harness, white hard hat with a beaded band, work trousers and rubber-soled boots, a coiled lanyard in one hand, three-quarter stance.",
    "ref1": "everyday",
-   "why": "Verified: background of one-storey Quonset huts on the MASTER reference teaches a camp-like Onondaga. Reviewer's in-situ beam scene overruled: studio sheets stay studio plates. Re-upload the hosted everyday ref after install."
+   "why": "Verified: background of one-storey Quonset huts on the MASTER reference teaches a camp-like Onondaga. Reviewer's in-situ beam scene overruled: studio sheets stay studio plates. Re-upload the hosted everyday ref after install.",
+   "influence": false
   },
   {
    "id": "r145_haud_87",
    "image": "var_hau_varx_guests_port",
    "panel": 1,
    "priority": 2,
-   "scene": "Studio full-length plate on mid-grey seamless: a Quebec guest, woman, 40, in her own Quebec clothes: a red wool coat with a plain hem, a knitted arrow sash at the waist, a grey wool scarf, dark trousers, leather ankle boots, an undyed, unbeaded guest pouch on a strap.",
+   "scene": "Studio full-length plate on mid-grey seamless: a Quebec guest, woman, 40, in her own Quebec clothes: a red wool coat with a plain hem, a knitted arrow sash at the waist, a grey wool scarf, dark trousers, leather ankle boots, an undyed, unbeaded guest pouch on a strap. No beadwork and no purple-and-white border anywhere on her.",
    "ref1": "var_hau_var_contact_subcultures",
-   "why": "Verified: foreign guest wears Confederacy beaded wrap bands and moccasins; canon: guests wear their own clothes with the undyed pouch."
+   "why": "Verified: foreign guest wears Confederacy beaded wrap bands and moccasins; canon: guests wear their own clothes with the undyed pouch.",
+   "influence": false,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_88",
    "image": "var_hau_varx_guests_port",
    "panel": 2,
    "priority": 2,
-   "scene": "Studio full-length plate on mid-grey seamless: a New England guest, man, 55, in a plain grey boiled-wool coat and felted waistcoat, a white shirt, dark trousers, plain leather shoes, an undyed, unbeaded guest pouch on a strap.",
+   "scene": "Studio full-length plate on mid-grey seamless: a New England guest, man, 55, in a plain grey boiled-wool coat and felted waistcoat, a white shirt, dark trousers, plain leather shoes, an undyed, unbeaded guest pouch on a strap. No beadwork and no purple-and-white border anywhere on him.",
    "ref1": "var_hau_var_contact_subcultures",
-   "why": "Verified: beaded Confederacy edging and moccasins on a foreign guest."
+   "why": "Verified: beaded Confederacy edging and moccasins on a foreign guest.",
+   "influence": false,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_89",
    "image": "var_hau_varx_guests_port",
    "panel": 3,
    "priority": 2,
-   "scene": "Studio full-length plate on mid-grey seamless: a Chinese ginseng buyer, man, 50, in a silk-lined quilted jacket with a stand collar and knotted buttons, plain wool trousers, leather shoes, an undyed, unbeaded guest pouch on a strap.",
+   "scene": "Studio full-length plate on mid-grey seamless: a Chinese ginseng buyer, man, 50, in a silk-lined quilted jacket with a stand collar and knotted buttons, plain wool trousers, leather shoes, an undyed, unbeaded guest pouch on a strap. He is a Cantonese buyer from the Southern Sea Republic in his own dress: no beadwork and no purple-and-white border anywhere on him.",
    "ref1": "var_hau_var_contact_subcultures",
-   "why": "Verified: beaded Confederacy band and moccasins on a foreign guest."
+   "why": "Verified: beaded Confederacy band and moccasins on a foreign guest.",
+   "influence": false,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_90",
    "image": "atlas_daynight",
    "panel": 3,
    "priority": 3,
-   "scene": "7:40, school morning in drizzle: parents and children walk into the yard of a 3-storey school block with straight timber walls under a low rounded roof, girls in plum and navy pinafores with ribbon hems, boys in rust quilted tunics and rubber boots, a father on a cargo trike with two small children in the box; an open timber fence.",
+   "scene": "7:40, school morning in drizzle: parents and children walk into the yard of a 3-storey school block with straight timber walls under a low rounded roof; girls in plum and navy pinafores with ribbon hems, boys in rust quilted tunics and plain New England wool coats, one in a Québec toque; a father on a cargo trike with two small children in the box and a tin coffee flask; a mother in her own Québec capot with one beaded collar; an open timber fence.",
    "ref1": "var_hau_var_age_fashion",
-   "why": "Verified: US school-bus body and steel palisade fence (convergence test c: copied form)."
+   "why": "Verified: US school-bus body and steel palisade fence (convergence test c: copied form).",
+   "rung": "street",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_91",
@@ -810,7 +1014,8 @@
    "priority": 3,
    "scene": "2035, the white pine grove: tall old eastern white pines with straight grey trunks, soft long needles and level layered branches, a path at the grove's edge; a grandmother in black velvet and a teen in sage walk it quietly; between the trunks, distant and small, the one-storey bark ceremonial longhouse.",
    "ref1": "var_hau_var_nations",
-   "why": "Verified: generic fir and redwood forest, no longhouse; swoosh-like shoe stripe. The one sacred zone should read as white pine."
+   "why": "Verified: generic fir and redwood forest, no longhouse; swoosh-like shoe stripe. The one sacred zone should read as white pine.",
+   "influence": false
   },
   {
    "id": "r145_haud_92",
@@ -818,7 +1023,8 @@
    "panel": 9,
    "priority": 3,
    "scene": "2035, Onondaga from the South Hill looking north-west on a clear autumn morning: long 3- and 4-storey blocks under low rounded roofs run in parallel rows to the horizon, every ridge level, greenways and tram lines between; the dark crowns of the pine grove rise above the roofs on the right; at the lake's near end one tall closed square timber tower clad in grey shingle from the ground to the top, a glazed room under a small rounded roof at its head; the narrow open lake beyond with rows along both shores.",
-   "why": "Verified: lattice power pylons and white flat-roof blocks on the far shore (ruling2: no pylons in frame)."
+   "why": "Verified: lattice power pylons and white flat-roof blocks on the far shore (ruling2: no pylons in frame).",
+   "influence": false
   },
   {
    "id": "r145_haud_93",
@@ -827,16 +1033,20 @@
    "priority": 3,
    "scene": "Canal barge at a lock quay in grey light: a forest-green and oxblood family electric barge beside a battery-swap cabinet on the quay, crew in navy oilcloth handling lines, a stone lock-house; the quay carries only cargo trikes, crates and people.",
    "ref1": "var_hau_var_work",
-   "why": "Verified: white US box truck on the quay."
+   "why": "Verified: white US box truck on the quay.",
+   "influence": false
   },
   {
    "id": "r145_haud_94",
    "image": "atlas_transport",
    "panel": 3,
    "priority": 3,
-   "scene": "Bridge of an electric laker in grey lake light: a captain in a navy quilted wrap jacket and a mate in rust at a curved console of dark glass showing only a chart picture and a radar sweep, bead-cabochon lamps; through the windows the long deck, two rotor sails and open water.",
+   "scene": "Bridge of an electric laker in grey lake light: a captain in a navy quilted wrap jacket and a Québec-born mate in his own wool toque and plain grey sweater at a curved console of dark glass showing only a chart picture and a radar sweep, bead-cabochon lamps; an enamel coffee pot in a gimbal and a porcelain cup in a beaded cosy; through the windows the long deck, two rotor sails, open water and a grey foreign bulk carrier far off.",
    "ref1": "var_hau_var_work",
-   "why": "Reviewer verified tiny pseudo-text on the bridge displays (no-text rule)."
+   "why": "Reviewer verified tiny pseudo-text on the bridge displays (no-text rule).",
+   "rung": "work",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01"
   },
   {
    "id": "r145_haud_95",
@@ -845,7 +1055,8 @@
    "priority": 3,
    "scene": "Border post in the Treaty Zone, upper Allegheny valley, autumn mist: a small barrel-vault timber post beside a forest road; unarmed runners in white finger-woven sashes with purple diamonds and an Erie joint warden in a plain wool coat greet travellers on foot with packs; wooded hills and a stream.",
    "ref1": "var_hau_var_nations",
-   "why": "Verified: a lake-bridge kiosk with a turtle plaque, not an upper-Allegheny post (caption and canon mismatch)."
+   "why": "Verified: a lake-bridge kiosk with a turtle plaque, not an upper-Allegheny post (caption and canon mismatch).",
+   "influence": false
   }
  ],
  "retouch": [

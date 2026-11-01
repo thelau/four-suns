@@ -1,0 +1,64 @@
+{
+  "id": "haud-cities",
+  "world": "haud",
+  "section": "geography",
+  "group": "Cities of the country",
+  "title": "Cities",
+  "caption": "Onondaga, Tkaronto, Skahnéhtati, Ganondagan, Onguiaahra",
+  "kind": "cities",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 2,
+  "cells": [
+    {
+      "n": 1,
+      "label": "Onondaga, capital"
+    },
+    {
+      "n": 2,
+      "label": "Tkaronto, treaty port"
+    },
+    {
+      "n": 3,
+      "label": "Skahnéhtati, Eastern Door"
+    },
+    {
+      "n": 4,
+      "label": "Ganondagan, Western Door"
+    },
+    {
+      "n": 5,
+      "label": "Onguiaahra, treaty city"
+    },
+    {
+      "n": 6,
+      "label": "The corridor at night"
+    }
+  ],
+  "labels_from": "figure index",
+  "master": {
+    "path": "renders/current/haudenosaunee/cities_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/haud_cities.jpg",
+  "alt": "A grid of six photographs, two across and three down, from the Haudenosaunee world (The Longhouse Confederacy). Cities (Geography and map): Onondaga, Tkaronto, Skahnéhtati, Ganondagan, Onguiaahra. Panels, left to right and top to bottom: Onondaga, capital; Tkaronto, treaty port; Skahnéhtati, Eastern Door; Ganondagan, Western Door; Onguiaahra, treaty city; The corridor at night.",
+  "grade": {
+    "grade": "pending",
+    "note": "Every cell is queued for re-render (6 jobs); graded once it lands.",
+    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
+  },
+  "tags": [
+    "haud",
+    "geography",
+    "cities",
+    "photo-grid"
+  ]
+}

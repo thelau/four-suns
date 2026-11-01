@@ -3,8 +3,8 @@
   "world": "haud",
   "section": "architecture",
   "group": "2035 by building type",
-  "title": "2035 by building type",
-  "caption": "Housing to night",
+  "title": "Architecture in 2035, by building type",
+  "caption": "From housing to the city at night",
   "kind": "arch35",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "2035, Night"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/haudenosaunee/arch35_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/haud_2035_by_building_type.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Architecture, 2035 by building type: Housing to night. Panels, left to right and top to bottom: 2035, Housing; 2035, Workplace; 2035, Grand Council; 2035, Clan house; 2035, Market; 2035, School; 2035, Transit; 2035, White pine grove; 2035, Night.",
+  "alt": "Architecture in 2035, by building type. From housing to the city at night. (Nine photographs from the Haudenosaunee world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B",
-    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: A bead frieze along both upper walls reads as pseudo-letters; five of eight people in charcoal or black quilti",
-    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "note": "9 panels to be remade before A+. Main issue: A bead frieze along both upper walls reads as pseudo-letters; five of eight people in charcoal or black quilting and two olive floral bombers (frequency caps).",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "haud",
     "architecture",
     "arch35",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

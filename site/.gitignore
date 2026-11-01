@@ -7,3 +7,9 @@ node_modules/
 src/generated/
 # QA screenshots
 shots/
+# map label glyphs (made by scripts/build-glyphs.mjs from the @fontsource fonts)
+public/glyphs/
+# relief tiles resampled from maps/cache/dem by scripts/build-dem.mjs
+public/dem/
+dist.nosync/
+.cache.nosync/

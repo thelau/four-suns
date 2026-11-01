@@ -3,8 +3,8 @@
   "world": "inca",
   "section": "architecture",
   "group": "Timeline, part 1",
-  "title": "Timeline, part 1",
-  "caption": "Before 1532 to 1880s",
+  "title": "Architecture through time, part 1",
+  "caption": "From before 1532 to the 1880s",
   "kind": "arch_t1",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "1880s, storehouses"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/inca/arch_t1_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/inca_arch_timeline_part_1.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Inca world (Tawantinsuyu). Architecture, Timeline, part 1: Before 1532 to 1880s. Panels, left to right and top to bottom: Before 1532, Qosqo; 1580s, road station; 1600s, first carved hall; 1650s, quipu archive; 1700s, sun temple; 1720s, bridge; 1840s, tunnel portal; 1860s, mountain railway; 1880s, storehouses.",
+  "alt": "Architecture through time, part 1. From before 1532 to the 1880s. (Nine photographs from the Inca world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B+",
-    "note": "To reach A+: 4 cell(s) queued for re-render (waves 6-8). Main issue: A small round voussoir-arch bridge over the canal (cell 970,545-1110,600); canon: no round arches anywhere, li",
+    "note": "4 panels to be remade before A+. Main issue: A small round voussoir-arch bridge over the canal; canon: no round arches anywhere, lintels only.",
     "after_fixes": "A+",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "inca",
     "architecture",
     "arch_t1",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

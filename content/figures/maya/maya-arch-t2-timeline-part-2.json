@@ -3,8 +3,8 @@
   "world": "maya",
   "section": "architecture",
   "group": "Timeline, part 2",
-  "title": "Timeline, part 2",
-  "caption": "1930s to 2035",
+  "title": "Architecture through time, part 2",
+  "caption": "From the 1930s to 2035",
   "kind": "arch_t2",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "2035, garden towers"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/maya/arch_t2_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/maya_arch_timeline_part_2.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Maya world (The Maya League). Architecture, Timeline, part 2: 1930s to 2035. Panels, left to right and top to bottom: 1930s, League tower; 1950s, airport; 1960s, garden housing; 1980s, observatory; 1990s, transit hall; 2012, Long Count plaza; 2027, cenote civic centre; 2030, rain catchment; 2035, garden towers.",
+  "alt": "Architecture through time, part 2. From the 1930s to 2035. (Nine photographs from the Maya world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B",
-    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: A Lisbon-type red street tram on rails with a trolley pole and overhead wire (generic Western, and banned stre",
-    "after_fixes": "A+ if every listed fix and pending cell lands clean (re-grade after install)",
+    "note": "9 panels to be remade before A+. Main issue: A Lisbon-type red street tram on rails with a trolley pole and overhead wire (generic Western, and banned street rail), the tower is a tapering wedding-cake pyramid, palms.",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "maya",
     "architecture",
     "arch_t2",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

@@ -3,8 +3,8 @@
   "world": "maya",
   "section": "dress",
   "group": "Timeline, part 1",
-  "title": "Timeline, part 1",
-  "caption": "1530s to 1880s",
+  "title": "Dress through time, part 1",
+  "caption": "From the 1530s to the 1880s",
   "kind": "ward_t1",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "1880s, sea merchant"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/maya/ward_t1_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/maya_ward_timeline_part_1.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Maya world (The Maya League). Dress and wardrobe, Timeline, part 1: 1530s to 1880s. Panels, left to right and top to bottom: 1530s, lord of a province; 1530s, noblewoman; 1580s, sea trader; 1650s, silk ipil; 1700s, codex painter; 1760s, court mantle; 1820s, ballplayer; 1850s, K'iche' highland delegate; 1880s, sea merchant.",
+  "alt": "Dress through time, part 1. From the 1530s to the 1880s. (Nine photographs from the Maya world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B+",
-    "note": "To reach A+: 5 cell(s) queued for re-render (waves 6-8). Main issue: The loincloth panel and mantle border carry pseudo-glyph blocks and letter-like marks (verified at zoom).",
-    "after_fixes": "A+ if every listed fix and pending cell lands clean (re-grade after install)",
+    "note": "5 panels to be remade before A+. Main issue: The loincloth panel and mantle border carry pseudo-glyph blocks and letter-like marks.",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-31"
+    "date": "2026-10-25",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "maya",
     "dress",
     "ward_t1",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

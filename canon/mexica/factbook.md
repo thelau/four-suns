@@ -17,7 +17,7 @@ Template: `docs/13-world-factbook-template.md` section A. Spine: `docs/canon/mex
 ## 2. Geography and environment
 | Row | Entry |
 |---|---|
-| Area | **2.75 M km2** within the canon frontier (Pacific coast at 35 N to the lower Mississippi, south to Xoconochco): core 2.46, members 0.08, treaty provinces 0.21 (I, measured from the Natural Earth units of `canon/mexica/world_states.json`, ruling of 31 Oct 2026; was 3.8 M km2, which the frontier cannot hold). Allied northern and plains nations beyond it are not counted. Central America south of the Maya League is not Federation (five independent states, see `canon/mexica/world_gazetteer.md`). |
+| Area | **2.75 M km2** within the canon frontier (Pacific coast at 35 N to the lower Mississippi, south to Xoconochco): federal core 2.46, members 0.08, treaty provinces 0.21 (I, measured from the Natural Earth units of `canon/mexica/world_states.json`, ruling of 31 Oct 2026; was 3.8 M km2, which the frontier cannot hold). Allied northern and plains nations beyond it are not counted. Central America south of the Maya League is not Federation (five independent states, see `canon/mexica/world_gazetteer.md`). |
 | Terrain | Central volcanic highland (Valley at 2,240 m, A), two coastal plains, the Oaxaca-Chiapas mountains, northern deserts and the Zacatecco plateau. |
 | Climate | Highland temperate (Valley: 839 mm, 81 % in rains, A basis), tropical Gulf and Pacific, arid north. Seasons tonalco and xopan (A). |
 | Resources | Silver (Zacatecco), copper (Tzintzuntzan), obsidian, oil and gas (Coatzacualco, I), rubber, cacao (Xoconochco), cochineal, maize, geothermal heat, tezontle. Lithium and tin are imported from Tawantinsuyu (I). |
@@ -31,7 +31,7 @@ Template: `docs/13-world-factbook-template.md` section A. Spine: `docs/canon/mex
 ## 3. People
 | Row | Entry |
 |---|---|
-| Population | **150 M** (I, fixes the gap left by timeline G10); capital 30 M (20 %). Growth 0.3 % a year; fertility 1.6 (capital, canon), 1.9 rural; **peak about 2050** at 155 M. |
+| Population | **150 M** in the whole Federation (I; federal core 111.4 M, members 13.8 M, treaty provinces 24.8 M, gazetteer 31 Oct 2026); capital 30 M (20 %). Growth 0.3 % a year; fertility 1.6 (capital, canon), 1.9 rural; **peak about 2050** at 155 M. |
 | Age | Capital median 37 (canon); national 34. 0-14: 21 %; 15-64: 66 %; 65+: 13 %. |
 | Urban | 78 % (calpolli towers; no informal settlement, canon). |
 | Components | Nahua, Otomi-Mazahua, Oaxacan peoples, Purepecha, Totonac-Huastec, Maya borderlands, northern nations; residents from China (about 3 M), Tawantinsuyu, Atlantic Republic, Maynila. |
@@ -67,7 +67,7 @@ Template: `docs/13-world-factbook-template.md` section A. Spine: `docs/canon/mex
 | GDP-equivalent | **3.9 trillion** international dollars, **26,000 per head** (capital 52,000); growth 2.1 % a year, falling (I). |
 | Production | Services 55 %, industry 31 % (composites, rubber, textiles, shipbuilding, electric transport, vaccines), agriculture 8 %, extraction 6 %. |
 | Trade | Exports 22 % of GDP: chocolate and cacao, cochineal, textiles, silver bullion, composites, vaccines, seismic engineering. Imports: chips and AI hardware (China, Maynila), lithium and copper (Tawantinsuyu), tin, sugar and tobacco (Free Caribbean), grain (Atlantic Republic). |
-| Partners (share of trade) | China 31 %, Free Caribbean 12 %, Atlantic Republic and British North 11 %, Tawantinsuyu 9 %, Maynila 7 %, Maya League 6 %, others 24 % (I). |
+| Partners (share of trade) | China 31 %, Free Caribbean 12 %, Atlantic Republic 10 %, Tawantinsuyu 9 %, Maynila 7 %, Maya League 6 %, British North 1 %, others 24 % (I; the Atlantic Republic and British North together 11 %, as on the Federation fact board; split as in `canon/mexica/world_states.json`, ruling of 1 Nov 2026). |
 | Currency | Digital cacao (Tlacopan treasury); cloth notes (20, 400 quachtli); copper axe tokens; silver reserve. Cacao floats since 1975. |
 | Labour, class | 1.6 M pochteca-house employees; calpolli cooperatives carry cargo; paid on veintena-end wage day. |
 | Inequality | Gini **0.31** (I); wealth shows as gardens; no property market. |
@@ -137,8 +137,8 @@ The divergence: Cortes dies at Otumba (7 Jul 1520). Events that explain the pres
 ## 12. Data table (one page)
 | Item | Value | Tag |
 |---|---|---|
-| Population (Federation / capital) | 150 M / 30 M | I |
-| Area | 2.75 M km2 (ruling 31 Oct 2026) | I |
+| Population (whole Federation / federal core / capital) | 150 M / 111.4 M / 30 M | I |
+| Area (whole Federation / federal core) | 2.75 M km2 / 2.46 M km2 (ruling 31 Oct 2026) | I |
 | Density (national / capital built-up) | 55 per km2 / 15,000 | I |
 | Urban share | 78 % | I |
 | Life expectancy (capital / national) | 80 / 77 | I |
@@ -146,7 +146,7 @@ The divergence: Cortes dies at Otumba (7 Jul 1520). Events that explain the pres
 | Fertility | 1.6 / 1.9 rural | I |
 | GDP-equivalent, per head | 3.9 T / 26,000 | I |
 | Gini | 0.31 | I |
-| Trade: China / Free Caribbean / Atlantic / Tawantinsuyu / Maynila / Maya | 31 / 12 / 11 / 9 / 7 / 6 % | I |
+| Trade: China / Free Caribbean / Atlantic Republic / Tawantinsuyu / Maynila / Maya / British North | 31 / 12 / 10 / 9 / 7 / 6 / 1 % | I |
 | Military full-time (eagle / jaguar / flotilla / watch) | 380,000 / 210,000 / 25,000 / 18,000; reserve 4.2 M | I |
 | Defence budget | 2.3 % GDP | I |
 | Electricity | solar 38, gas 24, hydro 14, geo 9, wind 7, bio 5, nuclear 3 % | I |

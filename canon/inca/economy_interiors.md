@@ -194,8 +194,8 @@ is refused), and someone has to take her to a trade house for a guest cord. That
   houses, one entrance. It answers how 4 million people live in 6-20 storeys with ayllu life intact.
 - **Textile.** Bracelets are braided wool with bronze beads; citizens' undyed or household-coloured, guests' wine red.
   Nurses' pale green wrap tunics are new [invented]. The trade official wears the occasion_block formal look (black
-  tunic-coat, red yacolla). The Chinese merchant wears a plain dark jacket, never a suit and never a frog-clasp robe on
-  Inca people. No gold on anyone.
+  tunic-coat, red yacolla). The Chinese merchant wears a plain dark jacket, never a suit; frog toggles and stand collars belong on Chinese and
+  Rimaq-Chinese people (amended 1 Nov 2026), never on Inca officials. No gold on anyone.
 - **Urban planner.** Qollqa districts sit on lesser hills (never ridgelines) and are served by freight track and tram.
   Eco panel 6 carries the Qosqo scale rule. Dining halls are on district plazas. Rimaq's trade quarter is the only
   place with foreign currency and foreign faiths (religion canon).
@@ -206,7 +206,7 @@ Coins, notes, wallets, card terminals, tills, price tags or numbers on screens; 
 crates; gold or yellow brass on bronze bars, bracelets, sun disc or racks (the silver ingots must read silver, not
 gold); a second gold band, or gold anywhere outside int panel 6; office chairs, desks, monitors, laptops, sofas, bed
 frames, kitchen cabinets, chandeliers; a cross on the ward or the Qorikancha; spires, domes or steep hipped roofs in eco
-6; a Western suit or a Chinese frog-clasp robe on the merchant; carriers that read as forklifts with cabs or as
+6; a Western suit on the merchant, or a frog-clasp robe on an Inca official (1 Nov 2026: frog toggles on Chinese people are correct); carriers that read as forklifts with cabs or as
 excavators; tocapu meanders on workwear (the r48 lesson); bottles with labels in the club; clone faces; the Qorikancha
 reading as a church cloister (round arches, a fountain statue); city scale in eco 6.
 

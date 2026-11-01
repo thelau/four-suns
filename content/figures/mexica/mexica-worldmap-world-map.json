@@ -4,7 +4,7 @@
   "section": "geography",
   "group": "Maps",
   "title": "World map",
-  "caption": "This universe in 2035, global",
+  "caption": "201 states, Pacific-centred; the Federation in jade",
   "kind": "worldmap",
   "form": "map",
   "rows": 1,
@@ -12,22 +12,23 @@
   "cells": [],
   "labels_from": null,
   "master": {
-    "path": "maps/out/mexica_map.png",
+    "path": "renders/current/mexica/map_world.jpg",
     "width": 3840,
     "height": 2160
   },
-  "bible_url": "maps/mexica_map.jpg",
-  "alt": "A map drawn in code from the Mexica world (Cemanahuac). Geography and map, World map: This universe in 2035, global.",
+  "bible_url": "full/mexica_world_map.jpg",
+  "alt": "A map drawn in code from the Mexica world (Cemanahuac). World map (Geography and map): 201 states, Pacific-centred; the Federation in jade.",
   "grade": {
     "grade": "to redraw",
     "note": "Being redrawn from the new world gazetteer (new map set).",
     "after_fixes": null,
-    "date": "2026-10-31",
+    "date": null,
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "drawn in code",
-    "date": "2026-10-25"
+    "date": "2026-10-31",
+    "date_basis": "drawn in code: date the file was last drawn"
   },
   "tags": [
     "mexica",

@@ -3,8 +3,8 @@
   "world": "maya",
   "section": "architecture",
   "group": "2035 by building type",
-  "title": "2035 by building type",
-  "caption": "Housing to night",
+  "title": "Architecture in 2035, by building type",
+  "caption": "From housing to the city at night",
   "kind": "arch35",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "2035, night"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/maya/arch35_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/maya_2035_by_building_type.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Maya world (The Maya League). Architecture, 2035 by building type: Housing to night. Panels, left to right and top to bottom: 2035, housing; 2035, workplace; 2035, League council; 2035, library; 2035, market; 2035, school; 2035, transit; 2035, cenote; 2035, night.",
+  "alt": "Architecture in 2035, by building type. From housing to the city at night. (Nine photographs from the Maya world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B-",
-    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: Tiered wedding-cake towers isolated in empty forest (scale failure) under an orange sun disc.",
-    "after_fixes": "A+ if every listed fix and pending cell lands clean (re-grade after install)",
+    "note": "9 panels to be remade before A+. Main issue: Tiered wedding-cake towers isolated in empty forest (scale failure) under an orange sun disc.",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "maya",
     "architecture",
     "arch35",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

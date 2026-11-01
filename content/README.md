@@ -3,7 +3,11 @@
 Plan and schema: `docs/17-web-encyclopedia.md`. This folder feeds three outputs: the static website (`site/`), the static
 API for bots, and the ebooks (`ebook/`).
 
-**Phase 1 (now):** content/ is GENERATED. Do not edit it by hand; edit the sources and regenerate.
+**Phase 1 (now):** content/ is generated from the canon and bible sources, but any file may be edited by hand once it
+carries `edited: true` (front matter of a .md, top-level key of a .json object, or on the entries of glossary.json). The
+exporter never overwrites or prunes an edited file; it records the export it was edited from in `content/.upstream/` and
+prints a NOTICE when the sources have moved on, so the editor can merge (`--merge` for a key-level 3-way merge, then
+`--rebase <path>`). See `EDITING.md` for the reader edition of 31 Oct 2026.
 **Phase 2:** content/ becomes the single source of truth. The exporter is then retired and edits happen here.
 
 ## Regenerate and check
@@ -11,6 +15,7 @@ API for bots, and the ebooks (`ebook/`).
 ```
 python3 scripts/export_content.py          # rewrites content/ from today's sources (about 15 s; files are rewritten only when they change)
 python3 scripts/check_content_parity.py    # content/ vs bible/pub/<wid>.html and a fresh render of today's sources; must PASS
+                                           # (edited files are compared through their upstream copy and listed, not counted)
 ```
 
 Sources read (never written): `bible/build.py` (world data, cards, grades), `bible/enc_sections.json` (sections, chapters,

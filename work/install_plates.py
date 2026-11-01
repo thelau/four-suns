@@ -5,7 +5,7 @@ section with an explicit card in bible/enc_sections.json. Idempotent."""
 import json, os, sys, subprocess
 os.chdir('/Users/laurentthevenet/Documents/four-suns')
 wid = sys.argv[1]
-plates = json.load(open(f'work/plates_{wid}.json'))
+plates = json.load(open(sys.argv[2] if len(sys.argv) > 2 else f'work/plates_{wid}.json'))
 for p in plates:
     r = subprocess.run([sys.executable, 'scripts/bible_set_image.py', wid, 'life', p['title'], p['image'], '--sub', p['caption']],
                        capture_output=True, text=True)

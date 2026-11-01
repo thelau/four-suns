@@ -62,9 +62,10 @@ Single dated spine for the world. Source of truth for what happened and when; th
 - 1988 [INVENTED] The Atlantic Republic offers its nuclear umbrella; the Federation refuses it.
 - 1991 [ADAPTED] Early-warning system (our SASMEX is the model). 1990s: steel-and-tezontle towers, club culture.
 - 2004-2021 [ADAPTED] Monocable gondolas (our Medellin, Cablebus) give the cable cars; 2010s digital cacao; federal AI in dike halls.
+- 2017 [ATTESTED date, INVENTED toll] 19 Sep, the anniversary of 1985: a second great quake strikes the Valley (our Puebla earthquake); about 1,900 die and the inquiry into the warning is sealed (what it found: story-engine.md, The unsaid 3).
 - 2027 [INVENTED] New Fire (2 Acatl, ~Jul-Aug): blackout, fire on Huixachtlan. Huey Tlatoani's term 2027-2040.
 - 2029-2034 [INVENTED] Near misses, no war: the 2029 Gulf convoy incident, the 2031 Xoconochco labour clash, the 2033 ash-drill airspace scare, the 2034 intrusion into the dike halls (repelled).
-- 2035 [INVENTED] Pohua rule before the council; AI day-sign booths are the scandal. 19 Sep 2035 (4 Mazatl): Ximena's crossing.
+- 2035 [INVENTED] Pohua rule before the council and passed as federal law (the law of the count), putting the old maxim "the machine counts, a person reads" into statute; AI day-sign booths, in its grey zone, are the scandal. 19 Sep 2035 (4 Mazatl): Ximena's crossing.
 
 **Neighbours (relations, 2035)**
 - Tlaxcallan: member, rival, loudest AI critic. Purepecha: member, own ruler, copper mint at Tzintzuntzan. Cholollan, Metztitlan, Yopitzinco: members.
@@ -79,7 +80,7 @@ Single dated spine for the world. Source of truth for what happened and when; th
 - 1850 ~1.5 M (engineered lake, railway pending, vaccination from ~1810 ends the epidemic cycle; growth ~0.7% a year 1700-1850).
 - 1920 ~4 M (railway, steam pumping, oil and rubber; ~1.4% a year). 1950 ~7 M. 1975 ~12 M (tower belts, migration 1950s-2000s, stepped garden housing; ~2% a year 1920-1975).
 - 2000 ~21 M; 2035 30 M (growth slows to ~1.5% a year, then ~1.2% as the birth-rate falls; migration into the tower belts ends by the 2000s). Density: 15,000 per km2 on 2,000 km2 of built-up area, matching the tower-belt rule.
-- The curve is a city curve; the Federation total is not fixed in canon.
+- The curve is a city curve. The Federation total is 150 M in 2035 (factbook ruling 26 Oct 2026; split 31 Oct 2026: core 111.4 M, members 13.8 M, treaty provinces 24.8 M).
 
 ## 3. Snapshot, 2035
 

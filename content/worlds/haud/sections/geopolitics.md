@@ -12,6 +12,7 @@ groups:
     figures:
       - "haud-geo-leaders-and-offices"
       - "haud-geo-state-visits-and-embassies"
+      - "haud-map-politics-blocs-treaties-and-flashpoints"
 longform:
   - "geopolitics"
 to_make: []

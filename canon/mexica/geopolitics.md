@@ -16,7 +16,7 @@ It is a state that lost one in eight of the Valley's people to the smallpox of 1
 5. Banquet at noon (cacao foam, tamales, turkey, amaranth); afternoon talks in the round hall; evening a lake procession.
 6. Day three: the signing of two painted screenfolds, a clay seal, a knotted or beaded record. The Tlatohua reads the statement in the press court. The visitor leaves by the maglev car.
 
-Heads of state from overland (Atlantic Republic, Longhouse) arrive at the Tetzcoco beam station on the state maglev car, then switch to the barge at the causeway; the lake is always the last mile.
+Heads of state from overland (Atlantic Republic; the Longhouse, i.e. the Haudenosaunee of Onondaga, one of the Northern Confederacies) arrive at the Tetzcoco beam station on the state maglev car, then switch to the barge at the causeway; the lake is always the last mile.
 
 ## 4. Embassy quarter and treaty ports
 Embassy row on the Tlacopan causeway canal; missions build in the city kit and show their nation only in their gateway (China: red lacquer with a grey tile roof; Tawantinsuyu: trapezoid fitted stone; Atlantic Republic: pale limestone with two plain columns). Acapolco and Coatzacualco are treaty ports: guest wharves under the market judge, foreign trade houses, no foreign police, no flags.

@@ -81,7 +81,7 @@ CHAIN2 = [
     (2027, '2027', 'I', 'earth', 'First robotic wire-saw carving of a lesser hill, after an offering'),
     (2030, '2030', 'I', 'time', 'The Great Quipu enters daily use; it sums only the knots people tie'),
     (2035, '2035', 'I', 'earth', 'The Great Quipu asks to count the inside of the mountain; consent is withheld'),
-    (2035, '21 June 2035', 'I', 'metal', '07:33, Inti Raymi dawn: the solstice the story turns on'),
+    (2035, '21 June 2035', 'I', 'metal', '07:33, Inti Raymi dawn: the solstice opens the year'),
 ]
 
 

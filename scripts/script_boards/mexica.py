@@ -269,7 +269,7 @@ def sec_numerals(b, x0, y0, w):
     b.text(cx0, ye + 14, 'HOW YEARS AND DAYS ARE NAMED', 20, True, INK)
     items = [('day13_acatl', 10, 'year 10 Acatl', '= 2035 (year bearer)', True),
              ('day13_acatl', 2, 'year 2 Acatl', '= 2027, New Fire', True),
-             ('day07_mazatl', 4, 'day 4 Mazatl', '= 19 Sep 2035, the crossing', False)]
+             ('day07_mazatl', 4, 'day 4 Mazatl', '= 19 Sep 2035, drill day', False)]
     for i, (gid, n, a, bb, year) in enumerate(items):
         ix = cx0 + i * 262
         if year:   # turquoise year cartouche (xiuhitl)
@@ -648,7 +648,7 @@ def write_spec():
                       'and for screens in the 1980s: one contour weight, flat pigment fills, heads facing left, one block per word.'),
             'block': 'A word is one square-ish block: main sign, phonetic complements inside or under it, on a short ground line for places. Blocks run left to right, top to bottom.',
             'numerals': 'Additive vigesimal, no zero: dot = 1 (rows of five, half-dot gap), flag (pantli) = 20, feather/hair (tzontli) = 400, pouch (xiquipilli) = 8000. NO bars: bar-and-dot is Maya/Zapotec.',
-            'calendar': 'Years by year bearer in a turquoise cartouche (2035 = 10 Acatl; 2027 New Fire = 2 Acatl). Days = 1-13 dots + day sign (19 Sep 2035, the crossing = 4 Mazatl, Caso correlation: 13 Aug 1521 Julian = 1 Coatl). Gregorian numbers only for foreign trade, written in dots.',
+            'calendar': 'Years by year bearer in a turquoise cartouche (2035 = 10 Acatl; 2027 New Fire = 2 Acatl). Days = 1-13 dots + day sign (19 Sep 2035, the quake drill day = 4 Mazatl, Caso correlation: 13 Aug 1521 Julian = 1 Coatl). Gregorian numbers only for foreign trade, written in dots.',
             'direction': 'Footprint trails (otli) show direction; no arrows.',
             'earthquake': 'Ollin (movement) is the one earthquake sign.',
             'frames': {'warning': 'stepped talud triangle, red border, cream field, black figure',

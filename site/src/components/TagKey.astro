@@ -1,0 +1,11 @@
+---
+// The one-line key to the attested / adapted / invented badges, shown once per page before the first tagged text.
+import { TAG_KINDS } from "../lib/markdown";
+interface Props { href?: string }
+const { href = "/about/#canon-h" } = Astro.props;
+---
+<p class="tagkey" data-pagefind-ignore>
+  <span class="tk-h">Key</span>
+  {TAG_KINDS.map((k) => <span class="tk"><abbr class={`tag-b ${k.cls}`} title={k.name}>{k.code}</abbr> {k.name.toLowerCase()}: {k.text}</span>)}
+  <a href={href}>What is real, what is invented</a>
+</p>

@@ -3,8 +3,8 @@
   "world": "maya",
   "section": "transport",
   "group": "Inside the transport",
-  "title": "Atlas: Inside the transport",
-  "caption": "Sacbe metro, concourse, taxi, tanker, hydrofoil, coaster, coach, canoe, night train",
+  "title": "On board and in the stations",
+  "caption": "Sacbe metro, hydrofoil, tanker, coaster and night train",
   "kind": "atlas_transport",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "Night sacbe train"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/maya/atlas_transport_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/maya_atlas_inside_the_transport.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Maya world (The Maya League). Inside the transport: Sacbe metro, concourse, taxi, tanker, hydrofoil, coaster, coach, canoe, night train. Panels, left to right and top to bottom: Sacbe metro at a platform; Itzimná interchange concourse; Tricycle taxi; Water convoy tanker cab; Kusamil hydrofoil cabin; Wing-sail coaster deck; Highland coach to Q'umarkaj; Festival canoe, Kusamil channel; Night sacbe train.",
+  "alt": "On board and in the stations. Sacbe metro, hydrofoil, tanker, coaster and night train. The League moves people without private cars. In the capital, three trips in ten go by the sacbe metro, seven elevated lines of about 240 km on white viaducts, and regional trains share the same decks out to Chichén, Maní and the coast. (Nine photographs from the Maya world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B+",
-    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: No platform in view (the train is running on open viaduct) so the caption does not match; refinery-like needle",
-    "after_fixes": "A+ if every listed fix and pending cell lands clean (re-grade after install)",
+    "note": "9 panels to be remade before A+. Main issue: No platform in view (the train is running on open viaduct) so the caption does not match; refinery-like needle stacks on the horizon.",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-31"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "maya",
     "transport",
     "atlas_transport",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

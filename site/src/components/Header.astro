@@ -1,5 +1,5 @@
 ---
-import { worlds } from "../lib/content";
+import { worlds, site } from "../lib/content";
 import { worldUrl, atlasUrl } from "../lib/urls";
 import Icon from "./Icon.astro";
 interface Props { world?: string; current?: string }
@@ -7,26 +7,35 @@ const { world, current } = Astro.props;
 ---
 <header class="top" data-pagefind-ignore="all">
   <div class="top-in">
-    <a class="brand" href="/" aria-label="Four Suns encyclopedia, home"><Icon name="mark" class="sun" /><b>Four Suns</b><span class="eyebrow">Encyclopedia</span></a>
+    <a class="brand" href="/"><Icon name="mark" class="sun" /><b>Four Suns</b> <span class="eyebrow">{site().subtitle}</span><span class="sr-only">, home</span></a>
     <nav class="nav" aria-label="Main">
       {worlds().map((w) => (
         <a class={`w-${w.id}`} href={worldUrl(w.id)} aria-current={world === w.id ? "true" : undefined}><span class="dot" aria-hidden="true"></span>{w.name}</a>
       ))}
       <span class="sep" aria-hidden="true"></span>
-      <a href={atlasUrl()} aria-current={current === "atlas" ? "page" : undefined}>Atlas</a>
-      <a href="/glossary/" aria-current={current === "glossary" ? "page" : undefined}>Glossary</a>
-      <a href="/about/" aria-current={current === "about" ? "page" : undefined}>About</a>
+      <a class="ref" href={atlasUrl()} aria-current={current === "atlas" ? "page" : undefined}>Atlas</a>
+      <a class="ref" href="/glossary/" aria-current={current === "glossary" ? "page" : undefined}>Glossary</a>
+      <a class="ref" href="/about/" aria-current={current === "about" ? "page" : undefined}>About</a>
     </nav>
     <div class="tools">
       <form class="search" role="search" action="/search/" method="get" data-search>
-        <label class="sr-only" for="q">Search the encyclopedia</label>
+        <label class="sr-only" for="q">Search Four Suns</label>
         <Icon name="search" class="mag" />
-        <input id="q" name="q" type="search" placeholder="Search" autocomplete="off" spellcheck="false"
-          aria-controls="search-panel" aria-expanded="false" aria-autocomplete="list" />
+        <input id="q" name="q" type="search" placeholder="Search" autocomplete="off" spellcheck="false" aria-describedby="search-status" />
         <kbd aria-hidden="true">/</kbd>
-        <div id="search-panel" class="search-panel" hidden role="region" aria-label="Search results" aria-live="polite"></div>
+        <span id="search-status" class="sr-only" role="status" data-search-status></span>
+        <div id="search-panel" class="search-panel" hidden role="region" aria-label="Search results"></div>
       </form>
       <a class="iconbtn search-m" href="/search/" aria-label="Search"><Icon name="search" /></a>
+      <details class="more-m" data-more>
+        <summary class="morebtn">More<span class="sr-only">: atlas, glossary, about</span></summary>
+        <nav class="more-menu" aria-label="Reference pages">
+          <a href={atlasUrl()} aria-current={current === "atlas" ? "page" : undefined}>Atlas</a>
+          <a href="/glossary/" aria-current={current === "glossary" ? "page" : undefined}>Glossary</a>
+          <a href="/about/" aria-current={current === "about" ? "page" : undefined}>About</a>
+          <a href="/search/" aria-current={current === "search" ? "page" : undefined}>Search</a>
+        </nav>
+      </details>
       <button class="iconbtn" type="button" data-theme-toggle aria-label="Switch colour theme">
         <span class="theme-ico-light"><Icon name="moon" /></span><span class="theme-ico-dark"><Icon name="sun" /></span>
       </button>
@@ -57,4 +66,8 @@ const { world, current } = Astro.props;
     label();
   });
   initHeaderSearch();
+  // the phone "More" menu closes on Escape, on a click outside, and after choosing a link
+  const more = document.querySelector<HTMLDetailsElement>("[data-more]");
+  document.addEventListener("click", (e) => { if (more?.open && !more.contains(e.target as Node)) more.open = false; });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && more?.open) { more.open = false; more.querySelector("summary")?.focus(); } });
 </script>

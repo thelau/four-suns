@@ -21,7 +21,34 @@ groups:
     row: false
     figures:
       - "haud-transit-onondaga-transit"
+      - "haud-map-transit-getting-around-onondaga"
 longform: []
 to_make: []
+edited: true
+specs:
+  -
+    - "Private cars"
+    - "None. Onondaga makes 4.2 million trips a day: walking 31 %, tram 28 %, bicycle and cargo trike 19 %, corridor rail 9 %, on-call electric vans 7 %"
+  -
+    - "Livery"
+    - "All rolling stock and vessels: forest green with an oxblood stripe and one small rigid white-pine plaque; no lettering"
+  -
+    - "Corridor line"
+    - "About 330 km from Skahnéhtati (Eastern Door) to Ganondagan (Western Door); 14 stations in the city; a train every 4 minutes each way at the peak"
+  -
+    - "Trams"
+    - "Two trunk lines meeting at Lake End; low-floor cars with flush sides and wide dark windows on rails in a grass bed; free to citizens, as are city trains"
+  -
+    - "Power"
+    - "All electric, on hydro from Onguiaahra and the city's solar roofs; trams and trains draw from one overhead wire per track on slim glulam poles"
+  -
+    - "Stations"
+    - "Glulam barrel vaults open at both ends; Lake End interchange 300 by 60 m, 22 m high; level platforms edged with two rows of purple-and-white bead dots"
+  -
+    - "On the water"
+    - "Electric catamaran ferries cross the lake in about 15 minutes; battery lakers with two rotor sails; family barges through the seven Oswego-Seneca locks"
+  -
+    - "Freight and winter"
+    - "Freight 70 % by rail, 20 % by water, the last kilometre by trike; tracked shuttles run December to March on groomed greenway lanes"
 ---
 Corridor rail, city trams, lake ferries, battery lakers with rotor sails, family canal barges, the portage hydrofoil and winter shuttles tie the long city together, and there are no private cars. The historic root is the elm-bark canoe.

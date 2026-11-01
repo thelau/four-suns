@@ -3,7 +3,7 @@
   "world": "inca",
   "section": "city",
   "group": "Districts",
-  "title": "Atlas: Districts",
+  "title": "Districts of Qosqo",
   "caption": "Old core, business, university, rail, market, towers, edge",
   "kind": "atlas_districts",
   "form": "photo-grid",
@@ -47,29 +47,31 @@
       "label": "City edge: Rumiqolqa gate"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/inca/atlas_districts_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/inca_atlas_districts.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Inca world (Tawantinsuyu). The city, Districts: Old core, business, university, rail, market, towers, edge. Panels, left to right and top to bottom: Old core: Hanan Qosqo; Business district: Wanchaq; University quarter: Toqokachi; Rail yards: Qayra; Market district: Rimaqpampa; Working towers: Larapa; Waterfront: the Huatanay channel; Saqsaywaman and panaca terraces; City edge: Rumiqolqa gate.",
+  "alt": "Districts of Qosqo. Old core, business, university, rail, market, towers, edge. Qosqo is divided into twelve districts, grouped into the four quarters, or suyu, that meet at Haukaypata, as the city of 1532 was. Because the valley runs south-east, Qullasuyu, the down-valley quarter, holds almost half the people. (Nine photographs from the Inca world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B",
-    "note": "To reach A+: 8 cell(s) queued for re-render (waves 6-8). Main issue: A student wears a tunneller lamp helmet; stock everyday cast on the steps; tile-grid masonry.",
+    "note": "8 panels to be remade before A+. Main issue: A student wears a tunneller lamp helmet; stock everyday costumes on the steps; tile-grid masonry.",
     "after_fixes": "A+",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-31"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "inca",
     "city",
     "atlas_districts",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

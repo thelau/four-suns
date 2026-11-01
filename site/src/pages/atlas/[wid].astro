@@ -1,46 +1,172 @@
 ---
-// Atlas page of one world. The MapLibre GL map mounts in #atlas-map (next phase); it reads the geo endpoints named in
-// its data attributes. Until then the slot shows the code-drawn world map, and the page lists the map data.
+// Atlas of one world: the interactive MapLibre map (src/scripts/atlas/), drawn only from the world's own GeoJSON
+// (no outside tiles, glyphs or services), then the tables and endpoints the map is made from. Without WebGL, or while
+// a world's export is not made yet, the slot shows the code-drawn world map instead.
 import PFMeta from "../../components/PFMeta.astro";
 import Base from "../../layouts/Base.astro";
 import Picture from "../../components/Picture.astro";
-import { worlds, world, figure, hasFigure, figures, geoFile, infoRow } from "../../lib/content";
-import { worldUrl, figureUrl, apiGeo, atlasUrl } from "../../lib/urls";
+import { worlds, world, figure, hasFigure, figures, geoFile } from "../../lib/content";
+import { atlasJson } from "../../lib/atlas";
+import { worldUrl, figureUrl, apiGeo, apiGeoLayer, apiAtlas, atlasUrl } from "../../lib/urls";
+import "../../styles/atlas.css";
 
 export function getStaticPaths() {
   return worlds().map((w) => ({ params: { wid: w.id } }));
 }
 const { wid } = Astro.params as { wid: string };
 const w = world(wid);
+const W = worlds();
+const A = atlasJson(wid);
 const map = hasFigure(w.infobox_figures.map) ? figure(w.infobox_figures.map!) : null;
 const maps = figures().filter((f) => f.world === wid && (f.form === "map" || f.section === "geography") && f.id !== map?.id);
 const states = JSON.parse(geoFile(wid, "world_states"));
 const plan = JSON.parse(geoFile(wid, "city_plan"));
 const focus = (states.states || []).find((s: { kind: string }) => s.kind === "focus");
-const capPop = Number(/([\d.]+) million \(capital\)/i.exec(infoRow(w, "Population") || "")?.[1]) || null;
-const cities = focus ? [{ name: focus.capital?.name, pop_m: capPop, capital: true }, ...(focus.other_cities || [])] : [];
-const districts = (plan.districts || []) as { id: string; name: string; pop_k?: number; area_km2?: number }[];
+const cities = focus ? [{ name: focus.capital?.name, pop_m: A.capital.population_m, capital: true }, ...(focus.other_cities || [])] : [];
+const districts = (plan.districts || []) as { id: string; name: string; pop_k?: number; area_km2?: number; height_m?: number; use?: string }[];
 const fmt = (n: number | null | undefined, d = 1) => (n == null ? "–" : n.toLocaleString("en-GB", { maximumFractionDigits: d }));
+const L = A.layers as Record<string, unknown>;
+const has = (k: string) => k in L;
+const cityName = A.capital.name || "the capital";
+const blocs = A.alliances.filter((a) => a.id);
+const layerText: Record<string, string> = {
+  states: "States: territory, kind, relation, population, government, note (one feature per state)",
+  subdivisions: "Subdivisions of the Indigenous state",
+  alliances: "Alliances and blocs, merged territory of their members",
+  routes: "Trade routes: goods, volume, share of trade",
+  flashpoints: "Flashpoints, numbered as in the canon",
+  military: "Military posture and bases",
+  cities: "Cities with population",
+  city_districts: `${cityName}: districts with population, area, roof height and use`,
+  city_water: `${cityName}: water`,
+  city_sacred: `${cityName}: the one sacred zone`,
+  city_landmarks: `${cityName}: landmarks with height`,
+  transit_lines: `${cityName}: transit lines with their stations`,
+  transit_stations: `${cityName}: transit stations and interchanges`,
+};
+const desc = `Interactive atlas of the ${w.name} world (${w.universe}) in 2035: ${A.counts.states} states, trade routes, alliances and flashpoints, and ${cityName} in 3D.`;
 ---
-<Base title={`${w.name} atlas`} description={`Maps of the ${w.name} world (${w.universe}) in 2035 and the plan of ${plan.city || "its capital"}.`} world={wid} current="atlas">
-  <div class="wrap" data-pagefind-body data-pagefind-filter={`world:${w.name}`}>
+<Base title={`${w.universe} atlas`} description={desc} world={wid} current="atlas">
+  <div class="wrap atlas-head" data-pagefind-body data-pagefind-filter={`world:${w.name}`}>
     <PFMeta kicker={`${w.name} · Atlas`} world={wid} />
-    <header class="pagehead">
-      <ol class="crumbs" data-pagefind-ignore><li><a href="/">Four Suns</a></li><li><a href={atlasUrl()}>Atlas</a></li><li>{w.name}</li></ol>
-      <h1>{w.name}</h1>
-      <p class="lead">{w.universe} in {states.year || 2035}: {(states.states || []).length} states on its world map, and {plan.city || "the capital"} in {districts.length} districts.</p>
-    </header>
+    <ol class="crumbs" data-pagefind-ignore><li><a href="/">Four Suns</a></li><li><a href={atlasUrl()}>Atlas</a></li><li>{w.name}</li></ol>
+    <div class="ah">
+      <h1><span class="eyebrow">Atlas of the {w.name} world · {A.year}</span>{w.universe}</h1>
+      <p class="ah-lead">{A.counts.states} states on a world that turned in {w.turning_point.year ?? "its turning point"}{A.focus ? <>, with {A.focus.name} at its heart</> : null}; then {cityName}{A.capital.districts ? `, district by district` : ""}.</p>
+    </div>
+  </div>
 
-    <div id="atlas-map" class="atlas-slot" data-world={wid} data-states={apiGeo(wid, "world_states")} data-city={apiGeo(wid, "city_plan")}
-      role="region" aria-label={`${w.name} interactive map (coming next)`}>
-      {map && <Picture fig={map} sizes="(max-width: 1320px) calc(100vw - 32px), 1288px" alt="" eager />}
-      <div class="msg">
-        <b>The interactive atlas comes next</b>
-        <span>A pannable map of {w.universe} and {plan.city || "its capital"}, drawn from the data below. Meanwhile, the code-drawn map:</span>
-        {map && <a class="more-link" href={figureUrl(map)}>Open the {map.title.toLowerCase()} <span>→</span></a>}
+  <section class="atlas" aria-label={`${w.universe}: interactive map`} data-pagefind-ignore="all">
+    <div id="atlas-map" class="atlas-map" data-world={wid} data-atlas={apiAtlas(wid)}
+      data-states={apiGeo(wid, "world_states")} data-city={apiGeo(wid, "city_plan")} data-ready={A.atlas ? "pending" : "missing"}>
+      <div class="am-fallback">
+        {map && <Picture fig={map} sizes="100vw" alt={map.alt} eager priority />}
+        <div class="am-msg" role="status">
+          {A.atlas ? (
+            <><b class="am-loading">Drawing {w.universe}…</b><span class="am-nojs">The interactive map needs JavaScript and WebGL. The code-drawn world map is shown instead.</span></>
+          ) : (
+            <><b>The interactive map of {w.universe} is being drawn</b><span>The cartographer is exporting this world's map data. Meanwhile, the code-drawn world map.</span></>
+          )}
+          {map && <a class="more-link" href={figureUrl(map)}>Open the {map.title.toLowerCase()} <span>→</span></a>}
+        </div>
       </div>
     </div>
 
+    <!-- controls: rendered here so they read without JavaScript; the map script wires them up -->
+    <div class="am-ui" hidden>
+      <nav class="am-worlds" aria-label="Worlds">
+        {W.map((x) => (
+          <a class={`w-${x.id}`} href={atlasUrl(x.id)} aria-current={x.id === wid ? "page" : undefined} data-world-link={x.id}>
+            <span class="dot" aria-hidden="true"></span><span class="nm">{x.name}</span><span class="un">{x.universe}</span>
+          </a>
+        ))}
+      </nav>
+      <div class="am-tools" role="toolbar" aria-label="Map views">
+        <div class="seg" role="group" aria-label="View">
+          <button type="button" data-mode="world" aria-pressed="true">World</button>
+          <button type="button" data-mode="city" aria-pressed="false" disabled={!A.view.city || !has("city_districts")}>{cityName}</button>
+        </div>
+        <button type="button" class="tbtn" data-story><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z" fill="currentColor"/></svg><span class="tl">Story</span></button>
+        <button type="button" class="tbtn" data-compare aria-expanded="false" aria-controls="am-compare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V9M10 19V5M15 19v-7M20 19v-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg><span class="tl">Compare</span></button>
+        <button type="button" class="tbtn am-layers-btn" data-layers-toggle aria-expanded="false" aria-controls="am-layers"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 4 9 5-9 5-9-5zM3 14l9 5 9-5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg><span class="tl">Layers</span></button>
+      </div>
+
+      <aside id="am-layers" class="am-panel am-layers" aria-label="Layers">
+        <div class="ph-row"><h2>Layers</h2><button type="button" class="x" data-layers-close aria-label="Close layers">×</button></div>
+        <form class="am-find" role="search" data-find>
+          <label for="am-find-in">Find a state</label>
+          <input id="am-find-in" list="am-states" autocomplete="off" placeholder={A.focus?.name || "State"} />
+          <datalist id="am-states"></datalist>
+        </form>
+        <fieldset data-group="world">
+          <legend>The world</legend>
+          {has("states") && <label class="lyr"><input type="checkbox" data-layer="pol" checked /><span>Political</span></label>}
+          {has("states") && (
+            <div class="seg seg-s" role="group" aria-label="Colour states by">
+              <button type="button" data-colour="rel" aria-pressed="true">Relation</button>
+              <button type="button" data-colour="atlas" aria-pressed="false">Atlas colours</button>
+            </div>
+          )}
+          {has("subdivisions") && <label class="lyr"><input type="checkbox" data-layer="sub" checked /><span>Subdivisions</span></label>}
+          {has("routes") && <label class="lyr"><input type="checkbox" data-layer="rt" checked /><span>Trade routes</span></label>}
+          {has("alliances") && (
+            <div class="lyr-d">
+              <div class="lyr-row">
+                <label class="lyr"><input type="checkbox" data-layer="al" /><span>Alliances</span></label>
+                <button type="button" class="more" data-blocs-toggle aria-expanded="false" aria-controls="am-blocs">{blocs.length} blocs</button>
+              </div>
+              <ul id="am-blocs" class="blocs" hidden>
+                {blocs.map((b) => <li><label><input type="checkbox" data-bloc={b.id} /><span class="sw" aria-hidden="true"></span><span class="bn">{b.name}</span><span class="n" title="members">{b.members}</span></label></li>)}
+              </ul>
+            </div>
+          )}
+          {has("flashpoints") && <label class="lyr"><input type="checkbox" data-layer="fp" checked /><span>Flashpoints</span></label>}
+          {has("military") && <label class="lyr"><input type="checkbox" data-layer="mil" /><span>Military posture</span></label>}
+          {has("cities") && <label class="lyr"><input type="checkbox" data-layer="cit" checked /><span>Cities</span></label>}
+          {A.relief.world && <label class="lyr"><input type="checkbox" data-layer="rel" checked /><span>Relief</span></label>}
+          <label class="lyr"><input type="checkbox" data-layer="globe" checked /><span>Globe</span></label>
+        </fieldset>
+        {has("city_districts") && (
+          <fieldset data-group="city">
+            <legend>{cityName}</legend>
+            <label class="lyr"><input type="checkbox" data-layer="dist" checked /><span>Districts in 3D</span></label>
+            <div class="seg seg-s" role="group" aria-label="Height scale">
+              <button type="button" data-xh="1" aria-pressed="false">True height</button>
+              <button type="button" data-xh="3" aria-pressed="true">×3</button>
+              <button type="button" data-xh="8" aria-pressed="false">×8</button>
+            </div>
+            {has("city_water") && <label class="lyr"><input type="checkbox" data-layer="wat" checked /><span>Water</span></label>}
+            {has("city_sacred") && <label class="lyr"><input type="checkbox" data-layer="sac" checked /><span>Sacred zone</span></label>}
+            {has("city_landmarks") && <label class="lyr"><input type="checkbox" data-layer="lm" checked /><span>Landmarks</span></label>}
+            {has("transit_lines") && <label class="lyr"><input type="checkbox" data-layer="tr" checked /><span>Transit</span></label>}
+            {A.relief.city && <label class="lyr"><input type="checkbox" data-layer="ter" checked /><span>Terrain</span></label>}
+          </fieldset>
+        )}
+      </aside>
+
+      <aside class="am-panel am-info" aria-label="Details" aria-live="polite" data-info></aside>
+      <div class="am-legend" data-legend></div>
+      <div class="am-story" data-story-bar hidden role="region" aria-label="Story">
+        <p class="st-k" data-story-k></p>
+        <p class="st-t" data-story-t></p>
+        <div class="st-c">
+          <button type="button" data-story-prev aria-label="Previous step">‹</button>
+          <button type="button" data-story-play aria-label="Pause">❚❚</button>
+          <button type="button" data-story-next aria-label="Next step">›</button>
+          <button type="button" data-story-close aria-label="End the story">×</button>
+        </div>
+      </div>
+      <div class="am-tip" data-tip hidden></div>
+    </div>
+
+    <aside id="am-compare" class="am-compare" aria-labelledby="am-compare-h" hidden>
+      <div class="ph-row"><h2 id="am-compare-h">The four worlds side by side</h2><button type="button" class="x" data-compare-close aria-label="Close the comparison">×</button></div>
+      <div data-compare-body><p class="muted">Loading the four atlases…</p></div>
+    </aside>
+  </section>
+  <script type="application/json" id="atlas-json" set:html={JSON.stringify(A).replace(/</g, "\\u003c")} />
+
+  <div class="wrap">
     <div class="cols">
       {cities.length > 0 && (
         <section aria-labelledby="cities-h">
@@ -55,8 +181,8 @@ const fmt = (n: number | null | undefined, d = 1) => (n == null ? "–" : n.toLo
         <section aria-labelledby="dist-h">
           <h2 id="dist-h">Districts of {plan.city}</h2>
           <table class="dtable">
-            <thead><tr><th scope="col">District</th><th scope="col" class="num">People, thousands</th><th scope="col" class="num">Area, km²</th></tr></thead>
-            <tbody>{districts.map((d) => <tr><td>{d.name}</td><td class="num">{fmt(d.pop_k, 0)}</td><td class="num">{fmt(d.area_km2)}</td></tr>)}</tbody>
+            <thead><tr><th scope="col">District</th><th scope="col" class="num">People, thousands</th><th scope="col" class="num">Area, km²</th><th scope="col" class="num">Roofs, m</th></tr></thead>
+            <tbody>{districts.map((d) => <tr><td>{d.name}</td><td class="num">{fmt(d.pop_k, 0)}</td><td class="num">{fmt(d.area_km2)}</td><td class="num">{fmt(d.height_m, 0)}</td></tr>)}</tbody>
           </table>
         </section>
       )}
@@ -79,11 +205,19 @@ const fmt = (n: number | null | undefined, d = 1) => (n == null ? "–" : n.toLo
       <section aria-labelledby="data-h">
         <h2 id="data-h">Map data</h2>
         <ul class="endpoints">
-          <li><code><a href={apiGeo(wid, "world_states")}>{apiGeo(wid, "world_states")}</a></code><span>States, alliances, trade routes, flashpoints and military of the 2035 world map.</span></li>
+          <li><code><a href={apiAtlas(wid)}>{apiAtlas(wid)}</a></code><span>The atlas manifest: views, palette, layer URLs, label points, areas and counts.</span></li>
+          {Object.keys(L).map((k) => <li><code><a href={apiGeoLayer(wid, k)}>{apiGeoLayer(wid, k)}</a></code><span>{layerText[k] || k} (GeoJSON, WGS84).</span></li>)}
+          <li><code><a href={apiGeo(wid, "world_states")}>{apiGeo(wid, "world_states")}</a></code><span>The canon world map: states, alliances, trade routes, flashpoints and military of 2035.</span></li>
           <li><code><a href={apiGeo(wid, "city_plan")}>{apiGeo(wid, "city_plan")}</a></code><span>{plan.city}: districts, water, the sacred zone and landmarks, on real coordinates (WGS84).</span></li>
         </ul>
+        {A.source && <p class="still" style="margin-top:12px">Drawn from {A.source}. Relief resampled from the cartographer's elevation cache; labels set in Alegreya, drawn on this site.</p>}
         <p style="margin-top:16px"><a class="more-link" href={worldUrl(wid)}>Back to {w.name} <span>→</span></a></p>
       </section>
     </div>
   </div>
+
+  <script>
+    import { boot } from "../../scripts/atlas/boot";
+    boot();
+  </script>
 </Base>

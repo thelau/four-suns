@@ -3,7 +3,7 @@
   "world": "maya",
   "section": "city",
   "group": "Day and night",
-  "title": "Atlas: Day and night",
+  "title": "Ichkaansiho' by day and night",
   "caption": "Pre-dawn water queue to the late-night sacbe",
   "kind": "atlas_daynight",
   "form": "photo-grid",
@@ -47,29 +47,31 @@
       "label": "1:30 Late night"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/maya/atlas_daynight_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/maya_atlas_day_and_night.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Maya world (The Maya League). The city, Day and night: Pre-dawn water queue to the late-night sacbe. Panels, left to right and top to bottom: 4:30 Pre-dawn water queue; 5:20 Sunrise market; 6:15 School run; 10:40 Heat-hours rush; 13:00 Heat hours; 16:15 The second morning; 18:30 Dusk; 21:30 Night out; 1:30 Late night.",
+  "alt": "Ichkaansiho' by day and night. Pre-dawn water queue to the late-night sacbe. Wednesday 16 May 2035 is 13.1.2.13.1 in the Long Count, 8 Imix 9 Sip. It falls in the hottest weeks of a drought year, six weeks before the late first rains (1 July). (Nine photographs from the Maya world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B+",
-    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: Saturated orange sunrise with the sun disc behind towers, hills, generic striped tarps.",
-    "after_fixes": "A+ if every listed fix and pending cell lands clean (re-grade after install)",
+    "note": "9 panels to be remade before A+. Main issue: Saturated orange sunrise with the sun disc behind towers, hills, generic striped tarps.",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "maya",
     "city",
     "atlas_daynight",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

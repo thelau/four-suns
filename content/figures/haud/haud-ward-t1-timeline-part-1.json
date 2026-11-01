@@ -3,8 +3,8 @@
   "world": "haud",
   "section": "dress",
   "group": "Timeline, part 1",
-  "title": "Timeline, part 1",
-  "caption": "1530s to 1880s",
+  "title": "Dress through time, part 1",
+  "caption": "From the 1530s to the 1880s",
   "kind": "ward_t1",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "1880s, bridge builder"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/haudenosaunee/ward_t1_captioned.jpg",
     "width": 3840,
     "height": 2172
   },
   "bible_url": "full/haud_ward_timeline_part_1.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Dress and wardrobe, Timeline, part 1: 1530s to 1880s. Panels, left to right and top to bottom: 1530s, man; 1530s, clan mother; 1580s, council runner; 1650s, trade cloth; 1700s, envoy; 1760s, council speaker; 1800s, moosehair embroidery; 1820s, lacrosse player; 1880s, bridge builder.",
+  "alt": "Dress through time, part 1. From the 1530s to the 1880s. (Nine photographs from the Haudenosaunee world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "A-",
-    "note": "To reach A+: 5 cell(s) queued for re-render (waves 6-8). Main issue: A shirt-like tunic and full hair instead of breechcloth, leggings, robe and scalp lock (canon wardrobe timelin",
-    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "note": "5 panels to be remade before A+. Main issue: A shirt-like tunic and full hair instead of breechcloth, leggings, robe and scalp lock (canon wardrobe timeline). Period plate: build without the 2035 core block.",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-25"
+    "date": "2026-10-25",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "haud",
     "dress",
     "ward_t1",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

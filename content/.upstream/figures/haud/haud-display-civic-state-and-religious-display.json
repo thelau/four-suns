@@ -1,0 +1,76 @@
+{
+  "id": "haud-display-civic-state-and-religious-display",
+  "world": "haud",
+  "section": "display",
+  "group": "",
+  "title": "Display: Civic, state and religious display",
+  "caption": "Text-free public messaging: how this world advertises, informs and worships in public",
+  "kind": "display",
+  "form": "photo-grid",
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+    {
+      "n": 1,
+      "label": "The tram-stop panel"
+    },
+    {
+      "n": 2,
+      "label": "The block-front board"
+    },
+    {
+      "n": 3,
+      "label": "The reading"
+    },
+    {
+      "n": 4,
+      "label": "Flood warning on the quay"
+    },
+    {
+      "n": 5,
+      "label": "A glowing panel, slow images"
+    },
+    {
+      "n": 6,
+      "label": "Vaccination day notice"
+    },
+    {
+      "n": 7,
+      "label": "The port gate"
+    },
+    {
+      "n": 8,
+      "label": "The treaty port avenue"
+    },
+    {
+      "n": 9,
+      "label": "Opening a new stop"
+    }
+  ],
+  "labels_from": "caption spec (work/atlas/cap_norm_haudenosaunee_display_2.json)",
+  "master": {
+    "path": "renders/current/haudenosaunee/display_2_captioned.jpg",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "full/haud_display_civic_state_and_religious_display.jpg",
+  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). Civic, state and religious display (Public display and commerce): Text-free public messaging: how this world advertises, informs and worships in public. Panels, left to right and top to bottom: The tram-stop panel; The block-front board; The reading; Flood warning on the quay; A glowing panel, slow images; Vaccination day notice; The port gate; The treaty port avenue; Opening a new stop.",
+  "grade": {
+    "grade": "B+",
+    "note": "To reach A+: 8 cell(s) queued for re-render (waves 6-8). Main issue: A Scandinavian hanging fireplace and a crowd in jeans, hoodies and flannel.",
+    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "GPT Image via Krea",
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
+  },
+  "tags": [
+    "haud",
+    "display",
+    "display",
+    "photo-grid"
+  ]
+}

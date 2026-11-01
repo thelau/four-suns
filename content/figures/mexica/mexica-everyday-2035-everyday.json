@@ -3,8 +3,8 @@
   "world": "mexica",
   "section": "dress",
   "group": "Everyday, 2035",
-  "title": "2035, everyday",
-  "caption": "Nine everyday looks, studio",
+  "title": "Everyday dress, 2035",
+  "caption": "Nine everyday looks, studio portraits",
   "kind": "everyday",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "2035, ballgame"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/mexica/everyday_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/mexica_2035_everyday.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Mexica world (Cemanahuac). Dress and wardrobe, 2035, everyday: Nine everyday looks, studio. Panels, left to right and top to bottom: 2035, office; 2035, street; 2035, student; 2035, rain; 2035, canal worker; 2035, elder; 2035, child; 2035, seismic engineer; 2035, ballgame.",
+  "alt": "Everyday dress, 2035. Nine everyday looks, studio portraits. (Nine photographs from the Mexica world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B",
-    "note": "To reach A+: 5 cell(s) queued for re-render (waves 6-8). Main issue: The shoulder brooch reads as a teddy-bear figurine; canon is a jade brooch. Master reference, so it must be ex",
+    "note": "5 panels to be remade before A+. Main issue: The shoulder brooch reads as a teddy-bear figurine; canon is a jade brooch. Master reference, so it must be exact.",
     "after_fixes": null,
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-24"
+    "date": "2026-10-24",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "mexica",
     "dress",
     "everyday",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

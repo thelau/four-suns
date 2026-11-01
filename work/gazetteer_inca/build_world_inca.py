@@ -511,7 +511,7 @@ trade_routes = [
          note='New Granada\'s canal (1921); the Concert\'s door to the Pacific route.'),
 ]
 flashpoints = [
-    dict(name='Putuqsi: the negotiated mountain', lon=-65.75, lat=-19.62, note='2035 consent vote on counting the inside of the mountain; China and Brazil press for survey rights and lithium offtake.'),
+    dict(name='Putuqsi: the negotiated mountain', lon=-65.75, lat=-19.62, note='2035 consent vote on counting the inside of the mountain; China and Brazil press for survey rights at Putuqsi and for lithium offtake from the salt flats.'),
     dict(name='The Maule line', lon=-71.65, lat=-35.55, note='Glacier meltwater and the joint basin authority; the 2034 water annex was left untied nine months.'),
     dict(name='Madre de Dios (Amazon Cord)', lon=-69.19, lat=-12.6, note='Brazilian gold miners; 2027 clash, border sealed on the Nations\' request.'),
     dict(name='Angasmayo rail checkpoints', lon=-77.05, lat=1.62, note='Coca leaf stays leaf in Inca law; cocaine seizures on the northern rail.'),
@@ -555,6 +555,25 @@ world = dict(universe='Tawantinsuyu', year=2035, keeper='Inca world expert, 31 O
                  population='millions, 2035', tags='A attested, AD adapted, I invented',
                  relation='to Tawantinsuyu', trade_share_pct='share of Tawantinsuyu trade (factbook partner shares, sums to 100)'),
              states=st, alliances=alliances, trade_routes=trade_routes, flashpoints=flashpoints, military=military)
+
+from world_extra_inca import CAP_POP, CITY_POP, NFZ_EXTRA, NFZ_NOTE, suyu, SUYU_NOTE
+for s in st:
+    if s['capital']:
+        s['capital']['pop_m'] = CAP_POP[s['id']]
+    for c in s['other_cities']:
+        if 'pop_m' not in c:
+            c['pop_m'] = CITY_POP[c['name']]
+    if s['id'] == 'tawantinsuyu':
+        s['subdivisions'] = suyu()
+        s['subdivisions_note'] = SUYU_NOTE
+for a in alliances:
+    if a['id'] == NFZ:
+        a['members'] = compact_members + NFZ_EXTRA
+        a['note'] = NFZ_NOTE
+for s in st:
+    s['alliances'] = sorted(set(s['alliances']) | {a['id'] for a in alliances if s['id'] in a['members'] or s['id'] in a.get('associates', [])})
+    if s['id'] not in next(a for a in alliances if a['id'] == NFZ)['members'] and NFZ in s['alliances']:
+        s['alliances'].remove(NFZ)
 
 if __name__ == '__main__':
     out = json.loads(json.dumps(world))

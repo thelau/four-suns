@@ -2,8 +2,8 @@
 
 Rings, outside in: months and seasons; the public ceremonial cycle; land and city work; treaty renewals and state business.
 New moons are computed in code (Meeus, ch. 49: mean phase plus the main periodic terms; EST, standard time all year) and
-checked against the dates canon lists. Anchor days: Midwinter opening (about 14 Jan), 8 Apr new moon (crossing
-anniversary), 8 May atlas day. Sacred matters: only the public moments are named; no rite, mask or object is drawn.
+checked against the dates canon lists. Anchor days: Midwinter opening (about 14 Jan), 8 Apr new moon (Maple thanks
+just held), 8 May atlas day. Sacred matters: only the public moments are named; no rite, mask or object is drawn.
 Facts: docs/canon/haudenosaunee.md (Religion, calendar and governance; Geopolitics s.8 renewal calendar; City atlas ch.
 1-11), canon/haudenosaunee/religion_governance.md s.2, atlas_ch5-7.md (seasons), leftovers.md (leisure, defence).
 Run: python scripts/script_boards/calendar_haud.py  ->  renders/current/haudenosaunee/calendar.jpg
@@ -225,7 +225,7 @@ def notes(c, x, y, w, h):
 
 def anchors(c, x, y, w):
     items = [('A', 'About 14 Jan:', 'Midwinter opens, about the fifth day after the 9 Jan new moon.'),
-             ('B', '8 Apr, 05:58:', 'new moon on the anniversary of the 2024 eclipse; '
+             ('B', '8 Apr, 05:58:', 'the spring new moon; '
                                    'Maple thanks has just been held and Planting is next.'),
              ('C', '8 May, a Tuesday:', 'atlas day, the day after the Planting new moon; sunrise 4:49, sunset 19:13.')]
     yy = y
@@ -247,7 +247,7 @@ def anchors(c, x, y, w):
 def build():
     c = new_canvas()
     header(c, 'food', 'THE YEAR AT ONONDAGA',
-           'Ceremonial cycle, land work, treaty renewals and the story\'s anchor days, 2035')
+           'Ceremonial cycle, land work, treaty renewals and key days, 2035')
     wheel(c, 880, 1060)
     yend = anchors(c, 60, 1846, 1640)
     assert yend < 2070, yend

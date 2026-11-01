@@ -61,8 +61,60 @@ export function longformHtml(src: string, prefix: string) {
       },
     },
   });
-  const html = inst.parse(src) as string;
-  return { html, headings, docTitle };
+  const raw = inst.parse(src) as string;
+  const { html, tagged, keyed } = tagBadges(raw);
+  return { html, headings, docTitle, tagged, keyed };
+}
+
+// ---------- attested / adapted / invented markers ----------
+/** the canon's three kinds of statement, as shown on badges and in the one-line key */
+export const TAG_KINDS = [
+  { code: "A", cls: "t-a", name: "Attested", text: "real history, geography or living practice" },
+  { code: "AD", cls: "t-ad", name: "Adapted", text: "real, but changed by the turning point" },
+  { code: "I", cls: "t-i", name: "Invented", text: "made for this world" },
+] as const;
+const TAG_OF: Record<string, (typeof TAG_KINDS)[number]> = { A: TAG_KINDS[0], ATTESTED: TAG_KINDS[0], AD: TAG_KINDS[1], ADAPTED: TAG_KINDS[1], I: TAG_KINDS[2], INVENTED: TAG_KINDS[2] };
+const badge = (code: string) => {
+  const parts = code.split(/\s*,\s*/);
+  return parts.map((c) => {
+    const on = /^(I|AD) on A$/.exec(c);
+    if (on) { const k = TAG_OF[on[1]]; return `<abbr class="tag-b ${k.cls}" title="${k.name}, on an attested base">${on[1]} on A</abbr>`; }
+    const k = TAG_OF[c];
+    return k ? `<abbr class="tag-b ${k.cls}" title="${k.name}: ${k.text}">${k.code}</abbr>` : c;
+  }).join(" ");
+};
+const CODE = "(?:ATTESTED|ADAPTED|INVENTED|AD|A|I)(?: on A)?";
+/**
+ * Turns the inline codes of the long texts ([A], [ADAPTED], (I), "A, I", a Tag column holding A / AD / I) into small
+ * badges with the kind spelled out in their title, and marks the text's own "Key:" paragraph. Text inside tags is
+ * left alone. Returns whether any badge was made (the page then shows the one-line key once).
+ */
+export function tagBadges(html: string) {
+  let n = 0;
+  const brackets = new RegExp(`\\[(${CODE}(?:,\\s*${CODE})*)\\]|\\((${CODE}(?:,\\s*${CODE})*)\\)`, "g");
+  let out = html
+    .split(/(<[^>]+>)/)
+    .map((seg) => (seg.startsWith("<") ? seg : seg
+      .replace(brackets, (_m, a, b) => { n++; return badge(a || b); })
+      // codes inside a parenthesis among other words: "(A, Triple Alliance)", "(A site, I size)", "(2 Calli, A, ~1325)"
+      .replace(/\(([^()]*)\)/g, (all, inner: string) => {
+        const t = inner.replace(/(^|,\s|;\s)(AD|A|I)(?=$|[,;]|\s(?:site|size|place|form|forms|root|base|data|name|names|date|dates|figure|figures|on A)\b)/g,
+          (_x: string, pre: string, c: string) => { n++; return pre + badge(c); });
+        return t === inner ? all : `(${t})`;
+      })))
+    .join("");
+  // a table cell that holds only a code (the factbooks' Tag column)
+  out = out.replace(new RegExp(`<td>\\s*(${CODE}(?:,\\s*${CODE})*)\\s*</td>`, "g"), (_m, c) => { n++; return `<td class="tagcell">${badge(c)}</td>`; });
+  // the text's own key line: "Key: A = attested ..." / "Key to the Tag column: **A** = ..."
+  let keyed = false;
+  out = out.replace(/<p>(Key(?: to the Tag column)?:)([\s\S]*?)<\/p>/, (_m, k, rest) => {
+    keyed = true;
+    const body = rest
+      .replace(/<strong>(AD|A|I)<\/strong>(\s*=)/g, (_x: string, c: string, eq: string) => badge(c) + eq)
+      .replace(/(^|[\s;:])(AD|A|I)(\s*=)/g, (_x: string, pre: string, c: string, eq: string) => pre + badge(c) + eq);
+    return `<p class="lf-key"><b>${k}</b>${body}</p>`;
+  });
+  return { html: out, tagged: n > 0, keyed };
 }
 
 // ---------- plain text ----------

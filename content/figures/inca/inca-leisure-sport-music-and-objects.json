@@ -3,8 +3,8 @@
   "world": "inca",
   "section": "leisure",
   "group": "",
-  "title": "Atlas: Sport, music and objects",
-  "caption": "Chasqui relay, instruments, everyday props",
+  "title": "Sport, music and objects",
+  "caption": "Chasqui relay, instruments and everyday objects",
   "kind": "leisure",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "Everyday objects"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/inca/atlas_leisure_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/inca_atlas_sport_music_and_objects.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Inca world (Tawantinsuyu). Sport, music and leisure, Sport, music and objects: Chasqui relay, instruments, everyday props. Panels, left to right and top to bottom: Siku band; Night act: quena and electronics; Chasqui relay stadium; Puna marathon, La Raya; Pichca at home; Ayllu dance; Recording studio; Runa Simi radio; Everyday objects.",
+  "alt": "Sport, music and objects. Chasqui relay, instruments and everyday objects. Andean music is played in groups, and the commonest sound in the streets of Qosqo is the siku, the panpipe that one player cannot play alone: its notes are split between two players who answer each other. (Nine photographs from the Inca world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "A",
-    "note": "To reach A+: 5 cell(s) queued for re-render (waves 6-8). Main issue: city-kit consistency (skyline or tower grammar)",
+    "note": "5 panels to be remade before A+. Main issue: The skyline and towers do not match the rest of the city.",
     "after_fixes": "A+",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "inca",
     "leisure",
     "leisure",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

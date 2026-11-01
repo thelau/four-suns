@@ -4,7 +4,7 @@
   "section": "geography",
   "group": "Maps",
   "title": "Regional map",
-  "caption": "The Andes from Kitu to the Maule",
+  "caption": "The four suyu, treaty nations, cities and corridors",
   "kind": "regionmap",
   "form": "map",
   "rows": 1,
@@ -12,22 +12,23 @@
   "cells": [],
   "labels_from": null,
   "master": {
-    "path": "maps/out/inca_map_regional.png",
+    "path": "renders/current/inca/map_region.jpg",
     "width": 3840,
     "height": 2160
   },
-  "bible_url": "maps/inca_regional.jpg",
-  "alt": "A map drawn in code from the Inca world (Tawantinsuyu). Geography and map, Regional map: The Andes from Kitu to the Maule.",
+  "bible_url": "full/inca_regional_map.jpg",
+  "alt": "A map drawn in code from the Inca world (Tawantinsuyu). Regional map (Geography and map): The four suyu, treaty nations, cities and corridors.",
   "grade": {
     "grade": "to redraw",
     "note": "Being redrawn from the new world gazetteer (new map set).",
-    "after_fixes": "redraw",
-    "date": "2026-10-31",
+    "after_fixes": null,
+    "date": null,
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "drawn in code",
-    "date": "2026-10-24"
+    "date": "2026-11-01",
+    "date_basis": "drawn in code: date the file was last drawn"
   },
   "tags": [
     "inca",

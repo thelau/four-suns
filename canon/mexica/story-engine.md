@@ -53,7 +53,7 @@ The Huey Tlatoani **Ayauhcoatl Tecuhtli** (67) belongs to no bloc: his 13-year o
 **Renewal, "the Open Count".** 2038 after a close vote the Tlatocan writes the *Reading Rite*: the AI may propose, a named person signs, each act is painted in a public roll and audited by the calpolli; 2040 a woman from a member nation is elected Huey Tlatoani; 2046 Tlaxcallan and the Readers co-write the day-sign canon with the AI; 2052 a regional quake early-warning treaty with the Maya League and Tawantinsuyu; 2060 the lake salinity is reversed by the dike works; 2079 the New Fire is lit with a mirror and a drill together, and the Fifth Sun is declared "not ended but accounted". *Wins:* the Beads, the Readers, the Purepecha. *Loses:* the pochteca monopoly, the Dark Mirror's purity.
 
 ## 7. Cross-world pressure (neighbours on this world's own map)
-Only the polities on `bible/maps/mexica_map.jpg` exist here. The Longhouse Confederacy of the fourth film does not exist in this universe: the Haudenosaunee here are one of the Northern Confederacies, an old ally bound by a wampum-and-cord treaty, and Onondaga hosts the Nauhcampa Round in its turn. Their people in the capital fall within the 3 % of "others".
+Only the polities on this world's own map and gazetteer (`canon/mexica/world_states.json`) exist here. The Longhouse Confederacy of the fourth film does not exist in this universe; the Haudenosaunee here, "the Longhouse" for short (capital Onondaga, about 12 M, gazetteer), are one of the Northern Confederacies, an old ally bound by a wampum-and-cord treaty, and Onondaga hosts the Nauhcampa Round in its turn. Their people in the capital fall within the 3 % of "others".
 | Neighbour | What it is for Mexica | Pressure |
 |---|---|---|
 | Maya League | Neighbour, Treaty of Chiapas 1912; 2035 is a drought year there (if Maya canon holds) | Water refugees through Xoconochco; border trade and a possible alert-sharing treaty |
@@ -66,7 +66,7 @@ Only the polities on `bible/maps/mexica_map.jpg` exist here. The Longhouse Confe
 
 ## 8. Story seeds (12)
 Each tagged with forces (D demography, W water/energy, T trade, X tech gap, B belief, I institutions, Q inequality, E external, H hazard) and carried by a symbol or ritual.
-1. **The Alarm and the Reader (H, B, I).** On a rainy night the AI raises the quake warning; the duty reader must decide to sound it. A woman on the watch; the whole city's trust in one sentence. *Symbol:* the Ollin colours in two folds; ritual: the duty officer reads the assessment aloud.
+1. **The Alarm and the Reader (H, B, I).** On a rainy night the AI raises a quake warning below the threshold at which it sounds by itself; the duty reader must decide to sound it. A woman on the watch; the whole city's trust in one sentence. *Symbol:* the Ollin colours in two folds; ritual: the duty officer reads the assessment aloud.
 2. **The Last Day-Sign Booth (B, X).** A grieving widow asks a market booth to name her son's day; the machine does, the Readers bring a case. *Symbol:* the smoke-grey shimmer; ritual: the naming day.
 3. **Who Struck Cortes (B, E).** An archivist at the Tetzcoco amoxcalli finds a painted roll showing a Tlaxcalteca, not an eagle knight, at Otumba. *Symbol:* the unburned codex; ritual: the opening of the original.
 4. **The Vault Count (T, I).** A calpixqui reads the silver tally aloud at Tlacopan and the number is wrong. *Symbol:* the bronze balance; ritual: the yearly reading of assessments.
@@ -82,7 +82,7 @@ Each tagged with forces (D demography, W water/energy, T trade, X tech gap, B be
 ## 9. The unsaid (what the official story hides)
 1. **Who killed Cortes.** The state tells of an eagle knight at Otumba; the painted original lists a Tlaxcalteca warrior. The Flower Treaty of 1611 buried the argument, and Tlaxcallan's veto is partly the price of silence.
 2. **The vault is not full.** Since the 1975 float, about a quarter of the Tlacopan silver is lent to Canton houses as bars-on-paper; the yearly reading omits it (I).
-3. **The 2017 lesson.** The pohua rule came from a hidden failure: on 19 Sep 2017 (the same date as 1985, A date) the first federal AI warning was held 41 seconds for a human read and about 1,900 died; the law, officially about the calendar, was written so that no human can ever sit on a warning again, yet it also forbids the machine to decide (I).
+3. **The 2017 lesson.** The pohua rule (the 2035 law) has a hidden origin: on 19 Sep 2017 (the same date as 1985, A date) the federal AI's quake warning was held 41 seconds for a human read and about 1,900 died; the inquiry was sealed. The 2035 law, officially about the calendar, was drafted from that sealed inquiry so that no human can ever sit on a full warning again (the warning is counted and sounds by itself), yet it also forbids the machine to decide (I; ruling 31 Oct 2026: the law is 2035, the failure that drives it 2017).
 4. **Zacatecco.** The silver of the north was mined by indebted Chichimeca labourers until 1923; the debt-servitude abolition was not complete, and some calpolli still keep the old rolls.
 5. **The calendar.** The tonalpouhque know the rain-rite dates now come from the AI's forecast, not from reading; the gap between the count and the season is bridged by the machine they condemn.
 

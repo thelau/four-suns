@@ -21,7 +21,7 @@ Keeper: Haudenosaunee world, 26 Oct 2026. Tags: **[A]** attested real fact or in
 
 | Item | Value | Tag |
 |---|---|---|
-| Area | Six-nation lands and incorporated treaty lands 128,000 km²; adopted and allied nations' lands (hatched on the map) 84,000 km²; total counted in "about ten million" 212,000 km² | I |
+| Area | Six-nation core (the six nations' lands with the Onguiaahra treaty enclave) about 84,000 km²; adopted and allied nations' lands (hatched on the map) about 83,000 km²; Tkaronto, the shared treaty port, about 200 km²; whole Confederacy, as counted in "about ten million", about 167,000 km² (measured from the borders of `canon/haudenosaunee/world_states.json`, continuity ruling of 1 Nov 2026; was 128,000 and 212,000 km², which the mapped borders cannot hold) | I |
 | Terrain | Mohawk valley, Finger Lakes and Onondaga lowland, Lake Ontario plain, Allegheny plateau, Adirondack edge, upper Susquehanna, upper Ohio headwaters | A |
 | Climate | Humid continental, four seasons, lake-effect snow (Onondaga 292 cm, 994 mm, January 0/-8 °C, July 29/17 °C), 2035 adjusted +0.6 °C | A basis, I adj. |
 | Resources | Mixed hardwood and white pine, maple, ginseng, salt (Onondaga springs), limestone, gypsum, clean fresh water, Niagara head, Mohawk and Oswego hydro, fertile Three Sisters soils | A |
@@ -29,14 +29,14 @@ Keeper: Haudenosaunee world, 26 Oct 2026. Tags: **[A]** attested real fact or in
 | Hazards | Lake-effect blizzards and ice storms (ranked first), spring floods (Onondaga Creek), rare M5 quakes (Attica 1929 [A]), forest pests; no drought, no hurricane | A / I |
 | Neighbours | New England (east, coast); Québec (north-east, St Lawrence); Mahican, Abenaki (east); Wendat, Petun, Anishinaabe (north-west); Erie, Neutral kin, Susquehannock, Lenape (south and south-west); Cree and Anishinaabe via the Hudson Bay posts (York, Moose, held by Québec under Cree and Anishinaabe law) **[geo]** | I |
 | Chokepoints | Eastern Door at Skahnéhtati (Mohawk gap); the Niagara Carrying Place; the Tkaronto Carrying Place; Oswego mouth; the Oswego-Seneca canal (7 locks) | A |
-| Land use (of 212,000 km²) | forest and sugar bush 52 %, cooperative fields and orchards 19 %, wetland and water 17 %, built-up 2.4 %, rail corridors and works 1.1 %, other 8.5 % | I |
+| Land use (of the whole Confederacy's 167,000 km²) | forest and sugar bush 52 %, cooperative fields and orchards 19 %, wetland and water 17 %, built-up 2.4 %, rail corridors and works 1.1 %, other 8.5 % | I |
 | Environmental state | Good: no soda-ash legacy, restored beaver commons, elm kept by customs quarantine and resistant lines. Policy: a stand is cut only on a 175-year rotation for old growth; harvest at most 70 % of growth; the weather and land model (awaiting review) is the monitor | I |
 
 ## 3. People
 
 | Item | Value | Tag |
 |---|---|---|
-| Population | 10.0 M; growth +0.4 %/yr (fertility 1.8, adoption of neighbours' families); 1900 about 2.6 M, 1950 5.4 M, 2000 8.6 M | I |
+| Population | 10.0 M in the whole Confederacy: six-nation core 7.6 M (Onguiaahra included), adopted and allied nations 1.1 M, Tkaronto 1.3 M; growth +0.4 %/yr (fertility 1.8, adoption of neighbours' families); 1900 about 2.6 M, 1950 5.4 M, 2000 8.6 M | I |
 | Age structure | Median 36; under 20 25 %, 20-64 57 %, 65+ 18 % (Onondaga pyramid is the model) | I |
 | Urbanisation | 78 % in towns and cities over 20,000; the five largest cities (Onondaga 1.6 M, Tkaronto 1.3 M, Skahnéhtati 0.7 M, Onguiaahra 0.5 M, Ganondagan 0.45 M) hold 4.55 M (45.5 %) | I |
 | Components | Mother's nation (Onondaga city): Onondaga 45, Mohawk 12.5, Seneca 12.5, Oneida 11 (Tuscarora counted within Oneida), Cayuga 10, adopted neighbours 6, adopted coastal 2.6, foreign residents 0.4 % | I |
@@ -75,14 +75,14 @@ Keeper: Haudenosaunee world, 26 Oct 2026. Tags: **[A]** attested real fact or in
 | GDP-equivalent | T 480 B (about T 48,000 per person; median wage T 4,500 a month; housing, trams, care free or in kind); growth +2.1 %/yr, steady, low volatility | I |
 | Sector shares | Farming and forestry 9, mass timber and manufacture 17, energy and utilities 6, construction and ironwork 11, transport and ports 8, services and learning 43, crafts and maple 6 | I |
 | Trade | Exports T 26 B (5.4 % of GDP): tolls and freight 5.5, ironwork abroad 5, mass timber 6, hydro 2.6, review fees 1.5, maple and foods 2.4, ginseng 0.9, crafts 2.1 ; imports T 24 B (metals, machines, chips, tea, oil products for chemistry, coffee). Open trade 10 % of GDP only | I |
-| Partners | By value: New England 41 %, Québec 28 %, Wendat and allied nations 12 %, Southern Sea Republic (China) 10 %, others 9 % **[geo]** | I |
+| Partners | By value: New England 41 %, Québec 28 %, Wendat 12 %, Southern Sea Republic (China) 10 %, others 9 % (Anishinaabe 2; Neutral, Susquehannock, Lenape, Mahican, India, Germany, Brazil 1 each; gazetteer split, 1 Nov 2026) **[geo]** | I |
 | Routes | Corridor rail 330 km; Lake Ontario to Oswego by laker; Oswego-Seneca canal; Niagara marine railway; Eastern Door to the Hudson rail | A / I |
 | Currency | The tally (digital, no notes or coins, bead-string numerals); wampum is record, never price; side-by-side payment; foreign money only at the port exchange desks (managed band, anchor: 1 T ≈ one New England dollar); no debt beyond 25 years, no mortgages, no outside shares, no stock exchange | I |
 | Labour and class | 62 % in cooperatives, 28 % public works, 7 % clan-house crafts and farms, 3 % self-employed; men hired on farms, women decide; unemployment 2.8 %; Gini 0.22 (no property market) | I |
 | Energy | Electricity: hydro 62 %, wind 14, solar 12, biomass CHP 12; district heat from wood chips and data-hall waste heat; final energy 55 % electric; no nuclear; no private cars | I |
 | Infrastructure | Rail 330 km corridor plus branches (freight 70 % of tonnes by rail); free city trams; ports Tkaronto, Onguiaahra, Oswego; Onguiaahra data halls on river cooling; fibre to every clan house | I |
 | Finance | Tally house issues; nation savings houses lend only what they hold; no stock exchange; exchange desks at the ports and Salt Springs | I |
-| Key organisations | Mohawk ironwork cooperatives (T 5 B abroad, the second foreign earner after mass timber), mass-timber works at West Shore, Onguiaahra hydro and data halls guild, ginseng cooperatives, Carrying-Place portage guild, Long Market cooperatives | I |
+| Key organisations | Mohawk ironwork cooperatives (T 5 B abroad, the third foreign earner after mass timber T 6 B and tolls and freight T 5.5 B; ruling 31 Oct 2026), mass-timber works at West Shore, Onguiaahra hydro and data halls guild, ginseng cooperatives, Carrying-Place portage guild, Long Market cooperatives | I |
 | Risks | Ginseng competition and quota; hydro dependency on coast demand; review fees falling if the backlog drives work abroad; port pressure on the two-row rule; ice storms | I |
 
 ## 6. Science, technology and AI
@@ -103,7 +103,7 @@ Keeper: Haudenosaunee world, 26 Oct 2026. Tags: **[A]** attested real fact or in
 | Item | Value | Tag |
 |---|---|---|
 | Doctrine | Defence in depth, no overseas force, no conquest: "the axe is buried under the Tree, within reach of the clan mothers' hand"; the closed door is the deterrent **[geo]** | A / I |
-| Forces | No standing combat army. Six nation contingents (ready line ~3,000 each, 18,000); a standing civil-guard core of ~22,000 (rail, border, port, hydro and data-hall guards, drone and signals, medics, engineers) armed from clan armouries only on Council order; Firekeepers' Guard ~800 unarmed; Runners' Service ~600 couriers. Total ready ~100,000; mobilisable ~850,000; adults 18-50 serve six weeks every two years in civil defence **[geo]** | I |
+| Forces | No standing combat army. Full-time (~23,400): a standing civil-guard core of ~22,000 (rail, border, port, hydro and data-hall guards, drone and signals, medics, engineers) armed from clan armouries only on Council order; Firekeepers' Guard ~800 unarmed; Runners' Service ~600 couriers. Ready lines: six nation contingents of ~3,000 each (18,000, part-time, called within 24 hours). Listed forces ~41,400. Total ready ~100,000 = the listed ~41,400 plus ~58,600 first-call reservists of the contingents (called within 72 hours); mobilisable ~850,000 (the whole reserve roll); adults 18-50 serve six weeks every two years in civil defence **[geo]** (definitions ruled 31 Oct 2026) | I |
 | Police | District runners (unarmed peacekeepers named by clan mothers, ~11,000, 1,800 in Onondaga, no cells); the Runners' Service (courier and envoy branch) is the same office | I |
 | Command | Grand Council by consensus; clan mothers name up to three path wardens for a defence, who return to the clan house after; no standing general **[geo]** | AD |
 | Budget share | 1.4 % of GDP standing core plus 0.6 % civil-defence works **[geo]** | I |
@@ -148,17 +148,17 @@ Divergence 1633; the 1613 Two Row practice; Beaver commons; 1654-58 Salt Springs
 
 | Measure | Value |
 |---|---|
-| Population | 10.0 M; growth 0.4 % |
-| Area (counted) | 212,000 km² (core 128,000) |
-| Density | 47 per km² |
+| Population (whole Confederacy / six-nation core) | 10.0 M / 7.6 M; growth 0.4 % |
+| Area (whole Confederacy / six-nation core) | about 167,000 km² / about 84,000 km² (ruling 1 Nov 2026) |
+| Density (whole / core) | 60 / 90 per km² |
 | Urban share | 78 % |
 | Median age / life expectancy | 36 / 82 |
 | Fertility | 1.8 |
 | GDP-equivalent | T 480 B; T 48,000 per person |
 | Median wage | T 4,500 a month |
 | Exports / imports | T 26 B (5.4 %) / T 24 B |
-| Top partners | New England 41 %, Québec 28 %, Wendat+allies 12 %, China 10 % |
-| Military | ~22,000 civil-guard core, ~100,000 ready, 850,000 mobilisable; 11,000 runners; 2.0 % of GDP incl. civil defence |
+| Top partners | New England 41 %, Québec 28 %, Wendat 12 %, China 10 % |
+| Military | ~22,000 civil-guard core (41,400 with the guards and the ready lines), ~100,000 ready with the first-call reserve, 850,000 mobilisable; 11,000 runners; 2.0 % of GDP incl. civil defence |
 | Nuclear | none |
 | Electricity | hydro 62, wind 14, solar 12, biomass 12 % |
 | Private cars | 0 |

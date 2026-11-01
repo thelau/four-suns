@@ -3,8 +3,8 @@
   "world": "mexica",
   "section": "food",
   "group": "",
-  "title": "Food",
-  "caption": "2035, street to home",
+  "title": "Food in 2035",
+  "caption": "From street stall to home table",
   "kind": "food",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "Chinese-Mexica noodle stall"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/mexica/food_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/mexica_food.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Mexica world (Cemanahuac). Food: 2035, street to home. Panels, left to right and top to bottom: Market hall; Induction comal; Chocolate house; Spirulina farm; Canal delivery; Insect snacks; Pulque house; Family meal; Chinese-Mexica noodle stall.",
+  "alt": "Food in 2035. From street stall to home table. Food is nixtamalised maize, eaten by hand as blue, yellow and red tortillas and as tamales, with beans, squash, chillies, amaranth, chia and turkey. (Nine photographs from the Mexica world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "C+",
-    "note": "To reach A+: 8 cell(s) queued for re-render (waves 6-8). Main issue: Caption says market hall but the cell is an open-air lakeside market with towers on stepped plinths.",
+    "note": "8 panels to be remade before A+. Main issue: Caption says market hall but the panel is an open-air lakeside market with towers on stepped plinths.",
     "after_fixes": null,
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-31"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "mexica",
     "food",
     "food",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

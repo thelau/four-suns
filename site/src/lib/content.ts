@@ -43,6 +43,8 @@ export interface Group { name: string; lead: string; row: boolean; figures: stri
 export interface Section {
   id: string; world: string; title: string; chapter: string; order: number; textual: boolean;
   groups: Group[]; longform: string[]; to_make: string[];
+  /** reader-facing specifications from the canon (liveries, building types, palettes): [label, value] */
+  specs: [string, string][];
   body: string; // the section lead, Markdown
 }
 export interface Longform { id: string; world: string; title: string; lead: string; sources: string[]; body: string }
@@ -85,7 +87,7 @@ export const sections = (wid: string) =>
     const byId = new Map<string, Section>();
     for (const f of readdirSync(dir)) if (f.endsWith(".md")) {
       const s = frontMatter<Section>(join(dir, f));
-      byId.set(s.id, { ...s, groups: s.groups || [], longform: s.longform || [], to_make: s.to_make || [] });
+      byId.set(s.id, { ...s, groups: s.groups || [], longform: s.longform || [], to_make: s.to_make || [], specs: (s.specs || []).filter((r) => Array.isArray(r) && r.length === 2).map(([k, v]) => [String(k), String(v)] as [string, string]) });
     }
     // page order = world.json "sections"; anything not listed follows by its order field
     const listed = world(wid).sections.filter((sid) => byId.has(sid)).map((sid) => byId.get(sid)!);
@@ -126,6 +128,42 @@ export const glossary = () => memo("glossary", () => readJson<Term[]>(join(CONTE
 
 export const geoFile = (wid: string, name: "world_states" | "city_plan") =>
   readFileSync(join(CONTENT_DIR, "geo", wid, `${name}.json`), "utf8");
+
+// ---------- atlas (the cartographer's GeoJSON export, maps/src/export_atlas.py -> atlas/data/<folder>/) ----------
+export const ATLAS_DIR = resolve(process.env.ATLAS_DIR || join(process.cwd(), "..", "atlas", "data"));
+/** the layers the atlas knows, in drawing order; a world may lack any of them */
+export const ATLAS_LAYERS = [
+  "states", "subdivisions", "alliances", "routes", "flashpoints", "military", "cities",
+  "city_districts", "city_water", "city_sacred", "city_landmarks", "transit_lines", "transit_stations",
+] as const;
+export type AtlasLayer = (typeof ATLAS_LAYERS)[number];
+export interface AtlasIndex {
+  world: string; universe: string; year: number; focus: string; focus_fill: string; china_fill: string;
+  world_view: { center: [number, number]; zoom: number }; city: string | null;
+  city_view: { center: [number, number]; zoom: number } | null;
+  layers: Partial<Record<AtlasLayer, { file: string; bytes: number }>>; total_bytes: number;
+  use_colours: Record<string, string>; meta?: Record<string, unknown>; source: string;
+}
+/** the export folder of a world: atlas/data/<wid>, else the world's canon folder name (haud -> haudenosaunee) */
+export const atlasDir = (wid: string) =>
+  memo(`atlasDir:${wid}`, () => {
+    const names = [wid, world(wid).canon_folder?.split("/").pop()].filter(Boolean) as string[];
+    for (const n of names) if (existsSync(join(ATLAS_DIR, n, "index.json"))) return join(ATLAS_DIR, n);
+    return null;
+  });
+export const atlasIndex = (wid: string) =>
+  memo(`atlasIndex:${wid}`, () => { const d = atlasDir(wid); return d ? readJson<AtlasIndex>(join(d, "index.json")) : null; });
+/** layers of a world that exist on disk */
+export const atlasLayers = (wid: string): AtlasLayer[] => {
+  const d = atlasDir(wid), ix = atlasIndex(wid);
+  if (!d || !ix) return [];
+  return ATLAS_LAYERS.filter((l) => existsSync(join(d, ix.layers[l]?.file || `${l}.geojson`)));
+};
+export const atlasLayerText = (wid: string, layer: AtlasLayer) =>
+  readFileSync(join(atlasDir(wid)!, atlasIndex(wid)!.layers[layer]?.file || `${layer}.geojson`), "utf8");
+export const atlasLayer = (wid: string, layer: AtlasLayer) =>
+  memo(`atlasLayer:${wid}:${layer}`, () => JSON.parse(atlasLayerText(wid, layer)) as GeoFC);
+export interface GeoFC { type: "FeatureCollection"; features: { type: "Feature"; geometry: { type: string; coordinates: any } | null; properties: Record<string, any> }[] }
 
 export const images = () =>
   memo("images", () => (existsSync(GENERATED) ? readJson<Record<string, ImageEntry>>(GENERATED) : {}));
@@ -171,6 +209,14 @@ export function capitalName(w: World) {
   return row ? row[1] : w.capital.split(",")[0];
 }
 export const infoRow = (w: World, key: string) => w.infobox.find(([k]) => k === key)?.[1];
+
+/** "Capital about 30 million; nation about 150 million (whole Federation; ...)" -> { capital: "30 million", nation: "150 million" } */
+export function peopleOf(w: World) {
+  const row = infoRow(w, "Population") || "";
+  const cap = /capital about ([\d.,]+ (?:million|thousand))/i.exec(row)?.[1] || /([\d.,]+ million) \(capital\)/i.exec(row)?.[1] || null;
+  const nat = /nation about ([\d.,]+ (?:million|thousand))/i.exec(row)?.[1] || /about ([\d.,]+ million) \((?:confederacy|nation|whole)[^)]*\)/i.exec(row)?.[1] || null;
+  return { capital: cap, nation: nat };
+}
 
 /** cell boxes as fractions of the image (uniform grid; captions are drawn into the masters) */
 export function cellBoxes(f: Figure) {

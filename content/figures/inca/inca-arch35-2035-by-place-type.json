@@ -3,8 +3,8 @@
   "world": "inca",
   "section": "architecture",
   "group": "2035 by building type",
-  "title": "2035 by place type",
-  "caption": "Housing to night",
+  "title": "Architecture in 2035, by building type",
+  "caption": "From housing to the city at night",
   "kind": "arch35",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "Night"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/inca/arch35_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/inca_2035_by_place_type.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Inca world (Tawantinsuyu). Architecture, 2035 by place type: Housing to night. Panels, left to right and top to bottom: Housing; Workplace; Council; Storehouse; Market; School; Transit hub; Ushnu; Night.",
+  "alt": "Architecture in 2035, by building type. From housing to the city at night. (Nine photographs from the Inca world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B",
-    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: Our-world Cusco brick sprawl on the right hillside; facade masonry is a grid of small square tiles (canon: pol",
+    "note": "9 panels to be remade before A+. Main issue: Our-world Cusco brick sprawl on the right hillside; facade masonry is a grid of small square tiles (canon: polygonal pillowed andesite); posed stock trio.",
     "after_fixes": "A+",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "inca",
     "architecture",
     "arch35",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

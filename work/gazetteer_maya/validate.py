@@ -90,7 +90,11 @@ for s in top:
         if c in owner:
             err(f'adm0 {c} in two states: {owner[c]} and {s["id"]}')
         owner[c] = s['id']
-missing = sorted(set(A0) - set(owner))
+_adm1_all = {c for s in top for c in s['units'].get('adm1', [])}
+# an adm0 held by no state is fine when every one of its adm1 units is given out whole (Upper Volta, 1 Nov 2026)
+missing = sorted(c for c in set(A0) - set(owner)
+                 if not (any(A1_ADM0.get(k) == c for k in A1_ADM0) and
+                         all(k in _adm1_all for k, a in A1_ADM0.items() if a == c)))
 if missing:
     err(f'adm0 units in no state: {missing}')
 
@@ -112,7 +116,7 @@ for c in set(whole) | set(partial):
     receivers = ([whole[c]] if c in whole else []) + [x for x, _ in partial.get(c, [])]
     if c in whole and c in partial:
         err(f'adm1 {c} both whole and split')
-    if any(r != o for r in receivers) and o not in minus_by.get(c, []):
+    if o is not None and any(r != o for r in receivers) and o not in minus_by.get(c, []):   # o None: adm0 owned by nobody (Upper Volta)
         err(f'adm1 {c} given away by {o} but not in its minus_adm1')
 for c, lst in partial.items():
     unit = A1[c]

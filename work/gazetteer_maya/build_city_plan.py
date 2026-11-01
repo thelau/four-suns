@@ -150,7 +150,7 @@ D = [  # id, name, geom, pop_k, height_m, storeys, use, note
     ('d02', "K'iwik", kiw, 240, 18, '4-6 storey blocks over market halls', 'mixed',
      'Market district east of the core: Mayapán pillar halls, dawn and dusk markets, bean change.'),
     ('d03', 'Chuburná', chub, 420, 85, 'garden towers mostly at the 25-storey cap', 'mixed',
-     'Business district: trading houses in the tallest towers of the city (crests ~100 m).'),
+     'Business district: trading houses in the tallest towers of the city (roof screens about 86 m: 25 storeys of 3.3 m plus the one-storey screen).'),
     ('d04', 'Itzimná', itz, 600, 60, 'garden towers, 17 storeys on average, clustered on stations', 'mixed',
      'Main interchange north of the core; middle income.'),
     ('d05', 'Cholul', cho, 450, 20, 'low colonnaded halls, 4-6 storey student blocks', 'mixed',
@@ -254,7 +254,7 @@ LANDMARKS = [
        note='Long low limestone hall with lattice clerestories and a solar roof; three viaducts pass through, four metro '
             'lines and the regional trains to Chichén, Maní and the coast; open at both ends.'),
     lm("K'iwik market halls", 4.0, -0.7, 9, 'market', note='Dawn and dusk markets; closed in the heat hours.'),
-    lm('Chuburná trading-house towers', -3.6, 5.3, 100, 'business', note='25 storeys plus a 7 m lattice crest.'),
+    lm('Chuburná trading-house towers', -3.6, 5.3, 86, 'business', note='25 storeys of 3.3 m (83 m) plus the one-storey pierced roof screen (city kit).'),
     lm('Cholul university and ceiba court', 7.0, 8.8, 14, 'education'),
     lm('Temozón envoy courts (embassy quarter)', -0.6, 10.0, 45, 'diplomatic',
        note='Leased courtyard houses behind plain stone gates; no foreign flags or architecture.'),
@@ -353,7 +353,7 @@ plan = dict(
          'street (820 cm at the 2035 low); Ring of Cenotes ~40 km south-east; Puuc hills ~90 km south (never in view).',
     totals=dict(population=6000000, footprint_km2=1000, built_km2=640, forest_and_park_share=0.36,
                 capital_district_km2=2600, towers=6400, clusters=820),
-    caps=dict(tower_storeys_max=25, tower_crest_m_max=100, sacred_rule='nothing within 500 m of the platform overtops '
+    caps=dict(tower_storeys_max=25, tower_crest_m_max=86, sacred_rule='nothing within 500 m of the platform overtops '
               'the summit temple (roof 30 m above sea level)', viaduct_deck_m=12),
     layout_note='Districts are idealised sectors round the core with canon areas exactly (validator); the forest '
                 'corridors and cenote parks (36 %) lie inside them; the gaps between district fingers are milpa, '

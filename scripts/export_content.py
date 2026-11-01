@@ -44,7 +44,7 @@ SIG = (96, 54)                 # signature size (16:9)
 SAME = 0.6                     # mean abs grey difference (0-255) under which two files show the same picture
 CACHE = ROOT / "work" / "_export_cache" / "signatures.pkl"
 PLATE_KINDS = {"factboard", "fedboard", "script", "calendar", "divergence", "aquifer", "council", "transit"}
-MAP_KINDS = {"worldmap", "regionmap"}
+MAP_KINDS = {"worldmap", "regionmap", "map_trade", "map_politics", "map_city", "map_transit"}
 TITLE_PREFIX = re.compile(r"^(Atlas|Variation|Display|Digital|Geopolitics|Scale):\s*")
 NUM = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten", 12: "twelve"}
 
@@ -357,12 +357,28 @@ def alt_text(w, sec_title, f, form, rows, cols, labels):
                   f"A grid of {count_words(n)} photographs, {count_words(cols)} across and {count_words(rows)} down,")
     head = f"{opener} from the {w['name']} world ({w['universe']})."
     t = TITLE_PREFIX.sub("", f["title"])
-    what = t if sec_title.lower() in t.lower() else f"{sec_title}, {t}"
+    s_, t_ = sec_title.lower(), t.lower()
+    what = t if (s_ in t_ or t_ in s_ or not sec_title) else f"{t} ({sec_title})"
     cap = (f["caption"] or "").strip().rstrip(".")
     body = f" {what}: {cap}." if cap else f" {what}."
     if labels:
         body += " Panels, left to right and top to bottom: " + "; ".join(labels) + "."
     return head + body
+
+
+def image_date(master, form):
+    """When the picture was made, not when content/ was exported. Renders: the last change to the picture itself, i.e. the
+    uncaptioned file next to a *_captioned.jpg master (captions are redrawn in code and would move the date), else the
+    master (its modification time). Plates and maps: when the code last drew the file.
+    Returns (ISO date, basis); (None, reason) when the file is missing."""
+    p = ROOT / master
+    plain = Path(str(p).replace("_captioned.jpg", ".jpg"))
+    src = plain if (form not in ("map", "plate") and plain != p and plain.exists()) else p
+    if not src.exists(): return None, "unknown"
+    t = src.stat().st_mtime
+    basis = ("drawn in code: date the file was last drawn" if form in ("map", "plate")
+             else "last change to the picture (captions excluded), from the image file")
+    return datetime.date.fromtimestamp(t).isoformat(), basis
 
 
 def form_of(kind, rows, cols):
@@ -459,7 +475,7 @@ def main():
             m = find_master(sigs, str(bfile), cands)
             spec = specs.get(m["path"])
             labels = list(f.get("labels") or [])
-            labels_from = "encyclopedia" if labels else None
+            labels_from = "figure index" if labels else None
             if spec:
                 rows, cols = spec["rows"], spec["cols"]
                 if not labels and spec["labels"] and len(spec["labels"]) == rows * cols:
@@ -483,7 +499,11 @@ def main():
                 for (file, key, title), v in aplus.items():
                     if key == f["kind"] and re.sub(r"^(arch|ward): ", "", title) == f["title"]: it = v; break
             pg = panel.get(f["title"], [])
-            if len(pg) > 1 and it: pg = [x for x in pg if x[0] == it[0].get("grade_now")] or pg[:1]
+            if len(pg) > 1 and it:
+                pg = [x for x in pg if x[0] == it[0].get("grade_now")] or pg[:1]
+                # same title and grade twice (architecture and dress timelines): pick the note that quotes this file's issue
+                iss = [g_["issue"][:60] for g_ in it[0].get("gaps") or [] if g_.get("issue")]
+                pg = [x for x in pg if any(i_ in x[1] or x[1].split("Main issue: ")[-1][:60] in i_ for i_ in iss)] or pg
             grade = None
             if pg:
                 grade = dict(grade=pg[0][0], note=pg[0][1], after_fixes=it[0].get("grade_after_fixes") if it else None,
@@ -492,14 +512,14 @@ def main():
                 grade = dict(grade=it[0].get("grade_now"), note=it[0].get("note") or "", after_fixes=it[0].get("grade_after_fixes"),
                              date=it[1], source=it[2])
             sec_title = sec_titles.get(sid, "") if sid else "City fact board"
-            mt = datetime.date.fromtimestamp(os.path.getmtime(ROOT / m["path"])).isoformat()
+            mt, basis = image_date(m["path"], form)
             fig = dict(id=fid, world=wid, section=sid, group=group, title=f["title"], caption=f["caption"], kind=f["kind"], form=form,
                        rows=rows, cols=cols, cells=cells, labels_from=labels_from,
                        master=dict(path=m["path"], width=m["width"], height=m["height"]),
                        bible_url=f["url"],
                        alt=alt_text(w, sec_title, f, form, rows, cols, [c["label"] for c in cells if c["label"]] if n > 1 else []),
                        grade=grade,
-                       credits=dict(made_with="drawn in code" if form in ("map", "plate") else "GPT Image via Krea", date=mt),
+                       credits=dict(made_with="drawn in code" if form in ("map", "plate") else "GPT Image via Krea", date=mt, date_basis=basis),
                        tags=[wid, sid or "infobox", f["kind"], form])
             write_json(OUT / "figures" / wid / f"{fid}.json", fig); nfig += 1
             return fid

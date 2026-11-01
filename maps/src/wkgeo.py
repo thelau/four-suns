@@ -98,63 +98,208 @@ def load_world(f):
     return W, C
 
 
-def _owners(W, A1):
+def _owners(W, A1, states=None):
     """adm1_code -> state id (same rules as scripts/validate_gazetteer.py)."""
+    states = states if states is not None else W['states']
     by_country = {}
     for code, (a3, n, g) in A1.items():
         by_country.setdefault(a3, []).append(code)
-    minus = {m: s['id'] for s in W['states'] for m in s['units'].get('minus_adm1', [])}
+    minus = {m: s['id'] for s in states for m in s['units'].get('minus_adm1', [])}
     own = {}
-    for s in W['states']:
+    for s in states:
         for c in s['units'].get('adm0', []):
             for code in by_country.get(c, []):
                 if code not in minus:
                     own[code] = s['id']
-    for s in W['states']:
+    for s in states:
         for code in s['units'].get('adm1', []):
             own[code] = s['id']
-    return own
+    return own, by_country
+
+
+def _rings_geom(coords):
+    """GeoJSON (Multi)Polygon coordinates or a single ring -> shapely geometry"""
+    if not coords:
+        return Polygon()
+    if isinstance(coords[0][0], (int, float)):            # a ring
+        return Polygon(coords).buffer(0)
+    if isinstance(coords[0][0][0], (int, float)):         # polygon: list of rings
+        return Polygon(coords[0], coords[1:]).buffer(0)
+    return unary_union([Polygon(p[0], p[1:]).buffer(0) for p in coords])   # multipolygon
+
+
+_BIG_LAKES = {}
+
+
+def big_lakes(min_area=0.3):
+    if 'g' not in _BIG_LAKES:
+        _BIG_LAKES['g'] = unary_union([g for n, r, g in load_lakes('50m') if g.area > min_area]).buffer(0)
+    return _BIG_LAKES['g']
+
+
+def resolve(W, A1=None):
+    """The one shared resolver for every world's dialect: (states {id: MultiPolygon}, owners {adm1: id})."""
+    return _territory(W, A1 or load_admin1())
+
+
+def check_tiling(geoms, A1=None, min_km2=50.0):
+    """Overlaps between states (> min_km2) and land left unassigned (> min_km2), in km2 (sinusoidal)."""
+    A1 = A1 or load_admin1()
+
+    def km2(g):
+        R = 6371.0088
+        tot = 0.0
+        for p in _parts(g):
+            if p.geom_type != 'Polygon' or p.is_empty:
+                continue
+            for ring, sgn in [(p.exterior, 1)] + [(r, -1) for r in p.interiors]:
+                pts = [(math.radians(x) * R * math.cos(math.radians(y)), math.radians(y) * R) for x, y in ring.coords]
+                tot += sgn * abs(sum(pts[i][0] * pts[i + 1][1] - pts[i + 1][0] * pts[i][1] for i in range(len(pts) - 1))) / 2
+        return tot
+    keys = [k for k, g in geoms.items() if not g.is_empty]
+    arr = [geoms[k] for k in keys]
+    tree = shapely.STRtree(arr)
+    overlaps = []
+    for i, k in enumerate(keys):
+        for j in tree.query(arr[i]):
+            if j <= i:
+                continue
+            ov = arr[i].intersection(arr[j])
+            if not ov.is_empty:
+                a = km2(ov)
+                if a > min_km2:
+                    overlaps.append((round(a), k, keys[j]))
+    land = unary_union([g for a3, n, g in A1.values()]).difference(big_lakes())
+    gaps = land.difference(unary_union(arr).buffer(0.001))
+    gap_parts = sorted([(round(km2(p)), round(p.centroid.x, 2), round(p.centroid.y, 2)) for p in _parts(gaps)
+                        if p.geom_type == 'Polygon'], reverse=True)
+    gap_parts = [g for g in gap_parts if g[0] > min_km2]
+    return sorted(overlaps, reverse=True), gap_parts
+
+
+def _territory(W, A1):
+    """Read every dialect of world_states.json:
+       units.adm0 / adm1 / minus_adm1 (all worlds);
+       clip = [{from, ring}]                    (Inca, Mexica): part of another state's unit;
+       units.adm1_parts = [{code, ring}]        (Maya): part of a unit (its owner lists it in minus_adm1);
+       clip = MultiPolygon coords + clip_within (Haudenosaunee): land of those countries inside, file order,
+                                                  a later clip never taking land already taken;
+       kind 'member kingdom' + parent           (Maya): subdivisions of the parent, not world states."""
+    world = [s for s in W['states'] if s.get('kind') != 'member kingdom']
+    own, by_country = _owners(W, A1, world)
+    parts = {s['id']: [] for s in world}
+    for code, sid in own.items():
+        parts[sid].append(A1[code][2])
+    geoms = {sid: unary_union(ps).buffer(0) if ps else Polygon() for sid, ps in parts.items()}
+    taken = Polygon()
+    for s in world:
+        units = s['units']
+        for pt in units.get('adm1_parts', []) or []:
+            piece = A1[pt['code']][2].intersection(_rings_geom(pt['ring']))
+            geoms[s['id']] = unary_union([geoms[s['id']], piece]).buffer(0)
+        cl = s.get('clip')
+        if not cl:
+            continue
+        if isinstance(cl, list) and cl and isinstance(cl[0], dict):
+            for c in cl:
+                ring = _rings_geom(c['ring'])
+                piece = A1[c['from']][2].intersection(ring)
+                geoms[s['id']] = unary_union([geoms[s['id']], piece]).buffer(0)
+                o = own.get(c['from'])
+                if o and o != s['id']:
+                    geoms[o] = geoms[o].difference(ring).buffer(0)
+        else:
+            area = _rings_geom(cl)
+            within = s.get('clip_within') or []
+            land = unary_union([A1[c][2] for a3 in within for c in by_country.get(a3, [])]) if within else Polygon()
+            land = land.difference(big_lakes())       # the Great Lakes are water
+            piece = land.intersection(area).difference(taken).buffer(0)
+            taken = unary_union([taken, piece])
+            geoms[s['id']] = unary_union([geoms[s['id']], piece]).buffer(0)
+    # orphans: 10 m units whose country code has no 50 m outline (Baykonur, Dhekelia, Akrotiri, Gibraltar, small
+    # atolls...) and that no state lists sit inside a neighbour's 50 m outline; give each to the state it touches most
+    a0codes = _adm0_codes()
+    clip_within = {a3 for s in world for a3 in (s.get('clip_within') or [])}
+    parts_codes = {pt['code'] for s in world for pt in (s['units'].get('adm1_parts') or [])}
+    for code, (a3, n, g) in A1.items():
+        if code in own or code in parts_codes or a3 in clip_within or a3 in a0codes:
+            continue
+        best, bv = None, 0.0
+        gb = g.buffer(0.05)
+        for sid, sg in geoms.items():
+            if sg.is_empty or not sg.intersects(gb):
+                continue
+            v = sg.intersection(gb).area
+            if v > bv:
+                best, bv = sid, v
+        if best is None:
+            best = min(geoms, key=lambda k: geoms[k].distance(g) if not geoms[k].is_empty else 1e9)
+        geoms[best] = unary_union([geoms[best], g]).buffer(0)
+        own[code] = best
+    return {k: _mp(v) for k, v in geoms.items()}, own
+
+
+def _adm0_codes(cache={}):
+    if 'c' not in cache:
+        with open(os.path.join(DATA, 'ne_50m_admin_0_countries.geojson'), encoding='utf-8') as f:
+            cache['c'] = {ft['properties']['ADM0_A3'] for ft in json.load(f)['features']}
+    return cache['c']
+
+
+def _subdivision_geoms(W, A1, own, geoms, extra=None):
+    """{state_id: [{id, name, colour, geom, ...}]} from (1) state['subdivisions'] (adm1 + clip {from, ring}),
+    (2) member kingdoms (kind 'member kingdom', parent), (3) `extra` (kit fallback, provisional)."""
+    out = {}
+    for s in W['states']:
+        for d in s.get('subdivisions') or []:
+            ps = [A1[c][2] for c in d.get('adm1', []) if c in A1]
+            for c in d.get('clip') or []:
+                ps.append(A1[c['from']][2].intersection(_rings_geom(c['ring'])))
+            g = unary_union(ps).intersection(geoms[s['id']]).buffer(0) if ps else Polygon()
+            out.setdefault(s['id'], []).append(dict(d, geom=_mp(g), provisional=False))
+    kings = [s for s in W['states'] if s.get('kind') == 'member kingdom' and s.get('parent')]
+    for k in kings:
+        u = k['units']
+        ps = [A1[c][2] for c in u.get('adm1', []) if c in A1]
+        for a3 in u.get('adm0', []):
+            ps += [A1[c][2] for c, (x, n, g) in A1.items() if x == a3]
+        for pt in u.get('adm1_parts', []) or []:
+            ps.append(A1[pt['code']][2].intersection(_rings_geom(pt['ring'])))
+        par = geoms.get(k['parent'])
+        g = unary_union(ps).buffer(0)
+        if par is not None and not par.is_empty:
+            g = g.intersection(par).buffer(0)
+        out.setdefault(k['parent'], []).append(dict(id=k['id'], name=k['name'], colour=k.get('colour'),
+                                                     population_m=k.get('population_m'), capital=k.get('capital'),
+                                                     note=k.get('note'), geom=_mp(g), provisional=False,
+                                                     kingdom=True))
+    for sid, divs in (extra or {}).items():
+        if sid in out:
+            continue
+        sg = geoms[sid]
+        lst = []
+        for d in divs:
+            g = unary_union([A1[c][2] for c in d.get('adm1', [])]) if d.get('adm1') else Polygon()
+            if d.get('ring'):
+                g = unary_union([g, Polygon(d['ring'])])
+            lst.append(dict(d, geom=_mp(g.intersection(sg).buffer(0)), provisional=True))
+        out[sid] = lst
+    return out
 
 
 def state_geoms(f, extra_subdiv=None):
-    """{state_id: MultiPolygon lon/lat}, plus {'_units': {code: owner}} and subdivision geoms if configured.
-    Cached on the gazetteer hash."""
+    """{'states': {id: MultiPolygon}, 'owners': {adm1: id}, 'subdivisions': {id: [...]}} cached on the file hash."""
     ws, _ = world_paths(f)
     raw = open(ws, 'rb').read()
-    key = hashlib.md5(raw + json.dumps(extra_subdiv or {}, sort_keys=True).encode()).hexdigest()[:12]
+    key = hashlib.md5(raw + json.dumps(extra_subdiv or {}, sort_keys=True).encode() + b'v3').hexdigest()[:12]
     pk = os.path.join(CACHE, f'wk_states_{f}_{key}.pkl')
     if os.path.exists(pk):
         with open(pk, 'rb') as fh:
             return pickle.load(fh)
     W = json.loads(raw)
     A1 = load_admin1()
-    own = _owners(W, A1)
-    parts = {s['id']: [] for s in W['states']}
-    for code, sid in own.items():
-        parts[sid].append(A1[code][2])
-    geoms = {sid: unary_union(ps).buffer(0) if ps else Polygon() for sid, ps in parts.items()}
-    unit_geom = {}
-    for s in W['states']:
-        for k, cl in enumerate(s.get('clip') or []):
-            ring = Polygon(cl['ring'])
-            src = cl['from']
-            piece = A1[src][2].intersection(ring)
-            geoms[s['id']] = unary_union([geoms[s['id']], piece]).buffer(0)
-            o = own[src]
-            geoms[o] = geoms[o].difference(ring).buffer(0)
-            unit_geom[(src, s['id'])] = piece
-    geoms = {k: _mp(v) for k, v in geoms.items()}
-    subs = {}
-    if extra_subdiv:
-        for sid, divs in extra_subdiv.items():
-            sg = geoms[sid]
-            out = []
-            for d in divs:
-                g = unary_union([A1[c][2] for c in d.get('adm1', [])]) if d.get('adm1') else Polygon()
-                if d.get('ring'):
-                    g = unary_union([g, Polygon(d['ring'])])
-                out.append(dict(d, geom=_mp(g.intersection(sg).buffer(0))))
-            subs[sid] = out
+    geoms, own = _territory(W, A1)
+    subs = _subdivision_geoms(W, A1, own, geoms, extra_subdiv)
     res = dict(states=geoms, owners=own, subdivisions=subs)
     for old in os.listdir(CACHE):
         if old.startswith(f'wk_states_{f}_') and old.endswith('.pkl'):
@@ -474,6 +619,33 @@ def _tile(z, x, y):
     return a[..., 0] * 256 + a[..., 1] + a[..., 2] / 256 - 32768
 
 
+def _prefetch(tiles, workers=16):
+    """download missing terrain tiles in parallel"""
+    miss = [t for t in tiles if not os.path.exists(os.path.join(CACHE, 'dem', str(t[0]), str(t[1]), f'{t[2]}.png'))]
+    if not miss:
+        return
+    from concurrent.futures import ThreadPoolExecutor
+
+    def get(t):
+        z, x, y = t
+        d = os.path.join(CACHE, 'dem', str(z), str(x))
+        os.makedirs(d, exist_ok=True)
+        fn = os.path.join(d, f'{y}.png')
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(TILE_URL.format(z=z, x=x, y=y), timeout=30) as r:
+                    data = r.read()
+                tmp = fn + '.part'
+                with open(tmp, 'wb') as f:
+                    f.write(data)
+                os.replace(tmp, fn)
+                return
+            except Exception:
+                pass
+    with ThreadPoolExecutor(workers) as ex:
+        list(ex.map(get, miss))
+
+
 def _merc_xy(lon, lat, z):
     n = 2 ** z
     x = (np.asarray(lon) + 180) / 360 * n
@@ -495,6 +667,7 @@ def dem_sample(lon, lat, z, cache={}):
     nx, ny = tx1 - tx0 + 1, ty1 - ty0 + 1
     key = (z, tx0, tx1, ty0, ty1)
     if key not in cache:
+        _prefetch([(z, (tx0 + i) % n, ty0 + j) for i in range(nx) for j in range(ny)])
         mos = np.zeros((ny * 256, nx * 256), np.float32)
         for i in range(nx):
             for j in range(ny):

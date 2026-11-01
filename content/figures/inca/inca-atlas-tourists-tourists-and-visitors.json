@@ -3,8 +3,8 @@
   "world": "inca",
   "section": "tourism",
   "group": "",
-  "title": "Atlas: Tourists and visitors",
-  "caption": "Saqsaywaman, the Qorikancha gardens, Moray, Rimaq, Chinchero, Pisaq",
+  "title": "Tourists and visitors",
+  "caption": "Saqsaywaman, Moray, Chinchero, Pisaq and Rimaq",
   "kind": "atlas_tourists",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "Rack-railway tour to Pisaq"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/inca/atlas_tourists_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/inca_atlas_tourists_and_visitors.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Inca world (Tawantinsuyu). Tourism and visitors, Tourists and visitors: Saqsaywaman, the Qorikancha gardens, Moray, Rimaq, Chinchero, Pisaq. Panels, left to right and top to bottom: Visitors at Saqsaywaman; The Qorikancha from outside; Moray terraces; Rimaq beach and port; An ayllu guest house; A guide and her group; Textile stalls, Chinchero; Arrival hall, Karmenqa; Rack-railway tour to Pisaq.",
+  "alt": "Tourists and visitors. Saqsaywaman, Moray, Chinchero, Pisaq and Rimaq. Travel inside Tawantinsuyu is part of the full allotment, so most visitors to Qosqo are the country's own citizens. They come from the coast, the altiplano, the northern highlands of Kitu and the Amazon edge, often on a school or ayllu journey to \"the navel\". (Nine photographs from the Inca world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B+",
-    "note": "To reach A+: 6 cell(s) queued for re-render (waves 6-8). Main issue: The terraced garden shows shrubs and flowers, no maize (canon: visitors see the Qorikancha only from its maize",
+    "note": "6 panels to be remade before A+. Main issue: The terraced garden shows shrubs and flowers, no maize (canon: visitors see the Qorikancha only from its maize garden).",
     "after_fixes": "A+",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "inca",
     "tourism",
     "atlas_tourists",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

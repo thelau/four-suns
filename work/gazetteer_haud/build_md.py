@@ -29,10 +29,12 @@ BUTTERFLY = {
 
 
 def para(s):
-    cap = s['capital']['name'] if s['capital'] else 'no capital'
+    c = s['capital']
+    cp = c.get('pop_m') if c else None
+    cap = (f"{c['name']} ({cp:g} M)" if cp >= 0.1 else f"{c['name']} ({cp * 1000:g} k)") if c else 'no capital'
     bits = [f"**{s['name']}**" + (f" ({s['name_local']})" if s.get('name_local') else ''),
             f"*{s['kind']}, {s['tag']}*. Capital {cap}; {s['population_m']:g} M; {s['government']}."]
-    if s['relation'] != 'neutral':
+    if s['relation'] != 'neutral' or s.get('trade_share_pct'):
         bits.append(f"To the Confederacy: {s['relation']}" + (f", {s['trade_share_pct']} % of its trade." if s.get('trade_share_pct') else '.'))
     bits.append(s['note'])
     return ' '.join(bits)
@@ -80,13 +82,15 @@ out.append(f"""
 ## Keeper rulings made for this gazetteer (31 Oct 2026; logged in docs/02-decisions-log.md)
 1. **Every land area is named.** The 25 Oct line "other Indigenous powers are not on the map by name" is superseded by Laurent's full-world map: the interior nations are named with attested English names; the Confederacy still treats them as "relatives from far away" (relation neutral, no treaties) except where canon gives a treaty.
 2. **Adopted and allied nations** are mapped as their own hatched territory, widened to the factbook's ~84,000 km2 (north shore to the Ottawa River, upper Susquehanna to the West Branch, upper Ohio to the Monongahela); they keep their own councils and are counted in the ten million. The upper-Susquehanna strip is taken from the Susquehannock map polygon.
-3. **Onguiaahra** (0.5 M) sits on the Neutral bank of the Niagara but is counted with the Confederacy; **Tkaronto** (1.3 M) is its own joint entry, counted in the ten million.
+3. **Onguiaahra** (0.5 M) stands on the Neutral bank of the Niagara as a Confederacy treaty-port enclave (about 170 km2 of the gorge from above the falls to the escarpment, with the intakes, the data halls, the carrying-place fort and the marine railway), held by the carrying-place treaty and counted with the Confederacy; the Neutral keep the bank round it (ruling 1 Nov 2026; before, the city sat on Neutral land in the data). **Tkaronto** (1.3 M) is its own joint entry, counted in the ten million.
 4. **The "Council fire house"** of the geopolitics protocol and the **Grand Council hall** are one building, on the council ground outside the grove. **"Onondaga station"** in the geopolitics prose is the corridor platforms at Lake End.
 5. **Carolina** is a separate English-speaking coastal republic (the 1711-13 Tuscarora War is canon, so Carolina existed); the Tuscarora claim to the Neuse and Roanoke lowlands is a live grievance.
-6. **The Hudson Bay posts** (York, Moose) are Québec's, held under Cree and Anishinaabe law, as points, not territory. Cushnoc, Esopus and Susquehanna Flats are coastal-state trading posts at the contact line.
+6. **The Hudson Bay posts** (York, Moose) are Québec's, held under Cree and Anishinaabe law, as points, not territory. Cushnoc, Esopus and Susquehanna Flats are New England's trading posts at the contact line. In the data every post is listed where it stands, under the nation whose land it is, with `held_by` naming the state that keeps it (York and Moose under the Cree, Cushnoc under the Abenaki, Esopus under the Mahican, Susquehanna Flats under the Susquehannock; ruling 1 Nov 2026). Bases on another state's land name their `host` (the Tkaronto carrying-place fort, the Allegheny joint post, Simon's Town).
 7. **Southern Sea Republic**: capital Canton; it keeps Taiwan, Hong Kong, Manchuria and the Amur lands; Tibet, East Turkestan and Mongolia are separate. Canon "~1.3 billion" kept.
 8. **Atlantic Concord** members: the European states except Russia, Switzerland and the microstates; New England and Québec associates (canon). **Indian Ocean League** members as listed above (canon core: India, Gulf, East Africa, Indonesia).
 9. New England's and Québec's independence dates stay open (timeline ruling 8).
+10. **Seats for the five entries that had none** (ruling 1 Nov 2026): the adopted and allied nations' joint council sits at Logstown on the upper Ohio (the attested multi-nation town of the 1740s under a Confederacy speaker); the Whittlesey council town at the Cuyahoga mouth (English production name; the people's own name stays with consultants); the Yup'ik and Unangan joint council at Mamterilleq on the Kuskokwim; the California league's seasonal council at the Delta council ground; the Northwest Coast league house at the Fraser mouth. Every capital now carries a 2035 population (work/gazetteer_haud/capital_pops.py); council towns and council grounds are small seats, not metropolises.
+11. **Trade shares**: the factbook's "others 9 %" is split Anishinaabe 2, Neutral, Susquehannock, Lenape, Mahican, India (tea), Germany (machines) and Brazil (coffee) 1 each, so the shares in world_states.json sum to 100 (ruling 1 Nov 2026).
 
 ## Everything invented here
 - Invented states and regions (tag I): {', '.join(inv)}.

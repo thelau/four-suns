@@ -3,7 +3,7 @@
   "world": "inca",
   "section": "geography",
   "group": "Cities of the country",
-  "title": "Cities",
+  "title": "Five cities",
   "caption": "Qosqo, Kitu, Rimaq, Chukiwitu, Putuqsi",
   "kind": "cities",
   "form": "photo-grid",
@@ -35,29 +35,31 @@
       "label": "Qhapaq Ñan viaduct"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/inca/cities_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/inca_cities.jpg",
-  "alt": "A grid of six photographs, two across and three down, from the Inca world (Tawantinsuyu). Geography and map, Cities: Qosqo, Kitu, Rimaq, Chukiwitu, Putuqsi. Panels, left to right and top to bottom: Qosqo, capital; Kitu, northern capital; Rimaq, Pacific megaport; Chukiwitu, Lake Titicaca; Putuqsi, negotiated mine; Qhapaq Ñan viaduct.",
+  "alt": "Five cities. Qosqo, Kitu, Rimaq, Chukiwitu, Putuqsi. (Six photographs from the Inca world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B",
-    "note": "To reach A+: 6 cell(s) queued for re-render (waves 6-8). Main issue: Kitu reads as a gorge village, not a 3.1 M city; tiered pagoda-like hipped roofs and pitched red roofs (banned",
+    "note": "6 panels to be remade before A+. Main issue: Kitu reads as a gorge village, not a 3.1 M city; tiered pagoda-like hipped roofs and pitched red roofs (banned).",
     "after_fixes": "A+",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "inca",
     "geography",
     "cities",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

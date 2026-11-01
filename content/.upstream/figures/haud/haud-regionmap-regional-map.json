@@ -1,0 +1,39 @@
+{
+  "id": "haud-regionmap-regional-map",
+  "world": "haud",
+  "section": "geography",
+  "group": "Maps",
+  "title": "Regional map",
+  "caption": "The Confederacy and the Great Lakes",
+  "kind": "regionmap",
+  "form": "map",
+  "rows": 1,
+  "cols": 1,
+  "cells": [],
+  "labels_from": null,
+  "master": {
+    "path": "maps/out/haudenosaunee_map_regional.png",
+    "width": 3840,
+    "height": 2160
+  },
+  "bible_url": "maps/haudenosaunee_regional.jpg",
+  "alt": "A map drawn in code from the Haudenosaunee world (The Longhouse Confederacy). Regional map (Geography and map): The Confederacy and the Great Lakes.",
+  "grade": {
+    "grade": "to redraw",
+    "note": "Being redrawn from the new world gazetteer (new map set).",
+    "after_fixes": null,
+    "date": "2026-10-31",
+    "source": "bible/build.py panel.grades"
+  },
+  "credits": {
+    "made_with": "drawn in code",
+    "date": "2026-10-25",
+    "date_basis": "drawn in code: date the file was last drawn"
+  },
+  "tags": [
+    "haud",
+    "geography",
+    "regionmap",
+    "map"
+  ]
+}

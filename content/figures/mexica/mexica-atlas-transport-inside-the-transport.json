@@ -3,8 +3,8 @@
   "world": "mexica",
   "section": "transport",
   "group": "Inside the transport",
-  "title": "Atlas: Inside the transport",
-  "caption": "Maglev, platform, cable car, water-bus, incline, port, night tram",
+  "title": "On board and in the stations",
+  "caption": "Maglev, cable car, water-bus, incline and night tram",
   "kind": "atlas_transport",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "Night tram, Tlacopan causeway"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/mexica/atlas_transport_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/mexica_atlas_inside_the_transport.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Mexica world (Cemanahuac). Inside the transport: Maglev, platform, cable car, water-bus, incline, port, night tram. Panels, left to right and top to bottom: Causeway maglev, over the lake; Elevated rail platform; Cable-car cabin and its station; Water-bus cabin; Serpent incline; Vertical bus; Cargo trike; Silver Route port hall, Acapolco; Night tram, Tlacopan causeway.",
+  "alt": "On board and in the stations. Maglev, cable car, water-bus, incline and night tram. Tenochtitlan has no private cars. Its 57 million daily trips are made on foot (30 %), by rail (26 %), by bicycle (16 %), by water-bus (13 %), by hired trike or water-taxi (6 %), by cable car (5 %) and by lake ferry or tower incline (4 %). (Nine photographs from the Mexica world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B-",
-    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: Twin stepped pyramid towers on the horizon (second sacred zone).",
+    "note": "9 panels to be remade before A+. Main issue: Twin stepped pyramid towers on the horizon (second sacred zone).",
     "after_fixes": null,
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "mexica",
     "transport",
     "atlas_transport",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

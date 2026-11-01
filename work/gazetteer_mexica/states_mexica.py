@@ -22,7 +22,10 @@ META = {
                 'Red River, the lower Mississippi), the Atlantic Republic\'s Appalachian front (Savannah, Blue Ridge, '
                 'Kittatinny, Hudson, Kennebec), British North\'s St Lawrence edge, the Missouri / 44 N line between the '
                 'Allied Nations and the Northern Confederacies, Xoconochco, the Maule, the Atuel, the Salado and Belem. '
-                'Rings for Cholollan, Metztitlan, Yopitzinco and the Huasteca are the keeper\'s.',
+                'Rings for Cholollan, Metztitlan, Yopitzinco and the Huasteca are the keeper\'s. Rings stop at the owner\'s '
+                'other units and at earlier rings cut from the same unit (fix of 1 Nov 2026: the shared resolver removes '
+                'the whole ring from the owner, so rings spilling over the unit edge had left gaps in Nebraska and San '
+                'Marcos, and two buffered rings had overlapped in Hidalgo and Louisiana); one clip may be several rings.',
         'federation': 'The Excan Tlatoloyan is split into its core (focus, the Mexica altepetl and the federal '
                       'provinces of the north) and its five members (veto) and four treaty provinces (no veto), each '
                       'with parent "excan_tlatoloyan". Federation total 150.0 M = core 111.4 + members 13.8 + '
@@ -33,6 +36,8 @@ META = {
         'population': 'millions, 2035; world_population_m is the sum of every entry.',
         'tags': 'A attested, AD adapted, I invented',
         'relation': 'to the Federation (Excan Tlatoloyan)',
+        'capital_pop': 'capital.pop_m and other_cities.pop_m: built-up population of the city in 2035, millions '
+                       '(capitals: work/gazetteer_mexica/capital_pops.py, ruling 1 Nov 2026).',
         'trade_share_pct': "share of the Federation's trade (factbook partner shares; 'others 24 %' split by the keeper; sums to 100)",
     },
 }
@@ -70,7 +75,7 @@ STATES = [
       'The single divergence (Cortes dies at Otumba, 7 Jul 1520; smallpox late). The northern frontier is the mapped '
       'canon line of rivers and desert edges (Tehachapi, the Gila, the Caprock, the Red River, the lower Mississippi), '
       'where the Federation\'s silver roads stopped and the allied nations began. Federation total 150 M with the '
-      'members and provinces below; area 2.74 M km2 (measured from these units, ruling of 31 Oct 2026).',
+      'members and provinces below; area about 2.75 M km2 (measured from these units, ruling of 31 Oct 2026).',
       'I', alliances=FED,
       cities=[('Acapolco', -99.89, 16.85, 4.0), ('Zacatecco', -102.58, 22.77, 3.0), ('Yaanga', -118.24, 34.05, 3.2),
               ('Tonallan', -103.35, 20.67, 3.4), ('Yanaguana', -98.49, 29.42, 1.4), ('Chuk Shon', -110.97, 32.22, 0.6)],

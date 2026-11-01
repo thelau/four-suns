@@ -1,229 +1,526 @@
 [
   {
+    "id": "general-four-suns",
+    "term": "Four Suns",
+    "world": null,
+    "definition": "A world-building project by Laurent: a civilisation design for four parallel universes, each seen in 2035. In each universe exactly one Indigenous civilisation was never conquered.",
+    "see_also": [
+      "general-universe",
+      "general-2035"
+    ],
+    "edited": true
+  },
+  {
+    "id": "general-universe",
+    "term": "Universe",
+    "world": null,
+    "definition": "One of the four versions of history in Four Suns, also called a world, each with its own map and its own 2035. The four never coexist, and each differs from our world by a single turning point.",
+    "see_also": [
+      "general-our-world",
+      "general-turning-point",
+      "general-2035"
+    ],
+    "edited": true
+  },
+  {
+    "id": "general-our-world",
+    "term": "Our world",
+    "world": null,
+    "definition": "The real world and its real history, used as the point of comparison ('in our history Cortés survives').",
+    "see_also": [],
+    "edited": true
+  },
+  {
+    "id": "general-turning-point",
+    "term": "Turning point",
+    "world": null,
+    "definition": "The single change in history from which a universe differs from ours, such as Cortés dying at Otumba in 1520. Everything else in that universe follows from it, including chance side effects.",
+    "see_also": [
+      "general-universe"
+    ],
+    "edited": true
+  },
+  {
+    "id": "general-divergence",
+    "term": "Divergence",
+    "world": null,
+    "definition": "The moment a universe's history parts from ours at its turning point, and the chain of consequences that follows. Each world's history section dates it and traces the chain to 2035.",
+    "see_also": [
+      "general-universe",
+      "general-turning-point",
+      "general-2035"
+    ],
+    "edited": true
+  },
+  {
+    "id": "general-2035",
+    "term": "2035",
+    "world": null,
+    "definition": "The year in which all four universes are shown. Every image of daily life, cities and technology is set in 2035 unless it belongs to a timeline.",
+    "see_also": [],
+    "edited": true
+  },
+  {
+    "id": "general-cemanahuac",
+    "term": "Cemanahuac",
+    "world": null,
+    "definition": "The universe in which the Mexica were never conquered, because Cortés died at Otumba in 1520 and smallpox arrived late. Its capital is Tenochtitlan, a lake city of about 30 million.",
+    "see_also": [
+      "general-universe"
+    ],
+    "edited": true
+  },
+  {
+    "id": "general-tawantinsuyu",
+    "term": "Tawantinsuyu",
+    "world": null,
+    "definition": "The universe in which the Inca state was never conquered, because Atahualpa refused to meet Pizarro at Cajamarca in 1532. The name means 'the four parts'; its capital is Qosqo.",
+    "see_also": [
+      "general-universe"
+    ],
+    "edited": true
+  },
+  {
+    "id": "general-the-maya-league",
+    "term": "The Maya League",
+    "world": null,
+    "definition": "The universe in which the Spanish conquest of Yucatán failed in 1546 and the Maya kingdoms never fell. Its capital is Ichkaansiho' (our Mérida), and 2035 there is a drought year.",
+    "see_also": [
+      "general-universe",
+      "general-2035"
+    ],
+    "edited": true
+  },
+  {
+    "id": "general-the-longhouse-confederacy",
+    "term": "The Longhouse Confederacy",
+    "world": null,
+    "definition": "The universe in which the epidemics of the 1600s never came and the European colonies stayed on the coast, so the Haudenosaunee were never displaced. Its capital is Onondaga, a linear longhouse city.",
+    "see_also": [
+      "general-universe"
+    ],
+    "edited": true
+  },
+  {
+    "id": "general-attested",
+    "term": "Attested",
+    "world": null,
+    "definition": "Real history, geography or living practice, as recorded in our world. Marked [A] or [ATTESTED] in the long-form texts.",
+    "see_also": [
+      "general-our-world"
+    ],
+    "edited": true
+  },
+  {
+    "id": "general-adapted",
+    "term": "Adapted",
+    "world": null,
+    "definition": "A real thing whose 2035 form has been changed by the turning point, such as calpolli land, still held in common, now served by cable cars. Marked [AD] or [ADAPTED] in the long-form texts.",
+    "see_also": [
+      "general-turning-point",
+      "general-2035"
+    ],
+    "edited": true
+  },
+  {
+    "id": "general-invented",
+    "term": "Invented",
+    "world": null,
+    "definition": "A fact, institution or number that follows from the turning point but never existed, such as city populations and the AI rules. Marked [I] or [INVENTED] in the long-form texts.",
+    "see_also": [
+      "general-turning-point"
+    ],
+    "edited": true
+  },
+  {
+    "id": "general-canon",
+    "term": "Canon",
+    "world": null,
+    "definition": "The written rules of each world that every image and text follows: what exists, what it looks like and what never appears. The canon notes at the end of each world separate what is attested from what is invented.",
+    "see_also": [
+      "general-attested",
+      "general-invented"
+    ],
+    "edited": true
+  },
+  {
+    "id": "general-plate",
+    "term": "Plate",
+    "world": null,
+    "definition": "A full-page figure: either a grid of nine (or six) photographs, or an information sheet of diagrams and figures drawn in code. Grids are read left to right and top to bottom.",
+    "see_also": [],
+    "edited": true
+  },
+  {
+    "id": "general-panel",
+    "term": "Panel",
+    "world": null,
+    "definition": "One photograph within a plate. A numbered figure index names each panel, left to right and top to bottom.",
+    "see_also": [
+      "general-plate"
+    ],
+    "edited": true
+  },
+  {
+    "id": "general-fact-board",
+    "term": "Fact board",
+    "world": null,
+    "definition": "A plate drawn in code that sums up a city or a federation in figures: population, districts, ages, languages, transport and climate.",
+    "see_also": [
+      "general-plate"
+    ],
+    "edited": true
+  },
+  {
+    "id": "general-script-board",
+    "term": "Script board",
+    "world": null,
+    "definition": "A plate drawn in code that shows a world's writing, numerals and signs. Because no image contains writing, it is the only place a world's script appears.",
+    "see_also": [
+      "general-plate"
+    ],
+    "edited": true
+  },
+  {
+    "id": "general-no-text-rule",
+    "term": "No-text rule",
+    "world": null,
+    "definition": "The rule that no image contains letters, numbers, pseudo-script, logos or flags. Every caption, label and sign is drawn in code afterwards.",
+    "see_also": [],
+    "edited": true
+  },
+  {
+    "id": "general-expert-grade",
+    "term": "Expert grade",
+    "world": null,
+    "definition": "The mark, from C to A+, that a panel of specialists gives each image for accuracy and realism. A+ means no fault was found in any of its panels.",
+    "see_also": [
+      "general-panel"
+    ],
+    "edited": true
+  },
+  {
     "id": "mexica-pohua-rule",
     "term": "Pohua rule",
     "world": "mexica",
-    "definition": "From the Nahuatl verb pohua, 'to count' and 'to read'. The machine counts, a person reads: an AI may count a vote, a deadline or a forecast, but a verdict, a result or a naming day is read aloud by a named human.",
-    "see_also": []
+    "definition": "From the Nahuatl verb pohua, 'to count' and 'to read': the machine counts, a person reads. An AI may count a vote, a deadline or a forecast, but a verdict, a result or a naming day is read aloud by a named person.",
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "mexica-tezcatl",
     "term": "Tezcatl",
     "world": "mexica",
-    "definition": "'Mirror'. Every screen in the Mexica world is called a mirror, after Tezcatlipoca, the 'smoking mirror'. An active AI shows a slow smoke-grey shimmer in black glass.",
-    "see_also": []
+    "definition": "'Mirror': every screen in the Mexica world is called a mirror, after Tezcatlipoca, the 'smoking mirror'. An active AI shows as a slow smoke-grey shimmer in black glass.",
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "mexica-calpolli",
     "term": "Calpolli",
     "world": "mexica",
     "definition": "A neighbourhood community of 5,000 to 20,000 people who hold their land in common. Land cannot be bought or sold, so there is no property market.",
-    "see_also": []
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "mexica-xicalcoliuhqui",
     "term": "Xicalcoliuhqui",
     "world": "mexica",
-    "definition": "The stepped fret ending in a round spiral hook, the Mexica ornament drawn in code and attached to every render.",
-    "see_also": []
+    "definition": "The stepped fret ending in a round spiral hook, the signature ornament of the Mexica world.",
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "mexica-tlahcuilolli",
     "term": "Tlahcuilolli",
     "world": "mexica",
     "definition": "'Painted writing', the Nahua script: logograms plus phonetic rebus signs, one block per word.",
-    "see_also": []
+    "see_also": [],
+    "edited": true
+  },
+  {
+    "id": "mexica-huey-tlatoani",
+    "term": "Huey Tlatoani",
+    "world": "mexica",
+    "definition": "The head of state of Cemanahuac, elected by the Tlatocan council for 13 years. The title means 'great speaker'.",
+    "see_also": [
+      "general-cemanahuac"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mexica-chinampa",
+    "term": "Chinampa",
+    "world": "mexica",
+    "definition": "A raised garden bed built up from lake mud between canals, the farming method of the Basin of Mexico. In 2035 the chinampas of the southern lakes grow greens and flowers for Tenochtitlan.",
+    "see_also": [
+      "general-2035"
+    ],
+    "edited": true
   },
   {
     "id": "inca-knot-giver-rule",
     "term": "Knot-giver rule",
     "world": "inca",
-    "definition": "The Great Quipu, the AI ledger, may only sum knots that a person ties. It adds what the ayllus give it and never ties its own knots.",
-    "see_also": []
+    "definition": "The rule that the Great Quipu, the AI ledger, may only sum knots that a person ties. It adds what the ayllus give it and never ties its own.",
+    "see_also": [
+      "inca-great-quipu"
+    ],
+    "edited": true
   },
   {
     "id": "inca-apu",
     "term": "Apu",
     "world": "inca",
-    "definition": "A mountain that is an ancestor, not a storehouse. The Inca live as its guests: snow peaks and ridgelines are never built on, and no apu is lit at night.",
-    "see_also": []
+    "definition": "A mountain that is an ancestor, not a storehouse; the Inca live as its guests. Snow peaks and ridgelines are never built on, and no apu is lit at night.",
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "inca-ayllu",
     "term": "Ayllu",
     "world": "inca",
-    "definition": "The kin and neighbourhood corporation. In the city, an ayllu is a few kancha towers; homes are an allotment by right and cannot be sold.",
+    "definition": "The kin and neighbourhood corporation. In the city an ayllu is a few kancha towers, and homes are an allotment by right that cannot be sold.",
     "see_also": [
       "inca-kancha"
-    ]
+    ],
+    "edited": true
   },
   {
     "id": "inca-ceque",
     "term": "Ceque",
     "world": "inca",
-    "definition": "One of 41 sight lines radiating from the Qorikancha. They may not be built across.",
-    "see_also": []
+    "definition": "One of 41 sight lines radiating from the Qorikancha in Qosqo. Nothing may be built across them.",
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "inca-mita",
     "term": "Mit'a",
     "world": "inca",
     "definition": "Turns of labour owed to the state: about 30 days a year plus one year-long turn at 18, each counted as a red knot. With no money in this world, a completed mit'a unlocks the full allotment.",
-    "see_also": []
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "inca-quipu-and-tocapu",
     "term": "Quipu and tocapu",
     "world": "inca",
-    "definition": "Quipu is the knotted-cord system for numbers and ledgers. Tocapu squares are ideograms, one square for one word, in a closed set of 24.",
-    "see_also": []
+    "definition": "The quipu is the knotted-cord system for numbers and ledgers. Tocapu squares are ideograms, one square for one word, in a closed set of 24.",
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "inca-kancha",
     "term": "Kancha",
     "world": "inca",
     "definition": "A courtyard compound; in 2035, stacked into courtyard towers.",
-    "see_also": []
+    "see_also": [
+      "general-2035"
+    ],
+    "edited": true
+  },
+  {
+    "id": "inca-sapa-inca",
+    "term": "Sapa Inca",
+    "world": "inca",
+    "definition": "The sacred ruler of Tawantinsuyu, chosen for life by the council of the royal houses since the Cajamarca settlement of 1533. He gives assent to laws with a final knot and may return a law once, but holds no command, property or vote.",
+    "see_also": [
+      "general-tawantinsuyu"
+    ],
+    "edited": true
+  },
+  {
+    "id": "inca-great-quipu",
+    "term": "Great Quipu",
+    "world": "inca",
+    "definition": "The AI ledger of Tawantinsuyu, which keeps the state's accounts as knots. Under the knot-giver rule it may only sum knots that people tie.",
+    "see_also": [
+      "general-tawantinsuyu",
+      "inca-knot-giver-rule"
+    ],
+    "edited": true
   },
   {
     "id": "maya-heat-hours",
     "term": "Heat hours",
     "world": "maya",
-    "definition": "On heat-leaf days (118 in 2035), from 11:00 to 16:00 no one works outdoors and the markets close; work moves to dawn and evening shifts, which gives the city a heat-hours rush that our world does not have.",
-    "see_also": []
+    "definition": "On heat-leaf days (118 in 2035) no one works outdoors from 11:00 to 16:00 and the markets close. Work moves to dawn and evening shifts, which gives the city a heat-hours rush that our world does not have.",
+    "see_also": [
+      "general-our-world",
+      "general-2035"
+    ],
+    "edited": true
   },
   {
     "id": "maya-katun",
     "term": "K'atun",
     "world": "maya",
-    "definition": "A period of 7,200 days, just under 20 years, in the Long Count. The current one is K'atun 13 Ajaw (September 2032 to May 2052); the Maya books treat history as returning cycles.",
-    "see_also": []
+    "definition": "A period of 7,200 days, just under 20 years, in the Long Count. The current one is K'atun 13 Ajaw (September 2032 to May 2052), and the Maya books treat history as returning cycles.",
+    "see_also": [
+      "maya-long-count"
+    ],
+    "edited": true
   },
   {
     "id": "maya-tzolkin-and-haab",
     "term": "Tzolk'in and haab'",
     "world": "maya",
     "definition": "The 260-day count that names every day, and the 365-day civic year that ends in five closed days, the Wayeb'.",
-    "see_also": []
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "maya-sacbe-metro",
     "term": "Sacbe metro",
     "world": "maya",
-    "definition": "The elevated metro, named for the white causeways (sacbeob) of old. No line is underground, because the fresh water lens lies about 8 m below the street.",
-    "see_also": []
+    "definition": "The elevated metro, named after the white causeways (sacbeob) of old. No line runs underground, because the freshwater lens lies about 8 m below the street.",
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "maya-cenote",
     "term": "Cenote",
     "world": "maya",
     "definition": "A limestone sinkhole open to the groundwater. The plain has no rivers, so cenotes and the aquifer are the water supply.",
-    "see_also": []
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "maya-ts-ib",
     "term": "Ts'íib",
     "world": "maya",
     "definition": "The Classic and Postclassic logosyllabic script, in unbroken use in this world.",
-    "see_also": []
+    "see_also": [],
+    "edited": true
+  },
+  {
+    "id": "maya-long-count",
+    "term": "Long Count",
+    "world": "maya",
+    "definition": "The Maya count of days from a fixed start in 3114 BCE, in periods of 20, 360, 7,200 and 144,000 days. In this world it still dates the civic year, alongside the Tzolk'in and the Haab'.",
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "haud-seventh-generation-review",
     "term": "Seventh-generation review",
     "world": "haud",
-    "definition": "Every AI must pass the council's review before it may run. The record of the review is a wampum belt of seven segments, never all woven at once.",
+    "definition": "The council's review that every AI must pass before it may run. Its record is a wampum belt of seven segments, never all woven at once.",
     "see_also": [
       "haud-wampum"
-    ]
+    ],
+    "edited": true
   },
   {
     "id": "haud-great-law-of-peace",
     "term": "Great Law of Peace",
     "world": "haud",
     "definition": "The Confederacy's constitution: consensus councils, with clan mothers who choose the chiefs.",
-    "see_also": []
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "haud-wampum",
     "term": "Wampum",
     "world": "haud",
-    "definition": "Shell beads strung into message belts. Here also the writing system: 24 bead pictograms on a 13 by 13 bead cell, one cell for one word.",
-    "see_also": []
+    "definition": "Shell beads strung into message belts. In this world they are also the writing system: 24 bead pictograms on a 13 by 13 bead cell, one cell for one word.",
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "haud-firekeepers",
     "term": "Firekeepers",
     "world": "haud",
     "definition": "The Onondaga, who keep the council fire at the centre of the five nations' figurative longhouse.",
-    "see_also": []
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "haud-longhouse-city",
     "term": "Longhouse city",
     "world": "haud",
     "definition": "A city built as continuous barrel-roofed rows of three to five storeys. It grows outward, never upward.",
-    "see_also": []
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "haud-two-row-kaswentha",
     "term": "Two Row (Kaswentha)",
     "world": "haud",
-    "definition": "A wampum belt of two parallel purple lanes on white, placed by tradition in 1613 with Dutch traders on the Hudson: the Haudenosaunee vessel and the European ship travel side by side, and neither steers the other. Here it holds in practice, New England and Québec inherit it, and it is renewed each July on Tkaronto harbour. It appears only as an ornament band, never as a sign or flag.",
+    "definition": "A wampum belt of two parallel purple lanes on white, placed by tradition in 1613 with Dutch traders on the Hudson: the Haudenosaunee vessel and the European ship travel side by side, and neither steers the other. In this world it holds in practice, New England and Québec inherit it, and it is renewed each July on Tkaronto harbour.",
     "see_also": [
       "haud-wampum"
-    ]
+    ],
+    "edited": true
   },
   {
     "id": "haud-treaty-port",
     "term": "Treaty port",
     "world": "haud",
-    "definition": "Tkaronto and Onguiaahra, the two carrying places, are the only cities where foreigners may trade and live; the tolls, customs and money exchange desks are there. At Onondaga only envoy and export-contract households may live, in the Salt Springs treaty quarter. Not the same as the Treaty Zone on the upper Allegheny.",
-    "see_also": []
+    "definition": "Tkaronto and Onguiaahra, the two carrying places, are the only cities where foreigners may trade and live, and where the tolls, customs and exchange desks are. At Onondaga only envoy and export-contract households may live, in the Salt Springs treaty quarter; the Treaty Zone on the upper Allegheny is something else.",
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "haud-tally",
     "term": "Tally",
     "world": "haud",
-    "definition": "The Confederacy's money: digital only, with no notes or coins, shown as bead-string numerals and issued by the tally house at Onondaga. One tally is about one New England dollar. Wampum is record, never price, and foreign money meets the tally only at the treaty-port exchange desks.",
+    "definition": "The Confederacy's money: digital only, shown as bead-string numerals and issued by the tally house at Onondaga, with one tally worth about one New England dollar. Wampum is record, never price, and foreign money meets the tally only at the treaty-port exchange desks.",
     "see_also": [
       "haud-wampum"
-    ]
+    ],
+    "edited": true
   },
   {
     "id": "haud-clan-mother",
     "term": "Clan mother",
     "world": "haud",
-    "definition": "The senior woman of a clan lineage. With her clan's women she chooses its chief, and she may warn him three times and remove him. Clan mothers allot clan land each spring, name the faithkeepers, runners and peacemakers, and are the only people who can adopt a newcomer into a clan.",
+    "definition": "The senior woman of a clan lineage, who with her clan's women chooses its chief and may warn him three times and then remove him. Clan mothers also allot clan land each spring, name the faithkeepers, runners and peacemakers, and alone can adopt a newcomer into a clan.",
     "see_also": [
       "haud-runners"
-    ]
+    ],
+    "edited": true
   },
   {
     "id": "haud-runners",
     "term": "Runners",
     "world": "haud",
-    "definition": "Unarmed peacekeepers, women and men named by clan mothers, in a charcoal wrap jacket with a white finger-woven sash with purple diamonds; they carry no badges or weapons, and a runners' house has no cells. The same office has a courier branch, the Runners' Service.",
-    "see_also": []
+    "definition": "Unarmed peacekeepers, women and men named by clan mothers, who wear a charcoal wrap jacket and a white finger-woven sash with purple diamonds and carry no badges or weapons; a runners' house has no cells. The same office has a courier branch, the Runners' Service.",
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "haud-gustoweh",
     "term": "Gustoweh",
     "world": "haud",
-    "definition": "The fitted feathered cap of Haudenosaunee men: a beaded headband, a silver band and a crown of soft feathers, whose upright feathers show the nation (Mohawk three, Oneida two up and one down, Onondaga one up and one down, Cayuga one angled, Seneca one; Tuscarora none). Worn only on public council business and on occasions.",
-    "see_also": []
+    "definition": "The fitted feathered cap of Haudenosaunee men, a beaded headband with a silver band and a crown of soft feathers, worn only on council business and on occasions. Its upright feathers show the nation: Mohawk three, Oneida two up and one down, Onondaga one up and one down, Cayuga one angled, Seneca one, Tuscarora none.",
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "haud-eastern-and-western-doors",
     "term": "Eastern and Western Doors",
     "world": "haud",
-    "definition": "The Confederacy is one figurative longhouse. The Mohawk keep its Eastern Door at Skahnéhtati, a border customs and freight door, and the Seneca keep its Western Door at Ganondagan; the corridor rail runs about 330 km between them. On signs, the door signs mean eastbound and westbound.",
-    "see_also": []
+    "definition": "The Confederacy is one figurative longhouse: the Mohawk keep its Eastern Door at Skahnéhtati, a border customs and freight door, and the Seneca keep its Western Door at Ganondagan, about 330 km away along the corridor rail. On signs, the door symbols mean eastbound and westbound.",
+    "see_also": [],
+    "edited": true
   },
   {
     "id": "haud-lake-end",
     "term": "Lake End",
     "world": "haud",
-    "definition": "Onondaga's harbour district at the south-east end of the lake, and its main interchange: one long barrel-vaulted glulam hall joins the corridor rail, the two trunk tram lines and the ferry piers, and about 400,000 people pass through it on a weekday.",
-    "see_also": []
+    "definition": "Onondaga's harbour district at the south-east end of the lake, and its main interchange. One long barrel-vaulted glulam hall joins the corridor rail, the two trunk tram lines and the ferry piers, and about 400,000 people pass through it on a weekday.",
+    "see_also": [],
+    "edited": true
+  },
+  {
+    "id": "haud-grand-council",
+    "term": "Grand Council",
+    "world": "haud",
+    "definition": "The council of the Confederacy at Onondaga, where the fifty chiefs' titles sit across the council fire and decide by consensus.",
+    "see_also": [],
+    "edited": true
   }
 ]

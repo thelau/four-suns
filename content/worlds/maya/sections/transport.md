@@ -16,7 +16,38 @@ groups:
     row: false
     figures:
       - "maya-atlas-transport-inside-the-transport"
+  - name: ""
+    lead: ""
+    row: false
+    figures:
+      - "maya-map-transit-getting-around-ichkaansiho"
 longform: []
 to_make: []
+edited: true
+specs:
+  -
+    - "Rail livery"
+    - "Turquoise and red stepped triangles on every train; each operator varies the pattern. Metro trains run in sets of 3 to 6 cars"
+  -
+    - "Metro"
+    - "Sacbe metro: 7 elevated lines, about 240 km, on white lime-stucco viaducts, deck 12 m up on plain square piers; regional trains share the decks"
+  -
+    - "Line colours"
+    - "L1 Sak-K'an maize yellow, L2 Ek'-Chak red, L3 Cholul-Umán indigo, L4 Komchén-Kanasín green, L5 Yax ring turquoise, L6 K'iwik plum, L7 Coast sand"
+  -
+    - "Power"
+    - "Wireless trains: a flush contact rail inside the parapet, or batteries; no masts or overhead wires. Both steel rails stay in view on the open deck"
+  -
+    - "Operator marks"
+    - "Roundels: Sakbih rail turquoise, Water authority indigo, League Air red, the coast guard's turtle in black"
+  -
+    - "Streets"
+    - "Electric buses, plain white water tankers in pre-dawn convoys and electric tricycle taxis on raised white sacbe roads; no private cars"
+  -
+    - "Not built"
+    - "No tunnels (the aquifer is 8 m below the street), no street trams, no cable cars or monorails in the lowlands; electric coaches serve the highlands"
+  -
+    - "On the water"
+    - "Pole-Kusamil solar hydrofoil (about 20 km); wing-sail coasters with two rigid sails; white composite canoes with electric pods"
 ---
 The League moves people without private cars. Three trips in ten go by the sacbe metro, seven elevated lines of about 240 km; no line runs underground, to protect the water.

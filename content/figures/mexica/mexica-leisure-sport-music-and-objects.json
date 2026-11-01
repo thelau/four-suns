@@ -3,8 +3,8 @@
   "world": "mexica",
   "section": "leisure",
   "group": "",
-  "title": "Atlas: Sport, music and objects",
-  "caption": "Ballgame, instruments, everyday props",
+  "title": "Sport, music and objects",
+  "caption": "Ballgame, instruments and everyday objects",
   "kind": "leisure",
   "form": "photo-grid",
   "rows": 3,
@@ -47,29 +47,31 @@
       "label": "A school bag"
     }
   ],
-  "labels_from": "caption spec (work/atlas/_fixcap_tmp.json)",
+  "labels_from": "caption spec (work/atlas/cap_norm_mexica_atlas_leisure.json)",
   "master": {
     "path": "renders/current/mexica/atlas_leisure_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/mexica_atlas_sport_music_and_objects.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Mexica world (Cemanahuac). Sport, music and leisure, Sport, music and objects: Ballgame, instruments, everyday props. Panels, left to right and top to bottom: Ulama: a league match; Fans in the stand; Patolli hall; Volador, Chapoltepec; Canoe racing, Xochimilco; Teponaztli and electronics; Obsidian knives, cup, wallet; Palm mirrors and packaging; A school bag.",
+  "alt": "Sport, music and objects. Ballgame, instruments and everyday objects. The ballgame never stopped. Ulama, the hip game played with a solid rubber ball, is still played in our world in Sinaloa. In Cemanahuac it fills stadiums. (Nine photographs from the Mexica world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "C+",
-    "note": "To reach A+: 8 cell(s) queued for re-render (waves 6-8). Main issue: Caption says patolli hall but the game is on an outdoor terrace; towers on stepped plinths behind.",
+    "note": "8 panels to be remade before A+. Main issue: Caption says patolli hall but the game is on an outdoor terrace; towers on stepped plinths behind.",
     "after_fixes": null,
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-31"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "mexica",
     "leisure",
     "leisure",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

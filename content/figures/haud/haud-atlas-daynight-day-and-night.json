@@ -3,7 +3,7 @@
   "world": "haud",
   "section": "city",
   "group": "Day and night",
-  "title": "Atlas: Day and night",
+  "title": "Onondaga by day and night",
   "caption": "Pre-dawn market dock to late night",
   "kind": "atlas_daynight",
   "form": "photo-grid",
@@ -47,29 +47,31 @@
       "label": "1:30 Late night"
     }
   ],
-  "labels_from": "encyclopedia",
+  "labels_from": "figure index",
   "master": {
     "path": "renders/current/haudenosaunee/atlas_daynight_captioned.jpg",
     "width": 3840,
     "height": 2160
   },
   "bible_url": "full/haud_atlas_day_and_night.jpg",
-  "alt": "A 3x3 grid of nine photographs from the Haudenosaunee world (The Longhouse Confederacy). The city, Day and night: Pre-dawn market dock to late night. Panels, left to right and top to bottom: 3:50 Pre-dawn at the market dock; 4:50 Sunrise on the lake; 7:40 School morning; 12:10 Midday in the hearth hall; 15:30 Lacrosse practice; 17:10 Evening rush, Lake End; 19:30 Dusk over the rows; 21:30 Night out: a social dance; 1:30 Late night.",
+  "alt": "Onondaga by day and night. Pre-dawn market dock to late night. One ordinary spring weekday: Tuesday 8 May 2035, the day after the new moon that opens the Planting season. The Confederacy keeps standard time all year, so in May the sun rises before five and sets soon after seven. (Nine photographs from the Haudenosaunee world, 2035; the panels are named below the image.)",
   "grade": {
     "grade": "B+",
-    "note": "To reach A+: 9 cell(s) queued for re-render (waves 6-8). Main issue: A large log drum on a stand reads as a powwow drum (canon: small water drum).",
-    "after_fixes": "A+ if the r145/r146 pending cells and the r147 jobs pass QA",
+    "note": "9 panels to be remade before A+. Main issue: A large log drum on a stand reads as a powwow drum (canon: small water drum).",
+    "after_fixes": "A+ expected once the remade panels pass review",
     "date": "2026-10-31",
     "source": "bible/build.py panel.grades"
   },
   "credits": {
     "made_with": "GPT Image via Krea",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "date_basis": "last change to the picture (captions excluded), from the image file"
   },
   "tags": [
     "haud",
     "city",
     "atlas_daynight",
     "photo-grid"
-  ]
+  ],
+  "edited": true
 }

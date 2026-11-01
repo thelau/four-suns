@@ -3,7 +3,7 @@
 ## Model and format
 - Krea model `openai/gpt-image-2.5-flare`; input: prompt, aspect_ratio (16:9 default; 4:3 for single cells of 3x2 grids;
   2:1 possible), resolution 4K, quality max, background opaque, image_urls (≤10 references).
-- Prompts are self-contained, ≤ 3,200 characters (≤ 2,400 for single panels). Write positive, concrete descriptions;
+- Prompts are self-contained, ≤ 3,200 characters (≤ 3,000 for single panels since 1 Nov 2026, to fit the exchange block). Write positive, concrete descriptions;
   one compact NEVER line at the end. Long negative lists backfire.
 - Grids: "Hyper-realistic documentary photography plate, one image containing a 3x3 grid of nine equal panels separated by
   thin white gutters, no captions" (3x2 for cities). Panel order = caption label order (row-major).
@@ -14,13 +14,31 @@ No letters, numbers, characters, pseudo-script, logos, brand marks, flags, jerse
 plain glowing panels or abstract ornament. Captions are added in code (`scripts/caption.py`: dark rounded box, bottom-left of
 each cell, DejaVu Sans Bold at width/95). Any text found by QA is a defect (critical if legible).
 
-## Evolution rule
-- Heritage survives as RULES, proportions, materials and ornament applied to 2035 density and technology.
+## Evolution and exchange rule (1 Nov 2026, Laurent; replaces the purity test)
+- Heritage survives as RULES, proportions, materials, ornament grammar, script, calendar, kinship and ceremony applied to
+  2035 density and technology.
 - Exactly ONE sacred zone per city (Mexica: Templo Mayor precinct only; Inca: Qorikancha; etc.). No extra temple-pyramids,
   no shrines on towers.
+- Every 2035 world is also a trading society. Everyday life mixes local, hybrid and borrowed things in proportions set by
+  context (each world's context ladder in docs/canon/<world>.md: ritual and state ~90 % local; capital street about half
+  local, a third hybrid, the rest foreign; youth, nightlife and ports more mixed; countryside mostly local). Borrowed things
+  come ONLY from partners on this world's own map (canon/<world>/world_states.json) through a named channel (trade,
+  migrants, students, tourism, media, treaty, licensing, intermarriage).
+- Most borrowed things are domesticated (local material, ornament dose, use, name or setting); some stay frankly foreign
+  (the foreign quarter, the import shop, the guest, the licensed machine).
+- Ornament is not on everything: the ornament sheet governs locally made ornament only. Plain mass-made items carry none.
+  Foreign residents and guests wear their own patterns, never the host's motifs.
 - 2035 vessels and vehicles show at least two post-1980 technologies (foils, wing sails, electric drive, composite hulls,
-  automation…). Raw logs, reeds, thatch or paddles appear only in labelled historic-root panels.
-- Test: strip the paint — nothing reads as a 1500s original, nothing reads as generic Western.
+  automation…); they may be imported or licensed from a partner, in that partner's form, with local livery. Raw logs,
+  reeds, thatch or paddles appear only in labelled historic-root panels.
+- **Identity test** (replaces "strip the paint"): (1) a stranger names the world within three seconds from its core
+  (buildings and skyline, materials, faces, the ornament grammar on SOME items, the calendar or sacred zone); (2) every
+  foreign or hybrid element traces to a partner on this world's map and a channel; (3) nothing exists only because of OUR
+  world's post-divergence history (no our-world brands, colonial forms, US look, text or flags); (4) nothing reads as a
+  1500s original; (5) the world's foreign mix looks like ITS partners, not like the other three worlds or a generic
+  global look.
+- QA never flags a borrowed item as a defect when it passes the identity test; it flags only untraceable or our-world
+  imports, and foreigners dressed in the host's ornament.
 
 ## People sync (13 Oct)
 - Every 2035 image: paste the world's people_block; occasion_block only for festive/night/ceremonial/formal panels.
