@@ -222,14 +222,15 @@ Note: INVENTED.
 Winter is long in Onondaga, with about 290 cm of lake-effect snow and six weeks of ice on the lake, and much of the
 city's play happens on snow and ice. Snow snake and snowshoeing are old Haudenosaunee winter skills. Ice fishing and
 skating fill the lake and the creek. Lacrosse, the Creator's Game, moves indoors for the
-winter as box lacrosse, played in timber rinks. Music is public when it is social: the water drum and the social songs,
+winter as box lacrosse, played in the 21,000-seat Lake End Arena, the Old Box and the community boxes. Music is public when it is social: the water drum and the social songs,
 and the fiddle, which came in with the Québec trade, play in the hearth halls and on the galleries. Families dance
 the social dances on weekend afternoons. Ceremonial songs and dances stay with the Longhouse way. Public recording
 studios record only social music. The chapter ends with what people carry and keep on an ordinary day.
 
 ### 1. Box lacrosse practice
-In winter the game moves indoors. Timber rinks with low elm boards hold the faster, harder box game, and young men drill
-passes with wooden sticks. Lacrosse is shown as a men's game.
+In winter the game moves indoors. Under the long glulam arches of the Lake End Arena, 21,000 seats rise round the box
+floor of the faster, harder game, and young men drill passes with wooden sticks (venues: docs/canon/haudenosaunee.md,
+'Sport venues', 1 Nov 2026). Lacrosse is shown as a men's game.
 Note: lacrosse is ATTESTED; in our world box lacrosse came from Canada in 1931 and was adopted by the nations; here the indoor game is INVENTED as their own.
 
 ### 2. Fiddle and water drum

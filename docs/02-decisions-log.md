@@ -1127,3 +1127,196 @@ Not edited (shared): content/site.json (the people chapter's section list needs 
 ## Open for advisers (living Haudenosaunee review required)
 
 Clan lists per nation and the moiety sides; whether the father's clan's duties and the other side's funeral work are stated rightly; the not-speaking of the dead's name; the age a name is given and whether a 2035 baby waits for the first Midwinter or Green Corn; whether same-sex marriage by house and the gender line are acceptable framings; mourning dress (beadwork put aside); the tenth-day and year feasts as mentioned (not described); whether a distant funeral walk may be shown at all; the "line name" as an invention; kin words in each language.
+
+## 1 Nov 2026 — one civilisation at a time (Laurent)
+- No cross-civilisation views anywhere (site, design, ebook): no compare pages, no "same topic in other worlds", no shared-scale multi-world charts, no worlds × topics matrix. "We may add more later": the reader picks one civilisation up front (landing list or menu) and every page after that is about that civilisation alone. Pickers and menus must scale to any number of civilisations.
+- Design canvas: Compare (A) and Direction C (Atlas specimen sheets, side by side) retired; Direction B reworked as Picker → civilisation contents → topic page, plus the civilisation menu.
+
+## 1 Nov 2026 — what readers see about production; licence (Laurent)
+- Grades are not shown to readers. A plate shows only "Panels n, m queued for regeneration" (or "Queued for regeneration" for a single image), from cells[].pending_rerender and figure "queued" (work/mark_queue.py; rerun after every install). Each civilisation's last topic is now "What is real, what is invented": canon notes, still to make, and the linked list of images queued for regeneration. Grades stay in the studio files (world.json grades_summary, reviews/).
+- Tool and vendor names (image models, render services, AI vendors) are never published. Credits say "generated image, directed and reviewed by the agent team". The agent team itself is shared: About > "How it is made" (content/site.json how_made).
+- Licence (approved): CC BY-NC-SA 4.0 for the civilisations (texts, images, maps, data), Apache 2.0 for the code, a contributor licence agreement (CLA.md, draft for legal review), a name-and-canon policy, commercial use by written permission, a cultural protocol and an AI-training request (NOTICE.md). Files: LICENSE.md, NOTICE.md, CONTRIBUTING.md, CLA.md, LICENSES/. Contact: lthevenet@gmail.com; author thelau. Have a lawyer review the CLA before outside contributions.
+- Web images are served from the uncaptioned masters (panel numbers and captions are HTML); the book keeps the captioned files.
+
+## 1 Nov 2026 — content-test rulings, Maya League and Longhouse Confederacy (world keepers)
+Source: reviews/content_test_maya_haud.md. Full text: docs/canon/maya.md and docs/canon/haudenosaunee.md, "Rulings, 1 Nov 2026 (content test)".
+- Maya 1: Chontalpa keeps its name (the Chontal people's country, both banks); the west-bank cacao heartland (Comalcalco, Cunduacán, Cárdenas) is Mexico's; the League grows cacao on the east bank; the divided cacao country explains the Grijalva smuggling. Border, areas and maps unchanged.
+- Maya 2: highlands after 1524: Santiago (Panchoy, 1543) emptied by the truce of 1559, settlers, clergy and the Audiencia leave for San Salvador and Gracias a Dios (root of the Isthmian Union); married-in settler families join Maya lines; highland Christianity fades without priests; the Q'eqchi' lords send the friars away and keep the name Verapaz.
+- Maya 3: Mam kin straddle the Mexican border, Ch'orti' the Isthmian one, Ixil are inside Q'umarkaj; Tsotsil and Tseltal heartland is Mexican; reader spelling Tsotsil/Tseltal, Itza/Itza', balché/balche'.
+- Maya 4: highland peoples wear their own town's or group's dress; "never copied from one village" withdrawn.
+- Maya 5: twill on Maya is Columbian; Mexican palm hat and leather belt allowed on Maya only in the Grijalva and Chontalpa border towns.
+- Maya 6: the water accord is renewed at every tun ending; in a drought year the renewal also resets the draws.
+- Maya 7: tower cap 83 m to the roof, about 85 m with the roof screen; the fact board's 100 m is an image fault.
+- Maya 8: world map caption carries no state count until the redrawn map (182 entries) is installed.
+- Maya 9: "the big four" (Columbia, Mexico, Brazil, the League), the Basin Council (January, Kusamil) and Columbia (the 1776 republic's name here) are defined for readers.
+- Maya 10: factbook naming row follows the family canon (naal and ch'ib'al), not "two surnames".
+- Maya 11: gods, books and day-keepers stated at public level (Chaak, Itzamna, Ix Chel, K'uk'ulkan, four directions and colours; the K'iche' council book kept at Q'umarkaj; Maní's holdings).
+- Haudenosaunee 1: street crowd for people = street of ten (4 local, 3 hybrid, 2 plain basics, 1 foreign; 15/17/8/20/10/20/6/4 %); 55/30/15 and "a third plain" apply to everything in view; people_block and variation_block corrected (docs and spec.json).
+- Haudenosaunee 2: livery: corridor trains and all vessels forest green with an oxblood stripe; city trams in their line cooperative's colours (rust and cream, indigo and cream, older forest green); white-pine plaque only.
+- Haudenosaunee 3: the wooden-stick Creator's Game is shown as men's only; no women's league invented; adviser question kept open.
+- Haudenosaunee 4: no gustoweh or feathers at the outdoor Green Corn feast in any picture.
+- Haudenosaunee 5: Great Law recitations shown only from outside the hall or its open door; never the reciter, belts or table.
+- Haudenosaunee 6: the 2030 timeline tower panel is the frame under construction; 2035 lattice lookouts are image faults.
+- Haudenosaunee 7: trips by mode include ferry 3 % and winter shuttles 3 % (100 %).
+- Haudenosaunee 8: no uniform in street dress; services wear issued work dress on duty only.
+- Haudenosaunee 9: a night out bars gustoweh, feathers and regalia, not knit caps.
+- Haudenosaunee 10: "1941-45 neutrality" becomes neutrality in the 1939-45 war in eastern Europe.
+- Haudenosaunee 11: "Whittlesey" is an outside archaeologists' name, printable in quotes or as "(uncertain)"; self-name never invented.
+- Haudenosaunee 12: the Southern Sea Republic is described as the successor of the Chinese empire, never "China-successor of canon".
+- Haudenosaunee 13: Handsome Lake named only as our world's history, with respect; "no 1799 visions" and "unreformed" leave reader text.
+- Haudenosaunee 14: palm-stones allowed on the sleeping platform by day; no wall screens in alcoves, devices in the bedtime basket at night.
+- Haudenosaunee 15: adoption's attested mourning-war roots stated plainly in the family text, labelled.
+
+## 1 Nov 2026: content test rulings, Mexica and Inca (world experts; reviews/content_test_mexica_inca.md)
+- 1 Nov 2026 — Mexica home screens: every home has a kitchen niche mirror and a woven cloth screen on a bronze rail, rolled up when off; "no television" means no television set (box or flat panel). Interiors text and canon aligned.
+- 1 Nov 2026 — Mexica arms after 1520: the Noche Triste and Otumba haul is kept [AD]; Tlaxcallan ransoms most Spanish survivors to Cuba in 1521 and keeps their guns, horses and a few smiths [I]; powder from Popocatepetl sulfur and lake-shore saltpetre, bronze guns cast at Tlatelolco [AD]; the 1520s landings meet guns.
+- 1 Nov 2026 — Mexica iron and ships: Chinese iron and steel tools from the late 1530s [A export]; Chinese smiths' forges at Zacatecco in the 1570s arm the 1580s plated quilt [I]; ocean ships junk-rigged (Acapolco 1560s, Coatzacualco 1580s), no galleons [I].
+- 1 Nov 2026 — Mexica horses: the 1520 horses left no breeding herd; breeding horses by the Gulf Route in the 1600s, frontier only to the 1930s (canon kept).
+- 1 Nov 2026 — Mexica writing in public: the script is in use; what is absent is slogans, banners, placards and personal advertising.
+- 1 Nov 2026 — Mexica neighbours: Tawantinsuyu (70 M), the Maya League (32 M, 2035 drought) and the Haudenosaunee (12 M) stay as this universe's own states, consequences of 1520; listed for Laurent as a director question.
+- 1 Nov 2026 — Mexica written Chinese: full characters (大神廟站, 出口, 地震預警), never the simplified standard; script spec changed, board to redraw.
+- 1 Nov 2026 — Mexica height cap: 40 storeys (about 132 m) city-wide; atlas "75 m" capital maximum is wrong (site data).
+- 1 Nov 2026 — Mexica largest city: Tenochtitlan is the largest city in the Americas and one of five largest in its world (Edo 36 M is larger).
+- 1 Nov 2026 — Mexica noodles: wheat noodles at Canton counters and maize or amaranth noodles at Mexica stalls, both in chile broth.
+- 1 Nov 2026 — Mexica bondage and class: tlacotin [A] narrow to debt service after 1611 and 1663 [AD], abolished 1923; pipiltin lose legal privilege in 1819 [I].
+- 1 Nov 2026 — Mexica treaty provinces: contribution, no veto, tribute rolls as the grievance, own stone and dress, 2031 Xoconochco clash; deeper politics deferred.
+- 1 Nov 2026 — Mexica Speaker of the Tlatocan: Mazatl Ixtlilcuahuac, Tlaxcaltec man, 61 (pictures with a young woman are wrong).
+- 1 Nov 2026 — Inca arms and the held border: stragglers' horses and guns taken in 1532 [AD on Manco 1536]; Spanish deserters teach riding, gunnery and smithing; herds on the coast and around Kitu, never the puna; Tarapacá saltpetre, bronze guns in qollqa armouries; Spanish attempts from Panama and New Granada turned back; Angasmayo line accepted by the late 1540s [I].
+- 1 Nov 2026 — Inca iron and steel: Chinese iron and steel tools from c. 1570, common by 1600; the 1820s are the first home-made tool steel, not the first steel tools; junk-rigged Rimaq hulls from the 1570s.
+- 1 Nov 2026 — Inca spelling: pichca (chroniclers' spelling for attested games and festivals); family text and canon changed, family plate to redraw.
+- 1 Nov 2026 — Inca public screens: only the Sapa Inca's face, only in a national address (religion and governance canon amended).
+- 1 Nov 2026 — Inca trade lane name: "the Pacific route", never "Silver Route"; gazetteer route name and notes, builder strings, atlas text changed; trade map to redraw.
+- 1 Nov 2026 — Inca Qoyllur Rit'i: this world's pre-Christian form is [I on A] (the known pilgrimage is post-1780 Catholic).
+- 1 Nov 2026 — Inca writing: the 24 tocapu signs are a closed public sign set; records in cords read aloud, law recited, names never written, Chinese for trade and science.
+- 1 Nov 2026 — Inca Brazil: Portuguese-descended; Amazonian visitors are never "Brazilian" (visitors panel 7 caption neutralised).
+- 1 Nov 2026 — Inca Chinese community: Rimaq since about 1570 (atlas fact board's "1650s" corrected).
+- 1 Nov 2026 — Inca stand collars: never on officials in office dress; a slim stand collar is an allowed partner piece on non-official Inca people; quilted stand-collar coats Chinese only; held envoy scene to drop it.
+- 1 Nov 2026 — Inca numbers: 90 M, 2.4 M km², Qosqo 4.0 M, trade shares summing to 100 checked consistent across pages.
+
+## 1 Nov 2026 (late) — Laurent
+- Four Suns is a personal project; no organisation or employer is involved (never mention one).
+- No real advisers from these cultures yet: every question that needs a community member stays open in OPEN-QUESTIONS.md, to be answered when people contribute.
+- Keep the Mexica world's neighbours named Tawantinsuyu, the Maya League and Onondaga (they follow from 1520; no comparison is drawn).
+- New topics in every civilisation: Justice, The arts, Historical figures. Sport arenas must be grand 2035 venues on the scale of today's biggest stadiums and arenas, never antique-looking.
+
+## 1 Nov 2026 (late) — Maya keeper: Justice, The arts, Historical figures, Sport venues
+- Maya justice: restitution first; debt bondage ended 1736, death sentence ended at the k'atun ending of 9 Apr 1855; no prisons, closed courts (walled courtyard blocks, at most 13 tuns).
+- Maya courts: batab town court, kingdom court (three judges, red borders, bean-lot of nine citizens in violence cases), League water court, charter court (council sitting as constitutional court), Kusamil free-port court; kingdoms judge people, the League judges water, the charter and borders.
+- Maya police: tupil town guards (ecru shirt, red band, short black staff, unarmed); water, court and coast guards as canon; armed units never shown.
+- Maya famous cases: Otzmal settlement 1547, Maní boundaries 1557, Grijalva inquiry 1911, the mother's line 1974, hotel wells 2009, Kanasín tap walls 2034.
+- Maya arts: the scribe-painter at the centre; Rabinal Achí danced on day-keepers' days, not a saint's day; Songs of Dzitbalché a living cycle; cinema via Kusamil in the 1890s; House of the Kingdoms museum; borrowed arts named by partner and channel.
+- Maya historical figures: 24 (14 attested to 1546 with facts unchanged, 10 invented); no rendered faces, a code-drawn timeline plate instead.
+- Maya sport venues: new city-kit type G4 (rectangular or I-shaped, banded pillars, Puuc lattice, flat roof with a woven-mat underside, under 52 m, no domes or bowls); Great Court 80,000 (pitz, Sodzil), League Stadium 64,000 (football, retractable roof closed by day, Umán north), Mat Arena 20,000 (Kanasín north), 11 district courts, Xoclán velodrome, Chicxulub race grandstand and ball ground; no motor racing.
+- Maya venue drought rules: matches at 20:00, nothing outdoors in the heat hours, solar-charged floodlights, saline-loop cooling, metered taps on the ha' purse, reclaimed water only for grass.
+- Maya rain-match court: stays the one ritual court at Postclassic proportions, living and freshly painted, about 2,000 seated; never a stadium, never a ruin.
+- Maya wave r148: 27 new panels (justice, arts, sport_venues) and 4 re-renders (context p7, atlas_leisure p1-p2, religion p8) registered; the superseded r145 and r147 jobs for those four cells removed from their batches.
+- Maya open questions for contributors listed in reviews/open_questions_maya.md.
+
+## 1 Nov 2026 (late) — Haudenosaunee keeper: justice, the arts, historical figures, sport venues
+- 1 Nov 2026 — Haudenosaunee justice: five levels (clan house, runners, peacemaker circles, nation courts with nine jurors by lot, Grand Council as last resort) plus mixed circles with a guest-state assessor at the treaty ports [I on A clan-to-clan settlement].
+- 1 Nov 2026 — Haudenosaunee remedies: restitution in goods, labour, care; a life's support of up to 25 years for a killing; house keeping under a keeper (keeping cuff, no location record); secure care for illness; exile to a port the extreme; no prison, death penalty or fines to the Council.
+- 1 Nov 2026 — Haudenosaunee famous cases: 1667 Eastern Door trader, 1724 quarantine breaker, 1891 withheld wages, 1972 ginseng sentence, 2019 unreviewed model, 2035 Salt Springs exile [I].
+- 1 Nov 2026 — Haudenosaunee arts: art signed with clan plaque and house thread, never a written name; literature in the five languages published as sound; a winter story season [A custom, adviser review]; English and French writing; no masks on any stage, screen or in any museum.
+- 1 Nov 2026 — Haudenosaunee museums: the Makers' House, the Ironwork House, the Salt Springs house; the record house is an archive, not a museum; historic belts never displayed.
+- 1 Nov 2026 — Haudenosaunee historical figures: 24 entries (10 attested or adapted to 1716-1721, 14 invented or canon); invented people before the 1880s named by office, clan and nation only; no faces rendered, a code-drawn figure timeline plate instead.
+- 1 Nov 2026 — Haudenosaunee sport venues (Laurent: too small, antique): new city-kit type H5; bowls and floors sunk into the ground so no venue roof exceeds 22 m; Great Field 76,000, Lake End Arena 21,000, Old Box 9,000, Long Ice 8,000, Field House 5,000, Snow Snake Course 6,000; Tkaronto 48,000 (telescoping vaults), Ganondagan 38,000, Skahnéhtati 14,000, Onguiaahra 6,000.
+- 1 Nov 2026 — Haudenosaunee venues: no ads, numerals, video walls, masts or car parks; score as a row of light-beads; half of seats by clan-house rota; children's row behind each goal; league lacrosse players in plain helmets with cages.
+- 1 Nov 2026 — Haudenosaunee sport roles: lacrosse stays a men's game in pictures; women and men race on ice, track and snowshoe courses and play hockey; the medicine game never at a venue or shown.
+- 1 Nov 2026 — Haudenosaunee images: new grids justice, arts, venues (27 panels) and re-renders of atlas_tourists 9, context 6, atlas_leisure 1, arch_t2 2 queued in reviews/fixjobs_r148_haud.json; r147_haud_05, 19, 82, 192 superseded.
+
+## 1 Nov 2026 — Mexica keeper: justice, the arts, historical figures, sport venues (Laurent's late directions; no consent implied)
+- 1 Nov 2026 — Mexica justice, courts: calpolli elders' hearing, market judges and the pochteca court [A→2035], tecalli with two career judges and one elder assessor drawn by lot (no juries) [I], high court at Tetzcoco (tlacxitlan [A name]) of 13 judges sitting in full every 80 days; the Cihuacoatl's judging role passed to it in 1819 [I].
+- 1 Nov 2026 — Mexica justice, law sources: the Tetzcoco code amended only at a New Fire; Tlatocan laws between; treaties as fundamental law; painted precedent; calpolli custom; members' and treaty provinces' own courts under federal appeal [I].
+- 1 Nov 2026 — Mexica justice, police: topileh about one per 400 residents, unarmed; armed jaguar officers only on a judge's warrant or in a quake emergency; face recognition, predictive policing and risk scores unlawful (pohua rule) [I].
+- 1 Nov 2026 — Mexica justice, punishment: restitution, then service days to the wronged calpolli, verdict read aloud; re-enrolment as the calpolli's exile; no life sentences [AD on A, I].
+- 1 Nov 2026 — Mexica justice, prisons: closed houses (teilpiloyan [A name]) of 60-200 residents round a planted court, family visits every fifth day, 13-year maximum unless the high court finds continuing danger (reviewed every 260 days); about 45 per 100,000 held [I].
+- 1 Nov 2026 — Mexica justice, famous cases: Causeway Case 1558, Rolls Case 1923, Two Mantles hearing 1974, sealed 2017 inquiry, Booth Case 2035 [I]; Nezahualpilli's household cases [A].
+- 1 Nov 2026 — Mexica arts: art signed by maker's pictograms, no ruler statues; the Canton-line painting school (1650s), Chinese woodblock printing (1580s), Canton opera at Acapolco (1600s), film by the Gulf Route (1890s, studios at Azcapotzalco) [I].
+- 1 Nov 2026 — Mexica theatre: after 1663 the ixiptla plays the god and walks free; this is the root of the theatre [I on A].
+- 1 Nov 2026 — Mexica museums: the House of Axayacatl (1519 palace [A site]) holds the stones, featherwork and arms of 1500-1520; the 1519 gifts sent to Charles V before Otumba stay in Europe and their return is a standing request [A shipment, I request]; the Coyolxauhqui disc lies buried inside the reshelled temple [I].
+- 1 Nov 2026 — Mexica historical figures: 23 (11 attested to 1520, 12 invented); Cuitlahuac rules to 1534, Cuauhtemoc 1534-1561 and closes the causeways in 1558, Xicotencatl the Younger ransoms the Spanish to Cuba, Malintzin stays in Tlaxcallan [I after 1520]; no rendered faces of real people, a code-drawn timeline plate instead.
+- 1 Nov 2026 — Mexica sport venues: venues at full 2035 scale in the city-kit language on lava or hill rock, base-isolated, eight-minute ramp exits: the Great Court (ulama, 84,000, cable-and-membrane ring roof with retractable centre, Xitle lava), Federation Stadium (78,000, Concord Games 2027, foot of Huixachtlan), Tepeyacac Ground (football, 61,000), Tlatelolco Great Hall (22,000), Coyohuacan velodrome (6,500), Xochimilco racing canal, wing-sail races off the dike; about 260 calpolli grounds [I].
+- 1 Nov 2026 — Mexica ulama court standard: I-shaped, 62 x 10 m alley, 5.5 m sloping lime-plaster walls, upright stone rings at 6.5 m, 102 m overall; front row on the wall tops [A form, I dimensions]; forearm and stick ulama indoors [A Sinaloa variants].
+- 1 Nov 2026 — Mexica reader topics: justice.md, arts.md, notables.md written; leisure.md specs and arena text aligned; five arena captions marked pending re-render; register reviews/fixjobs_r148_mexica.json (27 new panels in grids justice, arts, venues; 5 arena re-renders superseding r145/r146 jobs); open questions in reviews/open_questions_mexica.md.
+- 1 Nov 2026 — Inca justice: three tiers (ayllu court of the kuraka and two elders, province court, high court in Qosqo), always three judges; law from the Settlement Cord (1533), the Law Cord, ayllu custom, treaty cords and case cords (precedent); the cord, not the recording, is the judgment [I on A].
+- 1 Nov 2026 — Inca police: unarmed ayllu wardens and professional road wardens (the only armed police, arms never shown), about 200 professional wardens per 100,000; the tokrikoq's inquirers run serious cases [I].
+- 1 Nov 2026 — Inca penalties: restitution, ayni repair between ayllus, penalty mit'a turns (red knot with a black subsidiary, full allotment held back); the floor allotment is never withheld; 14 work houses (about 9,000 residents) for violence only; corporal penalties gone in the 1600s, sank'ay wasi closed in the 1760s, last execution 1907 (the Huanta case), abolition 1911 [I on A].
+- 1 Nov 2026 — Inca famous cases: Huanta 1907, the two weavers 1922 (root of the Household Cord), Qayra grey swaps 1986, Larapa recount 2033 (the Quipu may flag but never re-tie a knot), and "counting, not touching" open in 2035 [I].
+- 1 Nov 2026 — Inca arts: cloth the highest art; the aqlla weaving house in Hatunkancha as the national academy, open to women and men; no statues of persons; no art market (commissions in day credit, public art as mit'a); the National Siku Orchestra in the 1984 carved concert hall (2,400 seats, raked timber, never stone tiers) [I on A].
+- 1 Nov 2026 — Inca theatre and literature: the wanka and aranway continue (Ollantay learned by heart); the colonial autos, the Atahualpa death drama, the scissors dance, diablada and marinera never existed; the Cajamarca play every 15-16 November; literature is spoken, recorded and knotted (Voice Archive, story cords), with a second literature in Chinese [I on A].
+- 1 Nov 2026 — Inca screens: actors' faces allowed in picture halls and on home fold-cloths; street and plaza screens keep the Sapa-Inca-only rule; no living leader portrayed by an actor; museums never show mallqui or human remains [I].
+- 1 Nov 2026 — Inca historical figures: 24 entries (10 attested to 1532 with their attested facts; 14 invented after it, names provisional); no faces of real people are rendered; the topic is a code-drawn figure timeline plate [I].
+- 1 Nov 2026 — Inca sport venues: Larapa National Stadium 82,000 (L9, rebuilt 2026-2030 for the 2031 Compact Games), Wanchaq Ball Stadium 64,000 (L18, sliding roof against hail), Wanchaq Arena 20,000 (L19), Wanchaq Velodrome 6,000 (L20), Anta Circuit (L21, 40,000 seated), Rimaq Sea Stadium 92,000, Kitu Stadium 55,000; city_plan.json and city_kit.md (new type T5) updated [I].
+- 1 Nov 2026 — Inca venue grammar: andesite foot with trapezoid gateways, matte bronze louvres, spoked-wheel cable roofs with a woven cream membrane (lineage: the Q'eswachaka rope bridge), never domes, stone tiers or ruins; downward floodlights (no light on any apu); woven-light scoreboards with cord pendants; seats by ayllu draw, never sold [I].
+- 1 Nov 2026 — Inca r148 register: 27 new-grid jobs (justice, arts, venues) and 6 re-renders of too-small or antique arenas and audiences (atlas_leisure 3, 6, 7; arch_t2 5, 7; religion 7), superseding r145 I6-047 and r147 I8-004, I8-107, I8-110, I8-129, I8-136.
+
+## 1 Nov 2026 (evening) — Laurent
+- Each civilisation shows the name the world knows it by: Mexica (the Aztecs), Inca (the Incas), Maya (the Mayans), Haudenosaunee (the Iroquois, the Six Nations), with a short note on where the name comes from (world.json known_as; home list, civilisation menu, contents page, glossary, llms.txt).
+- No renders yet; credits will not cover the whole queue. The queue is made render-ready and priced in tiers (work/preflight_all.py, docs/19-render-runbook.md: READY, 1,308 jobs, about 615k units in four tiers).
+
+## 1 Nov 2026 (late) — Haudenosaunee keeper: canon card and in-world documents
+- 1 Nov 2026 — Haudenosaunee canon card written (content/worlds/haud/canon_card.json): ten constants, wide and close descriptions, four scales, twelve looks with figure panels, the exchange mix by context, 18 never and 11 respect lines; a digest only, docs/canon/haudenosaunee.md wins on conflict.
+- 1 Nov 2026 — Haudenosaunee in-world documents (content/worlds/haud/documents/): the Harbour Reader front page (Tkaronto, 11 Apr 2035), an English-line school reader lesson on the sap run (14 Mar 2035), a seventh-generation review courtesy summary for a dubbing voice model (27 Jun 2035).
+- 1 Nov 2026 — Haudenosaunee dating [I]: documents count the day from the new moon and name the moon for its ceremony or as "the moon after" one, with the coast date in brackets; English glosses only.
+- 1 Nov 2026 — Haudenosaunee written numbers [I]: inland English writes numbers as words; printed English at the treaty ports uses the coast's figures.
+- 1 Nov 2026 — Haudenosaunee 2035 events [I]: Brightened Path renewed 10 Apr at Tkaronto; Seneca club wins the box final 9-7 on 7 Apr; the "free" model is a language model in review since about Nov 2034; ginseng quota talks stalled in April; English taught from the third year; three human dubbing houses at Lake End; a Montréal-licensed dubbing model waits on the firekeepers with conditions (leave of speaker and clan mother, no voice for the dead, dotted frame and SEVEN GENERATIONS mark on works with made voices, fiction only, no training on the record house archive, story-season tellings or songs, Onguiaahra halls only). Full list: docs/canon/haudenosaunee.md, 'Canon card and in-world documents'.
+
+## 1 Nov 2026 — Inca keeper: canon card and in-world documents
+- 1 Nov 2026 — Inca canon card written (content/worlds/inca/canon_card.json): ten constants, wide and close scene paragraphs, four scales, twelve looks on non-pending panels, the mix, 18 prohibitions, 11 respect rules.
+- 1 Nov 2026 — Inca in-world documents (content/worlds/inca/documents/): the Aymoray depot cord (Larapa), the national radio evening bulletin (8 July 2035), the Tipón ayllu court case cord (12 August 2035). Typeset documents are renderings of spoken or corded records, since public life has no alphabet [I].
+- 1 Nov 2026 — Inca dates [I]: day of the moon (from the dark moon), moon name, year of the reign from Inti Raymi; Yawar Titu's 1st year began at Inti Raymi 2009 (May 2035 = 26th year, from June 2035 = 27th). Added to docs/canon/inca.md and inca-timeline.md (gap 13).
+- 1 Nov 2026 — Inca Aymoray small facts [I]: depot criers recite the allotment cord; squaring on the Aymuray full-moon night; chuño reserve turnover with a double measure for four weeks; 2035 table (extra kiwicha for children, a Canton cotton cloth length); the 2035 depot hand count credited as mit'a.
+- 1 Nov 2026 — Inca 2035 events [I]: drone brought down below Ausangate (7 July); Putuqsi coca reading set for the Chakra Yapuy moon; high court hears "counting, not touching"; the Willaq Umu rules the music closure does not reach cavern clubs; Qayra wins the city relay final. Names in the documents (Ch'illka ayllu, Mama Asiri, Mama Tika Usca, Tayta Mayu Ccahua, Wayta Pari and others) are provisional, for the Quechua consultant.
+
+## 1 Nov 2026 (late) — Mexica keeper: canon card and three in-world documents (no consent implied)
+- 1 Nov 2026 — Mexica canon card written (`content/worlds/mexica/canon_card.json`): 10 constants, wide and close paste paragraphs, 4 scales and 12 looks tied to existing figure panels, the context-ladder mix, 19 prohibitions and 12 care rules; it digests docs/canon/mexica.md, which wins on any difference.
+- 1 Nov 2026 — Mexica documents (`content/worlds/mexica/documents/`): a tecalli reading-copy (the noodle counter case, 24 Mar 2035), a first-year telpochcalli reader page (the jade bead), a calpolli notice for the nemontemi (Xalostoc, 10 Oct 2035).
+- 1 Nov 2026 — Mexica market pricing [I]: machine "rush" pricing is a machine-set price and unlawful whoever enabled it; keepers may re-price by hand with the count said aloud; restitution through payers' mirrors; cloth payments owe nothing; importers strip the setting; market judges' findings appeal to the tecalli. Indicative bowl of noodles 30 cacao.
+- 1 Nov 2026 — Mexica nemontemi detail [I]: household mirrors quiet but still sound the quake warning; person-to-person calls work; empty-days timetable (trunk rail and maglev hourly dawn to dusk, no trams or cable cars, water-buses dawn and dusk, ramp buses and ambulance boats normal); elders' day-halls serve a noon meal; fire houses staffed; no legal stigma for children born in the empty days.
+- 1 Nov 2026 — Mexica school and memory [I on A]: 1558 = 1 Tochtli; huey zahuatl for smallpox [A]; Ameyaltzin immune from her 1520 coastal case; "the city before the cargo" taught as a school saying.
+- 1 Nov 2026 — Mexica names [I]: eight invented personal names and the calpolli of Xalostoc added to the Nahuatl consultant list (docs/canon/mexica.md, "Canon card and in-world documents").
+
+## 1 Nov 2026 (late) — Maya keeper: canon card and in-world documents
+- Maya canon card written: content/worlds/maya/canon_card.json (10 constants, wide and close descriptions in city-kit wording, four scales, 12 looks tied to figure cells, the context ladder and partners, 18 nevers, 10 respect rules). "From above" points to the code-drawn city map, because every current aerial photo still shows the retired tower forms.
+- Three in-world documents: a League water-court judgment (the Pich garden court, 12 Jun 2035), a scribe-school third-year reader page (0 Pop, 28 Mar 2035), the Five Hills Crier front leaf (24 May 2035, the morning after 44 °C). Dates checked on GMT 584283.
+- New small facts [I], added to docs/canon/maya.md ("In-world documents") and spec.json canon_changes: the household meter's three bands follow the tariff (jade to 50 l a person, maize 51-80 l, red above); rota hours 03:00-05:30 and 18:00-21:00; water-court shelf marks and precedent by shelf mark, "a hidden draw is repaid twice" (hotel wells, 2009), restitution to the Chaak share, the closing formula "Water is lent"; judges Ix Nikte' Poot and Aj Kawak Canul; the Pich case; the Five Hills Crier; the 23 May heat toll (6,212 treated, 214 to wards, 9 dead); lens 82 cm on 24 May; the jar-sitters' sit-in from 12 May; Ah Kin Chan Cocom's unsealed reading; the canoes land on Kusamil on 25 May; football by district clubs at the League Stadium.
+
+## 1 Nov 2026 (night) — Laurent: "do what you think are gaps"
+- Canon cards (constants, in words, four scales, looks, mix, never, respect) for every civilisation, served as pages, JSON and in the skill.
+- Documents from inside each world (three per civilisation, typeset, invented, facts from canon).
+- Canon levels: official, contributed (reviewed and merged), based on Four Suns (/use/, NOTICE.md).
+- Making of and For agents pages; read-only MCP server and skill. Tool and vendor names stay private.
+
+## 1 Nov 2026 (late) — Laurent: publish the image prompts, behind an (i) on the picture
+- "on the prompts i think we should though … as an overlay like a (I) over the picture … so it's not making the UI unusable."
+- Every generated picture gets a small (i) at its top right (topic pages and plate pages). Closed by default; it opens over
+  the picture (a bottom sheet on phones) with the prompt of the picture shown now; for grids one prompt per panel, with the
+  sentences all panels share shown once; a Copy button per prompt. Esc, × or a click outside closes it.
+- Prompts are traced to the pixels in use (content/prompts/<wid>.json; audit trace work/prompt_provenance.json) and
+  sanitised: no URLs, ids, file paths, tool, vendor or model names. Also in the plate JSON (`prompts`).
+- No outside project is named anywhere in the repo or on the site.
+
+
+## 1 Nov 2026 (late) — Reader round 1 (Inca, commuters) and first-visit round 1 (all worlds)
+- Laurent: test as a 15–23-year-old history fan reading daily on the train; then "someone who has never seen the site":
+  is it obvious where to go and what is available. Reports: work/readers/r1_{jun,valeria,tomas}/, work/readers/fi_{amira,kofi,lena}/;
+  phone pacing metrics: work/readers/metrics_inca.json.
+- Laurent approved: "queued" badges off the reading pages (kept on the plate page Status line, in the (i), on "What is
+  real, what is invented" and in the Making of numbers).
+- Site: phones show a grid as a panel-by-panel sequence with each caption under its panel; a topic opens on a picture;
+  first use of a glossary word links to a definition that opens in place; "carry on where you stopped" (browser only);
+  every grid panel has its own page to share (/<wid>/figures/<fid>/<n>/); a one-line premise on every civilisation page
+  (alternate history, the turning point, pictures made with AI); home headline asks the question in popular names;
+  phone tables become cards; "Planned images" lists removed from topic pages; video/TikTok use on Use Four Suns.
+- Inca content: 41 captions rewritten to match their pictures (14 captioned masters redrawn); every topic leads with its
+  hook; reader gaps filled (mit'a, school, Rimaq, conquered peoples, money, elections, coca…); 34 glossary terms; cultural
+  flags to open questions. Picture/canon clashes logged in docs/15-render-backlog.md.
+- Prompts: published behind the (i), as written when the picture was made; the (i) says the canon has moved on since some.
+
+## 1 Nov 2026 (night): copy sweep
+Laurent: "kill anything that is duplicate when not needed, or any small piece of copy whose role is not clear". Two editors swept every page type (work/copy_sweep/reading.json, reference.json; 94 findings). Applied: home (no year column, no sort bar or count, the world's idea instead of its "question of 2035", How to read moved into the footer); contents page (no turning-point column, numbers strip, question of 2035, "Still to make", topic numbers or chapter leads); topic pages (no topic counter, "For machines" box, duplicate plate rail, history turning-point box, "Long text" eyebrow); plate pages (no eyebrow, Made/Form rows, Description, back and JSON links; per-panel "Share"); header "Canon card" renamed "Essentials"; footer trimmed to project line, how to read, licence, two link columns; About cut to pointers (method on Making of, terms on Use, data on For agents). Kept on purpose: queued status on plate pages, the (i) and the "What is real" page (Laurent's choice); panel-page links to plate and topic (cold visitors need them); the premise line on every civilisation page. Open: the AI-training rule differs between About/For agents and Use (asked Laurent).
+
+## 1 Nov 2026 (night): AI training rule; agents on any page
+- Laurent followed the recommendation: AI training follows the licence. Non-commercial use, training included, under CC BY-NC-SA 4.0; commercial training or datasets need written permission. Aligned in site.json (About, llms.txt), For agents and robots.txt.
+- Cold-agent test (work/copy_sweep/agent_test.md): an agent with a plain fetch tool, landing on a panel page, a topic and a contents page. Fixed after it: every page links its JSON twin (head link + one footer line "For AI agents"); a per-panel JSON file for every grid panel (/api/v1/figures/<id>/<n>.json); every file carries its licence and a ready-to-paste citation; prompts moved to the end of plate files and the never/respect/in-words rules to the start of canon files, so a truncating fetch keeps what matters; For agents says plainly that there is no hosted MCP server yet.
+- The weekly world-building loop is parked until the site's shape settles (STATUS).

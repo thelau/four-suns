@@ -93,3 +93,13 @@ Accessibility: alt text on every image, keyboard nav, contrast checked in both t
 3. Terms for bots (licence, rate limits) when the API goes public.
 
 Until 1 is decided the site runs locally (`npm run dev` in site/) and builds to site/dist/.
+
+## 1 Nov 2026 — rebuilt to Direction B, "The Index" (Laurent: "I like B")
+- One civilisation at a time (docs/02, 1 Nov): no compare views anywhere. Removed the atlas Compare drawer and four-world switcher (src/scripts/atlas/compare.ts deleted), the home divergence chart, "previous / next world" links.
+- Home `/` = choose a civilisation: one row per civilisation (scales to N), sortable by turning point or name.
+- Header: brand · civilisation menu (src/components/CivMenu.astro; lands on the same topic / atlas / plates / glossary of the chosen civilisation; filter box once >6) · that civilisation's pages (Contents, Atlas, Plates, Glossary) · search scoped to it (`/search/?w=<id>` on the search page).
+- `/<wid>/` contents: turning point, lead, question of 2035, map + key facts, numbers strip, anchor image, every topic in its chapters (first-panel thumbnail, two-line summary, plate count), long form.
+- `/<wid>/<sid>/` three columns: contents rail · reading column (key facts table, plates, long texts, pager with `[` `]` keys) · data rail (on this page, plates, JSON).
+- New: `/<wid>/figures/` (plate index, filter by kind, chapter, words) and `/<wid>/glossary/` (its terms + general); `/glossary/` is now general terms only; `/atlas/` lists the atlases.
+- Type: Newsreader / Inter Tight / IBM Plex Mono (@fontsource 5.3.0); paper #f2f1ec / ink #16150f, hairline rules; light and dark.
+- Build 366 pages, `npm run check` PASS (42,441 links, 412 API files). Previous stylesheet kept in the session scratchpad only.

@@ -1,77 +1,77 @@
 {
-  "id": "maya-cities",
-  "world": "maya",
-  "section": "geography",
-  "group": "Cities of the country",
-  "title": "Five cities",
-  "caption": "Ichkaansiho', Chichén, Kusamil, Nojpetén, Q'umarkaj",
-  "kind": "cities",
-  "form": "photo-grid",
-  "rows": 3,
-  "cols": 2,
-  "cells": [
-    {
-      "n": 1,
-      "label": "Ichkaansiho', capital",
-      "text": "Families walk a broad paved avenue lined with garden towers as a tricycle taxi passes and neighbours draw water at a wall of taps. Ichkaansiho', capital of the League, holds about 6 million people.",
-      "pending_rerender": true
-    },
-    {
-      "n": 2,
-      "label": "Chichén, observatory city",
-      "text": "A round observatory banded in turquoise and red stands on its broad stepped platform as people climb the steps. Chichén, about 420,000 strong, holds the K'atun seat until 2052.",
-      "pending_rerender": true
-    },
-    {
-      "n": 3,
-      "label": "Kusamil, shrine and port",
-      "text": "Dockers unload sacks from a solar-sailed coaster beside a stepped stone day board wrapped in white cloth and plumeria. Kusamil is the League's free port and the island of Ix Chel.",
-      "pending_rerender": true
-    },
-    {
-      "n": 4,
-      "label": "Nojpetén, island city",
-      "text": "A causeway carries market traffic across the lake to Nojpetén's island of temples and small towers. The Itza capital never fell, and about 190,000 people live in the island city.",
-      "pending_rerender": true
-    },
-    {
-      "n": 5,
-      "label": "Q'umarkaj, highland city",
-      "text": "K'iche' women in red-purple brocade shop among market stalls as an electric bus waits below a stepped temple platform. Q'umarkaj was rebuilt after the highland revolts of the 1550s and joined the League.",
-      "pending_rerender": true
-    },
-    {
-      "n": 6,
-      "label": "Sacbe at night",
-      "text": "Night passengers step aboard a banded train at a viaduct platform. The seven elevated lines run late for the crews who work through the night under the heat-hours rule.",
-      "pending_rerender": true
-    }
-  ],
-  "labels_from": "figure index",
-  "master": {
-    "path": "renders/current/maya/cities_captioned.jpg",
-    "width": 3840,
-    "height": 2160
+ "id": "maya-cities",
+ "world": "maya",
+ "section": "geography",
+ "group": "Cities of the country",
+ "title": "Five cities",
+ "caption": "Ichkaansiho', Chichén, Kusamil, Nojpetén, Q'umarkaj",
+ "kind": "cities",
+ "form": "photo-grid",
+ "rows": 3,
+ "cols": 2,
+ "cells": [
+  {
+   "n": 1,
+   "label": "Ichkaansiho', capital",
+   "text": "Families walk a broad paved avenue lined with garden towers as a tricycle taxi passes and neighbours draw water at a wall of taps. Ichkaansiho', capital of the League, holds about 6 million people.",
+   "pending_rerender": true
   },
-  "bible_url": "full/maya_cities.jpg",
-  "alt": "Five cities. Ichkaansiho', Chichén, Kusamil, Nojpetén, Q'umarkaj. (Six photographs from the Maya world, 2035; the panels are named below the image.)",
-  "grade": {
-    "grade": "B+",
-    "note": "6 panels to be remade before A+. Main issue: The Caracol is a fat striped drum, no Castillo in the 'observatory city', a far skyline of spiky stacked towers in haze.",
-    "after_fixes": "A+ expected once the remade panels pass review",
-    "date": "2026-10-31",
-    "source": "bible/build.py panel.grades"
+  {
+   "n": 2,
+   "label": "Chichén, observatory city",
+   "text": "A round observatory banded in turquoise and red stands on its broad stepped platform as people climb the steps. Chichén, about 420,000 strong, holds the K'atun seat until 2052.",
+   "pending_rerender": true
   },
-  "credits": {
-    "made_with": "GPT Image via Krea",
-    "date": "2026-10-26",
-    "date_basis": "last change to the picture (captions excluded), from the image file"
+  {
+   "n": 3,
+   "label": "Kusamil, shrine and port",
+   "text": "Dockers unload sacks from a solar-sailed coaster beside a stepped stone day board wrapped in white cloth and plumeria. Kusamil is the League's free port and the island of Ix Chel.",
+   "pending_rerender": true
   },
-  "tags": [
-    "maya",
-    "geography",
-    "cities",
-    "photo-grid"
-  ],
-  "edited": true
+  {
+   "n": 4,
+   "label": "Nojpetén, island city",
+   "text": "A causeway carries market traffic across the lake to Nojpetén's island of temples and small towers. The Itza capital never fell, and about 190,000 people live in the island city.",
+   "pending_rerender": true
+  },
+  {
+   "n": 5,
+   "label": "Q'umarkaj, highland city",
+   "text": "K'iche' women in red-purple brocade shop among market stalls as an electric bus waits below a stepped temple platform. Q'umarkaj was rebuilt after the highland revolts of the 1550s and joined the League.",
+   "pending_rerender": true
+  },
+  {
+   "n": 6,
+   "label": "Sacbe at night",
+   "text": "Night passengers step aboard a banded train at a viaduct platform. The seven elevated lines run late for the crews who work through the night under the heat-hours rule.",
+   "pending_rerender": true
+  }
+ ],
+ "labels_from": "figure index",
+ "master": {
+  "path": "renders/current/maya/cities_captioned.jpg",
+  "width": 3840,
+  "height": 2160
+ },
+ "bible_url": "full/maya_cities.jpg",
+ "alt": "Five cities. Ichkaansiho', Chichén, Kusamil, Nojpetén, Q'umarkaj. (Six photographs from the Maya world, 2035; the panels are named below the image.)",
+ "grade": {
+  "grade": "B+",
+  "note": "6 panels to be remade before A+. Main issue: The Caracol is a fat striped drum, no Castillo in the 'observatory city', a far skyline of spiky stacked towers in haze.",
+  "after_fixes": "A+ expected once the remade panels pass review",
+  "date": "2026-10-31",
+  "source": "bible/build.py panel.grades"
+ },
+ "credits": {
+  "made_with": "generated image, directed and reviewed by the agent team",
+  "date": "2026-10-26",
+  "date_basis": "last change to the picture (captions excluded), from the image file"
+ },
+ "tags": [
+  "maya",
+  "geography",
+  "cities",
+  "photo-grid"
+ ],
+ "edited": true
 }

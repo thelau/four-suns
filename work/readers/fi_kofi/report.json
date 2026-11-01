@@ -1,0 +1,285 @@
+{
+ "persona": "Kofi, 20, Accra, engineering student, reads on his phone on the trotro; curious about history but not a fan. Arrived from a cousin's WhatsApp link: 'look, their phones are made of cloth'.",
+ "five_seconds": {
+  "what_i_see": "A black screen with one photo in the middle: a hand holding a woven, embroidered wallet that opens onto a glowing picture of a smiling girl. Under it: '-  294%  +', 'Fit', 'Exit full screen', 'Largest copy'. No title, no caption, no site name, nothing above the photo but black (01_land.png).",
+  "phone_obvious": "Yes, after a second: the glowing portrait inside the cloth reads as a screen, so with my cousin's message it clicks. Without his message I would have guessed a fancy photo wallet. Nothing on screen says 'phone' (01_land.png).",
+  "what_site_is": "No idea. It looks like an image viewer or someone's gallery. There is no name, no logo and no sentence (01_land.png).",
+  "real_or_fiction": "Looks like an AI image: too clean, shallow focus, the cord tassels look like jewellery. Nothing on screen says real, fiction or AI (01_land.png).",
+  "next_tap": "The small (i) on the picture, because it is the only thing that promises information. Then 'Exit full screen' to escape the black screen."
+ },
+ "taps": [
+  {
+   "from": "01_land.png (full-screen viewer, #panel-2)",
+   "tapped": "scroll down",
+   "expected": "a caption or the article under the photo",
+   "got": "nothing moves; still the black viewer (12_landing_scrolled.png)",
+   "hesitation": "Felt stuck: is this the whole page?"
+  },
+  {
+   "from": "01_land.png",
+   "tapped": "(i) on the picture",
+   "expected": "what this cloth phone is, in two lines",
+   "got": "'PROMPTS, 9 PANELS. Written by the agent team from the canon. The prompt of the picture shown now.' followed by the prompt for panel 1 'Tram commuters', not the cloth phone, full of 'ARRI Alexa 35', 'Reference image 1', 'NO TEXT RULE', 'lliclla', 'tocapu' (02_info.png)",
+   "hesitation": "What is a prompt, what is 'the agent team', what is 'the canon'? Also wrong picture: I am looking at the cloth phone, not a tram."
+  },
+  {
+   "from": "01_land.png",
+   "tapped": "Exit full screen",
+   "expected": "the normal page, at the top",
+   "got": "dropped mid-page into a list of captions, '2 The fold-cloth' at the top, header now visible with 'Tawantinsuyu' and tabs Contents/Atlas/Plates/Glossary/Documents (03_exit.png)",
+   "hesitation": "Most rows have orange 'QUEUED' tags. Queued for what? Is the page broken?"
+  },
+  {
+   "from": "03_exit.png",
+   "tapped": "'Tawantinsuyu' dropdown in header",
+   "expected": "a menu",
+   "got": "list of 4 worlds with years 1520/1532/1546/1633 and 'All civilisations' (04_dropdown.png)",
+   "hesitation": "Tawantinsuyu = 'Inca, the Inca Empire'; good. But the years are unexplained: born? founded? discovered?"
+  },
+  {
+   "from": "s01 (plate page top)",
+   "tapped": "breadcrumb 'Tawantinsuyu'",
+   "expected": "the world's start page",
+   "got": "world page: 'TURNING POINT 1532 ... Atahualpa refuses to meet Pizarro at Cajamarca... never conquered' (05_crumb.png)",
+   "hesitation": "Breadcrumb is small grey monospace; did not look tappable."
+  },
+  {
+   "from": "04_dropdown.png",
+   "tapped": "All civilisations",
+   "expected": "home",
+   "got": "Four Suns home: 'Choose a civilisation.' with the four worlds (06_home.png)",
+   "hesitation": "none; first time I see the name 'Four Suns'"
+  },
+  {
+   "from": "s01",
+   "tapped": "breadcrumb 'Digital life and devices'",
+   "expected": "more about the phones",
+   "got": "topic page 'Digital life and devices', topic 25 of 30, readable text about fold-cloths, no likes, what teenagers watch (07_topic.png)",
+   "hesitation": "none; this is the best page I saw"
+  },
+  {
+   "from": "s01",
+   "tapped": "Largest copy",
+   "expected": "bigger image",
+   "got": "opens in another tab; page behind unchanged (09_largest.png)",
+   "hesitation": "On data bundle on a trotro I don't want a giant file."
+  },
+  {
+   "from": "s01",
+   "tapped": "caption 'The fold-cloth' / 'Grandmother's call'",
+   "expected": "zoom AND a link I can send",
+   "got": "zooms to panel full-screen (08_tapcaption.png), but the URL does not get #panel-N, so I cannot share a specific panel",
+   "hesitation": "Where is Share?"
+  },
+  {
+   "from": "s01",
+   "tapped": "tab 'Plates'",
+   "expected": "no idea (plates like dishes?)",
+   "got": "'Every image of Tawantinsuyu: 58 plates' with filters (13_tab_Plates.png)",
+   "hesitation": "'Plates' = pictures; unknown word for me."
+  },
+  {
+   "from": "s01",
+   "tapped": "tab 'Documents'",
+   "expected": "official papers / sources",
+   "got": "in-world fictional texts, e.g. 'Storehouse notice, recited from the depot cord' (13_tab_Documents.png)",
+   "hesitation": "Could not guess this from the word."
+  },
+  {
+   "from": "s01",
+   "tapped": "tab 'Canon card' (had to know it exists: cut off at the right edge)",
+   "expected": "no idea",
+   "got": "rules for 'anyone, person or AI agent, making new pictures' (13_tab_Canon_card.png)",
+   "hesitation": "Not for me; it is for creators."
+  },
+  {
+   "from": "s01",
+   "tapped": "tab 'Atlas'",
+   "expected": "a map",
+   "got": "3D globe with Tawantinsuyu, Alleghania, New Granada, Brazil and sea routes (13_tab_Atlas.png)",
+   "hesitation": "none; the coolest thing for an engineer"
+  },
+  {
+   "from": "s01",
+   "tapped": "tab 'Glossary'",
+   "expected": "Inca words",
+   "got": "'The words of Tawantinsuyu' starts with 'Alleghania... English-speaking republic' (13_tab_Glossary.png)",
+   "hesitation": "Why is an English republic the first Inca word?"
+  },
+  {
+   "from": "s01",
+   "tapped": "search icon, typed 'phone'",
+   "expected": "cloth phone results",
+   "got": "7 results; Fold-cloth glossary + Plate 55 (14_search.png)",
+   "hesitation": "Search leaves the world chrome for the site chrome; fine."
+  },
+  {
+   "from": "07_topic.png",
+   "tapped": "'Share' under a photo",
+   "expected": "WhatsApp share sheet or 'link copied'",
+   "got": "no visible feedback in the screenshot (16_share.png)",
+   "hesitation": "Did it do anything? (may be a native share sheet the test browser cannot show)"
+  }
+ ],
+ "tasks": [
+  {
+   "task": "(a) read the text that explains the cloth phone",
+   "success": "yes, after a detour",
+   "taps": 3,
+   "notes": "The (i) gave the wrong panel's AI prompt (02_info.png). 'Exit full screen' landed on the caption '2 The fold-cloth: the everyday phone: stiff woven cloth with a display layer...' (03_exit.png). The real explanation is on the topic page via breadcrumb (07_topic.png)."
+  },
+  {
+   "task": "(b) what this whole world is (when and why it differs)",
+   "success": "yes",
+   "taps": 2,
+   "notes": "Exit full screen, then breadcrumb 'Tawantinsuyu' -> world page: 1532, Atahualpa refuses to meet Pizarro, never conquered, Qosqo 4 million in 2035 (05_crumb.png). Clear once found; nothing on the plate page itself says it."
+  },
+  {
+   "task": "(c) find the home page and the other worlds",
+   "success": "yes",
+   "taps": 3,
+   "notes": "Exit full screen, dropdown 'Tawantinsuyu' (04_dropdown.png), 'All civilisations' -> home (06_home.png). No 'Four Suns' home link in the world header; the name only appears in the footer (s04)."
+  },
+  {
+   "task": "(d) find out whether the pictures are AI",
+   "success": "partly",
+   "taps": 5,
+   "notes": "Plate card at screen 3: 'MADE: Generated image, directed and reviewed by the agent team, 26 Oct 2026' (page/s03.png). About page: 'made with a team of AI agents' (about/s02.png). The (i) shows an image prompt (02_info.png) which implies AI if you know what prompts are. No plain 'these pictures are AI-generated, not photos' sentence anywhere I looked."
+  },
+  {
+   "task": "(e) share the cloth-phone picture back to my cousin",
+   "success": "no (workaround only)",
+   "taps": 0,
+   "notes": "No Share button on the plate page (page/s01-s05). Tapping a panel does not put #panel-2 in the URL (08_tapcaption.png). Only workaround: copy the browser URL, which works only because I arrived with #panel-2. Topic page has small 'Share' links (16_share.png), inconsistent with the plate page."
+  },
+  {
+   "task": "(f) find something else in this world I would actually read",
+   "success": "yes",
+   "taps": 3,
+   "notes": "Contents tab -> 30 topics (15_topics.png); I would read 'Digital life and devices' ('What teenagers watch', no likes) (07_topic.png), 'Transport', and play with the Atlas globe (13_tab_Atlas.png)."
+  }
+ ],
+ "inventory": {
+  "from_memory": [
+   "one cloth-phone photo in a zoom viewer",
+   "a 3x3 grid of photos with captions",
+   "an AI prompt behind the (i)",
+   "a page about the Inca world that never fell",
+   "a list of other worlds (Aztec, Maya, Iroquois)",
+   "a search"
+  ],
+  "actually_there": [
+   "home 'Choose a civilisation' with 4 worlds (06_home.png)",
+   "per world: Contents with 30 topics in chapters (15_topics.png)",
+   "Atlas: 3D globe + Qosqo city map with Story and Layers (13_tab_Atlas.png)",
+   "Plates: 58 image plates with filters (13_tab_Plates.png)",
+   "Glossary: 88 terms (13_tab_Glossary.png)",
+   "Documents: invented in-world texts (13_tab_Documents.png)",
+   "Canon card: rules for people or AI making new work (13_tab_Canon_card.png)",
+   "site menu: Civilisations, Making of, Use Four Suns, For agents, About (06_home.png)",
+   "About: how it is made, licence, credits, attested/adapted/invented (about/)",
+   "Search across worlds (14_search.png)",
+   "footer: CC BY-NC-SA licence, API for bots, openapi.json, llms.txt (page/s05.png)",
+   "Share links under topic-page photos (16_share.png)",
+   "prompts behind every (i) (02_info.png)"
+  ],
+  "missed": [
+   "Documents: the word did not suggest fiction texts written by the world's people",
+   "Canon card: cut off at the right edge of the tab bar and the name means nothing to me",
+   "Atlas globe: 'Atlas' sounded like a boring map page; it is the best interactive thing",
+   "'Making of' and 'Use Four Suns': only visible on site-level pages, not in the world header",
+   "the plate card 'MADE: Generated image' (AI answer) sits under 9 captions, screen 3",
+   "the 'attested, adapted, invented' page that says what is real"
+  ]
+ },
+ "problems": [
+  {
+   "where": "Deep-link landing #panel-2",
+   "screenshot": "01_land.png, 12_landing_scrolled.png",
+   "problem": "Lands in a black full-screen viewer at 294% with no title, no caption, no site name and no sentence; scrolling does nothing. A WhatsApp visitor has zero context and feels stuck.",
+   "fix": "For #panel-N, open the page with the panel enlarged in place, its caption under it, the plate title above and a one-line world/site intro; full screen only on request."
+  },
+  {
+   "where": "(i) on the picture",
+   "screenshot": "02_info.png",
+   "problem": "Says 'the prompt of the picture shown now' but shows panel 1 'Tram commuters' while I am viewing panel 2 (the cloth phone).",
+   "fix": "Open the (i) at the prompt of the panel in view (panel 2 when #panel-2 or zoomed on 2)."
+  },
+  {
+   "where": "(i) contents",
+   "screenshot": "02_info.png",
+   "problem": "Raw production prompt: 'ARRI Alexa 35', 'Reference image 1 is the wardrobe sheet', 'NO TEXT RULE', 'lliclla', 'tocapu'. Header 'Written by the agent team from the canon' is three unexplained terms. It is the only info button and it gives no plain explanation.",
+   "fix": "First show the plain caption + 'AI-generated image of an imagined 2035'; put the prompt behind a 'Show the AI prompt' toggle with one line explaining what a prompt is."
+  },
+  {
+   "where": "Panel list and status card",
+   "screenshot": "page/s02.png, page/s03.png",
+   "problem": "Orange 'QUEUED' on 7 of 9 captions and 'STATUS: 7 of 9 panels queued for regeneration'. To a visitor this reads as a broken or unfinished page and internal workflow jargon.",
+   "fix": "Hide queue status from public pages, or say 'This picture will be replaced by a better version' once, in plain words."
+  },
+  {
+   "where": "Plate page, sharing",
+   "screenshot": "page/s01.png, 08_tapcaption.png, 16_share.png",
+   "problem": "No Share button on the plate page; tapping a panel does not put #panel-N in the address, so a specific panel cannot be shared. The topic page does have small 'Share' links, so behaviour is inconsistent, and their tap gave no visible feedback.",
+   "fix": "Add a Share button next to each panel caption and in the full-screen viewer (Web Share API, with 'Link copied' fallback), sharing the #panel-N URL."
+  },
+  {
+   "where": "Plate page identity",
+   "screenshot": "page/s01.png, page/s04.png",
+   "problem": "'Four Suns' and 'a world-building project by thelau' appear only in the footer on screen 4-5. The top says only 'Tawantinsuyu' and 'Plate 55'. Nothing near the picture says this is an imagined Inca 2035.",
+   "fix": "Add a one-line strap under the header on every world page: 'Four Suns, imagined: the Inca were never conquered (1532). Seen in 2035.' linking to the world page and home."
+  },
+  {
+   "where": "Header tabs",
+   "screenshot": "page/s01.png, 13_tab_Glossary.png",
+   "problem": "Unknown labels for a newcomer: 'Tawantinsuyu', 'Plates', 'Documents', 'Canon card'. On a 390 px phone the tab bar overflows and 'Canon card' is cut off at the right edge with no scroll hint.",
+   "fix": "Use plain labels (Topics, Map, Pictures, Words, Stories from inside, Rules for creators) or add a short subtitle; show a fade/arrow when the tab bar scrolls."
+  },
+  {
+   "where": "World dropdown",
+   "screenshot": "04_dropdown.png",
+   "problem": "Years 1520 / 1532 / 1546 / 1633 have no label; I had to guess they are turning points.",
+   "fix": "Label them 'turning point 1532' or a small column heading."
+  },
+  {
+   "where": "(i) badge placement",
+   "screenshot": "page/s01.png, 11_fit.png",
+   "problem": "The round (i) sits on top of panel 3 and covers a teenager's head; at grid size it is easy to mistake for part of the photo.",
+   "fix": "Move the (i) outside the image area (below, next to 'Full screen')."
+  },
+  {
+   "where": "Glossary",
+   "screenshot": "13_tab_Glossary.png",
+   "problem": "'The words of Tawantinsuyu' starts with 'Alleghania', an English-speaking republic. Confusing first impression of an Inca glossary.",
+   "fix": "Split 'Inca words' from 'Other countries in this world', or start the list with the Inca terms."
+  },
+  {
+   "where": "AI disclosure",
+   "screenshot": "page/s03.png, about/s02.png",
+   "problem": "The answer to 'are these pictures AI?' is buried: 'Generated image, directed and reviewed by the agent team' in a card on screen 3, and About says 'team of AI agents' without plainly saying the pictures come from an AI image generator and are not photographs.",
+   "fix": "A visible line on every image page: 'AI-generated picture of an imagined place; not a photograph.'"
+  },
+  {
+   "where": "Footer",
+   "screenshot": "page/s05.png",
+   "problem": "'API for bots', 'api/v1/index.json', 'openapi.json', 'llms.txt' in a human reader's footer, and the footer opens with 'No image contains writing', which means nothing to a visitor.",
+   "fix": "Move bot/data links behind 'For developers'; lead the footer with what the site is."
+  },
+  {
+   "where": "Full-screen crop of panel 2",
+   "screenshot": "01_land.png",
+   "problem": "The zoom shows white gutters at the sides and a sliver of the neighbouring panels at the bottom edge, so it looks like a cropped screenshot.",
+   "fix": "Crop to the panel's exact bounds or render a separate per-panel image for #panel-N."
+  },
+  {
+   "where": "Largest copy",
+   "screenshot": "09_largest.png",
+   "problem": "Opens a new tab with an unknown file size; on a mobile data bundle this is a risk.",
+   "fix": "Show the size ('4K JPEG, 15 MB') on the button."
+  }
+ ],
+ "verdict": {
+  "stayed": "Partly. The cloth phone hooked me and the 'Digital life and devices' topic (07_topic.png) and the Atlas globe (13_tab_Atlas.png) are things I would read on the trotro. But the landing was a black dead end (01_land.png), the (i) showed a tram prompt full of camera jargon (02_info.png), and the 'QUEUED' tags (page/s02.png) made it feel like someone's unfinished workbench. I left the plate page without being able to share the picture back. Without curiosity from my cousin's message I would have closed it in 10 seconds.",
+  "one_change": "Make the #panel-N deep link land on a normal page: the cloth phone big, its plain caption underneath, a one-line strap 'Four Suns: an imagined 2035 where the Inca were never conquered. AI-generated pictures.' and a Share button, instead of a context-free full-screen viewer."
+ }
+}

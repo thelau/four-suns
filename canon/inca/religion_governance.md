@@ -153,7 +153,7 @@ attendants, and visitors came before the Inca barefoot. The 2035 assent audience
 | 6 | Census audit | Slit light; cream cords draped on racks; an auditor compares two cords knot by knot | The wool prevails over the machine |
 | 7 | Provincial governor (tokrikoq) | Highland town plaza, cold noon; governor in black and red yacolla on a low platform; elders present cords; terraces, rack railway | The state outside Qosqo |
 | 8 | Treaty: Mapuche and Amazon envoys | Mapuche silver pectorals and headbands, a striped poncho; Amazon brown cotton tunics; each side ties its own knot on one cord | Sovereign neighbours, equal knots |
-| 9 | Public address | Dusk high view; thousands before a tall bronze-framed screen, a woman's head and shoulders; conch trumpeter; city to the haze | How the state speaks to four million without text; carries the scale rule |
+| 9 | Public address | Dusk high view; thousands before a tall bronze-framed screen, the grey-haired Sapa Inca's head and shoulders (the only face allowed; ruling 1 Nov 2026); conch trumpeter; city to the haze | How the state speaks to four million without text; carries the scale rule |
 
 ## 5. Discipline notes
 
@@ -179,8 +179,8 @@ attendants, and visitors came before the Inca barefoot. The 2035 assent audience
   Qosqo scale rule. The provincial panel shows the rack railway so the state reads as networked.
 - **Production designer.** The visual identity of the state is cords, cloth, low stone stools, facing benches and
   bronze rails, with no podiums, flags, microphones or thrones. The Sapa Inca's look is fixed: grey-haired, earspools,
-  red mascaypacha fringe on a woven llautu, two upright black-and-white feathers. Screens carry a face and sound but no
-  text.
+  red mascaypacha fringe on a woven llautu, two upright black-and-white feathers. Screens carry sound but no
+  text, and the only face on a public screen is the Sapa Inca's during a national address (ruling 1 Nov 2026).
 - **Textile.** Sun priests' cream robe with a red hem band, ukuku fringe robes, mourning black, Mapuche küpam,
   trapelakucha pectoral and trarilonko headband plus a man's striped makuñ (the only ponchos in the world, on
   foreigners), Ashaninka cushma. All are to be checked with community advisers. No gold on anyone.

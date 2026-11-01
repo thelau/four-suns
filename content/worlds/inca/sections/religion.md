@@ -38,4 +38,8 @@ specs:
     - "Not depicted"
     - "Capacocha, which ended long ago; the killing of any animal; the faces or bodies of mallqui, seen only as seated bundles wrapped in tocapu cloth"
 ---
-Mountains are ancestors, not storehouses. Huacas, the mummified ancestors and the 41 ceque lines, which may not be built across, anchor the ritual calendar.
+There is only one temple in the whole country, the Qorikancha in Qosqo. Religion lives instead in places and in the dead, and the mountains (apus) are ancestors, not stores of ore.
+
+Huacas are sacred stones, springs and hills, honoured where they are. Mallqui are ancestors kept wrapped in their families' rooms and consulted through coca readings. And 41 ceque lines run straight out from the Qorikancha across the city, marked by bronze studs in the paving; nothing may be built across them.
+
+The year runs on twelve moons, corrected by watching the sun, and opens at the June solstice with Inti Raymi. No church was ever built here: foreign faiths are practised freely at home, but their buildings stand only in Rimaq's trade quarter, with no cross on the skyline.

@@ -1,0 +1,473 @@
+{
+ "patches": [
+  {
+   "file": "content/worlds/inca/sections/overview.md",
+   "old": "Qosqo, 'the navel', is the capital of Tawantinsuyu. It fills a narrow valley with courtyard towers on sight-line avenues and terraced hills, and no light is ever shone on the ridges above.",
+   "new": "Four million people live in one narrow Andean valley at 3,400 metres, and not one building stands on the ridges above them: the mountains are ancestors, and the city is their guest. This is Qosqo (our Cusco), \"the navel\", capital of Tawantinsuyu, the Inca state that Spain never conquered.\n\nStart with [the day in 1532 when Atahualpa said no](/inca/history/), or jump to the question of 2035: [an AI that wants to count the inside of the mountains](/inca/technology/).",
+   "reason": "Hook first; one-line way in for new readers",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/history.md",
+   "old": "In 1532 Atahualpa refuses to meet Pizarro. He had just won a civil war against Huascar, caused by a succession with no fixed rule after smallpox killed Huayna Capac and his heir around 1527; that death happened in this world too. In 1533 the Cajamarca settlement keeps Huascar's line alive and gives the choice of every later Sapa Inca to the council of the royal houses.\n\nSpain was held off by more than one refusal. As Pizarro's party was shadowed back to the coast, Atahualpa's generals took stragglers' horses, swords, armour and a few guns, and Spanish deserters taken into the northern army taught riding, gunnery and smithing. Horses were soon bred in the coastal valleys and around Kitu, though never on the high puna, where the llama still carries. Powder came from the nitre of the Atacama and volcanic sulfur, and Inca bronze-smiths cast guns that the state kept in its storehouses. Spanish attempts from Panama and New Granada were turned back on the desert coast and in the Pasto highlands, and by the late 1540s Spain, rich in Mexican silver and short of men, accepted the border at the Angasmayo and traded by pass.\n\nIron came from across the Pacific. The Andes never smelted it; from about 1570 Chinese iron and steel tools arrived on the Pacific route with the silk and porcelain, and by 1600 they were common in mines and tunnels, while the first tool steel made at home in quantity came in the 1820s, with the tunnel masters. Epidemics came by sea in the 1550s and 1560s, but quarantine at the way stations and the cord census spared the country the collapse of our world. The last shooting war was a run of skirmishes with New Granada at Pasto in the 1840s, and around 1899 an elected Council of the Four Quarters took over lawmaking, leaving the Sapa Inca his assent. The dated chain is in the timeline.",
+   "new": "On 16 November 1532 the Spanish trap in the plaza of Cajamarca has no one in it. In our world Atahualpa, the new Sapa Inca (the Inca emperor), walked into Francisco Pizarro's ambush there and was captured. In this world he refuses the meeting and stays in his camp with an army of tens of thousands.\n\nHe had reasons to be careful. Smallpox, running ahead of the Spanish, had killed his father Huayna Capac and the heir around 1527, in this world too, and Atahualpa had just won the civil war that followed against his half-brother Huascar. Why he really refused is still argued over: prudence, a dream, an ancestor's coca reading, or runners' news of sickness among the strangers. [The story engine](/inca/story/#lf-story-9-the-unsaid) has the version the archive keeps quiet.\n\n**A deal instead of a massacre.** In 1533 the Cajamarca settlement makes Atahualpa Sapa Inca but keeps Huascar alive, with his family's royal house. From then on a council of the royal houses, the Panaca Council, chooses every Sapa Inca, and the wars over who rules stop.\n\n**The great tech steal.** As Pizarro's party is shadowed back to the coast, Atahualpa's generals take the stragglers' horses, swords, armour and a few guns. Spanish deserters taken into the northern army teach riding, gunnery and smithing, powder is made from the nitre of the Atacama desert, and Inca bronze-smiths cast cannon. By the late 1540s Spain, rich in Mexican silver and short of men, gives up and accepts the border at the Angasmayo river, in the south of our Colombia.\n\n**What happened to Pizarro.** He sails back to Panama with nothing and dies there in the 1540s, a minor captain who founded no city. In our world he founded Lima in 1535 and was killed there by rivals in 1541; here the Rímac valley grows into Rimaq, the Inca megaport.\n\n**The peoples who hated Qosqo.** In our world the Cañari, the Chachapoya and the Huanca, conquered by the Inca only decades before, joined the Spanish. Here there was no Spanish army to join, so after a Huanca rising in 1537 and years of Chachapoya unrest they bargained instead. By the 1550s their \"province cords\" gave them their own lords and courts, mit'a (labour service) served at home and an end to forced resettlement.\n\n**The deserters' children.** The few hundred Spaniards who stayed married into northern families. Their children belonged to an ayllu (a kin group) like anyone else, so no mixed caste ever formed and Inca law has no word for mestizo; a few men's lines around Kitu still carry a Spanish name.\n\n**Then the Pacific.** Iron came from China, not Spain: from about 1570 Chinese tools arrived with silk and porcelain, paid for in silver. Epidemics came by sea in the 1550s and 1560s, but quarantine at the way stations and a census kept on cords spared the country the collapse of our world. The dated chain is below.",
+   "reason": "Hook first; short blocks; Pizarro, conquered peoples, deserters added; less repetition with the timeline",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/story.md",
+   "old": "Can the Great Quipu count what no one has given, the inside of the mountain, and still be the Quipu? Eight blocs, from the Counters of the storehouse ministry to the Keepers of the Knot, five flashpoints led by an El Niño drought year and the Putuqsi consent vote, three 50-year futures to 2085 and twelve story seeds follow from that question.",
+   "new": "Officially the storehouses hold two years of food. The ministry's own count says 14 months, and only four people know. That secret drives this world's central fight: can the Great Quipu, the AI ledger, count what no one has given it, the inside of the mountains, and still be the Quipu?\n\nBelow: eight factions and their red lines, five ranked crises led by an El Niño drought year and the vote on Putuqsi, the silver mountain, three futures to 2085 and twelve story seeds. The secrets are in part 9, \"The unsaid\".",
+   "reason": "Hook first: the storehouse secret leads the topic and its contents teaser",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/economy.md",
+   "old": "No money. The state takes its revenue in labour, about 30 days of mit'a a year, and every household draws a floor allotment by right: staples, a home, water, transit, health and school. A completed mit'a unlocks the full allotment, and work in a trade earns day credit, one knot a day. The Great Quipu sums the knots that people tie. Trade with the outside world runs through state export and import houses: silver, copper, lithium and alpaca fibre go out; chips, machine tools, porcelain, silk and tea come in, cleared with China in silver by weight. Foreigners pay with a wine-red guest cord, and citizens spend day credit on imported goods at the Guest Goods Hall in Wanchaq.",
+   "new": "Tawantinsuyu has no money, and nobody pays tax in cash. Instead every adult works for the state for about 30 days a year: the mit'a, a labour service the Inca ran before 1532 too. In return every household draws the floor allotment by right: staples, a home, water, transport, health care and school.\n\n**Three kinds of credit.** Finish your mit'a and the full allotment unlocks: devices, travel and festival goods. Every day you work in a trade earns one knot of day credit, which buys what is not allotted: market food, crafts, a meal out, the club, lessons. The Great Quipu, the state's AI ledger, adds up the knots, but only knots a person has tied, usually by pressing a thumb to a bead on a cord bracelet.\n\n**Is day credit money?** Only for small things. You can haggle with it and spend it, but you cannot lend it, earn interest on it, leave it to your children, or buy land, a home, staples or another person's labour with it. Anything above about 90 days' worth goes back to your ayllu's storehouse each May at Aymoray, so nobody gets rich by saving.\n\n**A day is a day.** A surgeon's day and a sweeper's day each earn one knot; night shifts and dangerous work, such as tunnelling or mountain rescue, earn a double knot. Skill is paid in rank and honour instead, and inequality is small: it shows as floor space, never as things.\n\n**Skipping your mit'a.** Nobody is jailed for it, and the floor allotment is never taken away: food, home, water and care are for everyone. But until your turn is tied, your whole household's full allotment stays locked, your ayllu keeps calling you, and a refusal can end at the ayllu court with extra turns. A few people choose to live on the floor allotment alone; it is legal, and frowned on.\n\nThis is not the forced mine mit'a of our world's colonial Potosí, which never happened here. Turns are served mostly near home, and nobody is sent down a mine.\n\n**The numbers.** At the rate used for visitors, one labour-day is worth about USD 70, which puts the economy at about USD 1 trillion a year, or USD 11,300 a head. About 14% of all work is mit'a, 38% ayllu and household work, and 48% trades for day credit. The full tables are in [the factbook](/inca/overview/#lf-factbook-5-economy).\n\n**Trade.** State export houses send out copper, lithium, silver and alpaca fibre and bring in chips, machine tools, porcelain, silk and tea; the account with China is settled in silver by weight. Visitors pay with a wine-red guest cord, and citizens spend day credit on imported goods at the Guest Goods Hall in Wanchaq.",
+   "reason": "Hook first; short blocks; is day credit money; skipping mit'a; surgeon vs sweeper; numbers and factbook link",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/technology.md",
+   "old": "The Great Quipu, the AI ledger, wants to count everything inside the mountain. Its rule is the knot-giver rule: it may only sum knots that a person ties.\n\nThe Great Quipu lives in a hall cut into a lesser hill at the valley's edge, after an offering: racks in bronze cases under a glowing main cord, cooled by free air, its waste heat sent to terrace greenhouses. It has no face or body. Keepers still tie the knots by hand on bronze rails, and the audit office checks the machine against the wool, which prevails. The open case of 2035 is remote sensing: muon and seismic sensors laid at a peak's foot could count the inside of a mountain without touching it, and consent has been withheld.\n\nThe same rule governs energy and mining, the \"negotiated mountain\". Nothing is cut or mined inside an apu without a burned offering and a bounded consent for one place, one quota and a span of years, tied as a single ochre knot; Putuqsi has been worked this way since the 1540s. Half the power is run-of-river hydro with its powerhouses inside the rock, and most of the rest is altiplano solar, gas and wind on the coast and the flat puna, never on ridges. Power lines are buried or run through the rail tunnels, so no pylon crosses an apu's view, and copper is refined by electricity on hydro power, without smelter stacks.",
+   "new": "The Great Quipu, the AI that keeps Tawantinsuyu's accounts, obeys one law: it may only add up knots that a person has tied by hand. In 2035 it is being pushed to count something nobody has given it: the copper, silver and lithium inside the sacred mountains.\n\n**Why now?** Officially the storehouses hold two years of food. The ministry's own count says 14 months, and only four people know. That is the real reason the storehouse ministry wants a full count, and why the Keepers of the Knot will not give it ([the story engine](/inca/story/) has the rest).\n\n**How a knot works.** A knot is an entry signed by a person: a keeper ties it by hand on a bronze rail, or you tie one by pressing your thumb to the sensor bead of your cord bracelet, which answers only to its owner. The machine sums those knots and nothing else, and when its total and the wool disagree, the auditors side with the wool. Fraud happens the old way, through keepers who tie knots for goods that never moved: the \"grey swaps\".\n\n**The machine.** It has no face and no body: racks in bronze cases under a glowing main cord, in a hall cut into a lesser hill after an offering. Outside air cools it, and its waste heat warms the terrace greenhouses. Before the high court in 2035: do muon and seismic sensors laid at a mountain's foot, which could see inside without touching it, count as counting? Consent has been withheld.\n\n**The negotiated mountain.** Nothing is cut or mined inside an apu (a mountain ancestor) without a burned offering and a bounded consent: one place, one quota and a span of years, tied as a single ochre knot. Putuqsi (our Potosí) has been mined this way since the 1540s.\n\n**Power without pylons.** Half the power is run-of-river hydro with the powerhouses inside the rock; most of the rest is solar on the altiplano and gas and wind on the coast and the flat puna, never on ridges. Power lines are buried or run through the rail tunnels so no pylon crosses an apu's view, and copper is refined by electricity, without smelter stacks.",
+   "reason": "Hook pays off on its own page: the 14-month secret; how a knot works; short blocks",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/defence.md",
+   "old": "In 1532 Atahualpa had just won a civil war with a large and experienced army. Pizarro's party, unable to force a meeting, was shadowed back to the coast, and Spain never crossed the desert and the passes in force. In 2035 Tawantinsuyu keeps a defence-only force of about 180,000 professionals and 130,000 conscripts on their year-long mit'a turn, much of it busy with rescue and civil protection. The Sapa Inca commands nothing, and a hand must tie the last knot before any weapon fires.\n\nHorses and guns came early, in the 1530s and 1540s, from Spanish stragglers and deserters, and powder and bronze guns were made at home; the last shooting war was a run of skirmishes with New Granada at Pasto in the 1840s. The largest service today is the Civil Protection Corps, for earthquakes, floods, glacier lakes and avalanches. Earthquake drills run twice a year, signalled by the pututu conch, with wardens counting residents on a cord roll, and mountain rescue works only below the snow line. Tawantinsuyu exports no arms.",
+   "new": "Everyone in Tawantinsuyu gives the state a full year at 18, girls and boys alike: the long turn of the mit'a. About one in ten serves it in the armed forces and a quarter in the Civil Protection Corps; the rest crew the railways, the storehouses, the care courts and the terraces. Families tie a red send-off cord at the station, and the year also brings the vote.\n\n**A force that only defends.** About 180,000 professionals and the 130,000 young people of each year's turn make a defence-only force, busiest with rescue. The Sapa Inca commands nothing, and a person must tie the last knot before any weapon fires. Tawantinsuyu exports no arms and has no nuclear weapons.\n\n**How it began.** In 1532 Atahualpa had just won a civil war with a large, experienced army, and Spain never crossed the desert and the passes in force. Horses and guns came early, from Spanish stragglers and deserters, and powder and bronze guns were made at home. The last shooting war was a run of skirmishes with New Granada at Pasto in the 1840s.\n\n**Earthquakes, floods, avalanches.** The largest service is the Civil Protection Corps, for earthquakes, floods, glacier lakes and avalanches. Drills run twice a year, signalled by the pututu conch, with wardens counting residents on a cord roll. Mountain rescue works only below the snow line, because the snow peaks are never touched.",
+   "reason": "Hook first: the year at 18; short blocks",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/society.md",
+   "old": "Qosqo has about 4 million people in twelve districts. Its median age is 36, men and women are nearly equal in number, and 82% speak Runa Simi at home, followed by Aymara, Kichwa, Chinese and Amazonian languages. Spanish is only the home language of a few residents from Mexico and New Granada.\n\n**Exchange and influence.** Tawantinsuyu is a trading country, and everyday life mixes Andean, mixed and borrowed things. China takes 29% of its trade, every child learns Chinese from the age of 12, and a Chinese community has lived in Rimaq since about 1570. Most of what comes from China is out of sight, inside trains, cables and fold-cloths; what shows is green tea in tall glasses and porcelain bowls. About 3.2 million foreign residents live in the country, most of them from Mexico (the Spanish-speaking heir of New Spain) and New Granada, then China, the Mapuche Southern Nations and the Philippines, and they wear their own dress with a wine-red guest cord. In a Qosqo street crowd of ten, about four wear full Andean dress, three add one to three borrowed pieces, such as a sheer pineapple-fibre shirt from Manila, black cloth shoes from Canton or round bronze-rimmed glasses, two wear plain Canton-made basics with one Andean marker, and one is a foreigner. Rites, the Council and the high countryside stay almost wholly Andean; the young and the port of Rimaq mix most.",
+   "new": "Qosqo has about 4 million people, and 82 in every 100 speak Runa Simi (Quechua) at home; Spanish is only the home language of a few residents from Mexico and New Granada. The rest speak Aymara, Kichwa, Chinese and Amazonian languages. The median age is 36, and men and women are nearly equal in number.\n\n**The year at 18.** Every young adult serves a year-long turn for the state at 18, in the forces, civil protection, the railways, the storehouses or the care courts (see [Defence](/inca/defence/)). It comes with the vote, and many couples first meet on it.\n\n**A trading people.** China takes 29% of the country's trade, every child learns Chinese from 12, and a Chinese community has lived in Rimaq since about 1570. Most of what comes from China is out of sight, inside trains, cables and fold-cloths (the cloth phones); what shows is green tea in tall glasses and porcelain bowls. About 3.2 million foreigners live here, most from Mexico and New Granada, then China, the Mapuche Southern Nations and the Philippines, and they wear their own dress with a wine-red guest cord.\n\n**Who mixes.** In a Qosqo street crowd of ten, about four wear full Andean dress, three add one to three borrowed pieces, two wear plain Canton-made basics with one Andean marker, and one is a foreigner. Rites, the Council and the high countryside stay almost wholly Andean; the young and the port of Rimaq mix most.\n\n**Old conquests, old grudges.** The Cañari of the north, the Chachapoya of the cloud forest and the Huanca of the Mantaro valley, conquered by the Inca shortly before 1532, have kept their own lords and courts since the 1550s. Their pride lives on, beside Kitu's grudge against Qosqo and the Aymara sense of being the second people.\n\n**Mixed lines.** The descendants of the Spanish deserters of the 1530s were absorbed into northern ayllus and form no separate group. Mixed Chinese-Andean families are common in Rimaq.\n\n**Afro-Andeans.** The plantation slavery that made our world's Afro-Peruvian coast never came here. The Afro-Andeans of 2035, about 400,000 people, descend from Africans who founded a free settlement at Esmeraldas on the northern coast after a slave ship wrecked there in the 1550s, as one did in our world, and from people who escaped New Granada's mines across the border.\n\n**Leaving.** Citizens may emigrate freely, and 1.6 million live abroad, mostly in Manila, Canton and the Mexican ports. You keep your ayllu and your place in its burial wall for life. Your home goes back to the ayllu after a year away, your mit'a pauses, and up to 90 days of day credit can be changed into yuan at the guest-cord house in Rimaq.",
+   "reason": "Hook first; year at 18; conquered peoples; deserters; Afro-Andeans; emigration",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/government.md",
+   "old": "The state rests on the ancestors, whose estates are held in trust and who are consulted through coca readings, and on a ledger counted from the bottom up. The Sapa Inca is a sacred head of state who assents to laws by tying the final knot but governs nothing; the elected Council of the Four Quarters makes the law and chooses the head of government, the Inkap rantin; ayllu assemblies run every neighbourhood.",
+   "new": "Tawantinsuyu still has an emperor, and he cannot give a single order. The Sapa Inca, Yawar Titu, chosen for life in 2009, is a sacred head of state: he assents to each law by tying its final knot and may send a law back once, but he governs nothing.\n\n**Who runs things.** The Council of the Four Quarters, 600 delegates from the country's four quarters (suyu), makes the law and elects the head of government, the Inkap rantin (\"the Inca's stand-in\"); in 2035 she is Chaska Illari Quispe. Every neighbourhood is run by its ayllu assembly, and an audit office checks the state's AI ledger against the hand-tied wool.\n\n**Voting up the ladder.** The Council is elected every five years at Qhapaq Raymi, the December festival, up the old decimal ladder. Everyone over 18 votes once, one person one vote, for a delegate from their own ayllu. Those delegates choose the delegates of the pachaka (100 households), who choose those of the waranqa (1,000), then the hunu (10,000); the hunu delegates of each province elect its Council members, half to the upper (hanan) bench and half to the lower (hurin).\n\nThere are no parties, only blocs: quarter delegations, ayllu federations and the royal houses. Anyone over 18 may stand at the ayllu rung, and each rung can recall the delegate it sent. Critics call it a pyramid of notables; defenders say every delegate is someone their voters know by name.\n\n**The ancestors.** The state still rests on them. Royal ancestors' estates are held in trust, coca leaves are read in their presence before great decisions, and the Panaca Council of 36 royal houses chooses each Sapa Inca and may delay a law by one year.",
+   "reason": "Hook first; name the Sapa Inca; how elections up the decimal ladder work",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/justice.md",
+   "old": "Justice in Tawantinsuyu is meant to repair before it punishes. Every court sits three judges, from the ayllu court of the kuraka and two elders to the high court in Qosqo, and the judges, in grey robes on low stone stools, hear each case while a clerk ties the judgment into a cord. The Inca of the chronicles punished hard, with death, a stone dropped on the back and a pit-prison in Qosqo; those penalties faded after the 1600s, and the last execution, in 1907, was shown to rest on a misread knot, which led to abolition in 1911. Today an offender repays the injured household, the offender's ayllu owes the injured ayllu work in kind, and further days of public service are tied as extra mit'a turns, but nobody ever loses food, a home, water or care. Only violence leads to one of the fourteen work houses, and the case before the high court in 2035 asks whether scanning the inside of a mountain is the same as counting it.",
+   "new": "Tawantinsuyu has no long prisons and no death penalty, and nobody, whatever they have done, loses food, a home, water or care. Justice here is meant to repair before it punishes.\n\n**Three judges, one cord.** Every court sits three judges, from the ayllu court of the kuraka (the ayllu's elected head) and two elders to the high court in Qosqo. The judges, in grey robes on low stone stools, hear each case while a clerk ties the judgment into a cord. The hearing is recorded too, but if the cord and the recording differ, the cord wins.\n\n**Repair first.** An offender repays the injured household, the offender's ayllu owes the injured ayllu work in kind, and further days of public service are tied as extra mit'a turns. Only violence leads to one of the fourteen work houses, where residents work a trade and see their families.\n\n**How it got here.** The Inca of the chronicles punished hard, with death, a stone dropped on the back and a pit-prison in Qosqo. Those penalties faded after the 1600s, and the last execution, in 1907, was shown to rest on a misread knot, which led to abolition in 1911. The case before the high court in 2035 asks whether scanning the inside of a mountain is the same as counting it.",
+   "reason": "Hook first; one paragraph split into four",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/sections/language.md",
+   "old": "Two systems from real Inca practice: tocapu squares, used here as ideograms in a closed official set of 24, and the quipu for numbers and ledgers. Tawantinsuyu's public life uses no Latin letters or Arabic digits; Chinese appears only as a small second line at hubs, ports and on export packs.\n\nThe 24 signs are a closed public set for signs, packs and screens, not a full script, and the state keeps the set closed on purpose. Numbers and records live in cords, which their keepers read aloud, as quipu keepers did in the 1500s; laws are knotted on the Law Cord and recited; names are spoken and knotted, never written. For trade, science and letters abroad there is Chinese, which every child learns from the age of 12.",
+   "new": "Tawantinsuyu runs a country of 90 million without an alphabet. Numbers and records live in knotted cords (quipu), public signs use a closed set of 24 picture-squares (tocapu), and anything that must be written out in full is written in Chinese.\n\n**Signs.** The 24 tocapu signs, one square for one word, are a closed public set for signs, packs and screens, not a full script, and the state keeps the set closed on purpose. Public life uses no Latin letters or Arabic digits; Chinese appears only as a small second line at hubs, ports and on export packs.\n\n**Reading a knot.** Each hanging cord is one number. Units sit at the bottom and tens, hundreds and thousands above them; single knots count the higher places, a long knot of two to nine turns gives the units, and an empty place is zero. Colour says what is counted: cream for people, green for crops, red for labour.\n\n**Speech is the archive.** Cord keepers read their cords aloud, as quipu keepers did in the 1500s; laws are knotted on the Law Cord and recited, and names are spoken, never written. Literature is spoken too, kept as recorded voice in the Voice Archive, and story cords, narrative quipu of a kind scholars in our world still argue about, are read aloud at story nights.\n\n**Who writes what.** Every child learns Chinese from 12, and Chinese is the written language of science, letters abroad and a second Inca literature of novels and essays. Software is written in Chinese too, by Inca engineers; AI and quipu science draw almost a quarter of university students. The knot-giver rule itself is written in a cord notation, code laid out as a tree of pendants like a quipu, because the Keepers would not let the ledger's founding law speak a foreign script.",
+   "reason": "Hook first; how to read a knot; how a state runs without an alphabet; who writes software",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/digital.md",
+   "old": "Devices are near-universal and bright, in Andean forms: the fold-cloth phone with its tocapu border, cord bracelets, earspool earbuds, the llauto headband, and cumbi light-walls in plazas. Every screen in a given place shows the same cord to everyone, with no personalised feed.",
+   "new": "Phones here are folded cloth, and there are no likes, follower counts or personal feeds. The fold-cloth has a tocapu border and no keyboard, since there is no alphabet to type: people speak to it, draw on it and pay with a cord bracelet.\n\nOther devices take Andean forms too: earspool earbuds, the llauto headband that lays pictures over what you see, and cumbi light-walls, screens woven like cloth, in the plazas. Every screen in a given place shows the same thing to everyone.\n\n**What teenagers watch.** Canton serials re-voiced in Runa Simi, Mexican melodramas, Brazilian series and Manila music shows. Games run on the fold-cloth, from relay races to weiqi and pichca, but nobody plays for credit. Software is written in Chinese by Inca engineers (see [Language and writing](/inca/language/)).",
+   "reason": "Hook first; teen media; who writes software (pointer)",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/leisure.md",
+   "old": "Andean music is played in groups, and the commonest sound in the streets of Qosqo is the siku, the panpipe that one player cannot play alone: its notes are split between two players who answer each other. Strings came to the Andes with the Spanish in our world, so here state, ritual and ayllu music still uses only panpipes, notched flutes, drums and the conch, now joined by electronics. Mexican, New Granadan and Filipino string and brass bands play in Rimaq's foreign quarters, and young people in Qosqo's cavern clubs have started a string underground of their own, the scandal of 2035. Sport follows the roads: the national sport is the chasqui relay, run with a knotted cord for a baton, and its great race across the four quarters ends before 82,000 people in the Larapa National Stadium, under a cable roof woven like a rope bridge. A kicked-ball league, its rules descended from the Chinese game cuju and its coaches often trained in Brazil, fills the 64,000 seats of the Wanchaq Ball Stadium with drum sections, and on the plaza tables weiqi is played beside pichca.",
+   "new": "Yes, they have football, sort of. Its rules come from cuju, an old Chinese ball game, many of its coaches trained in Brazil, and the league final fills the 64,000 seats of the Wanchaq Ball Stadium, with Brazilian-style drum sections in the south stand. Shirts are plain knit in the quarter colours, with no numbers or logos.\n\n**The national sport is a relay.** Teams run the old royal roads passing a knotted cord instead of a baton, as the chasqui messengers once did. The great race across the four quarters finishes before 82,000 people in the Larapa National Stadium, under a cable roof woven like a rope bridge.\n\n**Panpipes for two.** The commonest sound in Qosqo's streets is the siku, a panpipe one player cannot play alone: its notes are split between two players who answer each other. State, ritual and ayllu music uses only panpipes, flutes, drums and the conch, now joined by electronics, because strings and brass came with the Spanish in our world and never became Inca here.\n\n**The scandal of 2035.** Young people in Qosqo's cavern clubs have started a string underground, on the Ryukyu sanshin (a three-string lute from the Pacific) and small three-string instruments made at home. It is not illegal: in July the high priest told complaining elders that the rule binds rite, state and ayllu music, not the clubs. Mexican, New Granadan and Filipino string and brass bands have long played in Rimaq's foreign quarters.\n\n**Quiet games.** On the plaza tables elders play weiqi (Chinese go) and xiangqi beside pichca, a dice game with a five-sided die; nobody gambles for credit.",
+   "reason": "Hook first: football gets its own paragraph; the string underground explained",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/food.md",
+   "old": "Storehouse hall, pachamanca earth oven, freeze-dried chuño, tuber markets, chicha houses and lake fish: highland food follows the harvest and the storehouse. Trade adds a second layer: quinoa noodles tossed in an iron wok, anticucho seasoned with cumin from India by way of Canton, green tea in tall glasses and Mexican cacao, and in Rimaq, Chinese noodle houses and Filipino stalls. Tomatoes, which came by the Acapulco route, and limes, which came from Manila, belong to those kitchens, not to the old dishes.",
+   "new": "Highland food follows the harvest and the storehouse: freeze-dried chuño, potatoes in hundreds of forms, quinoa, roast cuy (guinea pig), maize beer (chicha) and the pachamanca earth oven, with ají and rocoto as the peppers. Every district has a state dining hall, free to anyone, visitors included.\n\n**The second layer.** Trade adds quinoa noodles tossed in an iron wok, llama-heart anticucho with cumin from India by way of Canton, green tea in tall glasses and Mexican cacao, and in Rimaq, Chinese noodle houses and Filipino stalls. Tomatoes came by the Acapulco route and limes from Manila; they belong to those kitchens, not to the highland dishes.\n\n**Ceviche** is where the two meet. Rimaq's old coastal dish of raw fish cured in tumbo juice (a sour passion fruit) and ají is still made, but since limes came from Manila the lime ceviche has become the port's own dish.",
+   "reason": "Hook first; ají, rocoto, cuy on the page; limes and ceviche reconciled with the factbook",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/health.md",
+   "old": "Health care and schooling are part of the floor allotment: every person in Tawantinsuyu, citizen or guest, is treated without charge, and every child has a place in an ayllu school within ten minutes' walk of home. Life expectancy in Qosqo is 79 years. Two things shape medicine here: altitude, since oxygen, heart and lung care are everyday work at 3,400 metres, and continuity, since no colonial church took over the hospitals and the state pharmacy still dispenses coca, muña and cinchona bark beside modern drugs.",
+   "new": "Health care and school are free for everyone, visitors included, because they are part of the floor allotment, the basics every household draws by right. Life expectancy in Qosqo is 79 years.\n\n**Medicine at 3,400 metres.** Oxygen, heart and lung care are everyday work in a city this high. Because no colonial church ever took over the hospitals, the state pharmacy still dispenses coca, muña (Andean mint) and cinchona bark beside modern drugs.\n\n**Coca is a leaf, not a drug.** People chew it, brew it and read it in rites, and pharmacies hand it out free. Refining it into cocaine is a serious crime, tried by the province courts; the cocaine trade belongs to New Granada and Brazil, and road wardens search the northern rail for it.\n\n**School.** Children go to an ayllu school within ten minutes' walk from 6 to 12, then a district school from 12 to 15, where Chinese starts, then upper school or an apprenticeship in a trade house until 18. There are no uniforms or backpacks: pupils carry woven shoulder bags and a fold-cloth in a wool sleeve.\n\n**A teenager's day.** A 15-year-old in Larapa is in class by eight, after the frost: Runa Simi, cords and the yupana counting board, Chinese and the sciences. Afternoons go to the school garden, workshops and relay or ball training, and homework is often a cord to tie and recite. Schools close for Aymoray week in May, when children help on the ayllu fields.\n\n**Tests are spoken.** At 15 you read a district's accounts aloud from its cords before three teachers, and at the December festival you run the coming-of-age race down Anahuarque hill and gain a voice in your ayllu's assembly. About 28 in 100 go on to university.",
+   "reason": "Hook first; school and a teenager's day; coca versus cocaine",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/geography.md",
+   "old": "Qosqo fills the Huatanay valley, a trough about 30 km long from the hill of Saqsaywaman in the north-west to the gateway wall of Rumiqolqa in the south-east. The great plaza of Haukaypata, the city's datum, lies at 3,399 m.",
+   "new": "Tawantinsuyu covers the Andes and the Pacific coast of what our maps call Peru, Ecuador and Bolivia, plus northern and central Chile, north-west Argentina and the southern tip of Colombia: 2.4 million km² from the Angasmayo river to the Maule. The Amazon lowlands are not Inca; they belong to the Amazon Nations, linked by treaty.\n\n**Qosqo**, the capital, fills the Huatanay valley, a trough about 30 km long from the hill of Saqsaywaman to the gateway wall of Rumiqolqa; its great plaza, Haukaypata, lies at 3,399 m. **Kitu** (our Quito, 3.1 million) is the second capital, in the north.\n\n**Rimaq, the megaport.** The largest city is Rimaq, our Lima, with 7.2 million people on the desert coast. It stands on cliffs above the Pacific, and its port, on the point our world calls Callao, handles 95% of the country's sea trade. It is the most mixed city in the country: a Chinese quarter as old as the 1570s, Polynesian and Filipino crews, Mexican traders, noodle houses, surfers, the trade quarter where foreigners get their guest cords, and the secretariat of the Pacific Compact.\n\nBecause it almost never rains on this coast, Rimaq builds in earth: adobe and rammed-earth walls with reliefs descended from the Chimú kingdom, wrapped round the steel frames of its towers, under shaded flat roof terraces. Its Sea Stadium, with 92,000 seats, is the biggest in the country.\n\n**Other cities.** Chukiwitu (2.6 million) on Lake Titicaca, Tumi (our Trujillo, 1.9 million), Arikipa (our Arequipa, 1.6 million) and Putuqsi (our Potosí), the silver town.",
+   "reason": "Hook first: where it is on a real map; Rimaq as a 7.2 M cliff city with its port",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/city.md",
+   "old": "Qosqo (Cusco) seen from orbit to street level, by district, by hour and at its true scale. Its buildings follow Inca rules, while much of the machinery inside them, from tram batteries to the screens in fold-cloths, is made under licence from Canton. On the street about a third of what people wear and carry is borrowed or mixed, most of all among the young.",
+   "new": "Four million people live in one Andean valley at 3,400 metres, and nothing is built on the ridges above them or lit there at night. This page shows Qosqo (our Cusco) from orbit to street level, by district, by hour and at its true scale.\n\nIts buildings follow Inca rules, while much of the machinery inside them, from tram batteries to the screens of fold-cloths, is made under licence in Canton. On the street about a third of what people wear and carry is borrowed or mixed, most of all among the young.",
+   "reason": "Hook first",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/sections/religion.md",
+   "old": "Mountains are ancestors, not storehouses. Huacas, the mummified ancestors and the 41 ceque lines, which may not be built across, anchor the ritual calendar.",
+   "new": "There is only one temple in the whole country, the Qorikancha in Qosqo. Religion lives instead in places and in the dead, and the mountains (apus) are ancestors, not stores of ore.\n\nHuacas are sacred stones, springs and hills, honoured where they are. Mallqui are ancestors kept wrapped in their families' rooms and consulted through coca readings. And 41 ceque lines run straight out from the Qorikancha across the city, marked by bronze studs in the paving; nothing may be built across them.\n\nThe year runs on twelve moons, corrected by watching the sun, and opens at the June solstice with Inti Raymi. No church was ever built here: foreign faiths are practised freely at home, but their buildings stand only in Rimaq's trade quarter, with no cross on the skyline.",
+   "reason": "Hook first; explain huaca, mallqui, ceque; what \"foreign faiths only in Rimaq\" means",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/rural.md",
+   "old": "About two in five of Tawantinsuyu's 90 million people live and work outside the cities, and every ayllu, urban or rural, keeps farms on several floors of the mountains, from the high puna to the warm valleys, linked by freight rail. This is the \"vertical archipelago\" of the Andes: wool and freeze-dried potatoes come down from the heights, maize, coca and fruit come up. The herds are camelids: alpacas for fibre and llamas for loads and meat.",
+   "new": "Two in five of Tawantinsuyu's 90 million people live outside the cities, and no tractor works the terraces: people do, with the foot plough, while llamas carry the loads.\n\nEvery ayllu, urban or rural, keeps farms on several floors of the mountains, from the puna (the cold high grassland) to the warm valleys, linked by freight rail. This is the \"vertical archipelago\" of the Andes: wool and freeze-dried potatoes come down from the heights, maize, coca and fruit come up. The herds are camelids: alpacas for fibre and llamas for loads and meat.",
+   "reason": "Hook first; puna explained",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/sections/transport.md",
+   "old": "There are no private cars. Four trunk lines meet at Wanchaq, each in the colour of its quarter; transit is part of the floor allotment, so no one pays a fare.",
+   "new": "Nobody in Qosqo owns a car, and nobody pays a fare: transport is part of the floor allotment, and visitors ride on their guest cord. Four trunk lines, each in the colour of its quarter, meet at the Wanchaq interchange; trams, gondolas and a rack railway do the rest, with no overhead wires anywhere.",
+   "reason": "Hook first; \"no private cars\" no longer said three times",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/sections/transport.md",
+   "old": "lead: \"Qosqo has no private cars. Of every 1,000 trips, 350",
+   "new": "lead: \"Of every 1,000 trips in Qosqo, 350",
+   "reason": "Repetition: no private cars stated in the lead and specs already",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/sections/city.md",
+   "old": "lead: \"Qosqo, \\\"the navel\\\", is the capital of Tawantinsuyu and home to about 4 million people. It fills the floor of the Huatanay valley in the southern Andes, a narrow trough that runs about 30 kilometres from the hill of Saqsaywaman in the north-west to the gateway wall of Rumiqolqa in the south-east.\"",
+   "new": "lead: \"The city fills the floor of the Huatanay valley, a narrow trough that runs about 30 kilometres from the hill of Saqsaywaman in the north-west to the gateway wall of Rumiqolqa in the south-east.\"",
+   "reason": "Repetition with the lead and Geography",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/sections/tourism.md",
+   "old": "Travel inside Tawantinsuyu is part of the full allotment, so most visitors to Qosqo are the country's own citizens. They come from the coast, the altiplano, the northern highlands of Kitu and the Amazon edge, often on a school or ayllu journey to \"the navel\". About 6.4 million foreign visitors a year come as well, from Mexico, China, the Philippines, New Granada, Brazil and Polynesia. They keep their own dress, wear a wine-red guest cord on the wrist and follow licensed guides who carry a short staff with a knotted cord.",
+   "new": "Visitors cannot pay with money, because there isn't any. At the port or the border you are given a wine-red guest cord, a bracelet loaded against your yuan or goods and settled when you leave; you press it to a bronze bar to pay for lodging, transport and the trade quarter's shops, and the state dining halls feed anyone for free.\n\nMost visitors to Qosqo are citizens, since travel inside the country is part of the full allotment: people from the coast, the altiplano, Kitu and the Amazon edge, often on a school or ayllu journey to \"the navel\". About 6.4 million foreign visitors a year come too, from Mexico, China, the Philippines, New Granada, Brazil and Polynesia. They keep their own dress and follow licensed guides who carry a short staff with a knotted cord.",
+   "reason": "Hook first: how a visitor pays (the guest cord)",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/geopolitics.md",
+   "old": "There is no superpower. A civilisation of about 90 million with no empire abroad, no coin and no expeditionary army is the keystone of the Pacific Compact. The Sapa Inca commands nothing; a Defence Council does. No nuclear weapons, no autonomous weapons because a hand must tie the last knot, and no automatic mutual defence.",
+   "new": "Tawantinsuyu is a big country without an empire: 90 million people, no colonies, no army abroad and no nuclear weapons. Its weight comes from its position. It sits on the Pacific trade route, holds the copper, silver and lithium others need, and anchors the Pacific Compact, a treaty club of Pacific states from Mexico to Polynesia with its secretariat in Rimaq.\n\nChina is its biggest customer; Mexico and the Philippines are warm partners; the Mapuche to the south and the Amazon peoples to the east are treaty equals. The rivals are New Granada on the northern border, Brazil beyond the eastern forests and, far away, Alleghania, the English-speaking republic of eastern North America that leads the Atlantic powers.\n\nAt home the Sapa Inca commands nothing; a Defence Council does. No weapon may fire on its own: a person must tie the last knot, as for a law.",
+   "reason": "Hook first; jargon explained; Alleghania defined; Mexico has no rivalry (consistent)",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/arts.md",
+   "old": "Cloth has been the highest art of the Andes since before the Inca, and in 2035 the master weavers of the aqlla weaving house still outrank any painter or architect. With no money there is no art market: artists work a trade for day credit, ayllus and state houses commission, and the finest pieces are given as gifts of state. Music keeps its old instruments in ritual and public life while borrowing freely in the clubs, and theatre carries on the tragedies and comedies the chroniclers described. Because Runa Simi has no alphabet, its literature is spoken, recorded and knotted, while a second literature is written in Chinese. Forms that grew in our world out of the Spanish conquest, such as the scissors dance, the diablada and the Quechua church plays, never appeared here; in their place, every November, Cajamarca stages the night Atahualpa did not come.",
+   "new": "In Tawantinsuyu a master weaver outranks any painter or architect: cloth has been the highest art of the Andes since before the Inca, and the master weavers of the aqlla weaving house still lead it in 2035.\n\nWith no money there is no art market. Artists work a trade for day credit, ayllus and state houses commission, and the finest pieces are given as gifts of state. Music keeps its old instruments in ritual and public life while borrowing freely in the clubs, and theatre carries on the tragedies and comedies the chroniclers described.\n\nBecause Runa Simi has no alphabet, its literature is spoken, recorded and knotted, while a second literature is written in Chinese. Forms that grew in our world out of the Spanish conquest, such as the scissors dance, the diablada and the Quechua church plays, never appeared here; in their place, every November, Cajamarca stages the night Atahualpa did not come.",
+   "reason": "Hook first; one paragraph split",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/sections/family.md",
+   "old": "In Tawantinsuyu a person belongs first to an ayllu, the kin corporation that holds fields, keeps an ancestor room and calls its members to their public service. Every citizen belongs to one ayllu for life. In Qosqo an ayllu is a neighbourhood of a few stone courts, but it is still a family, with its founder seated, wrapped in fine cloth, in the ancestor room.\n\n**Two lines under one roof.** Descent runs in parallel, as it did in the Andes before 1532: daughters belong to their mother's line and ayllu, sons to their father's. A brother and a sister therefore belong to different lines, and most city households hold two ayllus under one roof, since about six marriages in ten cross ayllu lines. Each line passes down what is its own. The women's line hands on cloth, looms and its woven selvage mark; the men's line hands on tools and the colours of the herd's ear tassels; both pass down rights to the ayllu's fields and a place in the line's burial wall. Homes are allotted by the ayllu and are never inherited, and day credit dies with its holder. At marriage a couple chooses one partner's ayllu as the \"house ayllu\", where they are given rooms. Most families live round a single sky kancha court, often three generations together. The household cord, kept by the eldest woman, hangs in the kitchen niche. Every adult still serves the yearly month of mit'a on the roster of his or her own ayllu. New parents, carers and everyone over 60 are excused and credited in full.\n\nThe language marks the system. A woman calls her sister *ñaña* and her brother *tura*; a man calls his brother *wawqi* and his sister *pana*. A man's son is his *churi*, while a woman's child is her *wawa*.\n\n**A name in three parts.** A child is named at about one year old, at the *rutuchikuy*, the first haircut. The eldest relative of the child's line cuts the first lock, every relative cuts one more and lays a gift on the cloth, and the grandmother ties the child's first cream knot on the household cord. At 15 the young person takes an adult name, the one used every day. The third part, the line name, comes from the parent of the same sex and never changes; nobody takes a spouse's name. So Pillpintu Illari Quispe carries the child name \"butterfly\", the adult name \"dawn\" and her mother's line. With no alphabet, names are spoken and remembered rather than written: on the cord a person is a pendant in a fixed place. In mixed families the line still follows the parent of the same sex, so the daughter of a Rimaq-Chinese mother may be Kusi Mei Lin. Nobody celebrates a birthday: age is counted in solstices, and everyone grows a year older at Inti Raymi.\n\n**Growing up.** Most babies are born upright in an ayllu birth house, with a midwife and her bronze ear horn. They are swaddled tightly and carried on the back in a lliclla. At six they go to the ayllu school, with its garden, counting boards and cords, and they learn Chinese from twelve. A girl's first period is marked privately by the women of her line, who give her a first full-length dress and her own silver pin. At the December festival of Qhapaq Raymi every 15-year-old, girl or boy, runs at dawn down the path of Anahuarque hill. Their kin tie on a first adult sash, their ears are pierced for small bronze earspools, and each ties a first knot of his or her own. At 18 comes the year-long public service turn, and with it the vote.\n\n**Partners.** Couples usually begin with *sirvinakuy*, an old Andean trial marriage: one to three years in a room of one family's court, ended without blame if it fails. After the ancestors are consulted, the wedding takes place in the house ayllu's court. The groom puts a woven sandal on the bride's right foot, she gives him a tunic woven by her line, they drink from a matched pair of wooden cups and together tie their new household cord. There are no rings, veils or cakes. Since the Household Cord law of 1924 any two adults may form a household. A foreign spouse's own rite is added to the wedding, never put in its place. A marriage can be untied before three elders, and each partner leaves with the cloth and tools of their own line.\n\n**Old age and death.** At 60 people leave the mit'a, credited for life, and become the ayllu's assembly elders, coca readers, weavers and teachers. Elders are cared for at home. Those with no kin live in an ayllu \"elders' court\" served by neighbours on their public turn. When someone dies, the family keeps watch through the night, playing the five-faced dice game *pichca*. Kin in black then carry the seated, wrapped body up the terraces to the line's wall of niches and lay the dead person's cord beside it. Husband and wife rest in different walls, each with their own line. Black is worn for a year, until Aya Marcay, the November moon of the dead, when families eat beside the niche walls. Only an ayllu's founders and the royal ancestors remain unsealed as mallqui. The others join the founder after four generations.",
+   "new": "Nobody in Tawantinsuyu has a birthday: age is counted in solstices, and everyone grows a year older together at Inti Raymi in June. A person belongs first to an ayllu, the kin group that holds fields, keeps an ancestor room and calls its members to their public service, and belongs to it for life.\n\nIn Qosqo an ayllu is a neighbourhood of a few stone courts, but it is still a family, with its founder seated, wrapped in fine cloth, in the ancestor room.\n\n**Two lines under one roof.** Descent runs in parallel, as it did in the Andes before 1532: daughters belong to their mother's line and ayllu, sons to their father's. A brother and a sister therefore belong to different lines, and most city households hold two ayllus under one roof, since about six marriages in ten cross ayllu lines.\n\nEach line passes down what is its own. The women's line hands on cloth, looms and its woven selvage mark; the men's line hands on tools and the colours of the herd's ear tassels; both pass down rights to the ayllu's fields and a place in the line's burial wall. Homes are allotted by the ayllu and never inherited, and day credit dies with its holder.\n\n**Home.** At marriage a couple chooses one partner's ayllu as the \"house ayllu\", where they are given rooms. Most families live round a single sky kancha court, often three generations together, and the household cord, kept by the eldest woman, hangs in the kitchen niche. Every adult still serves the yearly month of mit'a on the roster of their own ayllu; new parents, carers and everyone over 60 are excused and credited in full.\n\nThe language marks the system. A woman calls her sister *ñaña* and her brother *tura*; a man calls his brother *wawqi* and his sister *pana*. A man's son is his *churi*, while a woman's child is her *wawa*.\n\n**A name in three parts.** A child is named at about one year old, at the *rutuchikuy*, the first haircut. The eldest relative of the child's line cuts the first lock, every relative cuts one more and lays a gift on the cloth, and the grandmother ties the child's first cream knot on the household cord.\n\nAt 15 the young person takes an adult name, the one used every day. The third part, the line name, comes from the parent of the same sex and never changes; nobody takes a spouse's name. So Pillpintu Illari Quispe carries the child name \"butterfly\", the adult name \"dawn\" and her mother's line.\n\nWith no alphabet, names are spoken and remembered rather than written: on the cord a person is a pendant in a fixed place. In mixed families the line still follows the parent of the same sex, so the daughter of a Rimaq-Chinese mother may be Kusi Mei Lin.\n\n**Growing up.** Most babies are born upright in an ayllu birth house, with a midwife and her bronze ear horn, then swaddled tightly and carried on the back in a lliclla. At six they go to the ayllu school, with its garden, counting boards and cords, and they learn Chinese from twelve. A girl's first period is marked privately by the women of her line, who give her a first full-length dress and her own silver pin.\n\nAt the December festival of Qhapaq Raymi every 15-year-old, girl or boy, runs at dawn down the path of Anahuarque hill. Their kin tie on a first adult sash, their ears are pierced for small bronze earspools, and each ties a first knot of their own. At 18 comes the year-long public service turn, and with it the vote.\n\n**Partners.** Couples usually begin with *sirvinakuy*, an old Andean trial marriage: one to three years in a room of one family's court, ended without blame if it fails. After the ancestors are consulted, the wedding takes place in the house ayllu's court.\n\nThe groom puts a woven sandal on the bride's right foot, she gives him a tunic woven by her line, they drink from a matched pair of wooden cups and together tie their new household cord. There are no rings, veils or cakes. Since the Household Cord law of 1924 any two adults may form a household; a foreign spouse's own rite is added to the wedding, never put in its place. A marriage can be untied before three elders, and each partner leaves with the cloth and tools of their own line.\n\n**Old age.** At 60 people leave the mit'a, credited for life, and become the ayllu's assembly elders, coca readers, weavers and teachers. Elders are cared for at home; those with no kin live in an ayllu \"elders' court\" served by neighbours on their public turn.\n\n**Death.** When someone dies, the family keeps watch through the night, playing the five-faced dice game *pichca*. Kin in black then carry the seated, wrapped body up the terraces to the line's wall of niches and lay the dead person's cord beside it; husband and wife rest in different walls, each with their own line.\n\nBlack is worn for a year, until Aya Marcay, the November moon of the dead, when families eat beside the niche walls. Only an ayllu's founders and the royal ancestors remain unsealed as mallqui; the others join the founder after four generations.",
+   "reason": "Hook first (no birthdays); long paragraphs split into blocks of 2-4 sentences; text kept",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/timeline.md",
+   "old": "Runa Simi names of invented offices are provisional until reviewed by a Quechua language consultant.\n\n",
+   "new": "",
+   "reason": "Production note removed from reader text (now in open_questions/inca.md)",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/timeline.md",
+   "old": "- 1530s to 1540s: Spain keeps Mexico (1521), Panama and, from 1537, New Granada; the Inca-Spanish border sits at the Angasmayo. Spanish ships never anchor at Tumbes without a pass. [AD: Mexico, New Granada and Brazil are the \"colonial successor states\" of 2035]\n- 1532: as Pizarro's party is shadowed to the coast, Atahualpa's generals take stragglers' horses, swords, armour and a few arquebuses. [AD: in our 1536 siege of Cusco, Manco Inca's forces captured horses and guns, and Manco rode in battle]\n- 1533 to 1540s: Spanish deserters and castaways, taken into the northern army's service (as Manco later took in Spanish refugees at Vilcabamba [A]), teach riding, gunnery and smithing. The first mares come with them; horse herds grow in the coastal valleys and around Kitu, never on the puna, where the llama stays the carrier. Gunpowder is made from the nitre of Tarapacá and the Atacama, the largest deposits on Earth [A], and volcanic sulfur; Inca smiths, already masters of tin bronze [A], cast bronze guns, which are state property kept in qollqa armouries. [I on A]\n- 1530s to 1540s: Spanish attempts from Panama and, after 1537, from New Granada are turned back on the desert coast and in the Pasto highlands. By the late 1540s Spain, rich in Mexican silver and short of men, accepts the Angasmayo line and trades by pass at Tumbes. [I]",
+   "new": "- 1530s to 1540s: Spain keeps Mexico (1521), Panama and, from 1537, New Granada, which become the Spanish-descended successor states of 2035; the border sits at the Angasmayo, and Spanish ships never anchor at Tumbes without a pass. [AD]\n- 1532: as Pizarro's party is shadowed to the coast, Atahualpa's generals take stragglers' horses, swords, armour and a few arquebuses, as Manco Inca's forces did in our world's siege of Cusco in 1536. [AD]\n- 1533 to 1540s: Spanish deserters and castaways in the northern army teach riding, gunnery and smithing, as Spanish refugees later served Manco at Vilcabamba in our world. Horse herds grow on the coast and around Kitu, never on the puna, where the llama stays the carrier. Powder comes from the Atacama nitre, the largest deposits on Earth, and Inca bronze-smiths cast guns kept in storehouse armouries. [I on A]\n- 1530s to 1540s: Spanish attempts from Panama and New Granada are turned back on the desert coast and in the Pasto highlands. By the late 1540s Spain, rich in Mexican silver and short of men, accepts the Angasmayo line and trades by pass at Tumbes. [I]\n- 1540s: Pizarro, back in Panama with nothing, dies there; he founds no city. In our world he founded Lima in 1535 and was killed there in 1541. [I]\n- 1537 to 1550s: the province cords. The Cañari, Chachapoya and Huanca, recent Inca conquests who sided with Spain in our world, have no Spanish army to join; after a Huanca rising in 1537 and Chachapoya unrest in the 1540s they bargain instead, keeping their own lords and courts, serving their mit'a at home and seeing forced resettlement (the mitmaq system) end by 1560. [I on A]\n- 1530s to 1560s: the deserters marry into northern ayllus; their children belong to their parents' lines like anyone else, so no mixed caste forms. [I]\n- 1553: a slave ship wrecks off Esmeraldas on the northern coast, as one did in our world, and the African survivors found a free community; it joins Chinchaysuyu by a treaty cord in the 1590s and for three centuries takes in people escaping New Granada's mines. [AD]",
+   "reason": "Tags moved to the end of bullets; Pizarro, conquered peoples, deserters, Esmeraldas added",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/timeline.md",
+   "old": "- 1650s: Chinese silk is worn at court (aksu of imported silk with tocapu borders). [I]",
+   "new": "- 1650s: Chinese silk reaches the court, woven into women's dresses with tocapu borders. [I]",
+   "reason": "Costume note rewritten as history",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/timeline.md",
+   "old": "the Q'eswachaka rope bridge rebuilt each year [A, continuing]; 1760s court unku of red, cream and black. [I]",
+   "new": "the Q'eswachaka rope bridge rebuilt each year [A, continuing]. [I]",
+   "reason": "Costume note removed",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/timeline.md",
+   "old": "- 1800s: narrow wrapped leggings and the first trousers; 1820s tunnel masters and the first tool steel made in quantity at home (Chinese steel tools had been in use since about 1570); 1840s trapezoid tunnel portals with offering niches; the Pasto skirmishes with New Granada, the last shooting war. [I]",
+   "new": "- 1800s: the first trousers appear under the tunic. 1820s: tunnel masters make the first tool steel in quantity at home (Chinese steel tools had been in use since about 1570). 1840s: tunnels get trapezoid portals with offering niches, and the Pasto skirmishes with New Granada are the last shooting war. [I]",
+   "reason": "Art-direction notes rewritten as history",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/timeline.md",
+   "old": "- 1880s: round qollqa rows with metal doors; engineers wear a long unku-coat. [I]",
+   "new": "- 1880s: new storehouse rows are built, round, with metal doors. [I]",
+   "reason": "Costume note removed (reader complaint)",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/timeline.md",
+   "old": "- 1900s: a gorge hydro power station; women engineers in cream anacu. 1911: the death penalty is abolished. [I]",
+   "new": "- 1900s: the first gorge hydro power station, with women among its engineers. 1911: the death penalty is abolished. [I]",
+   "reason": "Costume note rewritten as history",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/timeline.md",
+   "old": "- 1950s: terraced hospitals with a stepped chakana (on historic buildings only); the first envoy to China, in a camel-wool wrap coat. 1960s kancha housing blocks. 1970s alpaca knitwear. 1980s a carved concert hall. 1990s a steel cable bridge beside Q'eswachaka; cavern clubs. [I]",
+   "new": "- 1950s: the first envoy goes to China, and hospitals are built in terraces. 1960s: the first kancha housing blocks stack the old courtyard home for a growing city. 1970s: alpaca knitwear becomes everyday dress. 1990s: a steel cable bridge rises beside Q'eswachaka, the rope bridge still rebuilt by hand every year, and the first cavern clubs open under the city. [I]",
+   "reason": "Art-direction notes rewritten as history (Tomás rewrite)",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/timeline.md",
+   "old": "  - North: New Granada and Mexico (Spanish-descended successor states), with the border at the Angasmayo; Alleghania and Rupert's Land far to the north.",
+   "new": "  - North: New Granada and Mexico (Spanish-descended successor states), with the border at the Angasmayo; far to the north, Alleghania (the English-speaking republic of eastern North America, leader of the Atlantic powers) and Rupert's Land.",
+   "reason": "Alleghania defined where it first appears on the History page",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/timeline.md",
+   "old": "Camelids, not tractors, work the terraces.",
+   "new": "No tractors work the terraces: people do, with the foot plough, and llamas carry the loads.",
+   "reason": "Contradiction: llamas do not plough (Rural is right)",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/timeline.md",
+   "old": "\n12. **Still provisional.** The dress of the Polynesian Union (the Pacific state described in the geopolitics chapter), the name of Rimaq's guest quarter, and the Runa Simi names, which await a Quechua language consultant.",
+   "new": "",
+   "reason": "Production note removed (now in open_questions/inca.md)",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/factbook.md",
+   "old": "Personal names are invented and belong to public offices; Runa Simi forms are provisional until reviewed by a Quechua language consultant.",
+   "new": "Personal names are invented and belong to public offices.",
+   "reason": "Production note removed",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/factbook.md",
+   "old": "\"We all owe, we all receive\" (ayni made national; the Runa Simi form is provisional) [I on A].",
+   "new": "\"We all owe, we all receive\" (ayni made national) [I on A].",
+   "reason": "Production note removed",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/factbook.md",
+   "old": "Lickanantay and Diaguita 1%, Mapuche 1%, Spanish-descended 0.5%, Philippine 0.5%, others 2.5% [I].",
+   "new": "Lickanantay and Diaguita 1%, Mapuche 1%, Spanish-descended 0.5%, Philippine 0.5%, others 2.5% (including about 0.4% Afro-Andean, on the northern coast round Esmeraldas) [I].",
+   "reason": "Gap: Afro-descendant communities",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/factbook.md",
+   "old": "Citizens abroad 1.6 M (Manila, Canton, Mexican ports). Foreign visitors 6.4 M a year [I].",
+   "new": "Citizens abroad 1.6 M (Manila, Canton, Mexican ports); leaving is free, the home returns to the ayllu after a year away, and up to 90 days of day credit may be changed into yuan at the guest-cord house. Foreign visitors 6.4 M a year [I].",
+   "reason": "Gap: emigration",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/factbook.md",
+   "old": "- **Labour and class:** no hired labour for credit, no land or homes for credit;",
+   "new": "- **Labour and class:** day credit is flat (one knot a day in any trade; a double knot for night and dangerous work); no hired labour for credit, no land or homes for credit;",
+   "reason": "Gap: surgeon versus sweeper",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/factbook.md",
+   "old": "Alleghania and Rupert's Land 3%, Polynesia 4%",
+   "new": "Alleghania and Rupert's Land (the English-speaking north of North America) 3%, Polynesia 4%",
+   "reason": "Alleghania defined at first mention",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/factbook.md",
+   "old": "cuy, ch'arki, ají, coastal ceviche (Rimaq), pachamanca",
+   "new": "cuy, ch'arki, ají, coastal ceviche (Rimaq: the old cure in tumbo juice and ají, and the lime version since limes came from Manila), pachamanca",
+   "reason": "Contradiction with Food (limes) resolved",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "All persons are invented and hold public offices; their names are provisional until reviewed by a Quechua language consultant.",
+   "new": "All persons are invented and hold public offices.",
+   "reason": "Production note removed",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "8. **External pressure.** Mexican and New Granadan (Spanish-descended) competition on the Pacific; China's appetite;",
+   "new": "8. **External pressure.** New Granada's competition for the Pacific coast trade and Alleghania's bid for the Pacific route (Mexico is a partner, not a rival); China's appetite;",
+   "reason": "Contradiction: Mexico is a warm partner with no rivalry (geopolitics)",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "| # | Bloc | Goal | Resources | Red line | Leader (invented) |\n|---|---|---|---|---|---|\n| 1 | **The Counters** (storehouse ministry, Quipu engineers, export houses) | a full count; allotment honesty; lithium and copper growth | the ministry, the Quipu hall, export houses (31% of the state economy) | will not run the allotment on estimates | Minister of Storehouses **Tarpuy Tito Qollqa**, 61 |\n| 2 | **The Keepers of the Knot** (ayllu elders, quipucamayoc, apu-keepers, huaca keepers) | defend the knot-giver rule and consent | 41,000 ayllus, the ten-year audit, mallqui readers | no knot not tied by hand | Convenor of the ayllu quipucamayoc **Mama Ruwaq Sisa Choque**, 70 (with chief tukuyrikuq **Wayra Cusi Huaman** as neutral auditor) |\n| 3 | **The Panaca Houses** (36 royal descent houses) | continuity, balance, keep the succession | estates in trust, the Sapa Inca's choosing, the mallqui | no return to war over succession | Speaker **Tayta Anka Wallpa**, 76 |\n| 4 | **The Houses of Rimaq** (guest-cord house, coastal trade, young engineers) | opening, services, links with Canton, Manila, Mexico | the megaport, 7.2 M, foreign exchange | no closing of the gate | **Wari Kusi Chen**, 55 |\n| 5 | **The Defence House** (professional force, coast guard, drone corps) | deterrence; sovereign sensors; Maule and Humboldt | 180,000 professionals, 130,000 conscripts | no foreign troops or bases | Chief of staff **Hatun Awqa Illa Ccori** |\n| 6 | **Lupaqa and Altiplano Quarter** (Aymara, Lickanantay, salt-flat communities) | consent power over lithium, water share, equality of the second quarter | Qullasuyu (167 seats), salt flats, Titicaca | no lithium without local knots | Mallku **Tupaq Ticona**, 60 |\n| 7 | **Antisuyu and Amazon Coalition** (slope ayllus, the Asháninka and Amazon partners) | forest and water rights; stop gas and road creep | 53 seats, treaty cord, water towers | no road beyond the slope line | **Kamari Shinkiti**, 49 |\n| 8 | **The Open Hand** (Yachaywasi students, Rimaq youth, creators) | counting, mobility, a lighter mit'a, fewer rituals | the young (half the nation is under 34), fold-cloth culture | will not be told what to knot | **Illari Cusi**, 31 |\n\n",
+   "new": "1. **The Counters** (storehouse ministry, Quipu engineers, export houses). Want: a full count, an honest allotment, growth in lithium and copper. Have: the ministry, the Quipu hall, the export houses (31% of the state economy). Red line: will not run the allotment on estimates. Leader: Minister of Storehouses **Tarpuy Tito Qollqa**, 61.\n2. **The Keepers of the Knot** (ayllu elders, quipucamayoc or cord keepers, apu-keepers, huaca keepers). Want: to defend the knot-giver rule and consent. Have: 41,000 ayllus, the ten-year audit, the mallqui readers. Red line: no knot not tied by hand. Leader: convenor of the ayllu cord keepers **Mama Ruwaq Sisa Choque**, 70, with the chief auditor **Wayra Cusi Huaman** as a neutral voice.\n3. **The Panaca Houses** (36 royal descent houses). Want: continuity, balance, the succession kept. Have: estates in trust, the choosing of the Sapa Inca, the mallqui. Red line: no return to war over succession. Leader: Speaker **Tayta Anka Wallpa**, 76.\n4. **The Houses of Rimaq** (guest-cord house, coastal trade, young engineers). Want: opening, services, links with Canton, Manila and Mexico. Have: the megaport, 7.2 million people, foreign exchange. Red line: no closing of the gate. Leader: **Wari Kusi Chen**, 55.\n5. **The Defence House** (professional force, coast guard, drone corps). Want: deterrence, sovereign sensors, the Maule and the Humboldt fishery. Have: 180,000 professionals and 130,000 conscripts. Red line: no foreign troops or bases. Leader: chief of staff **Hatun Awqa Illa Ccori**.\n6. **Lupaqa and Altiplano Quarter** (Aymara, Lickanantay and salt-flat communities). Want: consent power over lithium, a water share, equality for the second quarter. Have: Qullasuyu's 167 seats, the salt flats, Titicaca. Red line: no lithium without local knots. Leader: Mallku **Tupaq Ticona**, 60.\n7. **Antisuyu and Amazon Coalition** (slope ayllus, the Asháninka and Amazon partners). Want: forest and water rights, a stop to gas and road creep. Have: 53 seats, the treaty cord, the water towers of the forest. Red line: no road beyond the slope line. Leader: **Kamari Shinkiti**, 49.\n8. **The Open Hand** (Yachaywasi students, Rimaq youth, creators). Want: counting, mobility, a lighter mit'a, fewer rituals. Have: the young (half the nation is under 34) and fold-cloth culture. Red line: will not be told what to knot. Leader: **Illari Cusi**, 31.\n\n",
+   "reason": "Phone layout: the six-column faction table (cut off at 390 px) becomes a list",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "| Rank (likelihood / damage) | Crisis | Trigger | Warning signs |\n|---|---|---|---|\n| 1 / 3 | **El Niño and a drought year** drawing down the storehouses | a Pacific warming spike (3-7 year cycle) | anchovy runs fail; coastal huaicos; chuño price in days climbing at katu markets |\n| 2 / 1 | **Putuqsi consent vote** and the muon survey | the Counters' request for the first mountain count; a leak of unlawful survey data | undyed cords at the Quipu gate; survey drones caught over the apu; mallqui readings contested |\n| 3 / 4 | **Grey-swap scandal** exposing the real stock figure | a tukuyrikuq audit finds a shortfall | storehouse doors re-locked; unexplained transfers on wine freight knots |\n| 4 / 2 | **Succession of Yawar Titu** (mid-seventies) | his death or incapacity | the Panaca Council meets without notice; mallqui consulted at odd hours; houses 4-7 court delegates |\n| 5 / 5 | **Maule water annex, Amazon Cord or the 200-nautical-mile line** | glacier meltwater share; illegal gold miners or fishing fleets; a Compact patrol incident | Maule watch knots left untied; Nations ask for Inca drones; foilers re-tasked, pututu patterns changed |\n\n",
+   "new": "1. **El Niño and a drought year** drawing down the storehouses (likelihood 1, damage 3). Trigger: a Pacific warming spike, every 3 to 7 years. Warning signs: anchovy runs fail, coastal mudslides, the price of chuño in days climbs at the markets.\n2. **The Putuqsi consent vote** and the muon survey (likelihood 2, damage 1). Trigger: the Counters' request for the first mountain count, or a leak of unlawful survey data. Warning signs: undyed cords at the Quipu gate, survey drones caught over the apu, contested mallqui readings.\n3. **A grey-swap scandal** exposing the real stock figure (likelihood 3, damage 4). Trigger: an audit finds a shortfall. Warning signs: storehouse doors re-locked, unexplained transfers on freight knots.\n4. **The succession of Yawar Titu**, in his mid-seventies (likelihood 4, damage 2). Trigger: his death or incapacity. Warning signs: the Panaca Council meets without notice, mallqui consulted at odd hours, houses 4 to 7 court delegates.\n5. **The Maule water annex, the Amazon Cord or the 200-nautical-mile line** (likelihood 5, damage 5). Trigger: the glacier meltwater share, illegal gold miners or fishing fleets, a Compact patrol incident. Warning signs: Maule watch knots left untied, the Nations ask for Inca drones, foilers re-tasked.\n\n",
+   "reason": "Phone layout: the flashpoint table becomes a list",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "Each seed gives a premise, the forces at work (numbered as in section 2) and a symbol or ritual.",
+   "new": "Each seed gives a premise, the forces at work (from part 2) and a symbol or ritual.",
+   "reason": "Seeds name their forces",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "Forces 2, 3, 4.",
+   "new": "Forces: water and energy, trade routes, the technology gap.",
+   "reason": "Seeds name their forces (no lookup ten screens up)",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "Forces 5, 8.",
+   "new": "Forces: belief, outside pressure.",
+   "reason": "Seeds name their forces (no lookup ten screens up)",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "Forces 1, 6.",
+   "new": "Forces: demography, institutions.",
+   "reason": "Seeds name their forces (no lookup ten screens up)",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "Forces 2, 6.",
+   "new": "Forces: water and energy, institutions.",
+   "reason": "Seeds name their forces (no lookup ten screens up)",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "Forces 3, 6.",
+   "new": "Forces: trade routes, institutions.",
+   "reason": "Seeds name their forces (no lookup ten screens up)",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "Forces 2.",
+   "new": "Forces: water and energy.",
+   "reason": "Seeds name their forces (no lookup ten screens up)",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "Forces 4, 6, 8.",
+   "new": "Forces: the technology gap, institutions, outside pressure.",
+   "reason": "Seeds name their forces (no lookup ten screens up)",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "1. **The Third Knot.** A quipucamayoc finds a knot in the storehouse cord tied by an unknown hand (not hers). Forces 5, 6.",
+   "new": "1. **The Third Knot.** A quipucamayoc finds a knot in the storehouse cord tied by an unknown hand (not hers). Forces: belief, institutions.",
+   "reason": "Seeds name their forces (no lookup ten screens up)",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "6. **The Guest Cord.** A Mexican engineer of the Compact on the wine-red cord falls for a mit'a worker; what is a debt? Forces 7, 8.",
+   "new": "6. **The Guest Cord.** A Mexican engineer of the Compact on the wine-red cord falls for a mit'a worker; what is a debt? Forces: inequality, outside pressure.",
+   "reason": "Seeds name their forces (no lookup ten screens up)",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "7. **The Mallqui's Reading.** A coca reader for a panaca house faces a call to bend a reading. Forces 5, 6.",
+   "new": "7. **The Mallqui's Reading.** A coca reader for a panaca house faces a call to bend a reading. Forces: belief, institutions.",
+   "reason": "Seeds name their forces (no lookup ten screens up)",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "10. **The Heir of Huascar.** A young woman of the Huascar panaca learns why her house still has a veto. Forces 5, 6.",
+   "new": "10. **The Heir of Huascar.** A young woman of the Huascar panaca learns why her house still has a veto. Forces: belief, institutions.",
+   "reason": "Seeds name their forces (no lookup ten screens up)",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "12. **The Maule Bridge.** A joint Inca-Mapuche post sergeant must choose between orders and a shared cord when a drone crosses. Forces 7, 8.",
+   "new": "12. **The Maule Bridge.** A joint Inca-Mapuche post sergeant must choose between orders and a shared cord when a drone crosses. Forces: inequality, outside pressure.",
+   "reason": "Seeds name their forces (no lookup ten screens up)",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "- **New Granada:** border rivalry and the coca leaf-versus-cocaine rail; **Alleghania** (Atlantic Concert) the distant rival for the Pacific route.",
+   "new": "- **New Granada:** border rivalry, competition for the Pacific coast trade, and cocaine smuggled on the northern rail (the leaf stays a leaf in Inca law); **Alleghania**, the English-speaking republic of eastern North America that leads the Atlantic Concert of Atlantic powers, is the distant rival for the Pacific route.",
+   "reason": "Alleghania defined; coca versus cocaine stated",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/geopolitics.md",
+   "old": "The Polynesian Union's dress is invented (a bark-cloth-pattern wrap, a fine mat sash, garlands) and remains provisional until reviewed by a consultant.",
+   "new": "Polynesian Union envoys wear a bark-cloth-pattern wrap, a fine mat sash and garlands.",
+   "reason": "Production note removed",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/geopolitics.md",
+   "old": "\n7. **Provisional names.** The Runa Simi forms (Tinkuq Umalliq, Hawa Ñan Kamachiq, Awqa Wasi, Apu Rimay Kamachiq, Chaskiq Kuraka, Hatun Tinkuy, Mama Qocha) and the leaders' names await review by a Quechua language consultant, and the Te Moana Nui and Mapuche forms by consultants in those languages.",
+   "new": "",
+   "reason": "Production note removed (now in open_questions/inca.md)",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/geopolitics.md",
+   "old": "| Partner | Relationship | Terms and tensions |\n|---|---|---|\n| **Southern Nations** (Mapuche, south of the Maule; about 9 million) | Treaty, border and trade; strong | The **Maule Cord** (1810s, renewed each generation; last 2021, next 2051): a shared watch, a joint post on the Maule bridge, cloth gifts; friction over glacier meltwater and a joint basin authority |\n| **Amazon Nations** (lowland peoples beyond Antisuyu; about 6 million) | Treaty; dependence both ways | The **Amazon Cord** (1930s): no road, mine or troops on Nation lands without consent; Inca help against illegal gold miners on request; rail, power and medicine in return; Tawantinsuyu depends on their headwaters and forest rain |\n| **New Granada** (north of the Angasmayo; about 45 million) | Border, rivalry, trade | The Pasto skirmishes of the 1840s (the last shooting war); the 11-day Putumayo river standoff of 2019; coca leaf against cocaine on the northern rail |\n| **Mexico** (about 140 million) | Pacific Compact member; warm | The oldest partner on the Pacific route (Acapulco to Rimaq): silver, cacao, seed swaps; no rivalry |\n| **Philippines** | Compact member; trade hub | Manila is the Pacific end of the route and hosts the Hatun Tinkuy, the world assembly |\n| **Polynesian Union** (Te Moana Nui; about 3 million) | Alliance of the sea | Co-founder of the Compact; the Pacific nuclear-free zone treaty of 1987; fisheries, sea-level and reef science |\n| **China** (about 1.4 billion) | Largest trade partner; dialogue partner of the Compact | Silver, lithium and copper out by weight through the clearing account; chips, batteries, silk and porcelain in; friction over survey rights at Putuqsi and lithium offtake from the salt flats |\n| **Brazil** (about 230 million) | Cold rival; border on the Madre de Dios | Gold miners and loggers in the Amazon headwaters, the Madeira dams, cocaine; no treaty beyond an observer seat in the Amazon Cord |\n| **Alleghania** (Atlantic Concert) | Distant rival | Competes for the Pacific route; science and wool trade only through Rimaq |\n| Rupert's Land, Quebec, the northern nations | Distant; courteous | Fibre and cold-weather engineering |\n\n",
+   "new": "- **Southern Nations** (Mapuche, south of the Maule; about 9 million). Treaty, border and trade; strong. The **Maule Cord** (1810s, renewed each generation; last 2021, next 2051): a shared watch, a joint post on the Maule bridge, cloth gifts; friction over glacier meltwater and a joint basin authority.\n- **Amazon Nations** (lowland peoples beyond Antisuyu; about 6 million). Treaty; dependence both ways. The **Amazon Cord** (1930s): no road, mine or troops on Nation lands without consent; Inca help against illegal gold miners on request; rail, power and medicine in return. Tawantinsuyu depends on their headwaters and forest rain.\n- **New Granada** (north of the Angasmayo, our Colombia and Panama; about 45 million). Border, rivalry, trade. The Pasto skirmishes of the 1840s (the last shooting war); the 11-day Putumayo river standoff of 2019; cocaine smuggled on the northern rail, while the coca leaf stays legal in Inca law.\n- **Mexico** (about 140 million). Pacific Compact member; warm. The oldest partner on the Pacific route (Acapulco to Rimaq): silver, cacao, seed swaps; no rivalry.\n- **Philippines.** Compact member; trade hub. Manila is the Pacific end of the route and hosts the Hatun Tinkuy, the world assembly.\n- **Polynesian Union** (Te Moana Nui; about 3 million). Alliance of the sea. Co-founder of the Compact; the Pacific nuclear-free zone treaty of 1987; fisheries, sea-level and reef science.\n- **China** (about 1.4 billion). Largest trade partner; dialogue partner of the Compact. Silver, lithium and copper out by weight through the clearing account; chips, batteries, silk and porcelain in; friction over survey rights at Putuqsi and lithium from the salt flats.\n- **Brazil** (about 230 million). Cold rival, with a border on the Madre de Dios. Gold miners and loggers in the Amazon headwaters, the Madeira dams, cocaine; no treaty beyond an observer seat in the Amazon Cord.\n- **Alleghania** (the English-speaking republic of eastern North America, leader of the Atlantic Concert of Atlantic powers). Distant rival. Competes for the Pacific route; science and wool trade only through Rimaq.\n- **Rupert's Land, Québec and the northern nations.** Distant; courteous. Fibre and cold-weather engineering.\n\n",
+   "reason": "Phone layout: partner table (one row per screen) becomes a list; Alleghania defined",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/geopolitics.md",
+   "old": "| Office | Holder | Role |\n|---|---|---|\n| **Sapa Inca** (sacred head of state, for life) | **Yawar Titu**, in his seventies; the 21st reign since the Cajamarca settlement | Gives assent by the final knot and receives envoys behind a thin cloth; never governs or commands |\n| **Qoya** (consort) | **Mama Ocllo Sisa** | Moon rites; receives the spouses of visiting heads of state at the weaving house |\n| **Inkap rantin** (head of government, chosen by the Council) | **Chaska Illari Quispe**, a woman in her fifties | Runs the ministries, chairs the Defence Council, signs treaties with the Sapa Inca's final knot |\n| **Chair of the Council of the Four Quarters** | **Sumaq Waman**, delegate for the altiplano (Qullasuyu) | Holds the Law Cord; seats delegates by upper and lower moiety |\n| **Minister of the Outer Roads** (foreign affairs) | **Kusi Rimay Paucar** | Also heads protocol (the Chaskiq Kuraka, \"the receiving chief\") |\n| **Minister of the Defence House** | **Tupaq Mayta**, a civilian, formerly a civil-protection engineer | The chief of staff is a professional officer, **Hatun Awqa Illa Ccori** |\n| **Minister of the Mountain Consent** | **Nina Quyllur Mamani** | Runs the offerings and the consent votes; central to Putuqsi |\n| **Tukuyrikuq** (chief auditor) | **Wayra Cusi Huaman** | Checks the Great Quipu against the wool; audits the clearing accounts |\n| **Willaq Umu** (high priest) | **Amaru Yupanki** | No seat in the Council |\n| Secretary of the Pacific Compact (Rimaq) | **Mayu Sinchi** | Elected by the Compact Assembly |\n\n",
+   "new": "- **Sapa Inca** (sacred head of state, for life): **Yawar Titu**, in his seventies, the 21st reign since the Cajamarca settlement. Gives assent by the final knot and receives envoys behind a thin cloth; never governs or commands.\n- **Qoya** (consort): **Mama Ocllo Sisa**. Moon rites; receives the spouses of visiting heads of state at the weaving house.\n- **Inkap rantin** (head of government, chosen by the Council): **Chaska Illari Quispe**, a woman in her fifties. Runs the ministries, chairs the Defence Council, signs treaties with the Sapa Inca's final knot.\n- **Chair of the Council of the Four Quarters:** **Sumaq Waman**, delegate for the altiplano (Qullasuyu). Holds the Law Cord; seats delegates by upper and lower moiety.\n- **Minister of the Outer Roads** (foreign affairs): **Kusi Rimay Paucar**. Also heads protocol as the Chaskiq Kuraka, \"the receiving chief\".\n- **Minister of the Defence House:** **Tupaq Mayta**, a civilian, formerly a civil-protection engineer. The chief of staff is a professional officer, **Hatun Awqa Illa Ccori**.\n- **Minister of the Mountain Consent:** **Nina Quyllur Mamani**. Runs the offerings and the consent votes; central to Putuqsi.\n- **Tukuyrikuq** (chief auditor): **Wayra Cusi Huaman**. Checks the Great Quipu against the wool; audits the clearing accounts.\n- **Willaq Umu** (high priest): **Amaru Yupanki**. No seat in the Council.\n- **Secretary of the Pacific Compact** (Rimaq): **Mayu Sinchi**, elected by the Compact Assembly.\n\n",
+   "reason": "Phone layout: office table becomes a list",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/world.json",
+   "old": "\"names\": [\n   \"the Incas\",\n   \"the Inca Empire\"\n  ],",
+   "new": "\"names\": [\n   \"the Inca Empire\",\n   \"the Incas\"\n  ],",
+   "reason": "Popular name: \"Tawantinsuyu, known as the Inca Empire\" (Inca was the ruler's title)",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/world.json",
+   "old": "Known to the world as the Incas or the Inca Empire. Inca was the title",
+   "new": "Known to the world as the Inca Empire, or simply the Incas. Inca was the title",
+   "reason": "Popular name order",
+   "severity": "minor"
+  }
+ ]
+}

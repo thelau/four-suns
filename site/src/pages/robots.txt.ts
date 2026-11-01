@@ -4,7 +4,17 @@ import { PUBLIC_INDEXING, abs } from "../lib/urls";
 export const GET = () =>
   new Response(
     PUBLIC_INDEXING
-      ? `User-agent: *\nAllow: /\n\nSitemap: ${abs("/sitemap.xml")}\n`
+      ? [
+          "# Four Suns. Licence: /about/#licence (CC BY-NC-SA 4.0 for the civilisations; commercial use by permission).",
+          "# Reading and citing is welcome. Non-commercial use, training included, follows CC BY-NC-SA 4.0; commercial training or datasets need written permission.",
+          "User-agent: GPTBot", "Disallow: /", "",
+          "User-agent: CCBot", "Disallow: /", "",
+          "User-agent: Google-Extended", "Disallow: /", "",
+          "User-agent: ClaudeBot", "Disallow: /", "",
+          "User-agent: Applebot-Extended", "Disallow: /", "",
+          "User-agent: *", "Allow: /", "",
+          `Sitemap: ${abs("/sitemap.xml")}`, "",
+        ].join("\n")
       : [
           "# Four Suns: not open to crawlers yet.",
           "# Access, hosting and terms for bots are still to be decided by the author; until then nothing may be crawled.",

@@ -28,10 +28,10 @@ edited: true
 specs:
   -
     - "Private cars"
-    - "None. Onondaga makes 4.2 million trips a day: walking 31 %, tram 28 %, bicycle and cargo trike 19 %, corridor rail 9 %, on-call electric vans 7 %"
+    - "None. Onondaga makes 4.2 million trips a day: walking 31 %, tram 28 %, bicycle and cargo trike 19 %, corridor rail 9 %, on-call electric vans 7 %, ferry 3 %, winter shuttles and skis 3 %"
   -
     - "Livery"
-    - "All rolling stock and vessels: forest green with an oxblood stripe and one small rigid white-pine plaque; no lettering"
+    - "Corridor trains and every vessel: forest green with an oxblood stripe; city trams in the colours of the cooperative that runs the line (rust and cream, indigo and cream or the older forest green); each with one small rigid white-pine plaque, no lettering"
   -
     - "Corridor line"
     - "About 330 km from Skahnéhtati (Eastern Door) to Ganondagan (Western Door); 14 stations in the city; a train every 4 minutes each way at the peak"

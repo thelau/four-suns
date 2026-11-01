@@ -1,0 +1,77 @@
+---
+// One civilisation's glossary: its own words, filterable. The terms the project uses about itself are in the general
+// glossary, linked once from the lead.
+import Base from "../../layouts/Base.astro";
+import { glossary, worlds, world } from "../../lib/content";
+
+export function getStaticPaths() {
+  return worlds().map((w) => ({ params: { wid: w.id } }));
+}
+const { wid } = Astro.params as { wid: string };
+const w = world(wid);
+const all = glossary();
+const byId = new Map(all.map((t) => [t.id, t]));
+const groups = [
+  { id: wid, name: `The words of ${w.universe}`, terms: all.filter((t) => t.world === wid) },
+]
+  .map((g) => ({ ...g, terms: g.terms.sort((a, b) => a.term.localeCompare(b.term)) }))
+  .filter((g) => g.terms.length);
+const n = groups.reduce((k, g) => k + g.terms.length, 0);
+// a see-also link stays on this page when the term is here; a term of another civilisation is not linked
+const here = new Set(groups.flatMap((g) => g.terms.map((t) => t.id)));
+---
+<Base title={`Glossary · ${w.universe}`} description={`${n} terms of ${w.universe} in 2035, with definitions.`} world={wid} current="glossary">
+  <div class="wrap" data-pagefind-body data-pagefind-filter={`world:${w.name}`}>
+    <header class="pagehead">
+      <ol class="crumbs" data-pagefind-ignore><li><a href={`/${wid}/`}>{w.universe}</a></li><li>Glossary</li></ol>
+      <h1>Glossary</h1>
+      <p class="lead">The words {w.universe} uses for its own institutions, objects and ideas. The terms the project uses about itself are in the <a href="/glossary/">general glossary</a>. Names in Indigenous languages are our best reading of the sources and are open to correction by speakers and the peoples concerned.</p>
+    </header>
+    <div class="gfilter" data-pagefind-ignore>
+      <label class="sr-only" for="gq">Filter terms</label>
+      <input id="gq" type="search" placeholder="Filter terms" autocomplete="off" />
+      <output id="gcount" aria-live="polite">{n} terms</output>
+    </div>
+    {groups.map((g) => (
+      <section class="gsec" data-gsec={g.id} aria-labelledby={`gh-${g.id}`}>
+        <header><h2 id={`gh-${g.id}`}>{g.name}</h2></header>
+        <dl class="terms" data-pagefind-ignore>
+          {g.terms.map((t) => (
+            <div class="term" id={t.id} data-term={`${t.term} ${t.definition}`.toLowerCase()} data-name={t.term.toLowerCase()}>
+              <dt><a href={`#${t.id}`}>{t.term}</a></dt>
+              <dd>{t.definition}</dd>
+              {t.see_also.some((id) => here.has(id)) && (
+                <dd class="see">See also: {t.see_also.filter((id) => here.has(id)).map((id, i) => <>{i > 0 && ", "}<a href={`#${id}`}>{byId.get(id)!.term}</a></>)}</dd>
+              )}
+            </div>
+          ))}
+        </dl>
+      </section>
+    ))}
+    <p class="empty" id="gempty" hidden>No term matches. Try fewer letters, or use the search box.</p>
+  </div>
+</Base>
+<script>
+  const q = document.querySelector<HTMLInputElement>("#gq")!;
+  const secs = Array.from(document.querySelectorAll<HTMLElement>("[data-gsec]"));
+  const out = document.querySelector<HTMLOutputElement>("#gcount")!;
+  const empty = document.querySelector<HTMLElement>("#gempty")!;
+  q.addEventListener("input", () => {
+    const v = q.value.trim().toLowerCase();
+    let n = 0;
+    secs.forEach((s) => {
+      let k = 0;
+      s.querySelectorAll<HTMLElement>("[data-term]").forEach((t) => {
+        const on = !v || t.dataset.term!.includes(v);
+        t.hidden = !on;
+        const nm = t.dataset.name || "";
+        t.style.order = !v ? "" : nm === v ? "-3" : nm.split(/\s+/).includes(v) ? "-2" : nm.includes(v) ? "-1" : "";
+        if (on) k++;
+      });
+      s.hidden = k === 0;
+      n += k;
+    });
+    out.textContent = `${n} term${n === 1 ? "" : "s"}`;
+    empty.hidden = n > 0;
+  });
+</script>

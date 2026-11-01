@@ -13,10 +13,11 @@ export const GET = () => {
       `${worlds().length} worlds, ${figures().length} plates, ${glossary().length} glossary terms.`,
     ""
   );
+  if (S.licence) L.push(`Licence: ${S.licence.summary}`, "", `AI: ${S.licence.ai}`, "", `Credit as: ${S.licence.credit}.`, "");
   if (!SITE_URL) L.push("Links are root-relative: resolve them against the host that served this file.", "");
   L.push("## Worlds", "");
   for (const w of worlds())
-    L.push(`- [${w.name} (${w.universe})](${abs(worldUrl(w.id))}): ${w.turning_point.year != null ? `${w.turning_point.year}: ` : ""}${w.turning_point.text} Capital: ${w.capital.replace(/\.$/, "")}.`);
+    L.push(`- [${w.name} (${w.universe})](${abs(worldUrl(w.id))})${w.known_as ? `, known as ${w.known_as.names.join(", ")}` : ""}: ${w.turning_point.year != null ? `${w.turning_point.year}: ` : ""}${w.turning_point.text} Capital: ${w.capital.replace(/\.$/, "")}.`);
   L.push("");
   for (const w of worlds()) {
     L.push(`## ${w.name}: sections`, "");
@@ -30,6 +31,6 @@ export const GET = () => {
   L.push(`- [OpenAPI description](${abs("/openapi.json")})`, "");
   L.push("## Optional", "");
   L.push(`- [Full text](${abs("/llms-full.txt")}): all the prose of Four Suns as plain text, in reading order`);
-  L.push(`- [Glossary](${abs("/glossary/")})`, `- [About and credits](${abs("/about/")})`, "");
+  L.push(`- [Glossary](${abs("/glossary/")})`, `- [About, how it is made, licence](${abs("/about/")})`, "");
   return new Response(L.join("\n"), { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 };

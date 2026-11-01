@@ -100,6 +100,9 @@ export function initHeaderSearch() {
   const status = form?.querySelector<HTMLElement>("[data-search-status]");
   if (!form || !input || !panel) return;
   const seq = { n: 0 };
+  // inside a civilisation the box searches that civilisation only (the form carries its name and id)
+  const scope = form.dataset.world || "";
+  const wq = form.dataset.wid ? `&w=${encodeURIComponent(form.dataset.wid)}` : "";
   let timer = 0;
   const links = () => Array.from(panel.querySelectorAll<HTMLAnchorElement>(".results a"));
   const open = (v: boolean) => { panel.hidden = !v; };
@@ -110,14 +113,14 @@ export function initHeaderSearch() {
     timer = window.setTimeout(async () => {
       const q = input.value.trim();
       if (!q) { panel.innerHTML = ""; open(false); if (status) status.textContent = ""; return; }
-      const r = await searchAll(q, 8, "", seq);
+      const r = await searchAll(q, 8, scope, seq);
       if (r === null || input.value.trim() !== q) return;
       if (!r.ok) panel.innerHTML = UNAVAILABLE;
       else if (!r.total) panel.innerHTML = `<p class="search-note">Nothing found for “${esc(q)}”.</p>`;
       else
         panel.innerHTML =
           `<ul class="results">${renderResults(r.results)}</ul>` +
-          (r.total > r.results.length ? `<a class="search-more" href="/search/?q=${encodeURIComponent(q)}">All ${r.total} results →</a>` : "");
+          (r.total > r.results.length ? `<a class="search-more" href="/search/?q=${encodeURIComponent(q)}${wq}">All ${r.total} results →</a>` : "");
       if (status) status.textContent = !r.ok ? "Search isn't available." : r.total ? `${r.total} result${r.total === 1 ? "" : "s"}. Press the down arrow to reach them.` : "Nothing found.";
       open(true);
     }, 160);
@@ -142,7 +145,7 @@ export function initHeaderSearch() {
   document.addEventListener("keydown", (e) => {
     const t = e.target as HTMLElement;
     if (e.key === "/" && !e.metaKey && !e.ctrlKey && !/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) && !t.isContentEditable) {
-      if (getComputedStyle(form).display === "none") { location.href = "/search/"; return; }
+      if (getComputedStyle(form).display === "none") { location.href = `/search/${wq ? `?${wq.slice(1)}` : ""}`; return; }
       e.preventDefault();
       input.focus();
     }

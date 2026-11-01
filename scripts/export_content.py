@@ -565,7 +565,7 @@ def main():
                        bible_url=f["url"],
                        alt=alt_text(w, sec_title, f, form, rows, cols, [c["label"] for c in cells if c["label"]] if n > 1 else []),
                        grade=grade,
-                       credits=dict(made_with="drawn in code" if form in ("map", "plate") else "GPT Image via Krea", date=mt, date_basis=basis),
+                       credits=dict(made_with="drawn in code" if form in ("map", "plate") else "generated image, directed and reviewed by the agent team", date=mt, date_basis=basis),
                        tags=[wid, sid or "infobox", f["kind"], form])
             write_json(OUT / "figures" / wid / f"{fid}.json", fig); nfig += 1
             return fid

@@ -242,7 +242,7 @@ INVENTED.
 ## Chapter 11. Sport, music and everyday objects
 
 The ballgame never stopped. Ulama, the hip game played with a solid rubber ball, is still played in our world in
-Sinaloa. In Cemanahuac it fills stadiums. Patolli, the bean-throwing race game that Mexica nobles gambled on, has
+Sinaloa. In Cemanahuac it fills stadiums as large as any in 2035 (the Great Court on the Xitle lava holds 84,000; see "Sport venues" in docs/canon/mexica.md, 1 Nov 2026). Patolli, the bean-throwing race game that Mexica nobles gambled on, has
 national leagues. The volador, the flyers' pole rite of the Gulf coast, is performed in the capital's parks. Canoe
 racing is a sport of the chinampa towns. Music keeps the attested instruments, the teponaztli slit drum, the huehuetl,
 conch and flute, and adds electronics played on carved consoles. The objects of daily life follow the city's other
@@ -252,8 +252,9 @@ mirror that stays dark in the first school years.
 
 ### 1. Ulama: a league match
 The I-shaped court has two sloping side walls with a vertical stone ring set high on each. Players, barefoot in leather
-hip yokes over deerskin hip guards, keep the heavy rubber ball in play with their hips, and stepped stands for tens of
-thousands rise round the court.
+hip yokes over deerskin hip guards, keep the heavy rubber ball in play with their hips. In the Great Court three steep
+levels of concrete stands for 84,000 rise straight from the wall tops under a ring roof of steel cables and cream woven
+membrane that closes in the rains (venue canon, 1 Nov 2026; never stone or earth stands).
 Note: the court, the rings, the yoke and the solid rubber ball (about 3-4 kg) are ATTESTED; the league and the stadium are
 INVENTED.
 

@@ -3,6 +3,14 @@
 Everything waiting for Krea, in one place. Krea's monthly limit resets on 1 Nov 2026. Update this file whenever an item is rendered, added or dropped.
 Pipeline: docs/04-workflow.md and STATUS.md §2q (krea-renderer couriers, ≤6 in flight, then fetch, install, publish).
 
+## Wave r148, Maya: Justice, The arts, Sport venues (1 Nov 2026, late)
+
+Laurent's late directions (three new topics; arenas at full 2035 scale, never antique). Register: reviews/fixjobs_r148_maya.json; grids: work/new_grids_maya.json; built: work/r148_maya_0..3 (31 jobs, prompts 2,149-2,985 characters). New grids: `justice` (9, priority 2), `arts` (9, priority 2; Rabinal Achí priority 3, consultant check first), `sport_venues` (9, priority 1 and 2). Re-renders, priority 1: context p7, atlas_leisure p1-p2, religion p8 (courts too small or antique); their r145 and r147 jobs were moved to the registers' `superseded` lists and removed from work/r145_maya_8, r145_maya_10 and r147_maya_1, so no cell is queued twice. Historical figures: a code-drawn timeline plate, not a render. Not submitted (renders on hold).
+
+## Wave r148, Inca: Justice, The arts, Sport venues (1 Nov 2026, late)
+
+Laurent's late directions (three new topics; arenas at full 2035 scale, never antique). Register: reviews/fixjobs_r148_inca.json; grids: work/new_grids_inca.json; built: work/r148_inca_0..4 (33 jobs, prompts 1,633-2,721 characters). New grids: `justice` (9, priority 2; the open case of 2035 priority 1), `arts` (9, priority 2), `venues` (9, section leisure, priority 1 and 2: Larapa National Stadium 82,000, Wanchaq Ball Stadium 64,000, Wanchaq Arena 20,000, velodrome, Rimaq Sea Stadium 92,000, Anta Circuit, Kitu). Re-renders, priority 1 unless noted: atlas_leisure p3, p6 (2), p7 (new caption "Kicked-ball league, Wanchaq"), arch_t2 p5 (also had brass trumpets) and p7, religion p7 (stands too small or antique stone tiers); the jobs they replace (r147 I8-004, I8-107, I8-110, I8-129, I8-136; r145 I6-047) keep their text as `superseded_scene` with `superseded_by`, and were removed from work/r145_inca_5, r147_inca_0, r147_inca_13 and r147_inca_16, so no cell is queued twice. Historical figures: a code-drawn timeline plate, not a render. Not submitted (renders on hold).
+
 ## Family and the life course (1 Nov 2026)\n\nEach world gained a "Family and the life course" section (canon, reader text, a code-drawn kinship plate) and a 3x3 "life_course" grid in wave 8 (9 jobs per world; rite panels influence:false; Haudenosaunee public moments only). Totals now: 1199 registered jobs, 991 built (Haudenosaunee waves 7-8 still wait for wave 6).\n\n## Evolution and exchange (1 Nov 2026): all queued jobs rewritten
 
 Laurent approved the evolution-and-exchange rule (docs/03). The world experts rewrote the held queues: streets, markets, food, homes, youth, ports, work and leisure scenes now follow each world's context ladder (mix tags, partner-form foreign and hybrid objects, foreigners in their own dress); ritual, state, sacred, studio, historic and aerial jobs carry "influence": false. New jobs for the purest cells were appended to wave 8 (Mexica 13, Inca 8, Maya 12, Haudenosaunee 17). The builder pastes canon/<f>/influence_block.txt (EXCHANGE) into 413 prompts and exempts foreigners from the ornament sheet; single-panel prompts may now run to 3,000 characters.
@@ -77,3 +85,41 @@ Wave 7 totals: 58 jobs built (Mexica 32, Maya 17, Inca 9) plus 5 Haudenosaunee j
 3. Wave 7 (r146): build with `WAVE=r146 python3 work/fixjobs_tool.py build <w>`; install cell fixes with `WAVE=r146 python3 work/fixjobs_tool.py install <w>` and the new grids with `WAVE=r146 python3 work/install_newgrids.py <w>` (needs every panel of a grid; grid list in work/new_grids_<w>.json). Build the Haudenosaunee batch only AFTER step 2: all its jobs use the everyday sheet as reference 1.
 4. City kits: render the four `city_kit` grids first, QA them (Opus world expert + presentation guardian), install with work/install_newgrids.py, host the approved sheet, then add it as a third reference image to every job whose scene shows the capital's skyline or towers (extend work/fixjobs_tool.py: `KITURL` per world, attach when the scene matches tower/skyline/city wording) and rebuild those batches before rendering them.
 5. Re-run the Opus reviewers (believability-guardian, model opus) on the changed cells only; anything they find goes back into this file. Watch Haudenosaunee occasions cell 4 (wave 6): if the gustoweh still has no silver band, add it to the next wave.
+
+## Content test image notes (1 Nov 2026, round 2)
+
+The content testers and world experts listed picture faults in reviews/content_test_mexica_inca.md §5 and
+reviews/content_test_maya_haud.md §5 (plus the experts' notes below). Many are already queued ("known"). Before the next
+render wave, each world expert checks the rest against reviews/fixjobs_r14[5-7]_<w>.json and adds a job for any fault
+that is not yet queued. New since the queue was built:
+- Mexica: foreign residents wear the Mexica fret; Tlatocan speaker must be a Tlaxcaltec man of 61; food #5 delivery van
+  and rolls, #8 spoons; interiors #8 temple colours; religion #7 framed photographs; leisure #6 label/picture, #9 plastic
+  cape; rural #7 Matlalcueye shape; governance #2/#4 dress colours; script board Chinese line (full characters).
+- Inca: governance #9 a non-royal face on a screen; visitors #3/#4/#7 and tocapu on foreigners, #5/#8 duplicate; vehicles
+  #1 rack railway, #5 reed hulls, #9 sweater in a 1530s panel; religion #4 old carriage; display #4 conch; interiors #9 cut
+  rock; family plate and leisure #5 label: "pichca" (ruling).
+- Maya: fact board "tower 100 m" (cap 83 m, code-drawn: redraw); two panel labels Tzotzil/Tzeltal -> Tsotsil/Tseltal
+  (re-caption); religion #1/#9; economy #3 car; screens #9 and interiors #9 pyramids; technology #8 slab phone; visitors in
+  Maya dress (known).
+- Haudenosaunee (sensitivity first, per the 1 Nov rulings): tourists #9 women with wooden sticks (lacrosse shown as a men's
+  game); religion #5 feathered caps at Green Corn; religion #8 inside view of a Great Law recitation (show from outside or
+  the open door only); interiors #5 stick in a girl's alcove; from above #5 rust-and-cream corridor train (forest green with
+  oxblood stripe); five cities #4 wooden streetcar and turtle plaques; lattice lookouts on several panels; economy #6 trucks;
+  tourists #2 SUV; seasons #1 fur hood.
+
+## Wave 9 (r148, 1 Nov 2026): justice, the arts, sport venues
+New 3x3 grids per civilisation for Justice, The arts and Sport venues (stadiums and arenas at real 2035 scale, Laurent:
+"arenas can be grandiose", never antique), plus re-renders of every panel whose arena read too small or antique.
+Registers reviews/fixjobs_r148_<w>.json, grids in work/new_grids_<w>.json, jobs built in work/r148_<w>_<n>/jobs.json
+(all prompts <= 3,000 characters): Mexica 32, Inca 33, Maya 31, Haudenosaunee 31 = 127 jobs. Superseded older jobs were
+removed from r145-r147 (no cell is queued twice). Historical figures get code-drawn timeline plates, not renders.
+The Maya Rabinal Achi panel is held until a community member answers (OPEN-QUESTIONS.md).
+
+
+## Inca: pictures that contradict the canon (caption check after reader round 1, 1 Nov 2026)
+Captions now describe these pictures honestly; the pictures themselves should be remade when renders resume.
+- Vehicles 8: the airship moors at a city rooftop mast; canon puts the masts outside the city.
+- Governance 9 and Civic display 8: plaza screens show a woman / a gold-crowned figure; canon: only the Sapa Inca's face, no crown.
+- Leaders 1: the Sapa Inca has no red fringe (mascapaicha) and could read as a woman.
+- Day and night 9, Rush hour, People 8: overhead wires (canon: none in Qosqo).
+- The Wanchaq interchange sits in a steep gorge; canon: flat valley floor.

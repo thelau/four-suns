@@ -1,0 +1,22 @@
+{
+  "name": "four-suns-mcp",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Read-only MCP server for Four Suns: canon cards, topics, plates, documents, glossary and open questions, served from the site's static API.",
+  "bin": {
+    "four-suns-mcp": "server.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "http": "node server.mjs --http 8787"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.1",
+    "zod": "4.1.12"
+  }
+}

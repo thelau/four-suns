@@ -54,8 +54,8 @@ def build():
                "The aquifer under Ichkaansiho', year 11 Eb' (2035): the arithmetic the drought turns on")
     section(c, 40, 214, 2290, 1826)
     clock(c, 2350, 214, 1450, 1826)
-    footer(c, 'Figures: Aquifer Commission ledger as in canon/maya/factbook.md and story-engine.md (INVENTED values on '
-              'ATTESTED physics). The section is a schematic: not to scale across, two vertical scales.')
+    footer(c, 'Figures: the Aquifer Commission ledger in the Four Suns canon of the Maya (invented values on real '
+              'physics). The section is a schematic: not to scale across, two vertical scales.')
     return save(c, 'aquifer')
 
 

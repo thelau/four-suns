@@ -18,4 +18,8 @@ longform:
 to_make: []
 edited: true
 ---
-There is no superpower. A civilisation of about 90 million with no empire abroad, no coin and no expeditionary army is the keystone of the Pacific Compact. The Sapa Inca commands nothing; a Defence Council does. No nuclear weapons, no autonomous weapons because a hand must tie the last knot, and no automatic mutual defence.
+Tawantinsuyu is a big country without an empire: 90 million people, no colonies, no army abroad and no nuclear weapons. Its weight comes from its position. It sits on the Pacific trade route, holds the copper, silver and lithium others need, and anchors the Pacific Compact, a treaty club of Pacific states from Mexico to Polynesia with its secretariat in Rimaq.
+
+China is its biggest customer; Mexico and the Philippines are warm partners; the Mapuche to the south and the Amazon peoples to the east are treaty equals. The rivals are New Granada on the northern border, Brazil beyond the eastern forests and, far away, Alleghania, the English-speaking republic of eastern North America that leads the Atlantic powers.
+
+At home the Sapa Inca commands nothing; a Defence Council does. No weapon may fire on its own: a person must tie the last knot, as for a law.

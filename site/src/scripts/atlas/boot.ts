@@ -1,7 +1,5 @@
-// Atlas page bootstrap: wires the controls that work without the map (world links, the comparison drawer), checks
+// Atlas page bootstrap: shows the controls, checks
 // WebGL, then loads MapLibre and the map code on demand (a separate chunk, fetched only on atlas pages).
-import { compareHTML, type CompareWorld } from "./compare";
-
 export interface Atlas {
   world: string; name: string; universe: string; year: number; accent: string; atlas: boolean;
   focus: { id: string; name: string; population_m: number | null; area_km2: number | null; bbox: number[] | null; capital: string | null;
@@ -50,34 +48,7 @@ export function boot() {
   if (hdr) new ResizeObserver(fit).observe(hdr);
   ui.hidden = false;
 
-  // ---- the comparison drawer (needs no map) ----
-  const drawer = stage.querySelector<HTMLElement>("#am-compare")!;
-  const cmpBtn = stage.querySelector<HTMLButtonElement>("[data-compare]")!;
-  let loaded = false;
-  async function openCompare(open: boolean) {
-    drawer.hidden = !open;
-    cmpBtn.setAttribute("aria-expanded", String(open));
-    if (open) {
-      drawer.querySelector<HTMLButtonElement>("[data-compare-close]")?.focus();
-      if (!loaded) {
-        loaded = true;
-        const ids = [...stage!.querySelectorAll<HTMLAnchorElement>("[data-world-link]")].map((a) => a.dataset.worldLink!);
-        const body = drawer.querySelector<HTMLElement>("[data-compare-body]")!;
-        try {
-          const list = await Promise.all(ids.map((id) => fetch(`/api/v1/geo/${id}/atlas.json`).then((r) => (r.ok ? r.json() : null))));
-          body.innerHTML = compareHTML(list.filter(Boolean) as CompareWorld[], A.world);
-        } catch {
-          body.innerHTML = `<p class="muted">The comparison could not be loaded.</p>`;
-          loaded = false;
-        }
-      }
-    } else cmpBtn.focus();
-  }
-  cmpBtn.addEventListener("click", () => openCompare(drawer.hidden));
-  drawer.querySelector("[data-compare-close]")?.addEventListener("click", () => openCompare(false));
-  drawer.addEventListener("keydown", (e) => { if (e.key === "Escape") openCompare(false); });
-
-  // ---- without a map: keep the world links and the comparison, hide the rest ----
+  // ---- without a map: hide the map controls ----
   const mapless = (state: "missing" | "nogl") => {
     slot.dataset.ready = state;
     for (const el of stage.querySelectorAll<HTMLElement>(".am-layers, .am-info, .am-legend, [data-story], [data-layers-toggle], .am-tools .seg")) el.hidden = true;
@@ -85,6 +56,8 @@ export function boot() {
   if (!A.atlas) return mapless("missing");
   if (!hasWebGL()) return mapless("nogl");
 
+  // the 3D map is coming: hide the static fallback picture so it never shows behind the globe while it draws
+  slot.dataset.ready = "loading";
   import("./map")
     .then((m) => m.initMap(stage, slot, A))
     .catch((e) => { console.error(e); mapless("nogl"); });

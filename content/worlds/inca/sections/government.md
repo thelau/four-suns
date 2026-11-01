@@ -34,4 +34,12 @@ specs:
     - "Public display"
     - "No portraits of leaders: the only state face is the Sapa Inca on plaza screens during a national address, opened by a pututu conch"
 ---
-The state rests on the ancestors, whose estates are held in trust and who are consulted through coca readings, and on a ledger counted from the bottom up. The Sapa Inca is a sacred head of state who assents to laws by tying the final knot but governs nothing; the elected Council of the Four Quarters makes the law and chooses the head of government, the Inkap rantin; ayllu assemblies run every neighbourhood.
+Tawantinsuyu still has an emperor, and he cannot give a single order. The Sapa Inca, Yawar Titu, chosen for life in 2009, is a sacred head of state: he assents to each law by tying its final knot and may send a law back once, but he governs nothing.
+
+**Who runs things.** The Council of the Four Quarters, 600 delegates from the country's four quarters (suyu), makes the law and elects the head of government, the Inkap rantin ("the Inca's stand-in"); in 2035 she is Chaska Illari Quispe. Every neighbourhood is run by its ayllu assembly, and an audit office checks the state's AI ledger against the hand-tied wool.
+
+**Voting up the ladder.** The Council is elected every five years at Qhapaq Raymi, the December festival, up the old decimal ladder. Everyone over 18 votes once, one person one vote, for a delegate from their own ayllu. Those delegates choose the delegates of the pachaka (100 households), who choose those of the waranqa (1,000), then the hunu (10,000); the hunu delegates of each province elect its Council members, half to the upper (hanan) bench and half to the lower (hurin).
+
+There are no parties, only blocs: quarter delegations, ayllu federations and the royal houses. Anyone over 18 may stand at the ayllu rung, and each rung can recall the delegate it sent. Critics call it a pyramid of notables; defenders say every delegate is someone their voters know by name.
+
+**The ancestors.** The state still rests on them. Royal ancestors' estates are held in trust, coca leaves are read in their presence before great decisions, and the Panaca Council of 36 royal houses chooses each Sapa Inca and may delay a law by one year.

@@ -7,7 +7,7 @@ order: 18
 textual: false
 groups:
   - name: "From above and afar"
-    lead: "Tenochtitlan is the capital of the Excan Tlatoloyan, the Mexica Federation, and with about 30 million people it is the largest city in its world. It lies at 2,240 metres on the floor of the Basin of Mexico, a closed highland valley ringed by volcanic ranges."
+    lead: "Tenochtitlan is the capital of the Excan Tlatoloyan, the Mexica Federation, and with about 30 million people it is the largest city in the Americas and one of the five largest in its world. It lies at 2,240 metres on the floor of the Basin of Mexico, a closed highland valley ringed by volcanic ranges."
     row: false
     figures:
       - "mexica-atlas-above-from-above-and-afar"
@@ -21,7 +21,7 @@ groups:
     row: false
     figures:
       - "mexica-atlas-daynight-day-and-night"
-  - name: "Scale shots"
+  - name: "At true scale"
     lead: ""
     row: true
     figures:

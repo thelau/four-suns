@@ -58,7 +58,7 @@ Personal and institutional names are invented and belong to public offices; Nahu
 | Health | Life expectancy **80** (capital), 77 national; leading causes of death: heart disease and diabetes (a maize-sugar diet); quake injuries are rare. Hospitals stand on canals, with water gates and isolation courts; vaccine research at the Xitle university. Physicians per 1,000: 3.4 (I). |
 | Education | Telpochcalli to 15; secular district calmecac from 15 to 18, by examination; a federal university. Tertiary share 31 %; the priests' calmecac is separate. Studies lean to seismic engineering, hydraulics, calendar arithmetic, medicine and law (I). |
 | Mobility | Open, by calmecac examination; the lifting of the sumptuary law in 1819 made wealth show as quality, not as dress. The pochteca are rich but plain. |
-| Gender and family | A woman holds the Cihuacoatl office at present; the priesthood is open to both sexes on equal terms (A: the tlamacazque were men and women); ticitl midwifery; households centre on the calpolli right to a flat; marriage by the tied mantle. |
+| Gender and family | A woman holds the Cihuacoatl office at present; the priesthood is open to both sexes on equal terms (AD: there were priestesses as well as priests before 1520; equal terms are this world's); ticitl midwifery; households centre on the calpolli right to a flat; marriage by the tied mantle. |
 | Crime and justice | Homicide 1.4 per 100,000 (I). Tecalli courts; the 80-day right; restitution and service preferred; the death penalty abolished in 1923; topileh, unarmed constables. |
 
 ## 4. Government and law
@@ -84,7 +84,7 @@ Personal and institutional names are invented and belong to public offices; Nahu
 |---|---|
 | GDP-equivalent | **3.9 trillion** international dollars, **26,000 per head** (capital 52,000); growth 2.1 % a year and falling (I). |
 | Production | Services 55 %, industry 31 % (composites, rubber, textiles, shipbuilding, electric transport, vaccines), agriculture 8 %, extraction 6 %. |
-| Trade | Exports 22 % of GDP: chocolate and cacao, cochineal, textiles, silver bullion, composites, vaccines, seismic engineering. Imports: chips and AI hardware (China, Maynila), lithium and copper (Tawantinsuyu), tin, sugar and tobacco (Free Caribbean), grain (Atlantic Republic). |
+| Trade | Exports 22 % of GDP: chocolate and cacao, cochineal, textiles, silver bullion, composites, vaccines, seismic engineering. Imports: chips and AI hardware (China, Maynila), lithium, copper and tin (Tawantinsuyu), sugar and tobacco (Free Caribbean), grain (Atlantic Republic). |
 | Partners (share of trade) | China 31 %, Free Caribbean 12 %, Atlantic Republic 10 %, Tawantinsuyu 9 %, Maynila 7 %, Maya League 6 %, British North 1 %, others 24 % (I). The Atlantic Republic and British North together take 11 %, the figure on the Federation fact board. |
 | Currency | Digital cacao (Tlacopan treasury); cloth notes (20 and 400 quachtli); copper axe tokens; a silver reserve. Cacao has floated since 1975. |
 | Labour, class | 1.6 M employees of the pochteca houses; calpolli cooperatives carry cargo; wages are paid on the wage day at the end of each veintena. |
@@ -125,7 +125,7 @@ Personal and institutional names are invented and belong to public offices; Nahu
 | Alliances | The Concord of the Continent (1921: consultation, no foreign bases), the Pacific Compact with Tawantinsuyu and Maynila, the Allied Nations guarantee (summary; see the geopolitics chapter). |
 | Intelligence, police | Calpolli topileh (unarmed); a small federal watch at Tlacopan (I). |
 | Internal | Quake and ash drills; the dark-mirror movement is lawful. |
-| Wars, near misses | 1520 Otumba (A, the divergence); the 1558 epidemic closure; frontier clashes with the Atlantic Republic in the 1780s (the last war); near misses: the 2029 Gulf convoy incident, the 2031 Xoconochco labour clash, the 2033 ash-drill airspace scare, the 2034 intrusion into the dike halls (repelled) (I). |
+| Wars, near misses | 1520 Otumba (A, the divergence); the Caribbean landings of the 1520s, met with captured and home-cast guns (I); the 1558 epidemic closure; frontier clashes with the Atlantic Republic in the 1780s (the last war); near misses: the 2029 Gulf convoy incident, the 2031 Xoconochco labour clash, the 2033 ash-drill airspace scare, the 2034 intrusion into the dike halls (repelled) (I). |
 | Arms trade | Exports civil defence and rescue kit; imports no heavy arms. |
 | Rank | The Atlantic Republic first (air, sea, nuclear); the Federation second in the hemisphere (civil defence, cyber); Tawantinsuyu a close third (the largest land army); all above the Maya League. |
 

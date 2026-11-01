@@ -240,3 +240,22 @@ from the section text and the label only, no new facts). Check and replace with 
   canon_changes still say "one slender open-lattice timber lookout" (city_kit.md: closed, shingle-clad tower); digital.md
   keeps screens out of bedrooms, interiors panel 5 has a glowing device on a sleeping platform; the atlas has forest-green
   corridor trains, many fix scenes and pictures rust-and-cream.
+
+## 1 Nov 2026: content test rulings, Mexica and Inca (world experts)
+
+Rulings in docs/canon/mexica.md and docs/canon/inca.md ("Rulings, 1 Nov 2026 (content test)") and docs/02-decisions-log.md.
+Edited: Mexica sections interiors, history, technology, defence, rural, geography, city, food, digital, language; Mexica
+timeline and factbook; Inca sections history, technology, interiors, defence, language, climate, family; Inca timeline;
+figures mexica-interiors #1, mexica-atlas-above (alt), inca-ward-t1 #8, inca-atlas-people #9, inca visitors #7,
+inca-map-trade (alt), with the same texts in content/panels; glossary +18 Mexica and +25 Inca terms. The Mexica
+home-screen contradiction (interiors against digital life) is resolved: a cloth screen, no television set.
+
+## 1 Nov 2026: content-test rulings, Maya League and Longhouse Confederacy (world keepers)
+
+Rulings: docs/canon/maya.md and docs/canon/haudenosaunee.md, "Rulings, 1 Nov 2026 (content test)"; log in docs/02-decisions-log.md.
+
+- Maya: timeline (highlands 1541-1560s, the 1559 truce, Verapaz, Chontalpa note 7, Columbia), factbook (naming row, tower wording, "big four", Columbia, the ten kingdoms in brief, history hook 10), geopolitics (Ch'orti' and Mam kin, "The wider world"), story (Basin Council), religion section ("Gods, books and day-keepers"); captions: foreigners 7 and 8, language groups 6-8 and the plate caption and alt (Tsotsil), governance 6 (water accord), economy 7 (Chontalpa), world map caption and alt (no state count).
+- Haudenosaunee: world.json people_note and dress lead (street of ten; one in five in plain basics; work dress only on duty), society (two scopes of the mix), transport specs (modal shares to 100 %, livery), timeline and factbook (Handsome Lake wording, 1939-45, Southern Sea Republic, "Whittlesey"), geopolitics ("The wider world"), religion (recitation spec row, "Thanksgiving, in public terms"), government ("The Great Law in brief"), leisure (lacrosse and the wooden stick), family (adoption's roots); captions: day and night 8, religion 8, architecture part 2 panel 8, interiors 5, defence 4, from above 5.
+- Glossary: 32 Maya and 28 Haudenosaunee terms, including a pronunciation entry for each.
+
+Re-caption list (labels drawn into the images): Maya language groups panel 6 "Tzotzil man" and panel 7 "Tzeltal woman" should read "Tsotsil man" and "Tseltal woman" (spelling ruling); the texts already use the new spelling.

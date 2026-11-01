@@ -1,0 +1,10530 @@
+{
+ "ready": true,
+ "registered": 1308,
+ "built": 1308,
+ "units_per_render": 470,
+ "tiers": {
+  "T1": {
+   "name": "Foundations",
+   "why": "City kit reference grids: every skyline prompt then uses them.",
+   "jobs": 36,
+   "units": 16920,
+   "by_world": {
+    "mexica": 9,
+    "inca": 9,
+    "maya": 9,
+    "haud": 9
+   }
+  },
+  "T2": {
+   "name": "Blockers",
+   "why": "Priority-1 fixes: faults a viewer sees at once, and the sensitive Haudenosaunee panels.",
+   "jobs": 334,
+   "units": 156980,
+   "by_world": {
+    "mexica": 67,
+    "inca": 64,
+    "maya": 82,
+    "haud": 121
+   }
+  },
+  "T3": {
+   "name": "New pictures",
+   "why": "New grids: justice, the arts, sport venues, family and life course, and the coverage gaps.",
+   "jobs": 126,
+   "units": 59220,
+   "by_world": {
+    "mexica": 61,
+    "inca": 21,
+    "maya": 35,
+    "haud": 9
+   }
+  },
+  "T4": {
+   "name": "Everything else",
+   "why": "Remaining fixes and the exchange (mixed culture) re-renders.",
+   "jobs": 812,
+   "units": 381640,
+   "by_world": {
+    "mexica": 216,
+    "inca": 185,
+    "maya": 221,
+    "haud": 190
+   }
+  }
+ },
+ "issues": {
+  "not built": [],
+  "prompt too long": [],
+  "no NO-TEXT line": [],
+  "reference count": [],
+  "reference not reachable": [],
+  "model inputs": []
+ },
+ "jobs": [
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_health_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_geo_1_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_above_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_districts_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_districts_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_districts_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_districts_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_daynight_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_daynight_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_transport_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_transport_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_seasons_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_above_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_above_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_districts_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_display_2_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_geo_2_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_geo_2_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_context_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_context_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_context_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_transport_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_everyday_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_ward_t2_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_ward_t1_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_religion_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_religion_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_food_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_food_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_food_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_food_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_transport_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_transport_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_transport_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_vehicles_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_cities_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_cities_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_tourists_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_tourists_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_tourists_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_digital_1_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_display_2_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_display_2_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_display_1_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_display_1_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_context_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_scale_dusk_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_scale_rush_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_arch35_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_foreign_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_foreign_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_foreign_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_foreign_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_varx_crowd_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_leisure_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_anchor_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_people_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_vehicles_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_varx_family_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_occasions_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_religion_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_religion_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_defence_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_governance_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t1_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_tourists_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_tourists_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_geo_2_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_seasons_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_tourists_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_scale_infra_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_people_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_transport_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_foreign_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_health_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_health_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_display_2_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_digital_2_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_digital_2_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_economy_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_economy_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_districts_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_daynight_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_health_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_leisure_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_rural_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_districts_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_transport_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_tourists_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_tourists_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_above_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_above_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_scale_rush_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_districts_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_districts_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_districts_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_districts_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_people_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_people_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_people_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_people_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_people_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_people_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_people_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_anchor_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_scale_infra_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_scale_dusk_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_transport_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_transport_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_transport_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_transport_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_daynight_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_daynight_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_daynight_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_daynight_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_above_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_above_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_above_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_above_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_arch35_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_arch35_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_arch35_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_arch35_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_arch35_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_arch_t1_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_arch_t2_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_arch_t2_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_arch_t2_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_arch_t2_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_cities_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_cities_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_context_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_digital_1_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_digital_1_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_display_1_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_display_1_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_display_1_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_display_2_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_display_2_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_economy_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_food_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_food_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_geo_1_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_geo_1_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_governance_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_occasions_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_occasions_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_vehicles_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_vehicles_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_var_inca_var_visitors_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_everyday_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_tourists_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_tourists_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_defence_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_health_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_defence_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_defence_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_seasons_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_ai_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_leisure_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_food_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_above_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_above_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_seasons_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_cities_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_cities_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_arch35_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_daynight_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_display_2_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_var_inca_var_visitors_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_var_inca_var_visitors_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_ai_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_leisure_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_atlas_rural_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_interiors_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_food_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_economy_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_ward_t2_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "inca",
+   "key": "fj_inca_ward_t2_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_ai_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_ai_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_anchor_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_arch35_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_arch_t1_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_daynight_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_people_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_cities_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_digital_1_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_display_2_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_display_2_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_geo_2_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_vehicles_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_ai_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_ai_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_ai_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_ai_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_arch35_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_arch35_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_arch35_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_arch35_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_arch35_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_arch_t1_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_arch_t1_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_arch_t2_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_arch_t2_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_arch_t2_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_above_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_above_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_above_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_above_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_above_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_above_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_above_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_daynight_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_daynight_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_defence_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_defence_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_defence_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_districts_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_districts_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_districts_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_districts_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_districts_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_health_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_health_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_leisure_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_leisure_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_leisure_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_people_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_people_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_rural_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_seasons_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_seasons_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_tourists_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_tourists_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_tourists_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_tourists_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_transport_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_transport_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_transport_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_transport_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_cities_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_cities_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_context_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_context_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_digital_1_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_display_1_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_display_1_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_display_2_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_economy_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_economy_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_food_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_food_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_geo_1_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_geo_1_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_geo_2_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_geo_2_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_governance_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_governance_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_interiors_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_religion_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_religion_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_vehicles_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_vehicles_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_vehicles_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_arch_t1_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_arch_t2_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_above_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_daynight_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_daynight_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_defence_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_defence_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_districts_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_districts_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_districts_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_health_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_health_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_health_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_leisure_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_people_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_rural_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_rural_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_rural_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_seasons_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_seasons_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_seasons_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_tourists_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_atlas_transport_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_cities_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_cities_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_context_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_context_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_digital_1_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_digital_2_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_economy_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_geo_1_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_geo_2_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_governance_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_religion_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "maya",
+   "key": "fj_maya_vehicles_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_anchor_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_scale_rush_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_above_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_above_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_arch35_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_arch35_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_health_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_geo_2_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_religion_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_scale_dusk_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_scale_infra_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_above_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_above_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_above_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_above_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_above_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_above_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_ai_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_ai_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_ai_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_arch35_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_arch35_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_arch35_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_arch35_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_arch_t1_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_arch_t2_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_arch_t2_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_arch_t2_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_arch_t2_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_daynight_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_daynight_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_daynight_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_defence_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_defence_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_defence_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_defence_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_districts_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_districts_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_districts_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_health_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_leisure_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_leisure_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_leisure_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_leisure_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_people_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_people_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_rural_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_rural_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_tourists_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_tourists_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_transport_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_transport_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_transport_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_transport_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_cities_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_cities_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_cities_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_cities_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_cities_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_cities_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_context_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_context_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_digital_1_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_digital_1_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_digital_2_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_digital_2_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_digital_2_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_display_1_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_display_1_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_display_2_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_display_2_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_display_2_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_economy_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_geo_1_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_geo_2_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_governance_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_interiors_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_interiors_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_interiors_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_occasions_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_religion_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_vehicles_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_vehicles_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_ward_t2_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_everyday_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_var_hau_varx_guests_port_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_var_hau_varx_guests_port_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_var_hau_varx_guests_port_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_daynight_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_arch35_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_arch_t2_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_vehicles_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_transport_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r145",
+   "world": "haud",
+   "key": "fj_haud_atlas_defence_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_lake_water_1",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_lake_water_2",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_lake_water_3",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_lake_water_4",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_lake_water_5",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_lake_water_6",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_lake_water_7",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_lake_water_8",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_lake_water_9",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_members_1",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_members_2",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_members_3",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_members_4",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_members_5",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_members_6",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_members_7",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_members_8",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_members_9",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_canton_1",
+   "priority": 3,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_canton_2",
+   "priority": 3,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_canton_3",
+   "priority": 3,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_canton_4",
+   "priority": 3,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_canton_5",
+   "priority": 3,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_canton_6",
+   "priority": 3,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_canton_7",
+   "priority": 3,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_canton_8",
+   "priority": 3,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_canton_9",
+   "priority": 3,
+   "new": true
+  },
+  {
+   "tier": "T4",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_context_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_context_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_context_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r146",
+   "world": "mexica",
+   "key": "fj_mexica_context_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r146",
+   "world": "inca",
+   "key": "fj_inca_mountain_1",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r146",
+   "world": "inca",
+   "key": "fj_inca_mountain_2",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r146",
+   "world": "inca",
+   "key": "fj_inca_mountain_3",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r146",
+   "world": "inca",
+   "key": "fj_inca_mountain_4",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r146",
+   "world": "inca",
+   "key": "fj_inca_mountain_5",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r146",
+   "world": "inca",
+   "key": "fj_inca_mountain_6",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r146",
+   "world": "inca",
+   "key": "fj_inca_mountain_7",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r146",
+   "world": "inca",
+   "key": "fj_inca_mountain_8",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r146",
+   "world": "inca",
+   "key": "fj_inca_mountain_9",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_story_places_1",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_story_places_2",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_story_places_3",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_story_places_4",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_story_places_5",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_story_places_6",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_foreigners_1",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_foreigners_2",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_foreigners_3",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_foreigners_4",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_foreigners_5",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_foreigners_6",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_foreigners_7",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_foreigners_8",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_foreigners_9",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T4",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_everyday_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r146",
+   "world": "maya",
+   "key": "fj_maya_everyday_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r146",
+   "world": "haud",
+   "key": "fj_haud_atlas_daynight_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r146",
+   "world": "haud",
+   "key": "fj_haud_ward_t1_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r146",
+   "world": "haud",
+   "key": "fj_haud_ward_t1_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r146",
+   "world": "haud",
+   "key": "fj_haud_ward_t1_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r146",
+   "world": "haud",
+   "key": "fj_haud_occasions_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t1_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t1_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t1_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t1_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t1_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t1_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t1_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t1_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t2_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t2_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t2_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t2_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t2_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t2_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t2_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch_t2_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch35_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch35_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch35_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch35_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch35_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch35_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch35_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_arch35_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_ward_t1_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_ward_t1_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_ward_t2_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_ward_t2_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_ward_t2_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_ward_t2_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_everyday_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_everyday_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_everyday_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_everyday_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_occasions_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_occasions_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_youth_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_youth_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_work_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_region_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_region_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_office_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_office_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_office_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_season_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_varx_crowd_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_varx_crowd_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_varx_school_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_varx_school_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_varx_school_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_varx_night_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_varx_night_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_varx_night_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_cities_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_cities_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_cities_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_cities_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_vehicles_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_vehicles_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_vehicles_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_vehicles_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_vehicles_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_food_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_food_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_food_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_food_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_ai_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_ai_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_ai_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_ai_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_ai_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_ai_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_ai_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_ai_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_religion_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_religion_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_religion_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_governance_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_governance_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_governance_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_governance_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_governance_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_governance_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_governance_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_economy_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_economy_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_economy_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_economy_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_economy_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_interiors_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_interiors_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_interiors_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_interiors_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_above_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_above_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_above_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_above_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_above_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_above_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_districts_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_districts_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_people_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_people_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_people_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_people_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_daynight_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_daynight_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_daynight_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_daynight_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_daynight_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_daynight_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_daynight_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_transport_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_transport_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_seasons_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_seasons_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_seasons_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_seasons_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_seasons_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_tourists_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_tourists_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_health_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_health_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_health_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_health_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_health_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_rural_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_rural_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_rural_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_rural_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_defence_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_defence_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_defence_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_defence_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_leisure_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_leisure_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_leisure_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_leisure_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_leisure_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_display_1_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_display_1_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_display_1_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_display_1_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_display_1_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_display_2_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_display_2_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_display_2_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_display_2_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_digital_1_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_digital_1_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_digital_1_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_digital_1_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_digital_1_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_digital_2_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_digital_2_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_digital_2_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_digital_2_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_digital_2_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_geo_1_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_geo_1_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_geo_1_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_geo_1_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_geo_1_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_geo_1_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_geo_1_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_geo_2_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_geo_2_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_geo_2_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_geo_2_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_geo_2_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_geo_2_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_vehicles_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_ai_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_seasons_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_display_1_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_districts_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_defence_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_city_kit_1",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_city_kit_2",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_city_kit_3",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_city_kit_4",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_city_kit_5",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_city_kit_6",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_city_kit_7",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_city_kit_8",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_city_kit_9",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_foreign_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_youth_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_youth_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_var_youth_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_varx_crowd_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_varx_crowd_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_var_mex_varx_night_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_people_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_people_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_interiors_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_display_1_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_digital_2_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_tourists_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T3",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_life_course_1",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_life_course_2",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_life_course_3",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_life_course_4",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_life_course_5",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_life_course_6",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_life_course_7",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_life_course_8",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r147",
+   "world": "mexica",
+   "key": "fj_mexica_life_course_9",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_arch_t1_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_arch_t1_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_arch_t1_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_arch_t2_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_arch35_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_arch35_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_arch35_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_ward_t2_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_ward_t2_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_everyday_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_everyday_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_everyday_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_everyday_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_everyday_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_occasions_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_occasions_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_occasions_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_occasions_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_context_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_context_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_context_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_context_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_var_work_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_var_work_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_var_suyu_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_var_weather_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_var_visitors_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_var_visitors_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_var_visitors_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_var_visitors_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_varx_children_elders_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_varx_children_elders_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_varx_urban_adults_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_varx_digital_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_varx_digital_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_varx_festive_sport_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_cities_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_cities_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_vehicles_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_vehicles_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_vehicles_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_vehicles_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_vehicles_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_food_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_food_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_ai_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_ai_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_ai_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_ai_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_religion_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_religion_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_religion_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_governance_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_economy_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_economy_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_interiors_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_interiors_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_districts_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_districts_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_districts_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_people_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_tourists_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_tourists_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_transport_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_transport_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_seasons_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_seasons_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_health_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_rural_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_rural_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_defence_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_defence_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_display_1_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_display_2_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_display_2_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_geo_1_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_geo_1_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_geo_2_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_geo_2_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_geo_2_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_arch_t2_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_ward_t1_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_ward_t2_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_occasions_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_occasions_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_context_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_context_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_ai_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_interiors_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_daynight_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_daynight_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_seasons_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_health_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_context_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_context_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_people_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_defence_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_defence_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_display_1_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_display_1_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_digital_2_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_digital_2_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_digital_2_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_digital_2_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_digital_2_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_leisure_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_religion_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_religion_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_governance_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_daynight_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_display_2_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_display_2_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_digital_1_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_digital_2_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_digital_2_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_atlas_transport_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_city_kit_1",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_city_kit_2",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_city_kit_3",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_city_kit_4",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_city_kit_5",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_city_kit_6",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_city_kit_7",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_city_kit_8",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_city_kit_9",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_var_youth_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_var_youth_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_var_youth_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_var_inca_var_youth_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_interiors_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_economy_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_life_course_1",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_life_course_2",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_life_course_3",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_life_course_4",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_life_course_5",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_life_course_6",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_life_course_7",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_life_course_8",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "inca",
+   "key": "fj_inca_life_course_9",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_ai_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_arch35_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_arch_t1_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_arch_t1_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_arch_t1_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_arch_t2_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_arch_t2_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_above_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_daynight_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_defence_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_health_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_people_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_rural_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_seasons_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_transport_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_cities_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_context_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_context_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_digital_1_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_digital_2_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_display_1_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_display_2_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_display_2_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_display_2_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_economy_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_economy_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_economy_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_food_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_food_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_food_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_geo_1_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_geo_1_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_geo_1_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_geo_2_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_geo_2_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_governance_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_governance_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_religion_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_religion_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_religion_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_scale_dusk_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_scale_infra_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_scale_rush_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_var_F_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_var_F_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_varx_H_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_vehicles_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_ward_t2_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_ward_t2_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_ai_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_ai_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_arch35_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_arch35_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_arch_t1_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_arch_t1_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_arch_t2_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_arch_t2_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_arch_t2_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_daynight_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_daynight_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_daynight_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_defence_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_districts_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_health_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_leisure_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_leisure_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_people_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_people_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_rural_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_seasons_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_seasons_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_tourists_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_transport_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_transport_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_transport_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_context_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_digital_1_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_digital_2_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_digital_2_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_display_1_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_display_1_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_display_1_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_display_1_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_display_1_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_display_2_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_display_2_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_economy_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_economy_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_everyday_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_food_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_food_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_food_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_food_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_geo_1_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_geo_2_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_geo_2_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_governance_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_interiors_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_interiors_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_interiors_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_interiors_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_religion_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_var_A_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_var_F_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_varx_G_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_varx_H_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_vehicles_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_ward_t1_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_ward_t1_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_ward_t2_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_ward_t2_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_defence_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_defence_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_health_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_leisure_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_people_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_rural_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_tourists_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_tourists_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_tourists_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_context_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_digital_1_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_digital_1_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_digital_2_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_digital_2_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_economy_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_everyday_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_geo_2_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_governance_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_interiors_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_interiors_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_interiors_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_occasions_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_religion_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_var_C_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_var_D_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_varx_G_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_varx_H_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_varx_I_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_vehicles_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_vehicles_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_ward_t1_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_ward_t1_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_ward_t1_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_ward_t2_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_interiors_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_atlas_people_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_digital_2_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_city_kit_1",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_city_kit_2",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_city_kit_3",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_city_kit_4",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_city_kit_5",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_city_kit_6",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_city_kit_7",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_city_kit_8",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_city_kit_9",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_var_E_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_var_E_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_var_E_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_var_E_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_var_F_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_var_F_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_var_F_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_varx_J_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_varx_J_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_var_may_varx_I_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_display_1_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_digital_2_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_life_course_1",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_life_course_2",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_life_course_3",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_life_course_4",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_life_course_5",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_life_course_6",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_life_course_7",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_life_course_8",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "maya",
+   "key": "fj_maya_life_course_9",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_ai_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_arch35_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_arch_t1_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_arch_t1_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_arch_t2_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_above_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_daynight_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_districts_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_districts_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_districts_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_leisure_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_leisure_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_people_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_people_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_seasons_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_tourists_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_tourists_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_transport_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_transport_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_context_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_context_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_context_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_digital_1_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_digital_2_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_display_1_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_display_1_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_display_2_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_display_2_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_economy_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_everyday_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_everyday_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_food_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_food_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_food_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_geo_1_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_geo_1_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_geo_2_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_geo_2_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_geo_2_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_geo_2_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_governance_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_governance_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_governance_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_governance_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_governance_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_governance_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_interiors_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_religion_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_religion_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_varx_office_trades_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_ward_t2_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_ward_t2_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_ai_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_ai_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_ai_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_ai_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_arch35_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_arch_t1_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_arch_t1_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_arch_t1_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_arch_t1_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_arch_t2_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_daynight_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_daynight_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_daynight_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_defence_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_defence_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_districts_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_health_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_health_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_people_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_people_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_rural_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_seasons_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_seasons_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_tourists_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_transport_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_context_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_context_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_digital_1_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_digital_1_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_digital_1_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_digital_1_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_digital_2_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_display_1_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_display_1_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_display_2_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_display_2_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_display_2_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_economy_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_economy_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_economy_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_economy_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_economy_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_everyday_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_food_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_food_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_geo_1_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_geo_1_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_geo_2_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_interiors_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_interiors_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_occasions_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_occasions_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_religion_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_religion_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_religion_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_var_place_class_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_var_place_class_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_var_work_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_var_work_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_varx_clan_houses_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_varx_office_trades_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_varx_office_trades_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_vehicles_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_vehicles_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_vehicles_5",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_vehicles_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_vehicles_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_ward_t1_1",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_ward_t1_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_ward_t2_9",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_ai_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_arch_t1_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_arch_t1_9",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_defence_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_defence_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_districts_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_health_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_leisure_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_people_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_rural_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_seasons_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_seasons_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_seasons_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_seasons_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_tourists_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_tourists_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_transport_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_digital_1_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_digital_1_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_display_1_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_economy_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_everyday_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_food_1",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_food_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_geo_1_4",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_geo_1_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_geo_2_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_interiors_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_occasions_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_religion_6",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_religion_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_var_contact_subcultures_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_var_contact_subcultures_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_var_contact_subcultures_7",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_var_nations_8",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_var_seasons_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_var_work_2",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_varx_clan_houses_3",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_varx_digital_display_5",
+   "priority": 3,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_arch_t2_3",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_seasons_8",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_health_2",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_geo_1_7",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_city_kit_1",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_city_kit_2",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_city_kit_3",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_city_kit_4",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_city_kit_5",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_city_kit_6",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_city_kit_7",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_city_kit_8",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T1",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_city_kit_9",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_food_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_food_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_varx_guests_port_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_varx_guests_port_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_varx_guests_port_6",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_varx_guests_port_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_varx_guests_port_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_varx_guests_port_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_display_2_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_districts_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_interiors_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_interiors_4",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_people_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_people_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_atlas_tourists_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_var_hau_var_age_fashion_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T3",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_life_course_1",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_life_course_2",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_life_course_3",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_life_course_4",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_life_course_5",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_life_course_6",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_life_course_7",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_life_course_8",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r147",
+   "world": "haud",
+   "key": "fj_haud_life_course_9",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_justice_1",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_justice_2",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_justice_3",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_justice_4",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_justice_5",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_justice_6",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_justice_7",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_justice_8",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_justice_9",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_arts_1",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_arts_2",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_arts_3",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_arts_4",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_arts_5",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_arts_6",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_arts_7",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_arts_8",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_arts_9",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_venues_1",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_venues_2",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_venues_3",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_venues_4",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_venues_5",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_venues_6",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_venues_7",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_venues_8",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_venues_9",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_leisure_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_atlas_leisure_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_context_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_digital_1_4",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r148",
+   "world": "mexica",
+   "key": "fj_mexica_digital_1_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_justice_1",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_justice_2",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_justice_3",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_justice_4",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_justice_5",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_justice_6",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_justice_7",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_justice_8",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_justice_9",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_arts_1",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_arts_2",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_arts_3",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_arts_4",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_arts_5",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_arts_6",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_arts_7",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_arts_8",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_arts_9",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_venues_1",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_venues_2",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_venues_3",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_venues_4",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_venues_5",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_venues_6",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_venues_7",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_venues_8",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_venues_9",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_atlas_leisure_3",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T4",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_atlas_leisure_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_atlas_leisure_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_arch_t2_5",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_arch_t2_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "inca",
+   "key": "fj_inca_religion_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_justice_1",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_justice_2",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_justice_3",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_justice_4",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_justice_5",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_justice_6",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_justice_7",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_justice_8",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_justice_9",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_arts_1",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_arts_2",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_arts_3",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_arts_4",
+   "priority": 3,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_arts_5",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_arts_6",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_arts_7",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_arts_8",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_arts_9",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_sport_venues_1",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_sport_venues_2",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_sport_venues_3",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_sport_venues_4",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_sport_venues_5",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_sport_venues_6",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_sport_venues_7",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_sport_venues_8",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_sport_venues_9",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_context_7",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_atlas_leisure_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_atlas_leisure_2",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "maya",
+   "key": "fj_maya_religion_8",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_justice_1",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_justice_2",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_justice_3",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_justice_4",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_justice_5",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_justice_6",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_justice_7",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_justice_8",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_justice_9",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_arts_1",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_arts_2",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_arts_3",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_arts_4",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_arts_5",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_arts_6",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_arts_7",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_arts_8",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T3",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_arts_9",
+   "priority": 2,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_venues_1",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_venues_2",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_venues_3",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_venues_4",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_venues_5",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_venues_6",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_venues_7",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_venues_8",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_venues_9",
+   "priority": 1,
+   "new": true
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_atlas_tourists_9",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_context_6",
+   "priority": 2,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_atlas_leisure_1",
+   "priority": 1,
+   "new": false
+  },
+  {
+   "tier": "T2",
+   "wave": "r148",
+   "world": "haud",
+   "key": "fj_haud_arch_t2_2",
+   "priority": 1,
+   "new": false
+  }
+ ]
+}

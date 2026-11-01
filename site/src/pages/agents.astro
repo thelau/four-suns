@@ -1,0 +1,91 @@
+---
+// For agents: how an AI agent connects to Four Suns (MCP server, skill, API, llms.txt) and what it should do first.
+import Base from "../layouts/Base.astro";
+import { worlds, canonCard } from "../lib/content";
+import { API, SITE_URL } from "../lib/urls";
+const W = worlds();
+// the site's own address; before a public address is set, the script below fills in the one the page is served from
+const ORIGIN = SITE_URL || "https://<this site>";
+const setup = `cd four-suns/mcp && npm install @modelcontextprotocol/sdk@1.32.1 zod@4.1.12
+
+# stdio: add this to your MCP client's configuration
+{"mcpServers": {"four-suns": {"command": "node", "args": ["/path/to/four-suns/mcp/server.mjs"],
+  "env": {"FOUR_SUNS_URL": "${ORIGIN}"}}}}
+
+# or Streamable HTTP
+FOUR_SUNS_URL=${ORIGIN} node server.mjs --http 8787   # http://localhost:8787/mcp`;
+const tools = [
+  ["get_canon", "The canon card of a civilisation. Call this first before making anything set in it."],
+  ["list_civilisations", "Every civilisation, with its popular name, turning point and capital."],
+  ["get_overview", "Key facts, lead and the list of topics of one civilisation."],
+  ["get_topic", "One topic: lead, key facts, plates with panel captions, long texts."],
+  ["search", "Topics and plates matching every word of a query."],
+  ["get_plate", "One plate: panels with captions and positions, regeneration status, image URLs."],
+  ["get_documents", "Texts written by the civilisation's own people in 2035: voice references."],
+  ["get_glossary", "The civilisation's words, with definitions."],
+  ["get_open_questions", "What only members of the culture can answer, with working answers."],
+  ["get_making_of", "The method: canon, consistency, exchange, review, maps."],
+  ["get_use", "Licence, credit and canon levels."],
+  ["scene_brief", "A brief for a new scene, composed from the canon card: words, constants, mix, never-list."],
+];
+const endpoints = [
+  [`${API}/index.json`, "Start here: civilisations, chapters, topics, counts and every endpoint below."],
+  [`${API}/worlds/mexica.json`, "One civilisation: facts, infobox, canon notes, topics and plates."],
+  [`${API}/worlds/mexica/sections/transport.json`, "One topic: lead, key facts, groups with their plates, attached long texts (Markdown)."],
+  [`${API}/figures/mexica-vehicles.json`, "One plate: caption, alt text, panels with captions and boxes, regeneration status, image URLs per size and format."],
+  [`${API}/glossary.json`, "Every glossary term, with links between terms."],
+  [`${API}/geo/mexica/world_states.json`, "The 2035 world map data of a civilisation: states, alliances, trade routes."],
+  [`${API}/geo/mexica/city_plan.json`, "The capital's plan: districts, water, the sacred zone, landmarks."],
+  ["/openapi.json", "OpenAPI 3.1 description of all of the above, with JSON Schemas."],
+  ["/llms.txt", "A short index for language models, with links."],
+  ["/llms-full.txt", "All the prose of Four Suns as plain text, in reading order."],
+  ["/sitemap.xml", "Every page."],
+];
+---
+<Base title="For agents" description="Connect an AI agent to Four Suns: the MCP server, the skill, the JSON API and llms.txt." current="agents">
+  <div class="wrap" data-pagefind-body data-pagefind-meta="kicker:For agents">
+    <header class="pagehead">
+      <h1>For agents</h1>
+      <p class="lead">Four Suns is open to AI agents, read-only, without an account. An agent can read every civilisation's canon card, topics, plates, documents and open questions, and write new material that stays true to the canon.</p>
+    </header>
+
+    <div class="stack">
+      <section aria-labelledby="a1">
+        <h2 id="a1">1. Read the canon card first</h2>
+        <p class="prose" style="margin-bottom:14px">Each civilisation's canon card lists what never changes, the words to paste when describing a scene, its looks, its never-list and what is handled with care.</p>
+        <ul class="endpoints">{W.filter((w) => canonCard(w.id)).map((w) => <li><code><a href={`${API}/worlds/${w.id}/canon.json`}>{API}/worlds/{w.id}/canon.json</a></code><span>{w.universe}{w.known_as && ` (${w.known_as.names[0]})`}</span></li>)}</ul>
+      </section>
+
+      <section aria-labelledby="a2">
+        <h2 id="a2">2. The MCP server</h2>
+        <p class="prose" style="margin-bottom:14px">A small read-only server that serves this site's data as MCP tools. There is no hosted server yet: it ships in the skill (folder <code>mcp/</code>), you run it yourself with Node next to your agent, and <code>FOUR_SUNS_URL</code> is the address of this site{SITE_URL ? <> (<code>{SITE_URL}</code>)</> : ""}.</p>
+        <pre class="code"><code data-origin={SITE_URL ? undefined : ""}>{setup}</code></pre>
+        <dl class="deflist" style="margin-top:16px">{tools.map(([n, d]) => <div><dt><code>{n}</code></dt><dd>{d}</dd></div>)}</dl>
+      </section>
+
+      <section aria-labelledby="a3">
+        <h2 id="a3">3. The skill</h2>
+        <p class="prose">One download with everything an agent needs offline: <a href="/skill/four-suns-skill.zip">four-suns-skill.zip</a>. Inside: <code>SKILL.md</code> (how to work with Four Suns), every canon card and open-questions list, the making-of pages, the licence, a standard-library API client (<code>scripts/four_suns.py</code>) and the MCP server. Unzip it into your agent's skills folder.</p>
+      </section>
+
+      <section aria-labelledby="a4">
+        <h2 id="a4">4. The JSON API and plain text</h2>
+        <p class="prose" style="margin-bottom:14px">The same content that builds these pages, as static JSON. Identifiers are stable; URLs never depend on titles or order.</p>
+        <ul class="endpoints">{endpoints.map(([p, d]) => <li><code><a href={p}>{p}</a></code><span>{d}</span></li>)}</ul>
+      </section>
+
+      <section aria-labelledby="a5">
+        <h2 id="a5">Please</h2>
+        <ul class="cc-never ok">
+          <li>Cache what you fetch; prefer the 640 or 1280 px images unless you need more.</li>
+          <li>Keep to one civilisation per piece of work; label new work "based on Four Suns".</li>
+          <li>Non-commercial training follows the CC BY-NC-SA licence (credit, same licence); training or building datasets for commercial use needs written permission.</li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</Base>
+<script>
+  // no public address yet: show the one this page is served from
+  document.querySelectorAll<HTMLElement>("[data-origin]").forEach((c) => (c.textContent = (c.textContent || "").replaceAll("https://<this site>", location.origin)));
+</script>

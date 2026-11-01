@@ -1,0 +1,61 @@
+---
+// The (i) on a picture: opens, over the picture itself, the prompt that made it (for grids, one per panel, with the
+// sentences every panel shares shown once). Closed by default, so it never covers the picture uninvited.
+import type { Figure } from "../lib/content";
+import { promptsOf, promptItems } from "../lib/content";
+interface Props { fig: Figure; /** one panel only (its full prompt) */ cell?: number }
+const { fig, cell } = Astro.props;
+const one = cell != null ? promptItems(fig).filter((x) => x.n === cell || x.n === null) : null;
+const p = one ? (one.length ? { head: "", tail: "", items: one } : null) : promptsOf(fig);
+const id = `pi-${fig.id}`;
+---
+{p && (
+  <details class="pinfo" data-pinfo data-pagefind-ignore="all">
+    <summary aria-label={`Prompt behind ${fig.title}`} title="How this picture was prompted"><span aria-hidden="true">i</span></summary>
+    <div class="pbox" role="region" aria-labelledby={`${id}-h`}>
+      <div class="pb-head">
+        <b id={`${id}-h`}>{p.items.length > 1 ? "Prompts" : one && one[0]?.n === null && cell != null ? "Prompt of the whole plate" : "Prompt"}</b>
+        <span>The prompt as sent when this picture was made. Where the canon has changed since, the picture is queued to be remade.</span>
+        <button type="button" class="pb-close" data-close aria-label="Close">×</button>
+      </div>
+      <div class="pb-scroll">
+        {p.head && <section class="pb-shared"><h4>Every panel starts with</h4><p data-part="head">{p.head}</p></section>}
+        {p.items.map((it) => (
+          <section class="pb-item" data-n={it.n ?? undefined}>
+            <h4>{it.n != null && <span class="n">{it.n}</span>}{it.label}{it.queued && <span class="qtag">queued for regeneration</span>}
+              <button type="button" class="pb-copy" data-copy>Copy</button></h4>
+            <p data-part="body">{it.text}</p>
+          </section>
+        ))}
+        {p.tail && <section class="pb-shared"><h4>Every panel ends with</h4><p data-part="tail">{p.tail}</p></section>}
+      </div>
+    </div>
+  </details>
+)}
+<script>
+  // keep the overlay's own clicks, drags, keys and scrolling away from the zoom viewer and the tile link around it
+  for (const d of document.querySelectorAll<HTMLDetailsElement>("[data-pinfo]")) {
+    for (const t of ["pointerdown", "click", "dblclick", "wheel", "keydown", "touchstart"])
+      d.addEventListener(t, (e) => {
+        e.stopPropagation();
+        if (t === "keydown" && (e as KeyboardEvent).key === "Escape") { d.open = false; d.querySelector("summary")?.focus(); }
+      }, { passive: t === "wheel" || t === "touchstart" });
+    d.addEventListener("click", (e) => {
+      if ((e.target as HTMLElement).closest("[data-close]")) { d.open = false; d.querySelector("summary")?.focus(); return; }
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>("[data-copy]");
+      if (!b) return;
+      e.preventDefault();
+      const part = (k: string) => d.querySelector<HTMLElement>(`[data-part="${k}"]`)?.innerText.trim() || "";
+      const txt = [part("head"), b.closest(".pb-item")!.querySelector<HTMLElement>("[data-part=body]")!.innerText.trim(), part("tail")].filter(Boolean).join(" ");
+      navigator.clipboard.writeText(txt).then(() => { b.textContent = "Copied"; setTimeout(() => (b.textContent = "Copy"), 1400); }, () => {});
+    });
+  }
+  // one open at a time; a click outside closes it
+  for (const d of document.querySelectorAll<HTMLDetailsElement>("[data-pinfo]"))
+    d.addEventListener("toggle", () => {
+      if (d.open) for (const o of document.querySelectorAll<HTMLDetailsElement>("[data-pinfo][open]")) if (o !== d) o.open = false;
+    });
+  document.addEventListener("click", (e) => {
+    for (const d of document.querySelectorAll<HTMLDetailsElement>("[data-pinfo][open]")) if (!d.contains(e.target as Node)) d.open = false;
+  });
+</script>

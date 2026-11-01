@@ -2,15 +2,15 @@
  "schema": "four-suns-content/1",
  "title": "Four Suns",
  "subtitle": "Civilisation design",
- "author": "Laurent",
+ "author": "thelau",
  "creators": [
   {
-   "name": "Laurent",
+   "name": "thelau",
    "role": "Creator of Four Suns, a civilisation design for four parallel worlds"
   }
  ],
  "eyebrow": "Civilisation design for four parallel worlds",
- "intro": "Four Suns is a world-building project documenting four parallel worlds, each seen in 2035. In each one, exactly one Indigenous civilisation was never conquered, because of one turning point in history; everything else in that world follows from that single change. The four worlds never coexist and each has its own map. This civilisation design documents each world in depth, from its maps and cities to its dress, food, transport and daily life.",
+ "intro": "Four parallel worlds, each seen in 2035. In each one, exactly one Indigenous civilisation was never conquered, because of one turning point in history, and everything else in that world follows from that change. The four worlds never coexist and each has its own map.",
  "how_to_read": [
   "Pick a world. Each world has its own page: one article with a contents list on the left (a Contents menu at the top on a phone), an infobox with the key facts, and links to the previous and next world.",
   "Images come first. Most tiles are plates of nine (or six) panels; tap one to open the full-resolution image, and open the figure index for the panel names.",
@@ -32,15 +32,15 @@
  "credits": [
   {
    "name": "Project",
-   "text": "Four Suns is a world-building project by Laurent: a civilisation design for four parallel worlds, documenting what each one looks like and how it works in 2035."
+   "text": "Four Suns is a world-building project by thelau: a civilisation design for four parallel worlds, documenting what each one looks like and how it works in 2035."
   },
   {
    "name": "Images",
-   "text": "Made with GPT Image through Krea from the written canon of each world, then checked by panels of specialists and by forensic image review. No image contains writing: every caption, label, sign and script is drawn in code."
+   "text": "Generated with AI from the written canon of each world."
   },
   {
    "name": "Maps",
-   "text": "Drawn in code from Natural Earth data (public domain) with shapely and matplotlib."
+   "text": "Drawn in code from Natural Earth data (public domain) and each civilisation's own map data."
   },
   {
    "name": "Fact boards and script boards",
@@ -48,16 +48,16 @@
   },
   {
    "name": "Sources",
-   "text": "Each world separates what is attested (real history, geography and living practice) from what is adapted or invented for 2035, in its canon notes and expert grades. Names in Indigenous languages are the project's best reading of the sources and are left to language consultants."
+   "text": "Each civilisation separates what is attested (real history, geography and living practice) from what is adapted or invented for 2035; see its page 'What is real, what is invented'. Names in Indigenous languages are the project's best reading of the sources and are left to language consultants."
   },
   {
    "name": "Type",
-   "text": "Alegreya and Alegreya Sans (Huerta Tipográfica) and IBM Plex Mono (IBM), all under the SIL Open Font License. On the website they are served by Google Fonts; in the book they are embedded."
+   "text": "On the website: Newsreader (Production Type), Inter Tight (Rasmus Andersson) and IBM Plex Mono (IBM), served from this site. In the book: Alegreya and Alegreya Sans (Huerta Tipográfica) and IBM Plex Mono, embedded. All under the SIL Open Font License."
   }
  ],
  "images_note": "Images are shown as display copies of 4K originals; open any image to see it at full resolution. The figure index under a plate names its panels, left to right and top to bottom. No image contains writing: every sign and caption is drawn in code.",
  "canon_general": {
-  "intro": "Every statement in this civilisation design is one of three kinds. The canon notes at the end of each world list examples.",
+  "intro": "Every statement here is attested (real), adapted (real, changed by the turning point) or invented. Examples:",
   "kinds": [
    {
     "name": "Attested",
@@ -69,7 +69,7 @@
    },
    {
     "name": "Invented",
-    "text": "A 2035 institution or number that follows from the turning point but never existed, for example city populations and the AI rules. These are fiction and are checked with consultants."
+    "text": "A 2035 institution or number that follows from the turning point but never existed, for example city populations or each world's rules for AI. These are fiction."
    }
   ],
   "note": "Names in Indigenous languages are the project's best reading of the sources and are left to language consultants. Nothing here replaces advice from the peoples concerned."
@@ -94,7 +94,8 @@
    "title": "History and divergence",
    "lead": "Real history up to the turning point, then the dated chain of consequences to 2035.",
    "sections": [
-    "history"
+    "history",
+    "notables"
    ]
   },
   {
@@ -126,6 +127,7 @@
    "lead": "Government and law, geopolitics, leaders and the armed forces.",
    "sections": [
     "government",
+    "justice",
     "geopolitics",
     "defence"
    ]
@@ -159,6 +161,7 @@
     "technology",
     "digital",
     "leisure",
+    "arts",
     "tourism"
    ]
   },
@@ -185,6 +188,13 @@
   {
    "id": "history",
    "title": "History and divergence",
+   "chapter": "history",
+   "groups": [],
+   "textual": true
+  },
+  {
+   "id": "notables",
+   "title": "Historical figures",
    "chapter": "history",
    "groups": [],
    "textual": true
@@ -268,6 +278,13 @@
    "chapter": "state",
    "groups": [],
    "textual": false
+  },
+  {
+   "id": "justice",
+   "title": "Justice",
+   "chapter": "state",
+   "groups": [],
+   "textual": true
   },
   {
    "id": "geopolitics",
@@ -366,6 +383,13 @@
    "textual": false
   },
   {
+   "id": "arts",
+   "title": "The arts",
+   "chapter": "culture",
+   "groups": [],
+   "textual": true
+  },
+  {
    "id": "tourism",
    "title": "Tourism and visitors",
    "chapter": "culture",
@@ -398,5 +422,62 @@
    "docs/canon/"
   ]
  },
- "edited": true
+ "edited": true,
+ "how_made": {
+  "intro": "Four Suns is directed by thelau and made with a team of AI agents, each with one job. The agents write and check the canon, the texts, the maps and the images; thelau makes the creative decisions.",
+  "roles": [
+   {
+    "name": "World experts",
+    "text": "One per civilisation: a historian of that civilisation fused with its futurist, urban planner and production designer. They keep the canon, decide how the civilisation would build something in 2035, and rule on every finding of the other agents."
+   },
+   {
+    "name": "Expert panels",
+    "text": "Historian, futurist, urban planner, textile and fashion, transport, food and agriculture and production design: they grade new material and settle canon questions."
+   },
+   {
+    "name": "Domain reviewers",
+    "text": "Transport systems, built environment, material culture, nature and environment, photographic realism and urban scale: each checks that what is shown would work in the real world."
+   },
+   {
+    "name": "Forensic image review",
+    "text": "Anatomy, hands, faces, stray writing, repeated people and seams, panel by panel."
+   },
+   {
+    "name": "Guardians",
+    "text": "A believability guardian reads each civilisation's images together, as a sceptical editor would; a presentation guardian checks every plate and caption before it is published; a continuity supervisor keeps dress, ornament and architecture consistent."
+   },
+   {
+    "name": "Cartographer",
+    "text": "Draws every map in code from the civilisation's own geography, states, trade and city plans."
+   },
+   {
+    "name": "Outside eyes and testers",
+    "text": "Readers from our 2026 world, content testers and simulated users who test the site and the texts."
+   }
+  ],
+  "steps": [
+   "Canon first: each civilisation's history, rules and numbers are written before any image.",
+   "Images follow the canon and contain no writing; captions are set in type.",
+   "Every image goes through forensic and domain review, then the world expert's ruling.",
+   "Panels that fail are queued for regeneration; the page says so until they are remade."
+  ]
+ },
+ "licence": {
+  "holder": "thelau",
+  "summary": "The civilisations (texts, images, maps and data) are licensed under CC BY-NC-SA 4.0: share and adapt them for non-commercial purposes, with credit, under the same licence. The code is under the Apache License 2.0. Anything commercial (films, series, games, books, products, AI training for commercial use) needs written permission.",
+  "content": {
+   "name": "CC BY-NC-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "code": {
+   "name": "Apache License 2.0",
+   "url": "https://www.apache.org/licenses/LICENSE-2.0"
+  },
+  "credit": "Four Suns, by thelau",
+  "name_policy": "Work built on Four Suns must call itself \"based on Four Suns\" or unofficial; only material thelau approves is official canon, and the licence grants no right to the name.",
+  "cultural": "The civilisations are imagined futures of real peoples. Their histories, languages, designs, symbols, ceremonies and knowledge belong to those peoples; nothing here grants rights over them, and some things are never depicted.",
+  "ai": "Reading, quoting and citing with a link, including by AI assistants, is welcome. Non-commercial use of the texts, images and data, training included, follows the CC BY-NC-SA licence; training AI models or building datasets for commercial use needs written permission.",
+  "contact": "lthevenet@gmail.com",
+  "url": "https://github.com/thelau"
+ }
 }

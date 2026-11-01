@@ -1,39 +1,34 @@
 ---
-// The world's contents beside a section page (sticky on desktop, a "Contents" menu on phones and tablets).
-import { world, worldChapters, worlds, neighbours } from "../lib/content";
-import { worldUrl, sectionUrl, atlasUrl } from "../lib/urls";
-interface Props { wid: string; sid?: string; currentTitle: string; /** world overview: only the compact sticky "Contents" menu */ menuOnly?: boolean }
-const { wid, sid, currentTitle, menuOnly = false } = Astro.props;
+// The civilisation's contents beside a topic page (sticky on desktop, a "Contents" menu on phones and tablets).
+// Only this civilisation: switching to another one is the header's civilisation menu.
+import { world, worldChapters } from "../lib/content";
+import { worldUrl, sectionUrl } from "../lib/urls";
+interface Props { wid: string; sid?: string; currentTitle: string }
+const { wid, sid, currentTitle } = Astro.props;
 const w = world(wid);
 const chapters = worldChapters(wid);
-const all = worlds();
-const { prev, next } = neighbours(all, all.findIndex((x) => x.id === wid));
 ---
-{!menuOnly && <aside class="rail" aria-label={`${w.name} contents`} data-pagefind-ignore="all">
-  <a class="home" href={worldUrl(wid)}><span class="eyebrow">{w.universe}</span><b>{w.name}</b></a>
-  <nav aria-label={`${w.name} sections`}>
+<aside class="rail" aria-label={`${w.universe} contents`} data-pagefind-ignore="all">
+  <a class="home" href={worldUrl(wid)}><span class="eyebrow">Contents</span><b>{w.universe}</b></a>
+  <nav aria-label={`${w.universe} topics`}>
     <ol>
-      {chapters.map((c) => (
+      {chapters.map((c, ci) => c.items.length === 1 && c.items[0].title === c.title ? (
+        <li class="solo"><span class="ch">{String(ci + 1).padStart(2, "0")}</span><a href={sectionUrl(wid, c.items[0].id)} aria-current={c.items[0].id === sid ? "page" : undefined}>{c.title}</a></li>
+      ) : (
         <li>
-          <span class="ch">{c.title}</span>
+          <span class="ch">{String(ci + 1).padStart(2, "0")} {c.title}</span>
           <ol>{c.items.map((s) => <li><a href={sectionUrl(wid, s.id)} aria-current={s.id === sid ? "page" : undefined}>{s.title}</a></li>)}</ol>
         </li>
       ))}
     </ol>
   </nav>
-  <div class="side">
-    <a href={atlasUrl(wid)}>{w.name} in the atlas</a>
-    <a href="/glossary/">Glossary</a>
-    {prev && <a href={worldUrl(prev.id)}>← {prev.name}</a>}
-    {next && <a href={worldUrl(next.id)}>{next.name} →</a>}
-  </div>
-</aside>}
-<details class:list={["railm", { "on-world": menuOnly }]} data-pagefind-ignore="all">
-  <summary><span class="eyebrow">{w.name}</span><span class="cur">{currentTitle}</span><span class="sr-only">: open the list of sections</span></summary>
+</aside>
+<details class="railm" data-pagefind-ignore="all">
+  <summary><span class="eyebrow">Contents</span><span class="cur">{currentTitle}</span><span class="sr-only">: open the list of topics</span></summary>
   <div class="menu">
-    <nav aria-label={`${w.name} sections, menu`}>
+    <nav aria-label={`${w.universe} topics, menu`}>
       <ol>
-        {!menuOnly && <li><ol><li><a href={worldUrl(wid)}>{w.name}: overview and contents</a></li></ol></li>}
+        <li><ol><li><a href={worldUrl(wid)}>{w.universe}: contents</a></li></ol></li>
         {chapters.map((c) => (
           <li>
             <span class="ch">{c.title}</span>
@@ -42,12 +37,6 @@ const { prev, next } = neighbours(all, all.findIndex((x) => x.id === wid));
         ))}
       </ol>
     </nav>
-    <div class="side">
-      <a href={atlasUrl(wid)}>Atlas</a>
-      <a href="/glossary/">Glossary</a>
-      {prev && <a href={worldUrl(prev.id)}>← {prev.name}</a>}
-      {next && <a href={worldUrl(next.id)}>{next.name} →</a>}
-    </div>
   </div>
 </details>
 <script>

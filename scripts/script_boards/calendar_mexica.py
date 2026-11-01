@@ -322,8 +322,8 @@ def build():
     wheel(c)
     callouts(c)
     side_panel(c)
-    c.text(70, 2094, 'Sources: docs/canon/mexica.md, canon/mexica/religion_governance.md, atlas_factboard.md, '
-           'atlas_ch5-7.md. Working dates assume the Caso-type year start; a calendar consultant must confirm them.',
+    c.text(70, 2094, 'Sources: the Four Suns canon of the Mexica (religion and calendar, city atlas, wages). '
+           'Working dates assume the Caso-type year start; a calendar consultant must confirm them.',
            30, False, GREY)
     fret_strip(c, 2130, 30, 'eye')
     save(c, 'calendar')

@@ -1176,9 +1176,9 @@ def emblem(city):
 
 def header(img, d):
     text(d, (60, 34), "THE MAYA LEAGUE  ·  SCRIPT AND SIGNAGE SYSTEM, 2035", 56, PAL['ink'], bold=True)
-    text(d, (60, 106), "ts'íib, the League's logosyllabic writing, in unbroken use since the Classic period. Code-built "
-         "reference: the only place in the Bible where writing exists. Renders show blank sign panels; glyphs are "
-         "composited later from canon/maya/glyphs/.", 23, PAL['mid'])
+    text(d, (60, 106), "ts'íib, the League's logosyllabic writing, in unbroken use since the Classic period. Reference "
+         "board: the only place in this world where the writing is set out in full. A sign shows the pictogram, then the "
+         "glyph line, then Spanish below.", 23, PAL['mid'])
     # stepped-triangle band
     m = mask(lambda g: [stepped_tri(g, k / 64, 0.0, (k + 0.82) / 64, 1.0, 3) for k in range(64)], 3720, 26)
     d.rectangle([60, 150, 3780, 180], fill=PAL['cream'])
@@ -1702,7 +1702,7 @@ def footer(img, d, y):
         text(d, (x + 44, y + 17), lab, 18, PAL['ink'], anchor='lm')
         x += 54 + tw(lab, 18) + 20
     text(d, (x + 20, y + 17), "Never cobalt, never Greek key, never pseudo-glyph strings. Romanisation (CAPS = logogram, "
-         "lower case = syllable) is for production only, never on in-world signs.", 18, PAL['ink'], anchor='lm')
+         "lower case = syllable) is for reference only, never on in-world signs.", 18, PAL['ink'], anchor='lm')
 
 
 def build_board():

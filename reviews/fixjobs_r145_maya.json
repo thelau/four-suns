@@ -729,17 +729,6 @@
    "influence_note": "state, memory-system, defence or close-up frame kept local (rung 90/8/2 or single subject)"
   },
   {
-   "id": "context_p7",
-   "image": "context",
-   "panel": 7,
-   "priority": 2,
-   "scene": "Single frame, a floodlit evening league match (pitz) at a district ballcourt in Ichkaansiho': long parallel stuccoed walls with sloped benches and a stone ring high on each side wall; players in black or red padded hip yokes and short wraps, one diving to hit the dark solid rubber ball with his hip; fans raise knotted turquoise and red cloths, a K'iche' family in brocade, students in plain Brazilian jerseys in district colours, a Mexican father in a plain shirt, a grandmother with a gourd, a vendor with plain brown bottles in a steel bucket. Beyond, broad flat-roofed towers with lit windows rise out of low courtyard streets.",
-   "ref1": "var_may_var_E",
-   "why": "Verified: players kick the ball in trainers (logo-like mark), no rings or yokes. League match at a floodlit court (leftovers canon), distinct from the rain rite in religion c8. City kit (31 Oct): forms and wording per canon/maya/city_kit.md. Exchange (1 Nov 2026): recast to the Maya context ladder (mix tags, partner-form foreign and hybrid objects, plain dose-0 people, foreigners in own dress); the original fix is kept.",
-   "influence": true,
-   "mix": "L3 H1 N1 F1 (sport crowd) | foreign: bottles, steel bucket | hybrid: jerseys in district colours with knotted cloths | dose0: students, father"
-  },
-  {
    "id": "digital_1_p8",
    "image": "digital_1",
    "panel": 8,
@@ -915,17 +904,6 @@
    "scene": "Single frame, 20 March late afternoon at Chichen, seen from the north-west: the north stair of the living K'uk'ulkan pyramid, cream stucco with turquoise and red bands; on its north balustrade seven triangles of sunlight run down to the carved serpent head at the foot of the stair. A quiet crowd sits on the dry plaza: Chichen women in long ipils with seven maize and turquoise triangles, a day-keeper with a red cord and seed pouch, K'iche' pilgrims in brocade, envoys in their own dress, children on shoulders. Dry forest rings the plaza and no building rises near the pyramid. No text, flags or logos.",
    "ref1": "var_may_var_A",
    "why": "Verified: light triangles cross the top terrace of a pyramid crowned by a windowed block; garden towers stand beside the Castillo (hotel-district read). Canon: serpent on the north balustrade, no towers in the sacred zone.",
-   "influence": false,
-   "influence_note": "ritual, state or diplomatic frame (rung 90/8/2; foreigners only as guests in own dress)"
-  },
-  {
-   "id": "religion_p8",
-   "image": "religion",
-   "panel": 8,
-   "priority": 2,
-   "scene": "Single frame, the capital's ballcourt inside the T'Ho sacred zone on a hot hazy afternoon: two long parallel stuccoed structures with sloped benches, painted turquoise and red bands, one stone ring set high in the middle of each side wall. Players in black padded hip yokes over short indigo wraps and plain leather sandals; one dives low and drives the dark solid rubber ball off his hip yoke; an h-men with copal stands at the end zone. Spectators along the walls in undyed cotton and white hold empty red-slip jars, praying for rain. Dry paving, dust in the air. No text, flags or logos.",
-   "ref1": "var_may_var_E",
-   "why": "Verified: futsal (jerseys, socks, trainers, kicking), one ring on the end wall and two on the floor, no yokes. Canon rain match: black hip yokes, solid ball, two rings.",
    "influence": false,
    "influence_note": "ritual, state or diplomatic frame (rung 90/8/2; foreigners only as guests in own dress)"
   },
@@ -1358,6 +1336,32 @@
    "why": "Verified: lush cloud forest with tree ferns; passenger in jeans and backpack. Pair with atlas_transport c7. Highland frame: paste core_block with 'dead-flat straight horizon; bare grey and straw dry forest' replaced by 'dry pine-dotted highland ridges, straw grass'.",
    "influence": false,
    "influence_note": "highland or Nojpeten frame (least porous rung, 80/17/3)"
+  }
+ ],
+ "superseded": [
+  {
+   "id": "context_p7",
+   "image": "context",
+   "panel": 7,
+   "priority": 2,
+   "scene": "Single frame, a floodlit evening league match (pitz) at a district ballcourt in Ichkaansiho': long parallel stuccoed walls with sloped benches and a stone ring high on each side wall; players in black or red padded hip yokes and short wraps, one diving to hit the dark solid rubber ball with his hip; fans raise knotted turquoise and red cloths, a K'iche' family in brocade, students in plain Brazilian jerseys in district colours, a Mexican father in a plain shirt, a grandmother with a gourd, a vendor with plain brown bottles in a steel bucket. Beyond, broad flat-roofed towers with lit windows rise out of low courtyard streets.",
+   "ref1": "var_may_var_E",
+   "why": "Verified: players kick the ball in trainers (logo-like mark), no rings or yokes. League match at a floodlit court (leftovers canon), distinct from the rain rite in religion c8. City kit (31 Oct): forms and wording per canon/maya/city_kit.md. Exchange (1 Nov 2026): recast to the Maya context ladder (mix tags, partner-form foreign and hybrid objects, plain dose-0 people, foreigners in own dress); the original fix is kept.",
+   "influence": true,
+   "mix": "L3 H1 N1 F1 (sport crowd) | foreign: bottles, steel bucket | hybrid: jerseys in district colours with knotted cloths | dose0: students, father",
+   "superseded_by": "r148 (reviews/fixjobs_r148_maya.json): venues canon 1 Nov 2026"
+  },
+  {
+   "id": "religion_p8",
+   "image": "religion",
+   "panel": 8,
+   "priority": 2,
+   "scene": "Single frame, the capital's ballcourt inside the T'Ho sacred zone on a hot hazy afternoon: two long parallel stuccoed structures with sloped benches, painted turquoise and red bands, one stone ring set high in the middle of each side wall. Players in black padded hip yokes over short indigo wraps and plain leather sandals; one dives low and drives the dark solid rubber ball off his hip yoke; an h-men with copal stands at the end zone. Spectators along the walls in undyed cotton and white hold empty red-slip jars, praying for rain. Dry paving, dust in the air. No text, flags or logos.",
+   "ref1": "var_may_var_E",
+   "why": "Verified: futsal (jerseys, socks, trainers, kicking), one ring on the end wall and two on the floor, no yokes. Canon rain match: black hip yokes, solid ball, two rings.",
+   "influence": false,
+   "influence_note": "ritual, state or diplomatic frame (rung 90/8/2; foreigners only as guests in own dress)",
+   "superseded_by": "r148 (reviews/fixjobs_r148_maya.json): venues canon 1 Nov 2026"
   }
  ]
 }

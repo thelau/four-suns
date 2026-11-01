@@ -74,9 +74,9 @@ Rising: Quick Fire; Data Halls. Falling: the Firekeepers' monopoly on speed. Dis
 **Renewal (the fire learns), 2035-2085.**
 2036 the Mothers' Table adopts class belts (light, medium, full path). 2038 the weather and land model passes and becomes the Council's own forecast. 2042 the Youth Council's bench joins the front of the gallery. 2044 the Tuscarora seat a speaker's branch (no titles, the fifty unchanged). 2056 a record-keeper clan house, humans who answer for a machine, is raised; the machine is a ward, not a member. 2070 other nations copy the review. 2085 population 12.1 million, growth 1.8 %, a slow-fast model. Winners: women's authority, the Seed Houses, the youth. Losers: the Fire's monopoly, the ports' loophole.
 
-## 7. Cross-world pressure
+## 7. Pressure from the wider world
 
-The other three Four Suns worlds do not exist on this map and are never named. This world's own horizon is: New England (about 30 million, the largest neighbour), Québec (about 9 million), Wendat (about 2.5 million), Anishinaabe (about 4 million), Petun, Erie, Susquehannock and the "Whittlesey" people, Lenape, Mahican, Abenaki, Cree, and over the sea the three poles (Southern Sea Republic, Atlantic Concord, Indian Ocean League). An envoy from beyond them would arrive as "a relative from far away". The engine's outside pressure is therefore the three poles and New England; the answer to "who leads the order?" is nobody: many canoes, no captain.
+The Confederacy's horizon is: New England (about 30 million, the largest neighbour), Québec (about 9 million), Wendat (about 2.5 million), Anishinaabe (about 4 million), Petun, Erie, Susquehannock and the "Whittlesey" people, Lenape, Mahican, Abenaki, Cree, and over the sea the three poles (Southern Sea Republic, Atlantic Concord, Indian Ocean League). An envoy from beyond them would arrive as "a relative from far away". The engine's outside pressure is therefore the three poles and New England; the answer to "who leads the order?" is nobody: many canoes, no captain.
 
 ## 8. Story seeds (12)
 

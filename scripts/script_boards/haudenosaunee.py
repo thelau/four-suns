@@ -834,7 +834,7 @@ def draw_clans(pen):
     ny = ry + 5 * 38 + 8
     pen.wrap(x0, ny, 'Clans are matrilineal and cross nation lines. Uses: clan-house plaques on longhouse blocks, maker marks of '
              'women-led cooperatives, signatures and council seating. Historic lists differ between communities and sources; '
-             'to be confirmed with Haudenosaunee cultural advisers. Tuscarora not shown (canon).', 18, 1530, fill=GREY,
+             'to be confirmed with Haudenosaunee cultural advisers. Tuscarora not shown.', 18, 1530, fill=GREY,
              lh=1.25)
 
 
@@ -1166,8 +1166,8 @@ def build_board():
     img = Image.new('RGB', (W * S, H * S), BG)
     pen = Pen(img, S)
     pen.text(60, 54, 'LONGHOUSE CONFEDERACY 2035  ·  SCRIPT AND SIGNAGE: WAMPUM SIGNS AND CLAN SYMBOLS', 48, bold=True)
-    pen.text(3780, 66, 'Four Suns · Haudenosaunee · code-drawn reference · v1 · 25 Oct 2026', 24, fill=GREY, anchor='ra')
-    pen.text(3780, 98, 'renders stay text-free; exact signs only by code overlay', 24, fill=GREY, anchor='ra')
+    pen.text(3780, 66, 'Four Suns · Haudenosaunee · reference board · v1 · 25 Oct 2026', 24, fill=GREY, anchor='ra')
+    pen.text(3780, 98, 'signs in scenes use only the signs shown here', 24, fill=GREY, anchor='ra')
     draw_library(pen)
     draw_clans(pen)
     draw_key(pen)

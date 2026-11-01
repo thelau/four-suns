@@ -647,7 +647,7 @@ def build():
     panel_e(c, 860, r2y, 960, r2h)
     panel_f(c, 1840, r2y, 1200, r2h)
     panel_g(c, 3060, r2y, 740, r2h)
-    c.text(60, 2088, 'Figures: canon/haudenosaunee/atlas_factboard.md. Invented terms marked †: thousands knot, "of every 1,000" shares, door-sign nation dot, '
+    c.text(60, 2088, 'Figures: the Four Suns canon of the Haudenosaunee (city atlas). Invented terms marked †: thousands knot, "of every 1,000" shares, door-sign nation dot, '
            'and the bicycle, van, shuttle, rail, stone, swamp, sun, moon, rain, snow signs.', 28, False, GREY)
     bead_row(c, H - 22, 22)
     c.save(OUT)

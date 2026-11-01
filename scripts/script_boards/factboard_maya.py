@@ -702,7 +702,7 @@ def build():
     panel_e(c, 860, r2y, 960, r2h)
     panel_f(c, 1840, r2y, 1200, r2h)
     panel_g(c, 3060, r2y, 740, r2h)
-    c.text(60, 2088, 'Figures are canon estimates (see docs/canon/maya.md and canon/maya/atlas_factboard.md); invented terms marked †: '
+    c.text(60, 2088, 'Figures are estimates from the Four Suns canon of the Maya (city atlas); invented terms marked †: '
            'the "of every bak\'" (400) share count, the bicycle, tricycle and bus pictograms.', 28, False, GREY)
     stepped_row(c, H - 22, 22, [RED, TURQ])
     c.save(OUT)

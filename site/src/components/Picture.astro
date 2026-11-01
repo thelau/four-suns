@@ -12,12 +12,19 @@ interface Props {
   imgClass?: string;
   /** below the fold only (default lazy unless eager) */
   priority?: boolean;
+  /** thumbnails: show one panel of a grid plate (true = the first; a number = that panel). The box takes the panel's own
+   *  shape; the image is scaled to the grid and moved so the panel fills the box. */
+  cell?: boolean | number;
 }
-const { fig, sizes, eager = false, alt, class: cls = "", imgClass = "", priority = false } = Astro.props;
+const { fig, sizes: sz, eager = false, alt, class: cls = "", imgClass = "", priority = false, cell = false } = Astro.props;
+const c1 = !!cell && fig.form === "photo-grid" && fig.cols * fig.rows > 1;
+const pn = typeof cell === "number" && cell >= 1 && cell <= fig.rows * fig.cols ? cell : 1;
+const cx = (pn - 1) % fig.cols, cy = Math.floor((pn - 1) / fig.cols);
+const sizes = c1 ? `calc(${sz} * ${fig.cols})` : sz;
 const s = sizesOf(fig);
 const mid = s.sizes.find((x) => x.w === 1280) || s.sizes[s.sizes.length - 1];
 ---
-<picture class:list={["ph", cls]} style={s.color ? `--ph:${s.color}` : undefined}>
+<picture class:list={["ph", cls, { c1 }]} style={[s.color ? `--ph:${s.color}` : "", c1 ? `--gc:${fig.cols};--gr:${fig.rows};--cx:${cx};--cy:${cy}` : ""].filter(Boolean).join(";") || undefined}>
   {FORMATS.slice(0, 2).map((f) => <source type={f.type} srcset={srcset(fig, f.ext)} sizes={sizes} />)}
   <img
     class={imgClass || undefined}

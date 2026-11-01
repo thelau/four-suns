@@ -122,28 +122,6 @@
    "mix": "L2 H1 N1 F2 (education) | foreign: glass tank model, bright Brazilian shirt | hybrid: Atlantic jacket over banded shirt | dose0: boy, Cuban"
   },
   {
-   "id": "atlas_leisure_p1",
-   "image": "atlas_leisure",
-   "panel": 1,
-   "priority": 1,
-   "scene": "Single frame, a floodlit evening pitz league match: two district teams on a long stuccoed court with sloping benches and one stone ring high on each wall; players in black padded hip yokes of quilted cotton and leather, short wrap trousers, a sleeveless top with one band and a knee guard, striking a dark solid rubber ball with the hip; fans on the stands lift knotted turquoise and red cloths, some in plain Brazilian cotton jerseys in district colours, a Mexican family in plain cotton, a vendor with plain brown bottles in a steel bucket; musicians with a tunkul and a Cuban conga; beyond, dark night sky and lit low colonnades, no towers. Blue-hour sky, no orange.",
-   "ref1": "var_may_var_E",
-   "why": "A player kicks the ball with his foot, no padded hip yokes, tiered pyramid towers flank the court (pyramid read), golden sky. Exchange (1 Nov 2026): recast to the Maya context ladder (mix tags, partner-form foreign and hybrid objects, plain dose-0 people, foreigners in own dress); the original fix is kept.",
-   "influence": true,
-   "mix": "L4 H2 N1 F1 (sport) | foreign: bottles in steel bucket, conga | hybrid: conga beside tunkul, jerseys with knotted cloths | dose0: jersey fans, Mexican family"
-  },
-  {
-   "id": "atlas_leisure_p2",
-   "image": "atlas_leisure",
-   "panel": 2,
-   "priority": 1,
-   "scene": "Single frame, fans in the stands of a pitz court raise knotted woven cloths in turquoise and red; a mix of dress: a woman in a black ipil top, a man in a plain indigo tee, a girl in a maize-yellow embroidered top, an elder in a red-yoked ipil with a gourd rattle, a K'iche' woman in brocade, a teenager in a plain turquoise Brazilian cotton jersey and indigo Columbian twill trousers, a Cuban couple in bright cotton sharing roasted pumpkin seeds from a paper cone, a vendor's steel bucket of plain bottles; at most a third in white. No flags, scarves or logos.",
-   "ref1": "var_may_var_E",
-   "why": "About 90% in the same white ipil with a turquoise floral yoke (one uniform). Exchange (1 Nov 2026): recast to the Maya context ladder (mix tags, partner-form foreign and hybrid objects, plain dose-0 people, foreigners in own dress); the original fix is kept.",
-   "influence": true,
-   "mix": "L3 H1 N2 F2 (sport crowd) | foreign: paper cone, steel bucket | hybrid: jersey in district turquoise with knotted cloth | dose0: man, teen, Cubans"
-  },
-  {
    "id": "atlas_people_p7",
    "image": "atlas_people",
    "panel": 7,
@@ -2032,6 +2010,32 @@
    "new_caption": "Hanal Pixán altar, 0 Keh",
    "influence": false,
    "influence_note": "family rite (ceremony rung cast in the scene)"
+  }
+ ],
+ "superseded": [
+  {
+   "id": "atlas_leisure_p1",
+   "image": "atlas_leisure",
+   "panel": 1,
+   "priority": 1,
+   "scene": "Single frame, a floodlit evening pitz league match: two district teams on a long stuccoed court with sloping benches and one stone ring high on each wall; players in black padded hip yokes of quilted cotton and leather, short wrap trousers, a sleeveless top with one band and a knee guard, striking a dark solid rubber ball with the hip; fans on the stands lift knotted turquoise and red cloths, some in plain Brazilian cotton jerseys in district colours, a Mexican family in plain cotton, a vendor with plain brown bottles in a steel bucket; musicians with a tunkul and a Cuban conga; beyond, dark night sky and lit low colonnades, no towers. Blue-hour sky, no orange.",
+   "ref1": "var_may_var_E",
+   "why": "A player kicks the ball with his foot, no padded hip yokes, tiered pyramid towers flank the court (pyramid read), golden sky. Exchange (1 Nov 2026): recast to the Maya context ladder (mix tags, partner-form foreign and hybrid objects, plain dose-0 people, foreigners in own dress); the original fix is kept.",
+   "influence": true,
+   "mix": "L4 H2 N1 F1 (sport) | foreign: bottles in steel bucket, conga | hybrid: conga beside tunkul, jerseys with knotted cloths | dose0: jersey fans, Mexican family",
+   "superseded_by": "r148 (reviews/fixjobs_r148_maya.json): venues canon 1 Nov 2026"
+  },
+  {
+   "id": "atlas_leisure_p2",
+   "image": "atlas_leisure",
+   "panel": 2,
+   "priority": 1,
+   "scene": "Single frame, fans in the stands of a pitz court raise knotted woven cloths in turquoise and red; a mix of dress: a woman in a black ipil top, a man in a plain indigo tee, a girl in a maize-yellow embroidered top, an elder in a red-yoked ipil with a gourd rattle, a K'iche' woman in brocade, a teenager in a plain turquoise Brazilian cotton jersey and indigo Columbian twill trousers, a Cuban couple in bright cotton sharing roasted pumpkin seeds from a paper cone, a vendor's steel bucket of plain bottles; at most a third in white. No flags, scarves or logos.",
+   "ref1": "var_may_var_E",
+   "why": "About 90% in the same white ipil with a turquoise floral yoke (one uniform). Exchange (1 Nov 2026): recast to the Maya context ladder (mix tags, partner-form foreign and hybrid objects, plain dose-0 people, foreigners in own dress); the original fix is kept.",
+   "influence": true,
+   "mix": "L3 H1 N2 F2 (sport crowd) | foreign: paper cone, steel bucket | hybrid: jersey in district turquoise with knotted cloth | dose0: man, teen, Cubans",
+   "superseded_by": "r148 (reviews/fixjobs_r148_maya.json): venues canon 1 Nov 2026"
   }
  ]
 }

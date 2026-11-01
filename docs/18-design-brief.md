@@ -61,8 +61,9 @@ Full reports: reviews/ux_expert_review.md, reviews/ux_user_tests.md (screenshots
    accent. Entering a world should feel like crossing a threshold (without any traveller story).
 2. **Image-first**: full-bleed hero per world and per chapter; plates presented as stories: a panel-by-panel viewer
    (swipe, keyboard), each panel with a real 1-2 sentence caption, and the grid as an overview.
-3. **Compare across worlds**: the same topic (dress, transport, food, religion, governance, cities, calendar...) for the
-   four worlds side by side; a "the four worlds" switcher on every section.
+3. **One civilisation at a time** (Laurent, 1 Nov 2026; replaces "compare across worlds"): the reader picks one
+   civilisation up front (a list that scales to any number) or from a civilisation menu; every page after that is about
+   that civilisation alone. No compare pages, no "other worlds" rails, no multi-world charts.
 4. **Chapters, not 26 thin pages**: long scrolling chapter pages with sticky chapter navigation, data callouts, maps and
    plates inline; sections as anchors.
 5. **Living data**: fact boards and numbers as interactive charts (population, trade partners, energy mix, calendar),
@@ -80,7 +81,7 @@ Full reports: reviews/ux_expert_review.md, reviews/ux_user_tests.md (screenshots
 ## Deliverables wanted from design
 
 Artboards (desktop 1440 and phone 390): the home/hub; a world landing; a chapter page with plates and data inline;
-the plate viewer (panel by panel); the cross-world compare view; the atlas embedded in a page; search results; the
+the plate viewer (panel by panel); the civilisation picker and menu; the atlas embedded in a page; search results; the
 glossary hover card. Plus a short system: world identity tokens, type scale, grid, components.
 
 ## Screenshots of the current state

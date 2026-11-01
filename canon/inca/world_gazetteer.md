@@ -41,7 +41,7 @@ The four suyu as 2035 Council quarters (keeper ruling 31 Oct 2026). Populations 
 
 ## Trade routes (Inca trade shares from the factbook)
 
-- **Silver Route (Pacific route)** (high): Tawantinsuyu to China; silver by weight, lithium, copper cathode, alpaca fibre, quinoa, chuño, chips, battery cells, silk, porcelain. Rimaq to Manila to Canton; c. 1570 onward; 29 % of Inca trade with China, 8 % through Manila.
+- **Pacific route** (high): Tawantinsuyu to China; silver by weight, lithium, copper cathode, alpaca fibre, quinoa, chuño, chips, battery cells, silk, porcelain. Rimaq to Manila to Canton; c. 1570 onward; 29 % of Inca trade with China, 8 % through Manila.
 - **Acapulco route** (medium): Tawantinsuyu to Mexico; silver, quinoa, copper, cacao, maize seed, machine parts. The oldest Compact lane (Acapulco-Rimaq), 12 % of Inca trade.
 - **Acapulco-Manila lane** (medium): Mexico to Philippines; Mexican and Andean goods, Philippine and Chinese goods. The attested galleon line of 1565, still run.
 - **Sea road to Te Moana Nui** (low): Tawantinsuyu to Polynesian Union; fishmeal, quinoa, chuño, reef and sea-level science, navigation. Rimaq, Rapa Nui, Mangareva, Tahiti; continues to Apia, Suva and Aotearoa.
@@ -196,7 +196,7 @@ Partner shares of Inca trade (sum 100): China 29, Mexico 12, Southern Nations 9,
 
 **Catalonia** [I] — state; capital Barcelona; 15 M; to Tawantinsuyu: neutral. The Catalan lands (Principality, Valencia, the Balearics, Roussillon, Andorra), free since the Reapers' War. *Why:* The 1640-52 Catalan revolt failed in ours only because France was distracted by the Fronde and Spain could still pay; here Spain could not.
 
-**Spain** [AD] — state; capital Madrid; 30 M; to Tawantinsuyu: neutral. Castile, Aragon, Navarre and the Canaries: the mother-state of Mexico, New Granada and the Philippines, poorer and smaller than ours. *Why:* The power hurt most by 1532: no Peruvian silver, the Netherlands and Catalonia lost, no Portugal; it keeps Gibraltar (no 1704 capture).
+**Spain** [AD] — state; capital Madrid; 30 M; to Tawantinsuyu: neutral. Castile, Aragon, Navarre and the Canaries: the mother-state of Mexico, New Granada and the Philippines, poorer and smaller than in our history. *Why:* The power hurt most by 1532: no Peruvian silver, the Netherlands and Catalonia lost, no Portugal; it keeps Gibraltar (no 1704 capture).
 
 **Britain** [AD] — great power; capital London; 64 M; to Tawantinsuyu: neutral. Great Britain with a few Atlantic islands; an Atlantic Concert power. *Why:* English sea power rises as in ours, earlier against a weaker Spain; it lost Alleghania in the 1780s and never ruled India or the Cape alone.
 
@@ -252,9 +252,9 @@ Partner shares of Inca trade (sum 100): China 29, Mexico 12, Southern Nations 9,
 
 ### Asia
 
-**Ryukyu** [AD] — state; capital Shuri; 1.5 M; to Tawantinsuyu: partner. The island kingdom between Manila and Canton, a Pacific Compact member and neutral port. *Why:* Ryukyu was annexed by Japan in 1879 in our world; here the Silver Route made it a neutral entrepôt that both China and Japan needed independent.
+**Ryukyu** [AD] — state; capital Shuri; 1.5 M; to Tawantinsuyu: partner. The island kingdom between Manila and Canton, a Pacific Compact member and neutral port. *Why:* Ryukyu was annexed by Japan in 1879 in our world; here the Pacific route made it a neutral entrepôt that both China and Japan needed independent.
 
-**Philippines** [AD] — state; capital Manila; 105 M; to Tawantinsuyu: partner. Spanish-founded archipelago (barong, Tagalog), the Pacific transshipment end of the Silver Route, host of the Hatun Tinkuy world assembly. *Why:* Legazpi sailed from Mexico in 1565, which still happens. The 1898 revolution won outright: no Atlantic republic bought the islands.
+**Philippines** [AD] — state; capital Manila; 105 M; to Tawantinsuyu: partner. Spanish-founded archipelago (barong, Tagalog), the Pacific transshipment end of the Pacific route, host of the Hatun Tinkuy world assembly. *Why:* Legazpi sailed from Mexico in 1565, which still happens. The 1898 revolution won outright: no Atlantic republic bought the islands.
 
 **Spratly Shoals Reserve** [I] — stateless region; capital no capital; 0 M; to Tawantinsuyu: neutral. Reefs held as a shared fishery reserve, patrolled jointly. *Why:* Nobody lived here; a 1990s joint reserve replaced the claims.
 
@@ -321,7 +321,7 @@ Partner shares of Inca trade (sum 100): China 29, Mexico 12, Southern Nations 9,
 
 **Melanesian Federation** [AD] — federation; capital Port Moresby; 13.2 M; to Tawantinsuyu: partner. Pacific Compact member: eastern New Guinea and the island arc to Kanaky. *Why:* The 1980s Melanesian Spearhead (attested) became a federation; Kanaky left France in 1988.
 
-**Micronesian Federation** [I] — federation; capital Palikir; 0.6 M; to Tawantinsuyu: partner. Pacific Compact member astride the Silver Route (Guam is its western waypoint). *Why:* The Spanish Marianas and Carolines were sold off in 1899 in our world; here they passed to their own people and federated.
+**Micronesian Federation** [I] — federation; capital Palikir; 0.6 M; to Tawantinsuyu: partner. Pacific Compact member astride the Pacific route (Guam is its western waypoint). *Why:* The Spanish Marianas and Carolines were sold off in 1899 in our world; here they passed to their own people and federated.
 
 **Australia** [AD] — state; capital Sydney; 24 M; to Tawantinsuyu: neutral. British-settled east and south of the continent. *Why:* British settlement in 1788 happens as in ours (Alleghania was lost, convicts needed a place), but the west coast was already Dutch.
 

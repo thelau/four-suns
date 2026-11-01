@@ -249,7 +249,7 @@ def build():
     below_hall(c, hx, bottom + 40, hw)
     path_panel(c, 2460, 236, 1340, 790)
     belt_panel(c, 2460, 1046, 1340, 1004)
-    footer(c, 'Canon: docs/canon/haudenosaunee.md (Governance; AI and the Grand Council), religion_governance.md, factbook.md.  '
+    footer(c, 'Sources: the Four Suns canon of the Haudenosaunee (governance; AI and the Grand Council).  '
               'Never drawn: the condolence, the raising of a chief, antlers of office, masks, real belts.')
     save(c, 'council')
 

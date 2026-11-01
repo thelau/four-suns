@@ -1,76 +1,38 @@
 ---
+// About: what Four Suns is, the credits and the three kinds of statement. How it is made, the licence and the data
+// each live on their own page (Making of, Use Four Suns, For agents); this page points to them once.
 import Base from "../layouts/Base.astro";
-import { site, worlds, figures, glossary, sections } from "../lib/content";
-import { API, PUBLIC_INDEXING } from "../lib/urls";
-import { fmtDate } from "../lib/present";
+import { site } from "../lib/content";
+import { makingUrl } from "../lib/urls";
 
 const S = site();
-const W = worlds();
-const nSec = W.reduce((n, w) => n + sections(w.id).length, 0);
-const endpoints = [
-  [`${API}/index.json`, "Start here: worlds, chapters, sections, counts and every endpoint below."],
-  [`${API}/worlds/mexica.json`, "One world: facts, infobox, canon notes, grades, sections and plates."],
-  [`${API}/worlds/mexica/sections/transport.json`, "One section: lead, groups with their plates, attached long texts (Markdown)."],
-  [`${API}/figures/mexica-vehicles.json`, "One plate: caption, alt text, panel names with their boxes, grade, image URLs per size and format."],
-  [`${API}/glossary.json`, "Every glossary term, with links between terms."],
-  [`${API}/geo/mexica/world_states.json`, "The 2035 world map data of a world: states, alliances, trade routes."],
-  [`${API}/geo/mexica/city_plan.json`, "The capital's plan: districts, water, the sacred zone, landmarks."],
-  ["/openapi.json", "OpenAPI 3.1 description of all of the above, with JSON Schemas."],
-  ["/llms.txt", "A short index for language models, with links."],
-  ["/llms-full.txt", "All the prose of Four Suns as plain text, in reading order."],
-  ["/sitemap.xml", "Every page."],
-];
+const L = S.licence;
+// the project line and the sources note repeat the lead and the canon section beside them
+const credits = S.credits.filter((c) => !["Project", "Sources"].includes(c.name));
 ---
-<Base title="About and credits" description="How the Four Suns civilisation design was made: credits, what is attested and what is invented, and the data for bots." current="about">
+<Base title="About" description="About the Four Suns civilisation design: credits, what is attested and what is invented, and where to find the method, the licence and the data." current="about">
   <div class="wrap" data-pagefind-body data-pagefind-meta="kicker:About">
     <header class="pagehead">
-      <ol class="crumbs" data-pagefind-ignore><li><a href="/">Four Suns</a></li><li>Reference</li></ol>
       <h1>About</h1>
       <p class="lead">{S.intro}</p>
+      <dl class="deflist">
+        <div id="made-h"><dt>How it is made</dt><dd>The method, the team and the review: <a href={makingUrl()}>Making of</a>.</dd></div>
+        {L && <div id="licence"><dt>Licence</dt><dd>The civilisations are under <a href={L.content.url}>{L.content.name}</a>, the code under <a href={L.code.url}>{L.code.name}</a>; commercial use needs written permission. What you may make and how to credit it: <a href="/use/">Use Four Suns</a>. Contact: <span class="mono">{L.contact}</span></dd></div>}
+        {L && <div><dt>AI</dt><dd>{L.ai}</dd></div>}
+        <div id="api"><dt>Data</dt><dd>Everything on this site is also published as JSON, with an MCP server and a skill for AI agents: <a href="/agents/">For agents</a>.</dd></div>
+      </dl>
     </header>
 
     <div class="cols">
       <section aria-labelledby="cred-h">
         <h2 id="cred-h">Credits</h2>
-        <dl class="deflist">{S.credits.map((c) => <div><dt>{c.name}</dt><dd>{c.text}</dd></div>)}</dl>
+        <dl class="deflist">{credits.map((c) => <div><dt>{c.name}</dt><dd>{c.text}</dd></div>)}</dl>
       </section>
       <section aria-labelledby="canon-h">
         <h2 id="canon-h">Attested, adapted, invented</h2>
         <p class="prose" style="margin-bottom:14px">{S.canon_general.intro}</p>
         <dl class="deflist">{S.canon_general.kinds.map((k) => <div><dt>{k.name}</dt><dd>{k.text}</dd></div>)}</dl>
         <p class="note" style="margin-top:18px">{S.canon_general.note}</p>
-      </section>
-    </div>
-
-    <div class="stack">
-      <section aria-labelledby="img-h">
-        <h2 id="img-h">The images</h2>
-        <div class="prose">
-          <p>Every plate is made from a 4K master. The site serves copies at 640, 1280, 1920 and 2880 pixels wide, as AVIF, WebP and JPEG, and your browser picks the smallest that is sharp on your screen. Open any plate to zoom into it; the full-size copy is 2880 pixels wide.</p>
-          <p>No image contains writing. Every caption, label, sign and script is drawn in code, so the script boards are the only place a world's writing appears.</p>
-        </div>
-      </section>
-
-      <section aria-labelledby="api-h" id="api">
-        <h2 id="api-h">Data for bots and services</h2>
-        <div class="prose" style="margin-bottom:18px">
-          <p>The same content that builds these pages is published as static JSON, generated at build time from the content files: {W.length} worlds, {nSec} sections, {figures().length} plates and {glossary().length} glossary terms. Identifiers are stable slugs; URLs never depend on titles or order.</p>
-        </div>
-        <ul class="endpoints">{endpoints.map(([p, d]) => <li><code><a href={p}>{p}</a></code><span>{d}</span></li>)}</ul>
-        <p class="note" style="margin-top:18px">
-          {PUBLIC_INDEXING
-            ? "Search engines and crawlers may index this site."
-            : "Access for crawlers is closed for now: robots.txt disallows everything and pages carry noindex until the hosting, access and terms for bots are decided. The files are here so that the format can be reviewed."}
-        </p>
-      </section>
-
-      <section aria-labelledby="ed-h">
-        <h2 id="ed-h">This edition</h2>
-        <dl class="deflist">
-          <div><dt>Content</dt><dd>{S.schema}, generated {fmtDate(S.generated.date)} by {S.generated.by}</dd></div>
-          <div><dt>Sources</dt><dd>{S.generated.sources.join(", ")}</dd></div>
-          <div><dt>Built with</dt><dd>Astro (static), sharp for the images, Pagefind for search. No tracking, no third-party requests: fonts are served from this site.</dd></div>
-        </dl>
       </section>
     </div>
   </div>

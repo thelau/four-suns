@@ -53,7 +53,7 @@ All figures are for 2035 unless dated. Religion appears here only in its public 
 | Components | Mother's nation (Onondaga city): Onondaga 45, Mohawk 12.5, Seneca 12.5, Oneida 11 (Tuscarora counted within Oneida), Cayuga 10, adopted neighbours 6, adopted coastal 2.6, foreign residents 0.4 % | I |
 | Languages | Spoken, not spelled: five national languages; no syllabary. Home language Onondaga city: Onondaga 43, Mohawk 12.5, Seneca 12, Oneida 10.5, Cayuga 9.5, English 4, French 2, other Indigenous 5.5, others 1 %. Confederacy-wide home: five national 78 %, adopted peoples' languages 14 %, English 6 %, French 2 % | I |
 | Writing | 24 wampum pictograms (one cell = one word), clan silhouettes that say only who, bead-string numerals; English line second and never alone. "Literacy": 99 % read cells and numerals; 61 % read the English line | I |
-| Religion | The Longhouse way (older thanksgiving cycle unreformed, run by faithkeepers named by clan mothers); roughly 70 % practise some part, 20 % none, 6 % Christian guest-faith (port house halls, no spires), 4 % other. Public cycle: Midwinter, Maple, Planting, Strawberry, Green Corn, Harvest. One sacred zone per city | A / I |
+| Religion | The Longhouse way (the older thanksgiving cycle, run by faithkeepers named by clan mothers); roughly 70 % practise some part, 20 % none, 6 % Christian guest-faith (port house halls, no spires), 4 % other. Public cycle: Midwinter, Maple, Planting, Strawberry, Green Corn, Harvest. One sacred zone per city | A / I |
 | Migration | In: about 40,000 a year, almost all adoption by marriage, study or work; out: 22,000 (coastal study, ironwork abroad: about 18,000 Mohawk crews on coastal sites at any time); diaspora of former citizens about 600,000 on the coast | I |
 | Health | Life expectancy 82 (men 79, women 85); infant mortality 3.1 per 1,000; beds 3.8 and physicians 3.2 per 1,000 plus 0.9 midwives; leading causes heart disease, cancers, dementia, winter injury; care free to citizens, clan clinics, a relative at every bed; vaccination 97 % (yearly day in the hearth hall) | I |
 | Education | Teaching in the nation's language, English second; schooling to 16 universal; 7 House of Learning campuses, 340,000 students (21 % of the 20-29 cohort; South Hill holds 45,000); studies lean to forestry, hydrology, medicine, ironwork engineering, treaty law, language | I |
@@ -123,13 +123,13 @@ All figures are for 2035 unless dated. Religion appears here only in its public 
 | Bases | No foreign bases or flags. Eastern Door works, the two carrying-place forts, Niagara intakes, Council hill, Allegheny joint post, rail depots; barrel-vaulted and civil | I |
 | Alliances | No pact. Consultation Covenant with New England and Québec (confer within three days of an attack on either; no automatic aid; no armed crossing of the contact line); Dish-with-One-Spoon defence clause with Wendat and Anishinaabe (aid on shared lands only); none with China | AD / I |
 | Intelligence | Runners' Service and port wardens' customs data; domestic watching only if a clan mother asks and Council agrees | I |
-| Recent wars and near-misses | 1856 Skahnéhtati border incident (rail closed, no shots); 1941-45 neutrality, ironwork for both sides' arsenals; 1983 Québec-New England river crisis mediated at Onondaga; 2031 Hudson Bay cable cut, a Concord flag barred 40 days; 2033 probe of the Niagara control network; 2034 Treaty Zone pipeline clash | I |
+| Recent wars and near-misses | 1856 Skahnéhtati border incident (rail closed, no shots); 1939-45 war in eastern Europe: neutrality, ironwork built for coastal yards that supplied both sides; 1983 Québec-New England river crisis mediated at Onondaga; 2031 Hudson Bay cable cut, a Concord flag barred 40 days; 2033 probe of the Niagara control network; 2034 Treaty Zone pipeline clash | I |
 | Arms trade | None offensive; sells sensors, rail parts, turbines | I |
 | Rank | Third on land by mass, first in readiness per head, last in projection; New England the largest army, Québec the best river navy | I |
 
 ## 8. Foreign relations and geopolitics (summary; see also "Geopolitics, leaders and military")
 
-Doctrine: Two Row (two lanes, no steering, no foreign troops or flags), Dish with One Spoon, the Chain kept bright by meeting, the seventh generation as test of every treaty. Order: three poles, no superpower (Southern Sea Republic = China-successor; Atlantic Concord of European states with New England and Québec as associates; Indian Ocean League): "many canoes, no captain". The worlds of the other three suns do not exist here.
+Doctrine: Two Row (two lanes, no steering, no foreign troops or flags), Dish with One Spoon, the Chain kept bright by meeting, the seventh generation as test of every treaty. Order: three poles, no superpower (the Southern Sea Republic, successor of the Chinese empire, proclaimed at Canton in the 1910s; the Atlantic Concord of European states with New England and Québec as associates; Indian Ocean League): "many canoes, no captain".
 
 | Partner | Relation | Tag |
 |---|---|---|
@@ -137,7 +137,7 @@ Doctrine: Two Row (two lanes, no steering, no foreign troops or flags), Dish wit
 | Québec (~9 M) | Partner; peace renewal every 7 years (next 2038); Hudson Bay posts quarrel | AD / I |
 | Wendat (~2.5 M) | Close relative; Brightened Path every 5 years at Tkaronto | I |
 | Anishinaabe (~4 M) | Dish with One Spoon, renewed each Harvest | A / AD |
-| Petun, Erie, Susquehannock, "Whittlesey" | Treaty Zone joint council, December | I |
+| Petun, Erie, Susquehannock, "Whittlesey" (archaeologists' name; their own is not invented here) | Treaty Zone joint council, December | I |
 | Lenape, Mahican, Abenaki | Border peoples; renewals each March | I |
 | Southern Sea Republic | Ginseng contract (5 years, renewed spring 2035); no residence | AD |
 
@@ -153,7 +153,7 @@ Food: corn soup, cornbread with beans, squash, maple, wild strawberries, fish, v
 
 ## 11. History hooks
 
-Divergence 1633; the 1613 Two Row practice; Beaver commons; 1654-58 Salt Springs; 1722 Tuscarora adoption; 1720s variolation; no 1779 campaign; no 1799 visions; 1828 canal; 1880s ironwork; 2013 renewal; 2020s seventh-generation review. Grievances: Tuscarora titles; the 1884 Salt Springs dispute; port rule; the unfinished belt. Myths argued: the date of the founding (1142 or 1450), whether "seventh generation" is law or custom.
+Divergence 1633; the 1613 Two Row practice; Beaver commons; 1654-58 Salt Springs; 1722 Tuscarora adoption; 1720s variolation; no 1779 campaign; the older ceremonial cycle continues; 1828 canal; 1880s ironwork; 2013 renewal; 2020s seventh-generation review. Grievances: Tuscarora titles; the 1884 Salt Springs dispute; port rule; the unfinished belt. Myths argued: the date of the founding (1142 or 1450), whether "seventh generation" is law or custom.
 
 ## 12. Data table (one page)
 

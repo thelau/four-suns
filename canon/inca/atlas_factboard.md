@@ -149,7 +149,7 @@ hull, and the colonial states of the north (Mexico, New Granada) a two-column do
 | Runa Simi (southern Quechua) | 820 | 82.0 % | The language of the state, never displaced, and the home language of the capital and its puna hinterland. |
 | Aymara | 55 | 5.5 % | Qullasuyu is the second-largest region; altiplano families from Chukiwitu and Putuqsi have come to the capital for five centuries. |
 | Kichwa (northern Runa Simi) | 30 | 3.0 % | Kitu, the northern capital, sends students, officials and soldiers south; counted apart because the northern varieties differ. |
-| Chinese | 25 | 2.5 % | A Chinese community settled since the 1650s Silver Route (canon: Pacific silk in the 1650s; silver clearing with China); Chinese is the second line on hub signs. |
+| Chinese | 25 | 2.5 % | A Chinese community settled in Rimaq since about 1570 on the Pacific route (silk at court by the 1650s; silver clearing with China; ruling 1 Nov 2026); Chinese is the second line on hub signs. |
 | Amazonian languages (Asháninka, Matsigenka, Shipibo and others) | 22 | 2.2 % | Antisuyu and Amazon Nations migrants in Larapa and the eastern districts. |
 | Muchik and other coastal languages | 15 | 1.5 % | Without the colonial collapse of the north coast, Muchik survives among Chimú-descended families (it died out in our world in the 20th century). |
 | Spanish | 8 | 0.8 % | Decision: Qosqo is Spanish-free in public life. Spanish is never on signs or in schools; it is the home language only of residents from Mexico and New Granada, the colonial successor states to the north (world map). |

@@ -352,7 +352,7 @@ def build():
               dashed=True, up=False)
     c.circle(X_FORK, cy, 30, fill=RED, outline=INK, w=4)
     c.circle(X_FORK, cy, 10, fill=CREAM)
-    c.text(70, 2094, 'Sources: docs/canon/mexica-timeline.md (its rulings win), canon/mexica/factbook.md. ~ = approximate. '
+    c.text(70, 2094, 'Sources: the Four Suns canon of the Mexica (the timeline is authoritative). ~ = approximate. '
            'New Fire years are 1507 + 52 n. Invented names and dates await a Nahuatl and a calendar consultant.',
            30, False, GREY)
     fret_strip(c, 2130, 30, 'eye')

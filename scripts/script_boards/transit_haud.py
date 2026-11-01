@@ -266,8 +266,8 @@ def build():
     interchange_panel(c, 2660, 236, 1140, 800)
     station_panel(c, 2660, 1056, 1140, 674)
     numbers_panel(c, 2660, 1750, 1140, 300)
-    footer(c, '† tram routes drawn for this plate; station positions follow canon/haudenosaunee/city_plan.json.'
-              '  Canon: haudenosaunee.md, atlas_ch1-4.md, atlas_ch5-7.md, atlas_factboard.md.')
+    footer(c, '† tram routes drawn for this plate; station positions follow the Four Suns city plan of Onondaga.'
+              '  Sources: the Four Suns canon of the Haudenosaunee (city atlas).')
     save(c, 'transit')
 
 

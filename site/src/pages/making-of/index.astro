@@ -1,0 +1,41 @@
+---
+// Making of: how Four Suns is made (canon, consistency, the no-text rule, exchange, review, maps), and each
+// civilisation's production in numbers. No tool or vendor names: the process, not the products.
+import Base from "../../layouts/Base.astro";
+import { makingOf, worlds, worldFigures, glossary, queueOf } from "../../lib/content";
+import { makingUrl, worldUrl } from "../../lib/urls";
+
+const P = makingOf();
+const W = worlds();
+const rows = W.map((w) => {
+  const figs = worldFigures(w.id);
+  const panels = figs.reduce((n, f) => n + Math.max(1, f.cells.length), 0);
+  const queued = figs.reduce((n, f) => n + (f.cells.length ? queueOf(f).panels.length : queueOf(f).any ? 1 : 0), 0);
+  // topics and documents are left out: every civilisation has the same number
+  return { w, plates: figs.length, panels, queued, terms: glossary().filter((t) => t.world === w.id).length };
+});
+---
+<Base title="Making of" description="How Four Suns is made: canon first, consistency kits, no writing in pictures, evolution and exchange, review and regeneration, maps." current="making">
+  <div class="wrap" data-pagefind-body data-pagefind-meta="kicker:Making of">
+    <header class="pagehead">
+      <h1>Making of</h1>
+      <p class="lead">Four Suns is directed by thelau and made with a team of AI agents, each with one job. These pages explain the method, so that anyone can see how the civilisations are built, and build on them.</p>
+    </header>
+    <ol class="mk-list">
+      {P.map((p, i) => (
+        <li><a href={makingUrl(p.id)}><span class="n">{String(i + 1).padStart(2, "0")}</span><b>{p.title}</b><span>{p.lead}</span></a></li>
+      ))}
+    </ol>
+    <section class="stack" aria-labelledby="num-h">
+      <div>
+        <h2 id="num-h">In numbers</h2>
+        <div class="table-scroll stack" tabindex="0">
+          <table class="dtable">
+            <thead><tr><th scope="col">Civilisation</th><th scope="col" class="num">Plates</th><th scope="col" class="num">Panels</th><th scope="col" class="num">Queued for regeneration</th><th scope="col" class="num">Glossary terms</th></tr></thead>
+            <tbody>{rows.map((r) => <tr><td><a href={worldUrl(r.w.id)}>{r.w.universe}</a></td><td class="num" data-label="Plates">{r.plates}</td><td class="num" data-label="Panels">{r.panels}</td><td class="num" data-label="Queued for regeneration">{r.queued}</td><td class="num" data-label="Glossary terms">{r.terms}</td></tr>)}</tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+</Base>

@@ -339,8 +339,8 @@ def build():
     panel_energy(c, 1060, r2y, 760, r2h)
     panel_trade(c, 1840, r2y, 900, r2h)
     panel_forces(c, 2760, r2y, 1040, r2h)
-    c.text(60, 2092, 'Figures are canon estimates (canon/mexica/factbook.md; docs/canon/mexica.md "Geopolitics" wins on '
-           'forces and partners). All are INVENTED for this world; names await a Nahuatl consultant.', 30, False, GREY)
+    c.text(60, 2092, 'Figures are estimates from the Four Suns canon of the Mexica (its geopolitics chapter governs forces and '
+           'partners). All are invented for this world; names await a Nahuatl consultant.', 30, False, GREY)
     fret_strip(c, 2130, 30, 'eye')
     save(c, 'fedboard')
 

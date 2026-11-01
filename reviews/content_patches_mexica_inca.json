@@ -1,0 +1,228 @@
+{
+ "patches": [
+  {
+   "file": "content/worlds/mexica/longform/story.md",
+   "old": "Only the polities on this world's map exist here. The Longhouse Confederacy of the fourth world does not exist in this universe; the Haudenosaunee here, \"the Longhouse\" for short",
+   "new": "Only the polities on this world's map exist here. The Haudenosaunee, \"the Longhouse\" for short",
+   "reason": "Explicit reference to another Four Suns civilisation ('the fourth world'); the site has no cross-civilisation references. The in-world fact (Haudenosaunee at Onondaga, a Northern Confederacy) is kept.",
+   "severity": "critical"
+  },
+  {
+   "file": "content/worlds/mexica/longform/story.md",
+   "old": "## 7. Cross-world pressure (neighbours on this world's own map)",
+   "new": "## 7. Pressure from the neighbours",
+   "reason": "'Cross-world' reads as a reference to the other civilisations of the project.",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/mexica/sections/language.md",
+   "old": "The script board is drawn as a diagram rather than generated as a picture, because image models cannot write the script; for the same reason, no illustration in Four Suns contains writing.",
+   "new": "In public it appears as glyph blocks on shop plaques, walls and screens, with Chinese only as a small second line; the script board shows its signs, numerals and colours.",
+   "reason": "Production language (image models, how illustrations are generated) in a reader text; replacement uses only the section's own specs (shop signs, second language).",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/mexica/sections/geopolitics.md",
+   "old": "The Federation is the pivot power of a tripolar order with the Atlantic Republic and China, not a superpower.",
+   "new": "The Federation is the pivot power of a tripolar order with the Atlantic Republic and China, not a superpower. Without Mexico as a base, Spain never conquered the Andes or the Maya kingdoms either, so Tawantinsuyu and the Maya League are this world's own neighbours and partners.",
+   "reason": "Readers meet 'Tawantinsuyu' and 'the Maya League' throughout the Mexica pages with no explanation and take them for the other Four Suns civilisations; the timeline (1520s-30s entry) states why they exist in this universe.",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/mexica/sections/display.md",
+   "old": "Tenochtitlan in 2035 is full of messages, but none is written.",
+   "new": "Tenochtitlan in 2035 is full of messages, but most of them are not written.",
+   "reason": "Contradicts the Language section (tlahcuilolli on shop plaques, Chinese second line) and the veintena wall, which is painted writing; 'none is written' is the no-text production rule leaking into the world.",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/mexica/longform/geopolitics.md",
+   "old": "In public no weapon is ever aimed, no flag is flown and nothing is written:",
+   "new": "In public no weapon is ever aimed, no flag is flown and no slogan is written:",
+   "reason": "Same contradiction with the script in use; keeps the intended meaning (no slogans or banners).",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/mexica/longform/story.md",
+   "old": "no statue of any leader, nothing written on a wall yet everything told;",
+   "new": "no statue of any leader, no slogan on any wall yet everything told;",
+   "reason": "'Nothing written on a wall' contradicts the painted veintena wall described in the same text (seed 11) and the factbook ('the veintena wall is the free press').",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/mexica/longform/story.md",
+   "old": "## 2. The deep forces (what a Seldon model would track)",
+   "new": "## 2. The deep forces",
+   "reason": "Jargon: an allusion to Asimov's fictional psychohistory, unexplained for a general reader.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/mexica/longform/story.md",
+   "old": "a third option, the one the story engine favours as the hardest to reach.",
+   "new": "a third option, and the hardest to reach.",
+   "reason": "Authoring language ('the story engine favours').",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/mexica/longform/factbook.md",
+   "old": "lithium and copper (Tawantinsuyu), tin, sugar and tobacco (Free Caribbean)",
+   "new": "lithium, copper and tin (Tawantinsuyu), sugar and tobacco (Free Caribbean)",
+   "reason": "As written, tin reads as a Free Caribbean import; the factbook's own Resources row and the canon (geopolitics: 'Andean copper, tin, lithium') source tin from Tawantinsuyu.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/mexica/longform/factbook.md",
+   "old": "the priesthood is open to both sexes on equal terms (A: the tlamacazque were men and women)",
+   "new": "the priesthood is open to both sexes on equal terms (AD: there were priestesses as well as priests before 1520; equal terms are this world's)",
+   "reason": "Labelling honesty: Mexica priestesses (cihuatlamacazque) are attested, but not a priesthood open on equal terms; the 'A' tag overclaims.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/mexica/longform/timeline.md",
+   "old": "Jamaica falls to England in 1655 [ATTESTED].",
+   "new": "Jamaica falls to England in 1655 [ADAPTED: the date is attested].",
+   "reason": "Post-divergence event tagged attested; in this world Spain has already withdrawn (c. 1640), so the event is adapted, not unchanged.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/panels/mexica.json",
+   "old": "The 500-year-old office",
+   "new": "The 600-year-old office",
+   "reason": "Fact: the Mexica tlatoani office dates from the 1370s and the huey tlatoani of the Triple Alliance from 1428, so it is about 600 years old in 2035 (cell text, not the drawn label).",
+   "severity": "minor"
+  },
+  {
+   "file": "content/figures/mexica/mexica-governance-governance-and-law.json",
+   "old": "The 500-year-old office",
+   "new": "The 600-year-old office",
+   "reason": "Fact: the Mexica tlatoani office dates from the 1370s and the huey tlatoani of the Triple Alliance from 1428, so it is about 600 years old in 2035 (cell text, not the drawn label).",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/mexica/sections/family.md",
+   "old": "work ends about 65, the blood offering at 70",
+   "new": "work ends about 65, the blood offering ends at 70",
+   "reason": "Ambiguous: reads as if the blood offering begins at 70; the religion spec says adults give blood from 18 to 70.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/mexica/sections/city.md",
+   "old": "  - name: \"Scale shots\"",
+   "new": "  - name: \"At true scale\"",
+   "reason": "Film/production jargon ('shots') as a reader heading.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/glossary.json",
+   "old": "The universe in which the Inca state was never conquered, because Atahualpa refused to meet Pizarro at Cajamarca in 1532. The name means 'the four parts'; its capital is Qosqo.",
+   "new": "The universe in which the Inca state was never conquered, because Atahualpa refused to meet Pizarro at Cajamarca in 1532. The name means 'the four parts'; its capital is Qosqo. In the Cemanahuac universe a separate Tawantinsuyu also survives, as a partner of the Mexica Federation.",
+   "reason": "Mexica pages use 'Tawantinsuyu' for a state inside Cemanahuac; the glossary only defines it as another universe, which misleads readers (canon: Mexica timeline, 1520s-30s).",
+   "severity": "major"
+  },
+  {
+   "file": "content/glossary.json",
+   "old": "Its capital is Ichkaansiho' (our Mérida), and 2035 there is a drought year.",
+   "new": "Its capital is Ichkaansiho' (our Mérida), and 2035 there is a drought year. In the Cemanahuac universe a separate Maya League also survives, as the Mexica Federation's southern neighbour.",
+   "reason": "Same ambiguity for 'the Maya League' on the Mexica pages (canon: Mexica timeline, 1520s-30s; Treaty of Chiapas 1912).",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "- **What the visitor would notice.** The Cusco guide, used to a plaza with a cathedral on the sun temple, sees how the city *does not hide the count*: a tidy cord for every household, but one cord at the storehouse hung slightly too short; the gentle way everyone says \"when it is tied\", not \"when it is done\"; the undyed cord at a gate; the absence of any face on any wall. The visitor's outsider eye is the one that sees that **no one is allowed to say a number that someone has not tied**, and that this politeness is also a silence.",
+   "new": "- **What an outsider would notice.** The city *does not hide the count*: a tidy cord for every household, but one cord at the storehouse hung slightly too short; the gentle way everyone says \"when it is tied\", not \"when it is done\"; the undyed cord at a gate; the absence of any face on any wall. An outsider sees that **no one is allowed to say a number that someone has not tied**, and that this politeness is also a silence.",
+   "reason": "Leftover traveller (the Cusco tour guide from our world) after the 1 Nov removal of travellers; the observations are kept.",
+   "severity": "critical"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "No Mexica, Maya or Haudenosaunee polity exists here. ",
+   "new": "",
+   "reason": "Explicit reference to the other three Four Suns civilisations; the heading already says only this world's neighbours exist.",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "## 2. The deep forces (what a Seldon-style model would track)",
+   "new": "## 2. The deep forces",
+   "reason": "Jargon: unexplained allusion to Asimov's psychohistory.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/story.md",
+   "old": "the El Niño of 2039 draws stocks to the official 14 months.",
+   "new": "the El Niño of 2039 draws the stocks down to 14 months.",
+   "reason": "Contradiction: the official figure is 24 months; 14 months is the unpublished internal count (section 9) and the 'true stock' of the Renewal scenario.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/sections/society.md",
+   "old": "In a Qosqo street crowd about six people in ten wear full Andean dress, nearly three add a borrowed piece, such as a sheer pineapple-fibre shirt from Manila, black cloth shoes from Canton or round bronze-rimmed glasses, and about one is a foreigner.",
+   "new": "In a Qosqo street crowd of ten, about four wear full Andean dress, three add one to three borrowed pieces, such as a sheer pineapple-fibre shirt from Manila, black cloth shoes from Canton or round bronze-rimmed glasses, two wear plain Canton-made basics with one Andean marker, and one is a foreigner.",
+   "reason": "Contradicts the Dress specs and world.json dress note (4 / 3 / 2 / 1 of ten). Canon (docs/canon/inca.md, crowd table): 'Crowd of ten: 4 L, 3 H, 2 N, 1 F'; 60 % is the share of items, not of people.",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/geopolitics.md",
+   "old": " China is not cast as the superpower because the single divergence (1532) leaves the Andes strong and China unchanged; a dominant China would make the Inca a satellite and erase this world's central tension, the mountain's consent.",
+   "new": "",
+   "reason": "Authoring rationale ('is not cast', 'erase this world's central tension') in a reference text; the preceding sentence already gives the in-world reason.",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/longform/geopolitics.md",
+   "old": "6. **Why only this world's peoples appear.** Foreign delegations wear the dress of this world's own nations",
+   "new": "6. **Who comes to Qosqo.** Foreign delegations wear the dress of their own nations",
+   "reason": "Casting language ('why only this world's peoples appear') from the image production.",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/inca/sections/food.md",
+   "old": "Tomatoes and limes, which came over the Pacific, belong to those kitchens, not to the old dishes.",
+   "new": "Tomatoes, which came by the Acapulco route, and limes, which came from Manila, belong to those kitchens, not to the old dishes.",
+   "reason": "As written it implies the tomato is an Old World import; the canon (inca.md, food rule of 1 Nov) says tomato came by the Acapulco route and limes by Manila.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/sections/family.md",
+   "old": "\"Usually three generations round one sky kancha court;",
+   "new": "\"One sky kancha court per family; three generations in about 4 homes in 10;",
+   "reason": "Contradicts the family plate ('three generations share one court in about 4 homes in 10') and the canon (inca.md: 'generations in about 4 households in 10').",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/factbook.md",
+   "old": "(a deliberate cultural closure, like Japan's closure to guns)",
+   "new": "(a deliberate cultural closure)",
+   "reason": "Comparison with our world, resting on a contested claim (Tokugawa Japan never gave up guns); historians would object.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/longform/timeline.md",
+   "old": "keeps a deliberate cultural closure (like Japan's closure to guns).",
+   "new": "keeps a deliberate cultural closure.",
+   "reason": "Same contested comparison.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/figures/inca/inca-map-trade-trade-lanes-in-2035.json",
+   "old": "\"caption\": \"Silver Route and Compact lanes; partner shares of trade\"",
+   "new": "\"caption\": \"Pacific route and Compact lanes; partner shares of trade\"",
+   "reason": "'Silver Route' is the Mexica world's name; every Inca text calls it the Pacific route (figure caption, not a drawn label).",
+   "severity": "minor"
+  },
+  {
+   "file": "content/glossary.json",
+   "old": "A courtyard compound; in 2035, stacked into courtyard towers.",
+   "new": "A courtyard compound; in 2035, the plan of Qosqo's broad square stone towers, which open every few floors onto planted sky courts.",
+   "reason": "Contradicts the 1 Nov architecture ruling recorded in EDITING.md ('compounds stack into towers' replaced by broad square stone towers with sky courts) and the Inca architecture lead.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/inca/sections/city.md",
+   "old": "  - name: \"Scale shots\"",
+   "new": "  - name: \"At true scale\"",
+   "reason": "Film/production jargon ('shots') as a reader heading.",
+   "severity": "minor"
+  }
+ ]
+}

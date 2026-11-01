@@ -1,0 +1,32 @@
+---
+// Documents from inside the world: texts written by its own people in 2035 (notices, school readers, news, records).
+import Base from "../../../layouts/Base.astro";
+import { worlds, world, documents } from "../../../lib/content";
+import { documentsUrl, worldUrl } from "../../../lib/urls";
+
+export function getStaticPaths() {
+  return worlds().filter((w) => documents(w.id).length).map((w) => ({ params: { wid: w.id } }));
+}
+const { wid } = Astro.params as { wid: string };
+const w = world(wid);
+const D = documents(wid);
+---
+<Base title={`Documents · ${w.universe}`} description={`Documents from inside ${w.universe} in 2035, written by its own people.`} world={wid} current="documents">
+  <div class="wrap" data-pagefind-body data-pagefind-filter={`world:${w.name}`} data-pagefind-meta={`kicker:${w.universe} · Documents`}>
+    <header class="pagehead">
+      <ol class="crumbs" data-pagefind-ignore><li><a href={worldUrl(wid)}>{w.universe}</a></li><li>Documents</li></ol>
+      <h1>Documents</h1>
+      <p class="lead">Texts written in {w.universe} in 2035 by its people for each other, so they explain nothing to outsiders. The documents are invented; every fact in them follows the canon.</p>
+    </header>
+    <ol class="docs">
+      {D.map((d) => (
+        <li><a href={documentsUrl(wid, d.id)}>
+          <span class="eyebrow">{d.kind}</span>
+          <b>{d.title}</b>
+          <span class="dm">{d.place}{d.date && <> · {d.date}</>}</span>
+          {d.summary && <span class="ds">{d.summary}</span>}
+        </a></li>
+      ))}
+    </ol>
+  </div>
+</Base>

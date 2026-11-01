@@ -14,3 +14,10 @@ work/varlabels_crops/
 ebook/
 maps/cache/
 work/retouch_*_preview/
+
+# dependencies
+node_modules/
+# reader-round screenshots (reproducible with work/readers/shoot.py); the reports and scripts are kept
+work/readers/**/*.png
+work/readers/**/*.jpg
+work/readers/_test/

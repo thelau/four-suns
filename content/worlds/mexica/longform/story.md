@@ -18,7 +18,7 @@ All leaders' names are invented and belong to public offices; Nahuatl forms are 
 ## 1. Premise in one line
 A lake civilisation of 150 million that never fell, built on one sentence, "the machine counts, a person reads", and on one fear, that the Fifth Sun ends in an earthquake. It is wealthy, plain and rehearsed, and fragile exactly where its two certainties meet, because the mirror that warns of the quake is the mirror it will not allow to read.
 
-## 2. The deep forces (what a Seldon model would track)
+## 2. The deep forces
 
 | Force | State in 2035 | Trend to 2085 |
 |---|---|---|
@@ -38,7 +38,7 @@ A lake civilisation of 150 million that never fell, built on one sentence, "the 
 
 1. **Counted** (the AI is bound forever): the pohua rule is entrenched, forecasts are slow and human-read; safe in law, costly in a quake.
 2. **Read** (the rule breaks): the AI is allowed to read credit, days and sentences, and the state becomes a machine government with Mexica forms; efficient and unaccountable.
-3. **Shared** (a new rule): the AI reads in the open, with a named person who signs, audits by the calpolli and the members, and a new rite; a third option, the one the story engine favours as the hardest to reach.
+3. **Shared** (a new rule): the AI reads in the open, with a named person who signs, audits by the calpolli and the members, and a new rite; a third option, and the hardest to reach.
 
 ## 4. Factions and houses (all names invented)
 
@@ -73,9 +73,9 @@ The Huey Tlatoani **Ayauhcoatl Tecuhtli** (67) belongs to no bloc: his 13-year o
 
 **Renewal, "the Open Count".** 2038 after a close vote the Tlatocan writes the *Reading Rite*: the AI may propose, a named person signs, each act is painted in a public roll and audited by the calpolli; 2040 a woman from a member nation is elected Huey Tlatoani; 2046 Tlaxcallan and the Readers co-write the day-sign canon with the AI; 2052 a regional quake early-warning treaty with the Maya League and Tawantinsuyu; 2060 the lake salinity is reversed by the dike works; 2079 the New Fire is lit with a mirror and a drill together, and the Fifth Sun is declared "not ended but accounted". *Wins:* the Beads, the Readers, the Purepecha. *Loses:* the pochteca monopoly, the Dark Mirror's purity.
 
-## 7. Cross-world pressure (neighbours on this world's own map)
+## 7. Pressure from the neighbours
 
-Only the polities on this world's map exist here. The Longhouse Confederacy of the fourth world does not exist in this universe; the Haudenosaunee here, "the Longhouse" for short (capital Onondaga, about 12 million people), are one of the Northern Confederacies, an old ally bound by a wampum-and-cord treaty, and Onondaga hosts the Nauhcampa Round in its turn. Their people in the capital fall within the 3 % of "others".
+Only the polities on this world's map exist here. The Haudenosaunee, "the Longhouse" for short (capital Onondaga, about 12 million people), are one of the Northern Confederacies, an old ally bound by a wampum-and-cord treaty, and Onondaga hosts the Nauhcampa Round in its turn. Their people in the capital fall within the 3 % of "others".
 
 | Neighbour | What it is for Mexica | Pressure |
 |---|---|---|
@@ -112,4 +112,4 @@ Each tagged with forces (D demography, W water/energy, T trade, X tech gap, B be
 4. **Zacatecco.** The silver of the north was mined by indebted Chichimeca labourers until 1923; the debt-servitude abolition was not complete, and some calpolli still keep the old rolls.
 5. **The calendar.** The tonalpouhque know the rain-rite dates now come from the AI's forecast, not from reading; the gap between the count and the season is bridged by the machine they condemn.
 
-**What an outsider would notice:** no city memorial to collapse (the quake dead rest out of sight, in the ash niches at the tower bases), no statue of any leader, nothing written on a wall yet everything told; a city rehearsing its own end every year in two colours, and nobody saying the word "conquest".
+**What an outsider would notice:** no city memorial to collapse (the quake dead rest out of sight, in the ash niches at the tower bases), no statue of any leader, no slogan on any wall yet everything told; a city rehearsing its own end every year in two colours, and nobody saying the word "conquest".

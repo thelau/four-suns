@@ -1,26 +1,22 @@
 ---
 // Page shell: head (title, description, Open Graph, theme before paint), header with search, footer.
-import "@fontsource/alegreya/latin-500.css";
-import "@fontsource/alegreya/latin-ext-500.css";
-import "@fontsource/alegreya/latin-700.css";
-import "@fontsource/alegreya/latin-ext-700.css";
-import "@fontsource/alegreya/latin-500-italic.css";
-import "@fontsource/alegreya/latin-ext-500-italic.css";
-import "@fontsource/alegreya-sans/latin-400.css";
-import "@fontsource/alegreya-sans/latin-ext-400.css";
-import "@fontsource/alegreya-sans/latin-400-italic.css";
-import "@fontsource/alegreya-sans/latin-500.css";
-import "@fontsource/alegreya-sans/latin-700.css";
-import "@fontsource/alegreya-sans/latin-ext-700.css";
+// fonts: Inter Tight as one variable file (all weights); Newsreader 400, 400 italic and 500; Plex Mono 500. The
+// latin-ext files load only on pages that use those letters (unicode-range).
+import "@fontsource-variable/inter-tight/wght.css";
+import "@fontsource/newsreader/latin-400.css";
+import "@fontsource/newsreader/latin-ext-400.css";
+import "@fontsource/newsreader/latin-400-italic.css";
+import "@fontsource/newsreader/latin-500.css";
 import "@fontsource/ibm-plex-mono/latin-500.css";
 import "../styles/global.css";
 // preload the three faces every page paints first, so text does not reflow when they arrive
-import fDisplay from "@fontsource/alegreya/files/alegreya-latin-700-normal.woff2?url";
-import fBody from "@fontsource/alegreya-sans/files/alegreya-sans-latin-400-normal.woff2?url";
+import fDisplay from "@fontsource/newsreader/files/newsreader-latin-400-normal.woff2?url";
+import fBody from "@fontsource-variable/inter-tight/files/inter-tight-latin-wght-normal.woff2?url";
 import fMono from "@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2?url";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
-import { site } from "../lib/content";
+import { site, worlds, world as worldOf, popularName } from "../lib/content";
+import { makingUrl, apiFor } from "../lib/urls";
 import { abs, PUBLIC_INDEXING } from "../lib/urls";
 
 interface Props {
@@ -28,8 +24,10 @@ interface Props {
   description: string;
   /** world id: sets the accent and marks the world in the header */
   world?: string;
-  /** header item to mark as current: atlas | glossary | about | search */
+  /** header item to mark as current: home | contents | atlas | plates | glossary | about | search */
   current?: string;
+  /** section id of the page, so the civilisation menu can land on the same topic in another civilisation */
+  sid?: string;
   ogImage?: { url: string; w: number; h: number; alt?: string };
   ogType?: string;
   /** extra JSON-LD object */
@@ -39,11 +37,14 @@ interface Props {
   /** where "Skip to content" lands: the article itself on pages with a contents rail (default: main) */
   skipTo?: string;
 }
-const { title, description, world, current, ogImage, ogType = "website", jsonld, skipTo = "content" } = Astro.props;
+const { title, description, world, current, sid, ogImage, ogType = "website", jsonld, skipTo = "content" } = Astro.props;
+/** inside a civilisation, one line says what the site is: visitors often arrive deep, from a shared link or a search */
+const W = world ? worldOf(world) : null;
 const S = site();
 const fullTitle = title === S.title ? `${S.title} · ${S.eyebrow}` : `${title} · ${S.title}`;
 const is404 = /^\/404\/?$/.test(Astro.url.pathname);
 const canonical = abs(Astro.url.pathname);
+const api = apiFor(Astro.url.pathname, worlds().map((w) => w.id));
 ---
 <!doctype html>
 <html lang="en" class={world ? `w-${world}` : undefined} data-world={world}>
@@ -55,11 +56,12 @@ const canonical = abs(Astro.url.pathname);
     {!is404 && <link rel="canonical" href={canonical} />}
     {!PUBLIC_INDEXING && <meta name="robots" content="noindex, nofollow" />}
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f3ede3" />
-    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#171411" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f1ec" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121210" />
     {[fDisplay, fBody, fMono].map((f) => <link rel="preload" href={f} as="font" type="font/woff2" crossorigin />)}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt" />
+    <link rel="alternate" type="application/json" href={api} title="This page as JSON" />
     <meta property="og:site_name" content={S.title} />
     <meta property="og:type" content={ogType} />
     <meta property="og:title" content={title} />
@@ -83,10 +85,16 @@ const canonical = abs(Astro.url.pathname);
   </head>
   <body>
     <a class="skip" href={`#${skipTo}`}>Skip to content</a>
-    <Header world={world} current={current} />
+    <Header world={world} current={current} sid={sid} />
+    {W && (
+      <p class="premise" data-pagefind-ignore>
+        <span><b>Four Suns</b>, an alternate history: {popularName(W) || `the ${W.name}`} never conquered{W.turning_point.year ? `, after one change in ${W.turning_point.year}` : ""}, seen in 2035. The pictures are made with AI.</span>
+        <span class="pm-links"><a href="/about/">About</a> <a href={makingUrl()}>How it is made</a></span>
+      </p>
+    )}
     <main id="content" tabindex="-1">
       <slot />
     </main>
-    <Footer />
+    <Footer api={api} />
   </body>
 </html>

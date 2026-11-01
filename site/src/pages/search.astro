@@ -2,19 +2,21 @@
 import Base from "../layouts/Base.astro";
 import { worlds } from "../lib/content";
 ---
-<Base title="Search" description="Search Four Suns: worlds, sections, plates and the glossary." current="search">
+<Base title="Search" description="Search Four Suns: civilisations, topics, plates and the glossary." current="search">
   <div class="wrap">
     <header class="pagehead">
-      <ol class="crumbs"><li><a href="/">Four Suns</a></li><li>Search</li></ol>
       <h1>Search</h1>
     </header>
+    <!-- for tools that cannot run the search (agents, fetchers, no JavaScript): where the same text lives; hidden as soon as the search can run -->
+    <p class="lead search-alt" data-search-alt>Search runs in the browser. Without it, every text of Four Suns is in one plain-text file, <a href="/llms-full.txt">llms-full.txt</a>, and every page has its data in <a href="/api/v1/index.json">the JSON API</a>.</p>
+    <script is:inline>document.querySelector("[data-search-alt]").hidden = true;</script>
     <form class="searchpage" role="search" action="/search/" method="get" id="sp">
       <label class="sr-only" for="sq">Search Four Suns</label>
       <input id="sq" name="q" type="search" placeholder="Try ‘cable car’, ‘wampum’ or ‘drought’" autocomplete="off" />
       <div class="gfilter" style="position:static;padding:0;border:0;background:none">
-        <div class="chips" role="group" aria-label="Limit to a world">
-          <button type="button" aria-pressed="true" data-sw="">All worlds</button>
-          {worlds().map((w) => <button type="button" aria-pressed="false" data-sw={w.name} class={`w-${w.id}`}><span class="dot" aria-hidden="true"></span>{w.name}</button>)}
+        <div class="chips" role="group" aria-label="Limit to one civilisation">
+          <button type="button" aria-pressed="true" data-sw="">Every civilisation</button>
+          {worlds().map((w) => <button type="button" aria-pressed="false" data-sw={w.name} data-wid={w.id} class={`w-${w.id}`}><span class="dot" aria-hidden="true"></span>{w.universe}</button>)}
         </div>
         <output id="scount" aria-live="polite"></output>
       </div>
@@ -39,7 +41,7 @@ import { worlds } from "../lib/content";
     if (!q) { seq.n++; res.innerHTML = ""; count.textContent = ""; return; }
     const r = await searchAll(q, 40, world, seq);
     if (r === null) return;
-    if (!r.ok) { res.innerHTML = ""; count.textContent = "Search isn't available in this preview."; return; }
+    if (!r.ok) { res.innerHTML = ""; count.textContent = "Search isn't available right now."; return; }
     res.innerHTML = renderResults(r.results);
     const n = r.total;
     const part = n - r.full;
@@ -54,6 +56,10 @@ import { worlds } from "../lib/content";
     chips.forEach((x) => x.setAttribute("aria-pressed", String(x === c)));
     run();
   }));
+  // ?w=<civilisation id> (from a civilisation's header search) limits the search to that civilisation
+  const w0 = new URLSearchParams(location.search).get("w");
+  const c0 = w0 ? chips.find((c) => c.dataset.wid === w0) : null;
+  if (c0) { world = c0.dataset.sw || ""; chips.forEach((x) => x.setAttribute("aria-pressed", String(x === c0))); }
   const q0 = new URLSearchParams(location.search).get("q");
   if (q0) { input.value = q0; run(); }
   input.focus();

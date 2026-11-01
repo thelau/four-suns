@@ -102,6 +102,24 @@ Storeys at 3.3 m. Roof heights (ridge) per district from city_plan.json.
   opening, the tower reference panel); at most 2 of 9 panels in a grid; never as boilerplate, never "in the distance" as
   a filler. Frames taken FROM it (V1, the guide's tour) do not show it.
 
+**H5 Venues (added 1 Nov 2026, keeper; Laurent: arenas were too small and looked antique).** Full list, capacities and
+positions: docs/canon/haudenosaunee.md 'Sport venues'; city_plan.json landmarks of kind "sport".
+- Large through span and length, never height: **the bowl or floor is sunk into the ground** (Great Field 15 m, Lake End
+  Arena 16 m, Long Ice 6 m), so no venue roof stands more than 22 m above the street and never more than a storey above
+  the ridges round it.
+- Halls (Lake End Arena 21,000; the Old Box 9,000; the Long Ice 8,000; South Hill Field House 5,000, ridge 18 m): one long
+  rounded barrel vault on **exposed paired glulam arches spanning the whole hall** (60-110 m), dark elm-bark shingle outside
+  with a glazed ridge strip and solar strips on the flanks, **glazed arched ends with timber louvres**, one thin bead line
+  along each arch; long axis east-west, doors at both ends. Not the Grand Council hall: the ends are flat arched walls, not
+  rounded.
+- Field bowls (the Great Field 76,000; Ganondagan 38,000): a long rounded rectangle in plan (straight long sides, rounded
+  east and west ends), dug so that from outside it reads as a **planted grass bank with a dark canopy rim about four
+  storeys high**; every seat under one continuous canopy of dark shingle on curved glulam ribs (each rib a quarter arc, so
+  the canopy is half a barrel vault folded round the bowl), the field open to the sky, a line of lamps along the canopy's
+  inner edge. Tkaronto's Harbour Field: six nested barrel-vault shells that telescope east and west to open the field.
+- Around every venue: rows, tram stops, a corridor station or covered walk; no car parks, roads of cars, masts, video
+  walls, ads or signs.
+
 **The ceremonial longhouse** (inside the sacred zone only): one-storey grey elm-bark longhouse with a bent-pole rounded
 roof, a door at each end, smoke holes; seen from outside the grove, small among the trunks. The only one-storey bark
 longhouse in 2035 Onondaga.
@@ -142,6 +160,7 @@ islands; the horizon is low: gentle wooded hills to the south, flat lowland to t
 | L13 | Corridor line | west-east through the whole band, Lake End and Council Fire stations near the lake end | Pale concrete viaducts or grade track, one contact wire per track; 14 glulam stations. |
 | L14 | West Shore Works and heat plant | -9.2, +3.6 / -10.2, +2.6 | Glulam sheds, 3-storey utility hall. |
 | L15 | Edges | Nine Mile Creek valley (about -14) to Limestone Creek (about +17.4) | The rows stop at fields and sugar bush. |
+| L16 | Sport venues (H5) | Great Field -5.7, -0.35; Lake End Arena -3.0, +0.5; Old Box +1.9, 0.0; Long Ice +6.2, +2.4; Field House +1.0, -1.6; Snow Snake Course +14.6 to +16.2, +3.1; Greenway Fields -1.6, -3.8 | H5 above; Greenway Fields are school and club pitches with timber stands. |
 
 ## 5. The skyline from three fixed viewpoints
 Every skyline frame of Onondaga is one of these or lies between two of them; elements keep their order. Dusk and night
@@ -186,7 +205,8 @@ on roofs, walls or gables (green, oxblood, red, blue); wide bead friezes, floral
 or flags on buildings; church, clock, minaret or spire shapes; chimney stacks above the roofs; steel trestles and lattice
 pylons; heritage clerestory streetcars, Pullman or brass-fitted carriages; Western wall fireplaces, chimney breasts and
 woodstoves; wooded islands in the lake; mountains or snow peaks behind the city; our-world Syracuse (red-brick
-downtown, highways, parking, stadium dome); default sunset or golden-hour grade.
+downtown, highways, parking, stadium dome); small antique-looking sport grounds (open bleachers, bark-roofed stands, gym halls) for
+league games, and floodlight masts, video walls or ad boards at any venue (H5); default sunset or golden-hour grade.
 
 ## 7. Prompt wording (paste, do not paraphrase)
 - **Core block buildings line** (canon/haudenosaunee/core_block.txt): "Buildings: long parallel blocks of 3 to 5 storeys,
@@ -213,6 +233,13 @@ downtown, highways, parking, stadium dome); default sunset or golden-hour grade.
 - **Carriages and trams**: "a modern low-floor tram with flush sides and wide dark windows"; corridor carriage interior:
   "an open modern carriage: pale elm-veneer walls, wide windows, grey felt seats in pairs, a flat lit ceiling strip,
   aluminium grab poles". Never "panelling", "reading lamps", "heritage", "vintage".
+- **Venue hall** (H5): "one long low rounded vault on exposed paired glulam arches spanning the whole hall, its floor sunk
+  well below the street so the roof stays at the height of the rows around it, glazed arched ends with timber louvres, dark
+  shingle outside with a glazed ridge strip; inside, steep continuous stands round a bright floor".
+- **Field bowl** (H5): "a vast sunken bowl with straight long sides and rounded east and west ends, dug into the ground so
+  its rim stands only about four storeys above a planted grass bank, every seat under one continuous canopy of dark shingle
+  on curved glulam ribs, the grass field open to the sky, a thin line of lamps along the canopy's inner edge". Never
+  "stadium", "dome", "oval roof", "floodlight", "scoreboard", "jumbotron"; score = "a row of light-beads".
 - **Lake**: "one unbroken sheet of open grey water, the far shore 1.6 km away lined with the same rows behind a park".
 - **Edge and horizon**: "the rows end abruptly at cooperative fields; low wooded hills on the horizon".
 - **Light**: name the weather positively (flat overcast, rain, snow squall, lake mist, harsh noon, blue dusk under low

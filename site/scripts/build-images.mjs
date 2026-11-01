@@ -47,8 +47,15 @@ function figures() {
 
 const hex = (r, g, b) => "#" + [r, g, b].map((v) => Math.round(v).toString(16).padStart(2, "0")).join("");
 
+// Photographs are served from the uncaptioned master when it exists: on the web the panel names and captions are set
+// in HTML under the image, so labels burned into the picture would only repeat them (the book keeps the captioned files).
+const webSource = (fig) => {
+  const un = fig.master.path.replace("_captioned", "");
+  return (fig.form === "photo-grid" || fig.form === "photo") && un !== fig.master.path && existsSync(join(REPO, un)) ? un : fig.master.path;
+};
+
 async function one(fig, prev) {
-  const src = join(REPO, fig.master.path);
+  const src = join(REPO, webSource(fig));
   if (!existsSync(src)) throw new Error(`${fig.id}: master missing: ${fig.master.path}`);
   const dir = join(OUT, fig.id);
   mkdirSync(dir, { recursive: true });

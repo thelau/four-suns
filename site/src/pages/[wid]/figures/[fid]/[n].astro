@@ -1,0 +1,60 @@
+---
+// One panel of a grid plate, as its own page: what a shared link opens. The panel large, its caption, the line that
+// says what Four Suns is, the prompt behind it, and links on to its plate, its topic and the panels either side.
+// Not indexed by search (the plate page carries the same text).
+import Base from "../../../../layouts/Base.astro";
+import Picture from "../../../../components/Picture.astro";
+import PromptInfo from "../../../../components/PromptInfo.astro";
+import { figures, world, section as sectionOf, cellBoxes } from "../../../../lib/content";
+import { worldUrl, sectionUrl, figureUrl, panelUrl, ogImage } from "../../../../lib/urls";
+import { plateNo } from "../../../../lib/present";
+
+export function getStaticPaths() {
+  return figures().filter((f) => f.form === "photo-grid" && f.cells.length > 1)
+    .flatMap((f) => f.cells.map((c) => ({ params: { wid: f.world, fid: f.id, n: String(c.n) }, props: { fid: f.id, n: c.n } })));
+}
+const { fid, n } = Astro.props as { fid: string; n: number };
+const f = figures().find((x) => x.id === fid)!;
+const w = world(f.world);
+const sec = f.section ? sectionOf(f.world, f.section) : null;
+const boxes = cellBoxes(f);
+const k = boxes.findIndex((c) => c.n === n);
+const c = boxes[k];
+const prev = boxes[k - 1], next = boxes[k + 1];
+const share = panelUrl(f, n);
+---
+<Base title={`${c.label} · ${w.universe}`} description={c.text || f.caption} world={f.world} current="plates"
+  ogImage={{ ...ogImage(f), alt: `${c.label}. ${c.text ?? ""}` }} ogType="article">
+  <div class="wrap panelpage">
+    <ol class="crumbs">
+      <li><a href={worldUrl(f.world)}>{w.universe}</a></li>
+      {sec && <li><a href={sectionUrl(f.world, sec.id)}>{sec.title}</a></li>}
+      <li><a href={figureUrl(f)}>Plate {plateNo(f)}</a></li>
+      <li>Panel {n}</li>
+    </ol>
+    <figure class="pp-fig">
+      <div class="fwrap">
+        <Picture fig={f} cell={n} sizes="(max-width: 1240px) calc(100vw - 32px), 1200px" eager priority alt={`${c.label}. ${c.text ?? ""}`} />
+        <PromptInfo fig={f} cell={n} />
+      </div>
+      <figcaption>
+        <span class="eyebrow">Panel {n} of {boxes.length} · <a href={figureUrl(f)}>{f.title}</a></span>
+        <h1>{c.label}</h1>
+        {c.text && <p class="pp-tx">{c.text}</p>}
+        <div class="pp-act">
+          <button type="button" class="btn" data-share={share} data-share-title={`${c.label} · ${w.universe}`}>Share this panel</button>
+          <a class="btn ghost" href={figureUrl(f)}>See the whole plate</a>
+          {sec && <a class="btn ghost" href={sectionUrl(f.world, sec.id)}>Read {sec.title}</a>}
+        </div>
+      </figcaption>
+    </figure>
+    <nav class="pager" aria-label="Other panels of this plate">
+      {prev ? <a class="prev" href={panelUrl(f, prev.n)}><span class="eyebrow">← Panel {prev.n}</span><b>{prev.label}</b></a> : <a class="prev" href={figureUrl(f)}><span class="eyebrow">← The plate</span><b>{f.title}</b></a>}
+      {next ? <a class="next" href={panelUrl(f, next.n)}><span class="eyebrow">Panel {next.n} →</span><b>{next.label}</b></a> : <a class="next" href={sec ? sectionUrl(f.world, sec.id) : worldUrl(f.world)}><span class="eyebrow">Back to the topic →</span><b>{sec?.title ?? w.universe}</b></a>}
+    </nav>
+  </div>
+</Base>
+<script>
+  import { initShare } from "../../../../scripts/share";
+  initShare();
+</script>

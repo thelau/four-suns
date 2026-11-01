@@ -1,0 +1,291 @@
+{
+ "patches": [
+  {
+   "file": "content/worlds/maya/longform/timeline.md",
+   "old": "There is no Mexica empire in this universe: Cortés lived, so the Aztec world exists only as history before 1521 (the trade partners of Xicalango and Acalan, attested).",
+   "new": "Before 1521 the Mexica traded with Xicalango and Acalan (attested); their state fell to Cortés in 1521, as in our world.",
+   "reason": "Refers to another Four Suns civilisation ('no Mexica empire in this universe: Cortés lived'); restated as plain attested history.",
+   "severity": "critical"
+  },
+  {
+   "file": "content/worlds/maya/longform/timeline.md",
+   "old": "3. There are no Mexica in this universe. The League's neighbour is Mexico, the successor of New Spain; the Mexica appear only before 1521, as the trade partners of Xicalango and Acalan.",
+   "new": "3. The League's neighbour is Mexico, the successor of New Spain. The Mexica appear in League history only before 1521, as the trade partners of Xicalango and Acalan.",
+   "reason": "Cross-civilisation framing ('There are no Mexica in this universe') removed; facts kept.",
+   "severity": "critical"
+  },
+  {
+   "file": "content/worlds/maya/longform/timeline.md",
+   "old": "[INVENTED, provisional]. The Chumayel wheel may instead seat 13 Ajaw at Kinchil Kob'a (Cobá); neither claim has been checked. Chichén stands until an epigrapher has checked the wheel.",
+   "new": "[INVENTED]. The Chumayel wheel may instead seat 13 Ajaw at Kinchil Kob'a (Cobá); in this world that doubt is argued over in the League itself (see the story engine).",
+   "reason": "Production language ('provisional', 'until an epigrapher has checked'); the story engine already makes the Kob'a doubt an in-world question (seed 3, 'The unsaid').",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/maya/longform/timeline.md",
+   "old": "4. The k'atun seat, Chichén or Kob'a, is unverified. Chichén stands provisionally until an epigrapher has checked; the rotation works the same either way.",
+   "new": "4. The k'atun seat, Chichén or Kob'a: the Chumayel wheel may point to Kob'a, but in this world the League seated K'atun 13 Ajaw at Chichén; the rotation works the same either way.",
+   "reason": "Same production note in the reader notes; restated as an honest attested/invented distinction.",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/maya/longform/timeline.md",
+   "old": ", 8 m down (dated provisionally to the 1900s).",
+   "new": ", 8 m down.",
+   "reason": "Production hedge ('dated provisionally'); the entry is already filed under 1900s.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/maya/longform/timeline.md",
+   "old": "(the boom is attested elsewhere)",
+   "new": "(in our world it became a plantation boom)",
+   "reason": "Misleading: the henequen boom is attested in Yucatán itself, not 'elsewhere'.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/maya/longform/story.md",
+   "old": "## 2. Deep forces (what a Seldon-style model tracks)",
+   "new": "## 2. Deep forces (what a long-range forecast tracks)",
+   "reason": "Unexplained science-fiction reference (Asimov's Seldon) for the general reader.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/maya/longform/story.md",
+   "old": "## 7. Cross-world pressure",
+   "new": "## 7. Pressure from the wider world",
+   "reason": "Heading refers to the other Four Suns worlds.",
+   "severity": "critical"
+  },
+  {
+   "file": "content/worlds/maya/longform/story.md",
+   "old": "On this world's map the other three Four Suns worlds do not exist: no Mexica empire (Cortés lived; the Mexica are pre-1521 history and the Xicalango and Acalan trade partners), no Tawantinsuyu, no Longhouse Confederacy. Who exists:",
+   "new": "Who shares the League's map:",
+   "reason": "Names the other three civilisations (Mexica empire, Tawantinsuyu, Longhouse Confederacy); the rest of the paragraph stands on its own.",
+   "severity": "critical"
+  },
+  {
+   "file": "content/worlds/maya/longform/factbook.md",
+   "old": "four standing currents seek council seats: Ledger, K'atun, Coast, Highland.",
+   "new": "four standing currents seek council seats: Ledger, K'atun (popularly called the k'atun party), Coast, Highland.",
+   "reason": "Contradiction: 'No parties as such' here, but 'the K'atun party' in section 9, the story engine and two dress plates. Canon uses \"k'atun party\" as a colloquial name.",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/maya/world.json",
+   "old": "One woman in five is highland K'iche', in a red-purple brocade huipil, an ikat corte skirt and a woven belt.",
+   "new": "One woman in five wears highland or other regional Maya dress, most often the K'iche' red-purple brocade huipil, ikat corte skirt and woven belt.",
+   "reason": "Contradiction: K'iche' is the home language of 13 % of the capital (factbook, fact board, plate 16), so one woman in five cannot be K'iche'. Canon frequency caps give about a quarter of a crowd in non-Yucatec regional dress (13 % K'iche' + 15 % other Mayan). Canon people_block line needs the same edit.",
+   "severity": "major"
+  },
+  {
+   "file": "content/panels/maya.json",
+   "old": "About one woman in five in the capital comes from the highland K'iche'.",
+   "new": "About one woman in five in the capital wears highland or other regional dress; the K'iche' are the largest group.",
+   "reason": "Same contradiction with the 13 % K'iche' home-language share (Everyday dress 2035, panel 8). Patch the panels file and the figure file together.",
+   "severity": "major"
+  },
+  {
+   "file": "content/figures/maya/maya-everyday-2035-everyday.json",
+   "old": "About one woman in five in the capital comes from the highland K'iche'.",
+   "new": "About one woman in five in the capital wears highland or other regional dress; the K'iche' are the largest group.",
+   "reason": "Same contradiction with the 13 % K'iche' home-language share (Everyday dress 2035, panel 8). Patch the panels file and the figure file together.",
+   "severity": "major"
+  },
+  {
+   "file": "content/panels/maya.json",
+   "old": "Mam families live on both sides of the League's southern border.",
+   "new": "Mam families live on both sides of the League's border with Mexico.",
+   "reason": "Attested geography: the Mam live in western Guatemala (inside the Q'umarkaj kingdom per canon) and in Chiapas, i.e. across the border with Mexico, not the southern border with the Isthmian Union (Honduras to Costa Rica). The canon gazetteer line 'Mam and Ixil kin on both sides' of the Isthmian border has the same error.",
+   "severity": "major"
+  },
+  {
+   "file": "content/figures/maya/maya-ward-var-the-mayan-language-groups-of-the-league.json",
+   "old": "Mam families live on both sides of the League's southern border.",
+   "new": "Mam families live on both sides of the League's border with Mexico.",
+   "reason": "Attested geography: the Mam live in western Guatemala (inside the Q'umarkaj kingdom per canon) and in Chiapas, i.e. across the border with Mexico, not the southern border with the Isthmian Union (Honduras to Costa Rica). The canon gazetteer line 'Mam and Ixil kin on both sides' of the Isthmian border has the same error.",
+   "severity": "major"
+  },
+  {
+   "file": "content/panels/maya.json",
+   "old": "beside a wall painted with a tram and a stepped frieze.",
+   "new": "beside a wall painted with a train and a stepped frieze.",
+   "reason": "The League has no street trams (transport key facts); the painted vehicle in the picture is a banded metro car.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/figures/maya/maya-digital-screens-in-public.json",
+   "old": "beside a wall painted with a tram and a stepped frieze.",
+   "new": "beside a wall painted with a train and a stepped frieze.",
+   "reason": "The League has no street trams (transport key facts); the painted vehicle in the picture is a banded metro car.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/maya/sections/tourism.md",
+   "old": "Visitors come only from this world's map:",
+   "new": "Visitors come from the League's own trading partners:",
+   "reason": "Meta wording ('this world's map') reads as project bookkeeping.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/maya/longform/geopolitics.md",
+   "old": "## The two plates",
+   "new": "## The two photograph plates",
+   "reason": "The chapter shows three plates (the third is the blocs-and-treaties map); the heading reads as a production inventory.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/maya/world.json",
+   "old": "(Mexica huehuetl read)",
+   "new": "(central Mexican huehuetl read)",
+   "reason": "Grade note names another Four Suns civilisation; the whole grades block should leave the reader site (see report).",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/haud/longform/factbook.md",
+   "old": "\"many canoes, no captain\". The worlds of the other three suns do not exist here.",
+   "new": "\"many canoes, no captain\".",
+   "reason": "Refers to the other Four Suns worlds.",
+   "severity": "critical"
+  },
+  {
+   "file": "content/worlds/haud/longform/story.md",
+   "old": "## 7. Cross-world pressure",
+   "new": "## 7. Pressure from the wider world",
+   "reason": "Heading refers to the other Four Suns worlds.",
+   "severity": "critical"
+  },
+  {
+   "file": "content/worlds/haud/longform/story.md",
+   "old": "The other three Four Suns worlds do not exist on this map and are never named. This world's own horizon is:",
+   "new": "The Confederacy's horizon is:",
+   "reason": "Refers to the other Four Suns worlds; the rest of the paragraph stands on its own.",
+   "severity": "critical"
+  },
+  {
+   "file": "content/worlds/haud/longform/timeline.md",
+   "old": "- 2030: Onondaga's one slender timber lookout, the first timber tower. [INVENTED]",
+   "new": "- 2030: Onondaga's one tower, a closed, shingle-clad timber tower 70 m high on the Lake End quay. [INVENTED]",
+   "reason": "Contradiction: architecture key facts and canon (city kit H4, 31 Oct) give one closed square shingle-clad tower, 70 m, on the Lake End quay; 'slender lookout' is the superseded wording.",
+   "severity": "major"
+  },
+  {
+   "file": "content/worlds/haud/longform/timeline.md",
+   "old": "gustoweh on public council business only.",
+   "new": "gustoweh only on public council business and occasions.",
+   "reason": "Contradiction with the glossary, the occasions plate and canon (gustoweh in public-business or occasion dress).",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/haud/longform/timeline.md",
+   "old": "- Floral beadwork in dress; calico, wool and silver brooches from the 1650s. [ATTESTED]",
+   "new": "- Calico, wool and silver brooches in dress from the 1650s; floral beadwork from the 1800s. [ATTESTED]",
+   "reason": "As written, floral beadwork dates from the 1650s; attested floral work spreads in the 1800s, as the dress timeline plate (part 1, panel 7) says.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/haud/longform/timeline.md",
+   "old": "New England breaks from the English crown in the later 1700s (dates not fixed).",
+   "new": "New England breaks from the English crown in the later 1700s.",
+   "reason": "Production hedge ('dates not fixed').",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/haud/longform/timeline.md",
+   "old": "**Mechanism (provisional, background only) [INVENTED]:**",
+   "new": "**Mechanism (background only) [INVENTED]:**",
+   "reason": "Production hedge ('provisional').",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/haud/longform/timeline.md",
+   "old": "(section 2, provisional, background only)",
+   "new": "(section 2, background only)",
+   "reason": "Production hedge ('provisional').",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/haud/longform/timeline.md",
+   "old": "8 May 2035 atlas day.",
+   "new": "8 May 2035, the ordinary weekday shown in the city's day-and-night plate.",
+   "reason": "Internal jargon ('atlas day').",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/haud/longform/timeline.md",
+   "old": "and the city atlas illustrations show no gustoweh at all.",
+   "new": "and no gustoweh appears in the city plates.",
+   "reason": "Production wording ('city atlas illustrations').",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/haud/longform/timeline.md",
+   "old": "This history has not yet been reviewed by faithkeepers or the Grand Council, and that review is still needed.",
+   "new": "This history has not been reviewed by faithkeepers or the Grand Council.",
+   "reason": "Keeps the honest disclaimer, drops the to-do tone.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/haud/longform/geopolitics.md",
+   "old": "This account has not yet been reviewed by the Grand Council, faithkeepers or consultants, and that review is still needed.",
+   "new": "This account has not been reviewed by the Grand Council, faithkeepers or consultants.",
+   "reason": "Keeps the honest disclaimer, drops the to-do tone.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/haud/longform/geopolitics.md",
+   "old": "In the geopolitics illustrations also:",
+   "new": "In the plates of this chapter also:",
+   "reason": "Production wording ('illustrations').",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/haud/sections/rural.md",
+   "old": "because the men were never pushed onto the land and no Handsome Lake reform shifted farming to them.",
+   "new": "because the men were never pushed onto the land, and the early-1800s changes that in our world moved field work to men never came.",
+   "reason": "Specialist sensitivity: Handsome Lake's Gaiwiio is central to today's Longhouse religion; naming him as the cause of a loss reads as a judgement, which the timeline itself says this book never makes.",
+   "severity": "major"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "The land and weather model is the AI everyone trusts, yet it too waits on the seven-generation review.",
+   "new": "The weather and land model is the AI everyone trusts, yet it too waits on the seventh-generation review.",
+   "reason": "Naming consistency: everywhere else 'weather and land model' and 'seventh-generation review'.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/figures/haud/haud-ai-ai-devices-and-media.json",
+   "old": "The land and weather model is the AI everyone trusts, yet it too waits on the seven-generation review.",
+   "new": "The weather and land model is the AI everyone trusts, yet it too waits on the seventh-generation review.",
+   "reason": "Naming consistency: everywhere else 'weather and land model' and 'seventh-generation review'.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/worlds/haud/world.json",
+   "old": "\"Wampum (bead pictograms)\"",
+   "new": "\"Wampum bead pictograms (the script is invented; wampum itself is attested as record)\"",
+   "reason": "Honest labelling: the 24-pictogram script is invented (factbook tag I), but the infobox presents it as plain fact next to attested items.",
+   "severity": "minor"
+  },
+  {
+   "file": "content/glossary.json",
+   "old": "The real world and its real history, used as the point of comparison ('in our history Cortés survives').",
+   "new": "The real world and its real history, used as the point of comparison.",
+   "reason": "Example belongs to the Mexica world; it appears on the Maya and Haudenosaunee glossary pages.",
+   "severity": "major"
+  },
+  {
+   "file": "content/glossary.json",
+   "old": "The single change in history from which a universe differs from ours, such as Cortés dying at Otumba in 1520.",
+   "new": "The single change in history from which a universe differs from ours; each world's history section names it.",
+   "reason": "Example belongs to the Mexica world; it appears on the Maya and Haudenosaunee glossary pages.",
+   "severity": "major"
+  },
+  {
+   "file": "content/glossary.json",
+   "old": "A real thing whose 2035 form has been changed by the turning point, such as calpolli land, still held in common, now served by cable cars.",
+   "new": "A real thing whose 2035 form has been changed by the turning point: it existed in our world and survives here in a new form.",
+   "reason": "Example (calpolli, cable cars) belongs to the Mexica world; it appears on the Maya and Haudenosaunee glossary pages.",
+   "severity": "major"
+  }
+ ]
+}

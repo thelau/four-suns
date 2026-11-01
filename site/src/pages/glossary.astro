@@ -1,87 +1,37 @@
 ---
+// The general glossary: the terms the project itself uses. Each civilisation's own words are on its glossary page.
 import Base from "../layouts/Base.astro";
 import { glossary, worlds } from "../lib/content";
-import { worldUrl } from "../lib/urls";
+import { glossaryUrl } from "../lib/urls";
 
-const terms = glossary();
-const byId = new Map(terms.map((t) => [t.id, t]));
-const groups = [
-  { id: "general", name: "General", universe: "Terms used across all four worlds", pattern: "", wid: null as string | null },
-  ...worlds().map((w) => ({ id: w.id, name: w.name, universe: w.universe, pattern: w.pattern, wid: w.id as string | null })),
-]
-  .map((g) => ({ ...g, terms: terms.filter((t) => (t.world ?? null) === g.wid).sort((a, b) => a.term.localeCompare(b.term)) }))
-  .filter((g) => g.terms.length);
+const all = glossary();
+const terms = all.filter((t) => !t.world).sort((a, b) => a.term.localeCompare(b.term));
+const here = new Set(terms.map((t) => t.id));
+const byId = new Map(all.map((t) => [t.id, t]));
+const W = worlds();
 ---
-<Base title="Glossary" description={`${terms.length} terms from the four worlds of Four Suns: the words each civilisation uses in 2035, with definitions.`} current="glossary">
+<Base title="General glossary" description={`${terms.length} general terms of Four Suns; each civilisation has its own glossary.`} current="about">
   <div class="wrap" data-pagefind-body data-pagefind-meta="kicker:Glossary">
     <header class="pagehead">
-      <ol class="crumbs" data-pagefind-ignore><li><a href="/">Four Suns</a></li><li>Reference</li></ol>
-      <h1>Glossary</h1>
-      <p class="lead">The words each world uses for its own institutions, objects and ideas. Names in Indigenous languages are our best reading of the sources and will be reviewed by language consultants and the peoples concerned.</p>
+      <h1>General glossary</h1>
+      <p class="lead">The terms this project uses about itself. Each civilisation's own words are in its glossary:</p>
+      <ul class="civlinks" data-pagefind-ignore>
+        {W.map((w) => <li><a class={`w-${w.id}`} href={glossaryUrl(undefined, w.id)}><span class="dot" aria-hidden="true"></span>{w.universe}</a></li>)}
+      </ul>
     </header>
-    <div class="gfilter" data-pagefind-ignore>
-      <label class="sr-only" for="gq">Filter terms</label>
-      <input id="gq" type="search" placeholder="Filter terms" autocomplete="off" />
-      <div class="chips" role="group" aria-label="Show terms from">
-        <button type="button" aria-pressed="true" data-gw="">All</button>
-        {groups.map((g) => <button type="button" aria-pressed="false" data-gw={g.id} class={g.wid ? `w-${g.wid}` : undefined}>{g.wid && <span class="dot" aria-hidden="true"></span>}{g.name}</button>)}
-      </div>
-      <output id="gcount" aria-live="polite">{terms.length} terms</output>
-    </div>
-    {groups.map((g) => (
-      <section class:list={["gsec", g.wid && `w-${g.wid}`]} data-gsec={g.id} aria-labelledby={`gh-${g.id}`}>
-        <header>
-          {g.pattern && <div class={`band p-${g.pattern}`} aria-hidden="true"></div>}
-          <h2 id={`gh-${g.id}`}>{g.name}</h2>
-          <span class="eyebrow">{g.universe}</span>
-          {g.wid && <a href={worldUrl(g.wid)} data-pagefind-ignore>Go to {g.name}</a>}
-        </header>
-        <dl class="terms" data-pagefind-ignore>
-          {g.terms.map((t) => (
-            <div class="term" id={t.id} data-term={`${t.term} ${t.definition}`.toLowerCase()} data-name={t.term.toLowerCase()}>
-              <dt><a href={`#${t.id}`}>{t.term}</a></dt>
-              <dd>{t.definition}</dd>
-              {t.see_also.length > 0 && (
-                <dd class="see">See also: {t.see_also.filter((id) => byId.has(id)).map((id, i) => <>{i > 0 && ", "}<a href={`#${id}`}>{byId.get(id)!.term}</a></>)}</dd>
-              )}
-            </div>
-          ))}
-        </dl>
-      </section>
-    ))}
-    <p class="empty" id="gempty" hidden>No term matches. Try fewer letters, or search the whole site with the search box.</p>
+    <section class="gsec" aria-labelledby="gh-general">
+      <header><h2 id="gh-general">General terms</h2></header>
+      <dl class="terms" data-pagefind-ignore>
+        {terms.map((t) => (
+          <div class="term" id={t.id}>
+            <dt><a href={`#${t.id}`}>{t.term}</a></dt>
+            <dd>{t.definition}</dd>
+            {t.see_also.some((id) => here.has(id)) && (
+              <dd class="see">See also: {t.see_also.filter((id) => here.has(id)).map((id, i) => <>{i > 0 && ", "}<a href={`#${id}`}>{byId.get(id)!.term}</a></>)}</dd>
+            )}
+          </div>
+        ))}
+      </dl>
+    </section>
   </div>
 </Base>
-<script>
-  const q = document.querySelector<HTMLInputElement>("#gq")!;
-  const chips = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-gw]"));
-  const secs = Array.from(document.querySelectorAll<HTMLElement>("[data-gsec]"));
-  const out = document.querySelector<HTMLOutputElement>("#gcount")!;
-  const empty = document.querySelector<HTMLElement>("#gempty")!;
-  let gw = "";
-  const run = () => {
-    const v = q.value.trim().toLowerCase();
-    let n = 0;
-    secs.forEach((s) => {
-      let k = 0;
-      s.querySelectorAll<HTMLElement>("[data-term]").forEach((t) => {
-        const on = (!gw || s.dataset.gsec === gw) && (!v || t.dataset.term!.includes(v));
-        t.hidden = !on;
-        // the term itself first, then terms whose name contains it, then terms that only mention it
-        const nm = t.dataset.name || "";
-        t.style.order = !v ? "" : nm === v ? "-3" : nm.split(/\s+/).includes(v) ? "-2" : nm.includes(v) ? "-1" : "";
-        if (on) k++;
-      });
-      s.hidden = k === 0;
-      n += k;
-    });
-    out.textContent = `${n} term${n === 1 ? "" : "s"}`;
-    empty.hidden = n > 0;
-  };
-  q.addEventListener("input", run);
-  chips.forEach((c) => c.addEventListener("click", () => {
-    gw = c.dataset.gw || "";
-    chips.forEach((x) => x.setAttribute("aria-pressed", String(x === c)));
-    run();
-  }));
-</script>

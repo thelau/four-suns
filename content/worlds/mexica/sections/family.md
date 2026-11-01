@@ -21,7 +21,7 @@ specs:
   - ["Coming of age", "The vote at 16; majority and the service year at 18; at its end the youth's lock is cut"]
   - ["Marriage", "From 18, any two adults; the tied mantle at dusk; first union at about 29 for women and 31 for men"]
   - ["Divorce", "Unknotting before the calpolli elders after 80 days; about one union in four"]
-  - ["Old age", "An elder in law at 52, when one's birth year returns; work ends about 65, the blood offering at 70"]
+  - ["Old age", "An elder in law at 52, when one's birth year returns; work ends about 65, the blood offering ends at 70"]
   - ["Death", "Cremation within a day and a half; ashes in the tower's stone base; 80 days of mourning; four years to Mictlan"]
 ---
 A Mexica family counts both sides alike. The words for grandmother, grandfather, child and grandchild are the same whether the line runs through the mother or the father, and the "rope of people", the lineage recited at weddings and funerals, is plaited from both. There are no clans and no surname handed down through one sex.

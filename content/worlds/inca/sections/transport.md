@@ -12,7 +12,7 @@ groups:
     figures:
       - "inca-vehicles"
   - name: "Inside the transport"
-    lead: "Qosqo has no private cars. Of every 1,000 trips, 350 are made on foot, 260 by tram, 120 on the valley rail line, 90 by gondola, 70 by bicycle, 50 by state coach, 30 by hired trike and 30 by rack railway and inclines."
+    lead: "Of every 1,000 trips in Qosqo, 350 are made on foot, 260 by tram, 120 on the valley rail line, 90 by gondola, 70 by bicycle, 50 by state coach, 30 by hired trike and 30 by rack railway and inclines."
     row: false
     figures:
       - "inca-atlas-transport-inside-the-transport"
@@ -50,4 +50,4 @@ specs:
     - "Not used"
     - "No private cars and no fares: transit is part of the floor allotment, and foreigners ride on the wine-red guest cord"
 ---
-There are no private cars. Four trunk lines meet at Wanchaq, each in the colour of its quarter; transit is part of the floor allotment, so no one pays a fare.
+Nobody in Qosqo owns a car, and nobody pays a fare: transport is part of the floor allotment, and visitors ride on their guest cord. Four trunk lines, each in the colour of its quarter, meet at the Wanchaq interchange; trams, gondolas and a rack railway do the rest, with no overhead wires anywhere.

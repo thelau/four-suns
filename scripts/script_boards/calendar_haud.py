@@ -253,8 +253,7 @@ def build():
     assert yend < 2070, yend
     table(c, 1760, 236, 2040, 1300)
     notes(c, 1760, 1556, 2040, 494)
-    footer(c, 'Canon: docs/canon/haudenosaunee.md (Religion, calendar and governance; Geopolitics, renewal calendar; City atlas), '
-              'religion_governance.md, atlas_ch5-7.md, leftovers.md.')
+    footer(c, 'Sources: the Four Suns canon of the Haudenosaunee (religion, calendar and governance; renewal calendar; city atlas; leisure and defence).')
     save(c, 'calendar')
 
 

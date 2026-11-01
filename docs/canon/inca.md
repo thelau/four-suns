@@ -70,7 +70,7 @@ Reasoning, offices table and panel lists: `canon/inca/religion_governance.md`. J
 - **Tokrikoq** (provincial governor): appointed for a term, never from their own province, confirmed by the kurakas. **Tukuyrikuq** (audit office): checks the Great Quipu against the wool. Census: households knot year-round, and every ten years the ayllu cords come to Qosqo for a knot-by-knot audit. **The wool prevails** over the machine.
 - **Law** (invented): statutes are pendants on the Law Cord in the Council chamber and are recited aloud; courts cite by cord and knot. Three tiers of court, always three judges, in grey robes on low stone stools; no wigs, gavels or Western bench. Penalties are restitution and extra mit'a turns; the death penalty is abolished.
 - **Mit'a** (invented public service on an attested base): every adult 18-60 owes about 30 days a year, served in their own trade or on public works, with one year-long turn at 18. New parents, carers, the sick and people over 60 are exempt and credited. The state feeds and lodges people on turn. Each turn is a red knot tied by the ayllu quipucamayoc, never by the Quipu.
-- **Treaties**: the Southern Nations (Mapuche) and the Amazon Nations sign on one shared cord, each party tying its own knots, and exchange cumbi cloth. Mapuche envoys wear black küpam, a silver trapelakucha and a trarilonko; the striped makuñ poncho is worn by Mapuche men only, never by Inca people. Amazon envoys wear the brown Ashaninka cushma. **Broadcast**: a pututu conch opens every national address; plaza screens show a face with sound, no text.
+- **Treaties**: the Southern Nations (Mapuche) and the Amazon Nations sign on one shared cord, each party tying its own knots, and exchange cumbi cloth. Mapuche envoys wear black küpam, a silver trapelakucha and a trarilonko; the striped makuñ poncho is worn by Mapuche men only, never by Inca people. Amazon envoys wear the brown Ashaninka cushma. **Broadcast**: a pututu conch opens every national address; plaza screens show the Sapa Inca's face with sound during a national address only, never another face, no text (ruling 1 Nov 2026).
 - **One sacred zone, clarified**: the Qorikancha is the only temple precinct. Huacas (stones, springs, places on the ceques), ayllu ancestor rooms, terrace burial niches and the plaza ushnu are not temples and do not break the rule. No new temples. Foreign faiths are practised only in Rimaq's trade quarter.
 - **Priests**: the Willaq Umu presides over the Qorikancha and the calendar, with no seat in the Council. Sun priests wear long plain cream robes with one red hem band and short hair (invented vestment). Huacacamayoc (ayllu huaca keepers) make despachos and read coca.
 - **Mallqui**: royal mallqui sit in the panaca houses; ayllu founders in the ancestor room. They are consulted (through coca reading) before marriage, land decisions and apu consent votes. **They are only ever shown as seated bundles wrapped in tocapu cloth, with no face or body.**
@@ -205,7 +205,7 @@ Tags: [A] attested, **[INVENTED]**. Runa Simi names of invented institutions are
   a year, the pututu as the signal, wardens count residents by a cord roll.
 - **Sport, music, objects [INVENTED on A]:** instruments are panpipes (ira and arka [A]), quena, drums, conch and
   electronics; no strings or brass in state, ritual and ayllu music (amended 1 Nov 2026: Mexican, New Granadan and Filipino string and brass bands play in Rimaq's quarters, and Qosqo youth break the closure in a cavern-club string underground with Ryukyu sanshin and small Inca-made three-string instruments, the 2035 scandal). National sport: the chasqui relay with a
-  knotted-cord baton (stadium in Larapa, city league; a four-quarters race on the royal roads); dry-season marathon over
+  knotted-cord baton (the 82,000-seat Larapa National Stadium, city league and the finish of the four-quarters race on the royal roads; venues in "Sport venues" below, 1 Nov 2026); dry-season marathon over
   La Raya pass (4,335 m [A]) on the Qhapaq Ñan; pichca at home with a five-sided die; ayllu dances (taki [A]) in occasion
   dress; wool-lined studios with bronze faders, no computer screens; Runa Simi radio, news opened by the pututu.
   Everyday kit: bracelet (pays wrist to wrist), **cord key** with a bronze tag (opens the household door), chuspa with coca,
@@ -303,6 +303,10 @@ Grid captions are added in code (scripts/caption.py) from the label lists in can
 - **[should] Music, sport and leisure** — Sound and play define a culture for viewers: panpipe ensembles, pututu conch signals, harawi song, and Inca-era ball and running games. *Make:* 3x3 grid: siku panpipe band, a 2035 electronic act with quena, a stadium for chasqui relay racing, a puna marathon, a family game of pichca dice, a dance of the ayllu, a recording studio, a radio host, a night procession with pututu
 - **[could] Defence and the military** — An empire that repelled Pizarro and neighbours the Mapuche must have a military. The checkerboard uniform appears only as a costume. *Make:* 3x2 grid: a Saqsaywaman-type fortress as a defence ministry, a border post with the Mapuche, a coast guard foiler, a drone-defence unit, an honour guard, a veterans' ceremony
 - **[should] Media, devices and communication** — The tablet in the storehouse keeper's hand is the only device shown. What phones, screens and broadcast look like under a no-text world is unsolved. *Make:* 3x2 grid: phone UI in tocapu/quipu glyphs (no letters), a news broadcast, a chasqui-network relay tower, a public screen, a classroom device, a cord-knotted wearable
+- **[must] Sport venues at real 2035 scale** — *Register written 1 Nov 2026: reviews/fixjobs_r148_inca.json (grid `venues`, plus re-renders of atlas_leisure 3, 6, 7, arch_t2 5, 7, religion 7).* — Laurent: arenas were too small and looked antique. *Make:* 3x3 grid: Larapa National Stadium from the air and at the relay finish, Wanchaq Ball Stadium in hail and at dusk, Wanchaq Arena, the velodrome, Rimaq Sea Stadium, Anta Circuit, Kitu Stadium
+- **[should] Justice** — *Register written 1 Nov 2026: reviews/fixjobs_r148_inca.json (grid `justice`).* *Make:* 3x3 grid: high court, ayllu court, the Law Cord taught, ayllu wardens, road wardens, restitution, a work house, ayni repair, the open case of 2035
+- **[should] The arts** — *Register written 1 Nov 2026: reviews/fixjobs_r148_inca.json (grid `arts`).* *Make:* 3x3 grid: master weaver, Rimaq silversmiths, National Siku Orchestra, a wanka on stage, picture hall, story night, Hall of the Pacific Route, Aymoray cloth fair, string underground
+- **[should] Historical figures** — code-drawn figure timeline plate (no faces), to draw after `scripts/script_boards/divergence_inca.py`; data in "Historical figures" below
 - **[should] Night aerial and city scale** — Nothing yet proves the 4-million figure or the puma-shaped plan. A single aerial view would. *Make:* A 16:9 aerial of the Qosqo valley at dusk: puma-shaped core, Saqsaywaman head, carved districts in lesser hills, untouched lit-up glaciers above, transit lines glowing
 
 ## Maps
@@ -514,7 +518,7 @@ Foreign leaders (all [I]): a Mapuche lonko of lonkos **Aylla Namku**; a Polynesi
 "GEO: Tawantinsuyu is the keystone of the Pacific Compact, not a superpower. No flags, banners, pennants, coats of arms or anthems anywhere; delegations are marked by a wine-red guest cord on the wrist and, at embassies, by a long woven hanging from a bronze rail in the home nation's weave. The Sapa Inca sits on a low stone tiana behind a thin cloth and gives assent by tying a final knot; the Inkap rantin (a woman) and the Council chair govern. Treaties are one shared cord with knots tied by each side; coca k'intu, paired qiru of chicha, cumbi gifts, honour guard with bronze star-headed maces and a pututu. Devices are left in a bronze niche rack at the hall door; records are tied cords. Visiting delegations wear their own dress: Mapuche black küpam, silver trapelakucha, trarilonko and striped makuñ (men); Asháninka brown cushma with achiote lines; Chinese diplomats in dark stand-collar jackets and slim trousers; Filipino barong; Mexican and New Granadan embroidered blouses, rebozo, ruana; Brazilian bright cotton and linen; Polynesian bark-cloth-pattern wraps, fine mat sash, flower garlands. Military: charcoal wrap jackets with a red shoulder cord, bareheaded, no caps, no medals, no visible weapons; honour guard in black-and-white checkerboard uncu."
 
 ## City kit (Inca keeper ruling 31 Oct 2026; binding)
-Source of truth: `canon/inca/city_kit.md` (four building types, district height bands, 17 landmark positions, three fixed
+Source of truth: `canon/inca/city_kit.md` (four building types plus T5 venues since 1 Nov 2026, district height bands, 21 landmark positions, three fixed
 skyline viewpoints, ban list, paste-ready wording); audit `reviews/citykit_audit_inca.json`.
 - **T1 sky kancha tower** 6-20 storeys: broad square block (height:width 1:1 to 2:1), walls vertical to a flat roof garden,
   polygonal andesite foot flush with coursed grey stone above, deep trapezoid windows on every floor, a double-height open
@@ -753,11 +757,11 @@ per canon (deep red for women elders, grey robes for ayllu elders); elders F0-F1
 melodramas on the fold-cloth).
 
 **10. Death and funerals [canon + A].** Kin of the dead person's line wash and dress the body, seat it flexed and wrap it
-in the line's cloth [A]. Wake at home through the night: pichqa with the five-faced die [A], coca, and in many homes New
+in the line's cloth [A]. Wake at home through the night: pichca with the five-faced die [A], coca, and in many homes New
 Granada coffee. On the second or third day kin in black carry the seated bundle on a litter to the ayllu's niche wall on a
 lesser-hill terrace; the dead person's pendant is cut from the household cord and laid in the niche (canon); fitted stone
 closes it. Husband and wife lie in different walls, each with their line [I]. On the fifth day the clothes-washing at the
-river steps of the Huatanay channel ends the first mourning [A, Andean pichqa custom]; widows and widowers cut their hair
+river steps of the Huatanay channel ends the first mourning [A, Andean pichca custom]; widows and widowers cut their hair
 there [A, Cobo]; close kin wear black for a year, to the next Aya Marcay. No coffin, cross, wreath, hearse or funeral trade
 (ayllu niche keepers serve on mit'a); citizens are never cremated. After four generations the bones are gathered into the
 ayllu's machay, an ossuary chamber in the hill [A: machay burial caves]. Foreign residents: their own rite in Rimaq's
@@ -774,3 +778,258 @@ the room. Mexican families' marigolds beside the kantuta and Rimaq-Chinese ances
 their few foreign guests in the scene. Babies swaddled; no blood at birth or ear piercing; a funeral shows only a seated
 wrapped bundle, never a face, a lying body or a coffin; mallqui wrapped only. Never birthday cakes, candles, rings, white
 gowns, veils, bouquets, wreaths, crosses or hearses. Names are never written.
+
+## Rulings, 1 Nov 2026 (content test)
+Inca world expert, on `reviews/content_test_mexica_inca.md`. Tags: [A] attested, [AD] adapted, [I] invented. Binding; the reader edition in `content/` and `docs/canon/inca-timeline.md` were aligned the same day.
+
+1. **How Spain was held off, and when horses, guns, iron and ships came.**
+   - 1532 [AD on A]: Pizarro's 168 men (62 mounted) are shadowed to the coast; Atahualpa's generals take stragglers' horses, swords, armour and a few arquebuses (in our 1536 siege Manco Inca's forces captured horses and guns, and Manco rode in battle [A]).
+   - 1533-1540s [I on A]: Spanish deserters and castaways, taken into the northern army's service as Manco later took in Spanish refugees at Vilcabamba [A], teach riding, gunnery and smithing. The first mares come with them; horse herds grow in the coastal valleys and around Kitu, never on the puna, where the llama stays the carrier (canon: horses on the coast and in Kitu farms only).
+   - 1530s-1540s [I]: Spanish attempts from Panama and, after 1537, from New Granada are turned back on the desert coast and in the Pasto highlands. By the late 1540s Spain, rich in Mexican silver and short of men, accepts the Angasmayo line and trades by pass at Tumbes.
+   - Powder and guns [I on A]: saltpetre from the Tarapacá and Atacama nitre fields, the largest on Earth [A], and sulfur from the southern volcanoes [A]; bronze guns cast by Inca smiths, already masters of tin bronze [A]. Guns are state property, kept in qollqa armouries (the Inca stored weapons in qollqa [A]) and issued to mit'a soldiers.
+   - Iron and steel [A, I]: the Andes never smelted iron [A]. Captured Spanish iron is reforged from the 1530s. From about 1570 Chinese cast iron and steel tools (chisels, wedges, hoes, pans) come up the Pacific route (Chinese ironware was a staple export to Manila [A]) and are common in mines, quarries and tunnels by 1600; Chinese smiths work in Rimaq [I]. **The 1820s mark the first tool steel made in quantity at home**, for the tunnel masters, not the first steel tools.
+   - Ships [I on A]: the balsa sailing rafts of the coast traders [A] keep the coastal trade; from the 1570s Rimaq yards build junk-rigged ocean hulls with Chinese shipwrights; Spanish ships from Acapulco and Manila call at Rimaq under pass. The Pasto skirmishes of the 1840s stay the last shooting war (canon).
+2. **Spelling of the five-sided die game: pichca.** Attested games and festivals keep the chroniclers' spelling (pichca, as Aymoray and Situa); ordinary Runa Simi words take the normalised spelling. The drawn family plate (pichqa) must be redrawn.
+3. **Faces on public screens.** Only the Sapa Inca's face, and only during a national address; otherwise public screens show hands, landscapes, animals, folk cartoons and the plaza from a distance. Replaces "plaza screens show a face with sound" in Religion and governance.
+4. **The Pacific route.** In this world the lane is "the Pacific route" (Rimaq-Manila-Canton, with the Acapulco branch); "Silver Route" is not used. Gazetteer route name and notes changed; the trade map must be redrawn.
+5. **Qoyllur Rit'i [I on A].** The pilgrimage as known in our world is a post-1780 Catholic form; this world's form (Apu Ausangate, the Sinakara glacier, the Pleiades, ukuku dancers, no crosses) is invented from attested Andean elements. Tag it so wherever it appears.
+6. **Why only 24 signs.** The 24 tocapu signs are the state's closed public sign set (signs, packs, screens), not a full script. Numbers and records live in cords, which quipucamayoc read aloud [A: keepers recited from quipus]; law is recited from the Law Cord (canon); Chinese, learnt from 12, is the written language of trade, science and letters abroad; names are spoken and knotted, never written (canon). The closure is deliberate, like the instrument closure [I].
+7. **Brazil.** Portuguese-descended (canon). Amazonian visitors are the lowland Nations, never "Brazilian".
+8. **Chinese community.** In Rimaq since about 1570 (with silk at court by the 1650s); the atlas fact board's "since the 1650s" is corrected.
+9. **Numbers sweep.** Checked and consistent: nation about 90 M on 2.4 M km² (38 per km²), Qosqo 4.0 M (4.4 %), Rimaq 7.2 M, Kitu 3.1 M, foreign residents 3.2 M, trade shares China 29, Mexico 12, Southern Nations 9, Brazil 9, Philippines 8, Amazon Nations 7, New Granada 7, India and the Gulf 12, Polynesia 4, Alleghania and Rupert's Land 3 (sum 100).
+10. **Stand collars.** Officials in office dress (Council, courts, ministries, envoys on duty) never wear a stand collar or frog toggles. A slim stand collar on a wrap jacket or shirt is an allowed partner piece (H) on non-official Inca people, such as a Rimaq trade-house clerk or Canton-wave youth; quilted or padded stand-collar coats stay on Chinese and Rimaq-Chinese people only. The held 1950s envoy-to-China scene must show the camel-wool wrap coat without a stand collar.
+
+## Justice, the arts, historical figures and sport venues (keeper ruling 1 Nov 2026; binding)
+After Laurent's directions of 1 Nov 2026 (three new topics; arenas at real 2035 scale, never antique). Tags: [A] attested,
+[AD] adapted, [I] invented. All post-1532 personal names and all Runa Simi forms of invented things are provisional, to be
+checked by a member of the culture or a Quechua specialist (`reviews/open_questions_inca.md`). Register:
+`reviews/fixjobs_r148_inca.json` (grids `justice`, `arts`, `venues` plus venue re-renders; not rendered). Reader text:
+`content/worlds/inca/sections/justice.md`, `arts.md`, `notables.md`, `leisure.md`.
+
+### Justice
+- **Roots [A].** Inca officials judged by rank: kurakas settled small matters, Inca governors (tokrikoq) serious ones, the
+  Sapa Inca's court the gravest; chroniclers report harsh penalties (death, the hiwaya stone dropped on the back, the
+  sank'ay wasi pit-prison in Qosqo) and the collective responsibility of officials for their people (Guaman Poma, Garcilaso,
+  Cobo; the severity is debated). The maxim ama suwa, ama llulla, ama qella ("do not steal, do not lie, do not idle") is
+  [A] as a Quechua saying; its Inca origin is debated. In this world corporal penalties fall out of use in the 1600s and the
+  sank'ay wasi closes in the 1760s [I]; the last execution is in 1907 and the death penalty is abolished in 1911 (timeline).
+- **Law sources [I on A].** (1) The **Settlement Cord** of 1533 and the Council law of c. 1899 (the constitution: who
+  chooses, who makes law, who assents). (2) Statutes as pendants on the **Law Cord**, recited aloud (canon). (3) **Ayllu
+  custom**, kept on each ayllu's custom cord and recited by its elders; it binds only inside the ayllu and never against a
+  statute. (4) **Treaty cords** (Maule, Amazon). (5) **Case cords**: every judgment is knotted as a pendant and later courts
+  cite it by cord and knot (precedent). The **knot-giver rule** is constitutional: no machine ties a legal knot.
+- **The record [I on A].** A clerk (court quipucamayoc) ties the case cord during the hearing; the full spoken hearing is
+  stored as recorded voice. The cord, not the recording, is the judgment; if they differ, the wool prevails.
+- **Courts [I; canon].** Three tiers, always three judges, never one: (a) **ayllu court**, the kuraka and two elders, in the
+  ayllu court or assembly hall (household, ayni, noise, water turns, minor theft, the untying of a household); (b)
+  **province court**, three professional judges (offences against people or the state, disputes between ayllus, foreigners,
+  appeals); (c) **high court** in Qosqo, in a kallanka hall on the edge of the core (Settlement Cord, treaties, Great Quipu
+  and knot-giver cases, final appeals). It rules on the procedure of an apu consent, never on the apu's answer. Judges wear
+  grey robes with a narrow band of a few cells and sit on low stone stools; parties on benches or mats; no wigs, gavels,
+  raised bench, oath on a book or dock. Hearings are public; the accused sits beside an elder of their own ayllu, and
+  trained **pleaders** (court rimaq, name provisional) speak for either side. Foreigners have a human interpreter; Amazon
+  Nations law governs on Nation lands; the Maule post is under joint Inca-Mapuche wardens.
+- **Police [I; canon].** **Ayllu wardens** (navy tunics with reflective cells, hand lamps, unarmed; partly mit'a turns,
+  led by professional officers) and **road wardens** (rail, border, ports; professional; the only police with arms, kept
+  locked and never on show); about 200 professional wardens per 100,000 people. Inquiries into serious crime are run by
+  the tokrikoq's **inquirers**; the injured ayllu may bring any case itself. No secret police, no mass surveillance, and the
+  Great Quipu cannot match a person to a place (canon).
+- **Punishment and restoration [I on A reciprocity].** Order of remedies: (1) **restitution** in kind or in labour-days to
+  the injured household; (2) **ayni repair**: the offender's ayllu owes the injured ayllu work in kind (collective
+  responsibility, softened from the attested rule), closed by an exchange of cloth and chicha before both assemblies; (3)
+  **penalty mit'a turns**, extra days of public work, tied as red knots with a black subsidiary, served beside ordinary mit'a
+  crews with no mark on the person; until they are served the full allotment is held back. **The floor allotment (food,
+  home, water, health, transit) is never withheld from anyone.** (4) For violence only, residence in one of **14 work
+  houses** (canon): kancha compounds behind one plain wall and one gate, where residents work a trade for day credit, eat
+  in a dining hall and receive family visits on mats; terms are counted in years of mit'a turns, reviewed every year;
+  about 9,000 residents (10 per 100,000). No long prisons, no cells in renders, no corporal or death penalty.
+- **Figures [canon + I].** Homicide 2.1 per 100,000 (factbook); about 7 in 10 cases end at the ayllu court.
+- **Famous cases [I].** 1907, the **Huanta case**: a man hanged for a killing is shown innocent when the court cord is
+  re-read (a long knot misread as a single), the last execution; the 1911 abolition follows. 1922, the **two weavers' case**:
+  two women refused a household pendant win on ayllu custom, the root of the Household Cord of 1924. 1986, the **Qayra
+  grey-swap case**: storehouse keepers swapping allotted goods; the first court-ordered knot-by-knot recount of a whole
+  district. 2033, the **Larapa recount**: the high court rules that the Great Quipu may flag an error in a hand-tied knot
+  but never re-tie it ("the wool prevails"). 2035, **counting, not touching** (open): whether a muon survey of a mountain's
+  inside is a count that needs the apu's consent.
+
+### The arts
+- **Cloth is the highest art [A].** Cumbi (fine interlocked tapestry, among the densest cloth ever woven) woven by aqllakuna and male
+  cumbicamayoc on upright looms, tocapu tunics, cloth burned as offering and given as the state's gift. 2035 [I on A]: the
+  **aqlla weaving house** in Hatunkancha (where the acllawasi stood [A]), patron the Qoya, is the national academy of cloth,
+  open to women and men; master weavers are ranked by cell count and fineness, never paid by the piece. Art cumbi may invent
+  new cells (hundreds of tocapu designs are known [A]); only the closed 24-sign set may be used as public signs.
+- **Metal [A on Chimú and Inca smiths].** Silver and tin bronze; 2035 personal ornament is silver or matte bronze (canon,
+  gold only historic). The Rimaq silversmith ayllus descend from the Chimú goldsmiths moved to Qosqo [A]; Mapuche silver
+  (trapelakucha) is their main borrowing [I]. Public sculpture is abstract or animal (llama conopa forms, carved rock as at
+  Q'enqo [A]); **no statues of persons and no portrait monuments** [I, matches the display rule].
+- **Pottery and wood [A].** Urpu jars, qiru cups with incised geometric decoration (the figurative painted qiru is a colonial
+  form [A] and never appears here [AD]).
+- **Music [A instruments; I 2035].** Siku (ira and arka), quena, pinkillu, wankar drums, pututu; harawi song, haylli hymns;
+  taki (song and dance as one art). The closure on strings and brass binds state, ritual and ayllu music (canon); the
+  **National Siku Orchestra** (about 200 players, panpipes from the great toyo to the small chili [A sizes]) plays in the
+  **carved concert hall** of 1984 (2,400 seats, rock-cut in the Toqokachi slope, raked timber seating with wool cushions,
+  undyed wool baffles, no stone tiers). Andean electronica and the string underground (Ryukyu sanshin, a small Inca-made
+  three-string; the 2035 scandal) are canon.
+- **Dance [A forms].** Qhaswa circle dances, wayñu, ukuku at Qoyllur Rit'i, ayllu taki. Colonial forms that never existed
+  here [AD]: the scissors dance with violin and harp, the diablada, the marinera, Corpus Christi processions.
+- **Theatre [A on Garcilaso; I].** Garcilaso reports Inca tragedies (wanka) and comedies (aranway) by amautas [A, debated].
+  In this world the wanka tradition is continuous; **Ollantay**, which our world knows from an 18th-century manuscript of
+  debated origin [A], is the classic wanka, never written down, learned by actors from recordings and teachers [I]. The
+  colonial Quechua autos and the folk drama of Atahualpa's death [A, our world] never existed; instead the **Cajamarca
+  play** is staged every year at Cajamarca on the night of 15 to 16 November, the night Atahualpa did not come [I]. Theatres
+  are kallanka halls with raked seating (never open stone amphitheatres); masks only for animals and the ukuku.
+- **Literature [A oral genres; I 2035].** With no alphabet (canon), literature is spoken: harawi, wanka, origin cycles, and
+  **story cords** read aloud by their keepers (narrative khipus are [A, debated: Collata, Hyland 2017]). The Huarochirí myths,
+  which our world knows from a c. 1608 manuscript [A], live as oral cycles in the Huarochirí ayllus [AD]. The **Voice
+  Archive** (national library of recorded speech, indexed on cords) holds them. A second literature is written in Chinese by
+  Canton-educated Inca authors (novels, essays, science) [I]; it is read abroad and by students, never on signs.
+- **Film and screen [I].** Picture halls since the 1910s (Canton and Manila projectors via Rimaq); first Runa Simi film 1928;
+  genres: mountain documentaries, ayllu comedies, road films on the Qhapaq Ñan, folk animation (the fox who went to the sky
+  feast [A tale]). Screens are woven-light walls (canon). **Faces:** actors appear in picture halls and on home fold-cloths;
+  street and plaza screens never show faces except the Sapa Inca's address (canon); no living leader is portrayed by an
+  actor. Imports: Canton serials re-voiced in Runa Simi, Mexican melodramas, Manila music shows, Brazilian series.
+- **Fashion [I; canon variation system].** Designers are weavers: weaving houses show each season at the **Aymoray cloth
+  fair** (with the Compact harvest fair) on a long kallanka walk; youth cycles, Canton silk linings, Manila piña shirts.
+- **Museums [I on A].** The **Cord House** (quipu archive in trapezoid niches since the 1700s), the **Cloth House** (cumbi from
+  the 1400s on), the **Hall of the Pacific Route** at Rimaq (Canton porcelain since the 1570s; the swords, armour and arquebus
+  taken from Pizarro's stragglers in 1532), Chan Chan [A] and Saqsaywaman as conserved sites, Moray a living crop station.
+  **Mallqui are persons, never exhibits; no human remains are displayed anywhere.**
+- **Patronage [I].** No money and no art market: art is a trade paid in day credit (commissions by ayllus and state houses),
+  public art is a mit'a turn on the Public Cloth service (canon), master pieces are state gifts. **Borrowed, by partner:**
+  Canton porcelain, silk and ink painting learnt by students; Manila piña cloth and music shows; Mexican melodrama and
+  string bands (Rimaq); Mapuche silverwork; Amazonian kené linework on youth linings; Polynesian tattoo and the Heiva at
+  Rimaq; the Ryukyu sanshin; Brazilian surdo drums at matches.
+
+### Historical figures (24 entries; the reader list is `notables.md`)
+Attested to 1532 (facts kept; regnal dates after Rowe, debated): **Manco Capac and Mama Ocllo** (legendary founders of Qosqo,
+c. 1200, myth [A]); **Pachacuti** (r. 1438-1471; beats the Chanka 1438, rebuilds Qosqo, founds Tawantinsuyu); **Topa Inca
+Yupanqui** (general from c. 1463, r. 1471-1493; takes Chimor c. 1470, pushes south toward the Maule); **Minchançaman** (last
+king of Chimor, taken to Qosqo c. 1470; the root of Rimaq's Chimú crafts); **Huayna Capac** (r. 1493-c. 1527; Angasmayo
+frontier, rules from Kitu, the Putuqsi legend; dies of smallpox c. 1527 with his heir Ninan Cuyochi); **Huascar** (Sapa Inca
+at Qosqo 1527-1532, taken prisoner 1532; HERE kept alive by the Cajamarca settlement, his line a panaca, d. c. 1550 [I]);
+**Atahualpa** (b. c. 1500; wins the civil war 1532; at Cajamarca 15 Nov 1532 [A]; HERE refuses the meeting, accepted as
+Sapa Inca 1533, d. 1561 [I]); **Quizquiz and Challcuchimac** (Atahualpa's generals, beat Huascar 1532 [A]; HERE Challcuchimac
+shadows Pizarro to the coast [I]); **Francisco Pizarro** (lands at Tumbes 1532, reaches Cajamarca 15 Nov with 168 men [A];
+HERE returns to Panama, dies there in the 1540s [I]); **Manco Inca** (son of Huayna Capac [A]; HERE the first Inca master of
+horse, leads mounted companies against the Pasto attempts in the 1540s [I]).
+Invented after 1532 [I]: **Kusi Waman** (1545, huacacamayoc who negotiated the first bounded consent at Putuqsi); **Mama
+Wayta Quispe** (1558, tambo keeper who closed the roads in the epidemic and began the cream-cord memorial); **Chen Bao** (1574,
+Canton shipwright, first junk-rigged Rimaq hulls); **Sumaq Amaru and lonko Pangi Lef** (1814, tie the first Maule Cord);
+**Yaku Pari** (1824, tunnel master, first tool steel made in quantity); **Illa Tupaq** (1864, engineer of the first mountain
+railway); **Paqari Rimay Apaza** (1911, pleader of the Huanta case, carries the abolition of the death penalty); **Mama Urpi
+Sisa Condori** (1924, drafts the Household Cord); **Titu Waman Rimay** (1953, first envoy to China); **Mama Killa Wayra**
+(1984, founds the National Siku Orchestra and opens the carved concert hall); **Yawar Titu** (chosen Sapa Inca 2009, the 21st
+reign since 1533, canon); **Wayra Cusi Huaman** (2030, chief auditor, frames the knot-giver rule, canon office); **Sisa Amaru
+Mamani** (2031, relay anchor, wins the Four Quarters relay at the Compact Games in the new Larapa stadium); **Chaska Illari
+Quispe** and **Nina Quyllur Mamani** (2035, Inkap rantin and Minister of the Mountain Consent, canon). **No faces of real
+pre-1532 people are ever rendered**; the topic is shown by a code-drawn figure timeline plate (see `notables.md` to_make).
+
+### Sport venues (2035, real scale; guests of the mountain)
+- **Principle [I].** Tawantinsuyu (90 M) builds venues on the scale of the largest in our 2035, in the city kit's language:
+  broad straight-sided masses, a polygonal andesite foot with trapezoid gateways and flat lintels, matte bronze louvre plates
+  above, flat roofs, a few large tocapu cells in one band at the foot. The structure is modern and visible: base-isolated
+  frames (Canton isolators [I], Yachaywasi shake-table rules), steel stands with individual seats in the four quarter
+  colours by sector, and **spoked-wheel cable roofs** (a bronze-clad outer compression ring, an inner tension ring, radial
+  cables, a woven cream glass-fibre membrane) derived from the rope-bridge craft of the Q'eswachaka [A bridge; I lineage].
+  Roofs are flat or gently dished, **never domes**; floodlights sit in the inner ring and point down (no light on any apu);
+  scoreboards are woven-light cumbi walls hung under the roof showing knotted-cord pendants and pictures. Roofs answer the
+  climate: shade at UV 14, shelter from puquy hail, retractable over the ball pitch. Seats are not sold: about half by ayllu
+  draw (full allotment), a quarter to supporter ayllus, a quarter to guests (wine-red guest cord) and day credit; entry by
+  bracelet at bronze bars. Altitude [A physics]: thin air at 3,400 m speeds sprints and throws, hurts endurance for
+  lowlanders; ball internationals go to sea-level Rimaq.
+- **Qosqo venues (positions in km from the Haukaypata ushnu, x east, y north; canon/inca/city_plan.json).**
+  | Venue | Where | Capacity | Form |
+  |---|---|---|---|
+  | **Larapa National Stadium** (L9) | +7.7, -0.8, d8 Larapa, valley-rail station | 82,000 | Athletics bowl rebuilt 2026-2030 for the 2031 Compact Games on the 1962 stadium: nine-lane 400 m track, relay exchange zones, grass infield; spoked-wheel roof over all seats, open over the field; 44 m high, below the 60-66 m Larapa towers; 16 trapezoid gateways in a 12 m andesite foot. Home of the Four Quarters relay finish. |
+  | **Wanchaq Ball Stadium** (L18) | +4.4, -2.25, d6 Wanchaq flat, 1 km from the interchange | 64,000 | 2019; rectangular, four steep stands close to the pitch; a flat bronze-clad roof frame with sliding panels that close in 12 minutes (hail); home of the kicked-ball league final; surdo sections in the south stand. |
+  | **Wanchaq Arena** (L19) | +5.1, -2.6, d6 | 20,000 | 2024; a broad square block 150 x 130 m, 38 m high, vertical walls, flat planted and solar roof on long-span trusses; inside a hanging woven-light screen cube; sipa (the Filipino kick-and-net game), Canton wushu, siku contests, concerts, ayllu dance championships. |
+  | **Wanchaq Velodrome** (L20) | +4.2, -2.7, d6 | 6,000 | 2016; 250 m banked track of Canton bamboo laminate under a flat roof; sprint records in thin air. |
+  | **Anta Circuit** (L21) | -14.7, +5.4, Anta plain 3,340 m, outside the city near the airship mast | 40,000 seated + 60,000 on banks | 5.2 km road circuit; electric single-seaters built by Rimaq trade houses with Canton drives (team colours in ayllu bands, no numbers); start of the cycle Tour of the Four Quarters; day racing only. |
+- **Other cities [I].** **Rimaq Sea Stadium** (92,000, the largest; open bowl at sea level, rammed-earth outer wall with
+  Chimú-derived reliefs, a vast flat solar shade canopy on a cable net, no rain roof; ball internationals); **Kitu
+  Stadium** (55,000, fixed cable-net roof against equatorial rain); **Chukiwitu** regatta course for solar catamarans (lakeside
+  stand of 15,000). The La Raya marathon and the Four Quarters relay run on the Qhapaq Ñan and finish in the Larapa stadium.
+- **Bans (venues).** Never stone ruins, antique amphitheatres, stepped stone tiers, grass-banked bowls in the city, colosseum
+  arcades, round arches, fortress walls, domes, flags, sponsor boards, jersey numbers or text; never a small or empty venue:
+  stands rise far above the people, crowds of tens of thousands, the structure (ring, cables, membrane, louvres) in view.
+- **venue sentence (paste in venue prompts):** "a 2035 stadium at full modern scale: tens of thousands of people in steep
+  steel stands with seats in navy, green, red and ochre sectors, a spoked-wheel cable roof (a bronze-clad compression ring,
+  radial steel cables, a woven cream membrane) shading every seat, floodlights in the inner ring pointing down, woven-light
+  screens hung under the roof; outside, a polygonal grey andesite foot with trapezoid gateways and matte bronze louvre
+  plates above; never stone tiers, ruins, arches or a dome."
+
+## In-world documents, dates and small facts (keeper ruling 1 Nov 2026; binding)
+Reader files: `content/worlds/inca/canon_card.json` (the canon card) and `content/worlds/inca/documents/*.md` (three in-world documents). Tags: [I] invented.
+- **Medium [I on canon].** With no alphabet in public life, a typeset in-world document is the English rendering of something spoken or corded: a crier reciting a cord, a radio transcript, a case cord read into the Voice Archive. Chinese is the only written language (trade, science, letters abroad). Documents never quote written signs.
+- **Dates [I].** A date is said as the day of the moon (counted from the dark moon as day 1), the moon's name (table in `canon/inca/atlas_factboard.md`) and the year of the reign. The reign year starts at Inti Raymi; the first year of a reign is the one whose Inti Raymi the new Sapa Inca opens. Yawar Titu opened his first in June 2009, so Inti Raymi 2034 to Aymuray 2035 is his 26th year and the year from Inti Raymi 2035 his 27th. Reader pages add the Gregorian date in brackets. 2035 dark moons (about): 7 May (Aymuray), 6 Jun (Inti Raymi), 5 Jul (Chakra Qunakuy), 4 Aug (Chakra Yapuy).
+- **Aymoray at the depot [I].** Each ayllu depot's crier recites the new allotment cord at the tower foot, opened and closed by the ayllu's siku call; the cord hangs until the next dark moon. Day credit above about 90 days is squared on the full-moon night of the Aymuray moon. The two-year chuño reserve turns over at Aymoray: the harvest-before-last comes down and households draw a double measure for four weeks. Allotment table 2035: one more measure of kiwicha a week for children under 12; everyday cloth in two lengths (wool, plus plain Canton cotton for under-layers). In 2035 the storehouse ministry asks every Qosqo depot for a hand count of sacks beside the Quipu's sum, volunteers credited one mit'a day a night (the fuller count of the grey-swap thread; the 14-month secret stays unsaid).
+- **Places and people of the documents [I, names provisional].** Ch'illka ayllu, Larapa (depot keeper Mama Asiri; maize fields in the Willkamayu below Calca). Tipón ayllu court: kuraka Mama Tika Usca; water keeper Tayta Mayu Ccahua on mit'a; court quipucamayoc Wayta Pari. Water turns are tied on the navy water cord at the fountain post; the cord at the post is the rota in force.
+- **2035 events [I].** 7 July: the Wayra Guard brings down an unmarked survey drone below Ausangate. 8 July: the Minister of the Mountain Consent tells the Council the coca reading at Putuqsi falls in the Chakra Yapuy moon, before the consent audit; the high court hears "counting, not touching" (judgment not before Qhapaq Raymi); the Willaq Umu answers Toqokachi elders that the music closure binds rite, state and ayllu music, not cavern clubs; Qayra beats Huancaro in the city relay final at Larapa. National radio's evening bulletin opens and closes with the pututu.
+
+## Reader round 1 (1 Nov 2026)
+Inca world expert, after three simulated readers (15, 19, 23) read the Inca world on a phone for a week
+(`work/readers/r1_*/report.md`). Reader text: `content/worlds/inca/` (patches `work/readers/fix_inca_text.json`,
+`fix_inca_text_2.json`). Tags: [A] attested, [AD] adapted, [I] invented. Binding; questions for the culture in
+`content/open_questions/inca.md` rows 66-79.
+
+- **Popular name.** Shown as "Tawantinsuyu, known as the Inca Empire"; "the Incas" second. Inca was the ruler's title.
+- **The year at 18 [I on canon].** Universal, girls and boys: about 1 in 10 serve it in the armed forces (130,000 a year),
+  a quarter in the Civil Protection Corps, the rest on the railways, storehouses, care courts and terrace repair. It brings
+  the vote; families tie a red send-off cord at the station (family canon).
+- **Skipping the mit'a [I on canon].** No prison and no loss of the floor allotment. An untied turn keeps the whole
+  household's full allotment locked (canon: it opens when every adult's turn is tied); the ayllu keeps calling; a refusal
+  can go to the ayllu court for penalty turns. A few people live on the floor allotment alone: legal, frowned on. Turns are
+  served mostly near home; nobody is sent to a mine (the colonial Potosí mita of 1573 never happened [A in our world]).
+- **Day credit [I].** Flat: one knot a day in any trade, a surgeon's as a sweeper's; night shifts and dangerous work
+  (tunnelling, mountain rescue) tie a DOUBLE knot. Skill is rewarded in rank and honour. Reader answer to "is it money?":
+  only for small things; it cannot be lent, earn interest, be inherited, or buy land, homes, staples or labour, and it
+  squares to the storehouse above about 90 days (canon).
+- **The knot as signature [I].** The bracelet's sensor bead answers only to its owner's thumb; forgery is the grey swap
+  (keepers tying knots for goods that never moved).
+- **Emigration [I].** Free. 1.6 M citizens abroad (canon). Ayllu membership and the niche-wall place are for life; the home
+  returns to the ayllu after a year away; the mit'a pauses; up to 90 days of day credit may be changed into yuan at the
+  guest-cord house in Rimaq (1 ld = about 500 yuan, canon rate).
+- **Elections up the decimal ladder [I on canon].** One person one vote, once, at the ayllu for an ayllu delegate; delegates
+  elect the pachaka's, then the waranqa's, then the hunu's; the hunu delegates of each province elect its Council members,
+  half to the hanan bench, half to the hurin. No parties (blocs only); anyone over 18 may stand at the ayllu rung; each rung
+  may recall the delegate it sent. The Open Hand calls it "a pyramid of notables".
+- **School and teenagers [I on canon].** Stages as in the family canon. Classes from about 08:00, after the frost; afternoons
+  in the school garden, workshops and relay or ball training; homework is often a cord to tie and recite. Tests are spoken:
+  at 15 a pupil reads a district's accounts aloud from its cords before three teachers. 28 % of a cohort reach university.
+  Teen media: Canton serials re-voiced in Runa Simi, Mexican melodramas, Brazilian series, Manila music shows; games on the
+  fold-cloth (relay races, weiqi, pichca), never for credit.
+- **Software [I].** Written in Chinese (the only written language, canon) by Inca engineers. The knot-giver rule itself is
+  written in a **cord notation**: code laid out as a tree of pendants like a quipu, which the Keepers insisted on so that the
+  ledger's founding law does not speak a foreign script. Input is by voice and drawn strokes; still no keyboards.
+- **Coca [canon, stated].** The leaf is legal (chewed, brewed, read in rites, free at state pharmacies); refining cocaine is a
+  serious crime tried by province courts; the cocaine trade runs through New Granada and Brazil; road wardens search the
+  northern rail.
+- **Rimaq [canon + I].** 7.2 M on the cliffs above the Pacific (our Lima, where the city stands on the Costa Verde cliffs [A]);
+  its port on the point our world calls Callao (in-world name open) handles 95 % of sea trade. Because it almost never rains,
+  towers wear adobe and rammed-earth skins with Chimú-derived reliefs over steel frames, under shaded flat roof terraces.
+- **Where it is on our maps.** The Andes and Pacific coast of Peru, Ecuador and Bolivia, northern and central Chile, north-west
+  Argentina and Colombia's southern tip (Nariño); the Amazon lowlands are the Amazon Nations (gazetteer).
+- **The peoples conquered just before 1532 [I on A].** The Cañari (punished by Atahualpa's army in the civil war [A]), the
+  Chachapoya and the Huanca sided with Spain in our world. Here: a Huanca rising in 1537 and Chachapoya unrest in the 1540s,
+  then the **province cords** (1537 to 1550s): own lords and courts, mit'a served at home, forced mitmaq resettlement ended by
+  1560. In 2035 Cañari pride is a force in northern politics.
+- **The deserters' descendants [I].** A few hundred Spaniards married into northern ayllus; their children joined their
+  parents' lines, so no mixed caste formed and the law has no mestizo category; a few men's lines around Kitu carry a Spanish
+  line name.
+- **Afro-Andeans [AD on A].** No plantation slavery in the Andes, so no Afro-Peruvian coast as in our world. In 1553 a slave
+  ship wrecks off Esmeraldas (as one did in our world, the root of Alonso de Illescas's free community [A]); the survivors'
+  free community joins Chinchaysuyu by a treaty cord in the 1590s and for three centuries takes in people escaping New
+  Granada's mines. About 400,000 Afro-Andeans in 2035 (0.4 %, inside the factbook's "others").
+- **Pizarro [canon, stated].** Returns to Panama with nothing and dies there in the 1540s; founds no city.
+- **Foreign faiths [canon, clarified].** Practised freely at home anywhere; their buildings stand only in Rimaq's trade quarter,
+  with no cross on the skyline.
+- **Food [I on A].** The heritage coastal ceviche is raw fish cured in tumbo juice and ají; lime ceviche is Rimaq's hybrid since
+  limes came from Manila (so the factbook's "coastal ceviche" and the Food page agree). Highland anticucho is llama heart.
+- **Terraces.** Llamas carry, they never plough: terrace work is done by people with the chakitaqlla foot plough (the
+  timeline snapshot line "camelids work the terraces" is withdrawn).
+- **Mexico and the Pacific.** Mexico is a warm partner with no rivalry; competition on the Pacific comes from New Granada (coast
+  trade) and Alleghania (the route). Reader one-liner for **Alleghania**: "the English-speaking republic of eastern North
+  America that leads the Atlantic Concert of Atlantic powers".
+- **The string underground [canon, stated].** Not illegal: the closure binds state, ritual and ayllu music, not the clubs
+  (Willaq Umu, July 2035).
+

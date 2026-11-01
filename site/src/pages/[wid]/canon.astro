@@ -1,0 +1,113 @@
+---
+// The civilisation's essentials (the canon card; URL /<wid>/canon/): what never changes, the words to paste when describing a scene, the world at four
+// scales, its key looks, the mix of local and borrowed culture, the never-list and what is handled with care.
+// Written for people and for AI agents making new material that stays true to the world.
+import Base from "../../layouts/Base.astro";
+import Picture from "../../components/Picture.astro";
+import { worlds, world, canonCard, figure, hasFigure } from "../../lib/content";
+import { figureUrl, worldUrl, abs } from "../../lib/urls";
+
+export function getStaticPaths() {
+  return worlds().filter((w) => canonCard(w.id)).map((w) => ({ params: { wid: w.id } }));
+}
+const { wid } = Astro.params as { wid: string };
+const w = world(wid);
+const C = canonCard(wid)!;
+const fig = (id?: string) => (id && hasFigure(id) ? figure(id) : null);
+const pad = (i: number) => String(i + 1).padStart(2, "0");
+---
+<Base title={`Essentials · ${w.universe}`} description={`What never changes in ${w.universe}, the words to describe it, its looks and its never-list: the essentials for anyone making new material.`} world={wid} current="canon">
+  <div class="wrap card" data-pagefind-body data-pagefind-filter={`world:${w.name}`} data-pagefind-meta={`kicker:${w.universe} · Essentials`}>
+    <header class="pagehead">
+      <ol class="crumbs" data-pagefind-ignore><li><a href={worldUrl(wid)}>{w.universe}</a></li><li>Essentials</li></ol>
+      <h1>Essentials</h1>
+      <p class="lead">What makes {w.universe} recognisable, in one place, for anyone making new pictures, stories or games set in it. Change what you like around it; keep these.</p>
+      <nav class="civlinks" aria-label="On this page" data-pagefind-ignore>
+        <a href="#constants">What never changes</a><a href="#words">In words</a><a href="#scales">At four scales</a><a href="#looks">Looks</a><a href="#mix">Local, hybrid and borrowed</a><a href="#never">Never</a><a href="#care">Handled with care</a><a href="#take">Take it with you</a>
+      </nav>
+    </header>
+
+    <section class="cc-sec" id="constants" aria-labelledby="cc1">
+      <h2 id="cc1">What never changes</h2>
+      <ol class="cc-const">
+        {C.constants.map((c, i) => <li><span class="n">{pad(i)}</span><b>{c.name}</b><p>{c.text}</p></li>)}
+      </ol>
+    </section>
+
+    <section class="cc-sec" id="words" aria-labelledby="cc2">
+      <h2 id="cc2">In words</h2>
+      <p class="prose muted">Paste one of these whenever you describe a scene in this world: the wide one for cities and landscapes, the close one for people.</p>
+      <div class="cc-words">
+        {[["Wide view", C.in_words.wide], ["People, close or medium", C.in_words.close]].map(([k, v]) => (
+          <figure class="cc-copy">
+            <figcaption><span class="eyebrow">{k}</span><button type="button" data-copy aria-label={`Copy the ${k.toLowerCase()} text`}>Copy</button></figcaption>
+            <blockquote>{v}</blockquote>
+          </figure>
+        ))}
+      </div>
+    </section>
+
+    <section class="cc-sec" id="scales" aria-labelledby="cc3">
+      <h2 id="cc3">At four scales</h2>
+      <div class="cc-grid">
+        {C.scales.map((s) => {
+          const f = fig(s.figure);
+          return (
+            <article class="cc-item">
+              {f && <a href={figureUrl(f)}><Picture fig={f} sizes="(max-width: 700px) calc(100vw - 32px), 320px" alt="" cell={s.panel ?? true} /></a>}
+              <b>{s.name}</b><p>{s.text}</p>
+            </article>
+          );
+        })}
+      </div>
+    </section>
+
+    <section class="cc-sec" id="looks" aria-labelledby="cc4">
+      <h2 id="cc4">Looks</h2>
+      <div class="cc-grid looks">
+        {C.looks.map((l) => {
+          const f = fig(l.figure);
+          return (
+            <article class="cc-item">
+              {f && <a href={figureUrl(f)}><Picture fig={f} sizes="(max-width: 700px) calc(100vw - 32px), 240px" alt="" cell={l.panel ?? true} /></a>}
+              <b>{l.name}</b><span class="who">{l.who}</span><p>{l.text}</p>
+            </article>
+          );
+        })}
+      </div>
+    </section>
+
+    <section class="cc-sec" id="mix" aria-labelledby="cc5">
+      <h2 id="cc5">Local, hybrid and borrowed</h2>
+      <p class="prose">{C.mix}</p>
+    </section>
+
+    <section class="cc-sec cc-two" id="never" aria-labelledby="cc6">
+      <div>
+        <h2 id="cc6">Never</h2>
+        <ul class="cc-never">{C.never.map((n) => <li>{n}</li>)}</ul>
+      </div>
+      <div>
+        <h2 id="care">Handled with care</h2>
+        <ul class="cc-never care">{C.respect.map((n) => <li>{n}</li>)}</ul>
+      </div>
+    </section>
+
+    <section class="cc-sec" id="take" aria-labelledby="cc8" data-pagefind-ignore>
+      <h2 id="cc8">Take it with you</h2>
+      <ul class="refs">
+        <li><a href={`/api/v1/worlds/${wid}/canon.json`}><b>These essentials as JSON</b><span>{abs(`/api/v1/worlds/${wid}/canon.json`)}</span></a></li>
+        <li><a href="/agents/"><b>For AI agents</b><span>The Four Suns MCP server and skill: the canon, search and plates, ready for an agent.</span></a></li>
+        <li><a href="/use/"><b>Use Four Suns</b><span>What you may make, how to credit it, and what stays official canon.</span></a></li>
+      </ul>
+    </section>
+  </div>
+</Base>
+<script>
+  // copy buttons: copy the quoted text; fall back to selecting it
+  document.querySelectorAll<HTMLButtonElement>("[data-copy]").forEach((b) => b.addEventListener("click", async () => {
+    const q = b.closest("figure")!.querySelector("blockquote")!;
+    try { await navigator.clipboard.writeText(q.textContent || ""); b.textContent = "Copied"; setTimeout(() => (b.textContent = "Copy"), 1600); }
+    catch { const r = document.createRange(); r.selectNodeContents(q); const s = getSelection(); s?.removeAllRanges(); s?.addRange(r); }
+  }));
+</script>

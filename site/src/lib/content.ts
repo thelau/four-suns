@@ -23,6 +23,11 @@ export interface Site {
   credits: Named[]; images_note: string; canon_general: { intro: string; kinds: Named[]; note: string };
   worlds: string[]; chapters: Chapter[]; sections: SiteSection[];
   generated: { by: string; date: string; sources: string[] };
+  /** how the project is made: the agent team by role, and the steps every image goes through */
+  how_made?: { intro: string; roles: Named[]; steps: string[] };
+  /** licence and permissions (LICENSE.md, NOTICE.md at the repository root) */
+  licence?: { holder: string; summary: string; content: { name: string; url: string }; code: { name: string; url: string };
+    credit: string; name_policy: string; cultural: string; ai: string; contact: string; url?: string };
 }
 export interface GradeItem { item: string; grade: string; note: string }
 export interface World {
@@ -38,6 +43,8 @@ export interface World {
   missing: { priority: string; item: string; why: string }[];
   kit: { item: string; done: boolean }[];
   gaps: string[]; to_make_notes: Record<string, string>;
+  /** the names the wider world knows this civilisation by (the Aztecs, the Iroquois), and a short note on them */
+  known_as?: { names: string[]; note: string };
 }
 export interface Group { name: string; lead: string; row: boolean; figures: string[] }
 export interface Section {
@@ -57,6 +64,8 @@ export interface Figure {
   labels_from: string | null; master: { path: string; width: number; height: number }; bible_url?: string;
   alt: string; grade: { grade: string; note: string; after_fixes: string | null; date: string; source: string } | null;
   credits: { made_with: string; date: string }; tags: string[];
+  /** a one-panel image waiting in the regeneration queue (grid panels carry cells[].pending_rerender) */
+  queued?: boolean;
 }
 export interface Term { id: string; term: string; world: string | null; definition: string; see_also: string[] }
 export interface ImageEntry {
@@ -227,3 +236,90 @@ export function cellBoxes(f: Figure) {
     return { ...c, x: col / f.cols, y: r / f.rows, w: 1 / f.cols, h: 1 / f.rows };
   });
 }
+
+/** what of a figure waits for regeneration: the queued panels of a grid, or the whole single image */
+export function queueOf(f: Figure) {
+  const panels = f.cells.filter((c) => c.pending_rerender).map((c) => c.n);
+  const whole = f.cells.length ? panels.length === f.cells.length : !!f.queued;
+  return { panels, whole, any: whole || panels.length > 0 };
+}
+
+/** "Mexica, known as the Aztecs" style label part: the popular name, or "" */
+export const popularName = (w: World) => w.known_as?.names?.[0] ?? "";
+
+// ---------- canon cards and in-world documents (content/worlds/<wid>/canon_card.json, documents/*.md) ----------
+export interface CanonCard {
+  constants: { name: string; text: string }[];
+  in_words: { wide: string; close: string };
+  scales: { name: string; text: string; figure?: string; panel?: number | null }[];
+  looks: { name: string; who: string; text: string; figure?: string; panel?: number | null }[];
+  mix: string; never: string[]; respect: string[];
+}
+export const canonCard = (wid: string) =>
+  memo(`card:${wid}`, () => {
+    const p = join(CONTENT_DIR, "worlds", wid, "canon_card.json");
+    return existsSync(p) ? readJson<CanonCard>(p) : null;
+  });
+export interface WorldDocument { id: string; world: string; title: string; kind: string; voice: string; date: string; place: string; summary: string; body: string }
+export const documents = (wid: string) =>
+  memo(`docs:${wid}`, () => {
+    const dir = join(CONTENT_DIR, "worlds", wid, "documents");
+    if (!existsSync(dir)) return [] as WorldDocument[];
+    return readdirSync(dir).filter((f) => f.endsWith(".md")).sort()
+      .map((f) => ({ ...frontMatter<WorldDocument>(join(dir, f)), world: wid }))
+      .map((d) => ({ ...d, id: String(d.id || ""), date: String(d.date ?? ""), place: String(d.place ?? ""), voice: String(d.voice ?? ""), kind: String(d.kind ?? ""), summary: String(d.summary ?? "") }));
+  });
+
+// ---------- making-of pages (content/making_of/*.md) ----------
+export interface MakingPage { id: string; title: string; order: number; lead: string; body: string }
+export const makingOf = () =>
+  memo("making", () => {
+    const dir = join(CONTENT_DIR, "making_of");
+    if (!existsSync(dir)) return [] as MakingPage[];
+    return readdirSync(dir).filter((f) => f.endsWith(".md")).map((f) => frontMatter<MakingPage>(join(dir, f))).sort((a, b) => a.order - b.order);
+  });
+
+// ---------- image prompts (content/prompts/<wid>.json), traced to the pixels in use ----------
+interface PromptRec { prompt: string; round?: string; match?: string }
+interface FigPrompts { whole?: PromptRec | null; cells?: Record<string, PromptRec> }
+export interface PromptView {
+  /** sentences every panel shares, shown once */
+  head: string; tail: string;
+  items: { n: number | null; label: string; text: string; queued: boolean }[];
+}
+const promptFile = (wid: string) =>
+  memo(`prompts:${wid}`, () => {
+    const p = join(CONTENT_DIR, "prompts", `${wid}.json`);
+    return existsSync(p) ? readJson<Record<string, FigPrompts>>(p) : {};
+  });
+const sentences = (s: string) => s.trim().split(/(?<=[.!?:])\s+(?=[A-Z0-9"'(])/);
+/** the prompts behind a figure, with the opening and closing sentences shared by every panel pulled out once */
+/** the full prompts behind a figure: one per panel where panels were made apart, else one for the whole picture */
+export const promptItems = (f: Figure): PromptView["items"] => {
+  const r = promptFile(f.world)[f.id];
+  if (!r) return [];
+  return f.cells.length && r.cells && Object.keys(r.cells).length
+    ? f.cells.filter((c) => r.cells![String(c.n)]).map((c) => ({ n: c.n, label: c.label, text: r.cells![String(c.n)].prompt, queued: !!c.pending_rerender }))
+    : r.whole ? [{ n: null, label: "", text: r.whole.prompt, queued: !!f.queued }] : [];
+};
+export const promptsOf = (f: Figure): PromptView | null => {
+  const items = promptItems(f);
+  if (!items.length) return null;
+  if (items.length === 1) return { head: "", tail: "", items };
+  const S = items.map((i) => sentences(i.text));
+  const min = Math.min(...S.map((s) => s.length));
+  let a = 0, b = 0;
+  while (a < min - 1 && S.every((s) => s[a] === S[0][a])) a++;
+  while (b < min - a - 1 && S.every((s) => s[s.length - 1 - b] === S[0][S[0].length - 1 - b])) b++;
+  return {
+    head: S[0].slice(0, a).join(" "), tail: b ? S[0].slice(-b).join(" ") : "",
+    items: items.map((it, k) => ({ ...it, text: S[k].slice(a, S[k].length - b).join(" ") })),
+  };
+};
+
+/** questions only members of the culture can answer (content/open_questions/<wid>.md), Markdown */
+export const openQuestions = (wid: string) =>
+  memo(`oq:${wid}`, () => {
+    const p = join(CONTENT_DIR, "open_questions", `${wid}.md`);
+    return existsSync(p) ? readFileSync(p, "utf8") : "";
+  });

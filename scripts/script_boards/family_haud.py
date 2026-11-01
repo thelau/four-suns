@@ -286,7 +286,7 @@ def build():
            'Longhouse Confederacy, 2035: descent through the mother, one floor = one house, how adoption joins a family, '
            'and a life from cradleboard to the tenth day')
     lx = 3380
-    for i, (t, lab) in enumerate((('A', 'attested'), ('AD', 'adapted'), ('I', 'invented'), ('C', 'canon rule'))):
+    for i, (t, lab) in enumerate((('A', 'attested'), ('AD', 'adapted'), ('I', 'invented'), ('C', 'world rule'))):
         yy = 52 + (i % 2) * 54
         xx = lx + (i // 2) * 230
         tag(c, xx, yy + 18, t)
@@ -297,7 +297,7 @@ def build():
         assert end < top + th - 8, (fn.__name__, end)
     ly = top + th + 18
     life_panel(c, 40, ly, 3760, 2052 - ly)
-    foot = ('Source: docs/canon/haudenosaunee.md, Family and the life course (1 Nov 2026). Roles only, no names or words in '
+    foot = ('Source: the Four Suns canon of the Haudenosaunee, family and the life course. Roles only, no names or words in '
             'the languages; for adviser review. Never drawn: naming, youth rites, the condolence, funerals, the tenth-day feast.')
     assert c.tw(foot, SMALL) < 3720, c.tw(foot, SMALL)
     footer(c, foot)

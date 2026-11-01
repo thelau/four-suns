@@ -166,8 +166,8 @@ def build():
     c.circle(1240, ky, 11, fill=OXBLOOD, outline=INK, w=3)
     c.text(1264, ky, 'this world only, or changed here', SMALL, False, INK, anchor='lm')
     c.text(W - 60, ky, 'Each dot sits at its date; the axis is compressed before 1600 and after 1730', SMALL, False, GREY, anchor='rm')
-    footer(c, 'Canon: docs/canon/haudenosaunee-timeline.md (the one divergence: the 1600s epidemics never come and the colonies '
-              'stay coastal), docs/canon/haudenosaunee.md.')
+    footer(c, 'Sources: the Four Suns canon of the Haudenosaunee (the one divergence: the 1600s epidemics never come and the colonies '
+              'stay coastal).')
     save(c, 'divergence')
 
 

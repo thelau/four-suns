@@ -32,9 +32,7 @@ export const GET = () => {
       if (s.id === "grades") {
         for (const [k, v] of Object.entries(w.canon_notes)) out.push(`${k[0].toUpperCase() + k.slice(1)}: ${v}`);
         out.push("");
-        for (const g of world(w.id).grades_summary.items) out.push(`- ${g.item}: ${g.grade}. ${g.note}`);
-        if (w.review.length) out.push("", ...w.review.map((r) => `- Review (${r.verdict}): ${r.text}`));
-        if (w.missing.length) out.push("", ...w.missing.map((m) => `- Still missing (${m.priority}): ${m.item}. ${m.why}`));
+        if (w.missing.length) out.push("", ...w.missing.map((m) => `- Still to make (${m.priority}): ${m.item}. ${m.why}`));
         out.push("");
       }
       for (const g of s.groups) {
@@ -63,5 +61,6 @@ export const GET = () => {
   out.push("", rule("GLOSSARY"));
   for (const t of glossary()) out.push(`${t.term} (${t.world ? world(t.world).name : "general"}): ${t.definition}`);
   out.push("", rule("CREDITS"), ...S.credits.map((c) => `${c.name}: ${c.text}`), "");
+  if (S.licence) out.push(rule("LICENCE"), S.licence.summary, S.licence.name_policy, S.licence.cultural, S.licence.ai, "");
   return new Response(out.join("\n").replace(/\n{3,}/g, "\n\n"), { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 };

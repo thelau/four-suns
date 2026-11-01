@@ -1,16 +1,18 @@
 ---
+// Page not found: the four civilisations that did survive, each a door to its contents.
 import Base from "../layouts/Base.astro";
-import { worlds } from "../lib/content";
+import { worlds, popularName, capitalName } from "../lib/content";
 import { worldUrl } from "../lib/urls";
+const W = worlds();
 ---
-<Base title="Page not found" description="This page does not exist in any of the four worlds.">
+<Base title="Page not found" description="This page does not exist.">
   <div class="wrap nf">
     <span class="eyebrow">404</span>
-    <h1>Not in this universe</h1>
-    <p class="lead">The page you asked for does not exist here; it may have moved when the site was rebuilt. Addresses are built from stable ids, so try the world it belongs to, or search.</p>
+    <h1>No civilisation found here</h1>
+    <p class="lead">This page never existed, in any universe. But {W.length === 4 ? "four" : W.length} civilisations were never conquered, and each has its own world:</p>
     <ul class="refs">
-      {worlds().map((w) => <li><a class={`w-${w.id}`} href={worldUrl(w.id)}><b>{w.name}</b><span>{w.universe}</span></a></li>)}
-      <li><a href="/search/"><b>Search</b><span>Every section, plate and term.</span></a></li>
+      {W.map((w) => <li><a class={`w-${w.id}`} href={worldUrl(w.id)}><b>{w.universe}</b><span>{w.name}{popularName(w) && `, known as ${popularName(w)}`} · capital {capitalName(w)}</span></a></li>)}
     </ul>
+    <p class="nf-more">Or <a href="/search/">search every civilisation</a>.</p>
   </div>
 </Base>

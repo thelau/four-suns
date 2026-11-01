@@ -69,6 +69,23 @@ Storeys at 3.3 m. Colour shares are across a view, not per building. Heritage so
   interchange (three viaducts pass through it), Tecoh data halls (round the deep cenote), Umán works, Chicxulub
   desalination halls. Never a glass box, dome, drum or stepped mass.
 
+**G4 Arena (stadiums and arenas; added 1 Nov 2026, Maya keeper).** The G3 hall at stadium scale; positions and capacities
+in docs/canon/maya.md, "Sport venues".
+- Plan: long rectangles, chamfered at the corners if needed (football), or the I-shaped plan of the pitz alley (the Great
+  Court: 290 x 200 m, alley 146 x 36 m between sloped stucco side walls 8 m high, one carved stone ring set vertically
+  about 6 m up in the middle of each). Never round, oval or a drum.
+- Height 34-52 m to the roof edge: always under the 83 m tower cap, lower than the towers round it, never within 500 m of
+  the summit temple.
+- Outside: two to four storeys of square pillars painted in turquoise and achiote bands (9 m bays) carrying open
+  concourses, then pierced Puuc lattice screens to a one-storey stepped-triangle frieze at the roof edge, a low pierced
+  roof screen, solar panels on the flat roof. Walls straight; nothing steps back.
+- Roof: flat, cantilevered over every seat on steel trusses, or a flat retractable roof of two sliding solar leaves
+  (League Stadium); the underside a woven mat of white and turquoise fabric strips. Never a dome, arch, saddle, crown,
+  glass skin or tensile mast.
+- Inside: steep rectangular stands that fill the frame; LED floodlights in the roof edge; hinged picture-only screens
+  under the roof; pitz floor of polished cream lime plaster; grass (football only) straw-coloured in the drought.
+- Ground: every forecourt is a metro station on its viaduct; plazas of pale paving; no car parks.
+
 **Viaducts** (transport canon): white lime-stucco deck 12 m up on plain square piers, low parapet with the stepped-triangle
 collar band; never round arches. Below the 21 m summit-temple roof, so they may pass the core beyond 500 m.
 
@@ -114,6 +131,11 @@ collar band; never round arches. Below the 21 m summit-temple roof, so they may 
 | L10 | Umán works and aguada | -10, -7 | Long low halls; the lime-lined aguada basin. |
 | L11 | Tecoh data halls | +15, -24 | Low halls round a deep cenote; the city edge. |
 | L12 | Chicxulub harbour and desalination | +2, +36 | Pier 6 km out; desalination and wastewater halls; salt pans. Never in a capital skyline (35 km). |
+| L13 | The Great Court (pitz, 80,000) | +3.4, +5.9 | G4, I-shaped, 46 m; Sodzil station on its forecourt. |
+| L14 | The League Stadium (football and athletics, 64,000) | -7.6, -4.9 | G4, retractable flat roof, 52 m; Umán north station. |
+| L15 | The Mat Arena (indoor, 20,000) | +6.8, -2.6 | G4 hall, 34 m; Kanasín north station. |
+| L16 | Xoclán velodrome (6,500) | -6.0, +2.0 | Long low G3 hall. |
+| L17 | Chicxulub race grandstand and ball ground | coast | Low covered stands on the shore; never in a capital skyline. |
 The horizon is dead flat in every direction (Puuc hills are 90 km south, never in view).
 
 ## 6. The skyline from three fixed viewpoints
@@ -157,7 +179,8 @@ crowns with spires, lanterns, lattice boxes, finials, domes, cupolas, tall roof 
 walls, grey glass slabs, solid turquoise blocks, brick; projecting balconies; round Roman arches anywhere; towers alone in
 forest or on open plain, or clones in a row; any tower in T'Hó, K'iwik or Cholul, or anything over the summit temple within
 500 m; any pyramid, stepped temple or platform outside L1 (Dzibilchaltún is forest); hills or mountains in the lowlands;
-the sun disc, orange or pink sky in any skyline frame; churches, minarets, lighthouses.
+the sun disc, orange or pink sky in any skyline frame; churches, minarets, lighthouses. Stadiums: round or oval bowls, domes, arches, saddle or crown roofs, glass skins, car parks, ancient stone courts
+for the 2035 league (G4 only; the rain-match court is the one ritual court).
 
 ## 9. Prompt wording (paste, do not paraphrase)
 - **Core block tower line** (canon/maya/core_block.txt, 649 chars in all): "Towers: broad flat-roofed 10-25 storey blocks, walls straight to the street, cream or ochre stucco, turquoise and achiote frieze bands, lattice screens, recessed hammock floors, solar roof screens; clustered amid low courtyard streets."

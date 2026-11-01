@@ -7,7 +7,7 @@ import Base from "../../layouts/Base.astro";
 import Picture from "../../components/Picture.astro";
 import { worlds, world, figure, hasFigure, figures, geoFile } from "../../lib/content";
 import { atlasJson } from "../../lib/atlas";
-import { worldUrl, figureUrl, apiGeo, apiGeoLayer, apiAtlas, atlasUrl } from "../../lib/urls";
+import { worldUrl, figureUrl, apiGeo, apiAtlas, atlasUrl } from "../../lib/urls";
 import "../../styles/atlas.css";
 
 export function getStaticPaths() {
@@ -15,7 +15,6 @@ export function getStaticPaths() {
 }
 const { wid } = Astro.params as { wid: string };
 const w = world(wid);
-const W = worlds();
 const A = atlasJson(wid);
 const map = hasFigure(w.infobox_figures.map) ? figure(w.infobox_figures.map!) : null;
 const maps = figures().filter((f) => f.world === wid && (f.form === "map" || f.section === "geography") && f.id !== map?.id);
@@ -29,30 +28,15 @@ const L = A.layers as Record<string, unknown>;
 const has = (k: string) => k in L;
 const cityName = A.capital.name || "the capital";
 const blocs = A.alliances.filter((a) => a.id);
-const layerText: Record<string, string> = {
-  states: "States: territory, kind, relation, population, government, note (one feature per state)",
-  subdivisions: "Subdivisions of the Indigenous state",
-  alliances: "Alliances and blocs, merged territory of their members",
-  routes: "Trade routes: goods, volume, share of trade",
-  flashpoints: "Flashpoints, numbered as in the canon",
-  military: "Military posture and bases",
-  cities: "Cities with population",
-  city_districts: `${cityName}: districts with population, area, roof height and use`,
-  city_water: `${cityName}: water`,
-  city_sacred: `${cityName}: the one sacred zone`,
-  city_landmarks: `${cityName}: landmarks with height`,
-  transit_lines: `${cityName}: transit lines with their stations`,
-  transit_stations: `${cityName}: transit stations and interchanges`,
-};
 const desc = `Interactive atlas of the ${w.name} world (${w.universe}) in 2035: ${A.counts.states} states, trade routes, alliances and flashpoints, and ${cityName} in 3D.`;
 ---
 <Base title={`${w.universe} atlas`} description={desc} world={wid} current="atlas">
   <div class="wrap atlas-head" data-pagefind-body data-pagefind-filter={`world:${w.name}`}>
-    <PFMeta kicker={`${w.name} · Atlas`} world={wid} />
-    <ol class="crumbs" data-pagefind-ignore><li><a href="/">Four Suns</a></li><li><a href={atlasUrl()}>Atlas</a></li><li>{w.name}</li></ol>
+    <PFMeta kicker={`${w.universe} · Atlas`} world={wid} />
+    <ol class="crumbs" data-pagefind-ignore><li><a href={worldUrl(wid)}>{w.universe}</a></li><li>Atlas</li></ol>
     <div class="ah">
-      <h1><span class="eyebrow">Atlas of the {w.name} world · {A.year}</span>{w.universe}</h1>
-      <p class="ah-lead">{A.counts.states} states on a world that turned in {w.turning_point.year ?? "its turning point"}{A.focus ? <>, with {A.focus.name} at its heart</> : null}; then {cityName}{A.capital.districts ? `, district by district` : ""}.</p>
+      <h1><span class="eyebrow">Atlas · {A.year}</span> {w.universe}</h1>
+      <p class="ah-lead">The world of 2035 as {w.universe} knows it, {A.counts.states} states, and {cityName}{A.capital.districts ? ` district by district` : ""}.</p>
     </div>
   </div>
 
@@ -74,20 +58,12 @@ const desc = `Interactive atlas of the ${w.name} world (${w.universe}) in 2035: 
 
     <!-- controls: rendered here so they read without JavaScript; the map script wires them up -->
     <div class="am-ui" hidden>
-      <nav class="am-worlds" aria-label="Worlds">
-        {W.map((x) => (
-          <a class={`w-${x.id}`} href={atlasUrl(x.id)} aria-current={x.id === wid ? "page" : undefined} data-world-link={x.id}>
-            <span class="dot" aria-hidden="true"></span><span class="nm">{x.name}</span><span class="un">{x.universe}</span>
-          </a>
-        ))}
-      </nav>
       <div class="am-tools" role="toolbar" aria-label="Map views">
         <div class="seg" role="group" aria-label="View">
           <button type="button" data-mode="world" aria-pressed="true">World</button>
           <button type="button" data-mode="city" aria-pressed="false" disabled={!A.view.city || !has("city_districts")}>{cityName}</button>
         </div>
         <button type="button" class="tbtn" data-story><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z" fill="currentColor"/></svg><span class="tl">Story</span></button>
-        <button type="button" class="tbtn" data-compare aria-expanded="false" aria-controls="am-compare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V9M10 19V5M15 19v-7M20 19v-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg><span class="tl">Compare</span></button>
         <button type="button" class="tbtn am-layers-btn" data-layers-toggle aria-expanded="false" aria-controls="am-layers"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 4 9 5-9 5-9-5zM3 14l9 5 9-5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg><span class="tl">Layers</span></button>
       </div>
 
@@ -159,10 +135,6 @@ const desc = `Interactive atlas of the ${w.name} world (${w.universe}) in 2035: 
       <div class="am-tip" data-tip hidden></div>
     </div>
 
-    <aside id="am-compare" class="am-compare" aria-labelledby="am-compare-h" hidden>
-      <div class="ph-row"><h2 id="am-compare-h">The four worlds side by side</h2><button type="button" class="x" data-compare-close aria-label="Close the comparison">×</button></div>
-      <div data-compare-body><p class="muted">Loading the four atlases…</p></div>
-    </aside>
   </section>
   <script type="application/json" id="atlas-json" set:html={JSON.stringify(A).replace(/</g, "\\u003c")} />
 
@@ -206,12 +178,9 @@ const desc = `Interactive atlas of the ${w.name} world (${w.universe}) in 2035: 
         <h2 id="data-h">Map data</h2>
         <ul class="endpoints">
           <li><code><a href={apiAtlas(wid)}>{apiAtlas(wid)}</a></code><span>The atlas manifest: views, palette, layer URLs, label points, areas and counts.</span></li>
-          {Object.keys(L).map((k) => <li><code><a href={apiGeoLayer(wid, k)}>{apiGeoLayer(wid, k)}</a></code><span>{layerText[k] || k} (GeoJSON, WGS84).</span></li>)}
-          <li><code><a href={apiGeo(wid, "world_states")}>{apiGeo(wid, "world_states")}</a></code><span>The canon world map: states, alliances, trade routes, flashpoints and military of 2035.</span></li>
-          <li><code><a href={apiGeo(wid, "city_plan")}>{apiGeo(wid, "city_plan")}</a></code><span>{plan.city}: districts, water, the sacred zone and landmarks, on real coordinates (WGS84).</span></li>
         </ul>
-        {A.source && <p class="still" style="margin-top:12px">Drawn from {A.source}. Relief resampled from the cartographer's elevation cache; labels set in Alegreya, drawn on this site.</p>}
-        <p style="margin-top:16px"><a class="more-link" href={worldUrl(wid)}>Back to {w.name} <span>→</span></a></p>
+        <p class="note" style="margin-top:12px">Every layer is GeoJSON (WGS84); the manifest lists their addresses. More data on <a href="/agents/">For agents</a>.</p>
+        <p class="still" style="margin-top:12px">Drawn from the civilisation's own map data and Natural Earth (public domain); relief from public elevation data.</p>
       </section>
     </div>
   </div>

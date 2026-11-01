@@ -112,7 +112,7 @@ def build():
     c.text(60, 2014, "Long Count landmarks: 13.0.0.0.0 21 Dec 2012  ·  13.1.0.0.0 7 Sep 2032 (2 Ajaw 3 Ch'en)  ·  "
            "13.1.3.0.0 23 Aug 2035  ·  13.1.4.0.0 17 Aug 2036  ·  13.1.10.0.0 17 Jul 2042  ·  13.2.0.0.0 25 May 2052 (13 Ajaw 3 Sotz')",
            SMALL, True, INDIGO, anchor='lm')
-    footer(c, "Correlation GMT 584283 with the Classic 0-based Haab', as canon states it. Open question: on Landa's Yucatec "
+    footer(c, "Correlation GMT 584283 with the Classic 0-based Haab', as used throughout the Maya canon. Open question: on Landa's Yucatec "
               "year bearers the year would begin on 13 Ix (30 Mar) and the Wayeb' would fall on 25-29 Mar.")
     return save(c, 'calendar')
 

@@ -26,15 +26,16 @@ One continuous past for the Longhouse Confederacy universe. Tags: **[ATTESTED]**
 - 1637 and 1650s: coastal wampum inflation still happens, the colonists' doing. From the 1660s wampum is record, never price. [ADAPTED rule: "a bead that buys things cannot also bind a treaty"]
 - 1654-58: Le Moyne at the salt springs and the Jesuit mission on Onondaga Lake happen as in our world; the French trading and diplomatic presence at Onondaga is the root of the later Salt Springs treaty quarter. [ATTESTED, ADAPTED as root]
 - 1661: Schenectady flats purchased from the Mohawk; Skahnéhtati becomes the Eastern Door; Fort Orange (1624) is given up and its trade moves to the door, so there is no Albany post. 1664: New Netherland passes to the English and becomes part of **New England** (the English coast including former New Netherland). Esopus stays in Mahican country outside the Confederacy. [ADAPTED]
+- 1667: a Mohawk man kills an English trader at the Eastern Door; his clan house covers the death with goods and the governor accepts: the first "two lanes, one meeting" case, root of the mixed circles at the treaty ports. [INVENTED on ATTESTED practice of covering deaths]
 - 1600s onward: the French stay on the St Lawrence as **Québec** (Tadoussac, Trois-Rivières, Montréal; Indigenous trading partners). New England and Québec are coastal and river strips; a "colonial contact line" runs along their inland edge. [ADAPTED]
 
 **1700s**
 - c. 1701: a Montreal peace council still assembles and repeats the Dish with One Spoon with the Anishinaabe. [ADAPTED: no Beaver Wars to end]
 - 1722: Tuscarora join as a sixth nation, sponsored by the Oneida, with no chief titles (provisional). [ADAPTED: Carolina encroachment on the coastal plain still occurs]
-- 1720s: smallpox reaches the carrying places and is met by variolation (Boston 1721); the treaty ports hold a quarantine into the twentieth century; vaccination soon after 1800 becomes a clan-house duty. [INVENTED on ATTESTED practice]
+- 1720s: smallpox reaches the carrying places and is met by variolation (Boston 1721, where Onesimus, an enslaved West African man, had taught the method); the treaty ports hold a quarantine into the twentieth century; vaccination soon after 1800 becomes a clan-house duty. [INVENTED on ATTESTED practice]
 - 1700s: Chinese ginseng buyers come to the treaty ports; the Confederacy controls the ginseng forests. [EVOLVED, ATTESTED root]
 - 1779: no Sullivan-Clinton campaign; the orchards are never cut. New England breaks from the English crown in the later 1700s (dates provisional). [INVENTED, date provisional]
-- 1799: no Handsome Lake and no Gaiwiio. The older thanksgiving cycle continues unreformed; women keep farming. Background premise only: never named, shown or judged on screen. [INVENTED]
+- 1799: the crisis in which, in our world, the Seneca prophet Handsome Lake received the Gaiwiio never comes; the older thanksgiving cycle simply continues. Background premise only: never named, shown or judged in-world; reader notes name him only as our world's history, with respect (ruling 1 Nov 2026). [INVENTED]
 
 **1800s**
 - 1820s-1830s: Oswego-Seneca canal (first cut 1828; seven locks, the count of our rebuilt 1917 Oswego Canal, not the 18 of 1828) and the first rail on the east-west corridor. Silk hats replace beaver felt in the 1830s, so the economy moves from fur to ginseng, then timber, rail, ironwork, hydro. [ATTESTED dates, INVENTED local use]
@@ -46,14 +47,17 @@ One continuous past for the Longhouse Confederacy universe. Tags: **[ATTESTED]**
 **1900s**
 - Standard time all year; daylight saving never adopted. Onondaga Lake never polluted; no soda-ash works. [INVENTED]
 - 1920s-1960s: Flettner rotor sails on lakers (revived 2010s); marine railway portage at Onguiaahra; electric tram and rail. Dutch elm disease (c. 1930) met by customs seals and resistant elm lines. [ATTESTED tech, INVENTED local]
-- Indoor box lacrosse becomes the Confederacy's own winter game. [INVENTED]
+- Indoor box lacrosse becomes the Confederacy's own winter game (first indoor game 1911). [INVENTED]
+- 1931: the Great Field dug as an earth bowl for 38,000 in the Western Rows; 1954: the Long Market Box, 9,000 seats under 60 m laminated-timber arches (now the Old Box). [INVENTED; dug-bowl and glulam-arch methods ATTESTED]
+- 1972: the ginseng case, the first "seventh-generation sentence" of a peacemaker court. [INVENTED]
 - Growth to about **ten million** people (mostly in towns and small cities, 78 % urban by 2035; Onondaga 16 %). [INVENTED, see gap 4]
 
 **2000s to 2035**
 - 2013: Two Row renewal paddling becomes the annual Tkaronto harbour renewal, each July: a Confederacy ferry and a plain grey foreign ship side by side, never touching, no flags. [INVENTED on ATTESTED campaign]
 - 2020s: the seventh-generation review: every AI crosses the fire (Elder Brothers, Younger Brothers, back, then the firekeepers). The AI is a record, not a voice. [INVENTED]
-- 2030: Onondaga's one slender timber lookout, the first timber tower. [INVENTED]
-- 2035: Treaty Zone joint council on the upper Allegheny with Erie, Susquehannock and the people archaeologists call "Whittlesey" (name never on screen; dress and language not invented). [INVENTED]
+- 2019: the unreviewed-model case (a foreign model erased before the clan auditors); 2021: Lake End Arena (21,000, box lacrosse); 2024-27: the Great Field rebuilt for 76,000 under a glulam canopy; 2029: the keeping cuff passes the review; 2031: the Long Ice hall; 2033: Tkaronto's Harbour Field (48,000, telescoping vaults). [INVENTED]
+- 2030: Onondaga's one timber tower, closed and shingle-clad, 70 m on the Lake End quay (city kit H4). [INVENTED]
+- 2035: Treaty Zone joint council on the upper Allegheny with Erie, Susquehannock and the people archaeologists call "Whittlesey" (an outside label, always in quotes or marked uncertain; their own name, dress and language not invented; ruling 1 Nov 2026). [INVENTED]
 - 8 Apr 2035, new moon (05:58 EST), Maple thanks just held, Planting next: the day the story turns on; the traveller who left our world at the total eclipse of 8 Apr 2024 arrives in this 2035 (entry re-dated to the arrival so the list stays in order, ruling 31 Oct 2026). [ATTESTED astronomy, INVENTED story]
 
 **Cross-cutting facts, one line each**

@@ -564,7 +564,7 @@ def build():
     panel_e(c, 920, r2y, 1010, r2h)
     panel_f(c, 1950, r2y, 1080, r2h)
     panel_g(c, 3050, r2y, 750, r2h)
-    c.text(60, 2088, 'Figures are canon estimates (see docs/canon/inca.md and canon/inca/atlas_factboard.md); invented terms marked †: '
+    c.text(60, 2088, 'Figures are estimates from the Four Suns canon of the Inca (city atlas); invented terms marked †: '
            'the hunu tag, the "per 1,000" share count, the moon-to-month match.', 28, False, GREY)
     c.rect(0, H - 22, W, H, fill=INK)
     c.save(OUT)

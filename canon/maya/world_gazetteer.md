@@ -62,11 +62,11 @@ Area 311,000 km² on the canon map line (validator: 311,100): Yucatán peninsula
 
 **Q'umarkaj.** The K'iche' highlands, the Mam west and the Pacific piedmont: rebuilt after the 1550s revolts; the largest highland kingdom, the main source of migrants to the capital, and the voice of highland autonomy. Xelajú (~450,000) is larger than the seat. [I]
 
-**Iximche'.** The Kaqchikel highlands, the valley of Kaminaljuyu, the Pacific coast port of Iztapa and the eastern lowlands down to the Ch'orti' country beside Copán (which is Isthmian). No Spanish capital was ever built in the valley. [I]
+**Iximche'.** The Kaqchikel highlands, the valley of Kaminaljuyu, the Pacific coast port of Iztapa and the eastern lowlands down to the Ch'orti' country beside Copán (which is Isthmian). No Spanish capital was ever built in the valley; the Spanish town of the Panchoy valley (1543) was emptied under the truce of 1559 and taken down for its stone. [I]
 
-**Verapaz.** The Q'eqchi' cloud-forest kingdom that joined without war (the attested 1537-40 peaceful mission is its root), with Izabal and the Caribbean outlet: Chixoy hydro, cardamom and coffee, the rainiest kingdom. [I]
+**Verapaz.** The Q'eqchi' cloud-forest kingdom that joined without war (the attested 1537-40 peaceful mission is its root; the lords asked the friars to leave in the 1550s and kept the name, "true peace"), with Izabal and the Caribbean outlet: Chixoy hydro, cardamom and coffee, the rainiest kingdom. [I]
 
-**Chontalpa.** The Chontal cacao coast: east-bank Tabasco to the Grijalva, the Términos lagoon and Xicalango, Acalan on the Candelaria, and the Ch'ol lowlands of Palenque. Pays the 12 % cacao levy (half in beans) and lands the Campeche Sound gas; the Grijalva bridge to Mexican Villahermosa is its gate. [I]
+**Chontalpa.** The Chontal cacao coast: east-bank Tabasco to the Grijalva, the Términos lagoon and Xicalango, Acalan on the Candelaria, and the Ch'ol lowlands of Palenque. Its cacao grows on the east bank (the Centla delta, the Teapa and Tacotalpa foothills, Jonuta, Acalan); the west-bank heartland of the old Chontalpa is Mexico's. Pays the 12 % cacao levy (half in beans) and lands the Campeche Sound gas; the Grijalva bridge to Mexican Villahermosa is its gate. [I]
 
 **Champotón.** The Campeche coast and the Chenes (old Ah Canul, Can Pech, Champotón): the 1517 victory site, the Holkan depot, the Campeche sea wall (now a coast guard station); part of the gas-and-cacao bloc. [I]
 
@@ -82,7 +82,7 @@ Area 311,000 km² on the canon map line (validator: 311,100): Yucatán peninsula
 
 **Indigenous Nations of the North** (confederacy; capital Sitka (council seat); 350k; treaty confederacy of self-governing nations (Inuit, Yupik, Iñupiat, Aleut, Tlingit, Haida, Dene, Innu); relation to the League: neutral). The Arctic and sub-Arctic north, never settled by a colonial state: Russia left Russian America in 1867 without a buyer (Columbia, with only the Oregon coast on the Pacific, did not want it), and England and Columbia recognised the northern nations by treaty. Distant from the League. [AD]
 
-**Mexico** (state; capital Mexico City; 75 M; federal republic, Spanish-speaking; relation to the League: rival; 24 % of League trade; Grijalva Accord (1853)). Successor of New Spain (1821), the League's largest neighbour and a land power with its own agenda. It keeps the north (California to Texas): Spain, shut out of the Yucatán and harried from the League's free port, held the northern Gulf and the Pacific coast harder, so there was no Texas revolt and no 1846-48 war. Grijalva Accord (1853), 20 km demilitarised strips since the 1911 bridge clash, upper-river dams; the 2032 eleven-day holdback. [AD]
+**Mexico** (state; capital Mexico City; 75 M; federal republic, Spanish-speaking; relation to the League: rival; 24 % of League trade; Grijalva Accord (1853)). Successor of New Spain (1821), the League's largest neighbour and a land power with its own agenda. It keeps the north (California to Texas): Spain, shut out of the Yucatán and harried from the League's free port, held the northern Gulf and the Pacific coast harder, so there was no Texas revolt and no 1846-48 war. Grijalva Accord (1853), 20 km demilitarised strips since the 1911 bridge clash, upper-river dams; the 2032 eleven-day holdback. It holds the west-bank Chontalpa cacao country (Comalcalco, Cunduacán, Cárdenas) and the Chiapas highlands, so Mam, Tsotsil and Tseltal kin live on both sides of the border. [AD]
 
 ### The Caribbean
 
@@ -102,7 +102,7 @@ Area 311,000 km² on the canon map line (validator: 311,100): Yucatán peninsula
 
 ### The isthmus and South America
 
-**Isthmian Union** (federation; capital San Salvador; 29 M; federal republic of four Spanish-speaking states; relation to the League: rival; 4 % of League trade). Honduras, El Salvador, Nicaragua and Costa Rica: the provinces of the old Captaincy General left over once Guatemala was Maya, federated since the 1820s. Quiet southern rivalry; Copán lies here; Mam, Ch'orti' and Ixil kin on both sides; highland coach border posts. [AD]
+**Isthmian Union** (federation; capital San Salvador; 29 M; federal republic of four Spanish-speaking states; relation to the League: rival; 4 % of League trade). Honduras, El Salvador, Nicaragua and Costa Rica: the provinces of the old Captaincy General left over once Guatemala was Maya, federated since the 1820s. Quiet southern rivalry; Copán lies here; Ch'orti' kin on both sides; highland coach border posts. The Audiencia that withdrew from Santiago under the truce of 1559 stayed at Gracias a Dios, the seed of the federation. [AD]
 
 **New Granada** (state; capital Bogotá; 60 M; republic; relation to the League: neutral; 0.6 % of League trade). Bolívar's republic kept its 1831 name, New Granada (the name Columbia already belonged to the northern republic), and the isthmus of Panama, which no northern power pried loose. [AD]
 

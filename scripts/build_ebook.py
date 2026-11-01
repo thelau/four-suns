@@ -538,30 +538,15 @@ class Book:
     def grades_block(self, w):
         n = w["canon_notes"]
         o = ['<div class="canon">']
-        o.append('<h3>Canon notes</h3><dl class="kinds">')
+        o.append('<h3>Real and invented</h3><dl class="kinds">')
         names = {"attested": "Attested (real)", "invented": "Invented (this world)"}
         for k, v in n.items():
             o.append(f"<dt>{esc(names.get(k, k.capitalize()))}</dt><dd>{esc(v)}</dd>")
         o.append("</dl>")
-        gs = w.get("grades_summary") or {}
-        if gs.get("items"):
-            o.append('<h3>Expert panel grades</h3><div class="tw"><table class="grades"><thead><tr><th>Item</th><th>Grade</th>'
-                     '<th>Note</th></tr></thead><tbody>')
-            o += [f'<tr><td>{esc(g["item"])}</td><td class="g">{esc(g["grade"])}</td><td>{esc(g["note"])}</td></tr>' for g in gs["items"]]
-            o.append("</tbody></table></div>")
-            if gs.get("fixes"):
-                o.append('<p class="sm"><b>Fixes in hand.</b></p><ol class="fixes">' + "".join(f"<li>{esc(x)}</li>" for x in gs["fixes"]) + "</ol>")
-        if w.get("review"):
-            o.append('<h3>Review notes</h3><ul class="rev">' + "".join(
-                f'<li><b>{"Works" if r["verdict"] == "good" else "To fix" if r["verdict"] == "fix" else "Drifted"}.</b> {esc(r["text"])}</li>'
-                for r in w["review"]) + "</ul>")
         if w.get("missing"):
             o.append('<h3>Still to make, by priority</h3><ul class="miss">' + "".join(
                 f'<li><b>{esc(m["priority"].capitalize())}:</b> {esc(m["item"])}' + (f'. <span class="sm">{esc(m["why"])}</span>' if m.get("why") else "") + "</li>"
                 for m in w["missing"]) + "</ul>")
-        if w.get("kit"):
-            o.append('<h3>Kit status</h3><ul class="kit">' + "".join(
-                f'<li>{"&#10003;" if k["done"] else "&#9675;"} {esc(k["item"])}{"" if k["done"] else " (to do)"}</li>' for k in w["kit"]) + "</ul>")
         return "".join(o) + "</div>"
 
     def section(self, w, sid, chapter_title, solo):
@@ -746,8 +731,16 @@ class Book:
         o += [f"<dt>{esc(x['name'])}</dt><dd>{esc(x['text'])}</dd>" for x in site["credits"]]
         o.append("</dl><h2>This edition</h2>")
         o.append(f'<p>{n} figures. Images in this book are copies of the 4K masters at {FIG_EDGE} pixels on the long edge.</p>')
-        o.append(f'<p>Built by <code>scripts/build_ebook.py</code> from the Four Suns content ({esc(site["schema"])}, generated '
-                 f'{esc(site["generated"]["date"])}). Text set in Alegreya, Alegreya Sans and IBM Plex Mono, used under the SIL Open Font License 1.1.</p>')
+        o.append(f'<p>Edition of {esc(site["generated"]["date"])}. Text set in Alegreya, Alegreya Sans and IBM Plex Mono, used under the SIL Open Font License 1.1.</p>')
+        hm = site.get("how_made")
+        if hm:
+            o.append('<h2>How it is made</h2><p>' + esc(hm["intro"]) + '</p><dl class="credits">'
+                     + "".join(f"<dt>{esc(r['name'])}</dt><dd>{esc(r['text'])}</dd>" for r in hm["roles"]) + "</dl>")
+        L = site.get("licence")
+        if L:
+            o.append('<h2>Licence and permissions</h2><p>© 2026 ' + esc(L["holder"]) + '. ' + esc(L["summary"]) + '</p>'
+                     + f'<p>{esc(L["name_policy"])}</p><p>{esc(L["cultural"])}</p><p>{esc(L["ai"])}</p>'
+                     + (f'<p>Contact: {esc(L["contact"])}</p>' if L.get("contact") else ""))
         o.append("</section>")
         self.add("credits.xhtml", "Credits", "".join(o), "back", etype="colophon", head=(site["title"], "Credits"), cls="credits")
         self.toc.append(("Credits", "credits", []))

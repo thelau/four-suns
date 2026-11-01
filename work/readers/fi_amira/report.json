@@ -1,0 +1,100 @@
+{
+  "persona": "Amira, 17, London, sixth-form student, history TikTok and fantasy maps. On the bus, phone in hand, tapped a group-chat link: 'parallel worlds where the Aztecs were never conquered'. Viewport 390x844. No prior knowledge.",
+  "five_seconds": {
+    "what_it_is": "Some kind of alt-history site: 'Choose a civilisation', 'an Indigenous civilisation was never conquered ... to 2035'. Big serif title, looks like a museum or a uni website, not TikTok-y. One photo of a family at a canal market with red towers and a tram-boat. (01_land.png)",
+    "who_made": "No idea from the first screen. No name, no 'by', nothing. Only learned 'thelau' at the bottom of the page (home/s06.png, home/s07.png).",
+    "real_or_fiction": "Probably fiction ('was never conquered', '2035') but the photo looks like a real photo and nothing on screen one says 'imagined' or 'AI images'. I'd half-wonder if it's a game. (01_land.png)",
+    "what_i_can_do": "'Choose a civilisation'. Toggle 'Turning point / Name' (no idea what that does). Tabs: Civilisations, Making of, Use Four Suns, For agents (and 'About' is cut off the edge). (01_land.png)",
+    "first_tap": "The photo, because it's the only exciting thing and I want to see that city. Second guess would be the big '1520' because it looks like a heading.",
+    "matched_promise": "Half. The word 'Aztecs' is NOT on the first screen; I see '1520' and the start of 'Cemanahuac', a word I can't pronounce. You only get 'Mexica, known as the Aztecs' after scrolling (home/s02.png). A friend's promise of 'Aztecs' needs to be the first thing I read."
+  },
+  "taps": [
+    {"from": "Home, screen 1", "tapped": "The canal-market photo", "expected": "Picture opens big", "got": "Went to the Cemanahuac contents page (/mexica/), not the picture. Fine, but a long paragraph and 'Jump to the 30 topics' instead of more pictures (02_tap_img.png, mexica/s01.png)", "hesitation": "Thought I'd see the photo full screen; instead a wall of text."},
+    {"from": "/mexica/ contents", "tapped": "Scrolled", "expected": "Pictures of the city", "got": "'What is real, what is invented' box with Attested/Invented badges, then the same photo again, key facts table, 'In numbers', then chapter list with small thumbnails (mexica/s02.png, s03.png, s04.png)", "hesitation": "'Tlahcuilolli', 'Excan Tlatoloyan', 'Huey Tlatoani', 'Cihuacoatl' in the facts table: I scroll past. Homepage said 'six chapters' but I count Chapter 09 (mexica/s09.png)."},
+    {"from": "/mexica/ contents", "tapped": "The 'Tenochtitlan in 2035' photo", "expected": "Big photo", "got": "Plate page with the photo, zoom buttons, 'Full screen', 'Largest copy' (03_tap_capital.png, plate1/s01.png)", "hesitation": "What is a 'Plate'? Like a book plate? Below it: 'Status: Queued for regeneration' (plate1/s02.png). So... this picture is bad and getting replaced? That makes me trust it less."},
+    {"from": "Plate 1", "tapped": "The small (i) on the photo", "expected": "Who took it / where it is", "got": "A dark sheet titled PROMPT with a huge paragraph: 'Hyper-realistic documentary photograph ... ARRI Alexa 35 look ... NO TEXT RULE ... NEVER: brass scales, tablets...' (04_info.png)", "hesitation": "Oh, so it's AI. Weird that I found out from a hidden button. The prompt is fun-ish to read but way too long, and 'QUEUED FOR REGENERATION' in orange again."},
+    {"from": "/mexica/", "tapped": "Atlas tab", "expected": "A map", "got": "A spinning 3D globe with red dotted trade routes; on first paint no labels at all (05_atlas.png); after a second the labels and a KEY button appear (06_key.png)", "hesitation": "This is the coolest bit for a fantasy-map person, but the first second looks like a blank globe with dots."},
+    {"from": "Atlas", "tapped": "KEY", "expected": "Legend", "got": "Clear legend: Federation, Ally (treaty cord), Partner, Neutral, Rival, China, trade routes, flashpoints (06_key.png)", "hesitation": "Why is 'China' a category on an Aztec map? Intriguing actually."},
+    {"from": "Atlas", "tapped": "Tenochtitlan pill", "expected": "City map", "got": "Zoomed regional map of central Mexico with Tlaxcallan, Tampico, Acapolco (07_tenoch.png)", "hesitation": "Thought it would be a city street plan of Tenochtitlan; it's a region. The 'World' pill still looks selected."},
+    {"from": "/mexica/ contents", "tapped": "09 Food", "expected": "Food pics", "got": "Two long paragraphs (Silver Route, Maynila, Canton quarter, xiangqi) then a numbered photo grid with captions: market hall, induction comal, chocolate house (08_food.png, food/s01.png, food/s02.png, food/s03.png)", "hesitation": "Pictures are good once you get there, but I had to scroll a full screen of text first."},
+    {"from": "Food page", "tapped": "'Share' under panel 1", "expected": "Phone share sheet", "got": "The link turned into 'Copy failed' (18_share.png)", "hesitation": "Looks broken (may be my test browser, but a visitor would just see 'Copy failed')."},
+    {"from": "Food page", "tapped": "'Cemanahuac v' switcher, then Tawantinsuyu", "expected": "Inca home page", "got": "Landed directly on Inca Food (12_switcher.png, 13_inca_food.png)", "hesitation": "None, this is smart. Only odd: Mexica page says 'Maynila', Inca page says 'Manila'."},
+    {"from": "Home", "tapped": "Search icon", "expected": "Search box", "got": "Search page with filter chips (14_search_open.png)", "hesitation": "None."},
+    {"from": "Search", "tapped": "Typed 'football', tapped first result", "expected": "Something about sport", "got": "7 results with highlights; first opened Sport, music and leisure: ulama ballgame stadium for 84,000 and football at the Tepeyacac Ground (15_search_football.png, 16_football_result.png)", "hesitation": "None. The word isn't highlighted on the target page, but it's on screen 1."},
+    {"from": "Home nav", "tapped": "Making of", "expected": "How it's made / is it AI", "got": "'made with a team of AI agents, each with one job', six method items, then an 'In numbers' table that runs off the right edge (09_making.png, making/s01.png, making/s02.png)", "hesitation": "The table says 280 of 400 Cemanahuac panels are 'Queued for regeneration'. So 70% of what I'm looking at failed review? And which AI makes the images is never named."},
+    {"from": "Home", "tapped": "About and credits", "expected": "Who made it", "got": "11-screen page: agent roles (world experts, guardians, forensic review...), licence, credits, fonts, API (11_about.png, about/)", "hesitation": "Way too long for me; the 'who' is 'thelau', a GitHub handle, no face or one-line human intro."},
+    {"from": "Home nav", "tapped": "Use Four Suns", "expected": "Can I use the pictures", "got": "'open to build on: stories, pictures, games, school projects, research, fan films. Non-commercial work needs no permission' (17_use.png, use/s01.png)", "hesitation": "School: clear yes. TikTok/YouTube video: is a monetised channel 'commercial'? Not answered."},
+    {"from": "Home nav", "tapped": "For agents", "expected": "No idea. Travel agents? Secret agents?", "got": "A page for AI bots with /api/v1/... JSON links; text runs off the right edge, page is 796px wide on a 390px phone (19_agents.png)", "hesitation": "Not for me at all, but it's a top-level tab next to 'Civilisations'."},
+    {"from": "/mexica/ tabs", "tapped": "Canon card, Plates, Documents, Glossary", "expected": "?", "got": "Canon card: rulebook for remixers (19_Canon_card.png). Plates: filterable gallery of 59 images, the thing I actually wanted (19_Plates.png). Documents: in-world court record and school reader (19_Documents.png). Glossary: 45 terms (19_Glossary.png)", "hesitation": "'Canon card' is cut off the right edge of the tab bar; I only found it by swiping. 'Plates' should just be called Pictures/Gallery."}
+  ],
+  "tasks": [
+    {"task": "(a) Find the Aztec world and one picture of their capital", "success": true, "taps": 2, "notes": "Home photo -> /mexica/ -> scroll -> tap 'Tenochtitlan in 2035'. Fast, but the first screen says 'Cemanahuac' not 'Aztecs' (01_land.png), and the capital photo page announces 'Queued for regeneration' (plate1/s02.png)."},
+    {"task": "(b) See a map", "success": true, "taps": 2, "notes": "Atlas tab. Globe is great, but first paint is unlabeled (05_atlas.png) until labels load (06_key.png). The thumbnail for '04 Geography and map' in the contents is a tiny unreadable board (mexica/s05.png)."},
+    {"task": "(c) Find what people eat there", "success": true, "taps": 2, "notes": "Contents -> 09 Food. Text-first: one full phone screen of dense prose before the first picture (food/s01.png); pictures and captions are good (food/s02.png, food/s03.png)."},
+    {"task": "(d) Find out whether the pictures are AI and how the site is made", "success": true, "taps": 3, "notes": "Making of says 'AI agents' (making/s01.png); the (i) shows the generation prompt (04_info.png). But: nothing on the home first screen; the plate card says 'Form: Photograph' next to 'Generated image' (plate1/s02.png); no image model is named; About is 11 screens."},
+    {"task": "(e) Switch to another civilisation", "success": true, "taps": 2, "notes": "Header switcher, keeps the same topic (12_switcher.png, 13_inca_food.png). Best interaction on the site."},
+    {"task": "(f) Search for 'football'", "success": true, "taps": 3, "notes": "7 results with highlighted snippets, lands on Sport page (15_search_football.png, 16_football_result.png)."},
+    {"task": "(g) May I use a picture in a school presentation or a video", "success": true, "taps": 1, "notes": "School: yes, credit 'Four Suns, by thelau' (use/s01.png). Video: 'fan films' OK, but a TikTok/YouTube with ads is not addressed; no 'copy this credit' button on the picture page; the per-panel 'Share' showed 'Copy failed' (18_share.png)."}
+  ],
+  "inventory": {
+    "from_memory": [
+      "Four alt-history worlds (Aztec, Inca, Maya, Iroquois) in 2035",
+      "Per world: contents page with topics, food, sport, dress",
+      "Big AI-made photo grids",
+      "A 3D globe map with trade routes",
+      "Switch world from the top menu",
+      "Search",
+      "Making of / About page saying it's AI",
+      "Licence page (school OK, commercial needs permission)",
+      "Something for bots (For agents)"
+    ],
+    "actually_there": [
+      "Home: 4 civilisation cards with turning point, question, facts, Enter; 'How to read Four Suns'; Turning point/Name sort toggle",
+      "Top nav: Civilisations, Making of, Use Four Suns, For agents, About (About hidden off-screen on phone)",
+      "Per world tabs: Contents, Atlas, Plates, Glossary, Documents, Canon card (Canon card hidden off-screen on phone)",
+      "Contents: 30 topics in 9 chapters, 'What is real, what is invented', key facts, 'Read in depth' long forms (Factbook, Geopolitics...)",
+      "Plates gallery with filters (kind, chapter, text) and zoom/full screen/Largest copy per plate; (i) prompt sheet; 'This plate as JSON'",
+      "Atlas: globe + regional map, KEY legend, play button, layers button",
+      "Documents: in-world texts (court record, school reader)",
+      "Canon card: rules for remixers (What never changes, Looks, The mix, Never, Take it with you)",
+      "Glossary per world + general glossary",
+      "Search across civilisations with filter chips",
+      "Making of with 6 method pages and numbers table",
+      "About: agent team, licence, cultural protocol, credits, fonts, API",
+      "Use Four Suns: licence, canon levels, start from a canon card",
+      "Footer: Atlases page, Licence and permissions, Data API, openapi.json, llms.txt",
+      "Dark mode toggle, sun icon (unclear what it does)"
+    ],
+    "missed": [
+      "Plates gallery: the picture-first view I actually wanted; the name 'Plates' didn't say 'pictures'",
+      "Documents (in-world texts): 'Documents' sounded like paperwork/legal",
+      "Canon card: cut off the tab bar, and 'canon' is fandom jargon",
+      "'Read in depth' long forms: buried at the bottom of the contents",
+      "Atlases overview page: only in the footer",
+      "About: hidden off the right edge of the top nav",
+      "The Turning point / Name toggle: didn't understand it was a sort"
+    ]
+  },
+  "problems": [
+    {"where": "Home, first screen", "screenshot": "work/readers/fi_amira/01_land.png", "problem": "The word 'Aztecs' (what the link promised) is not on screen 1; it's 'Cemanahuac' and '1520'. No line saying it's fiction / alt-history with AI images, and no maker name.", "fix": "One hero line: 'What if the Aztecs, Inca, Maya and Iroquois were never conquered? Four imagined worlds in 2035, AI-illustrated.' Put 'Aztecs' etc. in the card titles."},
+    {"where": "Plate page status", "screenshot": "work/readers/fi_amira/plate1/s02.png", "problem": "The flagship capital photo says 'Status: Queued for regeneration'. Internal production state shown to the public makes the image feel rejected.", "fix": "Hide status from public pages, or phrase it as 'Draft image, a new version is coming'."},
+    {"where": "Making of, In numbers", "screenshot": "work/readers/fi_amira/making/s02.png", "problem": "Table says 280 of 400 Cemanahuac panels (225/399, 287/400, 284/401 elsewhere) are queued for regeneration: ~70% of what I see failed review. Also the table runs off the right edge (page 525px wide).", "fix": "Drop the queue column from the public table; make the table fit 390px."},
+    {"where": "(i) on pictures", "screenshot": "work/readers/fi_amira/04_info.png", "problem": "The only place on the picture that says it's AI is a hidden (i) with a raw 300-word prompt full of production rules ('NO TEXT RULE', 'NEVER: brass scales, tablets').", "fix": "Show a one-line badge on every image ('AI-generated illustration, imagined 2035'); keep the prompt behind a 'see the prompt' link."},
+    {"where": "Plate page 'Made' / 'Form'", "screenshot": "work/readers/fi_amira/plate1/s02.png", "problem": "'Made: Generated image, directed and reviewed by the agent team' next to 'Form: Photograph' contradicts itself; 'agent team' means nothing to a normal visitor; no model named.", "fix": "'Form: AI image in photo style'; name the image model; replace 'agent team' with 'made with AI tools, directed by thelau'."},
+    {"where": "For agents page", "screenshot": "work/readers/fi_amira/19_agents.png", "problem": "Page is 796px wide on a 390px phone; text runs off the right edge. And 'For agents' as a top-level tab confuses humans (travel agents? spies?).", "fix": "Fix overflow (wrap code paths); move 'For agents' to the footer next to 'Data for bots'."},
+    {"where": "Top nav and world tab bar", "screenshot": "work/readers/fi_amira/01_land.png", "problem": "'About' is cut off the right of the top nav; on world pages 'Canon card' is cut off the tab bar (work/readers/fi_amira/mexica/s01.png). No scroll hint.", "fix": "Fade/arrow hint for scrollable tabs, or fewer tabs on phone."},
+    {"where": "Home 'How to read'", "screenshot": "work/readers/fi_amira/home/s05.png", "problem": "Says 'every topic in six chapters' but the contents run to Chapter 09 (work/readers/fi_amira/mexica/s09.png).", "fix": "Correct the number."},
+    {"where": "Tapping the home photo", "screenshot": "work/readers/fi_amira/02_tap_img.png", "problem": "Tapping the picture lands on a contents page that opens with a paragraph and a facts table full of Nahuatl titles; the pictures I came for are buried (thumbnails at 105px wide, work/readers/fi_amira/mexica/s05.png).", "fix": "Open each world with a swipeable picture strip (best 6 plates) before the text; link 'See all 59 pictures'."},
+    {"where": "Tab names", "screenshot": "work/readers/fi_amira/19_Plates.png", "problem": "'Plates', 'Canon card', 'Documents', 'Civilisation design' are insider words. 'Plates' is the gallery I wanted and I didn't tap it.", "fix": "Rename: Pictures, Rules for fans (or Fan kit), In-world texts."},
+    {"where": "Topic pages (Food)", "screenshot": "work/readers/fi_amira/food/s01.png", "problem": "A whole phone screen of dense prose (Silver Route, Maynila, Canton quarter, xiangqi) before the first food picture; unexplained in-world names.", "fix": "Put the photo grid first, or a 3-line TL;DR then pictures."},
+    {"where": "Share link under panels", "screenshot": "work/readers/fi_amira/18_share.png", "problem": "Tapping 'Share' showed 'Copy failed' (possibly test-browser clipboard, but it's what a visitor sees if it fails).", "fix": "Use the phone share sheet (navigator.share) with a visible fallback URL to long-press."},
+    {"where": "Use Four Suns", "screenshot": "work/readers/fi_amira/use/s01.png", "problem": "School use is clear, but a TikTok/YouTube video with ads isn't addressed; no 'copy credit' button on the picture page.", "fix": "Add an FAQ line 'Posting on TikTok/YouTube?' and a 'Copy credit' button on every plate."},
+    {"where": "Atlas first load", "screenshot": "work/readers/fi_amira/05_atlas.png", "problem": "On first paint the globe has no labels, just dots; for a second it looks empty/broken.", "fix": "Show labels/legend immediately or a short 'loading map' hint."},
+    {"where": "Cross-world naming", "screenshot": "work/readers/fi_amira/13_inca_food.png", "problem": "Inca food says 'Manila' and 'Mexican cacao'; Mexica food says 'Maynila' (work/readers/fi_amira/food/s01.png). Small, but history-TikTok people notice.", "fix": "Align the spelling or explain it as each world's own name."}
+  ],
+  "verdict": {
+    "share": "Maybe, with a screenshot of the Atlas globe (06_key.png) or the ballgame stadium line (16_football_result.png) rather than the bare link, because the bare link opens on 'Choose a civilisation. Cemanahuac' and my friends would bounce.",
+    "return": "Probably not tomorrow on my own. I'd come back if someone posted a specific picture or map. It feels like a textbook more than something to scroll.",
+    "one_change": "Make the first screen say it in plain words, 'What if the Aztecs were never conquered? An imagined 2035, AI-illustrated', and open each world on its pictures (the Plates gallery) instead of a text contents page."
+  }
+}

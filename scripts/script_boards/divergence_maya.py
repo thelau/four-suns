@@ -199,7 +199,7 @@ def build():
     # arrows between lanes (in the gutters, at the heading)
     arrow(c, (xs[0][0] + xs[0][1] + 8, top + 42), (xs[1][0] - 8, top + 42), INDIGO, 10, 34)
     arrow(c, (xs[2][0] + xs[2][1] + 6, top + 42), (xs[3][0] - 6, top + 42), JADE, 10, 34)
-    footer(c, 'Source: docs/canon/maya-timeline.md (its rulings win); treaty years and the 1911 clash from canon/maya/factbook.md. '
+    footer(c, 'Source: the Four Suns canon of the Maya (the timeline is authoritative); treaty years and the 1911 clash from the Maya geopolitics chapter. '
               'One divergence only; every later change is its consequence.')
     return save(c, 'divergence')
 

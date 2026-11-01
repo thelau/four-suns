@@ -1,0 +1,462 @@
+[
+ {
+  "page": "/about/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/about.astro",
+  "line": 37,
+  "text": "How it is made — Four Suns is directed by thelau and made with a team of AI agents, each with one job. ... World experts / Expert panels / Domain reviewers / Forensic image review / Guardians / Cartographer / Outside eyes and testers + the four steps (Canon first ... Panels that fail are queued for regeneration; the page says so until they are remade.)",
+  "kind": "duplicate",
+  "why": "The whole section is the /making-of/ lead plus 'The team' and 'The protocol' of /making-of/review/ almost word for word, and the premise line's 'How it is made' link already goes to /making-of/; keep it on /making-of/ only.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/about/ + /making-of/ + /making-of/review/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/content/making_of/05-review.md",
+  "line": 9,
+  "text": "Four Suns is directed by thelau and made with a team of AI agents, each with one job.",
+  "kind": "duplicate",
+  "why": "The same sentence appears three times (About 'How it is made' intro from site.json how_made.intro, the /making-of/ lead, and the first line of /making-of/review/); keep it as the /making-of/ lead only.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/about/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/about.astro",
+  "line": 48,
+  "text": "Licence and permissions (summary paragraph + The civilisations / The code / Commercial use / Name and canon / Cultural protocol / AI / Open questions / Contact)",
+  "kind": "duplicate",
+  "why": "/use/ already covers what you may do, commercial use, credit, the code licence, canon levels and what is not covered; two full licence pages invite drift (they already disagree on AI training). Keep the terms on /use/, leave About one line plus the contact, and repoint the footer 'Licence and permissions' link (Footer.astro, other editor) to /use/.",
+  "action": "merge",
+  "new": "Licence: the civilisations are CC BY-NC-SA 4.0, the code Apache 2.0; commercial use needs written permission. What you may make and how to credit it: Use Four Suns. Contact: lthevenet@gmail.com"
+ },
+ {
+  "page": "/about/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/about.astro",
+  "line": 52,
+  "text": "The civilisations (texts, images, maps and data) are licensed under CC BY-NC-SA 4.0: share and adapt them for non-commercial purposes, with credit, under the same licence. The code is under the Apache License 2.0. Anything commercial (films, series, games, books, products, AI training for commercial use) needs written permission.",
+  "kind": "duplicate",
+  "why": "If the licence section stays, this paragraph says exactly what the next three rows (The civilisations, The code, Commercial use) say again; one of the two must go.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/about/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/about.astro",
+  "line": 89,
+  "text": "Data for bots and services — The same content that builds these pages is published as static JSON: 4 civilisations, 120 topics, 236 plates and 197 glossary terms. ... (11 endpoints)",
+  "kind": "duplicate",
+  "why": "/agents/ section 4 lists the same API, openapi.json and llms.txt endpoints for the same audience, and the footer Data column lists them a third time; move the full endpoint list to /agents/ and repoint the footer 'API for bots' link there.",
+  "action": "merge",
+  "new": "Data for bots: everything on this site is also published as JSON, with an MCP server and a skill for AI agents. See For agents."
+ },
+ {
+  "page": "/about/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/content/site.json",
+  "line": 39,
+  "text": "Images: Generated from the written canon of each world by the project's agent team, then checked by specialist review agents and ruled on by each civilisation's world expert. No image contains writing: every caption, label, sign and script is set in type.",
+  "kind": "duplicate",
+  "why": "Restates 'How it is made' on the same page and the no-writing line that appears three more times on About (steps, The images) and in the footer.",
+  "action": "rewrite",
+  "new": "Generated with AI from the written canon of each world."
+ },
+ {
+  "page": "/about/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/about.astro",
+  "line": 85,
+  "text": "No image contains writing. Every caption, label, sign and script is set in type, so the script boards are the only place a civilisation's writing appears. Images that review found wanting are queued for regeneration, and their pages say so until they are remade.",
+  "kind": "duplicate",
+  "why": "Third no-writing statement and second regeneration-queue statement on this page; both are already in the footer and in /making-of/no-text/ and /making-of/review/.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/about/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/about.astro",
+  "line": 84,
+  "text": "Every plate is made from a 4K master. The site serves copies at 640, 1280, 1920 and 2880 pixels wide, and your browser picks the smallest that is sharp on your screen. Open any plate to zoom into it, panel by panel.",
+  "kind": "filler",
+  "why": "Responsive-image mechanics a reader neither needs nor can act on; the only useful part (open a plate to zoom) is obvious from the plates. With the line below gone, the whole 'The images' section can go.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/about/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/about.astro",
+  "line": 100,
+  "text": "This edition: 31 Oct 2026.",
+  "kind": "unclear",
+  "why": "A bare date at the end of the data list, like the home-page year already removed: a reader cannot tell what 'edition' means or why it sits under the API.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/about/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/about.astro",
+  "line": 98,
+  "text": "Access for crawlers is closed for now: robots.txt disallows everything and pages carry noindex until hosting and access are decided.",
+  "kind": "internal",
+  "why": "Pre-launch hosting status, not something a reader needs.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/about/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/content/site.json",
+  "line": 35,
+  "text": "Project: Four Suns is a world-building project by thelau: a civilisation design for four parallel worlds, documenting what each one looks like and how it works in 2035.",
+  "kind": "duplicate",
+  "why": "Repeats the About lead directly above and the footer colophon.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/about/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/content/site.json",
+  "line": 51,
+  "text": "Sources: Each civilisation separates what is attested (real history, geography and living practice) from what is adapted or invented for 2035; see its page 'What is real, what is invented'. Names in Indigenous languages are the project's best reading of the sources and are left to language consultants.",
+  "kind": "duplicate",
+  "why": "Sits beside the 'Attested, adapted, invented' section, which says the same and ends with the same names note word for word.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/about/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/content/site.json",
+  "line": 13,
+  "text": "Four Suns is a world-building project documenting four parallel worlds, each seen in 2035. In each one, exactly one Indigenous civilisation was never conquered, because of one turning point in history; everything else in that world follows from that single change. The four worlds never coexist and each has its own map. This civilisation design documents each world in depth, from its maps and cities to its dress, food, transport and daily life.",
+  "kind": "filler",
+  "why": "'documenting ... documents' twice, and the last sentence is self-description; the first line also repeats the footer colophon.",
+  "action": "rewrite",
+  "new": "Four parallel worlds, each seen in 2035. In each one, exactly one Indigenous civilisation was never conquered, because of one turning point in history, and everything else in that world follows from that change. The four never coexist; each has its own map."
+ },
+ {
+  "page": "/about/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/content/site.json",
+  "line": 72,
+  "text": "A 2035 institution or number that follows from the turning point but never existed, for example city populations and the AI rules. These are fiction and are checked with consultants.",
+  "kind": "unclear",
+  "why": "'the AI rules' means nothing to a first-time reader, and 'checked with consultants' contradicts the other notes that say names are still left to consultants (open questions are open until people contribute). The same 'AI rules' example is in the glossary 'Invented' entry (content/glossary.json line 129).",
+  "action": "rewrite",
+  "new": "A 2035 institution or number that follows from the turning point but never existed, for example city populations or the rules each world sets for its thinking machines. These are fiction."
+ },
+ {
+  "page": "/about/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/about.astro",
+  "line": 60,
+  "text": "Open questions: Some questions can only be answered by members of these cultures or speakers of their languages: names, ceremonies, what may be shown. They are kept open, each with the working answer used for now, until people contribute. If you can help, please write.",
+  "kind": "duplicate",
+  "why": "Not a licence term, yet filed under 'Licence and permissions'; /use/ ends with the same invitation. Keep it once (on /use/ or in the About 'Attested, adapted, invented' note).",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/making-of/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/making-of/index.astro",
+  "line": 29,
+  "text": "In numbers — Civilisation | Topics | Plates | Panels | Queued for regeneration | Glossary terms | Documents (e.g. Tawantinsuyu 30 | 58 | 399 | 225 | 69 | 3)",
+  "kind": "internal",
+  "why": "A production dashboard: 'Queued for regeneration' (225 of 399 panels) is backlog status, and Topics (30) and Documents (3) are identical for every world, so the table tells a reader almost nothing.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/making-of/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/making-of/index.astro",
+  "line": 38,
+  "text": "Counted from the published content at build time.",
+  "kind": "filler",
+  "why": "Explains how the table was computed, which no reader asked; goes with the table.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/making-of/<id>/ (e.g. /making-of/exchange/)",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/making-of/[id].astro",
+  "line": 18,
+  "text": "Civilisations › Making of › 04",
+  "kind": "unclear",
+  "why": "The last breadcrumb is a bare chapter number with no meaning out of context; the h1 already names the chapter.",
+  "action": "rewrite",
+  "new": "Civilisations › Making of"
+ },
+ {
+  "page": "/making-of/review/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/content/making_of/05-review.md",
+  "line": 25,
+  "text": "Nothing goes to the director as \"open\" if an expert can settle it. Only creative decisions do.",
+  "kind": "internal",
+  "why": "Studio workflow between the owner and his agents; tells a reader nothing about the worlds.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/making-of/review/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/content/making_of/05-review.md",
+  "line": 11,
+  "text": "The team: World experts / Expert panels / Domain reviewers / Forensic review / Guardians / A cartographer / Outside eyes and testers: readers from our 2026 world, content testers and simulated users.",
+  "kind": "duplicate",
+  "why": "Same roster as About 'How it is made'; keep it here (the making-of is its home) once About drops its copy. 'Outside eyes and testers ... simulated users' is internal QA and can go.",
+  "action": "rewrite",
+  "new": "(keep the list, drop the last bullet)"
+ },
+ {
+  "page": "/making-of/canon-first/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/content/making_of/01-canon-first.md",
+  "line": 11,
+  "text": "Real, adapted, invented — Every statement carries one of three marks. Attested ... Adapted ... Invented ... The long texts tag their statements, and each civilisation has a page called \"What is real, what is invented\".",
+  "kind": "duplicate",
+  "why": "The three kinds are defined on About ('Attested, adapted, invented', the target of every page's tag key) and again in the general glossary; one short line and a link do here.",
+  "action": "rewrite",
+  "new": "Every statement is marked attested (real), adapted (real, changed by the turning point) or invented; each civilisation's page 'What is real, what is invented' lists them."
+ },
+ {
+  "page": "/inca/canon/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/[wid]/canon.astro",
+  "line": 24,
+  "text": "Everything that makes Tawantinsuyu recognisable, in one place: for anyone, person or AI agent, making new pictures, stories or games that stay true to it. Change what you like around it; keep these.",
+  "kind": "filler",
+  "why": "'person or AI agent' is the same kind of AI aside the owner removed from the home list; agents have their own page.",
+  "action": "rewrite",
+  "new": "What makes Tawantinsuyu recognisable, in one place, for anyone making new pictures, stories or games set in it. Change what you like around it; keep these."
+ },
+ {
+  "page": "/inca/canon/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/[wid]/canon.astro",
+  "line": 31,
+  "text": "01 What never changes / 01 Guests of the mountain (section numbers 01–08 plus item numbers 01–10)",
+  "kind": "unclear",
+  "why": "Two numbering systems stacked (section 01 immediately followed by item 01) read as a counter with no meaning; the jump links already order the page. Drop the section eyebrows, keep the item numbers.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/inca/canon/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/[wid]/canon.astro",
+  "line": 26,
+  "text": "What never changes · In words · At four scales · Looks · The mix · Never · Take it with you",
+  "kind": "unclear",
+  "why": "Jump link 'The mix' lands on a heading called 'Local, hybrid and borrowed', and 'Handled with care' has no link; the labels should match the headings.",
+  "action": "rewrite",
+  "new": "What never changes · In words · At four scales · Looks · Local, hybrid and borrowed · Never · Handled with care · Take it with you"
+ },
+ {
+  "page": "/inca/documents/aymoray-depot-cord/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/[wid]/documents/[doc].astro",
+  "line": 17,
+  "text": "Tawantinsuyu › Documents › Storehouse notice, recited from the depot cord  /  Storehouse notice, recited from the depot cord · The depot crier ...",
+  "kind": "duplicate",
+  "why": "The document kind is printed twice in a row: as the last breadcrumb and as the eyebrow just below it; end the breadcrumb at 'Documents'.",
+  "action": "rewrite",
+  "new": "Tawantinsuyu › Documents"
+ },
+ {
+  "page": "/inca/documents/aymoray-depot-cord/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/[wid]/documents/[doc].astro",
+  "line": 25,
+  "text": "A document from inside Tawantinsuyu, 2035. Invented; its facts follow the canon.",
+  "kind": "duplicate",
+  "why": "Repeats the Documents index lead ('Every fact agrees with the canon; the documents themselves are invented') and the premise line, which already frames every page as invented; on the page it also breaks the in-world voice.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/inca/documents/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/[wid]/documents/index.astro",
+  "line": 19,
+  "text": "Texts from inside Tawantinsuyu in 2035, written by its people for each other: nothing here explains itself to us. Every fact agrees with the canon; the documents themselves are invented.",
+  "kind": "filler",
+  "why": "'nothing here explains itself to us' is a writerly flourish; the useful content is who wrote them and that they are invented.",
+  "action": "rewrite",
+  "new": "Texts written in Tawantinsuyu in 2035 by its people for each other, so they explain nothing to outsiders. The documents are invented; every fact in them follows the canon."
+ },
+ {
+  "page": "/inca/glossary/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/[wid]/glossary.astro",
+  "line": 17,
+  "text": "General terms — 19 terms (2035, Adapted, Attested, Canon, Cemanahuac, ... Universe), after 'The words of Tawantinsuyu'",
+  "kind": "duplicate",
+  "why": "The same 19 project terms are printed in full on all four world glossaries and on /glossary/; on a world page, where the reader came for that world's words, a link to the general glossary is enough (and drops entries for the other three universes).",
+  "action": "merge",
+  "new": "The words Tawantinsuyu uses for its own institutions, objects and ideas. The terms the project uses about itself are in the general glossary."
+ },
+ {
+  "page": "/inca/glossary/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/[wid]/glossary.astro",
+  "line": 33,
+  "text": "88 terms  /  The words of Tawantinsuyu 69 terms  /  General terms 19 terms",
+  "kind": "unclear",
+  "why": "Three counts that disagree at a glance (88 next to the filter, 69 and 19 on the sections); keep only the live filter count, which is the one that changes.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/inca/glossary/ and /glossary/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/content/glossary.json",
+  "line": 57,
+  "text": "See also: 2035 (on Anacu, Chasqui, Kancha, Inkap rantin, Yapa, Panaca; 22 terms site-wide)",
+  "kind": "filler",
+  "why": "A cross-reference to the year every page is set in adds nothing; drop 'general-2035' from see_also of every term.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/glossary/ and /inca/glossary/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/content/glossary.json",
+  "line": 118,
+  "text": "Marked [AD] or [ADAPTED] in the long-form texts. (also [A] or [ATTESTED], line 108; [I] or [INVENTED], line 129)",
+  "kind": "internal",
+  "why": "The site never shows '[ADAPTED]': readers see small A / AD / I badges; the bracket markers are the source-file syntax.",
+  "action": "rewrite",
+  "new": "Marked AD in the texts.  (Attested: Marked A in the texts.  Invented: Marked I in the texts.)"
+ },
+ {
+  "page": "/glossary/ and /inca/glossary/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/content/glossary.json",
+  "line": 139,
+  "text": "The canon notes at the end of each world separate what is attested from what is invented.",
+  "kind": "unclear",
+  "why": "No page is called 'canon notes'; the reader finds this on each civilisation's 'What is real, what is invented' page.",
+  "action": "rewrite",
+  "new": "Each civilisation's page 'What is real, what is invented' separates what is attested from what is invented."
+ },
+ {
+  "page": "/inca/glossary/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/[wid]/glossary.astro",
+  "line": 28,
+  "text": "Names in Indigenous languages are our best reading of the sources and will be reviewed by language consultants and the peoples concerned.",
+  "kind": "duplicate",
+  "why": "Same caveat appears twice on About (credits 'Sources' and the canon note) in different words ('are left to language consultants'); keep it here and once on About, with one wording.",
+  "action": "rewrite",
+  "new": "Names in Indigenous languages are our best reading of the sources and are open to correction by speakers and the peoples concerned."
+ },
+ {
+  "page": "/use/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/use.astro",
+  "line": 16,
+  "text": "The civilisations are open to build on: stories, pictures, games, school projects, research, fan films. Non-commercial work needs no permission. Commercial work needs a licence first.",
+  "kind": "duplicate",
+  "why": "The last two sentences are the 'Without asking' and 'With a licence' rows directly below.",
+  "action": "rewrite",
+  "new": "The civilisations are open to build on: stories, pictures, games, school projects, research, fan films."
+ },
+ {
+  "page": "/use/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/use.astro",
+  "line": 61,
+  "text": "Training AI models or building datasets for commercial use without permission.",
+  "kind": "duplicate",
+  "why": "Repeats 'With a licence: ... training and selling AI models' on the same page, and contradicts About ('AI' row) and /agents/ ('Please'), which ask permission for any training, commercial or not; settle one rule and state it once.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/use/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/use.astro",
+  "line": 63,
+  "text": "Questions only members of these cultures can answer are kept open, each with the working answer used for now. If you can help, write to lthevenet@gmail.com.",
+  "kind": "duplicate",
+  "why": "Same invitation as About's 'Open questions' row; keep one (here is the better home if About's licence block goes).",
+  "action": "merge",
+  "new": ""
+ },
+ {
+  "page": "/agents/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/agents.astro",
+  "line": 35,
+  "text": "The licence applies: non-commercial use with credit; commercial use by permission.",
+  "kind": "duplicate",
+  "why": "Repeats the footer line and the 'Please' list at the bottom of the same page.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/agents/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/agents.astro",
+  "line": 11,
+  "text": "\"env\": {\"FOUR_SUNS_URL\": \"https://<this site>\"}  ...  FOUR_SUNS_URL=https://<this site> node server.mjs",
+  "kind": "unclear",
+  "why": "A placeholder a reader must guess; the page knows its own origin (abs() is already imported).",
+  "action": "rewrite",
+  "new": "FOUR_SUNS_URL set to the site's real origin, e.g. ${abs('/')}"
+ },
+ {
+  "page": "/atlas/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/atlas/index.astro",
+  "line": 17,
+  "text": "Each civilisation has its own world map: the universes never coexist, so their states, borders and trade differ. Choose a civilisation to open its atlas.",
+  "kind": "filler",
+  "why": "'Choose a civilisation to open its atlas' states the obvious above four clickable cards; 'the universes never coexist' repeats the footer and the /making-of/maps/ lead.",
+  "action": "rewrite",
+  "new": "Each civilisation has its own world map, so states, borders and trade differ from one atlas to the next."
+ },
+ {
+  "page": "/atlas/inca/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/atlas/[wid].astro",
+  "line": 54,
+  "text": "114 states on a world that turned in 1532, with Tawantinsuyu at its heart; then Qosqo, district by district.",
+  "kind": "unclear",
+  "why": "'a world that turned in 1532' is opaque and repeats the premise line's year; 'then Qosqo' describes page layout.",
+  "action": "rewrite",
+  "new": "The world of 2035 as Tawantinsuyu knows it, 114 states, and Qosqo district by district."
+ },
+ {
+  "page": "/atlas/inca/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/atlas/[wid].astro",
+  "line": 193,
+  "text": "Map data — /api/v1/geo/inca/atlas.json ... states.geojson ... transit_stations.geojson ... world_states.json ... city_plan.json (16 endpoints)",
+  "kind": "duplicate",
+  "why": "Sixteen developer endpoints on a reader page; atlas.json already lists every layer URL. Keep the atlas.json line and a link to /agents/, where the data belongs.",
+  "action": "rewrite",
+  "new": "Map data: /api/v1/geo/inca/atlas.json lists every layer (GeoJSON, WGS84). More for developers on For agents."
+ },
+ {
+  "page": "/atlas/inca/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/atlas/[wid].astro",
+  "line": 201,
+  "text": "Back to the contents of Tawantinsuyu →",
+  "kind": "duplicate",
+  "why": "The world header's 'Contents' link and the breadcrumb already do this.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/search/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/search.astro",
+  "line": 42,
+  "text": "Search isn't available in this preview.",
+  "kind": "internal",
+  "why": "'this preview' is a build-mode notion; a reader only needs to know search failed.",
+  "action": "rewrite",
+  "new": "Search isn't available right now."
+ },
+ {
+  "page": "/search/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/search.astro",
+  "line": 11,
+  "text": "Search Four Suns field on the page + 'Search every civilisation' field in the header",
+  "kind": "duplicate",
+  "why": "Two search boxes on the search page; hide the header box on /search/ (Header.astro, flag for the chrome editor).",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/404",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/404.astro",
+  "line": 13,
+  "text": "Search — Every topic, plate and term.",
+  "kind": "duplicate",
+  "why": "The header search box is on the same screen; the lead ('Choose a civilisation, or search.') plus the four civilisation cards is enough.",
+  "action": "delete",
+  "new": ""
+ },
+ {
+  "page": "/about/, /use/, /agents/, /making-of/, /search/, /atlas/, /glossary/",
+  "file": "/Users/laurentthevenet/Documents/four-suns/site/src/pages/about.astro",
+  "line": 29,
+  "text": "Civilisations › About (and › Use Four Suns, › For agents, › Making of, › Search, › Atlases, › Glossary)",
+  "kind": "duplicate",
+  "why": "On top-level pages the two-item breadcrumb only repeats the header (home link + current nav item) and the h1 just below it; keep breadcrumbs where they go deeper (world sub-pages, documents, making-of chapters).",
+  "action": "delete",
+  "new": ""
+ }
+]

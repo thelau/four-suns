@@ -172,7 +172,7 @@ Shares of Federation trade (factbook: China 31, Free Caribbean 12, Atlantic Repu
 - **Silver Weights revision** (-99.19, 19.46): China wants a silver-gold basket; the Treasurer of Tlacopan refuses (canon).
 - **The AI-reading dispute (Texcoco dike halls)** (-99.10, 19.43): The day-sign booth scandal and a Chinese early-warning proposal that would read, not only count (canon).
 - **Northern frontier at Zacatecco** (-102.58, 22.77): The jaguar order's northern command; Rio Grande water and the Red River crossings (canon).
-- **Allegheny front** (-80.00, 40.44): Fear (4) of the canon: the Atlantic Republic pushing west into the interior; Haudenosaunee and Ohio Confederacy posts face Republic towns across the Kittatinny and the Blue Ridge.
+- **Allegheny front** (-80.00, 40.44): A standing fear: the Atlantic Republic pushing west into the interior; Haudenosaunee and Ohio Confederacy posts face Republic towns across the Kittatinny and the Blue Ridge.
 - **Darien canal question** (-79.00, 8.90): The Atlantic Republic again proposes a sea-level canal through the Isthmus Confederacy; the Federation answers with Tehuantepec maglev tariffs.
 - **Spratly shoals** (114.50, 10.00): China and Maynila fishing fleets on the same reefs.
 - **Haishenwai and the Ussuri** (131.90, 43.10): Russia's old claim to the Pacific coast it never got; border patrols on the Ussuri.
@@ -306,7 +306,7 @@ Shares of Federation trade (factbook: China 31, Free Caribbean 12, Atlantic Repu
 
 **France** [AD] — great power; capital Paris; 60 M; to the Federation: neutral; 0.4 % of Federation trade. The leading continental power since the 1600s, nuclear-free; Algeria's former ruler. *Why:* With Spain weak, France faced no Habsburg Spain on the Pyrenees or in Italy, but met the United Provinces in the north: it took Roussillon, Franche-Comte, Lorraine and Savoy as in our world, never Artois or Flanders.
 
-**Castile (styled Spain)** [AD] — state; capital Madrid; 28 M; to the Federation: neutral; 0.2 % of Federation trade. The Crown of Castile with Leon, Galicia, Navarre, Andalusia and the Canaries: a middling Atlantic kingdom, the weak Spain of the canon maps. *Why:* No Indies silver: Castile lost the Caribbean by 1640 and, unable to pay for the Succession War, let the Crown of Aragon go to the Habsburg claimant at Utrecht (1713). Britain returned Gibraltar in 1783 (offered in our world too) because it had no India route to guard.
+**Castile (styled Spain)** [AD] — state; capital Madrid; 28 M; to the Federation: neutral; 0.2 % of Federation trade. The Crown of Castile with Leon, Galicia, Navarre, Andalusia and the Canaries: a middling Atlantic kingdom, weaker than the Spain of our history. *Why:* No Indies silver: Castile lost the Caribbean by 1640 and, unable to pay for the Succession War, let the Crown of Aragon go to the Habsburg claimant at Utrecht (1713). Britain returned Gibraltar in 1783 (offered in our world too) because it had no India route to guard.
 
 **Crown of Aragon** [I] — state; capital Barcelona; 15 M; to the Federation: neutral; 0.2 % of Federation trade. The Mediterranean crown of Barcelona, Valencia and Zaragoza: textiles, shipping, the old consulates of the sea. *Why:* The Succession War (1701-1714) ended in a partition: a silverless Castile could not reconquer the Habsburg-backed crown of Aragon, which kept its fueros and became a federal republic in 1873.
 

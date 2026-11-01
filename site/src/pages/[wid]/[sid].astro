@@ -1,17 +1,21 @@
 ---
-// One section of one world: lead, special block (turning point, dress code or expert notes), figure groups,
-// attached long texts, previous / next section.
+// One topic of one civilisation: contents rail, reading column (lead, special block, key facts, figure groups, long
+// texts, previous / next topic) and a data rail (what is on this page, its plates, the JSON). Keys [ and ] step
+// through the topics. Only this civilisation.
 import PFMeta from "../../components/PFMeta.astro";
 import Base from "../../layouts/Base.astro";
 import WorldRail from "../../components/WorldRail.astro";
 import FigureBlock from "../../components/FigureBlock.astro";
 import GradesBlock from "../../components/GradesBlock.astro";
 import TagKey from "../../components/TagKey.astro";
+import Picture from "../../components/Picture.astro";
 import {
-  worlds, world, sections, readingOrder, chapterOf, figure, hasFigure, longform, neighbours, yearLabel, sectionFigures,
+  worlds, world, sections, readingOrder, chapterOf, figure, hasFigure, longform, neighbours, sectionFigures,
 } from "../../lib/content";
-import { worldUrl, sectionUrl, longformAnchor, ogImage, apiSection, abs } from "../../lib/urls";
-import { md, oneLine, longformHtml } from "../../lib/markdown";
+import { worldUrl, sectionUrl, longformAnchor, ogImage, abs } from "../../lib/urls";
+import { md, oneLine, longformHtml, slug } from "../../lib/markdown";
+import { glossify } from "../../lib/gloss";
+import { citeOf, realityOf } from "../../lib/present";
 
 export function getStaticPaths() {
   return worlds().flatMap((w) => sections(w.id).map((s) => ({ params: { wid: w.id, sid: s.id } })));
@@ -22,43 +26,56 @@ const order = readingOrder(wid);
 const i = order.findIndex((s) => s.id === sid);
 const s = order[i];
 const { prev, next } = neighbours(order, i);
-const all = worlds();
-const nextWorld = all[(all.findIndex((x) => x.id === wid) + 1) % all.length];
 const ch = chapterOf(sid);
 const figs = sectionFigures(s);
 const lfs = s.longform.map((lid) => {
   const lf = longform(wid, lid);
   return { lf, ...longformHtml(lf.body, longformAnchor(lid)) };
 });
-const desc = oneLine(s.body || `${s.title} in the ${w.name} world (${w.universe}), 2035.`, 200);
+const desc = oneLine(s.body || `${s.title} in ${w.universe}, 2035.`, 200);
 const og = figs[0] ? { ...ogImage(figs[0]), alt: figs[0].alt } : undefined;
-const MAIN = "(max-width: 1080px) calc(100vw - 32px), min(980px, calc(100vw - 350px))";
-const HALF = "(max-width: 760px) calc(100vw - 32px), (max-width: 1080px) 50vw, 480px";
-let first = true;
+const MAIN = "(max-width: 1080px) calc(100vw - 32px), (max-width: 1320px) calc(100vw - 340px), min(900px, calc(100vw - 620px))";
+const HALF = "(max-width: 760px) calc(100vw - 32px), (max-width: 1080px) 50vw, (max-width: 1320px) calc(50vw - 170px), min(450px, calc(50vw - 310px))";
+const gid = (name: string) => `g-${sid}-${slug(name)}`;
+// what is on this page, for the data rail
+const onPage = [
+  ...(s.specs.length ? [{ href: "#specs-h", label: "Key facts" }] : []),
+  ...s.groups.filter((g) => g.name && g.figures.some(hasFigure)).map((g) => ({ href: `#${gid(g.name)}`, label: g.name })),
+  ...lfs.map(({ lf }) => ({ href: `#${longformAnchor(lf.id)}`, label: lf.title })),
+];
+// figure groups that have figures: the first comes straight after the lead (pictures first), then key facts, then the rest
+const shown = s.groups.map((g) => ({ g, gf: g.figures.filter(hasFigure).map(figure) })).filter((x) => x.gf.length);
+const sizesFor = (_f: unknown, half: boolean) => (half ? HALF : MAIN);
+/** glossary words already linked on this page (first use only) */
+const seenTerms = new Set<string>();
 ---
-<Base title={`${s.title} · ${w.name}`} description={desc} world={wid} ogImage={og} ogType="article" skipTo="article"
-  jsonld={{ "@context": "https://schema.org", "@type": "Article", headline: `${w.name}: ${s.title}`, description: desc, url: abs(sectionUrl(wid, sid)), isPartOf: abs(worldUrl(wid)) }}>
+<Base title={`${s.title} · ${w.universe}`} description={desc} world={wid} sid={sid} ogImage={og} ogType="article" skipTo="article"
+  jsonld={{ "@context": "https://schema.org", "@type": "Article", headline: `${w.universe}: ${s.title}`, description: desc, url: abs(sectionUrl(wid, sid)), isPartOf: abs(worldUrl(wid)) }}>
   <div class="wrap article">
     <WorldRail wid={wid} sid={sid} currentTitle={s.title} />
-    <article class="sec-main" id="article" tabindex="-1" data-pagefind-body data-pagefind-filter={`world:${w.name}`}>
-      <PFMeta kicker={`${w.name} · ${ch?.title ?? "Section"}`} world={wid} image={figs[0] ? `/img/${figs[0].id}/640.jpg` : undefined} />
+    <article class="sec-main" id="article" tabindex="-1" data-wid={wid} data-title={s.title} data-pagefind-body data-pagefind-filter={`world:${w.name}`}>
+      <PFMeta kicker={`${w.universe} · ${ch?.title ?? "Topic"}`} world={wid} image={figs[0] ? `/img/${figs[0].id}/640.jpg` : undefined} />
       <header class="shead">
-        <ol class="crumbs" data-pagefind-ignore>
-          <li><a href="/">Four Suns</a></li>
-          <li><a href={worldUrl(wid)}>{w.name}</a></li>
-          {ch && <li>{ch.title}</li>}
-        </ol>
+        <p class="eyebrow sk" data-pagefind-ignore>{ch?.title ?? "Topic"}</p>
         <h1>{s.title}</h1>
-        <div class={`band p-${w.pattern}`} aria-hidden="true"></div>
-        {s.body && <div class="lead" set:html={md(s.body)} />}
+        {shown[0] && (
+          <a class="shero" href={`#f-${shown[0].gf[0].id}`} aria-hidden="true" tabindex="-1" data-pagefind-ignore>
+            <Picture fig={shown[0].gf[0]} cell={shown[0].gf[0].form === "photo-grid" ? 1 : false} sizes="calc(100vw - 32px)" alt="" />
+          </a>
+        )}
+        {s.body && <div class="lead" set:html={glossify(md(s.body), wid, seenTerms)} />}
       </header>
 
-      {sid === "history" && (
-        <section class="block turn" aria-label="The turning point">
-          <span class="yr">{yearLabel(w)}</span>
-          <div><span class="eyebrow">The turning point</span><p>{w.turning_point.text}</p></div>
+      {shown[0] && (
+        <section class="grp grp-first" aria-labelledby={shown[0].g.name ? gid(shown[0].g.name) : undefined}>
+          {shown[0].g.name && <h2 id={gid(shown[0].g.name)}>{shown[0].g.name}</h2>}
+          {shown[0].g.lead && <p class="glead">{shown[0].g.lead}</p>}
+          <div class:list={["figs", { row: shown[0].g.row && shown[0].gf.length > 1 }]}>
+            {shown[0].gf.map((f, k) => <FigureBlock fig={f} sizes={sizesFor(f, shown[0].g.row && shown[0].gf.length > 1)} eager={k === 0} />)}
+          </div>
         </section>
       )}
+
       {sid === "dress" && w.people_note && (
         <section class="block dress" aria-labelledby="dress-h">
           <h2 class="eyebrow" id="dress-h">The 2035 dress code</h2>
@@ -67,39 +84,28 @@ let first = true;
       )}
       {sid === "grades" && <GradesBlock wid={wid} />}
       {s.specs.length > 0 && (
-        <section class="block specs" aria-labelledby="specs-h">
-          <h2 class="eyebrow" id="specs-h">Specifications</h2>
+        <section class="specs" aria-labelledby="specs-h">
+          <h2 class="eyebrow" id="specs-h">Key facts</h2>
           <dl>{s.specs.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
-          <p class="specs-src">From the {w.name} canon. <a href={`${sectionUrl(wid, "grades")}#canon-h`}>What is real, what is invented</a></p>
+          <p class="specs-src"><a href={`${sectionUrl(wid, "grades")}#canon-h`}>What is real, what is invented</a></p>
         </section>
       )}
 
-      {s.groups.map((g) => {
-        const gf = g.figures.filter(hasFigure).map(figure);
-        if (!gf.length) return null;
-        return (
-          <section class="grp" aria-labelledby={g.name ? `g-${sid}-${g.name.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}` : undefined}>
-            {g.name && <h2 id={`g-${sid}-${g.name.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}`}>{g.name}</h2>}
-            {g.lead && <p class="glead">{g.lead}</p>}
-            <div class:list={["figs", { row: g.row && gf.length > 1 }]}>
-              {gf.map((f) => {
-                const eager = first; first = false;
-                return <FigureBlock fig={f} sizes={g.row && gf.length > 1 ? HALF : MAIN} eager={eager} />;
-              })}
-            </div>
-          </section>
-        );
-      })}
+      {shown.slice(1).map(({ g, gf }) => (
+        <section class="grp" aria-labelledby={g.name ? gid(g.name) : undefined}>
+          {g.name && <h2 id={gid(g.name)}>{g.name}</h2>}
+          {g.lead && <p class="glead">{g.lead}</p>}
+          <div class:list={["figs", { row: g.row && gf.length > 1 }]}>
+            {gf.map((f) => <FigureBlock fig={f} sizes={sizesFor(f, g.row && gf.length > 1)} />)}
+          </div>
+        </section>
+      ))}
 
-      {s.to_make.length > 0 && <p class="tomake"><b>To make:</b> {s.to_make.join(" · ")}</p>}
-
-      {lfs.map(({ lf, html, headings, docTitle, tagged, keyed }, li) => (
+      {lfs.map(({ lf, html, headings, tagged, keyed }, li) => (
         <section class="lf" id={longformAnchor(lf.id)} aria-labelledby={`${longformAnchor(lf.id)}-h`}>
           <header>
-            <span class="eyebrow">Long text</span>
             <h2 id={`${longformAnchor(lf.id)}-h`}>{lf.title}</h2>
             {lf.lead && <p class="lead">{lf.lead}</p>}
-            {docTitle && <p class="doc-title">{docTitle}</p>}
             {tagged && !keyed && lfs.findIndex((x) => x.tagged) === li && <TagKey />}
           </header>
           {headings.filter((h) => h.depth === 3).length > 2 && (
@@ -108,21 +114,52 @@ let first = true;
               <ol>{headings.filter((h) => h.depth === 3 || (h.depth === 4 && headings.filter((x) => x.depth === 3).length < 4)).map((h) => <li><a href={`#${h.id}`}>{h.text}</a></li>)}</ol>
             </details>
           )}
-          <div class="lfb" set:html={html} />
+          <div class="lfb" set:html={glossify(html, wid, seenTerms)} />
         </section>
       ))}
 
-      <nav class="pager" aria-label="Previous and next section" data-pagefind-ignore>
-        {prev && <a class="prev" href={sectionUrl(wid, prev.id)}><span class="eyebrow">← Previous</span><b>{prev.title}</b><span class="s">{chapterOf(prev.id)?.title}</span></a>}
+      <aside class="srcnote" aria-label="Real or invented, and how to cite" data-pagefind-ignore>
+        {sid !== "grades" && <p><b>Alternate history.</b> {realityOf(wid)} <a href={`${sectionUrl(wid, "grades")}#canon-h`}>What is real, what is invented</a></p>}
+        <p><b>Cite as</b> <span data-cite>{citeOf(s.title, wid, abs(sectionUrl(wid, sid)))}</span></p>
+      </aside>
+
+      <nav class="pager" aria-label="Previous and next topic" data-pagefind-ignore>
+        {prev
+          ? <a class="prev" href={sectionUrl(wid, prev.id)} data-key="["><span class="eyebrow">← Previous</span><b>{prev.title}</b>{chapterOf(prev.id)?.title !== ch?.title && <span class="s">{chapterOf(prev.id)?.title}</span>}</a>
+          : <a class="prev" href={worldUrl(wid)} data-key="["><span class="eyebrow">← Contents</span><b>{w.universe}</b></a>}
         {next
-          ? <a class="next" href={sectionUrl(wid, next.id)}><span class="eyebrow">Next →</span><b>{next.title}</b><span class="s">{chapterOf(next.id)?.title}</span></a>
-          : <a class={`next w-${nextWorld.id}`} href={worldUrl(nextWorld.id)}><span class="eyebrow">Next world →</span><b>{nextWorld.name}</b><span class="s">{nextWorld.universe}</span></a>}
+          ? <a class="next" href={sectionUrl(wid, next.id)} data-key="]"><span class="eyebrow">Next →</span><b>{next.title}</b>{chapterOf(next.id)?.title !== ch?.title && <span class="s">{chapterOf(next.id)?.title}</span>}</a>
+          : <a class="next" href={worldUrl(wid)} data-key="]"><span class="eyebrow">Back to contents →</span><b>{w.universe}</b></a>}
       </nav>
-      <p class="still" style="margin-top:18px" data-pagefind-ignore><a href={apiSection(wid, sid)}>This section as JSON</a></p>
     </article>
+
+    <aside class="drail" aria-label="On this page" data-pagefind-ignore="all">
+      {onPage.length > 1 && (
+        <section>
+          <h2 class="eyebrow">On this page</h2>
+          <ol class="otp">{onPage.map((x) => <li><a href={x.href}>{x.label}</a></li>)}</ol>
+        </section>
+      )}
+    </aside>
   </div>
 </Base>
 <script>
   import { initCells } from "../../scripts/cells";
+  import { initGloss } from "../../scripts/gloss";
+  import { trackReading } from "../../scripts/resume";
   initCells();
+  initGloss();
+  // the citation carries the full address of the page (the build only knows its path)
+  const ct = document.querySelector<HTMLElement>("[data-cite]");
+  if (ct) ct.textContent = (ct.textContent || "").replace(` ${location.pathname}.`, ` ${location.origin}${location.pathname}.`);
+  const art = document.getElementById("article");
+  if (art?.dataset.wid) trackReading(art.dataset.wid, art.dataset.title || document.title);
+  // [ and ] step to the previous and next topic (not while typing)
+  document.addEventListener("keydown", (e) => {
+    const t = e.target as HTMLElement;
+    if (e.metaKey || e.ctrlKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) || t.isContentEditable) return;
+    if (e.key !== "[" && e.key !== "]") return;
+    const a = document.querySelector<HTMLAnchorElement>(`.pager a[data-key="${e.key}"]`);
+    if (a) { e.preventDefault(); location.href = a.href; }
+  });
 </script>

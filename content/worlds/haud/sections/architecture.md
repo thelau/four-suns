@@ -49,5 +49,8 @@ specs:
   -
     - "Utility halls"
     - "Heat plant, lock-houses, turbine halls and workshops may have flat or low roofs, 3 storeys at most; no brick, chimney stacks, spires or clock towers"
+  -
+    - "Sport venues"
+    - "Floors and bowls sunk into the ground so no roof stands over 22 m: long vaults on glulam arches spanning up to 110 m (Lake End Arena, 21,000 seats) and a canopied bowl for 76,000 (the Great Field)"
 ---
 Long narrow longhouse blocks of only three to five storeys under continuous barrel roofs of elm-bark-textured shingle, with smoke-hole skylights along the ridge, mass timber, stone and deck galleries.

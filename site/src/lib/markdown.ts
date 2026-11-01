@@ -56,8 +56,15 @@ export function longformHtml(src: string, prefix: string) {
       },
       table(this: unknown, t: Tokens.Table) {
         // let marked render the table, then wrap it so wide tables scroll inside the column
-        const html = (new Marked({ gfm: true }).use({ renderer: { link: linkRenderer } }).parser([t]) as string);
-        return `<div class="table-scroll" tabindex="0" role="region" aria-label="Table">${html}</div>`;
+        let html = (new Marked({ gfm: true }).use({ renderer: { link: linkRenderer } }).parser([t]) as string);
+        // tables of three columns or more become one card per row on phones: each cell carries its column name
+        const heads = t.header.map((h) => h.text.replace(/[*_`]/g, ""));
+        const stack = heads.length >= 3;
+        if (stack) html = html.replace(/<tr>([\s\S]*?)<\/tr>/g, (row, inner: string) => {
+          let k = 0;
+          return inner.includes("<td") ? `<tr>${inner.replace(/<td(\s|>)/g, (_m, c: string) => `<td data-label="${esc(heads[k++] ?? "")}"${c}`)}</tr>` : row;
+        });
+        return `<div class="table-scroll${stack ? " stack" : ""}" tabindex="0" role="region" aria-label="Table">${html}</div>`;
       },
     },
   });

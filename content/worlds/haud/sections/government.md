@@ -39,3 +39,7 @@ specs:
     - "The raising of chiefs (the Condolence Council), the antlers of office and historic belts; Great Law recitations are never broadcast"
 ---
 The Great Law of Peace. Fifty chief titles (Onondaga 14, Cayuga 10, Oneida 9, Mohawk 9, Seneca 8) are chosen, and can be removed, by clan mothers. A matter goes from the Elder Brothers (Mohawk, Seneca) across the fire to the Younger Brothers (Oneida, Cayuga), back, and last to the Onondaga firekeepers; nothing is decided until everyone agrees. The Tuscarora, the sixth nation since 1722, hold no titles of their own.
+
+## The Great Law in brief
+
+The founding is told publicly by the nations themselves, in our world as in this one. In a time of endless feuding, a man known as the Peacemaker (his name is kept out of everyday speech, so he is called by his title) crossed the lake with a message of peace, power and righteousness. With Hiawatha, and with Jigonhsasee, the woman remembered as the Mother of Nations, he brought the Mohawk, Oneida, Onondaga, Cayuga and Seneca under one law. The Onondaga leader Tadodaho resisted longest; when he accepted, the chair of the council took his name. The nations planted the Tree of Peace, a white pine whose four white roots run to the four directions, buried their weapons beneath it and set an eagle on top to watch. The date is disputed (a tradition ties it to an eclipse around 1142; many scholars say about 1450), and the full telling belongs to the recitations, which this book does not give.

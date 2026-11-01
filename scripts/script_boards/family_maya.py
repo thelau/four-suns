@@ -351,7 +351,7 @@ def build():
     name_panel(c, 1570, top, 1210, mid_b - top)
     mixed_panel(c, 2810, top, 990, mid_b - top)
     life_panel(c, 40, mid_b + 26, 3760, 2050 - mid_b - 26)
-    footer(c, "Source: docs/canon/maya.md, Family and the life course (1 Nov 2026). Names invented, for consultant check. "
+    footer(c, "Source: the Four Suns canon of the Maya, family and the life course. Names invented, for consultant check. "
               "Dates on GMT 584283, Classic 0-based Haab'.")
     return save(c, 'family')
 

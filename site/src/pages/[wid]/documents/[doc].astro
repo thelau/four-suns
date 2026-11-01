@@ -1,0 +1,34 @@
+---
+// One document from inside the world, set as a printed page (the kind decides the treatment).
+import Base from "../../../layouts/Base.astro";
+import { worlds, world, documents } from "../../../lib/content";
+import { documentsUrl, worldUrl } from "../../../lib/urls";
+import { md, oneLine } from "../../../lib/markdown";
+
+export function getStaticPaths() {
+  return worlds().flatMap((w) => documents(w.id).map((d) => ({ params: { wid: w.id, doc: d.id } })));
+}
+const { wid, doc } = Astro.params as { wid: string; doc: string };
+const w = world(wid);
+const D = documents(wid);
+const i = D.findIndex((d) => d.id === doc);
+const d = D[i];
+const kindCls = `k-${d.kind.toLowerCase().replace(/[^a-z]+/g, "-").replace(/^-|-$/g, "")}`;
+---
+<Base title={`${d.title} · ${w.universe}`} description={oneLine(d.summary || d.body, 200)} world={wid} current="documents">
+  <div class="wrap" data-pagefind-body data-pagefind-filter={`world:${w.name}`} data-pagefind-meta={`kicker:${w.universe} · Document`}>
+    <ol class="crumbs" style="padding-top:24px" data-pagefind-ignore><li><a href={worldUrl(wid)}>{w.universe}</a></li><li><a href={documentsUrl(wid)}>Documents</a></li></ol>
+    <article class:list={["doc", kindCls]}>
+      <header class="doc-meta">
+        <span class="eyebrow">{d.kind}{d.voice && <> · {d.voice}</>}</span>
+        <span class="eyebrow">{d.place}{d.date && <> · {d.date}</>}</span>
+      </header>
+      <h1>{d.title}</h1>
+      <div class="doc-body" set:html={md(d.body.replace(/^#\s+.*\n+/, "")).replace(/<(\/?)h1/g, "<$1h2")} />
+    </article>
+    <nav class="pager" aria-label="Other documents" data-pagefind-ignore>
+      {i > 0 ? <a class="prev" href={documentsUrl(wid, D[i - 1].id)}><span class="eyebrow">← Previous</span><b>{D[i - 1].title}</b><span class="s">{D[i - 1].kind}</span></a> : <a class="prev" href={documentsUrl(wid)}><span class="eyebrow">← All documents</span><b>Documents</b></a>}
+      {i < D.length - 1 ? <a class="next" href={documentsUrl(wid, D[i + 1].id)}><span class="eyebrow">Next →</span><b>{D[i + 1].title}</b><span class="s">{D[i + 1].kind}</span></a> : <a class="next" href={worldUrl(wid)}><span class="eyebrow">Back to contents</span><b>{w.universe}</b></a>}
+    </nav>
+  </div>
+</Base>

@@ -1,0 +1,57 @@
+---
+// The civilisation menu in the header: the current civilisation, and a list to switch to another one. Switching lands
+// on the same kind of page (the same topic, the atlas, the plates, the glossary) in the other civilisation's own pages;
+// nothing is ever shown side by side. A filter box appears once the list is long.
+import { worlds, world, sections, capitalName, popularName, canonCard, documents } from "../lib/content";
+import { worldUrl, sectionUrl, atlasUrl, platesUrl, glossaryUrl, canonUrl, documentsUrl } from "../lib/urls";
+interface Props { wid: string; sid?: string; current?: string }
+const { wid, sid, current } = Astro.props;
+const w = world(wid);
+const all = worlds();
+const target = (id: string) => {
+  if (current === "atlas") return atlasUrl(id);
+  if (current === "plates") return platesUrl(id);
+  if (current === "glossary") return glossaryUrl(undefined, id);
+  if (current === "canon" && canonCard(id)) return canonUrl(id);
+  if (current === "documents" && documents(id).length) return documentsUrl(id);
+  if (sid && sections(id).some((s) => s.id === sid)) return sectionUrl(id, sid);
+  return worldUrl(id);
+};
+---
+<details class="civ" data-civ>
+  <summary class="civ-btn"><span class="bar" aria-hidden="true"></span><span class="nm">{w.universe}</span><span class="sr-only">: change civilisation</span><span class="chev" aria-hidden="true"></span></summary>
+  <div class="civ-pop">
+    {all.length > 6 && (
+      <>
+        <label class="sr-only" for="civ-q">Find a civilisation</label>
+        <input id="civ-q" type="search" placeholder="Find a civilisation" autocomplete="off" data-civ-filter />
+      </>
+    )}
+    <ul class="civ-list" aria-label="Civilisations">
+      {all.map((x) => (
+        <li data-civ-item={`${x.universe} ${x.name} ${(x.known_as?.names || []).join(" ")} ${capitalName(x)}`.toLowerCase()}>
+          <a class={`w-${x.id}`} href={target(x.id)} aria-current={x.id === wid ? "true" : undefined}>
+            <span class="bar" aria-hidden="true"></span>
+            <span class="t"><b>{x.universe}</b><span>{x.name}{popularName(x) && `, ${popularName(x)}`} · {capitalName(x)}</span></span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <a class="civ-all" href="/">All civilisations <span aria-hidden="true">→</span></a>
+  </div>
+</details>
+<script>
+  // closes on Escape, on a click outside and after choosing; the filter hides names that do not match
+  const d = document.querySelector<HTMLDetailsElement>("[data-civ]");
+  if (d) {
+    const close = () => { d.open = false; };
+    document.addEventListener("click", (e) => { if (d.open && !d.contains(e.target as Node)) close(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && d.open) { close(); d.querySelector("summary")?.focus(); } });
+    const f = d.querySelector<HTMLInputElement>("[data-civ-filter]");
+    d.addEventListener("toggle", () => { if (d.open) f?.focus(); });
+    f?.addEventListener("input", () => {
+      const v = f.value.trim().toLowerCase();
+      d.querySelectorAll<HTMLElement>("[data-civ-item]").forEach((li) => { li.hidden = !!v && !li.dataset.civItem!.includes(v); });
+    });
+  }
+</script>

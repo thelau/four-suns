@@ -7,7 +7,7 @@ order: 18
 textual: false
 groups:
   - name: "From above and afar"
-    lead: "Qosqo, \"the navel\", is the capital of Tawantinsuyu and home to about 4 million people. It fills the floor of the Huatanay valley in the southern Andes, a narrow trough that runs about 30 kilometres from the hill of Saqsaywaman in the north-west to the gateway wall of Rumiqolqa in the south-east."
+    lead: "The city fills the floor of the Huatanay valley, a narrow trough that runs about 30 kilometres from the hill of Saqsaywaman in the north-west to the gateway wall of Rumiqolqa in the south-east."
     row: false
     figures:
       - "inca-atlas-above-from-above-and-afar"
@@ -21,7 +21,7 @@ groups:
     row: false
     figures:
       - "inca-atlas-daynight-day-and-night"
-  - name: "Scale shots"
+  - name: "At true scale"
     lead: ""
     row: true
     figures:
@@ -62,4 +62,6 @@ specs:
     - "Status"
     - "Shown as floor space and garden, never height: 22 m² a person in Larapa, 60 m² in Qolqampata"
 ---
-Qosqo (Cusco) seen from orbit to street level, by district, by hour and at its true scale. Its buildings follow Inca rules, while much of the machinery inside them, from tram batteries to the screens in fold-cloths, is made under licence from Canton. On the street about a third of what people wear and carry is borrowed or mixed, most of all among the young.
+Four million people live in one Andean valley at 3,400 metres, and nothing is built on the ridges above them or lit there at night.
+
+Its buildings follow Inca rules, while much of the machinery inside them, from tram batteries to the screens of fold-cloths, is made under licence in Canton. On the street about a third of what people wear and carry is borrowed or mixed, most of all among the young.

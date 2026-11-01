@@ -41,17 +41,9 @@
 /* ---------- overlay UI ---------- */
 .am-ui { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
 .am-ui > * { pointer-events: auto; }
-.am-panel, .am-worlds, .am-tools .seg, .am-tools .tbtn, .am-legend {
+.am-panel, .am-tools .seg, .am-tools .tbtn, .am-legend {
   background: var(--surface); border: 1px solid var(--rule-2); box-shadow: 0 8px 26px var(--shade);
 }
-.am-worlds { position: absolute; top: 12px; left: 12px; display: flex; gap: 2px; padding: 3px; border-radius: 999px; max-width: calc(100% - 24px); }
-.am-worlds a { display: inline-flex; align-items: baseline; gap: 7px; padding: 7px 13px 7px 11px; border-radius: 999px; text-decoration: none; color: var(--ink-2); font: 500 0.92rem/1.1 var(--body); white-space: nowrap; }
-.am-worlds a .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--a); flex: none; align-self: center; }
-.am-worlds a .un { font: italic 500 0.86rem/1 var(--display); color: var(--muted); }
-.am-worlds a:hover { background: var(--sunk); color: var(--ink); }
-.am-worlds a[aria-current="page"] { background: var(--ink); color: var(--paper); }
-.am-worlds a[aria-current="page"] .un { color: color-mix(in oklab, var(--paper) 72%, var(--ink)); }
-@media (max-width: 1280px) { .am-worlds a .un { display: none; } }
 
 .am-tools { position: absolute; top: 12px; right: 12px; display: flex; gap: 8px; align-items: center; }
 .am-tools .seg, .seg { display: inline-flex; padding: 3px; border-radius: 999px; gap: 2px; }
@@ -183,44 +175,9 @@
 .atlas .maplibregl-ctrl-scale { background: color-mix(in oklab, var(--surface) 85%, transparent); color: var(--ink-2); border-color: var(--ink-2); font: 500 0.7rem/1.4 var(--mono); }
 .atlas .maplibregl-ctrl-attrib { display: none; }
 
-/* ---------- the comparison drawer ---------- */
-.am-compare { position: absolute; z-index: 4; top: 0; right: 0; bottom: 0; width: min(680px, 100%); background: var(--surface); border-left: 1px solid var(--rule-2); box-shadow: -18px 0 50px var(--shade); overflow: auto; overscroll-behavior: contain; padding: 18px 22px 28px; display: grid; gap: 14px; align-content: start; }
-.am-compare h2 { font: 700 var(--step-2)/1.1 var(--display); }
-@media (prefers-reduced-motion: no-preference) { .am-compare:not([hidden]) { animation: am-in 0.4s var(--ease); } }
+/* ---------- panel entrance ---------- */
 @keyframes am-in { from { translate: 40px 0; opacity: 0; } }
 
-.cmp { display: grid; gap: 18px; }
-.cmp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px 26px; }
-.cmp-m { margin: 0; display: grid; gap: 6px; }
-.cmp-m figcaption b { font: 700 1.05rem/1.2 var(--display); }
-.cmp-m figcaption span { display: block; margin-top: 2px; font: 500 0.68rem/1.3 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
-.cmp table { width: 100%; border-collapse: collapse; }
-.cmp th { text-align: left; font: 500 0.9rem/1.2 var(--body); padding: 3px 10px 3px 0; white-space: nowrap; width: 1%; }
-.cmp th a { text-decoration: none; color: var(--ink-2); display: inline-flex; align-items: center; gap: 6px; min-height: 24px; }
-.cmp th a:hover { color: var(--ink); text-decoration: underline; }
-.cmp .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--a); flex: none; display: inline-block; }
-.cmp tr.is-cur th a { color: var(--ink); font-weight: 700; }
-.cmp td { padding: 3px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; }
-.cmp .vn { flex-basis: 100%; font: 400 0.76rem/1.3 var(--body); color: var(--muted); }
-.cmp .bar { flex: 1; height: 10px; position: relative; }
-.cmp .bar i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--a); border-radius: 0 4px 4px 0; }
-.cmp .v { font: 500 0.8rem/1 var(--mono); font-variant-numeric: tabular-nums; min-width: 5.2ch; text-align: right; color: var(--ink); }
-.cmp .v em { font: italic 400 0.82rem/1 var(--body); color: var(--muted); white-space: nowrap; }
-.cmp-h { font: 700 1.05rem/1.2 var(--display); border-top: 1px solid var(--rule); padding-top: 14px; }
-.cmp-h span { display: block; font: 500 0.68rem/1.4 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-top: 2px; }
-.cmp-parts { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px 26px; }
-.cmp-p .cmp-ph { font: 600 0.95rem/1.2 var(--body); display: flex; align-items: center; gap: 7px; margin-bottom: 4px; }
-.cmp-p th { font-size: 0.86rem; color: var(--ink-2); white-space: normal; width: 42%; }
-.cmp-p .bar i { background: var(--ink-2); opacity: 0.55; }
-.cmp-p tr.cn .bar i { background: #c8452c; opacity: 1; }
-.cmp-p tr.cn th { color: var(--ink); }
-.cmp-p.is-cur .cmp-ph { font-weight: 800; }
-:root[data-theme-resolved="dark"] .cmp .w-mexica { --a: #dc4f3c; }
-:root[data-theme-resolved="dark"] .cmp .w-inca { --a: #c7901c; }
-:root[data-theme-resolved="dark"] .cmp .w-maya { --a: #1fa395; }
-:root[data-theme-resolved="dark"] .cmp .w-haud { --a: #a47ad2; }
-.atlas-compare { padding-top: clamp(24px, 4vw, 44px); display: grid; gap: 16px; }
-.atlas-compare > h2 { font-size: var(--step-3); }
 .atlas-card { position: relative; }
 .atlas-card .ac-main { display: grid; gap: 10px; text-decoration: none; }
 .atlas-card .ac-main:hover b { color: var(--a-ink); text-decoration: underline; }
@@ -231,10 +188,7 @@
 @media (max-width: 760px) {
   .atlas { height: max(520px, calc(100svh - var(--hdr, 97px))); }
   .atlas:not(.is-city) .maplibregl-ctrl-scale { display: none; }
-  .am-worlds { top: 8px; left: 8px; right: 8px; overflow-x: auto; scrollbar-width: none; justify-content: space-between; }
-  .am-worlds::-webkit-scrollbar { display: none; }
-  .am-worlds a { padding: 7px 10px; font-size: 0.88rem; }
-  .am-tools { top: 56px; left: 8px; right: 8px; overflow-x: auto; scrollbar-width: none; padding-bottom: 12px; }
+  .am-tools { top: 8px; left: 8px; right: 8px; overflow-x: auto; scrollbar-width: none; padding-bottom: 12px; }
   .am-tools::-webkit-scrollbar { display: none; }
   .am-tools .tbtn { padding: 0 12px 0 10px; height: 36px; }
   .am-tools { justify-content: space-between; }
@@ -251,7 +205,6 @@
   .atlas.has-info .am-legend, .atlas.layers-open .am-legend { display: none; }
   .am-story { bottom: 12px; padding: 12px 12px 10px 14px; }
   .am-story .st-t { font-size: 1.02rem; }
-  .am-compare { padding: 14px 14px 24px; }
   .atlas .maplibregl-ctrl-bottom-right { bottom: 0; }
   .atlas.has-info .maplibregl-ctrl-bottom-right, .atlas.layers-open .maplibregl-ctrl-bottom-right { display: none; }
 }
@@ -261,3 +214,13 @@
   .am-tools .tbtn .tl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .am-tools .seg { flex: 0 1 auto; min-width: 0; }
 }
+
+/* while the 3D map draws: a plain stage and the "Drawing…" note, never the static map behind the globe;
+   the globe fades in once its data is on the map (data-ready="ok") */
+.atlas-map[data-ready="loading"] .am-fallback .ph { display: none; }
+.atlas-map[data-ready="loading"] .am-msg { align-self: center; margin-bottom: 0; }
+.atlas-map[data-ready="loading"] .am-msg a { display: none; }
+.atlas-map .maplibregl-canvas { transition: opacity 0.5s var(--ease); }
+.atlas-map:not([data-ready="ok"]) .maplibregl-canvas { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .atlas-map .maplibregl-canvas { transition: none; } }
+.atlas-map[data-ready="ok"] .am-fallback .ph { display: none; }

@@ -222,6 +222,6 @@ the tram stops and ride its length under the autumn leaves, from the southern hi
 Note: INVENTED.
 
 ### 9. Visiting fans at a lacrosse match
-Lacrosse is a Haudenosaunee game, and a match between nations fills the timber stands along the greenway fields. Seneca
+Lacrosse is a Haudenosaunee game, and a match between nations fills the 76,000 seats of the Great Field. Seneca
 and Mohawk fans travel by the corridor rail to watch their young men play the Onondaga.
 Note: lacrosse as a Haudenosaunee men's game is ATTESTED; the inter-nation league is INVENTED.

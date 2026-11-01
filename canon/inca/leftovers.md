@@ -280,9 +280,11 @@ Note: the quena is ATTESTED; Andean electronic music is an ATTESTED genre in our
 canon (INVENTED).
 
 ### 3. Chasqui relay stadium
-The national sport is the chasqui relay. Teams from the ayllu run stages on a long straight stone track in a sunken arena
-with grassy terraced stands, and each runner hands the next a short knotted cord, as the chasqui handed on khipu messages.
-The great race of the year links the four quarters on the royal roads; the stadium in Larapa holds the city league.
+The national sport is the chasqui relay. Ayllu teams run stages on the nine-lane track of the Larapa National Stadium,
+82,000 seats under a spoked-wheel cable roof with a woven cream membrane, and each runner hands the next a short knotted
+cord, as the chasqui handed on khipu messages. The great race of the year links the four quarters on the royal roads and
+finishes in the same stadium (venue canon: docs/canon/inca.md, "Sport venues", 1 Nov 2026; the earlier sunken arena with
+grassy terraced stands is withdrawn because it read as an antique amphitheatre).
 Note: the chasqui relay runners and their stations are ATTESTED (Cieza de León, 1553); the sport, the cord baton and the
 stadium are INVENTED.
 
@@ -297,7 +299,7 @@ people is ATTESTED; the marathon is INVENTED.
 In the evening a family plays pichca on a carved stone board in their sky kancha room. A child throws a small five-sided
 bone die and moves maize kernels around the board. The name means "five". In some villages the game is still played after
 a funeral, to keep the mourners company through the night.
-Note: pichqa and its link to wakes are ATTESTED in colonial and ethnographic accounts; the 2035 family game is INVENTED
+Note: pichca and its link to wakes are ATTESTED in colonial and ethnographic accounts; the 2035 family game is INVENTED
 (canon: elders at pichca on the plazas, chapter 3).
 
 ### 6. Ayllu dance

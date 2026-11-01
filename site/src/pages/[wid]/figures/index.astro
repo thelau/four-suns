@@ -1,0 +1,93 @@
+---
+// Every plate of one civilisation, in reading order, filterable by kind and chapter and by words in the title,
+// caption and panel names. Only this civilisation.
+import Base from "../../../layouts/Base.astro";
+import Picture from "../../../components/Picture.astro";
+import { worlds, world, worldFigures, section as sectionOf, chapterOf, worldChapters } from "../../../lib/content";
+import { figureUrl, sectionUrl } from "../../../lib/urls";
+import { plateNo } from "../../../lib/present";
+
+export function getStaticPaths() {
+  return worlds().map((w) => ({ params: { wid: w.id } }));
+}
+const { wid } = Astro.params as { wid: string };
+const w = world(wid);
+const list = worldFigures(wid);
+const FORMS = [
+  { id: "photo-grid", label: "Plates of photographs" },
+  { id: "photo", label: "Photographs" },
+  { id: "map", label: "Maps" },
+  { id: "plate", label: "Drawn in code" },
+].filter((f) => list.some((x) => x.form === f.id));
+const chapters = worldChapters(wid);
+const chOf = (sid: string | null) => (sid ? chapterOf(sid)?.id ?? "" : "");
+---
+<Base title={`Plates · ${w.universe}`} description={`All ${list.length} plates of ${w.universe}: photographs, plates, maps and boards, filterable.`} world={wid} current="plates">
+  <div class="wrap" data-pagefind-body data-pagefind-filter={`world:${w.name}`}>
+    <header class="pagehead">
+      <ol class="crumbs" data-pagefind-ignore><li><a href={`/${wid}/`}>{w.universe}</a></li><li>Plates</li></ol>
+      <h1>Plates</h1>
+      <p class="lead">Every image of {w.universe}, in reading order.</p>
+    </header>
+    <div class="gfilter" data-pagefind-ignore>
+      <label class="sr-only" for="fq">Filter plates</label>
+      <input id="fq" type="search" placeholder="Filter plates" autocomplete="off" />
+      <div class="chips" role="group" aria-label="Kind">
+        <button type="button" aria-pressed="true" data-ff="">All kinds</button>
+        {FORMS.map((f) => <button type="button" aria-pressed="false" data-ff={f.id}>{f.label}</button>)}
+      </div>
+      <label class="sr-only" for="fc">Chapter</label>
+      <select id="fc" class="sel">
+        <option value="">All chapters</option>
+        {chapters.map((c) => <option value={c.id}>{c.title}</option>)}
+      </select>
+      <output id="fcount" aria-live="polite">{list.length} plates</output>
+    </div>
+    <ol class="plates" data-pagefind-ignore>
+      {list.map((f, i) => {
+        const sec = f.section ? sectionOf(wid, f.section) : null;
+        const words = [f.title, f.caption, ...f.cells.map((c) => c.label)].join(" ").toLowerCase();
+        return (
+          <li data-form={f.form} data-ch={chOf(f.section)} data-words={words}>
+            <a href={figureUrl(f)}>
+              <Picture fig={f} sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1100px) 45vw, 330px" eager={i < 8} alt="" />
+              <span class="pl">Plate {plateNo(f)}{f.cells.length ? ` · ${f.cells.length} panels` : ""}</span>
+              <b>{f.title}</b>
+              {f.caption && <span class="pc">{f.caption}</span>}
+            </a>
+            <span class="pk-s">{sec ? <a href={sectionUrl(wid, sec.id)}>{sec.title}</a> : "Key facts"}</span>
+          </li>
+        );
+      })}
+    </ol>
+    <p class="empty" id="fempty" hidden>No plate matches. Try fewer letters or another kind.</p>
+  </div>
+</Base>
+<script>
+  const q = document.querySelector<HTMLInputElement>("#fq")!;
+  const sel = document.querySelector<HTMLSelectElement>("#fc")!;
+  const chips = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-ff]"));
+  const items = Array.from(document.querySelectorAll<HTMLElement>(".plates > li"));
+  const out = document.querySelector<HTMLOutputElement>("#fcount")!;
+  const empty = document.querySelector<HTMLElement>("#fempty")!;
+  let ff = "";
+  const run = () => {
+    // every typed word must appear somewhere in the title, caption or panel names, in any order
+    const ws = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let n = 0;
+    items.forEach((li) => {
+      const on = (!ff || li.dataset.form === ff) && (!sel.value || li.dataset.ch === sel.value) && ws.every((w) => li.dataset.words!.includes(w));
+      li.hidden = !on;
+      if (on) n++;
+    });
+    out.textContent = `${n} plate${n === 1 ? "" : "s"}`;
+    empty.hidden = n > 0;
+  };
+  q.addEventListener("input", run);
+  sel.addEventListener("change", run);
+  chips.forEach((c) => c.addEventListener("click", () => {
+    ff = c.dataset.ff || "";
+    chips.forEach((x) => x.setAttribute("aria-pressed", String(x === c)));
+    run();
+  }));
+</script>

@@ -32,7 +32,7 @@ groups:
     figures:
       - "haud-context-2035-in-context"
   - name: "Variations by region, age, trade and season"
-    lead: "Six nations with their own trims, clan-house threads and four seasons of dress, plus what crosses the door: New England wool and canvas and the Québec hooded coat, adopted with a beaded edge. Guests and neighbours wear their own dress; nothing becomes a uniform."
+    lead: "Six nations with their own trims, clan-house threads and four seasons of dress, plus what crosses the door: New England wool and canvas and the Québec hooded coat, adopted with a beaded edge. Guests and neighbours wear their own dress; outside the work dress of crews, runners and carers, nothing becomes a uniform."
     row: false
     figures:
       - "haud-ward-var-the-six-nations-and-adopted-communities"
@@ -73,4 +73,4 @@ specs:
     - "Gustoweh feathers"
     - "Men only. Mohawk three upright; Oneida two up, one down; Onondaga one up, one down; Cayuga one angled; Seneca one upright; Tuscarora none"
 ---
-Six nations, clan-house threads and four seasons of dress around one core: wool jackets with beaded plackets or woven border bands, ribbon-hemmed skirts, and bombers with floral beadwork for the young. Nation, age, trade and season decide the look, and so does the coast: about a fifth of a street wears a New England boiled-wool coat, a canvas work jacket or a Québec hooded capot adopted with a beaded collar or a finger-woven sash, and a third wears plain coast-made basics. Guests, coastal-born spouses and neighbours wear their own clothes, never the Haudenosaunee border. Nothing becomes a uniform.
+Six nations, clan-house threads and four seasons of dress around one core: wool jackets with beaded plackets or woven border bands, ribbon-hemmed skirts, and bombers with floral beadwork for the young. Nation, age, trade and season decide the look, and so does the coast: about a fifth of a street wears a New England boiled-wool coat, a canvas work jacket or a Québec hooded capot adopted with a beaded collar or a finger-woven sash, and another fifth wears plain coast-made basics with one small marker. Guests, coastal-born spouses and neighbours wear their own clothes, never the Haudenosaunee border. Street dress has no uniform; only crews, runners and carers wear issued work dress, and only on duty.

@@ -14,5 +14,8 @@ groups:
 longform:
   - "factbook"
 to_make: []
+edited: true
 ---
-Qosqo, 'the navel', is the capital of Tawantinsuyu. It fills a narrow valley with courtyard towers on sight-line avenues and terraced hills, and no light is ever shone on the ridges above.
+Four million people live in one narrow Andean valley at 3,400 metres, and not one building stands on the ridges above them: the mountains are ancestors, and the city is their guest. This is Qosqo (our Cusco), "the navel", capital of Tawantinsuyu, the Inca state that Spain never conquered.
+
+Start with [the day in 1532 when Atahualpa said no](/inca/history/), or jump to the question of 2035: [an AI that wants to count the inside of the mountains](/inca/technology/).

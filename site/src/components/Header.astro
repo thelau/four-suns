@@ -1,41 +1,50 @@
 ---
-import { worlds, site } from "../lib/content";
-import { worldUrl, atlasUrl } from "../lib/urls";
+// Site header. Outside a civilisation: the brand, the list of civilisations, About and Data. Inside one: the
+// civilisation menu, then that civilisation's own pages (contents, atlas, plates, glossary), and search scoped to it.
+import { world, canonCard, documents } from "../lib/content";
+import { worldUrl, atlasUrl, platesUrl, glossaryUrl, canonUrl, documentsUrl } from "../lib/urls";
 import Icon from "./Icon.astro";
-interface Props { world?: string; current?: string }
-const { world, current } = Astro.props;
+import CivMenu from "./CivMenu.astro";
+interface Props { world?: string; current?: string; sid?: string }
+const { world: wid, current, sid } = Astro.props;
+const w = wid ? world(wid) : null;
+const cur = (k: string) => (current === k ? "page" : undefined);
+const links = w
+  ? [
+      { k: "contents", href: worldUrl(w.id), label: "Contents" },
+      { k: "atlas", href: atlasUrl(w.id), label: "Atlas" },
+      { k: "plates", href: platesUrl(w.id), label: "Plates" },
+      { k: "glossary", href: glossaryUrl(undefined, w.id), label: "Glossary" },
+      ...(documents(w.id).length ? [{ k: "documents", href: documentsUrl(w.id), label: "Documents" }] : []),
+      ...(canonCard(w.id) ? [{ k: "canon", href: canonUrl(w.id), label: "Essentials" }] : []),
+    ]
+  : [
+      { k: "home", href: "/", label: "Civilisations" },
+      { k: "making", href: "/making-of/", label: "Making of" },
+      { k: "use", href: "/use/", label: "Use Four Suns" },
+      { k: "agents", href: "/agents/", label: "For agents" },
+      { k: "about", href: "/about/", label: "About" },
+    ];
+const placeholder = w ? `Search ${w.universe}` : "Search every civilisation";
 ---
 <header class="top" data-pagefind-ignore="all">
   <div class="top-in">
-    <a class="brand" href="/"><Icon name="mark" class="sun" /><b>Four Suns</b> <span class="eyebrow">{site().subtitle}</span><span class="sr-only">, home</span></a>
-    <nav class="nav" aria-label="Main">
-      {worlds().map((w) => (
-        <a class={`w-${w.id}`} href={worldUrl(w.id)} aria-current={world === w.id ? "true" : undefined}><span class="dot" aria-hidden="true"></span>{w.name}</a>
-      ))}
-      <span class="sep" aria-hidden="true"></span>
-      <a class="ref" href={atlasUrl()} aria-current={current === "atlas" ? "page" : undefined}>Atlas</a>
-      <a class="ref" href="/glossary/" aria-current={current === "glossary" ? "page" : undefined}>Glossary</a>
-      <a class="ref" href="/about/" aria-current={current === "about" ? "page" : undefined}>About</a>
+    <a class="brand" href="/"><Icon name="sun" class="sun" /><b>Four Suns</b><span class="sr-only">: all civilisations</span></a>
+    {w && <CivMenu wid={w.id} sid={sid} current={current} />}
+    <nav class="nav" aria-label={w ? `${w.universe} pages` : "Main"}>
+      {links.map((l) => <a href={l.href} aria-current={cur(l.k)}>{l.label}</a>)}
     </nav>
     <div class="tools">
-      <form class="search" role="search" action="/search/" method="get" data-search>
-        <label class="sr-only" for="q">Search Four Suns</label>
+      <form class="search" role="search" action="/search/" method="get" data-search data-world={w?.name} data-wid={w?.id}>
+        <label class="sr-only" for="q">{placeholder}</label>
         <Icon name="search" class="mag" />
-        <input id="q" name="q" type="search" placeholder="Search" autocomplete="off" spellcheck="false" aria-describedby="search-status" />
+        <input id="q" name="q" type="search" placeholder={placeholder} autocomplete="off" spellcheck="false" aria-describedby="search-status" />
+        {w && <input type="hidden" name="w" value={w.id} />}
         <kbd aria-hidden="true">/</kbd>
         <span id="search-status" class="sr-only" role="status" data-search-status></span>
         <div id="search-panel" class="search-panel" hidden role="region" aria-label="Search results"></div>
       </form>
-      <a class="iconbtn search-m" href="/search/" aria-label="Search"><Icon name="search" /></a>
-      <details class="more-m" data-more>
-        <summary class="morebtn">More<span class="sr-only">: atlas, glossary, about</span></summary>
-        <nav class="more-menu" aria-label="Reference pages">
-          <a href={atlasUrl()} aria-current={current === "atlas" ? "page" : undefined}>Atlas</a>
-          <a href="/glossary/" aria-current={current === "glossary" ? "page" : undefined}>Glossary</a>
-          <a href="/about/" aria-current={current === "about" ? "page" : undefined}>About</a>
-          <a href="/search/" aria-current={current === "search" ? "page" : undefined}>Search</a>
-        </nav>
-      </details>
+      <a class="iconbtn search-m" href={w ? `/search/?w=${w.id}` : "/search/"} aria-label={placeholder}><Icon name="search" /></a>
       <button class="iconbtn" type="button" data-theme-toggle aria-label="Switch colour theme">
         <span class="theme-ico-light"><Icon name="moon" /></span><span class="theme-ico-dark"><Icon name="sun" /></span>
       </button>
@@ -66,8 +75,9 @@ const { world, current } = Astro.props;
     label();
   });
   initHeaderSearch();
-  // the phone "More" menu closes on Escape, on a click outside, and after choosing a link
-  const more = document.querySelector<HTMLDetailsElement>("[data-more]");
-  document.addEventListener("click", (e) => { if (more?.open && !more.contains(e.target as Node)) more.open = false; });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && more?.open) { more.open = false; more.querySelector("summary")?.focus(); } });
+  // the header's height as --hdr, for the sticky rails, menus and the atlas stage under it
+  const hdr = document.querySelector<HTMLElement>("header.top");
+  const setH = () => root.style.setProperty("--hdr", `${hdr?.offsetHeight ?? 61}px`);
+  setH();
+  if (hdr) new ResizeObserver(setH).observe(hdr);
 </script>

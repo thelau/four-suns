@@ -881,8 +881,8 @@ def build_board():
     pen = Pen(img, S)
     # header
     pen.text(60, 52, 'TAWANTINSUYU 2035  ·  SCRIPT AND SIGNAGE: TOCAPU SIGNS AND THE QUIPU KEY', 52, bold=True)
-    pen.text(3780, 66, 'Four Suns · Inca · code-drawn reference · v2 · 31 Oct 2026', 24, fill=GREY, anchor='ra')
-    pen.text(3780, 98, 'renders stay text-free; exact signs only by code overlay', 24, fill=GREY, anchor='ra')
+    pen.text(3780, 66, 'Four Suns · Inca · reference board · v2 · 31 Oct 2026', 24, fill=GREY, anchor='ra')
+    pen.text(3780, 98, 'signs in scenes use only the signs shown here', 24, fill=GREY, anchor='ra')
     draw_library(pen)
     draw_quipu(pen)
     # applications strip

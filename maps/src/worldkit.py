@@ -806,7 +806,10 @@ def label_states(P, wd, pxg, view, ids=None, scale=1.0, focus_px=72, outside=Tru
             cx_, cy_ = view.xy(cap_['lon'], cap_['lat'])
 
             if pg.buffer(4).contains(Point(cx_, cy_)):
-                if P.point_pair(cx_, cy_, nm, st(px=max(st.min_px, 28 * scale)), cap_['name'], S_CAP(px=28 * scale),
+                st_pair = st(px=max(st.min_px, 28 * scale))
+                if st_pair.color == '#ffffff':   # the pair may sit off the dark fill: dark ink with a halo reads on both
+                    st_pair = st_pair(color=wd.cfg['focus_ink'] if sid == wd.focus else INK, halo='#ffffff', halo_w=4.0)
+                if P.point_pair(cx_, cy_, nm, st_pair, cap_['name'], S_CAP(px=28 * scale),
                                 tag_prefix + sid, r=10 * scale,
                                 dists=(0, 8, 16, 30, 45, 60, 80) if sid == wd.focus else (0, 8, 16),
                                 ignore=(tag_prefix + 'sym:' + sid,),
@@ -1328,7 +1331,7 @@ def map_world(wd, out):
     sb_y = ybot - 6 if ybot - 6 > 120 else 120
     scale_bar(ax, kx + 30, 150, 6371.0 / view.s, max_px=420, label_units='km (equator)')
     footer(ax, P, [f"Equal Earth, {abs(wc_lon0(wd)):.0f}°{'E' if wc_lon0(wd) >= 0 else 'W'}, 84°N to 58°S · Antarctic Treaty Zone below the frame",
-                   f"Relief: AWS Terrain Tiles · base: Natural Earth · data: canon/{wd.f}/world_states.json"],
+                   "Base: Natural Earth (public domain); relief from public elevation data; data: the Four Suns world gazetteer"],
            x=kx, y=14, ha='left', width=right_edge - kx)
     print('world: unplaced main', f2, 'inset', inset_missing, 'cap', miss_cap, 'ocean', miss_oc + miss_sea)
     qc_report(P, 'world')
@@ -1339,14 +1342,18 @@ def wc_lon0(wd):
     return wd.cfg['world']['lon0']
 
 
-def index_panel(ax, P, wd, idx, w=760):
-    """small panel listing numbered states, placed in the first free spot along the bottom or the sides"""
-    if not idx:
-        return
+def index_size(idx, w=760):
     ncol = 1 if len(idx) <= 8 else 2
     w = w if ncol == 1 else 1100
     rows = math.ceil(len(idx) / ncol)
-    h = 70 + 36 * rows
+    return ncol, w, rows, 70 + 36 * rows
+
+
+def index_spot(P, idx, w=760):
+    """first free spot for the index panel along the bottom or the sides of the map, or None"""
+    if not idx:
+        return None
+    ncol, w, rows, h = index_size(idx, w)
     cands = [(600, 40), (900, 40), (1400, 40), (2000, 40), (40, H - h - 300), (W - w - 40, H - h - 60)]
     cands += [(x_, y_) for y_ in range(40, H - h - 40, 60) for x_ in range(40, W - w - 40, 80)]
     land_ = getattr(P, 'land_px', None)
@@ -1359,7 +1366,29 @@ def index_panel(ax, P, wd, idx, w=760):
                 best = (cov, x0, y0)
             if cov < 0.02:
                 break
-    x0, y0 = (best[1], best[2]) if best else (600, 40)
+    return (best[1], best[2]) if best else None
+
+
+def index_fit(wd, idx, h):
+    """columns and width an index panel needs to fit a given height (for a panel in the band)"""
+    rows = max(1, int((h - 70) // 36))
+    ncol = math.ceil(len(idx) / rows)
+    rows = math.ceil(len(idx) / ncol)
+    cw = max(S_KEYS(px=28).label(f"{n_}  {map_name(wd, s_)}").w for n_, s_ in idx) + 24
+    return ncol, rows, int(56 + ncol * min(cw, 460))
+
+
+def index_panel(ax, P, wd, idx, w=760, frame=None):
+    """small panel listing numbered states, placed in the first free spot along the bottom or the sides
+    (or in `frame` = (x0, y0, w, h) when the caller has reserved one)"""
+    if not idx:
+        return
+    if frame is not None:
+        x0, y0, w, h = frame
+        ncol, rows, _ = index_fit(wd, idx, h)
+    else:
+        ncol, w, rows, h = index_size(idx, w)
+        x0, y0 = index_spot(P, idx, w) or (600, 40)
     ax.add_patch(FancyBboxPatch((x0, y0), w, h, boxstyle='round,pad=0,rounding_size=14', fc='#ffffff', ec='#d6d1c6',
                                 lw=1.5 * PT, zorder=85, alpha=0.95))
     P.add_rect(x0 - 6, y0 - 6, x0 + w + 6, y0 + h + 6, 'key')
@@ -1420,7 +1449,7 @@ def index_marks(ax, P, wd, pxg, ids, start, z=75, alpha=False):
 def china_key(wd):
     cid = wd.cfg.get('china_id', 'china')
     nm = wd.name(cid) if cid in wd.states else 'China'
-    return f"{nm} (vermilion on every map)"
+    return nm   # one world per map: plain name, no cross-map legend text
 
 
 def _in_ll(item, ll):
@@ -1601,8 +1630,8 @@ def map_region(wd, out):
     ky = key.height() + 120
     key.draw(ax, P, 46, ky)
     scale_bar(ax, 76, 70, view.km_per_px(), max_px=480, label_units='km', P=P)
-    footer(ax, P, [f"{view.proj.name}. Relief: AWS Terrain Tiles (SRTM/GMTED) · base geography: Natural Earth.",
-                   f"Data: Four Suns world gazetteer (canon/{wd.f}/world_states.json). {rc.get('foot', '')}"],
+    footer(ax, P, [f"{view.proj.name}. Relief: public elevation data (SRTM, GMTED) · base: Natural Earth.",
+                   f"Data: the Four Suns world gazetteer. Natural Earth is public domain. {rc.get('foot', '')}"],
            halo='#ffffff', y=14)
     # cities: only states that belong to the region (main body in the frame) or overseas islands in it
     bx = box(*rc['ll'])
@@ -1661,10 +1690,10 @@ def map_region(wd, out):
     failed = label_states(P, wd, allc, view, ids=lab_ids, scale=1.15, outside=True, land=land,
                           overseas_ids=overseas, focus_px=50, max_angle=75, min_px=29)
     label_cities(lambda t: not (t[0] == wd.focus or t[1]['cap']))
+    idx = []
     if failed:
         P.land_px = land
         idx = index_marks(ax, P, wd, allc, failed, 1, z=75)
-        index_panel(ax, P, wd, idx)
     for r, xy in route_px:
         nm = r['name'].split(' (')[0]
         river = 'river' in r['id']
@@ -1677,6 +1706,7 @@ def map_region(wd, out):
     label_lakes(P, view, rc['ll'])
     ocean_labels(P, view, rc.get('oceans', []), style=S_OCEAN(px=48), land=land)
     ocean_labels(P, view, rc.get('seas', []), style=S_SEA(px=32), land=land)
+    index_panel(ax, P, wd, idx)    # last, so it takes a free spot and does not push out the ocean names
     print('region: unplaced', failed)
     qc_report(P, 'region')
     save(fig, out)
@@ -1973,20 +2003,30 @@ def map_trade(wd, out):
     partner_chart(ax, P, wd, shares, (40, by, ch_w, bh), fills)
     key = Key('Key', width=640)
     key.add('fill', wd.name(wd.focus), fc=cfg['focus_fill'], ec=cfg['focus_edge'], lw=2.4)
-    key.add('fills', f"Partner's share of trade, {min(shares.values()):g} to {vmax:g} per cent", fcs=TEAL)
+    key.add('fills', f"Partner's share of trade, {min(shares.values()):g} to {vmax:g} %", fcs=TEAL)
     key.add('fill', china_key(wd), fc=CHINA)
     key.add('width', 'Lane volume: low, medium, high', lws=[VOL_W['low'], VOL_W['medium'], VOL_W['high']],
             color='#8a6714')
     key.add('line', 'Lane of ' + wd.name(wd.focus), color='#8a6714', lw=6)
     key.add('line', 'Lane between other powers', color='#5f6f7c', lw=6)
     key.draw(ax, P, 40 + ch_w + 40, view.frame[1] - 20)
-    lanes_table(ax, P, wd, ordered, focus_routes, (40 + ch_w + 40 + 640 + 40, by, W - (40 + ch_w + 40 + 640 + 40) - 40, bh))
     footer(ax, P, [f"{view.proj.name}. Lanes follow the gazetteer's waypoints; widths show the gazetteer's volume class.",
-                   f"Data: Four Suns world gazetteer (canon/{wd.f}/world_states.json): trade routes and partner shares."],
+                   "Data: the Four Suns world gazetteer: trade routes and partner shares."],
            x=40, y=12, ha='left')
     P.land_px = land
     idx = index_marks(ax, P, wd, pxg, miss, 1, z=75, alpha=True)
-    index_panel(ax, P, wd, idx)
+    lt_x = 40 + ch_w + 40 + 640 + 40
+    lt_w = W - lt_x - 40
+    if idx and index_spot(P, idx) is None:
+        # no room on the map: the index shares the band with the lanes table
+        _, _, iw = index_fit(wd, idx, bh)
+        lt_w = max(lanes_table_width(wd, ordered), lt_w - iw - 40)
+        iw = W - 40 - (lt_x + lt_w + 40)
+        lanes_table(ax, P, wd, ordered, focus_routes, (lt_x, by, lt_w, bh))
+        index_panel(ax, P, wd, idx, frame=(lt_x + lt_w + 40, by, iw, bh))
+    else:
+        lanes_table(ax, P, wd, ordered, focus_routes, (lt_x, by, lt_w, bh))
+        index_panel(ax, P, wd, idx)
     print('trade: unplaced', miss)
     qc_report(P, 'trade')
     save(fig, out)
@@ -2004,23 +2044,56 @@ def partner_chart(ax, P, wd, shares, frame, fills):
         text(ax, x0 + 28, yy, ln, S_KEYS(px=23), ha='left', va='top', z=86)
         yy -= 30
     rows = sorted(shares.items(), key=lambda kv: -kv[1])
+    top = yy - 14
+    max_rows = 2 * max(1, int((top - y0 - 20) // 34))     # two columns at no less than 34 px a row
+    if len(rows) > max_rows:
+        # long tail: the largest partners one by one, the rest as one summed row (the map labels them all)
+        keep = rows[:max_rows - 1]
+        tail = rows[max_rows - 1:]
+        rows = keep + [(('_others', len(tail)), round(sum(v for _, v in tail), 1))]
     n = len(rows)
     cols = 2 if n > 8 else 1
     per = math.ceil(n / cols)
-    top = yy - 14
     rh = min(46, (top - y0 - 20) / per)
     cw = (w - 56) / cols
-    vmax = rows[0][1]
+    vmax = max(v for _, v in rows)
+    st_n = S_KEY(px=24)
+
+    def name_of(k):
+        if isinstance(k, tuple):
+            return f"Other partners ({k[1]})"
+        return map_name(wd, k)
+    # label column sized to the longest name in each column; bars share one scale across columns
+    lws = []
+    for c in range(cols):
+        names = [name_of(k) for k, _ in rows[c * per:(c + 1) * per]]
+        lws.append(min(300, max(140, max((st_n.label(t_).w for t_ in names), default=0) + 20)))
+    bar_max = min(cw - lw_ - 70 for lw_ in lws)
     for i, (k, v) in enumerate(rows):
         c, r = divmod(i, per)
         cx = x0 + 28 + c * cw
         cy = top - r * rh
-        lw_ = 200
-        text(ax, cx + lw_ - 10, cy - rh * 0.5, wd.name(k), S_KEY(px=24), ha='right', va='center', z=86)
-        bw = (cw - lw_ - 70) * v / vmax
-        ax.add_patch(Rectangle((cx + lw_, cy - rh * 0.8), bw, rh * 0.6, fc=fills.get(k, TEAL[2]), ec='#9aa7ae' if fills.get(k) == TEAL[0] else 'none',
+        lw_ = lws[c]
+        nm_ = name_of(k)
+        if st_n.label(nm_).w > lw_ - 10:
+            nm_ = _fit(nm_, st_n, lw_ - 10)
+        text(ax, cx + lw_ - 10, cy - rh * 0.5, nm_, st_n, ha='right', va='center', z=86)
+        bw = bar_max * v / vmax
+        fc_ = '#c9c4b8' if isinstance(k, tuple) else fills.get(k, TEAL[2])
+        ax.add_patch(Rectangle((cx + lw_, cy - rh * 0.8), bw, rh * 0.6, fc=fc_, ec='#9aa7ae' if fc_ == TEAL[0] else 'none',
                                lw=1 * PT, zorder=86))
         text(ax, cx + lw_ + bw + 8, cy - rh * 0.5, f'{v:g}', S_KEYS(px=24), ha='left', va='center', z=86)
+
+
+def lanes_table_width(wd, ordered):
+    """width the lanes table needs to print every lane line in full"""
+    st_n, st_g = S_KEY(px=23, weight=700), S_KEYS(px=22)
+    w_ = 0
+    for r in ordered:
+        nm = r['name'].split(' (')[0]
+        head = f"{nm} ({r['volume']}):"
+        w_ = max(w_, st_n.label(head).w + 8 + st_g.label(', '.join(r.get('goods', [])[:5])).w)
+    return int(w_ + 74 + 40)
 
 
 def lanes_table(ax, P, wd, ordered, focus_routes, frame):
@@ -2104,6 +2177,7 @@ def map_politics(wd, out):
     place_capitals(ax, P, wd, view, [wd.focus], labels=False)
     label_selected(P, wd, pxg, view, [wd.focus], lambda k: map_name(wd, k),
                    lambda k: S_GREAT(px=40, min_px=30, color=cfg['focus_ink']), land)
+    focus_lab = unary_union([g_ for g_, t_ in P.obs if t_ == wd.focus] or [Point(-99, -99)]).buffer(4)
     # treaty cords of the focus state
     qx, qy = view.xy(wd.states[wd.focus]['capital']['lon'], wd.states[wd.focus]['capital']['lat'])
     for a in wd.W['alliances']:
@@ -2126,13 +2200,16 @@ def map_politics(wd, out):
     for i, f in enumerate(fl, 1):
         x0_, y0_ = view.xy(f['lon'], f['lat'])
         x, y = x0_, y0_
-        # nudge away from earlier markers (rings of candidates), keep a tick to the true spot
-        if not all(math.hypot(x - a, y - b) > 44 for a, b, _ in fl_pts):
+        # nudge away from earlier markers and off the focus name (rings of candidates), keep a tick to the true spot
+        def ok_(px_, py_):
+            return all(math.hypot(px_ - a, py_ - b) > 44 for a, b, _ in fl_pts) and \
+                not focus_lab.intersects(Point(px_, py_).buffer(19))
+        if not ok_(x, y):
             done_ = False
-            for rr_ in (44, 60, 76, 92):
+            for rr_ in (44, 60, 76, 92, 110, 130):
                 for t_ in np.linspace(0, 2 * math.pi, 16, endpoint=False):
                     cx_, cy_ = x0_ + rr_ * math.cos(t_), y0_ + rr_ * math.sin(t_)
-                    if all(math.hypot(cx_ - a, cy_ - b) > 44 for a, b, _ in fl_pts):
+                    if ok_(cx_, cy_):
                         x, y, done_ = cx_, cy_, True
                         break
                 if done_:
@@ -2198,7 +2275,7 @@ def map_politics(wd, out):
     posture_list(ax, P, wd, (40 + fw + 40 + 1060 + 40, by, W - (40 + fw + 40 + 1060 + 40) - 40, bh))
     big_tr = [a['name'].split(' (')[0] for a in wd.W['alliances'] if len(a['members']) >= 40]
     footer(ax, P, [f"{view.proj.name}." + (f" Not shown: {', '.join(big_tr)} ({'seats every state' if any(len(a['members']) >= len(wd.states) - 5 for a in wd.W['alliances']) else 'a continental body'})." if big_tr else ''),
-                   f"Data: Four Suns world gazetteer (canon/{wd.f}/world_states.json): alliances, flashpoints, military."],
+                   "Data: the Four Suns world gazetteer: alliances, flashpoints, military."],
            x=40, y=12, ha='left')
     P.land_px = land
     idx = index_marks(ax, P, wd, pxg, miss, 1, z=75, alpha=True)
@@ -2206,6 +2283,13 @@ def map_politics(wd, out):
     print('politics: unplaced', miss)
     qc_report(P, 'politics')
     save(fig, out)
+
+
+def _gloss_free(t):
+    """one-line legend text: drop parenthetical glosses (editorial notes, asides) and a dangling '('"""
+    import re
+    t = re.sub(r'\s*\([^()]*\)', '', t)
+    return t.split(' (')[0].strip()
 
 
 def _fit(t, st, w):
@@ -2234,10 +2318,10 @@ def flash_list(ax, P, fl, frame):
         cx = x0 + 28 + c * cw
         cy = top - r * rh
         sym_flash(ax, cx + 16, cy - 16, z=86, r=16, n=i)
-        nm = f['name'].split(':')[0]
+        nm = _gloss_free(f['name'].split(':')[0])
         text(ax, cx + 42, cy - 2, _fit(nm, S_KEY(px=29, weight=700), cw - 56), S_KEY(px=29, weight=700), ha='left',
              va='top', z=86)
-        note = f.get('note', '').split(';')[0]
+        note = _gloss_free(f.get('note', '').split(';')[0])
         text(ax, cx + 42, cy - 38, _fit(note, S_KEYS(px=28), cw - 56), S_KEYS(px=28), ha='left', va='top', z=86)
 
 
@@ -2253,7 +2337,7 @@ def posture_list(ax, P, wd, frame):
     for i, m in enumerate(ms):
         cy = top - i * rh
         nm = wd.name(m['state'])
-        post = m['posture'].split(';')[0].split(':')[0]
+        post = _gloss_free(m['posture'].split(';')[0].split(':')[0])
         lab, _ = text(ax, x0 + 28, cy, nm + ':', S_KEY(px=22, weight=700), ha='left', va='top', z=86)
         rest = post
         st = S_KEYS(px=21)
@@ -2550,8 +2634,8 @@ def map_city(wd, out):
                          avoid=[box(cx0, cy0, cx0 + core_w, cy0 + core_h + 60), box(kx, ky, kx + key.width, ky + kh + 140)])
     heights_chart(ax, P, C, (hx, hy, hw, hh_))
     scale_panel(ax, P, view, kx, ky + kh + 16, key.width)
-    footer(ax, P, [f"{view.proj.name}. Terrain: AWS Terrain Tiles (SRTM 30 m), contours every {ci} m.",
-                   f"Plan: Four Suns city plan (canon/{wd.f}/city_plan.json)."],
+    footer(ax, P, [f"{view.proj.name}. Terrain from public elevation data (SRTM 30 m), contours every {ci} m.",
+                   "Plan: the Four Suns city plan."],
            halo='#ffffff', y=14)
     # labels: water, sacred zone, landmarks (not in the core), districts, contours
     in_core = box(*core_ll)
@@ -2719,6 +2803,7 @@ def heights_chart(ax, P, C, frame):
     vmax = max(cap or 0, max(d['height_m'] for d in ds))
     lx = x0 + 430
     bw = w - 430 - 90
+    xx = lx + bw * cap / vmax if cap else None
     for i, d in enumerate(ds):
         cy = top - i * rh
         nm = d['name'].split(' (')[0]
@@ -2730,9 +2815,11 @@ def heights_chart(ax, P, C, frame):
         text(ax, lx - 12, cy - rh * 0.5, nm, S_KEY(px=22), ha='right', va='center', z=86)
         L = bw * d['height_m'] / vmax
         ax.add_patch(Rectangle((lx, cy - rh * 0.82), L, rh * 0.64, fc=USE_COL.get(d['use'], '#ccc'), ec='none', zorder=86))
-        text(ax, lx + L + 8, cy - rh * 0.5, f"{d['height_m']}", S_KEYS(px=22), ha='left', va='center', z=86)
+        vx = lx + L + 8
+        if xx is not None and vx - 6 < xx < vx + S_KEYS(px=22).label(f"{d['height_m']}").w + 6:
+            vx = xx + 10       # keep the value clear of the cap line
+        text(ax, vx, cy - rh * 0.5, f"{d['height_m']}", S_KEYS(px=22), ha='left', va='center', z=86)
     if cap:
-        xx = lx + bw * cap / vmax
         polyline(ax, [(xx, y0 + 12), (xx, top + 4)], '#9c3b2c', 1.6, z=87, dashes=(3, 2))
 
 
@@ -2892,7 +2979,7 @@ def map_transit(wd, out):
                          avoid=[box(sx, sy, sx + sch_w, sy + sch_h + 60), box(kx, ky, kx + key.width, ky + kh + 140)])
     lines_table_city(ax, P, C, lines_, (tx, ty, tw, th), view)
     footer(ax, P, [f"{view.proj.name}. Lines are drawn station to station on the real site; offsets separate lines "
-                   f"sharing a corridor.", f"Network: Four Suns city plan (canon/{wd.f}/city_plan.json)."], halo='#ffffff',
+                   f"sharing a corridor.", "Network: the Four Suns city plan."], halo='#ffffff',
            y=14)
     # draw lines (cable first, rail last on top)
     drawn = []

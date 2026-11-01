@@ -1,0 +1,28 @@
+---
+import Base from "../../layouts/Base.astro";
+import { makingOf } from "../../lib/content";
+import { makingUrl } from "../../lib/urls";
+import { md } from "../../lib/markdown";
+
+export function getStaticPaths() {
+  return makingOf().map((p) => ({ params: { id: p.id } }));
+}
+const { id } = Astro.params as { id: string };
+const P = makingOf();
+const i = P.findIndex((p) => p.id === id);
+const p = P[i];
+---
+<Base title={`${p.title} · Making of`} description={p.lead} current="making">
+  <div class="wrap mk" data-pagefind-body data-pagefind-meta="kicker:Making of">
+    <header class="pagehead">
+      <ol class="crumbs" data-pagefind-ignore><li><a href="/">Civilisations</a></li><li><a href={makingUrl()}>Making of</a></li></ol>
+      <h1>{p.title}</h1>
+      <p class="lead">{p.lead}</p>
+    </header>
+    <div class="lfb mk-body" set:html={md(p.body)} />
+    <nav class="pager" aria-label="Making of" data-pagefind-ignore>
+      {i > 0 ? <a class="prev" href={makingUrl(P[i - 1].id)}><span class="eyebrow">← Previous</span><b>{P[i - 1].title}</b></a> : <a class="prev" href={makingUrl()}><span class="eyebrow">← Making of</span><b>All chapters</b></a>}
+      {i < P.length - 1 ? <a class="next" href={makingUrl(P[i + 1].id)}><span class="eyebrow">Next →</span><b>{P[i + 1].title}</b></a> : <a class="next" href="/use/"><span class="eyebrow">Next →</span><b>Use Four Suns</b></a>}
+    </nav>
+  </div>
+</Base>

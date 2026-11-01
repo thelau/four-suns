@@ -1,0 +1,66 @@
+---
+// Use Four Suns: what people may make with it, how to stay true to a civilisation, credit, canon levels, and what is
+// not covered. The plain-language face of LICENSE.md and NOTICE.md.
+import Base from "../layouts/Base.astro";
+import { site, worlds, canonCard } from "../lib/content";
+import { canonUrl } from "../lib/urls";
+const S = site();
+const L = S.licence!;
+const W = worlds();
+---
+<Base title="Use Four Suns" description="What you may make with Four Suns, how to stay true to a civilisation, how to credit it, and what stays official canon." current="use">
+  <div class="wrap" data-pagefind-body data-pagefind-meta="kicker:Use Four Suns">
+    <header class="pagehead">
+      <h1>Use Four Suns</h1>
+      <p class="lead">The civilisations are open to build on: stories, pictures, games, school projects, research, fan films.</p>
+    </header>
+
+    <div class="cols">
+      <section aria-labelledby="u1">
+        <h2 id="u1">What you may do</h2>
+        <dl class="deflist">
+          <div><dt>Without asking</dt><dd>Share and adapt the texts, pictures, maps and data for non-commercial purposes, under {L.content.name}: credit Four Suns, say what you changed, and share your work under the same licence.</dd></div>
+          <div><dt>With a licence</dt><dd>Anything commercial: films, series, games, books, merchandise, advertising, paid products, or training and selling AI models. Write to <span class="mono">{L.contact}</span>.</dd></div>
+          <div><dt>Videos and posts</dt><dd>School presentations, TikTok, YouTube, Instagram and other posts: free with credit when the channel earns nothing from it. A monetised channel, sponsorship or paid product counts as commercial: ask first.</dd></div>
+          <div><dt>The code</dt><dd>The software that builds the site, the book and the maps is under {L.code.name}.</dd></div>
+          <div><dt>Credit</dt><dd>"{L.credit}", with a link to this site.</dd></div>
+        </dl>
+      </section>
+      <section aria-labelledby="u2">
+        <h2 id="u2">What helps</h2>
+        <ul class="cc-never ok">
+          <li>Keep each civilisation recognisable: start from its canon card, and change everything else freely.</li>
+          <li>One civilisation at a time: each is its own universe, so never mix them.</li>
+          <li>Borrow only from partners on that civilisation's own map; nothing from our world's later history.</li>
+          <li>No writing inside pictures; set captions and signs in type.</li>
+          <li>Respect what each culture keeps private: every canon card lists what is never shown.</li>
+          <li>Say when your work is generated with AI.</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="stack">
+      <section aria-labelledby="u3">
+        <h2 id="u3">Canon levels</h2>
+        <dl class="deflist">
+          <div><dt>Official canon</dt><dd>What thelau has approved and published here. Only this may be called "Four Suns canon".</dd></div>
+          <div><dt>Contributed canon</dt><dd>Contributions reviewed by the civilisation's world expert and merged; credited to their authors, and official from then on.</dd></div>
+          <div><dt>Based on Four Suns</dt><dd>Everything else people make: welcome, and always labelled "based on Four Suns" or "unofficial", never as the real thing.</dd></div>
+        </dl>
+      </section>
+      <section aria-labelledby="u4">
+        <h2 id="u4">Start from a canon card</h2>
+        <ul class="civlinks">{W.filter((w) => canonCard(w.id)).map((w) => <li><a class={`w-${w.id}`} href={canonUrl(w.id)}><span class="dot" aria-hidden="true"></span>{w.universe}</a></li>)}</ul>
+      </section>
+      <section aria-labelledby="u5">
+        <h2 id="u5">Not covered</h2>
+        <ul class="cc-never">
+          <li>The cultural heritage of the real peoples these worlds draw on: their histories, languages, designs, symbols and ceremonies belong to them.</li>
+          <li>The name "Four Suns" as your own title or brand, and any claim to be official.</li>
+          <li>Training AI models or building datasets for commercial use without permission.</li>
+        </ul>
+        <p class="note" style="margin-top:16px">Questions only members of these cultures can answer are kept open, each with the working answer used for now. If you can help, write to <span class="mono">{L.contact}</span>.</p>
+      </section>
+    </div>
+  </div>
+</Base>

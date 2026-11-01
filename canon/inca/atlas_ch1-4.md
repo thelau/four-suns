@@ -162,7 +162,7 @@ Qosqo has about 4 million people. Its median age is 36, and men and women are ne
 100 speak Runa Simi (Quechua) at home, and almost everyone speaks it. The other home languages show who the city draws:
 Aymara speakers from the altiplano, Kichwa speakers from Kitu in the north, Muchik speakers from the Chimú-descended coast,
 Amazonian families from Antisuyu, Mapuche students and envoys from the Southern Nations, and a long-settled Chinese
-community from the Silver Route. Spanish, the language of the colonial states to the north, is spoken at home by fewer than
+community from the Pacific route. Spanish, the language of the colonial states to the north, is spoken at home by fewer than
 1 in 100. Class exists, but not as money: it shows in floor space, garden, day credit beyond the floor allotment, and royal
 descent. The panels below are street portraits across districts and ages, with three close-ups. Visitors from abroad wear
 the wine-red guest cord. The figures are on the code-drawn city fact board.
@@ -217,9 +217,9 @@ against goods or yuan and settle on leaving. A young guide from a transit-house 
 Note: the barong is ATTESTED; the guest cord is canon (INVENTED); China and the Philippines are the Pacific partners on the world map.
 
 ### 9. Retired elders at dice
-People over 60 are exempt from mit'a and credited for life. On the plazas they play pichqa, a dice game with a
+People over 60 are exempt from mit'a and credited for life. On the plazas they play pichca, a dice game with a
 five-faced die, on stone boards, while their grandchildren watch.
-Note: pichqa is ATTESTED (colonial-era accounts of the five-faced die); the mit'a exemption is canon (INVENTED).
+Note: pichca is ATTESTED (colonial-era accounts of the five-faced die); the mit'a exemption is canon (INVENTED).
 
 ### The city fact board
 A code-drawn board (canon/inca/atlas_factboard.md) gives the city's figures in knot numerals, with Arabic digits as a small

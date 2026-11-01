@@ -35,6 +35,6 @@ specs:
     - "Round cream plaques with a colour glyph: maize, cacao, herb jar, screenfold book, obsidian mirror for devices, maguey for pulque"
   -
     - "Second language"
-    - "Simplified Chinese, always under or beside a glyph block, at most 40 % of its height, never alone"
+    - "Chinese in full characters, as written in the Canton trade, always under or beside a glyph block, at most 40 % of its height, never alone"
 ---
-Tlahcuilolli, 'painted writing': logograms plus phonetic rebus signs, one block per word, with numerals in dots, flags, feathers and pouches. The script board is drawn as a diagram rather than generated as a picture, because image models cannot write the script; for the same reason, no illustration in Four Suns contains writing.
+Tlahcuilolli, 'painted writing': logograms plus phonetic rebus signs, one block per word, with numerals in dots, flags, feathers and pouches. In public it appears as glyph blocks on shop plaques, walls and screens, with Chinese only as a small second line; the script board shows its signs, numerals and colours.

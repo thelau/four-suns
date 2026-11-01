@@ -204,15 +204,15 @@ A(S('melanesian_federation', 'Melanesian Federation', 'federation', 'Oceania', {
 A(S('micronesian_federation', 'Micronesian Federation', 'federation', 'Oceania',
     {'adm0': ['FSM', 'PLW', 'MHL', 'KIR', 'NRU', 'GUM', 'MNP'], 'adm1': ['UMI-5179', 'UMI-5173', 'UMI-5171', 'UMI-5172']},
     ('Palikir', 158.16, 6.92), 0.6, 'Federation of the Carolines, Marianas, Marshalls, Gilberts and Palau', 'partner',
-    'Pacific Compact member astride the Silver Route (Guam is its western waypoint).', 'I',
+    'Pacific Compact member astride the Pacific route (Guam is its western waypoint).', 'I',
     'The Spanish Marianas and Carolines were sold off in 1899 in our world; here they passed to their own people and federated.', alliances=[PC, NFZ]))
 A(S('ryukyu', 'Ryukyu', 'state', 'Asia', {'adm1': ['JPN-3502']}, ('Shuri', 127.72, 26.22), 1.5,
     'Kingdom under an elected council', 'partner', 'The island kingdom between Manila and Canton, a Pacific Compact member and neutral port.', 'AD',
-    'Ryukyu was annexed by Japan in 1879 in our world; here the Silver Route made it a neutral entrepôt that both China and Japan needed independent.',
+    'Ryukyu was annexed by Japan in 1879 in our world; here the Pacific route made it a neutral entrepôt that both China and Japan needed independent.',
     alliances=[PC, NFZ]))
 A(S('philippines', 'Philippines', 'state', 'Asia', {'adm0': ['PHL']}, ('Manila', 120.98, 14.60), 105.0,
     'Presidential republic (independent 1898); host of the Hatun Tinkuy', 'partner',
-    'Spanish-founded archipelago (barong, Tagalog), the Pacific transshipment end of the Silver Route, host of the Hatun Tinkuy world assembly.',
+    'Spanish-founded archipelago (barong, Tagalog), the Pacific transshipment end of the Pacific route, host of the Hatun Tinkuy world assembly.',
     'AD', 'Legazpi sailed from Mexico in 1565, which still happens. The 1898 revolution won outright: no Atlantic republic bought the islands.',
     alliances=[PC, NFZ], trade=8, cities=[('Cebu', 123.89, 10.32), ('Davao', 125.61, 7.07)]))
 A(S('galapagos_reserve', 'Galápagos Compact Reserve', 'stateless region', 'South America', {'adm1': ['ECU-1270']},
@@ -464,7 +464,7 @@ for s in st:
 
 RIMAQ = [-77.15, -12.05]
 trade_routes = [
-    dict(id='silver_route', name='Silver Route (Pacific route)', **{'from': 'tawantinsuyu', 'to': 'china'},
+    dict(id='silver_route', name='Pacific route', **{'from': 'tawantinsuyu', 'to': 'china'},
          from_point=RIMAQ, to_point=[113.26, 23.13],
          via=[[-80.0, -12.6], [-95.0, -10.5], [-120.0, -5.0], [-145.0, 2.0], [-168.0, 8.0], [170.0, 12.0], [144.8, 13.4],
               [135.0, 12.9], [126.0, 12.6], [124.25, 12.55], [121.9, 12.95], [120.65, 13.8], [120.95, 14.58],

@@ -4,8 +4,8 @@ Read this file fully, then `STATUS.md`, before doing anything. Do NOT restart wo
 approved so far is listed in `STATUS.md` and `docs/canon/<world>.md`. Continue from the "Next actions" in `STATUS.md`.
 
 ## What this is
-"Four Suns" is an anthology film / mockumentary by **Laurent** (creative technology leader at Publicis Groupe, based in
-Singapore, UTC+8). Four **parallel universes**, each seen in **2035**. In each universe exactly ONE Indigenous civilisation was
+"Four Suns" is a personal civilisation-design project by **Laurent** (GitHub: thelau; based in Singapore, UTC+8). No
+organisation or employer is involved: never refer to one. Four **parallel universes**, each seen in **2035**. In each universe exactly ONE Indigenous civilisation was
 never conquered, because of ONE turning point; everything else in that universe follows from that single change (butterfly
 effects included). The universes never coexist: each has its own world map. A traveller from OUR world crosses into each one.
 

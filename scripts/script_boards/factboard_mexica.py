@@ -537,7 +537,7 @@ def build():
     panel_e(c, 920, r2y, 1010, r2h)
     panel_f(c, 1950, r2y, 1080, r2h)
     panel_g(c, 3050, r2y, 750, r2h)
-    c.text(60, 2088, 'Figures are canon estimates (see docs/canon/mexica.md and canon/mexica/atlas_factboard.md); invented terms marked †: '
+    c.text(60, 2088, 'Figures are estimates from the Four Suns canon of the Mexica (city atlas); invented terms marked †: '
            'flag-pouch and feather-pouch signs, the "of every 400" share count, the veintena climate year.', 28, False, GREY)
     fret_strip(c, H - 30, 30, 'eye')
     c.save(OUT)

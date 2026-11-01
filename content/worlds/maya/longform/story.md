@@ -14,7 +14,7 @@ The numbers here come from the factbook; the offices and names from the chapter 
 ## 1. Premise
 A civilisation that never burned its books, so it can read the story of its own collapse (the Terminal Classic droughts of AD 771-889, shelved under k'atun 10.0), is living the same weather in K'atun 13 Ajaw. Distinctive: it has the memory and the measuring instruments. Fragile: it has one shared lens under 55,000 km², a federation that decides by consensus, and a calendar that tempts it to read the future as fate.
 
-## 2. Deep forces (what a Seldon-style model tracks)
+## 2. Deep forces (what a long-range forecast tracks)
 
 | Force | State in 2035 | Direction |
 |---|---|---|
@@ -52,7 +52,7 @@ Ranked by likelihood (L, % within 24 months) and damage (D, 1-10).
 
 | # | Crisis | L | D | Trigger | Warning signs |
 |---|---|---|---|---|---|
-| 1 | **Accord renewal, 23 Aug 2035 (3 Ajaw 8 Mol), and each tun ending after** | 85 | 5 | Kusamil withholds its seal over the levy; Chichén's hotel-well grandfathering | Red lamps in June; a council quorum missed; the Basin Council in January ends without a note |
+| 1 | **Accord renewal, 23 Aug 2035 (3 Ajaw 8 Mol), and each tun ending after** | 85 | 5 | Kusamil withholds its seal over the levy; Chichén's hotel-well grandfathering | Red lamps in June; a council quorum missed; the Basin Council (the January working meeting of the Gulf-Caribbean states at Kusamil) ends without a note |
 | 2 | **The lens red line (table 60 cm, about Nov 2036)** | 60 | 9 | A failed 2036 June rain; Tecoh and Caucel wells draw salt | Chloride rising in rim labs; valve seals cut; pumps closed in Kanasín; airborne-EM shows the halocline rising |
 | 3 | **Grijalva holdback** | 40 | 8 | Mexico holds the upper river more than 3 days in the dry season; cacao smuggling | Dam gates logged by the joint commission; Chontalpa growers stop paying beans |
 | 4 | **Bean-house run** | 25 | 8 | A bad cacao crop (-22% in 2035) plus a forged-bean scandal makes people ask what stands behind kakaw | Vendors refusing beans; the cut test fails in public; a plunge of reserve stock |
@@ -67,8 +67,8 @@ By damage: 5, 2, 3, 4, 1. By likelihood: 1, 2, 3, 4, 5. Crises 2 and 5 compound:
 
 **Renewal, "The Wide Mat".** 2035: the accord is renewed on the highland offer. 17 Aug 2036: the first tun in which the highlands hold seats on the Commission. 2037-46: a 450 km "sacbe of water" pipeline from the Petén and Usumacinta basin to the north, built with gas royalties and Columbian and Chinese loans (inside the one-quarter cap); desalination +50% by 2038. 17 Jul 2042: the red line is held at 70 cm; the paired leaf is amended to include hydrology of the k'atun. 25 May 2052: the seat passes to Q'umarkaj, the first highland holpop in the League, the thing the Ledger once feared. 10 Feb 2072: the lens recovers to 110 cm; gas runs out (2046) with the pipeline paid. Winners: the highlands, the capital, the library. Losers: the K'atun party, the Coast's free hand, the old centre.
 
-## 7. Cross-world pressure
-On this world's map the other three Four Suns worlds do not exist: no Mexica empire (Cortés lived; the Mexica are pre-1521 history and the Xicalango and Acalan trade partners), no Tawantinsuyu, no Longhouse Confederacy. Who exists: **Mexico** (neighbour, upper-river dams), **Columbia** and **Upper Canada** and **Quebec** (Atlantic republics), **Brazil**, the **Isthmian Union**, the **Caribbean states**, **China**, **Atlantic Europe**, and distant Indigenous-ruled northern nations. Effect: the League is the only tropical Indigenous state, with no sister-state ally and no precedent: its model of survival is its own manuscripts. Pressure: Columbia and China see the aquifer as a market; Mexico sees a neighbour who could dry up its own cacao supply and send migrants; Brazil sees a mediator and launch customer.
+## 7. Pressure from the wider world
+Who shares the League's map: **Mexico** (neighbour, upper-river dams), **Columbia** and **Upper Canada** and **Quebec** (Atlantic republics), **Brazil**, the **Isthmian Union**, the **Caribbean states**, **China**, **Atlantic Europe**, and distant Indigenous-ruled northern nations. Effect: the League is the only tropical Indigenous state, with no sister-state ally and no precedent: its model of survival is its own manuscripts. Pressure: Columbia and China see the aquifer as a market; Mexico sees a neighbour who could dry up its own cacao supply and send migrants; Brazil sees a mediator and launch customer.
 
 ## 8. Story seeds (12)
 

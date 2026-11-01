@@ -34,4 +34,12 @@ specs:
     - "Not used"
     - "No Latin letters or Arabic digits in public life; Spanish is never on signs or in schools; the health sign is never a cross"
 ---
-Two systems from real Inca practice: tocapu squares, used here as ideograms in a closed official set of 24, and the quipu for numbers and ledgers. Tawantinsuyu's public life uses no Latin letters or Arabic digits; Chinese appears only as a small second line at hubs, ports and on export packs.
+Tawantinsuyu runs a country of 90 million without an alphabet. Numbers and records live in knotted cords (quipu), public signs use a closed set of 24 picture-squares (tocapu), and anything that must be written out in full is written in Chinese.
+
+**Signs.** The 24 tocapu signs, one square for one word, are a closed public set for signs, packs and screens, not a full script, and the state keeps the set closed on purpose. Public life uses no Latin letters or Arabic digits; Chinese appears only as a small second line at hubs, ports and on export packs.
+
+**Reading a knot.** Each hanging cord is one number. Units sit at the bottom and tens, hundreds and thousands above them; single knots count the higher places, a long knot of two to nine turns gives the units, and an empty place is zero. Colour says what is counted: cream for people, green for crops, red for labour.
+
+**Speech is the archive.** Cord keepers read their cords aloud, as quipu keepers did in the 1500s; laws are knotted on the Law Cord and recited, and names are spoken, never written. Literature is spoken too, kept as recorded voice in the Voice Archive, and story cords, narrative quipu of a kind scholars in our world still argue about, are read aloud at story nights.
+
+**Who writes what.** Every child learns Chinese from 12, and Chinese is the written language of science, letters abroad and a second Inca literature of novels and essays. Software is written in Chinese too, by Inca engineers; AI and quipu science draw almost a quarter of university students. The knot-giver rule itself is written in a cord notation, code laid out as a tree of pendants like a quipu, because the Keepers would not let the ledger's founding law speak a foreign script.

@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+"""preflight_all.py [--no-net]: is the whole render queue ready to submit?
+
+Reads every register reviews/fixjobs_<wave>_<w>.json (waves r145-r148) and the built batches work/<wave>_<w>_<n>/jobs.json,
+and checks: every registered job is built; no cell is queued in two waves; prompts within limits (3,000 characters for a
+single frame, 3,200 for a grid); the NO TEXT line in every prompt; 1-10 reference images per job, each URL reachable
+(HEAD, unless --no-net); the fixed model inputs. Sorts every job into a funding tier and prices it.
+Writes reviews/render_ready.json and docs/19-render-runbook.md. Never submits anything."""
+import json, glob, os, re, sys, collections, urllib.request, concurrent.futures as cf
+os.chdir('/Users/laurentthevenet/Documents/four-suns')
+WAVES = ['r145', 'r146', 'r147', 'r148']
+WORLDS = ['mexica', 'inca', 'maya', 'haud']
+UNITS = 470  # Krea units per 4K render (October average)
+NET = '--no-net' not in sys.argv
+TIERS = [
+    ('T1', 'Foundations', 'City kit reference grids: every skyline prompt then uses them.'),
+    ('T2', 'Blockers', 'Priority-1 fixes: faults a viewer sees at once, and the sensitive Haudenosaunee panels.'),
+    ('T3', 'New pictures', 'New grids: justice, the arts, sport venues, family and life course, and the coverage gaps.'),
+    ('T4', 'Everything else', 'Remaining fixes and the exchange (mixed culture) re-renders.'),
+]
+SENSITIVE = re.compile(r'lacrosse|green corn|recitation|gustoweh|feather|wooden stick', re.I)
+
+def jobs_of(p):
+    d = json.load(open(p)); L = d if isinstance(d, list) else d.get('jobs') or d.get('fixjobs') or []
+    return [x for x in L if isinstance(x, dict) and x.get('scene')]
+
+def norm(x):
+    return re.sub(r'\.jpg$', '', str(x['image'])), int(re.sub(r'\D', '', str(x['panel'])) or 1)
+
+reg, built = [], {}
+for wave in WAVES:
+    for w in WORLDS:
+        p = f'reviews/fixjobs_{wave}_{w}.json'
+        if os.path.exists(p):
+            for x in jobs_of(p):
+                img, pan = norm(x)
+                reg.append(dict(wave=wave, world=w, image=img, panel=pan, key=f'fj_{w}_{img}_{pan}', priority=int(re.sub(r'\D', '', str(x.get('priority', 3))) or 3),
+                                new=bool(x.get('new_image')), scene=x['scene']))
+        for jf in sorted(glob.glob(f'work/{wave}_{w}_*/jobs.json')):
+            for j in json.load(open(jf)): built[(wave, j['key'])] = (jf, j)
+
+issues = collections.defaultdict(list)
+# 1. built
+for r in reg:
+    if (r['wave'], r['key']) not in built: issues['not built'].append(f"{r['wave']} {r['key']}")
+# 2. a cell in two waves (the later wave wins; earlier copies should be dropped)
+cells = collections.defaultdict(list)
+for r in reg: cells[(r['world'], r['image'], r['panel'])].append(r['wave'])
+for c, ws in cells.items():
+    if len(ws) > 1: issues['queued twice'].append(f"{c[0]} {c[1]} panel {c[2]}: {', '.join(ws)}")
+# 3-5. prompts, references, inputs
+urls = set()
+for (wave, key), (jf, j) in built.items():
+    inp = j['input']; pr = inp.get('prompt', '')
+    grid = 'grid of' in pr[:400]
+    lim = 3200 if grid else 3000
+    if len(pr) > lim: issues['prompt too long'].append(f'{key} {len(pr)}')
+    if 'NO TEXT' not in pr: issues['no NO-TEXT line'].append(key)
+    n = len(inp.get('image_urls', []))
+    if not 1 <= n <= 10: issues['reference count'].append(f'{key} {n}')
+    urls.update(inp.get('image_urls', []))
+    for k, v in (('resolution', '4K'), ('quality', 'max'), ('background', 'opaque')):
+        if inp.get(k) != v: issues['model inputs'].append(f'{key} {k}={inp.get(k)}')
+
+def head(u):
+    try:
+        req = urllib.request.Request(u, method='HEAD')
+        with urllib.request.urlopen(req, timeout=20) as r: return u, r.status
+    except Exception as e: return u, str(e)[:60]
+if NET:
+    with cf.ThreadPoolExecutor(8) as ex:
+        for u, st in ex.map(head, sorted(urls)):
+            if st != 200: issues['reference not reachable'].append(f'{u} -> {st}')
+
+# tiers
+def tier(r):
+    if r['image'] == 'city_kit': return 'T1'
+    if r['priority'] == 1 or (r['world'] == 'haud' and SENSITIVE.search(r['scene'])): return 'T2'
+    if r['new']: return 'T3'
+    return 'T4'
+for r in reg: r['tier'] = tier(r)
+by = collections.Counter((r['tier'], r['world']) for r in reg)
+tot = collections.Counter(r['tier'] for r in reg)
+waves = collections.Counter((r['wave'], r['world']) for r in reg)
+ready = not any(issues[k] for k in ('not built', 'prompt too long', 'no NO-TEXT line', 'reference count', 'reference not reachable', 'model inputs'))
+
+json.dump(dict(ready=ready, registered=len(reg), built=len(built), units_per_render=UNITS,
+               tiers={t: dict(name=n, why=d, jobs=tot[t], units=tot[t] * UNITS, by_world={w: by[(t, w)] for w in WORLDS}) for t, n, d in TIERS},
+               issues={k: v for k, v in issues.items()}, jobs=[{k: r[k] for k in ('tier', 'wave', 'world', 'key', 'priority', 'new')} for r in reg]),
+          open('reviews/render_ready.json', 'w'), indent=1)
+
+L = ['# Render runbook (generated by work/preflight_all.py)', '',
+     f'Status: **{"READY" if ready else "NOT READY"}**. {len(reg)} jobs registered, {len(built)} built. Nothing is submitted until Laurent says so.', '',
+     '## Funding tiers', '', 'Run the tiers in order; each tier is useful on its own. Units at about %d per 4K render.' % UNITS, '',
+     '| Tier | What | Mexica | Inca | Maya | Haudenosaunee | Jobs | Units | Cumulative units |', '|---|---|---|---|---|---|---|---|---|']
+cum = 0
+for t, n, d in TIERS:
+    cum += tot[t] * UNITS
+    L.append(f"| {t} {n} | {d} | {by[(t,'mexica')]} | {by[(t,'inca')]} | {by[(t,'maya')]} | {by[(t,'haud')]} | {tot[t]} | {tot[t]*UNITS:,} | {cum:,} |")
+L += ['', 'Plan a QA re-render reserve of about 15 % on top of any tier (panels that fail review are redone once).', '',
+      '## By wave', '', '| Wave | Mexica | Inca | Maya | Haudenosaunee |', '|---|---|---|---|---|']
+for wv in WAVES: L.append(f"| {wv} | " + ' | '.join(str(waves[(wv, w)]) for w in WORLDS) + ' |')
+L += ['', '## Checks', '']
+for k in ('not built', 'queued twice', 'prompt too long', 'no NO-TEXT line', 'reference count', 'reference not reachable', 'model inputs'):
+    v = issues.get(k, [])
+    L.append(f'- {k}: {"none" if not v else len(v)}' + ('' if not v else ' (first: ' + '; '.join(v[:3]) + ')'))
+L += ['', '## How to run a tier', '',
+      '1. `python3 work/preflight_all.py` (must say READY).',
+      '2. Take the tier\'s jobs from reviews/render_ready.json; submit their batches through the krea-renderer agent '
+      '(Krea MCP, workspace compute; never scripts/krea_render.py), at most 6 in flight; fetch with scripts/fetch_results.py.',
+      '3. Install (work/fixjobs_tool.py install, work/install_newgrids.py for new grids), run the expert QA, then '
+      '`python3 work/mark_queue.py`, rebuild the site and the Bible.',
+      '4. Haudenosaunee: after T2 installs the new everyday sheet, update renders/manifest.json references.hau_everyday_sheet_v2 and '
+      'rebuild the Haudenosaunee batches (`WAVE=<wave> python3 work/fixjobs_tool.py build haud`) so later tiers use it.', '']
+open('docs/19-render-runbook.md', 'w').write('\n'.join(L))
+print('READY' if ready else 'NOT READY', len(reg), 'registered', len(built), 'built')
+for k, v in issues.items(): print(f'  {k}: {len(v)}', '|', '; '.join(v[:3]))
+for t, n, d in TIERS: print(f'  {t} {n}: {tot[t]} jobs, {tot[t]*UNITS:,} units')

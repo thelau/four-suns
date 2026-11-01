@@ -511,7 +511,7 @@ export async function initMap(stage: HTMLElement, slot: HTMLElement, A: Atlas) {
     layersBtn.setAttribute("aria-expanded", String(open));
     repad();
   };
-  setLayersOpen(!small());
+  setLayersOpen(false); // the map first; the layers open on demand
   layersBtn.addEventListener("click", () => setLayersOpen(layersBtn.getAttribute("aria-expanded") !== "true"));
   q("[data-layers-close]")?.addEventListener("click", () => { setLayersOpen(false); layersBtn.focus(); });
 
@@ -657,7 +657,7 @@ export async function initMap(stage: HTMLElement, slot: HTMLElement, A: Atlas) {
     const c = A.capital;
     return `${top(`Capital of ${esc(A.focus?.name || A.universe)} · ${A.year}`, c.name || "")}
       <div class="stat"><div><b>${num(c.population_m)}</b><span>million people</span></div><div><b>${num(c.districts, 0)}</b><span>districts</span></div><div><b>${num(c.transit_lines, 0)}</b><span>transit lines</span></div></div>
-      <p class="ic-note">${c.area_km2 ? `${num(c.area_km2, 0)} km² of districts, ` : ""}roofs up to ${num(c.max_height_m, 0)} m${c.stations ? `, ${num(c.stations, 0)} stations` : ""}${c.sacred ? `; one sacred zone, ${esc(c.sacred.name.replace(/\s*\(.*\)\s*$/, ""))}` : ""}. Heights are drawn ${S.xh === 1 ? "true to scale" : `×${S.xh}`}.</p>
+      <p class="ic-note">${c.area_km2 ? `${num(c.area_km2, 0)} km² of districts, ` : ""}typical district roofs up to ${num(c.max_height_m, 0)} m (single towers rise higher)${c.stations ? `, ${num(c.stations, 0)} stations` : ""}${c.sacred ? `; one sacred zone, ${esc(c.sacred.name.replace(/\s*\(.*\)\s*$/, ""))}` : ""}. Heights are drawn ${S.xh === 1 ? "true to scale" : `×${S.xh}`}.</p>
       <p class="hint">Click a district, a line, a station or a landmark for its card. Drag with the right button (two fingers on a phone) to tilt and turn.</p>
       <div class="links">${linkTo(A.links.city, `${c.name || "The capital"}: the city section`)}${linkTo(A.links.transport, "Transport")}</div>`;
   }
@@ -682,7 +682,7 @@ export async function initMap(stage: HTMLElement, slot: HTMLElement, A: Atlas) {
       const area = A.labels.states[id]?.[2];
       const al = arr(s.alliances).map((a: string) => allianceName.get(a) || a);
       return `${top(`${esc(s.kind)}${s.continent ? ` · ${esc(s.continent)}` : ""}`, s.name, s.name_local && s.name_local !== s.name ? s.name_local : "")}
-        <div class="chips">${chip(id === focusId ? "The Indigenous state" : REL_LABEL[s.relation] || s.relation || "–", relColour(id, s.relation))}${s.tag ? chip(s.tag, undefined, TAG[s.tag]) : ""}${id === "china" ? chip("vermilion on every map", P.china) : ""}</div>
+        <div class="chips">${chip(id === focusId ? "The Indigenous state" : REL_LABEL[s.relation] || s.relation || "–", relColour(id, s.relation))}${s.tag ? chip(s.tag, undefined, TAG[s.tag]) : ""}${id === "china" ? chip("China", P.china) : ""}</div>
         <dl>
           ${s.capital ? `<dt>Capital</dt><dd>${esc(typeof s.capital === "string" ? s.capital : s.capital.name)}</dd>` : ""}
           ${id === focusId && A.focus?.whole_label && A.focus.population_whole_m != null
@@ -815,7 +815,7 @@ export async function initMap(stage: HTMLElement, slot: HTMLElement, A: Atlas) {
       if (S.layers.has("pol") && S.colour === "rel") {
         const rels = A.counts.relations;
         body += `<ul>${RELATIONS.filter((r) => rels[r]).map((r) => `<li><span class="sw" style="--sw:${r === "self" ? A.palette.focus_fill : P.rel[r] || P.land}"></span><span>${esc(r === "self" ? A.focus?.name || REL_LABEL[r] : REL_LABEL[r])}</span><span class="n">${rels[r]}</span></li>`).join("")}
-          ${states.has("china") ? `<li><span class="sw" style="--sw:${P.china}"></span><span>China, on every map</span><span class="n"></span></li>` : ""}</ul>`;
+          ${states.has("china") ? `<li><span class="sw" style="--sw:${P.china}"></span><span>China</span><span class="n"></span></li>` : ""}</ul>`;
       } else if (S.layers.has("pol")) {
         body += `<p class="fact">Atlas colours: neighbours never share a colour; ${esc(A.focus?.name || "")} in its own, China in vermilion.</p>`;
       }
@@ -963,9 +963,6 @@ export async function initMap(stage: HTMLElement, slot: HTMLElement, A: Atlas) {
     const cam = [+c.lng.toFixed(3), +c.lat.toFixed(3), +map.getZoom().toFixed(2), Math.round(map.getBearing()), Math.round(map.getPitch())];
     const h = hashOf(S, cam);
     history.replaceState(null, "", h ? `#${h}` : location.pathname);
-    // carry layers (not camera or selection) to the other worlds
-    const carry = hashOf({ ...S, sel: null, blocs: new Set() });
-    for (const a of qa<HTMLAnchorElement>("[data-world-link]")) a.href = `/atlas/${a.dataset.worldLink}/${carry ? `#${carry}` : ""}`;
   }
   map.on("moveend", () => { clearTimeout(camTimer); camTimer = window.setTimeout(writeHash, 250); });
 

@@ -32,7 +32,7 @@ digital_2 1/3/5/6/7, geo_1 7, geo_2 3. Five drift forms, with the words that cau
    in post-1900 frames, the qollqa lesson "gabled thatch or dark-metal roofs", "one thin gold band" drifting from the
    Qorikancha onto towers. Also "stone towers" for gondola supports and bare "pylons" (lattice masts, needle spires).
 
-## 2. The four building types (exact grammar)
+## 2. The building types (exact grammar; T5 venues added 1 Nov 2026)
 Storeys at 3.3 m. Shares are across a view, not per building.
 
 **T1 Sky kancha tower (hanaq kancha).** Housing and work towers; the only tall type.
@@ -87,6 +87,18 @@ Storeys at 3.3 m. Shares are across a view, not per building.
   bronze roof plate that overhangs slightly, a small trapezoid door, cord tags; a narrow freight track and the freight
   ropeway's long stone top hall. Never gabled barns or sheds, never thatch on new rows.
 
+**T5 Venues (stadiums and arenas; ruling 1 Nov 2026, docs/canon/inca.md "Sport venues").**
+- Scale: the largest 2035 class (Larapa 82,000, Wanchaq 64,000, arena 20,000; Rimaq 92,000). Height 30-45 m, always below the
+  towers round them; broad and low, never a tower or a landmark spire.
+- Outside: a polygonal andesite foot 8-12 m high with trapezoid gateways under flat stone lintels; above it matte bronze
+  louvre plates in vertical rows with trapezoid openings; one band of a few large tocapu cells at the foot; vertical walls.
+- Inside: steep steel stands of individual seats in navy, green, red and ochre sectors; tens of thousands of people.
+- Roof: a spoked-wheel cable roof (bronze-clad compression ring on slim square stone-clad columns, radial steel cables, an
+  inner tension ring, a woven cream glass-fibre membrane), flat or gently dished, over every seat; open over the field at
+  Larapa, sliding flat panels at the Wanchaq ball stadium, a flat truss roof on the arena and velodrome; floodlights in the
+  inner ring pointing down; woven-light screens hung under the roof. Never a dome.
+- Rimaq: the same structure with a rammed-earth outer wall carrying Chimú-derived reliefs and a flat solar shade canopy.
+
 **Supports.** Gondolas: cabins hang beneath one sagging haul rope carried by slim square stone-clad pylons with a bronze
 sheave head, shorter than the towers, never lattice, never on a ridgeline. Rail: viaducts of flat lintel beams on
 corbelled andesite piers; stations are T2 kallanka halls. Airship masts stand only outside the city (Anta plain).
@@ -99,9 +111,9 @@ corbelled andesite piers; stations are T2 kallanka halls. Airship masts stand on
 | d3 Toqokachi and the Yachaywasi (NE slope) | T3 contour rows and Yachaywasi pillared halls 6-10 storeys; embassy compounds (T2) on the lower slope. |
 | d4 Karmenqa and the north-west rim | T1 6-12 at the slope foot round the rack terminus; T3 contour rows up to the 3,750 m line. |
 | d5 Kayaukachi and Chakillchaka (SW slope) | T1 8-14 among T2. |
-| d6 Wanchaq | T1 18-20, the tallest cluster; Wanchaq interchange (T2 kallanka); embassy quarter on its northern slope; Defence House on the spur to the south. |
+| d6 Wanchaq | T1 18-20, the tallest cluster; Wanchaq interchange (T2 kallanka); the sports park on the Wanchaq flat (T5: ball stadium, arena, velodrome); embassy quarter on its northern slope; Defence House on the spur to the south. |
 | d7 Rimaqpampa and the Huatanay channel | T1 10-14 in a continuous row on the stone channel; market square; flat stone footbridges. |
-| d8 Larapa (north bank) | T1 18-20, close-set, plainest and densest (laundry in every sky court); relay stadium. |
+| d8 Larapa (north bank) | T1 18-20, close-set, plainest and densest (laundry in every sky court); the Larapa National Stadium (T5, 82,000). |
 | d9 Qayra | T1 6-12 among freight yards; T4 qollqa rows on the hill; Hall of the Great Quipu (T3) in the lesser hill. |
 | d10 Huancaro and Ch'oqo (SW side valleys) | T1 8-14 along tram spurs, T3 rows above. |
 | d11 Tipón and Saylla | T1 10-14 round the protected Tipón water gardens, which stay farmland. |
@@ -120,7 +132,7 @@ on a ridgeline; no light on any apu at night; status shows as floor space and ga
 | L6 | Karmenqa terminus | -1.5, +0.5 | Rack-railway terminus hall (T2) with the altitude clinic; rack line climbs NW on a stone ledge to a trapezoid portal. |
 | L7 | Wanchaq interchange and towers | +3.2, -1.9 | One long low andesite hall open at both ends, four trunk lines, gondola station on its roof; the 18-20 storey cluster round it. |
 | L8 | Defence House | +2.2, -3.3 | Long flat-roofed hall on a low spur behind three zigzag walls (the only Saqsaywaman echo in the city). |
-| L9 | Larapa relay stadium | +7.7, -0.8 | Open stone stadium with straight stands, no towers on it, in the 18-20 storey north-bank towers. |
+| L9 | Larapa National Stadium | +7.7, -0.8 | 82,000-seat athletics bowl (T5), spoked-wheel cable roof with a woven cream membrane over every seat, open over the track; 44 m high, below the 18-20 storey north-bank towers round it. Never open stone stands. |
 | L10 | Hall of the Great Quipu / Qayra qollqa | +9.0, -5.0 / +10.8, -5.0 | Rock-cut trapezoid portal in a lesser hill; T4 rows on the hill beside it; freight ropeway from the yards (+10.5, -3.9). |
 | L11 | Tipón water gardens | +21.2, -6.0 | Inca terraces and channels, farmed; no buildings on them. |
 | L12 | Rumiqolqa gate, Piquillaqta, Huacarpay lake | +31, -11.5 | Wari gate wall at the valley neck; reed lake; the city ends. |
@@ -129,6 +141,10 @@ on a ridgeline; no light on any apu at night; status shows as floor space and ga
 | L15 | Ausangate | bearing 110 deg, 87 km | Great glacier massif on the far south-east horizon, seen down the valley from the higher slopes. |
 | L16 | Salkantay | bearing 288 deg, 65 km | Glacier peak on the north-west horizon, beyond the Anta plain. |
 | L17 | Airship mast | -18, +4.9 (Anta plain) | Stone mast with bare bronze tip, outside the city. |
+| L18 | Wanchaq Ball Stadium | +4.4, -2.25 | 64,000 seats (T5), rectangular, four steep stands, flat bronze-clad roof frame with sliding panels; on the Wanchaq flat 1 km from the interchange. |
+| L19 | Wanchaq Arena | +5.1, -2.6 | 20,000 seats (T5), broad square block 150 x 130 m, 38 m high, vertical walls, flat planted and solar roof. |
+| L20 | Wanchaq Velodrome | +4.2, -2.7 | 6,000 seats (T5), low flat-roofed hall round a 250 m banked track. |
+| L21 | Anta Circuit | -14.7, +5.4 (Anta plain) | 5.2 km road circuit with a 40,000-seat flat-roofed grandstand, outside the city near the airship mast. |
 
 ## 5. The skyline from three fixed viewpoints
 Every skyline frame of Qosqo is one of these or lies between two of them; elements keep their order.
@@ -146,7 +162,7 @@ gap, the white Ausangate massif. Pachatusan just off the left edge.
 Foreground: the south slope's contour rows and green farm terraces. Left of centre: the low grey core with Saqsaywaman's
 zigzag walls on the green hill directly above it and the Qorikancha's bronze roofs at the core's south edge. Centre and
 right: the valley floor packed with T1 towers, the tallest Wanchaq cluster centre-right with the long interchange hall,
-the Defence House spur nearer; far right, the Larapa towers and the stadium fading into haze. Behind: the north-east
+the Defence House spur nearer; far right, the Larapa towers and the broad cream ring of the National Stadium roof fading into haze; the Wanchaq sports park's flat roofs just beyond the interchange. Behind: the north-east
 slope with contour rows below the line and the bare tawny north rim above; high on the right, Pachatusan. No snow peak
 in the frame (Salkantay lies far off to the left, outside it).
 
@@ -165,7 +181,8 @@ the puma core or on any slope, ridge or field; hill towns of stacked boxes; glas
 concrete slab blocks; red-brick or unplastered hillside houses (our-world Cusco); pitched, gabled, hipped, steep or tiled
 roofs and thatch on any post-1900 building (heritage qollqa rows only); domes, spires, belfries, church or colonial
 shapes, round arches; gold on anything but the Qorikancha's one band; cloth hangings or banners down tower faces;
-lattice pylons and masts, cranes and chimneys on the skyline; anything built or lit on an apu.
+lattice pylons and masts, cranes and chimneys on the skyline; anything built or lit on an apu; venues as stone ruins,
+antique amphitheatres, stepped stone tiers, colosseum arcades or domes, and small or empty venues (1 Nov 2026).
 
 ## 7. Prompt wording (paste, do not paraphrase)
 - **Core block line** (canon/inca/core_block.txt, 650 chars in all): "Qosqo: broad square grey-stone blocks, vertical
@@ -184,6 +201,9 @@ lattice pylons and masts, cranes and chimneys on the skyline; anything built or 
 - **Ushnu**: "a knee-high square stone dais of two low steps with a basin" (never "stepped ushnu").
 - **New qollqa**: "long rows of small square stone storehouses, each under a flat bronze roof plate".
 - **Gondolas**: "cabins hang beneath one sagging haul rope carried by slim square stone-clad pylons".
+- **Venues** (any stadium or arena; docs/canon/inca.md venue sentence): "a 2035 stadium at full modern scale: tens of
+  thousands of people in steep steel stands, a spoked-wheel cable roof with a woven cream membrane, a polygonal grey andesite
+  foot with trapezoid gateways and matte bronze louvre plates above; never stone tiers, ruins, arches or a dome".
 - **Words banned from Inca 2035 building text**: battered/batter, stacked/stack (of buildings), shaft, setback, tier,
   terraced (of buildings), "terrace gardens", "terrace district" (say "contour-row district"), "terrace station" (say
   "upper station on a lesser hill"), lid (say "flat roof plate"), "very low roof", crown, keep, fortress, castle,

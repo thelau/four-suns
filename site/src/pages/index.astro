@@ -1,21 +1,18 @@
 ---
+// Home: choose a civilisation. One row per civilisation, so the list reads the same with four or forty, in the same
+// order as the headline. Nothing here compares civilisations: each row only opens its own pages.
 import Base from "../layouts/Base.astro";
 import Picture from "../components/Picture.astro";
-import Divergence from "../components/Divergence.astro";
-import { site, worlds, figure, hasFigure, infoRow, capitalName, yearLabel, figures, peopleOf } from "../lib/content";
-import { worldUrl, atlasUrl, ogImage, abs } from "../lib/urls";
+import { site, worlds, figure, hasFigure, infoRow, capitalName, peopleOf, popularName } from "../lib/content";
+import { worldUrl, ogImage, abs } from "../lib/urls";
 
 const S = site();
 const W = worlds();
+/** the idea at the heart of a civilisation, in one sentence: what makes it this world */
+const idea = (w: (typeof W)[number]) => w.core.split(/(?<=\.)\s+/)[0];
 const hero = W.map((w) => (hasFigure(w.infobox_figures.hero) ? figure(w.infobox_figures.hero!) : null));
 const og = hero[0] ? { ...ogImage(hero[0]), alt: hero[0].alt } : undefined;
-const nFig = figures().length;
-// the first two steps describe this site's interface; the rest come from content/site.json as written
-const howTo = [
-  "Pick a world. Its overview gives the key facts, the turning point and a contents list; every section is its own page, with the previous and next section at the bottom.",
-  "Images come first. Most plates are grids of nine (or six) panels. Open a plate for a zoomable full-resolution view; point at a panel name to light up that panel.",
-  ...S.how_to_read.slice(2),
-];
+const area = (wid: string) => (infoRow(W.find((w) => w.id === wid)!, "Area") || "").replace(/^About /, "").split(/[;(]|, /)[0].trim();
 const jsonld = {
   "@context": "https://schema.org",
   "@type": "WebSite",
@@ -25,60 +22,46 @@ const jsonld = {
   potentialAction: { "@type": "SearchAction", target: abs("/search/?q={query}"), "query-input": "required name=query" },
 };
 ---
-<Base title={S.title} description={S.intro.split(". ").slice(0, 2).join(". ") + "."} ogImage={og} jsonld={jsonld}>
+<Base title={S.title} description={S.intro.split(". ").slice(0, 2).join(". ") + "."} ogImage={og} jsonld={jsonld} current="home">
   <div class="wrap" data-pagefind-body data-pagefind-meta="kicker:Four Suns">
-    <section class="mast" aria-labelledby="hub-title">
-      <div>
-        <span class="eyebrow">{S.eyebrow}</span>
-        <h1 id="hub-title">{S.title}<em>Four parallel worlds, seen in 2035</em></h1>
-        <p class="intro">{S.intro}</p>
-      </div>
-      <Divergence />
+    <section class="pk-head" aria-labelledby="pk-h">
+      <p class="eyebrow">{S.subtitle} · an alternate history</p>
+      <h1 id="pk-h">What if {W.length <= 5 ? W.map((w) => popularName(w) || `the ${w.name}`).join(", ").replace(/, ([^,]*)$/, " or $1") : "an Indigenous civilisation"} had never been conquered?</h1>
+      <p class="pk-intro">Four Suns imagines each one surviving, after one change in history, and shows its world in 2035: cities, food, dress, transport, power, belief. Invented by thelau; the pictures are made with AI, the maps drawn in code. Choose a civilisation; from then on every page is about that one alone.</p>
     </section>
 
-    <section aria-label="The four worlds" class="worlds">
-      {W.map((w, i) => (
-        <article class={`wcard w-${w.id}`} aria-labelledby={`wc-${w.id}`}>
-          <div class="img" aria-hidden="true">
-            {hero[i] && <Picture fig={hero[i]!} sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1320px) 50vw, 640px" eager={i < 2} priority={i < 2} alt="" />}
-          </div>
-          <div class={`band p-${w.pattern}`} aria-hidden="true"></div>
-          <div class="txt">
-            <span class="yr">{yearLabel(w)}</span>
-            <div>
-              <span class="eyebrow">{w.universe}</span>
-              <h2 id={`wc-${w.id}`}><a href={worldUrl(w.id)}>{w.name}</a></h2>
-            </div>
-            <p class="turn">{w.turning_point.text}</p>
-            <dl>
-              <div><dt>Capital</dt><dd>{capitalName(w)}</dd></div>
-              <div><dt>People</dt><dd>{peopleOf(w).nation && <>Nation about {peopleOf(w).nation}<br /></>}{peopleOf(w).capital && <>Capital about {peopleOf(w).capital}</>}</dd></div>
-              <div><dt>Script</dt><dd>{infoRow(w, "Script")}</dd></div>
-            </dl>
-            <div class="acts">
-              <span class="more-link" aria-hidden="true">Enter {w.name} <span>→</span></span>
-              <a class="sub" href={atlasUrl(w.id)}>Atlas</a>
-              <a class="sub" href={`${worldUrl(w.id)}#contents`}>Contents</a>
-            </div>
-          </div>
-        </article>
-      ))}
-    </section>
 
-    <section class="hub-foot">
-      <div>
-        <h2>How to read Four Suns</h2>
-        <ol class="howto">{howTo.map((t) => <li><span>{t}</span></li>)}</ol>
-      </div>
-      <nav aria-labelledby="ref-h">
-        <h2 id="ref-h">Reference pages</h2>
-        <ul class="refs">
-          <li><a href="/glossary/"><b>Glossary</b><span>The words each world uses, from calpolli to wampum.</span></a></li>
-          <li><a href={atlasUrl()}><b>Atlas</b><span>Maps of the four worlds and their capitals.</span></a></li>
-          <li><a href="/about/"><b>About and credits</b><span>How the images were made, what is attested and what is invented.</span></a></li>
-          <li><a href="/about/#api"><b>Data for bots</b><span>{nFig} plates and every text as JSON, llms.txt and OpenAPI.</span></a></li>
-        </ul>
-      </nav>
-    </section>
+    <ol class="pk-list" data-pk aria-label="Civilisations">
+      {W.map((w, i) => {
+        const p = peopleOf(w);
+        return (
+          <li class={`pk w-${w.id}`}>
+            <a class="pk-img" href={worldUrl(w.id)} tabindex="-1" aria-hidden="true">
+              {hero[i] && <Picture fig={hero[i]!} sizes="(max-width: 1100px) calc(100vw - 32px), 400px" eager={i < 2} priority={i < 1} alt="" />}
+            </a>
+            <div class="pk-txt">
+              <h2><a href={worldUrl(w.id)}>{w.universe}</a></h2>
+              <p class="pk-sub">{w.name}{popularName(w) && <>, known as <b>{popularName(w)}</b></>} · capital {capitalName(w)}</p>
+              <p class="pk-turn"><span class="eyebrow">Turning point{w.turning_point.year != null && <>, {w.turning_point.year}</>}</span>{w.turning_point.text}</p>
+              <p class="pk-q">{idea(w)}</p>
+              <div class="resume-slot" data-resume={w.id} hidden></div>
+            </div>
+            <div class="pk-meta">
+              <dl>
+                {p.nation && <div><dt>People</dt><dd>{p.nation}</dd></div>}
+                {p.capital && <div><dt>Capital</dt><dd>{p.capital}</dd></div>}
+                {area(w.id) && <div><dt>Area</dt><dd>{area(w.id)}</dd></div>}
+              </dl>
+              <a class="pk-go" href={worldUrl(w.id)} aria-label={`Enter ${w.universe}`}>Enter <span aria-hidden="true">→</span></a>
+            </div>
+          </li>
+        );
+      })}
+    </ol>
+
   </div>
 </Base>
+<script>
+  import { showResume } from "../scripts/resume";
+  showResume();
+</script>

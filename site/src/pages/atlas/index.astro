@@ -1,22 +1,19 @@
 ---
+// Atlases: one per civilisation, each on its own map (the worlds never coexist). Choose one; nothing is compared here.
 import Base from "../../layouts/Base.astro";
 import Picture from "../../components/Picture.astro";
 import { worlds, figure, hasFigure } from "../../lib/content";
 import { allAtlas } from "../../lib/atlas";
 import { atlasUrl } from "../../lib/urls";
-import { compareHTML } from "../../scripts/atlas/compare";
 import "../../styles/atlas.css";
 const W = worlds();
 const AT = allAtlas();
-const ready = AT.filter((a) => a.atlas).length;
 ---
-<Base title="Atlas" description="Interactive maps of the four worlds of Four Suns in 2035, drawn from the project's own map data, and the capitals in 3D." current="atlas">
+<Base title="Atlases" description="Each civilisation of Four Suns has its own interactive atlas of 2035, drawn from the project's own map data." current="home">
   <div class="wrap" data-pagefind-body data-pagefind-meta="kicker:Atlas">
     <header class="pagehead">
-      <ol class="crumbs" data-pagefind-ignore><li><a href="/">Four Suns</a></li><li>Reference</li></ol>
-      <h1>Atlas</h1>
-      <p class="lead">Each world has its own map: the four universes never coexist, so their states, borders and trade differ. Every map is drawn from the project's own data, with no outside tiles: browse the states, routes, blocs and flashpoints of 2035, then fly into the capital in 3D.</p>
-      {ready < W.length && <p class="still">Interactive now: {AT.filter((a) => a.atlas).map((a) => a.name).join(", ") || "none yet"}. <b>Being drawn:</b> {AT.filter((a) => !a.atlas).map((a) => a.name).join(", ")}.</p>}
+      <h1>Atlases</h1>
+      <p class="lead">Each civilisation has its own world map, so states, borders and trade differ from one atlas to the next.</p>
     </header>
     <div class="atlas-grid">
       {W.map((w, i) => {
@@ -26,18 +23,12 @@ const ready = AT.filter((a) => a.atlas).length;
           <div class={`atlas-card w-${w.id}`}>
             <a class="ac-main" href={atlasUrl(w.id)}>
               {m && <Picture fig={m} sizes="(max-width: 760px) calc(100vw - 32px), 640px" alt="" eager={i < 2} />}
-              <div class={`band p-${w.pattern}`} aria-hidden="true"></div>
               <b>{w.universe}</b>
-              <span>The {w.name} world map in 2035 · {a.counts.states} states{a.atlas ? "" : " (map being drawn)"}</span>
+              <span>{a.counts.states} states on its 2035 map{a.atlas ? "" : " (interactive map being drawn)"}</span>
             </a>
-            {a.atlas && a.capital.name && <a class="ac-3d more-link" href={`${atlasUrl(w.id)}#m=city`}>{a.capital.name} in 3D <span>→</span></a>}
           </div>
         );
       })}
     </div>
-    <section class="atlas-compare" aria-labelledby="cmp-h">
-      <h2 id="cmp-h">The four worlds side by side</h2>
-      <Fragment set:html={compareHTML(AT as any, undefined, 3)} />
-    </section>
   </div>
 </Base>

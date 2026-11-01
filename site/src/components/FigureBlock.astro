@@ -1,18 +1,23 @@
 ---
 // One figure on a section page: the image (links to its figure page), a caption line and, for grids, the cell index.
+// On phones a grid is too small to read, so it becomes a sequence instead: each panel full width with its caption under
+// it (the .pseq list; desktop keeps the grid and its index).
 import type { Figure } from "../lib/content";
 import { cellBoxes } from "../lib/content";
-import { figureUrl } from "../lib/urls";
-import { gradeClass, plateNo } from "../lib/present";
+import { figureUrl, panelUrl } from "../lib/urls";
+import { plateNo } from "../lib/present";
 import Picture from "./Picture.astro";
 import Icon from "./Icon.astro";
+import PromptInfo from "./PromptInfo.astro";
 interface Props { fig: Figure; sizes: string; eager?: boolean; headingLevel?: number }
 const { fig, sizes, eager = false } = Astro.props;
 const boxes = cellBoxes(fig);
 const hasText = boxes.some((c) => c.text);
 const pct = (v: number) => `${(v * 100).toFixed(4)}%`;
+const seq = boxes.length > 1 && fig.form === "photo-grid";
 ---
-<figure class="fig" data-cellgroup={boxes.length ? fig.id : undefined} data-rows={fig.rows} data-cols={fig.cols} id={`f-${fig.id}`}>
+<figure class:list={["fig", { "has-seq": seq }]} data-cellgroup={boxes.length ? fig.id : undefined} data-rows={fig.rows} data-cols={fig.cols} id={`f-${fig.id}`}>
+  <div class="fwrap">
   <a class="tile" href={figureUrl(fig)} data-cellhost data-cellsurface>
     <Picture fig={fig} sizes={sizes} eager={eager} priority={eager} />
     {boxes.length > 0 && (
@@ -22,19 +27,38 @@ const pct = (v: number) => `${(v * 100).toFixed(4)}%`;
     )}
     <span class="open" aria-hidden="true" data-pagefind-ignore>Open plate <Icon name="arrow" /></span>
   </a>
+  <PromptInfo fig={fig} />
+  </div>
   <figcaption>
     <div class="fc-top">
       <span class="pl" data-pagefind-ignore>Plate {plateNo(fig)}</span>
       <span class="ft"><a href={figureUrl(fig)} tabindex="-1">{fig.title}</a></span>
-      {fig.grade && <span class:list={["chip grade", gradeClass(fig.grade.grade)]} title="Expert grade" data-pagefind-ignore>{fig.grade.grade}</span>}
     </div>
     {fig.caption && <p class="fcap">{fig.caption}</p>}
+    {seq && (
+      <ol class="pseq" aria-label={`${fig.title}, panel by panel`} data-pagefind-ignore="all">
+        {boxes.map((c, k) => (
+          <li id={`p-${fig.id}-${c.n}`}>
+            <a class="pq-pic" href={panelUrl(fig, c.n)} tabindex="-1" aria-hidden="true">
+              <Picture fig={fig} cell={c.n} sizes="calc(100vw - 32px)" eager={eager && k === 0} alt="" />
+              <i>{c.n}</i>
+            </a>
+            <p><b>{c.label}</b>{c.text && <> {c.text}</>}
+              <button type="button" class="pq-share" data-share={panelUrl(fig, c.n)} data-share-title={`${c.label} · ${fig.title}`} aria-label={`Share panel ${c.n}, ${c.label}`}>Share</button></p>
+          </li>
+        ))}
+      </ol>
+    )}
     {boxes.length > 0 && (
       <ol class:list={["idx", { "has-text": hasText }]} style={`--cols:${Math.min(fig.cols, 3)}`} aria-label={`Panels of ${fig.title}, in reading order`}>
         {boxes.map((c) => (
-          <li><span class="it" data-n={c.n}><span class="n" data-pagefind-ignore>{c.n}</span><span class="lt"><span class="lb">{c.label}</span>{c.text && <span class="tx">{c.text}</span>}</span></span></li>
+          <li><span class="it" data-n={c.n}><span class="n" data-pagefind-ignore>{c.n}</span><span class="lt"><span class="lb">{c.label}</span>{" "}{c.text && <span class="tx">{c.text}</span>}</span></span></li>
         ))}
       </ol>
     )}
   </figcaption>
 </figure>
+<script>
+  import { initShare } from "../scripts/share";
+  initShare();
+</script>

@@ -2,34 +2,37 @@
 import { site, worlds } from "../lib/content";
 import { worldUrl } from "../lib/urls";
 const S = site();
+/** the JSON twin of the current page */
+const { api } = Astro.props as { api: string };
 ---
 <footer class="site" data-pagefind-ignore="all">
   <div class="wrap">
     <div class="colophon">
       <b>Four Suns</b>
-      <p>{S.eyebrow}. A world-building project by Laurent: four parallel universes, each seen in 2035.</p>
-      <p>No image contains writing: every caption, label and script is drawn in code.</p>
+      <p>A world-building project by thelau.</p>
+      <h2>How to read it</h2>
+      <ul class="f-howto">
+        <li>Each civilisation's contents page lists its topics, chapter by chapter.</li>
+        <li>Switch civilisation from the top menu: you stay on the same topic.</li>
+        <li>Most plates are grids of nine panels; open one to zoom panel by panel.</li>
+      </ul>
+      <p class="f-agents">For AI agents: <a href={api}>this page as JSON</a> · <a href="/llms.txt">llms.txt</a> · <a href="/agents/">API, MCP server and skill</a></p>
+      {S.licence && <p>© 2026 {S.licence.holder}. The civilisations: <a href="/use/">{S.licence.content.name}</a>, non-commercial. Commercial use by permission only.</p>}
     </div>
-    <nav aria-label="Worlds">
-      <h2>Worlds</h2>
-      <ul>{worlds().map((w) => <li><a href={worldUrl(w.id)}>{w.name}</a></li>)}</ul>
+    <nav aria-label="Civilisations">
+      <h2>Civilisations</h2>
+      <ul>{worlds().map((w) => <li><a href={worldUrl(w.id)}>{w.universe}</a></li>)}</ul>
     </nav>
     <nav aria-label="Reference">
       <h2>Reference</h2>
       <ul>
-        <li><a href="/atlas/">Atlas</a></li>
-        <li><a href="/glossary/">Glossary</a></li>
-        <li><a href="/about/">About and credits</a></li>
+        <li><a href="/atlas/">Atlases</a></li>
+        <li><a href="/glossary/">General glossary</a></li>
+        <li><a href="/making-of/">Making of</a></li>
+        <li><a href="/use/">Use Four Suns</a></li>
+        <li><a href="/agents/">For agents</a></li>
+        <li><a href="/about/">About</a></li>
         <li><a href="/search/">Search</a></li>
-      </ul>
-    </nav>
-    <nav aria-label="Data">
-      <h2>Data</h2>
-      <ul>
-        <li><a href="/about/#api">API for bots</a></li>
-        <li><a href="/api/v1/index.json">api/v1/index.json</a></li>
-        <li><a href="/openapi.json">openapi.json</a></li>
-        <li><a href="/llms.txt">llms.txt</a></li>
       </ul>
     </nav>
   </div>

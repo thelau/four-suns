@@ -33,6 +33,9 @@ Mexica calendar dates follow Caso's year start (1 Atlcahualo = 13 Feb 1521, Juli
 
 - 1520 [ADAPTED] Cortés dies at Otumba; the Spanish survivors are leaderless and Tlaxcallan (which had hosted them) will not fight on. Later landings from the Caribbean (of the kind Garay attempted) fail on the Gulf coast.
 - 1520 [ADAPTED] Smallpox arrived with Narváez, but this world's outbreak stays local: the infected Spaniards die at the Noche Triste and Otumba, the Cempoala focus burns out on the Totonac coast, and Cuitlahuac, who in our history dies of it, survives. The causeways stay open; the memory becomes the model for 1558.
+- 1520 [ADAPTED] The Spanish guns, crossbows, steel swords, armour and horses taken on the Noche Triste and at Otumba (the Mexica captured this haul in our 1520 too) are kept and studied at Tlatelolco.
+- 1521 [INVENTED] Tlaxcallan sends most of the few hundred Spanish survivors to the coast and on to Cuba for a ransom in cloth. It keeps their guns and horses, and a few smiths, gunners and interpreters stay by choice and marry in. Both Tlaxcallan and the alliance now hold guns, so the flower war ends in a treaty, not a conquest.
+- 1520s [ADAPTED] Gunpowder is made from the sulfur of Popocatepetl's crater (Cortés's men climbed it for sulfur in our 1521) and saltpetre leached from the lake-shore soils (the source of colonial powder makers); bronze guns are cast at Tlatelolco from West Mexican copper and tin, a metallurgy already worked in 1519 [ATTESTED]. The Caribbean landings of the 1520s meet guns on the beach.
 - 1520s [ADAPTED] Tetzcoco's Ixtlilxochitl, who sided with Cortés, is reconciled by the alliance; Tetzcoco keeps the court and codices [INVENTED].
 - 1520s-30s [ADAPTED] Spain settles only the Caribbean islands and Panama. With no Mexican wealth and no Mexican base, the Pacific expeditions of Pizarro never reach Cajamarca-scale power; Tawantinsuyu and the Maya kingdoms are never conquered (the Yucatán campaigns, launched in our history from New Spain, never leave Cuba) [INVENTED].
 - ~1537 [INVENTED] A Fujian junk riding the Kuroshio reaches the Pacific coast and returns with cacao and cloth; Mexica pilots learn the northern gyre (sea trade between Ecuador and West Mexico is attested from ~600 CE).
@@ -44,13 +47,14 @@ Mexica calendar dates follow Caso's year start (1 Atlcahualo = 13 Feb 1521, Juli
 **1570s-1720s: the Silver Route century**
 
 - 1570s-80s [ADAPTED] Ming silver taxation (attested) makes the Silver Route permanent; Acapolco and Maynila grow; Maynila, with Sulu, becomes a sultanate [INVENTED].
-- 1580s [INVENTED] Metal-plated quilted armour (the "plated quilt" era); causeway gatehouses.
+- 1570s [INVENTED] Iron. Mesoamerica never smelted iron [ATTESTED]; Chinese cast-iron pans, steel blades and tools have come with the junks since the late 1530s (a staple Chinese export to Manila in our sixteenth century [ATTESTED]). In the 1570s Chinese smiths build the first bloomeries and forges at Zacatecco. Mexica ocean ships are junk-rigged, built by Fujian shipwrights at Acapolco from the 1560s (and at Coatzacualco from the 1580s); there are no galleons.
+- 1580s [INVENTED] Metal-plated quilted armour (the "plated quilt" era), its plates forged at Zacatecco; causeway gatehouses.
 - 1580s [INVENTED] The Gulf Route opens: Coatzacualco to Havana and Santo Domingo, carrying cacao, cochineal and cloth for island sugar and tobacco. It is the second Mexica sea route after the Silver Route.
-- 1600s [INVENTED] Zacatecco becomes a federated northern province; horses, arriving by the Caribbean, are used on the frontier by the jaguar order (until the 1930s).
+- 1600s [INVENTED] Zacatecco becomes a federated northern province; horses, arriving by the Caribbean (the horses taken in 1520 left no breeding herd), are used on the frontier by the jaguar order (until the 1930s).
 - 1604 and 1629 [ATTESTED] Floods, as in our Mexico City; here the dike and lake engineering keep the lake alive instead of draining it [ADAPTED].
 - 1607-1620 [ATTESTED] English settlement of the Atlantic coast (Jamestown 1607, Plymouth 1620), unaffected by the divergence; it later becomes the Atlantic Republic, with British North in the St Lawrence lowland [INVENTED].
 - 1611 [INVENTED] New Fire: the Flower Treaty brings Tlaxcallan into the Federation as a member with a veto; the xochiyaoyotl ends. The Purepecha, Cholollan, Metztitlan and Yopitzinco are members by treaty; the 1519 tribute provinces (Oaxaca, Huasteca, Gulf coast, Xoconochco) become treaty provinces, their tribute rolls kept as legal originals, paying a contribution [INVENTED].
-- 1620s-1650s [INVENTED] With no Mexican silver, Spain cannot garrison the islands: Havana, Santo Domingo and San Juan shrink to port towns by the 1620s, the Crown withdraws its last officials by about 1640, and the island cabildos, maroon and Taino-descended communities and creole merchants run themselves (the island polities). Jamaica falls to England in 1655 [ATTESTED].
+- 1620s-1650s [INVENTED] With no Mexican silver, Spain cannot garrison the islands: Havana, Santo Domingo and San Juan shrink to port towns by the 1620s, the Crown withdraws its last officials by about 1640, and the island cabildos, maroon and Taino-descended communities and creole merchants run themselves (the island polities). Jamaica falls to England in 1655 [ADAPTED: the date is attested].
 - 1640s [INVENTED] Chinese physicians bring variolation by insufflation (the technique is attested).
 - 1644 [ATTESTED] Ming to Qing; the Silver Route continues.
 - 1650s [INVENTED] China-trade silk mantles in fashion; merchant houses in lime stucco.
@@ -63,7 +67,7 @@ Mexica calendar dates follow Caso's year start (1 Atlcahualo = 13 Feb 1521, Juli
 - 1776-1783 [ADAPTED] The Atlantic colonies revolt against the Crown and win; the Atlantic Republic is proclaimed in 1776 and recognised in 1783, with a constitution in 1789. It stops at the Appalachian front (the mapped Allegheny line) because the interior nations are Mexica allies and the Republic has no Mexican-style silver to buy westward land. British North stays Crown (the St Lawrence lowland, Maritimes, Newfoundland). Frontier clashes with the Republic in the 1780s are the Federation's last war; the first Republic embassy opens in Tenochtitlan in 1796, by the Gulf Route [INVENTED].
 - ~1803-10 [ADAPTED] Vaccine arrives by the Gulf Route (our Balmis expedition is the parallel); vaccination day and the jade-bead cord begin to form.
 - 1804-1840 [ADAPTED] The Free Caribbean forms: the island polities rise against the English, French and Dutch ports (1791-1804 is the Haitian parallel), expel the last foreign garrisons by 1830, and sign the Compact of Havana in 1840, a confederation of the Greater Antilles, Bahamas, Jamaica and the Lesser Antilles [INVENTED]. Its languages are Taino-creole, French-creole and a Spanish residue; Spanish is a minority creole language (in Tenochtitlan ~0.5% of home languages, counted among the 'others').
-- 1819 [INVENTED] New Fire: sumptuary law lifted (except the Huey Tlatoani's turquoise and the eagle crest); the Huey Tlatoani, held for life until now, becomes elected for a 13-year tlalpilli. 1820s: porters in maguey cloth.
+- 1819 [INVENTED] New Fire: sumptuary law lifted (except the Huey Tlatoani's turquoise and the eagle crest), so noble (pipiltin) houses keep their lineages and titles but lose their legal privileges; plural marriage ends; the Huey Tlatoani, held for life until now, becomes elected for a 13-year tlalpilli. 1820s: porters in maguey cloth.
 - 1860s [INVENTED] First railway; steam pumping stations through the 1800s. 1871 [INVENTED] New Fire: cacao pegged to a weight of Zacatecco silver; the Tlacopan treasury becomes the issuer, and the Silver Weights Convention is founded at Tlacopan.
 - 1880s-1930s [INVENTED] Men wear collar-length hair tied at the nape. 1890s: quail offerings end; there is no water hyacinth on the lakes before the 1890s.
 
@@ -71,7 +75,7 @@ Mexica calendar dates follow Caso's year start (1 Atlcahualo = 13 Feb 1521, Juli
 
 - 1900s [INVENTED] Rubber (native) and oil (Coatzacualco) industries; the oil company's headquarters.
 - 1912 [INVENTED] Treaty of Chiapas with the Maya League (a 20 km demilitarised belt). 1921 [INVENTED] Concord of the Continent: non-aggression, shared quake and drought relief, no foreign bases.
-- 1923 [INVENTED] New Fire: death penalty and debt servitude abolished; "Federation Deco" towers.
+- 1923 [INVENTED] New Fire: death penalty and debt servitude abolished (debt service was the last form of the tlacotin bond of 1519, a status that was never inherited [ATTESTED]); "Federation Deco" towers.
 - 1930s-40s: draped cream dress; blood banking arrives and the nextlahualli is medicalised (1940s).
 - 1950s [INVENTED] Men adopt clipped sides and the warrior-lock topknot; migration to the tower belts (1950s-2000s); stepped garden housing in the 1960s; the university on the Xitle lava field.
 - 1957 [INVENTED] "Two Suns" treaty with Tawantinsuyu (copper for cacao; later the Pacific Compact with Maynila).
@@ -116,7 +120,8 @@ How this history settles questions that the record could read two ways.
 - **The end of the year 10 Acatl.** The veintena Izcalli ends on 15 Oct 2035; the year itself ends on 20 Oct 2035, after the nemontemi.
 - **Electing the Huey Tlatoani.** The office was held for life until 1819, then by election for a 13-year tlalpilli.
 - **The Tetzcoco crossing.** The line to Tetzcoco is a straddle maglev on a beam, with a cycleway, not trunk rail.
-- **Horses.** Horses were frontier and military animals from the 1600s to the 1930s only, never farm or ranch animals, and they have no place in life in 2035.
+- **Horses.** Horses were frontier and military animals from the 1600s to the 1930s only, never farm or ranch animals, and they have no place in life in 2035. The horses captured in 1520 left no breeding herd.
+- **Guns, iron and ships.** Guns came first, from the 1520 haul and Tlaxcallan's survivors, with powder made at home; iron and steel came from China with the junks and the Zacatecco smiths; ocean ships are junk-rigged, never galleons.
 - **Xoconochco and Chiapas.** Xoconochco, with its cacao groves and quetzal sanctuaries, is a Mexica treaty province: the Pacific coastal plain of Chiapas from Tonalá to the Suchiate, below the crest of the Sierra Madre. The rest of Chiapas belongs to the Maya League.
 - **Provinces and tribute.** Members were never conquered; the peoples of Oaxaca, the Gulf coast (Veracruz), the Huasteca and Xoconochco live in treaty provinces without a veto, shown on the maps as one group, "Treaty provinces (no veto)".
 - **Population, the Atlantic Republic, the Free Caribbean and Spanish.** The city's population curve is given in section 2 (250,000 in 1519 to 30 million in 2035). The Atlantic Republic is proclaimed in 1776 and recognised in 1783. The Free Caribbean forms between 1804 and 1840 (Compact of Havana, 1840), after the Spanish withdrawal of about 1640. Spanish survives only as a minority creole residue (~0.5% in the capital).

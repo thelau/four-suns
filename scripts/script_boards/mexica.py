@@ -188,11 +188,11 @@ def header(b):
     fret_strip(b, 0, 46, 'fret')
     b.text(60, 70, 'MEXICA 2035  ·  SCRIPT AND SIGNAGE SYSTEM', 60, True, INK)
     b.text(62, 142, 'tlahcuilolli, "painted writing": logographic signs + phonetic rebus signs + vigesimal dot numerals, '
-           'set as one block per word. Built in code: the only place where glyphs exist. Renders show plain panels; signs are added in code from canon/mexica/glyphs/.',
+           'set as one block per word. This board is the only place where the glyphs are set out in full; on a sign, the glyph block comes first, with a smaller Chinese line under it.',
            22, False, MUTED)
     tx = W - 60
     b.text(tx, 78, 'Cemanahuac universe  ·  board v1.1  ·  31 Oct 2026', 24, True, RED, anchor='ra')
-    b.text(tx, 110, 'palette: canon/mexica/ornament_ref.png + codex pigments', 20, False, MUTED, anchor='ra')
+    b.text(tx, 110, 'palette: Mexica ornament + codex pigments', 20, False, MUTED, anchor='ra')
     fret_strip(b, H - 30, 30, 'eye')
 
 
@@ -524,7 +524,7 @@ def sec_device(b, x0, y0, w):
              'Quake alert (this world\'s SASMEX): every mirror turns red and turquoise, two-fold, never four-fold; '
              'Ollin in the stepped triangle, seconds as flag + dots, route to the assembly plaza.',
              'Chinese line (here 地震预警, "earthquake early warning") only under glyphs, smaller.',
-             'On screen in renders: plain glowing glass only; UI is composited in code.']
+             'On a screen: plain glowing glass until a pictogram or glyph line appears.']
     yy = y + 4
     for t in rules:
         b.circle(rx + 6, yy + 10, 5, fill=RED)
@@ -607,7 +607,7 @@ def sec_packaging(b, x0, y0, w):
     ry = sy + sh + 42
     rules = ['SECOND LANGUAGE = Chinese (Silver Route partner), simplified characters, plain sans.',
              'Always under or beside a glyph block, at most 40% of the glyph height; never alone, never larger, never on shop marks.',
-             'Only verified phrases from script_spec.json (no machine-made Chinese).']
+             'Only verified phrases are used (no machine-made Chinese).']
     yy = ry
     for i, t in enumerate(rules):
         yy = b.para(sx, yy, t, sw, 16, bold=(i == 0), fill=INK) + 6

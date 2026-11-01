@@ -27,7 +27,7 @@ Simi names for invented things are left to that consultant.
   finance" given as political gifts. Real merchants existed only at the edges: the Chincha seafaring traders on the
   coast (Rostworowski 1970) and the mindalaes of the Quito region (Salomon 1986).
 - **What changes after 1532.** In our history coin, tribute in silver and the market arrived with Spain. Here they never
-  did. Trade with China on the Silver Route (canon map) brings in foreign currency, but only at the coast, as it did
+  did. Trade with China on the Pacific route (canon map) brings in foreign currency, but only at the coast, as it did
   for the Chincha. So the 2035 economy is the old one scaled up: labour in, allotments out, reciprocity between
   households, and trade kept at the edge.
 - **The honest part (futurist / fintech).** A city of four million cannot run without a **unit of account**, and we do

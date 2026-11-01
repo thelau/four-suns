@@ -17,17 +17,42 @@ export const abs = (path: string) => SITE_URL + (path || "/");
 export const worldUrl = (wid: string) => `/${wid}/`;
 export const sectionUrl = (wid: string, sid: string) => `/${wid}/${sid}/`;
 export const figureUrl = (f: Pick<Figure, "id" | "world">) => `/${f.world}/figures/${f.id}/`;
+/** one panel of a grid plate, as its own page (what a shared panel link opens) */
+export const panelUrl = (f: { world: string; id: string }, n: number) => `/${f.world}/figures/${f.id}/${n}/`;
 export const longformAnchor = (lid: string) => `lf-${lid}`;
-export const glossaryUrl = (id?: string) => `/glossary/${id ? "#" + id : ""}`;
+/** a civilisation's glossary (its own terms and the general ones), or the general glossary when no world is given */
+export const glossaryUrl = (id?: string, wid?: string | null) => `${wid ? `/${wid}/glossary/` : "/glossary/"}${id ? "#" + id : ""}`;
+/** a civilisation's canon card and its in-world documents */
+export const canonUrl = (wid: string) => `/${wid}/canon/`;
+export const documentsUrl = (wid: string, id?: string) => `/${wid}/documents/${id ? id + "/" : ""}`;
+export const makingUrl = (id?: string) => `/making-of/${id ? id + "/" : ""}`;
+/** a civilisation's index of plates */
+export const platesUrl = (wid: string) => `/${wid}/figures/`;
 export const atlasUrl = (wid?: string) => (wid ? `/atlas/${wid}/` : "/atlas/");
 
 export const apiWorld = (wid: string) => `${API}/worlds/${wid}.json`;
 export const apiSection = (wid: string, sid: string) => `${API}/worlds/${wid}/sections/${sid}.json`;
 export const apiFigure = (fid: string) => `${API}/figures/${fid}.json`;
+export const apiPanel = (fid: string, n: number) => `${API}/figures/${fid}/${n}.json`;
 export const apiGeo = (wid: string, name: string) => `${API}/geo/${wid}/${name}.json`;
 /** one GeoJSON layer of the atlas export, and the world's atlas manifest (views, palette, layer URLs, derived stats) */
 export const apiGeoLayer = (wid: string, layer: string) => `${API}/geo/${wid}/${layer}.geojson`;
 export const apiAtlas = (wid: string) => `${API}/geo/${wid}/atlas.json`;
+/** the JSON twin of a site page, so an agent on any page finds its data (linked from the head and the footer) */
+export function apiFor(path: string, wids: string[]) {
+  const p = path.replace(/\/index\.html$/, "/").split("/").filter(Boolean);
+  const [a, b, c] = p;
+  if (a === "atlas" && b && wids.includes(b)) return apiAtlas(b);
+  if (a === "making-of") return `${API}/making-of.json`;
+  if (a === "glossary") return `${API}/glossary.json`;
+  if (!a || !wids.includes(a)) return `${API}/index.json`;
+  if (!b || b === "figures" && !c) return apiWorld(a);
+  if (b === "figures") return p[3] ? apiPanel(c, Number(p[3])) : apiFigure(c);
+  if (b === "glossary") return `${API}/glossary.json`;
+  if (b === "canon") return `${API}/worlds/${a}/canon.json`;
+  if (b === "documents") return `${API}/worlds/${a}/documents.json`;
+  return apiSection(a, b);
+}
 /** map label glyphs, made locally by scripts/build-glyphs.mjs */
 export const GLYPHS = "/glyphs/{fontstack}/{range}.pbf";
 
