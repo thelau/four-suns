@@ -22,7 +22,7 @@ export function initSeasons() {
       if (on && focus) t.focus();
     });
     ys.querySelectorAll<HTMLElement>(".ys-p [data-season]").forEach((e) => e.classList.toggle("off", Number(e.dataset.season) !== k));
-    list.querySelectorAll<HTMLElement>(":scope > li").forEach((li) => li.classList.toggle("on", Number(li.dataset.season) === k));
+    list.querySelectorAll<HTMLElement>(":scope > li").forEach((li) => li.classList.toggle("on", Number(li.dataset.season) === k || li.dataset.season === "-1"));
   }
   const current = (ys: HTMLElement) => Number(parts(ys).tabs.find((t) => t.getAttribute("aria-selected") === "true")?.dataset.season ?? 0);
   const stripOf = (el: Element) => {

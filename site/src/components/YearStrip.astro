@@ -6,9 +6,9 @@
 // part="key" renders only the list of lettered days and the note, placed after the panels so the pictures sit right under the strip.
 // Data: content/calendars/<world>.json via lib/calendars.
 import type { YearPlate } from "../lib/calendars";
-import { yearPos, ourDate, nativeDate, haabSpans, mayaDay, seasonOf } from "../lib/calendars";
-interface Props { fid: string; yp: YearPlate; system: string; labels?: Record<string, string>; part?: "strip" | "key" }
-const { fid, yp, system, labels = {}, part = "strip" } = Astro.props;
+import { yearPos, ourDate, nativeDate, nativeRow, seasonOf } from "../lib/calendars";
+interface Props { fid: string; yp: YearPlate; wid: string; labels?: Record<string, string>; part?: "strip" | "key" }
+const { fid, yp, wid, labels = {}, part = "strip" } = Astro.props;
 const Y = yp.year;
 const days = (m: number) => new Date(Date.UTC(Y, m + 1, 0)).getUTCDate();
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -29,8 +29,8 @@ const placed = pins.map((x) => {
 const lanes = Math.max(1, lastAt.length);
 const count = yp.bands.map((_, k) => pins.filter((x) => x.k === k).length);
 const first = count.findIndex((c) => c > 0);
-const haab = system === "maya" ? haabSpans(Y) : [];
-const own = (d: string) => (system === "maya" ? (({ tzolkin, haab }) => `${tzolkin} ${haab}`)(mayaDay(d)) : "");
+const row = nativeRow(wid, Y);
+const own = (d: string) => nativeDate(wid, { date: d });
 const fmt = (d: string, until?: string) => ourDate({ date: d, until });
 ---
 {part === "strip" ? (
@@ -41,21 +41,21 @@ const fmt = (d: string, until?: string) => ourDate({ date: d, until });
     {yp.bands.map((b, k) => (
       <button type="button" role="tab" class={`k-${b.kind}`} data-season={k} aria-controls={`pseq-${fid}`} aria-selected={String(k === first)}
         tabindex={k === first ? 0 : -1} disabled={count[k] === 0} style={`left:${pct(start(b.from))};width:${pct(end(b.to) - start(b.from))}`}
-        title={`${b.name}: ${fmt(b.from)} to ${fmt(b.to)}${count[k] ? `, ${count[k]} ${count[k] > 1 ? "pictures" : "picture"}` : ", no picture"}`}><b>{b.name}</b></button>
+        title={`${b.name}: ${fmt(b.from)} to ${fmt(b.to)}${count[k] ? `, ${count[k]} ${count[k] > 1 ? "pictures" : "picture"}` : ", no picture"}`}><b>{b.short || b.name}</b></button>
     ))}
   </div>
   <div class="ys-p" style={`--lanes:${lanes}`}>
     {placed.filter((x) => x.p.until).map(({ p, lane, k }) => <span class="ys-rng" data-season={k} style={`left:${pct(start(p.date))};width:${pct(end(p.until!) - start(p.date))};--lane:${lane}`} aria-hidden="true" />)}
     {placed.map(({ n, p, at, lane, k }) => (
       <a href={`#p-${fid}-${n}`} data-season={k} style={`left:${pct(at)};--lane:${lane}`}
-        aria-label={`Panel ${n}, ${ourDate(p)}${nativeDate(system, p) ? `, ${nativeDate(system, p)}` : ""}: ${labels[n] || ""}`}>
+        aria-label={`Panel ${n}, ${ourDate(p)}${nativeDate(wid, p) ? `, ${nativeDate(wid, p)}` : ""}: ${labels[n] || ""}`}>
         <b>{n}</b>
       </a>
     ))}
   </div>
-  {haab.length > 0 && (
-    <ol class="ys-h" aria-label="The haab' months">
-      {haab.map((h) => <li class:list={{ closed: h.closed }} style={`flex-grow:${((h.to - h.from) * 1000).toFixed(1)}`} title={h.name}><span>{h.name}</span></li>)}
+  {row && (
+    <ol class="ys-h" aria-label={row.label}>
+      {row.spans.map((h) => <li class:list={{ closed: h.closed }} style={`flex-grow:${((h.to - h.from) * 1000).toFixed(1)}`} title={h.name}><span>{h.name}</span></li>)}
     </ol>
   )}
 </div>
@@ -66,6 +66,6 @@ const fmt = (d: string, until?: string) => ourDate({ date: d, until });
       {yp.marks!.map((k, i) => <li><i aria-hidden="true">{String.fromCharCode(97 + i)}</i> <b>{fmt(k.date, k.until)}</b>{own(k.date) && !k.until && <span class="own"> {own(k.date)}</span>} {k.name}</li>)}
     </ul>
   )}
-  {haab.length > 0 && <p class="ys-note">Top row: our months. Bottom row: the haab', the 365-day year of 18 months of 20 days and the 5 closed days of the Wayeb'. Each date is given with its tzolk'in day and haab' position.</p>}
+  {row && <p class="ys-note">{row.note}</p>}
 </div>
 )}

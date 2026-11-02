@@ -6,11 +6,19 @@ import path from "node:path";
 
 const ROOT = path.resolve(process.cwd(), "..", "content", "calendars");
 
-export type Band = { from: string; to: string; name: string; kind: "dry" | "wet" | "fail" | "cold" | "warm" | "storm" | "closed" };
+export type Band = { from: string; to: string; name: string; short?: string; kind: "dry" | "wet" | "fail" | "cold" | "warm" | "storm" | "closed" | "snow" | "green" | "harvest" };
 export type Mark = { date: string; until?: string; name: string };
 export type PanelDate = { date: string; until?: string; month?: boolean };
 export type YearPlate = { year: number; bands: Band[]; marks?: Mark[]; panels: Record<string, PanelDate>; native_note?: string };
-type CalendarFile = { world: string; system: string; plates: Record<string, YearPlate> };
+// the generic form of a civilisation's own calendar: its periods (months, moons) as Gregorian spans, optionally numbered
+// days within them, and optionally a 260-day count fixed by one anchor day
+export type Native = {
+  label: string; note: string;
+  months: { name: string; from: string; to: string; closed?: boolean }[];
+  dayBase?: number;
+  count?: { names: string[]; anchor: string; number: number; sign: number };
+};
+type CalendarFile = { world: string; system: string; native?: Native; plates: Record<string, YearPlate> };
 
 const cache = new Map<string, CalendarFile | null>();
 function file(wid: string) {
@@ -21,7 +29,6 @@ function file(wid: string) {
   return cache.get(wid)!;
 }
 export const yearPlate = (wid: string, fid: string) => file(wid)?.plates[fid] ?? null;
-export const systemOf = (wid: string) => file(wid)?.system ?? "";
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const parse = (d: string) => d.split("-").map(Number) as [number, number, number];
@@ -74,12 +81,46 @@ export function haabSpans(year: number) {
   }
   return out;
 }
-/** the civilisation's own date for one panel, or "" where no calendar is set */
-export function nativeDate(system: string, p: PanelDate) {
-  if (system !== "maya") return "";
+const mod = (a: number, b: number) => ((a % b) + b) % b;
+/** one day in a generic calendar: { count: "7 Ehecatl" or "", day: "3 Toxcatl" or "Toxcatl", period index } */
+function genericDay(nat: Native, d: string) {
+  const k = nat.months.findIndex((m) => m.from <= d && d <= m.to);
+  const m = nat.months[k];
+  const day = !m ? "" : nat.dayBase === undefined ? m.name : `${jdn(d) - jdn(m.from) + nat.dayBase} ${m.name}`;
+  const c = nat.count, n = c ? jdn(d) - jdn(c.anchor) : 0;
+  return { count: c ? `${mod(c.number - 1 + n, 13) + 1} ${c.names[mod(c.sign + n, 20)]}` : "", day, k };
+}
+/** the civilisation's own date for one panel or day, or "" where no calendar is set (and for month-long panels) */
+export function nativeDate(wid: string, p: PanelDate) {
   if (p.month) return "";
-  const a = mayaDay(p.date);
-  if (!p.until) return `${a.tzolkin} ${a.haab}`;
-  const b = mayaDay(p.until);
-  return a.month === b.month ? `${a.haab.split(" ")[0]}–${b.haab}` : `${a.haab} – ${b.haab}`;
+  const f = file(wid);
+  if (f?.system === "maya") {
+    const a = mayaDay(p.date);
+    if (!p.until) return `${a.tzolkin} ${a.haab}`;
+    const b = mayaDay(p.until);
+    return a.month === b.month ? `${a.haab.split(" ")[0]}–${b.haab}` : `${a.haab} – ${b.haab}`;
+  }
+  const nat = f?.native;
+  if (!nat) return "";
+  const a = genericDay(nat, p.date);
+  if (!p.until) return [a.count, a.day].filter(Boolean).join(" ");
+  const b = genericDay(nat, p.until);
+  if (a.k !== b.k) return `${a.day} – ${b.day}`;
+  return nat.dayBase === undefined ? a.day : `${a.day.split(" ")[0]}–${b.day}`;
+}
+/** the own-calendar row under the strip: its periods cut to the year, its name and the reader's note */
+export function nativeRow(wid: string, year: number) {
+  const f = file(wid);
+  if (f?.system === "maya") return {
+    spans: haabSpans(year),
+    label: "The haab' months",
+    note: "Top row: our months. Bottom row: the haab', the 365-day year of 18 months of 20 days and the 5 closed days of the Wayeb'. Each date is given with its tzolk'in day and haab' position.",
+  };
+  const nat = f?.native;
+  if (!nat) return null;
+  const y0 = jdn(`${year}-01-01`), len = jdn(`${year + 1}-01-01`) - y0;
+  const spans = nat.months
+    .map((m) => ({ name: m.name, closed: !!m.closed, from: Math.max(0, jdn(m.from) - y0) / len, to: Math.min(len, jdn(m.to) + 1 - y0) / len }))
+    .filter((m) => m.to > m.from);
+  return { spans, label: nat.label.charAt(0).toUpperCase() + nat.label.slice(1), note: nat.note };
 }

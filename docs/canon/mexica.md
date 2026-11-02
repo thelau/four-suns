@@ -336,7 +336,7 @@ Tags: [A] attested, **[INVENTED]**.
   frontiers: quilted armour vests (from the ichcahuipilli [A]) in an ochre and dark-brown broken pattern, brimless helmets.
   Year of service at 18 in either order or the hospitals. The lake flotilla guards the dike, its sluices and the AI halls in
   composite catamarans with one rigid wing sail and electric drive (no hydrofoils, canon). Twice-yearly ash drills at the foot of
-  Popocatepetl. The seismic and network watch room sits in the dike: the quake warning is automatic, the duty officer reads the
+  Popocatepetl: in May, before the rainy-season east winds carry ash to the city, and again in the rains. The seismic and network watch room sits in the dike: the quake warning is automatic, the duty officer reads the
   damage assessment aloud. District cuauhcalli veterans' houses follow the House of the Eagles benches [A] and are civic halls
   with no shrine. No flags: colour guards carry staffs topped with round feather-mosaic discs. The 19 September 1985 earthquake
   [A] struck this world too (geology unchanged), which is why towers stand on base isolators; calpolli quake wardens inspect them

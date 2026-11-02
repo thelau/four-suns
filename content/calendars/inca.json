@@ -1,0 +1,185 @@
+{
+  "world": "inca",
+  "system": "generic",
+  "note": "Year strips for seasonal plates. bands: the seasons of 2035 in the Qosqo valley (kind: dry, wet, fail, cold, warm, storm, closed, snow, green, harvest). panels: the date each panel shows (month: true = the panel stands for the whole month). marks: other dated days worth seeing on the strip. native: the Inca year of twelve moons, each opening at the first dawn at the ushnu after the dark moon (day 1), named after Guaman Poma in the site's normalised Runa Simi; Inti Raymi is the moon that holds the June solstice, Qhapaq Raymi the moon that holds the December solstice, and a moon is repeated when the sukanka sunrise shows the count has slipped (none in 2035). Moon starts computed for Qosqo time (UTC-5). Draft from docs/canon/inca.md and docs/canon/inca-timeline.md; checked by the Inca world expert.",
+  "native": {
+    "label": "the Inca year",
+    "note": "The bottom row is the Inca year: twelve moons, each counted from its dark moon as day 1, opened by Inti Raymi, the moon of the June solstice, and kept in step with the sun at the sukanka pillars.",
+    "months": [
+      {
+        "name": "Qhapaq Raymi",
+        "from": "2034-12-11",
+        "to": "2035-01-09"
+      },
+      {
+        "name": "Kamay",
+        "from": "2035-01-10",
+        "to": "2035-02-07"
+      },
+      {
+        "name": "Hatun Puquy",
+        "from": "2035-02-08",
+        "to": "2035-03-09"
+      },
+      {
+        "name": "Pacha Puquy",
+        "from": "2035-03-10",
+        "to": "2035-04-07"
+      },
+      {
+        "name": "Ayriwa",
+        "from": "2035-04-08",
+        "to": "2035-05-07"
+      },
+      {
+        "name": "Aymuray",
+        "from": "2035-05-08",
+        "to": "2035-06-05"
+      },
+      {
+        "name": "Inti Raymi",
+        "from": "2035-06-06",
+        "to": "2035-07-04"
+      },
+      {
+        "name": "Chakra Qunakuy",
+        "from": "2035-07-05",
+        "to": "2035-08-03"
+      },
+      {
+        "name": "Chakra Yapuy",
+        "from": "2035-08-04",
+        "to": "2035-09-01"
+      },
+      {
+        "name": "Quya Raymi",
+        "from": "2035-09-02",
+        "to": "2035-10-01"
+      },
+      {
+        "name": "Uma Raymi",
+        "from": "2035-10-02",
+        "to": "2035-10-30"
+      },
+      {
+        "name": "Aya Marq'ay",
+        "from": "2035-10-31",
+        "to": "2035-11-29"
+      },
+      {
+        "name": "Qhapaq Raymi",
+        "from": "2035-11-30",
+        "to": "2035-12-29"
+      },
+      {
+        "name": "Kamay",
+        "from": "2035-12-30",
+        "to": "2036-01-27"
+      }
+    ],
+    "dayBase": 1
+  },
+  "plates": {
+    "inca-atlas-seasons": {
+      "year": 2035,
+      "bands": [
+        {
+          "from": "2035-01-01",
+          "to": "2035-03-31",
+          "name": "Puquy, the rains",
+          "kind": "wet",
+          "short": "Puquy, rains"
+        },
+        {
+          "from": "2035-04-01",
+          "to": "2035-05-31",
+          "name": "Rains end, maize harvest",
+          "kind": "harvest",
+          "short": "Harvest"
+        },
+        {
+          "from": "2035-06-01",
+          "to": "2035-08-31",
+          "name": "Ch'irau, frost nights",
+          "kind": "cold",
+          "short": "Ch'irau, frost"
+        },
+        {
+          "from": "2035-09-01",
+          "to": "2035-09-30",
+          "name": "Dry and warm, sowing",
+          "kind": "dry",
+          "short": "Sowing"
+        },
+        {
+          "from": "2035-10-01",
+          "to": "2035-10-31",
+          "name": "First storms",
+          "kind": "storm",
+          "short": "Storms"
+        },
+        {
+          "from": "2035-11-01",
+          "to": "2035-12-31",
+          "name": "Puquy, rains and glacier melt",
+          "kind": "wet",
+          "short": "Puquy, rains"
+        }
+      ],
+      "marks": [
+        {
+          "date": "2035-05-21",
+          "name": "Aymoray, harvest carried to the storehouses (full moon of Aymuray)"
+        },
+        {
+          "date": "2035-06-21",
+          "name": "Inti Raymi, the June solstice opens the year"
+        },
+        {
+          "date": "2035-09-03",
+          "name": "Situa, the city cleaning day (first crescent of Quya Raymi)"
+        },
+        {
+          "date": "2035-12-21",
+          "name": "Qhapaq Raymi, the December solstice"
+        }
+      ],
+      "panels": {
+        "1": {
+          "date": "2035-06-06",
+          "until": "2035-06-10"
+        },
+        "2": {
+          "date": "2035-06-21"
+        },
+        "3": {
+          "date": "2035-07-15",
+          "month": true
+        },
+        "4": {
+          "date": "2035-09-15",
+          "month": true
+        },
+        "5": {
+          "date": "2035-10-15",
+          "month": true
+        },
+        "6": {
+          "date": "2035-12-15",
+          "month": true
+        },
+        "7": {
+          "date": "2035-01-15",
+          "month": true
+        },
+        "8": {
+          "date": "2035-02-21"
+        },
+        "9": {
+          "date": "2035-05-15",
+          "month": true
+        }
+      }
+    }
+  }
+}

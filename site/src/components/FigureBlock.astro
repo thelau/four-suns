@@ -11,7 +11,7 @@ import Picture from "./Picture.astro";
 import Icon from "./Icon.astro";
 import PromptInfo from "./PromptInfo.astro";
 import YearStrip from "./YearStrip.astro";
-import { yearPlate, systemOf, ourDate, nativeDate, seasonOf } from "../lib/calendars";
+import { yearPlate, ourDate, nativeDate, seasonOf } from "../lib/calendars";
 interface Props { fig: Figure; sizes: string; eager?: boolean; headingLevel?: number }
 const { fig, sizes, eager = false } = Astro.props;
 const boxes = cellBoxes(fig);
@@ -22,8 +22,7 @@ const pn = plateNo(fig);
 // a seasonal plate gets its year strip; each panel then shows its date, ours and the civilisation's own, above its name
 // (the date prefix of the name, "20 March: the equinox serpent", is dropped as the date line says it)
 const yp = seq ? yearPlate(fig.world, fig.id) : null;
-const sys = systemOf(fig.world);
-const when = (n: number) => { const p = yp?.panels[String(n)]; return p ? { ours: ourDate(p), own: nativeDate(sys, p) } : null; };
+const when = (n: number) => { const p = yp?.panels[String(n)]; return p ? { ours: ourDate(p), own: nativeDate(fig.world, p) } : null; };
 const MONTH = /\b(January|February|March|April|May|June|July|August|September|October|November|December)\b/;
 // with a year strip the panels run in date order, grouped by season: each season opens with its name and dates and
 // closes with links to the seasons either side (scripts/seasons.ts shows one season at a time)
@@ -53,7 +52,7 @@ const name = (l: string) => { if (!yp) return l; const m = l.match(/^([^:]+):\s*
       <span class="ft"><a href={figureUrl(fig)} tabindex="-1">{fig.title}</a></span>
     </div>
     {fig.caption && <p class="fcap">{fig.caption}</p>}
-    {yp && <YearStrip fid={fig.id} yp={yp} system={sys} labels={Object.fromEntries(boxes.map((c) => [String(c.n), name(c.label)]))} />}
+    {yp && <YearStrip fid={fig.id} yp={yp} wid={fig.world} labels={Object.fromEntries(boxes.map((c) => [String(c.n), name(c.label)]))} />}
     {seq && (
       <ol class="pseq" id={`pseq-${fig.id}`} aria-label={`${fig.title}, panel by panel`} data-pagefind-ignore="all">
         {(yp ? [...seasons.flatMap((x, j) => [
@@ -86,7 +85,7 @@ const name = (l: string) => { if (!yp) return l; const m = l.match(/^([^:]+):\s*
         )}
       </ol>
     )}
-    {yp && <YearStrip fid={fig.id} yp={yp} system={sys} part="key" />}
+    {yp && <YearStrip fid={fig.id} yp={yp} wid={fig.world} part="key" />}
     {!seq && boxes.length > 0 && (
       <ol class:list={["idx", { "has-text": hasText }]} style={`--cols:${Math.min(fig.cols, 3)}`} aria-label={`Panels of ${fig.title}, in reading order`}>
         {boxes.map((c) => (

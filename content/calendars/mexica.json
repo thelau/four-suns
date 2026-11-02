@@ -1,0 +1,362 @@
+{
+  "world": "mexica",
+  "system": "generic",
+  "note": "Year strips for seasonal plates. bands: the seasons of 2035 in the Basin of Mexico (kind: dry, wet, fail, cold, warm, storm, closed, snow, green, harvest). panels: the date each panel shows (month: true = the panel stands for the whole month). marks: other dated days worth seeing on the strip. native: the xiuhpohualli and tonalpohualli on the Caso correlation (1 Atlcahualo = 13 Feb 1521 Julian; 1 Coatl = 13 Aug 1521 Julian), the 365-day year never leap-corrected (canon drift), veintena days numbered 1-20. Draft from docs/canon/mexica.md; checked by the Mexica world expert.",
+  "native": {
+    "label": "the xiuhpohualli",
+    "note": "The bottom row is the Mexica year, the xiuhpohualli: 18 veintenas of 20 days and the 5 empty nemontemi days, counted without leap days so that it has drifted about four months since 1520 (year 10 Acatl ends on 20 October 2035 and 11 Tecpatl begins); each day also has its name in the 260-day tonalpohualli, a number from 1 to 13 with one of 20 day signs.",
+    "months": [
+      {
+        "name": "Huey Tozoztli",
+        "from": "2034-12-20",
+        "to": "2035-01-08"
+      },
+      {
+        "name": "Toxcatl",
+        "from": "2035-01-09",
+        "to": "2035-01-28"
+      },
+      {
+        "name": "Etzalcualiztli",
+        "from": "2035-01-29",
+        "to": "2035-02-17"
+      },
+      {
+        "name": "Tecuilhuitontli",
+        "from": "2035-02-18",
+        "to": "2035-03-09"
+      },
+      {
+        "name": "Huey Tecuilhuitl",
+        "from": "2035-03-10",
+        "to": "2035-03-29"
+      },
+      {
+        "name": "Tlaxochimaco",
+        "from": "2035-03-30",
+        "to": "2035-04-18"
+      },
+      {
+        "name": "Xocotl Huetzi",
+        "from": "2035-04-19",
+        "to": "2035-05-08"
+      },
+      {
+        "name": "Ochpaniztli",
+        "from": "2035-05-09",
+        "to": "2035-05-28"
+      },
+      {
+        "name": "Teotleco",
+        "from": "2035-05-29",
+        "to": "2035-06-17"
+      },
+      {
+        "name": "Tepeilhuitl",
+        "from": "2035-06-18",
+        "to": "2035-07-07"
+      },
+      {
+        "name": "Quecholli",
+        "from": "2035-07-08",
+        "to": "2035-07-27"
+      },
+      {
+        "name": "Panquetzaliztli",
+        "from": "2035-07-28",
+        "to": "2035-08-16"
+      },
+      {
+        "name": "Atemoztli",
+        "from": "2035-08-17",
+        "to": "2035-09-05"
+      },
+      {
+        "name": "Tititl",
+        "from": "2035-09-06",
+        "to": "2035-09-25"
+      },
+      {
+        "name": "Izcalli",
+        "from": "2035-09-26",
+        "to": "2035-10-15"
+      },
+      {
+        "name": "Nemontemi",
+        "from": "2035-10-16",
+        "to": "2035-10-20",
+        "closed": true
+      },
+      {
+        "name": "Atlcahualo",
+        "from": "2035-10-21",
+        "to": "2035-11-09"
+      },
+      {
+        "name": "Tlacaxipehualiztli",
+        "from": "2035-11-10",
+        "to": "2035-11-29"
+      },
+      {
+        "name": "Tozoztontli",
+        "from": "2035-11-30",
+        "to": "2035-12-19"
+      },
+      {
+        "name": "Huey Tozoztli",
+        "from": "2035-12-20",
+        "to": "2036-01-08"
+      }
+    ],
+    "dayBase": 1,
+    "count": {
+      "names": [
+        "Cipactli",
+        "Ehecatl",
+        "Calli",
+        "Cuetzpalin",
+        "Coatl",
+        "Miquiztli",
+        "Mazatl",
+        "Tochtli",
+        "Atl",
+        "Itzcuintli",
+        "Ozomatli",
+        "Malinalli",
+        "Acatl",
+        "Ocelotl",
+        "Cuauhtli",
+        "Cozcacuauhtli",
+        "Ollin",
+        "Tecpatl",
+        "Quiahuitl",
+        "Xochitl"
+      ],
+      "anchor": "2035-01-01",
+      "number": 3,
+      "sign": 5
+    }
+  },
+  "plates": {
+    "mexica-atlas-seasons": {
+      "year": 2035,
+      "bands": [
+        {
+          "from": "2035-01-01",
+          "to": "2035-02-28",
+          "name": "Dry cold, frost at the edges",
+          "kind": "cold",
+          "short": "Dry cold"
+        },
+        {
+          "from": "2035-03-01",
+          "to": "2035-05-24",
+          "name": "Dry heat and haze",
+          "kind": "dry",
+          "short": "Dry heat"
+        },
+        {
+          "from": "2035-05-25",
+          "to": "2035-06-30",
+          "name": "First rains",
+          "kind": "wet",
+          "short": "First rains"
+        },
+        {
+          "from": "2035-07-01",
+          "to": "2035-09-15",
+          "name": "Peak rains, afternoon hail",
+          "kind": "storm",
+          "short": "Peak rains"
+        },
+        {
+          "from": "2035-09-16",
+          "to": "2035-10-31",
+          "name": "Rains ease, high water",
+          "kind": "harvest",
+          "short": "Rains ease"
+        },
+        {
+          "from": "2035-11-01",
+          "to": "2035-12-31",
+          "name": "Dry cold returns",
+          "kind": "cold",
+          "short": "Dry cold"
+        }
+      ],
+      "marks": [
+        {
+          "date": "2035-03-30",
+          "until": "2035-05-08",
+          "name": "Feasts of the dead, in spring by the drift"
+        },
+        {
+          "date": "2035-05-09",
+          "until": "2035-05-28",
+          "name": "Ochpaniztli, the sweeping feast"
+        },
+        {
+          "date": "2035-08-17",
+          "until": "2035-09-05",
+          "name": "Atemoztli, the wettest weeks"
+        },
+        {
+          "date": "2035-09-19",
+          "name": "Quake drill for the dead of 1985 and 2017"
+        },
+        {
+          "date": "2035-10-21",
+          "name": "New year 11 Tecpatl (1 Atlcahualo)"
+        }
+      ],
+      "panels": {
+        "1": {
+          "date": "2035-01-15",
+          "month": true
+        },
+        "2": {
+          "date": "2035-01-09",
+          "until": "2035-01-28"
+        },
+        "3": {
+          "date": "2035-05-15",
+          "month": true
+        },
+        "4": {
+          "date": "2035-05-25",
+          "until": "2035-06-10"
+        },
+        "5": {
+          "date": "2035-07-01",
+          "until": "2035-08-31"
+        },
+        "6": {
+          "date": "2035-09-21",
+          "until": "2035-09-30"
+        },
+        "7": {
+          "date": "2035-10-15",
+          "month": true
+        },
+        "8": {
+          "date": "2035-09-26",
+          "until": "2035-10-15"
+        },
+        "9": {
+          "date": "2035-10-16",
+          "until": "2035-10-20"
+        }
+      }
+    },
+    "mexica-ward-var-variation-5-season-and-weather": {
+      "year": 2035,
+      "bands": [
+        {
+          "from": "2035-01-01",
+          "to": "2035-02-28",
+          "name": "Dry cold, frost at the edges",
+          "kind": "cold",
+          "short": "Dry cold"
+        },
+        {
+          "from": "2035-03-01",
+          "to": "2035-05-24",
+          "name": "Dry heat and haze",
+          "kind": "dry",
+          "short": "Dry heat"
+        },
+        {
+          "from": "2035-05-25",
+          "to": "2035-06-30",
+          "name": "First rains",
+          "kind": "wet",
+          "short": "First rains"
+        },
+        {
+          "from": "2035-07-01",
+          "to": "2035-09-15",
+          "name": "Peak rains, afternoon hail",
+          "kind": "storm",
+          "short": "Peak rains"
+        },
+        {
+          "from": "2035-09-16",
+          "to": "2035-10-31",
+          "name": "Rains ease, high water",
+          "kind": "harvest",
+          "short": "Rains ease"
+        },
+        {
+          "from": "2035-11-01",
+          "to": "2035-12-31",
+          "name": "Dry cold returns",
+          "kind": "cold",
+          "short": "Dry cold"
+        }
+      ],
+      "marks": [
+        {
+          "date": "2035-03-30",
+          "until": "2035-05-08",
+          "name": "Feasts of the dead, in spring by the drift"
+        },
+        {
+          "date": "2035-05-09",
+          "until": "2035-05-28",
+          "name": "Ochpaniztli, the sweeping feast"
+        },
+        {
+          "date": "2035-08-17",
+          "until": "2035-09-05",
+          "name": "Atemoztli, the wettest weeks"
+        },
+        {
+          "date": "2035-10-16",
+          "until": "2035-10-20",
+          "name": "Nemontemi: the city shuts for five days"
+        },
+        {
+          "date": "2035-10-21",
+          "name": "New year 11 Tecpatl (1 Atlcahualo)"
+        }
+      ],
+      "panels": {
+        "1": {
+          "date": "2035-01-15",
+          "month": true
+        },
+        "2": {
+          "date": "2035-04-15",
+          "month": true
+        },
+        "3": {
+          "date": "2035-05-25",
+          "until": "2035-10-15"
+        },
+        "4": {
+          "date": "2035-07-01",
+          "until": "2035-08-31"
+        },
+        "5": {
+          "date": "2035-05-15",
+          "month": true
+        },
+        "6": {
+          "date": "2035-01-01",
+          "until": "2035-01-28"
+        },
+        "7": {
+          "date": "2035-09-19"
+        },
+        "8": {
+          "date": "2035-09-26",
+          "until": "2035-10-15"
+        },
+        "9": {
+          "date": "2035-01-09",
+          "until": "2035-01-28"
+        }
+      }
+    }
+  }
+}

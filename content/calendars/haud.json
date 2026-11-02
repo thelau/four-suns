@@ -1,0 +1,322 @@
+{
+  "world": "haud",
+  "system": "generic",
+  "note": "Year strips for seasonal plates. bands: the seasons of 2035 at Onondaga (kind: snow, cold, wet, green, warm, harvest). panels: the date each panel shows (month: true = the panel stands for the whole month). marks: other dated days worth seeing on the strip; frost and lake-ice dates are typical-year values set for 2035. native: the Confederacy's own count, moons from new moon to the day before the next (new moons computed in Eastern Standard Time, kept all year), each named for the ceremony it carries or as the moon after the last one; the year turns at Midwinter. Draft from docs/canon/haudenosaunee.md and canon/haudenosaunee/atlas_ch5-7.md; checked by the Haudenosaunee world expert. Band `short` is the name shown on the strip itself; `name` is the full one.",
+  "native": {
+    "label": "the moons",
+    "note": "The Confederacy counts by the moon: each moon runs from one new moon to the next and takes the name of the ceremony it carries, otherwise it is the moon after the last one; the year turns at Midwinter, the first new moon after the winter solstice, so 2035 holds twelve moons and the next Midwinter moon begins on 29 December.",
+    "months": [
+      {
+        "name": "second after Harvest",
+        "from": "2034-12-10",
+        "to": "2035-01-08"
+      },
+      {
+        "name": "Midwinter",
+        "from": "2035-01-09",
+        "to": "2035-02-07"
+      },
+      {
+        "name": "after Midwinter",
+        "from": "2035-02-08",
+        "to": "2035-03-08"
+      },
+      {
+        "name": "Maple",
+        "from": "2035-03-09",
+        "to": "2035-04-07"
+      },
+      {
+        "name": "after Maple",
+        "from": "2035-04-08",
+        "to": "2035-05-06"
+      },
+      {
+        "name": "Planting",
+        "from": "2035-05-07",
+        "to": "2035-06-04"
+      },
+      {
+        "name": "Strawberry",
+        "from": "2035-06-05",
+        "to": "2035-07-04"
+      },
+      {
+        "name": "after Strawberry",
+        "from": "2035-07-05",
+        "to": "2035-08-02"
+      },
+      {
+        "name": "Green Corn",
+        "from": "2035-08-03",
+        "to": "2035-08-31"
+      },
+      {
+        "name": "after Green Corn",
+        "from": "2035-09-01",
+        "to": "2035-09-30"
+      },
+      {
+        "name": "Harvest",
+        "from": "2035-10-01",
+        "to": "2035-10-29"
+      },
+      {
+        "name": "after Harvest",
+        "from": "2035-10-30",
+        "to": "2035-11-28"
+      },
+      {
+        "name": "second after Harvest",
+        "from": "2035-11-29",
+        "to": "2035-12-28"
+      },
+      {
+        "name": "Midwinter",
+        "from": "2035-12-29",
+        "to": "2036-01-27"
+      }
+    ],
+    "dayBase": 1
+  },
+  "plates": {
+    "haud-atlas-seasons": {
+      "year": 2035,
+      "bands": [
+        {
+          "from": "2035-01-01",
+          "to": "2035-02-28",
+          "name": "Deep winter, lake-effect snow",
+          "kind": "snow",
+          "short": "Deep winter"
+        },
+        {
+          "from": "2035-03-01",
+          "to": "2035-03-31",
+          "name": "Sap run, mud season begins",
+          "kind": "cold",
+          "short": "Sap run"
+        },
+        {
+          "from": "2035-04-01",
+          "to": "2035-05-04",
+          "name": "Thaw, snow gone, mud",
+          "kind": "wet",
+          "short": "Thaw"
+        },
+        {
+          "from": "2035-05-05",
+          "to": "2035-05-31",
+          "name": "Planting after the last frost",
+          "kind": "green",
+          "short": "Planting"
+        },
+        {
+          "from": "2035-06-01",
+          "to": "2035-08-31",
+          "name": "Summer, hot and humid, thunderstorms",
+          "kind": "warm",
+          "short": "Summer"
+        },
+        {
+          "from": "2035-09-01",
+          "to": "2035-10-31",
+          "name": "Harvest, the maples turn",
+          "kind": "harvest",
+          "short": "Harvest"
+        },
+        {
+          "from": "2035-11-01",
+          "to": "2035-11-30",
+          "name": "First snow",
+          "kind": "cold",
+          "short": "First snow"
+        },
+        {
+          "from": "2035-12-01",
+          "to": "2035-12-31",
+          "name": "Winter returns, shuttles running",
+          "kind": "snow",
+          "short": "Winter returns"
+        }
+      ],
+      "marks": [
+        {
+          "date": "2035-01-14",
+          "until": "2035-01-22",
+          "name": "Midwinter opens; markets rest a week, no state business"
+        },
+        {
+          "date": "2035-01-18",
+          "until": "2035-02-28",
+          "name": "Lake frozen, about six weeks"
+        },
+        {
+          "date": "2035-05-05",
+          "name": "Last frost, about; Planting follows"
+        },
+        {
+          "date": "2035-10-15",
+          "name": "First frost, about"
+        }
+      ],
+      "panels": {
+        "1": {
+          "date": "2035-01-15",
+          "month": true
+        },
+        "2": {
+          "date": "2035-03-15",
+          "month": true
+        },
+        "3": {
+          "date": "2035-04-15",
+          "month": true
+        },
+        "4": {
+          "date": "2035-05-15",
+          "month": true
+        },
+        "5": {
+          "date": "2035-06-15",
+          "month": true
+        },
+        "6": {
+          "date": "2035-07-15",
+          "month": true
+        },
+        "7": {
+          "date": "2035-08-21",
+          "until": "2035-08-31"
+        },
+        "8": {
+          "date": "2035-10-15",
+          "month": true
+        },
+        "9": {
+          "date": "2035-11-15",
+          "month": true
+        }
+      }
+    },
+    "haud-ward-var-four-seasons-in-lake-effect-country": {
+      "year": 2035,
+      "bands": [
+        {
+          "from": "2035-01-01",
+          "to": "2035-02-28",
+          "name": "Deep winter, lake-effect snow",
+          "kind": "snow",
+          "short": "Deep winter"
+        },
+        {
+          "from": "2035-03-01",
+          "to": "2035-03-31",
+          "name": "Sap run, mud season begins",
+          "kind": "cold",
+          "short": "Sap run"
+        },
+        {
+          "from": "2035-04-01",
+          "to": "2035-05-04",
+          "name": "Thaw, snow gone, mud",
+          "kind": "wet",
+          "short": "Thaw"
+        },
+        {
+          "from": "2035-05-05",
+          "to": "2035-05-31",
+          "name": "Planting after the last frost",
+          "kind": "green",
+          "short": "Planting"
+        },
+        {
+          "from": "2035-06-01",
+          "to": "2035-08-31",
+          "name": "Summer, hot and humid, thunderstorms",
+          "kind": "warm",
+          "short": "Summer"
+        },
+        {
+          "from": "2035-09-01",
+          "to": "2035-10-31",
+          "name": "Harvest, the maples turn",
+          "kind": "harvest",
+          "short": "Harvest"
+        },
+        {
+          "from": "2035-11-01",
+          "to": "2035-11-30",
+          "name": "First snow",
+          "kind": "cold",
+          "short": "First snow"
+        },
+        {
+          "from": "2035-12-01",
+          "to": "2035-12-31",
+          "name": "Winter returns, shuttles running",
+          "kind": "snow",
+          "short": "Winter returns"
+        }
+      ],
+      "marks": [
+        {
+          "date": "2035-01-14",
+          "until": "2035-01-22",
+          "name": "Midwinter opens; markets rest a week, no state business"
+        },
+        {
+          "date": "2035-01-18",
+          "until": "2035-02-28",
+          "name": "Lake frozen, about six weeks"
+        },
+        {
+          "date": "2035-05-05",
+          "name": "Last frost, about; Planting follows"
+        },
+        {
+          "date": "2035-10-15",
+          "name": "First frost, about"
+        }
+      ],
+      "panels": {
+        "1": {
+          "date": "2035-01-15",
+          "month": true
+        },
+        "2": {
+          "date": "2035-02-15",
+          "month": true
+        },
+        "3": {
+          "date": "2035-01-18",
+          "until": "2035-02-28"
+        },
+        "4": {
+          "date": "2035-03-15",
+          "month": true
+        },
+        "5": {
+          "date": "2035-04-15",
+          "month": true
+        },
+        "6": {
+          "date": "2035-07-15",
+          "month": true
+        },
+        "7": {
+          "date": "2035-07-15",
+          "month": true
+        },
+        "8": {
+          "date": "2035-10-15",
+          "month": true
+        },
+        "9": {
+          "date": "2035-11-15",
+          "month": true
+        }
+      }
+    }
+  }
+}

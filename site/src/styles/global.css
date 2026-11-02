@@ -22,6 +22,9 @@
   --yr-storm: light-dark(#9fbfd3, #2a4558);
   --yr-cold: light-dark(#d3dae0, #343c43);
   --yr-closed: light-dark(#b8392b, #d0574a);
+  --yr-snow: light-dark(#eef1f4, #4a525a);
+  --yr-green: light-dark(#cfe0b4, #3b4a2a);
+  --yr-harvest: light-dark(#e6c58f, #5c4520);
   --ok: light-dark(#2a7353, #6cc59b);
   --todo: light-dark(#94560f, #e3a65a);
   --bar: light-dark(rgb(242 241 236 / 0.94), rgb(18 18 16 / 0.92));
@@ -929,6 +932,7 @@ pre.code { margin: 0; overflow-x: auto; background: var(--ink); color: var(--pap
 .ys-b { position: relative; height: 30px; border-radius: 3px; background: var(--sunk); overflow: hidden; }
 .ys-b .k-dry { background: var(--yr-dry); } .ys-b .k-warm { background: var(--yr-warm); } .ys-b .k-wet { background: var(--yr-wet); }
 .ys-b .k-storm { background: var(--yr-storm); } .ys-b .k-cold { background: var(--yr-cold); } .ys-b .k-closed { background: var(--yr-closed); }
+.ys-b .k-snow { background: var(--yr-snow); } .ys-b .k-green { background: var(--yr-green); } .ys-b .k-harvest { background: var(--yr-harvest); }
 .ys-b .k-closed b { color: #fff; }
 .ys-b .k-fail { background: repeating-linear-gradient(135deg, var(--yr-fail) 0 6px, var(--yr-dry) 6px 12px); }
 .ys-b > button { position: absolute; top: 0; bottom: 0; display: flex; align-items: center; padding: 0 6px; margin: 0; overflow: hidden; border: 0; border-right: 1px solid var(--paper); border-radius: 0; color: inherit; font: inherit; text-align: left; cursor: pointer; }
@@ -964,14 +968,14 @@ pre.code { margin: 0; overflow-x: auto; background: var(--ink); color: var(--pap
 .ys-t { position: relative; height: 16px; margin-bottom: -6px; }
 .ys-t i { position: absolute; bottom: 0; translate: -50% 0; width: 16px; height: 16px; display: grid; place-items: center; border-radius: 2px; background: var(--ink); color: var(--paper); font: 600 0.62rem/1 var(--mono); font-style: normal; }
 .ys-t i::after { content: ""; position: absolute; top: 100%; left: 50%; width: 1px; height: 36px; background: var(--ink); opacity: 0.5; }
-.ys-p { position: relative; height: calc(var(--lanes, 1) * 26px + 2px); }
-.ys-p a { position: absolute; top: calc(var(--lane, 0) * 26px); translate: -50% 0; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; background: var(--a); color: #fff; text-decoration: none; font: 600 0.72rem/1 var(--mono); box-shadow: 0 0 0 2px var(--paper); }
-.ys-p a::before { content: ""; position: absolute; left: 50%; bottom: 100%; width: 1px; height: calc(var(--lane, 0) * 26px + 6px); background: var(--a); }
+.ys-p { position: relative; isolation: isolate; height: calc(var(--lanes, 1) * 26px + 2px); }
+.ys-p a { position: absolute; z-index: calc(20 - var(--lane, 0)); top: calc(var(--lane, 0) * 26px); translate: -50% 0; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; background: var(--a); color: #fff; text-decoration: none; font: 600 0.72rem/1 var(--mono); box-shadow: 0 0 0 2px var(--paper); }
+.ys-p a::before { content: ""; position: absolute; z-index: -1; left: 50%; bottom: 100%; width: 1px; height: calc(var(--lane, 0) * 26px + 6px); background: var(--a); }
 .ys-p a:hover, .ys-p a:focus-visible { background: var(--ink); }
 .ys-rng { position: absolute; top: calc(var(--lane, 0) * 26px + 10px); height: 4px; border-radius: 2px; background: var(--a); opacity: 0.45; }
 .ys-h li { flex-basis: 0; min-width: 0; padding: 3px 0 0 3px; border-left: 1px solid var(--rule-2); border-top: 3px solid var(--rule); font: 500 0.6rem/1.2 var(--mono); color: var(--muted); overflow: hidden; white-space: nowrap; }
 .ys-h li.closed { border-top-color: var(--yr-closed); color: var(--yr-closed); }
-.ys-h li span { display: block; overflow: hidden; text-overflow: clip; }
+.ys-h li span { display: block; overflow: hidden; text-overflow: ellipsis; }
 .ys-k { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 0.86rem; color: var(--ink-2); }
 .ys-k i { display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 2px; background: var(--ink); color: var(--paper); font: 600 0.62rem/1 var(--mono); font-style: normal; vertical-align: 1px; }
 .ys-k b { font-weight: 600; color: var(--ink); }

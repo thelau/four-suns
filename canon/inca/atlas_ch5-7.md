@@ -100,7 +100,7 @@ of all in June. The rains, puquy, the "ripening", come from November to March, a
 millimetres, mostly as afternoon storms with hail. October and April are the turning months. The farm year follows the rain:
 potatoes are sown in September and October, maize ripens through the rains, and the harvest comes in April and May. The
 festival year follows the sky: it opens with the Pleiades in June and the solstice of Inti Raymi. This chapter shows nine
-moments from June 2035 to May 2036, and returns to the same terraces and the same lawn in different seasons.
+moments of the year 2035, from the January rains to the December melt, and returns to the same terraces and the same lawn in different seasons.
 
 ### 1. Early June: Qoyllur Rit'i
 Before the solstice, pilgrims from the four quarters walk to the Sinakara glacier below Apu Ausangate and camp in the
