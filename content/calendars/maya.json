@@ -1,0 +1,193 @@
+{
+  "world": "maya",
+  "system": "maya",
+  "note": "Year strips for seasonal plates. bands: the seasons of that year (kind: dry, wet, fail, cold, warm, storm, closed). panels: the date each panel shows (month: true = the panel stands for the whole month). marks: other dated days worth seeing on the strip. Native dates (tzolk'in, haab') are computed in site/src/lib/calendars.ts on GMT 584283, Classic 0-based haab'. Draft from docs/canon/maya.md; checked by the Maya world expert.",
+  "plates": {
+    "maya-atlas-seasons": {
+      "year": 2035,
+      "bands": [
+        {
+          "from": "2035-01-01",
+          "to": "2035-02-28",
+          "name": "Nortes, cool and dry",
+          "kind": "cold"
+        },
+        {
+          "from": "2035-03-01",
+          "to": "2035-05-31",
+          "name": "Hot dry season",
+          "kind": "dry"
+        },
+        {
+          "from": "2035-06-01",
+          "to": "2035-06-30",
+          "name": "Rains fail",
+          "kind": "fail"
+        },
+        {
+          "from": "2035-07-01",
+          "to": "2035-10-31",
+          "name": "Late, thin rains",
+          "kind": "wet"
+        },
+        {
+          "from": "2035-11-01",
+          "to": "2035-12-31",
+          "name": "Dry season, nortes return",
+          "kind": "cold"
+        }
+      ],
+      "marks": [
+        {
+          "date": "2035-03-28",
+          "name": "New year of the haab'"
+        },
+        {
+          "date": "2035-05-23",
+          "name": "Hottest day, 44 °C"
+        },
+        {
+          "date": "2035-08-23",
+          "name": "Tun ending, water accord renewed"
+        },
+        {
+          "date": "2035-09-04",
+          "until": "2035-09-23",
+          "name": "Ch'en (0–19): tropical storm, wettest month"
+        },
+        {
+          "date": "2035-11-03",
+          "until": "2035-11-05",
+          "name": "Hanal Pixán, days of the dead (0–2 Keh)"
+        }
+      ],
+      "panels": {
+        "1": {
+          "date": "2035-01-15",
+          "month": true
+        },
+        "2": {
+          "date": "2035-03-20"
+        },
+        "3": {
+          "date": "2035-03-23",
+          "until": "2035-03-27"
+        },
+        "4": {
+          "date": "2035-04-15",
+          "month": true
+        },
+        "5": {
+          "date": "2035-05-15",
+          "month": true
+        },
+        "6": {
+          "date": "2035-06-15",
+          "month": true
+        },
+        "7": {
+          "date": "2035-07-01"
+        },
+        "8": {
+          "date": "2035-09-15",
+          "month": true
+        },
+        "9": {
+          "date": "2035-11-15",
+          "month": true
+        }
+      }
+    },
+    "maya-ward-var-season-weather-and-calendar-dress": {
+      "year": 2035,
+      "bands": [
+        {
+          "from": "2035-01-01",
+          "to": "2035-02-28",
+          "name": "Nortes, cool and dry",
+          "kind": "cold"
+        },
+        {
+          "from": "2035-03-01",
+          "to": "2035-05-31",
+          "name": "Hot dry season",
+          "kind": "dry"
+        },
+        {
+          "from": "2035-06-01",
+          "to": "2035-06-30",
+          "name": "Rains fail",
+          "kind": "fail"
+        },
+        {
+          "from": "2035-07-01",
+          "to": "2035-10-31",
+          "name": "Late, thin rains",
+          "kind": "wet"
+        },
+        {
+          "from": "2035-11-01",
+          "to": "2035-12-31",
+          "name": "Dry season, nortes return",
+          "kind": "cold"
+        }
+      ],
+      "marks": [
+        {
+          "date": "2035-03-28",
+          "name": "New year of the haab'"
+        },
+        {
+          "date": "2035-05-23",
+          "name": "Hottest day, 44 °C"
+        },
+        {
+          "date": "2035-09-04",
+          "until": "2035-09-23",
+          "name": "Ch'en (0–19): tropical storm, wettest month"
+        },
+        {
+          "date": "2035-11-03",
+          "until": "2035-11-05",
+          "name": "Hanal Pixán, days of the dead (0–2 Keh)"
+        }
+      ],
+      "panels": {
+        "1": {
+          "date": "2035-01-15",
+          "month": true
+        },
+        "2": {
+          "date": "2035-03-23",
+          "until": "2035-03-27"
+        },
+        "3": {
+          "date": "2035-04-15",
+          "month": true
+        },
+        "4": {
+          "date": "2035-05-15",
+          "month": true
+        },
+        "5": {
+          "date": "2035-06-15",
+          "month": true
+        },
+        "6": {
+          "date": "2035-07-01"
+        },
+        "7": {
+          "date": "2035-09-15",
+          "month": true
+        },
+        "8": {
+          "date": "2035-11-15",
+          "month": true
+        },
+        "9": {
+          "date": "2035-08-23"
+        }
+      }
+    }
+  }
+}

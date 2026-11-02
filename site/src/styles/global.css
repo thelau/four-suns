@@ -14,6 +14,14 @@
   --muted: light-dark(#6b675d, #9c988c);
   --rule: light-dark(#d8d5cc, #2e2c27);
   --rule-2: light-dark(#bdb9ae, #45423a);
+  /* season bands on year strips */
+  --yr-dry: light-dark(#ead9b0, #4f4328);
+  --yr-warm: light-dark(#efcf9a, #5a4524);
+  --yr-fail: light-dark(#e3b08e, #5e3826);
+  --yr-wet: light-dark(#b7d6cf, #2c4c47);
+  --yr-storm: light-dark(#9fbfd3, #2a4558);
+  --yr-cold: light-dark(#d3dae0, #343c43);
+  --yr-closed: light-dark(#b8392b, #d0574a);
   --ok: light-dark(#2a7353, #6cc59b);
   --todo: light-dark(#94560f, #e3a65a);
   --bar: light-dark(rgb(242 241 236 / 0.94), rgb(18 18 16 / 0.92));
@@ -913,6 +921,37 @@ pre.code { margin: 0; overflow-x: auto; background: var(--ink); color: var(--pap
   .pager kbd { display: none; }
 }
 .tile { cursor: zoom-in; }
+
+/* year strip of a seasonal plate (components/YearStrip.astro) */
+.ys { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 14px 0 6px; min-width: 0; contain: inline-size; }
+.ys-m, .ys-h { display: flex; list-style: none; margin: 0; padding: 0; }
+.ys-m li { flex-basis: 0; min-width: 0; padding-left: 4px; border-left: 1px solid var(--rule-2); font: 500 0.68rem/1.4 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); overflow: hidden; }
+.ys-b { position: relative; height: 30px; border-radius: 3px; background: var(--sunk); overflow: hidden; }
+.ys-b > span { position: absolute; top: 0; bottom: 0; display: flex; align-items: center; padding-inline: 6px; overflow: hidden; border-right: 1px solid var(--paper); }
+.ys-b > span b { font: 500 0.74rem/1.1 var(--body); color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ys-b .k-dry { background: var(--yr-dry); } .ys-b .k-warm { background: var(--yr-warm); } .ys-b .k-wet { background: var(--yr-wet); }
+.ys-b .k-storm { background: var(--yr-storm); } .ys-b .k-cold { background: var(--yr-cold); } .ys-b .k-closed { background: var(--yr-closed); }
+.ys-b .k-closed b { color: #fff; }
+.ys-b .k-fail { background: repeating-linear-gradient(135deg, var(--yr-fail) 0 6px, var(--yr-dry) 6px 12px); }
+.ys-t { position: relative; height: 16px; margin-bottom: -6px; }
+.ys-t i { position: absolute; bottom: 0; translate: -50% 0; width: 16px; height: 16px; display: grid; place-items: center; border-radius: 2px; background: var(--ink); color: var(--paper); font: 600 0.62rem/1 var(--mono); font-style: normal; }
+.ys-t i::after { content: ""; position: absolute; top: 100%; left: 50%; width: 1px; height: 36px; background: var(--ink); opacity: 0.5; }
+.ys-p { position: relative; height: calc(var(--lanes, 1) * 26px + 2px); }
+.ys-p a { position: absolute; top: calc(var(--lane, 0) * 26px); translate: -50% 0; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; background: var(--a); color: #fff; text-decoration: none; font: 600 0.72rem/1 var(--mono); box-shadow: 0 0 0 2px var(--paper); }
+.ys-p a::before { content: ""; position: absolute; left: 50%; bottom: 100%; width: 1px; height: calc(var(--lane, 0) * 26px + 6px); background: var(--a); }
+.ys-p a:hover, .ys-p a:focus-visible { background: var(--ink); }
+.ys-rng { position: absolute; top: calc(var(--lane, 0) * 26px + 10px); height: 4px; border-radius: 2px; background: var(--a); opacity: 0.45; }
+.ys-h li { flex-basis: 0; min-width: 0; padding: 3px 0 0 3px; border-left: 1px solid var(--rule-2); border-top: 3px solid var(--rule); font: 500 0.6rem/1.2 var(--mono); color: var(--muted); overflow: hidden; white-space: nowrap; }
+.ys-h li.closed { border-top-color: var(--yr-closed); color: var(--yr-closed); }
+.ys-h li span { display: block; overflow: hidden; text-overflow: clip; }
+.ys-k { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 0.86rem; color: var(--ink-2); }
+.ys-k i { display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 2px; background: var(--ink); color: var(--paper); font: 600 0.62rem/1 var(--mono); font-style: normal; vertical-align: 1px; }
+.ys-k b { font-weight: 600; color: var(--ink); }
+.ys-k .own { font: 500 0.78rem/1 var(--mono); color: var(--muted); }
+.ys-note { margin: 2px 0 0; font-size: 0.8rem; line-height: 1.45; color: var(--muted); max-width: 72ch; }
+.pq-date { font: 500 0.74rem/1.3 var(--mono); letter-spacing: 0.04em; color: var(--a-ink); }
+.pq-date span { color: var(--muted); }
+@media (max-width: 760px) { .ys-h li span { visibility: hidden; } .ys-h li.closed span { visibility: visible; } .ys-m li { font-size: 0.6rem; padding-left: 2px; letter-spacing: 0; } .ys-b > span b { font-size: 0.66rem; } }
 
 /* the full-screen viewer (scripts/lightbox.ts): always dark, the picture as large as the screen allows */
 .lb { position: fixed; inset: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px); border: 0; background: #0b0a09; color: #ece5d9; display: none; grid-template-rows: auto minmax(0, 1fr) auto; }

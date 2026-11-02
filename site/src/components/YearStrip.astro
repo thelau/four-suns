@@ -1,0 +1,57 @@
+---
+// The year of a seasonal plate on one strip: our months on top, that year's seasons shaded, each panel pinned to its
+// date (click scrolls to it), other dated days lettered above the strip and listed underneath, and the civilisation's own months below.
+// Data: content/calendars/<world>.json via lib/calendars.
+import type { YearPlate } from "../lib/calendars";
+import { yearPos, ourDate, nativeDate, haabSpans, mayaDay } from "../lib/calendars";
+interface Props { fid: string; yp: YearPlate; system: string; labels: Record<string, string> }
+const { fid, yp, system, labels } = Astro.props;
+const Y = yp.year;
+const days = (m: number) => new Date(Date.UTC(Y, m + 1, 0)).getUTCDate();
+const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const end = (d: string) => yearPos(d) + 0.5 / 365;
+const start = (d: string) => yearPos(d) - 0.5 / 365;
+const pct = (v: number) => `${(v * 100).toFixed(3)}%`;
+// pins: placed on the date (a range at its middle); pins closer than 5% of the year go to the next lane
+const pins = Object.entries(yp.panels)
+  .map(([n, p]) => ({ n, p, at: p.until ? (yearPos(p.date) + yearPos(p.until)) / 2 : yearPos(p.date) }))
+  .sort((a, b) => a.at - b.at);
+const lastAt: number[] = [];
+const placed = pins.map((x) => {
+  let lane = lastAt.findIndex((v) => x.at - v >= 0.05);
+  if (lane < 0) lane = lastAt.length;
+  lastAt[lane] = x.at;
+  return { ...x, lane };
+});
+const lanes = Math.max(1, lastAt.length);
+const haab = system === "maya" ? haabSpans(Y) : [];
+const own = (d: string) => (system === "maya" ? (({ tzolkin, haab }) => `${tzolkin} ${haab}`)(mayaDay(d)) : "");
+const fmt = (d: string, until?: string) => ourDate({ date: d, until });
+---
+<div class="ys" role="group" aria-label={`The year ${Y}, panel by panel`} data-pagefind-ignore="all">
+  <ol class="ys-m" aria-hidden="true">{MON.map((m, i) => <li style={`flex-grow:${days(i)}`}>{m}</li>)}</ol>
+  {(yp.marks || []).length > 0 && <div class="ys-t" aria-hidden="true">{yp.marks!.map((k, i) => <i style={`left:${pct(k.until ? (yearPos(k.date) + yearPos(k.until)) / 2 : yearPos(k.date))}`}>{String.fromCharCode(97 + i)}</i>)}</div>}
+  <div class="ys-b">
+    {yp.bands.map((b) => <span class={`k-${b.kind}`} style={`left:${pct(start(b.from))};width:${pct(end(b.to) - start(b.from))}`} title={`${b.name}: ${fmt(b.from)} to ${fmt(b.to)}`}><b>{b.name}</b></span>)}
+  </div>
+  <div class="ys-p" style={`--lanes:${lanes}`}>
+    {placed.filter((x) => x.p.until).map(({ p, lane }) => <span class="ys-rng" style={`left:${pct(start(p.date))};width:${pct(end(p.until!) - start(p.date))};--lane:${lane}`} aria-hidden="true" />)}
+    {placed.map(({ n, p, at, lane }) => (
+      <a href={`#p-${fid}-${n}`} style={`left:${pct(at)};--lane:${lane}`}
+        aria-label={`Panel ${n}, ${ourDate(p)}${nativeDate(system, p) ? `, ${nativeDate(system, p)}` : ""}: ${labels[n] || ""}`}>
+        <b>{n}</b>
+      </a>
+    ))}
+  </div>
+  {haab.length > 0 && (
+    <ol class="ys-h" aria-label="The haab' months">
+      {haab.map((h) => <li class:list={{ closed: h.closed }} style={`flex-grow:${((h.to - h.from) * 1000).toFixed(1)}`} title={h.name}><span>{h.name}</span></li>)}
+    </ol>
+  )}
+  {(yp.marks || []).length > 0 && (
+    <ul class="ys-k">
+      {yp.marks!.map((k, i) => <li><i aria-hidden="true">{String.fromCharCode(97 + i)}</i> <b>{fmt(k.date, k.until)}</b>{own(k.date) && !k.until && <span class="own"> {own(k.date)}</span>} {k.name}</li>)}
+    </ul>
+  )}
+  {haab.length > 0 && <p class="ys-note">Top row: our months. Bottom row: the haab', the 365-day year of 18 months of 20 days and the 5 closed days of the Wayeb'. Each date is given with its tzolk'in day and haab' position.</p>}
+</div>

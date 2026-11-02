@@ -10,6 +10,8 @@ import { plateNo } from "../lib/present";
 import Picture from "./Picture.astro";
 import Icon from "./Icon.astro";
 import PromptInfo from "./PromptInfo.astro";
+import YearStrip from "./YearStrip.astro";
+import { yearPlate, systemOf, ourDate, nativeDate } from "../lib/calendars";
 interface Props { fig: Figure; sizes: string; eager?: boolean; headingLevel?: number }
 const { fig, sizes, eager = false } = Astro.props;
 const boxes = cellBoxes(fig);
@@ -17,6 +19,13 @@ const hasText = boxes.some((c) => c.text);
 const pct = (v: number) => `${(v * 100).toFixed(4)}%`;
 const seq = boxes.length > 1 && fig.form === "photo-grid";
 const pn = plateNo(fig);
+// a seasonal plate gets its year strip; each panel then shows its date, ours and the civilisation's own, above its name
+// (the date prefix of the name, "20 March: the equinox serpent", is dropped as the date line says it)
+const yp = seq ? yearPlate(fig.world, fig.id) : null;
+const sys = systemOf(fig.world);
+const when = (n: number) => { const p = yp?.panels[String(n)]; return p ? { ours: ourDate(p), own: nativeDate(sys, p) } : null; };
+const MONTH = /\b(January|February|March|April|May|June|July|August|September|October|November|December)\b/;
+const name = (l: string) => { if (!yp) return l; const m = l.match(/^([^:]+):\s*(.+)$/); return m && MONTH.test(m[1]) ? m[2].charAt(0).toUpperCase() + m[2].slice(1) : l; };
 ---
 <figure class:list={["fig", { "has-seq": seq }]} data-cellgroup={boxes.length ? fig.id : undefined} data-rows={fig.rows} data-cols={fig.cols} id={`f-${fig.id}`}>
   <div class="fwrap">
@@ -38,16 +47,18 @@ const pn = plateNo(fig);
       <span class="ft"><a href={figureUrl(fig)} tabindex="-1">{fig.title}</a></span>
     </div>
     {fig.caption && <p class="fcap">{fig.caption}</p>}
+    {yp && <YearStrip fid={fig.id} yp={yp} system={sys} labels={Object.fromEntries(boxes.map((c) => [String(c.n), name(c.label)]))} />}
     {seq && (
       <ol class="pseq" aria-label={`${fig.title}, panel by panel`} data-pagefind-ignore="all">
         {boxes.map((c, k) => (
           <li id={`p-${fig.id}-${c.n}`}>
             <a class="pq-pic" href={panelUrl(fig, c.n)} aria-label={`Panel ${c.n}, ${c.label}: view full screen`}
-              data-lb={lightbox(fig, { n: c.n, box: [c.x, c.y, c.w, c.h], kicker: `Plate ${pn} · ${fig.title} · panel ${c.n} of ${boxes.length}`, title: c.label, text: c.text, href: panelUrl(fig, c.n), go: "Open this panel's page" })}>
+              data-lb={lightbox(fig, { n: c.n, box: [c.x, c.y, c.w, c.h], kicker: when(c.n) ? `${when(c.n)!.ours}${when(c.n)!.own ? ` · ${when(c.n)!.own}` : ""} · panel ${c.n} of ${boxes.length}` : `Plate ${pn} · ${fig.title} · panel ${c.n} of ${boxes.length}`, title: name(c.label), text: c.text, href: panelUrl(fig, c.n), go: "Open this panel's page" })}>
               <Picture fig={fig} cell={c.n} sizes="(max-width: 760px) calc(100vw - 32px), 460px" eager={eager && k < 2} alt="" />
               <i>{c.n}</i>
             </a>
-            <p><b>{c.label}</b>{c.text && <> {c.text}</>}
+            {when(c.n) && <span class="pq-date">{when(c.n)!.ours}{when(c.n)!.own && <span> · {when(c.n)!.own}</span>}</span>}
+            <p><b>{name(c.label)}</b>{c.text && <> {c.text}</>}
               <button type="button" class="pq-share" data-share={panelUrl(fig, c.n)} data-share-title={`${c.label} · ${fig.title}`} aria-label={`Share panel ${c.n}, ${c.label}`}>Share</button></p>
           </li>
         ))}
