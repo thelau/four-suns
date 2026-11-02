@@ -11,7 +11,7 @@ import Picture from "./Picture.astro";
 import Icon from "./Icon.astro";
 import PromptInfo from "./PromptInfo.astro";
 import YearStrip from "./YearStrip.astro";
-import { yearPlate, systemOf, ourDate, nativeDate } from "../lib/calendars";
+import { yearPlate, systemOf, ourDate, nativeDate, seasonOf } from "../lib/calendars";
 interface Props { fig: Figure; sizes: string; eager?: boolean; headingLevel?: number }
 const { fig, sizes, eager = false } = Astro.props;
 const boxes = cellBoxes(fig);
@@ -25,6 +25,12 @@ const yp = seq ? yearPlate(fig.world, fig.id) : null;
 const sys = systemOf(fig.world);
 const when = (n: number) => { const p = yp?.panels[String(n)]; return p ? { ours: ourDate(p), own: nativeDate(sys, p) } : null; };
 const MONTH = /\b(January|February|March|April|May|June|July|August|September|October|November|December)\b/;
+// with a year strip the panels run in date order, grouped by season: each season opens with its name and dates and
+// closes with links to the seasons either side (scripts/seasons.ts shows one season at a time)
+const seasonN = (n: number) => { const p = yp?.panels[String(n)]; return yp && p ? seasonOf(yp, p) : -1; };
+const order = yp ? [...boxes].sort((a, b) => (yp.panels[String(a.n)]?.date ?? "9").localeCompare(yp.panels[String(b.n)]?.date ?? "9")) : boxes;
+const seasons = yp ? yp.bands.map((b, k) => ({ ...b, k, panels: order.filter((c) => seasonN(c.n) === k) })).filter((x) => x.panels.length) : [];
+const loose = yp ? order.filter((c) => seasonN(c.n) < 0) : [];
 const name = (l: string) => { if (!yp) return l; const m = l.match(/^([^:]+):\s*(.+)$/); return m && MONTH.test(m[1]) ? m[2].charAt(0).toUpperCase() + m[2].slice(1) : l; };
 ---
 <figure class:list={["fig", { "has-seq": seq }]} data-cellgroup={boxes.length ? fig.id : undefined} data-rows={fig.rows} data-cols={fig.cols} id={`f-${fig.id}`}>
@@ -49,21 +55,38 @@ const name = (l: string) => { if (!yp) return l; const m = l.match(/^([^:]+):\s*
     {fig.caption && <p class="fcap">{fig.caption}</p>}
     {yp && <YearStrip fid={fig.id} yp={yp} system={sys} labels={Object.fromEntries(boxes.map((c) => [String(c.n), name(c.label)]))} />}
     {seq && (
-      <ol class="pseq" aria-label={`${fig.title}, panel by panel`} data-pagefind-ignore="all">
-        {boxes.map((c, k) => (
-          <li id={`p-${fig.id}-${c.n}`}>
+      <ol class="pseq" id={`pseq-${fig.id}`} aria-label={`${fig.title}, panel by panel`} data-pagefind-ignore="all">
+        {(yp ? [...seasons.flatMap((x, j) => [
+          { head: x },
+          ...x.panels.map((c) => ({ c, k: x.k })),
+          { nav: x, prev: seasons[j - 1], next: seasons[j + 1] },
+        ]), ...loose.map((c) => ({ c, k: -1 }))] : boxes.map((c) => ({ c, k: -1 }))).map((row: any, idx: number) =>
+          row.head ? (
+            <li class="pq-season" data-season={row.head.k}>
+              <b>{row.head.name}</b> <span>{ourDate({ date: row.head.from, until: row.head.to })}</span>
+              <span class="ct">{row.head.panels.length} {row.head.panels.length > 1 ? "pictures" : "picture"}</span>
+            </li>
+          ) : row.nav ? (
+            <li class="pq-nav" data-season={row.nav.k}>
+              {row.prev ? <button type="button" data-go={row.prev.k}>‹ {row.prev.name}</button> : <span />}
+              {row.next ? <button type="button" data-go={row.next.k}>{row.next.name} ›</button> : <span />}
+            </li>
+          ) : (({ c, k }: any) => (
+          <li id={`p-${fig.id}-${c.n}`} data-season={k}>
             <a class="pq-pic" href={panelUrl(fig, c.n)} aria-label={`Panel ${c.n}, ${c.label}: view full screen`}
               data-lb={lightbox(fig, { n: c.n, box: [c.x, c.y, c.w, c.h], kicker: when(c.n) ? `${when(c.n)!.ours}${when(c.n)!.own ? ` · ${when(c.n)!.own}` : ""} · panel ${c.n} of ${boxes.length}` : `Plate ${pn} · ${fig.title} · panel ${c.n} of ${boxes.length}`, title: name(c.label), text: c.text, href: panelUrl(fig, c.n), go: "Open this panel's page" })}>
-              <Picture fig={fig} cell={c.n} sizes="(max-width: 760px) calc(100vw - 32px), 460px" eager={eager && k < 2} alt="" />
+              <Picture fig={fig} cell={c.n} sizes="(max-width: 760px) calc(100vw - 32px), 460px" eager={eager && idx < 3} alt="" />
               <i>{c.n}</i>
             </a>
             {when(c.n) && <span class="pq-date">{when(c.n)!.ours}{when(c.n)!.own && <span> · {when(c.n)!.own}</span>}</span>}
             <p><b>{name(c.label)}</b>{c.text && <> {c.text}</>}
               <button type="button" class="pq-share" data-share={panelUrl(fig, c.n)} data-share-title={`${c.label} · ${fig.title}`} aria-label={`Share panel ${c.n}, ${c.label}`}>Share</button></p>
           </li>
-        ))}
+          ))(row)
+        )}
       </ol>
     )}
+    {yp && <YearStrip fid={fig.id} yp={yp} system={sys} part="key" />}
     {!seq && boxes.length > 0 && (
       <ol class:list={["idx", { "has-text": hasText }]} style={`--cols:${Math.min(fig.cols, 3)}`} aria-label={`Panels of ${fig.title}, in reading order`}>
         {boxes.map((c) => (
@@ -75,5 +98,7 @@ const name = (l: string) => { if (!yp) return l; const m = l.match(/^([^:]+):\s*
 </figure>
 <script>
   import { initShare } from "../scripts/share";
+  import { initSeasons } from "../scripts/seasons";
   initShare();
+  initSeasons();
 </script>

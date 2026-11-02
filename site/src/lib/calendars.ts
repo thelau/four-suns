@@ -41,6 +41,9 @@ export function ourDate(p: PanelDate) {
   return m2 === m ? `${d}–${d2} ${MONTHS[m - 1]}` : `${d} ${MONTHS[m - 1]} – ${d2} ${MONTHS[m2 - 1]}`;
 }
 
+/** index of the season band a panel falls in (a range by its first day), or -1 */
+export const seasonOf = (yp: YearPlate, p: PanelDate) => yp.bands.findIndex((b) => b.from <= p.date && p.date <= b.to);
+
 function jdn(d: string) {
   const [y, m, dd] = parse(d);
   const a = Math.floor((14 - m) / 12), yy = y + 4800 - a, mm = m + 12 * a - 3;

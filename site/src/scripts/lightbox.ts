@@ -96,7 +96,8 @@ export function initLightbox() {
   }
 
   function open(el: HTMLElement) {
-    items = Array.from(document.querySelectorAll<HTMLElement>("[data-lb]")).filter((e) => e.getClientRects().length);
+    // panels of the seasons not shown (scripts/seasons.ts) stay in the series
+    items = Array.from(document.querySelectorAll<HTMLElement>("[data-lb]")).filter((e) => e.getClientRects().length || e.closest(".pseq.tabbed"));
     if (!items.includes(el)) items = [el];
     opener = el;
     document.documentElement.classList.add("lb-open");
@@ -109,7 +110,9 @@ export function initLightbox() {
     dlg.close();
     document.documentElement.classList.remove("lb-open");
     pic.innerHTML = ""; cur = null;
-    opener?.focus({ preventScroll: true });
+    const last = items[i];
+    last?.dispatchEvent(new CustomEvent("lb:close", { bubbles: true }));
+    (last?.getClientRects().length ? last : opener)?.focus({ preventScroll: true });
   }
   const close = () => (history.state?.lb ? history.back() : hide());
 
