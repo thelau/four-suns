@@ -37,4 +37,10 @@ specs:
     - "Second language"
     - "Chinese in full characters, as written in the Canton trade, always under or beside a glyph block, at most 40 % of its height, never alone"
 ---
-Tlahcuilolli, 'painted writing': logograms plus phonetic rebus signs, one block per word, with numerals in dots, flags, feathers and pouches. In public it appears as glyph blocks on shop plaques, walls and screens, with Chinese only as a small second line; the script board shows its signs, numerals and colours.
+Nobody here writes with letters. Shop signs, walls, screens and laws are written in tlahcuilolli, "painted writing": picture-words for things, plus sound signs that spell out names like a rebus, one block per word. Even numbers are pictures: a dot is 1, a flag 20, a feather 400 and a pouch 8,000.
+
+**Is a whole modern state run on it?** Yes. Laws and court verdicts are painted on screenfolds, folding books like the old codices, and the painted copy is the legal original. Mirrors, the screens of this world, are mostly spoken to, and they answer in voice and in painted signs; a screenfold has a writing surface for a brush-tip stylus. Chinese, the trade language, appears only as a small second line on public signs, and English is used in finance and in the Gulf ports.
+
+**How people talk.** Nahuatl is spoken at home by two people in three in the capital and understood by almost everyone. It has picked up words from five centuries of trade, such as chah for tea and papa for potato, and the docks of Acapolco speak a port talk of Nahuatl, Cantonese and Malay. Otomi, Chinese and the Oaxacan languages are the next largest at home; Spanish survives only as a small creole in the Caribbean.
+
+The script board below shows the signs, the numerals and the colours.

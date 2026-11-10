@@ -9,7 +9,7 @@ edited: true
 ---
 # Maya (the Maya League): geopolitics, leaders and military, 2035
 
-Personal names and titles are invented and belong to public offices; Yucatec Maya forms are provisional until reviewed by a language consultant.
+Personal names and titles are invented and belong to public offices.
 
 ## The League among the powers
 
@@ -31,12 +31,6 @@ The holpop (speaker of the mat) is a civilian who chairs and signs but never com
 
 A state visit is choreographed from the calendar. The day-keepers pick a day, never in the Wayeb' (23 to 27 March), when embassies shutter in plain red. Guests come by train to the Chichén arrival hall or by sea to Kusamil. They are received on mats of equal height at the civic plaza, never in the sacred zone, and the host halach winik ties a white guest headband. Gifts are a gourd of cacao and a sealed jar of water, with cloth given in return. Day-keepers read the date in both calendars with devices folded; human scribes write on a screenfold; the press hold cream leaves and a crier beats a tun drum. The office is the mat and the headband, so there are no leader portraits, flags, anthems or motorcades. Foreign delegates keep their own dress, which is how an onlooker can tell who is who.
 
-## The two photograph plates
-
-Leaders and offices: the council and its speaker; the binding of the headband; the chair of the Aquifer Commission; the Mat of Envoys; the military command (the nakom and the night watch room, with no weapons on show); a K'iche' ajpop with a day-keeper; the bean house; the coast guard and its unarmed drones; the empty seat.
-
-Visits and embassies: arrival by viaduct; a landing at Kusamil; the plaza reception; the guest headband; the gifts; the calendar reading; the embassy lane; the press; the honour guard and the coast guard escort.
-
-## A note on sources
+## What is invented here
 
 The personal names and titles, the guest-headband custom, the treaty years, the terms of the nuclear-free zone, the force sizes and the tun-service are all invented for this world.

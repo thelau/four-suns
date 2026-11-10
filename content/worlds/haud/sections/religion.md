@@ -32,16 +32,13 @@ specs:
     - "Recitations"
     - "Great Law recitations are public and run over several days; they are never broadcast or recorded, so pictures show them only from outside the hall or its open door"
   -
-    - "Not depicted"
-    - "Medicine masks (the False Face and Husk Face societies), society rites, dream-guessing, stirring the ashes, naming, the condolence, death rites, tobacco burning"
-  -
-    - "Not depicted (objects)"
-    - "Condolence strings, the antlers of office, rattles and real wampum belts; the grove and the ceremonial longhouse from inside"
+    - "Private"
+    - "The medicine societies, naming, the condolence, death rites and the ceremonies held indoors are neither shown nor described, nor are their objects; the grove and its ceremonial longhouse are never shown from inside"
   -
     - "Guest faith"
     - "A small Christian community in the treaty ports worships in house halls: no spires, and no religious iconography on the street"
 ---
-The Longhouse way: the older thanksgiving cycle of Midwinter, Maple, Planting, Strawberry, Green Corn and Harvest, kept by faithkeepers whom the clan mothers appoint. Only its public moments are shown; nothing private is depicted.
+The year here is a cycle of thanks: Midwinter, Maple, Planting, Strawberry, Green Corn and Harvest, each held when the moon and the crops say so. This is the Longhouse way, kept by faithkeepers (men and women appointed by the clan mothers to keep the ceremonies). Some ceremonies are private, and this book shows and describes only their public moments.
 
 ## Thanksgiving, in public terms
 

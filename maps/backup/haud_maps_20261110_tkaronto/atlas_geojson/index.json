@@ -1,0 +1,88 @@
+{
+ "world": "haudenosaunee",
+ "universe": "The Longhouse Confederacy (Haudenosaunee universe)",
+ "year": 2035,
+ "focus": "haudenosaunee",
+ "focus_fill": "#2f6b4f",
+ "china_fill": "#c8452c",
+ "world_view": {
+  "center": [
+   -25.0,
+   10
+  ],
+  "zoom": 1.4
+ },
+ "city": "Onondaga",
+ "city_view": {
+  "center": [
+   -76.15,
+   43.05
+  ],
+  "zoom": 11.5
+ },
+ "layers": {
+  "states": {
+   "file": "states.geojson",
+   "bytes": 1773107
+  },
+  "alliances": {
+   "file": "alliances.geojson",
+   "bytes": 576545
+  },
+  "routes": {
+   "file": "routes.geojson",
+   "bytes": 15858
+  },
+  "flashpoints": {
+   "file": "flashpoints.geojson",
+   "bytes": 3208
+  },
+  "military": {
+   "file": "military.geojson",
+   "bytes": 8310
+  },
+  "cities": {
+   "file": "cities.geojson",
+   "bytes": 52333
+  },
+  "city_districts": {
+   "file": "city_districts.geojson",
+   "bytes": 7150
+  },
+  "city_water": {
+   "file": "city_water.geojson",
+   "bytes": 11243
+  },
+  "city_sacred": {
+   "file": "city_sacred.geojson",
+   "bytes": 790
+  },
+  "city_landmarks": {
+   "file": "city_landmarks.geojson",
+   "bytes": 4052
+  },
+  "transit_lines": {
+   "file": "transit_lines.geojson",
+   "bytes": 3308
+  },
+  "transit_stations": {
+   "file": "transit_stations.geojson",
+   "bytes": 5443
+  }
+ },
+ "total_bytes": 2461347,
+ "use_colours": {
+  "housing": "#eebd8f",
+  "mixed": "#e59a6b",
+  "civic": "#a58bc4",
+  "industry": "#a7aeb6",
+  "sacred": "#d9b13f",
+  "park": "#a6cd92",
+  "farm": "#d3e2a4",
+  "port": "#a3bdb3"
+ },
+ "meta": {
+  "world_tolerance_deg": 0.03
+ },
+ "source": "canon/haudenosaunee/world_states.json, canon/haudenosaunee/city_plan.json; Natural Earth admin-1 10 m"
+}

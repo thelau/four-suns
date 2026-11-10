@@ -650,12 +650,14 @@ def panel_g(c, x, y, w, h):
     gp = [(0, 0), (3, 3), (35, 9), (65, 16.5), (95, 34), (110, 62), (122, 118), (130, 150)]
     ground = [(X(a_), Yp(b_)) for a_, b_ in gp]
     c.poly(ground + [(X(130), bot), (X(0), bot)], fill=mix(PANEL, (110, 150, 90), 0.55), outline=INK, w=3)
-    for km, m in ((20, 96), (23, 100), (26, 84), (29, 92)):
+    # tallest towers: 25 storeys, 83 m to the roof plus the low roof screen, about 86 m above the plain (city kit, 1 Nov 2026)
+    for km, m in ((20, 90), (23, 93), (26, 80), (29, 87)):
         c.rect(X(km) - 6, Yp(m), X(km) + 6, Yp(9), fill=INDIGO, outline=INK, w=2)
     c.poly([(X(33.5), Yp(9)), (X(34.5), Yp(17)), (X(36.5), Yp(17)), (X(37.5), Yp(9))], fill=JADE, outline=INK, w=2)
     c.rect(X(34.9), Yp(30), X(36.1), Yp(17), fill=JADE, outline=INK, w=2)
-    c.text(X(33), Yp(100) + 4, 'towers about 100 m', 28, True, INK, anchor='la') if False else None
-    c.halo_text(X(32), Yp(112), 'tower 100 m', 28, True, INK, PANEL, 'lm', 4)
+    # the profile is drawn above the sea; the tower figure is above the ground (canon: 'about 86 m above the plain')
+    c.halo_text(X(32), Yp(132), 'tallest tower', 28, True, INK, PANEL, 'lm', 4)
+    c.halo_text(X(32), Yp(106), '86 m above ground', 28, True, INK, PANEL, 'lm', 4)
     c.halo_text(ax0 + aw - 8, Yp(150) - 8, 'Puuc 150 m', 28, True, INK, PANEL, 'rm', 4)
     c.halo_text(ax0 + 6, Yp(0) - 34, 'sea', 28, False, INDIGO, PANEL, 'lm', 4)
     yy = bot + 14

@@ -3,7 +3,7 @@ id: "geopolitics"
 world: "haud"
 title: "Geopolitics, leaders and military"
 chapter: "state"
-order: 12
+order: 13
 textual: false
 groups:
   - name: ""

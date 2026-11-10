@@ -3,7 +3,7 @@ id: "geography"
 world: "haud"
 title: "Geography and map"
 chapter: "land"
-order: 2
+order: 3
 textual: false
 groups:
   - name: "Maps"

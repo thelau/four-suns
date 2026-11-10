@@ -3,7 +3,7 @@ id: "display"
 world: "inca"
 title: "Public display and commerce"
 chapter: "economy"
-order: 16
+order: 17
 textual: false
 groups:
   - name: ""

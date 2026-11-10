@@ -26,7 +26,7 @@ specs:
   - ["Death", "Cremation within the day; a red-slip urn with a jade bead under the home altar; white mourning for 20 days, a white thread for 260"]
   - ["Days of the dead", "Hanal Pixán after the new maize: 3 to 5 November 2035 (0 to 2 Keh)"]
 ---
-A League family is a line, a household and a book. The line is the father's named lineage, the household is whoever shares the water ration, and the book is the family codex on the home altar, where every birth, marriage, rain and death is written down.
+Nobody in the League is buried, nobody changes their name at marriage, and every family keeps its own handwritten book of births, rains and deaths. A League family is a line, a household and a book. The line is the father's named lineage, the household is whoever shares the water ration, and the book is the family codex on the home altar, where every birth, marriage, rain and death is written down.
 
 ## Lines and households
 
@@ -58,4 +58,4 @@ From 60 everyone draws an elder share, and on heat days the over-70s and infants
 
 There are no graves in the League: graves would foul an aquifer 8 metres down. The dead are wrapped in white cotton, given maize and a jade bead, watched over for one night and cremated within the day; the urn comes home to the niche under the altar. Mourners wear white until the day sign of the death returns, 20 days later, and a white thread until the whole day returns, 260 days later, when the dead are entered in the codex as ancestors. No machine may speak as the dead.
 
-Once the new maize is in, families feed the souls at Hanal Pixán. In 2035 it came late, on 3 to 5 November: a day for the children's souls, one for the adults' and one for the souls with no family. Every soul is first given a gourd of water from the family's ration.
+Once the new maize is in, families feed the souls at Hanal Pixán, on three good days the day-keepers name after the first harvest. In 2035 the milpa was sown only after the July rain, so the days fall late, on 3 to 5 November (0 to 2 Keh): a day for the children's souls, one for the adults' and one for the souls with no family, whose plate is set at the door. The home altar gets a white cloth, maize of four colours, cacao in red clay cups, the mukbil tamal of hen or pork baked in the pib in chaya leaves, squash in Melipona honey, plumeria and copal smoke, but no candles and no photographs. Every soul is first given a gourd of water from the family's ration, and the family drinks it the next morning.

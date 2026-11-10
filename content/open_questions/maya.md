@@ -90,4 +90,14 @@ Who: **C** community member (Yucatec, K'iche', Kaqchikel, Q'eqchi', Itza, Achi o
 | 55 | Postclassic law as read from Landa and Roys (restitution, service until repaid, the lineage's duty to pay, the batab with ward elders). | H | justice canon | As written |
 | 56 | The lens figures (80 cm at the 2035 low, about 32 m deep) and the drought year's rainfall (507 mm). | hydrologist | factboard, every water scene | As canon |
 
-Count: 56 open questions.
+## From the reader round of 10 November 2026
+
+| # | Question | Who | Where it matters | Working answer |
+|---|---|---|---|---|
+| 57 | Should in-world Yucatec words use modern spelling (j-men, jéets' méek', janal pixan) instead of the friars' forms (h-men, hetzmek, Hanal Pixán)? | L, C | religion, family, glossary | Modern spelling recommended, with our-world forms as glosses, after a speaker checks the list; not yet changed |
+| 58 | Is bóoch' the right Yucatec name for the League's knotted shoulder cloth, so that "rebozo" can be kept for Mexican dress? | L, C | dress | Working name |
+| 59 | Are the studio dress plates of living peoples (K'iche', Ixil, Mam, Tsotsil, Tseltal, Q'eqchi', Ch'ol, Itza) right, and acceptable as a way to show them? | C | dress, language groups plate | Each people's own dress in 2035, open to correction by its weavers; not reused until reviewed |
+| 60 | What is the Yucatec form of the national motto ("The mat is wide")? | L | overview, government | English only; nothing coined |
+| 61 | How do Chichén families feel about dressing more traditionally at work for visitors, and may living rites (Ch'a Chaak, the ajq'ij's seed reading, a j-men with sastun) be pictured at all? | C | tourism, religion | Text softened; the rite pictures stay marked for practitioners' review |
+
+Count: 61 open questions.

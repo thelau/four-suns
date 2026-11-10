@@ -80,7 +80,7 @@ export function srcset(f: Figure, ext: string) {
 /** what the full-screen viewer (scripts/lightbox.ts) needs to show a figure, or one panel (n) of a grid plate */
 export function lightbox(f: Figure, o: { n?: number; box?: number[]; kicker: string; title: string; text?: string; href: string; go: string }) {
   const s = sizesOf(f);
-  return JSON.stringify({ id: f.id, ws: s.sizes.map((x) => x.w), w: s.width, h: s.height, cols: f.cols, rows: f.rows, n: o.n, alt: o.n ? o.title : f.alt, ...o });
+  return JSON.stringify({ id: f.id, ws: s.sizes.map((x) => x.w), w: s.width, h: s.height, cols: f.cols, rows: f.rows, n: o.n, form: f.form, alt: o.n ? o.title : f.alt, ...o });
 }
 
 /** a mid-size JPEG for Open Graph and search thumbnails */

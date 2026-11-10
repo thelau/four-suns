@@ -77,6 +77,12 @@ specs:
     - "Reserved pieces"
     - "Only the Huey Tlatoani's turquoise and the eagle crest; every other garment has been open to all since the sumptuary law was lifted in 1819"
 ---
-A strong shared core, worn many ways: wrap fronts, square-neck tunics, diamond-quilted cotton and wide wrap trousers, with a jade or turquoise fastening. Colour, amount of ornament, cut and wear change with calpolli, class, age, trade and season, so no two people match. A separate set covers festive and ceremonial occasions.
+Nobody in Tenochtitlan wears jeans, a tie or a baseball cap, and no two people dress alike. Everyone shares one wardrobe of shapes and wears it their own way.
 
-Dress also borrows. A Canton stand collar with frog toggles and a silk lining turns the wrap jacket into the Silver Route jacket worn in offices; plain padded Canton jackets, satin, cloth shoes and rain shells carry no ornament at all; Andean vicuna scarves and Maynila woven sashes are common. Lapels, ties, jeans, baseball caps and brimmed hats stay out of Mexica wardrobes. Foreign residents wear their own clothes and patterns, never the Mexica fret.
+**The shapes.** Wrap fronts, square-neck tunics, diamond-quilted cotton jackets and vests, and wide wrap trousers, closed with a jade or turquoise brooch. Women wear the huipil, a loose woven tunic, over a wrap skirt or trousers; elders and officials wear the tilmatli, a mantle knotted at one shoulder; priests wear the xicolli, a black sleeveless jacket. Hair is worn up: a topknot or a short crop for men, a high bun or two raised twists for women.
+
+**What makes people differ.** Colour, the amount of ornament, cut and wear change with calpolli (neighbourhood), class, age, trade and season. The hooked fret border, the xicalcoliuhqui, is the Mexica pattern par excellence. A separate set covers festive and ceremonial occasions.
+
+**What is borrowed.** A Canton stand collar with frog toggles and a silk lining turns the wrap jacket into the Silver Route jacket worn in offices; plain padded Canton jackets, satin, cloth shoes and rain shells carry no ornament at all; Andean vicuna scarves and Maynila woven sashes are common. Lapels, ties, jeans, baseball caps and brimmed hats stay out of Mexica wardrobes. Foreign residents wear their own clothes and patterns, never the Mexica fret.
+
+The page runs from 1519 to 2035: two dress timelines first, then everyday dress and occasions in 2035, then the variations by age, trade, region and season.

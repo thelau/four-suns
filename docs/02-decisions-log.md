@@ -1320,3 +1320,90 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 - Laurent followed the recommendation: AI training follows the licence. Non-commercial use, training included, under CC BY-NC-SA 4.0; commercial training or datasets need written permission. Aligned in site.json (About, llms.txt), For agents and robots.txt.
 - Cold-agent test (work/copy_sweep/agent_test.md): an agent with a plain fetch tool, landing on a panel page, a topic and a contents page. Fixed after it: every page links its JSON twin (head link + one footer line "For AI agents"); a per-panel JSON file for every grid panel (/api/v1/figures/<id>/<n>.json); every file carries its licence and a ready-to-paste citation; prompts moved to the end of plate files and the never/respect/in-words rules to the start of canon files, so a truncating fetch keeps what matters; For agents says plainly that there is no hosted MCP server yet.
 - The weekly world-building loop is parked until the site's shape settles (STATUS).
+
+
+## 10 Nov 2026: Reader round 1 (Cemanahuac, commuters) and first-visit check
+- Same method as the Inca round of 1 Nov: three simulated readers aged 16-21 on a phone commute (Itzel, Mexico City;
+  Aiko, Osaka; Marcus, Chicago) read all 29 topics plus contents, Essentials and Documents on the built site (2 Nov
+  build, read-only on port 4331). Each did a cold first visit from the home page on day 1. Reports:
+  work/readers/mexica_r1_{itzel,aiko,marcus}/report.json (the readable summary is in its report_md key); phone screens:
+  work/readers/mexica_shots/; pacing: work/readers/metrics_mexica.json.
+- Main findings: "the Fifth Sun ends in an earthquake", the civilisation's one-line idea, was never explained anywhere;
+  the turning point never said how or by whom Cortés died; overview, geopolitics and dress buried their hooks; readers
+  asked the same plausibility questions (Pizarro from Panama, why nobody invaded for 300 years, the 1558 death rate, the
+  1780s war, the deterrent) and the same daily-life questions (prices, rent, flat size, work week, school day); about 22
+  to 24 captions per reader did not match their picture.
+- Text (world expert): every topic now leads with its hook (28 section leads rewritten; the story page has a lead);
+  reader gaps filled from canon, with new invented facts logged in docs/canon/mexica.md ("Reader round 1 additions"): how
+  Cortés died, why Pizarro failed, why no later invasion, the 1780s outcome, why silver still matters, daily life in
+  numbers (no rent; about 70 m² for four; the five-day market week), ulama scoring, cars outside the capital. Timeline
+  1558 entry corrected (no Gulf Route yet); story crisis table says what rank 1 means. Patches:
+  work/readers/fix_mexica_text.json (30).
+- Captions: cell-level check of all 384 grid cells and 4 single photos against canon (world expert, two halves); 86 panel
+  captions and 2 figure captions rewritten to describe their pictures, 18 drawn labels changed and 13 captioned masters
+  redrawn (work/readers/fix_mexica_captions.json, recap_mexica.sh). content/panels/mexica.json is updated together with
+  the figure files, so the exporter's next --merge has nothing to undo. 12 of 13 old label-mismatch notes resolved.
+- Queue: 144 picture/canon clashes; 141 already queued in r145-r148; 4 jobs in reviews/fixjobs_r149_mexica.json (one
+  supersedes r147 atlas_rural_p7). Script board Chinese line switched to full characters (code plate redrawn).
+- Glossary: 52 Mexica terms proposed (work/readers/mexica_shared.md); cultural flags in open questions.
+
+
+## 10 Nov 2026: reader round 1, the Maya League (three commuters)
+- Same method as the Inca round of 1 Nov: three simulated readers aged 15-23 read all 30 Maya topics on the built site at phone
+  size (Itzel, 18, Valladolid-born nursing student; Priya, 21, civil engineering student, Manchester; Mateus, 15, São Paulo).
+  Reports: work/readers/maya_r1_{itzel,priya,mateus}/; pacing: work/readers/metrics_maya.json.
+- Text: every topic now leads with its hook (51 patches, work/readers/fix_maya_text.json): the water clock on the overview, the
+  1546 change of side in history, Guerrero in notables, the Chicxulub crater in geography, the year of service in defence,
+  chocolate money in economy, the mat in government, no prison cells in justice, no round arch in architecture. Reader gaps filled
+  from canon: what happened after 1546, prices and wages, the Hanal Pixán altar and date, pitz rules, Yucatec greetings, why public
+  messages are pictures. Notes to the makers removed from the factbook, geopolitics, story and timeline ("provisional until
+  reviewed", "not named", "The two photograph plates").
+- Captions: all 384 panels checked against their pictures; 81 panel captions rewritten, 16 labels changed and 12 captioned masters
+  redrawn (work/readers/recap_maya.sh), 3 figure captions and 4 single-photo captions and alts corrected
+  (work/readers/fix_maya_captions.json). Rule phrasing in captions ("never banana leaves", "never Talavera") turned into facts.
+- Code: the fact board's tower height redrawn from 100 m to 86 m (canon ruling 7); Tzotzil/Tzeltal now Tsotsil/Tseltal everywhere.
+- Small invented facts (logged in docs/canon/maya.md, "Reader round 1"): Saki' (Valladolid) is a Chichén market town again.
+- Queue: 73 canon clashes listed; two new jobs in reviews/fixjobs_r149_maya.json; everything else was already queued.
+
+
+## 10 Nov 2026: Reader round 1, the Longhouse Confederacy
+- Same format as the Inca round of 1 Nov: three simulated readers aged 15-22 on phones (Priya, Mumbai; Hugo, Montréal;
+  Grace, Buffalo), every topic of the civilisation, plus a first-visit check on the contents page and a panel page.
+  Reports work/readers/haud_r1_{priya,hugo,grace}/; pacing work/readers/metrics_haud.json.
+- Text (world expert; work/readers/fix_haud_text.json, 28 patches): every topic leads with its hook (overview, history,
+  notables, geography, climate, language, government, justice, architecture, transport, technology, digital, tourism,
+  interiors, arts, defence, religion); gaps filled from canon: where the world sits on our map (Syracuse, Schenectady,
+  Niagara, Rochester, Toronto, no Albany), why the epidemics stay on the coast, New France and Québec, how a state with no
+  alphabet writes (recordings, belts, English and French prose), what "the record" means, review numbers (41 of 312,
+  19 months, eight-month model cycle). Timeline "Hard questions" became "Questions readers ask" (plaque, tower and cap
+  rules removed; dead note references fixed); the long "not depicted" lists became one respectful sentence; the medicine
+  societies are no longer named in reader text.
+- Invented in this round, consistent with canon: friends send voice messages, photographs and bead pictograms (canon has
+  voice calls and pictograms); "the colonies are small posts that need the Confederacy more than it needs them" as the
+  plain-language reason for the gate-keeping; "Ganondagan is near our Rochester" (it stands near Victor); Rose house
+  panel 7 relabelled as the grandmother's brother (canon: husbands keep their mother's clan).
+- Captions (work/readers/fix_haud_captions.json): 61 panel texts and 20 labels rewritten to match their pictures (11
+  captioned masters redrawn, recap_haud.sh); anchor and From-above figure captions, four alt texts.
+- Caption check and queue: 107 of 113 clash cells already queued; reviews/fixjobs_r149_haud.json adds 8 jobs, 6 of which
+  supersede r145/r147 jobs that still carried the fault (to drop before submitting).
+- Glossary: 34 new terms and a new Québec definition proposed (work/readers/haud_shared.md), not yet merged.
+
+## 10 Nov 2026: work done while renders are on hold (plates, queue, maps, ebook, housekeeping)
+- Historical figures: four code-drawn timeline plates (scripts/script_boards/figures_<w>.py), each checked by its world
+  expert and attached to the Historical figures topic. Rulings from the checks: Cajamarca, Pizarro arrives 15 Nov 1532 and
+  the refused meeting, the turning point, is 16 Nov; the Tuscarora speaker is an invented person on an attested migration;
+  Nezahualpilli rules Tetzcoco from 1472; the 1520 outbreak never reached the Valley; the Seneca midwife is active 1721-1760.
+- Maya: height limit 25 storeys, 83 m to the roof, tallest tower about 86 m with its roof screen (fact board redrawn);
+  the six glyph readings carry their glottal marks (Eb', B'en, Kib', Kab'an, Wo', Etz'nab'), script board redrawn;
+  "; the Long Count revived" removed from the divergence plate (revived in the 1920s).
+- Inca: "pichca" kept (family plate corrected from "pichqa").
+- Cemanahuac maps: colonial names removed (reviews/mexica_place_names_r1.md); attested Nahuatl names where they exist,
+  descriptive English otherwise; ids unchanged; transit and regional maps redrawn. Templo Mayor stays the reader's name.
+- Longhouse Confederacy regional map: Tkaronto added to the city chart as a shared treaty port; New York labelled.
+- Render queue: wave 10 (r149) registers, 23 jobs; 12 older jobs they replace moved to `superseded` (docs/15).
+- Ebook restyled to the site's design (Newsreader, Inter Tight, IBM Plex Mono; paper and ink); `--world <id>` builds one book.
+- scripts/export_content.py no longer prunes content/calendars, making_of, open_questions, prompts (it deleted them on
+  10 Nov; restored from git). Plate kind "figures" added. bible/enc_sections.json gained the `notables` section.
+- No organisation is named anywhere in the repo (STATUS §7, docs/06). CLAUDE.proposed.md drafted for Laurent.
+- Machine rule for agents: never run a Playwright browser install or uninstall (it removed a browser another project on
+  this laptop was using); use the installed browser, own ports only, kill nothing you did not start.

@@ -29,6 +29,8 @@ export const md = (src: string) => (src ? (basic.parse(src) as string) : "");
 export const mdInline = (src: string) => (src ? (basic.parseInline(src) as string) : "");
 
 export interface Heading { depth: number; text: string; id: string }
+/** table column names that carry no information */
+const GENERIC = /^(row|rows|entry|entries|item|items|value|values|tag|field|key|)$/i;
 
 /**
  * A long-form canon text. The file's own "# Title" line is lifted out (the page shows the long-form title);
@@ -57,20 +59,34 @@ export function longformHtml(src: string, prefix: string) {
       table(this: unknown, t: Tokens.Table) {
         // let marked render the table, then wrap it so wide tables scroll inside the column
         let html = (new Marked({ gfm: true }).use({ renderer: { link: linkRenderer } }).parser([t]) as string);
+        const heads = t.header.map((h) => h.text.replace(/[*_`]/g, "").trim());
+        // a header that names nothing ("Row | Entry", "Item | Value | Tag") is dropped: the table reads as name, value
+        // (and its tag), on phones one compact row per entry
+        if (heads.every((h) => GENERIC.test(h))) {
+          html = html.replace(/<thead>[\s\S]*?<\/thead>/, "");
+          // the tag column keeps its place (beside the name on phones) even when it holds more than a code
+          const tc = heads.findIndex((h) => /^tag$/i.test(h));
+          if (tc > 0) html = html.replace(/<tr>([\s\S]*?)<\/tr>/g, (row, inner: string) => {
+            let k = 0;
+            return `<tr>${inner.replace(/<td(\s|>)/g, (m, c: string) => (k++ === tc ? `<td class="tagcol"${c}` : m))}</tr>`;
+          });
+          return `<div class="table-scroll kv" tabindex="0" role="region" aria-label="Table">${html}</div>`;
+        }
         // tables of three columns or more become one card per row on phones: each cell carries its column name
-        const heads = t.header.map((h) => h.text.replace(/[*_`]/g, ""));
         const stack = heads.length >= 3;
         if (stack) html = html.replace(/<tr>([\s\S]*?)<\/tr>/g, (row, inner: string) => {
           let k = 0;
-          return inner.includes("<td") ? `<tr>${inner.replace(/<td(\s|>)/g, (_m, c: string) => `<td data-label="${esc(heads[k++] ?? "")}"${c}`)}</tr>` : row;
+          return inner.includes("<td") ? `<tr>${inner.replace(/<td(\s|>)/g, (_m, c: string) => { const h = heads[k++] ?? ""; return `<td data-label="${esc(GENERIC.test(h) || h === "#" ? "" : h)}"${c}`; })}</tr>` : row;
         });
         return `<div class="table-scroll${stack ? " stack" : ""}" tabindex="0" role="region" aria-label="Table">${html}</div>`;
       },
     },
   });
   const raw = inst.parse(src) as string;
-  const { html, tagged, keyed } = tagBadges(raw);
-  return { html, headings, docTitle, tagged, keyed };
+  const t = tagBadges(raw);
+  // in tables that become cards on phones, each cell's content is one box (so it sits beside its column name whole)
+  const html = t.html.replace(/<div class="table-scroll stack"[\s\S]*?<\/div>/g, (tb) => tb.replace(/(<td[^>]*>)([\s\S]*?)(<\/td>)/g, '$1<span class="tv">$2</span>$3'));
+  return { html, headings, docTitle, tagged: t.tagged, keyed: t.keyed };
 }
 
 // ---------- attested / adapted / invented markers ----------
@@ -111,7 +127,14 @@ export function tagBadges(html: string) {
       })))
     .join("");
   // a table cell that holds only a code (the factbooks' Tag column)
-  out = out.replace(new RegExp(`<td>\\s*(${CODE}(?:,\\s*${CODE})*)\\s*</td>`, "g"), (_m, c) => { n++; return `<td class="tagcell">${badge(c)}</td>`; });
+  out = out.replace(new RegExp(`<td([^>]*)>\\s*(${CODE}(?:\\s*[,/]\\s*${CODE})*)\\s*</td>`, "g"), (_m, at: string, c: string) => {
+    n++;
+    const a = /class="/.test(at) ? at.replace(/class="/, 'class="tagcell ') : ` class="tagcell"${at}`;
+    return `<td${a}>${badge(c.replace(/\s*\/\s*/g, ", "))}</td>`;
+  });
+  // a bracket never ends a line on its own: "(" stays with the badge after it, ")" with the badge before it
+  out = out.replace(/\((<abbr class="tag-b[^"]*"[^>]*>[^<]*<\/abbr>)/g, '<span class="tagw">($1</span>')
+    .replace(/(<abbr class="tag-b[^"]*"[^>]*>[^<]*<\/abbr>)([),.;:])/g, '<span class="tagw">$1$2</span>');
   // the text's own key line: "Key: A = attested ..." / "Key to the Tag column: **A** = ..."
   let keyed = false;
   out = out.replace(/<p>(Key(?: to the Tag column)?:)([\s\S]*?)<\/p>/, (_m, k, rest) => {

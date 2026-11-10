@@ -15,7 +15,7 @@ longform: []
 to_make: []
 edited: true
 ---
-Ichkaansiho' is a Yucatec city with a large highland minority and a trading port's mix of neighbours. Half of its people speak Yucatec Maya at home, and almost everyone speaks it; 14 % speak Spanish at home, 3 % a Caribbean creole and 2 % Cantonese.
+In this world Spanish is the neighbours' language. Half the capital speaks Yucatec Maya at home and almost everyone speaks it; Spanish, the smaller second line on every sign, is the home language of 14 %, mostly Mexican families. Another 13 % speak K'iche' and 15 % other Mayan languages of the highlands and the south, 3 % a Caribbean creole and 2 % Cantonese. The median age is 33, and about one person in six is over 60.
 
 ## Exchange and influence
 

@@ -3,17 +3,18 @@
 // sentences every panel shares shown once). Closed by default, so it never covers the picture uninvited.
 import type { Figure } from "../lib/content";
 import { promptsOf, promptItems } from "../lib/content";
-interface Props { fig: Figure; /** one panel only (its full prompt) */ cell?: number }
-const { fig, cell } = Astro.props;
+interface Props { fig: Figure; /** one panel only (its full prompt) */ cell?: number; /** a second copy on the page (the topic's opening picture on phones) */ idSuffix?: string }
+const { fig, cell, idSuffix = "" } = Astro.props;
 const one = cell != null ? promptItems(fig).filter((x) => x.n === cell || x.n === null) : null;
 const p = one ? (one.length ? { head: "", tail: "", items: one } : null) : promptsOf(fig);
-const id = `pi-${fig.id}`;
+const id = `pi-${fig.id}${idSuffix}`;
 ---
 {p && (
   <details class="pinfo" data-pinfo data-pagefind-ignore="all">
     <summary aria-label={`Prompt behind ${fig.title}`} title="How this picture was prompted"><span aria-hidden="true">i</span></summary>
     <div class="pbox" role="region" aria-labelledby={`${id}-h`}>
       <div class="pb-head">
+        <p class="pb-what">What this is: the instruction this picture was made from, written for the picture-maker and kept exactly as written. The canon may have moved on since.</p>
         <b id={`${id}-h`}>{p.items.length > 1 ? "Prompts" : one && one[0]?.n === null && cell != null ? "Prompt of the whole plate" : "Prompt"}</b>
         <span>The prompt as sent when this picture was made. Where the canon has changed since, the picture is queued to be remade.</span>
         <button type="button" class="pb-close" data-close aria-label="Close">×</button>

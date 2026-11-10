@@ -32,16 +32,26 @@ const first = count.findIndex((c) => c > 0);
 const row = nativeRow(wid, Y);
 const own = (d: string) => nativeDate(wid, { date: d });
 const fmt = (d: string, until?: string) => ourDate({ date: d, until });
+// a season's name on its band, longest first: the script (scripts/seasons.ts) keeps the first that fits the band whole
+// (never cut mid-word), else none; the season's full name is always in the heading under the strip
+const labelsOf = (b: { name: string; short?: string }) => {
+  const head = b.name.split(",")[0].trim();
+  return [...new Set([b.short, b.name, head, (b.short || head).split(/\s+/)[0]].filter(Boolean) as string[])];
+};
+const mark = (k: { date: string; until?: string; name: string }, i: number) =>
+  `${String.fromCharCode(97 + i)}: ${fmt(k.date, k.until)}${own(k.date) && !k.until ? ` (${own(k.date)})` : ""}, ${k.name}`;
 ---
 {part === "strip" ? (
 <div class="ys" data-ys={fid} role="group" aria-label={`The year ${Y}, panel by panel`} data-pagefind-ignore="all">
   <ol class="ys-m" aria-hidden="true">{MON.map((m, i) => <li style={`flex-grow:${days(i)}`}>{m}</li>)}</ol>
-  {(yp.marks || []).length > 0 && <div class="ys-t" aria-hidden="true">{yp.marks!.map((k, i) => <i style={`left:${pct(k.until ? (yearPos(k.date) + yearPos(k.until)) / 2 : yearPos(k.date))}`}>{String.fromCharCode(97 + i)}</i>)}</div>}
+  {(yp.marks || []).length > 0 && <div class="ys-t">{yp.marks!.map((k, i) => <button type="button" class="ys-mk" data-tip={mark(k, i)} aria-label={mark(k, i)} style={`left:${pct(k.until ? (yearPos(k.date) + yearPos(k.until)) / 2 : yearPos(k.date))}`}><i aria-hidden="true">{String.fromCharCode(97 + i)}</i></button>)}</div>}
   <div class="ys-b" role="tablist" aria-label="Seasons">
     {yp.bands.map((b, k) => (
       <button type="button" role="tab" class={`k-${b.kind}`} data-season={k} aria-controls={`pseq-${fid}`} aria-selected={String(k === first)}
         tabindex={k === first ? 0 : -1} disabled={count[k] === 0} style={`left:${pct(start(b.from))};width:${pct(end(b.to) - start(b.from))}`}
-        title={`${b.name}: ${fmt(b.from)} to ${fmt(b.to)}${count[k] ? `, ${count[k]} ${count[k] > 1 ? "pictures" : "picture"}` : ", no picture"}`}><b>{b.short || b.name}</b></button>
+        title={`${b.name}: ${fmt(b.from)} to ${fmt(b.to)}${count[k] ? `, ${count[k]} ${count[k] > 1 ? "pictures" : "picture"}` : ", no picture"}`}
+        aria-label={`${b.name}, ${fmt(b.from)} to ${fmt(b.to)}${count[k] ? `, ${count[k]} ${count[k] > 1 ? "pictures" : "picture"}` : ", no picture"}`}
+        data-labels={JSON.stringify(labelsOf(b))}><b>{b.short || b.name}</b></button>
     ))}
   </div>
   <div class="ys-p" style={`--lanes:${lanes}`}>
@@ -53,6 +63,7 @@ const fmt = (d: string, until?: string) => ourDate({ date: d, until });
       </a>
     ))}
   </div>
+  {(yp.marks || []).length > 0 && <p class="ys-tip" aria-live="polite" hidden></p>}
   {row && (
     <ol class="ys-h" aria-label={row.label}>
       {row.spans.map((h) => <li class:list={{ closed: h.closed }} style={`flex-grow:${((h.to - h.from) * 1000).toFixed(1)}`} title={h.name}><span>{h.name}</span></li>)}

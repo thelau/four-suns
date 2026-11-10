@@ -59,6 +59,8 @@ specs:
     - "Land rules"
     - "No informal settlements; land is held by the calpolli and cannot be sold; wealth shows as gardens, not height; farmland and water forest stay unbuilt"
 ---
-Tenochtitlan seen from orbit to street level, by district, by hour and at its true scale.
+Thirty million people, 15,000 to a square kilometre, and not one private car: this page follows Tenochtitlan from the air to street level, district by district, through one working day and at its true scale.
+
+The city is 2,000 km² of built-up land around two lakes. Clusters of red towers rise about a kilometre apart over six- to twelve-storey courtyard blocks, with canals, rail lines and cable cars between them, and the low Island with its single sacred precinct at the centre. The New Fire hill, Huixachtlan (our Cerro de la Estrella), stands bare above Iztapalapa: the fire is lit on its summit every 52 years.
 
 The city's foreign quarters are part of the same fabric. The Canton quarter in Tlatelolco is built in the same red tezontle as everything else and marked by red-lacquered gateways, lattice screens and tea houses; Coyohuacan's university streets are full of Andean, Maya, Maynila and Chinese students.

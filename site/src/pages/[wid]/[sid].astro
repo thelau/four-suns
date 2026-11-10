@@ -9,13 +9,14 @@ import FigureBlock from "../../components/FigureBlock.astro";
 import GradesBlock from "../../components/GradesBlock.astro";
 import TagKey from "../../components/TagKey.astro";
 import Picture from "../../components/Picture.astro";
+import PromptInfo from "../../components/PromptInfo.astro";
 import {
   worlds, world, sections, readingOrder, chapterOf, figure, hasFigure, longform, neighbours, sectionFigures,
 } from "../../lib/content";
-import { worldUrl, sectionUrl, longformAnchor, ogImage, abs } from "../../lib/urls";
+import { worldUrl, sectionUrl, figureUrl, panelUrl, longformAnchor, ogImage, abs } from "../../lib/urls";
 import { md, oneLine, longformHtml, slug } from "../../lib/markdown";
 import { glossify } from "../../lib/gloss";
-import { citeOf, realityOf } from "../../lib/present";
+import { citeOf, realityOf, plateNo, isSeq, panelsShown, panelLb, plateLb, panelName } from "../../lib/present";
 
 export function getStaticPaths() {
   return worlds().flatMap((w) => sections(w.id).map((s) => ({ params: { wid: w.id, sid: s.id } })));
@@ -37,17 +38,25 @@ const og = figs[0] ? { ...ogImage(figs[0]), alt: figs[0].alt } : undefined;
 const MAIN = "(max-width: 1080px) calc(100vw - 32px), (max-width: 1320px) calc(100vw - 340px), min(900px, calc(100vw - 620px))";
 const HALF = "(max-width: 760px) calc(100vw - 32px), (max-width: 1080px) 50vw, (max-width: 1320px) calc(50vw - 170px), min(450px, calc(50vw - 310px))";
 const gid = (name: string) => `g-${sid}-${slug(name)}`;
-// what is on this page, for the data rail
-const onPage = [
-  ...(s.specs.length ? [{ href: "#specs-h", label: "Key facts" }] : []),
-  ...s.groups.filter((g) => g.name && g.figures.some(hasFigure)).map((g) => ({ href: `#${gid(g.name)}`, label: g.name })),
-  ...lfs.map(({ lf }) => ({ href: `#${longformAnchor(lf.id)}`, label: lf.title })),
-];
 // figure groups that have figures: the first comes straight after the lead (pictures first), then key facts, then the rest
 const shown = s.groups.map((g) => ({ g, gf: g.figures.filter(hasFigure).map(figure) })).filter((x) => x.gf.length);
 const sizesFor = (_f: unknown, half: boolean) => (half ? HALF : MAIN);
-/** glossary words already linked on this page (first use only) */
-const seenTerms = new Set<string>();
+// phones open the topic on its first plate's first picture (.shero); that picture is then not shown again in the plate
+// (FigureBlock heroDup), and the viewer counts it once
+const hf = shown[0]?.gf[0];
+const heroN = hf && isSeq(hf) ? panelsShown(hf)[0] : null;
+const heroCell = hf && heroN ? hf.cells.find((c) => c.n === heroN) : null;
+// a single picture opening the topic carries its plate's title, caption and prompt on phones; the plate itself (and its
+// group, when the group holds nothing else) is then not repeated below on phones
+const heroSolo = !!hf && !heroN && shown[0].gf.length === 1;
+// what is on this page, for the data rail
+const onPage = [
+  ...(s.specs.length ? [{ href: "#specs-h", label: "Key facts" }] : []),
+  ...s.groups.filter((g) => g.name && g.figures.some(hasFigure)).map((g) => ({ href: `#${gid(g.name)}`, label: g.name, wide: heroSolo && g === shown[0].g })),
+  ...lfs.map(({ lf }) => ({ href: `#${longformAnchor(lf.id)}`, label: lf.title })),
+];
+// long texts that are reference tables more than reading (the factbook) fold behind one line; the text stays in the page
+const FOLD = new Set(["factbook"]);
 ---
 <Base title={`${s.title} · ${w.universe}`} description={desc} world={wid} sid={sid} ogImage={og} ogType="article" skipTo="article"
   jsonld={{ "@context": "https://schema.org", "@type": "Article", headline: `${w.universe}: ${s.title}`, description: desc, url: abs(sectionUrl(wid, sid)), isPartOf: abs(worldUrl(wid)) }}>
@@ -58,20 +67,35 @@ const seenTerms = new Set<string>();
       <header class="shead">
         <p class="eyebrow sk" data-pagefind-ignore>{ch?.title ?? "Topic"}</p>
         <h1>{s.title}</h1>
-        {shown[0] && (
-          <a class="shero" href={`#f-${shown[0].gf[0].id}`} aria-hidden="true" tabindex="-1" data-pagefind-ignore>
-            <Picture fig={shown[0].gf[0]} cell={shown[0].gf[0].form === "photo-grid" ? 1 : false} sizes="calc(100vw - 32px)" alt="" />
-          </a>
+        {hf && (
+          <figure class:list={["shero", { solo: heroSolo }]} data-pagefind-ignore="all">
+            <div class="fwrap">
+              <a href={heroN ? panelUrl(hf, heroN) : figureUrl(hf)} data-lb={heroN ? panelLb(hf, heroN) : plateLb(hf)}
+                aria-label={`${heroCell ? panelName(hf, heroCell.label) : hf.title}: view full screen`}>
+                <Picture fig={hf} cell={heroN ?? false} sizes="calc(100vw - 32px)" alt={heroN ? "" : hf.alt} />
+              </a>
+              {!heroN && <PromptInfo fig={hf} idSuffix="-hero" />}
+            </div>
+            {heroN
+              ? <figcaption><a href={`#p-${hf.id}-${heroN}`}>Plate {plateNo(hf)}, panel {heroN}: {heroCell && panelName(hf, heroCell.label)}</a></figcaption>
+              : <figcaption><a href={figureUrl(hf)}>Plate {plateNo(hf)} · {hf.title}</a>{hf.caption && <span>{hf.caption}</span>}</figcaption>}
+          </figure>
         )}
-        {s.body && <div class="lead" set:html={glossify(md(s.body), wid, seenTerms)} />}
+        {s.body && <div class="lead" set:html={glossify(md(s.body), wid, new Set(), { perHeading: true })} />}
+        {onPage.length > 2 && (
+          <details class="otp-m" data-pagefind-ignore="all">
+            <summary><span class="eyebrow">On this page</span> <span class="ct">{onPage.length} parts</span></summary>
+            <ol>{onPage.map((x) => <li class:list={{ "hero-solo": "wide" in x && x.wide }}><a href={x.href}>{x.label}</a></li>)}</ol>
+          </details>
+        )}
       </header>
 
       {shown[0] && (
-        <section class="grp grp-first" aria-labelledby={shown[0].g.name ? gid(shown[0].g.name) : undefined}>
+        <section class:list={["grp grp-first", { "hero-solo": heroSolo }]} aria-labelledby={shown[0].g.name ? gid(shown[0].g.name) : undefined}>
           {shown[0].g.name && <h2 id={gid(shown[0].g.name)}>{shown[0].g.name}</h2>}
           {shown[0].g.lead && <p class="glead">{shown[0].g.lead}</p>}
           <div class:list={["figs", { row: shown[0].g.row && shown[0].gf.length > 1 }]}>
-            {shown[0].gf.map((f, k) => <FigureBlock fig={f} sizes={sizesFor(f, shown[0].g.row && shown[0].gf.length > 1)} eager={k === 0} />)}
+            {shown[0].gf.map((f, k) => <FigureBlock fig={f} sizes={sizesFor(f, shown[0].g.row && shown[0].gf.length > 1)} eager={k === 0} heroDup={k === 0} />)}
           </div>
         </section>
       )}
@@ -101,22 +125,43 @@ const seenTerms = new Set<string>();
         </section>
       ))}
 
-      {lfs.map(({ lf, html, headings, tagged, keyed }, li) => (
-        <section class="lf" id={longformAnchor(lf.id)} aria-labelledby={`${longformAnchor(lf.id)}-h`}>
-          <header>
-            <h2 id={`${longformAnchor(lf.id)}-h`}>{lf.title}</h2>
-            {lf.lead && <p class="lead">{lf.lead}</p>}
+      {lfs.map(({ lf, html, headings, tagged, keyed }, li) => {
+        const parts = headings.filter((h) => h.depth === 3);
+        const body = (
+          <>
             {tagged && !keyed && lfs.findIndex((x) => x.tagged) === li && <TagKey />}
-          </header>
-          {headings.filter((h) => h.depth === 3).length > 2 && (
-            <details class="lf-toc" data-pagefind-ignore>
-              <summary>In this text · {headings.filter((h) => h.depth === 3).length} parts</summary>
-              <ol>{headings.filter((h) => h.depth === 3 || (h.depth === 4 && headings.filter((x) => x.depth === 3).length < 4)).map((h) => <li><a href={`#${h.id}`}>{h.text}</a></li>)}</ol>
+            {parts.length > 2 && (
+              <details class="lf-toc" data-pagefind-ignore>
+                <summary>In this text · {parts.length} parts</summary>
+                <ol>{headings.filter((h) => h.depth === 3 || (h.depth === 4 && parts.length < 4)).map((h) => <li><a href={`#${h.id}`}>{h.text}</a></li>)}</ol>
+              </details>
+            )}
+            <div class="lfb" set:html={glossify(html, wid, new Set(), { perHeading: true })} />
+          </>
+        );
+        return FOLD.has(lf.id) ? (
+          <section class="lf lf-folded" id={longformAnchor(lf.id)} aria-labelledby={`${longformAnchor(lf.id)}-h`}>
+            <details class="lf-fold" data-fold>
+              <summary>
+                <span class="eyebrow">Reference</span>
+                <h2 id={`${longformAnchor(lf.id)}-h`}>{lf.title}</h2>
+                {lf.lead && <span class="lead">{lf.lead}</span>}
+                <span class="lf-open" aria-hidden="true"><span class="o">Read the {lf.title.toLowerCase()}</span><span class="c">Fold the {lf.title.toLowerCase()}</span>{parts.length > 0 && <span class="ct"> · {parts.length} parts</span>}</span>
+              </summary>
+              {body}
             </details>
-          )}
-          <div class="lfb" set:html={glossify(html, wid, seenTerms)} />
-        </section>
-      ))}
+            <script is:inline>(function(){var d=document.currentScript.previousElementSibling;if(d&&matchMedia("(min-width: 1081px)").matches)d.open=true;})();</script>
+          </section>
+        ) : (
+          <section class="lf" id={longformAnchor(lf.id)} aria-labelledby={`${longformAnchor(lf.id)}-h`}>
+            <header>
+              <h2 id={`${longformAnchor(lf.id)}-h`}>{lf.title}</h2>
+              {lf.lead && <p class="lead">{lf.lead}</p>}
+            </header>
+            {body}
+          </section>
+        );
+      })}
 
       <aside class="srcnote" aria-label="Real or invented, and how to cite" data-pagefind-ignore>
         {sid !== "grades" && <p><b>Alternate history.</b> {realityOf(wid)} <a href={`${sectionUrl(wid, "grades")}#canon-h`}>What is real, what is invented</a></p>}
@@ -152,6 +197,22 @@ const seenTerms = new Set<string>();
   // the citation carries the full address of the page (the build only knows its path)
   const ct = document.querySelector<HTMLElement>("[data-cite]");
   if (ct) ct.textContent = (ct.textContent || "").replace(` ${location.pathname}.`, ` ${location.origin}${location.pathname}.`);
+  // a link into a folded long text (the factbook) opens it first
+  const unfold = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const t = id ? document.getElementById(id) : null;
+    const d = t?.closest<HTMLDetailsElement>("details[data-fold]") || (t?.querySelector<HTMLDetailsElement>("details[data-fold]") ?? null);
+    if (d && !d.open) { d.open = true; requestAnimationFrame(() => t!.scrollIntoView({ block: "start" })); }
+  };
+  unfold();
+  addEventListener("hashchange", unfold);
+  document.addEventListener("click", (e) => {
+    const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href^="#"]');
+    if (a && a.hash === location.hash) unfold();
+  });
+  // the phone jump list closes once a part is chosen
+  const otp = document.querySelector<HTMLDetailsElement>(".otp-m");
+  otp?.addEventListener("click", (e) => { if ((e.target as HTMLElement).closest("a")) otp.open = false; });
   const art = document.getElementById("article");
   if (art?.dataset.wid) trackReading(art.dataset.wid, art.dataset.title || document.title);
   // [ and ] step to the previous and next topic (not while typing)

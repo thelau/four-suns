@@ -129,7 +129,7 @@ LINES = [
          note='North-south trunk: Cuauhtitlan to the Ajusco foot through Nonoalco; four-track viaduct outside the '
               'Island, cut-and-cover under its western edge. Post-and-lintel paired piers, flush contact rail.',
          stations=[('Cuauhtitlan', -5.0, 28.0), ('Tultitlan', -3.6, 23.5), ('Cuauhtepec', -2.8, 18.5),
-                   ('Tenayocan', -4.2, 12.0), ('Tlalnepantla', -5.8, 9.5), ('Azcapotzalco', -5.8, 5.6),
+                   ('Tenayocan', -4.2, 12.0), ('Teocalhueyacan', -5.8, 9.5), ('Azcapotzalco', -5.8, 5.6),
                    ('Popotlan', -4.6, 3.6), ('Nonoalco', -1.5, 2.5), ('Cuepopan', -1.8, 0.8), ('Moyotlan', -1.6, -1.6),
                    ('Xoloc', -0.8, -5.0), ('Huitzilopochco', -1.6, -8.4), ('Coyohuacan', -3.2, -9.6),
                    ('Copilco', -4.8, -11.3), ('Xitle university', -6.0, -12.6), ('Tlalpan', -4.0, -16.2),
@@ -170,18 +170,18 @@ LINES = [
     dict(id='T2', name='Tepeyacac causeway tram', mode='tram', colour='#26A096', overhead_wire=False,
          note='The 1519 causeway north from the precinct through Tlatelolco to the foot of the Tepeyacac hills.',
          stations=[('Precinct north gate', -0.1, 0.25), ('Cuepopan quay', -0.2, 1.1), ('Tlatelolco market', 0.0, 2.2),
-                   ('Santiago quay', 0.3, 3.2), ('Atzacualco', 0.8, 4.3), ('Tepeyacac', 1.6, 6.0)]),
+                   ('Tlatelolco quay', 0.3, 3.2), ('Atzacualco', 0.8, 4.3), ('Tepeyacac', 1.6, 6.0)]),
     dict(id='T3', name='Iztapalapa causeway tram', mode='tram', colour='#CD9634', overhead_wire=False,
          note='The 1519 causeway south (the Cortes-Motecuhzoma meeting road) to Xoloc and on to Iztapalapa.',
          stations=[('Precinct south gate', -0.1, -0.3), ('Teopan', -0.2, -1.4), ('Tlaxcoaque', -0.3, -2.6),
                    ('Xoloc', -0.5, -5.0), ('Acachinanco', -0.3, -6.3), ('Mexicaltzinco', 1.2, -8.0),
                    ('Iztapalapa', 4.0, -8.9)]),
     dict(id='W5', name='Xochitl water route (route 5)', mode='ferry', colour='#70305C', day_sign='Xochitl',
-         note='The main water-bus canal from the chinampas to Tlatelolco on the line of the old Viga canal; piers every '
+         note='The main water-bus canal from the chinampas to Tlatelolco on the line of the old southern canal (our La Viga); piers every '
               'few hundred metres (only the main piers drawn); solar catamarans.',
-         stations=[('Xochimilco', 2.8, -19.3), ('Nativitas', 2.6, -17.6), ('Culhuacan quay', 2.4, -12.8),
-                   ('Mexicaltzinco quay', 1.4, -8.1), ('Iztacalco quay', 2.0, -4.6), ('Jamaica market', 1.4, -2.6),
-                   ('Teopan quay', 1.0, -1.0), ('Templo Mayor quay', 0.6, 0.2), ('Cuepopan quay', -0.2, 1.1),
+         stations=[('Xochimilco', 2.8, -19.3), ('Cuemanco', 2.6, -17.6), ('Culhuacan quay', 2.4, -12.8),
+                   ('Mexicaltzinco quay', 1.4, -8.1), ('Iztacalco quay', 2.0, -4.6), ('Zoquiapan market', 1.4, -2.6),
+                   ('Teopan quay', 1.0, -1.0), ('Great Temple quay', 0.6, 0.2), ('Cuepopan quay', -0.2, 1.1),
                    ('Tlatelolco basin', -0.8, 2.6)]),
     dict(id='W6', name='Lake ferry to Tetzcoco', mode='ferry', colour='#70305C',
          note='Electric ferries from the dike landing across Lake Texcoco, calling at the Tepetzinco memorial island.',
@@ -190,7 +190,7 @@ LINES = [
          note='From the planted roof of the Nonoalco hall north to Cuautepec, round the west foot of the Tepeyacac hills '
               '(no pylon on the bare hills); one cable loop on slim square tezontle-clad columns; stations in sky-garden '
               'floors.',
-         stations=[('Nonoalco roof', -1.5, 2.5), ('Vallejo', -2.6, 5.6), ('Ticoman', -2.2, 9.0), ('Zacatenco', -2.4, 11.8),
+         stations=[('Nonoalco roof', -1.5, 2.5), ('Atepehuacan', -2.6, 5.6), ('Ticoman', -2.2, 9.0), ('Zacatenco', -2.4, 11.8),
                    ('Cuautepec', -2.6, 15.2)]),
     dict(id='C2', name='Chapoltepec cable', mode='cable', colour='#1B1A18',
          note='From the Chapoltepec rail station up the western hills to the Naucalpan heights.',
@@ -199,10 +199,10 @@ LINES = [
     dict(id='C3', name='Ajusco foothills cable', mode='cable', colour='#1B1A18',
          note='From the Xitle university up the lava slopes to the Ajusco foothill towns; it stops below the water '
               'forest.',
-         stations=[('Xitle university', -6.0, -12.6), ('Padierna', -8.4, -15.4), ('Tepeximilpa', -9.6, -18.4),
+         stations=[('Xitle university', -6.0, -12.6), ('Xitle slopes', -8.4, -15.4), ('Tepeximilpa', -9.6, -18.4),
                    ('Ajusco foot', -10.6, -21.6)]),
     dict(id='C4', name='Iztapalapa heights cable', mode='cable', colour='#1B1A18',
-         note='Across the eastern Iztapalapa tower quays to the Santa Catarina range foot, skirting Huixachtlan.',
+         note='Across the eastern Iztapalapa tower quays to the foot of the Xaltepec hills, skirting Huixachtlan.',
          stations=[('Iztapalapa', 4.0, -8.9), ('Tlacotepec', 7.5, -10.8), ('Xaltepec', 10.8, -12.6),
                    ('Teotongo', 13.8, -14.0)]),
 ]
@@ -288,7 +288,7 @@ def main():
         dict(name='Iztapalapa causeway (1519)', kind='canal avenue', path=[ll(-0.1, -0.3), ll(-0.5, -5.0),
                                                                              ll(-0.3, -6.3), ll(1.2, -8.0),
                                                                              ll(4.0, -8.9)]),
-        dict(name='Old Viga canal (water-bus trunk)', kind='stone-banked canal',
+        dict(name='Old southern canal (water-bus trunk)', kind='stone-banked canal',
              path=[ll(2.8, -19.3), ll(2.4, -12.8), ll(1.4, -8.1), ll(2.0, -4.6), ll(1.0, -1.0), ll(0.6, 0.2)]),
     ]
     open_land = [
@@ -298,10 +298,10 @@ def main():
              ring=ring_ll(P((0, -23.5), (2, -25.8), (7, -27.6), (14, -28.5), (22, -28.8), (29, -27.5), (30, -23.5),
                             (33, -26.5), (31, -33), (20, -35), (8, -34.5), (-1.2, -30.5), (-1.2, -26.5), (0, -23.5)))),
         dict(name='Tepeyacac hills (unbuilt)', use='park', ring=ring_ll(TEPEYAC_HILLS)),
-        dict(name='Santa Catarina range (unbuilt)', use='park', note='bare volcanic hills east of Huixachtlan',
+        dict(name='Xaltepec hills (unbuilt)', use='park', note='bare volcanic hills east of Huixachtlan',
              ring=ring_ll(SANTA_CATARINA)),
         dict(name='Chapoltepec park and springs', use='park', ring=ring_ll(CHAPOLTEPEC_PARK)),
-        dict(name='Water forest of Ajusco and the Sierra de las Cruces', use='forest',
+        dict(name='Water forest of Ajusco and the western sierra', use='forest',
              note='part of the 1,400 km2 calpolli water forest; recharge pits, no buildings',
              ring=ring_ll(P((-30, -26.5), (-1.2, -26.5), (-2, -40), (-30, -40), (-30, -26.5)))),
         dict(name='Northern milpa and maguey plain', use='farm', note='canon 280 km2',

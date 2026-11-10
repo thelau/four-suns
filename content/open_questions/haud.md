@@ -75,3 +75,17 @@ Compiled 1 Nov 2026 from the canon and the published pages.
 
 46. What is the self-name of the Treaty Zone's third people, called "Whittlesey" by archaeologists, and should they stay unnamed? | geography, geopolitics, maps | The outside label in quotes or marked uncertain; their own name, dress and language are never invented.
 47. Are the attested markers given to neighbours (Abenaki double-curve beadwork, Mahican trade silver, Anishinaabe bandolier bags, Wendat moosehair embroidery) acceptable as their only visible signs? | dress, people grids | Yes, never more invented than these markers.
+
+## From the reader round of 10 November 2026
+
+Raised by three young test readers and the keeper's check of every picture and the historical figures plate.
+
+48. Who plays lacrosse in 2035: men only, or girls and women too (and with which sticks)? Every young reader asked "can girls play?". | leisure, tourism, interiors, day and night pictures | The text says only that it is the Creator's Game. Four pictures show women or girls with wooden sticks; the jobs that would redraw them as men wait for this answer.
+49. Is the public telling of Sky Woman and the order of the Thanksgiving Address on the religion page acceptable, and at what length? | religion | Told briefly, as the nations publish it; nothing from inside a ceremony.
+50. May the Grand Council be shown in session, and a clan mother with her clan at the choosing of a chief? | government, leaders, architecture pictures | Shown from a distance as a public sitting; the choosing itself is not shown, the picture is captioned "A clan mother and her clan".
+51. May wampum be shown held up or laid out (a treaty hall, a record-house drawer, a contract belt on a table)? | architecture, governance, economy, AI pictures | New belts only, never historic ones; a held belt is queued to be redrawn.
+52. Is the adoption welcome (a pouch given to a newcomer family) public enough to picture? | governance | Shown as a public welcome at the door.
+53. Is the wording for Tadodaho right ("resisted longest, then accepted; the council's chair carries his name today"), and which spellings of Hiawatha and Jigonhsasee are preferred? | historical figures plate and page | As written; common English spellings.
+54. Is it right to put Turtle and Heron clan marks beside invented people on the historical figures plate? | historical figures plate | Shown, as on the clans board; removable.
+55. Are gustoweh feather counts by nation stated correctly on the dress page, and should they be stated at all? | dress | Stated from published sources, marked for review.
+56. Is it acceptable to call the capital of 1.6 million "Onondaga", on the land of today's Onondaga Nation? | everywhere | Kept as the working name.

@@ -223,7 +223,9 @@ footer.site .colophon h2 { margin: 6px 0 -4px; }
 .ph { display: block; background: var(--ph, var(--sunk)); }
 .ph img { display: block; width: 100%; height: auto; }
 /* a grid plate as a thumbnail: its first panel; the box takes the panel's shape (masters are 16:9), the image is scaled to the grid */
-.ph.c1, .tcard .thumb .ph.c1, .drail .dplates .ph.c1 { position: relative; aspect-ratio: calc(16 * var(--gr)) / calc(9 * var(--gc)); overflow: hidden; align-self: center; }
+/* overflow: clip, not hidden: a hidden box can still be scrolled (a tap or a focus scrolled the panel page's picture
+   to the panel below, under the same caption); a clipped box never scrolls */
+.ph.c1, .tcard .thumb .ph.c1, .drail .dplates .ph.c1 { position: relative; aspect-ratio: calc(16 * var(--gr)) / calc(9 * var(--gc)); overflow: hidden; overflow: clip; align-self: center; }
 .ph.c1 img, .tcard .thumb .ph.c1 img, .drail .dplates .ph.c1 img { position: absolute; width: calc(var(--gc) * 100%); max-width: none; height: auto; object-fit: initial; left: calc(var(--cx, 0) * -100%); top: calc(var(--cy, 0) * -100%); transform-origin: calc((var(--cx, 0) + 0.5) / var(--gc) * 100%) calc((var(--cy, 0) + 0.5) / var(--gr) * 100%); scale: 1.02; }
 /* (scaled a touch about the panel's centre so the white gutters between panels never show at its edges) */
 
@@ -996,7 +998,7 @@ html.lb-open { overflow: hidden; }
 .lb-x { width: 40px; height: 40px; border: 0; border-radius: 50%; background: rgb(255 255 255 / 0.08); color: inherit; font: 300 1.7rem/1 var(--body); cursor: pointer; }
 .lb-x:hover, .lb-nav:hover { background: rgb(255 255 255 / 0.18); }
 .lb-stage { position: relative; display: grid; place-items: center; margin-inline: clamp(8px, 5vw, 76px); touch-action: none; user-select: none; -webkit-user-select: none; }
-.lb-fig { position: relative; overflow: hidden; background: var(--ph, #1d1a17); cursor: zoom-in; }
+.lb-fig { position: relative; overflow: hidden; overflow: clip; background: var(--ph, #1d1a17); cursor: zoom-in; }
 .lb.zoomed .lb-fig { cursor: grab; }
 .lb.drag .lb-fig { cursor: grabbing; }
 .lb.drag .lb-fig picture { transition: none; }
@@ -1052,7 +1054,8 @@ a.resume:hover { border-color: var(--ink-2); }
 /* one panel as its own page (shared links) */
 .panelpage { padding-block: 20px 8px; display: grid; gap: 18px; }
 .pp-fig { margin: 0; display: grid; gap: 14px; }
-.pp-fig .fwrap { max-width: 1200px; border-radius: 3px; overflow: hidden; }
+.pp-fig .fwrap { max-width: 1200px; border-radius: 3px; overflow: hidden; overflow: clip; }
+.pp-pic { display: block; cursor: zoom-in; }
 .pp-fig figcaption { display: grid; gap: 8px; max-width: 70ch; }
 .pp-fig h1 { font: 500 clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem)/1.15 var(--display); text-wrap: balance; margin: 0; }
 .pp-tx { font-size: 1.08rem; line-height: 1.55; color: var(--ink-2); margin: 0; }
@@ -1075,3 +1078,178 @@ pre.code { max-width: 100%; }
 .shero { display: none; }
 @media (max-width: 760px) { .shero { display: block; margin: 4px 0 14px; border-radius: 2px; overflow: hidden; } }
 @media (max-width: 760px) { .pk-head h1 { font-size: clamp(1.75rem, 1.2rem + 2.6vw, 2.2rem); line-height: 1.12; } }
+
+/* ---------- reader round 2 fixes (10 Nov 2026) ---------- */
+/* key facts never run into the caption above them */
+.specs { margin-top: clamp(30px, 4vw, 44px); padding-top: 2px; }
+.grp + .specs, .figs + .specs { margin-top: clamp(34px, 4vw, 48px); }
+
+/* "What is real, what is invented": a list item with one part (no verdict) takes the whole width */
+.verdicts li:has(> :only-child) { display: block; }
+.verdicts li > span:only-child { display: block; overflow-wrap: break-word; hyphens: auto; }
+
+/* share: a short note at the bottom of the screen ("Link copied") */
+.toast { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom, 0px)); z-index: 200; translate: -50% 12px; margin: 0; max-width: calc(100vw - 32px); padding: 10px 16px; border-radius: 8px; background: var(--ink); color: var(--paper); font: 500 0.9rem/1.3 var(--body); box-shadow: 0 10px 30px rgb(0 0 0 / 0.25); opacity: 0; pointer-events: none; transition: opacity 0.2s, translate 0.25s var(--ease); }
+.toast.on { opacity: 1; translate: -50% 0; }
+dialog .toast { position: fixed; }
+
+/* the (i) prompt box: one plain line on what it is */
+.pinfo .pb-what { margin: 0 0 6px; padding-right: 8px; font: 400 0.8rem/1.45 var(--body); color: #ece5d9; max-width: 70ch; }
+
+/* tag badges: a bracket never sits alone at a line end */
+.tagw { white-space: nowrap; }
+
+/* reference tables whose header named nothing (Row / Entry, Item / Value / Tag): name, value and tag */
+.lfb .kv td:first-child { font-weight: 600; color: var(--ink); width: 30%; min-width: 9ch; }
+.lfb .kv td.tagcell { width: 1%; }
+.lfb .kv td.tagcol:not(.tagcell) { width: 12%; font: 500 0.78rem/1.5 var(--mono); color: var(--muted); }
+.table-scroll.stack td[data-label=""]::before { display: none; }
+@media (max-width: 760px) {
+  .table-scroll.kv { border: 0; border-top: 1px solid var(--rule); border-radius: 0; overflow: visible; }
+  .table-scroll.kv table, .table-scroll.kv tbody { display: block; width: auto; min-width: 0; }
+  .table-scroll.kv tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 9px 0; border-bottom: 1px solid var(--rule); }
+  .table-scroll.kv td { display: block; padding: 0; border: 0; width: auto; }
+  .table-scroll.kv td:first-child { grid-column: 1; width: auto; }
+  .table-scroll.kv td.tagcell, .table-scroll.kv td.tagcol { grid-column: 2; grid-row: 1; align-self: start; text-align: right; }
+  .table-scroll.kv td.tagcol:not(.tagcell) { font: 500 0.72rem/1.6 var(--mono); color: var(--muted); white-space: nowrap; }
+  .table-scroll.kv td:not(:first-child):not(.tagcell):not(.tagcol) { grid-column: 1 / -1; color: var(--ink-2); }
+  /* cards of a wide table: each value beside its column name, so a card is short */
+  .table-scroll.stack td { display: grid; grid-template-columns: minmax(88px, 36%) minmax(0, 1fr); gap: 2px 12px; align-items: baseline; padding: 4px 0; }
+  .table-scroll.stack td::before { padding-top: 2px; }
+  .table-scroll.stack td[data-label=""], .table-scroll.stack td:first-child:not([data-label]), .table-scroll.stack td:first-child[data-label=""] { display: block; }
+  .table-scroll.stack tr { padding: 6px 12px; }
+  /* cards of a wide table: every value keeps its column name, the first one too when it names something */
+  .table-scroll.stack td:first-child[data-label]:not([data-label=""])::before { display: block; }
+}
+
+/* the factbook folds behind one line; open on wide screens */
+.lf-folded { padding-top: 0; }
+.lf-fold > summary { list-style: none; cursor: pointer; display: grid; gap: 8px; padding: 20px 0 18px; }
+.lf-fold > summary::-webkit-details-marker { display: none; }
+.lf-fold > summary h2 { font-size: var(--step-4); font-weight: 400; letter-spacing: -0.02em; }
+.lf-fold > summary .lead { display: block; font-size: var(--step-0); color: var(--ink-2); }
+.lf-open { justify-self: start; display: inline-flex; align-items: center; gap: 4px; margin-top: 4px; padding: 10px 14px; border: 1px solid var(--ink); border-radius: var(--radius); font: 500 0.92rem/1 var(--body); }
+.lf-open::after { content: ""; width: 7px; height: 7px; margin-left: 8px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; rotate: 45deg; translate: 0 -2px; transition: rotate 0.2s; }
+.lf-open .ct { color: var(--muted); }
+.lf-fold[open] .lf-open::after { rotate: -135deg; translate: 0 2px; }
+.lf-fold:not([open]) .lf-open .c, .lf-fold[open] .lf-open .o { display: none; }
+.lf-fold > summary:hover .lf-open { background: var(--surface); }
+.lf-fold > summary:focus-visible { outline: 2px solid var(--a-ink); outline-offset: 4px; }
+
+/* topics on phones: the opening picture is the first plate's first picture, with a line saying which; the plate below
+   does not show that picture a second time */
+.shero { margin: 0; }
+.shero figcaption { padding-top: 6px; font: 500 0.74rem/1.35 var(--mono); color: var(--muted); }
+.shero figcaption a { color: inherit; text-decoration-color: var(--rule-2); }
+.shero > a { display: block; border-radius: 2px; overflow: hidden; cursor: zoom-in; }
+.hd-n { display: none; }
+@media (max-width: 760px) {
+  .shero { display: block; margin: 4px 0 6px; border-radius: 0; overflow: visible; }
+  .pseq li.hero-dup .pq-pic { display: none; }
+  .pseq li.hero-dup .hd-n { display: inline; font: 600 0.8rem/1 var(--mono); color: var(--a-ink); }
+  .fig.hero-dup > .fwrap > .tile { display: none; }
+  .fig.hero-dup .fc-top { padding-right: 44px; min-height: 32px; }
+  .fig.hero-dup .pinfo > summary { top: 0; right: 0; }
+}
+
+/* long topics on phones and tablets: a compact jump list under the lead (the side rail shows it on wide screens) */
+.otp-m { display: none; }
+@media (max-width: 1320px) {
+  .otp-m { display: block; max-width: var(--measure); border: 1px solid var(--rule-2); border-radius: var(--radius); background: var(--surface); }
+  .otp-m > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 14px; }
+  .otp-m > summary::-webkit-details-marker { display: none; }
+  .otp-m > summary .ct { font-size: 0.86rem; color: var(--muted); }
+  .otp-m > summary::after { content: ""; margin-left: auto; width: 7px; height: 7px; border-right: 1.5px solid var(--muted); border-bottom: 1.5px solid var(--muted); rotate: 45deg; translate: 0 -2px; transition: rotate 0.2s; }
+  .otp-m[open] > summary::after { rotate: -135deg; translate: 0 2px; }
+  .otp-m ol { margin: 0; padding: 4px 14px 10px 32px; display: grid; gap: 0; border-top: 1px solid var(--rule); }
+  .otp-m li::marker { color: var(--muted); font: 500 0.8rem var(--mono); }
+  .otp-m a { display: block; padding: 8px 0; color: var(--ink-2); text-decoration: none; }
+  .otp-m a:hover { color: var(--ink); text-decoration: underline; }
+  .sec-main:has(.otp-m) ~ .drail { display: none; }
+}
+
+/* year strips: band names wrap and never cut mid-word (the script keeps the longest name that fits), tap targets of
+   at least 44 px for the numbered pins and the lettered days, and the line that says what a letter marks */
+.ys-b > button b { display: block; max-height: 2.15em; white-space: normal; overflow-wrap: normal; word-break: normal; hyphens: manual; text-overflow: clip; line-height: 1.05; }
+.ys-b > button.nolabel b { visibility: hidden; }
+.ys-t .ys-mk { position: absolute; bottom: 0; translate: -50% 0; width: 16px; height: 16px; padding: 0; border: 0; border-radius: 2px; display: grid; place-items: center; background: var(--ink); color: var(--paper); font: 600 0.62rem/1 var(--mono); cursor: pointer; }
+.ys-t .ys-mk i { position: static; translate: none; width: auto; height: auto; display: inline; background: none; color: inherit; font: inherit; font-style: normal; }
+.ys-t .ys-mk i::after { display: none; }
+.ys-t .ys-mk::before { content: ""; position: absolute; inset: -14px; }
+.ys-t .ys-mk::after { content: ""; position: absolute; top: 100%; left: 50%; width: 1px; height: 36px; background: var(--ink); opacity: 0.5; pointer-events: none; }
+.ys.live .ys-t .ys-mk::after { height: 42px; }
+.ys-t .ys-mk[aria-pressed="true"] { background: var(--a); outline: 2px solid var(--a); outline-offset: 1px; }
+.ys-p a::after { content: ""; position: absolute; inset: -10px; border-radius: 50%; }
+.ys-tip { margin: 2px 0 0; padding: 6px 10px; border-left: 3px solid var(--a-bar, var(--a)); background: var(--surface); font-size: 0.86rem; line-height: 1.4; color: var(--ink-2); }
+@media (max-width: 760px) {
+  .ys.live .ys-b { height: 44px; }
+  .ys-b > button { padding-inline: 2px; }
+  .ys-b > button b { font-size: 0.62rem; letter-spacing: -0.01em; }
+  .ys-t { height: 20px; }
+  .ys-t .ys-mk { width: 20px; height: 20px; font-size: 0.7rem; }
+  .ys-p { height: calc(var(--lanes, 1) * 32px + 4px); }
+  .ys-p a { width: 28px; height: 28px; top: calc(var(--lane, 0) * 32px + 2px); font-size: 0.78rem; }
+  .ys-p a::before { height: calc(var(--lane, 0) * 32px + 8px); }
+  .ys-rng { top: calc(var(--lane, 0) * 32px + 14px); }
+}
+
+/* the viewer: a hint for charts on phones; on phones and in landscape the arrows sit in the top bar, off the picture,
+   and the caption is shorter so the picture gets the height */
+.lb-hint { position: absolute; left: 50%; bottom: 14px; translate: -50% 0; z-index: 3; margin: 0; width: max-content; max-width: calc(100% - 32px); padding: 9px 14px; border-radius: 8px; background: rgb(244 237 226 / 0.94); color: #16150f; font: 500 0.86rem/1.35 var(--body); text-align: center; box-shadow: 0 8px 24px rgb(0 0 0 / 0.4); pointer-events: none; }
+.lb.pannable .lb-fig { cursor: grab; }
+@media (max-width: 760px), (max-height: 520px) {
+  .lb-nav { top: calc(env(safe-area-inset-top, 0px) + 6px); translate: none; width: 44px; height: 40px; border-radius: 20px; background: rgb(255 255 255 / 0.1); font-size: 1.9rem; line-height: 1; }
+  .lb-prev { left: auto; right: calc(max(16px, 2vw) + 40px + 10px + 44px + 6px + env(safe-area-inset-right, 0px)); }
+  .lb-next { right: calc(max(16px, 2vw) + 40px + 10px + env(safe-area-inset-right, 0px)); }
+  .lb-stage { margin-inline: 0; }
+}
+@media (max-height: 520px) {
+  .lb-top { min-height: 40px; padding-block: 2px; }
+  .lb-x { width: 36px; height: 36px; }
+  .lb-nav { top: calc(env(safe-area-inset-top, 0px) + 2px); height: 36px; }
+  .lb-prev { right: calc(max(16px, 2vw) + 36px + 10px + 44px + 6px + env(safe-area-inset-right, 0px)); }
+  .lb-next { right: calc(max(16px, 2vw) + 36px + 10px + env(safe-area-inset-right, 0px)); }
+  .lb-cap { padding: 2px 16px 6px; max-height: 14vh; gap: 0; }
+  .lb-k, .lb-p, .lb-go { display: none; }
+  .lb-t { font-size: 0.95rem; }
+}
+
+/* tab row of a civilisation on phones: tighter, faded only on the side where more tabs are hidden, with an arrow */
+.nav-more { display: none; }
+@media (max-width: 760px) {
+  .top-in { position: relative; }
+  .nav { gap: 4px 18px; }
+  nav.nav { mask-image: none; -webkit-mask-image: none; }
+  nav.nav.can-r { mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent calc(100% - 8px)); -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent calc(100% - 8px)); }
+  nav.nav.can-l { mask-image: linear-gradient(to right, transparent 0, #000 28px); -webkit-mask-image: linear-gradient(to right, transparent 0, #000 28px); }
+  nav.nav.can-l.can-r { mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 calc(100% - 56px), transparent calc(100% - 8px)); -webkit-mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 calc(100% - 56px), transparent calc(100% - 8px)); }
+  .nav-more:not([hidden]) { display: grid; place-items: center; position: absolute; z-index: 2; right: 0; bottom: 0; width: 44px; height: 44px; padding: 0 0 3px 10px; border: 0; background: linear-gradient(to right, transparent, var(--paper) 45%); color: var(--ink); font: 400 1.6rem/1 var(--body); cursor: pointer; }
+}
+
+/* phones: one compact bar while reading. The header slides away when reading down and comes back on the way up; the
+   topic's contents bar then sits at the top. The premise line is shorter and scrolls away with the page. */
+@media (max-width: 760px) {
+  .top { transition: translate 0.25s var(--ease); }
+  html.hdr-up .top { translate: 0 -100%; }
+  .railm { transition: top 0.25s var(--ease); }
+  html.hdr-up .railm { top: 0; }
+  .top-in { min-height: 54px; }
+  .premise { display: block; padding-block: 6px; font-size: 0.76rem; line-height: 1.38; }
+  .premise .pm-links { display: inline-flex; margin-left: 4px; gap: 10px; }
+  .premise .pm-links a { display: inline; padding: 0; min-height: 0; }
+  .article { padding-top: 10px; }
+  .railm { margin-bottom: 14px; }
+  .railm summary { min-height: 44px; }
+  .shead { gap: 10px; }
+}
+@media (max-width: 760px) and (prefers-reduced-motion: reduce) { .top, .railm { transition: none; } }
+
+/* headings inside a topic's lead keep their distance from the paragraph above */
+.lead :is(h2, h3, h4) { margin: 1.1em 0 0.35em; font-size: var(--step-2); line-height: 1.15; }
+.lead > :first-child { margin-top: 0; }
+.shero figcaption { display: grid; gap: 2px; }
+.shero.solo figcaption a { font: 500 1.05rem/1.3 var(--display); color: var(--ink); text-decoration: none; }
+.shero.solo figcaption span { font: 400 0.92rem/1.45 var(--body); color: var(--ink-2); }
+@media (max-width: 760px) {
+  .grp-first.hero-solo, .otp-m li.hero-solo { display: none; }
+}

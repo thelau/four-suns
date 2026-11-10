@@ -34,6 +34,7 @@ const placeholder = w ? `Search ${w.universe}` : "Search every civilisation";
     <nav class="nav" aria-label={w ? `${w.universe} pages` : "Main"}>
       {links.map((l) => <a href={l.href} aria-current={cur(l.k)}>{l.label}</a>)}
     </nav>
+    <button type="button" class="nav-more" tabindex="-1" aria-hidden="true" hidden>›</button>
     <div class="tools">
       <form class="search" role="search" action="/search/" method="get" data-search data-world={w?.name} data-wid={w?.id}>
         <label class="sr-only" for="q">{placeholder}</label>
@@ -80,4 +81,37 @@ const placeholder = w ? `Search ${w.universe}` : "Search every civilisation";
   const setH = () => root.style.setProperty("--hdr", `${hdr?.offsetHeight ?? 61}px`);
   setH();
   if (hdr) new ResizeObserver(setH).observe(hdr);
+
+  // phones: the page row scrolls sideways; a fade and an arrow show that more pages follow, and the current page is
+  // scrolled into view
+  const nav = document.querySelector<HTMLElement>("nav.nav");
+  const more = document.querySelector<HTMLButtonElement>(".nav-more");
+  const edges = () => {
+    if (!nav) return;
+    const r = nav.scrollWidth - nav.clientWidth - nav.scrollLeft > 4, l = nav.scrollLeft > 4;
+    nav.classList.toggle("can-r", r); nav.classList.toggle("can-l", l);
+    if (more) more.hidden = !r;
+  };
+  if (nav) {
+    const c = nav.querySelector<HTMLElement>("[aria-current]");
+    if (c && c.offsetLeft + c.offsetWidth > nav.clientWidth - 24) nav.scrollLeft = c.offsetLeft - 16;
+    nav.addEventListener("scroll", edges, { passive: true });
+    new ResizeObserver(edges).observe(nav);
+    edges();
+    more?.addEventListener("click", () => nav.scrollBy({ left: nav.clientWidth * 0.7, behavior: "smooth" }));
+  }
+
+  // phones: while reading down the header slides away, so only the topic's own bar stays on screen; scrolling up, or
+  // reaching the top, brings it back
+  const small = matchMedia("(max-width: 760px)");
+  let lastY = scrollY, up = false;
+  const setUp = (v: boolean) => { if (v !== up) { up = v; root.classList.toggle("hdr-up", v); } };
+  addEventListener("scroll", () => {
+    const y = scrollY, h = hdr?.offsetHeight ?? 100;
+    if (!small.matches || document.querySelector(".civ[open], .search-panel:not([hidden])") || y < h) setUp(false);
+    else if (y > lastY + 8) setUp(true);
+    else if (y < lastY - 8) setUp(false);
+    if (Math.abs(y - lastY) > 8 || y < h) lastY = y;
+  }, { passive: true });
+  hdr?.addEventListener("focusin", () => setUp(false));
 </script>

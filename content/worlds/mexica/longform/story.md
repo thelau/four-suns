@@ -57,7 +57,7 @@ The Huey Tlatoani **Ayauhcoatl Tecuhtli** (67) belongs to no bloc: his 13-year o
 
 ## 5. Fault lines and flashpoints
 
-| # | Crisis | Likelihood (rank) | Damage (rank) | Trigger | Warning signs |
+| # | Crisis | How likely (1 = most) | How bad (1 = worst) | Trigger | Warning signs |
 |---|---|---|---|---|---|
 | 1 | **The Great Quake** (M 8+ near the Guerrero gap) | 1 | 1 | Tectonic release; or the alert fails or is held for a human read | Foreshock swarms; a false alert in the rains that people ignore |
 | 2 | **The Pohua Vote** (a bill to let the mirror read credit or days) | 2 | 3 | Pochteca lobbying after a market scandal; a day-sign booth death | AI day-sign booths multiply; Tlaxcallan walks out of the Tlatocan |

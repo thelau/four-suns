@@ -62,4 +62,6 @@ specs:
     - "Horizon"
     - "A dead-flat limestone plain in every direction; the Puuc hills lie 90 km south, out of sight"
 ---
-Ichkaansiho' (Mérida) seen from orbit to street level, by district, by hour and at its true scale. It is a trading capital: a Spanish-speaking quarter round the Umán coach terminal on the Grijalva road, the old Cantonese trading houses of Chuburná, and Cuban, Jamaican and Haitian families on the Chicxulub harbour all live inside the same city of towers and courtyard streets.
+Six million people, no private cars, no tower above 25 storeys and more than a third of the land left as forest and cenote parks: Ichkaansiho' (our Mérida) spreads over 1,000 km² of flat plain, from its old core at T'Hó to the sea at Chicxulub. In our world the cathedral of Mérida was built from the stones of the T'Hó pyramid; here the old platform still stands at the city's heart. Here the city is seen from orbit to street level, by district, by hour and at its true scale.
+
+It is a trading capital: a Spanish-speaking quarter round the Umán coach terminal on the Grijalva road, the old Cantonese trading houses of Chuburná, and Cuban, Jamaican and Haitian families on the Chicxulub harbour all live inside the same city of towers and courtyard streets.

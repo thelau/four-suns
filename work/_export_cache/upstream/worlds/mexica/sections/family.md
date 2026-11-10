@@ -3,7 +3,7 @@ id: "family"
 world: "mexica"
 title: "Family and the life course"
 chapter: "people"
-order: 5
+order: 6
 textual: false
 groups:
   - name: ""

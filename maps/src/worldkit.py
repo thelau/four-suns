@@ -189,10 +189,13 @@ CFG = {
                                title='The heartland: the Valley and the four directions',
                                places=[('Lake Texcoco', -99.0, 19.5)]),
                     title_panel=True,
-                    river_names=['Río Bravo', 'Colorado', 'Lerma', 'Balsas', 'Grijalva', 'Usumacinta', 'Pecos',
-                                 'Gila', 'Yaqui', 'Fuerte', 'Conchos', 'Nazas', 'Pánuco', 'Papaloapan'],
+                    # in-world names only (10 Nov 2026): no post-1520 Spanish river names where Spain never ruled;
+                    # rivers with no attested Indigenous name stay unlabelled (Rio Bravo, Colorado, Pecos, Fuerte,
+                    # Conchos, Nazas, Lerma, Grijalva: listed for a Nahua adviser in reviews/mexica_place_names_r1.md)
+                    river_names=['Balsas', 'Usumacinta', 'Gila', 'Yaqui', 'Pánuco', 'Papaloapan'],
+                    river_display={'Balsas': 'Mezcala', 'Yaqui': 'Hiak Vatwe', 'Pánuco': 'Panuco'},
                     oceans=[('Pacific Ocean', -112, 17, None), ('Gulf of Mexico', -91.5, 25.5, None)],
-                    seas=[('Caribbean Sea', -84.5, 15.5), ('Gulf of California', -110.5, 26.5, None, -55)],
+                    seas=[('Caribbean Sea', -84.5, 15.5), ('Western Gulf', -110.5, 26.5, None, -55)],
                     key_note=''),
         overland_routes=['northern_rail', 'tehuantepec_bridge'],
         region_sea_routes=['silver_route', 'two_suns_route', 'hawaii_lane', 'gulf_route', 'atlantic_lane', 'maya_coast'],
@@ -205,6 +208,7 @@ CFG = {
         transit_dek='Four rail lines, the Tetzcoco causeway maglev, causeway trams, the water routes and the Ehecatl '
                     'cable line.',
         city_core=dict(size=(1020, 880), title='The island core and the Templo Mayor'),
+        transit_core_late=['Great Temple quay'],
     ),
     'maya': dict(
         universe='Maya League universe', focus_fill='#3f7fae', focus_edge='#22506f', focus_ink='#1d3f58',
@@ -270,7 +274,13 @@ CFG = {
                     river_names=['St. Lawrence', 'Hudson', 'Ohio', 'Susquehanna', 'Mohawk', 'Delaware', 'Ottawa',
                                  'Allegheny', 'Connecticut', 'Mississippi', 'Niagara'],
                     oceans=[('Atlantic Ocean', -64, 38, None)], seas=[('Gulf of St Lawrence', -62.5, 48.2)],
-                    key_note=''),
+                    key_note='',
+                    # Tkaronto is its own entity in the gazetteer (shared treaty port, held with the Wendat and the
+                    # Anishinaabe) but is counted in the Confederacy's ten million and is its second city (factbook)
+                    chart_title='Cities of the Haudenosaunee Confederacy, 2035',
+                    chart_extra=[dict(state='tkaronto', label='Tkaronto (shared treaty port)', shared=True)],
+                    chart_notes=['Hatched: held jointly with the Wendat and the Anishinaabe.'],
+                    chart_label_w=370, big_city_m=2.0, index_states=['susquehannock']),
         overland_routes=['eastern_door_rail', 'niagara_power'],
         region_sea_routes=['lakes_route', 'oswego_laker', 'atlantic_route', 'mississippi_route', 'hudson_bay_route'],
         blocs=[('atlantic_concord', '#b8cbe0'), ('indian_ocean_league', '#d7e6c0'),
@@ -1413,7 +1423,7 @@ def _mark(n, alpha):
             return s_
 
 
-def index_marks(ax, P, wd, pxg, ids, start, z=75, alpha=False):
+def index_marks(ax, P, wd, pxg, ids, start, z=75, alpha=False, strict_leaders=False):
     """numbered marks for states with no room for a name; returns [(n, sid)] for the index"""
     out = []
     n = start
@@ -1423,11 +1433,15 @@ def index_marks(ax, P, wd, pxg, ids, start, z=75, alpha=False):
         main = max(_parts_poly(pxg[sid]), key=lambda p_: p_.area)
         c = shapely.ops.polylabel(main, tolerance=1.0) if main.area > 30 else main.centroid
         placed = None
-        for rr in (0, 18, 30, 44, 60, 80, 100, 125):
-            for t_ in (np.linspace(0, 2 * math.pi, 12, endpoint=False) if rr else [0]):
-                x, y = c.x + rr * math.cos(t_), c.y + rr * math.sin(t_)
-                if P.free(Point(x, y).buffer(17)):
-                    placed = (x, y, rr)
+        for strict in ((True, False) if strict_leaders else (False,)):   # strict: leaders cross no label
+            for rr in (0, 18, 30, 44, 60, 80, 100, 125):
+                for t_ in (np.linspace(0, 2 * math.pi, 12, endpoint=False) if rr else [0]):
+                    x, y = c.x + rr * math.cos(t_), c.y + rr * math.sin(t_)
+                    if P.free(Point(x, y).buffer(17)) and (not strict or not rr or
+                                                           P.free(LineString([(c.x, c.y), (x, y)]).buffer(1.5))):
+                        placed = (x, y, rr)
+                        break
+                if placed:
                     break
             if placed:
                 break
@@ -1490,9 +1504,10 @@ def label_lakes(P, view, ll, min_px_area=2500):
         P.area(g, nm, st, 'lake:' + name, max_lines=2, need=0.97, max_angle=45)
 
 
-def label_rivers(P, rivers, names, style):
-    """name a few rivers along their longest pixel run"""
+def label_rivers(P, rivers, names, style, display=None):
+    """name a few rivers along their longest pixel run (display: Natural Earth name -> in-world label)"""
     got = []
+    display = display or {}
     for want in names:
         segs = []
         for nm, rank, pg in rivers:
@@ -1506,7 +1521,7 @@ def label_rivers(P, rivers, names, style):
         parts = sorted(getattr(merged, 'geoms', [merged]), key=lambda l: -l.length)
         for l in parts[:3]:
             xy = G.chaikin(np.asarray(l.simplify(4).coords), 3)
-            if P.along(xy, want, style, 'river:' + want, offset=style.px * 0.55, max_turn=35):
+            if P.along(xy, display.get(want, want), style, 'river:' + want, offset=style.px * 0.55, max_turn=35):
                 got.append(want); break
     return got
 
@@ -1604,8 +1619,8 @@ def map_region(wd, out):
     rp = view.geom(ll_box_ring(*hz['ll']), clip=False)
     lines(ax, rp.boundary, '#4a4640', 1.8, z=30, dashes=(4, 3))
     draw_heart_inset(ax, P, wd, hz, sub_px)
-    n_c = len([c for c in wd.cities(wd.focus) if c['pop'] or c['cap']])
-    ch_h = min(660, 150 + 46 * n_c)
+    n_c = len(chart_rows(wd))
+    ch_h = min(660, 150 + 46 * n_c + (48 * len(rc.get('chart_notes', [])) if rc.get('chart_notes') else 0))
     city_chart(ax, P, wd, rc.get('chart_frame', (2760, 110, 1040, ch_h)))
     # key
     key = Key('Key', width=720)
@@ -1655,7 +1670,8 @@ def map_region(wd, out):
             rr = sym_scaled_city(ax, x, y, c['pop'])
             P.add(Point(x, y).buffer(rr + 2), f'sym:{sid}:{c["name"]}')
     def label_cities(sel):
-        for sid, c, x, y in sorted([t for t in cities if sel(t)],
+        done = {r_['tag'] for r_ in P.log}
+        for sid, c, x, y in sorted([t for t in cities if sel(t) and f'cap:{t[0]}:{t[1]["name"]}' not in done],
                                    key=lambda t: (t[0] != wd.focus, not t[1]['cap'], -(t[1]['pop'] or 0))):
             big = sid == wd.focus and c['cap']
             st = S_CAP(px=38 if big else 32 if c['cap'] else 30, weight=700 if big else 600 if c['cap'] else 500)
@@ -1677,6 +1693,10 @@ def map_region(wd, out):
             # small quarters are named in the heartland inset instead
             P.area(g, d['name'], st(px=26, min_px=24), 'suyu:' + d['name'], max_lines=1, need=0.9, max_angle=80)
     label_cities(lambda t: (t[0] == wd.focus or t[1]['cap']) and not (t[0] == wd.focus and t[1]['cap']))
+    # the region's largest cities (e.g. New York) are named before the state names can crowd them out
+    big_m = rc.get('big_city_m')
+    if big_m:
+        label_cities(lambda t: not (t[0] == wd.focus or t[1]['cap']) and (t[1]['pop'] or 0) >= big_m)
     # states
     vis = box(0, 0, W, H)
     allc = {k: pxg[k].intersection(vis) for k in pxg if pxg[k].intersection(vis).area > 50}
@@ -1687,13 +1707,15 @@ def map_region(wd, out):
             overseas.add(k)
     lab_ids = [k for k in allc if (k in ids and allc[k].area > 0.15 * pxg[k].area) or k in overseas]
     lab_ids = [k for k in lab_ids if not any(r_['tag'] == k for r_ in P.log)]
-    failed = label_states(P, wd, allc, view, ids=lab_ids, scale=1.15, outside=True, land=land,
-                          overseas_ids=overseas, focus_px=50, max_angle=75, min_px=29)
+    # small states named by number in the index panel rather than by a long leader across their neighbours
+    by_num = [k for k in rc.get('index_states', []) if k in lab_ids]
+    failed = label_states(P, wd, allc, view, ids=[k for k in lab_ids if k not in by_num], scale=1.15, outside=True,
+                          land=land, overseas_ids=overseas, focus_px=50, max_angle=75, min_px=29) + by_num
     label_cities(lambda t: not (t[0] == wd.focus or t[1]['cap']))
     idx = []
     if failed:
         P.land_px = land
-        idx = index_marks(ax, P, wd, allc, failed, 1, z=75)
+        idx = index_marks(ax, P, wd, allc, failed, 1, z=75, strict_leaders=bool(rc.get('index_states')))
     for r, xy in route_px:
         nm = r['name'].split(' (')[0]
         river = 'river' in r['id']
@@ -1702,7 +1724,7 @@ def map_region(wd, out):
                    style='italic' if r['id'] in cfg.get('region_sea_routes', []) else 'normal')
         P.along(xy, nm, st, 'rlabel:' + r['id'], offset=18, max_turn=30)
     label_rivers(P, rivers, rc.get('river_names', []), Style(family=SERIF, style='italic', px=26, color='#3f6f93',
-                                                             halo=OCEAN, halo_w=3))
+                                                             halo=OCEAN, halo_w=3), display=rc.get('river_display'))
     label_lakes(P, view, rc['ll'])
     ocean_labels(P, view, rc.get('oceans', []), style=S_OCEAN(px=48), land=land)
     ocean_labels(P, view, rc.get('seas', []), style=S_SEA(px=32), land=land)
@@ -1735,33 +1757,56 @@ def city_population_m(wd):
     return sum(d.get('pop_k', 0) for d in C.get('districts', [])) / 1000 or None
 
 
-def city_chart(ax, P, wd, frame):
-    """bar chart: the focus state's cities by population (capital first)."""
-    x0, y0, w, h = frame
+def chart_rows(wd):
+    """(label, millions, shared) rows of the city chart: the focus state's cities, plus the cities of any entity the
+    world counts inside the focus (cfg region.chart_extra, e.g. the Haudenosaunee shared treaty port Tkaronto), sorted
+    by population."""
     cs = wd.cities(wd.focus)
-    cs = sorted(cs, key=lambda c: -(c['pop'] or 0))
     cap = wd.states[wd.focus]['capital']['name']
     cpop = wd.states[wd.focus]['capital'].get('pop_m') or wd.cfg.get('capital_pop_m') or city_population_m(wd)
-    rows = [(c['name'], c['pop'] if c['name'] != cap else (cpop or c['pop'])) for c in cs if c['pop'] or c['name'] == cap]
-    rows = sorted(rows, key=lambda r: -r[1])
+    rows = [(c['name'], c['pop'] if c['name'] != cap else (cpop or c['pop']), False) for c in cs
+            if c['pop'] or c['name'] == cap]
+    for ex in wd.cfg.get('region', {}).get('chart_extra', []):
+        for c in wd.cities(ex['state']):
+            if c['pop'] and (c['cap'] or not ex.get('capital_only', True)):
+                rows.append((ex.get('label', c['name']), c['pop'], bool(ex.get('shared'))))
+    return sorted(rows, key=lambda r: -r[1])
+
+
+def city_chart(ax, P, wd, frame):
+    """bar chart: the focus state's cities by population (largest first)."""
+    x0, y0, w, h = frame
+    cap = wd.states[wd.focus]['capital']['name']
+    rows = chart_rows(wd)
+    rc = wd.cfg.get('region', {})
+    notes = rc.get('chart_notes', [])
     ax.add_patch(FancyBboxPatch((x0, y0), w, h, boxstyle='round,pad=0,rounding_size=14', fc='#ffffff', ec='#d6d1c6',
                                 lw=1.5 * PT, zorder=85, alpha=0.94))
     P.add_rect(x0 - 6, y0 - 6, x0 + w + 6, y0 + h + 6, 'key')
-    text(ax, x0 + 28, y0 + h - 30, f"Cities of {wd.name(wd.focus)}, 2035", S_KEYH, ha='left', va='top', z=86)
+    text(ax, x0 + 28, y0 + h - 30, rc.get('chart_title') or f"Cities of {wd.name(wd.focus)}, 2035", S_KEYH, ha='left',
+         va='top', z=86)
     text(ax, x0 + 28, y0 + h - 72, 'Population, millions (city proper)', S_KEYS, ha='left', va='top', z=86)
     n = len(rows)
+    note_h = 48 * len(notes)
     top = y0 + h - 130
-    rh = min(54, (h - 160) / max(1, n))
+    rh = min(54, (h - 160 - note_h) / max(1, n))
     vmax = max(r[1] for r in rows)
-    bx0 = x0 + 290
-    bw = w - 290 - 110
-    for i, (nm, v) in enumerate(rows):
+    lab_w = rc.get('chart_label_w', 290)
+    bx0 = x0 + lab_w
+    bw = w - lab_w - 110
+    for i, (nm, v, shared) in enumerate(rows):
         yy = top - i * rh
         text(ax, bx0 - 16, yy - rh * 0.5, nm, S_KEY(px=27, weight=700 if nm == cap else 500), ha='right', va='center', z=86)
         L = bw * v / vmax
-        ax.add_patch(Rectangle((bx0, yy - rh * 0.78), L, rh * 0.56, fc=wd.cfg['focus_fill'] if nm != cap else wd.cfg['focus_edge'],
-                               ec='none', zorder=86))
+        fc = wd.cfg['focus_fill'] if nm != cap else wd.cfg['focus_edge']
+        if shared:   # held with partners: hatched bar in the focus colour
+            ax.add_patch(Rectangle((bx0, yy - rh * 0.78), L, rh * 0.56, fc='#ffffff', ec=fc, lw=1.6 * PT, hatch='////',
+                                   zorder=86))
+        else:
+            ax.add_patch(Rectangle((bx0, yy - rh * 0.78), L, rh * 0.56, fc=fc, ec='none', zorder=86))
         text(ax, bx0 + L + 12, yy - rh * 0.5, f'{v:g}', S_KEYS(px=25), ha='left', va='center', z=86)
+    for j, nt in enumerate(notes):
+        text(ax, x0 + 28, y0 + 26 + (len(notes) - 1 - j) * 40, nt, S_KEYS(px=24), ha='left', va='bottom', z=86)
 
 
 def draw_corridor(ax, xy, river=False, z=3.1, clip=None):
@@ -3185,7 +3230,11 @@ def draw_transit_core(ax, P, wd, lines_, slot, sta, frame, ll):
         pts.append((k, e, x, y, big))
     soft = tuple('line:' + l['id'] for l in lines_)
     miss = []
-    for k, e, x, y, big in sorted(pts, key=lambda t: (not t[4], t[0])):
+    order = sorted(pts, key=lambda t: (not t[4], t[0]))
+    late = wd.cfg.get('transit_core_late', [])    # small stops whose labels go last (they fit wherever room is left)
+    if late:
+        order = [o for o in order if o[0] not in late] + [o for o in order if o[0] in late]
+    for k, e, x, y, big in order:
         st = Style(weight=700 if big else 500, px=29 if big else 28, color=INK, halo='#ffffff', halo_w=4.5)
         r_ = P2.point(x, y, k, st, 'stl:' + k, r=15 if big else 10, ignore=('st:' + k,) + soft, max_lines=2,
                       dists=[0, 6, 14, 26, 40, 60, 85, 110], leader_ignore=['st:' + k] + list(soft))

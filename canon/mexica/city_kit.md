@@ -101,7 +101,7 @@ Left to right: Iztapalapa quay towers (T1 12-25) and the bare Huixachtlan hill; 
 dike with its low AI halls and locks; behind it the LOW Island of 3-5 storey roofs with the small broad white platform
 near the centre; the maglev beam runs from the camera to the Island; right of centre, the dark plain Tlatelolco cluster;
 far behind across the width, T1 clusters of Tlacopan and Azcapotzalco fading into haze with green Chapoltepec hill left
-of centre; far right, the close-set Ecatepec belt and the Tepeyacac hills; the low blue Sierra de las Cruces on the
+of centre; far right, the close-set Ecatepec belt and the Tepeyacac hills; the low blue western sierra on the
 horizon. No volcanoes (they are behind the camera). From the water the far clusters still read as one continuous wall of
 towers behind the dike (atlas ch. 1 #7); the low Island is the gap in front of it.
 

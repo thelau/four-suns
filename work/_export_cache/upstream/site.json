@@ -75,7 +75,8 @@
       "title": "History and divergence",
       "lead": "Real history up to the turning point, then the dated chain of consequences to 2035.",
       "sections": [
-        "history"
+        "history",
+        "notables"
       ]
     },
     {
@@ -169,6 +170,13 @@
       "chapter": "history",
       "groups": [],
       "textual": true
+    },
+    {
+      "id": "notables",
+      "title": "Historical figures",
+      "chapter": "history",
+      "groups": [],
+      "textual": false
     },
     {
       "id": "geography",
@@ -370,7 +378,7 @@
   ],
   "generated": {
     "by": "scripts/export_content.py",
-    "date": "2026-11-01",
+    "date": "2026-11-10",
     "sources": [
       "bible/build.py",
       "bible/enc_sections.json",

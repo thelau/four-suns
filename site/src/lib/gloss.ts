@@ -1,5 +1,6 @@
-// Glossary links in reading text: the first time a page uses one of its civilisation's glossary words, the word links to
-// its entry (a tap opens the definition in place; see scripts/gloss.ts). Later uses stay plain text.
+// Glossary links in reading text: the first time a part of a page (its lead, one plate, one titled part of a long text)
+// uses one of its civilisation's glossary words, the word links to its entry (a tap opens the definition in place; see
+// scripts/gloss.ts). Later uses in the same part stay plain text.
 import { glossary } from "./content";
 import { glossaryUrl } from "./urls";
 
@@ -28,8 +29,9 @@ function forms(wid: string): Form[] {
 
 const SKIP = /^(a|h[1-6]|code|kbd|button|figcaption|summary|th|abbr)$/i;
 
-/** link the first use on the page of each glossary word; `seen` carries over between blocks of the same page */
-export function glossify(html: string, wid: string, seen: Set<string> = new Set()) {
+/** link the first use of each glossary word; `seen` carries over between blocks that form one part. With perHeading,
+ *  every heading (h2 to h6) of the html starts a new part. */
+export function glossify(html: string, wid: string, seen: Set<string> = new Set(), opts: { perHeading?: boolean } = {}) {
   const F = forms(wid);
   if (!F.length || !html) return html;
   const parts = html.split(/(<[^>]+>)/);
@@ -38,6 +40,7 @@ export function glossify(html: string, wid: string, seen: Set<string> = new Set(
     const p = parts[i];
     if (p.startsWith("<")) {
       const m = /^<(\/?)([a-z0-9]+)/i.exec(p);
+      if (opts.perHeading && m && !m[1] && /^h[2-6]$/i.test(m[2])) seen.clear();
       if (m && SKIP.test(m[2]) && !p.endsWith("/>")) m[1] ? stack.pop() : stack.push(m[2]);
       continue;
     }

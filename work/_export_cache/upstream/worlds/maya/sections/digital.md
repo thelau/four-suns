@@ -3,7 +3,7 @@ id: "digital"
 world: "maya"
 title: "Digital life and devices"
 chapter: "culture"
-order: 22
+order: 23
 textual: false
 groups:
   - name: ""

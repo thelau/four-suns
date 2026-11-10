@@ -51,4 +51,4 @@ specs:
     - "Freight and winter"
     - "Freight 70 % by rail, 20 % by water, the last kilometre by trike; tracked shuttles run December to March on groomed greenway lanes"
 ---
-Corridor rail, city trams, lake ferries, battery lakers with rotor sails, family canal barges, the portage hydrofoil and winter shuttles tie the long city together, and there are no private cars. The historic root is the elm-bark canoe.
+A city of 1.6 million with no private cars, in a place where 290 cm of snow falls in a winter. People walk (31 % of trips), take the tram (28 %), ride bicycles and cargo trikes (19 %) and the corridor rail (9 %); on-call electric vans take the rest, with ferries and winter shuttles. Free trams run along every row street, corridor trains in forest green with an oxblood stripe link the cities, ferries cross the lake, battery lakers with spinning rotor sails carry freight, and a hydrofoil rides a cradle round Niagara Falls. The historic root is the elm-bark canoe.

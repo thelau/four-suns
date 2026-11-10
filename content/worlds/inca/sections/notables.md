@@ -5,10 +5,14 @@ title: "Historical figures"
 chapter: "history"
 order: 1.5
 textual: false
-groups: []
+groups:
+  - name: ""
+    lead: ""
+    row: false
+    figures:
+      - "inca-figures-historical-figures-on-one-cord"
 longform: []
-to_make:
-  - "Historical figures (a drawn plate, no faces): one main cord from about 1200 to 2035 with a pendant for each person hanging at their date, coloured by role (ochre rulers, red generals and defence, cream civic life, navy engineering and water, purple ritual and the arts, wine trade and the sea); lives known from the chronicles above the cord, lives of this world after 1532 below it; the fork at Cajamarca marked by a single knot; names and dates set in type beside each pendant"
+to_make: []
 edited: true
 specs:
   -

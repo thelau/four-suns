@@ -29,6 +29,9 @@ export function loadPagefind(): Promise<PF | null> {
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
 const STOP = new Set(["the", "and", "of", "in", "on", "a", "an", "to", "for", "with", "at", "by", "from", "is", "its", "or", "de"]);
 const norm = (s: string) => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[’']/g, "'").trim();
+/** accents folded ("Montréal" -> "Montreal"): the index matches both spellings either way, but ranks a word spelled as
+ *  typed first, so the two spellings would order their results differently; the folded query gives one order */
+const fold = (s: string) => s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").normalize("NFC");
 export const queryWords = (q: string) => norm(q).split(/[^a-z0-9']+/).filter((w) => w.length > 1 && !STOP.has(w));
 
 export function renderResults(list: PFResult[]) {
@@ -55,9 +58,10 @@ export async function searchAll(q: string, limit: number, world = "", seq?: { n:
   if (!p) return { ok: false as const, total: 0, full: 0, results: [] as PFResult[] };
   const filters: Record<string, unknown> = world ? { world } : {};
   const words = queryWords(q);
+  const fq = fold(q);
   const [full, terms] = await Promise.all([
-    p.search(q, { filters }),
-    p.search(q, { filters: { ...filters, kind: "term" } }).catch(() => ({ results: [] as PFHit[] })),
+    p.search(fq, { filters }),
+    p.search(fq, { filters: { ...filters, kind: "term" } }).catch(() => ({ results: [] as PFHit[] })),
   ]);
   if (stale()) return null;
   // glossary terms named by the query (whole query, or one of its words) go first

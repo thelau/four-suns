@@ -1,0 +1,56 @@
+{
+ "jobs": [
+  {
+   "id": "governance_p2",
+   "image": "governance",
+   "panel": 2,
+   "priority": 1,
+   "ref1": "var_mex_var_office",
+   "influence": false,
+   "scene": "Inside the Tlatocan, the federal council, in daylight: delegates seated on woven icpalli chairs in a wide horseshoe, Tlaxcaltec delegates in cream mantles with red-and-white borders, Purepecha delegates in dark indigo with copper ear ornaments. In the centre the Cihuacoatl, head of government, a woman of 58 with her hair in a high bun, stands to answer them in a cream robe with black facings and a jade brooch, no diadem. At the head of the horseshoe the Speaker, a grey-haired Tlaxcaltec man of 61 in cream with a red-and-white border, sits on a low dais. Delegates hold round palm mirrors, thick black-glass discs about 8 cm across in cream rims on woven cords, no handles. Flat-roofed hall of square tezontle piers, bronze louvres, plain stucco walls.",
+   "why": "Reader round 1 caption check (10 Nov 2026): the Cihuacoatl wears a cream robe with red borders; canon gives her a cream robe with black facings (docs/canon/mexica.md, Cihuacoatl and GEO block). Not in r145-r148. Speaker cast to canon at the same time (Mazatl Ixtlilcuahuac, Tlaxcaltec man of 61).",
+   "new_caption": "The Cihuacoatl, head of government, stands in her cream robe with black facings to answer the Tlatocan, seated in a horseshoe, with the grey-haired Tlaxcaltec Speaker at its head."
+  },
+  {
+   "id": "atlas_health_p8",
+   "image": "atlas_health",
+   "panel": 8,
+   "priority": 2,
+   "ref1": "var_mex_varx_school",
+   "influence": false,
+   "scene": "Dawn on the flat roof of a district calmecac high school: six students of 15 to 18 in cream quilted jackets with thin red and turquoise hook bands, hair in high buns or topknots, sit on a stone bench along the parapet and time the sunrise; a teacher of 50 in a charcoal wrap jacket opens a painted screenfold on a low stand to record it. On the south-east horizon beyond the lake, Iztaccihuatl as a long low snow-covered ridge on the left and Popocatepetl as a single steep cone with a thin plume on the right; the sun rising between them. Every tower in view, near or far, is a broad square block about a third as wide as it is tall, walls straight to the ground, its lowest two floors darker rough stone flush with the rest; red tezontle, a few cream or turquoise; thin white bands, bronze louvres, a flat roof garden; no stepped base, terraces or pyramid tiers, no spires, domes or glass slabs.",
+   "why": "Reader round 1 caption check (10 Nov 2026): both volcanoes drawn as twin cones; Iztaccihuatl is a long ridge left of the Popocatepetl cone (canon/mexica/city_kit.md L12). The picture also shows bead cords where a Mexica school records on a screenfold. Not in r145-r148.",
+   "new_caption": "Calmecac students time the sunrise between Iztaccihuatl and Popocatepetl from the school roof, and their teacher paints the time into a screenfold."
+  },
+  {
+   "id": "var_mex_var_foreign_p6",
+   "image": "var_mex_var_foreign",
+   "panel": 6,
+   "priority": 2,
+   "ref1": "var_mex_var_region",
+   "core": false,
+   "influence": false,
+   "scene": "Studio plate, plain mid-grey backdrop, full-length frontal portrait in soft even catalogue light: a trader from British North, a woman of 45, in her own dress: a long dark charcoal wool overcoat with lapels, a plain grey knitted jumper, a dark wool skirt to mid-calf, black leather lace-up boots, her hair pinned back; a slim copper pen case on a cord at her chest. One Mexica jade brooch on her coat is her only local piece. The ornament sheet does not apply to her: no Mexica hook bands, frets or quilted fret-bordered vests anywhere.",
+   "why": "Reader round 1 caption check (10 Nov 2026): her quilted vest carries the Mexica hook border; foreign residents never wear the Mexica fret (docs/03 identity test; docs/canon/mexica.md crowd rule). Cells 1, 3, 4, 7, 8, 9 of this sheet are already queued (r145, r147); this was the last one.",
+   "new_caption": "A trader from British North in a long dark wool coat and boots, a copper pen case at her chest and a jade brooch, her one local piece."
+  },
+  {
+   "id": "atlas_rural_p7",
+   "image": "atlas_rural",
+   "panel": 7,
+   "priority": 2,
+   "ref1": "var_mex_var_region",
+   "influence": false,
+   "supersedes": "r147 atlas_rural_p7",
+   "scene": "A Tlaxcallan village on the lower slopes of the Matlalcueye: the volcano behind is a broad, long, forested mountain with a low, rounded and often bare summit ridge, wide rather than tall, no snow cap and not a sharp cone. Village of 3-8 storey flat-roofed buildings of pale grey andesite and white stucco with one red-and-white stepped parapet band; maguey-edged metepantli terraces; a rail stop whose side platform is level with the train doors, with a jade floor line (no yellow tactile strip); villagers in red-and-white bordered mantles, bare-headed or in head cloths.",
+   "why": "Reader round 1 (10 Nov 2026, Itzel; content test §5): the Matlalcueye (our La Malinche) is drawn as a snow-capped symmetric cone; it is a long, broad mountain, rarely snow-covered. Supersedes the r147 job for the same cell, whose scene does not fix the mountain; drop r147 atlas_rural_p7 when building so the cell is queued once.",
+   "new_caption": "Maguey-edged terraces climb the slopes of the broad Matlalcueye above a Tlaxcallan village of grey stone and white stucco, and the electric line stops at a halt beneath it."
+  }
+ ],
+ "notes_orchestrator": [
+  "Wave r149, Mexica register, written 10 Nov 2026 by the Mexica world expert after reader round 1 and the cell-level caption check (work/readers/mexica_caption_check_A.json, _B.json). NOT rendered (Krea unavailable).",
+  "Queue check: 144 cells flagged for a remake; 141 already have a job in r145-r148; the 3 not queued are below, plus atlas_rural_p7 which supersedes r147 (its scene did not fix the Matlalcueye shape): remove r147 atlas_rural_p7 before building.",
+  "Content test §5 (reviews/content_test_mexica_inca.md) checked cell by cell: every Mexica item is queued in r145-r147 or here, except religion #9 and interiors #8 (caption fixed, picture acceptable) and the script board Chinese line (code-drawn plate, not a render job).",
+  "Captions already describe the current pictures honestly (content/panels/mexica.json); new_caption is the caption to install when the remake lands."
+ ]
+}

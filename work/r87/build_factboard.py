@@ -284,7 +284,7 @@ EL = [
     ("Top of the sacred platform", 17, "17 m", "An 8 m platform, the scale of the great T'Hó mounds the Spanish quarried in our world.", "INVENTED (mounds ATTESTED)"),
     ("Summit temple roof", 30, "30 m", "One small temple on a 9 m stepped base on the platform; nothing in the core may stand taller within 500 m.", "INVENTED"),
     ("Sacbe viaduct deck", 12, "12 m above the street", "Clears the 3-6 storey blocks' lower floors and the bus roads below.", "INVENTED"),
-    ("Tallest tower crest", 100, "about 100 m above the plain", "25 storeys (the canon cap) at about 3.7 m plus a 7 m lattice crest; the tallest stand in Chuburná.", "canon / INVENTED (height)"),
+    ("Tallest tower top", 86, "about 86 m above the plain", "25 storeys (the canon cap) at 3.3 m (83 m) plus the one-storey pierced roof screen, as in the city kit; the tallest stand in Chuburná.", "canon / INVENTED (height)"),
     ("Ground at the Tecoh edge", 20, "about 20 m", "30 km south of T'Hó on the rising plain.", "ATTESTED approx."),
     ("Ring of Cenotes, radius", 85, "about 85 km from Chicxulub", "The arc of sinkholes over the buried rim of the Chicxulub crater (about 180 km wide); it passes about 40 km south-east of T'Hó at Homún and Cuzamá.", "ATTESTED approx."),
     ("Puuc ridge (Sierrita de Ticul), crest", 150, "about 150 m", "The only hills of the north, about 90 km south; the dry-plain views never show them.", "ATTESTED approx."),

@@ -512,7 +512,7 @@ def sec_device(b, x0, y0, w):
     b.rect(cx2 - 56, cy + 34, cx2 + 56, cy + 74, fill=JADE, r=9)
     b.glyph('way_footprints', cx2 - 50, cy + 37, 34, mono=CREAM)
     b.glyph('way_assembly', cx2 + 14, cy + 37, 34, mono=CREAM)
-    b.text(cx2, cy + 79, '地震预警', 15, False, CREAM, anchor='ma', zh=True)
+    b.text(cx2, cy + 79, '地震預警', 15, False, CREAM, anchor='ma', zh=True)
     b.text(cx2, cy + R + 14, 'quake alert: 25 s, walk to plaza', 16, False, INK, anchor='ma')
     # rules
     rx = cx2 + R + 30
@@ -523,7 +523,7 @@ def sec_device(b, x0, y0, w):
              'Voice first: the AI speaks as a slow smoke-grey shimmer in the glass; pictures and glyphs, never letters.',
              'Quake alert (this world\'s SASMEX): every mirror turns red and turquoise, two-fold, never four-fold; '
              'Ollin in the stepped triangle, seconds as flag + dots, route to the assembly plaza.',
-             'Chinese line (here 地震预警, "earthquake early warning") only under glyphs, smaller.',
+             'Chinese line (here 地震預警, "earthquake early warning") only under glyphs, smaller.',
              'On a screen: plain glowing glass until a pictogram or glyph line appears.']
     yy = y + 4
     for t in rules:
@@ -583,7 +583,7 @@ def sec_packaging(b, x0, y0, w):
     b.rect(sx, sy, sx + sw, sy + sh, fill=INK, r=10)
     b.rect(sx + 12, sy + 12, sx + 112, sy + 104, fill=CREAM, r=6)
     b.glyph('place_templomayor', sx + 16, sy + 14, 92)
-    b.text(sx + 62, sy + 112, '大神庙站', 20, False, CREAM, anchor='ma', zh=True)
+    b.text(sx + 62, sy + 112, '大神廟站', 20, False, CREAM, anchor='ma', zh=True)
     roundel(b, sx + 128, sy + 24, 84, LINES[0])
     roundel(b, sx + 222, sy + 24, 84, LINES[1])
     b.line([(sx + 330, sy + 20), (sx + 330, sy + sh - 20)], (90, 86, 80), 2)
@@ -596,7 +596,7 @@ def sec_packaging(b, x0, y0, w):
     b.rect(sx + sw - 196, sy + 12, sx + sw - 12, sy + sh - 12, fill=JADE, r=8)
     b.glyph('way_exit', sx + sw - 190, sy + 24, 92, mono=CREAM)
     b.text(sx + sw - 54, sy + 56, '出口', 30, False, CREAM, anchor='ma', zh=True)
-    b.text(sx, sy + sh + 8, 'Station panel: here Templo Mayor (大神庙站, "Great Temple station"); walk to Tlatelolco; exit (出口, "exit").', 16, True, INK)
+    b.text(sx, sy + sh + 8, 'Station panel: here Templo Mayor (大神廟站, "Great Temple station"); walk to Tlatelolco; exit (出口, "exit").', 16, True, INK)
     # second example: Chinese is never alone
     ey = y + ph + 60
     b.rect(px, ey, px + 196, ey + 80, fill=PANEL, outline=RED, w=3, r=8)
@@ -661,7 +661,7 @@ def write_spec():
             'second_language': {
                 'language': 'Chinese (simplified, plain sans), the Silver Route partner',
                 'rule': 'Always under or beside a glyph block, at most 40% of the glyph height, never alone, never larger, never on shop marks; only verified phrases.',
-                'verified_phrases': {'大神庙站': 'Great Temple (Templo Mayor) station', '出口': 'exit', '地震预警': 'earthquake early warning'}},
+                'verified_phrases': {'大神廟站': 'Great Temple (Templo Mayor) station', '出口': 'exit', '地震預警': 'earthquake early warning'}},
         },
         'palette': {'tezontle red': hexc(RED), 'turquoise': hexc(TURQ), 'cream': hexc(CREAM), 'black': hexc(INK),
                     'codex ochre (glyph figures, line 3)': hexc(OCHRE), 'jade (glyph figures, safe/exit, line 4)': hexc(JADE),

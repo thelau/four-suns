@@ -1,0 +1,12 @@
+python3 work/fix_caption.py haudenosaunee atlas_above '1=The lake and corridor from the air' '3=A lane between the rows' '4=Tram stop on the lakeshore' '7=Lake End interchange platform' '8=Council ground from the platform'
+python3 work/fix_caption.py haudenosaunee ai '7=Three Sisters cooperative field'
+python3 work/fix_caption.py haudenosaunee atlas_defence '5=Two runners in sashes'
+python3 work/fix_caption.py haudenosaunee arch_t2 '1=1930s, Tram line at dusk'
+python3 work/fix_caption.py haudenosaunee atlas_tourists '6=A guide and his group on the lookout'
+python3 work/fix_caption.py haudenosaunee governance '2=A clan mother and her clan'
+python3 work/fix_caption.py haudenosaunee atlas_leisure '2=Fiddle and hand drum' '6=Sledding the ice trough' '7=Singing on a winter gallery' '8=Drums, fiddle and beadwork'
+python3 work/fix_caption.py haudenosaunee vehicles '1=City tram at the lake' '9=1600s root: bark canoe'
+python3 work/fix_caption.py haudenosaunee ward_t1 '7=1800s, floral embroidery'
+python3 work/fix_caption.py haudenosaunee var_hau_varx_clan_houses '5=Amber house son, with his father' '7=Rose house great-uncle, 75'
+python3 work/fix_caption.py haudenosaunee atlas_transport '5=Hull on the marine railway'
+echo DONE

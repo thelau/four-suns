@@ -10,6 +10,7 @@ import {
 import { worldUrl, sectionUrl, figureUrl, ogImage, longformAnchor, abs, lightbox } from "../../lib/urls";
 import { plateNo } from "../../lib/present";
 import { TAG_KINDS, oneLine, mdInline } from "../../lib/markdown";
+import { glossify } from "../../lib/gloss";
 
 export function getStaticPaths() {
   return worlds().map((w) => ({ params: { wid: w.id } }));
@@ -27,6 +28,9 @@ const og = hero ? { ...ogImage(hero), alt: hero.alt } : undefined;
 const real = [["A", "attested", w.canon_notes.attested], ["I", "invented", w.canon_notes.invented]].filter(([, , t]) => t) as [string, string, string][];
 const kind = (c: string) => TAG_KINDS.find((k) => k.code === c)!;
 const infobox = w.infobox.filter(([k]) => !["Universe", "Divergence"].includes(k));
+// glossary words in the opening text link to their definitions (first use in each block)
+const escT = (t: string) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const gl = (html: string) => glossify(html, wid);
 ---
 <Base title={`${w.universe}`} description={oneLine((w.known_as ? `${w.universe}: the ${w.name} (${w.known_as.names[0]}) never conquered. ` : "") + w.lead, 200)} world={wid} current="contents" ogImage={og} ogType="article"
   jsonld={{ "@context": "https://schema.org", "@type": "Article", headline: `${w.universe} (${w.name})`, description: oneLine(w.lead, 300), url: abs(worldUrl(wid)), isPartOf: abs("/") }}>
@@ -37,12 +41,12 @@ const infobox = w.infobox.filter(([k]) => !["Universe", "Divergence"].includes(k
       <div class="wh-main">
         <p class="eyebrow wh-k">{w.name}</p>
         <h1 id="wh-h" data-pagefind-meta="title">{w.universe}</h1>
-        <div class="wh-lead" set:html={mdInline(w.lead)} />
+        <div class="wh-lead" set:html={gl(mdInline(w.lead))} />
         <div class="resume-slot" data-resume={wid} hidden data-pagefind-ignore></div>
         <a class="jump" href="#contents" data-pagefind-ignore>Jump to the {nSections} topics <span aria-hidden="true">↓</span></a>
         <dl class="qa">
-          <div><dt>The idea</dt><dd>{w.core}</dd></div>
-          {w.known_as && <div><dt>Also known as</dt><dd>{w.known_as.note}</dd></div>}
+          <div><dt>The idea</dt><dd set:html={gl(escT(w.core))} /></div>
+          {w.known_as && <div><dt>Also known as</dt><dd set:html={gl(escT(w.known_as.note))} /></div>}
         </dl>
         {real.length > 0 && (
           <section class="realnote" aria-labelledby="real-h">
@@ -60,7 +64,7 @@ const infobox = w.infobox.filter(([k]) => !["Universe", "Divergence"].includes(k
           </figure>
         )}
         <h2 id="ib-h" class="eyebrow">Key facts</h2>
-        <dl class="ib">{infobox.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+        <dl class="ib">{infobox.map(([k, v]) => <div><dt>{k}</dt><dd set:html={gl(escT(String(v)))} /></div>)}</dl>
         <p class="ib-links" data-pagefind-ignore>
           {map && <a href={figureUrl(map)}>World map</a>}
           {board && <a href={figureUrl(board)}>{board.title}</a>}
@@ -109,5 +113,7 @@ const infobox = w.infobox.filter(([k]) => !["Universe", "Divergence"].includes(k
 </Base>
 <script>
   import { showResume } from "../../scripts/resume";
+  import { initGloss } from "../../scripts/gloss";
   showResume();
+  initGloss();
 </script>

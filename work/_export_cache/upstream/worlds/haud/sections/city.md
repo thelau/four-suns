@@ -3,7 +3,7 @@ id: "city"
 world: "haud"
 title: "The city"
 chapter: "built"
-order: 18
+order: 19
 textual: false
 groups:
   - name: "From above and afar"

@@ -345,7 +345,7 @@ STAGES = [  # (age knot or None, reader date, tag, colour, title, text)
      'trade week; grandparents keep the small ones'),
     (60, 'age 60', 'I', 'people', 'Elder', 'Exempt and credited for life: assembly and court, coca reading, the '
      'household cord, teaching'),
-    (79, 'about 79', 'A', 'earth', 'Death', "Night wake with pichqa; the seated bundle to the line's niche wall; "
+    (79, 'about 79', 'A', 'earth', 'Death', "Night wake with pichca; the seated bundle to the line's niche wall; "
      'washing on day five; black for a year'),
     (None, 'November', 'A', 'time', 'Aya Marcay', 'Meals with the dead at the niche walls; after four '
      'generations they join the founder'),

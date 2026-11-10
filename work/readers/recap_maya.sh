@@ -1,0 +1,13 @@
+python3 work/fix_caption.py maya var_may_var_B '6=Tsotsil man' '7=Tseltal woman'
+python3 work/fix_caption.py maya arch_t1 '9=1900s, goods shed at the railhead'
+python3 work/fix_caption.py maya arch_t2 '9=2035, shaded market street'
+python3 work/fix_caption.py maya arch35 '7=2035, a family on a high terrace' '9=2035, a cenote water queue'
+python3 work/fix_caption.py maya atlas_above '9=Bus deck on a bridge'
+python3 work/fix_caption.py maya atlas_people '1=Dawn shift on the quay' '6=Three generations on a mat' '9=Strollers on the harbour front'
+python3 work/fix_caption.py maya atlas_tourists '9=Tour boat, Celestún'
+python3 work/fix_caption.py maya atlas_transport '1=Inside a sacbe metro carriage'
+python3 work/fix_caption.py maya context '6=Cenote in the drought'
+python3 work/fix_caption.py maya geo_1 '5=Military command: the nakom at the map'
+python3 work/fix_caption.py maya geo_2 '9=Honour guard on the quay'
+python3 work/fix_caption.py maya vehicles '4=Electric lattice taxi'
+echo DONE

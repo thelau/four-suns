@@ -2,17 +2,24 @@
 """Build the Four Suns ebooks from content/ (schema four-suns-content/1).
 
 Outputs (ebook/ is gitignored):
-  ebook/four-suns.epub            the whole book: introduction, how to read, the four worlds in site.json order
-                                  (each with its chapters, then its long-form texts as appendices), glossary,
-                                  list of figures, credits
-  ebook/four-suns-<wid>.epub      one book per world (same structure, one world, its glossary terms)
+  ebook/four-suns.epub            the whole book: introduction, how to read, then one part per civilisation in
+                                  site.json order (never compared), glossary, list of plates, credits
+  ebook/four-suns-<wid>.epub      one book per civilisation (same structure, one civilisation, its glossary terms)
   ebook/four-suns.pdf             print edition (A4) of the whole book, from one print HTML through headless Chromium
-  ebook/.build/                   unzipped EPUB trees, print HTML, image derivatives (inspectable)
-  ebook/.cache/                   image derivative cache and fonts (downloaded once, SIL OFL)
+  ebook/four-suns-<wid>.pdf       print edition of one civilisation (only with --world)
+  ebook/.build/                   unzipped EPUB trees, print HTML (inspectable)
+  ebook/.cache/                   image derivatives, panel crops and fonts (built from site/node_modules/@fontsource*)
 
-Run with a Python that has Pillow, fontTools, PyYAML, Markdown (and Playwright + pypdf for the PDF):
-  <venv>/bin/python scripts/build_ebook.py                 # everything
+A part follows the website (design Direction B, "The Index"): the civilisation's home (turning point, lead, the idea,
+also known as, what is real, key facts), then each chapter's topics in site order (lead, first plate group, dress code,
+key facts, other groups, a pointer to the long text), its documents from inside the world, its Essentials (the canon
+card), and its long texts to read in depth. Plates carry the site's plate numbers; a photo grid is followed by each
+panel's own caption. Type and colour are the site's: Newsreader, Inter Tight, IBM Plex Mono; paper #f2f1ec, ink #16150f.
+
+Run with a Python that has Pillow, fontTools (+ brotli), PyYAML, Markdown (and Playwright + pypdf for the PDF):
+  <venv>/bin/python scripts/build_ebook.py                 # everything: five EPUBs and the whole-book PDF
   <venv>/bin/python scripts/build_ebook.py --no-pdf        # EPUBs only
+  <venv>/bin/python scripts/build_ebook.py --world inca    # one civilisation: its EPUB and its PDF, nothing else
   <venv>/bin/python scripts/build_ebook.py --epubcheck <epubcheck.jar> --java <java>   # also run EPUBCheck
 
 content/ is read only. Figures: JPEG, 1600 px long edge, q82, from the 4K masters named in content/figures/<wid>/*.json.
@@ -30,10 +37,11 @@ import re
 import shutil
 import subprocess
 import sys
-import urllib.request
+import time
 import uuid
 import zipfile
 from concurrent.futures import ProcessPoolExecutor
+from datetime import date
 from pathlib import Path
 
 import markdown
@@ -48,37 +56,46 @@ CACHE = OUT / ".cache"
 LANG = "en-GB"
 FIG_EDGE, FIG_Q = 1600, 82
 
-INK, PAPER, CREAM, RED = "#1B1714", "#F2ECE2", "#EFE6D4", "#9C2F22"
+PANEL_EDGE, PANEL_Q = 900, 80          # panel crops for the Essentials (canon card)
+SITE_CSS = REPO / "site" / "src" / "styles" / "global.css"
+FONTSOURCE = REPO / "site" / "node_modules"
 
-# Book-specific reading notes, used only when content/site.json has no how_to_read_book: how_to_read items 1 and 2
-# describe the website (contents menu, tap a tile); the book replaces those two and keeps items 3 onwards verbatim.
-BOOK_HOW_TO_READ = [
-    "The book follows the website. After this introduction come the four worlds, one part each. A part opens with the "
-    "world's turning point and key facts, then runs from history and land to people, the state, the economy, the built "
-    "world, culture and stories, and closes with its long-form appendices: factbook, geopolitics, story engine and timeline.",
-    "Images come first. Most figures are plates of nine (or six) panels; the numbered list under each plate names its "
-    "panels, left to right and top to bottom, and says in a sentence or two what each one shows. A list of all figures, a glossary and the credits close the book.",
-]
+# the site's colour tokens (site/src/styles/global.css :root, light and dark)
+LIGHT = dict(paper="#f2f1ec", surface="#ffffff", sunk="#e7e5dd", ink="#16150f", ink2="#3a382f", muted="#6b675d",
+             rule="#d8d5cc", rule2="#bdb9ae", ok="#2a7353", todo="#94560f")
+DARK = dict(paper="#121210", surface="#1b1a17", sunk="#24231f", ink="#eeece4", ink2="#cfccc2", muted="#9c988c",
+            rule="#2e2c27", rule2="#45423a", ok="#6cc59b", todo="#e3a65a")
+PAPER, INK, INK2, MUTED, RULE = LIGHT["paper"], LIGHT["ink"], LIGHT["ink2"], LIGHT["muted"], LIGHT["rule"]
 
-FONT_SRC = {  # google/fonts (SIL Open Font License 1.1)
-    "Alegreya-VF.ttf": "ofl/alegreya/Alegreya%5Bwght%5D.ttf",
-    "Alegreya-Italic-VF.ttf": "ofl/alegreya/Alegreya-Italic%5Bwght%5D.ttf",
-    "AlegreyaSans-Regular.ttf": "ofl/alegreyasans/AlegreyaSans-Regular.ttf",
-    "AlegreyaSans-Italic.ttf": "ofl/alegreyasans/AlegreyaSans-Italic.ttf",
-    "AlegreyaSans-Bold.ttf": "ofl/alegreyasans/AlegreyaSans-Bold.ttf",
-    "IBMPlexMono-Regular.ttf": "ofl/ibmplexmono/IBMPlexMono-Regular.ttf",
-    "OFL.txt": "ofl/alegreya/OFL.txt",
-}
-# (css family, weight, style, file)
+# The type of the site (SIL Open Font License 1.1), embedded from the site's own @fontsource packages: each face is
+# the latin + latin-ext files merged (variable Inter Tight instanced first), then subset to the book's characters.
+# (css family, weight, style, output file, package, file stem, variable)
 FACES = [
-    ("Alegreya", 400, "normal", "Alegreya-Regular.ttf"),
-    ("Alegreya", 700, "normal", "Alegreya-Bold.ttf"),
-    ("Alegreya", 400, "italic", "Alegreya-Italic.ttf"),
-    ("Alegreya Sans", 400, "normal", "AlegreyaSans-Regular.ttf"),
-    ("Alegreya Sans", 400, "italic", "AlegreyaSans-Italic.ttf"),
-    ("Alegreya Sans", 700, "normal", "AlegreyaSans-Bold.ttf"),
-    ("IBM Plex Mono", 400, "normal", "IBMPlexMono-Regular.ttf"),
+    ("Newsreader", 400, "normal", "Newsreader-Regular.ttf", "@fontsource/newsreader", "newsreader-{r}-400-normal", False),
+    ("Newsreader", 400, "italic", "Newsreader-Italic.ttf", "@fontsource/newsreader", "newsreader-{r}-400-italic", False),
+    ("Newsreader", 500, "normal", "Newsreader-Medium.ttf", "@fontsource/newsreader", "newsreader-{r}-500-normal", False),
+    ("Newsreader", 600, "normal", "Newsreader-SemiBold.ttf", "@fontsource/newsreader", "newsreader-{r}-600-normal", False),
+    ("Inter Tight", 400, "normal", "InterTight-Regular.ttf", "@fontsource-variable/inter-tight", "inter-tight-{r}-wght-normal", 400),
+    ("Inter Tight", 600, "normal", "InterTight-SemiBold.ttf", "@fontsource-variable/inter-tight", "inter-tight-{r}-wght-normal", 600),
+    ("IBM Plex Mono", 500, "normal", "IBMPlexMono-Medium.ttf", "@fontsource/ibm-plex-mono", "ibm-plex-mono-{r}-500-normal", False),
 ]
+SERIF, SANS, MONO = '"Newsreader",Georgia,serif', '"Inter Tight","Helvetica Neue",Arial,sans-serif', '"IBM Plex Mono",Menlo,monospace'
+TYPE_CREDIT = ("Set in Newsreader (Production Type) for reading, Inter Tight (Rasmus Andersson) for labels and IBM Plex "
+               "Mono (IBM) for data, the type of the website, embedded under the SIL Open Font License 1.1.")
+
+
+def site_accents() -> dict:
+    """Per-civilisation accents as the site sets them (.w-<id> { --a; --a-ink: light-dark(light, dark) })."""
+    out = {}
+    if not SITE_CSS.exists():
+        return out
+    for m in re.finditer(r"\.w-([a-z0-9]+)\s*\{([^}]*)\}", SITE_CSS.read_text()):
+        body = m.group(2)
+        a = re.search(r"--a:\s*(#[0-9a-fA-F]{6})", body)
+        ai = re.search(r"--a-ink:\s*(?:light-dark\(\s*)?(#[0-9a-fA-F]{6})(?:\s*,\s*(#[0-9a-fA-F]{6}))?", body)
+        if a:
+            out[m.group(1)] = (a.group(1), ai.group(1) if ai else None, ai.group(2) if ai and ai.group(2) else None)
+    return out
 
 
 def esc(s) -> str:
@@ -101,29 +118,91 @@ def rgb(h: str):
 
 # ================================================================ content
 class Content:
-    def __init__(self):
+    def __init__(self, only=None):
+        """only: a list of world ids to load (the others are not read at all, so a world being edited cannot break
+        the build of another one)."""
         self.site = json.loads((CONTENT / "site.json").read_text())
         self.glossary = json.loads((CONTENT / "glossary.json").read_text())
+        self.all_wids = list(self.site["worlds"])
+        wids = [w for w in self.all_wids if not only or w in only]
         self.figs = {}
-        for p in sorted((CONTENT / "figures").glob("*/*.json")):
-            d = json.loads(p.read_text())
-            self.figs[d["id"]] = d
+        for wid in wids:
+            for p in sorted((CONTENT / "figures" / wid).glob("*.json")):
+                d = json.loads(p.read_text())
+                self.figs[d["id"]] = d
+        acc = site_accents()
         self.worlds = []
-        for wid in self.site["worlds"]:
+        for wid in wids:
             wd = CONTENT / "worlds" / wid
             w = json.loads((wd / "world.json").read_text())
+            a = acc.get(wid, (None, None, None))
+            w["acc"] = a[0] or w["accent"]
+            w["acc_ink"] = a[1] or mix(w["acc"], "#000000", 0.25)
+            w["acc_ink_dark"] = a[2] or mix(w["acc"], "#FFFFFF", 0.45)
             w["secs"] = {}
-            for sid in w["sections"]:
-                fm, body = split_front(wd / "sections" / f"{sid}.md")
+            for p in sorted((wd / "sections").glob("*.md")):  # every section file, as the site reads them
+                fm, body = split_front(p)
                 fm["body"] = body
-                w["secs"][sid] = fm
+                fm.setdefault("id", p.stem)
+                w["secs"][fm["id"]] = fm
             w["lf"] = {}
             for lid in w["longform"]:
                 fm, body = split_front(wd / "longform" / f"{lid}.md")
                 fm["body"] = body
                 w["lf"][lid] = fm
+            cc = wd / "canon_card.json"
+            w["card"] = json.loads(cc.read_text()) if cc.exists() else None
+            w["docs"] = []
+            for p in sorted((wd / "documents").glob("*.md")) if (wd / "documents").exists() else []:
+                fm, body = split_front(p)
+                fm["body"] = body
+                fm["id"] = str(fm.get("id") or p.stem)
+                w["docs"].append(fm)
+            w["order_sids"] = reading_order(self.site, w)
+            w["plate_no"] = plate_numbers(w, self.figs)
             self.worlds.append(w)
         self.chapters = self.site["chapters"]
+
+
+def reading_order(site, w):
+    """Topics in the site's reading order: chapters in site order, each chapter's sections in its own order
+    (site/src/lib/content.ts worldChapters)."""
+    return [sid for ch in site["chapters"] for sid in ch["sections"] if sid in w["secs"]]
+
+
+def plate_numbers(w, figs):
+    """Plate 1 ... n as on the site (present.ts plateNo): figures in reading order, then infobox-only figures."""
+    seen = []
+    for sid in w["order_sids"]:
+        for g in w["secs"][sid].get("groups") or []:
+            for f in g.get("figures") or []:
+                if f in figs and f not in seen:
+                    seen.append(f)
+    for fid, f in figs.items():
+        if f["world"] == w["id"] and fid not in seen:
+            seen.append(fid)
+    return {fid: i + 1 for i, fid in enumerate(seen)}
+
+
+def popular(w) -> str:
+    return ((w.get("known_as") or {}).get("names") or [""])[0]
+
+
+def queue_note(f) -> str:
+    """The site's reader-facing regeneration note (site/src/lib/present.ts queueNote); "" when nothing waits."""
+    cells = f.get("cells") or []
+    panels = [c["n"] for c in cells if c.get("pending_rerender")]
+    whole = len(panels) == len(cells) if cells else bool(f.get("queued"))
+    if not (whole or panels):
+        return ""
+    if not cells:
+        return "Queued for regeneration"
+    if whole:
+        return f"All {len(cells)} panels queued for regeneration"
+    if len(panels) > 3:
+        return f"{len(panels)} of {len(cells)} panels queued for regeneration"
+    lst = str(panels[0]) if len(panels) == 1 else ", ".join(map(str, panels[:-1])) + f" and {panels[-1]}"
+    return f"{'Panel' if len(panels) == 1 else 'Panels'} {lst} queued for regeneration"
 
 
 def split_front(path: Path):
@@ -151,13 +230,34 @@ def fix_tables(text: str) -> str:
     return "\n".join(out)
 
 
-def md(text: str, shift_h1=False) -> str:
+def md(text: str, shift_h1=False, ids=None) -> str:
+    """Markdown to XHTML. shift_h1: the canon file's own H1 becomes a source line under the appendix title.
+    ids: a prefix; headings then get the site's anchors (prefix-slug, numbered when repeated), so links from the
+    site's texts (/<wid>/<sid>/#lf-<lid>-<slug>) land on the same heading in the book."""
     _MD.reset()
     out = _MD.convert(fix_tables(text))
-    if shift_h1:  # the canon file's own H1 becomes a source line under the appendix title
+    if shift_h1:
         out = re.sub(r"<h1>(.*?)</h1>", r'<p class="lf-h1">\1</p>', out, flags=re.S)
+    if ids:
+        used = set()
+
+        def hid(m):
+            base = f"{ids}-{site_slug(html.unescape(re.sub(r'<[^>]+>', '', m.group(2))))}"
+            i, h = 2, base
+            while h in used:
+                h, i = f"{base}-{i}", i + 1
+            used.add(h)
+            return f'<h{m.group(1)} id="{h}">{m.group(2)}</h{m.group(1)}>'
+        out = re.sub(r"<h([2-6])>(.*?)</h\1>", hid, out, flags=re.S)
     out = out.replace("<table>", '<div class="tw"><table>').replace("</table>", "</table></div>")
     return out
+
+
+def site_slug(s: str) -> str:
+    """site/src/lib/markdown.ts slug"""
+    import unicodedata
+    s = re.sub(r"[\u0300-\u036f]", "", unicodedata.normalize("NFKD", s)).lower()
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")[:60] or "s"
 
 
 def md_inline(text: str) -> str:
@@ -165,53 +265,108 @@ def md_inline(text: str) -> str:
     return re.sub(r"^<p>(.*)</p>$", r"\1", out.strip(), flags=re.S)
 
 
+# attested / adapted / invented badges, as the site draws them (site/src/lib/markdown.ts tagBadges)
+TAG_KINDS = {"A": ("t-a", "Attested", "real history, geography or living practice"),
+             "AD": ("t-ad", "Adapted", "real, but changed by the turning point"),
+             "I": ("t-i", "Invented", "made for this world")}
+TAG_ALIAS = {"A": "A", "ATTESTED": "A", "AD": "AD", "ADAPTED": "AD", "I": "I", "INVENTED": "I"}
+_CODE = r"(?:ATTESTED|ADAPTED|INVENTED|AD|A|I)(?: on A)?"
+
+
+def _badge(code: str) -> str:
+    out = []
+    for c in re.split(r"\s*,\s*", code):
+        on = re.match(r"^(I|AD) on A$", c)
+        if on:
+            cls, name, _ = TAG_KINDS[on.group(1)]
+            out.append(f'<abbr class="tag-b {cls}" title="{name}, on an attested base">{on.group(1)} on A</abbr>')
+        elif c in TAG_ALIAS:
+            k = TAG_ALIAS[c]
+            cls, name, text = TAG_KINDS[k]
+            out.append(f'<abbr class="tag-b {cls}" title="{name}: {text}">{k}</abbr>')
+        else:
+            out.append(c)
+    return " ".join(out)
+
+
+def tag_badges(h: str) -> str:
+    brackets = re.compile(rf"\[({_CODE}(?:,\s*{_CODE})*)\]|\(({_CODE}(?:,\s*{_CODE})*)\)")
+    inner_re = re.compile(r"(^|,\s|;\s)(AD|A|I)(?=$|[,;]|\s(?:site|size|place|form|forms|root|base|data|name|names|date|dates|figure|figures|on A)\b)")
+
+    def paren(m):
+        t = inner_re.sub(lambda x: x.group(1) + _badge(x.group(2)), m.group(1))
+        return m.group(0) if t == m.group(1) else f"({t})"
+    segs = re.split(r"(<[^>]+>)", h)
+    for i, s in enumerate(segs):
+        if s and not s.startswith("<"):
+            s = brackets.sub(lambda m: _badge(m.group(1) or m.group(2)), s)
+            segs[i] = re.sub(r"\(([^()]*)\)", paren, s)
+    out = "".join(segs)
+    out = re.sub(rf"<td>\s*({_CODE}(?:,\s*{_CODE})*)\s*</td>", lambda m: f'<td class="tagcell">{_badge(m.group(1))}</td>', out)
+
+    def key(m):
+        body = re.sub(r"<strong>(AD|A|I)</strong>(\s*=)", lambda x: _badge(x.group(1)) + x.group(2), m.group(2))
+        body = re.sub(r"(^|[\s;:])(AD|A|I)(\s*=)", lambda x: x.group(1) + _badge(x.group(2)) + x.group(3), body)
+        return f'<p class="lf-key"><b>{m.group(1)}</b>{body}</p>'
+    return re.sub(r"<p>(Key(?: to the Tag column)?:)([\s\S]*?)</p>", key, out, count=1)
+
+
 # ================================================================ fonts
 def ensure_fonts(chars: str) -> Path | None:
-    """Download (once), instance the variable Alegreya, subset every face to the book's characters."""
-    src = CACHE / "fonts" / "src"
-    src.mkdir(parents=True, exist_ok=True)
-    try:
-        for name, rel in FONT_SRC.items():
-            p = src / name
-            if not p.exists():
-                with urllib.request.urlopen("https://raw.githubusercontent.com/google/fonts/main/" + rel, timeout=60) as r:
-                    p.write_bytes(r.read())
-    except Exception as e:  # offline: the CSS falls back to Georgia / system sans
-        print(f"  fonts: download failed ({e}); building without embedded fonts")
-        return None
+    """Build the site's faces from site/node_modules/@fontsource*: merge the latin and latin-ext files of each face
+    (instancing the variable Inter Tight first) into one static TTF, then subset every face to the book's characters.
+    Returns the subset folder, or None when the packages are missing (the CSS then falls back to system fonts)."""
     from fontTools.ttLib import TTFont
+    from fontTools.merge import Merger, Options as MergeOptions
     from fontTools.varLib import instancer
     from fontTools import subset
     import logging
     logging.getLogger("fontTools").setLevel(logging.ERROR)
 
-    static = CACHE / "fonts" / "static"
-    static.mkdir(exist_ok=True)
-    for vf, out, wght in [("Alegreya-VF.ttf", "Alegreya-Regular.ttf", 400), ("Alegreya-VF.ttf", "Alegreya-Bold.ttf", 700),
-                          ("Alegreya-Italic-VF.ttf", "Alegreya-Italic.ttf", 400)]:
-        if not (static / out).exists():
-            f = instancer.instantiateVariableFont(TTFont(src / vf), {"wght": wght})
-            f.save(static / out)
-    for name in FONT_SRC:
-        if name.endswith(".ttf") and "VF" not in name and not (static / name).exists():
-            shutil.copy(src / name, static / name)
-    sub = CACHE / "fonts" / ("subset-" + hashlib.sha1(chars.encode()).hexdigest()[:10])
+    static = CACHE / "fonts" / "static-site"
+    static.mkdir(parents=True, exist_ok=True)
+    try:
+        for fam, wt, st, out, pkg, stem, var in FACES:
+            if (static / out).exists():
+                continue
+            parts = []
+            for r in ("latin", "latin-ext"):
+                f = TTFont(FONTSOURCE / pkg / "files" / (stem.format(r=r) + ".woff2"))
+                if var:
+                    f = instancer.instantiateVariableFont(f, {"wght": var})
+                f.flavor = None
+                bio = io.BytesIO()
+                f.save(bio)
+                bio.seek(0)
+                parts.append(bio)
+            merged = Merger(MergeOptions()).merge(parts)
+            merged.save(static / out)
+        lic = FONTSOURCE / "@fontsource" / "newsreader" / "LICENSE"
+        if lic.exists():
+            shutil.copy(lic, static / "OFL.txt")
+    except Exception as e:  # no site/node_modules (or no brotli): the CSS falls back to Georgia / system sans
+        print(f"  fonts: could not build the site faces from {FONTSOURCE} ({e}); building without embedded fonts")
+        return None
+
+    sub = CACHE / "fonts" / ("site-subset-" + hashlib.sha1(chars.encode()).hexdigest()[:10])
     if not sub.exists():
         tmp = sub.with_suffix(".tmp")
         tmp.mkdir(exist_ok=True)
-        uni = sorted({ord(c) for c in chars} | set(range(0x20, 0x7F)) | {0xA0, 0x2013, 0x2014, 0x2018, 0x2019, 0x201C,
-                                                                           0x201D, 0x2026, 0x00B7, 0x2192, 0x2190, 0x2713, 0x25CB})
-        for _, _, _, fn in FACES:
+        uni = sorted({ord(c) for c in chars} | set(range(0x20, 0x7F)) | {0xA0, 0x2013, 0x2018, 0x2019, 0x201C,
+                                                                           0x201D, 0x2026, 0x00B7, 0x2192, 0x2190, 0x00D7, 0x2713})
+        for *_, fn, _pkg, _stem, _var in FACES:
             opts = subset.Options()
             opts.layout_features = ["*"]
             opts.name_IDs = ["*"]
             opts.notdef_outline = True
+            opts.hinting = False
             f = TTFont(static / fn)
             s = subset.Subsetter(opts)
             s.populate(unicodes=uni)
             s.subset(f)
             f.save(tmp / fn)
-        shutil.copy(src / "OFL.txt", tmp / "OFL.txt")
+        if (static / "OFL.txt").exists():
+            shutil.copy(static / "OFL.txt", tmp / "OFL.txt")
         tmp.rename(sub)
     return sub
 
@@ -228,7 +383,7 @@ def _derive(job):
     return dst, im.size
 
 
-def derive_figures(content: Content) -> dict:
+def derive_figures(content: Content, prune=True) -> dict:
     """1600 px JPEG derivatives in the cache, keyed by master path + size + mtime. Returns fid -> (path, (w, h))."""
     cdir = CACHE / "img"
     cdir.mkdir(parents=True, exist_ok=True)
@@ -245,15 +400,39 @@ def derive_figures(content: Content) -> dict:
         print(f"  deriving {len(jobs)} figure images at {FIG_EDGE} px ...")
         with ProcessPoolExecutor(max_workers=min(8, os.cpu_count() or 4)) as ex:
             list(ex.map(_derive, jobs, chunksize=2))
-    keep = {p.name for p in out.values()}
-    for p in cdir.glob("*.jpg"):
-        if p.name not in keep:
-            p.unlink()
+    if prune:  # only a full build knows every figure; a one-world build leaves the other worlds' derivatives alone
+        keep = {p.name for p in out.values()}
+        for p in cdir.glob("*.jpg"):
+            if re.sub(r"\.p\d+\.jpg$", ".jpg", p.name) not in keep:  # a panel crop lives as long as its figure
+                p.unlink()
     sizes = {}
     for fid, p in out.items():
         with Image.open(p) as im:
             sizes[fid] = (p, im.size)
     return sizes
+
+
+def panel_crop(content: Content, figsizes: dict, fid: str, n) -> tuple[Path, tuple]:
+    """One panel of a photo grid (uniform grid, as the site's cellBoxes), cut from the 1600 px derivative; a figure
+    that is not a photo grid is used whole. Cached next to the derivatives."""
+    f = content.figs[fid]
+    src, (iw, ih) = figsizes[fid]
+    grid = f["form"] == "photo-grid" and (f.get("rows") or 1) * (f.get("cols") or 1) > 1
+    if not grid:
+        return src, (iw, ih)
+    rows, cols = f["rows"], f["cols"]
+    n = n if isinstance(n, int) and 1 <= n <= rows * cols else 1
+    dst = src.with_name(src.stem + f".p{n}.jpg")  # (delete the cache folder after changing the crop)
+    if not dst.exists():
+        r, c = divmod(n - 1, cols)
+        with Image.open(src) as im:
+            g = max(2, round(iw * 0.004))  # inside the white gutters
+            box = (round(c * iw / cols) + g, round(r * ih / rows) + g, round((c + 1) * iw / cols) - g, round((r + 1) * ih / rows) - g)
+            p = im.crop(box)
+            p.thumbnail((PANEL_EDGE, PANEL_EDGE), Image.LANCZOS)
+            p.save(dst, "JPEG", quality=PANEL_Q, optimize=True)
+    with Image.open(dst) as im:
+        return dst, im.size
 
 
 # ================================================================ covers (drawn in code)
@@ -262,6 +441,7 @@ class Fonts:
         self.d = d
 
     def get(self, fn, size):
+        size = max(8, int(size))
         if self.d and (self.d / fn).exists():
             return ImageFont.truetype(str(self.d / fn), size)
         for alt in ("/System/Library/Fonts/Supplemental/Georgia.ttf", "/Library/Fonts/Georgia.ttf"):
@@ -270,97 +450,52 @@ class Fonts:
         return ImageFont.load_default(size)
 
 
-def pattern_band(img: Image.Image, box, kind: str, accent: str, seed=0):
-    """Fill box (x0, y0, x1, y1) with the world's pattern, drawn in code (never a Greek-key meander)."""
-    x0, y0, x1, y1 = box
-    h = y1 - y0
-    band = Image.new("RGB", (x1 - x0, h), rgb(INK))
-    d = ImageDraw.Draw(band)
-    A, C, K, R = rgb(accent), rgb(CREAM), rgb(INK), rgb(RED)
-    dark = rgb(mix(accent, INK, 0.45))
-    W = x1 - x0
-    if kind == "steps":  # rows of stepped platforms (talud-tablero profile), alternating up and down
-        u = max(6, h // 6)
-        w = u * 8
-        d.rectangle([0, 0, W, h], fill=dark)
-        for i, x in enumerate(range(-w, W + w, w)):
-            up = i % 2 == 0
-            pts = []
-            for k in range(4):
-                yy = h - k * (h // 4) if up else k * (h // 4)
-                pts.append((x + k * u, yy))
-                yy2 = h - (k + 1) * (h // 4) if up else (k + 1) * (h // 4)
-                pts.append((x + k * u, yy2))
-            pts += [(x + w - 3 * u, pts[-1][1])]
-            for k in range(3, -1, -1):
-                yy = h - (k + 1) * (h // 4) if up else (k + 1) * (h // 4)
-                yy2 = h - k * (h // 4) if up else k * (h // 4)
-                pts.append((x + w - k * u, yy))
-                pts.append((x + w - k * u, yy2))
-            d.polygon(pts, fill=A if up else C)
-        d.line([0, 0, W, 0], fill=C, width=max(2, h // 40))
-        d.line([0, h - 1, W, h - 1], fill=C, width=max(2, h // 40))
-    elif kind == "tocapu":  # squares, each holding one of a closed set of geometric marks
-        s = h // 2 if h >= 80 else h
-        import random
-        rnd = random.Random(seed + 7)
-        pal = [A, K, C, R]
-        for cy in range(0, h, s):
-            for cx in range(0, W + s, s):
-                bg, fg = rnd.sample(pal, 2)
-                d.rectangle([cx, cy, cx + s, cy + s], fill=bg)
-                m = rnd.randrange(6)
-                q = s // 4
-                if m == 0:
-                    d.rectangle([cx + q, cy + q, cx + s - q, cy + s - q], fill=fg)
-                elif m == 1:
-                    d.polygon([(cx, cy), (cx + s, cy), (cx, cy + s)], fill=fg)
-                elif m == 2:
-                    for a in range(2):
-                        for b in range(2):
-                            if (a + b) % 2 == 0:
-                                d.rectangle([cx + a * s // 2, cy + b * s // 2, cx + (a + 1) * s // 2, cy + (b + 1) * s // 2], fill=fg)
-                elif m == 3:
-                    d.rectangle([cx + s // 2 - q // 2, cy + q // 2, cx + s // 2 + q // 2, cy + s - q // 2], fill=fg)
-                    d.rectangle([cx + q // 2, cy + s // 2 - q // 2, cx + s - q // 2, cy + s // 2 + q // 2], fill=fg)
-                elif m == 4:
-                    c2 = (cx + s // 2, cy + s // 2)
-                    d.polygon([(c2[0], cy + q // 2), (cx + s - q // 2, c2[1]), (c2[0], cy + s - q // 2), (cx + q // 2, c2[1])], fill=fg)
-                else:
-                    for k in range(3):
-                        d.rectangle([cx + q // 2, cy + q // 2 + k * q, cx + s - q // 2, cy + q // 2 + k * q + q // 2], fill=fg)
-                d.rectangle([cx, cy, cx + s, cy + s], outline=C, width=max(2, s // 28))
-    elif kind == "glyph":  # glyph blocks: rounded cartouches with day-sign dots, offset rows
-        d.rectangle([0, 0, W, h], fill=dark)
-        s = h // 2 if h >= 80 else h
-        g = max(4, s // 10)
-        for r, cy in enumerate(range(0, h, s)):
-            off = (s // 2) if r % 2 else 0
-            for cx in range(-s + off, W + s, s):
-                bx = [cx + g, cy + g, cx + s - g, cy + s - g]
-                d.rounded_rectangle(bx, radius=s // 4, fill=A, outline=C, width=max(2, s // 30))
-                c2 = ((bx[0] + bx[2]) // 2, (bx[1] + bx[3]) // 2)
-                rr = s // 5
-                d.ellipse([c2[0] - rr, c2[1] - rr - s // 12, c2[0] + rr, c2[1] + rr - s // 12], outline=C, width=max(2, s // 26))
-                for k in (-1, 0, 1):
-                    dr = max(2, s // 26)
-                    px, py = c2[0] + k * s // 7, bx[3] - s // 7
-                    d.ellipse([px - dr, py - dr, px + dr, py + dr], fill=C)
-    elif kind == "wampum":  # shell beads in rows, purple ground with white diamonds joined by a line (belt layout)
-        bw = max(6, h // 11)
-        bh = max(4, int(bw * 0.62))
-        rows = h // bh
-        cols = W // bw + 2
-        period = 22
-        for r in range(rows):
-            for c in range(cols):
-                k = c % period
-                dist = abs(k - period // 2) + abs(r - rows // 2)
-                white = dist == rows // 2 - 1 or (r == rows // 2 and (k < 3 or k > period - 4))
-                col = C if white else A
-                x, y = c * bw, r * bh
-                d.rounded_rectangle([x + 1, y + 1, x + bw - 1, y + bh - 1], radius=bh // 2, fill=col)
-    img.paste(band, (x0, y0))
+def site_band(kind: str, colour: str, W: int, h: int, bg: str | None = None) -> Image.Image:
+    """The site's pattern band (global.css .band masks: steps, tocapu, glyph, wampum), one tile = 10 units high,
+    drawn in the accent on transparent (or on bg). Never a Greek-key meander."""
+    ss = 4
+    k = h * ss / 10
+    clear = (0, 0, 0, 0) if bg is None else rgb(bg) + (255,)
+    img = Image.new("RGBA", (W * ss, h * ss), clear)
+    d = ImageDraw.Draw(img)
+    col = rgb(colour) + (255,)
+    tw = {"steps": 30, "tocapu": 20, "glyph": 16, "wampum": 14}.get(kind, 20)
+    x = 0.0
+    while x * k < W * ss:
+        ox = x * k
+
+        def B(x0, y0, x1, y1):
+            return [ox + x0 * k, y0 * k, ox + x1 * k, y1 * k]
+        if kind == "steps":
+            d.polygon([(ox + px * k, py * k) for px, py in
+                       [(0, 10), (0, 7), (3, 7), (3, 4), (6, 4), (6, 1), (15, 1), (15, 4), (18, 4), (18, 7), (21, 7), (21, 10)]], fill=col)
+        elif kind == "glyph":
+            d.rounded_rectangle(B(1, 1, 15, 9), radius=2.2 * k, fill=col)
+            d.rectangle(B(4, 3.5, 11, 6.5), fill=clear)
+            d.ellipse(B(9.5, 3.5, 12.5, 6.5), fill=clear)
+        elif kind == "wampum":
+            for bx in [(0.5, 0.5, 5.5, 4.1), (7.5, 5.9, 12.5, 9.5), (7.5, 0.5, 12.5, 4.1)]:
+                d.rounded_rectangle(B(*bx), radius=1.6 * k, fill=col)
+        else:  # tocapu
+            d.rectangle(B(0, 0, 10, 10), fill=col)
+            d.rectangle(B(3, 3, 7, 7), fill=clear)
+            d.rectangle(B(10, 0, 20, 5), fill=col)
+        x += tw
+    return img.resize((W, h), Image.LANCZOS)
+
+
+def sun_icon(size: int, colour: str) -> Image.Image:
+    """The site's brand mark (components/Icon.astro "sun"): a ring and eight rays, line icon."""
+    ss = 8
+    S = size * ss
+    im = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    u, c, wd = S / 24, rgb(colour) + (255,), max(1, round(1.8 * S / 24))
+    d.ellipse([(12 - 4.2) * u, (12 - 4.2) * u, (12 + 4.2) * u, (12 + 4.2) * u], outline=c, width=wd)
+    for x0, y0, x1, y1 in [(12, 2.5, 12, 4.7), (12, 19.3, 12, 21.5), (2.5, 12, 4.7, 12), (19.3, 12, 21.5, 12),
+                           (5.3, 5.3, 6.8, 6.8), (17.2, 17.2, 18.7, 18.7), (5.3, 18.7, 6.8, 17.2), (17.2, 6.8, 18.7, 5.3)]:
+        d.line([x0 * u, y0 * u, x1 * u, y1 * u], fill=c, width=wd)
+    return im.resize((size, size), Image.LANCZOS)
 
 
 def cover_crop(im: Image.Image, w, h, cy=0.5):
@@ -372,11 +507,11 @@ def cover_crop(im: Image.Image, w, h, cy=0.5):
     return im.crop((x, y, x + w, y + h))
 
 
-def fit_font(fonts, fn, text, max_w, start):
+def fit_font(fonts, fn, text, max_w, start, track=0.0):
     size = start
     while size > 20:
         f = fonts.get(fn, size)
-        if f.getlength(text) <= max_w:
+        if f.getlength(text) + track * size * (len(text) - 1) <= max_w:
             return f
         size -= 4
     return fonts.get(fn, size)
@@ -404,80 +539,128 @@ def tracked(draw, xy, text, font, fill, track):
     return x
 
 
+def tracked_len(draw, text, font, track):
+    return sum(draw.textlength(ch, font=font) for ch in text) + track * (len(text) - 1)
+
+
+def _cover_head(img, d, fonts, W, mx, y, right_text):
+    """brand row (sun mark + Four Suns in Newsreader italic), a mono label on the right, a hairline under it"""
+    s = int(W * 0.03)
+    img.paste(sun := sun_icon(s, INK), (mx, y), sun)
+    fb = fonts.get("Newsreader-Italic.ttf", W * 0.04)
+    d.text((mx + s + int(W * 0.012), y + s / 2), "Four Suns", font=fb, fill=rgb(INK), anchor="lm")
+    fm = fonts.get("IBMPlexMono-Medium.ttf", W * 0.0165)
+    t = right_text.upper()
+    tracked(d, (W - mx - tracked_len(d, t, fm, W * 0.002), y + s / 2 - fm.size * 0.62), t, fm, rgb(MUTED), W * 0.002)
+    y2 = y + s + int(W * 0.03)
+    d.line([mx, y2, W - mx, y2], fill=rgb(INK), width=max(2, W // 800))
+    return y2
+
+
+def _cover_foot(d, fonts, W, H, mx, y, left, right):
+    d.line([mx, y, W - mx, y], fill=rgb(INK), width=max(2, W // 800))
+    fm = fonts.get("IBMPlexMono-Medium.ttf", W * 0.0155)
+    ty = y + int(W * 0.022)
+    tracked(d, (mx, ty), left.upper(), fm, rgb(MUTED), W * 0.002)
+    r = right.upper()
+    tracked(d, (W - mx - tracked_len(d, r, fm, W * 0.002), ty), r, fm, rgb(MUTED), W * 0.002)
+
+
 def draw_cover(W, H, content: Content, fonts: Fonts, world=None, hero_src=None) -> Image.Image:
-    img = Image.new("RGB", (W, H), rgb(INK))
+    """A code-drawn cover in the site's design: paper and ink, hairline rules, Newsreader titles, Inter Tight and
+    IBM Plex Mono labels, the civilisation's accent and pattern band."""
+    img = Image.new("RGB", (W, H), rgb(PAPER))
     d = ImageDraw.Draw(img)
-    mx = int(W * 0.08)
-    cream_muted = rgb(mix(CREAM, INK, 0.35))
+    mx = int(W * 0.075)
+    site = content.site
+    by = f"by {site.get('author') or 'thelau'}"
     if world is None:
         n = len(content.worlds)
-        bh = int(H * 0.035)
+        bh = int(H * 0.014)
+        for i, w in enumerate(content.worlds):  # one band, a segment per civilisation in site order
+            seg = site_band(w["pattern"], w["acc"], (i + 1) * W // n - i * W // n, bh)
+            img.paste(seg, (i * W // n, 0), seg)
+            img.paste(seg, (i * W // n, H - bh), seg)
+        y = _cover_head(img, d, fonts, W, mx, int(H * 0.04), site["subtitle"])
+        y += int(H * 0.045)
+        fe = fonts.get("IBMPlexMono-Medium.ttf", W * 0.019)
+        tracked(d, (mx, y), f"{site['subtitle']} · an alternate history".upper(), fe, rgb(MUTED), W * 0.003)
+        y += int(fe.size * 2.2)
+        names = [popular(w) or f"the {w['name']}" for w in content.worlds]
+        q = "What if " + (", ".join(names[:-1]) + " or " + names[-1] if len(names) > 1 else names[0]) + " had never been conquered?"
+        fq = fonts.get("Newsreader-Regular.ttf", W * 0.062)
+        for k, line in enumerate(wrap(d, q, fq, W - 2 * mx)[:5]):
+            tracked(d, (mx, y + k * fq.size * 1.08), line, fq, rgb(INK), -fq.size * 0.015)
+        y += int(fq.size * 1.08 * len(wrap(d, q, fq, W - 2 * mx)[:5])) + int(H * 0.035)
+        top, bot = y, int(H * 0.885)
+        gap = int(H * 0.016)
+        rh = (bot - top - gap * (n - 1)) // n
+        tw = int(rh * 16 / 9)
+        fu = fit_font(fonts, "Newsreader-Regular.ttf", max((w["universe"] for w in content.worlds), key=len), W - 2 * mx - tw - int(W * 0.06), int(W * 0.052))
+        fs = fonts.get("IBMPlexMono-Medium.ttf", W * 0.0165)
+        fc = fonts.get("InterTight-Regular.ttf", W * 0.021)
         for i, w in enumerate(content.worlds):
-            pattern_band(img, (i * W // n, 0, (i + 1) * W // n, bh), w["pattern"], w["accent"], seed=i)
-            pattern_band(img, (i * W // n, H - bh, (i + 1) * W // n, H), w["pattern"], w["accent"], seed=i + 9)
-        y = int(H * 0.075)
-        f_eb = fonts.get("IBMPlexMono-Regular.ttf", int(W * 0.0215))
-        tracked(d, (mx, y), content.site["eyebrow"].upper(), f_eb, cream_muted, W * 0.0035)
-        f_t = fit_font(fonts, "Alegreya-Bold.ttf", content.site["title"], W - 2 * mx, int(W * 0.2))
-        y += int(H * 0.025)
-        d.text((mx - W * 0.006, y), content.site["title"], font=f_t, fill=rgb(PAPER))
-        y = int(y + f_t.size * 1.12)
-        f_s = fonts.get("Alegreya-Italic.ttf", int(W * 0.04))
-        d.text((mx, y), "Four parallel worlds, each seen in 2035", font=f_s, fill=rgb(CREAM))
-        top, bot = int(H * 0.33), int(H * 0.925)
-        gap = int(H * 0.012)
-        sh = (bot - top - gap * (n - 1)) // n
-        f_n = fonts.get("Alegreya-Bold.ttf", int(W * 0.05))
-        f_u = fonts.get("AlegreyaSans-Regular.ttf", int(W * 0.026))
-        for i, w in enumerate(content.worlds):
-            yy = top + i * (sh + gap)
+            yy = top + i * (rh + gap)
+            if i:
+                d.line([mx, yy - gap // 2, W - mx, yy - gap // 2], fill=rgb(RULE), width=2)
+            d.rectangle([mx, yy, mx + int(W * 0.006), yy + rh], fill=rgb(w["acc"]))
             hero = Image.open(hero_src[w["id"]]).convert("RGB")
-            img.paste(cover_crop(hero, W - mx, sh, 0.45), (mx, yy))
-            d.rectangle([mx - int(W * 0.022), yy, mx - int(W * 0.008), yy + sh], fill=rgb(w["accent"]))
-            # scrim and label
-            sc = Image.new("L", (W - mx, sh), 0)
-            sd = ImageDraw.Draw(sc)
-            for k in range(int(sh * 0.7)):
-                sd.line([0, sh - k, W, sh - k], fill=int(225 * (1 - k / (sh * 0.7)) ** 1.3))
-            img.paste(Image.new("RGB", sc.size, rgb(INK)), (mx, yy), sc)
-            tx = mx + int(W * 0.03)
-            ty = yy + sh - int(W * 0.03) - f_u.size - int(f_n.size * 1.05)
-            d.text((tx, ty), w["name"], font=f_n, fill=rgb(PAPER))
-            d.text((tx, ty + int(f_n.size * 1.08)), w["universe"], font=f_u, fill=rgb(mix(w["accent"], "#FFFFFF", 0.6)))
+            ix = mx + int(W * 0.022)
+            img.paste(cover_crop(hero, tw, rh, 0.45), (ix, yy))
+            tx = ix + tw + int(W * 0.03)
+            t = w["name"].upper() + (f" · known as {popular(w)}".upper() if popular(w) else "")
+            mw = W - mx - tx
+            ft = fs
+            while tracked_len(d, t, ft, W * 0.0015) > mw and ft.size > 14:
+                ft = fonts.get("IBMPlexMono-Medium.ttf", ft.size - 2)
+            tracked(d, (tx, yy + int(rh * 0.08)), t, ft, rgb(w["acc_ink"]), W * 0.0015)
+            d.text((tx, yy + int(rh * 0.2)), w["universe"], font=fu, fill=rgb(INK))
+            cap = w.get("capital", "").split(",")[0]
+            yr = w["turning_point"].get("year")
+            line2 = (f"Turning point {yr} · capital {cap}" if yr else f"Capital {cap}")
+            for k, ln in enumerate(wrap(d, line2, fc, mw)[:2]):
+                d.text((tx, yy + int(rh * 0.2) + int(fu.size * 1.25) + k * fc.size * 1.3), ln, font=fc, fill=rgb(INK2))
+        _cover_foot(d, fonts, W, H, mx, int(H * 0.915), site["eyebrow"], by)
         return img
-    # one world
-    i = next(k for k, w in enumerate(content.worlds) if w["id"] == world["id"])
-    acc = world["accent"]
-    acc_l = mix(acc, "#FFFFFF", 0.42)
-    pattern_band(img, (0, 0, W, int(H * 0.085)), world["pattern"], acc, seed=i)
-    pattern_band(img, (0, H - int(H * 0.03), W, H), world["pattern"], acc, seed=i + 5)
-    y = int(H * 0.125)
-    f_eb = fonts.get("IBMPlexMono-Regular.ttf", int(W * 0.0215))
-    tracked(d, (mx, y), f"{content.site['title'].upper()}  ·  WORLD {i + 1} OF {len(content.worlds)}", f_eb, cream_muted, W * 0.0035)
-    y += int(H * 0.03)
-    f_t = fit_font(fonts, "Alegreya-Bold.ttf", world["name"], W - 2 * mx, int(W * 0.2))
-    d.text((mx - W * 0.006, y), world["name"], font=f_t, fill=rgb(PAPER))
-    y = int(y + f_t.size * 1.1)
-    f_u = fonts.get("Alegreya-Italic.ttf", int(W * 0.05))
-    d.text((mx, y), f"{world['universe']}, in 2035", font=f_u, fill=rgb(acc_l))
-    hy = int(H * 0.40)
-    hh = int(W * 9 / 16)
+    # one civilisation
+    acc, acc_ink = world["acc"], world["acc_ink"]
+    band = site_band(world["pattern"], acc, W, int(H * 0.016))
+    img.paste(band, (0, 0), band)
+    img.paste(band, (0, H - band.height), band)
+    y = _cover_head(img, d, fonts, W, mx, int(H * 0.04), site["subtitle"])
+    y += int(H * 0.05)
+    fe = fonts.get("IBMPlexMono-Medium.ttf", W * 0.021)
+    eb = world["name"].upper() + (f" · known as {popular(world)}".upper() if popular(world) else "")
+    tracked(d, (mx, y), eb, fe, rgb(acc_ink), W * 0.003)
+    y += int(fe.size * 1.6)
+    tr = -0.025
+    ft = fit_font(fonts, "Newsreader-Regular.ttf", world["universe"], W - 2 * mx - int(W * 0.02), int(W * 0.165), tr)
+    tracked(d, (mx - ft.size * 0.04, y), world["universe"], ft, rgb(INK), ft.size * tr)
+    y += int(ft.size * 1.12)
+    fs = fonts.get("Newsreader-Italic.ttf", W * 0.04)
+    d.text((mx, y), "An alternate history, seen in 2035", font=fs, fill=rgb(INK2))
+    y += int(fs.size * 1.9)
+    hw = W - 2 * mx
+    hh = int(hw * 3 / 4)
     hero = Image.open(hero_src).convert("RGB")
-    img.paste(cover_crop(hero, W, hh), (0, hy))
-    d.rectangle([0, hy + hh, W, hy + hh + int(H * 0.006)], fill=rgb(acc))
-    y = hy + hh + int(H * 0.04)
+    img.paste(cover_crop(hero, hw, hh), (mx, y))
+    y += hh + int(H * 0.035)
+    d.line([mx, y, W - mx, y], fill=rgb(INK), width=max(2, W // 800))
+    y += int(H * 0.025)
     tp = world["turning_point"]
-    f_y = fonts.get("Alegreya-Bold.ttf", int(W * 0.075))
-    f_tp = fonts.get("Alegreya-Regular.ttf", int(W * 0.034))
+    fl = fonts.get("IBMPlexMono-Medium.ttf", W * 0.0165)
+    tracked(d, (mx, y), "TURNING POINT", fl, rgb(MUTED), W * 0.002)
+    y += int(fl.size * 1.9)
     x = mx
     if tp.get("year"):
-        d.text((mx, y - W * 0.012), str(tp["year"]), font=f_y, fill=rgb(acc_l))
-        x = mx + d.textlength(str(tp["year"]), font=f_y) + W * 0.035
-    for k, line in enumerate(wrap(d, tp["text"], f_tp, W - x - mx)[:4]):
-        d.text((x, y + k * f_tp.size * 1.3), line, font=f_tp, fill=rgb(CREAM))
-    f_ft = fonts.get("AlegreyaSans-Regular.ttf", int(W * 0.024))
-    t = content.site["eyebrow"]
-    d.text(((W - d.textlength(t, font=f_ft)) / 2, H - int(H * 0.075)), t, font=f_ft, fill=cream_muted)
+        fy = fonts.get("IBMPlexMono-Medium.ttf", W * 0.085)
+        yt = str(tp["year"])
+        tracked(d, (mx - fy.size * 0.03, y - fy.size * 0.12), yt, fy, rgb(acc_ink), -fy.size * 0.05)
+        x = mx + tracked_len(d, yt, fy, -fy.size * 0.05) + W * 0.04
+    ftp = fonts.get("Newsreader-Regular.ttf", W * 0.033)
+    for k, line in enumerate(wrap(d, tp["text"], ftp, W - x - mx)[:4]):
+        d.text((x, y + k * ftp.size * 1.3), line, font=ftp, fill=rgb(INK))
+    _cover_foot(d, fonts, W, H, mx, int(H * 0.915), site["eyebrow"], by)
     return img
 
 
@@ -491,94 +674,148 @@ class Doc:
         self.head = head or ("", "")  # running heads (verso, recto) for print
 
 
+def fmt_date(iso: str) -> str:
+    try:
+        y, m, d = map(int, iso.split("-"))
+        return f"{d} {['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][m - 1]} {y}"
+    except Exception:
+        return iso
+
+
+def known_line(w) -> str:
+    """"Inca, known as the Inca Empire" (the site's civilisation menu and home rows)"""
+    return w["name"] + (f", known as {popular(w)}" if popular(w) else "")
+
+
+def reality(w) -> str:
+    """site/src/lib/present.ts realityOf"""
+    y = w["turning_point"].get("year")
+    return (f"Real: the land and the past{f' up to {y}' if y else ' before the turning point'}. "
+            "Invented: everything after the turning point, including every 2035 number.")
+
+
 class Book:
     def __init__(self, content: Content, bid: str, worlds: list, figsizes: dict):
         self.c, self.id, self.worlds, self.fs = content, bid, worlds, figsizes
-        self.whole = len(worlds) == len(content.worlds)
+        self.whole = len(worlds) > 1
         self.docs: list[Doc] = []
         self.toc = []  # [(title, target, [children])]
         self.used_figs: list[str] = []
         self.fig_where = {}  # fid -> (world, chapter title, section title)
+        self.extra_imgs = {}  # name in images/ -> source path (bands, panel crops)
+        self.edition = date.today().isoformat()
         site = content.site
         if self.whole:
             self.title, self.subtitle = site["title"], site["eyebrow"]
         else:
             w = worlds[0]
-            self.title, self.subtitle = f"{site['title']}: {w['name']}", f"Civilisation design: {w['universe']}, in 2035"
+            self.title, self.subtitle = f"{site['title']}: {w['universe']}", f"Civilisation design: {known_line(w)}, seen in 2035"
         self.ident = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, f"https://four-suns/ebook/{bid}"))
 
     # ---------------------------------------------------------------- pieces
+    def band(self, w) -> str:
+        name = f"band-{w['id']}.png"
+        if name not in self.extra_imgs:
+            p = CACHE / "img" / f"band-{w['id']}-{w['pattern']}-{w['acc'][1:]}.png"
+            if not p.exists():
+                site_band(w["pattern"], w["acc"], 1200, 30).save(p, optimize=True)
+            self.extra_imgs[name] = p
+        return f'<p class="bandp"><img class="band" src="images/{name}" alt="" width="1200" height="30"/></p>'
+
     def figure(self, w, fid, where):
         f = self.c.figs[fid]
         self.used_figs.append(fid)
         self.fig_where[fid] = where
         _, (iw, ih) = self.fs[fid]
-        cells = ""
-        if f.get("cells"):
-            cols = f.get("cols") or 3
-            txt = any(c.get("text") for c in f["cells"])   # reader captions from content/panels/<wid>.json
-            cells = (f'<ol class="cells c{cols}{" tx" if txt else ""}">' + "".join(
-                f'<li><span class="n">{c["n"]}</span> <span class="cl">{esc(c["label"])}</span>'
-                + (f'<span class="sep">: </span><span class="ct">{esc(c["text"])}</span>' if c.get("text") else "") + "</li>"
-                for c in f["cells"]) + "</ol>")
+        idx = ""
+        cells = f.get("cells") or []
+        if cells:
+            cols = min(f.get("cols") or 3, 3)
+            txt = any(c.get("text") for c in cells)   # reader captions from content/panels/<wid>.json
+            idx = (f'<ol class="idx c{cols}{" tx" if txt else ""}">' + "".join(
+                f'<li><span class="n">{c["n"]}</span><span class="lb">{esc(c["label"])}</span>'
+                + (f' <span class="tx">{esc(c["text"])}</span>' if c.get("text") else "") + "</li>"
+                for c in cells) + "</ol>")
         made = f.get("credits", {}).get("made_with", "")
-        src = '<span class="fm">Drawn in code.</span>' if made == "drawn in code" else ""
+        fm = '<span class="fm"> · Drawn in code</span>' if made == "drawn in code" else ""
         cap = f.get("caption") or ""
+        pn = w["plate_no"].get(fid)
         return (f'<figure class="fig f-{f["form"]}" id="{fid}"><div class="im"><img src="images/{fid}.jpg" alt="{esc(f["alt"])}" '
-                f'width="{iw}" height="{ih}"/></div><figcaption><span class="ft">{esc(f["title"])}</span>'
-                + (f'<span class="fc">{esc(cap)}</span>' if cap and cap != f["title"] else "") + src + cells
+                f'width="{iw}" height="{ih}"/></div><figcaption><p class="fk"><span class="pl">Plate {pn}</span>{fm}</p>'
+                f'<p class="ft">{esc(f["title"])}</p>'
+                + (f'<p class="fcap">{esc(cap)}</p>' if cap and cap != f["title"] else "") + idx
                 + "</figcaption></figure>")
 
     def lf_ref(self, w, lid):
         x = w["lf"][lid]
         tid = f"{w['id']}-lf-{lid}"
-        return (f'<aside class="lfref" epub:type="tip"><span class="eb">Long-form entry</span> <a href="@@{tid}">{esc(x["title"])}</a>'
-                f'@@PN:{tid}@@ <span class="lfl">{esc(x.get("lead", ""))}</span></aside>')
+        return (f'<aside class="lfref"><p class="eb">Read in depth</p><p class="lft"><a href="@@{tid}">{esc(x["title"])}</a>'
+                f'@@PN:{tid}@@</p>' + (f'<p class="lfl">{esc(x["lead"])}</p>' if x.get("lead") else "") + "</aside>")
 
     def grades_block(self, w):
-        n = w["canon_notes"]
-        o = ['<div class="canon">']
-        o.append('<h3>Real and invented</h3><dl class="kinds">')
-        names = {"attested": "Attested (real)", "invented": "Invented (this world)"}
-        for k, v in n.items():
-            o.append(f"<dt>{esc(names.get(k, k.capitalize()))}</dt><dd>{esc(v)}</dd>")
-        o.append("</dl>")
+        """site/src/components/GradesBlock.astro: examples of real and invented, what is still to make, the images
+        queued for regeneration (named only here, never on the reading pages)"""
+        site = self.c.site
+        o = ['<div class="canon">', f'<h3 id="{w["id"]}-canon">Examples</h3>',
+             '<p class="muted">Every statement here is attested (real), adapted (real, changed by the turning point) or invented.</p>',
+             '<div class="notes">']
+        for k, v in w["canon_notes"].items():
+            o.append(f'<div class="cnote"><p class="eb">{esc(k[:1].upper() + k[1:].replace("_", " "))}</p><p class="nt">{esc(v)}</p></div>')
+        o.append(f'</div><p class="still">{esc(site["canon_general"]["note"])}</p>')
         if w.get("missing"):
-            o.append('<h3>Still to make, by priority</h3><ul class="miss">' + "".join(
-                f'<li><b>{esc(m["priority"].capitalize())}:</b> {esc(m["item"])}' + (f'. <span class="sm">{esc(m["why"])}</span>' if m.get("why") else "") + "</li>"
-                for m in w["missing"]) + "</ul>")
+            o.append('<h3>Still to make</h3><ul class="verdicts">' + "".join(
+                f'<li><b>{esc(m["item"])}.</b> {esc(m.get("why") or "")}</li>' for m in w["missing"]) + "</ul>")
+        order = sorted((fid for fid in w["plate_no"] if fid in self.c.figs), key=lambda f: w["plate_no"][f])
+        queued = [fid for fid in order if queue_note(self.c.figs[fid])]
+        if queued:
+            npan = sum(len([c for c in self.c.figs[f]["cells"] if c.get("pending_rerender")]) if self.c.figs[f].get("cells") else 1
+                       for f in queued)
+            o.append(f'<h3>Images queued for regeneration</h3><p class="muted">{len(queued)} images ({npan} panels) are being '
+                     'remade after review. Until then this book shows the current pictures, and their captions describe what is shown.</p>'
+                     '<ul class="qlist">')
+            for fid in queued:
+                f = self.c.figs[fid]
+                t = f'<a href="@@{fid}">{esc(f["title"])}</a>' if fid in self.in_book else esc(f["title"])
+                o.append(f'<li><span class="pl">Plate {w["plate_no"][fid]}</span> {t}<span class="qn">{esc(queue_note(f))}</span></li>')
+            o.append("</ul>")
         return "".join(o) + "</div>"
 
+    def group(self, w, g, figs, chapter_title, stitle, first=False):
+        return (f'<div class="grp{" grp-first" if first else ""}">' + (f"<h3>{esc(g['name'])}</h3>" if g.get("name") else "")
+                + (f'<p class="glead">{esc(g["lead"])}</p>' if g.get("lead") else "")
+                + "".join(self.figure(w, f, (w, chapter_title, stitle)) for f in figs) + "</div>")
+
     def section(self, w, sid, chapter_title, solo):
+        """One topic, in the order of the site's topic page ([wid]/[sid].astro): lead, first plate group, dress
+        code, real and invented, key facts, the other groups, then a pointer to its long text."""
         s = w["secs"][sid]
         wid = w["id"]
-        figs = [f for g in s.get("groups") or [] for f in g["figures"]]
-        has = figs or s.get("body") or s.get("longform") or sid in ("history", "grades") or (sid == "dress" and w.get("people_note"))
-        if not has:
+        groups = [(g, [f for f in g.get("figures") or [] if f in self.c.figs]) for g in s.get("groups") or []]
+        groups = [(g, fs) for g, fs in groups if fs]
+        specs = [r for r in s.get("specs") or [] if isinstance(r, list) and len(r) == 2]
+        dress = sid == "dress" and w.get("people_note")
+        if not (groups or s.get("body") or s.get("longform") or specs or dress or sid == "grades"):
             return None
         o = [f'<section class="sec" id="sec-{wid}-{sid}">']
         if not solo:
-            o.append(f"<h2>{esc(s['title'])}</h2>")
+            o.append(f'<header class="shead"><p class="eb">{esc(chapter_title)}</p><h2>{esc(s["title"])}</h2></header>')
         if s.get("body"):
             o.append(f'<div class="slead">{md(s["body"])}</div>')
-        if sid == "history":
-            tp = w["turning_point"]
-            yr = f'<span class="yr">{tp["year"]}</span>' if tp.get("year") else ""
-            o.append(f'<div class="turn">{yr}<p><span class="eb">Turning point</span> {esc(tp["text"])}</p></div>')
-        if sid == "dress" and w.get("people_note"):
-            o.append(f'<aside class="box dress"><p class="eb">The 2035 dress code</p><p>{esc(w["people_note"])}</p></aside>')
+        if groups:
+            o.append(self.group(w, groups[0][0], groups[0][1], chapter_title, s["title"], first=True))
+        if dress:
+            n = w["people_note"]
+            o.append(f'<aside class="block dress"><p class="eb">The 2035 dress code</p><p>{esc(n[:1].upper() + n[1:])}</p></aside>')
         if sid == "grades":
             o.append(self.grades_block(w))
-        groups = s.get("groups") or []
-        for g in groups:
-            show = g["name"] and (len(groups) > 1 or g.get("lead"))
-            o.append('<div class="grp">' + (f"<h3>{esc(g['name'])}</h3>" if show else "")
-                     + (f'<p class="glead">{esc(g["lead"])}</p>' if g.get("lead") else "")
-                     + "".join(self.figure(w, f, (w, chapter_title, s["title"])) for f in g["figures"]) + "</div>")
+        if specs:
+            o.append('<div class="specs"><p class="eb">Key facts</p><table class="kf"><tbody>' + "".join(
+                f'<tr><th scope="row">{esc(k)}</th><td>{esc(v)}</td></tr>' for k, v in specs) + "</tbody></table></div>")
+        for g, fs in groups[1:]:
+            o.append(self.group(w, g, fs, chapter_title, s["title"]))
         for lid in s.get("longform") or []:
-            o.append(self.lf_ref(w, lid))
-        if s.get("to_make") and not s.get("textual"):
-            o.append(f'<p class="tomake"><span class="eb">Still to make</span> {esc(" · ".join(s["to_make"]))}</p>')
+            if lid in w["lf"]:
+                o.append(self.lf_ref(w, lid))
         return "".join(o) + "</section>"
 
     # ---------------------------------------------------------------- docs
@@ -589,36 +826,41 @@ class Book:
 
     def build(self):
         c, site = self.c, self.c.site
-        # title page
-        worlds_line = "".join(f'<li style="border-color:{w["accent"]}"><b>{esc(w["name"])}</b> <span>{esc(w["universe"])}</span></li>'
-                              for w in self.worlds)
+        by = esc(site["credits"][0]["text"])
         if self.whole:
-            tp = (f'<section epub:type="titlepage" class="titlepage"><p class="eb">{esc(site["eyebrow"])}</p><h1>{esc(site["title"])}</h1>'
-                  f'<p class="sub">Four parallel worlds, seen in 2035</p><ul class="tworlds">{worlds_line}</ul>'
-                  f'<p class="by">{esc(site["credits"][0]["text"])}</p></section>')
+            names = [popular(w) or f"the {w['name']}" for w in self.worlds]
+            q = "What if " + ", ".join(names[:-1]) + " or " + names[-1] + " had never been conquered?"
+            rows = "".join(f'<li style="border-left-color:{w["acc"]}"><b>{esc(w["universe"])}</b> '
+                           f'<span>{esc(known_line(w))} · capital {esc(w["capital"].split(",")[0])}</span></li>' for w in self.worlds)
+            tp = (f'<section epub:type="titlepage" class="titlepage"><p class="eb">{esc(site["subtitle"])} · an alternate history</p>'
+                  f'<h1 class="brand">{esc(site["title"])}</h1><p class="sub">{esc(site["eyebrow"])}</p><p class="q">{esc(q)}</p>'
+                  f'<ul class="tworlds">{rows}</ul><p class="by">{by}</p></section>')
         else:
             w = self.worlds[0]
-            tp = (f'<section epub:type="titlepage" class="titlepage w-{w["id"]}"><p class="eb">{esc(site["title"])} · {esc(site["eyebrow"])}</p>'
-                  f'<h1>{esc(w["name"])}</h1><p class="sub">{esc(w["universe"])}, in 2035</p><ul class="tworlds">{worlds_line}</ul>'
-                  f'<p class="by">{esc(site["credits"][0]["text"])}</p></section>')
+            yr = w["turning_point"].get("year")
+            line = (f"An alternate history: {popular(w) or 'the ' + w['name']} never conquered"
+                    + (f", after one change in {yr}" if yr else "") + ", seen in 2035.")
+            tp = (f'<section epub:type="titlepage" class="titlepage">{self.band(w)}<p class="eb">{esc(site["title"])} · {esc(site["subtitle"])}</p>'
+                  f'<h1>{esc(w["universe"])}</h1><p class="sub">{esc(known_line(w))}</p><p class="q">{esc(line)}</p>'
+                  f'<p class="by">{by}</p></section>')
         self.add("title.xhtml", "Title page", tp, "front", cls="front")
         # introduction
         cg = site["canon_general"]
-        rows = "".join(f'<tr><td><b>{esc(w["name"])}</b><br/><span class="sm">{esc(w["universe"])}</span></td>'
-                       f'<td>{esc(w["turning_point"].get("year") or "")}</td><td>{esc(w["turning_point"]["text"])}</td>'
-                       f'<td>{esc(dict(w["infobox"]).get("Capital", ""))}</td></tr>' for w in self.worlds)
+        parts = ""
+        if self.whole:
+            parts = ('<h2>In this book</h2><p>One part for each civilisation, in this order. Each part stands alone and can be read on its own.</p><ol class="parts">'
+                     + "".join(f'<li style="border-left-color:{w["acc"]}"><a href="@@{w["id"]}">{esc(w["universe"])}</a>@@PN:{w["id"]}@@'
+                               f' <span class="sm">{esc(known_line(w))}</span></li>' for w in self.worlds) + "</ol>")
         intro = (f'<section epub:type="introduction" id="introduction"><h1>Introduction</h1><p class="big">{esc(site["intro"])}</p>'
-                 f'<h2>The {"four worlds" if self.whole else "world in this book"}</h2><div class="tw"><table class="worlds"><thead><tr><th>World</th>'
-                 f'<th>Year</th><th>Turning point</th><th>Capital</th></tr></thead><tbody>{rows}</tbody></table></div>'
-                 f'<h2>Three kinds of statement</h2><p>{esc(cg["intro"])}</p><dl class="kinds">'
+                 f'{parts}<h2>Three kinds of statement</h2><p>{esc(cg["intro"])}</p><dl class="kinds">'
                  + "".join(f"<dt>{esc(k['name'])}</dt><dd>{esc(k['text'])}</dd>" for k in cg["kinds"])
                  + f'</dl><p class="note">{esc(cg["note"])}</p></section>')
         self.add("introduction.xhtml", "Introduction", intro, "front-matter", etype="introduction", head=(site["title"], "Introduction"))
         self.toc.append(("Introduction", "introduction", []))
-        how = site.get("how_to_read_book") or (BOOK_HOW_TO_READ + site["how_to_read"][2:])  # content/ book variant first
         self.add("how-to-read.xhtml", "How to read this book",
                  '<section epub:type="preamble" id="how-to-read"><h1>How to read this book</h1><ol class="how">'
-                 + "".join(f"<li>{esc(x)}</li>" for x in how) + "</ol></section>", "front-matter", head=(site["title"], "How to read this book"))
+                 + "".join(f"<li>{esc(x)}</li>" for x in self.how_to_read()) + "</ol></section>", "front-matter",
+                 head=(site["title"], "How to read this book"))
         self.toc.append(("How to read this book", "how-to-read", []))
         for w in self.worlds:
             self.build_world(w)
@@ -626,38 +868,65 @@ class Book:
         self.build_figure_list()
         self.build_credits()
 
+    def how_to_read(self):
+        """The book's own reading notes, per edition (content/site.json how_to_read_book describes the earlier book)."""
+        site = self.c.site
+        if self.whole:
+            first = ("This book follows the website, one civilisation at a time. Each of its four parts is about one "
+                     "civilisation alone and can be read on its own; the parts never refer to one another.")
+        else:
+            w = self.worlds[0]
+            first = f"This book follows the website and is about one civilisation alone: {w['universe']}, the world of the {w['name']}."
+        notes = [
+            first + (" Each part" if self.whole else " The book") + " opens with the turning point, the idea at the heart of the civilisation and its key facts. "
+            "Its topics follow chapter by chapter, from history and land to people, the state, the economy, the built world, "
+            "culture and stories. Then come documents written inside the world, its essentials, and its long texts to read in depth.",
+            "Pictures come first. Most plates are grids of nine (or six) panels, numbered left to right and top to bottom, "
+            "and every panel has its own caption under the plate. Plates carry the same numbers as on the website.",
+        ]
+        src = site.get("how_to_read_book") or site.get("how_to_read") or []
+        notes += [x for x in src if x.startswith("No image contains writing")]
+        notes.append("Each topic says what is real and what is invented; the long texts mark each statement with a small "
+                     "badge: A for attested, AD for adapted, I for invented.")
+        notes.append("The glossary, a list of every plate and the credits close the book.")
+        return notes
+
     def build_world(self, w):
         c, site = self.c, self.c.site
         wid = w["id"]
-        i = next(k for k, x in enumerate(c.worlds) if x["id"] == wid)
-        node = (f"{w['name']}: {w['universe']}", wid, [])
+        uni = w["universe"]
+        node = (uni, wid, [])
         self.toc.append(node)
         tp = w["turning_point"]
+        extras = [w["infobox_figures"].get(k) for k in ("factboard", "map")]
+        in_secs = {f for s in w["secs"].values() for g in s.get("groups") or [] for f in g.get("figures") or []}
+        extras = [f for f in extras if f and f not in in_secs and f in c.figs]
+        self.in_book = {f for f in in_secs if f in c.figs} | set(extras)
         yr = f'<span class="yr">{tp["year"]}</span>' if tp.get("year") else ""
-        ib = list(w["infobox"]) + [["Central question", w["tension"]]]
-        opener = (f'<section epub:type="part" class="part" id="{wid}"><div class="ptitle"><p class="eb">World {i + 1} of {len(c.worlds)}</p>'
-                  f'<h1>{esc(w["name"])}</h1><p class="sub">{esc(w["universe"])}, in 2035</p>'
+        qa = f'<dt>The idea</dt><dd class="idea">{esc(w["core"])}</dd>'
+        if w.get("known_as"):
+            qa += f'<dt>Also known as</dt><dd>{esc(w["known_as"]["note"])}</dd>'
+        real = "".join(f'<li>{_badge(code)} <b>{name}:</b> {esc(w["canon_notes"][key])}</li>'
+                       for code, name, key in (("A", "Attested", "attested"), ("I", "Invented", "invented")) if w["canon_notes"].get(key))
+        ib = [r for r in w["infobox"] if r[0] not in ("Universe", "Divergence")]
+        opener = (f'<section epub:type="part" class="part" id="{wid}"><div class="ptitle">{self.band(w)}'
+                  f'<p class="eb wk">{esc(known_line(w))}</p><h1>{esc(uni)}</h1>'
+                  f'<div class="wlead"><p>{md_inline(w["lead"])}</p></div>'
                   f'<div class="turn">{yr}<p><span class="eb">Turning point</span> {esc(tp["text"])}</p></div>'
-                  f'<p class="wlead">{esc(w["lead"])}</p><p class="core">{esc(w["core"])}</p></div>'
-                  f'<div class="glance" id="{wid}-glance"><h2>At a glance</h2><table class="infobox"><tbody>'
+                  f'<dl class="qa">{qa}</dl>'
+                  + (f'<aside class="realnote"><p class="eb">What is real, what is invented</p><ul>{real}</ul><p>{esc(reality(w))}</p></aside>' if real else "")
+                  + f'</div><div class="glance" id="{wid}-glance"><h2>Key facts</h2><table class="kf"><tbody>'
                   + "".join(f'<tr><th scope="row">{esc(k)}</th><td>{esc(v)}</td></tr>' for k, v in ib) + "</tbody></table>")
-        if w.get("gaps"):
-            opener += f'<p class="tomake"><span class="eb">Still to make</span> {esc(" · ".join(w["gaps"]))}</p>'
-        ov = self.section(w, "overview", "Overview", solo=True) if "overview" in w["sections"] else ""
-        fb = w["infobox_figures"].get("factboard")
-        in_secs = {f for s in w["secs"].values() for g in s.get("groups") or [] for f in g["figures"]}
-        extra = ""
-        for key in ("factboard", "map"):
-            fid = w["infobox_figures"].get(key)
-            if fid and fid not in in_secs and fid in c.figs:
-                extra += self.figure(w, fid, (w, "At a glance", "At a glance"))
-        opener += "</div>" + (ov or "") + extra + "</section>"
-        self.add(f"{wid}-00.xhtml", w["name"], opener, "part", world=w, head=(site["title"], w["name"]), cls="part")
-        node[2].append(("At a glance", f"{wid}-glance", []))
-        for ch in c.chapters:
+        ov = self.section(w, "overview", "Overview", solo=True) if "overview" in w["secs"] else ""
+        ex = "".join(self.figure(w, fid, (w, "Key facts", "Key facts")) for fid in extras)
+        opener += "</div>" + (ov or "") + ex + "</section>"
+        self.add(f"{wid}-00.xhtml", uni, opener, "part", world=w, head=(site["title"], uni), cls="part")
+        node[2].append(("Key facts", f"{wid}-glance", []))
+        chs = [ch for ch in c.chapters if any(s in w["secs"] for s in ch["sections"])]  # worldChapters
+        for ci, ch in enumerate(chs):
             if ch["id"] == "overview":
                 continue
-            sids = [s for s in w["sections"] if w["secs"][s].get("chapter") == ch["id"]]
+            sids = [s for s in ch["sections"] if s in w["secs"]]
             solo = len(sids) == 1 and w["secs"][sids[0]]["title"] == ch["title"]
             parts, subs = [], []
             for sid in sids:
@@ -669,21 +938,86 @@ class Book:
             if not parts:
                 continue
             cid = f"{wid}-ch-{ch['id']}"
-            head = (f'<header class="chead"><p class="eb">{esc(w["name"])} · {esc(w["universe"])}</p><h1>{esc(ch["title"])}</h1>'
+            head = (f'<header class="chead"><p class="eb">{esc(uni)} · Chapter {ci + 1:02d}</p><h1>{esc(ch["title"])}</h1>'
                     + (f'<p class="clead">{esc(ch["lead"])}</p>' if ch.get("lead") else "") + "</header>")
             self.add(f"{wid}-{ch['id']}.xhtml", ch["title"], f'<section epub:type="chapter" class="chapter" id="{cid}">{head}{"".join(parts)}</section>',
-                     "chapter", world=w, head=(f"{site['title']} · {w['name']}", ch["title"]))
+                     "chapter", world=w, head=(uni, ch["title"]))
             node[2].append((ch["title"], cid, subs))
+        if w.get("docs"):
+            self.build_documents(w, node)
+        if w.get("card"):
+            self.build_essentials(w, node)
         for n, lid in enumerate(w["longform"]):
             x = w["lf"][lid]
             tid = f"{wid}-lf-{lid}"
             letter = chr(ord("A") + n)
-            body = (f'<section epub:type="appendix" class="appendix" id="{tid}"><header class="chead"><p class="eb">{esc(w["name"])} · Appendix {letter}</p>'
+            body = (f'<section epub:type="appendix" class="appendix" id="{tid}"><header class="chead"><p class="eb">{esc(uni)} · Read in depth · {letter}</p>'
                     f'<h1>{esc(x["title"])}</h1>' + (f'<p class="clead">{esc(x["lead"])}</p>' if x.get("lead") else "")
-                    + f'</header><div class="lf">{md(x["body"], shift_h1=True)}</div></section>')
+                    + f'</header><div class="lf">{tag_badges(md(x["body"], shift_h1=True, ids=f"{wid}-lf-{lid}"))}</div></section>')
             self.add(f"{wid}-appendix-{lid}.xhtml", x["title"], body, "appendix", world=w,
-                     head=(f"{site['title']} · {w['name']}", f"Appendix {letter}: {x['title']}"), cls="appendix")
-            node[2].append((f"Appendix {letter}: {x['title']}", tid, []))
+                     head=(uni, f"Read in depth · {x['title']}"), cls="appendix")
+            node[2].append((f"Read in depth · {x['title']}", tid, []))
+
+    def build_documents(self, w, node):
+        """Documents from inside the world ([wid]/documents): texts its people wrote for each other in 2035."""
+        wid, uni = w["id"], w["universe"]
+        o = [f'<section class="docs" id="{wid}-documents"><header class="chead"><p class="eb">{esc(uni)}</p><h1>Documents</h1>'
+             f'<p class="clead">Texts written in {esc(uni)} in 2035 by its people for each other, so they explain nothing to '
+             'outsiders. The documents are invented; every fact in them follows the canon.</p></header>']
+        for d in w["docs"]:
+            body = re.sub(r"^#\s+.*\n+", "", d["body"])
+            h = md(body)
+            h = re.sub(r"<(/?)h[1-2]>", r"<\1h3>", h)
+            meta = esc(d.get("kind") or "") + (f" · {esc(d['voice'])}" if d.get("voice") else "")
+            where = esc(str(d.get("place") or "")) + (f" · {esc(str(d['date']))}" if d.get("date") else "")
+            o.append(f'<article class="wdoc" id="{wid}-doc-{slug(d["id"])}"><header class="dmeta"><p class="eb">{meta}</p>'
+                     f'<p class="eb">{where}</p></header><h2>{esc(d["title"])}</h2><div class="dbody">{h}</div></article>')
+        o.append("</section>")
+        self.add(f"{wid}-documents.xhtml", "Documents", "".join(o), "chapter", world=w, head=(uni, "Documents"), cls="documents")
+        node[2].append(("Documents", f"{wid}-documents", [(d["title"], f"{wid}-doc-{slug(d['id'])}", []) for d in w["docs"]]))
+
+    def card_img(self, fid, panel, alt=""):
+        if not fid or fid not in self.c.figs:
+            return ""
+        p, (iw, ih) = panel_crop(self.c, self.fs, fid, panel)
+        m = re.search(r"\.p(\d+)\.jpg$", p.name)
+        name = f"{fid}-p{m.group(1)}.jpg" if m else f"{fid}.jpg"
+        self.extra_imgs[name] = p
+        return f'<p class="ci"><img src="images/{name}" alt="{esc(alt)}" width="{iw}" height="{ih}"/></p>'
+
+    def build_essentials(self, w, node):
+        """The canon card ([wid]/canon.astro, "Essentials")."""
+        wid, uni, C = w["id"], w["universe"], w["card"]
+        o = [f'<section class="card" id="{wid}-essentials"><header class="chead"><p class="eb">{esc(uni)}</p><h1>Essentials</h1>'
+             f'<p class="clead">What makes {esc(uni)} recognisable, in one place, for anyone making new pictures, stories or games '
+             'set in it. Change what you like around it; keep these.</p></header>']
+        o.append('<h2>What never changes</h2><ol class="cc-const">' + "".join(
+            f'<li><span class="n">{i + 1:02d}</span><b>{esc(x["name"])}</b> <span class="ct">{esc(x["text"])}</span></li>'
+            for i, x in enumerate(C.get("constants") or [])) + "</ol>")
+        iw_ = C.get("in_words") or {}
+        if iw_:
+            o.append('<h2>In words</h2><p class="muted">Use one of these whenever you describe a scene in this world: the wide one '
+                     'for cities and landscapes, the close one for people.</p>')
+            for k, v in (("Wide view", iw_.get("wide")), ("People, close or medium", iw_.get("close"))):
+                if v:
+                    o.append(f'<div class="cc-copy"><p class="eb">{k}</p><blockquote><p>{esc(v)}</p></blockquote></div>')
+        if C.get("scales"):
+            o.append('<h2>At four scales</h2><div class="cc-items">' + "".join(
+                f'<div class="cc-item">{self.card_img(x.get("figure"), x.get("panel"))}<p class="cn">{esc(x["name"])}</p><p>{esc(x["text"])}</p></div>'
+                for x in C["scales"]) + "</div>")
+        if C.get("looks"):
+            o.append('<h2>Looks</h2><div class="cc-items looks">' + "".join(
+                f'<div class="cc-item look">{self.card_img(x.get("figure"), x.get("panel"))}<p class="cn">{esc(x["name"])}</p>'
+                f'<p class="eb">{esc(x.get("who") or "")}</p><p>{esc(x["text"])}</p></div>' for x in C["looks"]) + "</div>")
+        if C.get("mix"):
+            o.append(f'<h2>Local, hybrid and borrowed</h2><p>{esc(C["mix"])}</p>')
+        if C.get("never"):
+            o.append('<h2>Never</h2><ul class="cc-never">' + "".join(f'<li><span class="mk">×</span>{esc(x)}</li>' for x in C["never"]) + "</ul>")
+        if C.get("respect"):
+            o.append('<h2>Handled with care</h2><ul class="cc-never care">' + "".join(f'<li><span class="mk">!</span>{esc(x)}</li>' for x in C["respect"]) + "</ul>")
+        o.append("</section>")
+        self.add(f"{wid}-essentials.xhtml", "Essentials", "".join(o), "chapter", world=w, head=(uni, "Essentials"), cls="essentials")
+        node[2].append(("Essentials", f"{wid}-essentials", []))
 
     def build_glossary(self):
         site = self.c.site
@@ -691,7 +1025,8 @@ class Book:
         terms = [t for t in self.c.glossary if t["world"] in wids or t["world"] is None]
         byid = {t["id"]: t for t in self.c.glossary}
         o = ['<section epub:type="glossary" id="glossary"><h1>Glossary</h1>']
-        groups = [(None, "General")] + [(w["id"], f"{w['name']} ({w['universe']})") for w in self.worlds]
+        groups = [(w["id"], f"{w['universe']}") for w in self.worlds]
+        groups = ([(None, "General")] + groups) if self.whole else (groups + [(None, "General")])
         for gid, gname in groups:
             ts = sorted([t for t in terms if t["world"] == gid], key=lambda t: t["term"].lower())
             if not ts:
@@ -708,35 +1043,46 @@ class Book:
 
     def build_figure_list(self):
         site = self.c.site
-        o = ['<section epub:type="loi" id="figures"><h1>List of figures</h1>']
+        o = ['<section epub:type="loi" id="figures"><h1>List of plates</h1>']
+        used = set(self.used_figs)
         for w in self.worlds:
-            fids = [f for f in self.used_figs if self.c.figs[f]["world"] == w["id"]]
-            o.append(f'<h2>{esc(w["name"])}</h2><ol class="loi">')
+            fids = sorted((f for f in used if self.c.figs[f]["world"] == w["id"]), key=lambda f: w["plate_no"].get(f, 0))
+            if self.whole:
+                o.append(f'<h2>{esc(w["universe"])}</h2>')
+            o.append('<ul class="loi">')
             for fid in fids:
                 f = self.c.figs[fid]
                 _, ch, sec = self.fig_where[fid]
                 where = sec if sec == ch else f"{ch}: {sec}"
                 cap = f.get("caption") or ""
-                o.append(f'<li><a href="@@{fid}">{esc(f["title"])}</a>@@PN:{fid}@@<span class="sm">{esc(cap)}'
-                         f'{" · " if cap else ""}{esc(where)}</span></li>')
-            o.append("</ol>")
+                o.append(f'<li><span class="pl">Plate {w["plate_no"].get(fid)}</span> <a href="@@{fid}">{esc(f["title"])}</a>@@PN:{fid}@@'
+                         f'<span class="sm">{esc(cap) + " · " if cap and cap != f["title"] else ""}{esc(where)}</span></li>')
+            o.append("</ul>")
         o.append("</section>")
-        self.add("figures.xhtml", "List of figures", "".join(o), "back", head=(site["title"], "List of figures"), cls="figlist")
-        self.toc.append(("List of figures", "figures", []))
+        self.add("figures.xhtml", "List of plates", "".join(o), "back", head=(site["title"], "List of plates"), cls="figlist")
+        self.toc.append(("List of plates", "figures", []))
 
     def build_credits(self):
         site = self.c.site
-        n = len(self.used_figs)
+        n = len(set(self.used_figs))
         o = ['<section epub:type="colophon" id="credits"><h1>Credits</h1><dl class="credits">']
-        o += [f"<dt>{esc(x['name'])}</dt><dd>{esc(x['text'])}</dd>" for x in site["credits"]]
+        for x in site["credits"]:
+            text = TYPE_CREDIT if x["name"].lower() == "type" else x["text"]  # the site's line still names the earlier book type
+            o.append(f"<dt>{esc(x['name'])}</dt><dd>{esc(text)}</dd>")
+        if not any(x["name"].lower() == "type" for x in site["credits"]):
+            o.append(f"<dt>Type</dt><dd>{esc(TYPE_CREDIT)}</dd>")
         o.append("</dl><h2>This edition</h2>")
-        o.append(f'<p>{n} figures. Images in this book are copies of the 4K masters at {FIG_EDGE} pixels on the long edge.</p>')
-        o.append(f'<p>Edition of {esc(site["generated"]["date"])}. Text set in Alegreya, Alegreya Sans and IBM Plex Mono, used under the SIL Open Font License 1.1.</p>')
+        o.append(f'<p>{n} plates. The pictures in this book are copies of the 4K originals at {FIG_EDGE} pixels on the long edge.</p>')
+        o.append(f'<p>Edition of {fmt_date(self.edition)}.</p>')
+        L = site.get("licence")
+        if L:
+            subj = self.worlds[0]["universe"] if not self.whole else site["title"]
+            o.append(f'<p class="cite"><b>Cite as</b> {esc(L["credit"])}, made with AI. "{esc(subj)}". Ebook, edition of {fmt_date(self.edition)}. '
+                     f'{esc(L["content"]["name"])}.</p>')
         hm = site.get("how_made")
         if hm:
             o.append('<h2>How it is made</h2><p>' + esc(hm["intro"]) + '</p><dl class="credits">'
                      + "".join(f"<dt>{esc(r['name'])}</dt><dd>{esc(r['text'])}</dd>" for r in hm["roles"]) + "</dl>")
-        L = site.get("licence")
         if L:
             o.append('<h2>Licence and permissions</h2><p>© 2026 ' + esc(L["holder"]) + '. ' + esc(L["summary"]) + '</p>'
                      + f'<p>{esc(L["name_policy"])}</p><p>{esc(L["cultural"])}</p><p>{esc(L["ai"])}</p>'
@@ -747,130 +1093,240 @@ class Book:
 
 
 # ================================================================ CSS
-def world_css(worlds, print_mode=False):
+# The site's design (Direction B, "The Index"): paper and ink, hairline rules, Newsreader for reading and titles,
+# Inter Tight for labels, tables and captions, IBM Plex Mono for eyebrows, numbers and plate marks; the
+# civilisation's accent only on marks (eyebrows, plate numbers, panel numbers, the turning-point year, bars).
+# Colours are written as literal values (EPUB readers do not all know custom properties): @TOKEN@ is replaced
+# from LIGHT (and from DARK for the dark-mode copy of the EPUB stylesheet).
+def tokens(css: str, t: dict) -> str:
+    for k in sorted(t, key=len, reverse=True):
+        css = css.replace(f"@{k.upper()}@", t[k])
+    return css.replace("@SERIF@", SERIF).replace("@SANS@", SANS).replace("@MONO@", MONO)
+
+
+def world_css(worlds, dark=False):
     o = []
     for w in worlds:
-        a = w["accent"]
-        ink = mix(a, "#000000", 0.25)
-        tint = mix(a, "#FFFFFF", 0.9)
+        a, ai = w["acc"], (w["acc_ink_dark"] if dark else w["acc_ink"])
         p = f".w-{w['id']}"
-        o.append(f"{p} .eb,{p} .chead .eb,{p} .ptitle .eb{{color:{ink}}}"
-                 f"{p} .turn .yr{{color:{a}}}{p} .turn{{border-left-color:{a};background:{tint}}}"
-                 f"{p} .sec>h2{{border-top-color:{a}}}{p} .chead{{border-bottom-color:{a}}}"
-                 f"{p} .box,{p} .lfref{{border-left-color:{a}}}{p} .infobox th{{color:{ink}}}"
-                 f"{p} .ptitle{{border-top-color:{a}}}{p} .cells .n{{background:{a}}}{p} .glance h2{{color:{ink}}}")
+        o.append(f"{p} .eb.wk,{p} .chead .eb,{p} .shead .eb,{p} .block .eb,{p} .lfref .eb,{p} .turn .yr,{p} .pl,{p} ol.idx .n,"
+                 f"{p} .cc-const .n,{p} .wdoc .dmeta .eb,{p} .tag-b.t-ad,{p} .lf li::marker{{color:{ai}}}"
+                 f"{p} .wdoc .dmeta{{border-bottom-color:{a}}}{p} .qa dd.idea,{p} .lf blockquote,{p} .wdoc blockquote{{border-left-color:{a}}}")
     return "\n".join(o)
 
 
 BASE_CSS = """
 html{font-size:100%}
-body{font-family:"Alegreya",Georgia,serif;line-height:1.45;margin:0;color:#221D18}
-h1,h2,h3,h4{font-family:"Alegreya",Georgia,serif;font-weight:700;line-height:1.15;page-break-after:avoid;break-after:avoid}
-h1{font-size:2.1em;margin:0 0 .4em}
-h2{font-size:1.45em;margin:1.6em 0 .5em}
-h3{font-size:1.15em;margin:1.3em 0 .4em}
-h4{font-size:1em;margin:1em 0 .3em}
-p{margin:0 0 .65em}
+body{font-family:@SERIF@;font-weight:400;line-height:1.55;margin:0;color:@INK@;background-color:@PAPER@;
+  font-kerning:normal;font-variant-numeric:oldstyle-nums proportional-nums;orphans:2;widows:2}
+h1,h2,h3,h4{font-family:@SERIF@;font-weight:500;line-height:1.12;margin:0;color:@INK@;page-break-after:avoid;break-after:avoid;font-variant-numeric:lining-nums}
+h1{font-size:2.3em;font-weight:400;letter-spacing:-.02em;line-height:1.02;margin:0 0 .5em}
+h2{font-size:1.6em;font-weight:400;letter-spacing:-.01em;margin:1.7em 0 .55em}
+h3{font-size:1.25em;margin:1.5em 0 .45em}
+h4{font-size:1.06em;margin:1.2em 0 .35em}
+p{margin:0 0 .7em}
 a{color:inherit;text-decoration:underline;text-decoration-thickness:1px}
-.eb{font-family:"IBM Plex Mono",Menlo,monospace;font-size:.68em;letter-spacing:.09em;text-transform:uppercase;color:#6C6257;font-weight:400}
-.sm{font-size:.86em;color:#6C6257}
-.sub{font-style:italic;font-size:1.25em;margin:0 0 1em;color:#4A4038}
-code{font-family:"IBM Plex Mono",Menlo,monospace;font-size:.82em}
-.titlepage{text-align:left;padding-top:3em}
-.titlepage h1{font-size:3.4em;margin:.15em 0 .1em}
-.titlepage .by{margin-top:2em;font-style:italic;color:#4A4038}
-.tworlds{list-style:none;padding:0;margin:2em 0 0}
-.tworlds li{border-left:6px solid #999;padding:.25em 0 .25em .7em;margin:0 0 .5em;font-family:"Alegreya Sans",sans-serif}
-.tworlds li span{color:#6C6257}
-.big{font-size:1.12em}
-.kinds dt{font-weight:700;margin-top:.6em}
-.kinds dd{margin:0 0 .2em 0}
-.note{font-style:italic;color:#4A4038}
-.how li{margin-bottom:.6em}
-.chead{border-bottom:3px solid #999;margin:0 0 1.2em;padding-bottom:.6em}
-.chead h1{margin:.2em 0 .2em}
-.clead{font-style:italic;color:#4A4038;margin:0}
-.ptitle{border-top:10px solid #999;padding-top:1.2em}
-.ptitle h1{font-size:3em;margin:.1em 0 .05em}
-.wlead{font-size:1.12em}
-.core{font-style:italic}
-.turn{border-left:6px solid #999;background:#F4EFE7;padding:.6em .9em;margin:1em 0 1.2em}
-.turn .yr{font-weight:700;font-size:2em;line-height:1;display:block;margin-bottom:.15em}
-.turn p{margin:0}
-.turn .eb{display:block}
-table{border-collapse:collapse;width:100%;font-family:"Alegreya Sans",sans-serif;font-size:.86em;line-height:1.35}
-th,td{text-align:left;vertical-align:top;padding:.3em .5em .3em 0;border-bottom:1px solid #DCD0BE}
-thead th{border-bottom:1.5px solid #6C6257;font-weight:700}
-.tw{margin:.8em 0 1.2em}
-.infobox th{font-family:"IBM Plex Mono",Menlo,monospace;font-weight:400;font-size:.78em;letter-spacing:.06em;text-transform:uppercase;width:28%;padding-top:.45em}
-.glance table{margin-bottom:1.4em}
-.grades td.g{font-weight:700;white-space:nowrap}
-.sec>h2{border-top:2px solid #999;padding-top:.4em}
-.chead+.sec>h2{border-top:none;padding-top:0}
-.slead{font-size:1.04em}
-.glead{font-style:italic;color:#4A4038}
-.box,.lfref{border-left:4px solid #999;padding:.5em .9em;margin:1em 0;background:#F7F3EC;font-family:"Alegreya Sans",sans-serif;font-size:.92em}
-.box .eb{margin:0 0 .3em}
-.lfref .eb{display:block}
-.lfref a{font-family:"Alegreya",Georgia,serif;font-weight:700;font-size:1.08em}
-.lfref .lfl{display:block;color:#4A4038;margin-top:.2em}
-.tomake{font-family:"Alegreya Sans",sans-serif;font-size:.86em;color:#6C6257;font-style:italic}
-figure.fig{margin:1.2em 0 1.6em;page-break-inside:avoid;break-inside:avoid}
-figure.fig .im{margin:0;line-height:0}
-figure.fig img{width:100%;height:auto;display:block}
-figcaption{font-family:"Alegreya Sans",sans-serif;font-size:.84em;line-height:1.3;margin-top:.45em;color:#3A322B}
-figcaption .ft{font-weight:700;color:#221D18}
-figcaption .fc{margin-left:.35em}
-figcaption .fc::before{content:"· ";color:#9A8F82}
-figcaption .fm{margin-left:.35em;color:#6C6257;font-style:italic}
-ol.cells{list-style:none;padding:0;margin:.35em 0 0;font-size:.92em;color:#4A4038}
-ol.cells li{display:inline-block;vertical-align:top;margin:0 .2em .15em 0;width:32%}
-ol.cells.c2 li{width:48%}
-ol.cells.tx li{display:block;width:auto;margin:0 0 .35em}
-ol.cells .cl{font-weight:700;color:#221D18}
-ol.cells.tx .sep{display:none}
-ol.cells .ct{display:block;margin-left:1.6em;color:#4A4038}
-ol.cells .n{display:inline-block;min-width:1.25em;text-align:center;font-size:.8em;font-weight:700;color:#fff;background:#6C6257;border-radius:.6em;margin-right:.25em;line-height:1.35}
-.lf .lf-h1{font-family:"Alegreya Sans",sans-serif;font-size:.86em;color:#6C6257;font-style:italic}
-.lf h2{font-size:1.3em}
-.lf h3{font-size:1.08em}
+b,strong{font-weight:600}
+abbr{text-decoration:none;border:0}
+.eb{font-family:@MONO@;font-weight:500;font-size:.68em;line-height:1.45;letter-spacing:.08em;text-transform:uppercase;color:@MUTED@;font-style:normal;font-variant-numeric:lining-nums}
+p.eb{margin:0 0 .45em}
+.sm,.muted{color:@MUTED@}
+.sm{font-family:@SANS@;font-size:.84em}
+.note{color:@INK2@;font-style:italic}
+code{font-family:@MONO@;font-size:.82em}
+p.bandp{margin:0 0 1.4em;line-height:0}
+img.band{display:block;width:100%;height:auto}
+/* title page */
+.titlepage{padding-top:1.5em}
+.titlepage .eb{margin-bottom:1.2em}
+.titlepage h1{font-size:3.1em;line-height:.95;letter-spacing:-.025em;margin:0 0 .25em}
+.titlepage h1.brand{font-style:italic;font-weight:400}
+.titlepage .sub{font-family:@SANS@;font-size:1em;color:@INK2@;margin:0 0 1.6em}
+.titlepage .q{font-size:1.45em;line-height:1.25;margin:0 0 1.4em;letter-spacing:-.01em}
+.tworlds{list-style:none;padding:0;margin:1.6em 0 0;border-top:1px solid @INK@}
+.tworlds li{border-left:4px solid @MUTED@;border-bottom:1px solid @RULE@;padding:.55em 0 .55em .8em;margin:0}
+.tworlds b{display:block;font-weight:500;font-size:1.15em}
+.tworlds span{font-family:@SANS@;font-size:.84em;color:@MUTED@}
+.titlepage .by{font-family:@SANS@;font-size:.88em;color:@INK2@;margin-top:2.4em;padding-top:.7em;border-top:1px solid @RULE@}
+/* introduction, how to read */
+.big{font-size:1.2em;line-height:1.45}
+.kinds dt{font-family:@SANS@;font-weight:600;font-size:.92em;margin-top:.8em}
+.kinds dd{margin:.1em 0 0}
+ol.parts{list-style:none;padding:0;margin:.6em 0 1.2em;border-top:1px solid @INK@}
+ol.parts li{border-left:4px solid @MUTED@;border-bottom:1px solid @RULE@;padding:.5em 0 .5em .8em}
+ol.parts a{font-weight:500;font-size:1.1em;text-decoration:none}
+ol.parts .sm{display:block}
+ol.how{padding-left:1.4em}
+ol.how li{margin-bottom:.7em}
+/* part opener: the civilisation's home */
+.ptitle h1{font-size:3.2em;line-height:.95;letter-spacing:-.025em;margin:.1em 0 .45em}
+.wlead{font-size:1.18em;line-height:1.5;color:@INK2@}
+.turn{border-top:1px solid @INK@;border-bottom:1px solid @RULE@;padding:.8em 0 .6em;margin:1.2em 0 1.3em}
+.turn .yr{display:block;font-family:@MONO@;font-weight:500;font-size:2.7em;line-height:.95;letter-spacing:-.05em;margin:0 0 .15em;font-variant-numeric:lining-nums}
+.turn p{font-size:1.14em;line-height:1.4;margin:0}
+.turn .eb{display:block;margin-bottom:.3em}
+dl.qa{margin:0 0 1.2em}
+dl.qa dt{font-family:@MONO@;font-weight:500;font-size:.68em;letter-spacing:.08em;text-transform:uppercase;color:@MUTED@;margin:1em 0 .3em}
+dl.qa dd{margin:0}
+dl.qa dd.idea{font-style:italic;font-size:1.12em;line-height:1.4;padding-left:.8em;border-left:3px solid @INK@}
+.realnote{font-family:@SANS@;font-size:.88em;line-height:1.5;color:@INK2@;background:@SURFACE@;border:1px solid @RULE@;padding:.8em 1em .3em;margin:1.2em 0}
+.realnote ul{list-style:none;padding:0;margin:0 0 .6em}
+.realnote li{margin:0 0 .5em}
+.realnote b{color:@INK@}
+.glance h2{margin-top:1.4em}
+/* key facts: the site's dl rows as a table (ink rule on top, hairlines between) */
+table.kf{border-collapse:collapse;width:100%;border-top:1px solid @INK@;font-family:@SANS@;font-size:.88em;line-height:1.45;margin:0 0 1.6em}
+table.kf th{font-weight:400;color:@MUTED@;text-align:left;vertical-align:top;width:30%;padding:.5em 1em .5em 0;border-bottom:1px solid @RULE@}
+table.kf td{text-align:left;vertical-align:top;padding:.5em 0;border-bottom:1px solid @RULE@;color:@INK@}
+.specs{margin:.4em 0 1.6em}
+.specs table.kf{margin-bottom:0}
+/* chapters and topics */
+.chead{border-top:1px solid @INK@;padding-top:.6em;margin:0 0 1.8em}
+.chead h1{font-size:2.6em;margin:.2em 0 .3em}
+.clead{font-size:1.12em;line-height:1.45;color:@INK2@;margin:0}
+.sec{margin-top:2.8em}
+.chead+.sec{margin-top:0}
+.shead{border-top:1px solid @INK@;padding-top:.55em;margin:0 0 1em}
+.shead h2{font-size:2.05em;line-height:1.02;letter-spacing:-.02em;margin:.15em 0 0}
+.chead+.sec .shead{border-top:0;padding-top:0}
+.chead+.sec .shead .eb{display:none}
+.slead{margin:0 0 1.2em}
+.slead>p:first-child{font-size:1.16em;line-height:1.45}
+.slead ul,.slead ol{padding-left:1.3em}
+.grp{margin-top:2em}
+.grp-first{margin-top:1.2em}
+.grp>h3{font-size:1.45em;font-weight:400;letter-spacing:-.01em;border-top:1px solid @INK@;padding-top:.45em;margin:0 0 .5em}
+.glead{color:@INK2@}
+.block{background:@SURFACE@;border:1px solid @RULE@;padding:.9em 1em .3em;margin:1.2em 0 1.6em}
+.block p{font-size:.98em;line-height:1.6;color:@INK2@}
+.lfref{border-top:1px solid @INK@;border-bottom:1px solid @RULE@;padding:.6em 0 .2em;margin:1.8em 0}
+.lfref .lft{margin:0 0 .25em}
+.lfref .lft a{font-weight:500;font-size:1.25em;text-decoration:none}
+.lfref .lfl{font-family:@SANS@;font-size:.88em;color:@INK2@}
+/* figures: the picture, then plate number, title, caption, and every panel's own caption */
+figure.fig{margin:1.4em 0 2em}
+figure.fig .im{margin:0;line-height:0;text-align:center;page-break-inside:avoid;break-inside:avoid;page-break-after:avoid;break-after:avoid}
+figure.fig img{display:block;max-width:100%;height:auto;margin:0 auto}
+figcaption{font-family:@SANS@;font-size:.88em;line-height:1.45;color:@INK2@;margin-top:.6em}
+figcaption p{margin:0}
+figcaption .fk{line-height:1.3}
+.pl{font-family:@MONO@;font-weight:500;font-size:.78em;letter-spacing:.08em;text-transform:uppercase;font-variant-numeric:lining-nums}
+figcaption .fm{font-family:@MONO@;font-size:.78em;letter-spacing:.06em;text-transform:uppercase;color:@MUTED@}
+figcaption .ft{font-family:@SERIF@;font-weight:500;font-size:1.3em;line-height:1.25;color:@INK@;margin:.15em 0 .15em}
+figcaption .fcap{margin:0 0 .25em}
+ol.idx{list-style:none;padding:.55em 0 0;margin:.55em 0 0;border-top:1px solid @RULE@}
+ol.idx li{display:inline-block;vertical-align:top;width:31%;margin:0 1% .3em 0}
+ol.idx.c2 li{width:47%}
+ol.idx.c1 li{display:block;width:auto}
+ol.idx.tx li{display:block;width:auto;margin:0 0 .65em 1.9em;page-break-inside:avoid;break-inside:avoid}
+ol.idx .n{display:inline-block;min-width:1.5em;font-family:@MONO@;font-weight:500;font-size:.86em;color:@MUTED@;font-variant-numeric:lining-nums}
+ol.idx.tx .n{width:1.9em;min-width:0;margin-left:-1.9em}
+ol.idx .lb{color:@INK@}
+ol.idx.tx .lb{font-weight:600}
+ol.idx .tx{display:block;color:@INK2@}
+/* real and invented (the "What is real, what is invented" topic) */
+.notes{margin:0 0 .8em}
+.cnote{border-top:2px solid @RULE2@;padding-top:.5em;margin:0 0 .9em}
+.cnote p.nt{font-size:.96em;color:@INK2@}
+.still{font-family:@MONO@;font-size:.78em;line-height:1.6;color:@MUTED@}
+ul.verdicts{list-style:none;padding:0;margin:0 0 1em}
+ul.verdicts li{margin:0 0 .6em}
+ul.qlist{list-style:none;padding:0;margin:0;border-top:1px solid @RULE@;font-family:@SANS@;font-size:.88em}
+ul.qlist li{padding:.4em 0;border-bottom:1px solid @RULE@}
+ul.qlist .pl{color:@MUTED@;margin-right:.4em}
+ul.qlist .qn{display:block;color:@TODO@;font-size:.92em}
+/* attested / adapted / invented badges */
+.tag-b{display:inline-block;font-family:@MONO@;font-weight:500;font-size:.66em;line-height:1;letter-spacing:.04em;padding:.2em .35em;border:1px solid;border-radius:3px;vertical-align:.12em;white-space:nowrap;font-style:normal}
+.tag-b.t-a{color:@OK@}
+.tag-b.t-i{color:@MUTED@;border-style:dashed}
+td.tagcell{white-space:nowrap}
+.lf-key{font-family:@SANS@;font-size:.86em;line-height:1.6;color:@INK2@;background:@SURFACE@;border:1px solid @RULE@;padding:.5em .8em}
+.lf-key>b{font-family:@MONO@;font-weight:500;font-size:.78em;letter-spacing:.1em;text-transform:uppercase;color:@MUTED@;margin-right:.6em}
+/* tables in long texts and documents */
+table{border-collapse:collapse;width:100%;font-family:@SANS@;font-size:.84em;line-height:1.4;font-variant-numeric:lining-nums tabular-nums}
+th,td{text-align:left;vertical-align:top;padding:.4em .6em .4em 0;border-bottom:1px solid @RULE@}
+thead th{font-family:@MONO@;font-weight:500;font-size:.8em;letter-spacing:.06em;text-transform:uppercase;color:@MUTED@;border-bottom:1px solid @RULE2@}
+.tw{margin:.9em 0 1.3em;border-top:1px solid @INK@}
+/* long texts (Read in depth) */
+.lf .lf-h1{font-family:@MONO@;font-size:.78em;color:@MUTED@}
+.lf h2{font-size:1.5em;border-top:1px solid @RULE@;padding-top:.5em}
+.lf h3{font-size:1.18em}
 .lf ul,.lf ol{padding-left:1.3em}
-.lf li{margin-bottom:.3em}
-.gloss dt{font-weight:700;margin-top:.7em}
-.gloss dd{margin:0 0 .2em 0}
-.see{font-style:italic;color:#6C6257}
-ol.loi{padding-left:1.4em}
-ol.loi li{margin-bottom:.35em}
-ol.loi .sm{display:block}
-.credits dt{font-weight:700;margin-top:.7em}
-.credits dd{margin:0}
-.rev li,.miss li,.fixes li{margin-bottom:.35em}
-.kit{list-style:none;padding:0}
-nav#toc ol{list-style:none;padding-left:0}
-nav#toc ol ol{padding-left:1.2em;font-size:.95em}
-nav#toc li{margin:.25em 0}
-nav#toc>ol>li{margin-top:.6em}
+.lf li{margin-bottom:.35em}
+.lf blockquote,.wdoc blockquote{margin:0 0 .9em;padding-left:.9em;border-left:3px solid @INK@;color:@INK2@}
+.lf hr{border:0;border-top:1px solid @RULE@}
+/* documents from inside the world */
+.wdoc{background:@SURFACE@;border:1px solid @RULE2@;padding:1.3em 1.2em .6em;margin:1.6em 0 2em}
+.wdoc .dmeta{border-bottom:2px solid @INK@;padding-bottom:.45em;margin:0 0 1em}
+.wdoc .dmeta .eb{margin:0 0 .2em}
+.wdoc h2{font-size:1.6em;font-weight:500;letter-spacing:-.01em;margin:0 0 .7em}
+.wdoc .dbody{font-size:1.02em;line-height:1.65}
+.wdoc h3{font-size:1.1em}
+/* essentials (the canon card) */
+.card h2{border-top:1px solid @INK@;padding-top:.45em}
+ol.cc-const{list-style:none;padding:0;margin:0}
+ol.cc-const li{padding:.6em 0 .6em 2.4em;border-bottom:1px solid @RULE@}
+ol.cc-const .n{display:inline-block;width:2.4em;margin-left:-2.4em;font-family:@MONO@;font-weight:500;font-size:.82em}
+ol.cc-const b{font-weight:500;font-size:1.08em}
+ol.cc-const .ct{display:block;font-family:@SANS@;font-size:.88em;line-height:1.5;color:@INK2@;margin-top:.15em}
+.cc-copy{background:@SURFACE@;border:1px solid @RULE2@;padding:.7em 1em .2em;margin:0 0 1em}
+.cc-copy blockquote{margin:0}
+.cc-item{margin:0 0 1.5em;page-break-inside:avoid;break-inside:avoid}
+.cc-item p{font-family:@SANS@;font-size:.88em;line-height:1.5;color:@INK2@;margin:0 0 .2em}
+.cc-item p.ci{line-height:0;margin:0 0 .5em}
+.cc-item p.ci img{display:block;width:100%;max-width:26em;height:auto}
+.cc-item p.cn{font-family:@SERIF@;font-weight:500;font-size:1.15em;line-height:1.25;color:@INK@}
+.cc-item p.eb{font-family:@MONO@;font-size:.66em;color:@MUTED@;margin:0 0 .3em}
+ul.cc-never{list-style:none;padding:0;margin:0 0 1em}
+ul.cc-never li{padding-left:1.4em;margin:0 0 .45em;font-size:.97em;line-height:1.5;color:@INK2@}
+ul.cc-never .mk{display:inline-block;width:1.4em;margin-left:-1.4em;font-family:@MONO@;font-weight:500;color:@TODO@}
+/* glossary, list of plates, credits */
+.glossary h2{border-top:1px solid @INK@;padding-top:.45em}
+.gloss dt{font-weight:500;font-size:1.1em;margin-top:.9em}
+.gloss dd{margin:.1em 0 0;color:@INK2@}
+.see{font-family:@SANS@;font-size:.86em;color:@MUTED@}
+ul.loi{list-style:none;padding:0;margin:0;border-top:1px solid @INK@}
+ul.loi li{padding:.45em 0;border-bottom:1px solid @RULE@}
+ul.loi .pl{color:@MUTED@;margin-right:.3em}
+ul.loi a{font-weight:500;text-decoration:none}
+ul.loi .sm{display:block}
+.credits dt{font-family:@SANS@;font-weight:600;font-size:.92em;margin-top:.8em}
+.credits dd{margin:.1em 0 0}
+.cite{font-family:@SANS@;font-size:.88em;color:@INK2@;background:@SURFACE@;border:1px solid @RULE@;padding:.6em .8em}
+.cite b{font-family:@MONO@;font-weight:500;font-size:.8em;letter-spacing:.08em;text-transform:uppercase;color:@MUTED@;margin-right:.4em}
+/* contents */
+nav#toc h1{margin-bottom:.6em}
+nav#toc ol{list-style:none;padding-left:0;margin:0}
+nav#toc>ol>li{border-top:1px solid @INK@;padding:.5em 0 .3em;margin:0}
+nav#toc>ol>li>a{font-size:1.15em;font-weight:500}
+nav#toc ol ol{padding-left:1em;font-family:@SANS@;font-size:.9em;margin:.3em 0 .2em}
+nav#toc ol ol li{margin:.25em 0}
+nav#toc ol ol ol{font-size:.95em;color:@INK2@}
 nav#toc a{text-decoration:none}
+"""
+
+EPUB_HEAD = """
+@namespace epub "http://www.idpf.org/2007/ops";
 nav[epub|type~="landmarks"]{display:none}
 """
 
 EPUB_EXTRA = """
-@namespace epub "http://www.idpf.org/2007/ops";
-body{padding:0 2%}
+body{padding:0 3%}
 .cover{margin:0;padding:0;text-align:center}
 .cover svg{height:100%;width:100%}
+figure.fig img{max-height:94vh}
 """
 
 PRINT_CSS = """
-@page{size:A4;margin:21mm 17mm 22mm 17mm;
-  @bottom-center{content:counter(page);font-family:"Alegreya Sans",sans-serif;font-size:8.5pt;color:#6C6257}}
+@page{size:A4;margin:20mm 17mm 21mm 17mm;background:#f2f1ec;
+  @bottom-center{content:counter(page);font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:7.5pt;letter-spacing:.06em;color:#6b675d}}
 @page :left{margin-left:17mm;margin-right:21mm}
 @page :right{margin-left:21mm;margin-right:17mm}
 @page :blank{@bottom-center{content:none}}
 @page cover{margin:0;@bottom-center{content:none}}
 @page front{@bottom-center{content:none}}
-html{font-size:10.4pt}
-body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact;hyphens:auto;-webkit-hyphens:auto}
+html{font-size:10.3pt;background:#f2f1ec}
+body{-webkit-print-color-adjust:exact;print-color-adjust:exact;hyphens:auto;-webkit-hyphens:auto}
 .doc{break-before:page}
 .blankpage{height:1px}
 .coverdoc{position:relative}
@@ -879,57 +1335,59 @@ body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact;h
 .doc.coverdoc img{display:block;width:210mm;height:297mm;object-fit:cover}
 .doc.front{page:front}
 p,li,dd{orphans:2;widows:2}
-.slead p,.lf p,.how li,.big,.wlead,.core,.kinds dd{text-align:justify}
-.slead,.lf>p,.lf>ul,.lf>ol,.lf>h2,.lf>h3,.lf>h4,.glead,.clead,.kinds,.how,.note,.big,p.lead{max-width:136mm}
-.chead{margin-top:18mm}
-.chead h1{font-size:27pt}
-.part .ptitle{margin-top:34mm;min-height:200mm}
-.part .ptitle h1{font-size:46pt}
-.part .ptitle .wlead,.part .ptitle .core{max-width:136mm}
+.slead p,.lf p,.how li,.big,.wlead,.kinds dd,.wdoc .dbody p{text-align:justify}
+.slead>p:first-child,.wlead p{text-align:left;hyphens:manual;-webkit-hyphens:manual}
+.slead,.lf>p,.lf>ul,.lf>ol,.lf>h2,.lf>h3,.lf>h4,.lf>blockquote,.glead,.clead,.kinds,.how,.note,.big,.wlead,.turn p,dl.qa,.realnote,.block,.lfref,.notes,.still,ul.verdicts,.card>p,.card ul.cc-never,.cc-copy{max-width:132mm}
+.chead{margin-top:16mm}
+.chead h1{font-size:30pt}
+.shead h2{font-size:22pt}
+.sec{break-before:page;margin-top:0}
+.chead+.sec{break-before:auto}
+.part .ptitle{margin-top:6mm}
+.part .ptitle h1{font-size:48pt}
 .part .glance{break-before:page}
-.part .glance h2{margin-top:0;font-size:15pt}
-.part .glance table{margin-bottom:6mm}
-.chead+.sec>h2{margin-top:4mm}
-h2{font-size:15.5pt}
-.sec>h2{margin-top:9mm}
-figure.fig{margin:4mm 0 6mm}
+.part .glance h2{margin-top:0;font-size:16pt}
+.part .sec{break-before:page}
+h2{font-size:16pt}
+figure.fig{margin:4mm 0 7mm}
+figure.fig img{max-height:205mm;width:auto;max-width:100%}
 figcaption{font-size:8.6pt}
-ol.cells{display:grid;grid-template-columns:repeat(3,1fr);column-gap:3mm;row-gap:.4mm}
-ol.cells.c2{grid-template-columns:repeat(2,1fr)}
-ol.cells li{width:auto;margin:0}
-ol.cells.tx{font-size:7.8pt;row-gap:1.2mm;line-height:1.28}
-ol.cells.tx li{margin:0;break-inside:avoid}
-ol.cells.tx .ct{margin-left:0}
-.titlepage{padding-top:52mm}
-.titlepage .eb{font-size:9pt}
-.titlepage h1{font-size:68pt;margin-top:3mm}
-.titlepage .sub{font-size:17pt}
-.titlepage .tworlds{margin-top:16mm}
-.titlepage .tworlds li{font-size:13pt;border-left-width:8px;padding:1.2mm 0 1.2mm 4mm;margin-bottom:3mm}
-.titlepage .by{font-size:11pt;max-width:120mm;margin-top:22mm}
-.ver{font-family:"Alegreya Sans",sans-serif;font-size:8.5pt;color:#6C6257;position:absolute;bottom:0}
+ol.idx{display:grid;grid-template-columns:repeat(3,1fr);column-gap:5mm;row-gap:.6mm}
+ol.idx.c2{grid-template-columns:repeat(2,1fr)}
+ol.idx.c1{grid-template-columns:1fr}
+ol.idx li,ol.idx.tx li{width:auto;margin:0}
+ol.idx.tx{font-size:8pt;row-gap:2.2mm;line-height:1.32}
+ol.idx.tx li{break-inside:avoid;padding-left:5.2mm}
+ol.idx.tx .n{width:5.2mm;margin-left:-5.2mm}
+.cc-items{display:grid;grid-template-columns:repeat(2,1fr);column-gap:7mm}
+.cc-items.looks{grid-template-columns:repeat(3,1fr);column-gap:5mm}
+.titlepage{padding-top:30mm}
+.titlepage h1{font-size:64pt}
+.titlepage .q{font-size:21pt;max-width:150mm}
+.titlepage .tworlds{margin-top:14mm}
+.titlepage .by{max-width:130mm;margin-top:20mm}
 .tw{break-inside:auto}
 tr{break-inside:avoid}
-.lf table{font-size:8.2pt}
-.grades{font-size:8pt}
-.glossary dl.gloss,.figlist ol.loi{columns:2;column-gap:8mm}
+.lf table{font-size:8pt}
+.glossary dl.gloss{columns:2;column-gap:9mm}
 .gloss dt{break-after:avoid}
 .gloss dd{break-inside:avoid}
-ol.loi li{break-inside:avoid;font-size:9pt}
-.pn{display:inline-block;min-width:2.4em;text-align:right;font-family:"Alegreya Sans",sans-serif;font-variant-numeric:tabular-nums;margin-left:.4em;color:#4A4038}
-.lfref .pn::before{content:"p. ";color:#6C6257}
-.lfref .pn{min-width:0;text-align:left}
+ul.loi li{break-inside:avoid;font-size:9pt}
+.wdoc{break-inside:auto}
+.pn{display:inline-block;min-width:2.4em;text-align:right;font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:.85em;font-variant-numeric:tabular-nums;margin-left:.4em;color:#6b675d}
+.lfref .pn::before,ol.parts .pn::before{content:"p. "}
+.lfref .pn,ol.parts .pn{min-width:0;text-align:left}
+nav.ptoc h1{margin-bottom:6mm}
 nav.ptoc ol{list-style:none;padding:0;margin:0}
-nav.ptoc>ol>li{margin:4.5mm 0 1mm;break-inside:avoid}
-ol.loi a,.lfref a,.see a{text-decoration:none}
+nav.ptoc>ol>li{margin:0;padding:2.6mm 0 1.4mm;border-top:1px solid #16150f;break-inside:avoid}
+ol.loi a,.lfref a,.see a,ol.parts a{text-decoration:none}
 nav.ptoc li a{display:flex;align-items:baseline;text-decoration:none}
 nav.ptoc li a .t{flex:none;max-width:85%}
-nav.ptoc li a .dots{flex:1;border-bottom:1px dotted #B8AC9C;margin:0 2mm;transform:translateY(-1mm)}
-nav.ptoc>ol>li>a{font-weight:700;font-size:11.5pt}
-nav.ptoc ol ol{padding-left:6mm;font-size:9.8pt}
-nav.ptoc ol ol li{margin:.6mm 0}
-nav.ptoc .sw{display:inline-block;width:3mm;height:3mm;border-radius:50%;margin-right:2mm}
-.ptoc-wrap{columns:1}
+nav.ptoc li a .dots{flex:1;border-bottom:1px dotted #bdb9ae;margin:0 2mm;transform:translateY(-1mm)}
+nav.ptoc>ol>li>a{font-weight:500;font-size:12pt}
+nav.ptoc ol ol{padding-left:6mm;font-family:"Inter Tight",sans-serif;font-size:9pt;margin-top:1mm}
+nav.ptoc ol ol li{margin:.8mm 0}
+nav.ptoc .sw{display:inline-block;width:3mm;height:3mm;margin-right:2mm}
 """
 
 
@@ -951,6 +1409,42 @@ def resolve_links(docs, mode):
         for m in re.finditer(r'\sid="([^"]+)"', d.body):
             where.setdefault(m.group(1), d.name)
     out = {}
+
+    def site_target(path, frag):
+        """the book id for a site address (/<wid>/, /<wid>/<sid>/#lf-..., /<wid>/glossary/#term, ...), or None"""
+        parts = [x for x in path.strip("/").split("/") if x]
+        if not parts:
+            return None
+        if parts[0] == "glossary":
+            return frag
+        wid, rest = parts[0], parts[1:]
+        if not rest:
+            return wid
+        if rest[0] == "glossary":
+            return frag or f"glossary-{wid}"
+        if rest[0] == "figures":
+            return rest[1] if len(rest) > 1 else None
+        if rest[0] == "canon":
+            return f"{wid}-essentials"
+        if rest[0] == "documents":
+            return f"{wid}-doc-{slug(rest[1])}" if len(rest) > 1 else f"{wid}-documents"
+        if frag and frag.startswith("lf-"):
+            lid = frag[3:].split("-")[0]
+            return f"{wid}-{frag}" if f"{wid}-{frag}" in where else f"{wid}-lf-{lid}"
+        return f"sec-{wid}-{rest[0]}"
+
+    def site_link(m):
+        """links written for the website: kept when the book holds the target, else plain text"""
+        h, text = m.group(1), m.group(2)
+        if h.startswith(("@@", "#", "http:", "https:", "mailto:")):
+            return m.group(0)
+        if h.startswith("/"):
+            path, _, frag = h.partition("#")
+            tid = site_target(path, frag)
+            if tid and tid in where:
+                return f'<a href="@@{tid}">{text}</a>'
+        return f'<span class="ref-link">{text}</span>'
+
     for d in docs:
         def href(m):
             tid = m.group(1)
@@ -959,7 +1453,8 @@ def resolve_links(docs, mode):
             if mode == "print":
                 return f'href="#{tid}"'
             return f'href="{where[tid] if where[tid] != d.name else ""}#{tid}"'
-        b = re.sub(r'href="@@([^"]+)"', href, d.body)
+        b = re.sub(r'<a href="([^"]*)">(.*?)</a>', site_link, d.body, flags=re.S)
+        b = re.sub(r'href="@@([^"]+)"', href, b)
         if mode == "print":
             b = re.sub(r"@@PN:([^@]+)@@", r'<span class="pn" data-ref="\1">000</span>', b)
         else:
@@ -993,16 +1488,22 @@ def write_epub(book: Book, fontdir: Path | None, cover_img: Image.Image, out_pat
     ff = ""
     manifest = []
     if fontdir:
-        for fam, wt, st, fn in FACES:
+        for fam, wt, st, fn, *_ in FACES:
             shutil.copy(fontdir / fn, oebps / "fonts" / fn)
             manifest.append((f"font-{slug(fn)}", f"fonts/{fn}", "font/ttf", None))
             ff += f'@font-face{{font-family:"{fam}";font-weight:{wt};font-style:{st};src:url("../fonts/{fn}")}}\n'
-    (oebps / "css" / "book.css").write_text(ff + EPUB_EXTRA + BASE_CSS + world_css(book.worlds))
+    css = (ff + EPUB_HEAD + tokens(EPUB_EXTRA + BASE_CSS, LIGHT) + world_css(book.worlds)
+           + "\n@media (prefers-color-scheme: dark){\n" + tokens(BASE_CSS, DARK) + world_css(book.worlds, dark=True) + "\n}\n")
+    (oebps / "css" / "book.css").write_text(css)
     manifest.append(("css", "css/book.css", "text/css", None))
-    # images
-    for fid in dict.fromkeys(book.used_figs):
-        shutil.copy(book.fs[fid][0], oebps / "images" / f"{fid}.jpg")
-        manifest.append((f"img-{fid}", f"images/{fid}.jpg", "image/jpeg", None))
+    # images: the plates, then the code-drawn bands and the panel crops of the Essentials
+    imgs = {f"{fid}.jpg": book.fs[fid][0] for fid in dict.fromkeys(book.used_figs)}
+    for name, src in book.extra_imgs.items():
+        imgs.setdefault(name, src)
+    for name, src in imgs.items():
+        shutil.copy(src, oebps / "images" / name)
+        mt = "image/png" if name.endswith(".png") else "image/jpeg"
+        manifest.append((f"img-{slug(name.rsplit('.', 1)[0])}", f"images/{name}", mt, None))
     cover_img.save(oebps / "images" / "cover.jpg", "JPEG", quality=88, optimize=True)
     manifest.append(("cover-image", "images/cover.jpg", "image/jpeg", "cover-image"))
     cw, ch = cover_img.size
@@ -1056,14 +1557,14 @@ def write_epub(book: Book, fontdir: Path | None, cover_img: Image.Image, out_pat
     creator = re.search(r"\bby ([A-Z][\w'-]+(?: [A-Z][\w'-]+)*)", site["credits"][0]["text"])
     if site.get("author"):  # content/site.json author field (falls back to the "by <Name>" in the first credit)
         creator = re.match(r"(.+)", site["author"])
-    date = site["generated"]["date"]
+    date = book.edition  # the day this edition was built (content/site.json generated.date is the export date)
     meta = [f'<dc:identifier id="bookid">{book.ident}</dc:identifier>',
             f'<dc:title id="t1">{esc(book.title)}</dc:title><meta refines="#t1" property="title-type">main</meta>',
             f'<dc:title id="t2">{esc(book.subtitle)}</dc:title><meta refines="#t2" property="title-type">subtitle</meta>',
             f"<dc:language>{LANG}</dc:language>",
             f"<dc:date>{date}</dc:date>",
             f'<meta property="dcterms:modified">{date}T00:00:00Z</meta>',
-            f"<dc:description>{esc(site['intro'])}</dc:description>",
+            f"<dc:description>{esc(site['intro'] if book.whole else book.worlds[0]['lead'])}</dc:description>",
             "<dc:subject>Alternate history</dc:subject><dc:subject>World-building</dc:subject><dc:subject>Civilisation design</dc:subject>",
             '<meta name="cover" content="cover-image"/>',
             '<meta property="schema:accessMode">textual</meta><meta property="schema:accessMode">visual</meta>',
@@ -1168,20 +1669,23 @@ def build_print(book: Book, fontdir: Path | None, cover_img: Image.Image, out_pd
     from playwright.sync_api import sync_playwright
     import pypdf
 
-    pdir = BUILD / "print"
+    pdir = BUILD / f"print-{book.id}"
     if pdir.exists():
         shutil.rmtree(pdir)
     (pdir / "images").mkdir(parents=True)
-    for fid in dict.fromkeys(book.used_figs):
-        dst = pdir / "images" / f"{fid}.jpg"
+    imgs = {f"{fid}.jpg": book.fs[fid][0] for fid in dict.fromkeys(book.used_figs)}
+    for name, src in book.extra_imgs.items():
+        imgs.setdefault(name, src)
+    for name, src in imgs.items():
+        dst = pdir / "images" / name
         try:
-            os.link(book.fs[fid][0], dst)
+            os.link(src, dst)
         except OSError:
-            shutil.copy(book.fs[fid][0], dst)
+            shutil.copy(src, dst)
     cover_img.save(pdir / "images" / "cover.jpg", "JPEG", quality=90)
     ff = ""
     if fontdir:
-        for fam, wt, st, fn in FACES:
+        for fam, wt, st, fn, *_ in FACES:
             ff += f'@font-face{{font-family:"{fam}";font-weight:{wt};font-style:{st};src:url("{(fontdir / fn).as_uri()}")}}\n'
     bodies, where = resolve_links(book.docs, "print")
     # printed contents: parts and chapters (2 levels) with page numbers
@@ -1191,7 +1695,7 @@ def build_print(book: Book, fontdir: Path | None, cover_img: Image.Image, out_pd
             sw = ""
             w = next((w for w in book.worlds if w["id"] == tid), None)
             if w:
-                sw = f'<span class="sw" style="background:{w["accent"]}"></span>'
+                sw = f'<span class="sw" style="background:{w["acc"]}"></span>'
             o += (f'<li><a href="#{tid}"><span class="t">{sw}{esc(t)}</span><span class="dots"></span>'
                   f'<span class="pn" data-ref="{tid}">000</span></a>' + (ptoc(kids, lvl + 1) if kids and lvl < 2 else "") + "</li>")
         return o + "</ol>"
@@ -1205,7 +1709,7 @@ def build_print(book: Book, fontdir: Path | None, cover_img: Image.Image, out_pd
             pass  # part openers and their "at a glance" pages: page numbers, no running heads
         else:
             q = lambda s: '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
-            hs = 'font-family:"Alegreya Sans",sans-serif;font-size:8pt;color:#6C6257;letter-spacing:.02em'
+            hs = 'font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:7pt;color:#6b675d;letter-spacing:.08em;text-transform:uppercase'
             page_css.append(f"@page {pg}:left{{@top-left{{content:{q(v)};{hs}}}}}@page {pg}:right{{@top-right{{content:{q(r)};{hs}}}}}")
         recto = d.kind in ("part", "front") or d.etype == "introduction" or d.cls in ("glossary",)
         cls = " ".join(x for x in ["doc", d.cls, f"w-{d.world['id']}" if d.world else ""] if x)
@@ -1215,8 +1719,8 @@ def build_print(book: Book, fontdir: Path | None, cover_img: Image.Image, out_pd
                           + ptoc(book.toc) + "</nav></div>", True))
     page_css.append("@page front:left{@top-left{content:none}}@page front:right{@top-right{content:none}}")
     page_css.append("@page blank{@top-left{content:none}@top-right{content:none}@bottom-center{content:none}}")
-    head = (f'<!DOCTYPE html><html lang="{LANG}"><head><meta charset="utf-8"/><title>{esc(book.title)}</title><style>\n{ff}{BASE_CSS}\n'
-            f'{PRINT_CSS}\n{world_css(book.worlds, True)}\n' + "\n".join(page_css) + "\n</style></head><body>\n")
+    head = (f'<!DOCTYPE html><html lang="{LANG}"><head><meta charset="utf-8"/><title>{esc(book.title)}</title><style>\n{ff}{tokens(BASE_CSS, LIGHT)}\n'
+            f'{PRINT_CSS}\n{world_css(book.worlds)}\n' + "\n".join(page_css) + "\n</style></head><body>\n")
     # every page-run gets an id and an (empty) link from the cover, so Chromium writes a named destination for it
     marks = "".join(f'<a href="#doc-{k}"></a>' for k in range(len(parts)))
     cover = f'<div class="doc coverdoc"><img src="images/cover.jpg" alt=""/><div class="marks">{marks}</div></div>'
@@ -1287,25 +1791,38 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--no-pdf", action="store_true")
     ap.add_argument("--no-worlds", action="store_true", help="only the whole book")
+    ap.add_argument("--world", metavar="WID", help="build one civilisation only (its EPUB and, unless --no-pdf, its PDF); "
+                                                   "the other worlds' content is not read")
     ap.add_argument("--java", default=os.environ.get("FOUR_SUNS_JAVA", "java"))
     ap.add_argument("--epubcheck", default=os.environ.get("EPUBCHECK_JAR"))
     a = ap.parse_args()
+    t0 = time.time()
 
     OUT.mkdir(exist_ok=True)
     BUILD.mkdir(exist_ok=True)
-    content = Content()
-    print(f"content: {len(content.worlds)} worlds, {len(content.figs)} figures, {len(content.glossary)} glossary terms")
-    figsizes = derive_figures(content)
+    (CACHE / "img").mkdir(parents=True, exist_ok=True)
+    site_worlds = json.loads((CONTENT / "site.json").read_text())["worlds"]
+    if a.world and a.world not in site_worlds:
+        raise SystemExit(f"unknown world {a.world!r}; one of {', '.join(site_worlds)}")
+    content = Content(only=[a.world] if a.world else None)
+    print(f"content: {len(content.worlds)} world(s), {len(content.figs)} figures, {len(content.glossary)} glossary terms")
+    figsizes = derive_figures(content, prune=not a.world)
 
-    books = [Book(content, "four-suns", content.worlds, figsizes)]
-    if not a.no_worlds:
-        books += [Book(content, f"four-suns-{w['id']}", [w], figsizes) for w in content.worlds]
+    if a.world:
+        books = [Book(content, f"four-suns-{a.world}", content.worlds, figsizes)]
+    else:
+        books = [Book(content, "four-suns", content.worlds, figsizes)]
+        if not a.no_worlds:
+            books += [Book(content, f"four-suns-{w['id']}", [w], figsizes) for w in content.worlds]
     for b in books:
         b.build()
-    chars = "".join(re.sub(r"<[^>]+>", "", d.body) for d in books[0].docs) + "".join(
-        x["name"] + x["universe"] for x in content.worlds) + content.site["eyebrow"].upper()
+    site = content.site
+    chars = "".join(re.sub(r"<[^>]+>", "", d.body) for b in books for d in b.docs) + "".join(
+        x["name"] + x["universe"] + known_line(x) + x["turning_point"]["text"] + x.get("capital", "") for x in content.worlds) + (
+        site["eyebrow"] + site["subtitle"] + "Four Suns What if had never been conquered? An alternate history, seen in 2035 · "
+        "TURNING POINT CAPITAL KNOWN AS BY " + str(site.get("author") or "")).upper() + site["eyebrow"] + "×→←✓"
     fontdir = ensure_fonts(html.unescape(chars))
-    fonts = Fonts((CACHE / "fonts" / "static") if fontdir else None)
+    fonts = Fonts((CACHE / "fonts" / "static-site") if fontdir else None)
     heroes = {w["id"]: REPO / content.figs[w["infobox_figures"]["hero"]]["master"]["path"] for w in content.worlds}
 
     results = []
@@ -1321,7 +1838,7 @@ def main():
         if a.epubcheck and Path(a.epubcheck).exists():
             ec = run_epubcheck(a.java, a.epubcheck, out)
         results.append((b, out, errs, ec))
-        print(f"  {out.name}: {out.stat().st_size / 1e6:.1f} MB, {len(set(b.used_figs))} figures, {len(b.docs) + 2} XHTML files, "
+        print(f"  {out.name}: {out.stat().st_size / 1e6:.1f} MB, {len(set(b.used_figs))} plates, {len(b.docs) + 2} XHTML files, "
               f"structural errors: {len(errs)}" + (f", epubcheck exit {ec[0]}" if ec else ""))
         for e in errs[:20]:
             print("    !", e)
@@ -1329,13 +1846,17 @@ def main():
             print("    " + ec[1].replace("\n", "\n    ")[:4000])
     if not a.no_pdf:
         b = books[0]
-        cov = draw_cover(1654, 2339, content, fonts, None, heroes)
-        pdf = OUT / "four-suns.pdf"
-        print("  printing PDF (two passes) ...")
+        if b.whole:
+            cov = draw_cover(1654, 2339, content, fonts, None, heroes)
+        else:
+            cov = draw_cover(1654, 2339, content, fonts, b.worlds[0], heroes[b.worlds[0]["id"]])
+        pdf = OUT / f"{b.id}.pdf"
+        print(f"  printing {pdf.name} (two passes) ...")
         npages, missing, moved = build_print(b, fontdir, cov, pdf)
         print(f"  {pdf.name}: {pdf.stat().st_size / 1e6:.1f} MB, {npages} pages, unresolved page refs: {len(missing)}, moved after fill: {len(moved)}")
         for m in missing[:10]:
             print("    ! no page for", m)
+    print(f"done in {time.time() - t0:.0f} s")
     bad = any(r[2] for r in results) or any(r[3] and r[3][0] != 0 for r in results)
     return 1 if bad else 0
 

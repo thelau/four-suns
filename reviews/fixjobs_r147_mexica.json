@@ -1313,16 +1313,6 @@
    "exchange": "rewritten 1 Nov 2026 (evolution and exchange rule)"
   },
   {
-   "id": "atlas_rural_p7",
-   "image": "atlas_rural",
-   "panel": 7,
-   "priority": 2,
-   "scene": "A Tlaxcallan village under the Matlalcueye volcano: 3-8 storey flat-roofed buildings of pale grey andesite and white stucco with one red-and-white stepped parapet band, maguey-edged metepantli terraces; a rail stop whose side platform is level with the train doors, with a jade floor line (no yellow tactile strip); villagers in red-and-white bordered mantles.",
-   "ref1": "var_mex_var_region",
-   "why": "Multicoloured Mexican-pueblo houses and a yellow tactile strip; keeper ruling: andesite and white stucco with a red-white parapet band.",
-   "influence": false
-  },
-  {
    "id": "atlas_rural_p9",
    "image": "atlas_rural",
    "panel": 9,
@@ -2179,5 +2169,18 @@
   "City kit (31 Oct 2026, Mexica keeper): canon/mexica/city_kit.md locks the tower types, height bands, landmarks and three skyline viewpoints. Core block rewritten (no 'talud'); the r147 tower sentence, 'shaft', 'setback', 'talud' and 'podium' wording replaced in r145/r146/r147 scenes; 6 audit jobs added (vehicles_p1, ai_p6, atlas_seasons_p4, display_1_p5, atlas_districts_p4, atlas_defence_p8); city_kit p1-p9 is a new 3x3 reference grid (core false, ref1 none) to render after the reset, then attach to capital skyline prompts.",
   "Exchange pass, 1 Nov 2026 (Mexica keeper): street, market, food, home, youth, port, work and leisure scenes rewritten to the context ladder (mix tags L/H/F/N, partner-form foreign and hybrid objects, plain dose-0 items, foreigners in own dress); ritual, state, sacred, studio, aerial, nature and member-town jobs carry influence:false; ref1 var_mex_var_foreign replaced by var_mex_var_region (that sheet dresses foreigners in the fret); 13 new jobs appended (purity cells).",
   "Family and the life course, 1 Nov 2026 (Mexica keeper): 9 new jobs life_course_p1-p9 (new 3x3 grid, section family; 6 rites carry influence:false and name their own exchange items, 3 home/school scenes carry the EXCHANGE block). Not rendered."
+ ],
+ "superseded": [
+  {
+   "id": "atlas_rural_p7",
+   "image": "atlas_rural",
+   "panel": 7,
+   "priority": 2,
+   "scene": "A Tlaxcallan village under the Matlalcueye volcano: 3-8 storey flat-roofed buildings of pale grey andesite and white stucco with one red-and-white stepped parapet band, maguey-edged metepantli terraces; a rail stop whose side platform is level with the train doors, with a jade floor line (no yellow tactile strip); villagers in red-and-white bordered mantles.",
+   "ref1": "var_mex_var_region",
+   "why": "Multicoloured Mexican-pueblo houses and a yellow tactile strip; keeper ruling: andesite and white stucco with a red-white parapet band.",
+   "influence": false,
+   "superseded_by": "r149 atlas_rural_p7"
+  }
  ]
 }

@@ -30,5 +30,5 @@ The three poles came out of the same chain. With no war in the Ohio country in 1
 ## The military in daily view
 Civil. Rail depots with drill halls; a reserve line under a barrel vault learning to lay a pump hose; an unarmed Firekeepers' Guard in charcoal long coats at the Council fire house door; a customs gantry with sensors at the Eastern Door; a counter-drone net over a hydro intake; stretchers and field kitchens in a rail car; unarmed runners of the Runners' Service with pouches. No weapons drawn, no rank insignia, no parades, no fortress shapes. No nuclear arms or reactors, by decision: the deterrent is the closed door.
 
-## What this book does not show
-Anywhere: masks; condolence; the raising or deposing of a chief; real belts and strings; flags; lettering; portraits of leaders; named real people. In the plates of this chapter also: the Thanksgiving Address (which is never spoken at a state visit), Midwinter, feathers or the gustoweh.
+## What this book leaves out
+Some ceremonies and offices are private: the condolence, the raising or removal of a chief and the old belts are neither shown nor described, leaders are not portrayed, and no real living person is named. The Thanksgiving Address is never spoken at a state visit.

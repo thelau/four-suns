@@ -53,4 +53,4 @@ specs:
     - "Sport venues"
     - "Floors and bowls sunk into the ground so no roof stands over 22 m: long vaults on glulam arches spanning up to 110 m (Lake End Arena, 21,000 seats) and a canopied bowl for 76,000 (the Great Field)"
 ---
-Long narrow longhouse blocks of only three to five storeys under continuous barrel roofs of elm-bark-textured shingle, with smoke-hole skylights along the ridge, mass timber, stone and deck galleries.
+The longhouse never went away; it grew. A city block in Onondaga is a longhouse a hundred metres long and three to five storeys high, under one continuous barrel roof of elm-bark-textured shingle, with smoke-hole skylights along the ridge, mass timber walls over stone and deck galleries on the sides. Each floor is one clan house. The timelines below show how the bark house of 1500 became these blocks; the 2035 buildings follow them.

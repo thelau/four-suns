@@ -52,7 +52,7 @@ SCHEMA = "four-suns-content/1"
 SIG = (96, 54)                 # signature size (16:9)
 SAME = 0.6                     # mean abs grey difference (0-255) under which two files show the same picture
 CACHE = ROOT / "work" / "_export_cache" / "signatures.pkl"
-PLATE_KINDS = {"factboard", "fedboard", "script", "calendar", "divergence", "aquifer", "council", "transit", "family"}
+PLATE_KINDS = {"factboard", "fedboard", "script", "calendar", "divergence", "aquifer", "council", "transit", "family", "figures"}
 MAP_KINDS = {"worldmap", "regionmap", "map_trade", "map_politics", "map_city", "map_transit"}
 TITLE_PREFIX = re.compile(r"^(Atlas|Variation|Display|Digital|Geopolitics|Scale):\s*")
 NUM = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten", 12: "twelve"}
@@ -253,7 +253,7 @@ def write_json(path, obj):
 
 
 KEEP = {"README.md", "EDITING.md"}
-SOURCES = {"panels", ".upstream"}   # hand-written sources inside content/ (never pruned)
+SOURCES = {"panels", ".upstream", "calendars", "making_of", "open_questions", "prompts"}   # hand-written sources inside content/ (never pruned)
 
 
 def prune(out):

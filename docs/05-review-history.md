@@ -74,3 +74,15 @@ Doc sections with the same content were appended to the Claude Docs 'Expert revi
 - Content tests (reviews/content_test_mexica_inca.md, content_test_maya_haud.md): reader/editor/historian Mexica 6/6/7, Inca 6/6/6, Maya 6/6/7, Haudenosaunee 7/6/7. 71 text patches applied; world-expert rulings for all open contradictions (docs/canon/<world>.md "Rulings, 1 Nov 2026"); glossaries 57 -> 159 terms.
 - Fixed: grades replaced by "queued for regeneration" notes and a linked queue per civilisation; no tool names anywhere; How it is made; licence and contact; first plate before key facts; contents page opens on the city image; web images without burned-in labels; 44 drawn plates/maps without file paths; 12 stale maps redrawn and atlas re-exported; lighter fonts; phone menu, search page, plate page, atlas defaults.
 - Image notes for the next render wave: docs/15-render-backlog.md, "Content test image notes".
+
+## 10 Nov 2026: reader rounds 2-4, plate checks, queue check (no renders)
+- Reader round, three simulated readers aged 15-23 per civilisation, whole civilisation on a phone: Cemanahuac
+  (30 text fixes, 86 captions, 18 labels), the Maya League (51, 81, 16), the Longhouse Confederacy (28, 61, 20).
+  Main findings: captions that contradicted pictures; the one-line idea of each world not explained early; long runs
+  with no picture (overview factbook, dress); notes for makers left in reader text; our-world leaks in pictures.
+- Pictures against canon (world experts, cell by cell): Mexica 144 faulty cells, 141 already queued; Maya 73, 71;
+  Haudenosaunee 113, 107; Inca 58 checked, 47 queued correctly. 23 new jobs in wave 10, 12 older jobs replaced.
+- Historical figures plates: all four passed their world expert after corrections (see docs/02, 10 Nov).
+- Site round: 16 fixes verified on phone and desktop screenshots; build and link check pass.
+- Open for real advisers: lacrosse by gender, Sky Woman, wampum shown, Tadodaho wording (Haudenosaunee); invented Nahuatl
+  names and the new place names (Nahua); modern Yucatec spelling and the dress plates of living peoples (Maya).

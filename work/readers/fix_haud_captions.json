@@ -1,0 +1,1187 @@
+{
+ "patches": [
+  {
+   "file": "content/figures/haud/haud-arch35-2035-by-building-type.json",
+   "old": "\"text\": \"Shoppers move between stalls of braided white corn, squash and jars of maple syrup under a long glulam vault. The covered market keeps the barrel roof and ridge light of the longhouse.\"",
+   "new": "\"text\": \"Shoppers move between stalls of braided corn, squash and jars of honey and syrup under a long glulam vault. The covered market keeps the barrel roof and ridge light of the longhouse.\"",
+   "reason": "panel 5 text: jars are not all maple syrup",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-arch35-2035-by-building-type #5 text: Shoppers move between stalls of braided white corn, squash and jars of maple syrup under a long glulam vault. The covered market keeps the barrel roof and ridge light of the longhouse.",
+   "new": "Shoppers move between stalls of braided corn, squash and jars of honey and syrup under a long glulam vault. The covered market keeps the barrel roof and ridge light of the longhouse.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-above-from-above-and-afar.json",
+   "old": "\"label\": \"The lake and corridor from orbit\"",
+   "new": "\"label\": \"The lake and corridor from the air\"",
+   "reason": "panel 1 label: aerial view, not orbit",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-above-from-above-and-afar #1 label: The lake and corridor from orbit",
+   "new": "The lake and corridor from the air",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-above-from-above-and-afar.json",
+   "old": "\"text\": \"From high above, a line of barrel-roofed rows follows the lake shore and the corridor between autumn fields and forest. The east-west lowland south of the lake is the old trail of the Confederacy.\"",
+   "new": "\"text\": \"From high above, small barrel-roofed rows follow the lake shore and the corridor between autumn fields and forest. The east-west lowland south of the lake is the old trail of the Confederacy.\"",
+   "reason": "panel 1 text: aerial view, not orbit",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-above-from-above-and-afar #1 text: From high above, a line of barrel-roofed rows follows the lake shore and the corridor between autumn fields and forest. The east-west lowland south of the lake is the old trail of the Confederacy.",
+   "new": "From high above, small barrel-roofed rows follow the lake shore and the corridor between autumn fields and forest. The east-west lowland south of the lake is the old trail of the Confederacy.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-above-from-above-and-afar.json",
+   "old": "\"label\": \"Summer: the greenways in leaf\"",
+   "new": "\"label\": \"A lane between the rows\"",
+   "reason": "panel 3 label: no summer greenway in the picture; trucks shown (canon: no lorries)",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-above-from-above-and-afar #3 label: Summer: the greenways in leaf",
+   "new": "A lane between the rows",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-above-from-above-and-afar.json",
+   "old": "\"text\": \"People, handcarts and stacked firewood crowd an unpaved lane between low bark-roofed rows near the lake. In summer the city's rows are divided by greenways and cooperative Three Sisters plots.\"",
+   "new": "\"text\": \"People, handcarts and stacked firewood crowd a muddy lane between low bark-roofed halls, two trucks parked among them. The city's ordinary streets are paved tram streets with greenways and garden courts between the rows.\"",
+   "reason": "panel 3 text: no summer greenway in the picture; trucks shown (canon: no lorries)",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-above-from-above-and-afar #3 text: People, handcarts and stacked firewood crowd an unpaved lane between low bark-roofed rows near the lake. In summer the city's rows are divided by greenways and cooperative Three Sisters plots.",
+   "new": "People, handcarts and stacked firewood crowd a muddy lane between low bark-roofed halls, two trucks parked among them. The city's ordinary streets are paved tram streets with greenways and garden courts between the rows.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-above-from-above-and-afar.json",
+   "old": "\"label\": \"At roof height\"",
+   "new": "\"label\": \"Tram stop on the lakeshore\"",
+   "reason": "panel 4 label: ground-level platform, not roof height",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-above-from-above-and-afar #4 label: At roof height",
+   "new": "Tram stop on the lakeshore",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-above-from-above-and-afar.json",
+   "old": "\"text\": \"A family waits on a lakeside platform as a rust-and-cream tram arrives, cyclists passing on the path alongside. Tram streets run below the deck galleries of the long timber blocks.\"",
+   "new": "\"text\": \"A family waits on a lakeside platform as a rust-and-cream tram arrives, cyclists passing on the path alongside. Each tram line wears the colours of the cooperative that runs it.\"",
+   "reason": "panel 4 text: ground-level platform, not roof height",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-above-from-above-and-afar #4 text: A family waits on a lakeside platform as a rust-and-cream tram arrives, cyclists passing on the path alongside. Tram streets run below the deck galleries of the long timber blocks.",
+   "new": "A family waits on a lakeside platform as a rust-and-cream tram arrives, cyclists passing on the path alongside. Each tram line wears the colours of the cooperative that runs it.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-above-from-above-and-afar.json",
+   "old": "\"text\": \"A rust-and-cream train runs along a concrete viaduct above low vaulted halls near the lake. Most visitors arrive by the corridor line from Skahnéhtati, the Eastern Door.\"",
+   "new": "\"text\": \"A red-and-cream train runs along a concrete viaduct above low vaulted halls near the lake, a white works truck parked below. Most visitors arrive by the corridor line from Skahnéhtati, the Eastern Door.\"",
+   "reason": "panel 5 text: honest livery and truck",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-above-from-above-and-afar #5 text: A rust-and-cream train runs along a concrete viaduct above low vaulted halls near the lake. Most visitors arrive by the corridor line from Skahnéhtati, the Eastern Door.",
+   "new": "A red-and-cream train runs along a concrete viaduct above low vaulted halls near the lake, a white works truck parked below. Most visitors arrive by the corridor line from Skahnéhtati, the Eastern Door.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-above-from-above-and-afar.json",
+   "old": "\"label\": \"Lake End interchange from above\"",
+   "new": "\"label\": \"Lake End interchange platform\"",
+   "reason": "panel 7 label: platform view, not from above",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-above-from-above-and-afar #7 label: Lake End interchange from above",
+   "new": "Lake End interchange platform",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-above-from-above-and-afar.json",
+   "old": "\"text\": \"Two trams stand under a curved glulam canopy at a lakeside platform. Lake End joins the corridor rail, the trunk tram lines and the ferry piers, and about 400,000 people pass through on a weekday.\"",
+   "new": "\"text\": \"Two trams, one navy and white and one rust-red, stand under a curved glulam canopy at a lakeside platform. Lake End joins the corridor rail, the trunk tram lines and the ferry piers; about 400,000 people pass through on a weekday.\"",
+   "reason": "panel 7 text: platform view, not from above",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-above-from-above-and-afar #7 text: Two trams stand under a curved glulam canopy at a lakeside platform. Lake End joins the corridor rail, the trunk tram lines and the ferry piers, and about 400,000 people pass through on a weekday.",
+   "new": "Two trams, one navy and white and one rust-red, stand under a curved glulam canopy at a lakeside platform. Lake End joins the corridor rail, the trunk tram lines and the ferry piers; about 400,000 people pass through on a weekday.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-above-from-above-and-afar.json",
+   "old": "\"label\": \"Pine grove and council ground\"",
+   "new": "\"label\": \"Council ground from the platform\"",
+   "reason": "panel 8 label: no pine grove in the picture",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-above-from-above-and-afar #8 label: Pine grove and council ground",
+   "new": "Council ground from the platform",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-ai-ai-devices-and-media.json",
+   "old": "\"label\": \"Three Sisters field robots\"",
+   "new": "\"label\": \"Three Sisters cooperative field\"",
+   "reason": "panel 7 label: no robot visible",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-ai-ai-devices-and-media #7 label: Three Sisters field robots",
+   "new": "Three Sisters cooperative field",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-ai-ai-devices-and-media.json",
+   "old": "\"text\": \"A woman and a girl check an oval device among corn and squash while others tend the hills, a green cart of squash behind. Women-led cooperatives keep the Three Sisters planting and control the field machines.\"",
+   "new": "\"text\": \"A woman and a girl check an oval device among corn and squash while others tend the hills, a green cart behind. Women-led cooperatives keep the Three Sisters planting and decide which field machines may work it.\"",
+   "reason": "panel 7 text: no robot visible",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-ai-ai-devices-and-media #7 text: A woman and a girl check an oval device among corn and squash while others tend the hills, a green cart of squash behind. Women-led cooperatives keep the Three Sisters planting and control the field machines.",
+   "new": "A woman and a girl check an oval device among corn and squash while others tend the hills, a green cart behind. Women-led cooperatives keep the Three Sisters planting and decide which field machines may work it.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-defence-defence-and-civil-protection.json",
+   "old": "\"label\": \"Runners at the council ground\"",
+   "new": "\"label\": \"Two runners in sashes\"",
+   "reason": "panel 5 label: no council ground kerb visible",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-defence-defence-and-civil-protection #5 label: Runners at the council ground",
+   "new": "Two runners in sashes",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-defence-defence-and-civil-protection.json",
+   "old": "\"text\": \"Two runners in quilted jackets and white sashes with purple diamonds stand at the kerb, facing outward. While the Grand Council sits they keep visitors at the kerb, and they carry no weapons.\"",
+   "new": "\"text\": \"Two runners in quilted jackets and white sashes with purple diamonds stand together by a low stone wall. While the Grand Council sits they keep visitors at the kerb, and they carry no weapons.\"",
+   "reason": "panel 5 text: no council ground kerb visible",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-defence-defence-and-civil-protection #5 text: Two runners in quilted jackets and white sashes with purple diamonds stand at the kerb, facing outward. While the Grand Council sits they keep visitors at the kerb, and they carry no weapons.",
+   "new": "Two runners in quilted jackets and white sashes with purple diamonds stand together by a low stone wall. While the Grand Council sits they keep visitors at the kerb, and they carry no weapons.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-digital-devices-in-hands-and-homes.json",
+   "old": "\"text\": \"Four teenagers lean on a timber gallery above the tram street, a palm-stone on the table between them. A child's first device comes from the clan house at about eight, with no ads and no feed.\"",
+   "new": "\"text\": \"Four teenagers lean on a timber gallery above the tram street, a beaded table in front of them. A child's first device comes from the clan house at about eight, with no ads and no feed.\"",
+   "reason": "panel 9 text: no palm-stone on the table",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-digital-devices-in-hands-and-homes #9 text: Four teenagers lean on a timber gallery above the tram street, a palm-stone on the table between them. A child's first device comes from the clan house at about eight, with no ads and no feed.",
+   "new": "Four teenagers lean on a timber gallery above the tram street, a beaded table in front of them. A child's first device comes from the clan house at about eight, with no ads and no feed.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-display-civic-state-and-religious-display.json",
+   "old": "\"text\": \"A family stops at a framed lake photograph on the boardwalk wall while walkers pass. Neighbours hang a bead token on their block's elm board to ask, offer or announce.\"",
+   "new": "\"text\": \"A family stops at a framed lake picture on the boardwalk wall while walkers pass. Each block also keeps an elm board where neighbours hang a bead token to ask, offer or announce.\"",
+   "reason": "panel 2 text: the elm board is not in the frame",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-display-civic-state-and-religious-display #2 text: A family stops at a framed lake photograph on the boardwalk wall while walkers pass. Neighbours hang a bead token on their block's elm board to ask, offer or announce.",
+   "new": "A family stops at a framed lake picture on the boardwalk wall while walkers pass. Each block also keeps an elm board where neighbours hang a bead token to ask, offer or announce.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-display-civic-state-and-religious-display.json",
+   "old": "\"text\": \"A family strolls a waterfront avenue past shopfront panels showing a rain jacket and a boat motor. Partner shopfronts pay a levy in foreign money, and no flags or words appear.\"",
+   "new": "\"text\": \"A family strolls a waterfront avenue past shopfront panels showing a rain jacket and other goods. Partner shopfronts pay a levy in foreign money, and no flags or words appear.\"",
+   "reason": "panel 8 text: no boat motor visible",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-display-civic-state-and-religious-display #8 text: A family strolls a waterfront avenue past shopfront panels showing a rain jacket and a boat motor. Partner shopfronts pay a levy in foreign money, and no flags or words appear.",
+   "new": "A family strolls a waterfront avenue past shopfront panels showing a rain jacket and other goods. Partner shopfronts pay a levy in foreign money, and no flags or words appear.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-daynight-day-and-night.json",
+   "old": "\"text\": \"Young men run and pass with wooden sticks on a greenway field while grandmothers watch from the bank. Lacrosse is the Creator's Game, played for the Creator's enjoyment.\"",
+   "new": "\"text\": \"Young people run and pass with wooden sticks on a greenway field while grandmothers watch from the bank. Lacrosse is the Creator's Game, played for the Creator's enjoyment.\"",
+   "reason": "panel 5 text: a young woman with a stick is in the foreground; the text no longer says 'young men' (lacrosse by gender is an adviser question)",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-daynight-day-and-night #5 text: Young men run and pass with wooden sticks on a greenway field while grandmothers watch from the bank. Lacrosse is the Creator's Game, played for the Creator's enjoyment.",
+   "new": "Young people run and pass with wooden sticks on a greenway field while grandmothers watch from the bank. Lacrosse is the Creator's Game, played for the Creator's enjoyment.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-display-markets-and-commerce.json",
+   "old": "\"text\": \"Two beadworkers sit at a stall of baskets and bead strings beneath a rigid wolf plaque, the house's signature. Payment is two devices laid side by side, edges parallel, never touching.\"",
+   "new": "\"text\": \"Two beadworkers sit at a stall of baskets and bead strings beneath a rigid wolf plaque, the house's signature, two small card readers on the counter. Most buyers pay by laying two devices side by side.\"",
+   "reason": "panel 4 text: card readers are visible",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-display-markets-and-commerce #4 text: Two beadworkers sit at a stall of baskets and bead strings beneath a rigid wolf plaque, the house's signature. Payment is two devices laid side by side, edges parallel, never touching.",
+   "new": "Two beadworkers sit at a stall of baskets and bead strings beneath a rigid wolf plaque, the house's signature, two small card readers on the counter. Most buyers pay by laying two devices side by side.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-seasons.json",
+   "old": "\"text\": \"A family in quilted parkas walks a snowy path beside the half-frozen creek, steam rising from the heat vents. Midwinter opens in mid-January, about five days after the first new moon after the solstice.\"",
+   "new": "\"text\": \"A family in parkas walks a snowy path beside the half-frozen creek, snow on the barrel roofs behind. Midwinter opens in mid-January, about five days after the first new moon after the solstice.\"",
+   "reason": "panel 1 text: no heat vents; fur-trimmed hoods visible (not called fur-free)",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-seasons #1 text: A family in quilted parkas walks a snowy path beside the half-frozen creek, steam rising from the heat vents. Midwinter opens in mid-January, about five days after the first new moon after the solstice.",
+   "new": "A family in parkas walks a snowy path beside the half-frozen creek, snow on the barrel roofs behind. Midwinter opens in mid-January, about five days after the first new moon after the solstice.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-arch-t2-timeline-part-2.json",
+   "old": "\"label\": \"1930s, Steel tower\"",
+   "new": "\"label\": \"1930s, Tram line at dusk\"",
+   "reason": "panel 1 label: no steel tower in the picture",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-arch-t2-timeline-part-2 #1 label: 1930s, Steel tower",
+   "new": "1930s, Tram line at dusk",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-arch-t2-timeline-part-2.json",
+   "old": "\"text\": \"A crowd in beaded coats and shawls gathers by the tram line at dusk, a glass-vaulted hall behind. Electric trams and rail spread between the 1920s and the 1960s, and new halls still kept the vault.\"",
+   "new": "\"text\": \"A crowd in beaded coats and shawls gathers by a tram line at dusk, a stone monument and a glass-vaulted hall behind. Electric trams and rail spread between the 1920s and the 1960s, and new halls still kept the vault.\"",
+   "reason": "panel 1 text: no steel tower in the picture",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-arch-t2-timeline-part-2 #1 text: A crowd in beaded coats and shawls gathers by the tram line at dusk, a glass-vaulted hall behind. Electric trams and rail spread between the 1920s and the 1960s, and new halls still kept the vault.",
+   "new": "A crowd in beaded coats and shawls gathers by a tram line at dusk, a stone monument and a glass-vaulted hall behind. Electric trams and rail spread between the 1920s and the 1960s, and new halls still kept the vault.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-arch-t2-timeline-part-2.json",
+   "old": "\"text\": \"Visitors walk up to the treaty archive, a low concrete hall under a shallow vault with a purple-and-white bead band along its front.\"",
+   "new": "\"text\": \"Visitors walk up to the treaty archive, a low concrete hall under a shallow vault with a purple-and-white bead band and a large tree carved in relief on its front.\"",
+   "reason": "panel 4 text: tree relief visible",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-arch-t2-timeline-part-2 #4 text: Visitors walk up to the treaty archive, a low concrete hall under a shallow vault with a purple-and-white bead band along its front.",
+   "new": "Visitors walk up to the treaty archive, a low concrete hall under a shallow vault with a purple-and-white bead band and a large tree carved in relief on its front.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-arch-t2-timeline-part-2.json",
+   "old": "\"text\": \"Skywalkers in tan jackets work below the timber frame of the tower, before its shingle cladding went on. Onondaga allows itself one tower only, and this is the one.\"",
+   "new": "\"text\": \"Three people in tan work jackets stand by a barrel hall in the pines, the tower's bare timber frame rising behind. Onondaga allows itself one tower; in 2030 it was still an open frame, before the shingle cladding went on.\"",
+   "reason": "panel 8 text: nobody is working on the frame",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-arch-t2-timeline-part-2 #8 text: Skywalkers in tan jackets work below the timber frame of the tower, before its shingle cladding went on. Onondaga allows itself one tower only, and this is the one.",
+   "new": "Three people in tan work jackets stand by a barrel hall in the pines, the tower's bare timber frame rising behind. Onondaga allows itself one tower; in 2030 it was still an open frame, before the shingle cladding went on.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-tourists-tourists-and-visitors.json",
+   "old": "\"label\": \"A guide and her group on the lookout\"",
+   "new": "\"label\": \"A guide and his group on the lookout\"",
+   "reason": "panel 6 label: the guide is a man",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-tourists-tourists-and-visitors #6 label: A guide and her group on the lookout",
+   "new": "A guide and his group on the lookout",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-tourists-tourists-and-visitors.json",
+   "old": "\"text\": \"A guide points out over the lake and the rows to a group of visitors, the timber lookout rising beyond. Guides are named by clan houses and hold up no flag or umbrella.\"",
+   "new": "\"text\": \"A guide in a long green coat points out over the lake and the rows to a group of visitors on a timber deck. Guides are named by clan houses and hold up no flag or umbrella.\"",
+   "reason": "panel 6 text: the guide is a man",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-tourists-tourists-and-visitors #6 text: A guide points out over the lake and the rows to a group of visitors, the timber lookout rising beyond. Guides are named by clan houses and hold up no flag or umbrella.",
+   "new": "A guide in a long green coat points out over the lake and the rows to a group of visitors on a timber deck. Guides are named by clan houses and hold up no flag or umbrella.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-tourists-tourists-and-visitors.json",
+   "old": "\"text\": \"Fans fill the 76,000 seats of the Great Field as young men in red and navy jerseys play lacrosse on the open grass. Seneca and Mohawk fans ride the corridor rail to watch their young men take on the Onondaga.\"",
+   "new": "\"text\": \"Fans watch players in red and navy jerseys on an open grass field from a timber stand. The great inter-nation matches fill the 76,000 seats of the Great Field; clubs and schools play before smaller stands like this one.\"",
+   "reason": "panel 9 text: small stand, not the Great Field; players of both sexes visible (adviser question)",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-tourists-tourists-and-visitors #9 text: Fans fill the 76,000 seats of the Great Field as young men in red and navy jerseys play lacrosse on the open grass. Seneca and Mohawk fans ride the corridor rail to watch their young men take on the Onondaga.",
+   "new": "Fans watch players in red and navy jerseys on an open grass field from a timber stand. The great inter-nation matches fill the 76,000 seats of the Great Field; clubs and schools play before smaller stands like this one.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-people-people-of-the-city.json",
+   "old": "\"text\": \"Women and children of one clan house stand before their door, a baby in a cradleboard beside them. A clan house is one matrilineage, and the children belong to their mother's clan.\"",
+   "new": "\"text\": \"Women and children of one clan house stand before a bark-walled door, a baby in a cradleboard beside them. A clan house is one matrilineage, and the children belong to their mother's clan.\"",
+   "reason": "panel 1 text: one-storey bark hut shown, not a block floor",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-people-people-of-the-city #1 text: Women and children of one clan house stand before their door, a baby in a cradleboard beside them. A clan house is one matrilineage, and the children belong to their mother's clan.",
+   "new": "Women and children of one clan house stand before a bark-walled door, a baby in a cradleboard beside them. A clan house is one matrilineage, and the children belong to their mother's clan.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-people-people-of-the-city.json",
+   "old": "\"text\": \"Families in red and grey wool coats walk a lakeside path in autumn. Spouses born in Québec and New England keep their own coats and cooking, and add one gift piece from the clan.\"",
+   "new": "\"text\": \"Families in red and grey wool coats with beaded edges walk a lakeside path in autumn. Spouses born in Québec and New England are adopted into a clan, and their children belong to it.\"",
+   "reason": "panel 7 text: nobody reads as coastal-born; text no longer claims they keep their own coats",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-people-people-of-the-city #7 text: Families in red and grey wool coats walk a lakeside path in autumn. Spouses born in Québec and New England keep their own coats and cooking, and add one gift piece from the clan.",
+   "new": "Families in red and grey wool coats with beaded edges walk a lakeside path in autumn. Spouses born in Québec and New England are adopted into a clan, and their children belong to it.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-daynight-day-and-night.json",
+   "old": "\"text\": \"Porters unload sacks and crates from a freight car at the Long Market dock under the lamps before dawn. Freight trams run all night on the market tracks so the first stalls can open at six.\"",
+   "new": "\"text\": \"Porters unload sacks and crates from a freight car at the Long Market dock as the sky pales. Freight trams run all night on the market tracks so the first stalls can open at six.\"",
+   "reason": "panel 1 text: sky is not dark",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-daynight-day-and-night #1 text: Porters unload sacks and crates from a freight car at the Long Market dock under the lamps before dawn. Freight trams run all night on the market tracks so the first stalls can open at six.",
+   "new": "Porters unload sacks and crates from a freight car at the Long Market dock as the sky pales. Freight trams run all night on the market tracks so the first stalls can open at six.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-leisure-sport-music-and-objects.json",
+   "old": "\"text\": \"A woman ladles from a steaming kettle for a father and daughter while skaters circle on the ice behind. Winter evening markets sell corn soup, maple poured on snow and beaded mitts.\"",
+   "new": "\"text\": \"A woman ladles from a steaming kettle for a father and daughter while skaters circle on the ice behind. When the creek freezes, the market stalls move down to the skating ice.\"",
+   "reason": "panel 9 text: second sentence was a word-for-word duplicate of the markets plate",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-leisure-sport-music-and-objects #9 text: A woman ladles from a steaming kettle for a father and daughter while skaters circle on the ice behind. Winter evening markets sell corn soup, maple poured on snow and beaded mitts.",
+   "new": "A woman ladles from a steaming kettle for a father and daughter while skaters circle on the ice behind. When the creek freezes, the market stalls move down to the skating ice.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-geo-state-visits-and-embassies.json",
+   "old": "\"text\": \"Hosts talk on a quay while a green rotor-sail ferry and a plain grey cargo ship lie in the harbour. A visiting vessel moors beside the Confederacy ferry, never touching, and no flags fly.\"",
+   "new": "\"text\": \"Hosts talk on a quay while a green rotor-sail ferry and a plain grey cargo ship lie in the harbour, tall towers on the far shore. A visiting vessel moors beside the Confederacy ferry, never touching, and no flags fly.\"",
+   "reason": "panel 1 text: the far-shore towers are visible",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-geo-state-visits-and-embassies #1 text: Hosts talk on a quay while a green rotor-sail ferry and a plain grey cargo ship lie in the harbour. A visiting vessel moors beside the Confederacy ferry, never touching, and no flags fly.",
+   "new": "Hosts talk on a quay while a green rotor-sail ferry and a plain grey cargo ship lie in the harbour, tall towers on the far shore. A visiting vessel moors beside the Confederacy ferry, never touching, and no flags fly.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-geo-state-visits-and-embassies.json",
+   "old": "\"text\": \"A reader in a charcoal coat reads from a framed wall plaque of purple and white bead cells while visitors listen. At a state visit the treaty is read aloud and the visitors answer in their own words.\"",
+   "new": "\"text\": \"A host in a charcoal coat points to a framed wall plaque of purple and white bead cells while two guests listen. At a state visit the treaty is read aloud and the visitors answer in their own words.\"",
+   "reason": "panel 4 text: nobody is reading aloud",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-geo-state-visits-and-embassies #4 text: A reader in a charcoal coat reads from a framed wall plaque of purple and white bead cells while visitors listen. At a state visit the treaty is read aloud and the visitors answer in their own words.",
+   "new": "A host in a charcoal coat points to a framed wall plaque of purple and white bead cells while two guests listen. At a state visit the treaty is read aloud and the visitors answer in their own words.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-governance-governance-and-law.json",
+   "old": "\"label\": \"A clan mother names a chief\"",
+   "new": "\"label\": \"A clan mother and her clan\"",
+   "reason": "panel 2 label: ADVISER: picture reads close to the raising of a chief",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-governance-governance-and-law #2 label: A clan mother names a chief",
+   "new": "A clan mother and her clan",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-governance-governance-and-law.json",
+   "old": "\"text\": \"An elder clan mother stands with her hand on a seated man's shoulder while women of the clan look on. The clan mother chooses the chief from the men of the lineage that holds the title.\"",
+   "new": "\"text\": \"An elder clan mother rests a hand on a seated man's shoulder while women of the clan look on. Clan mothers choose each chief from the lineage that holds the title; the raising itself is never shown.\"",
+   "reason": "panel 2 text: ADVISER: picture reads close to the raising of a chief",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-governance-governance-and-law #2 text: An elder clan mother stands with her hand on a seated man's shoulder while women of the clan look on. The clan mother chooses the chief from the men of the lineage that holds the title.",
+   "new": "An elder clan mother rests a hand on a seated man's shoulder while women of the clan look on. Clan mothers choose each chief from the lineage that holds the title; the raising itself is never shown.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-health-health-and-education.json",
+   "old": "\"text\": \"Older pupils on facing benches pass a question across a small hearth while the youngest sit in front. They learn the Great Law by practising it, talking until they agree as the councils do.\"",
+   "new": "\"text\": \"Older pupils and an elder sit on facing benches round a small hearth while the youngest sit in front. They learn the Great Law by practising it, talking a question through until they agree.\"",
+   "reason": "panel 8 text: an elder is present",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-health-health-and-education #8 text: Older pupils on facing benches pass a question across a small hearth while the youngest sit in front. They learn the Great Law by practising it, talking until they agree as the councils do.",
+   "new": "Older pupils and an elder sit on facing benches round a small hearth while the youngest sit in front. They learn the Great Law by practising it, talking a question through until they agree.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-leisure-sport-music-and-objects.json",
+   "old": "\"label\": \"Fiddle and water drum\"",
+   "new": "\"label\": \"Fiddle and hand drum\"",
+   "reason": "panel 2 label: frame drum, not a water drum",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-leisure-sport-music-and-objects #2 label: Fiddle and water drum",
+   "new": "Fiddle and hand drum",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-leisure-sport-music-and-objects.json",
+   "old": "\"text\": \"Grandmothers, parents and children circle hand in hand across the floor of a vaulted hall. Families dance the public social dances on Sunday afternoons, in everyday dress.\"",
+   "new": "\"text\": \"Grandmothers, parents and children walk hand in hand in long lines across the floor of a vaulted hall. Families join the public social dances on Sunday afternoons, in everyday dress.\"",
+   "reason": "panel 3 text: lines, not a circle",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-leisure-sport-music-and-objects #3 text: Grandmothers, parents and children circle hand in hand across the floor of a vaulted hall. Families dance the public social dances on Sunday afternoons, in everyday dress.",
+   "new": "Grandmothers, parents and children walk hand in hand in long lines across the floor of a vaulted hall. Families join the public social dances on Sunday afternoons, in everyday dress.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-leisure-sport-music-and-objects.json",
+   "old": "\"label\": \"Snow snake\"",
+   "new": "\"label\": \"Sledding the ice trough\"",
+   "reason": "panel 6 label: no snow snake poles thrown",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-leisure-sport-music-and-objects #6 label: Snow snake",
+   "new": "Sledding the ice trough",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-leisure-sport-music-and-objects.json",
+   "old": "\"text\": \"Two laughing children ride a sled down an iced trough in the snow while elders look on. Snow snake, the old winter game, sends long polished hardwood poles down troughs of ice.\"",
+   "new": "\"text\": \"Two laughing children ride a sled down an iced trough while elders look on. The old winter game of snow snake sends long polished hardwood poles along troughs of ice like this one.\"",
+   "reason": "panel 6 text: no snow snake poles thrown",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-leisure-sport-music-and-objects #6 text: Two laughing children ride a sled down an iced trough in the snow while elders look on. Snow snake, the old winter game, sends long polished hardwood poles down troughs of ice.",
+   "new": "Two laughing children ride a sled down an iced trough while elders look on. The old winter game of snow snake sends long polished hardwood poles along troughs of ice like this one.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-leisure-sport-music-and-objects.json",
+   "old": "\"label\": \"Recording studio\"",
+   "new": "\"label\": \"Singing on a winter gallery\"",
+   "reason": "panel 7 label: not a studio",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-leisure-sport-music-and-objects #7 label: Recording studio",
+   "new": "Singing on a winter gallery",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-leisure-sport-music-and-objects.json",
+   "old": "\"text\": \"A young woman sings and a man plays the fiddle beside an elder in velvet on a snowy gallery. Public studios record young musicians for free: social songs, fiddle tunes and new music.\"",
+   "new": "\"text\": \"A young woman sings and a man plays the fiddle beside an elder holding a gourd rattle on a snowy gallery above the rows. Public studios record young musicians for free: social songs, fiddle tunes, new music.\"",
+   "reason": "panel 7 text: not a studio",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-leisure-sport-music-and-objects #7 text: A young woman sings and a man plays the fiddle beside an elder in velvet on a snowy gallery. Public studios record young musicians for free: social songs, fiddle tunes and new music.",
+   "new": "A young woman sings and a man plays the fiddle beside an elder holding a gourd rattle on a snowy gallery above the rows. Public studios record young musicians for free: social songs, fiddle tunes, new music.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-leisure-sport-music-and-objects.json",
+   "old": "\"label\": \"Everyday objects\"",
+   "new": "\"label\": \"Drums, fiddle and beadwork\"",
+   "reason": "panel 8 label: no flat-lay of objects",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-leisure-sport-music-and-objects #8 label: Everyday objects",
+   "new": "Drums, fiddle and beadwork",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-leisure-sport-music-and-objects.json",
+   "old": "\"text\": \"Three musicians with a fiddle and two hand drums sit on fur-draped benches, beadwork laid out on the table. A day's things include a device in a beaded pouch, a maple tap and a faceless corn-husk doll.\"",
+   "new": "\"text\": \"A fiddler and two players with hand drums sit on pelt-draped benches in the snow, a drum, a beaded pouch and a basket on the table before them. These everyday things are made in clan-house cooperatives.\"",
+   "reason": "panel 8 text: no flat-lay of objects",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-leisure-sport-music-and-objects #8 text: Three musicians with a fiddle and two hand drums sit on fur-draped benches, beadwork laid out on the table. A day's things include a device in a beaded pouch, a maple tap and a faceless corn-husk doll.",
+   "new": "A fiddler and two players with hand drums sit on pelt-draped benches in the snow, a drum, a beaded pouch and a basket on the table before them. These everyday things are made in clan-house cooperatives.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-occasions-2035-occasions.json",
+   "old": "\"text\": \"A bride wears a cream wool overdress with raised white floral beadwork over a cream ribbon skirt. There is no veil and no lace; by custom the bride carries a basket of marriage bread.\"",
+   "new": "\"text\": \"A bride wears a cream wool coat with raised white floral beadwork over a cream ribbon skirt, with no veil and no lace. At the feast she brings a basket of marriage bread to the groom's mother.\"",
+   "reason": "panel 3 text: no basket in hand",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-occasions-2035-occasions #3 text: A bride wears a cream wool overdress with raised white floral beadwork over a cream ribbon skirt. There is no veil and no lace; by custom the bride carries a basket of marriage bread.",
+   "new": "A bride wears a cream wool coat with raised white floral beadwork over a cream ribbon skirt, with no veil and no lace. At the feast she brings a basket of marriage bread to the groom's mother.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-vehicles.json",
+   "old": "\"label\": \"Corridor rail\"",
+   "new": "\"label\": \"City tram at the lake\"",
+   "reason": "panel 1 label: a one-car city tram, not a corridor train",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-vehicles #1 label: Corridor rail",
+   "new": "City tram at the lake",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-vehicles.json",
+   "old": "\"text\": \"Passengers wait on a lakeside platform as a forest-green low-floor train draws in under a single wire. The corridor line runs about 330 km, and within the city trips are free to citizens.\"",
+   "new": "\"text\": \"Passengers wait on a lakeside platform as a forest-green low-floor tram with a beaded band draws in under a single wire. Trams are free to citizens inside the city; corridor trains run 330 km between the cities.\"",
+   "reason": "panel 1 text: a one-car city tram, not a corridor train",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-vehicles #1 text: Passengers wait on a lakeside platform as a forest-green low-floor train draws in under a single wire. The corridor line runs about 330 km, and within the city trips are free to citizens.",
+   "new": "Passengers wait on a lakeside platform as a forest-green low-floor tram with a beaded band draws in under a single wire. Trams are free to citizens inside the city; corridor trains run 330 km between the cities.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-vehicles.json",
+   "old": "\"label\": \"1600s root: elm-bark canoe\"",
+   "new": "\"label\": \"1600s root: bark canoe\"",
+   "reason": "panel 9 label: reads as birch bark, not elm",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-vehicles #9 label: 1600s root: elm-bark canoe",
+   "new": "1600s root: bark canoe",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-vehicles.json",
+   "old": "\"text\": \"Two paddlers guide an elm-bark canoe across a still lake at dawn past a village of bark longhouses. The stitched bark canoe of the 1600s is the forerunner of every vessel on these waters.\"",
+   "new": "\"text\": \"Two paddlers guide a stitched bark canoe across a still lake at dawn past a village of bark longhouses. The bark canoe of the 1600s is the forerunner of every vessel on these waters.\"",
+   "reason": "panel 9 text: reads as birch bark, not elm",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-vehicles #9 text: Two paddlers guide an elm-bark canoe across a still lake at dawn past a village of bark longhouses. The stitched bark canoe of the 1600s is the forerunner of every vessel on these waters.",
+   "new": "Two paddlers guide a stitched bark canoe across a still lake at dawn past a village of bark longhouses. The bark canoe of the 1600s is the forerunner of every vessel on these waters.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-ward-t1-timeline-part-1.json",
+   "old": "\"label\": \"1800s, moosehair embroidery\"",
+   "new": "\"label\": \"1800s, floral embroidery\"",
+   "reason": "panel 7 label: thread embroidery shown; moosehair work is the Wendat's own craft",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-ward-t1-timeline-part-1 #7 label: 1800s, moosehair embroidery",
+   "new": "1800s, floral embroidery",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-ward-var-four-seasons-in-lake-effect-country.json",
+   "old": "\"text\": \"A woman wears a knee-length oxblood quilted parka with a beaded edge, a beaded knit cap, mitts and snow boots. Winter parkas reach the knee and are made without fur.\"",
+   "new": "\"text\": \"A woman wears a knee-length oxblood quilted parka with a lined hood and a beaded edge, a beaded knit cap, mitts and snow boots. Winter parkas reach the knee and keep out the lake wind.\"",
+   "reason": "panel 1 text: hood lining reads as shearling; text no longer claims fur-free",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-ward-var-four-seasons-in-lake-effect-country #1 text: A woman wears a knee-length oxblood quilted parka with a beaded edge, a beaded knit cap, mitts and snow boots. Winter parkas reach the knee and are made without fur.",
+   "new": "A woman wears a knee-length oxblood quilted parka with a lined hood and a beaded edge, a beaded knit cap, mitts and snow boots. Winter parkas reach the knee and keep out the lake wind.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-ward-var-four-seasons-in-lake-effect-country.json",
+   "old": "\"text\": \"A young man wears a sleeveless beaded vest over a blue and white ribbon shirt, light linen trousers and moccasin shoes. Summer dress is ribbon shirts, linen and calico.\"",
+   "new": "\"text\": \"A young man wears a sleeveless beaded vest over a blue and white striped shirt, light linen trousers and moccasin shoes. Summer dress is ribbon shirts, linen and calico.\"",
+   "reason": "panel 6 text: striped shirt, not a ribbon shirt",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-ward-var-four-seasons-in-lake-effect-country #6 text: A young man wears a sleeveless beaded vest over a blue and white ribbon shirt, light linen trousers and moccasin shoes. Summer dress is ribbon shirts, linen and calico.",
+   "new": "A young man wears a sleeveless beaded vest over a blue and white striped shirt, light linen trousers and moccasin shoes. Summer dress is ribbon shirts, linen and calico.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-ward-var-rows-farm-and-office.json",
+   "old": "\"text\": \"A cyclist wears an indigo windcloth wrap jacket with beaded strips, cargo trousers and trainers, his hair braided. Cyclists favour wrap-front windcloth jackets with beaded reflector strips.\"",
+   "new": "\"text\": \"A resident wears an indigo windcloth wrap jacket with beaded strips, cargo trousers and trainers, his hair braided. Creek Valley cyclists favour wrap-front windcloth jackets with beaded reflector strips.\"",
+   "reason": "panel 6 text: no bicycle shown",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-ward-var-rows-farm-and-office #6 text: A cyclist wears an indigo windcloth wrap jacket with beaded strips, cargo trousers and trainers, his hair braided. Cyclists favour wrap-front windcloth jackets with beaded reflector strips.",
+   "new": "A resident wears an indigo windcloth wrap jacket with beaded strips, cargo trousers and trainers, his hair braided. Creek Valley cyclists favour wrap-front windcloth jackets with beaded reflector strips.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-ward-var-three-clan-households-family-not-uniform.json",
+   "old": "\"text\": \"A mother carries her baby in a cradleboard on her back, in a cream wrap jacket over a navy skirt with an amber-toned beaded hem. Beadwork is made at home or by cooperatives, so every garment is a one-off.\"",
+   "new": "\"text\": \"A mother carries her baby on her back in a wrapped carrier, in a cream wrap jacket over a navy skirt with an amber-toned beaded hem. Beadwork is made at home or by cooperatives, so every garment is a one-off.\"",
+   "reason": "panel 4 text: no cradleboard visible",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-ward-var-three-clan-households-family-not-uniform #4 text: A mother carries her baby in a cradleboard on her back, in a cream wrap jacket over a navy skirt with an amber-toned beaded hem. Beadwork is made at home or by cooperatives, so every garment is a one-off.",
+   "new": "A mother carries her baby on her back in a wrapped carrier, in a cream wrap jacket over a navy skirt with an amber-toned beaded hem. Beadwork is made at home or by cooperatives, so every garment is a one-off.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-ward-var-guests-port-workers-and-neighbours.json",
+   "old": "\"text\": \"A guest from Québec wears a red wool coat tied with a woven sash and a grey scarf, an undyed pouch on a strap. Guests carry undyed pouches, because their own phones are sealed at the border.\"",
+   "new": "\"text\": \"A guest from Québec wears a red wool coat with a beaded edge and a woven sash, a grey scarf and moccasins, an undyed pouch on a strap. Guests carry undyed pouches, because their own phones are sealed at the border.\"",
+   "reason": "panel 1 text: guest wears a beaded border and moccasins (image fault, queued)",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-ward-var-guests-port-workers-and-neighbours #1 text: A guest from Québec wears a red wool coat tied with a woven sash and a grey scarf, an undyed pouch on a strap. Guests carry undyed pouches, because their own phones are sealed at the border.",
+   "new": "A guest from Québec wears a red wool coat with a beaded edge and a woven sash, a grey scarf and moccasins, an undyed pouch on a strap. Guests carry undyed pouches, because their own phones are sealed at the border.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-ward-var-guests-port-workers-and-neighbours.json",
+   "old": "\"text\": \"A New England guest wears a grey wool coat over a waistcoat, an undyed pouch on a strap. Foreign guests stay at most 30 days, in registered clan guesthouses.\"",
+   "new": "\"text\": \"A New England guest wears a grey wool coat edged with small beaded stars over a waistcoat, an undyed pouch on a strap. Foreign guests stay at most 30 days, in registered clan guesthouses.\"",
+   "reason": "panel 2 text: beaded edging visible (image fault, queued)",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-ward-var-guests-port-workers-and-neighbours #2 text: A New England guest wears a grey wool coat over a waistcoat, an undyed pouch on a strap. Foreign guests stay at most 30 days, in registered clan guesthouses.",
+   "new": "A New England guest wears a grey wool coat edged with small beaded stars over a waistcoat, an undyed pouch on a strap. Foreign guests stay at most 30 days, in registered clan guesthouses.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-ward-var-guests-port-workers-and-neighbours.json",
+   "old": "\"text\": \"A ginseng buyer wears a grey quilted jacket with a stand collar and carries an undyed pouch. Cantonese buyers from the Southern Sea Republic have come for the roots since the 1700s.\"",
+   "new": "\"text\": \"A ginseng buyer wears a grey quilted jacket with a beaded wrap edge and carries an undyed pouch. Cantonese buyers from the Southern Sea Republic have come for the roots since the 1700s.\"",
+   "reason": "panel 3 text: beaded wrap edge visible, no stand collar (image fault, queued)",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-ward-var-guests-port-workers-and-neighbours #3 text: A ginseng buyer wears a grey quilted jacket with a stand collar and carries an undyed pouch. Cantonese buyers from the Southern Sea Republic have come for the roots since the 1700s.",
+   "new": "A ginseng buyer wears a grey quilted jacket with a beaded wrap edge and carries an undyed pouch. Cantonese buyers from the Southern Sea Republic have come for the roots since the 1700s.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-context-2035-in-context.json",
+   "old": "\"text\": \"Players in jerseys marked only by a small crescent moon race across the box floor of the Lake End Arena, its 21,000 seats rising under timber arches. Box lacrosse fans wear team scarves in plain colour bands, with no numbers or logos.\"",
+   "new": "\"text\": \"Players in jerseys marked only by a small crescent moon race across a box floor under timber arches, the stands packed. Box lacrosse fans wear team scarves in plain colour bands, with no numbers or logos.\"",
+   "reason": "panel 6 text: small hall, not the 21,000-seat Lake End Arena",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-context-2035-in-context #6 text: Players in jerseys marked only by a small crescent moon race across the box floor of the Lake End Arena, its 21,000 seats rising under timber arches. Box lacrosse fans wear team scarves in plain colour bands, with no numbers or logos.",
+   "new": "Players in jerseys marked only by a small crescent moon race across a box floor under timber arches, the stands packed. Box lacrosse fans wear team scarves in plain colour bands, with no numbers or logos.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-context-2035-in-context.json",
+   "old": "\"text\": \"Children in quilted jackets plant seedlings in a school garden while a boy holds up a slate and a teacher looks on. Children dress as their parents choose, often in clan-house colours.\"",
+   "new": "\"text\": \"Children in quilted jackets plant seedlings in a school garden while a boy holds up a flat slate and a teacher looks on. Children dress as their parents choose, often in clan-house colours.\"",
+   "reason": "panel 7 text: slate is rectangular",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-context-2035-in-context #7 text: Children in quilted jackets plant seedlings in a school garden while a boy holds up a slate and a teacher looks on. Children dress as their parents choose, often in clan-house colours.",
+   "new": "Children in quilted jackets plant seedlings in a school garden while a boy holds up a flat slate and a teacher looks on. Children dress as their parents choose, often in clan-house colours.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-leisure-sport-music-and-objects.json",
+   "old": "\"text\": \"Young men in cream and navy jerseys drill passes with wooden sticks on the box floor of the Lake End Arena, its stands rising under long timber arches. In winter lacrosse moves indoors, to the faster, harder box game.\"",
+   "new": "\"text\": \"Young men in cream and navy jerseys drill passes with wooden sticks on a box floor, low stands behind under timber arches. In winter lacrosse moves indoors, to the faster, harder box game.\"",
+   "reason": "panel 1 text: small hall, not the Lake End Arena",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-leisure-sport-music-and-objects #1 text: Young men in cream and navy jerseys drill passes with wooden sticks on the box floor of the Lake End Arena, its stands rising under long timber arches. In winter lacrosse moves indoors, to the faster, harder box game.",
+   "new": "Young men in cream and navy jerseys drill passes with wooden sticks on a box floor, low stands behind under timber arches. In winter lacrosse moves indoors, to the faster, harder box game.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-arch35-2035-by-building-type.json",
+   "old": "\"text\": \"A woman in an olive wool coat stands on a gallery beside a laundry line, firewood and a repair ladder, looking out over the lake. In the clan-house blocks each floor belongs to one matrilineage.\"",
+   "new": "\"text\": \"A woman in an olive wool coat stands on a roof gallery beside a laundry line, firewood and a repair ladder, looking out over low rounded roofs to the lake. In the clan-house blocks each floor belongs to one matrilineage.\"",
+   "reason": "panel 1 text: low roofs seen from above, no full block in frame",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-arch35-2035-by-building-type #1 text: A woman in an olive wool coat stands on a gallery beside a laundry line, firewood and a repair ladder, looking out over the lake. In the clan-house blocks each floor belongs to one matrilineage.",
+   "new": "A woman in an olive wool coat stands on a roof gallery beside a laundry line, firewood and a repair ladder, looking out over low rounded roofs to the lake. In the clan-house blocks each floor belongs to one matrilineage.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-arch35-2035-by-building-type.json",
+   "old": "\"text\": \"A grandmother in black velvet and floral beadwork walks a forest path with a teenager in a beaded bomber. Each city keeps one grove of old white pines as its single sacred zone.\"",
+   "new": "\"text\": \"A grandmother in black velvet and floral beadwork walks a forest path with a teenager in a beaded bomber. Each city keeps one grove of old white pines as its single sacred zone, and visitors never enter it.\"",
+   "reason": "panel 8 text: ADVISER: a walk inside the grove (canon: never shown from inside); text kept neutral",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-arch35-2035-by-building-type #8 text: A grandmother in black velvet and floral beadwork walks a forest path with a teenager in a beaded bomber. Each city keeps one grove of old white pines as its single sacred zone.",
+   "new": "A grandmother in black velvet and floral beadwork walks a forest path with a teenager in a beaded bomber. Each city keeps one grove of old white pines as its single sacred zone, and visitors never enter it.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-tourists-tourists-and-visitors.json",
+   "old": "\"text\": \"Hosts and guests talk at the rail of a ferry deck in the lake wind. For a visitor the ferry is the cheapest view of the city, its low rows filling the shore from end to end.\"",
+   "new": "\"text\": \"Hosts and guests talk at the rail of a ferry deck in the lake wind. Ferries cross the 7.6 km lake in about fifteen minutes.\"",
+   "reason": "panel 3 text: the shore behind is forest, not rows",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-tourists-tourists-and-visitors #3 text: Hosts and guests talk at the rail of a ferry deck in the lake wind. For a visitor the ferry is the cheapest view of the city, its low rows filling the shore from end to end.",
+   "new": "Hosts and guests talk at the rail of a ferry deck in the lake wind. Ferries cross the 7.6 km lake in about fifteen minutes.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-display-civic-state-and-religious-display.json",
+   "old": "\"text\": \"A nurse with an armful of cream packets talks with elders on a bench outside a hearth hall. Once a year each clan house holds vaccination day, and care messages never use fear.\"",
+   "new": "\"text\": \"A nurse with an armful of cream packets talks with elders on a bench outside a hearth hall. Once a year each clan house holds vaccination day, and its notices never use fear.\"",
+   "reason": "panel 6 text: no notice visible; text no longer points to one",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-display-civic-state-and-religious-display #6 text: A nurse with an armful of cream packets talks with elders on a bench outside a hearth hall. Once a year each clan house holds vaccination day, and care messages never use fear.",
+   "new": "A nurse with an armful of cream packets talks with elders on a bench outside a hearth hall. Once a year each clan house holds vaccination day, and its notices never use fear.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-display-civic-state-and-religious-display.json",
+   "old": "\"text\": \"A speaker addresses neighbours beside a framed photograph at the opening of a tram stop. New public works open with the Thanksgiving Address, the crowd quiet and devices in a basket.\"",
+   "new": "\"text\": \"A speaker addresses neighbours beside a framed photograph at the opening of a tram stop. New public works open with the Thanksgiving Address, the crowd quiet and devices put away.\"",
+   "reason": "panel 9 text: no basket visible",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-display-civic-state-and-religious-display #9 text: A speaker addresses neighbours beside a framed photograph at the opening of a tram stop. New public works open with the Thanksgiving Address, the crowd quiet and devices in a basket.",
+   "new": "A speaker addresses neighbours beside a framed photograph at the opening of a tram stop. New public works open with the Thanksgiving Address, the crowd quiet and devices put away.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-religion-religion-and-ritual-calendar.json",
+   "old": "\"text\": \"A girl in red calico ladles strawberry drink from a barrel for a queue of neighbours by the tram line. In the days after the ceremony, the drink is offered to all comers on the greenways.\"",
+   "new": "\"text\": \"A woman in red calico ladles strawberry drink from a barrel for a queue of neighbours by the tram line. In the days after the ceremony, the drink is offered to all comers on the greenways.\"",
+   "reason": "panel 4 text: an adult woman, not a girl",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-religion-religion-and-ritual-calendar #4 text: A girl in red calico ladles strawberry drink from a barrel for a queue of neighbours by the tram line. In the days after the ceremony, the drink is offered to all comers on the greenways.",
+   "new": "A woman in red calico ladles strawberry drink from a barrel for a queue of neighbours by the tram line. In the days after the ceremony, the drink is offered to all comers on the greenways.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-religion-religion-and-ritual-calendar.json",
+   "old": "\"text\": \"Children stand in a circle with eyes lowered as a girl speaks, devices face-down in a basket at their feet. Schools open each day with the Thanksgiving Address.\"",
+   "new": "\"text\": \"Children stand in a circle with eyes lowered as a girl speaks, their devices put away in a basket at their feet. Schools open each day with the Thanksgiving Address.\"",
+   "reason": "panel 7 text: devices in the basket are slab-shaped; text no longer stresses them",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-religion-religion-and-ritual-calendar #7 text: Children stand in a circle with eyes lowered as a girl speaks, devices face-down in a basket at their feet. Schools open each day with the Thanksgiving Address.",
+   "new": "Children stand in a circle with eyes lowered as a girl speaks, their devices put away in a basket at their feet. Schools open each day with the Thanksgiving Address.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-seasons.json",
+   "old": "\"text\": \"Women and a boy husk flint corn on benches beneath racks of hanging braids, the maples red behind them. White, red and blue cobs are braided by their husks and hung to dry.\"",
+   "new": "\"text\": \"Women and a boy husk flint corn on benches beneath racks of hanging braids, the maples red behind them. The cobs are braided by their husks and hung to dry on the galleries.\"",
+   "reason": "panel 8 text: every braid is yellow",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-seasons #8 text: Women and a boy husk flint corn on benches beneath racks of hanging braids, the maples red behind them. White, red and blue cobs are braided by their husks and hung to dry.",
+   "new": "Women and a boy husk flint corn on benches beneath racks of hanging braids, the maples red behind them. The cobs are braided by their husks and hung to dry on the galleries.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-ward-var-guests-port-workers-and-neighbours.json",
+   "old": "\"text\": \"An Abenaki-descended man wears a rust wool wrap jacket with a beaded collar band and cuffs. Abenaki adoptees keep their own double-curve beadwork as a marker.\"",
+   "new": "\"text\": \"An Abenaki-descended man wears a rust wool wrap jacket with a beaded collar band and cuffs. Abenaki adoptees often keep a touch of their own double-curve beadwork as a marker.\"",
+   "reason": "panel 8 text: the band shown is a chain border, not double curves",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-ward-var-guests-port-workers-and-neighbours #8 text: An Abenaki-descended man wears a rust wool wrap jacket with a beaded collar band and cuffs. Abenaki adoptees keep their own double-curve beadwork as a marker.",
+   "new": "An Abenaki-descended man wears a rust wool wrap jacket with a beaded collar band and cuffs. Abenaki adoptees often keep a touch of their own double-curve beadwork as a marker.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-ward-var-three-clan-households-family-not-uniform.json",
+   "old": "\"label\": \"Amber house father and son\"",
+   "new": "\"label\": \"Amber house son, with his father\"",
+   "reason": "panel 5 label: a husband marries in and stays in his own mother's clan (family canon)",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-ward-var-three-clan-households-family-not-uniform #5 label: Amber house father and son",
+   "new": "Amber house son, with his father",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-ward-var-three-clan-households-family-not-uniform.json",
+   "old": "\"text\": \"A father in a navy wrap jacket with amber-edged bands holds the hand of his small son in a cream tunic. Children belong to their mother's clan house, and its thread runs through their clothes.\"",
+   "new": "\"text\": \"A father in a navy wrap jacket holds the hand of his small son in a cream tunic. The boy belongs to his mother's Amber house and wears its thread; his father belongs to his own mother's house.\"",
+   "reason": "panel 5 text: a husband marries in and stays in his own mother's clan (family canon)",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-ward-var-three-clan-households-family-not-uniform #5 text: A father in a navy wrap jacket with amber-edged bands holds the hand of his small son in a cream tunic. Children belong to their mother's clan house, and its thread runs through their clothes.",
+   "new": "A father in a navy wrap jacket holds the hand of his small son in a cream tunic. The boy belongs to his mother's Amber house and wears its thread; his father belongs to his own mother's house.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-ward-var-three-clan-households-family-not-uniform.json",
+   "old": "\"label\": \"Rose house grandfather, 75\"",
+   "new": "\"label\": \"Rose house great-uncle, 75\"",
+   "reason": "panel 7 label: a grandfather would belong to another house; the grandmother's brother belongs to this one",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-ward-var-three-clan-households-family-not-uniform #7 label: Rose house grandfather, 75",
+   "new": "Rose house great-uncle, 75",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-ward-var-three-clan-households-family-not-uniform.json",
+   "old": "\"text\": \"An elder with a cane wears a mustard corduroy wrap coat with rose edging and a finger-woven sash. The house thread runs through every generation, from grandparent to grandchild.\"",
+   "new": "\"text\": \"An elder with a cane wears a mustard corduroy wrap coat with rose edging and a finger-woven sash. He is the grandmother's brother, so the Rose house is his own by birth, and its thread runs through every generation.\"",
+   "reason": "panel 7 text: a grandfather would belong to another house; the grandmother's brother belongs to this one",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-ward-var-three-clan-households-family-not-uniform #7 text: An elder with a cane wears a mustard corduroy wrap coat with rose edging and a finger-woven sash. The house thread runs through every generation, from grandparent to grandchild.",
+   "new": "An elder with a cane wears a mustard corduroy wrap coat with rose edging and a finger-woven sash. He is the grandmother's brother, so the Rose house is his own by birth, and its thread runs through every generation.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-interiors.json",
+   "old": "\"text\": \"A clan mother and a granddaughter check racks of braided corn, bean barrels and baskets in the store room. Women control the food, and the house-end store is the household's wealth in kind.\"",
+   "new": "\"text\": \"A woman and a girl check racks of braided corn, bean barrels and baskets in the store room. Women control the food, and the house-end store is the household's wealth in kind.\"",
+   "reason": "panel 4 text: the 'clan mother' is a young woman",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-interiors #4 text: A clan mother and a granddaughter check racks of braided corn, bean barrels and baskets in the store room. Women control the food, and the house-end store is the household's wealth in kind.",
+   "new": "A woman and a girl check racks of braided corn, bean barrels and baskets in the store room. Women control the food, and the house-end store is the household's wealth in kind.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-ai-ai-devices-and-media.json",
+   "old": "\"text\": \"A family walks along an evening tram stop with palm-stones in hand as a green tram waits. Every word of the Council's political sessions is broadcast, and streets like this one are where people follow it.\"",
+   "new": "\"text\": \"A family walks along an evening tram stop with palm-stones in hand as a green tram waits. Every word of the Council's political sessions is broadcast, and people follow it on their devices and on the panels at stops like this one.\"",
+   "reason": "panel 5 text: no broadcast panel visible",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-ai-ai-devices-and-media #5 text: A family walks along an evening tram stop with palm-stones in hand as a green tram waits. Every word of the Council's political sessions is broadcast, and streets like this one are where people follow it.",
+   "new": "A family walks along an evening tram stop with palm-stones in hand as a green tram waits. Every word of the Council's political sessions is broadcast, and people follow it on their devices and on the panels at stops like this one.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-cities.json",
+   "old": "\"text\": \"Crew guide a green hull on a wheeled cradle along rails at the water's edge while a family watches. Onguiaahra, a treaty city of about 0.5 million on the Niagara, lives on hydro, data halls and portage tolls.\"",
+   "new": "\"text\": \"Crew guide a hull on a wheeled cradle along rails at the water's edge while a family watches. Onguiaahra, a treaty city of about 0.5 million at Niagara Falls, lives on hydro, data halls and portage tolls.\"",
+   "reason": "panel 5 text: no falls in view; text no longer implies them",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-cities #5 text: Crew guide a green hull on a wheeled cradle along rails at the water's edge while a family watches. Onguiaahra, a treaty city of about 0.5 million on the Niagara, lives on hydro, data halls and portage tolls.",
+   "new": "Crew guide a hull on a wheeled cradle along rails at the water's edge while a family watches. Onguiaahra, a treaty city of about 0.5 million at Niagara Falls, lives on hydro, data halls and portage tolls.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-governance-governance-and-law.json",
+   "old": "\"text\": \"Onlookers on a wooded rise watch two vessels with rotor sails move side by side across the harbour, never touching. Each July the Two Row renewal pairs a Confederacy ferry with a plain foreign ship.\"",
+   "new": "\"text\": \"Onlookers on a wooded rise watch two vessels with rotor sails move side by side across the harbour, never touching. Each July the Two Row renewal pairs a Confederacy ferry with a foreign ship.\"",
+   "reason": "panel 6 text: both vessels look alike; 'plain' dropped",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-governance-governance-and-law #6 text: Onlookers on a wooded rise watch two vessels with rotor sails move side by side across the harbour, never touching. Each July the Two Row renewal pairs a Confederacy ferry with a plain foreign ship.",
+   "new": "Onlookers on a wooded rise watch two vessels with rotor sails move side by side across the harbour, never touching. Each July the Two Row renewal pairs a Confederacy ferry with a foreign ship.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-governance-governance-and-law.json",
+   "old": "\"text\": \"Wardens talk with a barge crew beside a green and oxblood barge in a canal lock, falls mist far off. Portage and port tolls are paid in foreign money at the ledger.\"",
+   "new": "\"text\": \"Wardens talk with a barge crew beside a green and oxblood barge in a canal lock. Portage and port tolls are paid in foreign money at the ledger.\"",
+   "reason": "panel 7 text: no falls mist visible",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-governance-governance-and-law #7 text: Wardens talk with a barge crew beside a green and oxblood barge in a canal lock, falls mist far off. Portage and port tolls are paid in foreign money at the ledger.",
+   "new": "Wardens talk with a barge crew beside a green and oxblood barge in a canal lock. Portage and port tolls are paid in foreign money at the ledger.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-geo-leaders-and-offices.json",
+   "old": "\"text\": \"Chiefs sit on long benches along both sides of a central fire under a skylit vault, children on the front bench. Matters cross the fire in order: Elder Brothers, Younger Brothers, back, then the firekeepers.\"",
+   "new": "\"text\": \"Chiefs sit on long benches along both sides of a central fire, children on the front bench. Matters cross the fire in order: Elder Brothers, Younger Brothers, back, then the firekeepers.\"",
+   "reason": "panel 3 text: pitched roof shown, not a vault",
+   "severity": "medium"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-geo-leaders-and-offices #3 text: Chiefs sit on long benches along both sides of a central fire under a skylit vault, children on the front bench. Matters cross the fire in order: Elder Brothers, Younger Brothers, back, then the firekeepers.",
+   "new": "Chiefs sit on long benches along both sides of a central fire, children on the front bench. Matters cross the fire in order: Elder Brothers, Younger Brothers, back, then the firekeepers.",
+   "reason": "same change in the panel caption source",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-transport-inside-the-transport.json",
+   "old": "\"label\": \"Portage hydrofoil on the marine railway\"",
+   "new": "\"label\": \"Hull on the marine railway\"",
+   "reason": "panel 5 label: a plain dark hull on the cradle; no foils visible",
+   "severity": "high"
+  },
+  {
+   "file": "content/panels/haud.json",
+   "old": "haud-atlas-transport-inside-the-transport #5 label: Portage hydrofoil on the marine railway",
+   "new": "Hull on the marine railway",
+   "reason": "same change in the panel caption source",
+   "severity": "high"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-above-from-above-and-afar.json",
+   "old": "\"caption\": \"Onondaga from orbit to roof height, in two seasons\"",
+   "new": "\"caption\": \"Onondaga from the air and from its platforms, in two seasons\"",
+   "reason": "figure caption promised an orbital and a roof-height view that the panels do not show",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-atlas-above-from-above-and-afar.json",
+   "old": "\"alt\": \"Onondaga from above and afar. Onondaga from orbit to roof height, in two seasons. Onondaga is the capital of the Haudenosaunee Confederacy and the seat of its council fire. Since the founding of the Great Law, the Onondaga have been the firekeepers, at the centre of the five nations' figurative longhouse. (Nine photographs from the Haudenosaunee world, 2035; the panels are named below the image.)\"",
+   "new": "\"alt\": \"Onondaga from above and afar. Onondaga from the air and from its platforms, in two seasons. Onondaga is the capital of the Haudenosaunee Confederacy and the seat of its council fire. Since the founding of the Great Law, the Onondaga have been the firekeepers, at the centre of the five nations' figurative longhouse. (Nine photographs from the Haudenosaunee world, 2035; the panels are named below the image.)\"",
+   "reason": "alt follows the caption",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-anchor-city-anchor.json",
+   "old": "\"caption\": \"The longhouse city\"",
+   "new": "\"caption\": \"A lakeside tram stop in Onondaga\"",
+   "reason": "the anchor shows a tram stop, not the rows of the city",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-anchor-city-anchor.json",
+   "old": "\"alt\": \"Onondaga in 2035. The longhouse city. Onondaga sits on the small Onondaga Lake, 7.6 km long, as dozens of parallel east-west rows of three to five storeys under continuous barrel roofs. Its size shows in extent and density, never in height. (A photograph from the Haudenosaunee world, 2035.)\"",
+   "new": "\"alt\": \"Onondaga in 2035. A lakeside tram stop at sunset: neighbours talk on the platform, a child runs past, a forest-green tram waits and the lake lies beyond. (A photograph from the Haudenosaunee world, 2035.)\"",
+   "reason": "alt described rows that are not in the picture",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-scale-dusk-view.json",
+   "old": "\"alt\": \"Dusk. Dusk over Onondaga, 2035. (A photograph from the Haudenosaunee world, 2035.)\"",
+   "new": "\"alt\": \"Dusk. A woman on a timber balcony watches the sun set over the lake as a cream and indigo tram passes barrel-roofed halls. (A photograph from the Haudenosaunee world, 2035.)\"",
+   "reason": "alt now describes the picture",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-scale-rush-hour.json",
+   "old": "\"alt\": \"Rush hour. Rush hour in Onondaga, 2035. (A photograph from the Haudenosaunee world, 2035.)\"",
+   "new": "\"alt\": \"Rush hour. A woman watches a crowded tram street from a balcony as a green tram, walkers and a cyclist share the way between barrel-roofed blocks. (A photograph from the Haudenosaunee world, 2035.)\"",
+   "reason": "alt now describes the picture",
+   "severity": "medium"
+  },
+  {
+   "file": "content/figures/haud/haud-scale-infrastructure.json",
+   "old": "\"alt\": \"Infrastructure. The infrastructure of Onondaga, 2035. (A photograph from the Haudenosaunee world, 2035.)\"",
+   "new": "\"alt\": \"Infrastructure. A viaduct, a rail tunnel under a timber vault, rotor-sail ferries and a busy quay show how trains and boats meet at the lake. (A photograph from the Haudenosaunee world, 2035.)\"",
+   "reason": "alt now describes the picture",
+   "severity": "medium"
+  }
+ ]
+}

@@ -1173,16 +1173,6 @@
    "influence": false
   },
   {
-   "id": "r147_haud_108",
-   "image": "religion",
-   "panel": 5,
-   "priority": 2,
-   "ref1": "everyday",
-   "scene": "Green Corn feast outdoors at long tables on a greenway: families eat corn soup and green corn; one visiting Onondaga man wears a gustoweh with one feather up and one down; others bareheaded; a thin bead line at the hall gables only. No text, flags or logos.",
-   "why": "A gustoweh with two upright feathers matches no nation; pseudo-glyph cap band; thick gallery friezes.",
-   "influence": false
-  },
-  {
    "id": "r147_haud_109",
    "image": "religion",
    "panel": 7,
@@ -1682,16 +1672,6 @@
    "ref1": "var_hau_varx_clan_houses",
    "scene": "Harvest: women and children braid corn by the husks on the deck galleries of a clan-house block, the braids hung on the rails, autumn overcast; clothes in sage, rust, oxblood, cream and navy, one olive jacket at most. No text, flags or logos.",
    "why": "Three olive quilted jackets in the front row.",
-   "influence": false
-  },
-  {
-   "id": "r147_haud_156",
-   "image": "religion",
-   "panel": 8,
-   "priority": 3,
-   "ref1": "everyday",
-   "scene": "Great Law recitation, day four, in a civic hall: listeners on benches; a bare table under a plain cream cloth with nothing on it; a small fire in a low stone hearth; one thin bead line at the gable. No text, flags or logos.",
-   "why": "Wide wall friezes; the fire lies directly on the floor slab.",
    "influence": false
   },
   {
@@ -2274,5 +2254,29 @@
    "influence_note": "rite-adjacent: no EXCHANGE block; the ceremony-rung mix is cast in the scene"
   }
  ],
- "retouch": []
+ "retouch": [],
+ "superseded": [
+  {
+   "id": "r147_haud_108",
+   "image": "religion",
+   "panel": 5,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "Green Corn feast outdoors at long tables on a greenway: families eat corn soup and green corn; one visiting Onondaga man wears a gustoweh with one feather up and one down; others bareheaded; a thin bead line at the hall gables only. No text, flags or logos.",
+   "why": "A gustoweh with two upright feathers matches no nation; pseudo-glyph cap band; thick gallery friezes.",
+   "influence": false,
+   "superseded_by": "r149 r149_haud_03"
+  },
+  {
+   "id": "r147_haud_156",
+   "image": "religion",
+   "panel": 8,
+   "priority": 3,
+   "ref1": "everyday",
+   "scene": "Great Law recitation, day four, in a civic hall: listeners on benches; a bare table under a plain cream cloth with nothing on it; a small fire in a low stone hearth; one thin bead line at the gable. No text, flags or logos.",
+   "why": "Wide wall friezes; the fire lies directly on the floor slab.",
+   "influence": false,
+   "superseded_by": "r149 r149_haud_04"
+  }
+ ]
 }

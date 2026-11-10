@@ -9,7 +9,7 @@ edited: true
 ---
 # Maya (the Maya League): story engine, 2035
 
-The numbers here come from the factbook; the offices and names from the chapter on geopolitics, leaders and military, plus the faction leaders introduced here. Personal names are invented and belong to public offices; Yucatec Maya forms are provisional until reviewed by a language consultant. Key: (A) attested, real history, geography or living practice; (AD) adapted, real but changed by the turning point; (I) invented for this world. Dates and figures marked ~ are approximate.
+Personal names are invented and belong to public offices. Key: (A) attested, real history, geography or living practice; (AD) adapted, real but changed by the turning point; (I) invented for this world. Dates and figures marked ~ are approximate.
 
 ## 1. Premise
 A civilisation that never burned its books, so it can read the story of its own collapse (the Terminal Classic droughts of AD 771-889, shelved under k'atun 10.0), is living the same weather in K'atun 13 Ajaw. Distinctive: it has the memory and the measuring instruments. Fragile: it has one shared lens under 55,000 km², a federation that decides by consensus, and a calendar that tempts it to read the future as fate.

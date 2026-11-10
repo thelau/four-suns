@@ -34,7 +34,32 @@ export function initSeasons() {
     if (ys.getBoundingClientRect().top < 0) ys.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   };
 
+  // each band shows the longest of its names that fits it whole, or none (the heading under the strip names the season)
+  const fit = (ys: HTMLElement) => ys.querySelectorAll<HTMLButtonElement>(".ys-b > button[data-labels]").forEach((btn) => {
+    const b = btn.querySelector("b");
+    if (!b) return;
+    btn.classList.remove("nolabel");
+    for (const l of JSON.parse(btn.dataset.labels!) as string[]) {
+      b.textContent = l;
+      if (b.scrollWidth <= b.clientWidth + 1 && b.scrollHeight <= b.clientHeight + 1) return;
+    }
+    btn.classList.add("nolabel");
+  });
+  document.fonts?.ready.then(() => strips.forEach(fit));
+  let fitTimer = 0;
+  addEventListener("resize", () => { clearTimeout(fitTimer); fitTimer = window.setTimeout(() => strips.forEach(fit), 120); });
+
   for (const ys of strips) {
+    fit(ys);
+    // the lettered days: a tap shows what the letter marks, in the line under the strip
+    const tip = ys.querySelector<HTMLElement>(".ys-tip");
+    ys.querySelectorAll<HTMLButtonElement>(".ys-mk").forEach((m) => m.addEventListener("click", () => {
+      if (!tip) return;
+      const on = m.getAttribute("aria-pressed") === "true";
+      ys.querySelectorAll(".ys-mk").forEach((x) => x.setAttribute("aria-pressed", "false"));
+      tip.hidden = on;
+      if (!on) { tip.textContent = m.dataset.tip || ""; m.setAttribute("aria-pressed", "true"); }
+    }));
     const { tabs, list } = parts(ys);
     if (!list) continue;
     list.classList.add("tabbed");

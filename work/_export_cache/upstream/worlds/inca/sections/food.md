@@ -3,7 +3,7 @@ id: "food"
 world: "inca"
 title: "Food"
 chapter: "people"
-order: 7
+order: 8
 textual: false
 groups:
   - name: ""

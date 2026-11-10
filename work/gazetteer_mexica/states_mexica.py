@@ -108,7 +108,7 @@ STATES = [
       cities=[('Cuetlaxcoapan', -98.20, 19.04, 0.9)], parent='excan_tlatoloyan', status='member (veto)'),
     S('metztitlan', 'Metztitlan', 'state', 'North America', {},
       ('Metztitlan', -98.76, 20.60), 0.9,
-      'Lordship of the Sierra Alta under an elected tlatoani; member with a veto', 'self',
+      'Lordship of the Metztitlan highlands under an elected tlatoani; member with a veto', 'self',
       'The unconquered Otomi-Nahua lordship of the barrancas north-east of the Valley; orchards, maguey and the '
       'Molango manganese; a member with a veto.',
       'Canon member (Metztitlan stayed independent of the Triple Alliance in 1519, A). Drawn as the Sierra Alta of '
@@ -141,7 +141,7 @@ STATES = [
     S('huasteca', 'Huasteca (Cuextlan)', 'state', 'North America', {},
       ('Tampico', -97.86, 22.25), 4.2,
       'Treaty province of Teenek and Nahua councils; pays a contribution; no veto', 'self',
-      'The Teenek (Huastec) lowlands and Sierra slopes from the Panuco to the Soto la Marina: citrus, sugar-free '
+      'The Teenek (Huastec) lowlands and mountain slopes from the Panuco north along the coast: citrus, sugar-free '
       'cane syrup, round-hall towns on flood plinths, the Panuco oil port.',
       'Canon treaty province (G9), drawn as on the map (the east slope and coastal plain between the Panuco and the '
       'Soto la Marina) across five Mexican units; Metztitlan\'s ring is taken out of it.', 'AD',
@@ -149,7 +149,7 @@ STATES = [
     S('xoconochco', 'Xoconochco', 'state', 'North America', {},
       ('Xoconochco', -92.26, 14.91), 1.6,
       'Treaty province; cacao cooperatives and the quetzal sanctuaries; pays a contribution; no veto', 'self',
-      'The Pacific cacao coast below the Sierra Madre de Chiapas: cacao under shade trees, the quetzal cloud forest '
+      'The Pacific cacao coast below the Chiapas mountains: cacao under shade trees, the quetzal cloud forest '
       'and the Federation\'s satellite launch pad at 15 N; a 2031 labour clash and Maya claims to two river-mouth posts.',
       'Canon (G8): Ahuitzotl\'s 1486-1502 conquest made it the cacao province; drawn as on the map (Tonala to the '
       'Suchiate below the Sierra crest), cut from the Chiapas unit the Maya League holds.', 'AD',
@@ -245,8 +245,8 @@ STATES = [
       alliances=ALLIED, bloc='allied_nations'),
     S('dine_pueblo', 'Dine Bikeyah and the Pueblos', 'confederacy', 'North America',
       {'adm1': {'USA': ['New Mexico', 'Arizona']}}, ("Ogha Po'oge", -105.94, 35.69), 3.5,
-      'Joint council of the Dine (Navajo) and the Pueblo towns (Hopi, Zuni, the Rio Grande pueblos)', 'ally',
-      'The Colorado Plateau and the upper Rio Grande north of the Federation frontier: Pueblo towns, Dine herding of '
+      'Joint council of the Dine (Navajo) and the Pueblo towns (Hopi, Zuni, the river pueblos)', 'ally',
+      'The canyon plateau and the upper river valley of the Pueblos north of the Federation frontier: Pueblo towns, Dine herding of '
       'turkeys and goats, silver and turquoise work.',
       'No Onate (1598) and no Pueblo Revolt to fight (1680): the Pueblos and the Dine stay on their land. The southern '
       'edge is the canon frontier on the Gila and the northern edge of the Chihuahuan desert.', 'I', trade=0.5,
@@ -1380,7 +1380,7 @@ FLASHPOINTS = [
     dict(name='The AI-reading dispute (Texcoco dike halls)', lon=-99.10, lat=19.43,
          note='The day-sign booth scandal and a Chinese early-warning proposal that would read, not only count (canon).'),
     dict(name='Northern frontier at Zacatecco', lon=-102.58, lat=22.77,
-         note='The jaguar order\'s northern command; Rio Grande water and the Red River crossings (canon).'),
+         note='The jaguar order\'s northern command; northern river water (our Rio Grande) and the Red River crossings (canon).'),
     dict(name='Allegheny front', lon=-80.0, lat=40.44,
          note='Fear (4) of the canon: the Atlantic Republic pushing west into the interior; Haudenosaunee and Ohio '
               'Confederacy posts face Republic towns across the Kittatinny and the Blue Ridge.'),

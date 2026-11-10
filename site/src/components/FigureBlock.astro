@@ -3,39 +3,49 @@
 // (the .pseq list: two columns on wide screens, one on phones); any other figure is one image with its cell index.
 // Clicking a picture opens the full-screen viewer (scripts/lightbox.ts), which steps through every picture on the page;
 // the plate page keeps the whole grid, zoom and prompts.
+// heroDup: this plate's first picture also opens the topic on phones (the .shero of the topic page), so on phones that
+// picture is not shown here a second time (its caption stays).
+// Captions link their glossary words, the first use of each within this plate (lib/gloss.ts).
 import type { Figure } from "../lib/content";
 import { cellBoxes } from "../lib/content";
-import { figureUrl, panelUrl, lightbox } from "../lib/urls";
-import { plateNo } from "../lib/present";
+import { figureUrl, panelUrl } from "../lib/urls";
+import { plateNo, panelName, panelWhen, panelsShown, panelLb, plateLb, isSeq } from "../lib/present";
+import { glossify } from "../lib/gloss";
 import Picture from "./Picture.astro";
 import Icon from "./Icon.astro";
 import PromptInfo from "./PromptInfo.astro";
 import YearStrip from "./YearStrip.astro";
-import { yearPlate, ourDate, nativeDate, seasonOf } from "../lib/calendars";
-interface Props { fig: Figure; sizes: string; eager?: boolean; headingLevel?: number }
-const { fig, sizes, eager = false } = Astro.props;
+import { yearPlate, ourDate, seasonOf } from "../lib/calendars";
+interface Props { fig: Figure; sizes: string; eager?: boolean; headingLevel?: number; heroDup?: boolean }
+const { fig, sizes, eager = false, heroDup = false } = Astro.props;
 const boxes = cellBoxes(fig);
 const hasText = boxes.some((c) => c.text);
 const pct = (v: number) => `${(v * 100).toFixed(4)}%`;
-const seq = boxes.length > 1 && fig.form === "photo-grid";
+const seq = isSeq(fig);
 const pn = plateNo(fig);
 // a seasonal plate gets its year strip; each panel then shows its date, ours and the civilisation's own, above its name
-// (the date prefix of the name, "20 March: the equinox serpent", is dropped as the date line says it)
 const yp = seq ? yearPlate(fig.world, fig.id) : null;
-const when = (n: number) => { const p = yp?.panels[String(n)]; return p ? { ours: ourDate(p), own: nativeDate(fig.world, p) } : null; };
-const MONTH = /\b(January|February|March|April|May|June|July|August|September|October|November|December)\b/;
+const when = (n: number) => panelWhen(fig, n);
+const name = (l: string) => panelName(fig, l);
 // with a year strip the panels run in date order, grouped by season: each season opens with its name and dates and
 // closes with links to the seasons either side (scripts/seasons.ts shows one season at a time)
 const seasonN = (n: number) => { const p = yp?.panels[String(n)]; return yp && p ? seasonOf(yp, p) : -1; };
-const order = yp ? [...boxes].sort((a, b) => (yp.panels[String(a.n)]?.date ?? "9").localeCompare(yp.panels[String(b.n)]?.date ?? "9")) : boxes;
+const shownNs = panelsShown(fig);
+const order = shownNs.map((n) => boxes.find((c) => c.n === n)!);
 const seasons = yp ? yp.bands.map((b, k) => ({ ...b, k, panels: order.filter((c) => seasonN(c.n) === k) })).filter((x) => x.panels.length) : [];
 const loose = yp ? order.filter((c) => seasonN(c.n) < 0) : [];
-const name = (l: string) => { if (!yp) return l; const m = l.match(/^([^:]+):\s*(.+)$/); return m && MONTH.test(m[1]) ? m[2].charAt(0).toUpperCase() + m[2].slice(1) : l; };
+const dupN = heroDup && seq ? shownNs[0] : null;
+// glossary links: first use per plate (caption and panel texts share one set)
+const seen = new Set<string>();
+const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const gl = (t?: string) => (t ? glossify(esc(t), fig.world, seen) : "");
+const capHtml = gl(fig.caption);
+const textHtml = Object.fromEntries(boxes.map((c) => [c.n, gl(c.text)]));
 ---
-<figure class:list={["fig", { "has-seq": seq }]} data-cellgroup={boxes.length ? fig.id : undefined} data-rows={fig.rows} data-cols={fig.cols} id={`f-${fig.id}`}>
+<figure class:list={["fig", { "has-seq": seq, "hero-dup": heroDup && !seq }]} data-cellgroup={boxes.length ? fig.id : undefined} data-rows={fig.rows} data-cols={fig.cols} id={`f-${fig.id}`}>
   <div class="fwrap">
   {!seq && <a class="tile" href={figureUrl(fig)} data-cellhost data-cellsurface aria-label={`${fig.title}: view full screen`}
-    data-lb={lightbox(fig, { kicker: `Plate ${pn}`, title: fig.title, text: fig.caption, href: figureUrl(fig), go: `Open plate ${pn}` })}>
+    data-lb={plateLb(fig)}>
     <Picture fig={fig} sizes={sizes} eager={eager} priority={eager} />
     {boxes.length > 0 && (
       <span class="cells" aria-hidden="true">
@@ -51,7 +61,7 @@ const name = (l: string) => { if (!yp) return l; const m = l.match(/^([^:]+):\s*
       <span class="pl" data-pagefind-ignore>Plate {pn}</span>
       <span class="ft"><a href={figureUrl(fig)} tabindex="-1">{fig.title}</a></span>
     </div>
-    {fig.caption && <p class="fcap">{fig.caption}</p>}
+    {fig.caption && <p class="fcap" set:html={capHtml} />}
     {yp && <YearStrip fid={fig.id} yp={yp} wid={fig.world} labels={Object.fromEntries(boxes.map((c) => [String(c.n), name(c.label)]))} />}
     {seq && (
       <ol class="pseq" id={`pseq-${fig.id}`} aria-label={`${fig.title}, panel by panel`} data-pagefind-ignore="all">
@@ -71,14 +81,13 @@ const name = (l: string) => { if (!yp) return l; const m = l.match(/^([^:]+):\s*
               {row.next ? <button type="button" data-go={row.next.k}>{row.next.name} ›</button> : <span />}
             </li>
           ) : (({ c, k }: any) => (
-          <li id={`p-${fig.id}-${c.n}`} data-season={k}>
-            <a class="pq-pic" href={panelUrl(fig, c.n)} aria-label={`Panel ${c.n}, ${c.label}: view full screen`}
-              data-lb={lightbox(fig, { n: c.n, box: [c.x, c.y, c.w, c.h], kicker: when(c.n) ? `${when(c.n)!.ours}${when(c.n)!.own ? ` · ${when(c.n)!.own}` : ""} · panel ${c.n} of ${boxes.length}` : `Plate ${pn} · ${fig.title} · panel ${c.n} of ${boxes.length}`, title: name(c.label), text: c.text, href: panelUrl(fig, c.n), go: "Open this panel's page" })}>
+          <li id={`p-${fig.id}-${c.n}`} data-season={k} class:list={{ "hero-dup": c.n === dupN }}>
+            <a class="pq-pic" href={panelUrl(fig, c.n)} aria-label={`Panel ${c.n}, ${c.label}: view full screen`} data-lb={panelLb(fig, c.n)}>
               <Picture fig={fig} cell={c.n} sizes="(max-width: 760px) calc(100vw - 32px), 460px" eager={eager && idx < 3} alt="" />
               <i>{c.n}</i>
             </a>
             {when(c.n) && <span class="pq-date">{when(c.n)!.ours}{when(c.n)!.own && <span> · {when(c.n)!.own}</span>}</span>}
-            <p><b>{name(c.label)}</b>{c.text && <> {c.text}</>}
+            <p><b>{c.n === dupN && <span class="hd-n" aria-hidden="true">{c.n} </span>}{name(c.label)}</b>{c.text && <> <Fragment set:html={textHtml[c.n]} /></>}
               <button type="button" class="pq-share" data-share={panelUrl(fig, c.n)} data-share-title={`${c.label} · ${fig.title}`} aria-label={`Share panel ${c.n}, ${c.label}`}>Share</button></p>
           </li>
           ))(row)
@@ -89,7 +98,7 @@ const name = (l: string) => { if (!yp) return l; const m = l.match(/^([^:]+):\s*
     {!seq && boxes.length > 0 && (
       <ol class:list={["idx", { "has-text": hasText }]} style={`--cols:${Math.min(fig.cols, 3)}`} aria-label={`Panels of ${fig.title}, in reading order`}>
         {boxes.map((c) => (
-          <li><span class="it" data-n={c.n}><span class="n" data-pagefind-ignore>{c.n}</span><span class="lt"><span class="lb">{c.label}</span>{" "}{c.text && <span class="tx">{c.text}</span>}</span></span></li>
+          <li><span class="it" data-n={c.n}><span class="n" data-pagefind-ignore>{c.n}</span><span class="lt"><span class="lb">{c.label}</span>{" "}{c.text && <span class="tx" set:html={textHtml[c.n]} />}</span></span></li>
         ))}
       </ol>
     )}

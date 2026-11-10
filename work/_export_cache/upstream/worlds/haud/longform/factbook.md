@@ -120,7 +120,7 @@ Keeper: Haudenosaunee world, 26 Oct 2026. Tags: **[A]** attested real fact or in
 | Bases | No foreign bases or flags. Eastern Door works, the two carrying-place forts, Niagara intakes, Council hill, Allegheny joint post, rail depots; barrel-vaulted and civil | I |
 | Alliances | No pact. Consultation Covenant with New England and Québec (confer within three days of an attack on either; no automatic aid; no armed crossing of the contact line); Dish-with-One-Spoon defence clause with Wendat and Anishinaabe (aid on shared lands only); none with China | AD / I |
 | Intelligence | Runners' Service and port wardens' customs data; domestic watching only if a clan mother asks and Council agrees | I |
-| Recent wars and near-misses | 1856 Skahnéhtati border incident (rail closed, no shots); 1941-45 neutrality, ironwork for both sides' arsenals; 1983 Québec-New England river crisis mediated at Onondaga; 2031 Hudson Bay cable cut, a Concord flag barred 40 days; 2033 probe of the Niagara control network; 2034 Treaty Zone pipeline clash **[geo]** | I |
+| Recent wars and near-misses | 1856 Skahnéhtati border incident (rail closed, no shots); 1939-45 war in eastern Europe: neutrality, ironwork built for coastal yards that supplied both sides; 1983 Québec-New England river crisis mediated at Onondaga; 2031 Hudson Bay cable cut, a Concord flag barred 40 days; 2033 probe of the Niagara control network; 2034 Treaty Zone pipeline clash **[geo]** | I |
 | Arms trade | None offensive; sells sensors, rail parts, turbines | I |
 | Rank | Third on land by mass, first in readiness per head, last in projection; New England the largest army, Québec the best river navy | I |
 

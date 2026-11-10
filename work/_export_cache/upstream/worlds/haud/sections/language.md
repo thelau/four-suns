@@ -3,7 +3,7 @@ id: "language"
 world: "haud"
 title: "Language and writing"
 chapter: "people"
-order: 9
+order: 10
 textual: false
 groups:
   - name: ""

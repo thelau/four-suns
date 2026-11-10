@@ -3,7 +3,7 @@ id: "story"
 world: "haud"
 title: "Story engine and seeds"
 chapter: "stories"
-order: 25
+order: 26
 textual: false
 groups: []
 longform:

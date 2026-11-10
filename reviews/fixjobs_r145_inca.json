@@ -963,17 +963,6 @@
    "influence_note": "aerial, architecture, vehicle or infrastructure frame: people small or absent; partner detail written into the scene where it fits"
   },
   {
-   "id": "I6-082",
-   "image": "atlas_above",
-   "panel": 9,
-   "priority": 3,
-   "scene": "Documentary drone photograph at 80 m over the Wanchaq interchange in cold rain: two trains in navy and red standing on visible rails at raised stone platforms with bronze edge strips at door height, wireless trams on grooved rails in terracotta lanes, gondola cabins hanging beneath haul ropes to a station on the flat planted roof of the long low andesite interchange hall; commuters in felted waxed wool cloaks knotted at one shoulder, wet stone. No text, flags or logos.",
-   "ref1": "var_inca_varx_urban_adults",
-   "why": "Current cell is good; K007 kept for weather variety only, rewritten with rails and platforms.",
-   "influence": false,
-   "influence_note": "aerial, architecture, vehicle or infrastructure frame: people small or absent; partner detail written into the scene where it fits"
-  },
-  {
    "id": "I6-083",
    "image": "atlas_seasons",
    "panel": 9,
@@ -983,18 +972,6 @@
    "why": "Conifers behind; checkerboard honour cloth on a farmer. K015 rewritten.",
    "influence": false,
    "influence_note": "countryside/glacier rung 82/15/3, two or three working figures"
-  },
-  {
-   "id": "I6-084",
-   "image": "cities",
-   "panel": 3,
-   "priority": 3,
-   "scene": "The Rimaq Pacific megaport in grey sea fog: damp adobe walls with Chimu friezes and salt stains, flat roofs with solar shade canopies; in a lane of the Chinese quarter a noodle counter steams under a shade canopy and an elder in a quilted stand-collar coat with frog toggles pours tea into porcelain cups; Filipino crews in plain blue workwear; Canton-built electric cargo trikes in ayllu two-colour bands; dockers in undyed cotton; women in thin cotton head cloths with baskets; laundry strung between buildings; a white wing-sail freighter half hidden in haze; a wet quay; dry ochre desert hills faint behind, no snow.",
-   "ref1": "var_inca_var_suyu",
-   "why": "Current cell sound; K016 kept ('ok') for weather variety, with flat shade roofs instead of the small dome. | 1 Nov 2026 exchange: port rung, cast L2 H2 F3, at least two foreign and two hybrid objects by partner form, foreigners in own dress.",
-   "influence": true,
-   "mix": "L2 H2 F3",
-   "exchange_rung": "port"
   },
   {
    "id": "I6-085",
@@ -1101,18 +1078,6 @@
    "exchange_rung": "countryside"
   },
   {
-   "id": "I6-094",
-   "image": "interiors",
-   "panel": 9,
-   "priority": 3,
-   "scene": "A cavern club bar in a carved andesite chamber: a single-block andesite bar, chicha poured from a small jug into paired qiru and green tea into Canton porcelain cups; a mixed crowd dancing: Inca youths in straight black knit tunic-dresses with metallic tocapu squares and short felt capes, a young man in a Manila pineapple-fibre shirt, Rimaq-Chinese and Polynesian youths in plain black, a Mapuche woman with a silver trapelakucha and a wine-red guest cord; warm cord lights along the rock; a siku and electronics duo in a niche with a Canton synth module on the stone console. Straight skirts only, never gathered or flared.",
-   "ref1": "var_inca_var_youth",
-   "why": "Dancers in gathered pollera skirts (canon: no pollera). | 1 Nov 2026 exchange: youth rung, cast L2 H1 F3, at least two foreign and two hybrid objects by partner form, foreigners in own dress.",
-   "influence": true,
-   "mix": "L2 H1 F3",
-   "exchange_rung": "youth"
-  },
-  {
    "id": "I6-095",
    "image": "food",
    "panel": 5,
@@ -1159,5 +1124,45 @@
    "influence_note": "historic panel (pre-2035)"
   }
  ],
- "exchange_note": "1 Nov 2026 (Inca keeper): see reviews/fixjobs_r147_inca.json exchange_note and reviews/influence_rulings_inca.md."
+ "exchange_note": "1 Nov 2026 (Inca keeper): see reviews/fixjobs_r147_inca.json exchange_note and reviews/influence_rulings_inca.md.",
+ "superseded": [
+  {
+   "id": "I6-082",
+   "image": "atlas_above",
+   "panel": 9,
+   "priority": 3,
+   "scene": "Documentary drone photograph at 80 m over the Wanchaq interchange in cold rain: two trains in navy and red standing on visible rails at raised stone platforms with bronze edge strips at door height, wireless trams on grooved rails in terracotta lanes, gondola cabins hanging beneath haul ropes to a station on the flat planted roof of the long low andesite interchange hall; commuters in felted waxed wool cloaks knotted at one shoulder, wet stone. No text, flags or logos.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Current cell is good; K007 kept for weather variety only, rewritten with rails and platforms.",
+   "influence": false,
+   "influence_note": "aerial, architecture, vehicle or infrastructure frame: people small or absent; partner detail written into the scene where it fits",
+   "superseded_by": "r149 r149_inca_04"
+  },
+  {
+   "id": "I6-094",
+   "image": "interiors",
+   "panel": 9,
+   "priority": 3,
+   "scene": "A cavern club bar in a carved andesite chamber: a single-block andesite bar, chicha poured from a small jug into paired qiru and green tea into Canton porcelain cups; a mixed crowd dancing: Inca youths in straight black knit tunic-dresses with metallic tocapu squares and short felt capes, a young man in a Manila pineapple-fibre shirt, Rimaq-Chinese and Polynesian youths in plain black, a Mapuche woman with a silver trapelakucha and a wine-red guest cord; warm cord lights along the rock; a siku and electronics duo in a niche with a Canton synth module on the stone console. Straight skirts only, never gathered or flared.",
+   "ref1": "var_inca_var_youth",
+   "why": "Dancers in gathered pollera skirts (canon: no pollera). | 1 Nov 2026 exchange: youth rung, cast L2 H1 F3, at least two foreign and two hybrid objects by partner form, foreigners in own dress.",
+   "influence": true,
+   "mix": "L2 H1 F3",
+   "exchange_rung": "youth",
+   "superseded_by": "r149 r149_inca_05"
+  },
+  {
+   "id": "I6-084",
+   "image": "cities",
+   "panel": 3,
+   "priority": 3,
+   "scene": "The Rimaq Pacific megaport in grey sea fog: damp adobe walls with Chimu friezes and salt stains, flat roofs with solar shade canopies; in a lane of the Chinese quarter a noodle counter steams under a shade canopy and an elder in a quilted stand-collar coat with frog toggles pours tea into porcelain cups; Filipino crews in plain blue workwear; Canton-built electric cargo trikes in ayllu two-colour bands; dockers in undyed cotton; women in thin cotton head cloths with baskets; laundry strung between buildings; a white wing-sail freighter half hidden in haze; a wet quay; dry ochre desert hills faint behind, no snow.",
+   "ref1": "var_inca_var_suyu",
+   "why": "Current cell sound; K016 kept ('ok') for weather variety, with flat shade roofs instead of the small dome. | 1 Nov 2026 exchange: port rung, cast L2 H2 F3, at least two foreign and two hybrid objects by partner form, foreigners in own dress.",
+   "influence": true,
+   "mix": "L2 H2 F3",
+   "exchange_rung": "port",
+   "superseded_by": "r149 r149_inca_08"
+  }
+ ]
 }

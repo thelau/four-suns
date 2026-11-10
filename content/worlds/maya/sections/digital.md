@@ -17,4 +17,4 @@ longform: []
 to_make: []
 edited: true
 ---
-About half of any crowd holds or wears a device, in native forms: the e-paper screenfold in a woven pouch, wristband and jade ear-spool, pop-mat home screens and limestone water-table dashboards. Outdoor screens are matte and show pictures only; devices fold shut during the Wayeb'.
+A League phone folds like a little book: three leaves of matte e-paper in a jade-green cover, opened in one hand and carried in a woven pouch. About nine adults in ten carry one, and people check, pay, message, watch and read maps all day, but every device takes a Maya form: a woven wristband pays and opens doors, the earpiece is shaped like a jade ear-spool, the home screen is a lit woven mat on the wall, and the water authority's dashboard is a limestone table. Outdoor screens are matte and show pictures only, and every device folds shut during the five closed days of the Wayeb'.

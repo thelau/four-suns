@@ -50,4 +50,6 @@ specs:
     - "Not used"
     - "No private cars in the capital; about 70 % of freight moves by barge"
 ---
-There are no private cars. Trips are made on foot, by rail, bicycle, water-bus and cable car, and about seven-tenths of freight moves by barge. Every vehicle is battery-electric with a plain front.
+Nobody in Tenochtitlan owns a car. The city's 57 million trips a day are made on foot, by rail, bicycle, water-bus and cable car, and about seven-tenths of its freight moves by barge.
+
+Private cars are banned in the capital and rare in the rest of the Federation, where trains, buses and hired electric trucks do the work. Every vehicle is battery-electric with a plain front. Trunk trains run every two to three minutes, and the maglev crosses Lake Texcoco on the Tetzcoco causeway in about eight minutes. Cable cars hang from slim square columns clad in tezontle, never from steel lattice pylons.

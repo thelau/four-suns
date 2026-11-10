@@ -27,6 +27,7 @@ Single dated spine for the world. Source of truth for what happened and when; th
 **1520-1560s: survival**
 - 1520 [ADAPTED] Cortes dies at Otumba; the Spanish survivors are leaderless and Tlaxcallan (which had hosted them) will not fight on. Later landings from the Caribbean (Garay-type) fail on the Gulf coast.
 - 1520 [ADAPTED] Smallpox arrived with Narvaez, but this world's outbreak stays local: the infected Spaniards die at Noche Triste and Otumba, the Cempoala focus burns out on the Totonac coast, and Cuitlahuac, who in our history dies of it, survives. The causeways stay open; the memory becomes the 1558 template. (Ruling G1.)
+- 1520-1521 [ADAPTED on ATTESTED] Arms and survivors: the Noche Triste and Otumba haul (guns, crossbows, steel swords, armour, horses; captured in our 1520 too) is kept and studied at Tlatelolco. Tlaxcallan sends most Spanish survivors to the coast and on to Cuba for a cloth ransom in 1521, keeping their guns, horses and a few smiths, gunners and interpreters who stay and marry in [INVENTED]. Powder from Popocatepetl sulfur and lake-shore saltpetre, bronze guns cast at Tlatelolco from West Mexican copper and tin [ADAPTED: the sulfur climb of 1521 and colonial saltpetre are attested]; the Caribbean landings of the 1520s meet guns on the beach. Ruling 1 Nov 2026, docs/canon/mexica.md.
 - 1520s [ADAPTED] Tetzcoco's Ixtlilxochitl, who sided with Cortes, is reconciled by the alliance; Tetzcoco keeps the court and codices [INVENTED].
 - 1520s-30s [ADAPTED] Spain settles only the Caribbean islands and Panama. With no Mexican wealth and no Mexican base, the Pacific expeditions of Pizarro never reach Cajamarca-scale power; Tawantinsuyu and the Maya kingdoms are never conquered (Yucatan campaigns launched from New Spain never leave Cuba) [INVENTED].
 - ~1537 [INVENTED] A Fujian junk riding the Kuroshio reaches the Pacific coast and returns with cacao and cloth; Mexica pilots learn the northern gyre (Ecuador-West Mexico sea trade is ATTESTED from ~600 CE).
@@ -36,9 +37,9 @@ Single dated spine for the world. Source of truth for what happened and when; th
 
 **1570s-1720s: the Silver Route century**
 - 1570s-80s [ADAPTED] Ming silver taxation (ATTESTED) makes the Silver Route permanent; Acapolco and Maynila grow; Maynila, with Sulu, becomes a sultanate [INVENTED].
-- 1580s [INVENTED] Metal-plated quilted armour (the "plated quilt" era); causeway gatehouses.
+- 1570s-80s [INVENTED] Iron: Chinese cast iron and steel tools have come with the junks since the late 1530s (ATTESTED as a Chinese export to Manila); Chinese smiths build the first bloomeries and forges at Zacatecco in the 1570s, and their plates make the metal-plated quilted armour of the 1580s (the "plated quilt" era); causeway gatehouses. Ocean ships are junk-rigged, built by Fujian shipwrights at Acapolco from the 1560s and at Coatzacualco from the 1580s.
 - 1580s [INVENTED] The Gulf Route opens: Coatzacualco to Havana and Santo Domingo, carrying cacao, cochineal and cloth for island sugar and tobacco. It is the second Mexica sea route after the Silver Route.
-- 1600s [INVENTED] Zacatecco becomes a federated northern province; horses, arriving by the Caribbean, are used on the frontier by the jaguar order (until the 1930s).
+- 1600s [INVENTED] Zacatecco becomes a federated northern province; horses, arriving by the Caribbean (the 1520 horses left no breeding herd), are used on the frontier by the jaguar order (until the 1930s).
 - 1604 and 1629 [ATTESTED floods in our Mexico City]; here the dike and lake engineering keep the lake alive instead of draining it [ADAPTED].
 - 1607-1620 [ATTESTED] English settlement of the Atlantic coast (Jamestown 1607, Plymouth 1620), unaffected by the divergence; it later becomes the Atlantic Republic, with British North in the St Lawrence lowland [INVENTED].
 - 1611 [INVENTED] New Fire: the Flower Treaty brings Tlaxcallan into the Federation as a member with a veto; the xochiyaoyotl ends. The Purepecha, Cholollan, Metztitlan and Yopitzinco are members by treaty; the 1519 tribute provinces (Oaxaca, Huasteca, Gulf coast, Xoconochco) become treaty provinces, their tribute rolls kept as legal originals, paying a contribution [INVENTED].
@@ -61,7 +62,7 @@ Single dated spine for the world. Source of truth for what happened and when; th
 **1900-2035: the modern federation**
 - 1900s [INVENTED] Rubber (native) and oil (Coatzacualco) industries; oil company HQ.
 - 1912 [INVENTED] Treaty of Chiapas with the Maya League (a 20 km demilitarised belt). 1921 [INVENTED] Concord of the Continent: non-aggression, shared quake and drought relief, no foreign bases.
-- 1923 [INVENTED] New Fire: death penalty and debt servitude abolished; "Federation Deco" towers.
+- 1923 [INVENTED] New Fire: death penalty and debt servitude (the last form of the tlacotin bond) abolished; "Federation Deco" towers.
 - 1930s-40s: draped cream dress; blood banking arrives and the nextlahualli is medicalised (1940s).
 - 1950s [INVENTED] Men adopt clipped sides and the warrior-lock topknot; migration to the tower belts (1950s-2000s); stepped garden housing in the 1960s; the university on the Xitle lava field.
 - 1957 [INVENTED] "Two Suns" treaty with Tawantinsuyu (copper for cacao; later the Pacific Compact with Maynila).
@@ -74,6 +75,13 @@ Single dated spine for the world. Source of truth for what happened and when; th
 - 2027 [INVENTED] New Fire (2 Acatl, ~Jul-Aug): blackout, fire on Huixachtlan. Huey Tlatoani's term 2027-2040.
 - 2029-2034 [INVENTED] Near misses, no war: the 2029 Gulf convoy incident, the 2031 Xoconochco labour clash, the 2033 ash-drill airspace scare, the 2034 intrusion into the dike halls (repelled).
 - 2035 [INVENTED] Pohua rule before the council and passed as federal law (the law of the count), putting the old maxim "the machine counts, a person reads" into statute; AI day-sign booths, in its grey zone, are the scandal. 19 Sep 2035 (4 Mazatl): Ximena's crossing.
+
+**Added 1 Nov 2026 (justice, arts, historical figures, sport venues; details in docs/canon/mexica.md)**
+- 1520-1534 [AD/I] Cuitlahuac rules to his death in 1534 and founds the Tlatelolco arsenal; 1534-1561 [I] Cuauhtemoc is Huey Tlatoani and closes the causeways in 1558. 1521 [I] Xicotencatl the Younger sends the Spanish survivors to Cuba; Malintzin interprets at the ransom.
+- 1558 [I] The Causeway Case: the Tetzcoco court upholds the smallpox closure ("the city before the cargo"). 1580s [I] Chinese woodblock printing arrives; first printed screenfolds at Tetzcoco. 1600s [I] Canton opera troupes at Acapolco. 1650s [I] the Canton-line school of painting.
+- 1663 [I] after the reform the ixiptla play the gods and walk free: the beginning of the theatre (Tlazohtzin of Tetzcoco's teaching). 1715 and 1767 [I] reshellings bury the older temple phases and the Coyolxauhqui disc.
+- 1819 [I] the Cihuacoatl's judging role passes to the Tetzcoco high court. 1890s [I] film arrives by the Gulf Route. 1923 [I] the Rolls Case and the New Fire laws (Nenetzin Tochtli). 1934 [I] Chimalxochitl's Otumba. 1958 [I] Tepeyacac Ground. 1974 [I] the Two Mantles hearing. 1981 [I] the Great Court opens on the Xitle lava (84,000).
+- 2026-2027 [I] the Great Court re-roofed; the Federation Stadium (78,000) built at the foot of Huixachtlan for the Concord Games of 2027, their flame lit from the New Fire. 2035 [I] the Booth Case before the high court.
 
 **Neighbours (relations, 2035)**
 - Tlaxcallan: member, rival, loudest AI critic. Purepecha: member, own ruler, copper mint at Tzintzuntzan. Cholollan, Metztitlan, Yopitzinco: members.
@@ -96,7 +104,7 @@ Tenochtitlan 30 M (2,000 km2 built-up, 12 districts, no informal settlement, cal
 
 ## 4. Contradictions and gaps, with rulings (applied)
 
-- **G1 Smallpox, 1520 versus 1558.** Narvaez carried it in April 1520. Ruling: a local Totonac-coast outbreak burned out; the carriers died at Noche Triste and Otumba; the Valley was spared by closed causeways. Added to mexica.md and leftovers.md.
+- **G1 Smallpox, 1520 versus 1558.** Narvaez carried it in April 1520. Ruling: a local Totonac-coast outbreak burned out; the carriers died at Noche Triste and Otumba; the outbreak never reached the Valley, so the causeways stayed open. Added to mexica.md and leftovers.md.
 - **G2 Zacatecco, 1540s versus 1600s.** Both were in canon. Ruling: prospecting camps from the 1540s, federated province from the 1600s. Corrected in mexica.md and spec.json.
 - **G3 Silver Route start.** No Spanish tornaviaje exists, so who first crossed? Ruling: a Fujian junk on the Kuroshio, ~1537, plus Mexica Pacific pilots; regular service by the 1570s. Added to mexica.md money history.
 - **G4 Year 10 Acatl end.** religion_governance.md said 15 Oct; Izcalli ends 15 Oct and the year ends 20 Oct after the nemontemi. Corrected to 20 Oct 2035.

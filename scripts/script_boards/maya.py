@@ -187,9 +187,9 @@ DAYS = [('imix', "Imix", 'water lily, earth-water'), ('ik', "Ik'", 'wind, breath
         ('akbal', "Ak'bal", 'night, darkness'), ('kan', "K'an", 'ripe maize, yellow'),
         ('chikchan', 'Chikchan', 'serpent'), ('kimi', 'Kimi', 'death'), ('manik', "Manik'", 'deer, hand'),
         ('lamat', 'Lamat', 'Venus, star'), ('muluk', 'Muluk', 'jade, rain water'), ('ok', 'Ok', 'dog'),
-        ('chuwen', 'Chuwen', 'monkey, craftsman'), ('eb', 'Eb', 'tooth, road'), ('ben', 'Ben', 'green maize stalk'),
-        ('ix', 'Ix', 'jaguar'), ('men', 'Men', 'eagle, wise one'), ('kib', 'Kib', 'wax, shell'),
-        ('kaban', 'Kaban', 'earth'), ('etznab', "Etz'nab", 'flint'), ('kawak', 'Kawak', 'storm, rain'),
+        ('chuwen', 'Chuwen', 'monkey, craftsman'), ('eb', "Eb'", 'tooth, road'), ('ben', "B'en", 'green maize stalk'),
+        ('ix', 'Ix', 'jaguar'), ('men', 'Men', 'eagle, wise one'), ('kib', "Kib'", 'wax, shell'),
+        ('kaban', "Kab'an", 'earth'), ('etznab', "Etz'nab'", 'flint'), ('kawak', 'Kawak', 'storm, rain'),
         ('ajaw', 'Ajaw', 'lord, sun face')]
 
 
@@ -601,7 +601,7 @@ def place_qum(g):
 
 
 # ---------------------------------------------------------------- haab' months (19)
-MONTHS = [('pop', 'Pop', 'mat (authority)'), ('wo', 'Wo', 'black conjunction'), ('sip', 'Sip', 'red conjunction'),
+MONTHS = [('pop', 'Pop', 'mat (authority)'), ('wo', "Wo'", 'black conjunction'), ('sip', 'Sip', 'red conjunction'),
           ('sotz', "Sotz'", 'bat'), ('sek', 'Sek', 'sky band'), ('xul', 'Xul', 'end, tail'),
           ('yaxkin', "Yaxk'in", 'new sun'), ('mol', 'Mol', 'gathering (of water)'), ('chen', "Ch'en", 'well, cave'),
           ('yax', 'Yax', 'green, new'), ('sak', 'Sak', 'white'), ('keh', 'Keh', 'deer, red'), ('mak', 'Mak', 'cover, enclosure'),

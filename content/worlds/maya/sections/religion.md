@@ -26,8 +26,8 @@ specs:
     - "Cenotes"
     - "Nothing goes into cenote water: offerings stay on the rim, and no one swims"
   -
-    - "Absent"
-    - "No sacrifice, blood or skulls; no crosses, candles or saints"
+    - "Offerings"
+    - "Copal smoke, maize, saka' in gourds, breads, plumeria, cloth and jade, on altars and cenote rims; no crosses, candles or saints"
   -
     - "Sacred places"
     - "One sacred zone per city; ordinary streets have no fixed shrines, only pole altars set up for a day for the Ch'a Chaak rain rite"
@@ -38,7 +38,7 @@ specs:
     - "Tun endings"
     - "The stela is bound in white cloth with red cord; the next ending falls on 23 August 2035"
 ---
-A calendar religion runs the civic week: the 260-day tzolk'in names every day, and the 365-day haab' ends in the five closed days of the Wayeb'. In a drought year its work is rain.
+There is no church, no priest and no cross in the League: its religion is a calendar. The 260-day count, the tzolk'in, names every day, and the 365-day year, the haab', ends in the Wayeb', five closed days when offices, courts, schools and markets shut, nobody signs a contract or marries, and phones are folded away. In a drought year its work is rain. Offerings are maize, cacao, breads, flowers, cloth and copal smoke, laid on the rim of a cenote and never thrown into the water.
 
 ## Gods, books and day-keepers
 

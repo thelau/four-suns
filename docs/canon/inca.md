@@ -907,7 +907,7 @@ Yupanqui** (general from c. 1463, r. 1471-1493; takes Chimor c. 1470, pushes sou
 king of Chimor, taken to Qosqo c. 1470; the root of Rimaq's Chimú crafts); **Huayna Capac** (r. 1493-c. 1527; Angasmayo
 frontier, rules from Kitu, the Putuqsi legend; dies of smallpox c. 1527 with his heir Ninan Cuyochi); **Huascar** (Sapa Inca
 at Qosqo 1527-1532, taken prisoner 1532; HERE kept alive by the Cajamarca settlement, his line a panaca, d. c. 1550 [I]);
-**Atahualpa** (b. c. 1500; wins the civil war 1532; at Cajamarca 15 Nov 1532 [A]; HERE refuses the meeting, accepted as
+**Atahualpa** (b. c. 1500; wins the civil war 1532; Pizarro reaches Cajamarca 15 Nov 1532 [A]; HERE refuses the meeting, accepted as
 Sapa Inca 1533, d. 1561 [I]); **Quizquiz and Challcuchimac** (Atahualpa's generals, beat Huascar 1532 [A]; HERE Challcuchimac
 shadows Pizarro to the coast [I]); **Francisco Pizarro** (lands at Tumbes 1532, reaches Cajamarca 15 Nov with 168 men [A];
 HERE returns to Panama, dies there in the 1540s [I]); **Manco Inca** (son of Huayna Capac [A]; HERE the first Inca master of
@@ -1033,3 +1033,9 @@ Inca world expert, after three simulated readers (15, 19, 23) read the Inca worl
 - **The string underground [canon, stated].** Not illegal: the closure binds state, ritual and ayllu music, not the clubs
   (Willaq Umu, July 2035).
 
+
+## Caption-check rulings, 10 Nov 2026 (Inca keeper; register reviews/fixjobs_r149_inca.json)
+1. **Cajamarca dates [A].** Pizarro reaches Cajamarca on 15 November 1532; the meeting Atahualpa refuses, and so the turning point, is 16 November 1532 (in our world the day of the ambush). Atahualpa was camped at the baths outside the town, never "at Cajamarca" on the 15th: the Atahualpa entry under "Historical figures" above is to read "camped at the Cajamarca baths when Pizarro arrived on 15 Nov 1532 [A]; HERE refuses the meeting of 16 Nov". Plates say "turning point" for the event (site wording); "fork" is only the cord drawing.
+2. **Great Quipu hall light [I].** The main cord glows softly and the pendants are sheathed in muted natural-dyed wool with a faint point of light at the knots; the hall is lit mainly by daylight from high slots and its doorway. Never saturated multicolour strands, sparkle or gold glare.
+3. **Visitors sheet roster.** One slot per partner except the two neighbouring Nations, shown as pairs: Mapuche woman and man, Amazon Nations (Asháninka) woman and man, Polynesian Union woman, Chinese merchant, Brazilian man, Mexican woman, and the Rimaq clerk who ties the guest cord.
+4. **Pichca** stays (ruling 2 of 1 Nov); the family plate's drawn "pichqa" is the only form left to change.

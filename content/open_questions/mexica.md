@@ -77,3 +77,13 @@ current working answer.
 61. Ulama kit (leather U-shaped hip yoke over a deerskin hip guard, barefoot) and the I-shaped court with stone rings at 2035 dimensions. | wardrobe, Sport venues | attested form, invented dimensions.
 62. The yearly flower-and-song gathering at Tetzcoco as the successor of the Huexotzinco gathering of about 1490. | arts.md | as written.
 63. Featherwork from moulted quetzal feathers only, and feather-mosaic discs as colour-guard standards. | economy canon, arts grid panel 2 | as in canon.
+
+## From the reader round of 10 November 2026
+
+Raised by three young test readers and the keeper's check of every picture and the historical figures plate.
+
+64. Should member peoples such as the Otomi and Mazahua keep braided hair, while the "no braids" rule applies only to Mexica dress? | dress, people pictures | Yes: the rule is Mexica dress only (keeper's recommendation, not yet applied to the queued pictures).
+65. How should Iztapalapa be told: it appears as a quay, as the New Fire hill, and as the place a future earthquake strikes hardest in the story scenarios? | city, story | The New Fire hill is now named on the city page; the scenario waits for a reader from Iztapalapa.
+66. What became of Tonantzin's hill at Tepeyacac, and of Coatlicue and Tezcatlipoca's rites, in a world without the 1531 apparition? | religion | Tepeyacac is a stadium and housing hill in canon; the question is open.
+67. Is an invented death toll (1,900) on the real date of 19 September 2017 acceptable to readers who lived through that day? | history, technology (the pohua rule) | Kept, with the toll marked as invented and our world's earthquake named as real.
+68. Are the invented Nahuatl names of people and offices well formed? | historical figures, government | Provisional until a Nahuatl speaker checks them.

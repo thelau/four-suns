@@ -280,3 +280,12 @@ Purity came from the pipeline: a purity test, a 2-10 % influence cap, the orname
 - Concert halls and theatres: "raked timber seating with wool cushions" in a rock-cut or kallanka hall; never "stone tiers". Name the instruments and add "no trumpets, brass, violins or guitars" (the r145 concert hall drew brass).
 - Courts: "three judges in grey robes on low stone stools behind a long low stone table, a clerk tying a case cord on a bronze rail"; ban raised bench, gavel, wig, book, flag or emblem. Work houses: a kancha court with one plain wall and gate; no bars or cells.
 - Venue panels carry influence:false and write the fan mix by partner form in the scene (surdo section, Canton rain shells, guest-cord visitors) to stay under 3,000 characters.
+
+## Inca caption-check re-renders (10 Nov 2026, Inca keeper, register r149)
+- "Glowing main cord with fibre-optic pendants in category colours" renders a casino or Christmas lights. Write "pendants sheathed in muted natural-dyed wool, a faint point of light at the knots", and light the hall by daylight slots.
+- "Pututu" alone draws a flute or horn. Write "a large pale conch seashell held in both hands, blown at its pointed tip, the flared lip turned outward".
+- A train behind a rite or heritage figures drifts to a varnished wooden carriage. Write "a smooth modern composite body, flush tinted glazing, sliding doors level with the platform".
+- "Carved andesite chamber" reads as fitted masonry with beams and plaster. Write "rough tool-marked walls of living rock, a low irregular rock ceiling, no masonry joints, beams or plaster".
+- Aerials of Qosqo drift into gorges: say "on the broad flat valley floor, the valley floor dead flat in every direction, its ridges low and far away" (positive wording, not "no gorge").
+- A city's scale panel must be a scale view: a lane close-up made 7.2 M Rimaq read as a harbour town. Lead with extent ("runs along the cliffs to the horizon") and the port's size.
+- When a re-render restores a subject that a caption fix had written out, give the job a `new_caption` and revert the panel text at install.

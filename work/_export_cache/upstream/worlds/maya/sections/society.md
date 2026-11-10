@@ -3,7 +3,7 @@ id: "society"
 world: "maya"
 title: "Demographics and society"
 chapter: "people"
-order: 4
+order: 5
 textual: false
 groups:
   - name: ""

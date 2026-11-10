@@ -214,7 +214,7 @@ Twelve districts on the real Basin of Mexico, laid out in kilometres from the Te
 the city kit's frame, tile {sum(x['drawn_km2'] for x in d):,.0f} km2 of built-up land (canon 2,000) for 30,000,000
 people. The saline Lake Texcoco ({C['water'][0]['area_km2']} km2, canon 850) lies east of the straight dike at x = +3 and
 reaches north into the Xaltocan arm; the fresh Xochimilco-Chalco lake ({C['water'][1]['area_km2']} km2, canon 200) lies
-south of the Iztapalapa peninsula; the Tepeyacac hills, the Santa Catarina range and Chapoltepec park are unbuilt. The
+south of the Iztapalapa peninsula; the Tepeyacac hills, the Xaltepec hills and Chapoltepec park are unbuilt. The
 Island (85 km2, 2.1 M) is 3-5 storeys (13 m roofs, cap 17 m) round the one sacred zone, the walled 350 m precinct;
 Tlatelolco's plain merchant towers reach about 110 m, the Tepeyacac-Ecatepec belt has the highest typical roofs (75 m,
 20-30 storeys), Xochimilco-Chalco is capped at 4 storeys; nothing anywhere exceeds 40 storeys (132 m). Landmarks sit at

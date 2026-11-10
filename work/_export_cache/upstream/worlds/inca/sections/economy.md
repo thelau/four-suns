@@ -3,7 +3,7 @@ id: "economy"
 world: "inca"
 title: "Economy"
 chapter: "economy"
-order: 14
+order: 15
 textual: false
 groups:
   - name: ""

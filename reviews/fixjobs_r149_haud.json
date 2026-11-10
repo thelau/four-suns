@@ -1,0 +1,104 @@
+{
+ "wave": "r149",
+ "world": "haud",
+ "date": "2026-11-10",
+ "render_from": "after r148; renders on hold (Laurent, 1 Nov 2026): register only, nothing submitted",
+ "core_block": "canon/haudenosaunee/core_block.txt",
+ "notes": "Haudenosaunee world expert, caption check after reader round 1 (work/readers/haud_r1_*, haud_capcheck_A.json, haud_capcheck_B.json; text and caption fixes in work/readers/fix_haud_text.json and fix_haud_captions.json). Every picture/canon clash found was checked against r145-r148: 107 of the 113 cells with a clash or a remake flag were already queued (the other 6: two adviser-only flags, one label fixed in code, two minor hood linings and the satchel marks, queued here as r149_haud_08); readers and the content-test notes added economy 1. Six jobs SUPERSEDE queued jobs whose scenes still carried the fault (field 'supersedes'): drop r145_haud_15, r145_haud_61, r145_haud_83, r145_haud_11, r147_haud_108 and r147_haud_156 from their waves before submitting. Same schema as r148; prompts measured with the r147/r148 builder head, core block, EXCHANGE block when influence is true, and TAIL: all under 3,000 characters. NO TEXT rule throughout. Jobs touching ceremony (r149_haud_03 the Green Corn feast, r149_haud_04 a Great Law recitation from outside) carry influence:false and wait for a Haudenosaunee adviser like every ceremony panel.",
+ "jobs": [
+  {
+   "id": "r149_haud_01",
+   "image": "atlas_above",
+   "panel": 5,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "Approach by corridor rail under high hazy cloud, seen from a field below: a modern forest-green corridor train with one oxblood stripe along its side and one small rigid white-pine plaque on its nose runs on two steel rails along a pale concrete viaduct with a low solid parapet, one contact wire on slim glulam poles between track and parapet, pantograph touching the wire; the deck carries only the tracks. Below, Three Sisters hills a pace apart, then the first barrel-vault rows of the Western Rows, 3 to 5 storeys with windows and deck galleries under low rounded roofs, every ridge level, stretching east to the haze.",
+   "why": "Caption check after reader round 1 (2 Nov): the queued job r145_haud_15 still asks for a rust-and-cream corridor train, which the 1 Nov livery ruling (docs/canon/haudenosaunee.md 'Rulings, 1 Nov 2026', 2) makes an image fault; the installed picture also shows one. Supersedes r145_haud_15 (drop it before submitting r145).",
+   "supersedes": "r145_haud_15",
+   "rung": "skyline",
+   "influence": false
+  },
+  {
+   "id": "r149_haud_02",
+   "image": "cities",
+   "panel": 6,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "The corridor at night, a wide panorama in rain, the line across the middle band: the pale concrete corridor viaduct with a low solid parapet threads between lit 4-storey rows under low rounded roofs, every ridge level; a lit modern forest-green corridor train with one oxblood stripe and one small rigid white-pine plaque on its nose runs on its two steel rails under one contact wire, pantograph touching; reflections on the wet greenway below; small walkers under low timber post lamps.",
+   "why": "The queued job r145_haud_61 asks for a rust-and-cream corridor train (livery ruling 1 Nov: an image fault). Supersedes r145_haud_61 (drop it before submitting r145).",
+   "supersedes": "r145_haud_61",
+   "rung": "skyline",
+   "influence": false
+  },
+  {
+   "id": "r149_haud_03",
+   "image": "religion",
+   "panel": 5,
+   "priority": 1,
+   "ref1": "everyday",
+   "scene": "Green Corn feast outdoors in late-summer afternoon light at long timber tables on a greenway beside a 4-storey clan-house block: families of three generations eat corn soup ladled from big kettles over low outdoor fires, roasted green corn on platters, enamel cups of tea and coffee; grandmothers in plum velvet and cream calico with beaded edges, men in ribbon shirts and plain knits, children in calico; one Québec-born spouse in her own blue linen dress; everyone bareheaded or in plain knit caps; a thin purple-and-white bead line at the hall gable only. No gustoweh, no feathers, no headdress of any kind.",
+   "why": "Ruling 4 (1 Nov content test): no gustoweh and no feathers at the outdoor feast in any picture; the queued job r147_haud_108 still asks for a man in a gustoweh. Supersedes r147_haud_108 (drop it before submitting r147).",
+   "supersedes": "r147_haud_108",
+   "rung": "street",
+   "influence": false
+  },
+  {
+   "id": "r149_haud_04",
+   "image": "religion",
+   "panel": 8,
+   "priority": 1,
+   "ref1": "everyday",
+   "scene": "Outside a long civic hall on the fourth morning of a public Great Law recitation, overcast autumn: seen from the lawn, the hall is one long low building of grey stone walls under a single rounded roof of dark elm-bark shingle with ridge skylights; its tall timber end doors stand open and through the doorway, small and dim, rows of benches with the backs of listeners; on the path in front, people arrive quietly on foot, elders with blankets over an arm, families, a young man carrying a thermos; figures small in frame, nobody facing the camera; no speaker visible, no belts, nothing held up.",
+   "why": "Ruling 5 (1 Nov content test): a recitation is shown only from outside or at its open door, no reciter's face, no belts; the queued job r147_haud_156 is still an interior. Supersedes r147_haud_156 (drop it before submitting r147). ADVISER: confirm that even this outside view is welcome.",
+   "supersedes": "r147_haud_156",
+   "rung": "state",
+   "influence": false,
+   "new_caption": "Arriving for a recitation, day 4"
+  },
+  {
+   "id": "r149_haud_05",
+   "image": "economy",
+   "panel": 1,
+   "priority": 2,
+   "ref1": "everyday",
+   "scene": "Paying side by side at a Long Market stall, soft daylight under a glulam vault: a young Seneca man in a red wool jacket with a beaded collar lays his oval dark palm-stone on the elm counter beside the elder vendor's, edges a finger apart; she wears a navy wool wrap with an ochre beaded cuff; on the counter maple sugar cakes, dried corn and beans in plain jute bags with woven strap edges, a porcelain teapot in a beaded cosy; behind him a Québec-born woman in her own grey capot waits with a cloth shopping bag. Bags and clothes carry only edges and small sun-disc or star placket beads.",
+   "why": "Content test 1 Nov (reviews/content_test_maya_haud.md §5, 16): turtle medallions on the bags (canon: no turtle medallion on any garment or bag); not queued in r145-r148.",
+   "rung": "street",
+   "influence": true
+  },
+  {
+   "id": "r149_haud_06",
+   "image": "vehicles",
+   "panel": 1,
+   "priority": 2,
+   "ref1": "var_hau_var_nations",
+   "scene": "Hero photograph of a corridor train in clear neutral daylight at a long lakeside platform: a modern three-car low-floor electric train in forest green with one oxblood stripe along its whole length and one small rigid white-pine plaque on its nose stands on two steel rails in a grass track bed, one contact wire overhead on slim glulam poles, pantograph touching it, doors level with a pale platform edged in two rows of purple-and-white bead dots; a few passengers behind the edge in rust, indigo and sage; the train is clearly longer than a city tram.",
+   "why": "Caption check after reader round 1 (2 Nov): the installed picture and the queued job r145_haud_83 are both a one-car city tram, while the panel is the corridor rail (330 km intercity line); the installed tram also has a turtle nose plaque. Supersedes r145_haud_83 (drop it before submitting r145). The panel label now reads 'City tram at the lake' to match the installed picture; when this job is installed, re-caption it 'Corridor rail'.",
+   "supersedes": "r145_haud_83",
+   "influence": false,
+   "new_caption": "Corridor rail"
+  },
+  {
+   "id": "r149_haud_07",
+   "image": "scale_infra",
+   "panel": 1,
+   "priority": 2,
+   "ref1": "var_hau_var_work",
+   "scene": "Lake End port and rail yard on a flat grey morning: a forest-green corridor train with one oxblood stripe and a small white-pine plaque runs on a pale concrete viaduct with a low solid parapet, one contact wire per track on slim glulam poles, pantograph touching; freight wagons on two steel rails entering the long rounded glulam vault of the station; two different forest-green and oxblood catamaran ferries with rotor sails at the timber quay; glulam stacks, plain foreign crates and jute coffee sacks on a small electric forklift; crews in navy quilted wraps, one in a Québec toque, one in a New England canvas jacket with a beaded cuff; 5-storey blocks under low rounded roofs along the shore; open water, no islands.",
+   "why": "Readers and caption check (2 Nov): the installed corridor train is cream and copper and one ferry navy and white (livery ruling 1 Nov: an image fault); the queued job r145_haud_11 names no livery, so the fault could return. Supersedes r145_haud_11 (drop it before submitting r145).",
+   "supersedes": "r145_haud_11",
+   "rung": "port",
+   "influence": false
+  },
+  {
+   "id": "r149_haud_08",
+   "image": "var_hau_var_work",
+   "panel": 9,
+   "priority": 3,
+   "ref1": "var_hau_var_work",
+   "scene": "Studio full-length plate on mid-grey seamless, same light as the sheet: a House of Learning lecturer, man, 50, in a brown wool wrap coat with a wide beaded collar of purple-and-white diamonds, a plain leather satchel on a beaded strap whose flap carries one beaded diamond and no other marks, dark trousers, brown leather boots. No text, flags or logos.",
+   "why": "Caption check (2 Nov): the beaded edge of the satchel flap forms letter-like marks (NO TEXT rule); not queued in r145-r148.",
+   "influence": false
+  }
+ ]
+}

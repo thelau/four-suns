@@ -1,0 +1,125 @@
+{
+ "wave": "r149 (wave 10), Inca: caption-check and content-test faults",
+ "date": "2026-11-10",
+ "render_from": "on hold (renders paused; register only)",
+ "core_block": "canon/inca/core_block.txt",
+ "wrapper": "Same wrapper as r145-r148: 2035 scenes pasted after canon/inca/core_block.txt; jobs with influence true also take canon/inca/influence_block.txt (EXCHANGE). Reference 1 = the ref1 sheet ('take only plate style and garment grammar, do not copy its people'); reference 2 = canon/inca/ornament_ref.png. Prompts measured with the fixjobs_tool build logic: all under 3,000 characters.",
+ "sources": [
+  "reviews/content_test_mexica_inca.md section 5 (Inca)",
+  "docs/15-render-backlog.md: 'Content test image notes' (Inca line) and 'Inca: pictures that contradict the canon'",
+  "work/readers/fix_inca_captions.json and reader reports work/readers/r1_jun, r1_valeria, r1_tomas",
+  "cells read in work/readers/inca_cells/"
+ ],
+ "queue_check": "Inca keeper, 10 Nov 2026: 58 faulty cells checked against r145-r148. 47 are queued with a scene that removes the fault; 4 were not queued (governance 5, religion 4, display_2 4, visitors 8: jobs r149_inca_01, 02, 03, 06); 5 were queued with a scene that would reproduce the fault or break a later ruling (atlas_above 9 I6-082, interiors 9 I6-094, ai 1 I8-089, cities 3 I6-084, occasions 6 I8-018: superseded by r149_inca_04, 05, 07, 08, 09); 2 need no render (vehicles 6 four hulls against the canon's five, caption already honest; leisure 5 label, spelling ruling only). The superseded jobs must be dropped from their registers and built batches before submission (not edited here).",
+ "caption_note": "Many queued re-renders restore the subject the 1 Nov caption fixes (work/readers/fix_inca_captions.json) had written out of the label and text, and most of those r145-r147 jobs carry no new_caption. When each is installed, the label and panel text must be set back to the subject rendered; list in the keeper's report of 10 Nov 2026.",
+ "jobs": [
+  {
+   "id": "r149_inca_01",
+   "image": "governance",
+   "panel": 5,
+   "priority": 2,
+   "scene": "Documentary photograph, side view, soft daylight through tall trapezoid doorways with flat stone lintels in a province court hall of fitted grey andesite: exactly three judges, two men and a woman of 50 to 70, all three in long plain grey wool robes with one narrow band of a few large tocapu cells, sit side by side on low stone stools behind a long low stone table; no one else sits or stands at the table. To one side a court clerk of 40 in an indigo tunic ties knots on a hanging case cord on a bronze rail. Facing the judges on a low stone bench a man of 30 in a charcoal wrap jacket sits beside an elder of his ayllu, a woman of 68 in a deep red dress; a pleader of 50 in a black wrap coat stands to speak, one hand open. Members of the public on long benches behind, mixed ages. No raised bench, gavel, wig, book, flag or emblem.",
+   "ref1": "var_inca_var_status",
+   "why": "Content test (reviews/content_test_mexica_inca.md section 5) and caption check: the hearing shows two judges in grey, one in black and a fourth man in red standing at the bench; canon (docs/canon/inca.md 'Justice'): always three judges, grey robes, low stone stools. Not queued in r145-r148. When installed, revert the panel text to 'Three judges in grey sit on low stone seats while a clerk knots the record' (rewritten on 1 Nov to fit the faulty picture).",
+   "influence": false,
+   "influence_note": "state, court and rite rung (95/5/0): no foreigners in this hearing"
+  },
+  {
+   "id": "r149_inca_02",
+   "image": "religion",
+   "panel": 4,
+   "priority": 2,
+   "scene": "Documentary photograph, cold clear dawn on a valley-rail platform of fitted andesite with a bronze edge strip: a man of 60 in a dark indigo wrap cloak with one band of a few large tocapu cells holds up three green coca leaves, fanned between finger and thumb, towards the snow peak; a woman of 35 in a maroon lliclla pinned by one round silver tupu leans in and blows softly across the leaves towards the mountain. Behind them a 2035 valley train in navy livery stands centred on its two visible steel rails: a smooth modern composite body, flush tinted glazing, sliding doors level with the platform, no wires or masts above. Commuters wait further along. Beyond, flat-roofed grey-stone towers and the snow peak in pink first light.",
+   "ref1": "var_inca_var_status",
+   "why": "Content test section 5: the train behind the k'intu reads as a 19th-century varnished wooden carriage in a 2035 panel. Not queued in r145-r148. Keeps the strong composition (platform, two figures, peak); the train is written as a modern composite unit.",
+   "influence": false,
+   "influence_note": "rite rung (95/5/0): the k'intu is Andean practice; the Canton layer is inside the train"
+  },
+  {
+   "id": "r149_inca_03",
+   "image": "display_2",
+   "panel": 4,
+   "priority": 2,
+   "scene": "Documentary photograph, late afternoon on the steps of the Haukaypata plaza: a crier of 40 in a charcoal wrap jacket with a red shoulder cord stands on a low stone block and blows the pututu: a large pale cream-and-pink conch seashell held in both hands at his lips, blown at its pointed tip, the wide flared lip of the shell turned outward to the crowd. Beside him a cord keeper of 60 in an indigo unku holds up a bundle of knotted coloured cords to recite next. Below, people stop and turn on the flat paved plaza: an elder in deep red, a mother with a child on her back in a lliclla, students in wrap jackets, a man in a plain grey Canton rain shell, a Chinese resident with a wine-red guest cord. Two-storey fitted-stone courts with flat planted roofs behind, the bare brown ridge above.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Content test section 5: the 'pututu' player blows a flute, not a conch (canon: the pututu conch is the state's first sound channel). Not queued in r145-r148.",
+   "influence": false,
+   "influence_note": "state notice rung: crowd mix written into the scene (one N, one F) to keep the prompt short"
+  },
+  {
+   "id": "r149_inca_04",
+   "image": "atlas_above",
+   "panel": 9,
+   "priority": 2,
+   "supersedes": "I6-082",
+   "scene": "Documentary drone photograph at 80 m over the Wanchaq interchange in cold rain, on the broad flat floor of the Qosqo valley: the long low andesite interchange hall with a flat planted roof; four trains in navy, green, red and ochre stand on visible rails at raised stone platforms with bronze edge strips at door height; wireless trams on grooved rails in terracotta lanes; gondola cabins hang beneath haul ropes to a station on the hall roof. Commuters in felted waxed wool cloaks cross the wet stone forecourt among porters' carts. All around, the city runs flat to the horizon: broad square grey-stone towers of 10 to 20 storeys with flat roof gardens, fading into rain haze; the valley floor dead flat in every direction, its ridges low and far away.",
+   "ref1": "var_inca_varx_urban_adults",
+   "why": "Caption check after reader round 1 (docs/15 'Inca: pictures that contradict the canon'): the interchange sits in a steep wooded gorge; canon puts Wanchaq on the flat valley floor (canon/inca/city_kit.md, d6 'Wanchaq flat'). I6-082 was kept only for weather variety ('current cell is good') and names no terrain, so it would reproduce the gorge. Supersedes I6-082.",
+   "influence": false,
+   "influence_note": "aerial, architecture, vehicle or infrastructure frame: people small or absent",
+   "new_caption": "Wanchaq interchange from above"
+  },
+  {
+   "id": "r149_inca_05",
+   "image": "interiors",
+   "panel": 9,
+   "priority": 2,
+   "supersedes": "I6-094",
+   "scene": "A cavern club bar in a chamber cut into a lesser hill: rough tool-marked walls of living grey rock, a low irregular rock ceiling, no masonry joints, beams or plaster; warm cord lights along a rock ledge. A single-block andesite bar; chicha poured from a small jug into paired qiru, green tea in Canton porcelain cups. A mixed crowd dancing: Inca youths in straight black knit tunic-dresses with metallic tocapu squares and short felt capes, a young man in a Manila pineapple-fibre shirt, Rimaq-Chinese and Polynesian youths in plain black, a Mapuche woman with a silver trapelakucha and a wine-red guest cord; a siku and electronics duo in a rock niche with a Canton synth module. Straight skirts only, never gathered or flared.",
+   "ref1": "var_inca_var_youth",
+   "why": "Content test section 5: the club reads as a built room (timber beams, plastered red walls, dancers in flared skirts). I6-094 says only 'carved andesite chamber', which the renderer reads as fitted masonry, so it would reproduce the built room. Canon (docs/canon/inca.md, Interiors): cavern club = carved chamber, single-block andesite bar. Supersedes I6-094. 1 Nov 2026 exchange: youth rung, cast L2 H1 F3, at least two foreign and two hybrid objects by partner form, foreigners in own dress.",
+   "influence": true,
+   "mix": "L2 H1 F3",
+   "exchange_rung": "youth"
+  },
+  {
+   "id": "r149_inca_06",
+   "image": "var_inca_var_visitors",
+   "panel": 8,
+   "priority": 2,
+   "scene": "Studio wardrobe plate, plain grey backdrop, full figure: a Mexican visitor, a woman of about 40, in a white cotton blouse with bright floral embroidery at the yoke and sleeves, a long dark blue cotton skirt, a striped rebozo shawl in indigo and white over her shoulders, small silver hoop earrings, hair in a low bun, low leather shoes, a leather shoulder bag, a wine-red guest cord on her wrist; no Inca weave or tocapu. Even soft studio light.",
+   "ref1": "var_inca_var_visitors",
+   "why": "Content test section 5: panels 5 and 8 both show a Polynesian woman (panel 5 is re-queued as the Polynesian Union woman, I8-030). Mexico sends 30 % of visitors (docs/canon/inca.md, trade-partner table) and has no slot on the sheet; Mexican dress per axis 9 (embroidered blouse, rebozo). The two Amazon Nations slots (3 woman, I8-029; 4 man, I6-089) stay as a pair, like the Mapuche pair in 1 and 2.",
+   "influence": false,
+   "influence_note": "studio wardrobe plate: dress stated in the scene; foreigners in own dress",
+   "new_caption": "Mexican woman, 40"
+  },
+  {
+   "id": "r149_inca_07",
+   "image": "ai",
+   "panel": 1,
+   "priority": 2,
+   "supersedes": "I8-089",
+   "scene": "Documentary photograph inside the Great Quipu hall, cut into a lesser hill: a long, calm hall of fitted polygonal andesite with trapezoid niches, lit mainly by cool daylight from a row of high light slots and from a trapezoid doorway open to snow peaks at the far end, with plain stone above the doorway. Rows of plain racks in perforated matte bronze cases stand on andesite plinths, each with one small woven panel of a few large tocapu cells. Down the length of the hall a thick cream wool main cord on bronze brackets glows softly; from it hang hundreds of still pendants sheathed in muted natural-dyed wool (brown, ochre, dull red, indigo, cream), each with only a faint warm point of light at its knots. Mostly grey stone and dark bronze; quiet, sober, like an archive. No people.",
+   "ref1": "var_inca_var_work",
+   "why": "Reader round 1 (work/readers/r1_tomas): the hall 'looks like a casino at Christmas': saturated multicolour fibre strands and gold glare (cell checked), plus a green box over the far door that reads as an exit sign. I8-089 still asks for 'a glowing main cord with hundreds of fibre-optic pendants in category colours', which reproduces it. Canon kept (docs/canon/inca.md, Hall: glowing main cord, fibre-optic pendants) with the glow made faint and the colours natural-dyed. Supersedes I8-089.",
+   "influence": false,
+   "influence_note": "aerial, architecture, vehicle or infrastructure frame: people small or absent"
+  },
+  {
+   "id": "r149_inca_08",
+   "image": "cities",
+   "panel": 3,
+   "priority": 2,
+   "supersedes": "I6-084",
+   "scene": "Documentary photograph from the cliff top above the Pacific at Rimaq in grey sea haze, late morning: the megaport city of 7.2 million runs along the cliffs and the flat desert shore to the horizon, a dense fabric of towers of 10 to 20 storeys with adobe and rammed-earth skins in ochre, sand and rust, Chimu-derived diamond-lattice and stepped-wave reliefs cut into the clay, flat roof terraces under solar shade canopies. Below on the point, the port: kilometres of quays, rows of tall cranes banded in separate tocapu cells, white five-hull freighters with rigid wing sails at berth, electric freight trains on visible rails into the port yards. On the cliff-top walk in the foreground, small figures: a docker in undyed cotton, a Rimaq-Chinese couple, a Filipino crewman in plain blue workwear. Dry ochre desert hills behind under a pale sky.",
+   "ref1": "var_inca_var_suyu",
+   "why": "Reader round 1 (work/readers/r1_valeria): Rimaq 'reads as a small harbour town with a few blocks', not a city of 7.2 million (production rule 5, urban scale); the caption was cut back to 'a Pacific quay'. I6-084 is a lane close-up in the Chinese quarter and would read small again. Canon: Rimaq on the cliffs, port on the point our world calls Callao, adobe and rammed-earth skins over steel frames (docs/canon/inca.md, 'Rimaq'). Supersedes I6-084.",
+   "influence": false,
+   "influence_note": "aerial, architecture, vehicle or infrastructure frame: people small or absent; partner detail written into the scene",
+   "new_caption": "Rimaq, Pacific megaport"
+  },
+  {
+   "id": "r149_inca_09",
+   "image": "occasions",
+   "panel": 6,
+   "priority": 2,
+   "supersedes": "I8-018",
+   "scene": "Studio wardrobe plate, plain grey backdrop, full figure: a man of about 45, envoy to China, in a long charcoal camel-wool wrap coat with a flat crossed wrap neckline and no collar band, the front panel crossing over to close at the left shoulder with twin silver discs, one column of six large separate tocapu cells down the front edge, a woven chuspa on one shoulder, wrapped dark trousers, soft dark leather shoes. Even soft studio light.",
+   "ref1": "var_inca_varx_festive_sport",
+   "why": "The installed envoy wears a stand collar closed at the neck, and I8-018 asks for 'a wrap coat with a stand collar'; ruling 10 of 1 Nov 2026 (docs/canon/inca.md): officials in office dress, envoys on duty included, never wear a stand collar or frog toggles. Keeps I8-018's fix (six large cells, wrapped trousers, soft shoes). Supersedes I8-018. When installed, revert the panel text to 'closed at one shoulder with silver discs'.",
+   "influence": false,
+   "influence_note": "studio wardrobe plate: dress stated in the scene; foreigners in own dress"
+  }
+ ]
+}

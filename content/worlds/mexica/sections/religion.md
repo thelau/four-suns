@@ -41,4 +41,10 @@ specs:
     - "Not depicted"
     - "The tzompantli, the old skull rack; its site is now a buried lawn"
 ---
-Blood donation replaced sacrifice, and the ritual calendar of twenty-day veintenas still frames the year, ending in the five empty days of the nemontemi.
+Human sacrifice ended in 1663. Today the offering is a blood donation: every adult from 18 to 70 gives blood to the hospital bank each time their birth day-sign returns, every 260 days, and one drop on a strip of bark paper is burned for the Sun. The Mexica now say the Sun is fed by the living.
+
+**One temple, many gods.** The Templo Mayor at the city's centre is the only temple, with two shrines on one summit: Tlaloc, the rain, and Huitzilopochtli, the sun and war. Only priests, women and men alike, climb its stairs; everyone else offers at the stair foot. The round temple of Ehecatl, the wind, stands in the same precinct, and the two high priests still carry the old title Quetzalcoatl. No animal is killed in any rite.
+
+**The year.** The ritual calendar of eighteen twenty-day months, the veintenas, still frames the year and ends in the five empty days of the nemontemi, when much of the city goes quiet and every AI not needed for quakes, hospitals, water and power is switched off. Because the count was never corrected, its feasts have drifted through the seasons.
+
+**Other faiths.** Chinese ancestral halls, Maynila mosques and Atlantic chapels worship in ordinary buildings with no domes, crosses or towers outside.

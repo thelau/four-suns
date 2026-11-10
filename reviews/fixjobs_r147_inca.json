@@ -202,17 +202,6 @@
    "influence_note": "studio wardrobe plate: dress stated in the scene; foreigners in own dress"
   },
   {
-   "id": "I8-018",
-   "image": "occasions",
-   "panel": 6,
-   "priority": 3,
-   "scene": "Studio wardrobe plate, plain grey backdrop, full figure: a man of about 45, envoy to China, in a long charcoal wool wrap coat with a stand collar, closed at one shoulder by twin silver discs, one column of six large separate tocapu cells down the front edge, a woven chuspa on one shoulder, wrapped dark trousers, soft dark leather shoes. Even soft studio light.",
-   "ref1": "var_inca_varx_festive_sport",
-   "why": "The front column has eleven small cells (bands are 6 to 8); suit trousers and oxfords.",
-   "influence": false,
-   "influence_note": "studio wardrobe plate: dress stated in the scene; foreigners in own dress"
-  },
-  {
    "id": "I8-019",
    "image": "occasions",
    "panel": 9,
@@ -1007,17 +996,6 @@
    "exchange_rung": "youth"
   },
   {
-   "id": "I8-089",
-   "image": "ai",
-   "panel": 1,
-   "priority": 2,
-   "scene": "Documentary photograph inside the Great Quipu hall, cut into a lesser hill: a long hall of fitted polygonal andesite with trapezoid niches; rows of racks in perforated matte bronze cases on andesite plinths, each with a woven tocapu panel; above, a glowing main cord with hundreds of fibre-optic pendants in category colours; at the far end a trapezoid doorway open to snow peaks with plain stone above it (no lamp, box or sign); no people.",
-   "ref1": "var_inca_var_work",
-   "why": "Former retouch: a small glowing green box over the far door reads as an EXIT sign.",
-   "influence": false,
-   "influence_note": "aerial, architecture, vehicle or infrastructure frame: people small or absent; partner detail written into the scene where it fits"
-  },
-  {
    "id": "I8-090",
    "image": "interiors",
    "panel": 8,
@@ -1723,5 +1701,31 @@
  ],
  "city_kit_note": "31 Oct 2026, Inca keeper: scenes revised to canon/inca/city_kit.md; I8-095..I8-119 are city-kit audit jobs (reviews/citykit_audit_inca.json); I8-120..I8-128 are the 9-panel city_kit reference grid (new image, section architecture, meta in work/new_grids_inca.json).",
  "exchange_note": "1 Nov 2026 (Inca keeper): evolution-and-exchange pass. Street, crowd, market, food, home, youth, port, work and leisure scenes rewritten to the context ladder (docs/canon/inca.md, 'Exchange and influence'): field mix = L/H/N/F cast, exchange_rung = ladder rung; fixjobs_tool pastes canon/inca/influence_block.txt as EXCHANGE unless influence is false. I8-129..I8-136 appended (pollera defect, youth sheet, interiors, Guest Goods Hall, kicked-ball league). Rulings: reviews/influence_rulings_inca.md.",
- "family_note": "1 Nov 2026 (Inca keeper): I8-137..I8-145 are the 9-panel life_course grid (new image, section family; meta in work/new_grids_inca.json); canon docs/canon/inca.md \"Family and the life course\"; rulings reviews/family_rulings_inca.md. Rites (2, 4, 6, 8, 9) carry influence false and state their few foreign guests in the scene; occasion dress is written into scenes 4, 6 and 9."
+ "family_note": "1 Nov 2026 (Inca keeper): I8-137..I8-145 are the 9-panel life_course grid (new image, section family; meta in work/new_grids_inca.json); canon docs/canon/inca.md \"Family and the life course\"; rulings reviews/family_rulings_inca.md. Rites (2, 4, 6, 8, 9) carry influence false and state their few foreign guests in the scene; occasion dress is written into scenes 4, 6 and 9.",
+ "superseded": [
+  {
+   "id": "I8-089",
+   "image": "ai",
+   "panel": 1,
+   "priority": 2,
+   "scene": "Documentary photograph inside the Great Quipu hall, cut into a lesser hill: a long hall of fitted polygonal andesite with trapezoid niches; rows of racks in perforated matte bronze cases on andesite plinths, each with a woven tocapu panel; above, a glowing main cord with hundreds of fibre-optic pendants in category colours; at the far end a trapezoid doorway open to snow peaks with plain stone above it (no lamp, box or sign); no people.",
+   "ref1": "var_inca_var_work",
+   "why": "Former retouch: a small glowing green box over the far door reads as an EXIT sign.",
+   "influence": false,
+   "influence_note": "aerial, architecture, vehicle or infrastructure frame: people small or absent; partner detail written into the scene where it fits",
+   "superseded_by": "r149 r149_inca_07"
+  },
+  {
+   "id": "I8-018",
+   "image": "occasions",
+   "panel": 6,
+   "priority": 3,
+   "scene": "Studio wardrobe plate, plain grey backdrop, full figure: a man of about 45, envoy to China, in a long charcoal wool wrap coat with a stand collar, closed at one shoulder by twin silver discs, one column of six large separate tocapu cells down the front edge, a woven chuspa on one shoulder, wrapped dark trousers, soft dark leather shoes. Even soft studio light.",
+   "ref1": "var_inca_varx_festive_sport",
+   "why": "The front column has eleven small cells (bands are 6 to 8); suit trousers and oxfords.",
+   "influence": false,
+   "influence_note": "studio wardrobe plate: dress stated in the scene; foreigners in own dress",
+   "superseded_by": "r149 r149_inca_09"
+  }
+ ]
 }

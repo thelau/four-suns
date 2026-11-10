@@ -3,7 +3,7 @@ id: "health"
 world: "haud"
 title: "Health and education"
 chapter: "people"
-order: 8
+order: 9
 textual: false
 groups:
   - name: ""

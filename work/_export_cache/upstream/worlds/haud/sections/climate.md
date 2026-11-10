@@ -3,7 +3,7 @@ id: "climate"
 world: "haud"
 title: "Climate and seasons"
 chapter: "land"
-order: 3
+order: 4
 textual: false
 groups:
   - name: ""

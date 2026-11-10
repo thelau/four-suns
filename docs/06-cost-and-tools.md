@@ -24,7 +24,7 @@
   separate API balance that a plan upgrade does not replenish: never use them.
 - Flow: `krea-renderer` agent (Haiku; generate_image / get_job / get_upload_url) -> `work/rNN/results.json` ->
   `scripts/fetch_results.py work/rNN`. Test one job first and check in Krea's usage page that it used workspace compute.
-- Workspace: Krea Enterprise (Publicis). Member monthly compute caps are set by workspace admins (Laurent is one; his cap
+- Workspace: Krea. Member monthly compute caps are set by workspace admins (Laurent is one; his cap
   was raised on 19 Oct). Error MEMBER_USAGE_LIMIT_REACHED = cap hit; the agent stops and reports.
 
 ## Other tools used

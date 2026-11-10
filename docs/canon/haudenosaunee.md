@@ -861,7 +861,7 @@ Reader text: `content/worlds/haud/sections/notables.md`. **Rules.** (1) Before t
 | 11 | The Turtle clan mother of the Mohawk at the Eastern Door | fl. 1655-1680 | Set the rule "hold at the door, review, adopt" and agreed the 1661 flats sale that moved the Dutch trade to Skahnéhtati | I |
 | 12 | The Onondaga speaker at the salt springs | fl. 1655-1701 | Brought the French at the springs under the Two Row (the first envoy households) and spoke at the 1701 Montréal council | I |
 | 13 | A Seneca midwife of the Heron clan | fl. 1721-1760 | Learned inoculation at the ports and made it a clan-house duty | I |
-| 14 | The Tuscarora speaker who led the families north | fl. 1713-1722 | Brought the Tuscarora from Carolina; sponsored by the Oneida, they joined as the sixth nation in 1722 | AD |
+| 14 | The Tuscarora speaker who led the families north | fl. 1713-1722 | Brought the Tuscarora from Carolina; sponsored by the Oneida, they joined as the sixth nation in 1722 | I (on an attested migration [A]) |
 | 15 | The Mohawk runner of 1856 | 1856 | Closed the rail at Skahnéhtati and turned back a New England militia without a shot | I |
 | 16 | Simon Longbridge (Mohawk) | 1858-1931 | Led the first cooperative ironwork crew on a Québec bridge (1886); wages come home through the exchange desk; one of the first line names | I |
 | 17 | Lydia Stillfalls (Seneca) | 1861-1940 | Onguiaahra clan mother who set the one-third cap on the Niagara diversion (1896), so the falls keep their water | I |

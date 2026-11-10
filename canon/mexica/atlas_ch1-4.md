@@ -30,7 +30,7 @@ Note: the basin, the lakes and the volcanoes are ATTESTED; the extent of the 203
 
 ### 2. Dawn over the volcanoes
 In the cool dry season, mist forms over the canals before sunrise and lifts within the hour. The sun rises over the
-Sierra Nevada beside Iztaccihuatl and Popocatepetl. Popocatepetl's thin plume is watched around the clock by the
+volcano range beside Iztaccihuatl and Popocatepetl. Popocatepetl's thin plume is watched around the clock by the
 federal volcano and earthquake warning service.
 Note: the volcanoes and the plume are ATTESTED; the warning service is INVENTED (AI canon).
 

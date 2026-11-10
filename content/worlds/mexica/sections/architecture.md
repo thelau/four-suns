@@ -50,4 +50,6 @@ specs:
     - "Ornament"
     - "Xicalcoliuhqui (a stepped fret ending in a spiral hook), chevron, eye and step-triangle bands in tezontle red, turquoise, cream and black"
 ---
-Heritage survives as rules, not copies: red tezontle and lime stucco, thin colour bands, bronze louvres and flat roof gardens; the old talud is only a darker flush stone base. Towers are broad straight residential stacks, never pyramids, kept off the low Island, and stand on seismic base isolators.
+Tenochtitlan has towers of up to 40 storeys, but not one of them is a pyramid. The only stepped building in the city is the Templo Mayor.
+
+The old architecture survives as rules, not copies: red tezontle stone and lime stucco, thin bands of colour, bronze louvres instead of glass walls, and flat roof gardens. The towers are broad, straight residential blocks, about a third as wide as they are tall, with their walls straight to the ground; the lowest two floors are a darker rough stone, the last trace of the old sloping talud wall. Every tower stands on rubber base isolators against earthquakes, and none is built on the low Island at the city's heart, where courtyard houses of three to five storeys surround the sacred precinct.

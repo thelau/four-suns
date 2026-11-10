@@ -13,5 +13,8 @@ groups:
       - "maya-rural-rural-life-and-farming"
 longform: []
 to_make: []
+edited: true
 ---
-Outside the cities, the League is a land of villages on a flat limestone plain, each built round a cenote or a cistern, a plaza and a great ceiba. The milpa, the maize field shared with beans and squash, is still the centre of rural life and of the calendar. It is cut from the forest, burned, sown with a planting stick and left to the forest again after a few years. In 2035 the June seed lies in ash until the first rain on 1 July, and the August milpa stands stunted.
+In June 2035 the maize seed lay in the ash for five weeks. The milpa, the field of maize, beans and squash at the centre of village life and of the calendar, is cut from the forest, burned in April and sown with a planting stick when the rains come. This year the rains failed until 1 July, and the August milpa stands stunted.
+
+Outside the cities, the League is a land of villages on a flat limestone plain, each built round a cenote or a cistern, a plaza and a great ceiba tree. A milpa goes back to forest after a few years. Families whose fields failed join drought cooperatives that pool water and seed and take paid shifts in henequen, salt and building, and only League-grown maize is sown: imported grain is eaten, never planted.

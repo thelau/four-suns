@@ -37,4 +37,8 @@ specs:
     - "Home languages"
     - "In Onondaga: Onondaga 43 %, Mohawk 12.5 %, Seneca 12 %, Oneida 10.5 %, Cayuga 9.5 %, English 4 %, French 2 %, other Indigenous 5.5 %, others 1 %"
 ---
-There is no phonetic script. The Confederacy writes with wampum: 24 bead pictograms on a 13 by 13 bead cell, strung into message belts. Mohawk, Oneida, Onondaga, Cayuga and Seneca, and Tuscarora in the sixth nation, are spoken, not spelled; English is a second line on signs, never alone.
+Ten million people, five living languages, and no alphabet of their own. Mohawk, Oneida, Onondaga, Cayuga and Seneca, and Tuscarora in the sixth nation, are spoken, not spelled, and they were never in danger: 87 % of Onondaga speaks one of them at home.
+
+Signs are written with wampum: 24 bead pictograms, each on a 13 by 13 bead cell, one cell for one word (WHAT, WHERE, WHICH WAY), strung into short message belts, with an English line underneath, never alone.
+
+**So how do people write anything long?** They mostly don't need to. Laws, contracts and court agreements are spoken and recorded as sound at the record house, and the most important are also woven as new belts; the foreign side of a treaty keeps its own paper. The five languages publish their poems, histories, plays and children's stories as recordings, about 1,200 a year. Friends send each other voice messages, photographs and bead pictograms. Anyone who wants long written prose uses English, the second language of every school, or French at the Eastern Door and Tkaronto, so the Confederacy's novelists write in English and French.

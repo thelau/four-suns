@@ -50,4 +50,4 @@ specs:
     - "On the water"
     - "Pole-Kusamil solar hydrofoil (about 20 km); wing-sail coasters with two rigid sails; white composite canoes with electric pods"
 ---
-The League moves people without private cars. Three trips in ten go by the sacbe metro, seven elevated lines of about 240 km; no line runs underground, to protect the water.
+No private cars, and no underground: the city's drinking water lies only 8 metres under the street, so every railway runs on white viaducts. Three trips in ten go by the sacbe metro, seven elevated lines of about 240 km named after the sacbeob, the white raised roads that linked Maya towns more than a thousand years ago. A quarter of trips are on foot, and buses, bicycles and tricycle taxis carry most of the rest.

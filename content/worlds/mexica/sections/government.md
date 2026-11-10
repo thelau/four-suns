@@ -37,4 +37,8 @@ specs:
     - "Symbols and protest"
     - "No flags, flagpoles or plaques; colour guards carry feather-mosaic discs; protesters hold up round black discs, with drums and conches, no banners"
 ---
-A federation of the three alliance cities, five member nations and four treaty provinces. The Huey Tlatoani, elected by the Tlatocan council for 13 years, is head of state and commands the orders; the Cihuacoatl runs the government. Land is held by calpolli and cannot be sold, and the pohua rule applies throughout: the machine counts, a person reads.
+Every adult from sixteen votes by dropping a clay bead into a lidded jar. The beads elect a calpolli council, the calpolli councils a city council, and the cities send delegates to the Tlatocan, the federal council of 612.
+
+**Who holds which power.** The Tlatocan elects the Huey Tlatoani, the head of state, for 13 years; since 2027 it is Ayauhcoatl Tecuhtli, 67, a former dike engineer. He commands the eagle and jaguar orders and gives the year's address, but his face is never shown: the office appears only as a turquoise diadem. The Cihuacoatl, now Citlalxochitl Tecolotl, a woman of 58 from Tetzcoco, runs the government and can be removed by the Tlatocan. There are no parties, only houses and leagues of calpolli.
+
+The Federation joins the three alliance cities, five member nations with a veto on war and four treaty provinces. Land is held by calpolli and cannot be sold, and the pohua rule applies throughout: the machine counts, a person reads.

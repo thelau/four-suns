@@ -123,3 +123,163 @@ Captions now describe these pictures honestly; the pictures themselves should be
 - Leaders 1: the Sapa Inca has no red fringe (mascapaicha) and could read as a woman.
 - Day and night 9, Rush hour, People 8: overhead wires (canon: none in Qosqo).
 - The Wanchaq interchange sits in a steep gorge; canon: flat valley floor.
+
+
+## Cemanahuac: pictures that contradict the canon (caption check after reader round 1, 10 Nov 2026)
+Captions now describe these pictures honestly (content/panels/mexica.json and content/figures/mexica/, 86 captions and
+18 drawn labels changed, 13 captioned masters redrawn: work/readers/recap_mexica.sh). The pictures themselves should be
+remade when renders resume. Cell-level checks: work/readers/mexica_caption_check_A.json and _B.json (384 grid cells, 4 single photos).
+- 144 cells contradict the canon; 141 already have a job in r145-r148. The most common fault, in about 100 cells: towers
+  on stepped or pyramid bases, chimney-thin towers, towers standing in open water, and a white stepped pyramid behind
+  districts far from the centre (freight port, Iztapalapa, Chapoltepec, Cuauhtitlan, the Xochimilco canoe race). The
+  city kit forbids all of these (canon/mexica/city_kit.md).
+- Single shots: the city anchor promises the twin-stair Templo Mayor, which is not in the picture (caption changed to
+  "Canal market quay with a water-bus at its moorings"); Rush hour is a calm canal walk with lattice masts and glass slabs.
+- People and objects: Tlatocan speaker drawn as a young woman (geo_1 #3); spotted and feather-print officer coats
+  (geo_1 #8); palm mirrors drawn as handled paddles or hand mirrors (ai #6, atlas_leisure #8, governance #8); emblem
+  cactus on an arch without the eagle (geo_1 #6); slab tablets (everyday #8, ward_t2 #8); road van (food #5); framed
+  photographs at the feast of the dead (religion #7; see the open question in the reader-round notes).
+- New jobs (reviews/fixjobs_r149_mexica.json, 4, prompts 1,451-2,465 characters): governance #2 (Cihuacoatl in a cream
+  robe with black facings; Speaker cast to canon), atlas_health #8 (Iztaccihuatl as a long ridge, screenfold instead of
+  bead cords), var_mex_var_foreign #6 (British North trader without the Mexica fret; the sheet's last fret cell), and
+  atlas_rural #7 (the Matlalcueye as a broad mountain, not a snowy cone). atlas_rural_p7 supersedes r147: drop the r147
+  entry before building so the cell is queued once.
+- Content test §5 (reviews/content_test_mexica_inca.md): every Mexica item is now queued or fixed. Religion #9 and
+  interiors #8 were caption faults (fixed). The script board's Chinese line now uses full characters (code plate
+  redrawn 10 Nov: canon/mexica/script_board.png).
+
+
+## The Maya League: reader round 1 (10 Nov 2026): pictures that contradict the canon
+
+Every Maya grid panel (384) was checked against its caption and the canon, cell by cell. 73 panels contradict the canon strongly
+enough to remake; their captions now describe what is shown (work/readers/fix_maya_captions.json). 71 were already queued in
+r145-r148; the two that were not (language groups #4 Q'eqchi' woman and #6 Tsotsil man, Yucatec ornament bands on highland dress,
+ruling 4) are in reviews/fixjobs_r149_maya.json. The content-test notes (reviews/content_test_maya_haud.md §5) are all queued or
+done: fact board "tower 100 m" redrawn in code (86 m), Tzotzil/Tzeltal labels recaptioned (Tsotsil/Tseltal). Recurring minor
+faults not listed per cell: tiered or needle towers on most outdoor skylines, background hooded mesh capes, hills on the northern
+horizon; the city-kit reference sheet (step 4 above) is the fix.
+
+- AI, devices and media #6 (ai): stepped wedding-cake towers on the skyline (city kit: broad flat-roofed blocks only); cenote water reads blue-teal rather than dark, with no pale drought ring Queued: 145:ai_p6.
+- AI, devices and media #7 (ai): saturated orange sunset with the sun disc (drought palette); slab tablet instead of a screenfold leaf; needle/pagoda terraced towers; people are not dressed as technicians Queued: 145:ai_p7.
+- AI, devices and media #8 (ai): lit candle on the home altar (no candles); slab phone instead of a screenfold leaf; saturated orange sunset with sun disc; stepped tower at right Queued: 145:ai_p8.
+- AI, devices and media #9 (ai): a train runs on the pedestrian deck among walkers (no rail in any street, plaza or pedestrian way); lit stepped ziggurat towers on the skyline Queued: 145:ai_p9.
+- Architecture through time, part 1 #5 (arch_t1): anachronism: a railway track in a 1700s scene; the Chenes earth-monster doorway of the label is absent Queued: 145:arch_t1_p5.
+- Architecture through time, part 2 #7 (arch_t2): people swimming in a cenote (no swimming in any cenote; the city drinks the lens); 2027 high water itself is allowed Queued: 145:arch_t2_p7.
+- Architecture through time, part 2 #9 (arch_t2): stepped pyramid tower in the capital and mountains on the northern Yucatán horizon (flat horizon; city kit towers only) Queued: 145:arch_t2_p9.
+- Architecture in 2035, by building type #1 (arch35): stepped wedding-cake / pagoda towers (city kit G1: broad flat-roofed blocks with straight walls); saturated orange sky (drought palette) Queued: 147:arch35_p1.
+- Architecture in 2035, by building type #7 (arch35): label promises transit but nothing of it is shown; stepped pagoda towers; saturated orange sunset with sun disc Queued: 145:arch35_p7.
+- Architecture in 2035, by building type #8 (arch35): cenote water reads teal-turquoise (must be dark, deep in shadow); stepped planted towers on the skyline Queued: 145:arch35_p8.
+- Architecture in 2035, by building type #9 (arch35): minor: dark teal water rather than dark shadow; a faint hill at the right edge Queued: 145:arch35_p9.
+- Ichkaansiho' from above and afar #2 (atlas_above): stepped wedding-cake tower and needle towers standing alone in forest (city kit G1 blocks rising from courtyard streets; scale rule) Queued: 145:atlas_above_p2.
+- Ichkaansiho' from above and afar #3 (atlas_above): tiered needle towers (city kit: broad flat-roofed blocks); open ponds of standing water in a drought year Queued: 145:atlas_above_p3.
+- Ichkaansiho' from above and afar #4 (atlas_above): stepped pagoda-like towers on the skyline; sun disc in frame Queued: 147:atlas_above_p4.
+- Ichkaansiho' from above and afar #7 (atlas_above): viaduct carried on round Roman arches; round tiered pagoda towers standing alone in forest Queued: 145:atlas_above_p7.
+- Ichkaansiho' from above and afar #8 (atlas_above): stepped towers crowd the sacred zone (no towers in T'Hó; only stepped form is the summit temple base); the towers read as further temples Queued: 145:atlas_above_p8.
+- Ichkaansiho' from above and afar #9 (atlas_above): label is the rail interchange but no rail or viaduct shows; bright turquoise cenote water; stepped pyramids on the skyline Queued: 145:atlas_above_p9.
+- Ichkaansiho' by day and night #7 (atlas_daynight): saturated orange sunset with the sun disc (dusk is cool blue with a thin pale amber band); stepped towers Queued: 145:atlas_daynight_p7.
+- Ichkaansiho' by day and night #9 (atlas_daynight): viaduct on round Roman arches; a hill silhouette on the northern plain Queued: 145:atlas_daynight_p9.
+- Districts of Ichkaansiho' #1 (atlas_districts): stepped towers in T'Hó (city kit: no towers in T'Hó; the only stepped form is the summit temple base) Queued: 145:atlas_districts_p1.
+- Districts of Ichkaansiho' #3 (atlas_districts): stepped towers on a terraced platform read as a second sacred zone (one sacred zone; city kit flat-roofed blocks) Queued: 145:atlas_districts_p3.
+- Districts of Ichkaansiho' #5 (atlas_districts): sea reads clear blue (must be milky grey-green); stepped towers on the far shore Queued: 145:atlas_districts_p5.
+- People of Ichkaansiho' #1 (atlas_people): hills and generic glass high-rises behind (flat horizon; city kit only); a harbour scene cannot be inland Kanasín Queued: 145:atlas_people_p1.
+- People of Ichkaansiho' #6 (atlas_people): if read as Mexican residents, they wear Maya bands and ipils (foreigners wear their own dress: guayabera, striped rebozo, plain cotton dresses) Queued: 145:atlas_people_p6.
+- People of Ichkaansiho' #8 (atlas_people): Caribbean-cyan sea (2035 sea is milky pale green-grey); stepped tower on the skyline Queued: 145:atlas_people_p8.
+- People of Ichkaansiho' #9 (atlas_people): if they are visitors they wear Maya ipils and bands (foreigners wear their own dress, never Maya bands); no Columbian or Brazilian dress shown Queued: 145:atlas_people_p9.
+- Seasons #2 (atlas_seasons): stepped towers stand beside the pyramid (Chichén's sacred zone has no towers; only Chichén's Castillo is the K'uk'ulkan stair); the light triangles sit on the stair centre, not the balustrade Queued: 145:atlas_seasons_p2.
+- Seasons #3 (atlas_seasons): embroidered turquoise-banded dress during the Wayeb' (plain undyed cotton for all five days); stepped towers in what the caption calls the old core Queued: 145:atlas_seasons_p3.
+- Seasons #5 (atlas_seasons): cenote water turquoise and close to the rim (must be dark, metres down, inside a wide pale ring); capes read as round-hole netting, not the flat 3 mm leno-gauze grid Queued: 145:atlas_seasons_p5.
+- Tourists and visitors #7 (atlas_tourists): canyon, hills and a stepped pyramid on a height behind the stalls (flat northern plain; no distant stepped temple) Queued: 145:atlas_tourists_p7.
+- Tourists and visitors #9 (atlas_tourists): 2035 vessel rule (white composite hull, electric pods, solar awning; no poles or raw wooden hulls); saturated orange sunset with sun disc; no hammocks on the 'hammock-boat' Queued: 145:atlas_tourists_p9.
+- On board and in the stations #3 (atlas_transport): mountains on the northern plain (flat horizon); stepped towers; the cab framing reads as a van rather than a tricycle Queued: 145:atlas_transport_p3.
+- Five cities #3 (cities): skyline of spiky spires and pagoda towers (no spires; city kit blocks); a lit flame at the marker reads as a candle offering (no candles) Queued: 145:cities_p3.
+- Five cities #6 (cities): a hillside city of lit stepped buildings on the lowland line (flat horizon; city kit); hooded open-mesh shawl reads as crochet Queued: 145:cities_p6.
+- Dress in daily life, 2035 #1 (context): spiky stepped towers (city kit) and a faint ridge on the horizon (flat northern plain) Queued: 145:context_p1.
+- Dress in daily life, 2035 #6 (context): saturated orange sunset with the sun disc; stepped towers; the cenote is not dry and its water is not far down Queued: 145:context_p6.
+- Devices in hands and homes #6 (digital_2): legionnaire-style cap with neck flap (banned); the cape reads as crochet with round holes rather than flat 3 mm square leno-gauze Queued: 145:digital_2_p6.
+- Screens in public #8 (digital_1): spiky spire and pagoda towers (no spires; city kit flat-roofed blocks); saturated pink-orange sky Queued: 145:digital_1_p8.
+- Screens in public #9 (digital_1): stepped pyramids and mesas on the horizon (flat plain; no distant stepped temple) Queued: 147:digital_1_p9.
+- Civic, state and religious display #1 (display_2): cenote water turquoise and level with the rim in 2035 (must be dark, metres down); taps pour into the cenote (no-sink rule); the water lamp is a hanging lantern, not a round stone lamp in an indigo housing Queued: 145:display_2_p1.
+- Civic, state and religious display #5 (display_2): embroidered and banded dress during the Wayeb' (plain undyed unembroidered cotton for all five days); towers in what the caption calls the old core Queued: 147:display_2_p5.
+- Civic, state and religious display #9 (display_2): two stepped temple mounds in view (one sacred zone: one low broad platform with a small summit temple); goods laid out at the zone edge Queued: 145:display_2_p9.
+- Markets and commerce #8 (display_1): the building above the shop bays is a stepped pyramid with a lattice crown (city kit G1: walls straight from street to roof, flat roof with a low solar screen) Queued: 145:display_1_p8.
+- Economy, money and work #5 (economy): lit stepped ziggurat towers fill the skyline (city kit: broad flat-roofed blocks); lush palms in a drought year Queued: 145:economy_p5.
+- Everyday dress, 2035 #3 (everyday): a dark glass slab phone in her hand (no slab phones on League people; the pocket device is a three-leaf screenfold) Queued: 147:everyday_p3.
+- Everyday dress, 2035 #4 (everyday): the heat cape is hooded and reads as crochet with large round holes (canon: flat woven leno-gauze, tiny 3 mm square grid, short open cape to the hips, NO hood) Queued: 146:everyday_p4.
+- Everyday dress, 2035 #5 (everyday): legionnaire-style hat with neck flap (banned with baseball caps); no Maya core marker visible Queued: 147:everyday_p5.
+- Everyday dress, 2035 #9 (everyday): pitz league kit incomplete: no black padded hip yoke of quilted cotton and leather, no knee guard, no wrap trousers Queued: 146:everyday_p9.
+- Food in 2035 #1 (food): hooded crochet cape (heat cape is a flat 3 mm leno mesh, no hood, never crochet); the food reads as an unwrapped roast turkey lifted from an open pit rather than a sealed leaf bundle; pit is not stone-lined as the caption says Queued: 147:food_p1.
+- State visits and embassies #4 (geo_2): the man being tied as the visitor wears League stepped-band dress; foreigners never wear Maya bands (keeper rule, foreigners grid) Queued: 147:geo_2_p4.
+- State visits and embassies #6 (geo_2): the Chinese envoy's robe carries Maya stepped-triangle borders (foreigners never wear Maya bands); the round carved disc reads as the Aztec sun stone with pseudo-glyphs; a lit slab screen stand behind Queued: 145:geo_2_p6.
+- State visits and embassies #8 (geo_2): hooded eyelet-look mesh cape (heat cape is a flat 3 mm leno mesh with no hood); tall banner poles read as flags Queued: 145:geo_2_p8.
+- State visits and embassies #9 (geo_2): ships read as wooden period galleys with no post-1980 technology (2035 vessel rule); deep blue sea and hilly coast (drought palette, flat Yucatán coast); no coast guard escort is visible although the label names one; staffs are banded, not plain Queued: 145:geo_2_p9.
+- Interiors, 2035 #4 (interiors): low orange sun disc with golden glow (drought palette: no orange sun disc; cool pale dawn) Queued: 147:interiors_p4.
+- Sport, music and objects #9 (atlas_leisure): saturated orange-pink sunset sky (drought palette: cool blue dusk, thin pale amber band); hills and a rocky islet on a flat island coast; canoes show no electric pods or solar awnings Queued: 145:atlas_leisure_p9.
+- Dress for occasions, 2035 #7 (occasions): the indigo ikat cloth hangs draped and unknotted over one shoulder and reads as a rebozo (canon: knotted backstrap-woven cloth, never a draped rebozo); the caption claims it is knotted Queued: 147:occasions_p7.
+- Religion and ritual calendar #1 (religion): the Castillo is crowned by a windowed multi-storey block (its summit is a small temple); the light triangles run along the top terrace instead of down the north stair balustrade toward the serpent head; tiered towers beside Chichén's sacred zone, which has none Queued: 145:religion_p1.
+- Religion and ritual calendar #2 (religion): canon Ch'a Chaak uses a pole altar table with four boys at its four legs; the picture shows a solid painted block and three boys Queued: 147:religion_p2.
+- Religion and ritual calendar #5 (religion): people wear embroidered and coloured dress during the Wayeb' (canon: plain undyed, unembroidered cotton for all five days); the street is busy rather than closed Queued: 147:religion_p5.
+- Religion and ritual calendar #8 (religion): players kick the ball in football kit (pitz kit: black padded hip yoke, knee guard; the ball is struck with the hip) Queued: 148:religion_p8.
+- Religion and ritual calendar #9 (religion): orange sun disc at the horizon (drought palette: cool blue dusk with a thin pale amber band) Queued: 145:religion_p9.
+- Rural life and farming #9 (atlas_rural): orange sunset with the sun disc (drought palette); tall needle towers around a village plaza (towers only in city districts, broad flat-roofed blocks); hooded mesh cape (no hood) Queued: 145:atlas_rural_p9.
+- Vehicles of 2035 #1 (vehicles): orange sunset with the sun disc (drought palette: no orange sky or sun disc); needle towers on the horizon Queued: 147:vehicles_p1.
+- Vehicles of 2035 #5 (vehicles): cenote water is clear turquoise and right at the rim (2035 canon: dark water metres down inside a wide pale limestone ring) Queued: 145:vehicles_p5.
+- Vehicles of 2035 #9 (vehicles): hooded crochet-look cape on the woman at right (heat cape is a flat 3 mm leno mesh, no hood); dry hills behind a Kusamil crossing Queued: 147:vehicles_p9.
+- Dress through time, part 2 #7 (ward_t2): hooded cape of large crochet-like holes (heat cape: flat 3 mm leno mesh, no hood); a dark slab tablet (League devices are screenfold leaves) Queued: 147:ward_t2_p7.
+- Dress through time, part 2 #8 (ward_t2): a dark slab tablet in her left hand (League devices are screenfold leaves); the 'screenfold codex' reads as a patterned case Queued: 147:ward_t2_p8.
+- Dress through time, part 2 #9 (ward_t2): the cape has a hood and large crochet-like diamond holes, and the caption itself says 'hooded' (canon heat cape: flat 3 mm leno-gauze mesh, short to the hips, no hood, never crochet) Queued: 147:ward_t2_p9.
+- Foreigners and outside influence #2 (var_may_var_F): in a grid of foreigners she wears the ornament sheet's stepped-triangle bands (foreigners never wear Maya bands), and neither picture nor caption says who she is; a highland reading fails ruling 4 too, since highland peoples wear their own town's garment, not Yucatec bands Queued: 147:var_may_var_F_p2.
+- Foreigners and outside influence #4 (var_may_var_F): the visitor's shirt and trousers carry the ornament sheet's stepped-triangle bands (foreigners wear their own dress and patterns, never Maya bands); the head tie does not clearly read as madras Queued: 147:var_may_var_F_p4.
+- Foreigners and outside influence #5 (var_may_var_F): the Chinese trader's robe and sash carry Maya stepped-triangle and lattice bands (foreigners never wear Maya bands) Queued: 147:var_may_var_F_p5.
+- The Mayan language groups of the League #4 (var_may_var_B): her huipil and skirt carry the Yucatec ornament sheet's stepped triangles, lattice and turquoise bird bands (ruling 4: highland peoples wear their own garment, not Yucatec bands); no ribbon in her hair although the caption names one Queued: 149:var_may_var_B_p4.
+- The Mayan language groups of the League #6 (var_may_var_B): the tunic carries the Yucatec ornament sheet's turquoise flower yoke, lattice, bird and stepped-triangle bands (ruling 4: highland and other Mayan peoples wear their own garment, never the Yucatec bands); it reads as cotton rather than wool Queued: 149:var_may_var_B_p6.
+
+
+## Longhouse Confederacy: pictures that contradict the canon (caption check after reader round 1, 10 Nov 2026)
+Captions now describe these pictures honestly; the pictures themselves should be remade when renders resume. 107 of the 113
+cells with a clash were already queued in r145-r148; new and superseding jobs: reviews/fixjobs_r149_haud.json (8 jobs).
+- Drop before submitting: r145_haud_15, r145_haud_61, r145_haud_83, r145_haud_11 (wave 6) and r147_haud_108, r147_haud_156
+  (wave 8). Their scenes still carried the fault (rust-and-cream corridor trains, a one-car tram for the corridor rail,
+  no livery named, a gustoweh at the Green Corn feast, a recitation seen from inside); r149_haud_01, 02, 06, 07, 03, 04
+  replace them.
+- Our-world landmark: State visits 1, the CN Tower and Toronto's glass skyline behind the Two Row ships (queued r145_haud_08).
+- Open braced lattice lookouts on legs (city kit H4): Architecture part 2 #8, 2035 by building type #1, From above #2,
+  Tourists #6 and #9, People #6, 2035 in context #2, Markets #7, Economy #6, Leaders #1, State visits #7, Governance #7,
+  Defence #7 (a white concrete tower), Sport #7 (all queued).
+- Cars and lorries (no private cars, no lorries): From above #3 (military-style trucks) and #5, Tourists #2 (black SUV),
+  Defence #3 (box truck), Economy #6 (pickup and flatbed), Districts #1 and #6, Vehicles #4, Architecture part 2 #1
+  (a 1930s private car) (all queued).
+- Turtle on vehicles and vessels (pine plaque only): about twenty cells, among them Day and night #2, #7, #9; Tourists #3;
+  Inside the transport #1, #4, #7, #9; Seasons #4 (field robot); Governance #7; State visits #8; Vehicles #1; the city
+  anchor (all queued).
+- Corridor trains and ferries off livery (forest green with an oxblood stripe; city trams may be rust and cream, indigo and
+  cream or green): From above #5, Five cities #3 and #6, Infrastructure, State visits #8, Markets #8 (queued; From above #5,
+  Five cities #6 and Infrastructure re-queued in r149 because their jobs named the wrong livery or none).
+- Ceremony and sensitivity (adviser): Religion #8 recitation from inside, #5 gustoweh at the Green Corn feast, #2 feathered
+  cap at the Maple thanks; Architecture part 2 #7 a speaker holding long bead strings at the council fire; Architecture
+  part 1 #5 a belt held up between two speakers; Governance #2 reads as the raising of a chief; 2035 by building type #8 a
+  walk inside the grove.
+- Lacrosse shown with women or girls holding wooden sticks: Everyday #9, Day and night #5, Tourists #9, 2035 in context #1
+  (queued; the gender question itself is open for advisers).
+- Guests in the Confederacy's beaded border and moccasins: Guests, port workers and neighbours #1-3 (queued); Québec and
+  New England spouses who read as locals: People #7 (queued).
+- Fur-trimmed hoods: Seasons #1, 2035 in context #9 (queued). Slab devices: Markets #4 card readers, 2035 in context #7,
+  Religion #7, Occasions #7, Occupations #1 and #4, Architecture part 2 #7 (queued).
+- The city does not read at its size: the city anchor, Dusk, From above #1, #3, Tourists #6, Five cities (no city in any
+  panel), Sport plate (one-storey barrel huts behind most panels); glass towers behind Rush hour (all queued).
+- New in r149 only: Economy #1 turtle medallions on the bags; Occupations #9 letter-like marks on a satchel edge.
+- Labels redrawn in code (no render needed): 20 panel labels on 11 masters (recap_haud.sh).
+
+
+## Wave 10 (r149, 10 Nov 2026): faults found by the reader rounds and the queue check, not queued before
+Registers only, no batches built: reviews/fixjobs_r149_<w>.json (Mexica 4, Inca 9, Maya 2, Haudenosaunee 8 = 23 jobs).
+Each world expert checked every known picture fault against waves 6-9 (r145-r148): Mexica 141 of 144 already queued,
+Maya 71 of 73, Haudenosaunee 107 of 113, Inca 47 of 58 (2 need no render).
+Done on 10 Nov: these older jobs, which r149 replaces because their scene would repeat the fault, were moved to their
+register's `superseded` list and removed from the built batches (no cell is queued twice):
+- Mexica: r147 atlas_rural_p7.
+- Inca: I6-082, I6-094, I6-084 (r145); I8-089, I8-018 (r147).
+- Haudenosaunee: r145_haud_15, r145_haud_61, r145_haud_83, r145_haud_11; r147_haud_108, r147_haud_156.
+Inca, at install: about 25 queued re-renders bring back a subject that the 1 Nov caption fixes had removed and carry no
+`new_caption`; set their labels and texts back when each is installed (I6-001, 002, 003, 004, 008, 009, 010, 019, 022,
+028, 030, 031, 034, 035, 052, 057, 058, 063, 067, 068, 089; I8-029, 044, 075). Details: reviews/fixjobs_r149_inca.json.
+Haudenosaunee: the four lacrosse jobs wait for an adviser's answer on who plays (OPEN-QUESTIONS.md).

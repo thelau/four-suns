@@ -5,10 +5,14 @@ title: "Historical figures"
 chapter: "history"
 order: 1.5
 textual: true
-groups: []
+groups:
+  - name: ""
+    lead: ""
+    row: false
+    figures:
+      - "maya-figures-historical-figures-603-to-2035"
 longform: []
-to_make:
-  - "A drawn timeline from 603 to 2035 with all twenty-four figures: each a dated name line with the emblem of their city or kingdom and one object for their role (a mat and headband, a brush, a ball ring, a jar), without faces"
+to_make: []
 edited: true
 specs:
   - ["Classic rulers", "K'inich Janaab' Pakal of Palenque (603-683), Lady Six Sky of Naranjo (in power from 682, died 741), Yuknoom Ch'een II of Calakmul (ruled 636-686)"]
@@ -19,7 +23,7 @@ specs:
   - ["The modern League", "Ix Ek' Chi, who revived the Long Count (1920s); Aj K'in Uc, architect of the first broad towers (1960s); Ix Sak Ha' Pat, first chair of the Aquifer Commission (2004); Aj Chuwen May, twice pitz champion"]
   - ["In office in 2035", "Ix Sak Nikte' Chel Kan, speaker of the council since 2032; Ix Yaxche' Xiu, chair of the Aquifer Commission"]
 ---
-The League remembers its people the way it remembers everything, in books that are copied again at every k'atun ending. Its list begins with the kings and queens of the Classic inscriptions, and up to 1546 every life on it is as it is known in our own history. The break comes in 1546, when the Xiu of Maní and the Pech of Chicxulub, who had made terms with the Spanish, change sides and the conquest fails. After that the names belong to a history that happened only here: the K'iche' king who rebuilt Q'umarkaj, the midwife who brought variolation, the scholar who revived the Long Count and the hydrologist who founded the Aquifer Commission. Office-holders are never shown in portraits, so the League keeps its figures on a timeline rather than as faces.
+A Spanish sailor who was shipwrecked in 1511, married into a Maya town and refused to join Cortés; a Kusamil midwife who learned smallpox inoculation from Atlantic ships in the 1720s; a ballplayer who won the League final twice: these are some of the twenty-four people the League remembers, and none of them has a portrait or a statue, because an office is shown as a mat and a headband, never as a face. The League remembers its people the way it remembers everything, in books that are copied again at every k'atun ending, the close of each period of about twenty years in its calendar. Its list begins with the kings and queens of the Classic inscriptions, and up to 1546 every life on it is as it is known in our own history. The break comes in 1546, when the Xiu of Maní and the Pech of Chicxulub, who had made terms with the Spanish, change sides and the conquest fails. After that the names belong to a history that happened only here: the K'iche' king who rebuilt Q'umarkaj, the midwife who brought variolation, the scholar who revived the Long Count and the hydrologist who founded the Aquifer Commission. That is why this page has names and dates and no faces.
 
 ## The figures
 

@@ -114,18 +114,6 @@
    "influence": false
   },
   {
-   "id": "r145_haud_11",
-   "image": "scale_infra",
-   "panel": 1,
-   "priority": 2,
-   "scene": "Lake End port and rail yard on a flat grey morning: a corridor train on a pale concrete viaduct with a low solid parapet, one contact wire per track on slim glulam poles, pantograph touching; freight wagons on two steel rails entering the long rounded glulam vault of the station; two different catamaran ferries with rotor sails at the timber quay; glulam stacks, plain foreign crates and jute coffee sacks on a small electric forklift; crews in work blue, one in a Québec toque, one in a New England canvas jacket with a beaded cuff; 5-storey blocks under low rounded roofs along the shore; open water.",
-   "ref1": "var_hau_var_work",
-   "why": "Verified: two pine islands in Onondaga Lake, a pitched-roof lookout cab on the vault, sunset grade, backpack crowd. Raised from minor: a scale hero frame breaking roof and geography canon.",
-   "rung": "port",
-   "influence": true,
-   "exchange_rewrite": "2026-11-01"
-  },
-  {
    "id": "r145_haud_12",
    "image": "atlas_above",
    "panel": 1,
@@ -154,15 +142,6 @@
    "scene": "Drone view at roof height in hazy afternoon light: the camera skims along a barrel-vault ridge of dark elm-bark shingle in uneven weathered courses with a few repair patches, narrow ridge skylights and solar strips on the flanks; parallel ridges of the same height repeat to the horizon; four storeys below, a rust-and-cream tram on its rails under one contact wire and a greenway with small walkers.",
    "ref1": "var_hau_var_place_class",
    "why": "Verified: caption 'At roof height' but image is a ground-level platform.",
-   "influence": false
-  },
-  {
-   "id": "r145_haud_15",
-   "image": "atlas_above",
-   "panel": 5,
-   "priority": 2,
-   "scene": "Approach by corridor rail at harsh noon, seen from a field below: a rust-and-cream corridor train runs on two steel rails along a pale concrete viaduct with a low solid parapet, one contact wire on slim glulam poles standing between track and parapet, pantograph touching the wire; the deck carries only the tracks. Below, Three Sisters hills a pace apart, then the first barrel-vault rows of the Western Rows, 3 to 5 storeys with windows and galleries, stretching east.",
-   "why": "Verified: pedestrians on an unparapeted viaduct deck beside a moving train; white US bucket truck; windowless bunker vaults.",
    "influence": false
   },
   {
@@ -668,15 +647,6 @@
    "exchange_rewrite": "2026-11-01"
   },
   {
-   "id": "r145_haud_61",
-   "image": "cities",
-   "panel": 6,
-   "priority": 2,
-   "scene": "The corridor at night, a wide panorama in rain, the line across the middle band: the pale concrete corridor viaduct with a low solid parapet threads between lit 4-storey rows under low rounded roofs, every ridge level; a lit modern rust-and-cream train runs on its two steel rails under one contact wire, pantograph touching; reflections on the wet greenway below; small walkers under low timber post lamps.",
-   "why": "Verified: turtle plaque on the tram (wave 5 failed); sixth platform-family composition.",
-   "influence": false
-  },
-  {
    "id": "r145_haud_62",
    "image": "context",
    "panel": 1,
@@ -923,16 +893,6 @@
    "exchange_rewrite": "2026-11-01"
   },
   {
-   "id": "r145_haud_83",
-   "image": "vehicles",
-   "panel": 1,
-   "priority": 2,
-   "scene": "Hero photograph of the corridor tram in clear neutral daylight: a forest-green low-floor tram stands on two steel rails in a grass track bed, one contact wire overhead on slim glulam poles, pantograph touching it, doors level with a pale platform edged in two rows of purple-and-white bead dots; a small white-pine plaque its only emblem; a few passengers behind the edge in rust, indigo and sage.",
-   "ref1": "var_hau_var_nations",
-   "why": "Verified: turtle on the tram nose (wave 5 kept it).",
-   "influence": false
-  },
-  {
    "id": "r145_haud_84",
    "image": "vehicles",
    "panel": 9,
@@ -1065,6 +1025,52 @@
    "panel": 5,
    "what": "Paint out the pseudo-Latin letters stamped on the wooden block on the warden's desk; leave the bead strip.",
    "why": "Reviewer verified; tiny mark, retouch not re-render."
+  }
+ ],
+ "superseded": [
+  {
+   "id": "r145_haud_15",
+   "image": "atlas_above",
+   "panel": 5,
+   "priority": 2,
+   "scene": "Approach by corridor rail at harsh noon, seen from a field below: a rust-and-cream corridor train runs on two steel rails along a pale concrete viaduct with a low solid parapet, one contact wire on slim glulam poles standing between track and parapet, pantograph touching the wire; the deck carries only the tracks. Below, Three Sisters hills a pace apart, then the first barrel-vault rows of the Western Rows, 3 to 5 storeys with windows and galleries, stretching east.",
+   "why": "Verified: pedestrians on an unparapeted viaduct deck beside a moving train; white US bucket truck; windowless bunker vaults.",
+   "influence": false,
+   "superseded_by": "r149 r149_haud_01"
+  },
+  {
+   "id": "r145_haud_61",
+   "image": "cities",
+   "panel": 6,
+   "priority": 2,
+   "scene": "The corridor at night, a wide panorama in rain, the line across the middle band: the pale concrete corridor viaduct with a low solid parapet threads between lit 4-storey rows under low rounded roofs, every ridge level; a lit modern rust-and-cream train runs on its two steel rails under one contact wire, pantograph touching; reflections on the wet greenway below; small walkers under low timber post lamps.",
+   "why": "Verified: turtle plaque on the tram (wave 5 failed); sixth platform-family composition.",
+   "influence": false,
+   "superseded_by": "r149 r149_haud_02"
+  },
+  {
+   "id": "r145_haud_83",
+   "image": "vehicles",
+   "panel": 1,
+   "priority": 2,
+   "scene": "Hero photograph of the corridor tram in clear neutral daylight: a forest-green low-floor tram stands on two steel rails in a grass track bed, one contact wire overhead on slim glulam poles, pantograph touching it, doors level with a pale platform edged in two rows of purple-and-white bead dots; a small white-pine plaque its only emblem; a few passengers behind the edge in rust, indigo and sage.",
+   "ref1": "var_hau_var_nations",
+   "why": "Verified: turtle on the tram nose (wave 5 kept it).",
+   "influence": false,
+   "superseded_by": "r149 r149_haud_06"
+  },
+  {
+   "id": "r145_haud_11",
+   "image": "scale_infra",
+   "panel": 1,
+   "priority": 2,
+   "scene": "Lake End port and rail yard on a flat grey morning: a corridor train on a pale concrete viaduct with a low solid parapet, one contact wire per track on slim glulam poles, pantograph touching; freight wagons on two steel rails entering the long rounded glulam vault of the station; two different catamaran ferries with rotor sails at the timber quay; glulam stacks, plain foreign crates and jute coffee sacks on a small electric forklift; crews in work blue, one in a Québec toque, one in a New England canvas jacket with a beaded cuff; 5-storey blocks under low rounded roofs along the shore; open water.",
+   "ref1": "var_hau_var_work",
+   "why": "Verified: two pine islands in Onondaga Lake, a pitched-roof lookout cab on the vault, sunset grade, backpack crowd. Raised from minor: a scale hero frame breaking roof and geography canon.",
+   "rung": "port",
+   "influence": true,
+   "exchange_rewrite": "2026-11-01",
+   "superseded_by": "r149 r149_haud_07"
   }
  ]
 }

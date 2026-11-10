@@ -50,4 +50,6 @@ specs:
     - "Blocks and halls"
     - "Courtyard blocks of 3-6 storeys (2-4 in the old core) round shaded courts; halls of 1-3 storeys, up to 14 m, on rows of banded square pillars"
 ---
-The city is built of pale limestone and lime stucco painted Maya blue and achiote red, with Puuc friezes of stepped triangles; vaults are corbelled, and there are no Roman arches. Garden towers of 10 to 25 storeys rise straight from the street round open air-courts, with recessed hammock floors and planting.
+No building in the League has a round arch. The Roman arch came with the Spanish in the 1540s and was never adopted, so doorways and vaults are corbelled, built of stones stepped inwards until they meet, as Maya builders always did.
+
+The city is built of pale limestone and lime stucco painted Maya blue, a soft turquoise, and achiote red, with friezes of stepped triangles in the Puuc style of Uxmal and the hill cities. Its towers of 10 to 25 storeys are broad flat-roofed blocks that rise straight from the street round open air-courts, with recessed hammock floors and a low solar screen on the roof. None rises above 25 storeys, 83 m to the roof, and nothing within 500 m of the city's one sacred platform may stand above its temple.

@@ -1,4 +1,4 @@
-# STATUS — 25 Oct 2026 (Claude Code; r19-r37 done, script boards built, Bible v27)
+# STATUS — 10 Nov 2026 (the web encyclopedia in content/ + site/ is the deliverable; latest state is at the END of this file, from §2s on; renders on hold, queue in docs/15)
 
 The Visual Bible is published as **version 12**. All four worlds sit at A- or better on almost every layer after the 19–24 Oct
 full review + fix pass. This file says exactly what is done, what is paused, and what to do next, in order.
@@ -61,7 +61,7 @@ Haudenosaunee: wardrobe timeline 1 has letter-like squiggles on three cuffs/hems
   except the map and full-res links).
 
 ## 7. Accounts and services
-- Krea workspace (Enterprise, Publicis). Laurent is a workspace admin; his member monthly compute cap was raised on 19 Oct.
+- Krea workspace. Laurent is a workspace admin; his member monthly compute cap was raised on 19 Oct.
   Rendering goes ONLY through the Krea MCP (OAuth, workspace compute): `krea-renderer` agent + `scripts/fetch_results.py`.
   `scripts/krea_render.py` / KREA_API_TOKEN draw a separate API balance — never use them (docs/06-cost-and-tools.md).
 - Visual Bible artifact: https://claude.ai/artifact/7JHkSgwNJEtGvPZkzMFvcL (private to Laurent).
@@ -202,3 +202,32 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
   - Tawantinsuyu: Seasons plate only; own row = twelve moons, day 1 at the first dawn after the dark moon, the year opened by the Inti Raymi moon. Canon dark-moon dates and the atlas chapter 6 intro corrected to match.
   - Longhouse Confederacy: Seasons + lake-effect dress plates; own row = the moons named for their ceremonies (2035 has twelve, Midwinter to Midwinter).
   - Generic own-calendar code in site/src/lib/calendars.ts (periods, numbered days, optional 260-day count); bands take a `short` name for the strip.
+
+## 10 Nov 2026: everything that needed no renders (Krea still unavailable)
+- Reader rounds done for Cemanahuac, the Maya League and the Longhouse Confederacy (Inca was done 1 Nov): three readers
+  each, every topic, phone pacing (work/readers/<w>_r1_*/, metrics_<w>.json). Applied in content/: 109 text fixes
+  (every topic leads with its hook), 228 panel captions and 54 drawn labels rewritten after a look at every cell, 36
+  captioned masters redrawn, 130 glossary terms (327 in all). Fix lists: work/readers/fix_<w>_text.json, fix_<w>_captions.json.
+- Caption and queue check, all four: every picture that contradicts canon is captioned honestly and queued. New wave 10
+  = reviews/fixjobs_r149_<w>.json (Mexica 4, Inca 9, Maya 2, Haud 8; registers only, not built); 12 older jobs replaced
+  and moved to `superseded`. docs/15 has the per-world lists and the Inca install note (about 25 captions to set back).
+- Historical figures: four code-drawn plates (scripts/script_boards/figures_<w>.py + figures_common.py), each checked by
+  its world expert, on the Historical figures topic of each civilisation.
+- Maps: Cemanahuac colonial names replaced (reviews/mexica_place_names_r1.md), transit and regional maps redrawn;
+  Longhouse regional map chart includes Tkaronto. Maya fact board (83 m limit, tallest about 86 m), script board (glottal
+  marks) and divergence plate redrawn; Inca family plate ("pichca").
+- Site: 16 phone-reading and bug fixes from the readers (work/site_check_r2/): panel tap, viewer count and zoom for
+  plates and maps, accent-folding search, year strips, grades page, share, tab bar, atlas gap, no repeated hero, compact
+  header (hides while reading down on phones), jump list, factbook folded on phones, glossary links per section, a line
+  explaining the (i) box. Build output is site/dist.nosync.
+- Ebook: restyled to the site's design; all EPUBs and the 542-page PDF rebuilt (scripts/build_ebook.py, `--world <id>`).
+- Open questions: 19 added to content/open_questions/<w>.md (250 in all). Decisions: docs/02, last entries.
+- Housekeeping: CLAUDE.proposed.md (current project memory, for Laurent to rename); no organisation named anywhere.
+- CAUTIONS: (1) scripts/export_content.py pruned hand-written folders once (fixed: calendars, making_of, open_questions,
+  prompts are protected); content/ is in practice the source now, so run the exporter only to add figures. (2) Agents must
+  never run a Playwright browser install or uninstall: the browser cache is shared with other projects on this laptop.
+- WAITING FOR LAURENT (one at a time): rename CLAUDE.proposed.md; agent consolidation 17 to 10; Maya lens clock physics
+  (central plot); Mexica: Nahuatl-first names, feast-of-the-dead photographs, the vertical bus, new housing numbers,
+  the state emblem; Haud: 26,000 clan houses in 6,500 blocks, Québec's depth; Maya: "Mayans" in the banner, modern
+  Yucatec spelling; phone header hiding; PDF paper tone. Full lists: work/readers/<w>_shared.md.
+- NEXT when Krea returns: docs/19-render-runbook.md, waves 6-10 in docs/15.

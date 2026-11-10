@@ -75,7 +75,7 @@ for example Azcapotzalco = an ant among grains, Cuauhtitlan = a tree with teeth,
 | Built-up city | 5 feathers | 2,000 km² | As above. | INVENTED |
 | Open lake | 2 feathers, 12 flags, 10 dots | 1,050 km² | Saline Texcoco (850 km²) behind the dike and fresh Xochimilco-Chalco (200 km²). The western lagoon became the canal city over five centuries. | INVENTED (lakes canon) |
 | Chinampa belt | 1 feather, 1 flag | 420 km² | Chinampas covered roughly 120 km² in 1519 (ATTESTED order of magnitude, Armillas, Parsons). Kept, extended and protected, the belt now feeds about a tenth of the city's greens and flowers. | INVENTED |
-| Forest and protected mountain | 3 feathers, 10 flags | 1,400 km² | The Ajusco, Sierra de las Cruces and Sierra Nevada slopes inside the district are held as calpolli water forest, because rain on them refills the springs and the lake. | INVENTED |
+| Forest and protected mountain | 3 feathers, 10 flags | 1,400 km² | The Ajusco, western sierra and volcano-range slopes inside the district are held as calpolli water forest, because rain on them refills the springs and the lake. | INVENTED |
 | Milpa and maguey farmland | 14 flags | 280 km² | Edge farmland on the northern plain (city-edge panel, chapter 2). | INVENTED |
 | Dike, salt and spirulina works | 2 flags, 10 dots | 50 km² | The stone dike, its AI halls, the locks, the saltworks and the tecuitlatl raceways (canon). | INVENTED |
 

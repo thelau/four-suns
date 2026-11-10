@@ -1,0 +1,908 @@
+{
+ "persona": "Aiko, 21, third-year architecture student in Osaka. Reads on her phone on the JR Kyoto line, 30 min each way, usually seated. English is her second language: fine with plain sentences, slows down on idioms and on sentences with several new foreign words. Plays Cities: Skylines and Anno, loves maps, city plans, housing, rent, commuting, school and work hours, prices. Knows the Aztecs from one museum visit and an anime. Distrusts AI pictures (tiny identical people, buildings that could not stand). A classmate sent the home-page link.",
+ "method_note": "Text read from screens.json plus a clean per-screen text dump (text/). The captured home/ and mexica/ screenshots are unstyled (CSS had not loaded at capture time), so for the first visit and the contents page I took my own live shots (fv_*.png, live_contents_*.png). There was no canon/ capture, so I took live_canon_*.png. Screen numbers refer to the captured sNN.png files where they exist. About 60 picture views in all, including six full 3x3 grids opened at 1920 px (grids/).",
+ "first_visit": {
+  "five_seconds": {
+   "what_i_see": "Home, live (fv_01_home.png): a big serif question, 'What if the Aztecs, the Inca Empire, the Mayans or the Iroquois had never been conquered?', then a short paragraph and a photo of a canal market with a family, red towers and a teal water-bus. Under it, 'Cemanahuac'.",
+   "what_site_is": "An alternate-history project, four civilisations, set in 2035. Clear in five seconds.",
+   "real_or_fiction": "Fiction, and it says the pictures are made with AI, which I like. My classmate's message was not needed.",
+   "first_feeling": "The photo looks like a game trailer: very clean, very orange-red, people too well dressed for a market. Still, the towers behind the canal made me want to see the city.",
+   "next_tap": "'Enter' on the Cemanahuac card (fv_02_home_scroll.png)."
+  },
+  "taps": [
+   {
+    "from": "home card (fv_02_home_scroll.png)",
+    "tapped": "Enter",
+    "expected": "the city",
+    "got": "Cemanahuac contents page (fv_04_enter.png). Fine, but the first screen says the Fifth Sun idea twice: once in the lead and again under 'THE IDEA'.",
+    "hesitation": "What is the 'Fifth Sun'? Nothing tells me, and there is no glossary link on it."
+   },
+   {
+    "from": "contents s02 (live_contents_s02.png)",
+    "tapped": "nothing, read the 'What is real, what is invented' box",
+    "expected": "a simple real/invented split",
+    "got": "calpolli, tlahcuilolli, veintena, pohua rule, 'fact board' in two lines. I understood 'Attested' and 'Invented' only from the A and I letters.",
+    "hesitation": "Four new words before I have seen one picture of the city."
+   },
+   {
+    "from": "contents s03 (live_contents_s03.png)",
+    "tapped": "scrolled the Key facts table",
+    "expected": "numbers",
+    "got": "Good numbers (30 million, 2,240 m, 839 mm of rain). 'Ruling system' row has five foreign terms in one cell.",
+    "hesitation": "none, I skipped that row"
+   },
+   {
+    "from": "contents s08 (live_contents_s08.png)",
+    "tapped": "'The city' in the topic list",
+    "expected": "maps and districts",
+    "got": "The city page, plate 43 (city s02).",
+    "hesitation": "The thumbnails are small and every teaser stops in the middle of a sentence with '...'"
+   }
+  ],
+  "problems": [
+   "'Fifth Sun' is the main idea on the home card and on contents s01, but it is never explained on any page, and it is not in the glossary.",
+   "Contents s01: the lead sentence and 'THE IDEA' say the same thing twice.",
+   "Home card label 'Capital 30 million' reads like money or a capital city called '30 million'; 'Capital city: 30 million people' would be clearer.",
+   "Contents s02: four undefined Nahuatl terms in the real/invented box, the second thing I read.",
+   "Contents s04-s09: every topic teaser is cut off mid-sentence with an ellipsis, so the list reads like a set of broken sentences.",
+   "Contents s08: 'The arts' has no thumbnail, unlike every other topic in the list."
+  ],
+  "verdict": "I stayed, because of one photo and three numbers (30 million, lake city, no cars). The words almost lost me before the city did: by screen 3 I had met 8 Nahuatl words and no picture of the city from above."
+ },
+ "sessions": [
+  {
+   "day": 1,
+   "slot": "morning (cold arrival)",
+   "pages": [
+    "home (live)",
+    "mexica contents s01-s08 (live)",
+    "city s01-s04"
+   ],
+   "screens": 14,
+   "stopped_at": "city s04, panel 5 'The sacred zone from the air'",
+   "why": "my station (Kyoto)",
+   "best": "Contents s03 key facts: 30 million, 2,240 m, 839 mm of rain. Real numbers at last.",
+   "worst": "City s02 panel 1 is titled 'The Valley of Mexico from orbit' but shows eight people standing on a rooftop terrace. I check every 'from orbit' picture, and this one is not from orbit.",
+   "come_back_tomorrow": "yes, this afternoon: I want the district map"
+  },
+  {
+   "day": 1,
+   "slot": "afternoon",
+   "pages": [
+    "city s05-s20"
+   ],
+   "screens": 16,
+   "stopped_at": "city s19, the end of the page",
+   "why": "finished the page",
+   "best": "City s07 key facts: 15,000 people per km2 over 2,000 km2, towers in clusters 1 km apart over 6-12 storey courtyard blocks, a 40-storey cap. I could build this in Cities: Skylines. The 'Day and night' plate (s13-s17) with clock times is the best idea on the site.",
+   "worst": "The white stepped pyramid follows me through the city. Key facts (s07) say the Templo Mayor is 'the only stepped building in the city', but I see a white stepped pyramid behind the freight port (s10 panel 5), the Iztapalapa waterfront (s11 panel 7), Chapoltepec (s11-s12 panel 8), the northern city edge (s12 panel 9) and the lunch court (s14 panel 4). From s17, 'Rush hour' (plate 47) shows a calm canal with about twenty people. The district map (s18) is unreadable on a phone, even full screen.",
+   "come_back_tomorrow": "yes"
+  },
+  {
+   "day": 2,
+   "slot": "morning",
+   "pages": [
+    "architecture s01-s16"
+   ],
+   "screens": 16,
+   "stopped_at": "architecture s16, '2035, night'",
+   "why": "station",
+   "best": "Architecture s06-s07 key facts: four building types with real dimensions (20-40 storeys of 3.3 m, 25-40 m square plan, bands every ~6 floors, post-and-lintel, no arches). This is what I came for.",
+   "worst": "s01 intro sentence (dense, 'talud' has no link). Panel 7 (s05) is titled '1767, Templo Mayor enlarged' but shows a market colonnade. Key facts say 'never pyramids' and 'the only stepped building', but the timeline has a 1923 'stepped tower' and 1960s 'stepped housing'.",
+   "come_back_tomorrow": "yes"
+  },
+  {
+   "day": 2,
+   "slot": "afternoon",
+   "pages": [
+    "transport s01-s13",
+    "interiors s01-s02"
+   ],
+   "screens": 15,
+   "stopped_at": "interiors s02",
+   "why": "station",
+   "best": "Transport s07: 57 million trips a day, split 30 % walk, 26 % rail, 16 % bike, 13 % water-bus. Also the line colours and stop shapes in key facts (s06).",
+   "worst": "Transport s03 panel 4, 'Vertical bus': a full-size bus on a spiral ramp inside a 25-40 m tower. The turning circle alone would eat the floor plate, so as an architecture student I cannot believe it. 'Serpent incline' appears twice (s02 panel 2, s10 panel 5), and neither picture shows a car climbing the flank of a tower.",
+   "come_back_tomorrow": "yes"
+  },
+  {
+   "day": 3,
+   "slot": "morning",
+   "pages": [
+    "interiors s03-s09",
+    "family s01-s08"
+   ],
+   "screens": 15,
+   "stopped_at": "family s08 (death, ashes in the tower base)",
+   "why": "station",
+   "best": "Family s02-s03: the calpolli must offer a couple a flat within twenty days; linked flats on one floor joined by an inner door; the four-part name. Interiors: no sofas, everything low and fixed because of quakes.",
+   "worst": "I still do not know how big a flat is (m2, rooms), what it costs, or who pays for it. 'No mortgages and no property market' (architecture s12) is a statement, not an answer.",
+   "come_back_tomorrow": "yes"
+  },
+  {
+   "day": 3,
+   "slot": "afternoon",
+   "pages": [
+    "overview s01-s10",
+    "dress s01, s07, s27",
+    "society s01-s03"
+   ],
+   "screens": 16,
+   "stopped_at": "overview s10, then jumped to dress and society",
+   "why": "bored: the factbook is a table wall with A / AD / I tags in every cell",
+   "best": "Society s02-s03, 'how much is borrowed': half Mexica, a third mixed, a sixth foreign. A clear picture of a street.",
+   "worst": "Overview s03-s25: 23 screens of ROW / ENTRY tables. Dress has 69 screens; s07 is a two-screen dress code inside a box. I gave up on dress after three screens.",
+   "come_back_tomorrow": "maybe, but I will skip the factbook"
+  },
+  {
+   "day": 4,
+   "slot": "morning",
+   "pages": [
+    "history s01-s08",
+    "notables s01-s03",
+    "geography s01-s06",
+    "climate s01-s02"
+   ],
+   "screens": 16,
+   "stopped_at": "climate s02, the year strip",
+   "why": "station",
+   "best": "History s01-s02: guns from the Spanish, iron from China. A clear chain of causes. The climate year strip, with real months beside the Mexica months, is nice.",
+   "worst": "History s04-s21 is a bullet list of dates with A/AD/I badges; I stopped at s08. Notables has no picture at all and is one long list sentence. The climate strip labels are cut off ('First...', 'Rains ...').",
+   "come_back_tomorrow": "yes"
+  },
+  {
+   "day": 4,
+   "slot": "afternoon",
+   "pages": [
+    "food s01-s04",
+    "health s01-s03",
+    "language s01-s02",
+    "religion s01-s03",
+    "rural s01-s02",
+    "display s01-s02"
+   ],
+   "screens": 16,
+   "stopped_at": "display s02",
+   "why": "station",
+   "best": "Food: noodles in chile broth at a Chinese-Mexica stall; Religion s01 'Blood donation replaced sacrifice' is a great first line.",
+   "worst": "Language s01: the script board is too small to read on a phone, and the page says nothing about what languages people actually speak with visitors. Food s04 panel 5: the 'courier unloads ... from a cargo trike', but the picture shows him loading the side door of a teal van, in a city that says it has no trucks.",
+   "come_back_tomorrow": "yes"
+  },
+  {
+   "day": 5,
+   "slot": "morning",
+   "pages": [
+    "government s01-s03",
+    "justice s01-s02",
+    "geopolitics s01-s04",
+    "defence s01-s02",
+    "economy s01-s04"
+   ],
+   "screens": 15,
+   "stopped_at": "economy s04",
+   "why": "station",
+   "best": "Justice s01: 'Punishment means repair'; the longest sentence is 13 years. Economy: 'Cacao counts, cloth carries, silver keeps' is easy to remember.",
+   "worst": "Economy has no prices at all: no wage, no rent, no price of a meal or a ride. Government s02 panel 1 says the ruler speaks 'over a packed plaza', but the picture shows one man on a terrace with no crowd. Geopolitics s01: 'pivot power of a tripolar order' and I closed it.",
+   "come_back_tomorrow": "yes, last session"
+  },
+  {
+   "day": 5,
+   "slot": "afternoon",
+   "pages": [
+    "technology s01-s02",
+    "digital s01-s02",
+    "leisure s01-s02",
+    "arts s01",
+    "tourism s01-s02",
+    "story s01-s02",
+    "grades s01-s02",
+    "canon s01 (live)",
+    "documents s01 + noodle counter case"
+   ],
+   "screens": 16,
+   "stopped_at": "documents, the noodle counter case",
+   "why": "arrived home",
+   "best": "The noodle counter court record: a bowl of noodles costs 30 cacao beans, and a machine that raised it to 36 at the noon rush was ruled illegal. It is the only real price in the whole civilisation, and it is hidden in a court document.",
+   "worst": "Grades page s05-s09: '47 images (280 panels) are being remade after review', including every city, district, day-and-night and architecture plate I loved on Day 1. Nobody told me on the city page itself. Story s02 premise sentence is beautiful but I needed three readings.",
+   "come_back_tomorrow": "maybe next week, for the remade city pictures"
+  }
+ ],
+ "questions": [
+  {
+   "q": "How big is a normal flat (m2, rooms) in a calpolli tower?",
+   "page": "interiors / family / architecture",
+   "status": "missing",
+   "why_it_matters": "This is the first thing I want for a city that houses 30 million in towers. Interiors shows rooms but no size."
+  },
+  {
+   "q": "Who pays for a flat, and how much (rent, fee, tax)? 'No mortgages and no property market', so what is there instead?",
+   "page": "architecture s12, family s02",
+   "status": "there_not_found",
+   "why_it_matters": "Family says the calpolli must offer a flat within 20 days, but not the cost or how people choose a district."
+  },
+  {
+   "q": "What does a normal worker earn per veintena, and what do things cost?",
+   "page": "economy",
+   "status": "there_not_found",
+   "why_it_matters": "The only price on the site, 30 cacao for a bowl of noodles, is in the noodle-counter court document. Economy and overview give GDP per head but no wage, rent or food price."
+  },
+  {
+   "q": "How many cacao beans make one quachtli cloth note? What is 30 cacao in yen or dollars, roughly?",
+   "page": "economy, overview s13",
+   "status": "missing",
+   "why_it_matters": "Without an exchange rate, the three moneys stay poetic and I cannot picture daily life."
+  },
+  {
+   "q": "How long is a typical commute, e.g. from the Ecatepec tower belt to Tlatelolco? What does a ride cost?",
+   "page": "transport",
+   "status": "missing",
+   "why_it_matters": "Transport gives the modal split and an 8-minute maglev crossing but no door-to-door times and no fares."
+  },
+  {
+   "q": "What are normal work and school hours? Is there a weekend in a 20-day month?",
+   "page": "city day and night, health, economy",
+   "status": "missing",
+   "why_it_matters": "Wage day every 20 days is explained; days off are not. The telpochcalli 'lessons in the morning, calpolli work after' (architecture s15) is the only schedule."
+  },
+  {
+   "q": "What is the 'Fifth Sun'?",
+   "page": "home card, contents s01, technology s01",
+   "status": "missing",
+   "why_it_matters": "It is the main idea of the whole civilisation and is never explained, and it is not in the glossary."
+  },
+  {
+   "q": "If the Templo Mayor is the only stepped building, what is the big white pyramid in the freight port, Iztapalapa, Chapoltepec and Cuauhtitlan pictures?",
+   "page": "city s10-s14",
+   "status": "missing",
+   "why_it_matters": "Either the text or the pictures are wrong, and I cannot tell which one to trust."
+  },
+  {
+   "q": "Are the towers broad (a third as wide as tall, canon s02, architecture s01) or slender shafts (the prompt under the i button, and most pictures)?",
+   "page": "canon s02, city s02 prompt",
+   "status": "missing",
+   "why_it_matters": "I would draw it differently depending on the answer."
+  },
+  {
+   "q": "Where do 30 million people get drinking water?",
+   "page": "geography, grades 'Still to make'",
+   "status": "there_not_found",
+   "why_it_matters": "Geography mentions the aqueduct and the water forest, and the grades page admits the water story is still to make. For a lake city it is the first engineering question."
+  },
+  {
+   "q": "What is between the tower clusters?",
+   "page": "city s07",
+   "status": "answered",
+   "why_it_matters": "Continuous 6-12 storey courtyard blocks, answered in key facts. Good."
+  },
+  {
+   "q": "Can a visitor like me speak English or Chinese there? Do I need a visa?",
+   "page": "tourism, language",
+   "status": "missing",
+   "why_it_matters": "Tourism lists who visits but not how a foreigner gets in or talks to people."
+  },
+  {
+   "q": "How do people get a taxi with no cars?",
+   "page": "transport s07",
+   "status": "answered",
+   "why_it_matters": "Hired trike or water-taxi, 6 % of trips."
+  }
+ ],
+ "undefined_words": [
+  {
+   "word": "Fifth Sun",
+   "page": "mexica contents (live)",
+   "screen": "s01",
+   "glossary_link": "no"
+  },
+  {
+   "word": "talud",
+   "page": "architecture",
+   "screen": "s01",
+   "glossary_link": "no"
+  },
+  {
+   "word": "tezontle",
+   "page": "architecture",
+   "screen": "s01",
+   "glossary_link": "helped (tap_tezontle.png: short, clear popup)"
+  },
+  {
+   "word": "calpolli",
+   "page": "city",
+   "screen": "s07 (defined only on s08)",
+   "glossary_link": "no"
+  },
+  {
+   "word": "pochteca ('Pochteca humility')",
+   "page": "city",
+   "screen": "s09",
+   "glossary_link": "no (linked on overview only)"
+  },
+  {
+   "word": "veintena / Atemoztli / 3 Acatl",
+   "page": "city",
+   "screen": "s12-s13",
+   "glossary_link": "no"
+  },
+  {
+   "word": "ahuejote",
+   "page": "city",
+   "screen": "s06",
+   "glossary_link": "no"
+  },
+  {
+   "word": "Huixachtlan",
+   "page": "architecture",
+   "screen": "s10-s11",
+   "glossary_link": "no"
+  },
+  {
+   "word": "quachtli",
+   "page": "architecture",
+   "screen": "s04",
+   "glossary_link": "no (linked on economy only)"
+  },
+  {
+   "word": "Tlatocan",
+   "page": "architecture",
+   "screen": "s13",
+   "glossary_link": "no"
+  },
+  {
+   "word": "tlacuilo",
+   "page": "arts",
+   "screen": "s01",
+   "glossary_link": "no (not in glossary)"
+  },
+  {
+   "word": "xicolli",
+   "page": "religion",
+   "screen": "s03",
+   "glossary_link": "no"
+  },
+  {
+   "word": "icpalli",
+   "page": "government",
+   "screen": "s03",
+   "glossary_link": "no"
+  },
+  {
+   "word": "altepetl, amoxcalli, calpixque, tequitl",
+   "page": "overview",
+   "screen": "s10-s13",
+   "glossary_link": "no (none in glossary)"
+  },
+  {
+   "word": "xiuhpohualli / tonalpohualli",
+   "page": "climate",
+   "screen": "s04",
+   "glossary_link": "no"
+  },
+  {
+   "word": "ullamaliztli (elsewhere 'ulama')",
+   "page": "digital",
+   "screen": "s03",
+   "glossary_link": "no; two names for one sport confused me"
+  },
+  {
+   "word": "Ollin",
+   "page": "display",
+   "screen": "s01",
+   "glossary_link": "no"
+  },
+  {
+   "word": "tianguis",
+   "page": "display",
+   "screen": "s02",
+   "glossary_link": "no"
+  },
+  {
+   "word": "Guest Gate / Tlatohua",
+   "page": "geopolitics",
+   "screen": "s03-s04",
+   "glossary_link": "no"
+  },
+  {
+   "word": "Mictlan",
+   "page": "family",
+   "screen": "s08",
+   "glossary_link": "no"
+  },
+  {
+   "word": "Tonalpouhqui",
+   "page": "overview",
+   "screen": "s20",
+   "glossary_link": "helped"
+  }
+ ],
+ "dense_sentences": [
+  {
+   "page": "architecture",
+   "screen": "s01",
+   "sentence": "Heritage survives as rules, not copies: red tezontle and lime stucco, thin colour bands, bronze louvres and flat roof gardens; the old talud is only a darker flush stone base.",
+   "why": "Opening sentence of my favourite topic. A list of seven things after a colon and a semicolon, plus 'talud' and 'flush' without explanation."
+  },
+  {
+   "page": "city",
+   "screen": "s13",
+   "sentence": "In the city's count it is 3 Acatl, the last day of the veintena Atemoztli, and so a wage day: wages are paid on the last day of every twenty-day veintena.",
+   "why": "Three calendar words in one line. The useful fact (wage day) comes last."
+  },
+  {
+   "page": "climate",
+   "screen": "s04",
+   "sentence": "The bottom row is the Mexica year, the xiuhpohualli: 18 veintenas of 20 days and the 5 empty nemontemi days, counted without leap days so that it has drifted about four months since 1520 (year 10 Acatl ends on 20 October 2035 and 11 Tecpatl begins); each day also has its name in the 260-day tonalpohualli, a number from 1 to 13 with one of 20 day signs.",
+   "why": "About 70 words, a bracket inside, and five foreign terms."
+  },
+  {
+   "page": "overview",
+   "screen": "s20",
+   "sentence": "Huey Tlatoani Ayauhcoatl Tecuhtli (67, a former dike engineer, elected 2027, term 2027-2040; ceremonial head and commander-in-chief); Cihuacoatl Citlalxochitl Tecolotl (58, of Tetzcoco, head of government); Speaker of the Tlatocan Mazatl Ixtlilcuahuac (61, Tlaxcaltec); ...",
+   "why": "Eight long Nahuatl names in bold in one paragraph. This should be a table."
+  },
+  {
+   "page": "government",
+   "screen": "s01",
+   "sentence": "A federation of the three alliance cities, five member nations and four treaty provinces. The Huey Tlatoani, elected by the Tlatocan council for 13 years, is head of state and commands the orders; the Cihuacoatl runs the government.",
+   "why": "Three titles I have never seen, and 'the orders' (which orders?) are not explained until the defence page."
+  },
+  {
+   "page": "story",
+   "screen": "s02",
+   "sentence": "It is wealthy, plain and rehearsed, and fragile exactly where its two certainties meet, because the mirror that warns of the quake is the mirror it will not allow to read.",
+   "why": "Beautiful, but 'rehearsed', 'certainties meet' and 'mirror ... allow to read' are metaphors stacked on metaphors. I needed three readings."
+  },
+  {
+   "page": "arts",
+   "screen": "s01",
+   "sentence": "The Nahuatl phrase in xochitl in cuicatl, 'the flower, the song', meant poetry and, more widely, art, and art in Cemanahuac is still more often sung, worn, painted on a wall or carried in a procession than hung alone.",
+   "why": "The phrase in a foreign language, its translation, a definition and a comparison, all in the first sentence."
+  },
+  {
+   "page": "history",
+   "screen": "s07",
+   "sentence": "1520s AD Gunpowder is made from the sulfur of Popocatepetl's crater (Cortés's men climbed it for sulfur in our 1521) and saltpetre leached from the lake-shore soils (the source of colonial powder makers); bronze guns are cast at Tlatelolco from West Mexican copper and tin, a metallurgy already worked in 1519 A.",
+   "why": "Two brackets, a semicolon, an 'A' tag and an 'AD' tag in one bullet."
+  },
+  {
+   "page": "story",
+   "screen": "s04",
+   "sentence": "Pochteca capital piles up outside the calpolli; the young rent no future",
+   "why": "'Rent no future' is an idiom I could not decode. Does it mean they cannot rent a home?"
+  },
+  {
+   "page": "overview",
+   "screen": "s03",
+   "sentence": "In-world: Cemanahuac (\"the land surrounded by water\", A); the state is the Excan Tlatoloyan (A, Triple Alliance), in practice \"the Federation\". Foreign names: the Mexica Federation; in Chinese sources, \"the Cacao-Silver Realm\" I.",
+   "why": "Four names for one country, with A/I tags in the middle of the words."
+  }
+ ],
+ "no_hook_topics": [
+  {
+   "topic": "overview",
+   "first_screen_text": "City anchor ... Factbook. The country profile: identity, geography, people, government ... KEY: A = attested ...",
+   "why": "It starts with a key for tags, not with a fact about the place."
+  },
+  {
+   "topic": "architecture",
+   "first_screen_text": "Heritage survives as rules, not copies: red tezontle and lime stucco ...",
+   "why": "Abstract. The hook is in key facts (s06): 40 storeys, no arches, base isolators."
+  },
+  {
+   "topic": "language",
+   "first_screen_text": "Tlahcuilolli, 'painted writing': logograms plus phonetic rebus signs, one block per word ...",
+   "why": "Linguistics vocabulary, and the board below is too small to read."
+  },
+  {
+   "topic": "notables",
+   "first_screen_text": "The people before 1520 are real and keep the lives the sources record; ...",
+   "why": "No picture, and a disclaimer comes first. The scientist behind the quake warning would be the hook."
+  },
+  {
+   "topic": "arts",
+   "first_screen_text": "The Nahuatl phrase in xochitl in cuicatl ...",
+   "why": "No picture at all on an arts page."
+  },
+  {
+   "topic": "geopolitics",
+   "first_screen_text": "The Federation is the pivot power of a tripolar order with the Atlantic Republic and China, not a superpower.",
+   "why": "Abstract vocabulary. A map would hook me."
+  },
+  {
+   "topic": "story",
+   "first_screen_text": "The forces, factions and flashpoints that drive this world's future ... KEY: A = attested ...",
+   "why": "Tag key first, premise second. The 'Alarm and the Reader' seed (s15) is the real hook."
+  },
+  {
+   "topic": "grades",
+   "first_screen_text": "Every statement here is attested (real), adapted (real, changed by the turning point) or invented.",
+   "why": "Bookkeeping. It is also titled 'What is real, what is invented' but its URL says grades."
+  },
+  {
+   "topic": "canon",
+   "first_screen_text": "Essentials: What makes Cemanahuac recognisable, in one place, for anyone making new pictures, stories or games set in it.",
+   "why": "It speaks to creators, not to readers."
+  }
+ ],
+ "picture_text": [
+  {
+   "page": "city",
+   "screen": "s02",
+   "panel": 1,
+   "caption": "The Valley of Mexico from orbit",
+   "what_i_see": "Eight people standing and sitting on a rooftop terrace, with the city and volcanoes behind them at eye level.",
+   "issue": "Not an orbital view. Wrong title."
+  },
+  {
+   "page": "city",
+   "screen": "s03",
+   "panel": 3,
+   "caption": "Approach: the Tetzcoco causeway ... past terraced roof gardens and red tezontle walls",
+   "what_i_see": "Stepped, pyramid-shaped red towers line the causeway, and a second white stepped pyramid stands in the distance.",
+   "issue": "Contradicts key facts s07: the temple is 'the only stepped building in the city'."
+  },
+  {
+   "page": "city",
+   "screen": "s05",
+   "panel": 7,
+   "caption": "The city from Lake Texcoco ... the city's stacked towers fading into the rain haze",
+   "what_i_see": "Tiered wedding-cake towers and a glowing white stepped pyramid behind a canal at dusk. No rain haze.",
+   "issue": "Pyramid-shaped towers, which the architecture text says never exist."
+  },
+  {
+   "page": "city",
+   "screen": "s10",
+   "panel": 5,
+   "caption": "Freight port: Azcapotzalco. Dockers move crates along a wet quay",
+   "what_i_see": "A large lit white stepped pyramid behind the port cranes.",
+   "issue": "A temple in the freight port. The only sacred zone is supposed to be in the centre."
+  },
+  {
+   "page": "city",
+   "screen": "s11",
+   "panel": 6,
+   "caption": "Working tower belt: Ecatepec ... between the housing blocks",
+   "what_i_see": "Laundry, children and a trike in front of low terraced red buildings. No towers.",
+   "issue": "A 'tower belt' with no towers. Canon s10 says close-set 20-30 storey towers."
+  },
+  {
+   "page": "city",
+   "screen": "s11",
+   "panel": 7,
+   "caption": "Waterfront towers: Iztapalapa ... the district's waterfront towers rising behind",
+   "what_i_see": "Ziggurat-shaped stepped towers that look like eroded rocks, and a white pyramid on the right.",
+   "issue": "The 'towers' are pyramids."
+  },
+  {
+   "page": "city",
+   "screen": "s11-s12",
+   "panel": 8,
+   "caption": "Chapoltepec park and terraces",
+   "what_i_see": "A white stepped pyramid across the misty groves.",
+   "issue": "Another pyramid outside the sacred zone."
+  },
+  {
+   "page": "city",
+   "screen": "s12",
+   "panel": 9,
+   "caption": "City edge: Cuauhtitlan. At the northern edge, farm plots in the mist meet the last buildings",
+   "what_i_see": "A large white stepped pyramid in the mist behind the farm plots.",
+   "issue": "The Templo Mayor cannot be seen from the northern edge 30 km away. Same pyramid again."
+  },
+  {
+   "page": "city",
+   "screen": "s14",
+   "panel": 4,
+   "caption": "13:30 Midday meal ... at a market eating court",
+   "what_i_see": "Lunch tables, and a white stepped pyramid in the background.",
+   "issue": "The same pyramid appears in almost every city scene."
+  },
+  {
+   "page": "city",
+   "screen": "s18",
+   "panel": "plate 47",
+   "caption": "Rush hour in Tenochtitlan, 2035",
+   "what_i_see": "A calm sunny canal with one water-bus, a barge and about twenty people. The cable car hangs on steel lattice pylons, and there are generic glass skyscrapers on the horizon.",
+   "issue": "No rush. Transport key facts say cable cars run 'never on lattice pylons', and the canon says no glass walls."
+  },
+  {
+   "page": "transport",
+   "screen": "s02",
+   "panel": 2,
+   "caption": "Serpent incline: a stepped-floor incline car climbs steep track up the flank of a residential stack",
+   "what_i_see": "An incline car on a hillside track among trees, beside an outdoor stair. No tower.",
+   "issue": "It is not on a tower flank."
+  },
+  {
+   "page": "transport",
+   "screen": "s10",
+   "panel": 5,
+   "caption": "Serpent incline (from the cab) ... the inclines climb the flanks of the tallest stacks",
+   "what_i_see": "A cab view of a flat, straight guideway between towers.",
+   "issue": "Nothing climbs."
+  },
+  {
+   "page": "transport",
+   "screen": "s03",
+   "panel": 4,
+   "caption": "Vertical bus: a single-deck electric bus climbs the spiral ramp inside a large stack",
+   "what_i_see": "A full-length city bus on a curved ramp in a wide atrium.",
+   "issue": "Physically doubtful: a bus turning circle needs a ramp about 25 m across inside a 25-40 m tower."
+  },
+  {
+   "page": "architecture",
+   "screen": "s05",
+   "panel": 7,
+   "caption": "1767, Templo Mayor enlarged",
+   "what_i_see": "Shoppers in a fret-banded canal colonnade. No temple.",
+   "issue": "The title promises the temple."
+  },
+  {
+   "page": "architecture",
+   "screen": "s11",
+   "panel": 8,
+   "caption": "2027, New Fire reshell ... renewing the temple",
+   "what_i_see": "Robot arms cladding a round drum-shaped building.",
+   "issue": "The Templo Mayor is a stepped twin-stair platform, not a drum."
+  },
+  {
+   "page": "government",
+   "screen": "s02",
+   "panel": 1,
+   "caption": "Huey Tlatoani addresses the city ... speaks with open hands over a packed plaza",
+   "what_i_see": "One man on a terrace with the city behind him. No crowd.",
+   "issue": "No packed plaza."
+  },
+  {
+   "page": "society",
+   "screen": "s04",
+   "panel": 2,
+   "caption": "Quiet wealth: Tlacopan. A merchant in plain dark indigo ... stands with young officials in cream",
+   "what_i_see": "Four people. Only one wears cream; the others wear grey-blue, patterned and olive.",
+   "issue": "Minor mismatch."
+  },
+  {
+   "page": "interiors",
+   "screen": "s05",
+   "panel": 4,
+   "caption": "Child's room ... a girl arranges clay figures in a wall niche",
+   "what_i_see": "An adult woman at the niche, and a man standing in the middle of the room.",
+   "issue": "Not a girl."
+  },
+  {
+   "page": "food",
+   "screen": "s04",
+   "panel": 5,
+   "caption": "Canal delivery: a courier unloads baskets of maize from a cargo trike",
+   "what_i_see": "A courier at the open sliding door of a teal van, with a cargo trike in front of it.",
+   "issue": "A van, in a city that says it has no trucks."
+  },
+  {
+   "page": "leisure",
+   "screen": "s04",
+   "panel": 5,
+   "caption": "Canoe racing, Xochimilco",
+   "what_i_see": "Canoes on a tree-lined canal, with a white stepped pyramid at the end of it.",
+   "issue": "Xochimilco is far south of the centre, but the pyramid is there again."
+  },
+  {
+   "page": "display",
+   "screen": "s03",
+   "panel": 3,
+   "caption": "Market judge, balances and clay seal. A market judge sits on a stone dais over lengths of cloth",
+   "what_i_see": "An ordinary stall with a woman behind the counter. No raised dais, balance or seal is visible.",
+   "issue": "I cannot find the judge."
+  },
+  {
+   "page": "religion",
+   "screen": "s05 (grid panel 9)",
+   "panel": 9,
+   "caption": "Tlaloc rite at Pantitlan ... working from an electric launch",
+   "what_i_see": "Priests standing knee-deep in the lake next to the boat.",
+   "issue": "Small mismatch."
+  }
+ ],
+ "spacing": [
+  {
+   "page": "city",
+   "screen": "s06",
+   "issue": "The last caption's 'Share' is followed directly by 'KEY FACTS', with no gap or rule. The facts look like part of the night-skyline caption."
+  },
+  {
+   "page": "language",
+   "screen": "s02",
+   "issue": "The plate subtitle 'Writing, numerals and signs, drawn in code' runs straight into 'KEY FACTS' with no space."
+  },
+  {
+   "page": "climate",
+   "screen": "s02",
+   "issue": "Season labels are truncated on the strip ('First...', 'Rains ...'), and the panel order is 2 then 1."
+  },
+  {
+   "page": "city",
+   "screen": "s18 + full-screen viewer",
+   "issue": "District map plate 49: the text is unreadable at phone width, and in the full-screen viewer the arrow buttons cover the legend (city_map_full.png)."
+  },
+  {
+   "page": "history",
+   "screen": "s01, s03",
+   "issue": "The divergence chart (plate 2) is shown twice and is unreadable on a phone."
+  },
+  {
+   "page": "language",
+   "screen": "s01-s02",
+   "issue": "The script board is shown twice (hero and plate 26) and is too small to read both times."
+  },
+  {
+   "page": "overview",
+   "screen": "s03-s25",
+   "issue": "Two-column 'ROW / ENTRY' tables. The entry column is narrow, so one row runs 8-10 lines, and the header words 'ROW' and 'ENTRY' mean nothing."
+  },
+  {
+   "page": "dress",
+   "screen": "s07",
+   "issue": "The 2035 dress code is one paragraph in a bordered box running over two full screens."
+  },
+  {
+   "page": "dress",
+   "screen": "s01-s69",
+   "issue": "69 screens for one topic. There is no jump list near the top that I could see."
+  },
+  {
+   "page": "city",
+   "screen": "s12",
+   "issue": "'Share' sits alone on its own line under the Cuauhtitlan caption."
+  },
+  {
+   "page": "mexica contents (live)",
+   "screen": "s08",
+   "issue": "'The arts' has no thumbnail, so the list's rhythm breaks."
+  }
+ ],
+ "rewrites": [
+  {
+   "page": "mexica contents / home card",
+   "screen": "s01",
+   "original": "The Fifth Sun ends in an earthquake, so the whole city is built around movement.",
+   "rewrite": "The Mexica believe our present world, the 'Fifth Sun', will end in an earthquake. So the whole city is built to move, shake and survive."
+  },
+  {
+   "page": "architecture",
+   "screen": "s01",
+   "original": "Heritage survives as rules, not copies: red tezontle and lime stucco, thin colour bands, bronze louvres and flat roof gardens; the old talud is only a darker flush stone base. Towers are broad straight residential stacks, never pyramids, kept off the low Island, and stand on seismic base isolators.",
+   "rewrite": "Old rules, new buildings. Walls are red volcanic stone (tezontle) and white lime plaster, with thin colour stripes, bronze shutters and gardens on flat roofs. The sloping base of the old temples survives only as a darker stone band at the foot of each tower. Towers are tall, square and straight, never pyramids. They sit on earthquake bearings and are not allowed on the old Island."
+  },
+  {
+   "page": "city",
+   "screen": "s13",
+   "original": "These plates follow a single working day, 5 September 2035. In the city's count it is 3 Acatl, the last day of the veintena Atemoztli, and so a wage day: wages are paid on the last day of every twenty-day veintena.",
+   "rewrite": "These pictures follow one working day, 5 September 2035. It is a wage day. People are paid every 20 days, at the end of each 'veintena' (the Mexica 20-day month). In the Mexica calendar the date is 3 Acatl, the last day of Atemoztli."
+  },
+  {
+   "page": "city",
+   "screen": "s02",
+   "original": "The Valley of Mexico from orbit",
+   "rewrite": "The Valley from a rooftop (until the orbital picture is remade)"
+  },
+  {
+   "page": "city",
+   "screen": "s18",
+   "original": "Rush hour in Tenochtitlan, 2035",
+   "rewrite": "A canal crossing at mid-morning: maglev, cable car, water-bus and barge on one line of sight (or remake it with a real 8 a.m. crowd)"
+  },
+  {
+   "page": "story",
+   "screen": "s02",
+   "original": "It is wealthy, plain and rehearsed, and fragile exactly where its two certainties meet, because the mirror that warns of the quake is the mirror it will not allow to read.",
+   "rewrite": "It is rich, modest and always drilling for disaster. Its weak point: the same AI that warns of earthquakes is the AI the law forbids to make decisions."
+  },
+  {
+   "page": "overview",
+   "screen": "s20",
+   "original": "Huey Tlatoani Ayauhcoatl Tecuhtli (67, a former dike engineer, elected 2027, ...); Cihuacoatl Citlalxochitl Tecolotl (58, ...); Speaker of the Tlatocan Mazatl Ixtlilcuahuac (61, Tlaxcaltec); ...",
+   "rewrite": "A three-column table: Office (in English first, Nahuatl second) | Name | Age, background. For example: 'Head of state (Huey Tlatoani) | Ayauhcoatl Tecuhtli | 67, former dike engineer'."
+  },
+  {
+   "page": "government",
+   "screen": "s01",
+   "original": "The Huey Tlatoani, elected by the Tlatocan council for 13 years, is head of state and commands the orders; the Cihuacoatl runs the government.",
+   "rewrite": "The head of state (the Huey Tlatoani) is elected by the council (the Tlatocan) for 13 years and commands the two military orders. A prime minister (the Cihuacoatl) runs the government."
+  },
+  {
+   "page": "digital",
+   "screen": "s03",
+   "original": "A crowd on mats watches an ullamaliztli match",
+   "rewrite": "A crowd on mats watches an ulama (ballgame) match"
+  },
+  {
+   "page": "economy",
+   "screen": "s01",
+   "original": "Prices are counted in cacao, cash is carried as quachtli cotton cloth, and the treasury keeps silver from the Silver Route.",
+   "rewrite": "Prices are counted in cacao beans: a bowl of noodles costs about 30. Cash is a cotton cloth note (a quachtli), worth [N] cacao. Add one line with a typical wage and a typical rent."
+  }
+ ],
+ "ranking": [
+  {
+   "rank": 1,
+   "page": "city",
+   "why": "Key facts with density and height caps, a district map, and the clock-time 'Day and night' plate. Best page, even with the wandering pyramid."
+  },
+  {
+   "rank": 2,
+   "page": "transport",
+   "why": "57 million trips with a modal split, line colours and stop shapes. I could build the network."
+  },
+  {
+   "rank": 3,
+   "page": "architecture",
+   "why": "Real dimensions: storey height, plan size, colour ratios, post-and-lintel."
+  },
+  {
+   "rank": 4,
+   "page": "family",
+   "why": "Linked flats on one floor; the calpolli must give you a flat within 20 days; four-part names."
+  },
+  {
+   "rank": 5,
+   "page": "documents (noodle counter case)",
+   "why": "The only real price on the site, inside a funny, believable court story."
+  },
+  {
+   "rank": 6,
+   "page": "interiors",
+   "why": "Everything low and fixed because of quakes. Missing a floor plan."
+  },
+  {
+   "rank": 7,
+   "page": "food",
+   "why": "Chinese-Mexica noodles and the chocolate house; clear captions."
+  },
+  {
+   "rank": 8,
+   "page": "justice",
+   "why": "Short, plain and memorable ('punishment means repair'), but no picture."
+  },
+  {
+   "rank": 9,
+   "page": "display",
+   "why": "'Most messages are not written' is a good idea for a city without text."
+  },
+  {
+   "rank": 10,
+   "page": "economy",
+   "why": "A good slogan, but no wages and no prices."
+  },
+  {
+   "rank": 26,
+   "page": "geopolitics",
+   "why": "Abstract first screen, 19 screens."
+  },
+  {
+   "rank": 27,
+   "page": "story",
+   "why": "Interesting seeds, buried under a tag key and tables."
+  },
+  {
+   "rank": 28,
+   "page": "history",
+   "why": "Clear first two screens, then 18 screens of tagged bullets."
+  },
+  {
+   "rank": 29,
+   "page": "dress",
+   "why": "69 screens; a two-screen dress code in a box."
+  },
+  {
+   "rank": 30,
+   "page": "overview",
+   "why": "A 23-screen table wall with A / AD / I in every cell; I quit at s10."
+  }
+ ],
+ "concrete_problem_count": 88,
+ "would_continue_after_week": {
+  "value": "yes, partly",
+  "why": "I would come back for the city, transport, architecture and the documents, and when the 'queued for regeneration' city pictures are remade. I would not come back for the factbook, the dress page or geopolitics. What would make me stay: one 'daily life in numbers' box (flat size, rent, wage, a meal, a ride, commute time, work hours), and pictures where the temple stays in the centre."
+ },
+ "report_md": "# Aiko reads Cemanahuac: one commute week\nAiko, 21, architecture student, Osaka, JR Kyoto line, ten sessions, about 150 screens, all topics plus Essentials and Documents.\n## First visit\nClear in five seconds. The main idea \"the Fifth Sun ends in an earthquake\" appears twice on screen one and is never explained. By screen 3, eight Nahuatl words and no picture of the city from above.\n## What I loved\nCity key facts (15,000 per km2, tower clusters 1 km apart, 40-storey cap); Day and night (one working day by the clock); transport mode shares; architecture key facts; the calpolli must give a couple a flat within 20 days; the noodle court case (30 cacao a bowl, the only price on the site).\n## What broke my trust in the pictures\n22 captions do not match: \"from orbit\" is eight people on a rooftop; a white stepped pyramid behind the freight port, Iztapalapa, Chapoltepec, the city edge, the lunch court and the canoe race although the temple is \"the only stepped building\"; \"Working tower belt\" has no towers; \"Rush hour\" is a calm canal with lattice pylons; \"Vertical bus\" spiral ramp cannot fit; \"Serpent incline\" twice, neither climbs a tower; \"1767, Templo Mayor enlarged\" is a market colonnade; \"addresses a packed plaza\" shows no crowd.\n## Questions nobody answers\nFlat size and cost; normal wage and cacao per cloth note; commute length and fare; work and school hours, weekend; what the Fifth Sun is; broad towers vs slender shafts.\n## Hard to read\nArchitecture s01 opens with its hardest sentence; city s13 puts the useful fact last; climate s04 one 70-word sentence; overview s20 eight bold names in one paragraph; story s02 needs three readings. Glossary covers 25 words; talud, tlacuilo, xicolli, icpalli, Ollin, tianguis, Mictlan unlinked; ulama vs ullamaliztli.\n## Walls and layout\nOverview 23 screens of ROW/ENTRY tables; Dress 69 screens; History bullet wall; district map, divergence chart and script board unreadable on a phone; key facts run into captions; climate labels cut; Arts, Notables, Justice have no picture.\n## Would I continue?\nPartly: city, transport, architecture, documents. A \"daily life in numbers\" box (flat, rent, wage, meal, ride, commute, hours) would keep me.",
+ "report_md_note": "report.md could not be written by the reader agents (tool rule); the summary is kept here."
+}

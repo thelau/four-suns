@@ -38,7 +38,7 @@ specs:
     - "Not depicted"
     - "The raising of chiefs (the Condolence Council), the antlers of office and historic belts; Great Law recitations are never broadcast"
 ---
-The Great Law of Peace. Fifty chief titles (Onondaga 14, Cayuga 10, Oneida 9, Mohawk 9, Seneca 8) are chosen, and can be removed, by clan mothers. A matter goes from the Elder Brothers (Mohawk, Seneca) across the fire to the Younger Brothers (Oneida, Cayuga), back, and last to the Onondaga firekeepers; nothing is decided until everyone agrees. The Tuscarora, the sixth nation since 1722, hold no titles of their own.
+The chiefs speak; the mothers decide who speaks. Under the Great Law of Peace, fifty chief titles (Onondaga 14, Cayuga 10, Oneida 9, Mohawk 9, Seneca 8) are held by men whom the clan mothers choose and can remove. A matter goes from the Elder Brothers (Mohawk, Seneca) across the fire to the Younger Brothers (Oneida, Cayuga), back, and last to the Onondaga firekeepers; nothing is decided until everyone agrees. The Tuscarora, the sixth nation since 1722, hold no titles of their own.
 
 ## The Great Law in brief
 

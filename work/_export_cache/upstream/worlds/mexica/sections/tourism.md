@@ -3,7 +3,7 @@ id: "tourism"
 world: "mexica"
 title: "Tourism and visitors"
 chapter: "culture"
-order: 24
+order: 25
 textual: false
 groups:
   - name: ""

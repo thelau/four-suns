@@ -120,7 +120,9 @@ export async function initMap(stage: HTMLElement, slot: HTMLElement, A: Atlas) {
   const wrap = (d: number) => ((((d + 180) % 360) + 360) % 360) - 180;
   // panels cover parts of the stage: the camera centres on the free area
   const padFor = () => {
-    if (small()) return { top: 100, bottom: 50, left: 0, right: 0 };
+    // phones (upright): the globe is as wide as the screen, so it sits just under the view buttons and the spare height
+    // goes below it (where the key and the cards open), instead of an empty band above the globe
+    if (small()) return { top: 64, bottom: Math.max(50, stage.clientHeight - 64 - stage.clientWidth - 24), left: 0, right: 0 };
     const layersOpen = !stage.classList.contains("layers-closed");
     return { top: 56, bottom: 56, left: layersOpen ? 280 : 0, right: info.innerHTML.trim() ? 352 : 0 };
   };

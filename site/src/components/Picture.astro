@@ -20,7 +20,25 @@ const { fig, sizes: sz, eager = false, alt, class: cls = "", imgClass = "", prio
 const c1 = !!cell && fig.form === "photo-grid" && fig.cols * fig.rows > 1;
 const pn = typeof cell === "number" && cell >= 1 && cell <= fig.rows * fig.cols ? cell : 1;
 const cx = (pn - 1) % fig.cols, cy = Math.floor((pn - 1) / fig.cols);
-const sizes = c1 ? `calc(${sz} * ${fig.cols})` : sz;
+// a panel is shown at one column of the grid's width: every length of the sizes list is multiplied by the columns
+// ("(max-width: 760px) calc(100vw - 32px), 460px" -> each length times cols; a media list cannot sit inside calc())
+const times = (s: string, k: number) => {
+  const parts: string[] = []; let depth = 0, cur = "";
+  for (const ch of s) { if (ch === "(") depth++; if (ch === ")") depth--; if (ch === "," && depth === 0) { parts.push(cur); cur = ""; } else cur += ch; }
+  parts.push(cur);
+  return parts.map((x) => {
+    x = x.trim();
+    let media = "";
+    if (x.startsWith("(")) {
+      // a media condition opens the entry: it runs to its matching ")"
+      let d = 0, i = 0;
+      for (; i < x.length; i++) { if (x[i] === "(") d++; else if (x[i] === ")" && --d === 0) break; }
+      media = x.slice(0, i + 1); x = x.slice(i + 1).trim();
+    }
+    return `${media ? media + " " : ""}calc(${x} * ${k})`;
+  }).join(", ");
+};
+const sizes = c1 ? times(sz, fig.cols) : sz;
 const s = sizesOf(fig);
 const mid = s.sizes.find((x) => x.w === 1280) || s.sizes[s.sizes.length - 1];
 ---

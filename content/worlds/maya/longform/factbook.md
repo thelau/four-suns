@@ -9,7 +9,7 @@ edited: true
 ---
 # Maya (the Maya League): world factbook, 2035
 
-Key to the Tag column: **A** = attested (real history, geography or living practice); **AD** = adapted (real, but changed by the turning point); **I** = invented for this world; "I on A" = invented figures built on attested data or physics. Figures marked ~ are approximate; Mm³ = million cubic metres. "League" means the confederation; "the capital" means Ichkaansiho'. Military and foreign relations are summarised here and treated in full in the chapter on geopolitics, leaders and military. Personal names are invented and belong to public offices; Yucatec Maya forms are provisional until reviewed by a language consultant.
+The last column of each table says where a fact comes from: **A**, real (history, geography or living practice); **AD**, real but changed by the turning point; **I**, invented for this world; "I on A", invented numbers built on real data or physics. ~ means approximate; Mm³ is a million cubic metres. "League" means the confederation; "the capital" means Ichkaansiho'. Military and foreign relations are summarised here and treated in full in the chapter on geopolitics, leaders and military. Personal names are invented and belong to public offices.
 
 ## 1. Identity
 
@@ -19,7 +19,7 @@ Key to the Tag column: **A** = attested (real history, geography or living pract
 | Capital, cities | Ichkaansiho' (6.0 M); Chichén (K'atun seat, pilgrims, ~420,000); Kusamil (free port, ~310,000); Nojpetén (island, ~190,000); Q'umarkaj (~260,000); Iximche'; Chactemal; Maní (library, ~60,000). | I (names A) |
 | Emblem, anthem | An emblem glyph (K'UH + AJAW + place) for each city; the League's emblem is the Pop mat. Anthem-equivalent: the tun-ending recitation of the Maní chronicle (a chanted litany of k'atuns, with no national lyrics). No flags. | I |
 | National day | 20 March, the equinox serpent; civic new year 0 Pop after the Wayeb' (28 Mar 2035). | I |
-| Motto | "The mat is wide" (everyone sits on the mat); its Yucatec form is not yet fixed. | I |
+| Motto | "The mat is wide": everyone has a place on the mat. | I |
 | Founding myth | 1546: the eastern revolt holds, and the lords sit on one mat at Ichkaansiho'; the 1557 Maní map is the charter. Older myth: Mayapán's multepal restored. | AD |
 
 ## 2. Geography and environment
@@ -73,20 +73,20 @@ Key to the Tag column: **A** = attested (real history, geography or living pract
 
 ## 4a. The ten member kingdoms
 
-Seat-city populations follow section 1 and the world gazetteer. Kingdom heads not listed have not been named. In the language column, (A) marks the attested language of that place in our world.
+Seat-city populations follow section 1 and the world gazetteer. In the language column, (A) marks the attested language of that place in our world.
 
 | # | Kingdom | Seat city | Main language | Seat city, 2035 | Kingdom, 2035 | Council seats | Head |
 |---|---|---|---|---|---|---|---|
 | 1 | Ichkaansiho' | Ichkaansiho' (T'Hó) | Yucatec (capital homes: Yucatec 50%, Spanish 14%, K'iche' 13%) | 6.0 M | 8.6 M | 18 | Aj Kib' Pech, halach winik |
 | 2 | Chichén | Chichén | Yucatec (A) | ~420,000 | 1.7 M | 5 | Ix Sak Tz'unun Cupul, halach winik; Chichén holds the k'atun seat, so the holpop (Ix Sak Nikte' Chel Kan) is of Chichén |
 | 3 | Kusamil | Kusamil (Cozumel) | Yucatec (A); free-port trading houses | ~310,000 | 1.5 M | 5 | Ix Kisim Pole, halach winik |
-| 4 | Chactemal | Chactemal (Chetumal) | Yucatec (A); Mopan and Q'eqchi' in the south (A) | ~240,000 (I) | 1.4 M | 5 | not named |
+| 4 | Chactemal | Chactemal (Chetumal) | Yucatec (A); Mopan and Q'eqchi' in the south (A) | ~240,000 (I) | 1.4 M | 5 | an elected halach winik |
 | 5 | Nojpetén | Nojpetén (island) | Itza' | ~190,000 | 1.9 M | 5 | Aj Chan Pat Kan Ek' |
 | 6 | Q'umarkaj | Q'umarkaj | K'iche' | ~260,000 (Xelajú, ~450,000, is larger) | 7.8 M | 17 | Ajpop Kej B'alam |
 | 7 | Iximche' | Iximche' | Kaqchikel | ~330,000 (I) | 7.3 M | 16 | Ajpop Q'anil Sotz'il |
-| 8 | Verapaz | Kob'an (Cobán; I) | Q'eqchi' | ~210,000 (I) | 3.0 M | 7 | not named |
+| 8 | Verapaz | Kob'an (Cobán; I) | Q'eqchi' | ~210,000 (I) | 3.0 M | 7 | an elected halach winik |
 | 9 | Chontalpa | Potonchán (an attested Chontal port at the Grijalva mouth; invented as seat) | Chontal (the cacao coast) | ~380,000 (I) | 3.4 M | 7 | Aj K'ayab' Canul, halach winik |
-| 10 | Champotón | Champotón | Yucatec (A) | ~150,000 (I) | 1.4 M | 5 | not named |
+| 10 | Champotón | Champotón | Yucatec (A) | ~150,000 (I) | 1.4 M | 5 | an elected halach winik |
 
 Totals and rules: the League has 38.0 million people on ~311,000 km²; the council has 90 seats, shared degressively: each kingdom has at least 5, none more than 18 (a fifth of the mat), and the rest are allotted by population (the highland kingdoms hold 40 seats for 47% of the people). Maní (~60,000) is a library town held by the League, not a kingdom; the five founding houses (Pech, Xiu, Cocom, Chel, Cupul) are lineages, not kingdoms. Other League cities: Campeche ~250,000 (Champotón kingdom), Pole ~50,000 (hydrofoil port, Kusamil kingdom), Iztapa (Pacific port, Iximche' kingdom).
 

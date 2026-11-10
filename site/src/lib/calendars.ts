@@ -48,6 +48,26 @@ export function ourDate(p: PanelDate) {
   return m2 === m ? `${d}–${d2} ${MONTHS[m - 1]}` : `${d} ${MONTHS[m - 1]} – ${d2} ${MONTHS[m2 - 1]}`;
 }
 
+/** the last day a panel covers: the end of its range, the month's last day for a month-long panel, or its day */
+function lastDay(p: PanelDate) {
+  if (p.until) return p.until;
+  if (!p.month) return p.date;
+  const [y, m] = parse(p.date);
+  return `${y}-${String(m).padStart(2, "0")}-${String(new Date(Date.UTC(y, m, 0)).getUTCDate()).padStart(2, "0")}`;
+}
+/**
+ * The panels of a seasonal plate in reading order: by the day each one ends, then by panel number. A panel that spans
+ * weeks ("18 January – 28 February") comes after the single months it covers ("January", "February"), so a season
+ * reads January, February, then the whole winter, not January, the winter, February. Undated panels come last.
+ */
+export function panelOrder(yp: YearPlate, ns: number[]) {
+  return [...ns].sort((a, b) => {
+    const pa = yp.panels[String(a)], pb = yp.panels[String(b)];
+    if (!pa || !pb) return pa ? -1 : pb ? 1 : a - b;
+    return lastDay(pa).localeCompare(lastDay(pb)) || a - b;
+  });
+}
+
 /** index of the season band a panel falls in (a range by its first day), or -1 */
 export const seasonOf = (yp: YearPlate, p: PanelDate) => yp.bands.findIndex((b) => b.from <= p.date && p.date <= b.to);
 
@@ -58,7 +78,7 @@ function jdn(d: string) {
 }
 
 // Maya: GMT correlation 584283, Classic 0-based haab' (the canon's rule; spellings as on the site)
-const TZOLKIN = ["Imix", "Ik'", "Ak'b'al", "K'an", "Chikchan", "Kimi", "Manik'", "Lamat", "Muluk", "Ok", "Chuwen", "Eb'", "B'en", "Ix", "Men", "K'ib'", "Kab'an", "Etz'nab'", "Kawak", "Ajaw"];
+const TZOLKIN = ["Imix", "Ik'", "Ak'b'al", "K'an", "Chikchan", "Kimi", "Manik'", "Lamat", "Muluk", "Ok", "Chuwen", "Eb'", "B'en", "Ix", "Men", "Kib'", "Kab'an", "Etz'nab'", "Kawak", "Ajaw"];
 export const HAAB = ["Pop", "Wo'", "Sip", "Sotz'", "Sek", "Xul", "Yaxk'in", "Mol", "Ch'en", "Yax", "Sak", "Keh", "Mak", "K'ank'in", "Muwan", "Pax", "K'ayab'", "Kumk'u", "Wayeb'"];
 const md = (d: string) => jdn(d) - 584283;
 export function mayaDay(d: string) {
