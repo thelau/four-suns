@@ -73,8 +73,8 @@ outlines. No Hiawatha or Two Row band is used, and there is no Greek key or skyl
 | Built-up area | 180 km² | 32 km along the corridor by 4-7 km across. The city is a linear band, not a disc. | INVENTED |
 | Density, built-up | 8,900 per km² | A 4-storey average block about 20 m deep, with rows about 50 m apart (tram street, greenway, plots), gives a residential floor-area ratio of about 1.2. At about 40 m² per person (a clan-house floor of about 2,400 m² holds about 60 people) that is about 30,000 per km² of residential land. Residential land is 30 % of the built area once greenways, plots, works, rail and schools are counted. This is about the gross density of our inner Copenhagen or Vienna. | INVENTED |
 | Density, whole district | 1,380 per km² | 1,720,000 over 1,250 km², fields, forest and lake included. | INVENTED |
-| Clan houses | 26,000 | One floor = one matrilineage (canon), at about 58 people each, for the 1.5 million who live in clan houses. The rest live in university halls, guest houses and the treaty quarter. | INVENTED |
-| Longhouse blocks | 6,500 | About four clan-house floors per block. The ground floor is the civic hearth hall and does not count as a house. | INVENTED |
+| Clan houses | 26,000 | One clan house = one matrilineage on one floor, or on half a floor of a long block (two end to end), at about 58 people each, for the 1.5 million who live in clan houses. The rest live in university halls, guest houses and the treaty quarter. | INVENTED |
+| Longhouse blocks | 6,500 | About four clan houses per block. The ground floor is the civic hearth hall and does not count as a house; a short block holds one clan house on each upper floor, a long block is two longhouses end to end under one roof, so each of its floors holds two. | INVENTED |
 | Sacred zones | 1 | The white-pine grove and its one-storey ceremonial longhouse (canon). | canon |
 | Grove area | 40 ha | Old white pines, some over 45 m. Nothing is built in the grove except the ceremonial longhouse. | INVENTED |
 | Tallest structure | about 70 m | The one timber lookout (2030), held at about 1.5 times the pines (canon). | canon |

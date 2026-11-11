@@ -305,7 +305,7 @@ CORRECTED everyday sheet (manifest references.hau_everyday_sheet_v2) + ornament 
   forest and sugar bush 560, wetland 60, corridor 18). The city is a band 32 km long and 4-7 km wide along the east-west corridor
   (rail, tram, greenway, power and heat from Skahnéhtati to Ganondagan) and reads as one longhouse: Western Rows and Eastern Rows are
   its ends and the council fire is its centre at the south-east end of the lake. Density 8,900/km² built-up (residential FAR about 1.2,
-  about 40 m² per person, about 60 people per clan-house floor; 26,000 clan houses in 6,500 blocks). Lake 7.6 x 1.6 km, 11.9 km² [A].
+  about 40 m² per person, about 60 people per clan-house floor; 26,000 clan houses in 6,500 blocks, four to a block on average: the ground floor is the hearth hall, a short block holds one clan house on each upper floor, and a long block is two longhouses end to end under one roof, so each of its floors holds two; a long block is 240-320 m; ruled 11 Nov 2026). Lake 7.6 x 1.6 km, 11.9 km² [A].
 - **Districts [INVENTED]:** 1 Council Fire 60k (council ground, Grand Council hall, record house, tally house, the grove); 2 Lake End 110k
   (harbour, ferries, the main interchange, about 400,000 passengers a weekday); 3 Salt Springs treaty quarter 90k (business district on the
   east shore: cooperative head offices, the third exchange desk, envoy houses, about 6,000 foreign residents); 4 Long Market 140k (covered

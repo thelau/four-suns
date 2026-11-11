@@ -27,7 +27,7 @@ edited: true
 specs:
   -
     - "Row block"
-    - "About 90 % of all building: 15-18 m wide and 120-160 m long, long axis east-west; one floor is one clan house of about 60 people"
+    - "About 90 % of all building: 15-18 m wide and 120-160 m long, long axis east-west; one floor is one clan house of about 60 people; a long block is two such longhouses end to end under one roof"
   -
     - "Height"
     - "3 to 5 storeys of 3.3 m, ridges 14-22 m; no building over 5 storeys; only the one tower and the grove pines rise above the ridges"

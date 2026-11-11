@@ -45,7 +45,7 @@ specs:
     - "One band 32 km long along the east-west corridor, read as one longhouse: Western Rows, the council fire at the lake's south-east end, Eastern Rows"
   -
     - "Districts"
-    - "Ten census districts; 26,000 clan houses in 6,500 blocks; districts differ by use, not income (no property market, luxury district or slum)"
+    - "Ten census districts; 26,000 clan houses in 6,500 blocks (a long block is two longhouses end to end under one roof, with two clan houses on each floor); districts differ by use, not income (no property market, luxury district or slum)"
   -
     - "Height bands"
     - "Council Fire 3 storeys (14 m); Lake End 5 (20 m); Salt Springs 5 (22 m); the Rows, Long Market and South Hill 4 (16-18 m); West Shore Works up to 3"

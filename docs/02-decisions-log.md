@@ -1447,3 +1447,6 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 
 ## 11 Nov 2026: Cemanahuac housing numbers confirmed (Laurent: ok)
 - A family of four has about 70 m²; nobody pays rent (the calpolli allocates flats against its members' service); the working week is the five-day market week with one day off. Added in the reader round of 10 Nov, now canon.
+
+## 11 Nov 2026: Onondaga keeps 26,000 clan houses in 6,500 blocks (Laurent: yes, on the Longhouse expert's recommendation)
+- Four clan houses to a block on average: the ground floor is the hearth hall; a short block holds one clan house on each upper floor, a long block is two longhouses end to end under one roof, so each of its floors holds two. "One floor = one matrilineage" now reads "one clan house = one matrilineage". Canon, fact board notes, timeline and the city page updated; no number changes.
