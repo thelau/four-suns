@@ -89,3 +89,7 @@ Raised by three young test readers and the keeper's check of every picture and t
 54. Is it right to put Turtle and Heron clan marks beside invented people on the historical figures plate? | historical figures plate | Shown, as on the clans board; removable.
 55. Are gustoweh feather counts by nation stated correctly on the dress page, and should they be stated at all? | dress | Stated from published sources, marked for review.
 56. Is it acceptable to call the capital of 1.6 million "Onondaga", on the land of today's Onondaga Nation? | everywhere | Kept as the working name.
+
+## From the reader question of 11 November 2026
+
+57. Do the Métis exist as a people in this world, and how should a book about the Confederacy speak of them? In our world they grew from fur-trade families of the Red River country; here the fur trade runs through Confederacy doors and Québec holds two Hudson Bay posts, but the canon says nothing about them. | geopolitics, world map, glossary | Left out: nothing is said about them until Métis people answer; no history, dress or name is invented.

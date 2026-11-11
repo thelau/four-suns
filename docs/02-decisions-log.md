@@ -1450,3 +1450,10 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 
 ## 11 Nov 2026: Onondaga keeps 26,000 clan houses in 6,500 blocks (Laurent: yes, on the Longhouse expert's recommendation)
 - Four clan houses to a block on average: the ground floor is the hearth hall; a short block holds one clan house on each upper floor, a long block is two longhouses end to end under one roof, so each of its floors holds two. "One floor = one matrilineage" now reads "one clan house = one matrilineage". Canon, fact board notes, timeline and the city page updated; no number changes.
+
+## 11 Nov 2026: a Québec paragraph on the Longhouse geopolitics page (Laurent: ok; text by the Longhouse expert)
+- One paragraph, 129 words, under "**Québec.**" in content/worlds/haud/sections/geopolitics.md (now `edited: true`, base in content/.upstream): the 1754 war never begins, so New France stays French; no Louisiana, so the Mississippi belongs to the Illinois Confederacy, Osage, Chickasaw and Natchez (Natchez hold the mouth); Québec in 2035: 9 M, Montréal to the Gaspé, capital Québec City, 28 % of Confederacy trade, the Tkaronto ships' road to the ocean, best navy on the river.
+- Ruling (INVENTED): Québec is independent from France since 1815. British fleets cut it off in the wars after 1793, it governed itself, and the peace of 1815 recognised it. Replaces "date open" in world_gazetteer.md (entry, rule 9, invented list), world_states.json (canon and content/geo), both timelines and the glossary. New England's date stays open.
+- Métis: the canon is silent, so they are not mentioned; open question 57 added (content/open_questions/haud.md).
+- Glossary: haud-illinois-confederacy and haud-natchez added (edited: true).
+
