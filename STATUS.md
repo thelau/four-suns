@@ -222,11 +222,11 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
   explaining the (i) box. Build output is site/dist.nosync.
 - Ebook: restyled to the site's design; all EPUBs and the 542-page PDF rebuilt (scripts/build_ebook.py, `--world <id>`).
 - Open questions: 19 added to content/open_questions/<w>.md (250 in all). Decisions: docs/02, last entries.
-- Housekeeping: CLAUDE.proposed.md (current project memory, for Laurent to rename); no organisation named anywhere.
+- Housekeeping: CLAUDE.md replaced by the current project memory (approved 11 Nov); no organisation named anywhere.
 - CAUTIONS: (1) scripts/export_content.py pruned hand-written folders once (fixed: calendars, making_of, open_questions,
   prompts are protected); content/ is in practice the source now, so run the exporter only to add figures. (2) Agents must
   never run a Playwright browser install or uninstall: the browser cache is shared with other projects on this laptop.
-- WAITING FOR LAURENT (one at a time): rename CLAUDE.proposed.md; agent consolidation 17 to 10; Maya lens clock physics
+- WAITING FOR LAURENT (one at a time): agent consolidation 17 to 10; Maya lens clock physics
   (central plot); Mexica: Nahuatl-first names, feast-of-the-dead photographs, the vertical bus, new housing numbers,
   the state emblem; Haud: 26,000 clan houses in 6,500 blocks, Québec's depth; Maya: "Mayans" in the banner, modern
   Yucatec spelling; phone header hiding; PDF paper tone. Full lists: work/readers/<w>_shared.md.

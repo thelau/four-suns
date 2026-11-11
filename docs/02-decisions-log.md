@@ -1404,6 +1404,6 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 - Ebook restyled to the site's design (Newsreader, Inter Tight, IBM Plex Mono; paper and ink); `--world <id>` builds one book.
 - scripts/export_content.py no longer prunes content/calendars, making_of, open_questions, prompts (it deleted them on
   10 Nov; restored from git). Plate kind "figures" added. bible/enc_sections.json gained the `notables` section.
-- No organisation is named anywhere in the repo (STATUS §7, docs/06). CLAUDE.proposed.md drafted for Laurent.
+- No organisation is named anywhere in the repo (STATUS §7, docs/06). CLAUDE.proposed.md drafted for Laurent; approved and renamed to CLAUDE.md on 11 Nov.
 - Machine rule for agents: never run a Playwright browser install or uninstall (it removed a browser another project on
   this laptop was using); use the installed browser, own ports only, kill nothing you did not start.
