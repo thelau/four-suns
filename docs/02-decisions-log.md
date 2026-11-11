@@ -1424,3 +1424,6 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 
 ## 11 Nov 2026: Cemanahuac feast of the dead has no photographs (Laurent: ok)
 - The dead are remembered by their day sign, a painted clay figure and the ashes in the niche. Framed photographs and candles are our-world Day of the Dead tropes and are out. docs/canon/mexica.md (Mourning, Remembrance) now agrees with the queued job r147 religion_p7.
+
+## 11 Nov 2026: Cemanahuac state emblem (Laurent: ok)
+- An eagle on a nopal growing from a stone, no snake (Codex Mendoza place glyph; the snake is a colonial-era addition). Factbook (canon and published) says so in one line; the queued job r147 geo_1_p6 and its built batch work/r147_mexica_20 now ask for the eagle and forbid the snake.
