@@ -239,3 +239,4 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - Cemanahuac names (approved): familiar word first, Nahuatl once on first use per topic; already applied.
 - Feast of the dead (approved): no photographs or candles; canon corrected to match the queued job.
 - State emblem (approved): eagle on a nopal on a stone, no snake; factbook and the queued job updated.
+- 2017 quake (approved): date and toll kept; one plain line on the three pages that give the toll.

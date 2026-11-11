@@ -63,7 +63,7 @@ Single dated spine for the world. Source of truth for what happened and when; th
 - 1988 [INVENTED] The Atlantic Republic offers its nuclear umbrella; the Federation refuses it.
 - 1991 [ADAPTED] Early-warning system (our SASMEX is the model). 1990s: steel-and-tezontle towers, club culture.
 - 2004-2021 [ADAPTED] Monocable gondolas (our Medellin, Cablebus) give the cable cars; 2010s digital cacao; federal AI in dike halls.
-- 2017 [ATTESTED date, INVENTED toll] 19 Sep, the anniversary of 1985: a second great quake strikes the Valley (our Puebla earthquake); about 1,900 die and the inquiry into the warning is sealed (what it found: story-engine.md, The unsaid 3).
+- 2017 [ATTESTED date, INVENTED toll] 19 Sep, the anniversary of 1985: a second great quake strikes the Valley (our Puebla earthquake); about 1,900 die and the inquiry into the warning is sealed. Reader text that gives the toll says once, plainly, that it is invented and that our world's quake of that day was real (ruled 11 Nov 2026) (what it found: story-engine.md, The unsaid 3).
 - 2027 [INVENTED] New Fire (2 Acatl, ~Jul-Aug): blackout, fire on Huixachtlan. Huey Tlatoani's term 2027-2040.
 - 2029-2034 [INVENTED] Near misses, no war: the 2029 Gulf convoy incident, the 2031 Xoconochco labour clash, the 2033 ash-drill airspace scare, the 2034 intrusion into the dike halls (repelled).
 - 2035 [INVENTED] Pohua rule before the council and passed as federal law (the law of the count), putting the old maxim "the machine counts, a person reads" into statute; AI day-sign booths, in its grey zone, are the scandal. 19 Sep 2035 (4 Mazatl): Ximena's crossing.

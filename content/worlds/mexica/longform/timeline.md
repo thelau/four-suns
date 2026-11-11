@@ -84,7 +84,7 @@ Mexica calendar dates follow Caso's year start (1 Atlcahualo = 13 Feb 1521, Juli
 - 1988 [INVENTED] The Atlantic Republic offers its nuclear umbrella; the Federation refuses it.
 - 1991 [ADAPTED] Early-warning system (our SASMEX is the model). 1990s: steel-and-tezontle towers, club culture.
 - 2004-2021 [ADAPTED] Monocable gondolas (on the model of our Medellín and Cablebús lines) give the city its cable cars; 2010s: digital cacao; the federal AI in the dike halls.
-- 2017 [ATTESTED date, INVENTED toll] 19 September, the anniversary of 1985: a second great quake strikes the Valley (in our world, the Puebla earthquake); about 1,900 die, and the inquiry into the warning is sealed.
+- 2017 [ATTESTED date, INVENTED toll] 19 September, the anniversary of 1985: a second great quake strikes the Valley (in our world, the Puebla earthquake); about 1,900 die, and the inquiry into the warning is sealed. The toll is invented for this world; our world's earthquake of that day was real and killed several hundred people.
 - 2027 [INVENTED] New Fire (2 Acatl, ~Jul-Aug): blackout, fire on Huixachtlan. Huey Tlatoani's term 2027-2040.
 - 2029-2034 [INVENTED] Near misses, no war: the 2029 Gulf convoy incident, the 2031 Xoconochco labour clash, the 2033 ash-drill airspace scare, the 2034 intrusion into the dike halls (repelled).
 - 2035 [INVENTED] The pohua rule comes before the council and passes as federal law (the law of the count), putting the old maxim "the machine counts, a person reads" into statute; AI day-sign booths, in its grey zone, are the scandal.

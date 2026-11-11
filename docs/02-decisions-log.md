@@ -1427,3 +1427,6 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 
 ## 11 Nov 2026: Cemanahuac state emblem (Laurent: ok)
 - An eagle on a nopal growing from a stone, no snake (Codex Mendoza place glyph; the snake is a colonial-era addition). Factbook (canon and published) says so in one line; the queued job r147 geo_1_p6 and its built batch work/r147_mexica_20 now ask for the eagle and forbid the snake.
+
+## 11 Nov 2026: the 19 September 2017 quake keeps its date and invented toll (Laurent: ok)
+- The date and the toll of about 1,900 stay (root of the pohua rule). Wherever reader text gives the toll, one plain line says it is invented and that our world's earthquake of that day was real: technology lead, published timeline and story page.
