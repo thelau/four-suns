@@ -1,88 +1,72 @@
 # Four Suns — project memory for Claude Code
 
-Read this file fully, then `STATUS.md`, before doing anything. Do NOT restart work that is already done: everything
-approved so far is listed in `STATUS.md` and `docs/canon/<world>.md`. Continue from the "Next actions" in `STATUS.md`.
+> PROPOSED replacement for CLAUDE.md (drafted 10 Nov 2026). Nothing uses this file until Laurent renames it to CLAUDE.md.
+
+Read this file fully, then the END of `STATUS.md` (from §2s on; the older sections are history). Do NOT restart work that
+is already done. Continue from the latest "Next" lines in `STATUS.md`.
 
 ## What this is
-"Four Suns" is a personal civilisation-design project by **Laurent** (GitHub: thelau; based in Singapore, UTC+8). No
-organisation or employer is involved: never refer to one. Four **parallel universes**, each seen in **2035**. In each universe exactly ONE Indigenous civilisation was
-never conquered, because of ONE turning point; everything else in that universe follows from that single change (butterfly
-effects included). The universes never coexist: each has its own world map. A traveller from OUR world crosses into each one.
+"Four Suns" is a personal civilisation-design project by **Laurent** (GitHub: thelau; Singapore, UTC+8). No organisation
+or employer is involved: never refer to one. Reader-facing name: **Four Suns**, "Civilisation design for four parallel
+worlds" (never "encyclopedia" in reader text). Four **parallel universes**, each seen in **2035**. In each universe
+exactly ONE Indigenous civilisation was never conquered, because of ONE turning point; everything else follows from that
+single change. The universes never coexist: each has its own world map. Readers meet ONE civilisation at a time: no
+compare views, no cross-civilisation comparisons in text. Travellers and the film framing were cancelled (25 Oct, 1 Nov).
 
-| World (Bible id) | Universe | Turning point | Capital 2035 | Traveller / crossing |
-|---|---|---|---|---|
-| Mexica (`mexica`) | Cemanahuac | 1520: Cortés dies at Otumba; smallpox arrives late | Tenochtitlan, ~30 M, lake city of canals and stepped towers | Ximena, Templo Mayor conservator from our Mexico City / earthquake, 19 Sep 2035 |
-| Inca (`inca`) | Tawantinsuyu | 1532: Atahualpa refuses to meet Pizarro at Cajamarca | Qosqo, ~4 M, in its valley ("guests of the mountain") | Cusco tour guide / dawn of the June solstice, Inti Raymi |
-| Maya (`maya`) | The Maya League | The conquest of the Yucatán fails; the kingdoms never fall | Ichkaansiho' (Mérida), ~6 M, garden city in forest; 2035 is a drought year | Yucatec Maya woman from our Mérida / spring equinox serpent shadow at El Castillo |
-| Haudenosaunee (`haud`) | The Longhouse Confederacy | The 1600s epidemics never come; colonies stay coastal | Onondaga, linear longhouse city on a small Onondaga Lake (3–5 storey cap) | Mohawk ironworker from our New York / total eclipse of 8 Apr 2024, arriving in their 2035 |
+| World (id) | Universe (popular name) | Turning point | Capital 2035 |
+|---|---|---|---|
+| `mexica` | Cemanahuac (Aztecs) | 1520: Cortés dies at Otumba; smallpox arrives late | Tenochtitlan, ~30 M, lake city of canals; towers are broad square blocks with straight walls, never stepped or pyramid-tiered (canon/mexica/city_kit.md) |
+| `inca` | Tawantinsuyu (Incas) | 1532: Atahualpa refuses to meet Pizarro at Cajamarca | Qosqo, ~4 M, in its valley |
+| `maya` | The Maya League (Mayans) | The conquest of the Yucatán fails | Ichkaansiho', ~6 M, garden city in forest; 2035 is a drought year |
+| `haud` (canon folder `haudenosaunee`) | The Longhouse Confederacy (Iroquois) | The 1600s epidemics never come; colonies stay coastal | Onondaga, linear longhouse city, 3–5 storey cap; large through extent, never height |
 
-Goal: **hyper-realistic, consistent, slop-free visual world-building** ("the whole simulated 2035 in sync"), rendered with
-**Krea → GPT Image 2.5 (`openai/gpt-image-2.5-flare`)**, 16:9, 4K, quality max, background opaque.
+## The deliverables (one content source, three outputs; plan: docs/17-web-encyclopedia.md)
+- `content/` — the structured source (JSON + Markdown; rules in content/README.md and content/EDITING.md). Files carrying
+  `edited: true` are hand-edited and are never overwritten by `scripts/export_content.py`.
+- `site/` — Astro static website, design Direction B "The Index" (`npm run build`, `npm run check` in site/), with the
+  static API for bots, llms.txt, the atlas (MapLibre, our own GeoJSON in `atlas/`), a read-only MCP server (`mcp/`) and
+  a skill zip. Runs locally; hosting and domain are open decisions.
+- `ebook/` — EPUB per civilisation, whole-book EPUB and print PDF (`scripts/build_ebook.py`).
+- The old claude.ai Artifact (Visual Bible / encyclopedia v64) is frozen; `bible/` is kept as a source for the exporter.
+- Project doc (Claude Docs): project `2c714825-4e53-4f20-adf9-d5e89aaed6d8`, "Expert review" tab body node
+  `e9896e19-c185`. Each round appends a dated section; without the connector, write it into docs/05-review-history.md.
 
-## The deliverables
-- **Visual Bible** (`bible/`): one HTML page, a tab per world plus a Travellers tab. Published as a claude.ai Artifact:
-  https://claude.ai/artifact/7JHkSgwNJEtGvPZkzMFvcL (version 12, 24 Oct 2026). Rebuild locally with
-  `python3 scripts/bible_set_image.py --rebuild`. Supporting files that must be published with it: `bible/maps/*.jpg`,
-  `bible/full/*.jpg`. Every world tab has the SAME structure: facts → City anchor → Architecture (timeline 1, timeline 2,
-  2035 by building type) → Wardrobe (dress code text, timeline 1, timeline 2, 2035 everyday, 2035 occasions, 2035 in context)
-  → Cities, vehicles and food (cities, world map, regional map, vehicles, food) → Expert panel grades → Still to make →
-  Review notes → Kit status. Travellers live ONLY in the Travellers tab (Laurent's rule, 13 Oct).
-- **Project doc** (Claude Docs connector, claude.ai): project id `2c714825-4e53-4f20-adf9-d5e89aaed6d8`; tabs "Four Suns"
-  (node `0d581da7-099c`) and "Expert review" (file `a71ffc61-4929`, body node `e9896e19-c185`). Each round appends a dated
-  section to the Expert review tab. If the Docs connector is not available in Claude Code, write the section into
-  `docs/05-review-history.md` and tell Laurent so it can be pasted/added from a claude.ai session.
-
-## How Laurent works (standing preferences — follow them)
-- **Rely on experts.** Decisions are settled by simulated expert panels (historian of that civilisation, futurist,
-  urban planner, fashion/textile, transport engineer, food/agriculture, production designer, cartographer) plus separate
-  **forensic image QA** (anatomy, scale, physics, objects, leftover text, grid). Laurent: "ok do what needs to be, always rely
-  on experts". Only genuinely creative/director decisions go to him.
-- **Ask questions one at a time** (one decision per message, with a recommendation).
-- He likes Claude's own analysis of renders too: look at the images yourself before reporting.
-- **Keep the Visual Bible updated** after every round that changes images ("update the artifact once good").
-- Quality bar: no slop, nothing that reads as a 1500s original; each world is a trading society that mixes local, hybrid and borrowed culture from its own partners (identity test, docs/03, 1 Nov 2026); everything in sync across the world.
-- He wants concise progress reports: grades, what is production-ready, what is still open.
+## How Laurent works (standing preferences)
+- **Rely on experts.** Simulated expert panels and the world experts settle decisions; only creative/director decisions
+  go to him. Review and grading agents run on Opus (Sonnet missed cell-level blockers).
+- **One question at a time**, each with a recommendation.
+- Look at the images yourself before reporting. Grade honestly at an A+ bar; do not hand off half-checked work.
+- Concise progress reports: what is done, what is production-ready, what is open.
+- Commit and push to thelau/four-suns after each round, unasked.
+- Public text names no tool, vendor or model, and no site used as inspiration.
 
 ## Production rules (full list: docs/03-production-rules.md)
-1. **NO TEXT RULE**: renders contain no letters, numbers, pseudo-script, logos or flags. Captions are drawn in code
-   (`scripts/caption.py`). Image models kept producing wrong Chinese/Latin/Maya text, so this is permanent.
-2. **Evolution rule**: heritage survives as rules, proportions, materials and ornament on 2035 density and technology.
-   Exactly ONE sacred zone per city. Vessels show ≥2 post-1980 technologies; never raw logs, reeds, thatch or paddles as the
-   2035 vessel. Identity test (1 Nov 2026): a stranger names the world in three seconds; every borrowed element traces to a partner on this world's map; nothing from OUR world's post-divergence history; nothing reads as a 1500s original.
-3. **People sync** (updated 26 Oct: also paste the world's `variation_block` and `device_block`/`screen_block`; the people_block is only the core, and its old 'charcoal by default' style lines are capped by the variation rules; see docs/14-parallel-worlds-principle.md): every 2035 prompt pastes the world's `people_block` (and `occasion_block` only for festive/night/ceremony
-   panels) from `docs/canon/<world>.md`, and attaches the world's **everyday wardrobe sheet** as reference image 1.
-4. **Ornament sync**: attach the world's code-drawn **ornament sheet** (`canon/<world>/ornament_ref.png`) as reference image 2.
-   The renderer otherwise turns every native pattern into a Greek-key meander.
-5. **Urban scale** (added 24 Oct after Laurent's note): cities must read at their stated size and as real urban fabric
-   (extent to the horizon, density, infrastructure, street life). Don't let foreground people shrink the city. Haudenosaunee
-   reads large through extent and density, never height. The scale review is in progress (see STATUS).
-6. Grids: 3x3 (sheets, food, vehicles, timelines) or 3x2 (cities), thin white gutters, text-free; captions in code.
-   Single frames for anchors and key frames. Fix a bad panel by rendering ONE panel as its own image and pasting it in code
-   (`scripts/assemble.py`), not by retouching anything larger than a tiny mark.
+1. **NO TEXT** in renders (no letters, numbers, pseudo-script, logos, flags). Captions and plates are drawn in code.
+2. **Evolution and exchange** (1 Nov): heritage survives as rules, proportions, materials and ornament on 2035 density
+   and technology; each world mixes local, hybrid and borrowed culture from the partners on ITS OWN map. Identity test:
+   a stranger names the world in three seconds; nothing from our world's post-divergence history; nothing reads as a
+   1500s original. Exactly one sacred zone per city.
+3. **People sync**: every 2035 prompt carries the world's core block, variation and device blocks, and the nearest
+   wardrobe or variation sheet as reference 1 (docs/14, canon/<folder>/core_block.txt).
+4. **Ornament sync**: the code-drawn ornament sheet as reference 2 (foreigners are exempt).
+5. **City kit**: skylines, tower types and landmarks follow canon/<folder>/city_kit.md. Cities read at their stated size.
+6. Grids 3x3 or 3x2; fix a bad cell by rendering that ONE cell and pasting it in code. Code retouches were rejected.
+7. Haudenosaunee: sensitivity first (public moments only; open questions go to an adviser, see OPEN-QUESTIONS.md).
 
-## QA experts (added 25 Oct)
-Every image gets domain experts (transport, built environment, material culture, nature, photo realism) plus the world-expert
-for its world, who adjudicates. Roster and protocol: docs/12-expert-roster-and-qa-protocol.md.
-
-## Cost rules (why this matters: the claude.ai session burned Laurent's limits)
-Read docs/06-cost-and-tools.md. In short: render through the Krea MCP (OAuth, workspace compute) with the `krea-renderer` agent (Haiku courier) and
-download with `scripts/fetch_results.py` (no model). NEVER use `scripts/krea_render.py` / `KREA_API_TOKEN` (separate API balance); image QA uses the `image-qa` agent (Sonnet) at ~1280 px per panel, zooming only on suspects; spawn
-short-lived agents with a narrow brief instead of resuming huge ones; at most 3–4 agents in parallel; keep the orchestrator
-light (read JSON summaries, not every image).
+## Rendering and cost (docs/06-cost-and-tools.md, docs/19-render-runbook.md)
+Render only through the Krea MCP (OAuth, workspace compute) with the `krea-renderer` agent and `scripts/fetch_results.py`.
+NEVER use `scripts/krea_render.py` / `KREA_API_TOKEN`. Everything waiting for Krea is in **docs/15-render-backlog.md**
+(keep it current: new images first, then fix waves). Renders are HELD until Laurent lifts the hold. At most 3–4 agents in
+parallel; short-lived agents with a narrow brief; keep the orchestrator light.
 
 ## Map of the repo
-- `STATUS.md` — where we are, what is paused, the ordered next actions. START HERE after this file.
-- `docs/01-premise-and-worlds.md` premise, worlds, cities, travellers · `docs/02-decisions-log.md` every decision, dated ·
-  `docs/03-production-rules.md` · `docs/04-workflow.md` the round procedure · `docs/05-review-history.md` rounds and grades ·
-  `docs/06-cost-and-tools.md` · `docs/07-roadmap.md` what to make next · `docs/canon/<world>.md` canon per world (source of truth).
-- `canon/<world>/` spec.json (blocks, labels, history), ornament_ref.png, fixpass.json (latest prompts), grades_r14.json,
-  panel_jobs*.json, swaps.json, retouch.json.
-- `reviews/` panel, QA, maps and consolidated JSON from the 19–24 Oct review; `reviews/briefs/` the reusable briefs;
-  `reviews/history/` 13 Oct board reviews.
-- `prompts/` every batch actually sent (inputs verbatim) + `ornament_ref_urls.json` (hosted reference URLs).
-- `renders/manifest.json` every render id by round + what the Bible uses now; `renders/current/<world>/` every image the Bible uses now (4K JPEG, + _captioned); `renders/full/` is where downloads go (gitignored, ~15 MB each).
-- `scripts/` fetch_results.py, krea_render.py (API balance — do not use), download_renders.py, caption.py, assemble.py, swap2.py, bible_set_image.py, shot4.py (page screenshot).
-- `maps/` code-drawn maps (Natural Earth + shapely + matplotlib): `maps/src/map{1..4}_*.py`, data, outputs.
-- `.claude/agents/` krea-renderer, expert-panel, image-qa, continuity-supervisor, cartographer, urban-scale.
-  `.claude/commands/` /status, /render, /qa, /grade, /bible.
-- `work/` scratch for new rounds (one folder per round: r19, r20, …).
+- `STATUS.md` (state; read the end) · `docs/02-decisions-log.md` (every decision, dated) · `docs/05-review-history.md`.
+- `docs/canon/<world>.md` and `canon/<folder>/` — canon, the source of truth (core blocks, city kit, gazetteer,
+  factbook, timeline, registers of invented institutions).
+- `content/`, `site/`, `ebook/`, `atlas/`, `mcp/` — the deliverables above.
+- `reviews/` — grades, QA, reader and content tests, render registers (`fixjobs_r14x_<w>.json`).
+- `work/` — round folders, built render batches, tools (fixjobs_tool.py, install_*.py, fix_caption.py, readers/).
+- `scripts/` — export_content.py, check_content_parity.py, build_ebook.py, caption.py, script_boards/ (code-drawn plates).
+- `renders/current/<world>/` — every image in use (4K). `maps/` — code-drawn maps.
+- `OPEN-QUESTIONS.md`, `open-questions/` — questions for community contributors. `LICENSE.md`, `NOTICE.md`, `CLA.md`.
+- `.claude/agents/` — domain QA experts, world experts, guardians, cartographer, krea-renderer.
