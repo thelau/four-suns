@@ -1418,3 +1418,6 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 ## 11 Nov 2026: Maya red line defined as salt upconing at the well fields (Laurent: yes, on the Maya expert's ruling)
 - The 16-month clock, the 60 cm line, the 78 Mm³ margin and every date stay. Only the explanation changes: the red line is where the drawdown cones of the Tecoh and Caucel well fields pull salt up into the intakes; the deep salt boundary of the whole lens follows the 40:1 rule only at rest, over decades. This removes the contradiction a reader found (a 20 cm fall would otherwise imply decades of margin).
 - Changed: docs/canon/maya.md (climate and water), canon/maya/factbook.md, the published factbook, the glossary entry, and the aquifer plate (one new "Red line" row, two labels). No render is affected.
+
+## 11 Nov 2026: Cemanahuac names (Laurent: ok)
+- The familiar word stays the reader's word (Templo Mayor, tortilla, pulque, ruler, ward); the Nahuatl name is given once, on first use in each topic, with its glossary link. No full switch to Nahuatl-first; that would need a Nahuatl consultant. The pages already follow this after the reader round of 10 Nov.
