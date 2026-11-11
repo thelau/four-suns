@@ -52,11 +52,18 @@ to a station in a high sky-garden floor. Their cars have stepped floors, so pass
 Note: stepped-floor funicular cars are ATTESTED technology; the tower inclines are INVENTED (canon: no funicular on the
 sacred stair).
 
-### 6. Vertical bus
-In the largest stacks a single-deck electric bus climbs a spiral ramp inside the planted atrium. It serves elders, freight
-and the upper school floors. The ramp is a seismic choice: lifts stop in an earthquake, but a ramp keeps working, and in
-an alert it is the walking route down.
-Note: INVENTED (follows from the canon rule that the city is built around earthquakes).
+### 6. Ramp car and tower lifts
+Every stack has banks of large public lifts, the ordinary way up. They are quake-rated: when the warning sounds they run
+to the nearest floor, open their doors and stay stopped until a calpolli inspector has checked them. The largest stacks,
+38 to 40 m a side, also have a round planted atrium about 25 m across, with a spiral ramp that climbs one floor per full
+turn from the atrium floor to floor 12. Its outer lane is for walking, its inner lane for ramp cars: small open battery
+cars 1.3 m wide and 3.4 m long, with four seats and a short rear deck for a wheelchair or crates, moving at walking pace.
+They carry elders, who live on floors 3 to 8, small freight and children to the school floors. In an alert, and for as
+long as the lifts are stopped, the ramp is the way up and down. Smaller stacks have lifts and two wide stairs, and their
+calpolli houses its elders in a ramp stack. Water-buses, trams and trikes stop at the tower's base portico.
+Note: lifts that stop at the nearest floor on a quake warning are ATTESTED technology (seismic lift controls in Japanese and
+Californian codes); the ramp, the ramp car and the floor rule are INVENTED (they replaced a full-size vertical bus on
+11 Nov 2026).
 
 ### 7. Cargo trike
 Hired cargo trikes carry the last few hundred metres from the barge quays to the doors. They are pedal-assisted, with two

@@ -292,3 +292,8 @@ Purity came from the pipeline: a purity test, a 2-10 % influence cap, the orname
 - Aerials of Qosqo drift into gorges: say "on the broad flat valley floor, the valley floor dead flat in every direction, its ridges low and far away" (positive wording, not "no gorge").
 - A city's scale panel must be a scale view: a lane close-up made 7.2 M Rimaq read as a harbour town. Lead with extent ("runs along the cliffs to the horizon") and the port's size.
 - When a re-render restores a subject that a caption fix had written out, give the job a `new_caption` and revert the panel text at install.
+
+## Mexica tower lifts and ramp cars (11 Nov 2026, Mexica keeper)
+- "Vertical bus" or "bus on a spiral ramp" draws a city bus on a car-park ramp (vehicles p4), and a full-size bus cannot turn inside a 25-40 m tower. Never put a bus inside a tower; the stop at the base is a water-bus pier, tram stop or trike bay under the base portico.
+- Ramp car: "a small narrow open battery car, two seats wide, cream with a turquoise band, bronze rails, lamps only at the front, two quilted benches and a short rear deck, at walking pace on the inner lane of a gentle spiral ramp, one floor per full turn, residents walking on the outer lane behind a low planted kerb, a doorway off each turn, in a round planted atrium".
+- Lift lobby: "a wide lift lobby with plain bronze doors, a quilted bench, a jade floor line to the ramp foot". Floor indicators, arrows and numbers are text: write "plain glowing panels above the doors" or nothing.

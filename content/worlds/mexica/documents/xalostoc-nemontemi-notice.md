@@ -24,7 +24,7 @@ The year 10 Acatl ends with Izcalli. Then come the nemontemi, the five days that
 
 - **Mirrors.** From dusk on 15 October until dawn on 21 October the kitchen mirrors go quiet. They will not answer, remind or count, but they will still sound the quake warning. Calls between people go through. The clinic line, water and power stay on.
 - **Schools and offices** are closed.
-- **Trains and boats.** The federal timetable for the empty days: trunk rail and the Tetzcoco maglev once an hour, dawn to dusk; no trams; no cable cars; water-buses at dawn and at dusk only. Ramp buses in the tower atria and ambulance boats run as on any day: a ramp is a stair, not a luxury.
+- **Trains and boats.** The federal timetable for the empty days: trunk rail and the Tetzcoco maglev once an hour, dawn to dusk; no trams; no cable cars; water-buses at dawn and at dusk only. Lifts, the ramp cars in the tower atria and ambulance boats run as on any day: a ramp is a stair, not a luxury.
 - **Elders.** The elders' day-hall stays open, and its kitchen gives the noon meal to every elder and to anyone who lives alone. Floor wardens will knock once a day on the doors of elders who live alone. Answer them.
 - **Births.** Midwives and the birth clinic are on call. A child born in the empty days goes on the register like any other child and is no less lucky for it. The readers sit again from 21 October, and a family may move the naming to a good day within the child's thirteen.
 - **Deaths.** Death does not wait for a good day. The fire house is staffed, and the water jar stands at the door as always.

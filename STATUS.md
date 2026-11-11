@@ -226,8 +226,7 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - CAUTIONS: (1) scripts/export_content.py pruned hand-written folders once (fixed: calendars, making_of, open_questions,
   prompts are protected); content/ is in practice the source now, so run the exporter only to add figures. (2) Agents must
   never run a Playwright browser install or uninstall: the browser cache is shared with other projects on this laptop.
-- WAITING FOR LAURENT (one at a time): Mexica: the vertical bus, new housing numbers,
-  Haud: 26,000 clan houses in 6,500 blocks, Québec's depth; Maya: "Mayans" in the banner, modern
+- WAITING FOR LAURENT (one at a time): Haud: 26,000 clan houses in 6,500 blocks, Québec's depth; Maya: "Mayans" in the banner, modern
   Yucatec spelling; phone header hiding; PDF paper tone. Full lists: work/readers/<w>_shared.md.
 - NEXT when Krea returns: docs/19-render-runbook.md, waves 6-10 in docs/15.
 
@@ -241,3 +240,5 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - State emblem (approved): eagle on a nopal on a stone, no snake; factbook and the queued job updated.
 - 2017 quake (approved): date and toll kept; one plain line on the three pages that give the toll.
 - Braids (approved; ruling by the Mexica expert): never in Mexica dress; allowed for named member peoples (Otomi, Mazahua, Mixtec-Zapotec, Totonac hanging or wound; Purepecha, Huastec, Tlaxcalteca wound only). Prompt clause in docs/08; five community questions added (Cemanahuac now 73).
+- Vertical bus (approved; ramp kept by the Mexica expert): public lifts in every stack; the spiral ramp only in stacks of 38-40 m a side (25 m atrium, to floor 12) with small ramp cars (1.3 x 3.4 m, four seats, 5 km/h) beside a walking lane; no full-size bus in a tower. Two queued jobs (r145 vehicles, transport interior) rewritten; their caption text waits in `new_caption_text` (install by hand: fixjobs_tool.py reads only the label).
+- Housing numbers (approved): about 70 m² for four, no rent, five-day week with one day off.

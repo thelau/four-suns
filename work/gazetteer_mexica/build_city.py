@@ -327,7 +327,7 @@ def main():
                                        'causeway maglev and the three causeway trams. Routes, station names and the '
                                        'other cable and water lines are keeper inventions (listed in the gazetteer). '
                                        'Not drawn: the full water-bus net (about 60 routes), the other 24 of the 28 '
-                                       'cable lines, the serpent inclines and vertical buses inside tower clusters.'),
+                                       'cable lines, the serpent inclines, and the lifts and ramp cars inside the towers.'),
         structures=structures, open_land=open_land,
         area_note='area_km2 is the fact-board area; drawn_km2 the ring as drawn (simplified, so within a few per cent).',
     )
