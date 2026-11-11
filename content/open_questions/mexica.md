@@ -62,7 +62,7 @@ current working answer.
 48. Otomi farmers on the maguey plains and the quechquemitl as their dress. | rural canon | as in canon.
 49. The Isthmus Zapotec muxe recorded on the federal register. | family.md | as in canon; needs muxe voices.
 50. Same-sex unions tied since 1975 and the Two Mantles hearing of 1974. | family.md, justice canon | invented.
-51. The hair rule (high bun or two raised twists, never hanging braids): braids are worn by many Indigenous women today; is the ban fair as a world rule? | people_block, wardrobe canon | kept as a world rule for this universe, flagged.
+51. The hair rule (high bun or two raised twists, never hanging braids): braids are worn by many Indigenous women today; is the ban fair as a world rule? | people_block, wardrobe canon | narrowed on 11 Nov 2026: the ban covers Mexica dress only; member peoples keep their own hair (see 69-73).
 52. The warrior-lock topknot for men and the youth's lock tied with a red cord. | wardrobe, family.md | as in canon.
 53. Ear spools and lip plugs as everyday 2035 accessories. | wardrobe canon | as in canon.
 
@@ -82,8 +82,18 @@ current working answer.
 
 Raised by three young test readers and the keeper's check of every picture and the historical figures plate.
 
-64. Should member peoples such as the Otomi and Mazahua keep braided hair, while the "no braids" rule applies only to Mexica dress? | dress, people pictures | Yes: the rule is Mexica dress only (keeper's recommendation, not yet applied to the queued pictures).
+64. Should member peoples such as the Otomi and Mazahua keep braided hair, while the "no braids" rule applies only to Mexica dress? | dress, people pictures | Yes: applied to the canon on 11 Nov 2026; braids appear only on named member peoples in their own dress (see 69-73).
 65. How should Iztapalapa be told: it appears as a quay, as the New Fire hill, and as the place a future earthquake strikes hardest in the story scenarios? | city, story | The New Fire hill is now named on the city page; the scenario waits for a reader from Iztapalapa.
 66. What became of Tonantzin's hill at Tepeyacac, and of Coatlicue and Tezcatlipoca's rites, in a world without the 1531 apparition? | religion | Tepeyacac is a stadium and housing hill in canon; the question is open.
 67. Is an invented death toll (1,900) on the real date of 19 September 2017 acceptable to readers who lived through that day? | history, technology (the pohua rule) | Kept, with the toll marked as invented and our world's earthquake named as real.
 68. Are the invented Nahuatl names of people and offices well formed? | historical figures, government | Provisional until a Nahuatl speaker checks them.
+
+## From the braids ruling of 11 November 2026
+
+Braids are now allowed for member peoples and kept out of Mexica dress. Each hairstyle below is a working answer that needs a woman of that people to confirm or correct it.
+
+69. Otomi (Hñähñu) women with two braids plaited with coloured cotton or rabbit-hair yarn, hanging or wound under a head cloth, and Otomi men with short cropped hair: is this how Otomi people would want their 2035 hair shown, and what is known of Otomi hair before 1520? | dress, rural pictures | as in canon.
+70. Mazahua women with two hanging braids tied off with bright yarn tassels, and a Mazahua dress of quechquemitl, wrap skirt and a wide bright sash: the canon had no Mazahua dress before; is it right? | dress, market and street pictures | as in canon, invented dress.
+71. Purépecha women's hair wound as a crown, with no hanging braids: many Purépecha women wear long hanging braids today; should the 2035 rule allow them? | dress, Tlatocan and Tzintzuntzan pictures | crown only, kept.
+72. Mixtec and Zapotec braids bound with red cord and wound round the head, Totonac yarn-cord wraps or hanging braids, and the Teenek yarn crown: which forms does each people recognise as theirs? | dress, Oaxaca and Gulf pictures | as in canon.
+73. Tlaxcalteca women's hair up with a red-and-white cord and no hanging braids, as fellow Nahua: fair to Tlaxcalteca descendants? | dress, Tlatocan pictures | as in canon.

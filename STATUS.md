@@ -240,3 +240,4 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - Feast of the dead (approved): no photographs or candles; canon corrected to match the queued job.
 - State emblem (approved): eagle on a nopal on a stone, no snake; factbook and the queued job updated.
 - 2017 quake (approved): date and toll kept; one plain line on the three pages that give the toll.
+- Braids (approved; ruling by the Mexica expert): never in Mexica dress; allowed for named member peoples (Otomi, Mazahua, Mixtec-Zapotec, Totonac hanging or wound; Purepecha, Huastec, Tlaxcalteca wound only). Prompt clause in docs/08; five community questions added (Cemanahuac now 73).

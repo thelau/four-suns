@@ -188,6 +188,9 @@ Cities without any messaging read as stage sets. Do not add billboards or text: 
 ## 26 Oct 2026 (Mexica fix register)
 - Models drift to Greek-key hems, braids on children, kimono robes, laptops/tablets, tall sailing ships, noren curtains and needle towers whenever a scene is loose. Name the replacement in the prompt (hook-ended stepped band, two raised twists, straight-sleeved wrap coat with side cord, screenfold/palm mirror, wing-sail catamaran, round plaque over split curtain). Per-panel jobs are in reviews/fixjobs_mexica.json.
 
+## 11 Nov 2026 (Mexica keeper): braids belong to member peoples, never to Mexica dress
+- The no-braids rule is for Mexica dress only. A braided figure must be named as Otomi, Mazahua, Mixtec, Zapotec or Totonac and dressed in that people's own clothes, or the model braids everyone (children first). At most one per street crowd of ten, two in a market or port; never on Mexica wardrobe or variation sheets. Paste: "Among them one Otomi woman in a cream quechquemitl over an indigo wrap skirt, two braids plaited with red and turquoise cotton yarn hanging down her back, the only figure with braids; every Mexica figure keeps hair pinned up in a high bun, two raised twists, topknot or crop." Swap the people and dress from docs/canon/mexica.md (Region, confederate members); Purepecha, Huastec and Tlaxcalteca hair stays wound or up, never hanging.
+
 - Haud r144: vary light, season and building type per frame; never default to golden hour or the purple bead band alone; candid in-situ people rather than grey-backdrop catalogue; white pine (not turtle) on vehicles; bead-dot platform strips; oval palm-stones.
 
 ## Haudenosaunee wave 7 register (31 Oct 2026)

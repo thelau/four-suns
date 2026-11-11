@@ -63,7 +63,7 @@ specs:
     - "Xicalcoliuhqui, chevron, eye and step-triangle bands, from a single hem band to full trim with jade and feather mosaic"
   -
     - "Hair"
-    - "Men: clipped sides with a small topknot, or a crop; women: a high bun or two raised twists, never hanging braids; ear spools and lip plugs"
+    - "Men: clipped sides with a small topknot, or a crop; women: a high bun or two raised twists, never hanging braids; ear spools and lip plugs. Otomi, Mazahua and other member peoples keep their own hair, braids included"
   -
     - "Footwear and rain"
     - "Chunky trainers or thick-soled strap sandals; rubber boots for rain and work; clear natural-rubber capes in the rains"
@@ -79,7 +79,7 @@ specs:
 ---
 Nobody in Tenochtitlan wears jeans, a tie or a baseball cap, and no two people dress alike. Everyone shares one wardrobe of shapes and wears it their own way.
 
-**The shapes.** Wrap fronts, square-neck tunics, diamond-quilted cotton jackets and vests, and wide wrap trousers, closed with a jade or turquoise brooch. Women wear the huipil, a loose woven tunic, over a wrap skirt or trousers; elders and officials wear the tilmatli, a mantle knotted at one shoulder; priests wear the xicolli, a black sleeveless jacket. Hair is worn up: a topknot or a short crop for men, a high bun or two raised twists for women.
+**The shapes.** Wrap fronts, square-neck tunics, diamond-quilted cotton jackets and vests, and wide wrap trousers, closed with a jade or turquoise brooch. Women wear the huipil, a loose woven tunic, over a wrap skirt or trousers; elders and officials wear the tilmatli, a mantle knotted at one shoulder; priests wear the xicolli, a black sleeveless jacket. Hair is worn up: a topknot or a short crop for men, a high bun or two raised twists for women. Braids are not part of Mexica dress, but the Otomi, Mazahua and other member peoples of the Federation wear their own hair, and many of their women braid it with coloured yarn.
 
 **What makes people differ.** Colour, the amount of ornament, cut and wear change with calpolli (neighbourhood), class, age, trade and season. The hooked fret border, the xicalcoliuhqui, is the Mexica pattern par excellence. A separate set covers festive and ceremonial occasions.
 

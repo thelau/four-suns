@@ -1430,3 +1430,12 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 
 ## 11 Nov 2026: the 19 September 2017 quake keeps its date and invented toll (Laurent: ok)
 - The date and the toll of about 1,900 stay (root of the pohua rule). Wherever reader text gives the toll, one plain line says it is invented and that our world's earthquake of that day was real: technology lead, published timeline and story page.
+
+## 11 Nov 2026: braids allowed for member peoples of Cemanahuac (Laurent: yes; ruling by the Mexica expert)
+- Why: a reader from Mexico City noted that Otomi and Mazahua women braid their hair; a ban on every people read as a design rule, not a culture. The ban stays for Mexica dress only.
+- Mexica women (high bun or two raised twists), men (topknot or crop) and children (youth lock with a red cord): never braids, any period.
+- Otomi: two braids plaited with coloured cotton or rabbit-hair yarn, hanging or wound under a head cloth; men cropped. Mazahua: two hanging braids tied off with bright yarn tassels (cotton, rabbit hair or Canton satin ribbon; no sheep's wool).
+- Mixtec-Zapotec: braids bound with cochineal-red cord, usually wound round the head, a hanging braid allowed. Totonac: tlacoyal-style yarn cord wound round the head, or two hanging braids.
+- Kept wound or up, no hanging braids: Purepecha (crown, braids may be wound in), Huastec (petob yarn crown), Tlaxcalteca (hair up with a red-and-white cord). Maya borderlands keep the low bun.
+- Drift guard: braids only on a named member figure in that people's own dress; at most one per street crowd of ten, two in a market or port; never on Mexica sheets. Prompt clause in docs/08-prompt-lessons.md.
+- Changed: docs/canon/mexica.md (hair lineage, hair rule, residents' dress, hair/face core, member-peoples list with a drift-guard paragraph), docs/08-prompt-lessons.md, content/worlds/mexica/sections/dress.md, content/open_questions/mexica.md (51 and 64 answered, 69-73 added). No render is affected; the queued jobs keep Mexica-only casts.
