@@ -1421,3 +1421,6 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 
 ## 11 Nov 2026: Cemanahuac names (Laurent: ok)
 - The familiar word stays the reader's word (Templo Mayor, tortilla, pulque, ruler, ward); the Nahuatl name is given once, on first use in each topic, with its glossary link. No full switch to Nahuatl-first; that would need a Nahuatl consultant. The pages already follow this after the reader round of 10 Nov.
+
+## 11 Nov 2026: Cemanahuac feast of the dead has no photographs (Laurent: ok)
+- The dead are remembered by their day sign, a painted clay figure and the ashes in the niche. Framed photographs and candles are our-world Day of the Dead tropes and are out. docs/canon/mexica.md (Mourning, Remembrance) now agrees with the queued job r147 religion_p7.

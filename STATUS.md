@@ -226,7 +226,7 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - CAUTIONS: (1) scripts/export_content.py pruned hand-written folders once (fixed: calendars, making_of, open_questions,
   prompts are protected); content/ is in practice the source now, so run the exporter only to add figures. (2) Agents must
   never run a Playwright browser install or uninstall: the browser cache is shared with other projects on this laptop.
-- WAITING FOR LAURENT (one at a time): Mexica: feast-of-the-dead photographs, the vertical bus, new housing numbers,
+- WAITING FOR LAURENT (one at a time): Mexica: the vertical bus, new housing numbers,
   the state emblem; Haud: 26,000 clan houses in 6,500 blocks, Québec's depth; Maya: "Mayans" in the banner, modern
   Yucatec spelling; phone header hiding; PDF paper tone. Full lists: work/readers/<w>_shared.md.
 - NEXT when Krea returns: docs/19-render-runbook.md, waves 6-10 in docs/15.
@@ -237,3 +237,4 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - CAUTION: the merged QA pass is untested on real renders; on the first batch after Krea returns, compare its findings on one grid per civilisation against a careful look of my own before trusting it.
 - Maya red line (approved by Laurent): defined as salt upconing at the Tecoh and Caucel well fields; clock and numbers unchanged; canon, factbook, glossary and the aquifer plate updated.
 - Cemanahuac names (approved): familiar word first, Nahuatl once on first use per topic; already applied.
+- Feast of the dead (approved): no photographs or candles; canon corrected to match the queued job.
