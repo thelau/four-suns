@@ -1407,3 +1407,10 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 - No organisation is named anywhere in the repo (STATUS §7, docs/06). CLAUDE.proposed.md drafted for Laurent; approved and renamed to CLAUDE.md on 11 Nov.
 - Machine rule for agents: never run a Playwright browser install or uninstall (it removed a browser another project on
   this laptop was using); use the installed browser, own ports only, kill nothing you did not start.
+
+## 11 Nov 2026: agent roster cut from 17 to 9 (Laurent: "ok let's do that")
+- The five domain QA agents merge into `image-qa` (Opus): six checklists (forensic, transport, built environment, material culture, nature, photo realism), each kept word for word, run in order on every panel with a line per check so a skipped check shows.
+- `expert-panel`, `continuity-supervisor` and `urban-scale` fold into the four `world-expert-<w>` agents, now on Opus.
+- Kept as they were: believability-guardian, presentation-guardian, cartographer, krea-renderer.
+- The Mexica world expert no longer says "stepped towers" (city kit: broad square blocks, straight walls).
+- The count is 9, not the 10 first announced: no tenth role was needed.

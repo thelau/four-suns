@@ -1,7 +1,5 @@
 # Four Suns — project memory for Claude Code
 
-> PROPOSED replacement for CLAUDE.md (drafted 10 Nov 2026). Nothing uses this file until Laurent renames it to CLAUDE.md.
-
 Read this file fully, then the END of `STATUS.md` (from §2s on; the older sections are history). Do NOT restart work that
 is already done. Continue from the latest "Next" lines in `STATUS.md`.
 
@@ -69,4 +67,5 @@ parallel; short-lived agents with a narrow brief; keep the orchestrator light.
 - `scripts/` — export_content.py, check_content_parity.py, build_ebook.py, caption.py, script_boards/ (code-drawn plates).
 - `renders/current/<world>/` — every image in use (4K). `maps/` — code-drawn maps.
 - `OPEN-QUESTIONS.md`, `open-questions/` — questions for community contributors. `LICENSE.md`, `NOTICE.md`, `CLA.md`.
-- `.claude/agents/` — domain QA experts, world experts, guardians, cartographer, krea-renderer.
+- `.claude/agents/` — nine agents (11 Nov 2026): `image-qa` (Opus, six checklists in one pass), four `world-expert-<w>` (rule on QA,
+  grade, write prompts, continuity, urban scale), `believability-guardian`, `presentation-guardian`, `cartographer`, `krea-renderer`.

@@ -1,5 +1,12 @@
 # Expert roster and QA protocol (25 Oct 2026, Laurent's direction)
 
+> **Roster since 11 Nov 2026 (17 agents became 9).** The five domain QA agents (transport, built environment, material
+> culture, nature, photo realism) are now six checklists inside ONE `image-qa` agent (Opus), kept word for word and run in
+> order on every panel. The expert panel, continuity supervisor and urban-scale roles are held by the four
+> `world-expert-<w>` agents (Opus). Unchanged: `believability-guardian`, `presentation-guardian`, `cartographer`,
+> `krea-renderer`. Protocol: image-qa, then the world expert rules, then the guardians. Where the text below names a
+> retired agent, read it as the matching checklist or the world expert.
+
 Why: forensic QA (image-qa) finds generation artefacts but cannot judge whether a machine works or whether the world would
 build it that way. A maglev beside its rail, or a platform with no visible track, passed QA. From now on every image is checked
 by DOMAIN experts and then ruled on by the WORLD expert, who knows how that civilisation would do it in 2035.

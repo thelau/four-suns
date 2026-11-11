@@ -3,7 +3,7 @@
 Use a new folder per round: `work/r19/`, `work/r20/` … (rounds r1–r18 happened in the claude.ai session).
 
 1. **Scope** — read STATUS.md, decide the images to make or fix. Note it in `work/rNN/README.md`.
-2. **Prompts** — the world's `expert-panel` or `continuity-supervisor` agent writes prompts from `docs/canon/<world>.md`
+2. **Prompts** — the world's `world-expert-<w>` agent writes prompts from `docs/canon/<world>.md`
    (people_block, occasion_block, world_block, canon changes, ornament) into `work/rNN/jobs.json` in the prompts/*.json format:
    `[{"key":"<world-short>_<slot>", "input":{prompt, aspect_ratio, resolution:"4K", quality:"max", background:"opaque",
    image_urls:[everyday sheet URL, ornament URL]}}]`. Single-panel fixes also record grid, rows, cols, idx in `work/rNN/panels.json`.
@@ -16,7 +16,7 @@ Use a new folder per round: `work/r19/`, `work/r20/` … (rounds r1–r18 happen
 4. **Assemble** — for single panels: write `work/rNN/assemble.json` (see scripts/assemble.py docstring) and run it.
    Inspect every seam at full resolution.
 5. **Caption** — `python3 scripts/caption.py work/rNN/cap.json` with labels from the canon (spec: {key:{src,dst,rows,cols,labels}}).
-6. **Grade** — the world's `expert-panel` agent grades each new image (brief: reviews/briefs/GRADE_R14.md) →
+6. **Grade** — the world's `world-expert-<w>` agent grades each new image (brief: reviews/briefs/GRADE_R14.md) →
    `work/rNN/grades.json`. Then `image-qa` (Sonnet) on the changed images only → `work/rNN/qa.json`.
    Loop on anything below A- or with critical/major defects.
 7. **Bible** — for each approved image: `python3 scripts/bible_set_image.py <world> <section> "<title>" <captioned file>

@@ -12,7 +12,7 @@
   downloads; prompts are passed by file, never retyped. Never use `scripts/krea_render.py`.
 - Image QA: `image-qa` agent (model: sonnet). Read each panel once at ~1280 px; zoom (crop at native resolution) only on
   suspects. One world per agent run. Write JSON, return ≤100 words.
-- Expert panels: `expert-panel` agent (model: opus; for routine re-grades of small patches you may run it with model sonnet) only for canon questions and grading new images; give it the exact files
+- Expert panels: the `world-expert-<w>` agent (since 11 Nov 2026 it holds the old `expert-panel` role; model: opus; for routine re-grades of small patches you may run it with model sonnet) only for canon questions and grading new images; give it the exact files
   to read; never re-review images already approved unless something changed.
 - Spawn fresh, short-lived agents with a narrow brief; don't resume an agent whose context is already huge.
 - Max 3–4 agents in parallel. The orchestrator reads JSON results, not every image; it looks at a few images itself
