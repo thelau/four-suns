@@ -236,7 +236,11 @@ Tags: [A] attested, **[INVENTED]**.
   (53 %, matching the Terminal Classic drought reconstructions); hottest day 44 °C on 23 May 2035; heat leaf on 118 days. Water
   table at T'Hó 140 cm above sea level on average, 80 cm at the 2035 low (the pale ring in every cenote); lens about 56 m deep
   on average, about 32 m at the low (Ghyben-Herzberg 40:1). City draw cap 780,000 m³ a day, 58 % from the lens, 42 %
-  desalinated at Chicxulub.
+  desalinated at Chicxulub. **The red line (ruled 11 Nov 2026):** table 60 cm at T'Hó. It is a line at the WELLS, not the end
+  of the lens: below it the drawdown cones of the Tecoh and Caucel well fields pull the salt water under the lens up into the
+  intakes (upconing) and the main wells turn brackish. The margin is the water held in the 20 cm of rock above it (78 Mm³,
+  about 16 months at the 2035 deficit). The salt boundary under the whole lens follows the 40:1 rule only at rest, over
+  decades, so the lens as a whole thins far more slowly than the wells fail. Never write that the lens "runs dry".
 - **For advisers:** district signs (only the Ichkaansiho' emblem exists), the new unit signs (WINIK, WITZ, speech scroll,
   footprints, bicycle/bus/tricycle pictograms), the K'iche' men's dress, the Kusamil islander style, and the lens figures.
 

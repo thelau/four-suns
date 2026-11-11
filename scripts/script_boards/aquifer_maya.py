@@ -255,7 +255,7 @@ def section(c, x, y, w, h):
     c.halo_text(X(42), up(110) + 2, 'dry since the average (bare rock)', L, False, INK, mix(SAND, FRESH, 0.35), 'mm', 3)
     gl_x = gx1 + 18
     c.halo_text(gl_x, gy0 + 16, 'pump gallery', L, True, INK, SAND, 'lm', 4)
-    c.halo_text(ix + 40, ib - 116, 'upconing: thin lens,', L, True, RED, FRESH, 'lm', 3)
+    c.halo_text(ix + 40, ib - 116, 'upconing: under the pumps,', L, True, RED, FRESH, 'lm', 3)
     c.halo_text(ix + 40, ib - 78, 'salt rises to the intake', L, True, RED, FRESH, 'lm', 3)
 
     # ---- right-hand key: the three tables and their lens bases (values at T'Hó)
@@ -354,8 +354,8 @@ def clock(c, x, y, w, h):
     c.circle(MX(CLOCK), TY(60), 16, fill=RED, outline=INK, w=3)
     c.halo_text(MX(0) + 30, TY(80) - 30, '80 cm: the 2035 low (Sotz\')', SMALL, True, INDIGO, PANEL, 'lm', 4)
     c.halo_text(MX(CLOCK) - 26, TY(60) + 40, 'about Nov 2036', SMALL, True, RED, PANEL, 'rm', 4)
-    c.halo_text(MX(24.4), TY(57), 'below it, salt', SMALL, False, INK, mix(PANEL, RED, 0.16), 'lm', 4)
-    c.halo_text(MX(24.4), TY(57) + 40, 'reaches the pumps', SMALL, False, INK, mix(PANEL, RED, 0.16), 'lm', 4)
+    c.halo_text(MX(24.4), TY(57), 'below it, the wells', SMALL, False, INK, mix(PANEL, RED, 0.16), 'lm', 4)
+    c.halo_text(MX(24.4), TY(57) + 40, 'pull up the salt', SMALL, False, INK, mix(PANEL, RED, 0.16), 'lm', 4)
     # build bar along the top of the chart
     bb0, bb1 = TY(89.4), TY(85.4)
     c.rect(MX(0), bb0, MX(BUILD), bb1, fill=INDIGO, outline=INK, w=2)
@@ -374,18 +374,19 @@ def clock(c, x, y, w, h):
     # the arithmetic, step by step
     ay = cy1 + 136
     c.line([(x + 28, ay - 20), (x + w - 28, ay - 20)], GRID, 2, curve=False)
-    steps = [('Margin', '20 cm of table × 2,600 km² × specific yield 0.15 ≈ 78 Mm³'),
+    steps = [('Red line', 'at 60 cm the well fields pull up salt; the whole lens thins far slower'),
+             ('Margin', '20 cm of table × 2,600 km² × specific yield 0.15 ≈ 78 Mm³'),
              ('Loss', 'lens draw 165 − recharge 105 = 60 Mm³ a year'),
              ('Clock', '78 ÷ 60 = 1.3 years ≈ 16 months'),
              ('Build', 'desalination 120 → 180 Mm³ a year ≈ 30 months'),
              ('Bridge', 'cut the lens draw 36 % (60 of 165), or the rains return')]
     for i, (k, v) in enumerate(steps):
         ry = ay + i * 66
-        col = RED if k in ('Clock', 'Bridge') else INK
+        col = RED if k in ('Red line', 'Clock', 'Bridge') else INK
         c.text(x + 40, ry, k, BODY, True, col)
         c.text(x + 230, ry, v, BODY, False, INK)
     # the three roads (story-engine.md, section 3)
-    ry = ay + 5 * 66 + 34
+    ry = ay + 6 * 66 + 34
     c.line([(x + 28, ry - 18), (x + w - 28, ry - 18)], GRID, 2, curve=False)
     c.text(x + 40, ry, 'Three ways the crisis can resolve', BODY, True, GREY)
     roads = [(INDIGO, 'Compel', 'the Commission cuts every draw by its reading'),

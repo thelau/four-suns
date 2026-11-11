@@ -1414,3 +1414,7 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 - Kept as they were: believability-guardian, presentation-guardian, cartographer, krea-renderer.
 - The Mexica world expert no longer says "stepped towers" (city kit: broad square blocks, straight walls).
 - The count is 9, not the 10 first announced: no tenth role was needed.
+
+## 11 Nov 2026: Maya red line defined as salt upconing at the well fields (Laurent: yes, on the Maya expert's ruling)
+- The 16-month clock, the 60 cm line, the 78 Mm³ margin and every date stay. Only the explanation changes: the red line is where the drawdown cones of the Tecoh and Caucel well fields pull salt up into the intakes; the deep salt boundary of the whole lens follows the 40:1 rule only at rest, over decades. This removes the contradiction a reader found (a 20 cm fall would otherwise imply decades of margin).
+- Changed: docs/canon/maya.md (climate and water), canon/maya/factbook.md, the published factbook, the glossary entry, and the aquifer plate (one new "Red line" row, two labels). No render is affected.
