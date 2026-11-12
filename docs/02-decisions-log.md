@@ -1481,3 +1481,6 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 
 ## 12 Nov 2026: no deployment for now (Laurent)
 - The site stays local. When it is deployed: Vercel, no domain, repository connected, login protection on all addresses. GitHub Pages set aside (always public; 1 GB cap against 812 MB today). Notes in STATUS.md.
+
+## 12 Nov 2026: rendering route (Laurent)
+- Krea most likely no longer available; the queue is too costly there. Renders wait. A manual route through Laurent's personal ChatGPT plan (a few a day) is being tested with work/chatgpt_test/ before any decision.

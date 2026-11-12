@@ -251,3 +251,9 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - Print PDF (approved): white pages.
 - Neighbours' names (approved): kept. Hosting (decided): Vercel, no domain yet.
 - Deployment: NOT now (Laurent, 12 Nov). When it comes: Vercel, no domain; the built site is 812 MB, over the 100 MB laptop-upload cap of the free plan, so connect the GitHub repository (private, pictures in LFS; the build has one Python step to test) and switch on login protection for all addresses (free) to keep it private until advisers have reviewed it. GitHub Pages was looked at and set aside: always public, 1 GB cap.
+
+## 12 Nov 2026: rendering route (Laurent)
+- Krea is most likely no longer usable for this project; the 1,325 queued renders (about 620,000 units) are too costly there. Renders stay on HOLD.
+- Idea under test: a few pictures a day, by hand, in Laurent's personal ChatGPT plan (same model family as the existing pictures; a grid cell is only 1280 x 720). No scripted use of the app.
+- Test kit ready: work/chatgpt_test/ (three Cemanahuac jobs with prompts and reference images). WAITING FOR LAURENT: run the three and save each result as result.png; then compare with the existing grids and decide.
+- docs/15-render-backlog.md totals are stale: the registers hold 1,325 jobs (wave 6 388, wave 7 62, wave 8 725, wave 9 127, wave 10 23).
