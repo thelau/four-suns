@@ -1457,3 +1457,5 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 - Métis: the canon is silent, so they are not mentioned; open question 57 added (content/open_questions/haud.md).
 - Glossary: haud-illinois-confederacy and haud-natchez added (edited: true).
 
+## 12 Nov 2026: hockey's origin stays undated in the Longhouse Confederacy (Laurent: yes)
+- The page keeps "from Québec's river ice". Hockey is a borrowed game here and lacrosse is the Confederacy's own; no founding date is invented.
