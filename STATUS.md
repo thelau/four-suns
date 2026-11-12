@@ -226,7 +226,7 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - CAUTIONS: (1) scripts/export_content.py pruned hand-written folders once (fixed: calendars, making_of, open_questions,
   prompts are protected); content/ is in practice the source now, so run the exporter only to add figures. (2) Agents must
   never run a Playwright browser install or uninstall: the browser cache is shared with other projects on this laptop.
-- WAITING FOR LAURENT (one at a time): Mexica-world neighbours' names (experts: keep); hosting and domain (docs/17).
+- WAITING FOR LAURENT: when and how to put the site on Vercel (public or behind a login).
   Full lists: work/readers/<w>_shared.md.
 - NEXT when Krea returns: docs/19-render-runbook.md, waves 6-10 in docs/15.
 
@@ -249,3 +249,4 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - Phone header (approved): keeps hiding while reading down. Factbook key line now reads "Key:". "Buffalo" is in the Longhouse geography text, so search finds it.
 - Modern Yucatec spelling (approved; list by the Maya expert, provisional): 24 terms (reviews/maya_orthography_r1.md), text, glossary, captions, 19 drawn labels and 5 plates redrawn; low-confidence terms and invented personal names left for a Yucatec speaker (Maya open questions now 62).
 - Print PDF (approved): white pages.
+- Neighbours' names (approved): kept. Hosting (decided): Vercel, no domain yet.

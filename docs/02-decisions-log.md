@@ -1474,3 +1474,7 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 - Print PDF: white pages; the paper tone stays in the EPUBs and on the cover.
 - Without a ruling needed: the factbook key line reads "Key:"; our Buffalo's site is named in the Longhouse geography text so search finds it; the three characters missing from the book fonts fall back to a system font (cosmetic, left).
 - Modern Yucatec spelling applied: 19 drawn labels on 17 captioned images and 22 strings on 5 code-drawn plates redrawn (lists: work/readers/fix_maya_orthography_labels.json, fix_maya_orthography_plates.json).
+
+## 12 Nov 2026: neighbours' names and hosting (Laurent)
+- Cemanahuac's world map keeps Tawantinsuyu, the Maya League and Onondaga as the names of its trading partners (experts' recommendation followed). Each universe still has its own map; the pages say so.
+- Hosting: Vercel at this stage, no custom domain yet. (Replaces the Cloudflare recommendation in docs/17.)
