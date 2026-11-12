@@ -7,7 +7,7 @@ The League talks to its people all day, but almost never in writing. A six-milli
 2. **Cacao stall.** Chontalpa crates carry a round red seal for origin. Grade is a cord on the basket: jade, maize or undyed. The auditor's cut test shows a split bean on a stone tray.
 3. **Honey and the meliponary seal.** Wax plugs are pressed with a seal bearing a five-hill picture. The price sits before each pot as a small dish of beans.
 4. **Weavers' cooperative bay.** The lintel strip is in the year's tun colour, maize and indigo. Last year's colour on a passer-by marks the older generation.
-5. **Sacbe stop.** A day board holds a blank red cartouche (the day sign is added in code) and the market post stands beside the viaduct, so the calendar and the market share one stop.
+5. **Sakbej stop.** A day board holds a blank red cartouche (the day sign is added in code) and the market post stands beside the viaduct, so the calendar and the market share one stop.
 6. **Kusamil free port.** Foreign packing is allowed here only: grey crates with red-sealed tags, bundled cloth. A swallow roundel on the gate names the city. Mainland shops re-wrap.
 7. **Dusk shop lane.** The shotengai idea in cloth: awnings in guild colours, one picture per shop, a glowing cream leaf with a drawing of a hot tamal.
 8. **Tower podium shopfronts.** Commerce is confined to the podium bays; the terraced tower above carries no display. A maize water lamp glows on the cornice.

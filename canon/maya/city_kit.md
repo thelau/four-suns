@@ -102,7 +102,7 @@ collar band; never round arches. Below the 21 m summit-temple roof, so they may 
 | d08 Kanasín (densest, low income) | G1 20-25, close-set (40-60 m apart), laundry in every hammock floor, tap walls below. |
 | d09 Umán (industry) | Long low G3 works halls under G1 10-18 clusters; the aguada; the freight gate. |
 | d10 Tecoh (dry edge) | The last G1, 10-14, then milpa; data halls round the deep cenote. |
-| d11 Komchén-Dzibilchaltún | G1 10-18 strung along the north sacbe; the Dzibilchaltún mounds are a forest park, never a temple. |
+| d11 Komchén-Dzibilchaltún | G1 10-18 strung along the north sakbej; the Dzibilchaltún mounds are a forest park, never a temple. |
 | d12 Chicxulub (harbour) | Low G3 harbour and desalination halls, G1 6-8 clusters; the 6 km pier; salt pans. |
 
 ## 4. How the city meets the dry forest (the garden-city rule)

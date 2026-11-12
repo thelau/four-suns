@@ -13,7 +13,7 @@ Who: **C** community member (Yucatec, K'iche', Kaqchikel, Q'eqchi', Itza, Achi o
 | 3 | Is the GMT 584283 correlation the right one for an unbroken League count? | E | every Long Count date (crossing 13.1.2.10.4, tun ending 23 Aug 2035) | GMT 584283 |
 | 4 | Would a living calendar tradition revive the Long Count, and for what uses (shelf marks, civic dates)? | E, C | Long Count ruling, library shelf marks, Ix Ek' Chi in notables | Revived in the 1920s for shelf marks and the civic calendar |
 | 5 | On which days would day-keepers set the Rabinal Achí if it were freed from the saint's day of 25 January? | C (Achi of Rabinal) | arts.md, canon "The arts" | Days the day-keepers choose; no date fixed |
-| 6 | When would Hanal Pixán fall without the All Saints date, and are its three days (children, adults, souls without kin) right? | C (Yucatec) | family canon, family.md | Three days after the new maize: 3-5 Nov 2035 (0-2 Keh) |
+| 6 | When would Janal Pixan fall without the All Saints date, and are its three days (children, adults, souls without kin) right? | C (Yucatec) | family canon, family.md | Three days after the new maize: 3-5 Nov 2035 (0-2 Keh) |
 | 7 | Is the direction-colour set (east red, north white, west black, south yellow) the right one for a birth-direction wristband, and is the custom acceptable? | E, C | dress variation axis 7, digital wristband, display market post | As stated; custom invented |
 
 ## Names, words and spellings
@@ -25,12 +25,12 @@ Who: **C** community member (Yucatec, K'iche', Kaqchikel, Q'eqchi', Itza, Achi o
 | 10 | Yucatec rendering of the League motto "The mat is wide". | L | factbook | English only |
 | 11 | All invented personal names of 2035 office-holders (Ix Sak Nikte' Chel Kan, Aj Kib' Pech, Ix Kisim Pole, Kej B'alam, Q'anil Sotz'il, Ix Yaxche' Xiu, Ix Tun Chan Cocom, Aj Chan Tuz Cupul, Aj Tzuk B'alam, Ix Itzam Chel). | L, C | geopolitics, factbook, story | As written |
 | 12 | Invented names in Historical figures: Wuqub' Kej, Aj Kan Chel, Ix Muuch Kú, Ix Yaxk'in Cupul, Ix Ek' Chi, Aj K'in Uc, Ix Sak Ha' Pat, Aj Chuwen May. | L, C | notables.md, canon "Historical figures" | As written |
-| 13 | Titles and glosses of League offices: holpop as council speaker, nakom as elected war leader, halach winik as elected governor, ajpop for the K'iche' kings. | E, H | Government, geopolitics, defence | Attested titles, invented 2035 roles |
-| 14 | Name of the intelligence office, "Ak'ab' House" (night house). | L | geopolitics canon | As written |
-| 15 | Yucatec family terms: ch'ib'al, naal, paal k'aaba', coco k'aaba', ah atanzah, zuhuy ha', x-pujuk, and the kin terms (na', taata, chiich, nool, suku'un, kiik, íits'in, nojoch). | L, C | family canon, family.md | Spellings as written |
+| 13 | Titles and glosses of League offices: jo'olpop as council speaker, nakom as elected war leader, jalach wíinik as elected governor, ajpop for the K'iche' kings. | E, H | Government, geopolitics, defence | Attested titles, invented 2035 roles |
+| 14 | Name of the intelligence office, "Ak'ab House" (night house). | L | geopolitics canon | As written |
+| 15 | Yucatec family terms: ch'ibal, naal, paal k'aaba', koko k'aaba', aj atansaj, sujuy ja', x-pujuk, and the kin terms (na', taata, chiich, nool, suku'un, kiik, íits'in, nojoch). | L, C | family canon, family.md | Spellings as written |
 | 16 | Reading of the Classic parentage expressions y-al and u-mijiin. | E | family canon | As written |
-| 17 | Justice terms: tupil for a town guard, ah kuch kab for ward elders, and a Yucatec word for an advocate ("speaker"). | L, H | justice.md, canon "Justice" | tupil and ah kuch kab as written; advocate in English |
-| 18 | Arts terms: aj tz'ib for the scribe-painter, huun for bark paper, kabal for the potter's turntable, Xajooj Tun for the Rabinal Achí. | E, L, C | arts.md, canon "The arts" | As written |
+| 17 | Justice terms: tupil for a town guard, aj kuch kab for ward elders, and a Yucatec word for an advocate ("speaker"). | L, H | justice.md, canon "Justice" | tupil and aj kuch kab as written; advocate in English |
+| 18 | Arts terms: aj ts'íib for the scribe-painter, ju'un for bark paper, kabal for the potter's turntable, Xajooj Tun for the Rabinal Achí. | E, L, C | arts.md, canon "The arts" | As written |
 | 19 | Invented place and line names (Potonchán as a 2035 seat, Kob'an, Iztapa, Chen Ha', the Sak-K'an, Ek'-Chak and Yax metro lines) and station names. | L, C | gazetteer, city plan, transit map | As written |
 | 20 | Should the reader text write Tsotsil and Tseltal (current) or the older spellings, and Itza for the people, Itza' for the language? | L | content rulings 3 | Tsotsil, Tseltal, Itza, Itza' |
 | 21 | Are pitz ("to play ball") and bul the right names for the League ballgame and the kernel race game, and are bul's rules (four kernels blackened on one side) right for Mopan and Q'eqchi' players? | E, C | leisure.md, sport canon | As written |
@@ -50,13 +50,13 @@ Who: **C** community member (Yucatec, K'iche', Kaqchikel, Q'eqchi', Itza, Achi o
 
 | # | Question | Who | Where it matters | Working answer |
 |---|---|---|---|---|
-| 28 | Is it acceptable to show a Ch'a Chaak with four boys croaking at the altar legs in a 2035 render? | C (Yucatec h-men or community) | religion grid p2 | Shown, respectfully, no faces close |
-| 29 | Should any day-keeper consultation (h-men with a sastun, ajq'ij with tz'ite' seeds) be shown at all, and how? | C | religion grid, health grid | Shown, device folded shut |
+| 28 | Is it acceptable to show a Ch'a Chaak with four boys croaking at the altar legs in a 2035 render? | C (Yucatec j-men or community) | religion grid p2 | Shown, respectfully, no faces close |
+| 29 | Should any day-keeper consultation (j-men with a sastun, ajq'ij with tz'ite' seeds) be shown at all, and how? | C | religion grid, health grid | Shown, device folded shut |
 | 30 | The rain match: is a ritual ballgame "when the rains fail" acceptable as an invented rite, and who may watch? | C, E | religion p8, leisure.md, venues canon | About 2,000 seated in the sacred-zone court, broadcast to the city |
 | 31 | The equinox at Chichén as a civic rite (it is a modern gathering in our world). | C | religion p1, the crossing | Invented civic calendar day |
 | 32 | The no-sink rule at cenotes (offerings only on the rim) as a reading of cenote reverence. | C | religion, rural, every cenote frame | As canon |
-| 33 | The caputzihil in 2035: one age for both sexes, the white cord square, rainwater on the brow. | C, H | family canon, life-course grid | About twelve for both sexes |
-| 34 | Hetzmek objects for 2035 (adding a dip rod, cacao beans and a seed from the seed house). | C (Yucatec) | family canon, life-course grid | Nine objects as listed |
+| 33 | The ka'put sijil in 2035: one age for both sexes, the white cord square, rainwater on the brow. | C, H | family canon, life-course grid | About twelve for both sexes |
+| 34 | Jéets' méek' objects for 2035 (adding a dip rod, cacao beans and a seed from the seed house). | C (Yucatec) | family canon, life-course grid | Nine objects as listed |
 | 35 | White as the colour of mourning, the 20-day and 260-day mourning periods, and cremation within the day. | C, H | family canon, funeral scenes | As canon |
 | 36 | Showing the Rabinal Achí (masks, a bound captive, drum and trumpets) in a picture at all. | C (Achi of Rabinal) | arts grid p4 (held at priority 3) | Planned, not to be rendered before an answer |
 | 37 | The Ix Chel pilgrimage of women carrying a cloth they wove. | C | religion p7 | As canon |
@@ -73,7 +73,7 @@ Who: **C** community member (Yucatec, K'iche', Kaqchikel, Q'eqchi', Itza, Achi o
 | 43 | Quetzal-feather collars for office holders and grooms. | C, E | occasion block, council scenes | Office holders and grooms only |
 | 44 | The tun colour set by weavers' cooperatives each year (2035: maize and indigo). | C (weavers) | dress, arts.md | As canon |
 | 45 | Pitz kit (black quilted hip yoke, knee guard, wrap trousers) and women's leagues. | C, E | sport scenes, everyday p9 | As canon |
-| 46 | Midwifery (hammock birth, two midwives, massage) and h-men practice as shown. | C, medical anthropologist | health canon, life-course p1 | As canon |
+| 46 | Midwifery (hammock birth, two midwives, massage) and j-men practice as shown. | C, medical anthropologist | health canon, life-course p1 | As canon |
 
 ## History to verify
 
@@ -94,10 +94,11 @@ Who: **C** community member (Yucatec, K'iche', Kaqchikel, Q'eqchi', Itza, Achi o
 
 | # | Question | Who | Where it matters | Working answer |
 |---|---|---|---|---|
-| 57 | Should in-world Yucatec words use modern spelling (j-men, jéets' méek', janal pixan) instead of the friars' forms (h-men, hetzmek, Hanal Pixán)? | L, C | religion, family, glossary | Modern spelling recommended, with our-world forms as glosses, after a speaker checks the list; not yet changed |
+| 57 | Should in-world Yucatec words use modern spelling (j-men, jéets' méek', janal pixan) instead of the friars' forms (h-men, hetzmek, Hanal Pixán)? | L, C | religion, family, glossary | Yes (Laurent, 12 Nov 2026): modern spelling in use, our-world forms as glosses once per page; the list itself is question 62 |
 | 58 | Is bóoch' the right Yucatec name for the League's knotted shoulder cloth, so that "rebozo" can be kept for Mexican dress? | L, C | dress | Working name |
 | 59 | Are the studio dress plates of living peoples (K'iche', Ixil, Mam, Tsotsil, Tseltal, Q'eqchi', Ch'ol, Itza) right, and acceptable as a way to show them? | C | dress, language groups plate | Each people's own dress in 2035, open to correction by its weavers; not reused until reviewed |
 | 60 | What is the Yucatec form of the national motto ("The mat is wide")? | L | overview, government | English only; nothing coined |
 | 61 | How do Chichén families feel about dressing more traditionally at work for visitors, and may living rites (Ch'a Chaak, the ajq'ij's seed reading, a j-men with sastun) be pictured at all? | C | tourism, religion | Text softened; the rite pictures stay marked for practitioners' review |
+| 62 | Is the list of modern Yucatec spellings right (reviews/maya_orthography_r1.md: 24 changed terms such as j-men, jéets' méek', Janal Pixan, jalach wíinik, jo'olpop, Jolkan, sakbej, ja', píib, ka'put sijil), and how should the low-confidence forms and the invented personal names be written? | L, C | every Maya page, glossary, image labels, plates | Provisional modern forms as in the list; low-confidence forms and names unchanged |
 
-Count: 61 open questions.
+Count: 62 open questions.

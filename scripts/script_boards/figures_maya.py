@@ -65,7 +65,7 @@ FIGS = [
         span=(1921, 2004), obj='brush'),
     Fig('Ix Sak Ha\' Pat', '1949-2027', 'hydrologist; first chair of the Aquifer Commission, 2004', 'I', 2004,
         span=(1949, 2027), obj='jar'),
-    Fig('Ix Sak Nikte\' Chel Kan', 'b. 1974', 'holpop: speaker of the council from 7 Sep 2032', 'I', 2032,
+    Fig('Ix Sak Nikte\' Chel Kan', 'b. 1974', "jo'olpop: speaker of the council from 7 Sep 2032", 'I', 2032,
         span=(1974, 2035), obj='mat'),
     Fig('Aj Chuwen May', 'b. 1988', 'pitz player, twice League champion; coach at Kanasín', 'I', 1988,
         span=(1988, 2035), obj='ring'),

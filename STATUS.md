@@ -226,8 +226,8 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - CAUTIONS: (1) scripts/export_content.py pruned hand-written folders once (fixed: calendars, making_of, open_questions,
   prompts are protected); content/ is in practice the source now, so run the exporter only to add figures. (2) Agents must
   never run a Playwright browser install or uninstall: the browser cache is shared with other projects on this laptop.
-- WAITING FOR LAURENT (one at a time): Maya: modern
-  Yucatec spelling; phone header hiding; PDF paper tone. Full lists: work/readers/<w>_shared.md.
+- WAITING FOR LAURENT (one at a time): Mexica-world neighbours' names (experts: keep); hosting and domain (docs/17).
+  Full lists: work/readers/<w>_shared.md.
 - NEXT when Krea returns: docs/19-render-runbook.md, waves 6-10 in docs/15.
 
 ## 11 Nov 2026: project memory and agent roster
@@ -246,3 +246,6 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - Québec (approved; text by the Longhouse expert): one paragraph on the geopolitics page; Québec independent since 1815 (invented, replaces "date open"); the Métis left out and asked as community question 57; Québec City was already on the regional map (no map change).
 - Hockey (approved): origin left undated.
 - "The Maya" (approved): banner and heading changed; "Mayans" stays searchable.
+- Phone header (approved): keeps hiding while reading down. Factbook key line now reads "Key:". "Buffalo" is in the Longhouse geography text, so search finds it.
+- Modern Yucatec spelling (approved; list by the Maya expert, provisional): 24 terms (reviews/maya_orthography_r1.md), text, glossary, captions, 19 drawn labels and 5 plates redrawn; low-confidence terms and invented personal names left for a Yucatec speaker (Maya open questions now 62).
+- Print PDF (approved): white pages.

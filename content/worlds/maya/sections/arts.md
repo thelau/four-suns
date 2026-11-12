@@ -14,7 +14,7 @@ specs:
   - ["Books and painting", "Screenfolds of fig-bark paper and lime gesso, drawn in a thin red line and painted in Maya blue, red and black: family codices, chronicles and screenfold novels"]
   - ["Murals and sculpture", "Civic murals by painters' guilds and fresco in courtyards; modelled stucco relief on new halls; stelae only in the sacred zone, bound in white at tun endings; no statues of people"]
   - ["Ceramics and cloth", "Red-slip ware every day, painted cylinder vases for cacao, the potters of Ticul; brocade and embroidery are the largest art, with a new colour each tun (2035: maize and indigo)"]
-  - ["Music", "Conch, slit drum (tunkul), turtle shell and long trumpets; the marimba from the Caribbean trade; Yucatec guitar trios, Cuban son, Jamaican sound systems and synth-leaf bands"]
+  - ["Music", "Conch, slit drum (tunk'ul, written tunkul in our world), turtle shell and long trumpets; the marimba from the Caribbean trade; Yucatec guitar trios, Cuban son, Jamaican sound systems and synth-leaf bands"]
   - ["Theatre", "The Rabinal Achí danced at Rabinal on days the day-keepers choose; masked chronicle dramas in courtyard theatres and at the Mat Arena"]
   - ["Books", "The K'iche' council book, the Chilam Balam books and the Songs of Dzitbalché; new novels and poems in ts'íib; one new book chosen for the Maní shelves at each tun ending"]
   - ["Film", "Arrived through Kusamil in the 1890s; heat-hour courtyard cinemas on cotton sheets; codex dramas made at Umán; Brazilian serials dubbed in Yucatec, Cantonese, Mexican and Columbian films"]

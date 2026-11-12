@@ -68,7 +68,7 @@ LANGS = [('Yucatec Maya', 200, JADE), ('Spanish', 56, RED), ("K'iche'", 52, INDI
 assert sum(v for _, v, _ in LANGS) == 400
 
 MODES = [('Walking', 100, (176, 128, 74), 'walk'), ('Bicycle, e-bike', 56, MAIZE, 'bike'), ('Tricycle taxi', 36, RED, 'trike'),
-         ('Sacbe metro', 120, TURQ, 'metro'), ('Regional sacbe trains', 16, INDIGO, 'sakbe'),
+         ('Sakbej metro', 120, TURQ, 'metro'), ('Regional sakbej trains', 16, INDIGO, 'sakbe'),
          ('Electric bus', 56, JADE, 'bus'), ('Vans, freight, ferries', 16, (140, 140, 130), None)]
 assert sum(v for _, v, _, _ in MODES) == 400       # private car: an empty cell, 0
 
@@ -432,7 +432,7 @@ def map_b(c, x, y, w, h):
     c.text(tx0 + 52, yy + 18, 'Sacred zone (one)', 28, False, INK, anchor='lm')
     c.line([(tx0 + 330, yy + 18), (tx0 + 370, yy + 18)], PANEL, 11)
     c.line([(tx0 + 330, yy + 18), (tx0 + 370, yy + 18)], TURQ, 6)
-    c.text(tx0 + 384, yy + 18, 'Sacbe metro, 7', 28, False, INK, anchor='lm')
+    c.text(tx0 + 384, yy + 18, 'Sakbej metro, 7', 28, False, INK, anchor='lm')
     yy += 38
     c.line([(tx0 + 10, yy + 18), (tx0 + 40, yy + 18)], INDIGO, 5)
     c.circle(tx0 + 25, yy + 18, 9, fill=TURQ, outline=INDIGO, w=3)

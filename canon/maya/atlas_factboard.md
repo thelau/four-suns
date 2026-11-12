@@ -10,7 +10,7 @@ pic_metro, pic_sakbe, pic_water, pic_cenote, pic_heat). Output: `canon/maya/fact
 
 Tags: **ATTESTED** = a real figure, a real place or a real fact of our world (approximate where marked). **INVENTED** = a
 2035 figure the panel reasoned out; the one-line justification is the reasoning. Everything agrees with docs/canon/maya.md
-(6 million; garden towers of 10-25 storeys in clusters with grey forest between; no private cars; the 50-litre ha'
+(6 million; garden towers of 10-25 storeys in clusters with grey forest between; no private cars; the 50-litre ja'
 ration; heat hours 11:00-16:00; a drought year; one sacred zone) and with the atlas prose in canon/maya/atlas_ch1-4.md.
 
 ## 1. How numbers are written on the board
@@ -42,7 +42,7 @@ ration; heat hours 11:00-16:00; a drought year; one sacred zone) and with the at
 | Tile | Position | Content |
 |---|---|---|
 | A | top left | Emblem glyph of Ichkaansiho' (K'UH + AJAW + five hills), population, areas, densities, towers |
-| B | top centre, double width | District map (code-drawn schematic: north coast, the 12 districts as numbered cells, sacbe radials, the sacred zone as one jade dot in T'Hó, the arc of the Ring of Cenotes across the south) + district table |
+| B | top centre, double width | District map (code-drawn schematic: north coast, the 12 districts as numbered cells, sakbej radials, the sacred zone as one jade dot in T'Hó, the arc of the Ring of Cenotes across the south) + district table |
 | C | top right | Age pyramid by sex, nine ten-year bands, of every 400 people, plus four life figures |
 | D | bottom left | Languages spoken at home, one bar of 400 cells, plus three "also speak" figures |
 | E | bottom centre left | How people move: trips by mode, one bar of 400 cells, plus the three daily peaks |
@@ -68,7 +68,7 @@ exist yet, script_spec.json).
 | Density on built land | `1d / 3d / 1b3d / 3b` | 9,375 per km² | 6,000,000 / 640; the figure a visitor feels in the streets. | INVENTED |
 | Density in tower clusters | `3d / 1b4d / 3b / sh` | about 27,900 per km² | 2.9 million tower residents on 104 km² of cluster land, the level of a dense public-housing estate. | INVENTED |
 | Garden towers (10-25 storeys) | `3b1d / sh / sh` | about 6,400 | 2.9 million tower residents / about 450 per tower (17 storeys average, about 8 flats a floor on stepped plates, 3.4 people a flat). | INVENTED |
-| Tower clusters | `2d / 1d / sh` | about 820 | About 8 towers per cluster; on a 1,000 km² footprint that is one cluster per 1.2 km² (a cluster every 500-700 m along each sacbe line, matching "every few hundred metres" in the scale rule). | INVENTED |
+| Tower clusters | `2d / 1d / sh` | about 820 | About 8 towers per cluster; on a 1,000 km² footprint that is one cluster per 1.2 km² (a cluster every 500-700 m along each sakbej line, matching "every few hundred metres" in the scale rule). | INVENTED |
 | Households | `2b1d / sh / 2b2d / 2b / sh` | 1,765,000 | 6,000,000 / 3.4 people per household (written 34 people per 10 households); our Yucatán today is about 3.5. | INVENTED (basis ATTESTED approx.) |
 
 Housing split (INVENTED, consistent with the above): 2.9 million in garden towers (104 km²), 2.6 million in 3-6 storey
@@ -86,14 +86,14 @@ roles and figures are INVENTED. Totals check: 6,000,000 people, 1,000 km².
 | 1 (`1d`) | T'Hó | old core, the one sacred zone, the civic district (League hall, water court, draw-rights exchange) | 300,000 | `1d / 3b2d / 2b / sh / sh` | 25 | 12,000 | The pre-1542 city; courtyard houses and low blocks keep the height down round the platform, so the core holds fewer people than its fame suggests. |
 | 2 (`2d`) | K'iwik | market district (k'íiwik = market, plaza) | 240,000 | `1d / 2b / sh / sh / sh` | 15 | 16,000 | Dense 4-6 storey blocks over the dawn and dusk market halls east of the core. |
 | 3 (`3d`) | Chuburná | business district: trading houses in the tallest towers | 420,000 | `2d / 2b2d / 2b / sh / sh` | 45 | 9,333 | Trading houses fill the lower floors and flats the upper terraces; most towers here reach the 25-storey cap, the tallest cluster in the city. |
-| 4 (`4d`) | Itzimná | main interchange; middle income | 600,000 | `3d / 3b / sh / sh / sh` | 60 | 10,000 | Three sacbe trunk lines and four metro lines meet here; towers cluster on the stations. |
+| 4 (`4d`) | Itzimná | main interchange; middle income | 600,000 | `3d / 3b / sh / sh / sh` | 60 | 10,000 | Three sakbej trunk lines and four metro lines meet here; towers cluster on the stations. |
 | 5 (`1b`) | Cholul | university quarter | 450,000 | `2d / 3b1d / 1b / sh / sh` | 70 | 6,429 | Low colonnaded halls and student blocks; many short-stay residents. |
 | 6 (`1b1d`) | Temozón | high income: garden courts, 10-14 storey towers | 300,000 | `1d / 3b2d / 2b / sh / sh` | 90 | 3,333 | Wealth shows as courts, shade and private cisterns, not as height; the lowest density inside the ring. |
 | 7 (`1b2d`) | Caucel | middle income: tower clusters round cenote parks | 900,000 | `1b / 2b2d / 2b / sh / sh` | 110 | 8,182 | The largest middle-income district; every cluster faces a cenote park or a forest strip. |
 | 8 (`1b3d`) | Kanasín | low income: the densest tower district | 1,050,000 | `1b1d / 2b1d / 1b / sh / sh` | 85 | 12,353 | Close-set 20-25 storey towers and shared water points; the drought cooperatives are strongest here. |
 | 9 (`1b4d`) | Umán | industry: cordage, composite hulls, solar works | 620,000 | `3d / 3b2d / 2b / sh / sh` | 110 | 5,636 | The south-west rail and road freight gate; workshops below, housing clusters around. |
 | 10 (`2b`) | Tecoh | the dry edge: data halls, monitoring wells | 380,000 | `2d / 1b2d / 2b / sh / sh` | 150 | 2,533 | Where towers meet failed milpa; data halls ring a deep cenote (canon); lowest built share. |
-| 11 (`2b1d`) | Komchén-Dzibilchaltún | north corridor between city and sea | 400,000 | `2d / 2b / sh / sh / sh` | 120 | 3,333 | Clusters strung along the north sacbe to the coast. |
+| 11 (`2b1d`) | Komchén-Dzibilchaltún | north corridor between city and sea | 400,000 | `2d / 2b / sh / sh / sh` | 120 | 3,333 | Clusters strung along the north sakbej to the coast. |
 | 12 (`2b2d`) | Chicxulub | harbour, desalination and wastewater works, salt pans | 340,000 | `2d / 2d / 2b / sh / sh` | 120 | 2,833 | The city's sea gate and water works on the coast, 35 km north of T'Hó. |
 | | **Total** | | **6,000,000** | `1d / 3b2d / 2b / sh / sh / sh` | **1000** | **6,000** | |
 
@@ -155,8 +155,8 @@ million; in a never-conquered League both would be majority languages in their o
 | Walking | 100 | `1b / sh` | 25 % | Shaded colonnades on every street and the dawn-and-dusk day make short walks the norm. |
 | Bicycle and e-bike | 56 | `2d / 3b1d` | 14 % | A dead-flat city (ATTESTED topography); limited by heat, so mostly in the two cool shifts. |
 | Tricycle taxi | 36 | `1d / 3b1d` | 9 % | The last-kilometre mode of the garden city (canon vehicle). |
-| Sacbe metro (elevated) | 120 | `1b1d / sh` | 30 % | The backbone: 7 lines, about 240 km, all on white viaducts. No tunnels: the aquifer is 8 m below the street and the karst is the city's water supply (ATTESTED hydrology). |
-| Regional sacbe trains | 16 | `3b1d` | 4 % | Commuters from Maní, Motul and the coast; same viaducts, longer trains. |
+| Sakbej metro (elevated) | 120 | `1b1d / sh` | 30 % | The backbone: 7 lines, about 240 km, all on white viaducts. No tunnels: the aquifer is 8 m below the street and the karst is the city's water supply (ATTESTED hydrology). |
+| Regional sakbej trains | 16 | `3b1d` | 4 % | Commuters from Maní, Motul and the coast; same viaducts, longer trains. |
 | Electric bus | 56 | `2d / 3b1d` | 14 % | Ground-level feeders between clusters on the white roads. |
 | Other (shared vans, freight rides, ferries at the coast) | 16 | `3b1d` | 4 % | Small remainder. |
 | Private car | (empty cell) | none | 0 % | Canon: no private cars. The board shows an empty cell, never a shell, because nothing is counted. |
@@ -219,7 +219,7 @@ research figure) — the League's AI and day-keepers are reading exactly this ma
 | City datum, the plaza of T'Hó | `1b4d` | 9 m | Central Mérida stands about 9-10 m above sea level; the plain rises about 1 m every 4 km inland. | ATTESTED approx. |
 | Top of the sacred platform | `3b2d` | 17 m | An 8 m platform, the scale of the great T'Hó mounds the Spanish quarried in our world. | INVENTED (mounds ATTESTED) |
 | Summit temple roof | `1d / 2b` | 30 m | One small temple on a 9 m stepped base on the platform; nothing in the core may stand taller within 500 m. | INVENTED |
-| Sacbe viaduct deck | `2b2d` | 12 m above the street | Clears the 3-6 storey blocks' lower floors and the bus roads below. | INVENTED |
+| Sakbej viaduct deck | `2b2d` | 12 m above the street | Clears the 3-6 storey blocks' lower floors and the bus roads below. | INVENTED |
 | Tallest tower top | `4d / 1b1d` | about 86 m above the plain | 25 storeys (the canon cap) at 3.3 m (83 m) plus the one-storey pierced roof screen, as in the city kit; the tallest stand in Chuburná. (Was about 100 m: 3.7 m storeys and a 7 m lattice crest, superseded by the city kit of 31 Oct 2026; continuity ruling 1 Nov 2026. The drawn fact board was redrawn with 86 m on 10 Nov 2026.) | canon / INVENTED (height) |
 | Ground at the Tecoh edge | `1d / sh` | about 16.5 m | 30 km south of T'Hó on the rising plain (1 m per 4 km above T'Hó's 9 m). | ATTESTED approx. |
 | Ring of Cenotes, radius | `4d / 1b` | about 85 km from Chicxulub | The arc of sinkholes over the buried rim of the Chicxulub crater (about 180 km wide); it passes about 40 km south-east of T'Hó at Homún and Cuzamá. | ATTESTED approx. |

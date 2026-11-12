@@ -1318,15 +1318,16 @@ figure.fig img{max-height:94vh}
 """
 
 PRINT_CSS = """
-@page{size:A4;margin:20mm 17mm 21mm 17mm;background:#f2f1ec;
+@page{size:A4;margin:20mm 17mm 21mm 17mm;background:#fff;
   @bottom-center{content:counter(page);font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:7.5pt;letter-spacing:.06em;color:#6b675d}}
 @page :left{margin-left:17mm;margin-right:21mm}
 @page :right{margin-left:21mm;margin-right:17mm}
 @page :blank{@bottom-center{content:none}}
 @page cover{margin:0;@bottom-center{content:none}}
 @page front{@bottom-center{content:none}}
-html{font-size:10.3pt;background:#f2f1ec}
-body{-webkit-print-color-adjust:exact;print-color-adjust:exact;hyphens:auto;-webkit-hyphens:auto}
+/* white pages for paper (ruled 12 Nov 2026): the paper tone stays in the EPUBs and on the cover only */
+html{font-size:10.3pt;background:#fff}
+body{background-color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact;hyphens:auto;-webkit-hyphens:auto}
 .doc{break-before:page}
 .blankpage{height:1px}
 .coverdoc{position:relative}

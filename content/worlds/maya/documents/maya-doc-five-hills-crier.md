@@ -35,7 +35,7 @@ The Commission's weekly reading puts the water table at 82 cm above sea at the T
 
 ## 91 DAYS TO THE TUN
 
-Three months before the water accord is sealed on 3 Ajaw 8 Mol, Kusamil has not said it will press its seal. "We will seal a levy that pays for the plant," Ix Kisim Pole, halach winik of Kusamil, told the Crier at Pole, "not one that waters mainland gardens." The holpop's office says every kingdom will sit on the mat.
+Three months before the water accord is sealed on 3 Ajaw 8 Mol, Kusamil has not said it will press its seal. "We will seal a levy that pays for the plant," Ix Kisim Pole, jalach wíinik (written halach uinic in our world) of Kusamil, told the Crier at Pole, "not one that waters mainland gardens." The office of the jo'olpop (written holpop in our world) says every kingdom will sit on the mat.
 
 ## THE STEPS, DAY THIRTEEN
 
@@ -43,7 +43,7 @@ At dawn the court guards counted 340 empty jars on the water-court steps, eleven
 
 ## UNSEALED
 
-A reading by the day-keeper Ah Kin Chan Cocom, given at Chichén on the night of the heat, went round the city overnight on unsealed leaves: K'atun 13 Ajaw "walks the road of the one it is named for." The Commission reminds readers that only a sealed leaf is official. Ah Kin Chan Cocom told the Crier he spoke the reading and stands by it, "but I did not seal it, and I did not send it."
+A reading by the day-keeper Aj K'iin Chan Cocom, given at Chichén on the night of the heat, went round the city overnight on unsealed leaves: K'atun 13 Ajaw "walks the road of the one it is named for." The Commission reminds readers that only a sealed leaf is official. Aj K'iin Chan Cocom told the Crier he spoke the reading and stands by it, "but I did not seal it, and I did not send it."
 
 ## CANOES TOMORROW
 

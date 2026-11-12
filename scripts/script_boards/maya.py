@@ -468,7 +468,7 @@ logos = [
     ('KIN', kin, "K'IN", 'sun, day', "four-petal flower (solid quatrefoil) with knocked-out centre; Classic K'IN"),
     ('SAK', sak, 'SAK', 'white', 'five separate outlined plumeria petals round a dot; 2035 League form, ties SAK to the canon plumeria'),
     ('HA', ha, "HA'", 'water', 'arched water-lily frame with three wave lines; 2035 form of the Classic Imix/HA\' sign'),
-    ('BIH', bih, 'BIH', 'road, sacbe', 'road band with two footprints; Postclassic codex road convention'),
+    ('BIH', bih, 'BIH', 'road, sakbej', 'road band with two footprints; Postclassic codex road convention'),
     ('HUUN', huun, 'HUUN', 'book, paper', 'closed codex: jaguar-pelt cover (knocked-out rosettes) over a page-edge band'),
     ('NAAH', naah, 'NAAH', 'house, building', 'roof band over a wall with a knocked-out stepped corbel doorway'),
     ('IXIM', ixim, 'IXIM', 'maize', 'maize cob with knocked-out kernels and two husk leaves'),
@@ -887,8 +887,8 @@ def p_wc(g):
 
 
 PICTOS = [('pic_water', p_water, 'drinking water', 'Agua potable', 'drop over a wave'),
-          ('pic_metro', p_metro, 'metro / sakbih rail', 'Metro', 'car on a viaduct deck'),
-          ('pic_sakbe', p_foot, 'footpath, sacbe walkway', 'Paso peatonal', 'BIH road with footprints'),
+          ('pic_metro', p_metro, 'metro / sakbej rail', 'Metro', 'car on a viaduct deck'),
+          ('pic_sakbe', p_foot, 'footpath, sakbej walkway', 'Paso peatonal', 'BIH road with footprints'),
           ('pic_exit', p_exit, 'exit', 'Salida', 'stepped corbel doorway with a stepped arrow'),
           ('pic_library', p_library, 'library, archive', 'Biblioteca', 'open screenfold codex'),
           ('pic_cenote', p_cenote, 'cenote, public well', 'Cenote', 'well ring, stairs down, low water'),
@@ -1222,7 +1222,7 @@ def panel_syllabary(img, d, x, y, w, h):
     cx, cy = card(img, d, x, y, w, h, '2  Logograms + syllables', 'one sign, one reading')
     logos_show = [('KIN', "K'IN", 'sun, day'), ('HA', "HA'", 'water'), ('CHEN', "CH'EN", 'well, cenote'),
                   ('IXIM', 'IXIM', 'maize'), ('HUUN', 'HUUN', 'book'), ('NAAH', 'NAAH', 'house'),
-                  ('BIH', 'BIH', 'road, sacbe'), ('SAK', 'SAK', 'white'), ('TUN', 'TUN', 'stone, year'),
+                  ('BIH', 'BIH', 'road, sakbej'), ('SAK', 'SAK', 'white'), ('TUN', 'TUN', 'stone, year'),
                   ('KATUN', "K'ATUN", '7,200 days'), ('IK', "IK'", 'wind, air')]
     n = len(logos_show)
     cw = (w - 48) / n
@@ -1639,7 +1639,7 @@ def panel_vehicles(img, d, x, y, w, h):
     cx, cy = card(img, d, x, y, w, h, '12  Vehicle emblems')
     S = 104
     items = [('League (multepal)', PAL['jade'], dict(main='month_pop'), PAL['cream']),
-             ('Sakbih rail', PAL['turq'], dict(main='BIH'), PAL['white']),
+             ('Sakbej rail', PAL['turq'], dict(main='BIH'), PAL['white']),
              ('Water authority', PAL['indigo'], W_HA, PAL['cream']),
              ('League Air', PAL['red'], dict(main='IK'), PAL['white']),
              ("Ichkaansiho' city", PAL['cream'], W_EMBLEM, PAL['indigo']),

@@ -18,7 +18,7 @@ the conquest of Yucatán failed, and the city grew outward from its own platform
 the dead-flat limestone plain of northern Yucatán, 35 km from the coast. The plain has no rivers. All of its water lies
 underground in a thin freshwater lens, which can be reached through cenotes, the sinkholes of the karst. The city is laid
 out as a garden city. Clusters of terraced garden towers, 10 to 25 storeys high, stand every few hundred metres, each
-ringed by low colonnaded blocks, with strips of forest left between them. White sacbe viaducts tie the clusters together.
+ringed by low colonnaded blocks, with strips of forest left between them. White sakbej viaducts tie the clusters together.
 There are no private cars. 2035 is a drought year, so the forest is grey and the cenotes are low. This chapter shows the
 city from orbit, from the air at dawn and dusk, on the approach, and at night.
 
@@ -47,12 +47,12 @@ On top, lattice crests carry the solar panels. They take their profile from the 
 job to do. The towers are capped at 25 storeys, so the skyline is even and broad rather than spiky.
 Note: Puuc roof combs and lattice are ATTESTED; the garden tower and its height cap are INVENTED (canon).
 
-### 5. Approach by sacbe and road
+### 5. Approach by sakbej and road
 Travellers from the east arrive on a viaduct that runs dead straight across the dry forest. The trains are white with
-turquoise and red bands. The viaduct takes its line and its name from the ancient sacbeob, the raised white roads that
+turquoise and red bands. The viaduct takes its line and its name from the ancient sakbejo'ob, the raised white roads that
 ran straight between cities for up to 100 km. Beside it at ground level runs a white road carrying electric buses,
 convoys of water tankers and cargo tricycles; there are no private cars.
-Note: straight sacbeob (for example Cobá to Yaxuná, about 100 km) are ATTESTED; the 2035 rail viaduct is INVENTED.
+Note: straight sakbejo'ob (for example Cobá to Yaxuná, about 100 km) are ATTESTED; the 2035 rail viaduct is INVENTED.
 
 ### 6. Skyline from the dry plain
 From the farmland 15 km south, the city appears as a long, even band of towers across the whole horizon, shimmering in
@@ -249,7 +249,7 @@ dawn and in the evening, so the day begins with a queue.
 
 ### 1. 4:30 Pre-dawn water queue
 Before dawn, residents of the outer districts queue at walls of metered taps with jerrycans. Each person taps a woven
-wristband on a small stone reader, which deducts the litres from the ha' purse, the free and unsaleable ration of 50
+wristband on a small stone reader, which deducts the litres from the ja' purse, the free and unsaleable ration of 50
 litres a day. Tanker convoys refill the lidded district tanks from the desalination works on the coast.
 Note: INVENTED (canon two-purse rule and water convoys; the pressure rota is new, see the fact board).
 
@@ -287,9 +287,9 @@ Note: INVENTED.
 
 ### 8. 21:30 Night out
 On a night out, women wear the short black ipil dress with a square neck, a brocade yoke and a hem of turquoise stepped
-triangles; men wear black embroidered shirts. The bands mix the tunkul slit drum with synthesisers. Cacao is served in
+triangles; men wear black embroidered shirts. The bands mix the tunk'ul slit drum with synthesisers. Cacao is served in
 gourds.
-Note: the tunkul and gourd cups are ATTESTED; the night dress is INVENTED (canon occasion dress).
+Note: the tunk'ul and gourd cups are ATTESTED; the night dress is INVENTED (canon occasion dress).
 
 ### 9. 1:30 Late night
 In the small hours, convoys of electric water tankers run beside the viaducts, and the last trains carry the night

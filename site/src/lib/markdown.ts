@@ -142,7 +142,9 @@ export function tagBadges(html: string) {
     const body = rest
       .replace(/<strong>(AD|A|I)<\/strong>(\s*=)/g, (_x: string, c: string, eq: string) => badge(c) + eq)
       .replace(/(^|[\s;:])(AD|A|I)(\s*=)/g, (_x: string, pre: string, c: string, eq: string) => pre + badge(c) + eq);
-    return `<p class="lf-key"><b>${k}</b>${body}</p>`;
+    // the Tag column has no visible header on the cards, so the label is always the short one
+    void k;
+    return `<p class="lf-key"><b>Key:</b>${body}</p>`;
   });
   return { html: out, tagged: n > 0, keyed };
 }

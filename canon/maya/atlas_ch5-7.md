@@ -13,7 +13,7 @@ repeats their views.
 
 ## Chapter 5. Inside the transport
 
-The League moves people without private cars. In the capital, three trips in ten go by the sacbe metro, seven elevated
+The League moves people without private cars. In the capital, three trips in ten go by the sakbej metro, seven elevated
 lines of about 240 km on white viaducts, and regional trains share the same decks out to Chichén, Maní and the coast. No
 line runs underground anywhere in the League's lowlands: the freshwater lens lies about 8 m below the street, and a
 tunnel would cut into the only water there is. Each viaduct is one continuous deck on piers, and every train draws power
@@ -24,11 +24,11 @@ wing-sail coasters, and the K'iche' highlands, too steep for the viaducts, are s
 canoe of 1502 survives as a festival vessel, now with a carbon hull and electric drive. This chapter goes inside each of
 them.
 
-### 1. Sacbe metro carriage at a platform
+### 1. Sakbej metro carriage at a platform
 The carriages have woven-seat benches along the sides and hand loops of henequen cord. Doors open onto shaded platforms
 raised on the viaduct, so passengers step in level from the platform. Through the far windows the opposite track runs
-straight across the city, because sacbe lines follow the ancient rule of the straight road wherever they can.
-Note: henequen cordage and the straight sacbeob are ATTESTED; the metro and its fittings are INVENTED (canon: all rail elevated).
+straight across the city, because sakbej lines follow the ancient rule of the straight road wherever they can.
+Note: henequen cordage and the straight sakbejo'ob are ATTESTED; the metro and its fittings are INVENTED (canon: all rail elevated).
 
 ### 2. Itzimná interchange concourse
 Beneath its platforms, the Itzimná interchange is a long low hall of banded square pillars lit by lattice clerestories.
@@ -79,7 +79,7 @@ with painted borders, and only the office holder aboard wears the green quetzal 
 Note: the 1502 canoe and the crossing to Cozumel are ATTESTED (our world revived the crossing as a paddled canoe journey in
 2007); the electric festival canoe and the yearly League crossing are INVENTED (canon vehicles and occasion dress).
 
-### 9. Night sacbe train
+### 9. Night sakbej train
 The last trains run after midnight for the crews who work at night under the heat-hours rule: nurses, builders, port and
 desalination staff. At night the platforms are lit warm, and the viaduct shows as a line of turquoise lamps running out
 past both platform ends to the horizon.
@@ -161,7 +161,7 @@ Note: doubling the maize stalks is ATTESTED Yucatec practice; the 2035 harvest a
 
 ## Chapter 7. Tourists and visitors
 
-Travel inside the League is old. Pilgrims crossed to the island of Ix Chel and traders walked the sacbeob centuries
+Travel inside the League is old. Pilgrims crossed to the island of Ix Chel and traders walked the sakbejo'ob centuries
 before the 2035 trains. Today most visitors come from the League itself. Highland K'iche' families come down to the
 lowland cities, Kusamil islanders come to the mainland, and townspeople make the trip to Chichén, the observatory city
 and the K'atun seat. Foreign visitors come from the nations on the League's map. Mexicans, the Spanish-speaking
@@ -172,7 +172,7 @@ rebozo of Mexico and the madras head tie of the Caribbean are never Maya dress. 
 keeps the same ration and the same rules as residents. Nobody swims in a cenote, and offerings stay on the rim.
 
 ### 1. Visitors at Chichén: the Caracol and the Castillo
-Chichén's one sacred zone holds the Castillo, the Caracol and the Sacred Cenote on its sacbe. The Caracol is a round
+Chichén's one sacred zone holds the Castillo, the Caracol and the Sacred Cenote on its sakbej. The Caracol is a round
 tower on a broad stepped platform, and its windows line up with the setting points of Venus. In 2035 it is a working
 observatory again, stuccoed and painted. Columbian traders and a Mexican family (a guayabera and a striped rebozo) cross
 the plaza, with the nine-terraced Castillo beyond.

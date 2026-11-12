@@ -32,23 +32,23 @@ Tags: **A** attested (exists so in our world), **AD** adapted (real root, form o
 
 ## 2. The Maya League and its ten member kingdoms
 
-**The Maya League** (Multepal (u multepalil Maya'ob); focus; capital Ichkaansiho'; 38 M; federation of ten member kingdoms on one woven mat: council of the mat (~90 seats, consensus with a two-thirds fallback), a civilian speaker (holpop) from the k'atun seat city (Chichén, 2032-2052), Aquifer Commission, water court; Treaty of Kusamil (1971); Grijalva Accord (1853); Amity and Grain Treaty (1888); League-Brazil consultation accord). The League (Multepal, "joint rule"): the Yucatec revolt of 1546 held and the lords rebuilt the Mayapán council; the highland kingdoms joined in the 1550s. ~311,000 km2 on the canon map line (Grijalva and the Chiapas highland foot in the west, the Isthmian Union in the south). A middle power: first in hydrology and civil defence, last of the big four on land power; joins no bloc (the three-hands rule). [AD]
+**The Maya League** (Multepal (u multepalil Maya'ob); focus; capital Ichkaansiho'; 38 M; federation of ten member kingdoms on one woven mat: council of the mat (~90 seats, consensus with a two-thirds fallback), a civilian speaker (jo'olpop) from the k'atun seat city (Chichén, 2032-2052), Aquifer Commission, water court; Treaty of Kusamil (1971); Grijalva Accord (1853); Amity and Grain Treaty (1888); League-Brazil consultation accord). The League (Multepal, "joint rule"): the Yucatec revolt of 1546 held and the lords rebuilt the Mayapán council; the highland kingdoms joined in the 1550s. ~311,000 km2 on the canon map line (Grijalva and the Chiapas highland foot in the west, the Isthmian Union in the south). A middle power: first in hydrology and civil defence, last of the big four on land power; joins no bloc (the three-hands rule). [AD]
 
 Area 311,000 km² on the canon map line (validator: 311,100): Yucatán peninsula ~139,000, Tabasco east of the Grijalva ~14,900, lowland Chiapas ~26,500, Belize ~22,300 (22,966 real), Guatemala ~108,700. Population 38.0 M (canon), 122 per km². Council of the mat: 90 seats, degressive: each kingdom at least 5, none above 18 (a fifth of the mat), the rest by population; the highland kingdoms hold 40 seats for 47 % of the people, which feeds the autonomy flashpoint. Maní is a League-held town, not a kingdom; the five founding houses are lineages. Kingdom borders follow the old provinces (kuchkabalo'ob) where they are known and Guatemalan department lines in the highlands; the dashed city-state lines in `maps/src/map3_maya.py` are superseded by these.
 
 | Kingdom | Seat (2035) | Main language | People | Seats | Area km² | Head |
 |---|---|---|---|---|---|---|
-| Ichkaansiho' | Ichkaansiho' (6 M) | Yucatec | 8.6 M | 18 | 16,800 | halach winik Aj Kib' Pech |
-| Chichén | Chichén (420k) | Yucatec | 1.7 M | 5 | 21,500 | halach winik Ix Sak Tz'unun Cupul; the holpop Ix Sak Nikte' Chel Kan is of Chichén |
-| Kusamil | Kusamil (310k) | Yucatec; free-port trading houses | 1.5 M | 5 | 19,500 | halach winik Ix Kisim Pole |
+| Ichkaansiho' | Ichkaansiho' (6 M) | Yucatec | 8.6 M | 18 | 16,800 | jalach wíinik Aj Kib' Pech |
+| Chichén | Chichén (420k) | Yucatec | 1.7 M | 5 | 21,500 | jalach wíinik Ix Sak Tz'unun Cupul; the jo'olpop Ix Sak Nikte' Chel Kan is of Chichén |
+| Kusamil | Kusamil (310k) | Yucatec; free-port trading houses | 1.5 M | 5 | 19,500 | jalach wíinik Ix Kisim Pole |
 | Chactemal | Chactemal (240k) | Yucatec; Mopan and Q'eqchi' in the south | 1.4 M | 5 | 46,600 | not set |
 | Nojpetén | Nojpetén (190k) | Itza'; Mopan, Lacandon | 1.9 M | 5 | 75,300 | Aj Chan Pat Kan Ek' |
 | Q'umarkaj | Q'umarkaj (260k) | K'iche'; Mam, Q'anjob'al, Tz'utujil | 7.8 M | 17 | 25,500 | ajpop Kej B'alam |
 | Iximche' | Iximche' (330k) | Kaqchikel; Tz'utujil, Poqomam, Ch'orti', Xinka | 7.3 M | 16 | 25,800 | ajpop Q'anil Sotz'il |
 | Verapaz | Kob'an (210k) | Q'eqchi'; Poqomchi', Achi | 3 M | 7 | 21,400 | not set |
-| Chontalpa | Potonchán (380k) | Chontal; Ch'ol, Tseltal | 3.4 M | 7 | 41,200 | halach winik Aj K'ayab' Canul |
+| Chontalpa | Potonchán (380k) | Chontal; Ch'ol, Tseltal | 3.4 M | 7 | 41,200 | jalach wíinik Aj K'ayab' Canul |
 | Champotón | Champotón (150k) | Yucatec | 1.4 M | 5 | 18,000 | not set |
-| **League** | Ichkaansiho' | | **38.0 M** | **90** | ~311,000 | holpop Ix Sak Nikte' Chel Kan (of Chichén) |
+| **League** | Ichkaansiho' | | **38.0 M** | **90** | ~311,000 | jo'olpop Ix Sak Nikte' Chel Kan (of Chichén) |
 
 **Ichkaansiho'.** The capital kingdom: western Yucatán (old Chakan, Ceh Pech, Hocabá, Ah Kin Chel and the Xiu lands round Maní). 6.0 M in the capital, 2.6 M in the Puuc towns, Izamal, Ticul and the henequen belt. Seats capped at 18 (a fifth of the mat), below its population share. [I]
 
@@ -58,7 +58,7 @@ Area 311,000 km² on the canon map line (validator: 311,100): Yucatán peninsula
 
 **Chactemal.** Southern Quintana Roo and the whole Belize coast (old Cochuah, Uaymil, Chetumal and Dzuluinicob): the Chetumal bay post, logwood and mahogany reserves. Never English: the logwood coast stayed Maya. [I]
 
-**Nojpetén.** The Petén lakes and forest, Calakmul and the Río Bec, and the Lacandon forest and upper Usumacinta: the Itza kingdom that never fell (our 1697). Island temples; the largest forest reserves of the Chaak share; the proposed 'sacbe of water' would start here. [I]
+**Nojpetén.** The Petén lakes and forest, Calakmul and the Río Bec, and the Lacandon forest and upper Usumacinta: the Itza kingdom that never fell (our 1697). Island temples; the largest forest reserves of the Chaak share; the proposed 'sakbej of water' would start here. [I]
 
 **Q'umarkaj.** The K'iche' highlands, the Mam west and the Pacific piedmont: rebuilt after the 1550s revolts; the largest highland kingdom, the main source of migrants to the capital, and the voice of highland autonomy. Xelajú (~450,000) is larger than the seat. [I]
 
@@ -68,7 +68,7 @@ Area 311,000 km² on the canon map line (validator: 311,100): Yucatán peninsula
 
 **Chontalpa.** The Chontal cacao coast: east-bank Tabasco to the Grijalva, the Términos lagoon and Xicalango, Acalan on the Candelaria, and the Ch'ol lowlands of Palenque. Its cacao grows on the east bank (the Centla delta, the Teapa and Tacotalpa foothills, Jonuta, Acalan); the west-bank heartland of the old Chontalpa is Mexico's. Pays the 12 % cacao levy (half in beans) and lands the Campeche Sound gas; the Grijalva bridge to Mexican Villahermosa is its gate. [I]
 
-**Champotón.** The Campeche coast and the Chenes (old Ah Canul, Can Pech, Champotón): the 1517 victory site, the Holkan depot, the Campeche sea wall (now a coast guard station); part of the gas-and-cacao bloc. [I]
+**Champotón.** The Campeche coast and the Chenes (old Ah Canul, Can Pech, Champotón): the 1517 victory site, the Jolkan depot, the Campeche sea wall (now a coast guard station); part of the gas-and-cacao bloc. [I]
 
 ## 3. States and regions, by continent
 
@@ -452,7 +452,7 @@ The League joins no bloc (the three-hands rule: no partner above a quarter of an
 - **Atlantic branch to Amsterdam** (medium; AD (canon map route)): cacao, cordage, water engineering, wing-sail finance.
 - **Pacific trade (Iztapa - Canton)** (medium; AD (canon map route)): desalination membranes, electronics, cacao, honey, cotton cloth.
 - **Grain route (New Orleans - Kusamil)** (high; I): maize (drought imports), wheat, cacao (return), salt (return).
-- **Sacbe trunk to the Grijalva bridge and Mexico** (high; AD (canon routes: sacbe trunk to the Grijalva)): maize, machinery, cement, salt (return), gas (return), cordage (return), cacao (return).
+- **Sakbej trunk to the Grijalva bridge and Mexico** (high; AD (canon routes: sakbej trunk to the Grijalva)): maize, machinery, cement, salt (return), gas (return), cordage (return), cacao (return).
 - **Gulf coaster route (Veracruz - Campeche - Chicxulub)** (medium; I): grain, steel, salt (return), henequen cordage (return).
 - **South Atlantic route (Kusamil - Alcântara - Santos)** (medium; I): radar, interceptor drones, satellite launches, soy and maize, cacao (return), civil-defence kit (return), holidaymakers.
 - **Caribbean island route (Kusamil - Havana - Kingston - Santo Domingo - San Juan)** (medium; AD): salt, cloth, cordage, sugar, labour, hurricane relief.
@@ -475,7 +475,7 @@ The League joins no bloc (the three-hands rule: no partner above a quarter of an
 
 ## 7. Military posture
 
-- **The Maya League**: Defensive and civil-first ("the lens is the shield", "the mat has no front"): Holkan ~120,000 active, kingdom levies, coast guard ~90 hulls, water guards ~12,000, reserve ~900,000; no nuclear weapons, no foreign bases, AI advisory only; 2.1 % of GDP; bases: Champotón Holkan depot, Campeche sea wall (coast guard), Pole cutter base, Frontera depot (Potonchán), Grijalva bridge hall, Highland contingent above Q'umarkaj, Highland contingent above Iximche', Chetumal bay post (Chactemal), Tecoh data halls and satellite ground station (hardened), Maní library and seed-house vault (hardened).
+- **The Maya League**: Defensive and civil-first ("the lens is the shield", "the mat has no front"): Jolkan ~120,000 active, kingdom levies, coast guard ~90 hulls, water guards ~12,000, reserve ~900,000; no nuclear weapons, no foreign bases, AI advisory only; 2.1 % of GDP; bases: Champotón Jolkan depot, Campeche sea wall (coast guard), Pole cutter base, Frontera depot (Potonchán), Grijalva bridge hall, Highland contingent above Q'umarkaj, Highland contingent above Iximche', Chetumal bay post (Chactemal), Tecoh data halls and satellite ground station (hardened), Maní library and seed-house vault (hardened).
 - **Mexico**: Land power with the largest army of the basin; no nuclear weapons; the upper-Grijalva dams are its lever; respects the 20 km strip; bases: Grijalva command (Cárdenas), outside the strip, Veracruz naval base, Malpaso dam.
 - **Columbia**: Atlantic naval and financial pole, nuclear-armed; Gulf fleet; visits at Kusamil capped at three ships for 14 days; bases: Norfolk, Pensacola (Gulf), Key West.
 - **Brazil**: Rising pole without nuclear weapons; space launch, radar and drone exporter; mediator; bases: Alcântara launch centre, Rio de Janeiro naval base.
@@ -488,7 +488,7 @@ The League joins no bloc (the three-hands rule: no partner above a quarter of an
 
 ## 8. The capital: Ichkaansiho' city plan (`canon/maya/city_plan.json`)
 
-On the real site of Mérida: the T'Hó platform on the Plaza Grande (plaza datum 9 m above sea), the coast 35 km north at Chicxulub, Tecoh 30 km south-south-east. Twelve census districts with the canon figures exactly (6,000,000 people on 1,000 km²), drawn as idealised sectors round the old core plus two corridors along the north and south sacbe; the 36 % of forest and cenote parks lies inside them and the gaps between the fingers are the milpa, henequen and Chaak-share forest of the 2,600 km² capital district. Heights are typical roofs within the canon caps (25 storeys, roof screens about 86 m; nothing overtops the summit temple within 500 m of the platform).
+On the real site of Mérida: the T'Hó platform on the Plaza Grande (plaza datum 9 m above sea), the coast 35 km north at Chicxulub, Tecoh 30 km south-south-east. Twelve census districts with the canon figures exactly (6,000,000 people on 1,000 km²), drawn as idealised sectors round the old core plus two corridors along the north and south sakbej; the 36 % of forest and cenote parks lies inside them and the gaps between the fingers are the milpa, henequen and Chaak-share forest of the 2,600 km² capital district. Heights are typical roofs within the canon caps (25 storeys, roof screens about 86 m; nothing overtops the summit temple within 500 m of the platform).
 
 | District | People | km² | Typical roof | Form |
 |---|---|---|---|---|
@@ -502,12 +502,12 @@ On the real site of Mérida: the T'Hó platform on the Plaza Grande (plaza datum
 | Kanasín | 1,050k | 85 | 80 m | close-set 20-25 storey towers |
 | Umán | 620k | 110 | 50 m | workshops below 10-18 storey housing clusters |
 | Tecoh | 380k | 150 | 40 m | the last towers, 10-14 storeys, then milpa |
-| Komchén-Dzibilchaltún | 400k | 120 | 50 m | 10-18 storey clusters strung along the north sacbe |
+| Komchén-Dzibilchaltún | 400k | 120 | 50 m | 10-18 storey clusters strung along the north sakbej |
 | Chicxulub | 340k | 120 | 25 m | low harbour blocks and 6-8 storey clusters |
 
 **Water (2035 low).** Ten cenotes drawn as small rings, each with ground height, water table (80 cm at T'Hó, falling to 0 at the coast) and depth to water: about 8 m below the rim in the core, 14 m at Tecoh, under a metre at the coast. The Xlakah cenote at Dzibilchaltún is real; the others are placed by the keeper. The Umán aguada (cracked floor in May), the north-coast lagoon and the salt pans complete the water layer. **Sacred zone:** the one T'Hó platform, 600 by 440 m, with the colonnaded hall, the summit temple and the rain-match ballcourt; the civic plaza, League hall, water court, draw-rights exchange, Commission house with the crisis room and the bean house stand just north of it, outside its paving line.
 
-**Transit.** Seven sacbe metro lines, 241 km station to station (canon ~240), all on viaducts with the deck 12 m up, wireless, no tunnels:
+**Transit.** Seven sakbej metro lines, 241 km station to station (canon ~240), all on viaducts with the deck 12 m up, wireless, no tunnels:
 - **L1 Sak-K'an line (north-south trunk)** (#D9A82B): Chicxulub harbour - Chicxulub - Chen Ha' - Tamanché - Komchén - Dzibilchaltún - Temozón - Xcumpich - Itzimná interchange - T'Hó civic - T'Hó south - Tecoh gate - Tahdzibichén - Tecoh north - Tecoh cenote halls. White (north) and yellow (south) are the attested direction colours. Shares viaduct V1 with the regional trains to the coast and Maní.
 - **L2 Ek'-Chak line (west-east)** (#B5432F): Caucel west - Caucel cenote parks - Xoclán - Chuburná trading houses - Itzimná interchange - K'iwik markets - Kanasín - Teya. Black (west) and red (east). Viaduct V2 through Itzimná, with the regional trains to Chichén.
 - **L3 Cholul-Umán line** (#34407A): Sitpach - Cholul university - Sodzil - Itzimná interchange - T'Hó west gate - Susulá - Umán north - Umán works - Umán. Viaduct V3 through Itzimná; the Campeche spine regional trains leave by it.

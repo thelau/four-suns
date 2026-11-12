@@ -1,6 +1,6 @@
 """Family plate (section: family), Maya League: kinship, names and the life course. Code-drawn, 3840x2160.
 
-Panel 1: one household of Caucel over three generations, coloured by ch'ib'al (father's line), with the naal (mother's
+Panel 1: one household of Caucel over three generations, coloured by ch'ibal (father's line), with the naal (mother's
 line) in every name, the household that shares one water ration, and the urn in the altar niche.
 Panel 2: how a name is built (prefix, personal name, Na + mother's line, father's line; calendar name; nickname).
 Panel 3: foreign and mixed families, and kin words.
@@ -49,7 +49,7 @@ def gdate(d):
 
 # ------------------------------------------------------------------ the household (all names invented)
 LINE = {'Pat': INDIGO, 'Uc': TURQ, 'Kú': MAIZE, 'Tun': JADE, 'Chi': GREY, 'Canul': GREY, "Ek'": GREY, 'May': GREY}
-# key: (personal name with prefix, naal, ch'ib'al, note, in household, dead)
+# key: (personal name with prefix, naal, ch'ibal, note, in household, dead)
 P = {
     'tuz': ("Aj Tuz", 'Chi', 'Pat', '1958-2019', False, True),
     'nik': ("Ix Nikte'", 'Canul', 'Uc', '71, codex keeper', True, False),
@@ -60,7 +60,7 @@ P = {
     'sak': ("Ix Sak", 'Kú', 'Pat', '12', True, False),
     'muy': ("Ix Muyal", 'Kú', 'Pat', 'baby, 8 Imix', True, False),
 }
-# the naal of each child is the mother's ch'ib'al; the ch'ib'al is the father's
+# the naal of each child is the mother's ch'ibal; the ch'ibal is the father's
 assert P['cha'][1] == P['nik'][2] and P['cha'][2] == P['tuz'][2]
 assert P['tsu'][1] == P['kay'][2] and P['tsu'][2] == P['bal'][2]
 for k in ('sak', 'muy'):
@@ -102,7 +102,7 @@ def person(c, x, y, key):
     c.rect(x, y, x + 20, y + BH, fill=LINE[chib], r=8)
     c.rect(x + 10, y, x + 20, y + BH, fill=LINE[chib])
     c.text(x + 38, y + 40, name, 40, True, INK, anchor='lm')
-    # line 2: Na <naal> <ch'ib'al>, coloured
+    # line 2: Na <naal> <ch'ibal>, coloured
     xx = x + 38
     c.text(xx, y + 92, 'Na', 36, False, GREY, anchor='lm')
     xx += c.tw('Na ', 36)
@@ -172,7 +172,7 @@ def household_panel(c, x, y, w, h):
     urn(c, x + 44, ly + 58, 36)
     c.text(x + 104, ly + 76, "Aj Tuz's urn rests in the niche under the home altar.", SMALL, False, INK, anchor='lm')
     c.rect(x + 40, ly + 112, x + 84, ly + 144, fill=INDIGO, r=6)
-    c.text(x + 104, ly + 128, "Colour = ch'ib'al, the father's line; Na + name = naal, the mother's line.", SMALL,
+    c.text(x + 104, ly + 128, "Colour = ch'ibal, the father's line; Na + name = naal, the mother's line.", SMALL,
            False, INK, anchor='lm')
     yy = ly + 150
     assert yy < y + h - 14, yy
@@ -181,7 +181,7 @@ def household_panel(c, x, y, w, h):
 def name_panel(c, x, y, w, h):
     y0 = panel(c, x, y, w, h, 'HOW A NAME IS BUILT')
     tiles = [('Ix', mix(PANEL, GREY, 0.2), INK, 'prefix'), ('Muyal', CREAM, INK, 'personal name'),
-             ('Na Kú', MAIZE, INK, 'naal'), ('Pat', INDIGO, CREAM, "ch'ib'al")]
+             ('Na Kú', MAIZE, INK, 'naal'), ('Pat', INDIGO, CREAM, "ch'ibal")]
     gap = 22
     tw_ = [c.tw(t, 72, True) + 70 for t, *_ in tiles]
     tot = sum(tw_) + gap * 3
@@ -196,8 +196,8 @@ def name_panel(c, x, y, w, h):
     rows = [
         ('A', 'Ix', 'a woman, Aj a man; either may be dropped (since the 1990s).'),
         ('I', 'Muyal', '"cloud": the parents choose it; rain names doubled in the drought.'),
-        ('A', 'Na Kú', "the naal: Na + the mother's ch'ib'al (Landa: Na Chan Chel)."),
-        ('A', 'Pat', "the ch'ib'al: the father's line; always the last word."),
+        ('A', 'Na Kú', "the naal: Na + the mother's ch'ibal (Landa: Na Chan Chel)."),
+        ('A', 'Pat', "the ch'ibal: the father's line; always the last word."),
     ]
     yy = ty + 236
     for tag, head, text in rows:
@@ -228,7 +228,7 @@ def mixed_panel(c, x, y, w, h):
     y0 = panel(c, x, y, w, h, 'WHEN A PARENT IS FOREIGN')
     yy = y0 + 30
     yy = para(c, x + 30, yy, "The structure stays; the surnames travel. A foreign father's surname becomes a new "
-              "League ch'ib'al, a foreign mother's the naal.", SMALL, w - 60)
+              "League ch'ibal, a foreign mother's the naal.", SMALL, w - 60)
     # mirror example
     yy += 18
     c.rect(x + 24, yy, x + w - 24, yy + 214, fill=mix(PANEL, RED, 0.05), outline=RED, w=3, r=12)
@@ -239,9 +239,9 @@ def mixed_panel(c, x, y, w, h):
     assert c.tw('Aj Kan Mateo Na Chi Ramírez', 40, True) < w - 96
     c.text(x + w - 48, yy + 128, 'mirror order', SMALL, False, RED, anchor='rm')
     yy += 234
-    for tag, t in (('I', "The Lau of Chuburná: a Cantonese line, a League ch'ib'al since the 1880s."),
+    for tag, t in (('I', "The Lau of Chuburná: a Cantonese line, a League ch'ibal since the 1880s."),
                    ('I', 'Jamaican mother, Uc father: Aj Tun Na Campbell Uc.'),
-                   ('I', "Raised by the mother alone: the child may take her ch'ib'al (since 1974).")):
+                   ('I', "Raised by the mother alone: the child may take her ch'ibal (since 1974).")):
         tagpill(c, x + 30, yy + 22, tag)
         yy = para(c, x + 118, yy, t, SMALL, w - 148) + 8
     c.line([(x + 30, yy), (x + w - 30, yy)], GRID, 2, curve=False)
@@ -265,10 +265,10 @@ def mixed_panel(c, x, y, w, h):
 
 STATIONS = [
     ('0', 'Birth', BIRTH, 'Ix Muyal', 'Hammock birth, two midwives; own water purse of 50 l.', 'A'),
-    ('3-4 mo', 'Hetzmek', HETZMEK, 'Ix Muyal', "Astride the sponsor's hip round nine objects; first wristband.", 'A'),
+    ('3-4 mo', "Jéets' méek'", HETZMEK, 'Ix Muyal', "Astride the sponsor's hip round nine objects; first wristband.", 'A'),
     ('260 days', 'First return', RETURN1, 'Ix Muyal', 'Her birth day comes round: a small family feast.', 'AD'),
     ('6-14', 'Scribe school', None, 'huun', "06:30 to 12:00: ts'íib, bar-and-dot, the calendar, the meter.", 'I'),
-    ('about 12', 'Caputzihil', CAPUTZIHIL, 'Ix Sak', 'Four elders, a white cord, rainwater on the brow.', 'A'),
+    ('about 12', "Ka'put sijil", CAPUTZIHIL, 'Ix Sak', 'Four elders, a white cord, rainwater on the brow.', 'A'),
     ('18', 'Majority', None, 'tun', 'Vote, contracts, marriage; then 360 days of tun-service.', 'I'),
     ('about 28', 'Marriage', WEDDING, "Aj Chan, Ix Ts'unun", 'A go-between, one new mat, a service tun.', 'AD'),
     ('60', 'Elder share', None, 'ha', "A pension; 10 l more on heat days after 70.", 'I'),
@@ -320,8 +320,8 @@ def life_panel(c, x, y, w, h):
     # Hanal Pixán band
     by = bottom + 20
     c.rect(x + 24, by, x + w - 24, y + h - 20, fill=mix(PANEL, JADE, 0.1), outline=JADE, w=3, r=12)
-    c.text(x + 52, (by + y + h - 20) / 2, 'EVERY YEAR: HANAL PIXÁN', 40, True, JADE, anchor='lm')
-    tagpill(c, x + 52 + c.tw('EVERY YEAR: HANAL PIXÁN  ', 40, True), (by + y + h - 20) / 2, 'AD')
+    c.text(x + 52, (by + y + h - 20) / 2, 'EVERY YEAR: JANAL PIXAN', 40, True, JADE, anchor='lm')
+    tagpill(c, x + 52 + c.tw('EVERY YEAR: JANAL PIXAN  ', 40, True), (by + y + h - 20) / 2, 'AD')
     hx = x + 760
     labs = ["children's souls", "adults' souls", 'souls with no kin']
     for j, d in enumerate(HP):

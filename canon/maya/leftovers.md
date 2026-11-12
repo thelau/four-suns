@@ -17,7 +17,7 @@ already shown there, so these grids show other places and moments.
 ## Chapter 8. Health, medicine and education
 
 The League's medicine has two roots that were never separated. One is a public health service of clinics and hospitals,
-built round the two threats of a drought year: heat and bad water. The other is the healing knowledge kept by the h-men
+built round the two threats of a drought year: heat and bad water. The other is the healing knowledge kept by the j-men
 and the midwives, which in this world was never driven underground, because no Inquisition reached the Yucatán and the
 healers' books, such as the incantations of the Ritual of the Bacabs, survive in their own libraries. The League also
 remembers its great epidemic. A pestilence in the 1510s and smallpox from 1520 reached the peninsula, and the chronicles call
@@ -39,12 +39,12 @@ cannot span a ward. Lattice screens and clerestories move air through the hall, 
 Low beds stand in rows with drip stands, and a family member usually stays beside each patient.
 Note: the Mayapán pillar-hall structure is ATTESTED; the 2035 ward is INVENTED (canon interiors grammar).
 
-### 3. An h-men's consultation
-The h-men is a Yucatec healer and ritual specialist. He reads the pulse at the wrist, asks about dreams and the day of the
+### 3. A j-men's consultation
+The j-men is a Yucatec healer and ritual specialist. He reads the pulse at the wrist, asks about dreams and the day of the
 illness, and prescribes from jars of dried plants kept in wall niches, with copal smoke in the room. By custom the patient's
-phone is folded shut during a consultation, as it is during a day-keeper's reading. Public clinics refer patients to h-menoob
-for many complaints, and an h-men sends a patient with heat stroke straight to a heat post.
-Note: the h-men, copal and the Yucatec plant pharmacy (Roys, 1931) are ATTESTED, and pulse reading is attested among
+phone is folded shut during a consultation, as it is during a day-keeper's reading. Public clinics refer patients to j-meno'ob
+for many complaints, and a j-men sends a patient with heat stroke straight to a heat post.
+Note: the j-men, copal and the Yucatec plant pharmacy (Roys, 1931) are ATTESTED, and pulse reading is attested among
 highland Maya healers; the referral system and the phone etiquette are INVENTED.
 
 ### 4. Midwife and hammock birth
@@ -72,7 +72,7 @@ epidemics are ATTESTED; the memorial walls and vaccination days are INVENTED.
 Before apprentices copy a book, they learn to make one. They beat strips of inner fig bark into sheets with grooved stone
 beaters, join them into long strips, coat them with white lime gesso and fold them into screenfolds. The red frame lines
 are ruled last. Every k'atun copy in the libraries is made on paper made this way.
-Note: fig-bark paper (huun) coated with lime and grooved stone bark beaters are ATTESTED; the 2035 school is INVENTED
+Note: fig-bark paper (ju'un) coated with lime and grooved stone bark beaters are ATTESTED; the 2035 school is INVENTED
 (canon: the scribe school recopies the chronicles at each k'atun ending).
 
 ### 8. University: the lens seminar, Cholul
@@ -140,7 +140,7 @@ rules). The city-edge dawn survey is in the AI grid; this is the rural survey.
 Where a village has no reachable cenote, a broad lidded cistern beside the open-sided town hall collects the rain from its
 roofs. In 2035 it has been almost empty since April. The batab's deputy measures it with a dip rod each morning, and the
 women queue at the hand pump for the household ration. The village pond beyond has dried to cracked clay.
-Note: chultun cisterns, aguada ponds and the batab's deputies (ah kulel) are ATTESTED; the 2035 cistern and ration are
+Note: chultun cisterns, aguada ponds and the batab's deputies (aj k'ulel) are ATTESTED; the 2035 cistern and ration are
 INVENTED (canon economy).
 
 ### 7. Seed house, Maní
@@ -170,12 +170,12 @@ Note: the plaza ceiba (yaxche') and goods on mats are ATTESTED; payment follows 
 The League began as a defensive alliance. In the 1540s the northern kingdoms stopped the Montejo campaign and held the
 revolt of 1546, and the League still follows the doctrine that won then: hold the land, the water and the forest, and make
 conquest cost more than it gains. In 2035 it borders Mexico along the Grijalva river and the foot of the Chiapas highlands,
-in peace. The League keeps a small defence force, the Holkan, named after the professional soldiers of the Postclassic
+in peace. The League keeps a small defence force, the Jolkan, named after the professional soldiers of the Postclassic
 kingdoms. Its commander, the nakom, is elected by the League council for three years, as war captains were. In practice,
-the Holkan spend most of their time on hurricane relief and fire. Most security work is civil. Border officers check
+the Jolkan spend most of their time on hurricane relief and fire. Most security work is civil. Border officers check
 travellers, water guards of the Aquifer Commission patrol pipelines and valves, unarmed guards keep the courts, and a
 coast guard of wing-sail cutters watches the shallow Campeche Bank. No institution flies a flag. Uniforms are coded by
-colour: sand and red for the Holkan, jade for the border, indigo for water and the courts, maize yellow for civil
+colour: sand and red for the Jolkan, jade for the border, indigo for water and the courts, maize yellow for civil
 protection. None of the people shown here carries a weapon.
 
 ### 1. League border post on the Grijalva
@@ -198,7 +198,7 @@ Note: schools used as hurricane shelters are ATTESTED in our Yucatán; the 2035 
 
 ### 4. Night watch room: cyber, seismic, aquifer
 One room in the capital watches three threats at once: attacks on the data halls and the water ledger, earthquakes on the
-highland faults, and sudden falls in the lens. Officers of the Holkan, the water authority and the highland seismic
+highland faults, and sudden falls in the lens. Officers of the Jolkan, the water authority and the highland seismic
 service share one long table. A single red leaf on the wall means an alarm.
 Note: the seismic highlands (the Motagua fault) are ATTESTED; the watch room is INVENTED (canon colours and devices).
 
@@ -209,7 +209,7 @@ force.
 Note: INVENTED (canon governance: court guards are unarmed, in white shirts with indigo bands).
 
 ### 6. Veterans' house
-Retired Holkan and civil-protection veterans meet in a veterans' house in each district. They drink saka' in the courtyard
+Retired Jolkan and civil-protection veterans meet in a veterans' house in each district. They drink saka' in the courtyard
 and look after a quilted cotton jacket of the old armour. Such armour was soaked in salt to stiffen it, and it stopped
 arrows so well that the Spanish adopted it.
 Note: Maya quilted cotton armour and its use by the Spanish are ATTESTED (Landa); the veterans' houses are INVENTED.
@@ -221,11 +221,11 @@ turtle nesting beaches. The coast guard's sign is a turtle.
 Note: the Campeche Bank octopus fishery and the turtle beaches are ATTESTED; the cutter is INVENTED (canon vehicles and
 script board).
 
-### 8. Holkan dawn drill
-Holkan recruits drill at dawn, before the heat hours, on flat dust parade grounds. The drill is for the work they really do:
+### 8. Jolkan dawn drill
+Jolkan recruits drill at dawn, before the heat hours, on flat dust parade grounds. The drill is for the work they really do:
 running with stretchers, rolling out hoses from water trailers, setting up shelters. Weapons training happens elsewhere
 and is not shown.
-Note: the holkan (soldiers) and the elected nakom (war captain, a three-year office in Landa) are ATTESTED; the 2035 force
+Note: the jolkan (soldiers) and the elected nakom (war captain, a three-year office in Landa) are ATTESTED; the 2035 force
 and drill are INVENTED.
 
 ### 9. Grain inspection, Kusamil
@@ -242,7 +242,7 @@ The heat hours set the rhythm of leisure in the League. Matches, concerts and fe
 night is the busiest time of the week. The ballgame, pitz, is both a rite and a sport. A rain match in the sacred zone is a
 prayer, but most games are league matches between district teams on public courts, with players striking a solid rubber
 ball with the hip. Music joins instruments painted at Bonampak around 790, such as the conch trumpet, the slit log drum
-(tunkul), the turtle-shell drum and long wooden trumpets, with the marimba, which came through the Caribbean trade, and
+(tunk'ul), the turtle-shell drum and long wooden trumpets, with the marimba, which came through the Caribbean trade, and
 electronic instruments. Home leisure centres on the hammock and on old games like bul, played with maize kernels. Fans and
 festival crowds carry no flags or team logos. They lift knotted woven cloths in their district's colours. The last panel
 of the chapter is a flat-lay of what a person in the capital carries every day.
@@ -263,7 +263,7 @@ Note: INVENTED (canon no-flag rule).
 Evening concerts in the plazas put four men on a single long wooden marimba beside a conch trumpet, a slit log drum and a
 turtle-shell drum, with a young player on an electronic leaf. The marimba is probably African in origin. In this world it
 came with the Caribbean trade through Kusamil, like the hammock, and was taken up across the League.
-Note: the conch, tunkul and turtle-shell drum are ATTESTED (Landa; the Bonampak murals); the African origin of the marimba
+Note: the conch, tunk'ul and turtle-shell drum are ATTESTED (Landa; the Bonampak murals); the African origin of the marimba
 is the majority view of historians, and its route into the League is EVOLVED (INVENTED route).
 
 ### 4. Festival drums
@@ -277,10 +277,10 @@ After dark the tower terraces fill with hammocks. Grandparents tell stories to c
 families still knot their own hammocks of fine cotton or henequen cord on a wooden frame.
 Note: Yucatec hammock-making is ATTESTED; the hammock in the League is EVOLVED (canon, via the Caribbean trade).
 
-### 6. Night-out courtyard: balché in gourds
-Courtyard bars in the old core serve balché, the drink of honey fermented with the bark of the balche' tree, poured from a
+### 6. Night-out courtyard: balche' in gourds
+Courtyard bars in the old core serve balche', the drink of honey fermented with the bark of the balche' tree, poured from a
 lidded red-slip jar into gourds. Young people in night-out dress sit at low stone tables under warm lamps.
-Note: balché is ATTESTED (Landa; still made by the Lacandon); the bars are INVENTED (canon night-out dress).
+Note: balche' is ATTESTED (Landa; still made by the Lacandon); the bars are INVENTED (canon night-out dress).
 
 ### 7. Bul, the maize-kernel race game
 Bul is a race game. Players move carved pieces along a track laid out in a line of maize kernels, and they throw four
@@ -305,7 +305,7 @@ League festival and its date are INVENTED (canon transport chapter 5).
 
 ---
 
-For advisers: the health herb-sprig mark (to be drawn on the script board), Yucatec midwifery and h-men practice
-(medical anthropologist), the Holkan and nakom (historian), bul's rules (ethnographer of the Mopan and Q'eqchi'), the
+For advisers: the health herb-sprig mark (to be drawn on the script board), Yucatec midwifery and j-men practice
+(medical anthropologist), the Jolkan and nakom (historian), bul's rules (ethnographer of the Mopan and Q'eqchi'), the
 marimba's route into the League. Single-frame fixes with work/single_from_grid.py: add a 'replace' that drops the
 "Only N are close-ups" sentence, and for the health and defence uniforms keep the HEALTH STAFF / UNIFORMS line.

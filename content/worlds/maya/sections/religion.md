@@ -46,4 +46,4 @@ The powers people name every day are old ones, attested in the surviving books a
 
 Because nothing was burned, the books are many. The League library at Maní keeps the screenfolds that Landa burned in our world, the Chilam Balam books of the towns and the Ritual of the Bacabs, each recopied at every k'atun ending. In our world the K'iche' nobles of the 1550s wrote down the Popol Wuj in Latin letters because "the original book" could no longer be seen; here that council book is still kept at Q'umarkaj and read there, and the Rabinal Achí is still danced at Rabinal.
 
-Religion has no church. Day-keepers are people a town or a family trusts: the Yucatec h-men, who leads the rain rite and heals; the K'iche' ajq'ij, who counts the days with seeds; and the aj k'iin, who reads a k'atun. A machine may compute a day, but only a human reads it.
+Religion has no church. Day-keepers are people a town or a family trusts: the Yucatec j-men (written h-men in our world), who leads the rain rite and heals; the K'iche' ajq'ij, who counts the days with seeds; and the aj k'iin, who reads a k'atun. A machine may compute a day, but only a human reads it.

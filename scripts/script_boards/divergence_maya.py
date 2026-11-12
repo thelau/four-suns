@@ -19,7 +19,7 @@ FADE = mix(GREY, PANEL, 0.1)
 # ------------------------------------------------------------------ canon (maya-timeline.md section 1, all ATTESTED)
 BEFORE = [
     ('A', 'c. 1000 BCE-150 CE', 'Preclassic cities (Nakbe, El Mirador); the 260- and 365-day counts; the Long Count begins.'),
-    ('A', '250-800', 'Classic kingdoms: Tikal, Calakmul, Cobá, Palenque; some ruled by women (Lady Six Sky); sacbeob link towns.'),
+    ('A', '250-800', "Classic kingdoms: Tikal, Calakmul, Cobá, Palenque; some ruled by women (Lady Six Sky); sakbejo'ob link towns."),
     ('A', '800-950', 'Terminal Classic collapse after multi-decade droughts; the southern cities empty.'),
     ('A', '900-1200', 'Chichén Itzá at its peak: the Castillo, the Caracol, the Sacred Cenote.'),
     ('A', 'c. 1220-1441', 'Mayapán rules the north by multepal, "joint rule": lords seated together.'),
@@ -61,7 +61,7 @@ CHAIN_2 = [
     ('I', '1900s', 'Cities grow by sea trade, salt and cacao; cremation replaces burial to keep graves out of the aquifer.'),
     ('I', '1911', 'Grijalva bridge clash, the last shooting on the border.'),
     ('AD', '1971', 'Campeche Sound gas found (in our world the Cantarell field); the League develops it, and the royalties pay for desalination.'),
-    ('AD', '1980s-2010s', 'Elevated rail on sacbe viaducts, solar power, wing-sail ships, e-paper leaves.'),
+    ('AD', '1980s-2010s', 'Elevated rail on sakbej viaducts, solar power, wing-sail ships, e-paper leaves.'),
     ('I', '2000s', 'The lens falls; the Aquifer Commission is set up to measure it every tun.'),
     ('A', '21 Dec 2012', 'Bak\'tun ending 13.0.0.0.0, celebrated across the League.'),
     ('I', '7 Sep 2032', 'K\'atun ending 13.1.0.0.0: K\'atun 13 Ajaw begins, its seat at Chichén (provisional).'),

@@ -65,7 +65,7 @@ We never put anything into a cenote: not a stone, not a flower, not a drop of wa
 
 ### Words to learn
 
-**ha'** water · **ha' purse** the water side of your wristband · **lens** the fresh water under the plain · **ring** the pale rock above the water in a cenote · **red line** the level the water must not fall below · **Chaak share** the water kept for the forest and the milpa
+**ja'** water (written ha' in our world) · **ja' purse** the water side of your wristband · **lens** the fresh water under the plain · **ring** the pale rock above the water in a cenote · **red line** the level the water must not fall below · **Chaak share** the water kept for the forest and the milpa
 
 ### Ask at home
 

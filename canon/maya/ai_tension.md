@@ -71,7 +71,7 @@ ration? The episode's question becomes a choice between **prophecy and forecast*
 | 6 | Cenote-cooled data halls | Noon aerial; low halls ring a deep dry cenote, indigo pipes down the pale rings to dark water; towers to the horizon | Data centre cooled by cenote water | Where the AI lives, and why it does not drink the city's water |
 | 7 | Aquifer drone survey | Dawn at the city edge; cream drones with turquoise bands, one towing a ring sensor (airborne EM maps the fresh/saline boundary); hydrologists at a capped well | Drones surveying the aquifer, drone survey | The ledger is measured, not prophesied |
 | 8 | Home codex, family call | Evening tower flat; grandmother with a hand on the family codex at a plumeria altar; granddaughter in ipil top and jeans on a call, folded phone turned away | Home altar codex, family video call, phones and wearables | Memory at household scale, beside ordinary devices |
-| 9 | Public calendar wall | Blue dusk plaza; long wall of tall glowing leaves (cream, turquoise, red, maize); crowds; sacbe train; lit towers | Public calendar wall, street screen | The city reads the k'atun and the ration together every day |
+| 9 | Public calendar wall | Blue dusk plaza; long wall of tall glowing leaves (cream, turquoise, red, maize); crowds; sakbej train; lit towers | Public calendar wall, street screen | The city reads the k'atun and the ration together every day |
 
 Left for later grids: newsroom (Mexica already has one, so it waits for Governance or Interiors), a stand-alone night
 reading room (Interiors), schoolroom tablets (Interiors classroom). The underground data gallery and the cave divers belong
