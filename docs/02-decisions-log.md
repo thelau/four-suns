@@ -1478,3 +1478,6 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 ## 12 Nov 2026: neighbours' names and hosting (Laurent)
 - Cemanahuac's world map keeps Tawantinsuyu, the Maya League and Onondaga as the names of its trading partners (experts' recommendation followed). Each universe still has its own map; the pages say so.
 - Hosting: Vercel at this stage, no custom domain yet. (Replaces the Cloudflare recommendation in docs/17.)
+
+## 12 Nov 2026: no deployment for now (Laurent)
+- The site stays local. When it is deployed: Vercel, no domain, repository connected, login protection on all addresses. GitHub Pages set aside (always public; 1 GB cap against 812 MB today). Notes in STATUS.md.
