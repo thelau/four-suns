@@ -1459,3 +1459,6 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 
 ## 12 Nov 2026: hockey's origin stays undated in the Longhouse Confederacy (Laurent: yes)
 - The page keeps "from Québec's river ice". Hockey is a borrowed game here and lacrosse is the Confederacy's own; no founding date is invented.
+
+## 12 Nov 2026: "the Maya", not "the Mayans", in the banner (Laurent: ok)
+- The banner and the home heading say "the Maya"; the menu, the home cards and the not-found page drop the gloss when it only repeats the people's name. "Mayans" stays a search word (known_as) and a glossary note.

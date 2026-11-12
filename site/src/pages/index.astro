@@ -3,7 +3,7 @@
 // order as the headline. Nothing here compares civilisations: each row only opens its own pages.
 import Base from "../layouts/Base.astro";
 import Picture from "../components/Picture.astro";
-import { site, worlds, figure, hasFigure, infoRow, capitalName, peopleOf, popularName } from "../lib/content";
+import { site, worlds, figure, hasFigure, infoRow, capitalName, peopleOf, popularName, popularGloss } from "../lib/content";
 import { worldUrl, ogImage, abs } from "../lib/urls";
 
 const S = site();
@@ -41,7 +41,7 @@ const jsonld = {
             </a>
             <div class="pk-txt">
               <h2><a href={worldUrl(w.id)}>{w.universe}</a></h2>
-              <p class="pk-sub">{w.name}{popularName(w) && <>, known as <b>{popularName(w)}</b></>} · capital {capitalName(w)}</p>
+              <p class="pk-sub">{w.name}{popularGloss(w) && <>, known as <b>{popularGloss(w)}</b></>} · capital {capitalName(w)}</p>
               <p class="pk-turn"><span class="eyebrow">Turning point{w.turning_point.year != null && <>, {w.turning_point.year}</>}</span>{w.turning_point.text}</p>
               <p class="pk-q">{idea(w)}</p>
               <div class="resume-slot" data-resume={w.id} hidden></div>

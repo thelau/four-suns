@@ -2,7 +2,7 @@
 // The civilisation menu in the header: the current civilisation, and a list to switch to another one. Switching lands
 // on the same kind of page (the same topic, the atlas, the plates, the glossary) in the other civilisation's own pages;
 // nothing is ever shown side by side. A filter box appears once the list is long.
-import { worlds, world, sections, capitalName, popularName, canonCard, documents } from "../lib/content";
+import { worlds, world, sections, capitalName, popularGloss, canonCard, documents } from "../lib/content";
 import { worldUrl, sectionUrl, atlasUrl, platesUrl, glossaryUrl, canonUrl, documentsUrl } from "../lib/urls";
 interface Props { wid: string; sid?: string; current?: string }
 const { wid, sid, current } = Astro.props;
@@ -32,7 +32,7 @@ const target = (id: string) => {
         <li data-civ-item={`${x.universe} ${x.name} ${(x.known_as?.names || []).join(" ")} ${capitalName(x)}`.toLowerCase()}>
           <a class={`w-${x.id}`} href={target(x.id)} aria-current={x.id === wid ? "true" : undefined}>
             <span class="bar" aria-hidden="true"></span>
-            <span class="t"><b>{x.universe}</b><span>{x.name}{popularName(x) && `, ${popularName(x)}`} · {capitalName(x)}</span></span>
+            <span class="t"><b>{x.universe}</b><span>{x.name}{popularGloss(x) && `, ${popularGloss(x)}`} · {capitalName(x)}</span></span>
           </a>
         </li>
       ))}

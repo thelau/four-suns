@@ -226,7 +226,7 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - CAUTIONS: (1) scripts/export_content.py pruned hand-written folders once (fixed: calendars, making_of, open_questions,
   prompts are protected); content/ is in practice the source now, so run the exporter only to add figures. (2) Agents must
   never run a Playwright browser install or uninstall: the browser cache is shared with other projects on this laptop.
-- WAITING FOR LAURENT (one at a time): Maya: "Mayans" in the banner, modern
+- WAITING FOR LAURENT (one at a time): Maya: modern
   Yucatec spelling; phone header hiding; PDF paper tone. Full lists: work/readers/<w>_shared.md.
 - NEXT when Krea returns: docs/19-render-runbook.md, waves 6-10 in docs/15.
 
@@ -245,3 +245,4 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - Onondaga clan houses (approved): numbers kept; a long block is two longhouses end to end under one roof, with two clan houses on each floor.
 - Québec (approved; text by the Longhouse expert): one paragraph on the geopolitics page; Québec independent since 1815 (invented, replaces "date open"); the Métis left out and asked as community question 57; Québec City was already on the regional map (no map change).
 - Hockey (approved): origin left undated.
+- "The Maya" (approved): banner and heading changed; "Mayans" stays searchable.

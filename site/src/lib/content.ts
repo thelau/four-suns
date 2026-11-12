@@ -246,6 +246,8 @@ export function queueOf(f: Figure) {
 
 /** "Mexica, known as the Aztecs" style label part: the popular name, or "" */
 export const popularName = (w: World) => w.known_as?.names?.[0] ?? "";
+/** the popular name as a gloss beside the people's name: "" when it only repeats that name ("Maya, the Maya") */
+export const popularGloss = (w: World) => (popularName(w).replace(/^the /i, "").toLowerCase() === w.name.toLowerCase() ? "" : popularName(w));
 
 // ---------- canon cards and in-world documents (content/worlds/<wid>/canon_card.json, documents/*.md) ----------
 export interface CanonCard {
