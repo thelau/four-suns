@@ -5,7 +5,7 @@
 // Zoom: a click (mouse) or a double tap (touch) zooms in where it lands, again to fit; two fingers pinch; a drag pans.
 // Code-drawn plates and maps on a narrow upright screen open fitted to the screen's height, to be panned sideways,
 // with a one-time hint to turn the phone or pinch. Esc, the close button or Back closes it.
-type Item = { id: string; ws: number[]; w: number; h: number; cols: number; rows: number; n?: number; box?: number[]; form?: string; alt: string; kicker: string; title: string; text?: string; href: string; go: string };
+type Item = { id: string; pre?: string; ws: number[]; w: number; h: number; cols: number; rows: number; n?: number; box?: number[]; form?: string; alt: string; kicker: string; title: string; text?: string; href: string; go: string };
 
 const EXT = [["avif", "image/avif"], ["webp", "image/webp"]] as const;
 const HINT_KEY = "fs-zoom-hint";
@@ -35,7 +35,7 @@ export function initLightbox() {
   // the part of the image to show, as fractions [x, y, w, h]: the whole image, or one panel of the grid,
   // trimmed by 12 px of the master on each side so the white gutters between panels never show
   const box = (it: Item) => {
-    if (!it.n) return [0, 0, 1, 1];
+    if (!it.n || it.pre) return [0, 0, 1, 1];
     const [x, y, w, h] = it.box || [((it.n - 1) % it.cols) / it.cols, Math.floor((it.n - 1) / it.cols) / it.rows, 1 / it.cols, 1 / it.rows];
     const gx = 12 / it.w, gy = 12 / it.h;
     return [x + gx, y + gy, w - 2 * gx, h - 2 * gy];
@@ -44,7 +44,7 @@ export function initLightbox() {
 
   const data = (el: HTMLElement) => JSON.parse(el.dataset.lb!) as Item;
   const key = (it: Item) => `${it.id}#${it.n ?? 0}`;
-  const url = (it: Item, w: number, ext: string) => `/img/${it.id}/${w}.${ext}`;
+  const url = (it: Item, w: number, ext: string) => `/img/${it.id}/${it.pre || ""}${w}.${ext}`;
   const set = (it: Item, ext: string) => it.ws.map((w) => `${url(it, w, ext)} ${w}w`).join(", ");
   const sizes = () => `${Math.round((cw / box(cur!)[2]) * s)}px`;
   const resize = () => pic.querySelectorAll("source, img").forEach((e) => e.setAttribute("sizes", sizes()));
@@ -135,7 +135,7 @@ export function initLightbox() {
   }
   // fetch the neighbours in the format and width the browser just chose, so the next arrow is instant
   function preload(src: string) {
-    const m = src.match(/\/(\d+)\.(\w+)$/);
+    const m = src.match(/[\/-](\d+)\.(\w+)$/);
     if (!m || items.length < 2) return;
     [i - 1, i + 1].forEach((k) => {
       const it = data(items[(k + items.length) % items.length]);

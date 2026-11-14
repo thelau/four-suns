@@ -1259,3 +1259,7 @@ dialog .toast { position: fixed; }
 @media (max-width: 760px) {
   .grp-first.hero-solo, .otp-m li.hero-solo { display: none; }
 }
+
+/* a grid plate's own page: its pictures as a gallery (the grid is never one image) */
+.fp-gal { padding-block: 8px 28px; }
+.fp-gal .pseq { gap: 32px 24px; }

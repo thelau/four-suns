@@ -71,6 +71,8 @@ export interface Term { id: string; term: string; world: string | null; definiti
 export interface ImageEntry {
   width: number; height: number; sizes: { w: number; h: number }[]; color: string;
   bytes: Record<string, Record<string, number>>;
+  /** a grid's panels as pictures of their own (p<n>-<w>.<ext>); full: made from the full-size single render */
+  panels?: Record<string, { width: number; height: number; sizes: { w: number; h: number }[]; full: boolean }>;
 }
 
 // ---------- front matter ----------

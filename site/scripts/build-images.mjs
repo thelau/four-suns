@@ -8,7 +8,7 @@
 //
 // Incremental: a figure is skipped when all 12 files exist and are newer than its master. Use --force to redo all,
 // --quick to only write the manifest for files that exist (dev start-up), --only=<fid,fid> to limit.
-import { readFileSync, readdirSync, existsSync, mkdirSync, statSync, writeFileSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync, mkdirSync, statSync, writeFileSync, rmSync } from "node:fs";
 import { join, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { cpus } from "node:os";
@@ -21,10 +21,25 @@ const CONTENT = join(REPO, "content");
 const OUT = join(SITE, ".cache.nosync", "img");
 const MANIFEST = join(SITE, "src", "generated", "images.json");
 export const WIDTHS = [640, 1280, 1920, 2880];
+// one picture on its own (a single photograph, a drawn plate, a map, or one panel of a grid) also gets its full size
+const WIDTHS_ONE = [640, 960, 1280, 1920, 2880, 3840];
+// the full-size single render behind a grid panel, where one exists (work/match_panel_masters.py); renders/full is
+// local, so a missing file falls back to the panel cut out of the grid
+const PM_FILE = join(CONTENT, "panel_masters.json");
+const PANEL_MASTERS = existsSync(PM_FILE) ? JSON.parse(readFileSync(PM_FILE, "utf8")) : {};
+const isGrid = (fig) => fig.form === "photo-grid" && (fig.cells || []).length > 1;
+const ladder = (W, list) => { const l = list.filter((w) => w <= W); if (!l.length || W > l[l.length - 1] * 1.08) l.push(W); return l; };
 const FORMATS = {
   avif: (s) => s.avif({ quality: 52, effort: 4, chromaSubsampling: "4:2:0" }),
   webp: (s) => s.webp({ quality: 78, effort: 4, smartSubsample: true }),
   jpg: (s) => s.jpeg({ quality: 80, mozjpeg: true, progressive: true }),
+};
+
+// the largest file of a picture shown on its own is what a reader zooms into: encoded with less compression
+const FORMATS_TOP = {
+  avif: (s) => s.avif({ quality: 64, effort: 4, chromaSubsampling: "4:4:4" }),
+  webp: (s) => s.webp({ quality: 86, effort: 4, smartSubsample: true }),
+  jpg: (s) => s.jpeg({ quality: 88, mozjpeg: true, progressive: true }),
 };
 
 const args = process.argv.slice(2);
@@ -62,7 +77,7 @@ async function one(fig, prev) {
   const mt = statSync(src).mtimeMs;
   const meta = await sharp(src).metadata();
   const W = meta.width, H = meta.height;
-  const sizes = WIDTHS.filter((w) => w <= W).map((w) => ({ w, h: Math.round((H * w) / W) }));
+  const sizes = (isGrid(fig) ? WIDTHS.filter((w) => w <= W) : ladder(W, WIDTHS_ONE)).map((w) => ({ w, h: Math.round((H * w) / W) }));
   const files = sizes.flatMap(({ w }) => Object.keys(FORMATS).map((ext) => join(dir, `${w}.${ext}`)));
   const fresh = !FORCE && files.every((p) => existsSync(p) && statSync(p).mtimeMs >= mt);
   let made = 0;
@@ -70,7 +85,8 @@ async function one(fig, prev) {
     for (const { w } of sizes) {
       // one resize per width, then three encodes from the same buffer
       const base = await sharp(src).rotate().resize({ width: w, kernel: "lanczos3" }).toColourspace("srgb").toBuffer();
-      await Promise.all(Object.entries(FORMATS).map(([ext, enc]) => enc(sharp(base)).toFile(join(dir, `${w}.${ext}`))));
+      const top = !isGrid(fig) && w === sizes[sizes.length - 1].w;
+      await Promise.all(Object.entries(top ? FORMATS_TOP : FORMATS).map(([ext, enc]) => enc(sharp(base)).toFile(join(dir, `${w}.${ext}`))));
       made += 3;
     }
   }
@@ -83,7 +99,51 @@ async function one(fig, prev) {
   for (const ext of Object.keys(FORMATS)) {
     bytes[ext] = Object.fromEntries(sizes.map(({ w }) => [w, existsSync(join(dir, `${w}.${ext}`)) ? statSync(join(dir, `${w}.${ext}`)).size : 0]));
   }
-  return { entry: { width: W, height: H, sizes, color, bytes }, made };
+  const entry = { width: W, height: H, sizes, color, bytes };
+  if (isGrid(fig)) {
+    entry.panels = {};
+    for (const c of fig.cells) {
+      const r = await panel(fig, c.n, src, W, H, dir);
+      entry.panels[c.n] = r.entry;
+      made += r.made;
+    }
+  }
+  return { entry, made };
+}
+
+// One panel of a grid as its own picture: p<n>-<w>.<ext> beside the grid's files. Source: the full-size single render
+// when there is one, else the panel cut out of the grid (12 px of a 3840 master trimmed on each side: the gutters).
+async function panel(fig, n, gridSrc, W, H, dir) {
+  const pm = PANEL_MASTERS[fig.id]?.[n];
+  const single = pm && existsSync(join(REPO, pm.path)) ? join(REPO, pm.path) : null;
+  const src = single || gridSrc;
+  let box = null, pw, ph;
+  if (single) {
+    const m = await sharp(single).metadata();
+    pw = m.width; ph = m.height;
+  } else {
+    const i = n - 1, cw = W / fig.cols, ch = H / fig.rows, g = Math.round((12 * W) / 3840);
+    box = { left: Math.round((i % fig.cols) * cw) + g, top: Math.round(Math.floor(i / fig.cols) * ch) + g, width: Math.round(cw) - 2 * g, height: Math.round(ch) - 2 * g };
+    pw = box.width; ph = box.height;
+  }
+  const sizes = ladder(pw, WIDTHS_ONE).map((w) => ({ w, h: Math.round((ph * w) / pw) }));
+  const tag = join(dir, `p${n}.src`), want = `${single ? "single" : "grid"}:${src}`;
+  const files = sizes.flatMap(({ w }) => Object.keys(FORMATS).map((ext) => join(dir, `p${n}-${w}.${ext}`)));
+  const mt = statSync(src).mtimeMs;
+  const fresh = !FORCE && existsSync(tag) && readFileSync(tag, "utf8") === want && files.every((p) => existsSync(p) && statSync(p).mtimeMs >= mt);
+  let made = 0;
+  if (!fresh && !QUICK) {
+    for (const f of readdirSync(dir)) if (f.startsWith(`p${n}-`)) rmSync(join(dir, f));
+    const cut = box ? await sharp(src).rotate().extract(box).toBuffer() : null;
+    for (const { w } of sizes) {
+      const base = await sharp(cut || src).rotate().resize({ width: w, kernel: "lanczos3" }).toColourspace("srgb").toBuffer();
+      const top = w === sizes[sizes.length - 1].w;
+      await Promise.all(Object.entries(top ? FORMATS_TOP : FORMATS).map(([ext, enc]) => enc(sharp(base)).toFile(join(dir, `p${n}-${w}.${ext}`))));
+      made += 3;
+    }
+    writeFileSync(tag, want);
+  }
+  return { entry: { width: pw, height: ph, sizes, full: !!single }, made };
 }
 
 async function main() {

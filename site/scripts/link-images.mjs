@@ -18,6 +18,7 @@ for (const fid of readdirSync(SRC)) {
   if (!statSync(s).isDirectory()) continue;
   mkdirSync(join(DST, fid), { recursive: true });
   for (const f of readdirSync(s)) {
+    if (f.endsWith(".src")) continue;
     const a = join(s, f), b = join(DST, fid, f);
     try { linkSync(a, b); } catch { copyFileSync(a, b); copied++; }
     bytes += statSync(a).size;

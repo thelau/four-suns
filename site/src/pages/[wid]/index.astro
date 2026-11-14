@@ -7,7 +7,7 @@ import Picture from "../../components/Picture.astro";
 import {
   worlds, world, sections, worldChapters, sectionFigures, figure, hasFigure, longform,
 } from "../../lib/content";
-import { worldUrl, sectionUrl, figureUrl, ogImage, longformAnchor, abs, lightbox } from "../../lib/urls";
+import { worldUrl, sectionUrl, figureUrl, ogImage, longformAnchor, abs, lightbox, thumbUrl } from "../../lib/urls";
 import { plateNo } from "../../lib/present";
 import { TAG_KINDS, oneLine, mdInline } from "../../lib/markdown";
 import { glossify } from "../../lib/gloss";
@@ -35,7 +35,7 @@ const gl = (html: string) => glossify(html, wid);
 <Base title={`${w.universe}`} description={oneLine((w.known_as ? `${w.universe}: the ${w.name} (${w.known_as.names[0]}) never conquered. ` : "") + w.lead, 200)} world={wid} current="contents" ogImage={og} ogType="article"
   jsonld={{ "@context": "https://schema.org", "@type": "Article", headline: `${w.universe} (${w.name})`, description: oneLine(w.lead, 300), url: abs(worldUrl(wid)), isPartOf: abs("/") }}>
   <div class="wrap" data-pagefind-body data-pagefind-filter={`world:${w.name}`}>
-    <PFMeta kicker={`${w.universe} · Contents`} world={wid} image={hero ? `/img/${hero.id}/640.jpg` : undefined} />
+    <PFMeta kicker={`${w.universe} · Contents`} world={wid} image={hero ? thumbUrl(hero) : undefined} />
 
     <section class="wh" aria-labelledby="wh-h">
       <div class="wh-main">

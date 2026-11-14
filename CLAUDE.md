@@ -49,6 +49,10 @@ compare views, no cross-civilisation comparisons in text. Travellers and the fil
 4. **Ornament sync**: the code-drawn ornament sheet as reference 2 (foreigners are exempt).
 5. **City kit**: skylines, tower types and landmarks follow canon/<folder>/city_kit.md. Cities read at their stated size.
 6. Grids 3x3 or 3x2; fix a bad cell by rendering that ONE cell and pasting it in code. Code retouches were rejected.
+   **The single picture is the unit on the site (14 Nov)**: a grid is a page layout, never shown as one image. Every
+   panel has its own image files (site/scripts/build-images.mjs), made from its full-size single render when one exists
+   (content/panel_masters.json, written by work/match_panel_masters.py), else cut from the grid (about 1,280 px wide,
+   soft on a dense screen). Keep every approved single render in renders/full: it is that picture's source.
 7. Haudenosaunee: sensitivity first (public moments only; open questions go to an adviser, see OPEN-QUESTIONS.md).
 
 ## Rendering and cost (docs/06-cost-and-tools.md, docs/19-render-runbook.md)

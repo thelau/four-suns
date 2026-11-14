@@ -73,18 +73,49 @@ export function sizesOf(f: Figure) {
   return { sizes, color: "", width: W, height: H };
 }
 
+/** one panel of a grid as its own picture: its sizes, or null when the figure has no panel files (not a grid) */
+export function panelSizes(f: Figure, n: number) {
+  return images()[f.id]?.panels?.[String(n)] ?? null;
+}
+export const panelImgUrl = (fid: string, n: number, w: number, ext: string) => `/img/${fid}/p${n}-${w}.${ext}`;
+export function panelSrcset(f: Figure, n: number, ext: string) {
+  return (panelSizes(f, n)?.sizes ?? []).map(({ w }) => `${panelImgUrl(f.id, n, w, ext)} ${w}w`).join(", ");
+}
+/** a grid of several pictures: shown picture by picture, never as one image */
+export const isGridFig = (f: Figure) => f.form === "photo-grid" && f.cells.length > 1;
+/** the first picture of a grid (what stands for the plate in lists and previews) */
+export const firstPanel = (f: Figure) => (isGridFig(f) ? f.cells[0].n : 0);
+
 export function srcset(f: Figure, ext: string) {
   return sizesOf(f).sizes.map(({ w }) => `${imgUrl(f.id, w, ext)} ${w}w`).join(", ");
 }
 
 /** what the full-screen viewer (scripts/lightbox.ts) needs to show a figure, or one panel (n) of a grid plate */
 export function lightbox(f: Figure, o: { n?: number; box?: number[]; kicker: string; title: string; text?: string; href: string; go: string }) {
+  // a whole grid opens on its first picture; a panel is its own image file (pre: the file prefix), not a cut of the grid
+  const n = o.n ?? (firstPanel(f) || undefined);
+  const p = n ? panelSizes(f, n) : null;
+  if (n && p) {
+    const { box, ...rest } = o;
+    return JSON.stringify({ id: f.id, pre: `p${n}-`, ws: p.sizes.map((x) => x.w), w: p.width, h: p.height, cols: 1, rows: 1, form: f.form, alt: o.n ? o.title : f.alt, ...rest, n });
+  }
   const s = sizesOf(f);
   return JSON.stringify({ id: f.id, ws: s.sizes.map((x) => x.w), w: s.width, h: s.height, cols: f.cols, rows: f.rows, n: o.n, form: f.form, alt: o.n ? o.title : f.alt, ...o });
 }
 
+/** the small JPEG that stands for a figure in search results (a grid: its first picture) */
+export function thumbUrl(f: Figure) {
+  const n = firstPanel(f);
+  return n && panelSizes(f, n) ? panelImgUrl(f.id, n, 640, "jpg") : imgUrl(f.id, 640, "jpg");
+}
+
 /** a mid-size JPEG for Open Graph and search thumbnails */
 export function ogImage(f: Figure) {
+  const n = firstPanel(f), p = n ? panelSizes(f, n) : null;
+  if (n && p) {
+    const pick = p.sizes.find((x) => x.w === 1280) || p.sizes[p.sizes.length - 1];
+    return { url: panelImgUrl(f.id, n, pick.w, "jpg"), w: pick.w, h: pick.h };
+  }
   const s = sizesOf(f).sizes;
   const pick = s.find((x) => x.w === 1280) || s[s.length - 1];
   return { url: imgUrl(f.id, pick.w, "jpg"), w: pick.w, h: pick.h };

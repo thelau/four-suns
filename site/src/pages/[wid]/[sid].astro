@@ -13,7 +13,7 @@ import PromptInfo from "../../components/PromptInfo.astro";
 import {
   worlds, world, sections, readingOrder, chapterOf, figure, hasFigure, longform, neighbours, sectionFigures,
 } from "../../lib/content";
-import { worldUrl, sectionUrl, figureUrl, panelUrl, longformAnchor, ogImage, abs } from "../../lib/urls";
+import { worldUrl, sectionUrl, figureUrl, panelUrl, longformAnchor, ogImage, abs, thumbUrl } from "../../lib/urls";
 import { md, oneLine, longformHtml, slug } from "../../lib/markdown";
 import { glossify } from "../../lib/gloss";
 import { citeOf, realityOf, plateNo, isSeq, panelsShown, panelLb, plateLb, panelName } from "../../lib/present";
@@ -63,7 +63,7 @@ const FOLD = new Set(["factbook"]);
   <div class="wrap article">
     <WorldRail wid={wid} sid={sid} currentTitle={s.title} />
     <article class="sec-main" id="article" tabindex="-1" data-wid={wid} data-title={s.title} data-pagefind-body data-pagefind-filter={`world:${w.name}`}>
-      <PFMeta kicker={`${w.universe} · ${ch?.title ?? "Topic"}`} world={wid} image={figs[0] ? `/img/${figs[0].id}/640.jpg` : undefined} />
+      <PFMeta kicker={`${w.universe} · ${ch?.title ?? "Topic"}`} world={wid} image={figs[0] ? thumbUrl(figs[0]) : undefined} />
       <header class="shead">
         <p class="eyebrow sk" data-pagefind-ignore>{ch?.title ?? "Topic"}</p>
         <h1>{s.title}</h1>

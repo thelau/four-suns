@@ -289,3 +289,6 @@ After Laurent caught a cable with nowhere to go and canal bridges too low for th
 
 ## Batch mode (14 Nov 2026)
 Krea runs only when Laurent asks, ten pictures a batch, in this order: city kit grids, wave 6 priority 1, wave 6, wave 7, wave 8 priority 1, the rest. Batch 1 (Cemanahuac city kit + atlas_above p1): 5 passed, 5 failed and return to the head of the queue with rewritten scenes (city_kit p3, p4, p7, p8, p9); result in reviews/batch1_r151_mexica_result.json. The register totals in this file's older sections are stale: the registers hold 1,325 jobs (wave 6 388, wave 7 62, wave 8 725, wave 9 127, wave 10 23).
+
+## Wave 11 (r150, 14 Nov 2026): resolution only
+421 pictures that are approved but exist only inside their grid (about 1,280 px wide): mexica 89, inca 144, maya 95, haud 93 (reviews/fixjobs_r150_<w>.json, built by work/resolution_queue.py). Lowest priority, after waves 6 to 10. 161 scenes are empty: the world expert writes them before a build. Each new picture goes through QA and grading like any other. Queue total: 1,746.

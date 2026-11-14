@@ -1,14 +1,15 @@
 ---
-// One plate: large zoomable image, caption, the cell index (hover lights a panel, click zooms to it, Share links to the
-// panel's own page) and its regeneration status. The description written for screen readers stays in the alt text.
+// One plate. A grid of photographs is a gallery: every picture on its own, large, with its caption; a click opens it
+// alone in the full-screen viewer (the grid is never shown as one image). A single photograph, a drawn plate or a map
+// is one large zoomable image. Then the regeneration status. The description for screen readers stays in the alt text.
 import PFMeta from "../../../components/PFMeta.astro";
 import Base from "../../../layouts/Base.astro";
 import Picture from "../../../components/Picture.astro";
 import Icon from "../../../components/Icon.astro";
 import PromptInfo from "../../../components/PromptInfo.astro";
 import { figures, world, section as sectionOf, cellBoxes, worldFigures, neighbours, hasFigure } from "../../../lib/content";
-import { worldUrl, sectionUrl, figureUrl, panelUrl, imgUrl, sizesOf, ogImage, abs } from "../../../lib/urls";
-import { plateNo, queueNote } from "../../../lib/present";
+import { worldUrl, sectionUrl, figureUrl, panelUrl, imgUrl, sizesOf, ogImage, abs, thumbUrl } from "../../../lib/urls";
+import { plateNo, queueNote, isSeq, panelLb, panelName, panelWhen, panelsShown } from "../../../lib/present";
 import { oneLine } from "../../../lib/markdown";
 
 export function getStaticPaths() {
@@ -27,6 +28,8 @@ const sz = sizesOf(f);
 const largest = sz.sizes[sz.sizes.length - 1];
 const n = plateNo(f);
 const title = `${f.title}${f.caption ? `: ${f.caption}` : ""}`;
+const seq = isSeq(f);
+const order = seq ? panelsShown(f).map((k) => boxes.find((c) => c.n === k)!) : [];
 ---
 <Base title={`${f.title} · ${w.universe} · Plate ${n}`} description={oneLine(f.alt, 220)} world={f.world} current="plates"
   ogImage={{ ...ogImage(f), alt: f.alt }} ogType="article"
@@ -41,7 +44,25 @@ const title = `${f.title}${f.caption ? `: ${f.caption}` : ""}`;
     {f.caption && <p class="fcap">{f.caption}</p>}
   </div>
 
-  <section class="stage" aria-label="Image viewer" data-pagefind-ignore="all">
+  {seq && (
+    <div class="wrap fp-gal" data-pagefind-ignore="all">
+      <ol class="pseq" aria-label={`${f.title}, picture by picture`}>
+        {order.map((c, idx) => (
+          <li id={`panel-${c.n}`}>
+            <a class="pq-pic" href={panelUrl(f, c.n)} aria-label={`Picture ${c.n}, ${c.label}: view full screen`} data-lb={panelLb(f, c.n)}>
+              <Picture fig={f} cell={c.n} sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1500px) 48vw, 720px" eager={idx < 2} priority={idx < 1} alt={`${c.label}. ${c.text ?? ""}`} />
+              <i>{c.n}</i>
+              {c.pending_rerender && <b class="rq">Rated incorrect · queued for re-rendering</b>}
+            </a>
+            {panelWhen(f, c.n) && <span class="pq-date">{panelWhen(f, c.n)!.ours}{panelWhen(f, c.n)!.own && <span> · {panelWhen(f, c.n)!.own}</span>}</span>}
+            <p><b>{panelName(f, c.label)}</b>{c.text && <> {c.text}</>}
+              <button type="button" class="pq-share" data-share={panelUrl(f, c.n)} data-share-title={`${c.label} · ${w.universe}`} aria-label={`Share picture ${c.n}, ${c.label}`}>Share</button></p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  )}
+  {!seq && <section class="stage" aria-label="Image viewer" data-pagefind-ignore="all">
     <div class="stage-in" style={`--ar:${(sz.width / sz.height).toFixed(5)}`} data-cellgroup={boxes.length ? f.id : undefined} data-rows={f.rows} data-cols={f.cols} data-zoomroot>
       <div class="viewport" tabindex="0" role="group"
         aria-label={`${f.title}. Zoomable image: press plus or minus to zoom, arrow keys to pan, 0 to fit.`} data-viewport data-cellsurface>
@@ -70,14 +91,19 @@ const title = `${f.title}${f.caption ? `: ${f.caption}` : ""}`;
         <a class="btn" href={imgUrl(f.id, largest.w, "jpg")} target="_blank" rel="noopener">Largest copy <Icon name="external" /></a>
       </div>
     </div>
-  </section>
+  </section>}
 
   <div class="wrap fp-body" data-pagefind-body data-pagefind-filter={`world:${w.name}`}
 >
-    <PFMeta kicker={`${w.universe} · Plate ${n}`} world={f.world} image={`/img/${f.id}/640.jpg`} />
+    <PFMeta kicker={`${w.universe} · Plate ${n}`} world={f.world} image={thumbUrl(f)} />
     <div data-cellgroup={boxes.length ? f.id : undefined}>
 
-      {boxes.length > 0 && (
+      {seq && (
+        <section class="sr-only" aria-label="Captions">
+          <ol>{boxes.map((c) => <li>{c.label}{c.text ? `: ${c.text}` : ""}</li>)}</ol>
+        </section>
+      )}
+      {!seq && boxes.length > 0 && (
         <section class="fp-sec" aria-labelledby="panels-h">
           <h2 id="panels-h">Panels</h2>
           <ol class:list={["idx", { "has-text": hasText }]} style={`--cols:${f.cols === 2 ? 2 : Math.min(f.cols, 3)}`}>

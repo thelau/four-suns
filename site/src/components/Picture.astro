@@ -2,7 +2,7 @@
 // Responsive <picture>: AVIF, WebP, JPEG at 640/1280/1920/2880 w; width/height set so nothing shifts while loading;
 // the image's dominant colour fills the box until it arrives.
 import type { Figure } from "../lib/content";
-import { FORMATS, imgUrl, sizesOf, srcset } from "../lib/urls";
+import { FORMATS, imgUrl, sizesOf, srcset, panelSizes, panelImgUrl, panelSrcset, firstPanel } from "../lib/urls";
 interface Props {
   fig: Figure;
   sizes: string;
@@ -17,8 +17,13 @@ interface Props {
   cell?: boolean | number;
 }
 const { fig, sizes: sz, eager = false, alt, class: cls = "", imgClass = "", priority = false, cell = false } = Astro.props;
-const c1 = !!cell && fig.form === "photo-grid" && fig.cols * fig.rows > 1;
-const pn = typeof cell === "number" && cell >= 1 && cell <= fig.rows * fig.cols ? cell : 1;
+const grid = fig.form === "photo-grid" && fig.cols * fig.rows > 1;
+// a grid is never shown as one image: without a panel number it is stood for by its first picture
+const pn = typeof cell === "number" && cell >= 1 && cell <= fig.rows * fig.cols ? cell : (firstPanel(fig) || 1);
+// the panel as its own image files (the usual case); the scaled cut of the grid image is the fallback when the image
+// build has not made them yet
+const own = grid ? panelSizes(fig, pn) : null;
+const c1 = grid && !own;
 const cx = (pn - 1) % fig.cols, cy = Math.floor((pn - 1) / fig.cols);
 // a panel is shown at one column of the grid's width: every length of the sizes list is multiplied by the columns
 // ("(max-width: 760px) calc(100vw - 32px), 460px" -> each length times cols; a media list cannot sit inside calc())
@@ -41,7 +46,25 @@ const times = (s: string, k: number) => {
 const sizes = c1 ? times(sz, fig.cols) : sz;
 const s = sizesOf(fig);
 const mid = s.sizes.find((x) => x.w === 1280) || s.sizes[s.sizes.length - 1];
+const omid = own ? own.sizes.find((x) => x.w === 1280) || own.sizes[own.sizes.length - 1] : null;
 ---
+{own && omid ? (
+<picture class:list={["ph", cls]} style={s.color ? `--ph:${s.color}` : undefined}>
+  {FORMATS.slice(0, 2).map((f) => <source type={f.type} srcset={panelSrcset(fig, pn, f.ext)} sizes={sz} />)}
+  <img
+    class={imgClass || undefined}
+    src={panelImgUrl(fig.id, pn, omid.w, "jpg")}
+    srcset={panelSrcset(fig, pn, "jpg")}
+    sizes={sz}
+    width={omid.w}
+    height={omid.h}
+    alt={alt ?? fig.alt}
+    loading={eager ? "eager" : "lazy"}
+    decoding="async"
+    fetchpriority={priority ? "high" : undefined}
+  />
+</picture>
+) : (
 <picture class:list={["ph", cls, { c1 }]} style={[s.color ? `--ph:${s.color}` : "", c1 ? `--gc:${fig.cols};--gr:${fig.rows};--cx:${cx};--cy:${cy}` : ""].filter(Boolean).join(";") || undefined}>
   {FORMATS.slice(0, 2).map((f) => <source type={f.type} srcset={srcset(fig, f.ext)} sizes={sizes} />)}
   <img
@@ -57,3 +80,4 @@ const mid = s.sizes.find((x) => x.w === 1280) || s.sizes[s.sizes.length - 1];
     fetchpriority={priority ? "high" : undefined}
   />
 </picture>
+)}

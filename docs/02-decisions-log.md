@@ -1497,3 +1497,7 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 - Director on round three: kit_3 cable over the centre of a solid column and ending on the next tower's wall; kit_8 beam offset behind the train; kit_9 viaduct starting behind a building. Mechanics rule in docs/08: every cable, rail and beam has both ends and passes through nothing.
 - QA r151 c ruled (reviews/qa_r151_mexica_c_rulings.json): 35 findings, 31 accepted, 4 adapted (kit_3 column stays slim, the cross-arm makes it read as a support; kit_8 twin beams; kit_9 viaducts removed from the skyline view, van with them), none rejected. Eight scenes updated for the fourth render.
 - Canon: twin-track maglev = two parallel beams on paired piers; cable columns carry a sheave cross-arm (docs/canon/mexica.md, canon/mexica/city_kit.md Supports).
+
+## 14 Nov 2026: the single picture is the unit (director: Laurent)
+- A grid is a page layout, never one image: each picture has its own files and opens alone in the viewer; the plate page of a grid is a gallery.
+- Every re-render is kept at full size as that picture's source. Pictures that are correct but exist only at grid size (421) are queued for a full-size render as wave 11, resolution only, after all correctness waves (reviews/fixjobs_r150_<w>.json).

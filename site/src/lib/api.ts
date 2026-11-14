@@ -5,7 +5,7 @@ import {
   hasFigure, longform, glossary, cellBoxes, neighbours, queueOf, promptItems, canonCard, documents, openQuestions, makingOf, type Figure,
 } from "./content";
 import {
-  abs, SITE_URL, API, worldUrl, sectionUrl, figureUrl, panelUrl, apiPanel, apiWorld, apiSection, apiFigure, apiGeo, imgUrl, sizesOf, FORMATS, atlasUrl,
+  abs, SITE_URL, API, worldUrl, sectionUrl, figureUrl, panelUrl, apiPanel, apiWorld, apiSection, apiFigure, apiGeo, imgUrl, sizesOf, panelSizes, panelImgUrl, FORMATS, atlasUrl,
   glossaryUrl, longformAnchor, apiAtlas,
 } from "./urls";
 import { mdToText } from "./markdown";
@@ -110,6 +110,7 @@ export function panelJson(f: Figure, n: number) {
     status: c.pending_rerender ? "Queued to be remade after review; the caption describes the picture shown now." : "final",
     box: { x: +c.x.toFixed(6), y: +c.y.toFixed(6), w: +c.w.toFixed(6), h: +c.h.toFixed(6) },
     image: { url: abs(imgUrl(f.id, largest.w, "jpg")), width: largest.w, height: largest.h, note: "The whole plate; the panel is its box (fractions of the width and height)." },
+    picture: (() => { const p = panelSizes(f, n); const l = p?.sizes.at(-1); return p && l ? { url: abs(panelImgUrl(f.id, n, l.w, "jpg")), width: l.w, height: l.h, full_size: p.full, note: "This panel as its own picture, at its largest size." } : null; })(),
     url: abs(panelUrl(f, n)),
     plate_api: abs(apiFigure(f.id)),
     licence: licence(),
