@@ -55,7 +55,10 @@ walls on a low plain stone plinth (one slight lean at most, never steps); plante
 and tribute halls, stations (Nonoalco), markets, pump and AI halls in the dike, hospitals and schools.
 
 **Supports.** Rail and maglev: paired square tezontle-clad piers, plain pier feet (transport canon). Cable cars: one cable
-loop on slim square tezontle-clad columns, never lattice.
+loop on slim square tezontle-clad columns, never lattice. The column head carries a short cross-arm with a grooved sheave
+wheel at each end: outbound and return strands pass either side of the shaft, cabins hang clear of it, and the line runs
+straight in plan into the next station opening at the same height (14 Nov 2026, director). The twin-track maglev is two
+parallel box beams, one on each pier of a pair, the pair joined on top by a crossbeam; every beam one straight member.
 **Bridges over navigable canals** (14 Nov 2026, director): canal water lies about 2 m below the quays; every footbridge is a
 gently humped stone or bronze deck on square abutments with steps or ramps, at least 3.5 m clear above the water so a
 water-bus passes under; never a deck at water level. Cable cars always run station to station over a sheave column.
