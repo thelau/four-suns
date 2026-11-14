@@ -65,6 +65,11 @@ if mode=='build':
             rk=re.sub(r'^var_','',r1)
             if rk in VARURL: j['input']['image_urls'][0]=VARURL[rk]
             else: print('no url for ref1',x['ref1'])
+        # 14 Nov 2026: a job with "ornament": false gets no ornament sheet (it spread painted friezes over every wall of
+        # the architecture pictures, r151); the hook band on tower parapets is then asked for in words only
+        if x.get('ornament') is False:
+            j['input']['image_urls']=[u for u in j['input']['image_urls'] if 'ornament' not in u]
+            pr=re.sub(r'Reference image \d is the ornament sheet:[^.]*\.\s*','',pr)
         # city kit sheet (canon/<folder>/city_kit.md) as an extra reference for skyline/tower scenes, once it is hosted
         KIT=MB.get('references',{}).get(f'{w}_city_kit')
         if KIT and x['image']!='city_kit' and not historic and re.search(r'tower|skyline|city beyond|rooftops|across the (?:city|valley|lake)|district',x['scene'],re.I):
