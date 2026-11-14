@@ -125,6 +125,10 @@ curtain walls and grey glass slabs; brick; lattice pylons and masts; cranes, chi
 (port gantries only inside port views); towers on the Island; towers standing in open water or alone; multicoloured
 hill towns of stepped terraces; arches and arcades of arches; church, basilica, pagoda, gopuram, Kremlin or cathedral
 shapes; volcanoes behind the Templo Mayor or north of the city.
+Painted ornament friezes on building walls (hook, step-fret, zigzag or eye bands across a facade, a dike face or a
+precinct wall): the only building ornament is the one hook band on a T1 parapet; every other wall is plain stucco or stone
+with thin plain bands (r151, 14 Nov 2026: the ornament sheet attached as a reference spread friezes over p2, p4, p6-p8).
+Windowless towers: every tower wall, near or far, shows its regular grid of small square windows (r151 p5, p8, p9).
 
 ## 7. Prompt wording (paste, do not paraphrase)
 - **Core block tower line** (canon/mexica/core_block.txt, 646 chars in all): "Towers: broad square blocks, straight

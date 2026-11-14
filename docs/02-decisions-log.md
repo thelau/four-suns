@@ -1484,3 +1484,8 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 
 ## 12 Nov 2026: rendering route (Laurent)
 - Krea most likely no longer available; the queue is too costly there. Renders wait. A manual route through Laurent's personal ChatGPT plan (a few a day) is being tested with work/chatgpt_test/ before any decision.
+
+## 14 Nov 2026: city-kit grade r151 (Mexica keeper)
+- All ten r151 Mexica renders fail the A+ bar (reviews/grades_r151_mexica_a.json): city_kit p1-p9 and atlas_above_p1 (nearest pass, A-: Tetzcoco causeway missing, volcano pair misplaced). Scenes rewritten in reviews/fixjobs_r147_mexica.json and fixjobs_r145_mexica.json; p1, p3, p5, p8 and p9 use the drawn tower elevation as the last reference.
+- City kit BAN list extended: no painted ornament friezes on building walls (the hook band on a T1 parapet is the only building ornament), no windowless towers. Lessons in docs/08.
+

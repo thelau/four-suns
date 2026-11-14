@@ -300,3 +300,11 @@ Purity came from the pipeline: a purity test, a 2-10 % influence cap, the orname
 
 ## Maya Yucatec spelling in prompts (12 Nov 2026, Maya keeper)
 - In-world Yucatec terms now use modern spelling (j-men, jalach wíinik, Jolkan, sakbej, ja', píib; list: reviews/maya_orthography_r1.md). The renderer knows neither form, so a prompt never relies on the term: describe the person or thing in plain English ("a Yucatec healer and day-keeper in white", "the white elevated metro viaduct", "an earth oven of hot stones in a pit"). Old prompts and queued scenes keep their spelling as sent; only new_caption fields follow the new forms.
+
+## Mexica city-kit reference panels (14 Nov 2026, Mexica keeper, r151)
+- The ornament sheet attached as a reference paints hook, step-fret, zigzag and eye friezes across facades, dikes and precinct walls (city_kit p2, p4, p6, p7, p8). In every architecture scene say where ornament stops: "the walls are otherwise plain, without painted pattern"; name the bands as "one thin plain white (cream) band".
+- Counting failed twice in words (30 rows drew 12; 7 drew 5; six towers drew four). For T1 towers attach the code-drawn tower elevation as the LAST reference ("The LAST reference image is a drawn elevation of the standard tower: copy ... render it as a real building, never as a drawing") and frame so a wrong count cannot hide: the whole tower top to bottom, or a cluster that runs out of both frame edges instead of a number.
+- Distant towers come out as windowless monoliths or slabs with one slit: write "every tower wall, near or far, shows its regular grid of small square windows"; give the merchant towers a colour ("dark red-brown, never grey or black") or they turn into grey slabs.
+- "The low Island" in a V2 view drew an islet in the lake: write "on land inside the city, a lower district of small roofs". An Island close-up drew one-storey village blocks and no 2035 life: name water-buses, a tram, solar roofs and small crowds, and put the dike 3 km beyond the precinct.
+- "Window" alone near a sky garden drew glazing, curtains and window boxes: "a deep square opening filled flush with bronze louvres: no glass in view, no curtains, no window boxes, no railings".
+
