@@ -257,3 +257,4 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - Idea under test: a few pictures a day, by hand, in Laurent's personal ChatGPT plan (same model family as the existing pictures; a grid cell is only 1280 x 720). No scripted use of the app.
 - Test kit ready: work/chatgpt_test/ (three Cemanahuac jobs with prompts and reference images). WAITING FOR LAURENT: run the three and save each result as result.png; then compare with the existing grids and decide.
 - docs/15-render-backlog.md totals are stale: the registers hold 1,325 jobs (wave 6 388, wave 7 62, wave 8 725, wave 9 127, wave 10 23).
+- 14 Nov: Laurent ran the three test jobs on his ChatGPT Go plan (results in work/chatgpt_test/*/result.png, 1672 x 941, enough for a 1280 x 720 cell). Tower usable; health drill near pass (one braid); maglev panel failed on train shape, retry prepared (prompt_v2.txt + reference_3.png). No route decided yet.
