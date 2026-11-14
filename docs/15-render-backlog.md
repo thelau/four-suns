@@ -283,3 +283,6 @@ Inca, at install: about 25 queued re-renders bring back a subject that the 1 Nov
 `new_caption`; set their labels and texts back when each is installed (I6-001, 002, 003, 004, 008, 009, 010, 019, 022,
 028, 030, 031, 034, 035, 052, 057, 058, 063, 067, 068, 089; I8-029, 044, 075). Details: reviews/fixjobs_r149_inca.json.
 Haudenosaunee: the four lacrosse jobs wait for an adviser's answer on who plays (OPEN-QUESTIONS.md).
+
+## Journey back-check, Cemanahuac (14 Nov 2026)
+After Laurent caught a cable with nowhere to go and canal bridges too low for the water-buses, the QA transport checklist gained a "journey test" and the 60 Cemanahuac pictures in use were re-checked on transport only (reviews/qa_journey_mexica_0..2.json): 132 panels show transport, 29 faults in 28 cells (4 critical, 11 major, 14 minor). 27 of the 28 cells were already queued for re-render in r145-r149; one is new (vehicles panel 3: a worker on the funicular track, the line ending under the upper station floor). TO DO before those cells are rendered: the Cemanahuac expert adds the journey fault to each queued scene and registers vehicles panel 3. The other three civilisations are not yet back-checked.

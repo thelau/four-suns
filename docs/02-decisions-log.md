@@ -1489,3 +1489,6 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 - All ten r151 Mexica renders fail the A+ bar (reviews/grades_r151_mexica_a.json): city_kit p1-p9 and atlas_above_p1 (nearest pass, A-: Tetzcoco causeway missing, volcano pair misplaced). Scenes rewritten in reviews/fixjobs_r147_mexica.json and fixjobs_r145_mexica.json; p1, p3, p5, p8 and p9 use the drawn tower elevation as the last reference.
 - City kit BAN list extended: no painted ornament friezes on building walls (the hook band on a T1 parapet is the only building ornament), no windowless towers. Lessons in docs/08.
 
+## 14 Nov 2026: QA r151 b rulings and the journey rule (Mexica keeper; director's rulings by Laurent)
+- QA r151 b ruled (reviews/qa_r151_mexica_b_rulings.json): 49 accepted, 2 rejected (city_kit_4 six storeys is inside the T2 range; city_kit_8 pale towers are canon sun-faded red). Ten scenes updated for the third render.
+- Director: every vehicle has somewhere to come from and somewhere to go (docs/08); footbridges over navigable canals clear a water-bus, boats only on water (canon/mexica/city_kit.md, Supports).

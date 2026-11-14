@@ -56,6 +56,9 @@ and tribute halls, stations (Nonoalco), markets, pump and AI halls in the dike, 
 
 **Supports.** Rail and maglev: paired square tezontle-clad piers, plain pier feet (transport canon). Cable cars: one cable
 loop on slim square tezontle-clad columns, never lattice.
+**Bridges over navigable canals** (14 Nov 2026, director): canal water lies about 2 m below the quays; every footbridge is a
+gently humped stone or bronze deck on square abutments with steps or ramps, at least 3.5 m clear above the water so a
+water-bus passes under; never a deck at water level. Cable cars always run station to station over a sheave column.
 
 ## 3. Height bands by district (fact board + atlas)
 | District | What stands there |

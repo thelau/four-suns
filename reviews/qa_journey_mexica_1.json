@@ -1,0 +1,67 @@
+[
+  {
+    "image": "renders/current/mexica/geo_1.jpg",
+    "panel": 7,
+    "subject": "journey: maglev stop",
+    "severity": "critical",
+    "what": "The maglev stands on a bare viaduct deck with its door open and a passenger in the doorway, but there is no platform at floor level: the door opens onto the beam edge and a drop of about 3 m to the terrace where the guards stand. Nobody can board or leave; this is not a station (door at x 500-620, y 110-320 of the 1280-wide panel).",
+    "fix": "re-render panel: 'the maglev halted at an elevated station platform level with its floor, the passenger stepping from the open door onto the platform where the two guards with staffs stand, a stair down to the canal quay behind them'"
+  },
+  {
+    "image": "renders/current/mexica/scale_rush.jpg",
+    "panel": 1,
+    "subject": "journey: rail viaduct",
+    "severity": "critical",
+    "what": "The elevated rail viaduct carrying the train runs straight into the solid brick base of a cable-car pylon and reappears on the far side; there is no opening, so a train cannot pass (full frame approx. x 1550-1800, y 550-720 of 3840).",
+    "fix": "re-render panel: 'the rail viaduct curves away to the left on its paired piers, clear of the cable-car pylons, which stand on their own plinths beside the canal'"
+  },
+  {
+    "image": "renders/current/mexica/display_2.jpg",
+    "panel": 7,
+    "subject": "journey: train at platform",
+    "severity": "major",
+    "what": "The train stands a full track-width away from the platform: the near pair of rails is visible between the orange platform edge and the train body, leaving a gap of about 1.5 m under the doors. Passengers waiting at the edge could not board (x 920-1270, y 250-700).",
+    "fix": "re-render panel: 'the train stands on the track directly against the platform edge, its door sills level with the platform and a narrow gap, the rails visible only beyond the train's far end'"
+  },
+  {
+    "image": "renders/current/mexica/arch35.jpg",
+    "panel": 1,
+    "subject": "journey: canal footbridge vs water-buses",
+    "severity": "major",
+    "what": "The water-bus canal is crossed by a thin footbridge whose deck sits barely above the water on a mid-channel pier; its clearance is lower than the roof of the water-buses sailing towards it, so they cannot pass (bridge at x 735-820, y 230-245; water-buses at x 810-1240).",
+    "fix": "re-render panel: 'every bridge over the water-bus canal is a flat-lintel bridge with at least 4 m of headroom above the water, spanning bank to bank with no pier in the channel'"
+  },
+  {
+    "image": "renders/current/mexica/atlas_defence.jpg",
+    "panel": 4,
+    "subject": "boarding: train door height",
+    "severity": "minor",
+    "what": "The train's door sill stands about 0.6 to 0.8 m above the platform, with no step or level boarding, while passengers step out as if it were level (door at x 140-340, y 0-520).",
+    "fix": "re-render panel: 'level boarding: the train floor flush with the platform at every door'"
+  },
+  {
+    "checked": [
+      "anchor",
+      "arch35",
+      "atlas_defence",
+      "atlas_leisure",
+      "atlas_seasons",
+      "calendar",
+      "digital_1",
+      "display_2",
+      "everyday",
+      "fedboard",
+      "geo_1",
+      "interiors",
+      "map_politics",
+      "map_transit",
+      "religion",
+      "scale_rush",
+      "var_mex_var_region",
+      "var_mex_var_youth",
+      "var_mex_varx_night",
+      "ward_t1"
+    ],
+    "panels_with_transport": 32
+  }
+]

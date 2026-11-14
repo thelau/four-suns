@@ -1,0 +1,99 @@
+[
+ {
+  "image": "arch_t1",
+  "panel": 9,
+  "subject": "steam locomotive at station platform (journey / platform and passengers)",
+  "severity": "critical",
+  "what": "A uniformed man stands between the rails directly in front of the locomotive's buffer beam, on the track it will run on; the two rails under the leading wheels converge toward the camera as if crossing, and the curved platform edge swings away from the train leaving a wide gap at the cab. The engine has no onward route that is clear of a person and a rail geometry it can run on.",
+  "fix": "re-render panel: 'a steam locomotive standing at a straight platform, centred on its pair of parallel rails that continue straight ahead out of the train shed; the guard stands on the platform behind the edge, nobody on or between the rails'."
+ },
+ {
+  "image": "atlas_above",
+  "panel": 6,
+  "subject": "trunk train at Nonoalco interchange (journey)",
+  "severity": "major",
+  "what": "The left-hand train runs on its viaduct straight into the planted passenger plaza: its nose stops at the plaza edge among walking people, the guideway does not continue under or through the plaza, and there is no platform edge along the side of the train. The train cannot go on and passengers cannot board along it.",
+  "fix": "re-render panel: 'each train stands alongside its own long platform under the station roof, its beam or rails visibly continuing past the nose out of the station on the far side; the plaza lies beside the tracks behind a bronze edge strip, never across them'."
+ },
+ {
+  "image": "atlas_above",
+  "panel": 6,
+  "subject": "water-bus pier at Nonoalco interchange (stop access)",
+  "severity": "minor",
+  "what": "The water-bus gangway pier runs at water level under the station deck about 15 m above, with no visible stair, ramp or lift tower linking it to the plaza; passengers on the pier have no visible way up to the trains and cable car.",
+  "fix": "re-render panel: add 'a broad covered stair and lift tower rising from the water-bus pier to the plaza level beside one of the piers'."
+ },
+ {
+  "image": "atlas_above",
+  "panel": 4,
+  "subject": "water-bus on canal vs. bridges (air gap)",
+  "severity": "major",
+  "what": "The canal carries a full-height roofed water-bus in the foreground, but the nearest two footbridges ahead sit almost at water level (soffit about the height of the cargo barges' gunwales, well below the water-bus roof). The water-bus cannot continue up the canal.",
+  "fix": "re-render panel: 'the footbridges over the canal are high flat-lintel spans with at least four metres of clear headroom, the water-bus roof passing well under them', or keep only low canoes and barges on this canal."
+ },
+ {
+  "image": "atlas_tourists",
+  "panel": 4,
+  "subject": "wing-sail passenger ship at the harbour quay (journey / berthing)",
+  "severity": "major",
+  "what": "The ship lies several metres off the quay across open water and riprap rocks, with a bow wave as if under way; there is no gangway, yet passengers walk off with luggage. The line the dock worker hauls runs from the bollard away to the right, not to the ship.",
+  "fix": "re-render panel: 'the ship lies alongside the quay wall on black fenders, a covered gangway from its side door to the quay, the mooring line running from the bollard up to the ship's bow fairlead'."
+ },
+ {
+  "image": "scale_dusk",
+  "panel": 1,
+  "subject": "cable car line (journey)",
+  "severity": "major",
+  "what": "The haul cable starts at the head of a single free-standing stone pylon and runs only to the right; nothing continues on the left side and there is no station on or beside the pylon. The cabin hanging just right of the pylon has nowhere to travel and no stop where anyone could board.",
+  "fix": "re-render panel: 'the cable passes over the pylon head on sheaves and continues on both sides, one span to the left toward an upper-floor cable-car station in a tower, cabins hanging vertically beneath the single cable on both spans'."
+ },
+ {
+  "image": "scale_dusk",
+  "panel": 1,
+  "subject": "maglev on viaduct in front of the precinct (support / clearance)",
+  "severity": "minor",
+  "what": "The train rests flat on top of a slab deck with no beam visible (canon: straddle maglev wrapping a beam), and two tiny figures stand at deck level just ahead of its nose, reading as people on the guideway.",
+  "fix": "re-render panel: 'the straddle maglev wraps its single concrete beam on paired square red stone piers, the beam visible at nose and tail, nobody on the beam'."
+ },
+ {
+  "image": "geo_2",
+  "panel": 2,
+  "subject": "maglev at the arrival station (support / platform)",
+  "severity": "minor",
+  "what": "The train sits on a flat slab with no beam or guideway visible under it, and the welcome party stands on a terrace below and in front of the guideway with no platform edge alongside the train; how the delegates stepped off is unclear (only a stair far right).",
+  "fix": "re-render panel: 'the delegates stand on the station platform level with the train floor, behind a bronze edge strip, the straddle maglev wrapping its beam, open doors facing them'."
+ },
+ {
+  "image": "cities",
+  "panel": 5,
+  "subject": "freight train at mine tunnel (clearance)",
+  "severity": "minor",
+  "what": "A worker walks within arm's length of the wagons' side on the same ballast, inside the train's clearance envelope; the group walks on an unrailed gravel strip that leads into the single tunnel bore with the train.",
+  "fix": "re-render panel: 'the workers walk on a raised walkway behind a railing, two metres from the stationary wagons'."
+ },
+ {
+  "checked": [
+   "arch_t1",
+   "atlas_above",
+   "atlas_districts",
+   "atlas_people",
+   "atlas_tourists",
+   "cities",
+   "digital_2",
+   "divergence",
+   "factboard",
+   "figures",
+   "geo_2",
+   "keyframe",
+   "map_region",
+   "map_world",
+   "scale_dusk",
+   "var_mex_var_foreign",
+   "var_mex_var_season",
+   "var_mex_varx_crowd",
+   "var_mex_varx_school",
+   "ward_t2"
+  ],
+  "panels_with_transport": 40
+ }
+]
