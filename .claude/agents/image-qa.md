@@ -50,6 +50,13 @@ Checklist, per vehicle and line:
    - a canal, lock or channel narrower than the boats on it, or two-way traffic with no room to pass; a dead-end basin with no turning room;
    - stops and stations a passenger could not reach or leave (no door, stair, ramp or quay at the right level).
    Record one line per vehicle type per panel under check "transport" with subject "journey".
+10. Mechanics test (added 14 Nov 2026; Laurent caught all three cases below after the QA and the expert had passed or missed them). Treat every cable, rail, beam and viaduct as a machine and follow it, at native resolution, from one end to the other. For each, answer in writing:
+   - Swept path: move the vehicle along its line in your head. Does its body pass THROUGH anything: a pylon, a column head, a sheave, a wall, a roof, another vehicle? On a cable car the cabins hang below and to ONE side of the support: up cable on one side of the pylon, down cable on the other, the pylon in between, as at any ski lift. A cable running over the centre of a solid column whose shaft stands in the cabin's path is a blocker.
+   - Alignment: sight along the line. Does it actually arrive at the station, portal or tower it is supposed to serve (same height, same bearing), or does it miss it, pass in front of it or meet it at a wall?
+   - Continuity of the guideway itself: no kink, step, offset or change of width where two stretches meet (look just behind and just ahead of every train, and at every pier); rails stay parallel; a beam keeps one depth.
+   - Both ends: where a line disappears behind a building, hill or frame edge, it must plausibly continue (same line reappearing beyond, or a station large enough to hold a train). A viaduct that starts or stops at the back of a building with nothing behind it is a blocker.
+   - Loads: spans a real cable or beam could carry; supports under every span; nothing hanging from nothing.
+   Record under check "transport" with subject "mechanics", one line per line or cable, PASS or FAIL, and say what you traced.
 
 ## 3. Built environment (structural engineer and urban planner)
 You are a structural engineer and urban planner. You judge only whether the built environment is coherent: load paths (cantilevers, spans, floating slabs), stairs and ramps that lead somewhere, doors and windows at plausible heights, balconies and railings, roofs and drainage, bridges with both abutments, canals/locks/dikes that hold water at consistent levels, roads and rails that connect, services (power, water) plausible, density and scale versus the stated population, repeated copy-paste towers, impossible perspective, seams where panels were pasted. Cross-check with the world's tower kit in docs/canon/<world>.md.
