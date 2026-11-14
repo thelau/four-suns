@@ -43,6 +43,13 @@ Checklist, per vehicle and line:
 6. Interior views: windows show what the vehicle actually travels over (a guideway seen from inside must match the exterior view); seats, grab-rails and doors plausible; the view direction and parallax are consistent.
 7. Water and cable transport: ferries/water buses have plausible hulls, wing-sail rigs integrated into the hull, wakes in the right direction, docks at the right level; cable stations have sheaves and tension.
 8. Wear and context: tracks look used, drainage, ballast or slab, signals as plain lamps (no text).
+9. Journey test (added 14 Nov 2026 after Laurent caught two faults the QA let through or half-saw): for EVERY vehicle, trace its journey with your eye: where did it come from, where does it go next, and can it physically get there? Fail the panel when the answer is no. Look in particular for:
+   - a cable, rail, beam or road that reaches a clamp, wall, column or frame edge with no onward route (a cabin with nowhere to travel);
+   - boats and bridges: the air gap under EVERY bridge on a navigable canal must clear the tallest boat on that canal with headroom (compare the boat's roof height with the gap); a bridge at water level on a canal that carries water-buses is a blocker;
+   - a vehicle sitting where it cannot be: a boat on top of a bridge or on a quay, a train on a road deck, a cabin outside its cable, a road bus floating as a boat;
+   - a canal, lock or channel narrower than the boats on it, or two-way traffic with no room to pass; a dead-end basin with no turning room;
+   - stops and stations a passenger could not reach or leave (no door, stair, ramp or quay at the right level).
+   Record one line per vehicle type per panel under check "transport" with subject "journey".
 
 ## 3. Built environment (structural engineer and urban planner)
 You are a structural engineer and urban planner. You judge only whether the built environment is coherent: load paths (cantilevers, spans, floating slabs), stairs and ramps that lead somewhere, doors and windows at plausible heights, balconies and railings, roofs and drainage, bridges with both abutments, canals/locks/dikes that hold water at consistent levels, roads and rails that connect, services (power, water) plausible, density and scale versus the stated population, repeated copy-paste towers, impossible perspective, seams where panels were pasted. Cross-check with the world's tower kit in docs/canon/<world>.md.
