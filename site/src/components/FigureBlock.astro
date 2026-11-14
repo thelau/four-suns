@@ -49,9 +49,10 @@ const textHtml = Object.fromEntries(boxes.map((c) => [c.n, gl(c.text)]));
     <Picture fig={fig} sizes={sizes} eager={eager} priority={eager} />
     {boxes.length > 0 && (
       <span class="cells" aria-hidden="true">
-        {boxes.map((c) => <span class="cell" data-n={c.n} style={`left:${pct(c.x)};top:${pct(c.y)};width:${pct(c.w)};height:${pct(c.h)}`}><i>{c.n}</i></span>)}
+        {boxes.map((c) => <span class="cell" data-n={c.n} style={`left:${pct(c.x)};top:${pct(c.y)};width:${pct(c.w)};height:${pct(c.h)}`}><i>{c.n}</i>{c.pending_rerender && <b class="rq">Incorrect · queued</b>}</span>)}
       </span>
     )}
+    {!boxes.length && fig.queued && <b class="rq" data-pagefind-ignore>Rated incorrect · queued for re-rendering</b>}
     <span class="open" aria-hidden="true" data-pagefind-ignore>Full screen <Icon name="plus" /></span>
   </a>}
   <PromptInfo fig={fig} />
@@ -85,6 +86,7 @@ const textHtml = Object.fromEntries(boxes.map((c) => [c.n, gl(c.text)]));
             <a class="pq-pic" href={panelUrl(fig, c.n)} aria-label={`Panel ${c.n}, ${c.label}: view full screen`} data-lb={panelLb(fig, c.n)}>
               <Picture fig={fig} cell={c.n} sizes="(max-width: 760px) calc(100vw - 32px), 460px" eager={eager && idx < 3} alt="" />
               <i>{c.n}</i>
+              {c.pending_rerender && <b class="rq" data-pagefind-ignore>Rated incorrect · queued for re-rendering</b>}
             </a>
             {when(c.n) && <span class="pq-date">{when(c.n)!.ours}{when(c.n)!.own && <span> · {when(c.n)!.own}</span>}</span>}
             <p><b>{c.n === dupN && <span class="hd-n" aria-hidden="true">{c.n} </span>}{name(c.label)}</b>{c.text && <> <Fragment set:html={textHtml[c.n]} /></>}

@@ -48,9 +48,10 @@ const title = `${f.title}${f.caption ? `: ${f.caption}` : ""}`;
         <div class="canvas" data-canvas>
           <div style="position:relative" data-cellhost>
             <Picture fig={f} sizes="(max-width: 1800px) calc(100vw - 32px), 1760px" eager priority />
+            {!boxes.length && f.queued && <b class="rq">Rated incorrect · queued for re-rendering</b>}
             {boxes.length > 0 && (
               <span class="cells" aria-hidden="true">
-                {boxes.map((c) => <span class="cell" data-n={c.n} style={`left:${pct(c.x)};top:${pct(c.y)};width:${pct(c.w)};height:${pct(c.h)}`}><i>{c.n}</i></span>)}
+                {boxes.map((c) => <span class="cell" data-n={c.n} style={`left:${pct(c.x)};top:${pct(c.y)};width:${pct(c.w)};height:${pct(c.h)}`}><i>{c.n}</i>{c.pending_rerender && <b class="rq">Incorrect · queued</b>}</span>)}
               </span>
             )}
           </div>
