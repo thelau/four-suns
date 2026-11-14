@@ -16,3 +16,9 @@ Then tell Claude: it compares each result with the grid it belongs to (a grid ce
 - 2 geo_1 panel 7: FAIL (Laurent): the train is a rounded stone-like pod and does not straddle its beam. People, platform, screen, jade line and towers are right. Retry with `prompt_v2.txt` and `reference_3.png` (train shape only) as a third attachment.
 - 3 atlas_health panel 7: near pass. All four carriers, teacher, first-aid case, piers and towers as asked. One seated girl wears a braid; the bundle hangs from one pole, not two.
 - Look: more muted and photographic than the older cells of the same grids, so a single pasted cell shows; whole new grids would not.
+
+## Same three prompts on Krea, 14 Nov 2026 (work/r150_test; side by side in work/r150_test/compare_*.jpg, Krea on top)
+- Tower: Krea also gives about 20 storeys, not 30 (slimmer block, thinner hook band). Both fail the count: a prompt problem.
+- Train: Krea draws a proper metal and glass train on a visible beam and paired piers; its background towers are windowless slabs, one turquoise. ChatGPT: wrong train, right towers and platform.
+- Drill: Krea has no braid, but the bundle also hangs from one pole, the navy jacket gained an ornament hem, and the towers are windowless blocks. ChatGPT: braid, right towers.
+- Reading (Claude's own look, three samples): the two are of the same class; neither passed at A+ on first try. Laurent rules: 1 and 3 do not pass.
