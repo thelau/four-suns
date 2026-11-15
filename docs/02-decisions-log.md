@@ -1501,3 +1501,9 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 ## 14 Nov 2026: the single picture is the unit (director: Laurent)
 - A grid is a page layout, never one image: each picture has its own files and opens alone in the viewer; the plate page of a grid is a gallery.
 - Every re-render is kept at full size as that picture's source. Pictures that are correct but exist only at grid size (421) are queued for a full-size render as wave 11, resolution only, after all correctness waves (reviews/fixjobs_r150_<w>.json).
+
+## 15 Nov 2026: QA r151 f rulings and grade (Mexica keeper)
+- All five round-f renders fail (reviews/grades_r151_mexica_f.json): city_kit p3 B- (cable strands start in the wall, rope tied to a cabin), p4 B (three or four window rows, sixth miss), p7 B (quay-level bridge closes the canal), p8 C+ (beams end at the dike, unequal, train on top), p9 B- (Templo Mayor reads as an industrial hall).
+- QA ruled (reviews/qa_r151_mexica_f_rulings.json): 36 findings, 30 accepted, 6 adapted (p3 hook band, p7 far bridge, dike-side water, lens, p8 destination, p9 temple height), none rejected outright; transport mechanics and journey accepted as found.
+- Code-drawn references for the three mechanisms words could not hold: p3 station elevation, p4 block elevation, p8 twin-beam section and side view (work/r151_mexica_g/refs/, README lists the jobs). Five scenes rewritten in reviews/fixjobs_r147_mexica.json; the p7 tram is left out of the frame.
+- Canon: T1 hook band is one continuous fret, roof cisterns are stucco; a canal runs along the dike's inner foot (L4); the Tetzcoco twin beams cross the dike crest on a pier pair and enter the Island-end station hall right behind the dike (L5; docs/canon/mexica.md). Lessons in docs/08.

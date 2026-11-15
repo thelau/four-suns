@@ -38,8 +38,10 @@ Proportions in storeys at 3.3 m. Colour shares are across a view, not per tower.
 - Sky gardens: one or two double-height planted floors cut INTO the block across a full face (a dark void with trees),
   the block continuing above at the same width. Cable-car stations and serpent-incline upper stations sit here.
   The silhouette stays a straight prism from ground to roof.
-- Crown: flat roof; a low solid parapet with one red-and-black xicalcoliuhqui hook band; roof garden trees, water tanks,
-  solar panels, laundry. Nothing above tree height. No merlons, crenellations, flared caps, lattices, spires or shrines.
+- Crown: flat roof; a low solid parapet with one red-and-black xicalcoliuhqui hook band, one continuous running fret
+  (stepped hooks rising from one unbroken base line, never a row of separate icons, which reads as glyphs; r151 f,
+  15 Nov 2026); roof garden trees, stucco water cisterns (never black plastic tanks), solar panels, laundry. Nothing
+  above tree height. No merlons, crenellations, flared caps, lattices, spires or shrines.
 - Wear: patched brighter stucco, dust and rain streaks, mixed ages, repairs.
 
 **T2 Courtyard block (the fabric).** 6-12 storeys (Island old core 3-5). Perimeter blocks round a planted court,
@@ -87,8 +89,8 @@ never standing in open water, on an islet or alone against sky, park or lake.
 | L1 | Templo Mayor precinct (the ONE sacred zone) | 0, 0 | Walled square ~350 m; ONE broad white stepped platform on the east side facing west, TWO parallel stairs, blue-white Tlaloc shrine north/left, red-white Huitzilopochtli south/right from the west plaza; round Ehecatl temple in the plaza facing it; serpent wall; calmecac colonnade. Only stepped form in the city. |
 | L2 | Tlatelolco market and merchant cluster | 0, +2.5 | Low great-market hall; T3 cluster round it. |
 | L3 | Nonoalco interchange | -1.5, +2.5 | Long low tezontle T4 hall, three trunk-rail viaducts curving in, water-bus basin, cable-car terminus on its planted roof; no road forecourt. |
-| L4 | Texcoco dike | straight N-S line at x = +3, from y -8 to +8 | Stone-faced, flat-topped, cycleway and ahuejote row on the crest; locks, pump halls, low straight-walled AI halls with solar roofs, spirulina raceways; pale salt band on the lake face. |
-| L5 | Tetzcoco causeway | +3, 0 straight east to Tetzcoco (+25, 0) | Stone dike with cycleway, ahuejote ditch and the straddle maglev beam on paired piers in the lake. |
+| L4 | Texcoco dike | straight N-S line at x = +3, from y -8 to +8 | Stone-faced, flat-topped, cycleway and ahuejote row on the crest; locks, pump halls, low straight-walled AI halls with solar roofs, spirulina raceways; pale salt band on the lake face. On the city side a canal runs along its inner foot (drainage and lock approach), the quays and roofs right up to it (15 Nov 2026). |
+| L5 | Tetzcoco causeway | +3, 0 straight east to Tetzcoco (+25, 0) | Stone dike with cycleway, ahuejote ditch and the straddle maglev beam on paired piers in the lake. The twin beams run level about 12 m over the water, pass over the Texcoco dike crest on a pier pair standing on the cycleway (cyclists pass beneath) and enter the upper floor of the Island-end station, a long low red T4 hall right behind the dike; they never climb to or stop at the crest (15 Nov 2026). |
 | L6 | Three 1519 causeways | north to Tepeyacac, west to Tlacopan, south to Iztapalapa | Inside the city: straight canal avenues with causeway trams (rails flush, no wires). |
 | L7 | Chapoltepec hill and aqueduct | -5, -1.5 | Rocky wooded hill, ahuehuete groves; twin aqueduct channels on a low solid wall along the Tlacopan causeway, flat lintel bridges, never arcades. |
 | L8 | Tepeyacac hills | 0..+5, +7..+12 | Bare brown-green ridge north of the Island; nothing built on top (no basilica, no shrine). |

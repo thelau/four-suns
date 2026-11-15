@@ -282,3 +282,11 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - Install from now on: an approved single render is the picture's source at full size; after an install rerun work/match_panel_masters.py (cached) and the image build. Pasting into the grid is still needed for the book.
 - Cost to know: the built site's images went from about 0.7 GB to 4.3 GB (21,186 files). Matters for hosting later; drop a format or lower the top quality if needed.
 - OPEN: back-check of inca, maya, haud with QA items 9 and 10; expert to fold the 29 journey faults into queued scenes; the five failed city kit panels head the next batch.
+
+## 15 Nov 2026: batch 1 round f; upscale and price test
+- Round f (work/r151_mexica_f): the five failing city kit panels (p3, p4, p7, p8, p9), sixth render each: all FAIL (reviews/qa_r151_mexica_f.json, rulings, grades). 30 renders on these five, none passed; batch 1 total 49 renders for 5 passes. Expert rewrote the five scenes (reviews/fixjobs_r147_mexica.json) and drew code references (work/r151_mexica_g/refs/, README gives the order to append by hand).
+- Recommendation given to Laurent: stop blind retries; one test of a drawing, then park the five and move to wave 6 priority 1 if it fails.
+- Drawing test (work/r151_mexica_g, p4 at 2K): four window rows over the arcade (was three; asked five). Still FAIL on the count.
+- Upscale test (work/upscale_test, three resolution-only panels, 1256 px wide): faithful upscale (Topaz Standard, High Fidelity V2, upscaling_activated true, width/height = SOURCE size, image_scaling_factor 3.0573) costs about 59 units and gives 3840 px: sharper, slightly heavier contrast, tyre tread can read as lettering. Creative upscale (Topaz Bloom 2, creativity 2, face and colour preservation): most photographic faces and hands, but redraws ornament motifs and small jewellery, so it must pass the ornament check. Comparison sheets: work/upscale_test/cmp3_*.jpg (original | faithful | creative).
+- Price: preflight quotes are flat (127) and unreliable; measure by balance. Faithful upscale about 59. Creative upscale plus one 2K render together 337 (not separable). Batch 1 measured about 477 per 4K render at max quality.
+- Gotcha: without upscaling_activated the enhancer returns the same size (89 units lost on three such calls).

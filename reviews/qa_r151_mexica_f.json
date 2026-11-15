@@ -1,0 +1,737 @@
+[
+ {
+  "panel": "fj_mexica_city_kit_3",
+  "check": "forensic",
+  "subject": "whole frame",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "No letters, numbers, logos or flags at native zoom; the parapet hook band is the only ornament. Cabins, louvres and wheel are not warped. The cable artefacts are logged under transport.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_city_kit_3",
+  "check": "transport",
+  "subject": "mechanics: bullwheel rope (lower line)",
+  "verdict": "FAIL",
+  "severity": "critical",
+  "what": "Traced at native zoom (crops k3_wheel, k3_exit, k3_lowend). The only rope that leaves the bullwheel's sheave train runs out of the sky garden at about 1080 px native height. It passes ACROSS the face of the concrete end pier and the red corner return (native x 2100-2230), then runs level for about 650 px and ENDS on the left side wall of the outer cabin, at mid-body, in a small end fitting. A rope fixed to a cabin's body cannot run. The rope also passes through or in front of a solid pier, and it is a third line the scene never asked for.",
+  "bbox": [
+   700,
+   345,
+   945,
+   370
+  ],
+  "correct": "Only the two strands of one loop, wrapped round the bullwheel, leave the station through the open bay; the cabins hang from them by a single grip and nothing is attached to a cabin's side.",
+  "fix": "re-render panel: '...the cable loop wraps the horizontal bullwheel and its two strands leave through the open bay beside the docked cabin, clear of every pier; nothing else leaves the station; the outer cabin hangs by one grip on its top from one strand, no rope attached to its body'"
+ },
+ {
+  "panel": "fj_mexica_city_kit_3",
+  "check": "transport",
+  "subject": "mechanics: the two carrying strands",
+  "verdict": "FAIL",
+  "severity": "critical",
+  "what": "Traced at native zoom (k3_exit, k3_cable2). The two strands that carry the outer cabin do not come from the bullwheel. They start at the outer silhouette edge of the tower's right corner, the upper one about 0.7 m up in the solid red wall above the sky-garden opening (native y 966 against an opening top at y 1000) and the lower one at the opening's top edge. Neither can be traced into the station or round the wheel. Both ends test: the frame-edge end passes; the station end is anchored in masonry. Swept path: the hanger arm of the outer cabin overlaps the second strand in the image. There is no clamp collar this time, so it can be read as depth (6 m apart), but the image does not prove it.",
+  "bbox": [
+   735,
+   270,
+   1280,
+   340
+  ],
+  "correct": "Both strands leave the bullwheel through the open sky-garden face, about 6 m apart, gently sagging, and run out of the right frame edge.",
+  "fix": "re-render panel (same sentence as the bullwheel rope finding)"
+ },
+ {
+  "panel": "fj_mexica_city_kit_3",
+  "check": "transport",
+  "subject": "mechanics: docked cabin",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "what": "The docked cabin hangs from a frame under the wheel's centre, with doors open at a railed platform. No station rail is shown linking it to the wheel rim, but in a detachable station that is possible. Same as round e.",
+  "bbox": [
+   595,
+   330,
+   690,
+   425
+  ],
+  "correct": "Docked cabin on a station rail that curves round the bullwheel rim to where the strands leave.",
+  "fix": "world expert to rule; no re-render on this alone"
+ },
+ {
+  "panel": "fj_mexica_city_kit_3",
+  "check": "transport",
+  "subject": "journey: cabins",
+  "verdict": "FAIL",
+  "severity": "critical",
+  "what": "Docked cabin: it can only leave by an unseen station rail onto strands that do not reach the wheel. Outer cabin: it heads away out of the right edge, but it is tied to the station by a rope fixed to its side, so it cannot travel. 'No column or second station in view' is met.",
+  "bbox": [
+   595,
+   270,
+   1280,
+   425
+  ],
+  "correct": "Both cabins on one loop that runs from the bullwheel out of the frame edge.",
+  "fix": "re-render panel (as above)"
+ },
+ {
+  "panel": "fj_mexica_city_kit_3",
+  "check": "built",
+  "subject": "T1 tower body, sky garden, crown",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Good red T1: a straight square prism in red tezontle and stucco, a two-storey sky garden with trees cut across both faces, five window rows above it, then the parapet (scene met). Three-quarter view from sky-garden level with two faces visible (met). Counts are off: 7 openings across the left face and 9 across the front face (asked: 8 each). The white bands come every 4 rows (one row, band, four rows above the sky garden; four rows, band below it), not after every five rows.",
+  "bbox": [
+   125,
+   20,
+   745,
+   720
+  ],
+  "correct": "Eight openings per face; a band after every fifth row.",
+  "fix": "re-render panel or accept (minor; the expert rules)"
+ },
+ {
+  "panel": "fj_mexica_city_kit_3",
+  "check": "built",
+  "subject": "parapet hook band",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "what": "One black-on-red band on the parapet only, about one window tall (met). The motif is a row of separate step-and-ring icons rather than one continuous interlocking hook band. At 1280 px it can read as a row of glyphs.",
+  "bbox": [
+   125,
+   25,
+   745,
+   90
+  ],
+  "correct": "One continuous narrow xicalcoliuhqui band.",
+  "fix": "world expert to rule"
+ },
+ {
+  "panel": "fj_mexica_city_kit_3",
+  "check": "built",
+  "subject": "background towers and foreground fabric",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Background: much better than round e. Broad red, cream and turquoise towers about 2.5-3.5:1 with window grids, fading into haze; one grey-blue tower (native 3165, 1060) and an even scatter rather than clusters of three or four. Foreground: 3-5 storey blocks with gaps and trees (asked: eight storeys, wall to wall), and many have glazed sash windows instead of louvres.",
+  "bbox": [
+   745,
+   420,
+   1280,
+   720
+  ],
+  "correct": "Eight-storey courtyard blocks wall to wall with louvred openings; towers in clusters.",
+  "fix": "re-render panel or accept"
+ },
+ {
+  "panel": "fj_mexica_city_kit_3",
+  "check": "material",
+  "subject": "people and objects",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "No people in frame. Black polyethylene roof water tanks on at least six roofs are the signature of present-day Mexico City rooftops (our-world item; flagged in round e too).",
+  "bbox": [
+   760,
+   500,
+   1280,
+   700
+  ],
+  "correct": "Roof cisterns in cream-rendered stucco, or none.",
+  "fix": "re-render panel adding 'roof cisterns rendered in cream stucco, no black plastic tanks'"
+ },
+ {
+  "panel": "fj_mexica_city_kit_3",
+  "check": "nature",
+  "subject": "sky, light, plants",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Even overcast, consistent soft light, no hard shadows. Sky-garden trees are broadleaf; no columnar cypresses this time.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_city_kit_3",
+  "check": "photo",
+  "subject": "look",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Best look of the set: true colour, patched stucco, believable haze and long-lens compression. The background reads a little like present-day social housing.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_city_kit_4",
+  "check": "forensic",
+  "subject": "whole frame",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "No text, logos or crosses. The round plaques are plain. Anatomy is clean at native zoom; one woman at the right edge (native 3700, 1430) has a smooth, mask-like face (zoom only).",
+  "bbox": [
+   1225,
+   460,
+   1250,
+   500
+  ],
+  "correct": "As is.",
+  "fix": "none or retouch"
+ },
+ {
+  "panel": "fj_mexica_city_kit_4",
+  "check": "transport",
+  "subject": "mechanics: water-bus",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Traced: a low teal water-bus comes in from the left edge heading right. Bow wave at the bow (right), wake trailing out of the left edge. Plain hull, flat roof on posts, pilot bare-headed at the wheel. Quay about 2 m above the water; no bridge in frame.",
+  "bbox": [
+   0,
+   535,
+   525,
+   700
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_city_kit_4",
+  "check": "transport",
+  "subject": "journey: water-bus",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Comes from the left edge and can go on to the right along an open canal to the frame edge; nothing blocks it.",
+  "bbox": [
+   0,
+   535,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_city_kit_4",
+  "check": "built",
+  "subject": "courtyard block: window rows and proportion",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Only THREE window rows over the arcade in every lot (asked: FIVE rows, six storeys; sixth render running). The windowed wall is about three times the arcade height, not four. Everything else is met: walls are plain, with no friezes (fixed); one thin white stripe over the arcade and one under the parapet; colour changes fall between window columns; square red piers with flat lintels; awnings; round plaques; the gateway to a planted court; roof gardens, solar panels and laundry.",
+  "bbox": [
+   0,
+   40,
+   1255,
+   385
+  ],
+  "correct": "Five rows of louvred windows one above another over the arcade in every lot, the wall four times the arcade height.",
+  "fix": "re-render panel: lead with the count, e.g. 'a six-storey block: arcade, then window rows two, three, four, five and six, five rows of windows stacked over the arcade'"
+ },
+ {
+  "panel": "fj_mexica_city_kit_4",
+  "check": "built",
+  "subject": "right edge",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Beyond the block's end, a low building with a red clay-tile pitched roof and an old stone wall (native 3700-3840, 1050-1300) reads as colonial vernacular.",
+  "bbox": [
+   1235,
+   350,
+   1280,
+   430
+  ],
+  "correct": "Plain flat-roofed stucco block or sky.",
+  "fix": "re-render panel or crop"
+ },
+ {
+  "panel": "fj_mexica_city_kit_4",
+  "check": "material",
+  "subject": "people",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Mostly in sync: women with hair in buns, huipils, cream wrap trousers and skirts, striped shawls; boat passengers in shawls and quilted jackets; the pilot bare-headed. Two lapses: a man at the right edge in a white shirt with a dark necktie (native 3810, 1330), and one man in light-blue trousers that read as jeans (native 2540, 1430). Several men are in plain Western shirts and trousers.",
+  "bbox": [
+   1180,
+   420,
+   1280,
+   520
+  ],
+  "correct": "Wrap jackets and wide wrap trousers; no tie or jeans.",
+  "fix": "re-render panel (with the window fix)"
+ },
+ {
+  "panel": "fj_mexica_city_kit_4",
+  "check": "nature",
+  "subject": "light, water",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Overcast, calm water with consistent reflections, wake and bow wave correct.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_city_kit_4",
+  "check": "photo",
+  "subject": "look",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Closest to the baseline: muted true colour, soft overcast, weathered stucco. The walls are slightly CG-clean.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_city_kit_7",
+  "check": "forensic",
+  "subject": "vehicle behind the tram",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Directly behind the tram's rear on the quay trackway, a white boxy vehicle (bus or tram cab) is semi-transparent: people show through its body (native 1800-1960, 1250-1380). A smeared, melted figure or animal walks between two people on the quay (native 2790-2830, 1760-1870). The far-quay crowd is a dense smear.",
+  "bbox": [
+   600,
+   415,
+   655,
+   460
+  ],
+  "correct": "One solid second vehicle or none; people clearly drawn.",
+  "fix": "re-render panel"
+ },
+ {
+  "panel": "fj_mexica_city_kit_7",
+  "check": "forensic",
+  "subject": "text",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "The tram's bumper carries a small light plate with an illegible dark mark (native 2330-2350, 1600). A small light logo-like swoosh is on the hull side of the near water-bus.",
+  "bbox": [
+   775,
+   530,
+   785,
+   537
+  ],
+  "correct": "Plain dark front with lamps only; plain hull.",
+  "fix": "retouch or re-render"
+ },
+ {
+  "panel": "fj_mexica_city_kit_7",
+  "check": "transport",
+  "subject": "mechanics: tram and track",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Traced: the tram stands on flush rails in a paved trackway along the right-hand quay. The rails run on from under its nose out of the bottom-right of the frame, and behind it along the quay. No wire, as canon L6 asks. Faults: the tram has FOUR sections (asked: three), and the trackway shows three to four parallel grooves where the scene asks for one pair, so it reads as a second track or a stray groove.",
+  "bbox": [
+   615,
+   430,
+   1000,
+   720
+  ],
+  "correct": "One three-section tram on one visible pair of flush rails that runs out of the frame both ways.",
+  "fix": "re-render panel"
+ },
+ {
+  "panel": "fj_mexica_city_kit_7",
+  "check": "transport",
+  "subject": "journey: tram",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "what": "The tram can go on along the quay both ways. Behind it, a ghostly road vehicle stands on the same trackway, with crowds walking on the rails 20-40 m ahead of the nose. That is plausible on a shared-surface quay, but the vehicle's identity is unclear.",
+  "bbox": [
+   600,
+   415,
+   800,
+   720
+  ],
+  "correct": "Clear trackway behind and ahead.",
+  "fix": "re-render panel"
+ },
+ {
+  "panel": "fj_mexica_city_kit_7",
+  "check": "transport",
+  "subject": "journey: water-buses",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Five flat-roofed water-buses on the main canal, with bow waves and wakes in the right direction. The near one comes toward the camera and can leave out of the bottom edge (PASS). At the FAR end of the same canal, a low flat stone bridge crosses the canal at quay level, about 2 m above the water with a small dark opening at one end (native 150-460, 760-800; crop k7_farbr). The scene says no bridge crosses any canal, and a deck at quay level cannot clear a water-bus roof, so the boats heading up-canal have nowhere to go. Also near the far boat, a low gangway at water level projects from the quay.",
+  "bbox": [
+   35,
+   245,
+   155,
+   270
+  ],
+  "correct": "The canal runs open into the haze, or bends out of sight, with no crossing in frame.",
+  "fix": "re-render panel: '...the main canal runs straight on into the distance, open water to the vanishing point, no bridge, deck or crossing anywhere along it'"
+ },
+ {
+  "panel": "fj_mexica_city_kit_7",
+  "check": "built",
+  "subject": "Templo Mayor and plaza",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Correct: the platform is on the east side of a walled plaza, about 2.5:1, far above every roof; two parallel stairs; blue-and-white shrine left, red-and-white right; a round temple with a conical thatched roof on the ground in front; a low white wall. Fault: the body is a smooth two-slope truncated pyramid with no visible steps or terraces (scene: stepped platform). Also, from about 400 m away it fills the centre, rather than being seen with a long lens from 3 km.",
+  "bbox": [
+   555,
+   185,
+   800,
+   320
+  ],
+  "correct": "A broad white platform with three or four clear terraces, seen small and compressed from 3 km.",
+  "fix": "re-render panel or accept (expert)"
+ },
+ {
+  "panel": "fj_mexica_city_kit_7",
+  "check": "built",
+  "subject": "Island fabric and dike",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Parapets are now plain stucco: PASS (fixed). Faults: foreground blocks read two to three storeys (asked three to five); one block is mustard yellow (palette is red ochre, cream, turquoise); a strip of open water lies between the last roofs and the dike (scene: no water between, accepted in rounds d and e as the fresh-water side); a small stone keep-like tower stands on the far quay (native 660-720, 680-760).",
+  "bbox": [
+   0,
+   200,
+   1280,
+   720
+  ],
+  "correct": "Three- to five-storey blocks in the three colours, pressed against the dike.",
+  "fix": "re-render panel or accept"
+ },
+ {
+  "panel": "fj_mexica_city_kit_7",
+  "check": "built",
+  "subject": "skyline bans",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "On the far shore, left of centre, a needle spire shaped like a Gothic church spire (native 385, 600-645; crop k7_spire). Church and spire shapes are banned. It is about 15 px tall at 1280, so visible only on zoom.",
+  "bbox": [
+   120,
+   195,
+   135,
+   218
+  ],
+  "correct": "No spire; a flat far shore.",
+  "fix": "retouch or re-render"
+ },
+ {
+  "panel": "fj_mexica_city_kit_7",
+  "check": "material",
+  "subject": "people",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "The crowds are mostly in sync: wraps, huipils, wrap skirts, shawls, hair up, one foreign headscarf. A man in a dark suit jacket and white shirt and one or two pairs of light-blue trousers that read as jeans are on the right-hand quay (native 3500, 1780-1900).",
+  "bbox": [
+   1140,
+   590,
+   1200,
+   650
+  ],
+  "correct": "Wrap jackets and wrap trousers.",
+  "fix": "re-render panel"
+ },
+ {
+  "panel": "fj_mexica_city_kit_7",
+  "check": "nature",
+  "subject": "volcanoes, lake, plants",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Volcano order is now right: the long snowy Iztaccihuatl ridge right of centre, then Popocatepetl with a thin plume at the right edge (fixed). Overcast and consistent. One tall fan palm at the far left by the canal (native 100-130, 700-790; scene: no palms).",
+  "bbox": [
+   30,
+   230,
+   45,
+   265
+  ],
+  "correct": "No palms; ahuejotes or ash.",
+  "fix": "retouch or re-render"
+ },
+ {
+  "panel": "fj_mexica_city_kit_7",
+  "check": "photo",
+  "subject": "look",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "HDR crunch and oversharpening (halos on rooflines, crunchy people). It reads as a drone 60 m up close over the canal, not as long-lens compression from a roof 3 km away, so the Island looks like a small town rather than a dense carpet.",
+  "bbox": null,
+  "correct": "Long-lens compression, softer microcontrast, the precinct small in a dense field of roofs.",
+  "fix": "re-render panel: '...shot with a 400 mm lens from a roof 3 km west, strong compression, the precinct small in mid-frame'"
+ },
+ {
+  "panel": "fj_mexica_city_kit_8",
+  "check": "forensic",
+  "subject": "text and marks",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "The white glowing panels on posts along the dike crest are mostly plain, but one (native 1180, 900-935) carries a vertical dark script-like mark (illegible). There is a tiny mark on the train's lower front.",
+  "bbox": [
+   390,
+   298,
+   400,
+   315
+  ],
+  "correct": "Plain glowing panels.",
+  "fix": "retouch"
+ },
+ {
+  "panel": "fj_mexica_city_kit_8",
+  "check": "transport",
+  "subject": "mechanics: the two beams",
+  "verdict": "FAIL",
+  "severity": "critical",
+  "what": "Traced from the lower-left corner to the dike (crops k8_beams, k8_midsup, k8_dikecross). The two beams are NOT identical: the left one, under the train, is a broad flat slab with a centre groove, about 1.5 times wider than the right one, which is a narrow box. The right beam is not one straight member: near the dike it bends upward in a vertical curve. Both ends test FAILS: both beams climb to the dike crest and STOP at small end brackets on its parapet (native 1250 and 1450, 1095). There is no viaduct, portal or station beyond, only the crest path with a small shelter. A 4-car train has nowhere to go.",
+  "bbox": [
+   0,
+   335,
+   370,
+   720
+  ],
+  "correct": "Two identical straight box beams with open water between them, running unbroken over the dike crest into the city, visible beyond it.",
+  "fix": "re-render panel: '...two identical straight grey box beams, open water between them, both carried level over the dike crest on the same paired piers and on into the city, the beams visible beyond the dike among the roofs'"
+ },
+ {
+  "panel": "fj_mexica_city_kit_8",
+  "check": "transport",
+  "subject": "mechanics: train on beam (straddle)",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "The 4-car cream train sits ON TOP of the broad left slab, with bogies showing along its underside. It has no skirts wrapping down the beam sides, so it reads as a conventional train on a deck, not a straddle car. Right beam empty (met).",
+  "bbox": [
+   85,
+   340,
+   310,
+   470
+  ],
+  "correct": "A straddle car astride a narrow box beam, skirts down both sides hiding the beam's upper half.",
+  "fix": "re-render panel: '...the cream train wraps the left box beam, its skirts hanging down both sides of the beam'"
+ },
+ {
+  "panel": "fj_mexica_city_kit_8",
+  "check": "transport",
+  "subject": "mechanics: supports",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "what": "Each support shows one square red stone pier under the right beam, with a crossbeam reaching left under the left beam. The left pier of each pair is hidden behind the next nearer right pier: plausible from this viewpoint, but not shown. At the nearest support, no left pier stands under the left beam (water there), so that beam looks cantilevered.",
+  "bbox": [
+   60,
+   395,
+   370,
+   720
+  ],
+  "correct": "Two square piers side by side under every support, one under each beam, the crossbeam on top.",
+  "fix": "world expert to rule (fold into the re-render)"
+ },
+ {
+  "panel": "fj_mexica_city_kit_8",
+  "check": "transport",
+  "subject": "journey: maglev train",
+  "verdict": "FAIL",
+  "severity": "critical",
+  "what": "Coming from the lower-left frame edge: PASS. Going: the beam ends at the dike crest with no station or onward line, so the train cannot reach the city.",
+  "bbox": [
+   0,
+   335,
+   370,
+   720
+  ],
+  "correct": "The line runs on visibly into the city.",
+  "fix": "re-render panel (as above)"
+ },
+ {
+  "panel": "fj_mexica_city_kit_8",
+  "check": "built",
+  "subject": "dike, Island, Templo Mayor, towers",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Dike: grey stone face, pale salt band, trees and lamps on the crest, a lock, low halls (met). Island: 3-5 storey blocks with plain walls and no friezes (fixed). Templo Mayor from behind: plain sloping back, red-and-white shrine left, blue-and-white right (correct). Tlatelolco: dark red-brown, unbanded, with window grids, right of centre. Far wall: broad towers, mostly dark red, some cream and turquoise, all with window grids. Rocky hill with groves left of centre; sierra.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_city_kit_8",
+  "check": "built",
+  "subject": "far tower wall",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "The far wall is one even row of near-identical heights and widths, and the haze turns some reds pinkish-mauve; it reads tiled.",
+  "bbox": [
+   0,
+   145,
+   1280,
+   220
+  ],
+  "correct": "Varied heights in clusters merging into one wall.",
+  "fix": "accept or re-render"
+ },
+ {
+  "panel": "fj_mexica_city_kit_8",
+  "check": "material",
+  "subject": "dike crest vehicles",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "On the crest where the beams stop: a white pickup truck and parked cars (native 1000-1100, 860-900), and a traffic-signal-like head. These are our-world road vehicles on what the scene calls a cycleway.",
+  "bbox": [
+   330,
+   285,
+   380,
+   305
+  ],
+  "correct": "Cycleway with cyclists only.",
+  "fix": "re-render panel"
+ },
+ {
+  "panel": "fj_mexica_city_kit_8",
+  "check": "nature",
+  "subject": "lake, hill, weather",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Calm milky lake, consistent reflections, overcast, rocky hill with trees, sierra; no volcanoes (met).",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_city_kit_8",
+  "check": "photo",
+  "subject": "look",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Clean CG look: the train and beams are very smooth, the far wall is tiled and repetitive, and the Island blocks repeat. It reads like a model more than a photograph.",
+  "bbox": null,
+  "correct": "Haze layers, weathered beams, varied tower heights.",
+  "fix": "re-render panel (with the beam fix)"
+ },
+ {
+  "panel": "fj_mexica_city_kit_9",
+  "check": "forensic",
+  "subject": "whole frame",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "No text. One cream courtyard block below the belt towers has a warped, leaning wall with irregular smeared windows (native 1720-2150, 1600-1780). Strong oversharpening halos.",
+  "bbox": [
+   573,
+   533,
+   717,
+   593
+  ],
+  "correct": "Straight plain block wall.",
+  "fix": "re-render panel"
+ },
+ {
+  "panel": "fj_mexica_city_kit_9",
+  "check": "transport",
+  "subject": "journey: water-buses",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Water-buses on the right-hand canal have bow waves and wakes that match their heading. The canal runs open out of the bottom-right and into the distance, with no bridge over it.",
+  "bbox": [
+   870,
+   370,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_city_kit_9",
+  "check": "transport",
+  "subject": "journey: left canals",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "what": "On the canal between the belt towers (crop k9_br1), a low deck at water level reaches part-way across the canal (native 1730-1810, 1435-1445). It can be read as a landing stage, but at that level it would block a boat if it spans the canal.",
+  "bbox": [
+   575,
+   475,
+   610,
+   485
+  ],
+  "correct": "Open canal, or a landing stage clearly along one quay.",
+  "fix": "world expert to rule"
+ },
+ {
+  "panel": "fj_mexica_city_kit_9",
+  "check": "built",
+  "subject": "belt towers: colour per tower",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Most towers are one colour on all faces (fixed). But the cream tower at centre-left has a red tower standing immediately behind it with no gap (their sky gardens sit at different heights, so they are two towers). At 1280 px the pair reads as one two-tone tower, cream in front and red on the side, which is the round-e fault. Towers are also far closer than the 60-120 m canon spacing.",
+  "bbox": [
+   580,
+   320,
+   730,
+   560
+  ],
+  "correct": "Each tower one colour, with clear air between towers.",
+  "fix": "re-render panel: '...each tower stands apart from its neighbours with open sky between them, one colour on every face'"
+ },
+ {
+  "panel": "fj_mexica_city_kit_9",
+  "check": "built",
+  "subject": "Templo Mayor",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Crop k9_temple: what stands in the low district is a large white industrial-looking hall with a blue facade band, a boxy red-and-white block on top and a long conveyor-like ramp down its right side. It reads as a cement works or stadium, not a small broad white platform with two shrines seen end-on. The order of the words is met (blue in front, red behind, stairs on the right), but the form and size are not. The surrounding district is low with no towers (met).",
+  "bbox": [
+   600,
+   200,
+   710,
+   250
+  ],
+  "correct": "A small broad white platform end-on: a small blue-and-white shrine house in front, the red-and-white one behind it, a stair foreshortened on its right face.",
+  "fix": "re-render panel: '...one small broad white stepped platform no taller than four storeys, end-on, two small shrine houses on top one behind the other, blue-and-white nearer, red-and-white farther; a stair runs down its right side'"
+ },
+ {
+  "panel": "fj_mexica_city_kit_9",
+  "check": "built",
+  "subject": "fabric, Tlatelolco, dike",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Tlatelolco: dark red-brown, unbanded, with window grids, right of centre (met). Fabric: plain walls and no balconies (fixed), but 4-6 storeys (asked 6-10), and the long red blocks by the right canal have near-windowless walls. Dike: a grassed earth embankment, not stone-faced, with a green strip and canal between it and the city.",
+  "bbox": [
+   0,
+   200,
+   1280,
+   720
+  ],
+  "correct": "Six- to ten-storey blocks with window rows, wall to wall up to a stone-faced dike.",
+  "fix": "accept or re-render"
+ },
+ {
+  "panel": "fj_mexica_city_kit_9",
+  "check": "material",
+  "subject": "people and laundry",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Only tiny cyclists on the dike (some in helmets and sportswear, zoom only). Laundry hangs in the sky-garden recesses (met).",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_city_kit_9",
+  "check": "nature",
+  "subject": "volcanoes, lake, mountains",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Long snowy Iztaccihuatl left of centre, Popocatepetl cone with a plume to its right, a dark forested mountain far right (Ajusco). Flat pale lake on the left; slim upright ahuejotes on the dike crest; overcast.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_city_kit_9",
+  "check": "photo",
+  "subject": "look",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Oversharpened, crunchy microcontrast and a slightly CG tower surface; otherwise good aerial perspective and haze.",
+  "bbox": null,
+  "correct": "Softer microcontrast and natural grain.",
+  "fix": "re-render panel (with the fixes above)"
+ },
+ {
+  "panel": "all",
+  "check": "photo",
+  "subject": "look departure ranking (worst first)",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "1 fj_mexica_city_kit_7: HDR crunch, close drone view instead of a long lens, smeared far crowd; 2 fj_mexica_city_kit_9: oversharpened, CG towers, industrial-looking temple; 3 fj_mexica_city_kit_8: clean model look, tiled far wall; 4 fj_mexica_city_kit_3: strong, background a touch present-day; 5 fj_mexica_city_kit_4: closest to the baseline.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ }
+]
