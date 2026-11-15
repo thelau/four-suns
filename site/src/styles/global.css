@@ -155,13 +155,20 @@ button { font: inherit; color: inherit; }
 .search input:focus ~ kbd { display: none; }
 .search-panel { position: absolute; right: 0; top: calc(100% + 10px); width: min(560px, calc(100vw - 2 * var(--gut))); max-height: min(70vh, 640px); overflow: auto; background: var(--surface); border: 1px solid var(--ink); border-radius: 6px; box-shadow: 0 16px 40px var(--shade); padding: 8px; z-index: 60; overscroll-behavior: contain; }
 .search-m { display: none; }
+/* two rows (the pages on their own row) below 1180 px, and above it whenever the one row does not fit: the header's
+   inline script measures and sets .wrap, since the row's length depends on the civilisation and its pages */
 @media (max-width: 1180px) {
-  .top-in { flex-wrap: wrap; }
+  .top-in { flex-wrap: wrap; padding-top: 10px; row-gap: 10px; }
   .brand { min-width: 0; }
   .nav { order: 3; width: calc(100% + 2 * var(--gut)); margin: 0 calc(-1 * var(--gut)); padding-inline: var(--gut); overflow-x: auto; scrollbar-width: none; border-top: 1px solid var(--rule); min-height: 44px; }
   .nav::-webkit-scrollbar { display: none; }
   .tools { margin-left: auto; }
 }
+.top.wrap .top-in { flex-wrap: wrap; padding-top: 10px; row-gap: 10px; }
+.top.wrap .brand { min-width: 0; }
+.top.wrap .nav { order: 3; width: calc(100% + 2 * var(--gut)); margin: 0 calc(-1 * var(--gut)); padding-inline: var(--gut); overflow-x: auto; scrollbar-width: none; border-top: 1px solid var(--rule); min-height: 44px; }
+.top.wrap .nav::-webkit-scrollbar { display: none; }
+.top.wrap .tools { margin-left: auto; }
 @media (max-width: 760px) {
   .search { display: none; }
   .search-m { display: inline-grid; }

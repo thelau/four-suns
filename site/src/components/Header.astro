@@ -53,6 +53,31 @@ const placeholder = w ? `Search ${w.universe}` : "Search every civilisation";
     </div>
   </div>
 </header>
+<script is:inline>
+  // Runs before first paint: above 1180 px, put the pages on their own row when the one-row header would not fit
+  // (brand + civilisation menu + every page link + search at its focused width + theme button).
+  (() => {
+    const top = document.currentScript.previousElementSibling, inn = top.firstElementChild;
+    const nav = inn.querySelector(".nav"), q = inn.querySelector(".search input");
+    const narrow = matchMedia("(max-width: 1180px)");
+    let lastW = 0;
+    const fit = (force) => {
+      if (!force && inn.clientWidth === lastW) return;
+      lastW = inn.clientWidth;
+      top.classList.remove("wrap");
+      if (narrow.matches) return;
+      const cs = getComputedStyle(inn), gap = parseFloat(cs.columnGap) || 0;
+      const kids = [...inn.children].filter((k) => k.getClientRects().length);
+      let need = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight) + gap * (kids.length - 1);
+      for (const k of kids) need += k === nav ? nav.scrollWidth : k.offsetWidth;
+      if (q) need += Math.max(0, 320 - q.offsetWidth);
+      top.classList.toggle("wrap", need > inn.clientWidth);
+    };
+    fit(true);
+    addEventListener("resize", () => fit(false));
+    document.fonts?.ready.then(() => fit(true));
+  })();
+</script>
 <script>
   import { initHeaderSearch } from "../scripts/search";
   // theme toggle: flips between light and dark and remembers the choice; follows the system until then
