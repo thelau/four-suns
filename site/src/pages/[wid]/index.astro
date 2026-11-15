@@ -5,9 +5,9 @@ import PFMeta from "../../components/PFMeta.astro";
 import Base from "../../layouts/Base.astro";
 import Picture from "../../components/Picture.astro";
 import {
-  worlds, world, sections, worldChapters, sectionFigures, figure, hasFigure, longform,
+  worlds, world, sections, worldChapters, sectionFigures, figure, hasFigure, longform, album,
 } from "../../lib/content";
-import { worldUrl, sectionUrl, figureUrl, ogImage, longformAnchor, abs, lightbox, thumbUrl } from "../../lib/urls";
+import { visualUrl, worldUrl, sectionUrl, figureUrl, ogImage, longformAnchor, abs, lightbox, thumbUrl } from "../../lib/urls";
 import { plateNo } from "../../lib/present";
 import { TAG_KINDS, oneLine, mdInline } from "../../lib/markdown";
 import { glossify } from "../../lib/gloss";
@@ -24,6 +24,8 @@ const lfHome = new Map<string, string>();
 for (const s of sections(wid)) for (const lid of s.longform) if (!lfHome.has(lid)) lfHome.set(lid, s.id);
 const lfs = w.longform.map((lid) => ({ lf: longform(wid, lid), sid: lfHome.get(lid) })).filter((x) => x.sid);
 const nSections = sections(wid).length;
+const ve = album(wid);
+const veCount = ve ? ve.chapters.reduce((k, c) => k + c.items.filter((it) => hasFigure(it.fid)).length, 0) : 0;
 const og = hero ? { ...ogImage(hero), alt: hero.alt } : undefined;
 const real = [["A", "attested", w.canon_notes.attested], ["I", "invented", w.canon_notes.invented]].filter(([, , t]) => t) as [string, string, string][];
 const kind = (c: string) => TAG_KINDS.find((k) => k.code === c)!;
@@ -43,6 +45,7 @@ const gl = (html: string) => glossify(html, wid);
         <h1 id="wh-h" data-pagefind-meta="title">{w.universe}</h1>
         <div class="wh-lead" set:html={gl(mdInline(w.lead))} />
         <div class="resume-slot" data-resume={wid} hidden data-pagefind-ignore></div>
+        {ve && <a class="veentry" href={visualUrl(wid)} data-pagefind-ignore><b>Visual edition</b><span>{ve.title}: {veCount} pictures, one per screen</span></a>}
         <a class="jump" href="#contents" data-pagefind-ignore>Jump to the {nSections} topics <span aria-hidden="true">↓</span></a>
         <dl class="qa">
           <div><dt>The idea</dt><dd set:html={gl(escT(w.core))} /></div>

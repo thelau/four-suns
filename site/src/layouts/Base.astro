@@ -36,8 +36,10 @@ interface Props {
   noSearch?: boolean;
   /** where "Skip to content" lands: the article itself on pages with a contents rail (default: main) */
   skipTo?: string;
+  /** a full-screen page (the visual edition): no header, premise line, footer or lightbox */
+  bare?: boolean;
 }
-const { title, description, world, current, sid, ogImage, ogType = "website", jsonld, skipTo = "content" } = Astro.props;
+const { title, description, world, current, sid, ogImage, ogType = "website", jsonld, skipTo = "content", bare = false } = Astro.props;
 /** inside a civilisation, one line says what the site is: visitors often arrive deep, from a shared link or a search */
 const W = world ? worldOf(world) : null;
 const S = site();
@@ -83,7 +85,8 @@ const api = apiFor(Astro.url.pathname, worlds().map((w) => w.id));
       })();
     </script>
   </head>
-  <body>
+  <body class:list={[{ bare }]}>
+    {bare ? <slot /> : <>
     <a class="skip" href={`#${skipTo}`}>Skip to content</a>
     <Header world={world} current={current} sid={sid} />
     {W && (
@@ -100,5 +103,6 @@ const api = apiFor(Astro.url.pathname, worlds().map((w) => w.id));
       import { initLightbox } from "../scripts/lightbox";
       initLightbox();
     </script>
+    </>}
   </body>
 </html>

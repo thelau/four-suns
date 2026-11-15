@@ -27,6 +27,7 @@ export const canonUrl = (wid: string) => `/${wid}/canon/`;
 export const documentsUrl = (wid: string, id?: string) => `/${wid}/documents/${id ? id + "/" : ""}`;
 export const makingUrl = (id?: string) => `/making-of/${id ? id + "/" : ""}`;
 /** a civilisation's index of plates */
+export const visualUrl = (wid: string) => `/${wid}/visual/`;
 export const platesUrl = (wid: string) => `/${wid}/figures/`;
 export const atlasUrl = (wid?: string) => (wid ? `/atlas/${wid}/` : "/atlas/");
 
@@ -46,7 +47,7 @@ export function apiFor(path: string, wids: string[]) {
   if (a === "making-of") return `${API}/making-of.json`;
   if (a === "glossary") return `${API}/glossary.json`;
   if (!a || !wids.includes(a)) return `${API}/index.json`;
-  if (!b || b === "figures" && !c) return apiWorld(a);
+  if (!b || b === "figures" && !c || b === "visual") return apiWorld(a);
   if (b === "figures") return p[3] ? apiPanel(c, Number(p[3])) : apiFigure(c);
   if (b === "glossary") return `${API}/glossary.json`;
   if (b === "canon") return `${API}/worlds/${a}/canon.json`;

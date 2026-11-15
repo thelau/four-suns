@@ -1,0 +1,388 @@
+[
+ {
+  "key": "haud-digital-devices-in-hands-and-homes__p1",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "clasp end plate on the pouch (orig x 640-690, y 485-545): the faint scroll engraving is now crisp marks that read as letters ('IbE', a '2' below)",
+    "severity": "major"
+   },
+   {
+    "type": "over-processed",
+    "where": "white beads on the pouch front and clasp inlay melt into lumpy popcorn blobs at 100 %",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": true,
+  "fixed_since_r1": [],
+  "note": "Hands, screen and frame are sharper, but the r1 faults are still there at 2x: letter-like engraving on the clasp plate and lumpy beads. Keep the original."
+ },
+ {
+  "key": "haud-digital-digital-life-and-display-kit__p9",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "face",
+    "where": "eyes: brown irises turned blue-grey (orig ~(56,34,28) -> up ~(47,39,37), lit iris reads blue at 50 %)",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "diagonal sash (orig x 590-690, y 150-320): the scroll motif now reads as painted letters ('AEXAEA')",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "right wrist cuff (orig x 630-700, y 270-320): 'Enl' and 'ES'-like marks",
+    "severity": "major"
+   },
+   {
+    "type": "ornament",
+    "where": "sash and cuff motifs redrawn as blotchy stamped glyphs instead of scrolls",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "No r1 fault is fixed; the eye colour and the lettered sash both show at reader size."
+ },
+ {
+  "key": "haud-everyday-2035-everyday__p4",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "lowest skirt ribbon (orig x 555-745, y 615-645): the mottled print is redrawn as dense serif-like marks that read as rows of small letters ('SWTEREE')",
+    "severity": "major"
+   },
+   {
+    "type": "pre-existing",
+    "where": "top ~22 px show the gutter and feet of the neighbouring grid cell (in the original too)",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": true,
+  "fixed_since_r1": [
+   "iris colour: the eyes now stay dark brown"
+  ],
+  "note": "Face and quilting are better and the eye fault is fixed, but the ribbon script is still there. Keep the original."
+ },
+ {
+  "key": "haud-governance-governance-and-law__p8",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "ribbon skirt at the right edge (orig x 1130-1256, y 570-680): marks already in the original are now crisper and more legible as script ('bem NI', 'Danus', 'IIIn')",
+    "severity": "major"
+   },
+   {
+    "type": "new",
+    "where": "background woman behind the elder (orig x 510-600, y 180-270): her face was out of focus and is now invented sharp, which breaks the depth of field",
+    "severity": "minor"
+   },
+   {
+    "type": "face",
+    "where": "hugging woman's left eye (orig ~x 950, y 160) reads slightly blue-grey",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": true,
+  "fixed_since_r1": [
+   "velvet embroidery halos are gentler (acceptable at 50 %)"
+  ],
+  "note": "The faces are better (elder, father, boy, hugging women), but the ribbon text gets worse. The original carries the same marks, so refer it to the expert for a re-render of the cell."
+ },
+ {
+  "key": "haud-leisure-sport-music-and-objects__p5",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "face",
+    "where": "third walker (orig x 765-830, y 150-215): one milky blue-white eye, mouth sticking out like a tongue; rear walker (orig x 945-1010, y 180-245) has a melted, mask-like face; child on the sled (orig x 935-1000, y 280-345) has blue eyes and blue lips",
+    "severity": "critical"
+   },
+   {
+    "type": "face",
+    "where": "man (orig x 570-650, y 95-175): pale grey-blue irises, re-invented mouth",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "third walker's hat band (orig x 780-830, y 160-190) reads as 'ZTH' letters; rear walker's band shows 'IKA'-like marks",
+    "severity": "major"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "Small, soft faces are still re-invented even with face protection. Keep the original."
+ },
+ {
+  "key": "haud-ward-t2-timeline-part-2__p1",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "white embroidered flowers on the lower right of the dress front (orig x 600-700, y 420-530) read clearly as CJK characters; the hem roses (orig x 540-640, y 500-530) read as calligraphy",
+    "severity": "major"
+   },
+   {
+    "type": "over-processed",
+    "where": "embroidery reads as hard-edged paint with dark halos, not thread",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "The face is good, but the embroidery blocker is unchanged and if anything crisper."
+ },
+ {
+  "key": "haud-ward-var-age-youth-fashion-cycles-and-elders__p7",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "face",
+    "where": "baby (orig x 525-585, y 70-130): the left iris is grey-green and the right one brown, so the eyes do not match",
+    "severity": "major"
+   },
+   {
+    "type": "face",
+    "where": "father's irises cooled from brown to grey (orig ~(95,70,50) -> up ~(72,62,53))",
+    "severity": "minor"
+   },
+   {
+    "type": "ornament",
+    "where": "beaded strap and cradleboard band redrawn as blotchy stencil shapes; some 'W'/'M'-like forms on the board edge",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "The baby's eye mismatch from r1 is still there."
+ },
+ {
+  "key": "haud-ward-var-four-seasons-in-lake-effect-country__p8",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "diagonal front band (orig x 600-690, y 110-220): crisp 'eeeee' / 'R' glyph run",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "left cuff (orig x 500-590, y 230-300): marks read as 'HAR'/'KAN'",
+    "severity": "major"
+   },
+   {
+    "type": "face",
+    "where": "irises shifted from brown to neutral grey (orig ~(58,37,20) -> up ~(59,50,45))",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": true,
+  "fixed_since_r1": [],
+  "note": "The face is sharper, but the bands read as lettering, same as r1. The hat's 'S'/'J' squares are in the original too."
+ },
+ {
+  "key": "haud-ward-var-treaty-port-guests-influence-and-subcultures__p6",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "cream ribbon on the hem (orig x 500-750, y 455-500): the dots became handwriting ('ıoo Osh', 'FSA')",
+    "severity": "critical"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "right sleeve ribbon (orig x 670-755, y 230-290): 'ᗡ O RL ID'-like handwriting",
+    "severity": "critical"
+   },
+   {
+    "type": "face",
+    "where": "face re-invented (orig x 600-680, y 15-95): slimmer jaw, glossy beauty-retouch skin",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "The dress still carries new text. Keep the original."
+ },
+ {
+  "key": "inca-arch-t2-timeline-part-2__p4",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "walking man's sash, left end (orig x 20-70, y 315-345): the tocapu squares now read as CJK-like glyphs ('扁 野'); tiny at 50 % but clear at 100 %",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "right woman's bag weave (orig x 1180-1250, y 420-450): faint scribble lines like handwriting",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": true,
+  "fixed_since_r1": [
+   "walking man's eye and mouth now natural (no pale blind eye)"
+  ],
+  "note": "The r1 face blocker is fixed and all faces are good (seated woman, girl, balcony man, right woman). It fails only on the small glyph-like marks at the sash end. A borderline case for the expert: invisible at 50 %, legible as glyphs at 100 %."
+ },
+ {
+  "key": "inca-digital-devices-in-hands-and-homes__p4",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "frame's lower band (orig x 720-900, y 370-420): 'B P D k'-like glyphs, present in the original and now crisper",
+    "severity": "major"
+   },
+   {
+    "type": "over-processed",
+    "where": "grandmother's face (orig x 380-500, y 60-200): wrinkles carved as deep plastic grooves, a light streak under the eye; hands also over-ridged",
+    "severity": "major"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [
+   "child on the frame screen: face now coherent, eyes level, natural grin"
+  ],
+  "note": "The child is fixed, but the frame text gets worse and the wrinkles are over-carved. The original carries the frame glyphs too, so refer it to the expert."
+ },
+ {
+  "key": "inca-digital-screens-in-public__p5",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "nurse's tunic hem tag (orig x 230-300, y 440-520): 'SfC' already in the original, now sharper and more legible",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "nurse's diagonal sash (orig x 315-420, y 170-260): 'Ƨ' / '3E'-like glyph blocks sharper",
+    "severity": "major"
+   },
+   {
+    "type": "face",
+    "where": "nurse's downcast iris has an amber glint (minor colour drift)",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": true,
+  "fixed_since_r1": [],
+  "note": "Faces, hands, the llama pane and the vitals pane are good. The text defect is in the original too, so refer it to the expert for a re-render."
+ },
+ {
+  "key": "inca-display-markets-and-commerce__p4",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "blue skirt hem band (orig x 215-385, y 630-680): crisp 'OUCLO..GAOCA' letter run",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "yellow-tunic woman's dark hem (orig x 130-230, y 570-620): 'ɦG = ɾA' glyphs; dark tunic hem (orig x 540-650, y 510-560): 'IOɐIE'",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "red shawl hem tocapu (orig x 215-385, y 480-545): some squares read as 'A', 'π'",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": true,
+  "fixed_since_r1": [],
+  "note": "The wall, the sign and the train are cleaner, but the tocapu bands still read as letters."
+ },
+ {
+  "key": "inca-everyday-2035-everyday__p4",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "tupu pin disc (orig x 615-670, y 130-185): the mesh pattern still becomes a coin-like rim legend of letter shapes",
+    "severity": "major"
+   },
+   {
+    "type": "face",
+    "where": "irises slightly desaturated toward dark grey (right eye reads dark blue-grey at 100 %)",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": true,
+  "fixed_since_r1": [],
+  "note": "Face and quilt are sharper; the pin's lettering is unchanged since r1."
+ },
+ {
+  "key": "inca-food__p1",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "woman's tupu pin (orig x 800-860, y 255-310): the rim carries a clear inscription band ('C...' letter run)",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "skirt hem tocapu (orig x 670-930, y 655-696): 'LɘE'-like squares, faint in the original, now crisper",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": true,
+  "fixed_since_r1": [],
+  "note": "Faces, khipu cords and leaves are better; the pin inscription is unchanged since r1."
+ },
+ {
+  "key": "inca-ward-var-weather-and-altitude__p9",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "hat brim band (orig x 595-685, y 22-40): the white dots are now a row of tiny letters ('UKTP'), about 9 px high at 100 %",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "blue tocapu square on the sash (orig x 630-700, y 150-200): the stepped white edge's notches read as 'DAIA'",
+    "severity": "minor"
+   },
+   {
+    "type": "face",
+    "where": "irises desaturated from brown to grey-olive (orig ~(67,49,34) -> up ~(56,49,44))",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": true,
+  "fixed_since_r1": [],
+  "note": "Face, sash and bag are otherwise better; the brim row still fails. Close to passing: the marks are tiny at 50 %."
+ },
+ {
+  "key": "maya-everyday-2035-everyday__p2",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "shirt placket bands (orig x 585-670, y 140-370): speckled embroidery redrawn as crisp cut-outs that read as a column of glyphs ('ɔ+', 'TY', 'K', 'Ʉ')",
+    "severity": "major"
+   },
+   {
+    "type": "ornament",
+    "where": "placket and trouser side bands turned from stitched embroidery into flat stencil cut-outs",
+    "severity": "major"
+   },
+   {
+    "type": "face",
+    "where": "face re-invented (orig x 575-660, y 5-90): cleaner and more symmetric, different brows; acceptable but not the same man at 100 %",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "Same ornament blocker as r1. Keep the original."
+ }
+]

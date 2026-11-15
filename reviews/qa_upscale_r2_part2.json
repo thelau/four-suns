@@ -1,0 +1,398 @@
+[
+ {
+  "key": "maya-governance-governance-and-law__p7",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "face",
+    "where": "the faint pale spot under the man's (viewer-left) eye is still a crisp white dot that reads as a tear or bead; visible at 50 %",
+    "severity": "major"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [
+   "hair highlights no longer crunchy"
+  ],
+  "note": "Everything else is cleaner (knife hand, jars, baskets; jar bands not letter-like at 100 %). The face dot that failed r1 is unchanged, so keep the original. A one-pixel retouch of the dot in the upscale would make it usable, but code retouches are not the standing rule."
+ },
+ {
+  "key": "maya-occasions-2035-occasions__p5",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "yoke top border, left of centre: blurred dashes in the original are now crisp marks reading like 'e OIOI _BFC'",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "yoke top border right and sleeve hems: wave marks read as cursive 'wwnn' and 'LCR' (soft in the original, crisper now)",
+    "severity": "minor"
+   },
+   {
+    "type": "ornament-changed",
+    "where": "yoke flowers and bird still flattened to a cut-out look",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "Face (brown irises kept), legs and shoes are clean and better. The yoke border still reads as a line of writing; keep the original."
+ },
+ {
+  "key": "maya-rural-rural-life-and-farming__p8",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "face",
+    "where": "standing man's profile re-invented: dark notch at the lips, nose and chin reshaped",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "standing man's sash embroidery is a vertical column of red loops that reads like cursive handwriting",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "seated man's red shoulder band: white marks now read like vertical letters",
+    "severity": "major"
+   },
+   {
+    "type": "face",
+    "where": "seated man: two crisp white streaks in the hair (new highlights, read as clips)",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "Removes the original's mesh/dither pattern (real gain), but every r1 fault is still there. This panel wants a re-render, not an upscale."
+ },
+ {
+  "key": "maya-ward-t1-timeline-part-1__p2",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "skirt lowest red band, right end: pseudo-script from the original is now crisp and nearly legible ('CH SHII'); yellow scribble rows on the band also sharper",
+    "severity": "critical"
+   },
+   {
+    "type": "face",
+    "where": "face smoothed and partly re-invented (nose, brows, skin); same woman but plastic-leaning",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "Brown irises kept, beads and hands fine. The skirt script is a blocker in both versions and the upscale makes it worse. Keep the original; the original's skirt band stays logged for a fix."
+ },
+ {
+  "key": "maya-ward-var-dark-and-coloured-grounds-of-the-capital__p1",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "eyes",
+    "where": "both irises shifted from brown to grey/green-grey (viewer-left darkest-pixel mean orig 72,54,50 vs up 63,62,64); visible at 50 %",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "blouse hem scribble at bottom left slightly crisper ('BRC'), present in the original",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "Clothing, skin and wrap are clean. The iris colour shift that failed r1 is still there. Keep the original."
+ },
+ {
+  "key": "maya-ward-var-occupation-and-heat-season-dress__p7",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "headlamp strap: blurred specks became distinct small symbols (triangle, leaf, dots) that read as a printed label",
+    "severity": "major"
+   },
+   {
+    "type": "new-content",
+    "where": "small ruler-like marks on the lamp lens rim",
+    "severity": "minor"
+   },
+   {
+    "type": "eyes",
+    "where": "irises shifted from brown to blue-grey, right eye clearly blue (new since r1)",
+    "severity": "major"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "Coverall, reflective tape and boots are better. The strap label persists and the eyes now fail too. Keep the original."
+ },
+ {
+  "key": "maya-ward-var-residents-by-district-and-income__p1",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "viewer-left sleeve band: blue shapes read 'ASAA' more clearly; red trim marks above read as '8', 'D' letter forms",
+    "severity": "major"
+   },
+   {
+    "type": "eyes",
+    "where": "irises shifted from brown to green-grey (viewer-left) and blue-grey (right) (new since r1)",
+    "severity": "major"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [
+   "right earring now a plain jade drop, no 'JC' hook"
+  ],
+  "note": "Face shape, pot and hands are good. Sleeve pseudo-text persists and the eye colour now fails. Keep the original."
+ },
+ {
+  "key": "maya-ward-var-the-mayan-language-groups-of-the-league__p7",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "belt band: soft marks now read as a printed line of text ('...oCitine ... J(@...')",
+    "severity": "critical"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "skirt brocade bands: soft dots became rows of distinct glyph-like characters",
+    "severity": "critical"
+   },
+   {
+    "type": "eyes",
+    "where": "irises shifted from brown to blue-grey",
+    "severity": "major"
+   },
+   {
+    "type": "over-processed",
+    "where": "huipil diamonds painted and crunchy",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "Worse than r1 in one place (the belt now reads as text). Keep the original."
+ },
+ {
+  "key": "maya-ward-var-yucatec-lowland-kingdom-city-and-coast__p9",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "bracelet: beads merged into a solid band carrying a letter string ('uhfeeil')",
+    "severity": "critical"
+   },
+   {
+    "type": "ornament-changed",
+    "where": "bracelet redrawn from beads to a printed bangle",
+    "severity": "major"
+   },
+   {
+    "type": "eyes",
+    "where": "irises shifted from brown to grey-blue (new since r1)",
+    "severity": "major"
+   },
+   {
+    "type": "ornament-changed",
+    "where": "placket embroidery flattened into painted blobs; blue strip marks slightly letter-like",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "Hat, face shape and trousers are better, but a lettered bracelet is a blocker. Keep the original."
+ },
+ {
+  "key": "mexica-food__p7",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "jug body panel: maze ornament reads as dense calligraphic script; rim band shows 'Gnnn'-like letter forms",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "pourer's neckline motifs read more like letters ('Ab', 'B'); earring disc gained a 'G'-like glyph",
+    "severity": "minor"
+   },
+   {
+    "type": "face",
+    "where": "seated man's profile eye: a black pupil dot sits on the profile edge (odd in the original too, sharper now)",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "Faces, hands, the pour and the cup are sharper and true. The jug still looks inscribed. Keep the original."
+ },
+ {
+  "key": "mexica-geo-leaders-and-offices__p4",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "white-robed elder's chest patch: crisp new letters 'EUB' under the red flower",
+    "severity": "critical"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "blue robe hem band, top left: a crisp word-like mark ('Jobb'); band blocks read 'WKG'-like",
+    "severity": "major"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "All four faces are clean and true, irises dark. New lettering on the chest patch makes it worse than r1 there. Keep the original."
+ },
+ {
+  "key": "mexica-occasions-2035-occasions__p6",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "viewer-left armband: blurry tag is now a crisp gold segmented label, brand-like",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "hip strap at viewer-right: blurry white patch is now a printed logo-like label",
+    "severity": "major"
+   },
+   {
+    "type": "eyes",
+    "where": "viewer-left iris shifted from brown to blue-grey",
+    "severity": "major"
+   },
+   {
+    "type": "pre-existing",
+    "where": "thin strip of the neighbouring grid panel along the top edge, in both",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [
+   "armband label less legible than r1's gold lettering"
+  ],
+  "note": "Body, loincloth and ball are fine. Label-like marks and the eye shift still fail it. Keep the original; the top strip needs a crop in either version."
+ },
+ {
+  "key": "mexica-religion-religion-and-ritual-calendar__p9",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "new-content",
+    "where": "young woman's collar, right side: a small human head/face cameo in the ornament, plus 'B' and 'kres'-like marks",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "her front placket reads as vertical script; cuff roundels read '0%a', hem roundels read '9', '$'",
+    "severity": "major"
+   },
+   {
+    "type": "ornament-changed",
+    "where": "collar and placket ornament redrawn, not just sharpened",
+    "severity": "major"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "Faces, water, posts and boat are good. The ornament is still redrawn with a figure and letter-like roundels. Keep the original."
+ },
+ {
+  "key": "mexica-rural-rural-life-and-farming__p6",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "pseudo-text",
+    "where": "trouser cuff bands read as letter strings ('OMCG', 'OOQLB'), crisper than the original",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "right shoulder of the yoke: a clear 'C' (in the original too, crisper now); hem band shapes read 'PAfA'",
+    "severity": "minor"
+   },
+   {
+    "type": "face",
+    "where": "small white tooth-like mark on the lower lip",
+    "severity": "minor"
+   },
+   {
+    "type": "pre-existing",
+    "where": "turkey head merged with a cactus pad (left middle), in both",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "Turkeys, trees and solar roofs are better. The cuff bands still read as words. Keep the original."
+ },
+ {
+  "key": "mexica-ward-var-elders-officials-and-clergy__p5",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "eyes",
+    "where": "both irises now grey-blue (r1: only the left); original brown (darkest-pixel B-R shift from -23 to -13)",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "viewer-left sleeve band roundels read as '9a6o' numerals, crisper than the original",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [
+   "the two eyes now match each other"
+  ],
+  "note": "Robe, eye-roundel bands and copper bells are clean. Both irises are now the wrong colour. Keep the original."
+ },
+ {
+  "key": "mexica-ward-var-mixed-crowd-market-day__p9",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "eyes",
+    "where": "near iris shifted from brown to blue-grey",
+    "severity": "major"
+   },
+   {
+    "type": "face",
+    "where": "small white highlight under the near eye",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "Same as r1: jacket, trousers and sandals are better and the face shape is true; only the eye colour fails it. Keep the original."
+ },
+ {
+  "key": "mexica-ward-var-workers-and-occupations__p1",
+  "verdict": "FAIL",
+  "faults": [
+   {
+    "type": "eyes",
+    "where": "both irises shifted from brown to blue-grey",
+    "severity": "major"
+   },
+   {
+    "type": "pseudo-text",
+    "where": "trouser cuff red scroll band reads somewhat like script, as in the original, slightly crisper",
+    "severity": "minor"
+   }
+  ],
+  "better_than_original": false,
+  "fixed_since_r1": [],
+  "note": "Hand on the staff, patches and quilting are good. The eye colour change still fails it. Keep the original."
+ }
+]

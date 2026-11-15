@@ -1263,3 +1263,12 @@ dialog .toast { position: fixed; }
 /* a grid plate's own page: its pictures as a gallery (the grid is never one image) */
 .fp-gal { padding-block: 8px 28px; }
 .fp-gal .pseq { gap: 32px 24px; }
+
+/* entry to the visual edition on a civilisation's home page */
+.veentry { display: grid; gap: 4px; justify-self: start; margin: 4px 0 6px; padding: 14px 18px; border-radius: var(--radius); background: #141412; color: #f2f1ec; text-decoration: none; max-width: 30rem; }
+.veentry b { font: 500 1.05rem/1.2 var(--body); }
+.veentry b::after { content: " →"; }
+.veentry span { font: 400 0.92rem/1.4 var(--body); color: #c9c7bf; }
+.veentry:hover, .veentry:focus-visible { background: #000; }
+:root[data-theme-resolved="dark"] .veentry { background: #f2f1ec; color: #141412; }
+:root[data-theme-resolved="dark"] .veentry span { color: #4a4843; }

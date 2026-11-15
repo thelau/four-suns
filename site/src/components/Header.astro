@@ -1,8 +1,8 @@
 ---
 // Site header. Outside a civilisation: the brand, the list of civilisations, About and Data. Inside one: the
 // civilisation menu, then that civilisation's own pages (contents, atlas, plates, glossary), and search scoped to it.
-import { world, canonCard, documents } from "../lib/content";
-import { worldUrl, atlasUrl, platesUrl, glossaryUrl, canonUrl, documentsUrl } from "../lib/urls";
+import { world, canonCard, documents, album } from "../lib/content";
+import { worldUrl, visualUrl, atlasUrl, platesUrl, glossaryUrl, canonUrl, documentsUrl } from "../lib/urls";
 import Icon from "./Icon.astro";
 import CivMenu from "./CivMenu.astro";
 interface Props { world?: string; current?: string; sid?: string }
@@ -12,6 +12,7 @@ const cur = (k: string) => (current === k ? "page" : undefined);
 const links = w
   ? [
       { k: "contents", href: worldUrl(w.id), label: "Contents" },
+      ...(album(w.id) ? [{ k: "visual", href: visualUrl(w.id), label: "Visual edition" }] : []),
       { k: "atlas", href: atlasUrl(w.id), label: "Atlas" },
       { k: "plates", href: platesUrl(w.id), label: "Plates" },
       { k: "glossary", href: glossaryUrl(undefined, w.id), label: "Glossary" },

@@ -1,0 +1,216 @@
+---
+// The visual edition of one civilisation: its best pictures, one per screen, in the order its world expert set
+// (content/album/<wid>.json), with chapter cards and a caption the reader opens. The main site stays the place for
+// detail: every picture links to its own page. Paging: arrow keys, space, swipe or scroll (vertical snap).
+import Base from "../../layouts/Base.astro";
+import { worlds, world, album, figure, hasFigure, type AlbumItem } from "../../lib/content";
+import { FORMATS, panelSizes, panelSrcset, sizesOf, srcset, panelUrl, figureUrl, worldUrl, panelImgUrl, imgUrl } from "../../lib/urls";
+
+export function getStaticPaths() {
+  return worlds().filter((w) => album(w.id)).map((w) => ({ params: { wid: w.id } }));
+}
+const { wid } = Astro.params as { wid: string };
+const w = world(wid);
+const A = album(wid)!;
+
+type Slide =
+  | { t: "cover" }
+  | { t: "chapter"; no: number; title: string; intro?: string; count: number }
+  | { t: "pic"; it: AlbumItem; ch: string; no: number };
+const slides: Slide[] = [{ t: "cover" }];
+let no = 0;
+A.chapters.forEach((c, ci) => {
+  const items = c.items.filter((it) => hasFigure(it.fid));
+  slides.push({ t: "chapter", no: ci + 1, title: c.title, intro: c.intro, count: items.length });
+  for (const it of items) slides.push({ t: "pic", it, ch: c.title, no: ++no });
+});
+const total = no;
+
+/** sources of one item: a panel's own files, or the whole figure (a single photograph, a map, a plate) */
+function pic(it: AlbumItem) {
+  const f = figure(it.fid);
+  const p = it.n ? panelSizes(f, it.n) : null;
+  if (it.n && p) {
+    return { f, w: p.width, h: p.height, set: (ext: string) => panelSrcset(f, it.n!, ext), href: panelUrl(f, it.n), full: p.full,
+      fallback: panelImgUrl(f.id, it.n, p.sizes[Math.min(2, p.sizes.length - 1)].w, "jpg") };
+  }
+  const s = sizesOf(f);
+  return { f, w: s.width, h: s.height, set: (ext: string) => srcset(f, ext), href: figureUrl(f), full: true,
+    fallback: imgUrl(f.id, s.sizes[Math.min(2, s.sizes.length - 1)].w, "jpg") };
+}
+const first = slides.find((s) => s.t === "pic") as Extract<Slide, { t: "pic" }> | undefined;
+const og = first ? (() => { const p = pic(first.it); return { url: p.fallback, w: 1280, h: Math.round((1280 * p.h) / p.w), alt: first.it.title }; })() : undefined;
+---
+<Base title={`${A.title} · Visual edition`} description={`${w.universe} in ${total} pictures: ${A.intro}`} world={wid} current="visual" bare ogImage={og}>
+  <div class="ve" id="ve" data-total={total}>
+    <div class="ve-bar" data-ve-bar>
+      <a class="ve-exit" href={worldUrl(wid)} aria-label={`Leave the visual edition, back to ${w.universe}`}><span aria-hidden="true">←</span> {w.universe}</a>
+      <span class="ve-where" aria-live="polite" data-ve-where></span>
+      <span class="ve-tools">
+        <button type="button" class="ve-btn" data-ve-cap aria-pressed="false" title="Captions (C)">Captions</button>
+        <button type="button" class="ve-btn" data-ve-fs title="Full screen (F)">Full screen</button>
+      </span>
+      <span class="ve-prog" aria-hidden="true"><i data-ve-prog></i></span>
+    </div>
+    <main class="ve-track" id="content" tabindex="-1" data-ve-track>
+      {slides.map((s, i) => s.t === "cover" ? (
+        <section class="ve-s ve-cover" id="s0" data-i={i} aria-label="Cover">
+          <div class="ve-cv">
+            <p class="ve-k">Four Suns · Visual edition</p>
+            <h1>{A.title}</h1>
+            <p class="ve-intro">{A.intro}</p>
+            <p class="ve-meta">{total} pictures in {A.chapters.length} chapters</p>
+            <a class="ve-start" href="#s1" data-ve-next>Begin <span aria-hidden="true">↓</span></a>
+            <p class="ve-help">Arrow keys, space or swipe to turn the page · C shows the captions · F for full screen</p>
+            <p class="ve-turn">Turn your phone sideways: the pictures are wide.</p>
+          </div>
+        </section>
+      ) : s.t === "chapter" ? (
+        <section class="ve-s ve-ch" id={`s${i}`} data-i={i} data-ch={s.title} aria-label={`Chapter ${s.no}: ${s.title}`}>
+          <div class="ve-cv">
+            <p class="ve-k">Chapter {String(s.no).padStart(2, "0")}</p>
+            <h2>{s.title}</h2>
+            {s.intro && <p class="ve-intro">{s.intro}</p>}
+          </div>
+        </section>
+      ) : (() => {
+        const p = pic(s.it);
+        return (
+          <section class={`ve-s ve-pic k-${s.it.kind}`} id={`s${i}`} data-i={i} data-ch={s.ch} data-no={s.no} aria-label={s.it.title}>
+            <picture>
+              {FORMATS.map((F) => <source type={F.type} srcset={p.set(F.ext)} sizes="100vw" />)}
+              <img src={p.fallback} width={p.w} height={p.h} alt={`${s.it.title}. ${s.it.caption}`} loading={s.no <= 2 ? "eager" : "lazy"} decoding="async" />
+            </picture>
+            <div class="ve-cap">
+              <p class="ve-t"><span class="ve-no">{s.no}</span> {s.it.title}</p>
+              <div class="ve-more">
+                <p>{s.it.caption}</p>
+                <a href={p.href}>About this picture <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </section>
+        );
+      })())}
+      <section class="ve-s ve-ch ve-end" id={`s${slides.length}`} data-i={slides.length} aria-label="End">
+        <div class="ve-cv">
+          <p class="ve-k">End of the visual edition</p>
+          <h2>{w.universe}</h2>
+          <p class="ve-intro">Every picture has its own page in the main site, with the full story around it.</p>
+          <p class="ve-links"><a href={worldUrl(wid)}>The topics of {w.universe}</a> <a href="#s0" data-ve-top>Back to the cover</a></p>
+        </div>
+      </section>
+    </main>
+  </div>
+</Base>
+
+<style is:global>
+  body.bare { margin: 0; background: #0c0c0b; color: #ecebe6; overflow: hidden; }
+  .ve { position: fixed; inset: 0; background: #0c0c0b; }
+  .ve-track { position: absolute; inset: 0; overflow-y: auto; scroll-snap-type: y mandatory; overscroll-behavior: contain; outline: none; scrollbar-width: none; }
+  .ve-track::-webkit-scrollbar { display: none; }
+  .ve-s { position: relative; height: 100vh; height: 100dvh; scroll-snap-align: start; scroll-snap-stop: always; display: grid; place-items: center; overflow: hidden; }
+  .ve-pic picture, .ve-pic img { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .ve-pic img { object-fit: contain; background: #0c0c0b; }
+  .ve-pic.k-map img, .ve-pic.k-plate img { padding: 56px 16px 72px; box-sizing: border-box; }
+  .ve-cv { max-width: 40rem; padding: 0 24px; text-align: center; }
+  .ve-k { font: 500 12px/1.4 "IBM Plex Mono", monospace; letter-spacing: .14em; text-transform: uppercase; color: #a9a69b; margin: 0 0 18px; }
+  .ve h1, .ve h2 { font-family: Newsreader, Georgia, serif; font-weight: 400; margin: 0; letter-spacing: -.01em; color: #f4f3ee; }
+  .ve h1 { font-size: clamp(36px, 6vw, 76px); line-height: 1.04; }
+  .ve h2 { font-size: clamp(32px, 5vw, 64px); line-height: 1.06; }
+  .ve-intro { font: 400 clamp(17px, 1.6vw, 21px)/1.5 Newsreader, Georgia, serif; color: #d5d3cb; margin: 22px auto 0; max-width: 34rem; }
+  .ve-meta, .ve-help { font: 400 14px/1.5 "Inter Tight Variable", system-ui, sans-serif; color: #a9a69b; margin: 22px 0 0; }
+  .ve-help { font-size: 13px; color: #85827a; margin-top: 40px; }
+  .ve-start { display: inline-block; margin-top: 30px; padding: 12px 22px; border: 1px solid #5d5b55; border-radius: 999px; color: #f4f3ee; text-decoration: none; font: 500 15px/1 "Inter Tight Variable", system-ui, sans-serif; }
+  .ve-start:hover, .ve-start:focus-visible { background: #f4f3ee; color: #0c0c0b; }
+  .ve-links { display: flex; gap: 22px; justify-content: center; flex-wrap: wrap; margin-top: 28px; font: 500 15px/1.4 "Inter Tight Variable", system-ui, sans-serif; }
+  .ve-links a, .ve-more a { color: #f4f3ee; }
+  .ve-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 48px max(16px, 3vw) max(18px, env(safe-area-inset-bottom)); background: linear-gradient(transparent, rgba(8, 8, 7, .78)); pointer-events: none; }
+  .ve-cap > * { pointer-events: auto; max-width: 44rem; }
+  .ve-t { margin: 0; font: 400 clamp(16px, 1.5vw, 20px)/1.35 Newsreader, Georgia, serif; color: #f4f3ee; text-shadow: 0 1px 8px rgba(0, 0, 0, .6); }
+  .ve-no { font: 500 12px/1 "IBM Plex Mono", monospace; color: #bdbab0; margin-right: 10px; vertical-align: 2px; }
+  .ve-more { display: none; margin-top: 8px; font: 400 15px/1.55 "Inter Tight Variable", system-ui, sans-serif; color: #e2e0d8; }
+  .ve-more p { margin: 0 0 8px; }
+  .ve.caps .ve-more { display: block; }
+  .ve-bar { position: absolute; z-index: 2; left: 0; right: 0; top: 0; display: flex; align-items: center; gap: 16px; padding: max(10px, env(safe-area-inset-top)) max(16px, 3vw) 10px; background: linear-gradient(rgba(8, 8, 7, .7), transparent); font: 500 14px/1.2 "Inter Tight Variable", system-ui, sans-serif; transition: opacity .4s; }
+  .ve.idle .ve-bar { opacity: 0; }
+  .ve-exit { color: #f4f3ee; text-decoration: none; white-space: nowrap; }
+  .ve-where { flex: 1; min-width: 0; color: #bdbab0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: center; }
+  .ve-tools { display: flex; gap: 8px; }
+  .ve-btn { background: rgba(20, 20, 18, .55); color: #f4f3ee; border: 1px solid #4a4843; border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+  .ve-btn[aria-pressed="true"] { background: #f4f3ee; color: #0c0c0b; }
+  .ve-prog { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: rgba(255, 255, 255, .08); }
+  .ve-prog i { display: block; height: 100%; width: 0; background: #d8d5ca; transition: width .3s; }
+  @media (max-width: 640px) {
+    .ve-where { display: none; }
+    .ve-bar { justify-content: space-between; }
+    [data-ve-fs] { display: none; }
+  }
+  .ve-turn { display: none; font: 400 14px/1.5 "Inter Tight Variable", system-ui, sans-serif; color: #c9c7bf; margin: 18px 0 0; }
+  @media (orientation: portrait) and (max-width: 700px) { .ve-turn { display: block; } .ve-help { display: none; } }
+  @media (prefers-reduced-motion: reduce) { .ve-bar, .ve-prog i { transition: none; } }
+</style>
+
+<script>
+  const ve = document.getElementById("ve")!;
+  const track = ve.querySelector<HTMLElement>("[data-ve-track]")!;
+  const slides = [...track.querySelectorAll<HTMLElement>(".ve-s")];
+  const where = ve.querySelector<HTMLElement>("[data-ve-where]")!;
+  const prog = ve.querySelector<HTMLElement>("[data-ve-prog]")!;
+  const capBtn = ve.querySelector<HTMLButtonElement>("[data-ve-cap]")!;
+  const fsBtn = ve.querySelector<HTMLButtonElement>("[data-ve-fs]")!;
+  const total = Number(ve.dataset.total);
+  let cur = 0;
+
+  const go = (i: number, smooth = true) => {
+    i = Math.max(0, Math.min(slides.length - 1, i));
+    slides[i].scrollIntoView({ behavior: smooth && !matchMedia("(prefers-reduced-motion: reduce)").matches ? "smooth" : "auto" });
+  };
+  const show = (i: number) => {
+    cur = i;
+    const s = slides[i];
+    const no = s.dataset.no ? Number(s.dataset.no) : 0;
+    where.textContent = s.dataset.ch ? (no ? `${s.dataset.ch} · ${no} / ${total}` : s.dataset.ch) : "";
+    prog.style.width = `${(i / (slides.length - 1)) * 100}%`;
+    history.replaceState(null, "", i ? `#s${i}` : location.pathname);
+  };
+  const io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) show(Number((e.target as HTMLElement).dataset.i)); }, { root: track, threshold: 0.6 });
+  slides.forEach((s) => io.observe(s));
+
+  // captions: off by default, remembered for this reader
+  const setCaps = (on: boolean) => {
+    ve.classList.toggle("caps", on); capBtn.setAttribute("aria-pressed", String(on));
+    try { localStorage.setItem("fs-ve-caps", on ? "1" : "0"); } catch (e) {}
+  };
+  try { setCaps(localStorage.getItem("fs-ve-caps") === "1"); } catch (e) {}
+  capBtn.addEventListener("click", () => setCaps(!ve.classList.contains("caps")));
+
+  const toggleFs = () => { if (document.fullscreenElement) document.exitFullscreen(); else ve.requestFullscreen?.().catch(() => {}); };
+  fsBtn.addEventListener("click", toggleFs);
+  if (!document.fullscreenEnabled) fsBtn.hidden = true;
+
+  ve.querySelectorAll<HTMLAnchorElement>("[data-ve-next]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); go(1); }));
+  ve.querySelectorAll<HTMLAnchorElement>("[data-ve-top]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); go(0); }));
+
+  addEventListener("keydown", (e) => {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const k = e.key;
+    if (["ArrowRight", "ArrowDown", "PageDown", " "].includes(k)) { e.preventDefault(); go(cur + (e.shiftKey && k === " " ? -1 : 1)); }
+    else if (["ArrowLeft", "ArrowUp", "PageUp"].includes(k)) { e.preventDefault(); go(cur - 1); }
+    else if (k === "Home") { e.preventDefault(); go(0); }
+    else if (k === "End") { e.preventDefault(); go(slides.length - 1); }
+    else if (k === "c" || k === "C") setCaps(!ve.classList.contains("caps"));
+    else if (k === "f" || k === "F") toggleFs();
+    else if (k === "Escape" && !document.fullscreenElement) location.href = ve.querySelector<HTMLAnchorElement>(".ve-exit")!.href;
+  });
+
+  // the bar fades after a few seconds without movement, and comes back on any input
+  let t = 0;
+  const wake = () => { ve.classList.remove("idle"); clearTimeout(t); t = window.setTimeout(() => ve.classList.add("idle"), 2600); };
+  ["mousemove", "keydown", "touchstart", "scroll"].forEach((ev) => (ev === "scroll" ? track : window).addEventListener(ev, wake, { passive: true }));
+  wake();
+
+  // open where the link points (#s12), else at the cover
+  const m = /^#s(\d+)$/.exec(location.hash);
+  if (m) go(Number(m[1]), false);
+  track.focus({ preventScroll: true });
+</script>

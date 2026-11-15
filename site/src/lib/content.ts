@@ -137,6 +137,15 @@ export const figure = (fid: string) => {
 };
 export const hasFigure = (fid: string | undefined | null) => !!fid && figIndex().has(fid);
 
+/** the visual edition of one civilisation (content/album/<wid>.json, sequenced by its world expert), or null */
+export interface AlbumItem { fid: string; n: number | null; kind: "photo" | "map" | "plate"; title: string; caption: string }
+export interface Album { world: string; title: string; intro: string; chapters: { id: string; title: string; intro?: string; items: AlbumItem[] }[] }
+export const album = (wid: string): Album | null =>
+  memo(`album:${wid}`, () => {
+    const p = join(CONTENT_DIR, "album", `${wid}.json`);
+    return existsSync(p) ? readJson<Album>(p) : null;
+  });
+
 export const glossary = () => memo("glossary", () => readJson<Term[]>(join(CONTENT_DIR, "glossary.json")));
 
 export const geoFile = (wid: string, name: "world_states" | "city_plan") =>

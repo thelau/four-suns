@@ -27,6 +27,10 @@ const WIDTHS_ONE = [640, 960, 1280, 1920, 2880, 3840];
 // local, so a missing file falls back to the panel cut out of the grid
 const PM_FILE = join(CONTENT, "panel_masters.json");
 const PANEL_MASTERS = existsSync(PM_FILE) ? JSON.parse(readFileSync(PM_FILE, "utf8")) : {};
+// real gutters of grids whose row or column lines sit off the even split (work/grid_gutters.py, 15 Nov 2026):
+// { fid: { xs: [x0, x1, ...], ys: [...], size: [W, H] } }, each column/row spanning xs[2c]..xs[2c+1]
+const GG_FILE = join(REPO, "content/grid_geometry.json");
+const GRID_GEOMETRY = existsSync(GG_FILE) ? JSON.parse(readFileSync(GG_FILE, "utf8")) : {};
 const isGrid = (fig) => fig.form === "photo-grid" && (fig.cells || []).length > 1;
 const ladder = (W, list) => { const l = list.filter((w) => w <= W); if (!l.length || W > l[l.length - 1] * 1.08) l.push(W); return l; };
 const FORMATS = {
@@ -124,10 +128,18 @@ async function panel(fig, n, gridSrc, W, H, dir) {
   } else {
     const i = n - 1, cw = W / fig.cols, ch = H / fig.rows, g = Math.round((12 * W) / 3840);
     box = { left: Math.round((i % fig.cols) * cw) + g, top: Math.round(Math.floor(i / fig.cols) * ch) + g, width: Math.round(cw) - 2 * g, height: Math.round(ch) - 2 * g };
+    const gg = GRID_GEOMETRY[fig.id];
+    if (gg && gg.size[0] === W && gg.size[1] === H) {
+      // cut inside the real gutters: g at the outer frame, a few pixels off each inner gutter's edge
+      const c = i % fig.cols, r = Math.floor(i / fig.cols), t = Math.round((4 * W) / 3840);
+      const x0 = gg.xs[2 * c] + (c === 0 ? g : t), x1 = gg.xs[2 * c + 1] - (c === fig.cols - 1 ? g : t);
+      const y0 = gg.ys[2 * r] + (r === 0 ? g : t), y1 = gg.ys[2 * r + 1] - (r === fig.rows - 1 ? g : t);
+      box = { left: x0, top: y0, width: x1 - x0, height: y1 - y0 };
+    }
     pw = box.width; ph = box.height;
   }
   const sizes = ladder(pw, WIDTHS_ONE).map((w) => ({ w, h: Math.round((ph * w) / pw) }));
-  const tag = join(dir, `p${n}.src`), want = `${single ? "single" : "grid"}:${src}`;
+  const tag = join(dir, `p${n}.src`), want = `${single ? `single:${src}:${pw}x${ph}` : `grid:${src}:${box.left},${box.top},${box.width},${box.height}`}`;
   const files = sizes.flatMap(({ w }) => Object.keys(FORMATS).map((ext) => join(dir, `p${n}-${w}.${ext}`)));
   const mt = statSync(src).mtimeMs;
   const fresh = !FORCE && existsSync(tag) && readFileSync(tag, "utf8") === want && files.every((p) => existsSync(p) && statSync(p).mtimeMs >= mt);
