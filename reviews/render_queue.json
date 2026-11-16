@@ -2986,6 +2986,16 @@
    ],
    "hard": [
     {
+     "id": "atlas_above_p5",
+     "register": "r147",
+     "wave": 8,
+     "priority": 1,
+     "d": "hard",
+     "why": "Drone Templo Mayor precinct, stairs, Ehecatl temple",
+     "fails": 0,
+     "key": true
+    },
+    {
      "id": "city_kit_p8",
      "register": "r147",
      "wave": 8,
@@ -4018,16 +4028,6 @@
      "why": "Serpent incline funicular on tower flank",
      "fails": 0,
      "reason": "new mechanism (serpent incline, atrium ramp car): needs a drawn mechanism reference first"
-    },
-    {
-     "id": "atlas_above_p5",
-     "register": "r147",
-     "wave": 8,
-     "priority": 1,
-     "d": "hard",
-     "why": "Drone Templo Mayor precinct, stairs, Ehecatl temple",
-     "fails": 0,
-     "reason": "needs a code-drawn Templo Mayor elevation (one platform, two parallel stairs, two shrines) as the last reference; then it is the family key, first on the hard track"
     },
     {
      "id": "geo_2_p7",
