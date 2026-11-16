@@ -158,8 +158,43 @@ async function panel(fig, n, gridSrc, W, H, dir) {
   return { entry: { width: pw, height: ph, sizes, full: !!single }, made };
 }
 
+// The reference sheets shown on each civilisation's Essentials page (content/references/<wid>.json): the drawings and
+// ornament sheets new pictures are made from. Files at .cache.nosync/img/ref-<wid>-<id>/<w>.<ext>; sizes in
+// src/generated/references.json.
+const REF_MANIFEST = join(SITE, "src", "generated", "references.json");
+async function references() {
+  const dir = join(CONTENT, "references"), out = {};
+  if (!existsSync(dir)) return out;
+  for (const f of readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
+    const { world, items } = JSON.parse(readFileSync(join(dir, f), "utf8"));
+    out[world] = {};
+    for (const it of items) {
+      const src = join(REPO, it.path);
+      if (!existsSync(src)) { console.warn(`  reference missing: ${it.path}`); continue; }
+      const d = join(OUT, `ref-${world}-${it.id}`);
+      mkdirSync(d, { recursive: true });
+      const m = await sharp(src).metadata(), mt = statSync(src).mtimeMs;
+      const sizes = ladder(m.width, [640, 1280, 1920]).map((w) => ({ w, h: Math.round((m.height * w) / m.width) }));
+      const files = sizes.flatMap(({ w }) => Object.keys(FORMATS).map((ext) => join(d, `${w}.${ext}`)));
+      if (FORCE || !files.every((p) => existsSync(p) && statSync(p).mtimeMs >= mt)) {
+        if (QUICK) { out[world][it.id] = { width: m.width, height: m.height, sizes }; continue; }
+        for (const { w } of sizes) {
+          const base = await sharp(src).resize({ width: w, kernel: "lanczos3" }).flatten({ background: "#ffffff" }).toColourspace("srgb").toBuffer();
+          await Promise.all(Object.entries(FORMATS).map(([ext, enc]) => enc(sharp(base)).toFile(join(d, `${w}.${ext}`))));
+        }
+      }
+      out[world][it.id] = { width: m.width, height: m.height, sizes };
+    }
+  }
+  return out;
+}
+
 async function main() {
   const t0 = Date.now();
+  if (!ONLY.length) {
+    mkdirSync(dirname(REF_MANIFEST), { recursive: true });
+    writeFileSync(REF_MANIFEST, JSON.stringify(await references(), null, 1) + "\n");
+  }
   let all = figures();
   if (ONLY.length) all = all.filter((f) => ONLY.includes(f.id));
   const prev = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, "utf8")) : {};

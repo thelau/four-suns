@@ -64,6 +64,8 @@ export const FORMATS = [
 ] as const;
 
 export const imgUrl = (fid: string, w: number, ext: string) => `/img/${fid}/${w}.${ext}`;
+/** a reference sheet's image file (scripts/build-images.mjs, content/references/<wid>.json) */
+export const refImgUrl = (wid: string, id: string, w: number, ext: string) => `/img/ref-${wid}-${id}/${w}.${ext}`;
 
 /** derivative sizes for a figure: from the image manifest, or the standard ladder computed from the master */
 export function sizesOf(f: Figure) {

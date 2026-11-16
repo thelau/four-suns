@@ -2,10 +2,10 @@
 // (src/lib/openapi.ts); scripts/check.mjs validates every generated file against it.
 import {
   site, worlds, world, sections, section, readingOrder, chapterOf, worldChapters, sectionFigures, figure, figures,
-  hasFigure, longform, glossary, cellBoxes, neighbours, queueOf, promptItems, canonCard, documents, openQuestions, makingOf, type Figure,
+  hasFigure, longform, glossary, cellBoxes, neighbours, queueOf, promptItems, canonCard, documents, openQuestions, makingOf, references, type Figure,
 } from "./content";
 import {
-  abs, SITE_URL, API, worldUrl, sectionUrl, figureUrl, panelUrl, apiPanel, apiWorld, apiSection, apiFigure, apiGeo, imgUrl, sizesOf, panelSizes, panelImgUrl, FORMATS, atlasUrl,
+  abs, refImgUrl, SITE_URL, API, worldUrl, sectionUrl, figureUrl, panelUrl, apiPanel, apiWorld, apiSection, apiFigure, apiGeo, imgUrl, sizesOf, panelSizes, panelImgUrl, FORMATS, atlasUrl,
   glossaryUrl, longformAnchor, apiAtlas,
 } from "./urls";
 import { mdToText } from "./markdown";
@@ -291,6 +291,11 @@ export function canonJson(wid: string) {
     ...card,
     scales: card.scales.map((s) => ({ ...s, plate: s.figure && hasFigure(s.figure) ? abs(apiFigure(s.figure)) : null })),
     looks: card.looks.map((l) => ({ ...l, plate: l.figure && hasFigure(l.figure) ? abs(apiFigure(l.figure)) : null })),
+    reference_sheets: (references(wid)?.items ?? []).map((r) => ({
+      id: r.id, kind: r.kind, title: r.title, text: r.text, width: r.width, height: r.height,
+      image: abs(refImgUrl(wid, r.id, r.sizes[r.sizes.length - 1].w, "jpg")),
+      use: r.kind === "ornament" ? "Attach as a reference for any locally made pattern; foreigners wear their own." : "Attach as the last reference when the picture shows this structure; it fixes form only, render real things.",
+    })),
     url: abs(`/${wid}/canon/`),
   };
 }

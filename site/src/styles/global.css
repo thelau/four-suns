@@ -1279,3 +1279,6 @@ dialog .toast { position: fixed; }
 .veentry:hover, .veentry:focus-visible { background: #000; }
 :root[data-theme-resolved="dark"] .veentry { background: #f2f1ec; color: #141412; }
 :root[data-theme-resolved="dark"] .veentry span { color: #4a4843; }
+/* Essentials: the reference sheets (flat drawings on their own light ground, so no dark-theme inversion) */
+.cc-grid.refsheets { grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
+.refsheets img { display: block; width: 100%; height: auto; max-height: 420px; object-fit: contain; background: #d6d4d0; }

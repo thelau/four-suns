@@ -137,6 +137,18 @@ export const figure = (fid: string) => {
 };
 export const hasFigure = (fid: string | undefined | null) => !!fid && figIndex().has(fid);
 
+/** the reference sheets new pictures are made from (content/references/<wid>.json), with their image sizes
+ *  (src/generated/references.json, written by scripts/build-images.mjs); only items whose files were built */
+export interface RefItem { id: string; kind: "ornament" | "drawing"; title: string; text: string; path: string; width: number; height: number; sizes: { w: number; h: number }[] }
+export const references = (wid: string): { intro: string; items: RefItem[] } | null =>
+  memo(`refs:${wid}`, () => {
+    const p = join(CONTENT_DIR, "references", `${wid}.json`), g = resolve(process.cwd(), "src", "generated", "references.json");
+    if (!existsSync(p) || !existsSync(g)) return null;
+    const r = readJson<{ intro: string; items: Omit<RefItem, "width" | "height" | "sizes">[] }>(p), built = readJson<Record<string, Record<string, Pick<RefItem, "width" | "height" | "sizes">>>>(g)[wid] || {};
+    const items = r.items.filter((i) => built[i.id]).map((i) => ({ ...i, ...built[i.id] }));
+    return items.length ? { intro: r.intro, items } : null;
+  });
+
 /** the visual edition of one civilisation (content/album/<wid>.json, sequenced by its world expert), or null */
 export interface AlbumItem { fid: string; n: number | null; kind: "photo" | "map" | "plate"; title: string; caption: string }
 export interface Album { world: string; title: string; intro: string; chapters: { id: string; title: string; intro?: string; items: AlbumItem[] }[] }

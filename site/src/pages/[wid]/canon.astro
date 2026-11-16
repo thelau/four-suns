@@ -4,8 +4,8 @@
 // Written for people and for AI agents making new material that stays true to the world.
 import Base from "../../layouts/Base.astro";
 import Picture from "../../components/Picture.astro";
-import { worlds, world, canonCard, figure, hasFigure } from "../../lib/content";
-import { figureUrl, worldUrl, abs } from "../../lib/urls";
+import { worlds, world, canonCard, figure, hasFigure, references } from "../../lib/content";
+import { figureUrl, worldUrl, abs, refImgUrl, FORMATS } from "../../lib/urls";
 
 export function getStaticPaths() {
   return worlds().filter((w) => canonCard(w.id)).map((w) => ({ params: { wid: w.id } }));
@@ -15,6 +15,8 @@ const w = world(wid);
 const C = canonCard(wid)!;
 const fig = (id?: string) => (id && hasFigure(id) ? figure(id) : null);
 const pad = (i: number) => String(i + 1).padStart(2, "0");
+const R = references(wid);
+const rset = (id: string, sizes: { w: number }[], ext: string) => sizes.map(({ w }) => `${refImgUrl(wid, id, w, ext)} ${w}w`).join(", ");
 ---
 <Base title={`Essentials · ${w.universe}`} description={`What never changes in ${w.universe}, the words to describe it, its looks and its never-list: the essentials for anyone making new material.`} world={wid} current="canon">
   <div class="wrap card" data-pagefind-body data-pagefind-filter={`world:${w.name}`} data-pagefind-meta={`kicker:${w.universe} · Essentials`}>
@@ -23,7 +25,7 @@ const pad = (i: number) => String(i + 1).padStart(2, "0");
       <h1>Essentials</h1>
       <p class="lead">What makes {w.universe} recognisable, in one place, for anyone making new pictures, stories or games set in it. Change what you like around it; keep these.</p>
       <nav class="civlinks" aria-label="On this page" data-pagefind-ignore>
-        <a href="#constants">What never changes</a><a href="#words">In words</a><a href="#scales">At four scales</a><a href="#looks">Looks</a><a href="#mix">Local, hybrid and borrowed</a><a href="#never">Never</a><a href="#care">Handled with care</a><a href="#take">Take it with you</a>
+        <a href="#constants">What never changes</a><a href="#words">In words</a><a href="#scales">At four scales</a><a href="#looks">Looks</a>{R && <a href="#references">Reference sheets</a>}<a href="#mix">Local, hybrid and borrowed</a><a href="#never">Never</a><a href="#care">Handled with care</a><a href="#take">Take it with you</a>
       </nav>
     </header>
 
@@ -76,6 +78,29 @@ const pad = (i: number) => String(i + 1).padStart(2, "0");
         })}
       </div>
     </section>
+
+    {R && (
+      <section class="cc-sec" id="references" aria-labelledby="cc9">
+        <h2 id="cc9">Reference sheets</h2>
+        <p class="prose muted">{R.intro}</p>
+        <div class="cc-grid refsheets">
+          {R.items.map((r) => {
+            const top = r.sizes[r.sizes.length - 1];
+            return (
+              <article class="cc-item" id={`ref-${r.id}`}>
+                <a href={refImgUrl(wid, r.id, top.w, "jpg")} aria-label={`${r.title}: open full size`}>
+                  <picture>
+                    {FORMATS.map((f) => <source type={f.type} srcset={rset(r.id, r.sizes, f.ext)} sizes="(max-width: 700px) calc(100vw - 32px), 420px" />)}
+                    <img src={refImgUrl(wid, r.id, r.sizes[0].w, "jpg")} width={r.width} height={r.height} alt={r.title} loading="lazy" decoding="async" />
+                  </picture>
+                </a>
+                <b>{r.title}</b><span class="who">{r.kind === "ornament" ? "Pattern and colour" : "Form, drawn in code"}</span><p>{r.text}</p>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+    )}
 
     <section class="cc-sec" id="mix" aria-labelledby="cc5">
       <h2 id="cc5">Local, hybrid and borrowed</h2>

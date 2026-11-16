@@ -76,6 +76,7 @@ const schemas = {
     in_words: obj(["wide", "close"], { wide: str, close: str }),
     scales: arr(obj(["name", "text"], { name: str, text: str, figure: strN, panel: { type: ["integer", "null"] }, plate: uriN })),
     looks: arr(obj(["name", "text"], { name: str, who: str, text: str, figure: strN, panel: { type: ["integer", "null"] }, plate: uriN })),
+    reference_sheets: arr(obj(["id", "kind", "title", "image"], { id: str, kind: { type: "string", enum: ["ornament", "drawing"] }, title: str, text: str, width: { type: "integer" }, height: { type: "integer" }, image: uri, use: str })),
     mix: str, never: arr(str), respect: arr(str), url: uri, licence: ref("Licence"),
   }, { description: "What never changes in a civilisation, the words to describe it, its looks and its never-list." }),
   Documents: obj(["schema", "world", "documents"], { schema: str, world: str, note: str,
