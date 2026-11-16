@@ -115,7 +115,10 @@ const og = first ? (() => { const p = pic(first.it); return { url: p.fallback, w
   .ve-cv { max-width: 40rem; padding: 0 24px; text-align: center; }
   .ve-k { font: 500 12px/1.4 "IBM Plex Mono", monospace; letter-spacing: .14em; text-transform: uppercase; color: #a9a69b; margin: 0 0 18px; }
   .ve h1, .ve h2 { font-family: Newsreader, Georgia, serif; font-weight: 400; margin: 0; letter-spacing: -.01em; color: #f4f3ee; }
-  .ve h1 { font-size: clamp(36px, 6vw, 76px); line-height: 1.04; }
+  .ve h1 { font-size: clamp(32px, min(6vw, 7.4vh), 76px); line-height: 1.04; }
+  /* a long title and intro never run under the top bar: sized by height too, kept clear of the bar, scrolls if still too tall */
+  .ve-cover { align-items: safe center; padding: 64px 0 28px; box-sizing: border-box; overflow-y: auto; scrollbar-width: none; }
+  @media (max-height: 760px) { .ve-cover .ve-intro { font-size: 16px; margin-top: 16px; } .ve-cover .ve-help { margin-top: 20px; } .ve-cover .ve-start { margin-top: 20px; } }
   .ve h2 { font-size: clamp(32px, 5vw, 64px); line-height: 1.06; }
   .ve-intro { font: 400 clamp(17px, 1.6vw, 21px)/1.5 Newsreader, Georgia, serif; color: #d5d3cb; margin: 22px auto 0; max-width: 34rem; }
   .ve-meta, .ve-help { font: 400 14px/1.5 "Inter Tight Variable", system-ui, sans-serif; color: #a9a69b; margin: 22px 0 0; }

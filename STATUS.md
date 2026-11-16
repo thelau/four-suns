@@ -326,3 +326,12 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - The passed aerial is now the reference for the 13 Templo Mayor jobs (reviews/render_queue_rules.json "key_images"; they moved from waiting to the hard track). Add its URL and the sentence "each of the four stages turns every corner, stepped on all sides" when their batch is built.
 - work/fixjobs_tool.py: KEYS=<image_pN,...> builds only those jobs, OUT=<dir> writes one batch there, and "refs_last" paths go last in image_urls (the renderer uploads them).
 - Open: the Visual edition can now take the sacred zone aerial (the Mexica expert's top wish); youth p5, p6, p8 and p9 still use the old youth sheet as reference 1 (the expert advises none).
+
+## 16 Nov 2026: the Visual edition for all four civilisations (Laurent: "can be expanded to all civilizations")
+- Each world expert sequenced its own edition, same shape as Cemanahuac (content/album/<wid>.json, with an "excluded" list and reasons):
+  - Tawantinsuyu: "The Navel Under the Snows", 55 items in 7 chapters (opens on the Ausangate dusk view, ends on an elder at a street-corner sacred stone). Most needed: a daylight aerial of the whole valley that follows the city kit; the Sapa Inca at the stone platform in Inti Raymi.
+  - The Maya League: "A City Waiting for Rain", 53 items in 8 chapters (opens on the orbit view, which is flagged, because no city aerial passes: pagoda towers). Most needed: a six-million-scale aerial of Ichkaansiho'; the T'Hó platform with no towers over it.
+  - The Longhouse Confederacy: "A City Built as One Longhouse", 54 items in 7 chapters; council, wampum, adoption, ceremony and lacrosse left out (sensitivity). Most needed: a full-size aerial of the whole city's length (the opener exists only at grid size, about 1,280 px); a lake-effect snowstorm between the rows.
+  - Cemanahuac: the sacred zone aerial placed before "Templo Mayor at dawn"; the courier (r152) in the people chapter.
+- Cover fix: a long title no longer runs under the top bar on a short laptop screen (title sized by height too, kept clear of the bar). Checked 1400x820, 1280x700, 390x760, all four covers; check PASS.
+- NEXT: Laurent reviews the editions; the PDF later. The "most needed" pictures above are candidates for the next Krea batches.
