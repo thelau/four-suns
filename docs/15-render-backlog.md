@@ -1,5 +1,7 @@
 # Render backlog (Krea)
 
+**Order (16 Nov 2026): reviews/render_queue.json, built by work/render_queue.py.** Priority first; within a priority easy, then medium; hard jobs on a separate track, one per batch of ten; families wait for their key; parked jobs need a drawing, an adviser or a decision. Next batch: `python3 work/render_queue.py --next <world>`. Grades: reviews/difficulty_<w>.json. The order lines in older sections below are superseded.
+
 Everything waiting for Krea, in one place. Krea's monthly limit resets on 1 Nov 2026. Update this file whenever an item is rendered, added or dropped.
 Pipeline: docs/04-workflow.md and STATUS.md §2q (krea-renderer couriers, ≤6 in flight, then fetch, install, publish).
 

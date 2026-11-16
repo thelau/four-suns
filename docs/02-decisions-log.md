@@ -1507,3 +1507,7 @@ Laurent: "kill anything that is duplicate when not needed, or any small piece of
 - QA ruled (reviews/qa_r151_mexica_f_rulings.json): 36 findings, 30 accepted, 6 adapted (p3 hook band, p7 far bridge, dike-side water, lens, p8 destination, p9 temple height), none rejected outright; transport mechanics and journey accepted as found.
 - Code-drawn references for the three mechanisms words could not hold: p3 station elevation, p4 block elevation, p8 twin-beam section and side view (work/r151_mexica_g/refs/, README lists the jobs). Five scenes rewritten in reviews/fixjobs_r147_mexica.json; the p7 tram is left out of the frame.
 - Canon: T1 hook band is one continuous fret, roof cisterns are stucco; a canal runs along the dike's inner foot (L4); the Tetzcoco twin beams cross the dike crest on a pier pair and enter the Island-end station hall right behind the dike (L5; docs/canon/mexica.md). Lessons in docs/08.
+
+## 16 Nov 2026: the render queue runs simple to difficult (Laurent)
+- Laurent: order the queue from simple to difficult. Priority stays the first key; within each priority easy, then medium. Hard jobs run on a separate track, at most one per batch of ten and only with something new (a drawn reference, a rewritten scene). Two failed renders move a job up one level; seven failed renders park a hard job.
+- Families: a hard subject is rendered once as the family key, and the rest of the family waits and uses the passed picture as a reference (Cemanahuac Templo Mayor, maglev, stadium; Tawantinsuyu stadium).
