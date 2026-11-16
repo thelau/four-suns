@@ -5,15 +5,6 @@
   "mexica": {
    "queue": [
     {
-     "id": "var_mex_var_youth_p1",
-     "register": "r147",
-     "wave": 8,
-     "priority": 1,
-     "d": "easy",
-     "why": "Single studio plate, one hem band",
-     "fails": 0
-    },
-    {
      "id": "var_mex_var_youth_p5",
      "register": "r147",
      "wave": 8,
@@ -2986,16 +2977,6 @@
    ],
    "hard": [
     {
-     "id": "atlas_above_p5",
-     "register": "r147",
-     "wave": 8,
-     "priority": 1,
-     "d": "hard",
-     "why": "Drone Templo Mayor precinct, stairs, Ehecatl temple",
-     "fails": 0,
-     "key": true
-    },
-    {
      "id": "city_kit_p8",
      "register": "r147",
      "wave": 8,
@@ -3016,12 +2997,72 @@
      "key": true
     },
     {
+     "id": "atlas_above_p7",
+     "register": "r145",
+     "wave": 6,
+     "priority": 1,
+     "d": "hard",
+     "why": "Templo Mayor small plus 30 M city at dusk",
+     "fails": 0,
+     "key": false
+    },
+    {
+     "id": "arch_t1_p1",
+     "register": "r147",
+     "wave": 8,
+     "priority": 1,
+     "d": "hard",
+     "why": "Templo Mayor 1519 massing, two stairs",
+     "fails": 0,
+     "key": false
+    },
+    {
+     "id": "arch_t1_p5",
+     "register": "r147",
+     "wave": 8,
+     "priority": 1,
+     "d": "hard",
+     "why": "Templo Mayor reshelling with scaffold",
+     "fails": 0,
+     "key": false
+    },
+    {
+     "id": "arch_t1_p7",
+     "register": "r147",
+     "wave": 8,
+     "priority": 1,
+     "d": "hard",
+     "why": "Templo Mayor 1767; earlier render missed it entirely",
+     "fails": 0,
+     "key": false
+    },
+    {
+     "id": "arch_t2_p8",
+     "register": "r147",
+     "wave": 8,
+     "priority": 1,
+     "d": "hard",
+     "why": "Templo Mayor wrapped for 2027 reshell",
+     "fails": 0,
+     "key": false
+    },
+    {
      "id": "arch35_p9",
      "register": "r147",
      "wave": 8,
      "priority": 1,
      "d": "hard",
      "why": "Night skyline, rail beam, cable cars, glowing towers",
+     "fails": 0,
+     "key": false
+    },
+    {
+     "id": "vehicles_p9",
+     "register": "r147",
+     "wave": 8,
+     "priority": 1,
+     "d": "hard",
+     "why": "Templo Mayor massing behind 1520s canoe",
      "fails": 0,
      "key": false
     },
@@ -3042,6 +3083,16 @@
      "priority": 1,
      "d": "hard",
      "why": "Newsroom: screenfold, cloth screen, work mirrors",
+     "fails": 0,
+     "key": false
+    },
+    {
+     "id": "ai_p8",
+     "register": "r147",
+     "wave": 8,
+     "priority": 1,
+     "d": "hard",
+     "why": "Inside precinct; priests, mirror, view must avoid pyramids",
      "fails": 0,
      "key": false
     },
@@ -3216,6 +3267,16 @@
      "key": false
     },
     {
+     "id": "religion_p1",
+     "register": "r145",
+     "wave": 6,
+     "priority": 2,
+     "d": "hard",
+     "why": "Templo Mayor massing, two parallel stairs",
+     "fails": 0,
+     "key": false
+    },
+    {
      "id": "atlas_transport_p3",
      "register": "r145",
      "wave": 6,
@@ -3226,12 +3287,62 @@
      "key": false
     },
     {
+     "id": "cities_p1",
+     "register": "r145",
+     "wave": 6,
+     "priority": 2,
+     "d": "hard",
+     "why": "Templo Mayor massing plus tower skyline",
+     "fails": 0,
+     "key": false
+    },
+    {
+     "id": "atlas_tourists_p1",
+     "register": "r145",
+     "wave": 6,
+     "priority": 2,
+     "d": "hard",
+     "why": "Templo Mayor stair plus foreigners in own dress",
+     "fails": 0,
+     "key": false
+    },
+    {
      "id": "digital_1_p1",
      "register": "r145",
      "wave": 6,
      "priority": 2,
      "d": "hard",
      "why": "Three glowing public panels with images invite text",
+     "fails": 0,
+     "key": false
+    },
+    {
+     "id": "display_2_p9",
+     "register": "r145",
+     "wave": 6,
+     "priority": 2,
+     "d": "hard",
+     "why": "Templo Mayor massing with feast garlands",
+     "fails": 0,
+     "key": false
+    },
+    {
+     "id": "context_p8",
+     "register": "r145",
+     "wave": 6,
+     "priority": 2,
+     "d": "hard",
+     "why": "Templo Mayor massing plus school group",
+     "fails": 0,
+     "key": false
+    },
+    {
+     "id": "scale_dusk_p1",
+     "register": "r145",
+     "wave": 6,
+     "priority": 2,
+     "d": "hard",
+     "why": "Templo Mayor, maglev and 30 M scale at dusk",
      "fails": 0,
      "key": false
     },
@@ -3638,16 +3749,6 @@
      "after": "city_kit_p8"
     },
     {
-     "id": "atlas_above_p7",
-     "register": "r145",
-     "wave": 6,
-     "priority": 1,
-     "d": "hard",
-     "why": "Templo Mayor small plus 30 M city at dusk",
-     "fails": 0,
-     "after": "atlas_above_p5"
-    },
-    {
      "id": "geo_2_p2",
      "register": "r145",
      "wave": 6,
@@ -3656,16 +3757,6 @@
      "why": "Maglev station plus foreign envoys in own dress",
      "fails": 0,
      "after": "city_kit_p8"
-    },
-    {
-     "id": "religion_p1",
-     "register": "r145",
-     "wave": 6,
-     "priority": 2,
-     "d": "hard",
-     "why": "Templo Mayor massing, two parallel stairs",
-     "fails": 0,
-     "after": "atlas_above_p5"
     },
     {
      "id": "vehicles_p5",
@@ -3678,56 +3769,6 @@
      "after": "city_kit_p8"
     },
     {
-     "id": "cities_p1",
-     "register": "r145",
-     "wave": 6,
-     "priority": 2,
-     "d": "hard",
-     "why": "Templo Mayor massing plus tower skyline",
-     "fails": 0,
-     "after": "atlas_above_p5"
-    },
-    {
-     "id": "atlas_tourists_p1",
-     "register": "r145",
-     "wave": 6,
-     "priority": 2,
-     "d": "hard",
-     "why": "Templo Mayor stair plus foreigners in own dress",
-     "fails": 0,
-     "after": "atlas_above_p5"
-    },
-    {
-     "id": "display_2_p9",
-     "register": "r145",
-     "wave": 6,
-     "priority": 2,
-     "d": "hard",
-     "why": "Templo Mayor massing with feast garlands",
-     "fails": 0,
-     "after": "atlas_above_p5"
-    },
-    {
-     "id": "context_p8",
-     "register": "r145",
-     "wave": 6,
-     "priority": 2,
-     "d": "hard",
-     "why": "Templo Mayor massing plus school group",
-     "fails": 0,
-     "after": "atlas_above_p5"
-    },
-    {
-     "id": "scale_dusk_p1",
-     "register": "r145",
-     "wave": 6,
-     "priority": 2,
-     "d": "hard",
-     "why": "Templo Mayor, maglev and 30 M scale at dusk",
-     "fails": 0,
-     "after": "atlas_above_p5"
-    },
-    {
      "id": "scale_rush_p1",
      "register": "r145",
      "wave": 6,
@@ -3736,46 +3777,6 @@
      "why": "Maglev, cable car, water-bus, rain crowd together",
      "fails": 0,
      "after": "city_kit_p8"
-    },
-    {
-     "id": "arch_t1_p1",
-     "register": "r147",
-     "wave": 8,
-     "priority": 1,
-     "d": "hard",
-     "why": "Templo Mayor 1519 massing, two stairs",
-     "fails": 0,
-     "after": "atlas_above_p5"
-    },
-    {
-     "id": "arch_t1_p5",
-     "register": "r147",
-     "wave": 8,
-     "priority": 1,
-     "d": "hard",
-     "why": "Templo Mayor reshelling with scaffold",
-     "fails": 0,
-     "after": "atlas_above_p5"
-    },
-    {
-     "id": "arch_t1_p7",
-     "register": "r147",
-     "wave": 8,
-     "priority": 1,
-     "d": "hard",
-     "why": "Templo Mayor 1767; earlier render missed it entirely",
-     "fails": 0,
-     "after": "atlas_above_p5"
-    },
-    {
-     "id": "arch_t2_p8",
-     "register": "r147",
-     "wave": 8,
-     "priority": 1,
-     "d": "hard",
-     "why": "Templo Mayor wrapped for 2027 reshell",
-     "fails": 0,
-     "after": "atlas_above_p5"
     },
     {
      "id": "arch35_p1",
@@ -3816,26 +3817,6 @@
      "why": "Night maglev straddle beam from bridge",
      "fails": 0,
      "after": "city_kit_p8"
-    },
-    {
-     "id": "vehicles_p9",
-     "register": "r147",
-     "wave": 8,
-     "priority": 1,
-     "d": "hard",
-     "why": "Templo Mayor massing behind 1520s canoe",
-     "fails": 0,
-     "after": "atlas_above_p5"
-    },
-    {
-     "id": "ai_p8",
-     "register": "r147",
-     "wave": 8,
-     "priority": 1,
-     "d": "hard",
-     "why": "Inside precinct; priests, mirror, view must avoid pyramids",
-     "fails": 0,
-     "after": "atlas_above_p5"
     },
     {
      "id": "atlas_above_p2",

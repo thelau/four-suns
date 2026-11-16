@@ -1,0 +1,99 @@
+[
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "subject": "stage count, west face",
+  "finding": "Four stages each side of the stairs (upheld r152b, major).",
+  "ruling": "reject",
+  "in_world_reason": "Fixed; matches the elevation drawing (four stages, summit about 40 m, inside tolerance). Decisive for the key.",
+  "corrected_scene_sentence_for_prompt": "as is"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "subject": "south flank and lowest stage",
+  "finding": "Four terraces run back east; lowest stage turns the south-west corner.",
+  "ruling": "reject",
+  "in_world_reason": "Fixed; as is.",
+  "corrected_scene_sentence_for_prompt": "as is"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "subject": "north-west corner",
+  "finding": "The stage ends meet a smooth sloped skirt at the north-west corner instead of turning it (seen at native).",
+  "ruling": "accept",
+  "in_world_reason": "Real geometry fault but minor and non-blocking: the north face is back-facing from this camera, so only the silhouette edge shows, and at display size it reads as a battered corner. It must not travel into the family: the drawings stay the geometry authority and each family scene carries the corner sentence.",
+  "corrected_scene_sentence_for_prompt": "each of the four stages turns every corner, stepped on all sides (family scenes only; this panel installs as is)",
+  "canon_rule_added": "Family key use (docs/canon/mexica.md, r152c): the passed aerial is the look reference for the Templo Mayor family; the two code drawings stay LAST and win on counts and corners; every family scene says 'each of the four stages turns every corner, stepped on all sides'."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "subject": "stair treads at 1:1",
+  "finding": "Upper half of the north flight slightly wavy at native and 2x; both flights read as fine even treads at 1280.",
+  "ruling": "reject",
+  "in_world_reason": "At 2-3 px a tread this is the limit of the medium, now down from major to a 2x-zoom artefact; the full-size picture reads as treads. No further words can buy more (r152b lesson).",
+  "corrected_scene_sentence_for_prompt": "as is"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "subject": "north and south wall joins",
+  "finding": "Each long wall has one offset join, about a wall thickness, no opening.",
+  "ruling": "accept",
+  "in_world_reason": "Minor and non-blocking: a few pixels at native in a 350 m wall, invisible at display size, and local to this frame (the family copies the temple, not the wall). Not worth a fourth try that risks the four stages it took three tries to get.",
+  "corrected_scene_sentence_for_prompt": "as is"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "subject": "plaza trees",
+  "finding": "About eight lone trees rooted in the paving, scattered.",
+  "ruling": "reject",
+  "in_world_reason": "Shade trees in paving pits are ordinary in a hot 2035 plaza (the scene asked for a few shade trees); a pit or grate is sub-pixel at 500 m. They help the photograph read, which removed the model look.",
+  "corrected_scene_sentence_for_prompt": "as is"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "subject": "people on the stairs",
+  "finding": "Two specks, not three.",
+  "ruling": "reject",
+  "in_world_reason": "Trivial; the rule is a few priests climb and the public stays below, which holds.",
+  "corrected_scene_sentence_for_prompt": "as is"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "subject": "Ehecatl",
+  "finding": "Two steps, smooth windowless drum, smooth red-ochre cone; tiny notch and pin-hole at 4x only.",
+  "ruling": "reject",
+  "in_world_reason": "Fixed; as is.",
+  "corrected_scene_sentence_for_prompt": "as is"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "subject": "shrines, serpent wall, colonnades, gate, Island and canals, scale, light",
+  "finding": "All pass.",
+  "ruling": "reject",
+  "in_world_reason": "Correct; scale 350 m square, 100 m platform, specks for people; canals on the Island with canoes; one sun.",
+  "corrected_scene_sentence_for_prompt": "as is"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "subject": "hem stripe",
+  "finding": "One plain red stripe edged in black, nothing inside it.",
+  "ruling": "reject",
+  "in_world_reason": "Fixed (critical in r152b); follows the hem-band rule.",
+  "corrected_scene_sentence_for_prompt": "as is"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "subject": "huipil length",
+  "finding": "Huipil ends mid-thigh; about 10 cm of black cycling shorts and some thigh show above the knee wraps.",
+  "ruling": "reject",
+  "in_world_reason": "Keeper reverses his r152b ruling: canon (docs/canon/mexica.md, youth fashion cycle) names 'huipil worn over cycling shorts' as the 10 Acatl youth look, and a courier pedals; the visible shorts layer is the trend, not a fault. Asking the huipil to the knee hid the very layer the canon describes.",
+  "corrected_scene_sentence_for_prompt": "as is"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "subject": "jacket, mirror, spools, knee wraps, shoes, face and twists",
+  "finding": "All pass; jacket gloss close to wet-look.",
+  "ruling": "reject",
+  "in_world_reason": "Correct; gloss kept as ruled (reed-green Canton nylon).",
+  "corrected_scene_sentence_for_prompt": "as is"
+ }
+]

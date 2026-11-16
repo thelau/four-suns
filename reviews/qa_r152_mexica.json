@@ -1,0 +1,663 @@
+[
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "forensic",
+  "subject": "text, logos, flags",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "No letters, numbers, pseudo-script, logos or flags at native zoom: serpent-wall reliefs are plain undulating serpents, shrine stripes plain, train livery plain bands, roof clutter clean.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "forensic",
+  "subject": "scale (people against the temple and precinct)",
+  "verdict": "FAIL",
+  "severity": "critical",
+  "what": "Measured on native crops: a person is about 65 px tall on the stairs, so each stair is about 3.5 m wide (drawing 14 m), the summit stands about 8-10 m above the plaza (drawing 33 m), the shrine walls are under 1.5 people high (drawing 6 m), the Ehecatl base is about 5 m across (drawing 14 m) and the frame at the near wall spans about 45-60 m, so the walled square reads about 100-120 m across, not 350 m. The model built a coherent small temple at a quarter to a third of canon size with life-size people; it reads as a courtyard shrine, not the 45 m Huey Teocalli. As the family key it would pass this miniature to the 13 jobs that wait for it.",
+  "bbox": [
+   0,
+   100,
+   1280,
+   720
+  ],
+  "correct": "The precinct fills the frame at 350 m across, the temple's summit about three times the house roofs, people tiny strokes on the paving.",
+  "fix": "re-render panel: Same high oblique from the west-south-west, but from much higher and farther: the walled precinct 350 m across fills the frame and the people on the paving are tiny, each one a short dark stroke, every stair as wide as ten people standing side by side and the stair as long as thirty people laid end to end; ONE broad white platform of four stepped stages, two stairs, two shrine houses (blue-white left, red-white right); exactly three priests in black on the stairs and nobody else above the paving; the round Ehecatl temple shows a blank white drum to the camera, its door out of sight on the far side; the serpent wall runs only along the north, east and south sides, the west face open to the plaza; colonnades of square red piers along both the north and the south walls; outside the wall three- to five-storey courtyard blocks wall to wall in smooth lime stucco of red ochre, cream and turquoise, neat flat roof gardens, to the frame edges, with no rail, viaduct or train in view."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "forensic",
+  "subject": "stair treads",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Both stairs have melted, wavy treads: nosings bend, merge and split across the flight, risers vary in height, and the lowest steps smear into the balustrade feet (visible at 2x; soft at 1280).",
+  "bbox": [
+   545,
+   190,
+   740,
+   395
+  ],
+  "correct": "Crisp straight treads of equal rise running unbroken between the balustrades.",
+  "fix": "re-render panel: Same high oblique from the west-south-west, but from much higher and farther: the walled precinct 350 m across fills the frame and the people on the paving are tiny, each one a short dark stroke, every stair as wide as ten people standing side by side and the stair as long as thirty people laid end to end; ONE broad white platform of four stepped stages, two stairs, two shrine houses (blue-white left, red-white right); exactly three priests in black on the stairs and nobody else above the paving; the round Ehecatl temple shows a blank white drum to the camera, its door out of sight on the far side; the serpent wall runs only along the north, east and south sides, the west face open to the plaza; colonnades of square red piers along both the north and the south walls; outside the wall three- to five-storey courtyard blocks wall to wall in smooth lime stucco of red ochre, cream and turquoise, neat flat roof gardens, to the frame edges, with no rail, viaduct or train in view."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "forensic",
+  "subject": "object on the left balustrade foot",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "A malformed dark blob on a stalk (half a figure or a lamp) perches on the top of the left balustrade's lowest block.",
+  "bbox": [
+   520,
+   293,
+   567,
+   333
+  ],
+  "correct": "Plain stone balustrade top.",
+  "fix": "retouch"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "forensic",
+  "subject": "figures at the stair foot",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Two dark-clad figures at the right stair foot overlap and partly fuse; some foot figures stand on the lowest step edge.",
+  "bbox": [
+   612,
+   368,
+   648,
+   405
+  ],
+  "correct": "Separate people standing on the paving in front of the first step.",
+  "fix": "re-render panel: Same high oblique from the west-south-west, but from much higher and farther: the walled precinct 350 m across fills the frame and the people on the paving are tiny, each one a short dark stroke, every stair as wide as ten people standing side by side and the stair as long as thirty people laid end to end; ONE broad white platform of four stepped stages, two stairs, two shrine houses (blue-white left, red-white right); exactly three priests in black on the stairs and nobody else above the paving; the round Ehecatl temple shows a blank white drum to the camera, its door out of sight on the far side; the serpent wall runs only along the north, east and south sides, the west face open to the plaza; colonnades of square red piers along both the north and the south walls; outside the wall three- to five-storey courtyard blocks wall to wall in smooth lime stucco of red ochre, cream and turquoise, neat flat roof gardens, to the frame edges, with no rail, viaduct or train in view."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "forensic",
+  "subject": "grain, banding, seams",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Single continuous photograph; no posterisation, banding, pasted seams or upscale softness.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "transport",
+  "subject": "support and guidance (background train)",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "what": "A blue-and-white multi-car train runs along a concrete box-girder viaduct at the top right. It sits on a deck behind a parapet, so neither a straddle beam nor two rails are visible under it (core block: trains straddle a visible beam or ride two rails).",
+  "bbox": [
+   815,
+   0,
+   1280,
+   62
+  ],
+  "correct": "The cars visibly straddle a beam or stand on two rails along their full length.",
+  "fix": "re-render panel: Same high oblique from the west-south-west, but from much higher and farther: the walled precinct 350 m across fills the frame and the people on the paving are tiny, each one a short dark stroke, every stair as wide as ten people standing side by side and the stair as long as thirty people laid end to end; ONE broad white platform of four stepped stages, two stairs, two shrine houses (blue-white left, red-white right); exactly three priests in black on the stairs and nobody else above the paving; the round Ehecatl temple shows a blank white drum to the camera, its door out of sight on the far side; the serpent wall runs only along the north, east and south sides, the west face open to the plaza; colonnades of square red piers along both the north and the south walls; outside the wall three- to five-storey courtyard blocks wall to wall in smooth lime stucco of red ochre, cream and turquoise, neat flat roof gardens, to the frame edges, with no rail, viaduct or train in view."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "transport",
+  "subject": "journey (background train)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Traced: the deck runs out of the top-left beyond the train's tail and out of the right frame edge ahead of its nose; the train can come and go along it.",
+  "bbox": [
+   780,
+   0,
+   1280,
+   90
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "transport",
+  "subject": "mechanics (viaduct)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Traced the deck from x 780 to 1280: one constant-depth girder, no kink or step, a pier under every span seen; physically sound.",
+  "bbox": [
+   780,
+   0,
+   1280,
+   90
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "transport",
+  "subject": "kit and placement (background train)",
+  "verdict": "QUESTION",
+  "severity": "major",
+  "what": "Our-world elevated metro: grey concrete single T-piers (city kit: paired square tezontle-clad piers), a blue-white livery that is not one of the canon line colours, and a viaduct on the Island right behind the precinct (city kit: Island transit is flush causeway trams; the maglev ends 3 km east behind the dike; V3 has only low precinct buildings and sky behind the temple). The prompt asked for no train. For the world expert to rule; it is not physically wrong.",
+  "bbox": [
+   780,
+   0,
+   1280,
+   90
+  ],
+  "correct": "No rail or viaduct in this frame; Island roofs to the edge.",
+  "fix": "re-render panel: Same high oblique from the west-south-west, but from much higher and farther: the walled precinct 350 m across fills the frame and the people on the paving are tiny, each one a short dark stroke, every stair as wide as ten people standing side by side and the stair as long as thirty people laid end to end; ONE broad white platform of four stepped stages, two stairs, two shrine houses (blue-white left, red-white right); exactly three priests in black on the stairs and nobody else above the paving; the round Ehecatl temple shows a blank white drum to the camera, its door out of sight on the far side; the serpent wall runs only along the north, east and south sides, the west face open to the plaza; colonnades of square red piers along both the north and the south walls; outside the wall three- to five-storey courtyard blocks wall to wall in smooth lime stucco of red ochre, cream and turquoise, neat flat roof gardens, to the frame edges, with no rail, viaduct or train in view."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "transport",
+  "subject": "cable and water transport",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "No cable cars, boats or canals in frame.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "transport",
+  "subject": "platforms and passengers",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "No station or platform in frame.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "platform massing and stage count",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "One broad white platform; four stepped stages counted on both flanks (south flank clearly four, north flank four behind the balustrade), each narrower than the one below, battered faces, weathered lime plaster; one flat summit. Matches tm_west_elevation.png.",
+  "bbox": [
+   400,
+   110,
+   975,
+   440
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "stairs and balustrades",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Two parallel stairs side by side up the west face to the one summit, a balustrade each side and one wide balustrade between them, as in the drawing.",
+  "bbox": [
+   530,
+   180,
+   745,
+   395
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "summit shrines",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Two shrine houses, blue-white on the left (north), red-white on the right (south), dark doorways framed in their colour, striped leaning roofs with flat caps: correct. But the red shrine stands about half a stair width right of its stair head, and both read low (walls under 1.5 people high, see scale).",
+  "bbox": [
+   580,
+   120,
+   775,
+   200
+  ],
+  "correct": "Each shrine centred over the head of its own stair, the stair block exactly as wide as the two shrines together.",
+  "fix": "re-render panel: Same high oblique from the west-south-west, but from much higher and farther: the walled precinct 350 m across fills the frame and the people on the paving are tiny, each one a short dark stroke, every stair as wide as ten people standing side by side and the stair as long as thirty people laid end to end; ONE broad white platform of four stepped stages, two stairs, two shrine houses (blue-white left, red-white right); exactly three priests in black on the stairs and nobody else above the paving; the round Ehecatl temple shows a blank white drum to the camera, its door out of sight on the far side; the serpent wall runs only along the north, east and south sides, the west face open to the plaza; colonnades of square red piers along both the north and the south walls; outside the wall three- to five-storey courtyard blocks wall to wall in smooth lime stucco of red ochre, cream and turquoise, neat flat roof gardens, to the frame edges, with no rail, viaduct or train in view."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "Ehecatl temple",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "On the axis in the plaza, two round steps, a low white drum, a tall steep smooth pointed red-ochre cone, smaller than the shrines: correct. But its doorway faces the camera (west); the drawing puts the door and small stair on the far (east) side facing the platform, hidden from this view.",
+  "bbox": [
+   525,
+   410,
+   615,
+   515
+  ],
+  "correct": "A blank white drum toward the camera; the door and small stair on the far side facing the stairs.",
+  "fix": "re-render panel: Same high oblique from the west-south-west, but from much higher and farther: the walled precinct 350 m across fills the frame and the people on the paving are tiny, each one a short dark stroke, every stair as wide as ten people standing side by side and the stair as long as thirty people laid end to end; ONE broad white platform of four stepped stages, two stairs, two shrine houses (blue-white left, red-white right); exactly three priests in black on the stairs and nobody else above the paving; the round Ehecatl temple shows a blank white drum to the camera, its door out of sight on the far side; the serpent wall runs only along the north, east and south sides, the west face open to the plaza; colonnades of square red piers along both the north and the south walls; outside the wall three- to five-storey courtyard blocks wall to wall in smooth lime stucco of red ochre, cream and turquoise, neat flat roof gardens, to the frame edges, with no rail, viaduct or train in view."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "serpent wall",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "The low dark basalt wall runs round the north and south sides AND along the west face on both sides of the stair foot, closing the platform into a ring broken only at the stairs; the drawing has it on the north, east and south only, open to the plaza on the west.",
+  "bbox": [
+   395,
+   280,
+   975,
+   440
+  ],
+  "correct": "Serpent wall on north, east and south sides only; the west face meets the plaza directly.",
+  "fix": "re-render panel: Same high oblique from the west-south-west, but from much higher and farther: the walled precinct 350 m across fills the frame and the people on the paving are tiny, each one a short dark stroke, every stair as wide as ten people standing side by side and the stair as long as thirty people laid end to end; ONE broad white platform of four stepped stages, two stairs, two shrine houses (blue-white left, red-white right); exactly three priests in black on the stairs and nobody else above the paving; the round Ehecatl temple shows a blank white drum to the camera, its door out of sight on the far side; the serpent wall runs only along the north, east and south sides, the west face open to the plaza; colonnades of square red piers along both the north and the south walls; outside the wall three- to five-storey courtyard blocks wall to wall in smooth lime stucco of red ochre, cream and turquoise, neat flat roof gardens, to the frame edges, with no rail, viaduct or train in view."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "serpent-wall relief",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "what": "The serpent wall carries a carved undulating serpent relief along its whole length. The city kit bans painted friezes on precinct walls; a carved coatepantli serpent may be the one exception. For the world expert.",
+  "bbox": [
+   395,
+   280,
+   975,
+   440
+  ],
+  "correct": "Expert's ruling: plain basalt or carved serpents.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "colonnades",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Colonnades of square red piers stand along the north wall and along the east wall on both sides of the platform; the south wall (right) has none. The prompt and drawing ask for north and south colonnades.",
+  "bbox": [
+   0,
+   120,
+   1230,
+   370
+  ],
+  "correct": "A one-storey colonnade of square red piers along the south wall as well.",
+  "fix": "re-render panel: Same high oblique from the west-south-west, but from much higher and farther: the walled precinct 350 m across fills the frame and the people on the paving are tiny, each one a short dark stroke, every stair as wide as ten people standing side by side and the stair as long as thirty people laid end to end; ONE broad white platform of four stepped stages, two stairs, two shrine houses (blue-white left, red-white right); exactly three priests in black on the stairs and nobody else above the paving; the round Ehecatl temple shows a blank white drum to the camera, its door out of sight on the far side; the serpent wall runs only along the north, east and south sides, the west face open to the plaza; colonnades of square red piers along both the north and the south walls; outside the wall three- to five-storey courtyard blocks wall to wall in smooth lime stucco of red ochre, cream and turquoise, neat flat roof gardens, to the frame edges, with no rail, viaduct or train in view."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "gates and access",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "what": "No gate is visible in the west, north or south walls in frame, though about 170 people are inside; the gates may lie outside the frame.",
+  "bbox": [
+   0,
+   100,
+   1280,
+   720
+  ],
+  "correct": "A gate visible in the west wall on the axis, as in the drawing.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "Island fabric outside the wall",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Mostly two- to three-storey detached houses with gaps, lanes and rough unfinished walls, not three- to five-storey courtyard blocks wall to wall; with the small temple the summit rises barely 1.5 times the house roofs (canon about three times). No towers on the Island: PASS.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "Three- to five-storey courtyard blocks wall to wall, smooth stucco, planted courts, the temple about three times their height.",
+  "fix": "re-render panel: Same high oblique from the west-south-west, but from much higher and farther: the walled precinct 350 m across fills the frame and the people on the paving are tiny, each one a short dark stroke, every stair as wide as ten people standing side by side and the stair as long as thirty people laid end to end; ONE broad white platform of four stepped stages, two stairs, two shrine houses (blue-white left, red-white right); exactly three priests in black on the stairs and nobody else above the paving; the round Ehecatl temple shows a blank white drum to the camera, its door out of sight on the far side; the serpent wall runs only along the north, east and south sides, the west face open to the plaza; colonnades of square red piers along both the north and the south walls; outside the wall three- to five-storey courtyard blocks wall to wall in smooth lime stucco of red ochre, cream and turquoise, neat flat roof gardens, to the frame edges, with no rail, viaduct or train in view."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "load paths and structure",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Walls, colonnade lintels and the platform are supported; no floating slabs or impossible spans.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "material",
+  "subject": "priests on the stairs (count)",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Five priests in black on the stairs (two on the left stair, three on the right, counted at native zoom), plus two figures on the summit; the scene asks for only three on the stairs.",
+  "bbox": [
+   545,
+   190,
+   745,
+   395
+  ],
+  "correct": "Exactly three priests in black on the stairs.",
+  "fix": "re-render panel: Same high oblique from the west-south-west, but from much higher and farther: the walled precinct 350 m across fills the frame and the people on the paving are tiny, each one a short dark stroke, every stair as wide as ten people standing side by side and the stair as long as thirty people laid end to end; ONE broad white platform of four stepped stages, two stairs, two shrine houses (blue-white left, red-white right); exactly three priests in black on the stairs and nobody else above the paving; the round Ehecatl temple shows a blank white drum to the camera, its door out of sight on the far side; the serpent wall runs only along the north, east and south sides, the west face open to the plaza; colonnades of square red piers along both the north and the south walls; outside the wall three- to five-storey courtyard blocks wall to wall in smooth lime stucco of red ochre, cream and turquoise, neat flat roof gardens, to the frame edges, with no rail, viaduct or train in view."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "material",
+  "subject": "figure on the summit",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "A small figure in blue and teal (not priest black) stands at the Tlaloc shrine door.",
+  "bbox": [
+   577,
+   180,
+   598,
+   205
+  ],
+  "correct": "Only priests in black on the summit, or nobody.",
+  "fix": "re-render panel: Same high oblique from the west-south-west, but from much higher and farther: the walled precinct 350 m across fills the frame and the people on the paving are tiny, each one a short dark stroke, every stair as wide as ten people standing side by side and the stair as long as thirty people laid end to end; ONE broad white platform of four stepped stages, two stairs, two shrine houses (blue-white left, red-white right); exactly three priests in black on the stairs and nobody else above the paving; the round Ehecatl temple shows a blank white drum to the camera, its door out of sight on the far side; the serpent wall runs only along the north, east and south sides, the west face open to the plaza; colonnades of square red piers along both the north and the south walls; outside the wall three- to five-storey courtyard blocks wall to wall in smooth lime stucco of red ochre, cream and turquoise, neat flat roof gardens, to the frame edges, with no rail, viaduct or train in view."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "material",
+  "subject": "public dress and placement",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "The public stand on the paving at the stair foot in huipils, wraps and quilted tunics with plain or single hem bands, hair pinned up in buns, mixed ages and children; a heritage-weighted crowd fits the precinct's 85/10/5 ladder. No braids, hats or our-world items seen.",
+  "bbox": [
+   300,
+   320,
+   1100,
+   700
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "material",
+  "subject": "priests' staffs",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "what": "Priests carry tall thin staffs with dark tips that at small size could read as spears or slung rifles.",
+  "bbox": [
+   560,
+   230,
+   700,
+   360
+  ],
+  "correct": "Plain short black staffs or empty hands.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "nature",
+  "subject": "sun and shadow",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "what": "Shadows fall to the right and slightly toward the camera, so the sun is on the camera's left and beyond (roughly north-north-east) at about 45 degrees. Mid-morning at 19 N puts the sun east to east-south-east, behind the platform, casting shadows toward the camera. Plausible only for late morning in June-July. Consistent within the frame.",
+  "bbox": [
+   0,
+   100,
+   1280,
+   720
+  ],
+  "correct": "Sun behind the platform, slightly right; shadows fall toward the camera and a little left.",
+  "fix": "re-render panel: Same high oblique from the west-south-west, but from much higher and farther: the walled precinct 350 m across fills the frame and the people on the paving are tiny, each one a short dark stroke, every stair as wide as ten people standing side by side and the stair as long as thirty people laid end to end; ONE broad white platform of four stepped stages, two stairs, two shrine houses (blue-white left, red-white right); exactly three priests in black on the stairs and nobody else above the paving; the round Ehecatl temple shows a blank white drum to the camera, its door out of sight on the far side; the serpent wall runs only along the north, east and south sides, the west face open to the plaza; colonnades of square red piers along both the north and the south walls; outside the wall three- to five-storey courtyard blocks wall to wall in smooth lime stucco of red ochre, cream and turquoise, neat flat roof gardens, to the frame edges, with no rail, viaduct or train in view."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "nature",
+  "subject": "vegetation, animals, weather",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Garden trees in courts and roof gardens plausible for the Valley; no Old World animals; flat haze consistent.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "photo",
+  "subject": "documentary drone look",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Hazy natural grade, fine grain, true colour, plausible wear on plaster and paving; no vignette or over-saturation.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "photo",
+  "subject": "miniature feel",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Oversized people, an empty spotless plaza and the small temple give a diorama/model look; everything sharp edge to edge.",
+  "bbox": [
+   0,
+   100,
+   1280,
+   720
+  ],
+  "correct": "High, far drone with people as specks, strong haze falloff toward the back wall.",
+  "fix": "re-render panel: Same high oblique from the west-south-west, but from much higher and farther: the walled precinct 350 m across fills the frame and the people on the paving are tiny, each one a short dark stroke, every stair as wide as ten people standing side by side and the stair as long as thirty people laid end to end; ONE broad white platform of four stepped stages, two stairs, two shrine houses (blue-white left, red-white right); exactly three priests in black on the stairs and nobody else above the paving; the round Ehecatl temple shows a blank white drum to the camera, its door out of sight on the far side; the serpent wall runs only along the north, east and south sides, the west face open to the plaza; colonnades of square red piers along both the north and the south walls; outside the wall three- to five-storey courtyard blocks wall to wall in smooth lime stucco of red ochre, cream and turquoise, neat flat roof gardens, to the frame edges, with no rail, viaduct or train in view."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "photo",
+  "subject": "identity of the surroundings",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Outside the wall the low rough-walled houses with rebar stubs, sheet roofs and the blue-white concrete metro read as a present-day South Asian city, not Tenochtitlan; the three-second identity test holds only inside the wall.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   250
+  ],
+  "correct": "Smooth lime stucco courtyard blocks in red ochre, cream and turquoise, stucco cisterns, neat roof gardens.",
+  "fix": "re-render panel: Same high oblique from the west-south-west, but from much higher and farther: the walled precinct 350 m across fills the frame and the people on the paving are tiny, each one a short dark stroke, every stair as wide as ten people standing side by side and the stair as long as thirty people laid end to end; ONE broad white platform of four stepped stages, two stairs, two shrine houses (blue-white left, red-white right); exactly three priests in black on the stairs and nobody else above the paving; the round Ehecatl temple shows a blank white drum to the camera, its door out of sight on the far side; the serpent wall runs only along the north, east and south sides, the west face open to the plaza; colonnades of square red piers along both the north and the south walls; outside the wall three- to five-storey courtyard blocks wall to wall in smooth lime stucco of red ochre, cream and turquoise, neat flat roof gardens, to the frame edges, with no rail, viaduct or train in view."
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "forensic",
+  "subject": "anatomy",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Hands have five well-formed fingers (right hand on the lapel, left at the thigh); face, ears, legs and feet are sound.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "forensic",
+  "subject": "pseudo-glyph row on the huipil hem",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "The middle hem row is a line of separate black hook shapes with round eyes that read as birds or glyph signs; not letters, but a glyph-like line.",
+  "bbox": [
+   573,
+   386,
+   695,
+   408
+  ],
+  "correct": "No such row; one continuous running hook band only.",
+  "fix": "re-render panel: Studio plate, plain mid-grey backdrop, full-length frontal: a courier girl of 19, hair in two raised twists; a plain glossy reed-green Canton padded nylon jacket with a low stand collar, frog toggles, set-in sleeves and narrow plain cuffs, one solid colour all over with no band, trim, border or pattern anywhere, worn open; under it a cream square-neck huipil whose only decoration is ONE narrow continuous red-and-black hook band at the very hem (stepped hooks rising from one unbroken base line); black cycling shorts; flat black Canton cloth shoes with one strap; soft black rubber knee wraps; a round palm mirror (a glass disc in a cream rim) on a cord at the chest; turquoise ear spools seated in the lobes. Consider dropping the ornament sheet as reference 2 for this plate: it spread bands to the jacket."
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "forensic",
+  "subject": "text, logos, backdrop",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "No letters, numbers or logos; seamless mid-grey backdrop, no artefacts.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "transport",
+  "subject": "all",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "Studio plate; no transport.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "built",
+  "subject": "all",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "Studio plate; no built environment.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "jacket ornament",
+  "verdict": "FAIL",
+  "severity": "critical",
+  "what": "The jacket carries ornament: wide cream bands with red zigzag, black step-fret and turquoise eye rows on both cuffs and on both front hems. The brief asks for a plain jacket with no ornament (imported Canton items carry none).",
+  "bbox": [
+   518,
+   222,
+   768,
+   445
+  ],
+  "correct": "A reed-green padded jacket of one solid colour, no band, trim or pattern anywhere.",
+  "fix": "re-render panel: Studio plate, plain mid-grey backdrop, full-length frontal: a courier girl of 19, hair in two raised twists; a plain glossy reed-green Canton padded nylon jacket with a low stand collar, frog toggles, set-in sleeves and narrow plain cuffs, one solid colour all over with no band, trim, border or pattern anywhere, worn open; under it a cream square-neck huipil whose only decoration is ONE narrow continuous red-and-black hook band at the very hem (stepped hooks rising from one unbroken base line); black cycling shorts; flat black Canton cloth shoes with one strap; soft black rubber knee wraps; a round palm mirror (a glass disc in a cream rim) on a cord at the chest; turquoise ear spools seated in the lobes. Consider dropping the ornament sheet as reference 2 for this plate: it spread bands to the jacket."
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "huipil hem bands",
+  "verdict": "FAIL",
+  "severity": "critical",
+  "what": "The huipil carries three bands at the hem: a row of separate red stepped-hook icons, a black hook-and-eye row and a black eye band. The brief asks for exactly one red-and-black hook band; the hook motif is also drawn as separate icons, not one continuous running fret.",
+  "bbox": [
+   570,
+   360,
+   697,
+   426
+  ],
+  "correct": "One narrow continuous red-and-black hook band at the very hem, the rest plain cream.",
+  "fix": "re-render panel: Studio plate, plain mid-grey backdrop, full-length frontal: a courier girl of 19, hair in two raised twists; a plain glossy reed-green Canton padded nylon jacket with a low stand collar, frog toggles, set-in sleeves and narrow plain cuffs, one solid colour all over with no band, trim, border or pattern anywhere, worn open; under it a cream square-neck huipil whose only decoration is ONE narrow continuous red-and-black hook band at the very hem (stepped hooks rising from one unbroken base line); black cycling shorts; flat black Canton cloth shoes with one strap; soft black rubber knee wraps; a round palm mirror (a glass disc in a cream rim) on a cord at the chest; turquoise ear spools seated in the lobes. Consider dropping the ornament sheet as reference 2 for this plate: it spread bands to the jacket."
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "jacket cut",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "The jacket is a shawl-collared, wide-sleeved kimono/haori cut, which reads Japanese; a Canton padded jacket has a stand collar, toggles or a zip and set-in sleeves. Colour (reed green) and gloss quilting are right.",
+  "bbox": [
+   498,
+   105,
+   768,
+   445
+  ],
+  "correct": "Glossy reed-green Canton padded jacket with stand collar, frog toggles and set-in sleeves.",
+  "fix": "re-render panel: Studio plate, plain mid-grey backdrop, full-length frontal: a courier girl of 19, hair in two raised twists; a plain glossy reed-green Canton padded nylon jacket with a low stand collar, frog toggles, set-in sleeves and narrow plain cuffs, one solid colour all over with no band, trim, border or pattern anywhere, worn open; under it a cream square-neck huipil whose only decoration is ONE narrow continuous red-and-black hook band at the very hem (stepped hooks rising from one unbroken base line); black cycling shorts; flat black Canton cloth shoes with one strap; soft black rubber knee wraps; a round palm mirror (a glass disc in a cream rim) on a cord at the chest; turquoise ear spools seated in the lobes. Consider dropping the ornament sheet as reference 2 for this plate: it spread bands to the jacket."
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "palm mirror",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "No palm mirror: a green jade disc with a centre hole (a bi disc) hangs on the cord. The canon device is a round glass disc in a cream rim.",
+  "bbox": [
+   616,
+   192,
+   646,
+   226
+  ],
+  "correct": "A round palm mirror, dark glass face in a cream rim, on the cord at the chest.",
+  "fix": "re-render panel: Studio plate, plain mid-grey backdrop, full-length frontal: a courier girl of 19, hair in two raised twists; a plain glossy reed-green Canton padded nylon jacket with a low stand collar, frog toggles, set-in sleeves and narrow plain cuffs, one solid colour all over with no band, trim, border or pattern anywhere, worn open; under it a cream square-neck huipil whose only decoration is ONE narrow continuous red-and-black hook band at the very hem (stepped hooks rising from one unbroken base line); black cycling shorts; flat black Canton cloth shoes with one strap; soft black rubber knee wraps; a round palm mirror (a glass disc in a cream rim) on a cord at the chest; turquoise ear spools seated in the lobes. Consider dropping the ornament sheet as reference 2 for this plate: it spread bands to the jacket."
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "ear spools",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Turquoise donut earrings dangle from the lobes instead of spools seated through them.",
+  "bbox": [
+   594,
+   80,
+   672,
+   108
+  ],
+  "correct": "Turquoise ear spools seated flat in the lobes.",
+  "fix": "re-render panel: Studio plate, plain mid-grey backdrop, full-length frontal: a courier girl of 19, hair in two raised twists; a plain glossy reed-green Canton padded nylon jacket with a low stand collar, frog toggles, set-in sleeves and narrow plain cuffs, one solid colour all over with no band, trim, border or pattern anywhere, worn open; under it a cream square-neck huipil whose only decoration is ONE narrow continuous red-and-black hook band at the very hem (stepped hooks rising from one unbroken base line); black cycling shorts; flat black Canton cloth shoes with one strap; soft black rubber knee wraps; a round palm mirror (a glass disc in a cream rim) on a cord at the chest; turquoise ear spools seated in the lobes. Consider dropping the ornament sheet as reference 2 for this plate: it spread bands to the jacket."
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "knee wraps and shoes",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Hard-shell skate/tactical knee pads with velcro straps instead of soft rubber knee wraps; black knit trainers with crossed straps instead of flat Canton cloth shoes.",
+  "bbox": [
+   548,
+   468,
+   758,
+   692
+  ],
+  "correct": "Soft black rubber knee wraps; flat black cloth shoes with one strap.",
+  "fix": "re-render panel: Studio plate, plain mid-grey backdrop, full-length frontal: a courier girl of 19, hair in two raised twists; a plain glossy reed-green Canton padded nylon jacket with a low stand collar, frog toggles, set-in sleeves and narrow plain cuffs, one solid colour all over with no band, trim, border or pattern anywhere, worn open; under it a cream square-neck huipil whose only decoration is ONE narrow continuous red-and-black hook band at the very hem (stepped hooks rising from one unbroken base line); black cycling shorts; flat black Canton cloth shoes with one strap; soft black rubber knee wraps; a round palm mirror (a glass disc in a cream rim) on a cord at the chest; turquoise ear spools seated in the lobes. Consider dropping the ornament sheet as reference 2 for this plate: it spread bands to the jacket."
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "hair, huipil cut, shorts",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Two raised twists, a cream square-neck huipil, black cycling shorts, a 19-year-old's build: as asked.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "nature",
+  "subject": "all",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "Studio plate.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "photo",
+  "subject": "catalogue plate look",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Soft even catalogue light, natural skin texture, true colour, sharp; consistent with the variation-sheet plates.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "all",
+  "check": "photo",
+  "subject": "look departure ranking (worst first)",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "1 fj_mexica_atlas_above_5: miniature scale with oversized people and a South Asian-looking low-rise fabric and metro outside the wall; 2 fj_mexica_var_mex_var_youth_1: photographically on baseline; its faults are wardrobe (kimono cut, ornament).",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ }
+]

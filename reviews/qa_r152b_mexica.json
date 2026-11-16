@@ -1,0 +1,642 @@
+[
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "forensic",
+  "subject": "scale (first-try critical fault)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed. Measured at native: the walled square spans about 885 px at platform depth (350 m, about 2.5 px/m at 1280, 7.6 px/m native); platform foot about 95-110 m wide, under a third of the square; each stair about 15-18 m wide; summit about 35-40 m from the stair projection; shrine walls about 8 m with roofs on top, so the roof tops are about 45 m, roughly three times the 3-4 storey blocks; Ehecatl base about 12 m across; people are 12-16 px tall at native (rice-grain specks, at most slightly large). It reads as the Huey Teocalli, not a courtyard shrine.",
+  "bbox": [
+   100,
+   120,
+   1170,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "forensic",
+  "subject": "stair treads",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Still not fixed. At 1280 the stairs read as fine treads, but at native 1:1 (the full render is the site's picture source) the nosings ripple like sand: they bend, merge and split across both flights, worst mid-flight on the right stair. The treads are also about twice the canon rise (about 60 treads for a 33-38 m climb).",
+  "bbox": [
+   590,
+   280,
+   700,
+   425
+  ],
+  "correct": "Dead-straight, evenly spaced treads, about a hundred to each flight, running unbroken between the balustrades.",
+  "fix": "re-render panel: Same drone view from about 500 m up and 600 m back to the west-south-west: the walled 350 m paved square fills the frame, Island courtyard blocks to every edge; on its east side ONE broad white platform about 100 m wide of exactly FOUR stepped stages (count them: four, each running round the north, west and south faces), its two stairs of fine, dead-straight, evenly spaced treads, two striped shrine houses each centred over its stair (blue-white left, red-white right), three dark specks on the stairs, nobody on the summit; the low dark basalt serpent wall on the north, east and south sides only; the small round Ehecatl temple on the axis with two round steps and a smooth unbroken white drum toward the camera under a smooth red-ochre cone with a plain point; north and south colonnades of square red piers; the paving worn into paths with drainage lines and a few planters, haze thickening toward the back; a narrow canal with a stone walkway runs beside several Island streets."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "forensic",
+  "subject": "object on the left balustrade foot (first-try fault)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Gone: the balustrade feet are plain stone.",
+  "bbox": [
+   595,
+   395,
+   645,
+   430
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "forensic",
+  "subject": "figures at the stair foot (first-try fault)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed: about 60 separate specks stand on the paving with their own shadows, nobody fused, nobody on the first tread.",
+  "bbox": [
+   555,
+   400,
+   700,
+   500
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "forensic",
+  "subject": "text, logos, flags",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "No letters, numbers, pseudo-script, logos or flags at native zoom: the shrine stripes are plain, the roofs carry only solar panels and plants.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "forensic",
+  "subject": "grain, banding, seams",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "One continuous photograph; no banding or pasted seams. The Island stucco is slightly smoothed at native (a painterly upscale texture on the walls), visible only at 2x.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "transport",
+  "subject": "background train (first-try fault)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Gone: no train, rail viaduct, elevated track or tower anywhere in the frame.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "transport",
+  "subject": "journey",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "No vehicle in the frame.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "transport",
+  "subject": "mechanics",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "No cable, rail, beam or viaduct in the frame.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "stage count",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Counted at 2x on both flanks: the platform has FIVE stepped stages up the west face, not the four the scene and the elevation drawing ask for (left of the stairs, five battered faces with terraces between them; right, five front faces). As the family key it would pass a five-stage temple to the 13 jobs that wait for it.",
+  "bbox": [
+   525,
+   255,
+   805,
+   435
+  ],
+  "correct": "Four stages, each narrower than the one below, as in tm_west_elevation.png.",
+  "fix": "re-render panel: Same drone view from about 500 m up and 600 m back to the west-south-west: the walled 350 m paved square fills the frame, Island courtyard blocks to every edge; on its east side ONE broad white platform about 100 m wide of exactly FOUR stepped stages (count them: four, each running round the north, west and south faces), its two stairs of fine, dead-straight, evenly spaced treads, two striped shrine houses each centred over its stair (blue-white left, red-white right), three dark specks on the stairs, nobody on the summit; the low dark basalt serpent wall on the north, east and south sides only; the small round Ehecatl temple on the axis with two round steps and a smooth unbroken white drum toward the camera under a smooth red-ochre cone with a plain point; north and south colonnades of square red piers; the paving worn into paths with drainage lines and a few planters, haze thickening toward the back; a narrow canal with a stone walkway runs beside several Island streets."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "lowest stage on the south flank",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "The lowest front step stops at the south-west corner with its own end face; the stage above it forms the outer south flank down to the paving, so the bottom stage is a front-only apron, not a stage running round the platform.",
+  "bbox": [
+   760,
+   330,
+   810,
+   435
+  ],
+  "correct": "Every stage runs round the north, west and south faces with an even terrace.",
+  "fix": "re-render panel: Same drone view from about 500 m up and 600 m back to the west-south-west: the walled 350 m paved square fills the frame, Island courtyard blocks to every edge; on its east side ONE broad white platform about 100 m wide of exactly FOUR stepped stages (count them: four, each running round the north, west and south faces), its two stairs of fine, dead-straight, evenly spaced treads, two striped shrine houses each centred over its stair (blue-white left, red-white right), three dark specks on the stairs, nobody on the summit; the low dark basalt serpent wall on the north, east and south sides only; the small round Ehecatl temple on the axis with two round steps and a smooth unbroken white drum toward the camera under a smooth red-ochre cone with a plain point; north and south colonnades of square red piers; the paving worn into paths with drainage lines and a few planters, haze thickening toward the back; a narrow canal with a stone walkway runs beside several Island streets."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "two stairs and balustrades",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Two parallel stairs side by side up the west face, a plain balustrade each side and one wide one between, reaching the summit at the shrine doors.",
+  "bbox": [
+   590,
+   260,
+   700,
+   425
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "summit shrines (first-try fault)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed: blue-white on the left (north), red-white on the right (south), each roughly centred over its stair (red one about 4 m right, within tolerance), dark doorways framed in the shrine colour, leaning striped roofs, walls about 8 m: as tall as a three-storey house.",
+  "bbox": [
+   600,
+   232,
+   720,
+   290
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "Ehecatl temple (first-try fault: door toward camera)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed: no door toward the camera; the round temple stands on the axis about 55-60 m in front of the stair foot (drawing 63 m).",
+  "bbox": [
+   578,
+   470,
+   615,
+   512
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "Ehecatl details",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Only ONE round step under the drum (drawing: two); two small dark window holes face the camera on the drum (scene: a blank wall); the cone is shingled, not smooth, and carries a dark knob finial.",
+  "bbox": [
+   578,
+   470,
+   615,
+   512
+  ],
+  "correct": "Two low round steps, an unbroken white drum toward the camera, a smooth red-ochre cone ending in a plain point.",
+  "fix": "re-render panel: Same drone view from about 500 m up and 600 m back to the west-south-west: the walled 350 m paved square fills the frame, Island courtyard blocks to every edge; on its east side ONE broad white platform about 100 m wide of exactly FOUR stepped stages (count them: four, each running round the north, west and south faces), its two stairs of fine, dead-straight, evenly spaced treads, two striped shrine houses each centred over its stair (blue-white left, red-white right), three dark specks on the stairs, nobody on the summit; the low dark basalt serpent wall on the north, east and south sides only; the small round Ehecatl temple on the axis with two round steps and a smooth unbroken white drum toward the camera under a smooth red-ochre cone with a plain point; north and south colonnades of square red piers; the paving worn into paths with drainage lines and a few planters, haze thickening toward the back; a narrow canal with a stone walkway runs beside several Island streets."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "serpent wall (first-try fault)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed: the low dark basalt wall runs along the north, east and south sides only, a U open to the west; the stair foot meets the open paving.",
+  "bbox": [
+   490,
+   215,
+   870,
+   440
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "serpent wall surface",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "what": "The wall is plain rough dark stone with no serpent relief or heads. The rulings allow plain basalt or a carved unpainted coatepantli; does plain still read as the serpent wall?",
+  "bbox": [
+   490,
+   215,
+   870,
+   440
+  ],
+  "correct": "Expert's ruling: plain is enough, or ask for carved undulating serpents.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "colonnades north and south (first-try fault)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed. The two long slab blocks at left (north) and bottom right (south) are one-storey colonnades: plain flat roofs on rows of square red piers, placed as in the drawing; a third runs along the whole east wall behind the platform (the drawing's top block). The south one shows its piers on its south face, toward the south wall; its plaza face is hidden from this camera.",
+  "bbox": [
+   200,
+   140,
+   975,
+   675
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "gates",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "A gate with a red frame stands in the west wall, people passing through it, within about 7 m of the axis line traced from the stair foot through the Ehecatl temple; a staggered south gate with a wooden door stands in the south wall.",
+  "bbox": [
+   530,
+   620,
+   590,
+   665
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "north wall seam",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Halfway along the north wall the wall line steps outward with no visible opening between the two segments: it reads as a misaligned join, not a gate.",
+  "bbox": [
+   215,
+   330,
+   245,
+   370
+  ],
+  "correct": "A straight wall, or a clear gate opening at the step.",
+  "fix": "re-render panel: Same drone view from about 500 m up and 600 m back to the west-south-west: the walled 350 m paved square fills the frame, Island courtyard blocks to every edge; on its east side ONE broad white platform about 100 m wide of exactly FOUR stepped stages (count them: four, each running round the north, west and south faces), its two stairs of fine, dead-straight, evenly spaced treads, two striped shrine houses each centred over its stair (blue-white left, red-white right), three dark specks on the stairs, nobody on the summit; the low dark basalt serpent wall on the north, east and south sides only; the small round Ehecatl temple on the axis with two round steps and a smooth unbroken white drum toward the camera under a smooth red-ochre cone with a plain point; north and south colonnades of square red piers; the paving worn into paths with drainage lines and a few planters, haze thickening toward the back; a narrow canal with a stone walkway runs beside several Island streets."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "Island fabric (first-try fault)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed: perimeter courtyard blocks wall to wall along the streets, smooth lime stucco in red ochre, cream and turquoise, planted courts, roof gardens and solar panels, no rebar, no sheet roofs, no towers. Mostly three to four storeys (scene four to five; canon 3-5).",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "Island canals",
+  "verdict": "QUESTION",
+  "severity": "major",
+  "what": "Not one canal is visible on the Island in about half a square kilometre of streets: every street is a paved lane. Canon: the oldest Island streets keep a canal beside a walkway (atlas ch. 1-4), the water-bus network is strongest on the Island (factboard) and the identity test names the Island's courtyard houses with canals. The scene did not ask for canals, so the precinct reads as any dry city; it matters more because this picture keys 13 jobs.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "Expert's ruling: add a few narrow canals with stone walkways beside the Island streets, or accept dry streets round the precinct.",
+  "fix": "re-render panel: Same drone view from about 500 m up and 600 m back to the west-south-west: the walled 350 m paved square fills the frame, Island courtyard blocks to every edge; on its east side ONE broad white platform about 100 m wide of exactly FOUR stepped stages (count them: four, each running round the north, west and south faces), its two stairs of fine, dead-straight, evenly spaced treads, two striped shrine houses each centred over its stair (blue-white left, red-white right), three dark specks on the stairs, nobody on the summit; the low dark basalt serpent wall on the north, east and south sides only; the small round Ehecatl temple on the axis with two round steps and a smooth unbroken white drum toward the camera under a smooth red-ochre cone with a plain point; north and south colonnades of square red piers; the paving worn into paths with drainage lines and a few planters, haze thickening toward the back; a narrow canal with a stone walkway runs beside several Island streets."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "material",
+  "subject": "people on the stairs and summit (first-try fault)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed: exactly three dark specks on the stairs (two on the right flight, one on the left), nobody on the summit.",
+  "bbox": [
+   590,
+   280,
+   700,
+   425
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "material",
+  "subject": "crowd at the stair foot",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "About 60 specks in mixed colours on the paving, a few in the gates and many in the streets outside; nothing to read at this scale.",
+  "bbox": [
+   555,
+   400,
+   700,
+   500
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "nature",
+  "subject": "sun and shadow",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Shadows fall to the lower right in every part of the frame (platform, Ehecatl, people, colonnades, walls); one sun, consistent (as ruled for the first try).",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "nature",
+  "subject": "haze and season",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Mild haze increasing toward the top edge; trees in leaf in the courts; no animals; no volcanoes in frame (correct for this bearing).",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "photo",
+  "subject": "real photograph or model",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "At native it reads as a real drone photograph (weathered, stained lime plaster, street life, haze at the top). At 1280 a slight diorama read remains: the 350 m paving is one spotless, evenly tiled surface with large empty quarters (south-east above all), the white stages are crisp-edged blocks, the stucco colours are saturated and evenly lit, and the haze barely grades across the square. Much better than the first try; not a blocker on its own.",
+  "bbox": [
+   100,
+   120,
+   1170,
+   720
+  ],
+  "correct": "Paving worn into paths with drainage lines, a few planters or shade trees by the colonnades, softer contrast and more haze toward the back wall.",
+  "fix": "re-render panel: Same drone view from about 500 m up and 600 m back to the west-south-west: the walled 350 m paved square fills the frame, Island courtyard blocks to every edge; on its east side ONE broad white platform about 100 m wide of exactly FOUR stepped stages (count them: four, each running round the north, west and south faces), its two stairs of fine, dead-straight, evenly spaced treads, two striped shrine houses each centred over its stair (blue-white left, red-white right), three dark specks on the stairs, nobody on the summit; the low dark basalt serpent wall on the north, east and south sides only; the small round Ehecatl temple on the axis with two round steps and a smooth unbroken white drum toward the camera under a smooth red-ochre cone with a plain point; north and south colonnades of square red piers; the paving worn into paths with drainage lines and a few planters, haze thickening toward the back; a narrow canal with a stone walkway runs beside several Island streets."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "photo",
+  "subject": "composition",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "The precinct fills about four fifths of the frame width (scene: two thirds), with Island roofs to every edge; the temple sits upper centre as in the drawing.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "forensic",
+  "subject": "pseudo-script on the huipil hem",
+  "verdict": "FAIL",
+  "severity": "critical",
+  "what": "The single hem band is a row of separate red squares over black curl shapes; at native several read as lowercase letters ('cla', 'qa', 'ea'). This plate will be a reference sheet, so the letter-like row would spread.",
+  "bbox": [
+   543,
+   408,
+   695,
+   428
+  ],
+  "correct": "One running fret of linked stepped hooks on one base line, nothing letter-like.",
+  "fix": "re-render panel: Same studio plate and the same girl, jacket, mirror, ear spools, knee wraps and shoes (all passed); the cream square-neck huipil falls to just above the knee, plain cream all over except ONE narrow continuous red-and-black band at the very hem: a single running fret of stepped hooks joined to one unbroken base line, every hook linked to the next with no gaps, no squares, no separate blocks, no curls that could read as letters, and nothing above the band."
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "forensic",
+  "subject": "anatomy, face, hands",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Natural face, five fingers on each relaxed hand, both feet whole, no garment merging into the body.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "forensic",
+  "subject": "grain, banding",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Clean studio plate; no banding or seams.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "transport",
+  "subject": "journey",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "Studio plate; no vehicle.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "transport",
+  "subject": "mechanics",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "Studio plate; no line or cable.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "built",
+  "subject": "structures",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "Studio plate; no structure.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "jacket ornament (first-try critical fault)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed: one solid glossy reed-green from collar to hem and cuff; no band, border, trim, contrast lining or pattern.",
+  "bbox": [
+   512,
+   100,
+   722,
+   365
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "jacket cut (first-try fault)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed: short waist-length close-fitting puffer, horizontal quilting, low stand collar, five frog toggles a side, narrow set-in sleeves ending in plain elastic cuffs, worn open. No robe, wide sleeve or shawl collar.",
+  "bbox": [
+   512,
+   100,
+   722,
+   365
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "huipil hem band (first-try critical fault)",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Half fixed: now ONE band with nothing above it (the old three bands are gone), but the hooks are still drawn as separate icons (red square plus black curl) standing on a red line, not one continuous running fret (city kit r151 f: a row of separate icons reads as glyphs). Small brown dots sit between the icons.",
+  "bbox": [
+   543,
+   405,
+   695,
+   430
+  ],
+  "correct": "One narrow continuous red-and-black running fret of linked stepped hooks rising from one unbroken base line.",
+  "fix": "re-render panel: Same studio plate and the same girl, jacket, mirror, ear spools, knee wraps and shoes (all passed); the cream square-neck huipil falls to just above the knee, plain cream all over except ONE narrow continuous red-and-black band at the very hem: a single running fret of stepped hooks joined to one unbroken base line, every hook linked to the next with no gaps, no squares, no separate blocks, no curls that could read as letters, and nothing above the band."
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "huipil length",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "The huipil ends at mid-thigh, about a hand above the shorts' hem and the knee wraps; the scene asks for knee length.",
+  "bbox": [
+   540,
+   140,
+   700,
+   440
+  ],
+  "correct": "The huipil falls to just above the knee.",
+  "fix": "re-render panel: Same studio plate and the same girl, jacket, mirror, ear spools, knee wraps and shoes (all passed); the cream square-neck huipil falls to just above the knee, plain cream all over except ONE narrow continuous red-and-black band at the very hem: a single running fret of stepped hooks joined to one unbroken base line, every hook linked to the next with no gaps, no squares, no separate blocks, no curls that could read as letters, and nothing above the band."
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "palm mirror (first-try fault)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed: a dark glass disc the size of a palm in a cream rim on a dark cord at the chest (the rim has a faint tooled edge, not text).",
+  "bbox": [
+   606,
+   222,
+   634,
+   252
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "ear spools (first-try fault)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed: small turquoise discs seated flat in the lobes, not dangling.",
+  "bbox": [
+   583,
+   80,
+   660,
+   98
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "knee wraps and shoes (first-try fault)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed: soft black moulded knee sleeves with no straps or shells; flat black cloth shoes with one buckled strap; black cycling shorts.",
+  "bbox": [
+   555,
+   440,
+   690,
+   695
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "face, hair, identity",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Indigenous Mexican girl of about 19, warm brown skin, hair parted into two raised braided twists; reads Mexica with a Canton jacket, both halves clear.",
+  "bbox": [
+   575,
+   10,
+   665,
+   110
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "nature",
+  "subject": "environment",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "Studio plate.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "photo",
+  "subject": "catalogue plate",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Even soft catalogue light, plain mid-grey backdrop, natural skin texture. The nylon gloss is close to wet-look PVC; if re-rendered, 'satin-gloss nylon' would read more like fabric.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "ranking",
+  "check": "photo",
+  "subject": "panels departing from the world's baseline (worst first)",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "what": "1) fj_mexica_atlas_above_5: clean, evenly tiled plaza and crisp white blocks give a slight diorama read at 1280; dry Island with no canals. 2) fj_mexica_var_mex_var_youth_1: on baseline for a catalogue plate; only the hem band departs.",
+  "bbox": null,
+  "correct": "See the two photo lines above.",
+  "fix": "none"
+ }
+]

@@ -27,6 +27,9 @@ def titles(stem):
 fj=json.load(open(f'reviews/fixjobs_{os.environ.get("WAVE","")+"_" if os.environ.get("WAVE") else ""}{w}.json')); fj=fj if isinstance(fj,list) else fj.get('jobs') or fj.get('fixjobs')
 fj=[x for x in fj if isinstance(x,dict) and x.get('scene')]
 for x in fj: x['image']=re.sub(r'\.jpg$','',str(x['image'])); x['panel']=int(re.sub(r'\D','',str(x['panel'])) or 1)
+# KEYS="atlas_above_p5,var_mex_var_youth_p1" builds only those jobs; OUT=work/r152_mexica writes one batch there (16 Nov 2026)
+KEYS=[k for k in os.environ.get('KEYS','').split(',') if k]
+if KEYS: fj=[x for x in fj if f"{x['image']}_p{x['panel']}" in KEYS]
 if mode=='build':
     T=[j for j in json.load(open(TPL[0])) if j['key']==TPL[1]][0]; p=T['input']['prompt']
     head=re.sub(r'2035, [^.]*\.','2035.',p[:p.index('WORLD:')] if 'WORLD:' in p else p[:p.index('PEOPLE')],count=1)
@@ -75,9 +78,13 @@ if mode=='build':
         if KIT and x['image']!='city_kit' and not historic and re.search(r'tower|skyline|city beyond|rooftops|across the (?:city|valley|lake)|district',x['scene'],re.I):
             j['input']['image_urls'].append(KIT)
             pr=pr.replace('SCENE: ',f'Reference image {len(j["input"]["image_urls"])} is the city kit sheet: copy building forms only. SCENE: ',1)
+        # code-drawn structure references go LAST (local paths; the renderer uploads them)
+        for rp in x.get('refs_last') or []: j['input']['image_urls'].append(rp)
         j['input']['prompt']=pr; J.append(j)
         if len(pr)>3000: print('long prompt',k,len(pr))
     n=0
+    if os.environ.get('OUT'):
+        os.makedirs(os.environ['OUT'],exist_ok=True); json.dump(J,open(os.environ['OUT']+'/jobs.json','w'),indent=1); print(w,len(J),'jobs in',os.environ['OUT']); sys.exit()
     for i in range(0,len(J),8):
         d=f'work/{os.environ.get('WAVE','r141')}_{w}_{i//8}'; os.makedirs(d,exist_ok=True); json.dump(J[i:i+8],open(d+'/jobs.json','w'),indent=1); n+=1
     print(w,len(J),'jobs in',n,'batches')

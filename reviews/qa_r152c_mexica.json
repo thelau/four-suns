@@ -1,0 +1,572 @@
+[
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "forensic",
+  "subject": "text, logos, flags",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "None at native: shrine stripes plain, boats plain wood, roofs carry plants only.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "forensic",
+  "subject": "grain, banding, seams",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "One continuous photograph; no banding, no pasted seam; fine grain and haze consistent.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "forensic",
+  "subject": "stair treads (upheld r152b, major)",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Much improved. At 1280 both flights read as fine even treads. At native 1:1 the right flight is nearly straight; the upper half of the left (north) flight still has slightly wavy nosings that bend and merge in places (clear at 2x). Down from major to minor.",
+  "bbox": [
+   600,
+   250,
+   650,
+   410
+  ],
+  "correct": "Dead-straight, evenly spaced nosings on both flights.",
+  "fix": "re-render panel: Same scene word for word, adding: the north side of the platform stepped exactly like the south side, each of the four terraces turning the north-west corner (no smooth sloped skirt); the precinct wall one straight unbroken line on every side with no step, jog or offset; the few shade trees stand in square stone planters in a row along the north and south colonnades, none loose in the open paving."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "forensic",
+  "subject": "Ehecatl surface marks",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Drum is smooth and windowless toward the camera. At 4x there is a tiny dark notch (about 5x10 px native) at the drum foot on the north-west side and a small dark pin-hole at the cone tip; neither shows at 1280.",
+  "bbox": [
+   574,
+   474,
+   604,
+   504
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "transport",
+  "subject": "journey",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Canoes on the canals beside the north and south precinct walls: the canals run on past the frame in both directions; one arched footbridge with a clear arch, and flat slab footbridges at quay level about 1 m above water, enough for open canoes (no water-buses on these canals). No other vehicle; no train, track or tower (first-try fault stays gone).",
+  "bbox": [
+   60,
+   120,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "transport",
+  "subject": "mechanics",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "No cable, rail, beam or viaduct in the frame.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "stage count, west face (upheld r152b, major)",
+  "verdict": "PASS",
+  "severity": "major",
+  "what": "Fixed. Counted at native and 2x on both halves of the west face: FOUR battered stages left (north) of the stairs and FOUR right (south), each narrower than the one below, summit with the shrines on top of the fourth. Stair climb about 40 m (about 10 m a stage; canon 8.25 m, inside tolerance).",
+  "bbox": [
+   530,
+   230,
+   810,
+   420
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "south side and lowest stage (upheld r152b, minor)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed. The south flank shows four long terraces running back east with battered faces between them; the lowest stage turns the south-west corner and runs the full south side (no front-only apron).",
+  "bbox": [
+   690,
+   250,
+   820,
+   425
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "north flank",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "The four stage faces stop against a smooth sloped skirt at the north-west corner that runs from the foot to the summit; the terraces do not visibly turn the corner on the north side as they do on the south. At 1280 it reads as a battered edge; at native it is a ramp-like slope.",
+  "bbox": [
+   528,
+   230,
+   600,
+   385
+  ],
+  "correct": "The north side stepped like the south: each terrace turning the north-west corner.",
+  "fix": "re-render panel: Same scene word for word, adding: the north side of the platform stepped exactly like the south side, each of the four terraces turning the north-west corner (no smooth sloped skirt); the precinct wall one straight unbroken line on every side with no step, jog or offset; the few shade trees stand in square stone planters in a row along the north and south colonnades, none loose in the open paving."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "two stairs and balustrades",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Two parallel flights side by side up the west face, a balustrade each side; the central divider reads as two balustrades with a narrow trough between rather than one wide block, acceptable at this distance. Stairs end at the shrine doors.",
+  "bbox": [
+   595,
+   250,
+   705,
+   415
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "summit shrines",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Blue-white on the left (north), red-white on the right (south), each with a door framed in its colour, each over its own stair head (both 1-3 m right of centre, within tolerance), about 17 m wide.",
+  "bbox": [
+   625,
+   240,
+   720,
+   290
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "Ehecatl temple (upheld r152b, minor)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed. Two low round steps, a smooth white drum with no window toward the camera, a smooth red-ochre cone with a plain point (no shingles, no knob), no door toward the camera. About 13 m across; on the axis within about 8 m; about 45-55 m in front of the stair foot. Drum low relative to the cone (canon 4 m drum under a 7 m cone), acceptable.",
+  "bbox": [
+   570,
+   465,
+   610,
+   505
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "serpent wall",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Low dark basalt wall on the north, east and south sides only, open to the west; plain surface as ruled.",
+  "bbox": [
+   495,
+   222,
+   850,
+   440
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "north wall join (upheld r152b, minor)",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Not fixed. About a third of the way down the north (left) wall, beside the canal, the upper segment ends with its own end face and the lower segment carries on offset outward by about a wall thickness, with no opening: a misaligned join.",
+  "bbox": [
+   225,
+   335,
+   250,
+   365
+  ],
+  "correct": "One straight unbroken wall.",
+  "fix": "re-render panel: Same scene word for word, adding: the north side of the platform stepped exactly like the south side, each of the four terraces turning the north-west corner (no smooth sloped skirt); the precinct wall one straight unbroken line on every side with no step, jog or offset; the few shade trees stand in square stone planters in a row along the north and south colonnades, none loose in the open paving."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "south wall join",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "New: the south (right) wall shows the same jog about mid-length, a small step and a pale fragment at the joint, no opening.",
+  "bbox": [
+   1040,
+   475,
+   1060,
+   500
+  ],
+  "correct": "One straight unbroken wall.",
+  "fix": "re-render panel: Same scene word for word, adding: the north side of the platform stepped exactly like the south side, each of the four terraces turning the north-west corner (no smooth sloped skirt); the precinct wall one straight unbroken line on every side with no step, jog or offset; the few shade trees stand in square stone planters in a row along the north and south colonnades, none loose in the open paving."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "colonnades and gates",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "North and south one-storey colonnades with square red piers, a third along the north half of the east wall; the west gate stands on the axis with people passing; raised ledges inside the west wall either side of the gate are symmetrical and plausible.",
+  "bbox": [
+   200,
+   150,
+   970,
+   690
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "Island fabric and canals (ruled r152b: add canals)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Done. Three- to five-storey courtyard blocks wall to wall in red ochre, cream and turquoise stucco, planted courts and roof gardens; narrow canals with stone walkways and footbridges run along the north and south precinct walls and down a street on the left, with canoes. No towers, trains or elevated track.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "scale",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Square about 350 m (wall to wall at platform depth); platform foot about 110-115 m, a third of the square (scene asked under a third: at the limit); summit about 40 m, shrine roofs about 48-50 m; people about 1.7 m. Reads as the Huey Teocalli.",
+  "bbox": [
+   100,
+   115,
+   1180,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "built",
+  "subject": "plaza trees",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "About eight lone trees stand at random points across the open paving, each rooted straight in the slabs with no pit or planter, none placed where shade serves (colonnades, gate, stair foot). They read as scattered props and add to the model look.",
+  "bbox": [
+   230,
+   160,
+   980,
+   670
+  ],
+  "correct": "A few shade trees in square planters in a row along the colonnades, or none in the open plaza.",
+  "fix": "re-render panel: Same scene word for word, adding: the north side of the platform stepped exactly like the south side, each of the four terraces turning the north-west corner (no smooth sloped skirt); the precinct wall one straight unbroken line on every side with no step, jog or offset; the few shade trees stand in square stone planters in a row along the north and south colonnades, none loose in the open paving."
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "material",
+  "subject": "people on stairs and summit",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Two specks on the stairs (one on each flight), not the three the scene asks; nobody on the summit (correct). Trivial; do not re-render for this alone.",
+  "bbox": [
+   600,
+   280,
+   700,
+   410
+  ],
+  "correct": "Three specks on the stairs.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "material",
+  "subject": "crowd at the stair foot",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "About 80 separate specks with their own shadows on the paving, nobody on the first tread, varied colours.",
+  "bbox": [
+   555,
+   395,
+   700,
+   450
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "nature",
+  "subject": "sun and shadow",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "All shadows (trees, platform, walls, people, Ehecatl) fall the same way, to the lower right; one sun.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "nature",
+  "subject": "haze, season, vegetation",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Haze thickens toward the top edge; trees in leaf in the courts and along the canals; no animals; no volcanoes on this bearing.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "photo",
+  "subject": "real photograph or model (upheld r152b, minor)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed. Paving worn into diagonal desire paths with stains, faded stucco, weathered plaster on the stages, haze grading to the back, canal life: reads as a drone photograph at 1280 and at native. Remaining model cues are the random plaza trees (built line above) and the very crisp stage arrises.",
+  "bbox": [
+   100,
+   115,
+   1180,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_atlas_above_5",
+  "check": "photo",
+  "subject": "composition",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "The precinct fills about four fifths of the width (scene two thirds; ruled acceptable in r152b); temple upper centre as in the oblique drawing.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "forensic",
+  "subject": "pseudo-script on the hem (upheld r152b, critical)",
+  "verdict": "PASS",
+  "severity": "critical",
+  "what": "Fixed. At 3x native the hem carries one plain red stripe with a thin black line above and below; nothing inside it, no squares, hooks or letter-like shapes.",
+  "bbox": [
+   560,
+   408,
+   710,
+   424
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "forensic",
+  "subject": "anatomy, face, hands",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Natural face; both hands whole with five fingers resting at the hem; both feet whole; no garment merging into skin.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "forensic",
+  "subject": "text, banding, seams",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "No text anywhere (mirror face blank, a faint ring reflection only); clean plate, no banding.",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "transport",
+  "subject": "journey",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "Studio plate; no vehicle.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "transport",
+  "subject": "mechanics",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "Studio plate; no line or cable.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "built",
+  "subject": "structures",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "Studio plate; no structure.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "huipil hem band (canon r152b: plain stripe at full length)",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "One narrow solid red stripe edged above and below by a thin black line, nothing above it, running right round. It sits about two to three centimetres above the folded hem edge (a cream margin below) and has a slight ribbon sheen; both fine.",
+  "bbox": [
+   560,
+   405,
+   712,
+   430
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "huipil length (upheld r152b, minor)",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Not fixed. The huipil still ends at mid-thigh; about ten centimetres of black cycling shorts and a band of bare thigh show between its hem and the knee wraps. The scene asks just above the knee, covering the shorts.",
+  "bbox": [
+   560,
+   425,
+   712,
+   490
+  ],
+  "correct": "The huipil hem touches the top of the knee wraps and hides the shorts.",
+  "fix": "re-render panel: Same studio plate, girl, jacket, mirror, ear spools, hair, knee wraps, shoes and hem stripe (all passed); the cream huipil is longer: its hem touches the top edge of the knee wraps, so the cycling shorts are completely hidden and no shorts or bare thigh show below it."
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "huipil cut",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Cream sleeveless square-neck huipil, straight cut, plain cream except the hem stripe.",
+  "bbox": [
+   560,
+   175,
+   712,
+   432
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "jacket ornament and cut",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Still right: one solid glossy reed-green, horizontal quilting, low stand collar, five frog toggles a side, narrow set-in sleeves with plain elastic cuffs, waist length, worn open; no band, trim or contrast lining.",
+  "bbox": [
+   530,
+   112,
+   742,
+   378
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "palm mirror, ear spools, knee wraps, shoes",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Still right: dark glass disc the size of a palm on a cord (the rim reads pale silver-cream with small rivet dots); small turquoise spools flat in the lobes; soft black moulded knee wraps, no straps or shells; flat black cloth shoes with one strap.",
+  "bbox": [
+   570,
+   80,
+   700,
+   695
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "material",
+  "subject": "face, hair, identity",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Indigenous Mexican girl of about 19, warm brown skin, two raised twists (canon), turquoise spools, palm mirror: reads Mexica with a Canton jacket, both halves clear.",
+  "bbox": [
+   600,
+   20,
+   690,
+   110
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "nature",
+  "subject": "environment",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "Studio plate.",
+  "bbox": null,
+  "correct": "n/a",
+  "fix": "none"
+ },
+ {
+  "panel": "fj_mexica_var_mex_var_youth_1",
+  "check": "photo",
+  "subject": "catalogue plate",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Even soft light, plain mid-grey backdrop, natural skin; jacket gloss close to wet-look as before (ruled: keep).",
+  "bbox": null,
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "ranking",
+  "check": "photo",
+  "subject": "panels departing from the world's baseline (worst first)",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "what": "1) fj_mexica_atlas_above_5: near baseline now; loose trees in the open paving and two wall jogs are the only departures. 2) fj_mexica_var_mex_var_youth_1: on baseline; only the huipil length departs from the scene.",
+  "bbox": null,
+  "correct": "See the lines above.",
+  "fix": "none"
+ }
+]
