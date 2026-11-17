@@ -1,0 +1,152 @@
+{
+ "world": "maya",
+ "round": "r155_phototest",
+ "keeper": "Maya world expert",
+ "date": "2026-11-17",
+ "inputs": {
+  "prompt": "work/r155_phototest/prompt_maya.txt",
+  "sheet": "work/r155_phototest/sheet_maya.jpg",
+  "qa": "reviews/qa_r155_phototest_maya.json",
+  "baseline": "renders/full/e15deb25-efde-481e-a4c1-6f5ff364d10c.png (A-, old long prompt, GPT Image 2.5)",
+  "note": "Text-only test, no references. I looked at the sheet, the sd55 and gpt26 frames and the QA tower crops myself."
+ },
+ "q1_model": {
+  "ruling": "Seedream 5.5 for Maya aerials and skylines from r156, confirmed by one rematch; GPT Image 2.6 is the fallback and stays the model for close scenes with people until a people test.",
+  "why": [
+   "Seedream is the only model that reads as a real drone photograph (8.5): the courtyard carpet, roof clutter, cars, shadow and haze are photographic, and in the 1:1 crop the hammock floor is the right thing, a dark void cut across the full face with hammocks in it, plus the roof air-court and the turquoise and red band. It made 0 critical faults.",
+   "Its faults are wording faults that the city kit already has sentences for, and the test prompt left them out or wrote them weakly: towers 2.6-3:1 ('twice as tall as wide' was too weak), cenotes as tanks, coloured fabric with roof tiles, the screen on only some towers. A wording fault costs one prompt fix, not a retry per render.",
+   "GPT 2.6 keeps more ornament (screens on every tower, hammock voids) but it reads like a render (cut-card lattice, painted bands, evenly stamped grime), and those tells come from the model: no wording removes them. Its derelict look and dirt lots are partly the prompt's fault ('dust-streaked, patched', a cluster described before the carpet).",
+   "Risk with Seedream: it pulls toward a present-day Latin American slab suburb (Lima, Santiago). That would fail the identity test, so every frame must carry the five far-identity marks (city kit). The r156 gate: 0 critical faults and rule-keeping of at least 7 on the corrected prompt, or the job goes to GPT 2.6.",
+   "Resolution: 2,720 px is soft on a 4K screen. Every approved Seedream frame gets the faithful upscale pass (work/upscale_r1, r2) before install."
+  ],
+  "verdicts": {
+   "sd55": "ACCEPT for aerials and skylines, confirmed by the r156 rematch",
+   "gpt26": "FALLBACK; production model for close and people scenes until those are tested",
+   "gpt25": "RETIRE for photographic scenes (orange glow wash, cut-card lattice, even decay)",
+   "nbpro": "REJECT for this world: pseudo-script on every train roof (critical), all Puuc ornament dropped, reads as Cairo, an upscaled 2.5K",
+   "krea2": "REJECT: 1,376 px, lattice-box crowns (a banned form), a low town of 1-2 storeys"
+  },
+  "rematch_r156": [
+   "sd55 + corrected prompt + ref 1 baseline e15deb25 (layout and tower grammar only) + ref 2 canon/maya/ornament_ref.png",
+   "sd55 + corrected prompt + ref 2 only (to see whether the painted baseline drags realism back down)",
+   "gpt26 + corrected prompt + both refs"
+  ]
+ },
+ "q2_prompt_vs_model": {
+  "ruling": "The prompt and the model gave about equal gains, and the prompt came first. On the same model (2.5), the photographer prompt took realism from 4.5 to 6.5. Changing the model added another +2 (to 8.5). Neither alone reaches 8.5.",
+  "cost": "The prompt's gain cost rule-keeping (8.5 to 6.5). The short prompt dropped the near-tower plan, storey count and ratio sentence, did not ask for the stepped-triangle frieze, and its words 'dust-streaked, patched' drew derelict towers. Rules came back through the kit's own sentences, not by going back to the long inventory.",
+  "reachable": "Yes. 8.5 already, and about 9 with the next prompt. The tells left in Seedream are colour bands that look pasted on and far clusters that are too evenly spaced: ask for the frieze to be modelled in the stucco and faded, and for mixed heights and spacing."
+ },
+ "q3_prompt_next": [
+  "Keep the order of the r153b aerial rule: light, then the courtyard carpet ('covers two thirds of the ground from the bottom edge to the horizon'), then the towers 'rising straight out of that carpet, courtyard blocks against their colonnaded ground floors'. This prevents dirt pads.",
+  "Use the kit's ratio sentence: 'a broad oblong block about 40 m long and 28 m deep, 17 to 23 storeys, only twice as tall as its long face: squat, never a slender slab'.",
+  "Wear: 'maintained lime stucco, faint dust streaks, a few freshly limewashed; lived-in, never derelict'. Drop 'patched'.",
+  "Ornament: 'a storey-high frieze of solid stepped triangles in faded turquoise and achiote, modelled in the stucco'; 'on every tower a one-storey pierced stone roof screen, thick and dust-soiled'; hammock floor 'cut straight across the full width like a missing slice'.",
+  "Cenotes: 'irregular dark limestone sinkholes, black water metres down inside a broken pale rock ring'. Put 'no tanks or pools at the cenotes, no turquoise water' at the end.",
+  "Fabric: 'flat roofs only, cream and pale grey lime stucco'; 'no roof tiles'.",
+  "Light: 'sun behind the camera, out of frame: no sun disc, no glow, no flare'; 'neutral colour'.",
+  "Train: a five-car train with plain roofs, both rails visible, plain square piers, 'paths passing under it'. Add 'no murals or graffiti'.",
+  "References: ref 2, the ornament sheet, for the frieze. Ref 1, the baseline, is tested with and without in r156."
+ ],
+ "findings_ruled": [
+  {
+   "panel": "gpt25, gpt26",
+   "finding": "towers on dirt and scrub lots",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Every gap in a cluster is filled by G2 courtyard blocks (kit: 64 % built). A tower estate on a pad is failure mode (d).",
+   "corrected_scene_sentence_for_prompt": "Lower right, eight towers rise straight out of that carpet, courtyard blocks against their colonnaded ground floors."
+  },
+  {
+   "panel": "gpt25, gpt26, sd55",
+   "finding": "towers look derelict",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Stucco cooperatives limewash on the civic week cycle. Drought dust shows, but nothing is left to rot; dereliction reads as a failed state.",
+   "corrected_scene_sentence_for_prompt": "Maintained lime stucco in cream, pale grey and faded ochre, one in faded achiote pink; faint dust streaks, a few freshly limewashed; lived-in, never derelict.",
+   "canon_rule_added": "docs/canon/maya.md, Photographic register (r155)"
+  },
+  {
+   "panel": "all",
+   "finding": "tower ratio 2.6-3:1, slender slabs",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Kit: never more than about twice the long face. The slender slab is our world's social housing, not a garden tower.",
+   "corrected_scene_sentence_for_prompt": "Each is a broad oblong block about 40 m long and 28 m deep, 17 to 23 storeys, only twice as tall as its long face: squat, never a slender slab."
+  },
+  {
+   "panel": "sd55",
+   "finding": "cenotes as round concrete tanks with turquoise water",
+   "ruling": "ACCEPT",
+   "in_world_reason": "In a drought April the lens has dropped. The water is black and metres down inside a natural collapse ring. A full turquoise pool reads as a resort, and it contradicts the drought year.",
+   "corrected_scene_sentence_for_prompt": "Beside the cluster two cenotes: irregular dark limestone sinkholes, black water metres down inside a broken pale rock ring.",
+   "canon_rule_added": "docs/canon/maya.md, Photographic register (r155)"
+  },
+  {
+   "panel": "sd55",
+   "finding": "multicolour fabric with red roof-tile patches, reads Lima",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Flat roofs carry the solar, water tanks and laundry, and catch rain for the chultuns. A tiled roof wastes that water. Dutch tiles live only inside Kusamil kitchens.",
+   "corrected_scene_sentence_for_prompt": "3-6 storeys, flat roofs only, cream and pale grey lime stucco"
+  },
+  {
+   "panel": "sd55",
+   "finding": "roof screen on only some towers; frieze a thin painted line",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Mark (3) of the five far-identity marks. Without it the cluster is anonymous.",
+   "corrected_scene_sentence_for_prompt": "Under the roof a storey-high frieze of solid stepped triangles in faded turquoise and achiote, modelled in the stucco; above it, on every tower, a one-storey pierced stone roof screen."
+  },
+  {
+   "panel": "gpt26",
+   "finding": "hammock floors as small holes, not full width",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Mark (2): the stripe reads from kilometres away only if it crosses the whole face.",
+   "corrected_scene_sentence_for_prompt": "Across the middle of every face one dark double-height hammock floor is cut straight across the full width like a missing slice, hammocks in its shade."
+  },
+  {
+   "panel": "gpt26",
+   "finding": "mural or graffiti smear on a parapet",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Display canon: nothing on tower facades; murals stay inside courts.",
+   "corrected_scene_sentence_for_prompt": "no murals or graffiti"
+  },
+  {
+   "panel": "gpt25, krea2",
+   "finding": "warm glow ahead with the sun behind the camera",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Physics: looking west after sunrise, the sky ahead is the darkest part.",
+   "corrected_scene_sentence_for_prompt": "The sun is low behind the camera, out of frame: no sun disc, no glow, no flare."
+  },
+  {
+   "panel": "nbpro",
+   "finding": "pseudo-script on train roofs; no Puuc marks; round piers",
+   "ruling": "ACCEPT",
+   "in_world_reason": "No-text rule. Viaduct piers are square (canon). Model rejected for this world.",
+   "corrected_scene_sentence_for_prompt": "(model rejected)"
+  },
+  {
+   "panel": "krea2",
+   "finding": "4-5 storey lattice-box crowns, low town, 1,376 px",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Lattice-box crowns are on the kit's ban list. The roof screen is one storey.",
+   "corrected_scene_sentence_for_prompt": "(model rejected)"
+  },
+  {
+   "panel": "baseline",
+   "finding": "reads as an illustration",
+   "ruling": "ACCEPT",
+   "in_world_reason": "A photo tell, not canon. It stays installed as the A- interim until a photographic render passes at A- or better.",
+   "corrected_scene_sentence_for_prompt": "Natural exposure: pale roofs nearly clipped, shadow detail lost, neutral colour, fine sensor grain."
+  }
+ ],
+ "next_prompt_sd55": {
+  "chars": 2388,
+  "refs": [
+   "renders/full/e15deb25-efde-481e-a4c1-6f5ff364d10c.png (ref 1, layout and tower grammar only; A/B tested in r156)",
+   "canon/maya/ornament_ref.png (ref 2)"
+  ],
+  "prompt": "Drone photograph by a working photographer, 450 m above the eastern districts of a city of six million on a dead-flat limestone plain, late April of a drought year, just after sunrise. 35 mm lens, looking west, 30 degrees down. The sun is low behind the camera, out of frame: no sun disc, no glow, no flare; warm raking light on east faces, long shadows falling away from the camera, streets nearly black. Dust haze thickens with distance, the far city soft and brown, the horizon blurred. Natural exposure: pale roofs nearly clipped, shadow detail lost, neutral colour, fine sensor grain.\n\nContinuous hollow-square courtyard blocks cover two thirds of the ground from the bottom edge to the horizon: 3-6 storeys, flat roofs only, cream and pale grey lime stucco, each round a shaded court with one bare grey tree; solar panels, water tanks and laundry on the roofs.\n\nLower right, eight towers rise straight out of that carpet, courtyard blocks against their colonnaded ground floors. Each is a broad oblong block about 40 m long and 28 m deep, 17 to 23 storeys, only twice as tall as its long face: squat, never a slender slab. Maintained lime stucco in cream, pale grey and faded ochre, one in faded achiote pink; faint dust streaks, a few freshly limewashed; lived-in, never derelict. Across the middle of every face one dark double-height hammock floor is cut straight across the full width like a missing slice, hammocks in its shade. Under the roof a storey-high frieze of solid stepped triangles in faded turquoise and achiote, modelled in the stucco; above it, on every tower, a one-storey pierced stone roof screen, thick and dust-soiled, round a dark square air-court open in the middle of the roof.\n\nBeside the cluster two cenotes: irregular dark limestone sinkholes, black water metres down inside a broken pale rock ring.\n\nA straight white viaduct on plain square piers, with paths passing under it, carries a five-car white train banded turquoise and red, its roofs plain, both rails visible on the deck. The same broad squat towers, all near one height, stand in clusters every kilometre into the haze; narrow bands of bare grey and straw drought forest between districts.\n\nNo text, letters or symbols, no flags, no murals or graffiti, no roof tiles, no tanks or pools at the cenotes, no turquoise water, no tiered or pagoda towers, no green lush trees, no domes or spires."
+ },
+ "canon_changes": [
+  "docs/canon/maya.md: Photographic register (r155): kept never derelict, cenote form in drought, flat roofs only",
+  "docs/08-prompt-lessons.md: Maya r155 photoreal model test lesson",
+  "docs/02-decisions-log.md: r155 Maya ruling"
+ ]
+}

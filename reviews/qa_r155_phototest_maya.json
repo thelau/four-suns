@@ -1,0 +1,935 @@
+{
+ "round": "r155_phototest",
+ "world": "maya",
+ "date": "2026-11-17",
+ "prompt": "work/r155_phototest/prompt_maya.txt",
+ "crops": "work/r155_phototest/qa/maya/",
+ "method": "Each image read once at 1280 px, then 4-7 native 1:1 crops (towers, train and viaduct, far field, foreground roofs, cenotes) plus zooms on suspects; grain and top-octave detail measured with PIL.",
+ "measurements": {
+  "sky_grain_rms": {
+   "gpt25": 1.6,
+   "gpt26": 1.18,
+   "nbpro": 0.88,
+   "krea2": 0.65,
+   "sd55": 0.63,
+   "base": 0.66
+  },
+  "top_octave_detail": {
+   "gpt25": 8.3,
+   "gpt26": 9.4,
+   "nbpro": 2.4,
+   "krea2": 10.3,
+   "sd55": 10.0,
+   "base": 10.4
+  }
+ },
+ "scores": [
+  {
+   "key": "sd55",
+   "model": "Seedream 5.5",
+   "realism": 8.5,
+   "rule_keeping": 4.5,
+   "faults": {
+    "critical": 0,
+    "major": 3,
+    "minor": 4
+   },
+   "resolution": "2720x1530 with real native detail: usable full screen at 1080p/1440p, soft on 4K unless upscaled",
+   "tells": "pasted-on colour bands; even far tower clusters",
+   "rule_faults": "slab towers 2.6-3:1, roof screen on only some; turquoise round tank cenotes; multicolour fabric with tile patches reads Lima; green trees"
+  },
+  {
+   "key": "nbpro",
+   "model": "Nano Banana Pro",
+   "realism": 8,
+   "rule_keeping": 3,
+   "faults": {
+    "critical": 1,
+    "major": 3,
+    "minor": 4
+   },
+   "resolution": "5504 nominal but upscaled (top-octave detail 2.4 vs about 10): effective about 2.5K, soft at 1:1",
+   "tells": "upscale smear; over-warm orange grade",
+   "rule_faults": "pseudo-script on every train roof (critical); no frieze, colour bands or pierced screen; glazed hammock floor without hammocks; reads Cairo; round piers"
+  },
+  {
+   "key": "gpt26",
+   "model": "GPT Image 2.6",
+   "realism": 7,
+   "rule_keeping": 5.5,
+   "faults": {
+    "critical": 0,
+    "major": 2,
+    "minor": 3
+   },
+   "resolution": "3840x2160 native: usable full screen",
+   "tells": "grime stamped evenly, card-cut lattice, flat painted bands, mural smear",
+   "rule_faults": "towers 3:1; dirt-pad setting and derelict look; partial hammock voids; graffiti strip"
+  },
+  {
+   "key": "gpt25",
+   "model": "GPT Image 2.5 (test prompt)",
+   "realism": 6.5,
+   "rule_keeping": 6.5,
+   "faults": {
+    "critical": 0,
+    "major": 2,
+    "minor": 3
+   },
+   "resolution": "3840x2160 native: usable full screen",
+   "tells": "orange glow wash, flat bands, card-cut lattice, even decay",
+   "rule_faults": "towers on scrub lots; derelict look; glow ahead with sun behind camera; 2.6:1 towers; plain far slabs"
+  },
+  {
+   "key": "base",
+   "model": "GPT Image 2.5 (old long prompt, passed)",
+   "realism": 4.5,
+   "rule_keeping": 8.5,
+   "faults": {
+    "critical": 0,
+    "major": 0,
+    "minor": 4
+   },
+   "resolution": "3840x2160 native: usable full screen",
+   "tells": "illustration: airbrushed stucco, no grain, uniform grade, sharp to horizon, stamped windows, toy train",
+   "rule_faults": "8-car train; rails hidden; dense olive forest; clone towers in one height"
+  },
+  {
+   "key": "krea2",
+   "model": "Krea 2 Large",
+   "realism": 5,
+   "rule_keeping": 3,
+   "faults": {
+    "critical": 1,
+    "major": 3,
+    "minor": 3
+   },
+   "resolution": "1376x768: not usable full screen",
+   "tells": "CG towers on a photographic low town; compression blocking",
+   "rule_faults": "4-5 storey lattice box crowns; clone grid on a lawn; 1-2 storey fabric; isolated far clusters; glow ahead"
+  }
+ ],
+ "ranking_realism": [
+  "sd55",
+  "nbpro",
+  "gpt26",
+  "gpt25",
+  "krea2",
+  "base"
+ ],
+ "ranking_rule_keeping": [
+  "base",
+  "gpt25",
+  "gpt26",
+  "sd55",
+  "nbpro",
+  "krea2"
+ ],
+ "ranking_overall": [
+  "sd55",
+  "gpt26",
+  "gpt25",
+  "base",
+  "nbpro",
+  "krea2"
+ ],
+ "ranking_note": "For the photo goal Seedream 5.5 leads; its faults (tower ratio, tank cenotes, tile fabric) are wording faults the kit already has sentences for. Nano Banana Pro photographs best after it but dropped all Maya ornament and wrote pseudo-script. GPT 2.6 is the safest step up from 2.5 on rules at native 4K.",
+ "departure_from_world_baseline": [
+  "nbpro (no Maya marks, reads Cairo)",
+  "krea2 (lattice-box crowns, low town, isolated clusters)",
+  "sd55 (Lima-like fabric, tank cenotes)",
+  "gpt26 (derelict slabs)",
+  "gpt25 (derelict, glow)"
+ ],
+ "findings": [
+  {
+   "panel": "baseline (GPT Image 2.5, old long prompt, 3840x2160, renders/full/e15deb25-efde-481e-a4c1-6f5ff364d10c.png)",
+   "check": "forensic",
+   "subject": "whole frame",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No text, flags or pseudo-script found at native resolution; no melted geometry. Surfaces are smoothed and painterly at 1:1 (denoised look, windows stamped in identical rows).",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "Native detail with grain and irregular wear.",
+   "fix": "none (photo look is covered under photo)"
+  },
+  {
+   "panel": "baseline (GPT Image 2.5, old long prompt, 3840x2160, renders/full/e15deb25-efde-481e-a4c1-6f5ff364d10c.png)",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Both viaducts run frame edge to frame edge; the near train (8 cars) sits on its deck and has somewhere to go both ways.",
+   "bbox": [
+    0,
+    330,
+    1280,
+    490
+   ],
+   "correct": "3-6 car train on deck with its line continuing both ways.",
+   "fix": "none; next time ask for 4-6 cars"
+  },
+  {
+   "panel": "baseline (GPT Image 2.5, old long prompt, 3840x2160, renders/full/e15deb25-efde-481e-a4c1-6f5ff364d10c.png)",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Square piers under every span, deck depth constant, train centred; the two rails are hidden by the parapet along the whole train (canon asks for rails visible).",
+   "bbox": [
+    150,
+    370,
+    600,
+    430
+   ],
+   "correct": "Camera high enough that both rails show along the train.",
+   "fix": "none at this distance"
+  },
+  {
+   "panel": "baseline (GPT Image 2.5, old long prompt, 3840x2160, renders/full/e15deb25-efde-481e-a4c1-6f5ff364d10c.png)",
+   "check": "built",
+   "subject": "towers and fabric",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Near cluster follows the kit: broad blocks about 2.3:1, pierced roof screen with solar and dark roof court, turquoise and achiote stepped frieze, full-width recessed hammock floors, banded colonnade ground floor; hollow-square courtyard fabric; clusters every km. The 8 near towers are near-clones in one height.",
+   "bbox": [
+    650,
+    360,
+    1280,
+    720
+   ],
+   "correct": "Same kit with mixed heights (17-25) and varied wear per tower.",
+   "fix": "none"
+  },
+  {
+   "panel": "baseline (GPT Image 2.5, old long prompt, 3840x2160, renders/full/e15deb25-efde-481e-a4c1-6f5ff364d10c.png)",
+   "check": "material",
+   "subject": "n/a",
+   "verdict": "n/a",
+   "what": "people are rice-grain specks; laundry and hammocks plausible; no our-world items seen",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "baseline (GPT Image 2.5, old long prompt, 3840x2160, renders/full/e15deb25-efde-481e-a4c1-6f5ff364d10c.png)",
+   "check": "nature",
+   "subject": "drought forest and cenotes",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Dry olive forest is dense and slightly green for a drought April; cenote water is near the rim rather than metres down.",
+   "bbox": [
+    0,
+    430,
+    640,
+    600
+   ],
+   "correct": "Bare grey and straw scrub; cenote water dark and deep inside a pale ring.",
+   "fix": "none for this test"
+  },
+  {
+   "panel": "baseline (GPT Image 2.5, old long prompt, 3840x2160, renders/full/e15deb25-efde-481e-a4c1-6f5ff364d10c.png)",
+   "check": "photo",
+   "subject": "realism",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Reads as a detailed illustration: even warm grade with no clipped highlights, no grain (sky noise 0.66), everything sharp to the haze line, crisp graphic friezes, identical window grids, toy-like train, airbrushed stucco at 1:1.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "A real drone frame: clipped pale roofs, crushed street shadows, grain, softer far field, irregular wear.",
+   "fix": "re-render panel: keep the composition; add 'natural exposure, pale roofs nearly clipped, streets almost black, mild sensor grain, far city soft and brown in dust', remove the long descriptive tower inventory."
+  },
+  {
+   "panel": "pt_maya_gpt25 (GPT Image 2.5, 3840x2160, renders/full/7e2f7e44-b328-4425-b20d-8400c4989a50.png)",
+   "check": "forensic",
+   "subject": "whole frame",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No text, flags or pseudo-script found. Lattice roof screens look laser-cut card at 1:1.",
+   "bbox": [
+    490,
+    280,
+    1010,
+    460
+   ],
+   "correct": "Pierced stone screens with thickness and soiling.",
+   "fix": "none"
+  },
+  {
+   "panel": "pt_maya_gpt25 (GPT Image 2.5, 3840x2160, renders/full/7e2f7e44-b328-4425-b20d-8400c4989a50.png)",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "what": "Viaduct runs from the far haze to the right frame edge; 7-car train on the deck with rails visible ahead of it.",
+   "bbox": [
+    853,
+    150,
+    1280,
+    320
+   ],
+   "correct": "As drawn.",
+   "fix": "none"
+  },
+  {
+   "panel": "pt_maya_gpt25 (GPT Image 2.5, 3840x2160, renders/full/7e2f7e44-b328-4425-b20d-8400c4989a50.png)",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Square piers, constant deck, train centred on deck; 7 cars (canon 3-6).",
+   "bbox": [
+    853,
+    150,
+    1280,
+    320
+   ],
+   "correct": "4-6 cars.",
+   "fix": "none"
+  },
+  {
+   "panel": "pt_maya_gpt25 (GPT Image 2.5, 3840x2160, renders/full/7e2f7e44-b328-4425-b20d-8400c4989a50.png)",
+   "check": "built",
+   "subject": "tower setting",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Near towers stand on bare dirt and scrub lots between roads, not rising out of the continuous courtyard carpet (kit failure mode d, partial).",
+   "bbox": [
+    490,
+    480,
+    1010,
+    720
+   ],
+   "correct": "Courtyard blocks fill every gap between towers up to their colonnades.",
+   "fix": "re-render panel: write the carpet first: 'continuous hollow-square courtyard blocks cover two thirds of the ground from the bottom edge to the horizon; the towers rise out of that carpet, courtyard blocks against their colonnades'."
+  },
+  {
+   "panel": "pt_maya_gpt25 (GPT Image 2.5, 3840x2160, renders/full/7e2f7e44-b328-4425-b20d-8400c4989a50.png)",
+   "check": "built",
+   "subject": "tower wear",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Towers look abandoned (blotched, peeling, broken-looking stucco); canon: worn but kept, never derelict.",
+   "bbox": [
+    490,
+    280,
+    1010,
+    720
+   ],
+   "correct": "Dust and rain streaks with brighter patched stucco on a maintained wall.",
+   "fix": "re-render panel: replace 'dust-streaked, patched' with 'maintained lime stucco, faint dust streaks, a few brighter patches; lived-in, not derelict'."
+  },
+  {
+   "panel": "pt_maya_gpt25 (GPT Image 2.5, 3840x2160, renders/full/7e2f7e44-b328-4425-b20d-8400c4989a50.png)",
+   "check": "built",
+   "subject": "tower form",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Towers about 2.6:1 (kit: about 2:1); bands are plain turquoise and red stripes, not a stepped-triangle frieze (the test prompt did not ask for one); far towers are plain beige slabs with no hammock stripe.",
+   "bbox": [
+    100,
+    80,
+    1280,
+    400
+   ],
+   "correct": "Broad blocks 2:1 with the storey-high frieze and a dark mid-stripe, near and far.",
+   "fix": "prompt: 'only twice as tall as its long face'."
+  },
+  {
+   "panel": "pt_maya_gpt25 (GPT Image 2.5, 3840x2160, renders/full/7e2f7e44-b328-4425-b20d-8400c4989a50.png)",
+   "check": "material",
+   "subject": "n/a",
+   "verdict": "n/a",
+   "what": "people are specks; laundry, hammocks, tanks plausible",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "pt_maya_gpt25 (GPT Image 2.5, 3840x2160, renders/full/7e2f7e44-b328-4425-b20d-8400c4989a50.png)",
+   "check": "nature",
+   "subject": "light direction",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Strong warm glow top-left, as if the sun were ahead-left; prompt and kit put the sun behind the camera.",
+   "bbox": [
+    0,
+    0,
+    500,
+    200
+   ],
+   "correct": "Anti-solar haze: even, cooler, darker ahead.",
+   "fix": "re-render panel: add 'sun behind the camera, out of frame: no sun disc, no glow, no flare'."
+  },
+  {
+   "panel": "pt_maya_gpt25 (GPT Image 2.5, 3840x2160, renders/full/7e2f7e44-b328-4425-b20d-8400c4989a50.png)",
+   "check": "nature",
+   "subject": "drought and cenotes",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Scrub is grey and straw; cenotes have pale limestone rims, water dark but close to ground level.",
+   "bbox": [
+    960,
+    420,
+    1280,
+    720
+   ],
+   "correct": "Water metres down inside the ring.",
+   "fix": "none"
+  },
+  {
+   "panel": "pt_maya_gpt25 (GPT Image 2.5, 3840x2160, renders/full/7e2f7e44-b328-4425-b20d-8400c4989a50.png)",
+   "check": "photo",
+   "subject": "realism",
+   "verdict": "QUESTION",
+   "severity": "major",
+   "what": "Score 6.5. Convincing roof clutter, AC units, grain (sky noise 1.6), haze depth. Tells: flat saturated painted bands, card-cut lattice, wash of orange glow, decay applied evenly like a texture overlay, very regular block grid.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "Real drone frame with uneven wear and neutral haze.",
+   "fix": "prompt: drop 'patched', add 'neutral colour, slightly underexposed haze'."
+  },
+  {
+   "panel": "pt_maya_gpt26 (GPT Image 2.6, 3840x2160, renders/full/bf8e8f0c-d4a1-44c0-bb11-2b3d0a665ab8.png)",
+   "check": "forensic",
+   "subject": "graffiti strip",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Colourful smeared mural or graffiti band along a parapet behind the near cluster (kit: no murals, graffiti or banners in poor districts).",
+   "bbox": [
+    640,
+    315,
+    760,
+    360
+   ],
+   "correct": "Plain stucco parapet.",
+   "fix": "retouch"
+  },
+  {
+   "panel": "pt_maya_gpt26 (GPT Image 2.6, 3840x2160, renders/full/bf8e8f0c-d4a1-44c0-bb11-2b3d0a665ab8.png)",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "what": "Viaduct crosses the frame left edge to right edge; 6-7 car train on the deck.",
+   "bbox": [
+    0,
+    140,
+    1280,
+    330
+   ],
+   "correct": "As drawn.",
+   "fix": "none"
+  },
+  {
+   "panel": "pt_maya_gpt26 (GPT Image 2.6, 3840x2160, renders/full/bf8e8f0c-d4a1-44c0-bb11-2b3d0a665ab8.png)",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Square piers under each span, deck constant; rails not readable at this size.",
+   "bbox": [
+    760,
+    180,
+    1190,
+    420
+   ],
+   "correct": "Rails visible along the train.",
+   "fix": "none"
+  },
+  {
+   "panel": "pt_maya_gpt26 (GPT Image 2.6, 3840x2160, renders/full/bf8e8f0c-d4a1-44c0-bb11-2b3d0a665ab8.png)",
+   "check": "built",
+   "subject": "tower proportion",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Towers about 3:1 (kit: never more than about twice the long face); far clusters are narrow slabs.",
+   "bbox": [
+    640,
+    320,
+    1120,
+    700
+   ],
+   "correct": "Broad oblong blocks about 40 m by 28 m, 20 storeys.",
+   "fix": "re-render panel: 'a broad oblong block about 40 m long, 28 m deep, twenty window rows, only twice as tall as its long face'."
+  },
+  {
+   "panel": "pt_maya_gpt26 (GPT Image 2.6, 3840x2160, renders/full/bf8e8f0c-d4a1-44c0-bb11-2b3d0a665ab8.png)",
+   "check": "built",
+   "subject": "tower setting and wear",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Cluster stands on a dirt pad with paths, not out of the courtyard carpet; stucco heavily blotched, reads derelict.",
+   "bbox": [
+    640,
+    560,
+    1280,
+    720
+   ],
+   "correct": "Courtyard blocks against the colonnades; maintained, dusty stucco.",
+   "fix": "re-render panel: carpet-first wording and 'lived-in, not derelict'."
+  },
+  {
+   "panel": "pt_maya_gpt26 (GPT Image 2.6, 3840x2160, renders/full/bf8e8f0c-d4a1-44c0-bb11-2b3d0a665ab8.png)",
+   "check": "built",
+   "subject": "hammock floor",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Hammock floors are small rectangular holes on part of a face, not one dark double-height floor across the full width.",
+   "bbox": [
+    640,
+    330,
+    1120,
+    640
+   ],
+   "correct": "One dark open floor cut straight across the full width of every face.",
+   "fix": "prompt: 'cut straight across the full width of every face like a missing slice'."
+  },
+  {
+   "panel": "pt_maya_gpt26 (GPT Image 2.6, 3840x2160, renders/full/bf8e8f0c-d4a1-44c0-bb11-2b3d0a665ab8.png)",
+   "check": "material",
+   "subject": "n/a",
+   "verdict": "n/a",
+   "what": "people are specks; laundry and hammocks plausible",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "pt_maya_gpt26 (GPT Image 2.6, 3840x2160, renders/full/bf8e8f0c-d4a1-44c0-bb11-2b3d0a665ab8.png)",
+   "check": "nature",
+   "subject": "light and drought",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Dry scrub and bare trees right; mild warm glow top-left contradicts sun-behind-camera; cenote pit with dark water and pale rim is good.",
+   "bbox": [
+    0,
+    0,
+    500,
+    150
+   ],
+   "correct": "No glow ahead.",
+   "fix": "prompt: 'out of frame: no sun disc, no glow, no flare'."
+  },
+  {
+   "panel": "pt_maya_gpt26 (GPT Image 2.6, 3840x2160, renders/full/bf8e8f0c-d4a1-44c0-bb11-2b3d0a665ab8.png)",
+   "check": "photo",
+   "subject": "realism",
+   "verdict": "QUESTION",
+   "severity": "major",
+   "what": "Score 7. Most photographic of the GPT pair: courtyard fabric, cars, AC units, shadows and grain (sky 1.18) read as a drone photo. Tells: grime evenly stamped on every tower, lattice screens like cut card, bands flat-painted, mural smear.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "Uneven, localised wear; screens with stone thickness.",
+   "fix": "prompt: 'varied wear, some towers freshly limewashed'."
+  },
+  {
+   "panel": "pt_maya_nbpro (Nano Banana Pro, 5504x3072, renders/full/94529f10-c39c-4fae-9522-184878d62565-image.png)",
+   "check": "forensic",
+   "subject": "pseudo-script on train roofs",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "Every car roof carries a black glyph-like block of pseudo-characters (legible as script-like marks at 1:1).",
+   "bbox": [
+    900,
+    520,
+    1200,
+    670
+   ],
+   "correct": "Plain white roofs with a turquoise and red band, no marks.",
+   "fix": "re-render panel: add 'plain unmarked white car roofs, no symbols, no text'."
+  },
+  {
+   "panel": "pt_maya_nbpro (Nano Banana Pro, 5504x3072, renders/full/94529f10-c39c-4fae-9522-184878d62565-image.png)",
+   "check": "forensic",
+   "subject": "resolution",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "5504 px nominal but upscaled: top-octave detail 2.4 against about 10 for the others; smeared, video-frame softness at 1:1.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "Native detail at full size.",
+   "fix": "render at native size or upscale with a detail-adding pass"
+  },
+  {
+   "panel": "pt_maya_nbpro (Nano Banana Pro, 5504x3072, renders/full/94529f10-c39c-4fae-9522-184878d62565-image.png)",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "what": "Double-track viaduct leaves the bottom edge and the right edge; 5-car train on the deck with both rails visible.",
+   "bbox": [
+    800,
+    440,
+    1280,
+    714
+   ],
+   "correct": "As drawn.",
+   "fix": "none"
+  },
+  {
+   "panel": "pt_maya_nbpro (Nano Banana Pro, 5504x3072, renders/full/94529f10-c39c-4fae-9522-184878d62565-image.png)",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Viaduct piers are round columns (canon: plain square piers).",
+   "bbox": [
+    1040,
+    520,
+    1280,
+    714
+   ],
+   "correct": "Plain square piers.",
+   "fix": "prompt: 'plain square piers'."
+  },
+  {
+   "panel": "pt_maya_nbpro (Nano Banana Pro, 5504x3072, renders/full/94529f10-c39c-4fae-9522-184878d62565-image.png)",
+   "check": "built",
+   "subject": "tower identity",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "No frieze band, no turquoise or red anywhere, roof screen is a plain grille fence, hammock floor is a glazed-looking railed storey with no hammocks; towers about 14 storeys. Identity test fails: reads as Cairo or Giza.",
+   "bbox": [
+    650,
+    300,
+    1180,
+    690
+   ],
+   "correct": "Cream blocks with a turquoise and achiote frieze, pierced stone roof screen, dark open hammock floor with hammocks.",
+   "fix": "re-render panel: spell the three far-identity marks first; the model dropped all ornament."
+  },
+  {
+   "panel": "pt_maya_nbpro (Nano Banana Pro, 5504x3072, renders/full/94529f10-c39c-4fae-9522-184878d62565-image.png)",
+   "check": "built",
+   "subject": "fabric",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Courtyard blocks are not hollow squares round a court with one bare tree; satellite dishes everywhere; only one cenote (dark pit, no pale rim).",
+   "bbox": [
+    0,
+    200,
+    650,
+    714
+   ],
+   "correct": "Hollow-square blocks with a bare tree each; cenote with a pale rim by the cluster.",
+   "fix": "prompt order: carpet first."
+  },
+  {
+   "panel": "pt_maya_nbpro (Nano Banana Pro, 5504x3072, renders/full/94529f10-c39c-4fae-9522-184878d62565-image.png)",
+   "check": "material",
+   "subject": "n/a",
+   "verdict": "n/a",
+   "what": "people absent; dishes and water tanks are plausible 2035 objects",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "pt_maya_nbpro (Nano Banana Pro, 5504x3072, renders/full/94529f10-c39c-4fae-9522-184878d62565-image.png)",
+   "check": "nature",
+   "subject": "light and drought",
+   "verdict": "PASS",
+   "what": "Low sun from the left, east faces lit, streets near black, brown haze thickening with distance, flat horizon; drought palette held.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    714
+   ],
+   "correct": "As drawn.",
+   "fix": "none"
+  },
+  {
+   "panel": "pt_maya_nbpro (Nano Banana Pro, 5504x3072, renders/full/94529f10-c39c-4fae-9522-184878d62565-image.png)",
+   "check": "photo",
+   "subject": "realism",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Score 8. Reads as a real drone photo: true exposure with clipped highlights and crushed shadows, lens haze, ordinary concrete buildings, warm cast. Tells: upscale smear at 1:1, slightly over-warm orange grade.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    714
+   ],
+   "correct": "As drawn, native resolution.",
+   "fix": "none for realism"
+  },
+  {
+   "panel": "pt_maya_sd55 (Seedream 5.5, 2720x1530, renders/full/4f253307-a2e7-474a-9356-bd8924871770.png)",
+   "check": "forensic",
+   "subject": "whole frame",
+   "verdict": "PASS",
+   "what": "No text, flags or pseudo-script found at native resolution; cars and roofs clean.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "As drawn.",
+   "fix": "none"
+  },
+  {
+   "panel": "pt_maya_sd55 (Seedream 5.5, 2720x1530, renders/full/4f253307-a2e7-474a-9356-bd8924871770.png)",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Viaduct runs from the left edge across to the right behind the cluster; 6-car train on the deck. Far right it reads as a road deck merging with the rail line.",
+   "bbox": [
+    0,
+    250,
+    1280,
+    520
+   ],
+   "correct": "One rail viaduct continuing to the edge.",
+   "fix": "none"
+  },
+  {
+   "panel": "pt_maya_sd55 (Seedream 5.5, 2720x1530, renders/full/4f253307-a2e7-474a-9356-bd8924871770.png)",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Square piers under each span; rails not readable.",
+   "bbox": [
+    60,
+    280,
+    700,
+    520
+   ],
+   "correct": "Rails visible.",
+   "fix": "none"
+  },
+  {
+   "panel": "pt_maya_sd55 (Seedream 5.5, 2720x1530, renders/full/4f253307-a2e7-474a-9356-bd8924871770.png)",
+   "check": "built",
+   "subject": "tower form",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Slab towers about 2.6-3:1, 20+ storeys; pierced roof screen on only some, others a turquoise parapet strip; frieze only a thin turquoise and red line; far clusters are generic slab towers.",
+   "bbox": [
+    680,
+    330,
+    1280,
+    670
+   ],
+   "correct": "Broad 2:1 blocks, each with a pierced roof screen and a storey-high frieze.",
+   "fix": "re-render panel: broad-block sentence plus 'every tower has a one-storey pierced stone roof screen'."
+  },
+  {
+   "panel": "pt_maya_sd55 (Seedream 5.5, 2720x1530, renders/full/4f253307-a2e7-474a-9356-bd8924871770.png)",
+   "check": "built",
+   "subject": "fabric identity",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Fabric in mixed colours with red-tile patches and green court trees: reads as Lima or Santiago, not cream stucco Ichkaansiho'.",
+   "bbox": [
+    0,
+    480,
+    900,
+    720
+   ],
+   "correct": "Cream, pale grey and ochre lime stucco courtyard blocks with low pierced parapets.",
+   "fix": "re-render panel: 'cream and pale grey lime stucco, flat roofs only, no tiles'."
+  },
+  {
+   "panel": "pt_maya_sd55 (Seedream 5.5, 2720x1530, renders/full/4f253307-a2e7-474a-9356-bd8924871770.png)",
+   "check": "material",
+   "subject": "n/a",
+   "verdict": "n/a",
+   "what": "people absent; laundry plausible",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "pt_maya_sd55 (Seedream 5.5, 2720x1530, renders/full/4f253307-a2e7-474a-9356-bd8924871770.png)",
+   "check": "nature",
+   "subject": "cenotes",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Cenotes are round concrete tanks with turquoise water level with the ground (canon: dark water far down in a pale irregular ring, never turquoise).",
+   "bbox": [
+    880,
+    420,
+    1000,
+    520
+   ],
+   "correct": "Irregular dark sinkhole, water metres down, pale rubble rim.",
+   "fix": "re-render panel: 'irregular dark sinkhole, water metres down, never a tank or pool'."
+  },
+  {
+   "panel": "pt_maya_sd55 (Seedream 5.5, 2720x1530, renders/full/4f253307-a2e7-474a-9356-bd8924871770.png)",
+   "check": "nature",
+   "subject": "light and drought",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Low sun from behind-left, long shadows, brown haze, flat horizon; some green trees in courts.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "Bare grey trees.",
+   "fix": "prompt: 'leafless'."
+  },
+  {
+   "panel": "pt_maya_sd55 (Seedream 5.5, 2720x1530, renders/full/4f253307-a2e7-474a-9356-bd8924871770.png)",
+   "check": "photo",
+   "subject": "realism",
+   "verdict": "PASS",
+   "what": "Score 8.5, the best. Neutral grade, real haze and atmospheric perspective, varied ordinary buildings, parked cars, crisp native detail. Tells: tower colour bands look pasted on; slight evenness of the far tower clusters.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "As drawn.",
+   "fix": "none"
+  },
+  {
+   "panel": "pt_maya_krea2 (Krea 2 Large, 1376x768, renders/full/9dbd51e2-5d91-40e0-b0f5-1517cc6ced72.png)",
+   "check": "forensic",
+   "subject": "resolution",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "1376x768 only, JPEG-like blocking at 1:1; not usable full screen.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    714
+   ],
+   "correct": "Native 2.7K or more.",
+   "fix": "re-render at a larger size"
+  },
+  {
+   "panel": "pt_maya_krea2 (Krea 2 Large, 1376x768, renders/full/9dbd51e2-5d91-40e0-b0f5-1517cc6ced72.png)",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Viaduct runs from the left haze to the right edge; 4-car train on the deck; rails not readable.",
+   "bbox": [
+    0,
+    140,
+    1280,
+    400
+   ],
+   "correct": "As drawn.",
+   "fix": "none"
+  },
+  {
+   "panel": "pt_maya_krea2 (Krea 2 Large, 1376x768, renders/full/9dbd51e2-5d91-40e0-b0f5-1517cc6ced72.png)",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "PASS",
+   "what": "Square piers, constant deck.",
+   "bbox": [
+    600,
+    180,
+    1280,
+    420
+   ],
+   "correct": "As drawn.",
+   "fix": "none"
+  },
+  {
+   "panel": "pt_maya_krea2 (Krea 2 Large, 1376x768, renders/full/9dbd51e2-5d91-40e0-b0f5-1517cc6ced72.png)",
+   "check": "built",
+   "subject": "tower crowns",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Each tower wears a 4-5 storey lattice box at the top (BAN list: crowns with lattice boxes); 12 towers in a tight grid on a lawn pad, near-clones.",
+   "bbox": [
+    520,
+    290,
+    1100,
+    714
+   ],
+   "correct": "One-storey pierced screen on a flat roof; 6-10 towers of mixed heights 50-120 m apart.",
+   "fix": "re-render panel: 'a one-storey pierced roof screen only'."
+  },
+  {
+   "panel": "pt_maya_krea2 (Krea 2 Large, 1376x768, renders/full/9dbd51e2-5d91-40e0-b0f5-1517cc6ced72.png)",
+   "check": "built",
+   "subject": "city scale",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Fabric is 1-2 storey houses; far clusters stand alone in scrub forest (failure mode d); the frame does not read as 6 million.",
+   "bbox": [
+    0,
+    40,
+    1280,
+    320
+   ],
+   "correct": "Continuous 3-6 storey courtyard carpet to the horizon with clusters every km.",
+   "fix": "re-render panel: carpet-first wording."
+  },
+  {
+   "panel": "pt_maya_krea2 (Krea 2 Large, 1376x768, renders/full/9dbd51e2-5d91-40e0-b0f5-1517cc6ced72.png)",
+   "check": "material",
+   "subject": "n/a",
+   "verdict": "n/a",
+   "what": "people absent; laundry plausible",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "pt_maya_krea2 (Krea 2 Large, 1376x768, renders/full/9dbd51e2-5d91-40e0-b0f5-1517cc6ced72.png)",
+   "check": "nature",
+   "subject": "light and ground",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Warm glow ahead-left despite sun behind camera; green lawn round the cluster; cenotes are small round manhole rings.",
+   "bbox": [
+    1050,
+    500,
+    1280,
+    714
+   ],
+   "correct": "Dry ground, irregular sinkholes with pale rims.",
+   "fix": "prompt fixes as above"
+  },
+  {
+   "panel": "pt_maya_krea2 (Krea 2 Large, 1376x768, renders/full/9dbd51e2-5d91-40e0-b0f5-1517cc6ced72.png)",
+   "check": "photo",
+   "subject": "realism",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Score 5. The low fabric reads as a real photo; the towers read as CG blocks, lattice like a texture, flat dull light, blocky compression.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    714
+   ],
+   "correct": "Coherent photographic towers.",
+   "fix": "not worth pursuing at this size"
+  }
+ ]
+}

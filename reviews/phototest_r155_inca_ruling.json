@@ -1,0 +1,207 @@
+{
+ "world": "inca",
+ "round": "r155_phototest",
+ "by": "Inca keeper (world-expert-inca)",
+ "date": "2026-11-17",
+ "inputs": {
+  "prompt": "work/r155_phototest/prompt_inca.txt",
+  "sheet": "work/r155_phototest/sheet_inca.jpg",
+  "qa": "reviews/qa_r155_phototest_inca.json",
+  "basis": "renders/current/inca/var_inca_var_youth.jpg panel 2 (grey-studio wardrobe sheet)"
+ },
+ "test_caveat": "Text-only test: no core block, no reference 1 (wardrobe sheet) and no reference 2 (ornament sheet). GPT Image 2.5's rule score is proven WITH references in production; Seedream 5.5's reference obedience is untested. The gate below closes that gap.",
+ "answer_1_model": {
+  "ruling": "Two-model route for Tawantinsuyu. Seedream 5.5 for people-led frames (portraits, wardrobe in place, close and medium street scenes), on a gate; GPT Image 2.5 stays the default for city-kit frames (towers, aerials, transit, interiors with mechanisms) and the fallback for any people frame that fails the gate. Rejected: GPT Image 2.6 (no rule gain, worst sharpening), Nano Banana Pro (its faults sit on the people), Krea 2 Large (1,376 px, poncho cape).",
+  "real_photorealism_reachable": "Yes for people-led frames: Seedream 5.5 and Krea 2 both read as photographs (8/10); nobody reached 9. Seedream's remaining tells are video-still softness at 100 % and 2,720 px (needs a 1.4x upscale for 4K). GPT's ceiling is a model trait (clarity crunch, haloed hair, stippled freckles) that 'mild grain' did not lift.",
+  "why": "In this world the photographic pull is toward present-day Cusco: rubble pirka walls, poles and wires, clay-tile roofs, concrete block, jeans, track trousers, ponchos. The more photographic the model, the harder the pull. What matters is WHERE a model breaks: Seedream's two majors (rubble wall, poles plus tile roof) are background, out of focus, and nameable in the prompt; its people were right (short-sleeved dress, no poncho, braids, chullo). Nano Banana broke the people themselves (dress drawn as a poncho cape, striped track trousers, jeans on the line, arched windows): those cost retries every time and cannot be blurred away. Seedream's hem crowded to six cells and its wall lost the fitted joints, the two identity markers of Qosqo, so it is not cleared blind.",
+  "gate": "One Seedream 5.5 retest of this subject with the corrected prompt below, reference 1 = var_inca_var_youth panel 2 and reference 2 = canon/inca/ornament_ref.png. Pass = rules >= 8 with no major (fitted polygonal wall, exactly four separate hem squares, no poles/tiles) and realism >= 8, and the grey studio not copied. Pass: Seedream for people frames. Fail on walls or hem twice: GPT Image 2.5 with the anti-crunch look block.",
+  "retry_economics": "GPT 2.5 at rules 9 means about one try per frame but a 6/10 photograph; Seedream at rules 6 untuned means two to three tries. With the background named, expected one to two tries, worth it for the 2-point realism gain on faces, which is where readers judge realism."
+ },
+ "answer_2_prompt_vs_model": {
+  "ruling": "The photographer prompt was the bigger gain; the model is the last step.",
+  "why": "The replaced image is a grey-studio wardrobe sheet: a catalogue, not a life. The same GPT Image 2.5 under the documentary prompt went to a located, worn, lit scene (mended wool, pilling, darned patch, laundry, open-shade light) at rules 9: catalogue to documentary is the large move, and every model made it. The spread between models is 2 points of realism, and it lives in skin, grain and lens, which the prompt could not fix on GPT. So: prompt first, model for the last 2 points."
+ },
+ "answer_3_prompt_next": [
+  "Carry the core block's world words plus reference 1 (wardrobe or variation sheet) and reference 2 (ornament sheet), and tell the model to keep the people and replace the grey studio.",
+  "Frame head to knees so the hem is whole; 'waist-up' cut the tocapu and let models invent extra cut-off cells. Write 'exactly four squares, a hand-width of black cloth between each'.",
+  "Name the dress cut against the poncho drift: 'straight dress, short set-in sleeves, bare forearms at her sides, no cape or poncho layer'; the disc 'pins the cloth at the shoulder seam, the braid beside it'.",
+  "Head cloth: 'flat-folded cream cloth laid square on the crown, edges hanging, never twisted or rolled' (four of five rolled it).",
+  "Wall: 'grey andesite blocks, each a different polygonal shape, pillowed faces, hairline joints, no mortar, never rubble or fieldstone'; doorway 'double-jamb, clearly narrower at the lintel than at the sill'.",
+  "Ban present-day Cusco by name: no clay-tile or pitched roofs, no utility poles or overhead wires, no concrete block, no jeans, no sportswear stripes; give the boy plain tapered wool trousers and a plain knit sweater; laundry 'plain wool cloths and wrapped garments'.",
+  "Plants: kantuta and mutuy.",
+  "Look block: 'unretouched raw photograph at ISO 800, no sharpening, no clarity or HDR, no halos, fine film grain'; light 'full open shade, no direct sun on any face'. Keep 'eyes and the weave sharp' against Seedream's softness."
+ ],
+ "rulings": [
+  {
+   "panel": "gpt25",
+   "finding": "photo look: HDR clarity, no grain, even sharpness",
+   "ruling": "ACCEPT",
+   "in_world_reason": "A render tell, not a canon issue; it is GPT's ceiling and the reason GPT is not the people model.",
+   "corrected_scene_sentence_for_prompt": "Unretouched raw photograph at ISO 800, no sharpening, no clarity or HDR, no halos, fine film grain."
+  },
+  {
+   "panel": "gpt25",
+   "finding": "rectangular doorway",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The trapezoid doorway is the single most legible Inca form at portrait distance.",
+   "corrected_scene_sentence_for_prompt": "a double-jamb doorway clearly narrower at the lintel than at the sill"
+  },
+  {
+   "panel": "gpt25, gpt26, sd55",
+   "finding": "head cloth rolled or twisted (turban, beanie, kerchief)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Canon headgear is the flat-folded ñañaca; a turban reads South Asian, a kerchief reads present-day market woman.",
+   "corrected_scene_sentence_for_prompt": "a flat-folded cream cloth laid square on the crown, its edges hanging, never twisted or rolled"
+  },
+  {
+   "panel": "gpt26",
+   "finding": "disc on the braid, not the shoulder",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The tupu fastens cloth; it is jewellery with a job.",
+   "corrected_scene_sentence_for_prompt": "one plain bronze disc pins the cloth at her shoulder seam, the braid falls beside it"
+  },
+  {
+   "panel": "gpt26",
+   "finding": "strongest over-sharpening",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Model trait; reject the model for people frames.",
+   "corrected_scene_sentence_for_prompt": "(model not used)"
+  },
+  {
+   "panel": "nbpro",
+   "finding": "dress drawn as a poncho cape",
+   "ruling": "ACCEPT",
+   "in_world_reason": "No poncho on Inca people (core block); the youth dress is a short-sleeved anacu cut.",
+   "corrected_scene_sentence_for_prompt": "a straight black handwoven wool dress, short set-in sleeves, bare forearms at her sides, no cape or poncho layer"
+  },
+  {
+   "panel": "nbpro",
+   "finding": "striped track trousers on the boy; jeans on the line",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Our-world sportswear trade dress and fly-front jeans are banned (strong core).",
+   "corrected_scene_sentence_for_prompt": "plain knit sweater and plain tapered wool trousers; plain wool cloths and wrapped garments drying on a line"
+  },
+  {
+   "panel": "nbpro",
+   "finding": "chamfered arch-like windows, concrete block storey",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Lintels and corbels, never arches; newer storeys are fitted stone, not block (city kit).",
+   "corrected_scene_sentence_for_prompt": "a newer storey of fitted grey stone with small deep-set trapezoid windows"
+  },
+  {
+   "panel": "nbpro",
+   "finding": "posterised sky and wall-top halos",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Render defect; moot, model rejected.",
+   "corrected_scene_sentence_for_prompt": "(model not used)"
+  },
+  {
+   "panel": "nbpro, sd55",
+   "finding": "extra or cut-off hem cells",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Tocapu is a few large separate cells, never a running band; a band reads as a meander.",
+   "corrected_scene_sentence_for_prompt": "On the hem, fully in frame, exactly four large woven squares with a hand-width of black cloth between each"
+  },
+  {
+   "panel": "nbpro",
+   "finding": "QUESTION: garden roses",
+   "ruling": "ADAPT",
+   "in_world_reason": "A China rose is a traceable borrowing through the Canton trade (Axis 9), so one potted rose is legal; but a rose bed in the frame reads as present-day Cusco or Europe and weakens the three-second test. Lead with native kantuta and mutuy.",
+   "corrected_scene_sentence_for_prompt": "kantuta and mutuy spilling from a flat roof garden",
+   "canon_rule_added": "docs/canon/inca.md: courtyard plants rule"
+  },
+  {
+   "panel": "sd55",
+   "finding": "utility poles, overhead wires, clay-tile pitched roof",
+   "ruling": "ACCEPT",
+   "in_world_reason": "No overhead wires anywhere in Qosqo (26 Oct ruling); roofs are flat. Present-day Cusco import.",
+   "corrected_scene_sentence_for_prompt": "Only flat planted roofs and open sky above the wall ... no clay-tile or pitched roofs, no utility poles or overhead wires"
+  },
+  {
+   "panel": "sd55",
+   "finding": "rubble fieldstone wall",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Fitted polygonal andesite is the identity of Qosqo; a pirka rubble wall is a farm wall of any Andean village.",
+   "corrected_scene_sentence_for_prompt": "the courtyard wall of grey andesite blocks, each a different polygonal shape with pillowed faces and hairline joints, no mortar, never rubble or fieldstone"
+  },
+  {
+   "panel": "sd55",
+   "finding": "hooded knotted cloak instead of wrap jacket; raw hole",
+   "ruling": "REJECT (as a canon break) / ADAPT (as a prompt miss)",
+   "in_world_reason": "A cloak knotted at the throat is within canon (puquy cloak, not a poncho) and an elder C5 might wear it; but the cast asked for the wrap jacket, and a hole on a mended garment contradicts 'mended'.",
+   "corrected_scene_sentence_for_prompt": "a rust wool wrap jacket with sleeves, tied at the waist with a cord, a darned patch on one sleeve"
+  },
+  {
+   "panel": "krea2",
+   "finding": "resolution 1,376 px",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Not usable full screen; model rejected for finals.",
+   "corrected_scene_sentence_for_prompt": "(model not used)"
+  },
+  {
+   "panel": "krea2",
+   "finding": "boxy cape top reads as poncho",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Same as nbpro.",
+   "corrected_scene_sentence_for_prompt": "no cape or poncho layer"
+  },
+  {
+   "panel": "krea2",
+   "finding": "QUESTION: pale mark on the boy's chest",
+   "ruling": "ACCEPT (preventive)",
+   "in_world_reason": "Unreadable at this size; a print would be a text/logo risk.",
+   "corrected_scene_sentence_for_prompt": "plain knit sweater"
+  },
+  {
+   "panel": "krea2",
+   "finding": "wide glazed picture windows; hard sun on faces",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Windows are deep-set trapezoids; the prompt asked for open shade.",
+   "corrected_scene_sentence_for_prompt": "small deep-set trapezoid windows; everyone in full open shade, no direct sun on any face"
+  }
+ ],
+ "grade_vs_replaced": {
+  "replaced": "var_inca_var_youth panel 2 (grey studio, catalogue)",
+  "gpt25": {
+   "accuracy_evolution": "A- / A-",
+   "verdict": "APPROVED WITH PATCH (look block, doorway, head cloth) as a fallback only"
+  },
+  "sd55": {
+   "accuracy_evolution": "B / A-",
+   "verdict": "NEEDS RE-RENDER (wall, poles and tiles, hem count); best people realism"
+  },
+  "nbpro": {
+   "accuracy_evolution": "C+ / B",
+   "verdict": "NEEDS RE-RENDER; model rejected"
+  },
+  "gpt26": {
+   "accuracy_evolution": "B+ / B+",
+   "verdict": "model rejected"
+  },
+  "krea2": {
+   "accuracy_evolution": "B / B+",
+   "verdict": "model rejected (resolution)"
+  }
+ },
+ "continuity": [
+  "gpt25: in sync (young woman matches the sheet; head cloth drift)",
+  "gpt26: in sync except disc on braid, head cloth drift",
+  "nbpro: drift (poncho cut, track trousers, jeans, arched windows)",
+  "sd55: people in sync except head cloth and cloak swap; architecture drift (rubble, tiles, poles), hem drift",
+  "krea2: drift (cape layer, picture windows); head cloth best of five"
+ ],
+ "next_job": {
+  "key": "pt_inca_sd55_t2",
+  "model": "Seedream 5.5",
+  "size": "2720x1530 (then 1.4x upscale, re-check at 100 %)",
+  "reference_1": "renders/current/inca/var_inca_var_youth.jpg (panel 2 crop)",
+  "reference_2": "canon/inca/ornament_ref.png",
+  "prompt_chars": 2384,
+  "prompt": "Documentary portrait of three people in a Qosqo kancha courtyard, 50 mm lens at about three metres, eye level, framed from just above the heads to the knees, late afternoon, everyone in full open shade, soft sky light from the left, no fill, no direct sun on any face. Unretouched raw photograph at ISO 800: visible pores, sun-darkened cheeks, uneven tone, stray hairs soft against the background, no sharpening, no clarity or HDR, no halos; eyes and the weave sharp, the background falls gently out of focus; true colour, deep shadows, fine film grain. People stand like the reference sheet, the setting replaces its grey studio.\n\nA young Andean woman of about twenty, two long black braids tied with red wool tassels, in a straight black handwoven wool dress ending above the knee, short set-in sleeves, bare forearms at her sides, no cape or poncho layer; one plain bronze disc pins the cloth at her shoulder seam, the braid falls beside it. On the hem, fully in frame, exactly four large woven squares with a hand-width of black cloth between each: a stepped diamond, a checkerboard, a nested square, diagonal steps, in red, mustard, cream and indigo; no other pattern. A little behind her, her grandmother in a rust wool wrap jacket with sleeves, tied at the waist with a cord, a darned patch on one sleeve; on her head a flat-folded cream cloth laid square on the crown, its edges hanging, never twisted or rolled. The wool shows slubs and pilling.\n\nBehind them, soft: the courtyard wall of grey andesite blocks, each a different polygonal shape with pillowed faces and hairline joints, no mortar, never rubble or fieldstone; a double-jamb doorway clearly narrower at the lintel than at the sill; above it a newer storey of fitted grey stone with small deep-set trapezoid windows and kantuta and mutuy spilling from a flat roof garden; plain wool cloths and wrapped garments drying on a line; a boy in a knitted earflap chullo, plain knit sweater and plain tapered wool trousers crossing. Only flat planted roofs and open sky above the wall.\n\nAndean faces; mended wool and cotton in rust, mustard, cream and indigo. No text, letters, numbers or logos, no flags, no ponchos, no brimmed or peaked hats, no colonial arches, churches or balconies, no clay-tile or pitched roofs, no utility poles or overhead wires, no concrete block, no jeans, no sportswear stripes, no phone slabs.",
+  "control": "same prompt on GPT Image 2.5 4K with the same references, so the look block is tested on GPT too"
+ },
+ "canon_rule_added": [
+  "docs/08-prompt-lessons.md: Tawantinsuyu photoreal model test (r155)",
+  "docs/canon/inca.md: photographic prompts and courtyard plants (r155)"
+ ]
+}

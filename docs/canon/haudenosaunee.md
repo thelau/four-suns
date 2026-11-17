@@ -495,6 +495,7 @@ DISPLAY: no words anywhere. Messages are bead-diamond cells, elm-bark door-board
 - **Scale:** eaves stand 3-5 storeys above the street; walkers reach the first storey only. If eaves reach head height the block reads as a shed.
 - **Bead bands are thin lines (a hand-width at human scale):** gable edge, gallery fascia, platform strip. Never a frieze across a facade, balustrade, shopfront or arch outline (reads as fairy lights).
 - **Vehicles carry only the small rigid white pine plaque.** Clan plaques (turtle etc.) are people-side only: door-boards, house ends and the single small plaque on the device pouch; never a medallion on a garment, never on a vehicle or pier. Platform edge strip is two rows of purple-and-white bead dots, never plain yellow tactile.
+- **The white-pine plaque, drawn form (17 Nov 2026, keeper, r155):** a small square plaque, cream ground, one dark eastern white pine as the Tree of Peace is carved: a leaning bare trunk carrying three or four flat ragged branch tiers with open ground between them and a flat, wind-cut top, never a cone or a symmetrical Christmas-tree spruce (all five r155 models drew a spruce from 'white-pine plaque'). One plaque per car, on the nose below the windscreen; never on the roof, never two.
 - **Wire and pantograph:** one wire per track (two tracks, two wires), pantograph head touching the wire; viaduct parapet low and solid, not a handrail. Tram network scenes show junction switches.
 - **Satellite plates** (atlas_above P1) are orbital natural-colour tiles, no people or vehicles.
 

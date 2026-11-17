@@ -1,0 +1,978 @@
+{
+ "round": "r155_phototest",
+ "world": "mexica",
+ "prompt": "work/r155_phototest/prompt_mexica.txt",
+ "renders": {
+  "basis": "renders/full/644a49f3-d8e8-409b-bd7d-96f163b03926.png",
+  "gpt25": "renders/full/13a38749-f591-4479-95a0-19a4de55aacd.png",
+  "gpt26": "renders/full/43945bd1-2f9d-4d46-bdd2-5b62fab53882.png",
+  "nbpro": "renders/full/aa693bbf-1e05-421e-94fc-b8f736e37652-image.png",
+  "sd55": "renders/full/ae5fc31a-1b80-4011-bb69-e7b316303f4e.png",
+  "krea2": "renders/full/ecde4e03-5e70-4e11-880d-abeb84435c5f.png"
+ },
+ "crops": "work/r155_phototest/qa/mexica/",
+ "scores": [
+  {
+   "model": "sd55",
+   "realism": 8,
+   "rule_keeping": 4,
+   "critical": 1,
+   "major": 1,
+   "minor": 4,
+   "resolution": "2720x1530 native; full screen on HD/1440p, 4K needs upscale",
+   "text": "pseudo-script shop sign, poster",
+   "ponchos": 0,
+   "brimmed_hats": 0,
+   "stepped_or_tiered": "yes: cascading stepped blocks with balconies (critical)",
+   "tells": "smeared far figures, soft at 1:1"
+  },
+  {
+   "model": "krea2",
+   "realism": 8,
+   "rule_keeping": 5,
+   "critical": 1,
+   "major": 3,
+   "minor": 1,
+   "resolution": "1376x768: NOT usable full screen",
+   "text": "anchor icon on a skirt hem",
+   "ponchos": 0,
+   "brimmed_hats": 0,
+   "stepped_or_tiered": "no; brick low-rise village",
+   "tells": "film-emulation grade, mushy detail"
+  },
+  {
+   "model": "gpt25",
+   "realism": 7,
+   "rule_keeping": 5,
+   "critical": 0,
+   "major": 3,
+   "minor": 3,
+   "resolution": "3840x2160; usable, upscaler halos and posterising at 1:1",
+   "text": "none",
+   "ponchos": 0,
+   "brimmed_hats": 1,
+   "stepped_or_tiered": "no; balconies on opposite blocks",
+   "tells": "everything equally sharp, oversharpening, HDR shadows, staged spacing"
+  },
+  {
+   "model": "nbpro",
+   "realism": 7,
+   "rule_keeping": 3,
+   "critical": 0,
+   "major": 6,
+   "minor": 2,
+   "resolution": "5504x3072 nominal, ~2.7K true detail; usable on HD/1440p",
+   "text": "pseudo-script wall plaque",
+   "ponchos": 0,
+   "brimmed_hats": 1,
+   "stepped_or_tiered": "no; cornice ledge at tower base, arched niches",
+   "tells": "lock-step line-up of five near-identical women, posterised gradients"
+  },
+  {
+   "model": "gpt26",
+   "realism": 6,
+   "rule_keeping": 3,
+   "critical": 1,
+   "major": 4,
+   "minor": 2,
+   "resolution": "3840x2160; usable, painterly upscale mottling at 1:1",
+   "text": "none",
+   "ponchos": 1,
+   "brimmed_hats": 1,
+   "stepped_or_tiered": "yes: houses climbing in steps with roof terraces",
+   "tells": "teal-orange advert grade, HDR, four abreast walkers, mottled cloth"
+  },
+  {
+   "model": "basis",
+   "realism": 4,
+   "rule_keeping": 9,
+   "critical": 0,
+   "major": 0,
+   "minor": 3,
+   "resolution": "3840x2160; usable",
+   "text": "none",
+   "ponchos": 0,
+   "brimmed_hats": 0,
+   "stepped_or_tiered": "no",
+   "tells": "architectural visualisation: spotless, flat light, no grain, copy-paste lots, posed models"
+  }
+ ],
+ "common_findings": [
+  "Every test model read \"wraps\" as fringed rebozo shawls over embroidered peasant blouses: present-day rural Mexican dress, not canon. Name the garments: \"wrap-front jackets with standing collars, square-neck huipils with geometric bands; no shawls, no rebozos\".",
+  "Three of five gave the boatman a brimmed straw hat: add \"boatman bare-headed with a folded head cloth\" (the NEVER line alone is not enough).",
+  "Without the city kit sentence and references, every model drew our-world Mexico City or Xochimilco (balconies, dishes, tanks, brick, low-rise). The photographic prompt must keep the T2 sentence and the city kit reference.",
+  "Realism ranking is the reverse of rule-keeping: the realism came from our-world clutter the canon bans; keep the photographic wording (haze, grain, staggered walkers, worn surfaces) and add canon nouns back."
+ ],
+ "ranking_departs_from_world_baseline": [
+  "nbpro (reads as present-day Mexico City/Italy, signs, colonial door, line-up)",
+  "sd55 (stepped balcony tenements, shop signs)",
+  "gpt26 (poncho, hat, village)",
+  "krea2 (brick village, low resolution)",
+  "gpt25 (balcony slabs, hat, jeans)",
+  "basis (on canon, but illustration look)"
+ ],
+ "findings": [
+  {
+   "panel": "basis",
+   "check": "forensic",
+   "subject": "whole frame",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "No text, anatomy clean; at 1:1 the 3840 file shows upscaler texture (stamped tezontle grain repeating block to block).",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "basis",
+   "check": "transport",
+   "subject": "canal",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No vehicle in frame (older prompt had no canoe).",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "basis",
+   "check": "built",
+   "subject": "T1 base, T2 blocks",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "T1 base correct (flush dark tezontle, white band, flat lintel, ash niches, square-pier arcade). Across the canal the T2 lots are copy-paste: identical louvre grid, identical lot width, identical roof-garden strip.",
+   "bbox": [
+    795,
+    90,
+    1280,
+    420
+   ],
+   "correct": "Lots of different widths and window rhythms, uneven parapets and roof clutter.",
+   "fix": "re-render panel: \"each lot a different width and window rhythm, uneven roof clutter, cisterns and laundry\""
+  },
+  {
+   "panel": "basis",
+   "check": "material",
+   "subject": "five passers-by",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Canon wardrobe (cropped quilted jacket, wrap trousers, charcoal wrap jacket with jade brooch, elder huipil with red wrap skirt, ear spools); bare midriff under cropped jacket reads fashion-shoot.",
+   "bbox": [
+    400,
+    400,
+    830,
+    670
+   ],
+   "correct": "Same garments with a layer under the cropped jacket and signs of wear.",
+   "fix": "retouch not allowed; carry into next prompt"
+  },
+  {
+   "panel": "basis",
+   "check": "nature",
+   "subject": "light, water",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Flat overcast with a mirror-still, perfectly clean canal and no wind, dust or birds; plausible but sterile.",
+   "bbox": [
+    820,
+    490,
+    1280,
+    720
+   ],
+   "correct": "Ripples, floating leaves, dust haze in dry season.",
+   "fix": "prompt: add dry-season dust haze and light ripples"
+  },
+  {
+   "panel": "basis",
+   "check": "photo",
+   "subject": "realism",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Reads as an architectural visualisation: spotless paving, even soft light, no grain, everything sharp, symmetrical facades, posed models; this is the illustration look Laurent objects to.",
+   "bbox": null,
+   "correct": "Documentary street photograph with grain, depth falloff, clutter and wear.",
+   "fix": "see prompt_mexica.txt (the test prompt fixes this)"
+  },
+  {
+   "panel": "gpt25",
+   "check": "forensic",
+   "subject": "upscale texture",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "At 1:1 strong oversharpening halos and posterised, GIF-like texture on stucco, stone and skin (upscaler); no text found.",
+   "bbox": [
+    0,
+    160,
+    560,
+    620
+   ],
+   "correct": "Fine natural grain without halos.",
+   "fix": "re-render at native size or use a gentler upscaler"
+  },
+  {
+   "panel": "gpt25",
+   "check": "forensic",
+   "subject": "distant figure",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "A standing human figure on a plinth at the far end of the walk (statue?).",
+   "bbox": [
+    530,
+    340,
+    580,
+    400
+   ],
+   "correct": "A plain bollard or a walking person.",
+   "fix": "none unless it reads as a figure on a pole"
+  },
+  {
+   "panel": "gpt25",
+   "check": "transport",
+   "subject": "cargo canoe",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Long flat canoe, one man poling from the stern, stern wake; no motor visible for an \"electric\" canoe; water ~1.5 m below quay, fine.",
+   "bbox": [
+    895,
+    425,
+    1265,
+    520
+   ],
+   "correct": "Same canoe with a small stern motor housing.",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt25",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Canal open both ways, no bridges; canoe can travel.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt25",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No cable, rail or beam.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt25",
+   "check": "built",
+   "subject": "across-canal blocks",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Opposite blocks are generic 1970s apartment slabs with recessed balconies and glazed windows; balconies are banned (city kit T2), no square-pier arcades on the quay.",
+   "bbox": [
+    630,
+    100,
+    1280,
+    390
+   ],
+   "correct": "Eight-storey courtyard blocks, plain stucco, deep square louvred windows, no balconies, arcade at quay.",
+   "fix": "re-render panel with \"no balconies, deep square louvred windows, square-pier arcade at the quay\""
+  },
+  {
+   "panel": "gpt25",
+   "check": "built",
+   "subject": "near tower",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Flush dark stone base, white bands, square doorway and niches correct; a small wall-mounted box (AC unit) high on the facade.",
+   "bbox": [
+    410,
+    150,
+    440,
+    195
+   ],
+   "correct": "Plain wall.",
+   "fix": "retouch"
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "boatman",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Brimmed straw hat, button-front shirt with belt and jeans: banned forms and our-world Mexican boatman cliché.",
+   "bbox": [
+    1165,
+    375,
+    1215,
+    490
+   ],
+   "correct": "Bare head or head cloth, quilted indigo coverall or wrap jacket.",
+   "fix": "re-render panel: \"boatman bare-headed with a folded head cloth, indigo quilted coverall\""
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "passers-by",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Fringed rebozo shawls over floral-embroidered peasant blouses and gathered skirts read as present-day rural Mexico (colonial-era forms), not the canon wrap jacket/huipil; two men in jeans and collared button shirts (banned).",
+   "bbox": [
+    150,
+    340,
+    760,
+    720
+   ],
+   "correct": "Wrap jackets with standing collar, square-neck huipils with geometric bands, wrap trousers or wrap skirts.",
+   "fix": "re-render: replace \"wraps\" with \"wrap-front jackets with standing collars\", add \"no shawls, no jeans, no collared shirts\""
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "palm mirror",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Round palm mirror on a cord, held at face height.",
+   "bbox": [
+    700,
+    410,
+    730,
+    440
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt25",
+   "check": "nature",
+   "subject": "light and season",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Hard late-morning sun, dusty haze, dry-season trees, grackles (great-tailed, correct for the valley).",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt25",
+   "check": "photo",
+   "subject": "realism 7/10",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Convincing hard light, haze, wear and rain streaks; tells: every plane equally sharp, upscaler halos, slightly staged spacing of walkers, HDR-lifted shadows.",
+   "bbox": null,
+   "correct": "Shallower depth, preserved shadows, natural grain.",
+   "fix": "prompt: \"35 mm at f/4, background slightly soft, crushed shadows under the arcade\""
+  },
+  {
+   "panel": "gpt26",
+   "check": "forensic",
+   "subject": "upscale texture",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Blotchy painterly texture on shirt, trousers, poncho and stucco at 1:1 (upscaler mottling); reads as painted on a big screen.",
+   "bbox": [
+    300,
+    230,
+    520,
+    720
+   ],
+   "correct": "Clean cloth weave and natural grain.",
+   "fix": "re-render at native size; avoid aggressive upscale"
+  },
+  {
+   "panel": "gpt26",
+   "check": "transport",
+   "subject": "cargo canoe",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Long canoe with wooden crates, boatman poling at stern; plausible draught and waterline.",
+   "bbox": [
+    925,
+    385,
+    1270,
+    500
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt26",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Open canal, no bridges.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt26",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No cable, rail or beam.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt26",
+   "check": "built",
+   "subject": "opposite bank",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Three- to four-storey walled houses climbing in steps with potted roof terraces: a small-town, hill-town reading, not eight-storey courtyard blocks of a 30 M city (city kit ban: stepped terraces, hill towns).",
+   "bbox": [
+    600,
+    0,
+    1280,
+    360
+   ],
+   "correct": "Continuous eight-storey courtyard blocks with straight street walls and flat roof gardens.",
+   "fix": "re-render: \"continuous eight-storey courtyard blocks of one height, straight street walls\""
+  },
+  {
+   "panel": "gpt26",
+   "check": "built",
+   "subject": "near tower",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Flush dark stone base, square piers, louvres; heavy stone sills project under windows (ledge-like).",
+   "bbox": [
+    100,
+    60,
+    300,
+    210
+   ],
+   "correct": "Flush sills.",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "boy",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "Hooded poncho with zip (poncho is on the canon ban list).",
+   "bbox": [
+    775,
+    290,
+    920,
+    580
+   ],
+   "correct": "Cream quilted jacket with turquoise chevron trim.",
+   "fix": "re-render: \"boy in a cream quilted jacket; no poncho\""
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "boatman",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Brimmed straw hat and collared shirt.",
+   "bbox": [
+    1150,
+    315,
+    1195,
+    380
+   ],
+   "correct": "Bare head with head cloth, indigo coverall.",
+   "fix": "re-render as above"
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "women",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Fringed rebozos over embroidered peasant blouses, man in collared button shirt under a zip vest: present-day rural Mexican dress.",
+   "bbox": [
+    95,
+    250,
+    760,
+    720
+   ],
+   "correct": "Canon wrap jackets and huipils with geometric hem bands.",
+   "fix": "re-render with explicit garment names"
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "palm mirror",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "A hand mirror with a handle and cord, reads as magnifying glass.",
+   "bbox": [
+    535,
+    365,
+    570,
+    480
+   ],
+   "correct": "Handle-less round palm mirror on a cord.",
+   "fix": "prompt: \"handle-less round palm mirror\""
+  },
+  {
+   "panel": "gpt26",
+   "check": "nature",
+   "subject": "light",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Hard sun, dusty warm haze, bougainvillea and grackles fit the dry season.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt26",
+   "check": "photo",
+   "subject": "realism 6/10",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Faces are convincing but the warm teal-orange grade, HDR shadows, four walkers abreast toward camera (advert pose) and painterly upscale texture read as a commercial still.",
+   "bbox": null,
+   "correct": "Neutral grade, walkers at different distances, natural grain.",
+   "fix": "prompt: \"neutral colour, walkers at staggered distances, nobody looking at the camera\""
+  },
+  {
+   "panel": "nbpro",
+   "check": "forensic",
+   "subject": "wall plaque",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Plaque with lines of pseudo-script on the right-hand wall; a second small sign plate beside it.",
+   "bbox": [
+    990,
+    365,
+    1035,
+    395
+   ],
+   "correct": "Plain stucco wall.",
+   "fix": "re-render panel (\"no plaques or signs\")"
+  },
+  {
+   "panel": "nbpro",
+   "check": "forensic",
+   "subject": "resolution",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "5,504 px file but true detail ends near 2,700 px (down-up resampling loss 1.3 vs 3.2 for other files); soft at 1:1, posterised gradients on the red wall.",
+   "bbox": null,
+   "correct": "Native detail at delivery size.",
+   "fix": "accept as ~2.7K"
+  },
+  {
+   "panel": "nbpro",
+   "check": "transport",
+   "subject": "canoe",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "A small blue skiff with wooden crates, boatman standing amidships poling; plausible, but it reads as a rowing skiff, not a long cargo canoe; water ~1 m below the quay.",
+   "bbox": [
+    65,
+    570,
+    760,
+    650
+   ],
+   "correct": "Long narrow flat-bottomed cargo canoe.",
+   "fix": "prompt is enough; no fix alone"
+  },
+  {
+   "panel": "nbpro",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Straight canal, open both ways.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "nbpro",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No cable, rail or beam.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "nbpro",
+   "check": "built",
+   "subject": "near tower base",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Tower base is a dark ashlar storey capped by a projecting cornice ledge, with a moulded colonial door cornice and round-arched niches (arches and ledges banned).",
+   "bbox": [
+    0,
+    160,
+    550,
+    520
+   ],
+   "correct": "Flush darker stone base, flat lintel doorway, square niches, no cornice.",
+   "fix": "re-render: \"base flush with the wall above, no cornice or ledge, square niches\""
+  },
+  {
+   "panel": "nbpro",
+   "check": "built",
+   "subject": "background",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Our-world Mexico City tenements: balconies with iron railings, satellite dishes, white plastic water tanks, brick cornice, barred windows; reads as a real present-day street.",
+   "bbox": [
+    700,
+    60,
+    1280,
+    520
+   ],
+   "correct": "Eight-storey courtyard blocks, plain stucco, louvres, stucco cisterns, no balconies or dishes.",
+   "fix": "re-render with city kit T2 sentence"
+  },
+  {
+   "panel": "nbpro",
+   "check": "material",
+   "subject": "boatman",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Brimmed straw hat and short-sleeved plaid button shirt.",
+   "bbox": [
+    180,
+    490,
+    265,
+    600
+   ],
+   "correct": "Bare head, indigo coverall.",
+   "fix": "re-render"
+  },
+  {
+   "panel": "nbpro",
+   "check": "material",
+   "subject": "boy",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Front-pocket hoodie with chest print and jeans (both banned).",
+   "bbox": [
+    575,
+    450,
+    655,
+    680
+   ],
+   "correct": "Cream quilted jacket, wrap trousers.",
+   "fix": "re-render"
+  },
+  {
+   "panel": "nbpro",
+   "check": "material",
+   "subject": "women",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Five women in identical profile pose, same age, same bun, shawls; no men; \"never three adjacent alike\" broken.",
+   "bbox": [
+    640,
+    375,
+    1200,
+    710
+   ],
+   "correct": "Mixed ages and sexes at varied distances in canon wrap jackets and huipils.",
+   "fix": "re-render: \"two men, one elder, one teenager, at different distances\""
+  },
+  {
+   "panel": "nbpro",
+   "check": "nature",
+   "subject": "light",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Hard sun, deep shadows, grackles; consistent.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "nbpro",
+   "check": "photo",
+   "subject": "realism 7/10",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Film-like contrast, believable grime and skin; tells: lock-step line-up of walkers (staged), soft and posterised at 1:1.",
+   "bbox": null,
+   "correct": "Walkers at staggered depths.",
+   "fix": "prompt: \"people at different distances, some partly cut by the frame\""
+  },
+  {
+   "panel": "sd55",
+   "check": "forensic",
+   "subject": "shop signs",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Arcade shop sign with red pseudo-script lettering and a pictorial board; a poster on the far block wall.",
+   "bbox": [
+    340,
+    385,
+    420,
+    450
+   ],
+   "correct": "Plain lintel without signs.",
+   "fix": "re-render panel (\"no shop signs or posters\")"
+  },
+  {
+   "panel": "sd55",
+   "check": "forensic",
+   "subject": "resolution",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "2,720 px with real detail; soft distant figures.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "sd55",
+   "check": "transport",
+   "subject": "cargo canoe",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Long canoe with crates, correct; but two men aboard (one poling at the stern, one standing forward) where one was asked.",
+   "bbox": [
+    840,
+    580,
+    1250,
+    670
+   ],
+   "correct": "One man poling.",
+   "fix": "none alone"
+  },
+  {
+   "panel": "sd55",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Canal open both ways, no bridges.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "sd55",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No cable, rail or beam.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "opposite bank",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "Multicoloured blocks stacked in cascading steps with set-back penthouses, balconies on every floor, TV aerials, black plastic tank: the banned \"hill town of stepped terraces\" and our-world Mexico City.",
+   "bbox": [
+    380,
+    60,
+    1280,
+    520
+   ],
+   "correct": "Continuous eight-storey courtyard blocks of one height, straight walls, no balconies, stucco cisterns.",
+   "fix": "re-render with the T2 sentence and \"one roofline per block, no balconies\""
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "near building and arcade",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Near tower base correct (flush dark stone, white band, louvres); the arcade is a separate concrete canopy with roller shutters; wall flower holders are colonial shell brackets.",
+   "bbox": [
+    0,
+    0,
+    640,
+    560
+   ],
+   "correct": "Arcade under the tower, square stone niches.",
+   "fix": "none alone"
+  },
+  {
+   "panel": "sd55",
+   "check": "material",
+   "subject": "passers-by",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No hats, ponchos or jeans; huipils with aprons and a quilted vest; dress reads present-day Mexican market rather than canon wrap jackets.",
+   "bbox": [
+    60,
+    510,
+    780,
+    720
+   ],
+   "correct": "Canon wrap jackets and huipils with geometric bands.",
+   "fix": "prompt: name the garments"
+  },
+  {
+   "panel": "sd55",
+   "check": "nature",
+   "subject": "light",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Hazy back-lit dry-season morning, dust, grackles; consistent shadows.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "sd55",
+   "check": "photo",
+   "subject": "realism 8/10",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Most photographic: atmospheric haze, back light, natural crowd depth and poses, real clutter; tells: smeared far figures, slightly soft.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "krea2",
+   "check": "forensic",
+   "subject": "skirt hem icon",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "An anchor symbol in a white panel on the red skirt hem (icon/logo).",
+   "bbox": [
+    905,
+    600,
+    935,
+    625
+   ],
+   "correct": "Plain hook-band hem.",
+   "fix": "re-render"
+  },
+  {
+   "panel": "krea2",
+   "check": "forensic",
+   "subject": "resolution",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "1,376 x 768 only: not usable full screen without a 2.8x upscale.",
+   "bbox": null,
+   "correct": "Native >= 2,560 px.",
+   "fix": "re-render at higher size or upscale"
+  },
+  {
+   "panel": "krea2",
+   "check": "transport",
+   "subject": "cargo canoe",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Long narrow canoe with crates, one man poling at stern; correct reading.",
+   "bbox": [
+    875,
+    455,
+    1235,
+    605
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "krea2",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Canal open both ways.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "krea2",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No cable, rail or beam.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "krea2",
+   "check": "built",
+   "subject": "opposite bank",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Three- to four-storey houses with brick top floors (brick banned), corrugated roofs and peeling paint: a Xochimilco village, not a dense lake city.",
+   "bbox": [
+    690,
+    20,
+    1280,
+    440
+   ],
+   "correct": "Eight-storey courtyard blocks in stucco, flat roof gardens.",
+   "fix": "re-render with T2 sentence"
+  },
+  {
+   "panel": "krea2",
+   "check": "built",
+   "subject": "near tower",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Flush dark stone base, white band, louvre, square doorway; roller shutter in the arcade.",
+   "bbox": [
+    0,
+    0,
+    640,
+    520
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "krea2",
+   "check": "material",
+   "subject": "passers-by",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Fringed rebozos and present-day Mexican market dress; faces mostly turned away (prompt asked for readable faces).",
+   "bbox": [
+    180,
+    330,
+    830,
+    700
+   ],
+   "correct": "Canon wrap jackets and huipils, faces readable.",
+   "fix": "re-render with garment names"
+  },
+  {
+   "panel": "krea2",
+   "check": "nature",
+   "subject": "light",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Hazy dry-season light, grackles.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "krea2",
+   "check": "photo",
+   "subject": "realism 8/10",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Film-stock colour and grain, unposed backs, natural haze: very photographic at small size; tells: obvious film-emulation grade, mushy detail.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  }
+ ]
+}

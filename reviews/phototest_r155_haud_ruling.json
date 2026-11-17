@@ -1,0 +1,130 @@
+{
+ "world": "haud",
+ "round": "r155_phototest",
+ "keeper": "Haudenosaunee world expert",
+ "date": "2026-11-17",
+ "inputs": {
+  "prompt": "work/r155_phototest/prompt_haud.txt",
+  "sheet": "work/r155_phototest/sheet_haud.jpg",
+  "qa": "reviews/qa_r155_phototest_haud.json",
+  "note": "Test was text-only: no wardrobe sheet (ref 1) and no ornament sheet (ref 2), and Krea 2 Large ran at 1K. Production jobs carry both references, which mainly helps wardrobe and ornament, not buildings."
+ },
+ "q1_model": {
+  "ruling": "GPT Image 2.6 for every Longhouse render from now on, replacing 2.5.",
+  "why": [
+   "Only model with 0 critical rule faults; it held the row grammar (stone ground floor, timber gallery floors, low barrel cap, level ridges), a modern tram and the people. Its faults (2 storeys instead of 4, spruce plaque, duvet coats, clean snow) all appear in the other models too, so the prompt has to fix them anyway.",
+   "Its realism (6) is 1.5 points below the best, and those tells (even flake layer, symmetry, clean surfaces, no grain) come from the prompt, not the model.",
+   "Nano Banana Pro (7.5) and Seedream (7) are the most photographic and the most dangerous for this world. Their prior for 'timber row, tram, snow' is our-world 1880s North America or a Siberian village (mansard and dormers, chimneys, a clerestory streetcar, pseudo-letters, barns, cars). Those are identity and sensitivity failures, not patches; each would cost three or more retries. Rejected for this world.",
+   "Krea 2 Large: convincing wet ground, but it put people on the rails in front of the tram (critical) and at 1,376 px it is not a 4K source. Not production. It earns one re-test at its highest resolution with references, as a candidate for close street scenes only.",
+   "GPT Image 2.5 is retired for photographic scenes: star-shaped flakes, HDR clarity and painterly texture at 100 %."
+  ],
+  "verdicts": {
+   "gpt26": "ACCEPT as production model",
+   "krea2": "HOLD for one re-test at its highest resolution with references",
+   "nbpro": "REJECT for this world (identity drift: Victorian row, heritage streetcar, text)",
+   "gpt25": "RETIRE for photo scenes",
+   "sd55": "REJECT (barns, Siberian dress, our-world street with cars at the vanishing point)"
+  }
+ },
+ "q2_prompt_vs_model": {
+  "ruling": "The photographer prompt was the bigger gain.",
+  "evidence": "Compared with the passing renders' look (renders/current/haudenosaunee/atlas_seasons.jpg, var_hau_var_seasons.jpg): posed catalogue faces at the lens, HDR golden grade, wide bead friezes on every hem, Quonset huts and spruce forest. Under the new prompt all five models dropped the posing, golden light and friezes and put people at a documentary distance. Even 2.5 now reads as a street, not a catalogue. The models differ by only 2.5 points (5 to 7.5), and the remaining tells are shared by all five, so they are prompt-side.",
+  "reachable": "Yes, about 7 to 8 out of 10 with GPT Image 2.6 plus this prompt and references. The last step (grain, depth falloff, asymmetry, dirt) has to be asked for in words, because 2.6 defaults to clean and evenly sharp. Snowfall is the hardest test; overcast thaw, rain and summer street scenes will score higher."
+ },
+ "q3_prompt_next": [
+  "Count storeys by what the eye sees: 'four rows of tall windows stacked ... each timber floor fronted by its own gallery rail; walls about four times as tall as the roof'. The numeral '4-storey' failed in all five.",
+  "Give the plaque's tree form (new canon rule): trunk, three flat ragged tiers, flat top, not a cone. Put one plaque on the nose.",
+  "Snow: graded out-of-focus blurs, denser near the lens, never stars or an even dot layer; grey-brown slush in trodden paths.",
+  "Break symmetry: camera a little off the track axis, poles and lamps unevenly spaced, focus falling off beyond 80 m, high-ISO grain.",
+  "Mechanics: a low folding pantograph centred under one contact wire hung from each pole arm.",
+  "People: on the path beside the track, none on the rails; coats knee-length (not robes); one partner-made plain dark parka with one small beaded marker (influence ladder); caps, not bare headbands.",
+  "Walls: 'smooth horizontal mass-timber panels' (gpt26 drew vertical barn boards); lived variety between blocks.",
+  "Replace the negations 'pitched roofs, chimneys or smoke, Quonset huts' with positive ridges ('smooth unbroken ridge like a halved log'); keep 'no cars', 'no text'.",
+  "Restore reference 1 (var_hau_var_seasons sheet) and reference 2 (canon/haudenosaunee/ornament_ref.png)."
+ ],
+ "findings_ruled": [
+  {
+   "panel": "all",
+   "finding": "2 storeys instead of 4",
+   "ruling": "ACCEPT",
+   "in_world_reason": "H1 blocks are 3-5 storeys, one clan house per floor; 2 storeys reads as a village, not a city of 1.6 M.",
+   "corrected_scene_sentence_for_prompt": "Each long side shows FOUR rows of tall windows stacked one above another: a grey limestone ground floor and three timber floors, each fronted by its own deck gallery rail; walls about four times as tall as the roof."
+  },
+  {
+   "panel": "all",
+   "finding": "tram emblem drawn as a spruce",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The plaque is the Tree of Peace, an eastern white pine; a spruce reads as a Christmas tree.",
+   "corrected_scene_sentence_for_prompt": "On its nose below the windscreen one small square cream plaque with a dark white pine: a leaning trunk with three flat ragged branch tiers and a flat top, not a cone.",
+   "canon_rule_added": "docs/canon/haudenosaunee.md, vehicles: the white-pine plaque's drawn form"
+  },
+  {
+   "panel": "gpt26",
+   "finding": "vertical board siding",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Mass-timber panels run horizontally (city kit); vertical boards read as barns.",
+   "corrected_scene_sentence_for_prompt": "three floors of smooth horizontal weathered mass-timber panels"
+  },
+  {
+   "panel": "gpt26",
+   "finding": "duvet-like coats, all heritage cut, wide cap bands",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The core block mixes heritage and partner-made dress; the bead line is one narrow edge.",
+   "corrected_scene_sentence_for_prompt": "knee-length quilted wrap coats ... each with one narrow beaded edge only; one man in a plain dark parka with a small beaded zip pull; knit caps with a thin bead band"
+  },
+  {
+   "panel": "gpt25",
+   "finding": "pantograph on a tall mast, wire not carried by the pole arms",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Canon: one wire per track, pantograph head on the wire.",
+   "corrected_scene_sentence_for_prompt": "Its low folding pantograph is centred under one contact wire hung from a short arm on each slim timber pole."
+  },
+  {
+   "panel": "krea2",
+   "finding": "people and sled on the rails in front of the moving tram",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Greenway walkers keep to the path; the grass track bed is not a footpath.",
+   "corrected_scene_sentence_for_prompt": "Five Haudenosaunee people walk on the path beside the track, none on the rails."
+  },
+  {
+   "panel": "krea2",
+   "finding": "bead headbands without caps in falling snow",
+   "ruling": "ACCEPT",
+   "in_world_reason": "In January Onondaga everyone wears knit caps; a bare headband reads as costume.",
+   "corrected_scene_sentence_for_prompt": "knit caps with a thin bead band"
+  },
+  {
+   "panel": "nbpro",
+   "finding": "heritage clerestory streetcar, mansard and dormers, chimneys, pseudo-letters",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Canon names a wooden clerestory streetcar an image fault; there are no dormers or chimneys on a barrel row; no text.",
+   "corrected_scene_sentence_for_prompt": "A modern low-floor tram ... capped by one low rounded barrel roof like a halved log ... smooth unbroken ridge"
+  },
+  {
+   "panel": "sd55",
+   "finding": "barns, gambrels, Sami-like tunics, cars and an our-world street at the vanishing point, raised camera",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Fails the three-second identity test; there are no cars on a tram greenway.",
+   "corrected_scene_sentence_for_prompt": "(model rejected for this world)"
+  },
+  {
+   "panel": "all",
+   "finding": "even flake overlay, clean snow, one-point symmetry",
+   "ruling": "ADAPT",
+   "in_world_reason": "Photo tell, not canon: a real January street has slush, salt and wear, and poles and lamps placed unevenly by maintenance over decades.",
+   "corrected_scene_sentence_for_prompt": "Falling snow as soft out-of-focus grey blurs of graded size, larger near the lens, never star shapes or an even dot layer; camera a little left of the track's axis; poles and lamps unevenly spaced; focus falling off beyond 80 m; high-ISO grain."
+  }
+ ],
+ "next_prompt_gpt26": {
+  "chars": 2153,
+  "refs": [
+   "renders/current/haudenosaunee/var_hau_var_seasons.jpg (ref 1)",
+   "canon/haudenosaunee/ornament_ref.png (ref 2)"
+  ],
+  "prompt": "Documentary street photograph, eye level, 35 mm lens, camera on the snowy greenway a little left of the tram track's axis, looking along a long straight east-west tram street; people 15 to 40 m away. January afternoon, steady falling snow, flat grey overcast, no shadows. High-ISO grain, snow held white with soft detail, dark coats a little crushed, focus falling off beyond 80 m. Falling snow as soft out-of-focus grey blurs of graded size, larger near the lens, never star shapes or an even dot layer. Grey-brown slush in trodden footpaths, salt rims on boots, darker wet timber.\n\nBoth sides, long blocks run away in perspective. Each long side shows FOUR rows of tall windows stacked one above another: a grey limestone ground floor and three floors of smooth horizontal weathered mass-timber panels, each timber floor fronted by its own deck gallery rail; walls about four times as tall as the roof. Galleries differ bay to bay: firewood, a bicycle, plants, one bay of laundry. Timber honey-brown on one block, silver-grey on the next. Each block is capped by one low rounded barrel roof like a halved log, dark uneven bark shingle under fresh snow with lighter patches, a line of small flush skylights along the smooth unbroken ridge; all ridges level.\n\nA modern low-floor tram, forest green with a thin oxblood stripe, comes toward the camera on two rails in a snowy grass bed; on its nose below the windscreen one small square cream plaque with a dark white pine: a leaning trunk with three flat ragged branch tiers and a flat top, not a cone. Its low folding pantograph is centred under one contact wire hung from a short arm on each slim timber pole; poles and low amber timber lamps unevenly spaced. Bare elms.\n\nFive Haudenosaunee people walk on the path beside the track, none on the rails, small in frame: knee-length quilted wrap coats in plum, indigo and rust, one sage wool, each with one narrow beaded edge only; one man in a plain dark parka with a small beaded zip pull; knit caps with a thin bead band, mittens, leather boots; one pulls a child on a wooden sled.\n\nNo text, letters or numbers, no flags, no wide bead friezes, no cars."
+ },
+ "canon_changes": [
+  "docs/canon/haudenosaunee.md: white-pine plaque drawn form (one per car, on the nose)",
+  "docs/08-prompt-lessons.md: r155 photoreal model test lesson"
+ ]
+}

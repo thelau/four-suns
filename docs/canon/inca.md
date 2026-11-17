@@ -1060,3 +1060,8 @@ Inca world expert, after three simulated readers (15, 19, 23) read the Inca worl
 2. **Great Quipu hall light [I].** The main cord glows softly and the pendants are sheathed in muted natural-dyed wool with a faint point of light at the knots; the hall is lit mainly by daylight from high slots and its doorway. Never saturated multicolour strands, sparkle or gold glare.
 3. **Visitors sheet roster.** One slot per partner except the two neighbouring Nations, shown as pairs: Mapuche woman and man, Amazon Nations (Asháninka) woman and man, Polynesian Union woman, Chinese merchant, Brazilian man, Mexican woman, and the Rimaq clerk who ties the guest cord.
 4. **Pichca** stays (ruling 2 of 1 Nov); the family plate's drawn "pichqa" is the only form left to change.
+
+## Photographic prompts and courtyard plants, 17 Nov 2026 (Inca keeper; r155 photo test, reviews/phototest_r155_inca_ruling.json)
+1. **Photographic Qosqo is never present-day Cusco.** Walls in any close frame are fitted polygonal grey andesite with hairline joints (rubble pirka only on farm terraces outside the city); no utility poles, overhead wires, clay tiles or concrete block in any frame. People-led frames route to the most photographic model that keeps these; city-kit frames stay on the model that keeps the kit.
+2. **Courtyard plants [I].** Kantuta, mutuy, q'olle, queñua and potted herbs (muña); one potted China rose is a legal Canton-trade borrowing, never a rose bed.
+

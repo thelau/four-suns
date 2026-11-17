@@ -1,0 +1,786 @@
+{
+ "world": "inca",
+ "round": "r155_phototest",
+ "prompt": "work/r155_phototest/prompt_inca.txt",
+ "basis": "renders/current/inca/var_inca_var_youth.jpg panel 2",
+ "crops": "work/r155_phototest/qa/inca/",
+ "scores": [
+  {
+   "panel": "sd55",
+   "realism": 8,
+   "realism_tells": "faint video-still smoothing of fine detail and a slightly mushy weave at 100 %; otherwise real: uneven skin with blotches and pores, candid off-camera glance, natural lens fall-off, muted grade, a real hole in the cloak",
+   "rules": 6,
+   "critical": 0,
+   "major": 2,
+   "minor": 3,
+   "resolution": "2720x1530, usable full screen at 1440p; soft on a 4K screen (needs 1.4x upscale)",
+   "overall_rank": 1,
+   "model": "Seedream 5.5",
+   "render_id": "b6a21c40-1d82-4178-834b-2ecc4ca281c2"
+  },
+  {
+   "panel": "gpt25",
+   "realism": 6,
+   "realism_tells": "HDR clarity crunch: freckles drawn as dots, edge halos around hair, every stone evenly sharp and evenly lit, no grain, tidy set-dressed courtyard; the tocapu weave and wool pilling do read as real cloth",
+   "rules": 9,
+   "critical": 0,
+   "major": 0,
+   "minor": 2,
+   "resolution": "3840x2160, usable full screen",
+   "overall_rank": 2,
+   "model": "GPT Image 2.5",
+   "render_id": "3e819ffe-3012-4e9a-8230-3432125f24d7"
+  },
+  {
+   "panel": "gpt26",
+   "realism": 6,
+   "realism_tells": "the strongest over-sharpening of the five: stippled freckles, etched 'AI elder' wrinkles, haloed stray hairs, no grain; wear is good (darned patch, pilling, frayed cord)",
+   "rules": 8,
+   "critical": 0,
+   "major": 0,
+   "minor": 3,
+   "resolution": "3840x2160, usable full screen",
+   "overall_rank": 3,
+   "model": "GPT Image 2.6",
+   "render_id": "033c2978-6f0d-49da-b249-fb101cf7dde8"
+  },
+  {
+   "panel": "nbpro",
+   "realism": 7,
+   "realism_tells": "looks like a real travel photo at sheet size (film-like warm grade, shallow depth of field, real laundry); tells: waxy beauty-retouched skin on the young woman, needlepoint-crisp tocapu, blotchy posterised sky and halos along the wall top",
+   "rules": 4,
+   "critical": 0,
+   "major": 3,
+   "minor": 4,
+   "resolution": "5504x3072, best; usable full screen",
+   "overall_rank": 4,
+   "model": "Nano Banana Pro",
+   "render_id": "b5b12b01-39bf-4532-9fed-93adea87dffa"
+  },
+  {
+   "panel": "krea2",
+   "realism": 8,
+   "realism_tells": "the most photographic look (hard low sun, film grain, real skin, flat-folded cloth that sits like cloth), but at 1376 px it falls apart at 100 %: soft smear, JPEG-like halos",
+   "rules": 6,
+   "critical": 0,
+   "major": 1,
+   "minor": 3,
+   "resolution": "1376x768, NOT usable full screen (2.8x upscale needed)",
+   "overall_rank": 5,
+   "model": "Krea 2 Large",
+   "render_id": "fee581b9-b377-4da3-9fe9-c01dc34e3e20"
+  }
+ ],
+ "baseline_departure_rank": [
+  "nbpro (poncho-like cape, track trousers, chamfered arched windows, concrete block)",
+  "sd55 (rubble wall, poles and wires, tile roof)",
+  "krea2 (low resolution, poncho-like cape)",
+  "gpt26 (over-sharpened)",
+  "gpt25"
+ ],
+ "note": "No model wrote text or drew a brimmed hat. sd55 and krea2 look most like photographs; gpt25 keeps the rules best. Every fault in sd55 is a background fault that can be fixed in the prompt; the GPT pair needs a fix for the look itself.",
+ "count_rule": "critical/major/minor in scores count rule faults (canon, kit, text, garments); realism tells and resolution are scored separately",
+ "findings": [
+  {
+   "panel": "gpt25",
+   "check": "forensic",
+   "subject": "anatomy, text, objects",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Hands, faces, braids and tassels intact; the bronze disc is plain (no marks, letters or pseudo-script); no seams.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt25",
+   "check": "forensic",
+   "subject": "texture",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "HDR clarity: micro-contrast halos round stray hairs and the head cloth, freckles look like printed dots at 100 %.",
+   "bbox": [
+    340,
+    60,
+    850,
+    320
+   ],
+   "correct": "Softer micro-contrast with real pores and fine grain.",
+   "fix": "re-render panel: add \"unsharpened raw file, real film grain, no clarity boost\""
+  },
+  {
+   "panel": "gpt25",
+   "check": "transport",
+   "subject": "vehicles",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No transport in the panel.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt25",
+   "check": "built",
+   "subject": "courtyard and upper storey",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Fitted grey ashlar wall, newer stone storey with trapezoid windows, plants spilling from a flat roof: matches the prompt and city kit.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt25",
+   "check": "built",
+   "subject": "doorway",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "The courtyard doorway is a plain rectangle, not the trapezoid asked for.",
+   "bbox": [
+    925,
+    270,
+    1005,
+    490
+   ],
+   "correct": "A doorway visibly narrower at the lintel than at the sill.",
+   "fix": "re-render panel: \"doorway clearly narrower at the top than at the foot, double-jamb trapezoid\""
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "dress and tocapu",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Black short-sleeved wool dress, plain bronze disc at one shoulder, four large separate tocapu squares in red, mustard, cream and indigo, woven texture; grandmother in a mended rust wrap jacket tied with a cord; boy in a knit earflap chullo. No poncho, no brims, no text.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "grandmother head cloth",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "The head cloth is rolled into a beanie or turban shape, not the flat-folded cloth of canon.",
+   "bbox": [
+    650,
+    110,
+    845,
+    250
+   ],
+   "correct": "A flat rectangle of cream cloth folded and laid on the crown.",
+   "fix": "re-render panel: \"a flat-folded cream cloth laid square on top of her head, edges hanging\""
+  },
+  {
+   "panel": "gpt25",
+   "check": "nature",
+   "subject": "light and setting",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Soft open-shade light from the left, distant blue range, garden flowers in pots: plausible for a Qosqo dry-season afternoon.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt25",
+   "check": "photo",
+   "subject": "look",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Reads as a polished digital render: no grain, every surface evenly sharp and evenly lit, tidy courtyard.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "Uneven light, true grain, slightly cluttered ground.",
+   "fix": "prompt: add \"shot on a full-frame camera at ISO 800, unretouched, no clarity boost, slight underexposure, dust and litter on the paving\""
+  },
+  {
+   "panel": "gpt26",
+   "check": "forensic",
+   "subject": "anatomy, text",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Hands and faces intact; no letters, numbers or pseudo-script; plain disc.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt26",
+   "check": "forensic",
+   "subject": "brooch placement",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "The bronze disc sits on top of the right braid, as if fixed to the hair, not pinning the dress at the shoulder.",
+   "bbox": [
+    595,
+    345,
+    650,
+    400
+   ],
+   "correct": "The disc pins the dress fabric at the shoulder, the braid hanging beside it.",
+   "fix": "re-render panel or accept; \"the disc pins the cloth at the shoulder seam, the braid falls in front of the chest beside it\""
+  },
+  {
+   "panel": "gpt26",
+   "check": "forensic",
+   "subject": "texture",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The strongest over-sharpening of the set: stippled freckles, etched wrinkles, haloed hair against the wall.",
+   "bbox": [
+    420,
+    90,
+    940,
+    360
+   ],
+   "correct": "Pores and lines with natural soft transitions.",
+   "fix": "re-render panel: \"unretouched, no sharpening, natural soft skin transitions, fine grain\""
+  },
+  {
+   "panel": "gpt26",
+   "check": "transport",
+   "subject": "vehicles",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No transport in the panel.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt26",
+   "check": "built",
+   "subject": "courtyard and upper storey",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Fitted grey block wall, newer storey with trapezoid windows and a flat roof garden spilling flowers.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt26",
+   "check": "built",
+   "subject": "doorway",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Doorway at left is near rectangular with a heavy lintel, not a clear trapezoid.",
+   "bbox": [
+    215,
+    230,
+    300,
+    420
+   ],
+   "correct": "A doorway narrower at the lintel.",
+   "fix": "re-render panel with \"double-jamb trapezoid doorway\""
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "dress and tocapu",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Four large separate squares (stepped diamond, checkerboard, nested square, diagonal steps), woven look; mended rust wrap jacket with darned patch and cord; boy in earflap chullo. No poncho, no brims, no text.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "grandmother head cloth",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Head cloth wrapped like a soft turban, not flat-folded.",
+   "bbox": [
+    705,
+    105,
+    945,
+    300
+   ],
+   "correct": "Flat-folded cloth on the crown.",
+   "fix": "re-render panel: \"flat-folded cream cloth laid square on her head\""
+  },
+  {
+   "panel": "gpt26",
+   "check": "nature",
+   "subject": "light and setting",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Soft light from the left, dry valley range behind, high-altitude look.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt26",
+   "check": "photo",
+   "subject": "look",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Clinical digital render look: no grain, HDR micro-contrast, every plane crisp.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "Photographic grain and tonal softness.",
+   "fix": "prompt as for gpt25: \"unretouched, ISO 800 grain, no clarity\""
+  },
+  {
+   "panel": "nbpro",
+   "check": "forensic",
+   "subject": "anatomy, text",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "No letters, logos or pseudo-script; hands hidden; faces intact.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "nbpro",
+   "check": "forensic",
+   "subject": "sky and wall top",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Blown sky posterised into blotches with halos along the wall top and building edge.",
+   "bbox": [
+    0,
+    0,
+    420,
+    170
+   ],
+   "correct": "Smooth highlight roll-off.",
+   "fix": "retouch"
+  },
+  {
+   "panel": "nbpro",
+   "check": "forensic",
+   "subject": "hem cells",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "A fifth, cut-off tocapu cell at the left edge of the hem; the cells nearly touch, beginning to read as a band.",
+   "bbox": [
+    270,
+    560,
+    300,
+    690
+   ],
+   "correct": "Four squares only, with clear dark gaps.",
+   "fix": "re-render panel: \"exactly four squares, a hand-width of black cloth between them\""
+  },
+  {
+   "panel": "nbpro",
+   "check": "transport",
+   "subject": "vehicles",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No transport in the panel.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "nbpro",
+   "check": "built",
+   "subject": "upper-storey windows",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Windows have chamfered, half-hexagon tops in wooden frames, reading as arched; not trapezoid. The upper storey is grey concrete block like a present-day Andean town house.",
+   "bbox": [
+    660,
+    0,
+    1200,
+    130
+   ],
+   "correct": "Trapezoid windows in fitted grey stone.",
+   "fix": "re-render panel: \"trapezoid windows, narrower at the top, straight sloping jambs, fitted grey stone, no concrete block\""
+  },
+  {
+   "panel": "nbpro",
+   "check": "built",
+   "subject": "doorway and roof",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Doorway rectangular; no flat roof garden visible.",
+   "bbox": [
+    180,
+    130,
+    290,
+    500
+   ],
+   "correct": "Trapezoid doorway; plants spilling from the roof edge.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": "nbpro",
+   "check": "material",
+   "subject": "young woman dress",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The dress is drawn as a sleeveless cape falling over the arms, pinned at both shoulders: it reads as a poncho, and the short sleeves of the prompt are gone.",
+   "bbox": [
+    270,
+    240,
+    700,
+    700
+   ],
+   "correct": "A fitted short-sleeved dress with the arms free.",
+   "fix": "re-render panel: \"a straight dress with short set-in sleeves, her bare forearms visible at her sides\""
+  },
+  {
+   "panel": "nbpro",
+   "check": "material",
+   "subject": "boy trousers",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The boy wears navy track trousers with white side stripes: our-world sportswear trade dress.",
+   "bbox": [
+    1000,
+    520,
+    1180,
+    710
+   ],
+   "correct": "Plain wool or cotton tapered trousers and knit leg warmers.",
+   "fix": "re-render panel: \"plain tapered wool trousers, no stripes\""
+  },
+  {
+   "panel": "nbpro",
+   "check": "material",
+   "subject": "laundry",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Blue jeans on the line (canon bans fly-front jeans cut).",
+   "bbox": [
+    1170,
+    220,
+    1260,
+    330
+   ],
+   "correct": "Plain wool and cotton cloths and garments.",
+   "fix": "re-render panel: \"plain wool cloths and wraps on the line, no jeans\""
+  },
+  {
+   "panel": "nbpro",
+   "check": "nature",
+   "subject": "plants and light",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Garden roses in the courtyard; light warm and dim (late dusk rather than late afternoon). Roses would need an exchange route; the expert rules.",
+   "bbox": [
+    900,
+    170,
+    1280,
+    580
+   ],
+   "correct": "Native kantuta, mutuy or potted herbs.",
+   "fix": "re-render panel: \"kantuta and mutuy shrubs\""
+  },
+  {
+   "panel": "nbpro",
+   "check": "photo",
+   "subject": "look",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Closest to a travel photograph at sheet size, but the young woman has waxy retouched skin and the tocapu is needlepoint-crisp.",
+   "bbox": [
+    420,
+    80,
+    700,
+    700
+   ],
+   "correct": "Uneven skin with pores like the grandmother.",
+   "fix": "prompt: \"no skin retouching, visible pores and blemishes on both women\""
+  },
+  {
+   "panel": "sd55",
+   "check": "forensic",
+   "subject": "anatomy, text",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "No text or pseudo-script; faces intact; hands hidden.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "sd55",
+   "check": "forensic",
+   "subject": "hem cells",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Six cells (two cut at the edges) crowd the hem and begin to read as a running band.",
+   "bbox": [
+    200,
+    640,
+    560,
+    720
+   ],
+   "correct": "Four large separate squares with gaps.",
+   "fix": "re-render panel: \"exactly four squares\""
+  },
+  {
+   "panel": "sd55",
+   "check": "transport",
+   "subject": "vehicles",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No transport in the panel.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "poles, wires and tile roof",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Top left: two utility poles with overhead wires and a pitched clay-tile roof, our-world Andean town fabric (city kit: no pitched roofs).",
+   "bbox": [
+    0,
+    0,
+    330,
+    200
+   ],
+   "correct": "Flat roof gardens and no overhead wires.",
+   "fix": "re-render panel: \"no poles or overhead wires, every roof flat with plants\""
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "courtyard wall",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The courtyard wall is rough rounded fieldstone rubble, not tightly fitted blocks.",
+   "bbox": [
+    0,
+    180,
+    1280,
+    600
+   ],
+   "correct": "Tightly fitted grey ashlar with hairline joints.",
+   "fix": "re-render panel: \"fitted grey andesite blocks with hairline joints, no mortar, no rubble\""
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "doorway and upper storey",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Trapezoid-tapering opening and a trapezoid window in the upper storey; sparse roof garden.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "sd55",
+   "check": "material",
+   "subject": "dress and tocapu",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Short-sleeved black wool dress, plain disc, red braid tassels; boy in earflap chullo; no poncho, no brims.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "sd55",
+   "check": "material",
+   "subject": "grandmother wrap",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "A hooded shoulder cloak tied at the throat replaces the asked-for wrap jacket; a raw hole instead of a darned patch. A knotted cloak is within canon; not a poncho.",
+   "bbox": [
+    620,
+    400,
+    1100,
+    720
+   ],
+   "correct": "Rust wrap jacket tied with a cord, a darned patch.",
+   "fix": "re-render panel: \"rust wool wrap jacket with sleeves, tied at the waist with a cord\""
+  },
+  {
+   "panel": "sd55",
+   "check": "material",
+   "subject": "head cloth",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Head cloth twisted and tied like a kerchief, not flat-folded.",
+   "bbox": [
+    665,
+    210,
+    965,
+    400
+   ],
+   "correct": "Flat-folded cloth.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": "sd55",
+   "check": "nature",
+   "subject": "light",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Soft late light, cool shade, plausible.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "sd55",
+   "check": "photo",
+   "subject": "look",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Most cinematic of the five: real lens fall-off, uneven skin, candid glance, muted grade. Slight video-still softness at 100 %.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "krea2",
+   "check": "forensic",
+   "subject": "anatomy, text",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Faces and hands intact; no text.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "krea2",
+   "check": "forensic",
+   "subject": "boy sweater",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "A faint pale mark on the boy's chest may be a printed graphic; too soft at this resolution to read.",
+   "bbox": [
+    1095,
+    500,
+    1170,
+    600
+   ],
+   "correct": "A plain knit sweater.",
+   "fix": "re-render panel: \"plain knit sweater, no print\""
+  },
+  {
+   "panel": "krea2",
+   "check": "forensic",
+   "subject": "resolution",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "1376x768: smeared detail and halos at 100 %; not usable full screen.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    714
+   ],
+   "correct": "A native 4K frame.",
+   "fix": "re-render at higher resolution or upscale and re-check"
+  },
+  {
+   "panel": "krea2",
+   "check": "transport",
+   "subject": "vehicles",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No transport in the panel.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "krea2",
+   "check": "built",
+   "subject": "courtyard and doorway",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Fitted grey block wall and a clear trapezoid doorway.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "krea2",
+   "check": "built",
+   "subject": "upper storey",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Wide glazed picture windows with curtains, only faintly trapezoid; plants in pots rather than spilling.",
+   "bbox": [
+    600,
+    90,
+    1280,
+    200
+   ],
+   "correct": "Deep-set trapezoid windows in stone.",
+   "fix": "re-render panel: \"small deep-set trapezoid windows\""
+  },
+  {
+   "panel": "krea2",
+   "check": "material",
+   "subject": "young woman dress",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "A boxy cape top with red-lined edges falls over the shoulders to the elbows: reads as a poncho over a dress.",
+   "bbox": [
+    100,
+    240,
+    720,
+    560
+   ],
+   "correct": "A short-sleeved fitted dress.",
+   "fix": "re-render panel: \"straight dress with short set-in sleeves, no cape or poncho layer\""
+  },
+  {
+   "panel": "krea2",
+   "check": "material",
+   "subject": "head cloth and wrap",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Flat-folded cream cloth (best of the five); mended rust wrap jacket with patches, tied with a cord.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "krea2",
+   "check": "nature",
+   "subject": "light",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Hard direct low sun on the faces instead of open shade.",
+   "bbox": [
+    320,
+    30,
+    980,
+    420
+   ],
+   "correct": "Open shade, soft sky light from the left.",
+   "fix": "re-render panel: \"in full shade, no direct sun on faces\""
+  },
+  {
+   "panel": "krea2",
+   "check": "photo",
+   "subject": "look",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "The most photographic look (film grain, real skin, natural cloth), limited only by resolution.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  }
+ ]
+}

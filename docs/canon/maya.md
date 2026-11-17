@@ -907,3 +907,9 @@ Reader reports: `work/readers/maya_r1_{itzel,priya,mateus}/`; text and caption c
 - **Fact board:** tower height redrawn to 86 m above the plain (ruling 7); `scripts/script_boards/factboard_maya.py`.
 - **Spelling:** Tsotsil and Tseltal everywhere, labels included (ruling 3 complete).
 - **Public writing (explanation, no new rule):** nearly everyone reads ts'íib, but public messages must work at a glance for children, highland visitors and foreign traders, so they go by colour and picture first; prices are shown in beans and cloth tiles [C display rule].
+
+## Photographic register (17 Nov 2026, Maya keeper, r155) [I]
+- Wear: towers and courtyard blocks are kept by the stucco cooperatives. They show drought dust streaks and a few freshly limewashed faces, and are never peeling, blotched or derelict. Prompts say "lived-in, never derelict" and never "patched".
+- Cenotes in the drought year: irregular natural sinkholes with black water metres down inside a broken pale rock ring. They are never a round tank, a pool, or turquoise water at ground level.
+- Roofs: the fabric has flat roofs only (solar, water tanks, laundry, rain catch for the chultuns) and no clay roof tiles. Each cluster stands in courtyard blocks, never on a dirt or lawn pad.
+- Production model for aerials and skylines: Seedream 5.5 (rematch r156), with a faithful upscale before install. Close scenes with people stay on GPT Image 2.6 until tested. Ruling: reviews/phototest_r155_maya_ruling.json.

@@ -1,0 +1,961 @@
+{
+ "world": "haud",
+ "round": "r155_phototest",
+ "prompt": "work/r155_phototest/prompt_haud.txt",
+ "crops": "work/r155_phototest/qa/haud/",
+ "scores": [
+  {
+   "panel": "gpt26",
+   "model": "GPT Image 2.6",
+   "render_id": "cca23bce-1a53-4b8c-b265-216606a2fe4c",
+   "realism": 6,
+   "realism_tells": "uniform crisp flake overlay, clean evenly sharp surfaces to the vanishing point, no grain, no slush, duvet-like coats",
+   "rules": 6,
+   "critical": 0,
+   "major": 1,
+   "minor": 4,
+   "resolution": "3840x2160, usable full screen",
+   "overall_rank": 1
+  },
+  {
+   "panel": "krea2",
+   "model": "Krea 2 Large",
+   "render_id": "3a94c2d3-f4f0-4971-a70f-691a3d341afd",
+   "realism": 7,
+   "realism_tells": "low-resolution smear, headbands in snow; wet pavement and slush are convincing",
+   "rules": 5,
+   "critical": 1,
+   "major": 1,
+   "minor": 3,
+   "resolution": "1376x768, NOT usable full screen",
+   "overall_rank": 2
+  },
+  {
+   "panel": "nbpro",
+   "model": "Nano Banana Pro",
+   "render_id": "6113edd5-20f7-4121-9207-2256778d6ae3-image",
+   "realism": 7.5,
+   "realism_tells": "pasted uniform flake layer, rigid one-point symmetry",
+   "rules": 2,
+   "critical": 3,
+   "major": 2,
+   "minor": 1,
+   "resolution": "5504x3072, usable full screen",
+   "overall_rank": 3
+  },
+  {
+   "panel": "gpt25",
+   "model": "GPT Image 2.5",
+   "render_id": "74cf00d0-396c-481a-a739-2fcd855c6dab",
+   "realism": 5,
+   "realism_tells": "star-shaped illustrated flakes, HDR clarity, painterly shingle and quilting at 100 %, clean snow",
+   "rules": 4,
+   "critical": 0,
+   "major": 3,
+   "minor": 3,
+   "resolution": "3840x2160, usable full screen but painterly at 100 %",
+   "overall_rank": 4
+  },
+  {
+   "panel": "sd55",
+   "model": "Seedream 5.5",
+   "render_id": "f19103bd-41f8-4b30-8dda-3fba557ee1b0",
+   "realism": 7,
+   "realism_tells": "elevated camera; otherwise real texture and haze (reads as a real photo of the wrong place)",
+   "rules": 2,
+   "critical": 2,
+   "major": 4,
+   "minor": 1,
+   "resolution": "2720x1530, usable at 1440p, soft at 4K",
+   "overall_rank": 5
+  }
+ ],
+ "baseline_departure_rank": [
+  "sd55 (Siberian village, barns, cars, elevated camera)",
+  "nbpro (1880s mansard row, heritage streetcar)",
+  "gpt25 (illustrated look)",
+  "krea2 (low resolution)",
+  "gpt26"
+ ],
+ "note": "No model keeps 4 storeys; every one drew 2 (sd55 drew 4 but as barns). Every tram emblem is a spruce, not a white pine.",
+ "findings": [
+  {
+   "panel": "gpt25",
+   "check": "forensic",
+   "subject": "snowflakes",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Large foreground flakes are drawn as six-armed star crystals (illustration symbols), not motion-blurred out-of-focus discs; overlaid flakes share one size and sharpness across depth.",
+   "bbox": [
+    130,
+    420,
+    260,
+    640
+   ],
+   "correct": "Near flakes as soft grey-white out-of-focus blobs with slight motion streaks, sizes graded by distance.",
+   "fix": "re-render panel: 'flakes near the lens are soft round out-of-focus blurs with short motion streaks, never star shapes'"
+  },
+  {
+   "panel": "gpt25",
+   "check": "forensic",
+   "subject": "texture",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "At native size the roof shingle, quilting and stone read as painterly noise (smeared, HDR micro-contrast); dark windows are flat black.",
+   "bbox": [
+    830,
+    0,
+    1280,
+    230
+   ],
+   "correct": "Shingle courses and quilting with real fibre and edge detail, windows with faint reflections.",
+   "fix": "re-render panel with a photographic model or lower clarity"
+  },
+  {
+   "panel": "gpt25",
+   "check": "forensic",
+   "subject": "text",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No letters, numbers, pseudo-script, logos or flags found at native resolution.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt25",
+   "check": "transport",
+   "subject": "tram vehicle",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Modern low-floor tram, forest green with oxblood stripe, pantograph raised.",
+   "bbox": [
+    600,
+    290,
+    750,
+    440
+   ],
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt25",
+   "check": "transport",
+   "subject": "mechanics (contact wire)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Traced the wire: the pantograph sits on a tall 2-3 m mast (no real tram does this) and touches the single diagonal wire only at its left horn; the cross-arms on the right poles end in air above the track and carry no wire.",
+   "bbox": [
+    600,
+    0,
+    800,
+    300
+   ],
+   "correct": "Pantograph folded low on the roof, its head centred under one contact wire that is hung from every cross-arm.",
+   "fix": "re-render panel: 'pantograph low on the roof, centred under one contact wire hung from each pole arm'"
+  },
+  {
+   "panel": "gpt25",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Tram comes from the vanishing point on two rails in a grass bed and continues toward the camera on clear track; people stay on the greenway.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt25",
+   "check": "transport",
+   "subject": "platform and passengers",
+   "verdict": "n/a",
+   "severity": "minor",
+   "what": "No stop in frame.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt25",
+   "check": "built",
+   "subject": "storeys",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Blocks are 2 storeys (stone ground + one timber gallery floor), not 4 as briefed (kit: 3-5).",
+   "bbox": [
+    0,
+    80,
+    470,
+    440
+   ],
+   "correct": "Stone ground floor plus three timber floors, each with its own gallery rail and window row.",
+   "fix": "re-render panel: 'stone ground floor and three timber floors above, three stacked gallery rails'"
+  },
+  {
+   "panel": "gpt25",
+   "check": "built",
+   "subject": "roof form",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Right roof rises steeply as tall as the wall below it, with dormer-like skylight boxes: reads as a curved mansard/barn cap, not a low barrel with rise of a quarter of the width.",
+   "bbox": [
+    830,
+    0,
+    1280,
+    230
+   ],
+   "correct": "A low rounded barrel cap about one storey high, flatter than a half circle, flush ridge skylights.",
+   "fix": "re-render panel: 'roofs are low rounded barrels like halved logs, walls far taller than the roof'"
+  },
+  {
+   "panel": "gpt25",
+   "check": "built",
+   "subject": "galleries and services",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Continuous deck galleries with firewood and a bicycle; lamp posts and poles plausible.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "wardrobe",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Quilted wrap coats in plum, indigo, rust, sage as briefed, but each carries a placket, hem and cuff bead edge (brief: at most one narrow edge); coats robe-like and all ankle length (100 % heritage cut, 'too pure').",
+   "bbox": [
+    110,
+    370,
+    520,
+    600
+   ],
+   "correct": "One narrow beaded edge per coat; one or two people in plain partner-made parkas.",
+   "fix": "re-render panel: 'one narrow beaded edge per coat; one person in a plain dark parka with a small beaded marker'"
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "tram emblem",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Two emblems (roof and dash), drawn as spruce/Christmas-tree silhouettes, not a small white-pine plaque.",
+   "bbox": [
+    650,
+    300,
+    720,
+    440
+   ],
+   "correct": "One small rigid plaque with a white pine (open flat-topped crown).",
+   "fix": "re-render panel: 'one small plaque with a white pine of open ragged level branch tiers'"
+  },
+  {
+   "panel": "gpt25",
+   "check": "nature",
+   "subject": "weather and season",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "January overcast, falling snow, bare elms, no hard shadows; consistent.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt25",
+   "check": "nature",
+   "subject": "slush and wear",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Snow is clean and uniform; no grey slush ruts, salt stains or wet timber as briefed.",
+   "bbox": [
+    400,
+    450,
+    800,
+    720
+   ],
+   "correct": "Grey trodden slush in footpaths, salt rims on boots, darker wet timber.",
+   "fix": "re-render panel (prompt already asks; strengthen 'grey brown slush in ruts')"
+  },
+  {
+   "panel": "gpt25",
+   "check": "photo",
+   "subject": "overall look",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Reads as a detailed digital illustration: HDR clarity, illustrated flakes, no sensor noise, crisp edges at every depth, warm lamp glow halo.",
+   "bbox": null,
+   "correct": "A 35 mm documentary frame with fine luminance grain, soft depth falloff, mild crushed blacks.",
+   "fix": "Prompt: add 'shot on a full-frame camera at ISO 1600, fine grain, slight lens softness at the edges', drop adjective stacks"
+  },
+  {
+   "panel": "gpt26",
+   "check": "forensic",
+   "subject": "faces",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Two foreground faces are believable (pores, asymmetry), though the two women look alike (same age, face shape, cap).",
+   "bbox": [
+    230,
+    310,
+    460,
+    400
+   ],
+   "correct": "Two clearly different people (age, build).",
+   "fix": "Prompt: name different ages for the front pair"
+  },
+  {
+   "panel": "gpt26",
+   "check": "forensic",
+   "subject": "snowflakes",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Overlaid flakes are uniform crisp dots at every depth; near-lens blur only on a few.",
+   "bbox": null,
+   "correct": "Flakes graded in size and blur by depth.",
+   "fix": "Prompt fix as gpt25"
+  },
+  {
+   "panel": "gpt26",
+   "check": "forensic",
+   "subject": "text",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No text, pseudo-script, logos or flags.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt26",
+   "check": "transport",
+   "subject": "tram vehicle",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Modern low-floor tram, forest green, oxblood stripe, small pine plaque, driver visible.",
+   "bbox": [
+    770,
+    250,
+    905,
+    405
+   ],
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt26",
+   "check": "transport",
+   "subject": "mechanics (contact wire)",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Traced: one contact wire hung from the near pole arm, runs over the pantograph head and recedes to the vanishing point; slight left offset of the wire beyond the tram.",
+   "bbox": [
+    780,
+    0,
+    1030,
+    260
+   ],
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt26",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Tram on two rails in a snowy grass bed, clear track ahead; people and sled on the greenway beside it.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt26",
+   "check": "built",
+   "subject": "storeys",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Both rows are 2 storeys (stone ground + one timber floor) instead of 4.",
+   "bbox": [
+    0,
+    0,
+    720,
+    440
+   ],
+   "correct": "Stone ground floor plus three timber gallery floors.",
+   "fix": "re-render panel: 'three stacked timber floors with three gallery rails above the stone floor'"
+  },
+  {
+   "panel": "gpt26",
+   "check": "built",
+   "subject": "roof form",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Low rounded snow-covered cap, rise under one storey; small box hoods on the ridge read as smoke-hole covers (allowed only in close street views).",
+   "bbox": [
+    0,
+    0,
+    720,
+    280
+   ],
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt26",
+   "check": "built",
+   "subject": "walls",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Upper walls in vertical boards (barn siding) rather than mass-timber panels.",
+   "bbox": [
+    0,
+    60,
+    440,
+    250
+   ],
+   "correct": "Smooth horizontal mass-timber panels.",
+   "fix": "Prompt: 'smooth horizontal mass-timber panels'"
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "wardrobe",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Coats read as duvets wrapped round the body; knit-cap bead bands are wide geometric bands, not thin; all six people in heritage cut ('too pure').",
+   "bbox": [
+    170,
+    310,
+    700,
+    620
+   ],
+   "correct": "Fitted quilted wrap coats with one narrow edge, thin bead band on the cap, one person in plain partner-made coat.",
+   "fix": "re-render panel with 'fitted quilted wrap coat' and one plain parka"
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "tram emblem",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Emblem is a spruce/Christmas-tree silhouette, not a white pine.",
+   "bbox": [
+    840,
+    365,
+    860,
+    390
+   ],
+   "correct": "Small rigid white-pine plaque.",
+   "fix": "Prompt: name white-pine crown shape"
+  },
+  {
+   "panel": "gpt26",
+   "check": "nature",
+   "subject": "weather and season",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Snow, flat overcast, bare elms, winter grass in track bed; consistent.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt26",
+   "check": "nature",
+   "subject": "slush and wear",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Path snow trodden but no grey slush, salt or wet surfaces.",
+   "bbox": [
+    0,
+    450,
+    800,
+    720
+   ],
+   "correct": "Grey slush ruts and wet dark timber.",
+   "fix": "Prompt strengthen slush"
+  },
+  {
+   "panel": "gpt26",
+   "check": "photo",
+   "subject": "overall look",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Closest of the GPT pair to a photograph (natural faces, near-lens blur), but surfaces are too clean and evenly sharp to the vanishing point, no grain, perfect symmetry of poles and lamps.",
+   "bbox": null,
+   "correct": "Real optical falloff and grain, some clutter and dirt.",
+   "fix": "Prompt: 'fine high-ISO grain, depth of field soft beyond 40 m, dirty slush, a shovel, a bin'"
+  },
+  {
+   "panel": "nbpro",
+   "check": "forensic",
+   "subject": "text",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "Pseudo-letters in the tram destination window ('ALL GWAND'-like) and a line of pseudo-script on the dash panel; near-legible.",
+   "bbox": [
+    700,
+    355,
+    800,
+    430
+   ],
+   "correct": "Blank glowing panel or no destination box.",
+   "fix": "re-render panel: 'modern low-floor tram with flush sides and wide dark windows, no destination board'"
+  },
+  {
+   "panel": "nbpro",
+   "check": "forensic",
+   "subject": "snowflakes",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Flakes are crisp uniform white dots pasted over the frame at every depth.",
+   "bbox": null,
+   "correct": "Depth-graded, blurred flakes.",
+   "fix": "Prompt as gpt25"
+  },
+  {
+   "panel": "nbpro",
+   "check": "transport",
+   "subject": "tram vehicle",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "Heritage double-ended streetcar (rounded clerestory-style roof, red-framed sash windows, dash panel, single headlamp): an antique tram, banned by the kit.",
+   "bbox": [
+    690,
+    325,
+    810,
+    465
+   ],
+   "correct": "Modern low-floor tram with flush forest-green sides, oxblood stripe, small white-pine plaque.",
+   "fix": "re-render panel using the kit tram sentence"
+  },
+  {
+   "panel": "nbpro",
+   "check": "transport",
+   "subject": "mechanics (contact wire)",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Several overhead wires and a span wire; pantograph meets one wire; second track on the left has no visible wire of its own.",
+   "bbox": [
+    480,
+    0,
+    900,
+    330
+   ],
+   "correct": "One contact wire per track hung from span wires.",
+   "fix": "Prompt: 'one contact wire over each track'"
+  },
+  {
+   "panel": "nbpro",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Two double tracks; people cross the left track behind the tram's path, not in front of it.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "nbpro",
+   "check": "built",
+   "subject": "roof form",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "Mansard roofs with rows of arched dormer windows: a banned roof type (dormer, mansard), reads 19th-century row housing.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    150
+   ],
+   "correct": "Low rounded barrel cap without dormers.",
+   "fix": "re-render panel: 'roofs are low rounded barrels like halved logs, no dormers'"
+  },
+  {
+   "panel": "nbpro",
+   "check": "built",
+   "subject": "chimneys",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Brick chimney stacks along both ridges and a brick chimney/steeple shape behind the tram.",
+   "bbox": [
+    180,
+    0,
+    1080,
+    140
+   ],
+   "correct": "Smooth barrel ridges with flush skylights only.",
+   "fix": "re-render panel (no chimneys)"
+  },
+  {
+   "panel": "nbpro",
+   "check": "built",
+   "subject": "storeys and arcade",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "2 timber-faced storeys plus a dormer attic over a colonnaded porch; brick-like stone; reads as an 1880s company row, fails the identity test.",
+   "bbox": [
+    0,
+    0,
+    560,
+    480
+   ],
+   "correct": "4-storey limestone and mass-timber blocks with deck galleries.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": "nbpro",
+   "check": "material",
+   "subject": "wardrobe",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Belted wool coats over ribbon skirts in the asked colours, but no quilting, no beaded edge and no beaded knit caps (plain bobble hats): the Haudenosaunee cue is weak.",
+   "bbox": [
+    440,
+    390,
+    1170,
+    540
+   ],
+   "correct": "Quilted wrap coats with one narrow beaded edge, knit caps with a thin bead band.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": "nbpro",
+   "check": "nature",
+   "subject": "weather and season",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Snow, flat overcast, bare elms, trodden ruts in the snow; consistent.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "nbpro",
+   "check": "photo",
+   "subject": "overall look",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Most photographic light and optics of the set: soft atmospheric depth, natural tonal range, believable gait and fabric; tells are the pasted flake layer and the strict one-point symmetry.",
+   "bbox": null,
+   "correct": "",
+   "fix": "Prompt: 'camera slightly off the street axis, flakes blurred by depth'"
+  },
+  {
+   "panel": "sd55",
+   "check": "forensic",
+   "subject": "text",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Lit destination display on the tram front carries faint pseudo-characters.",
+   "bbox": [
+    585,
+    320,
+    640,
+    335
+   ],
+   "correct": "Plain glowing panel or none.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": "sd55",
+   "check": "forensic",
+   "subject": "camera",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Camera is elevated (about 6-8 m), not eye level from the greenway as briefed.",
+   "bbox": null,
+   "correct": "Eye-level 35 mm view from the greenway.",
+   "fix": "re-render panel: 'camera at eye height, 1.6 m'"
+  },
+  {
+   "panel": "sd55",
+   "check": "transport",
+   "subject": "tram vehicle",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "High-floor 1980s-90s articulated tram with steps and a destination box, not a modern low-floor tram; emblem is a gold star-like sprig on a white square, not a white pine.",
+   "bbox": [
+    580,
+    310,
+    720,
+    410
+   ],
+   "correct": "Modern low-floor tram with flush sides and wide dark windows, small white-pine plaque.",
+   "fix": "re-render panel using the kit tram sentence"
+  },
+  {
+   "panel": "sd55",
+   "check": "transport",
+   "subject": "mechanics (contact wire)",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "A web of crossing wires above two tracks; pantograph meets a wire; individual wire per track hard to trace.",
+   "bbox": [
+    440,
+    170,
+    820,
+    330
+   ],
+   "correct": "One contact wire per track on span wires.",
+   "fix": "Prompt: one wire per track"
+  },
+  {
+   "panel": "sd55",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Tram on its own track with clear rail ahead; people walk on the snowy verge beside the tracks.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "roof form",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "Gambrel/barn roofs with board-covered gables, chimney stacks and roof windows; roofs nearly as tall as the walls: barns, banned.",
+   "bbox": [
+    0,
+    30,
+    560,
+    230
+   ],
+   "correct": "Low rounded barrel cap, rise one storey, no chimneys.",
+   "fix": "re-render panel: 'roofs are low rounded barrels like halved logs, no chimneys'"
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "block form",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Short separate houses with gaps and stepped fronts instead of long continuous 120-160 m blocks; plank shacks with open-frame galleries read as an old Siberian or Baltic village.",
+   "bbox": [
+    0,
+    30,
+    560,
+    500
+   ],
+   "correct": "Long continuous blocks receding to the vanishing point, level ridges.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "background",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "At the vanishing point: parked cars, red traffic signals and our-world stucco and brick blocks (an our-world city street).",
+   "bbox": [
+    700,
+    250,
+    900,
+    400
+   ],
+   "correct": "The same rows and ridges to the vanishing point, no cars.",
+   "fix": "re-render panel: 'the same 4-storey rows continue to the vanishing point'"
+  },
+  {
+   "panel": "sd55",
+   "check": "material",
+   "subject": "wardrobe",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Hooded tunics with fur-like collars and geometric trim bands at hem, cuffs and yoke: reads Sámi/Siberian, fails the three-second identity test.",
+   "bbox": [
+    690,
+    450,
+    900,
+    680
+   ],
+   "correct": "Quilted wrap coats with one narrow beaded edge and beaded-band knit caps.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": "sd55",
+   "check": "nature",
+   "subject": "weather and season",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Snow, flat overcast, bare trees, trodden snow; consistent.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "sd55",
+   "check": "photo",
+   "subject": "overall look",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Best texture at 100 % (natural noise, real timber and stone grain, believable haze); reads as a real photo, but of the wrong place.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "krea2",
+   "check": "forensic",
+   "subject": "resolution",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "Native 1376 x 768; at 100 % the tram glazing, faces and bead bands are smeared; not usable full screen without a 2.8x upscale.",
+   "bbox": null,
+   "correct": "A 3840 px master.",
+   "fix": "Re-render at 4K or upscale and re-QA"
+  },
+  {
+   "panel": "krea2",
+   "check": "forensic",
+   "subject": "text",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No text, logos or flags.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "krea2",
+   "check": "transport",
+   "subject": "tram vehicle",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Modern low-floor tram, forest green, thin oxblood stripe, pine plaque, pantograph raised.",
+   "bbox": [
+    765,
+    340,
+    925,
+    505
+   ],
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "krea2",
+   "check": "transport",
+   "subject": "platform and passengers",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "A woman and a child walk between the rails about 15-20 m in front of the approaching tram, and the sled runs on the rail; people on the track in front of a moving vehicle.",
+   "bbox": [
+    650,
+    410,
+    780,
+    610
+   ],
+   "correct": "People on the greenway or footpath beside the track, the track strip ahead of the tram empty.",
+   "fix": "re-render panel: 'everyone walks on the footpath beside the tram track; the track ahead of the tram is empty'"
+  },
+  {
+   "panel": "krea2",
+   "check": "transport",
+   "subject": "mechanics (contact wire)",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Traced: a diagonal wire reaches the pole arm and the pantograph; two more near-vertical wires at top right come from out of frame to the pole with no clear track under them.",
+   "bbox": [
+    680,
+    0,
+    1000,
+    330
+   ],
+   "correct": "One contact wire over the one track, hung from each pole arm.",
+   "fix": "Prompt: 'one contact wire on slim timber poles'"
+  },
+  {
+   "panel": "krea2",
+   "check": "built",
+   "subject": "storeys",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "2 storeys (stone ground + one timber gallery floor) instead of 4.",
+   "bbox": [
+    0,
+    0,
+    780,
+    560
+   ],
+   "correct": "Stone ground floor plus three timber gallery floors.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": "krea2",
+   "check": "built",
+   "subject": "roof form",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Rounded shingle cap close to the kit, but steep at the eave (near mansard) with large protruding roof windows rather than small ridge skylights.",
+   "bbox": [
+    0,
+    0,
+    780,
+    330
+   ],
+   "correct": "Low barrel, small skylights along the ridge.",
+   "fix": "Prompt: 'small flush skylights along the ridge'"
+  },
+  {
+   "panel": "krea2",
+   "check": "material",
+   "subject": "wardrobe",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Quilted wrap coats in plum, indigo, rust, sage with one hem/placket edge (good); three wear bead headbands without caps in falling snow; all heritage cut ('too pure').",
+   "bbox": [
+    140,
+    400,
+    770,
+    690
+   ],
+   "correct": "Knit caps with a thin bead band, one person in plain partner-made coat.",
+   "fix": "Prompt: 'knit caps with a thin bead band on everyone'"
+  },
+  {
+   "panel": "krea2",
+   "check": "material",
+   "subject": "tram emblem",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Spruce silhouette on a white rectangle in the stripe, not a white pine.",
+   "bbox": [
+    808,
+    447,
+    836,
+    466
+   ],
+   "correct": "Small white-pine plaque.",
+   "fix": "Prompt"
+  },
+  {
+   "panel": "krea2",
+   "check": "nature",
+   "subject": "weather and season",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Light snow, overcast, wet salted pavement and slush: the only render with the briefed wet surfaces.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "krea2",
+   "check": "photo",
+   "subject": "overall look",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Very photographic grade, wet sheen, slush and plain everyday clutter (bins, benches); undermined only by low resolution.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  }
+ ],
+ "count_rule": "critical/major/minor in scores count rule faults (canon, kit, transport, text); realism tells and resolution are scored separately"
+}

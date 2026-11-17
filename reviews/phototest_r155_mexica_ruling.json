@@ -1,0 +1,58 @@
+{
+ "world": "mexica",
+ "round": "r155_phototest",
+ "keeper": "Mexica (Cemanahuac) world expert",
+ "date": "2026-11-17",
+ "inputs": {
+  "prompt": "work/r155_phototest/prompt_mexica.txt",
+  "sheet": "work/r155_phototest/sheet_mexica.jpg",
+  "qa": "reviews/qa_r155_phototest_mexica.json",
+  "basis": "renders/full/644a49f3-d8e8-409b-bd7d-96f163b03926.png (GPT Image 2.5 WITH wardrobe and ornament sheets and the full core block; city kit p2, grade A)",
+  "note": "The test was text-only (no reference 1 or 2), the core block was cut to one line ('wraps'), and the city kit T2 sentence was shortened. Rule-keeping scores therefore measure the prompt as much as the model. Keeper checked the sheet and the gpt25 and sd55 files at 1,600 px."
+ },
+ "answer_short": "Yes, photorealism is reachable, and the prompt bought most of it. Keep GPT Image 2.5 for Cemanahuac now; give Seedream 5.5 one fair rematch with references.",
+ "q1_model": {
+  "ruling": "GPT Image 2.5 stays the Cemanahuac production model. Seedream 5.5 gets one rematch in r156 against 2.5 and 2.6 with the full canon prompt below and references 1 and 2. If Seedream keeps the rules (no text, no stepped or balcony blocks, canon dress) at 8 or more for realism, it becomes the model for close street and people scenes. GPT stays for mechanisms, layouts and anything that relies on code-drawn reference drawings.",
+  "why": [
+   "Same model, two prompts: GPT 2.5 went from realism 4 (the basis) to 7 with the photographer wording. Between models the spread is only 6 to 8. The model is not the bottleneck.",
+   "GPT 2.5 was the only test model with no text at all. Rule 1 failures (Seedream's shop sign, Nano Banana's plaque, Krea's anchor icon) mean a full retry, because retouching is banned.",
+   "GPT 2.5 kept the near T1 base correct and drew no stepped form. Its faults (balconies, a hat, jeans, rebozos) all come from missing words and references, and the new prompt fixes them. Seedream drew the banned stepped and cascading tenements (critical): its prior for 'colourful lake city' is our-world Mexico City hillside housing.",
+   "Every lesson in docs/08 (code-drawn mechanism references, refs_last, the cable and maglev drawings, city kit counts) was tuned on GPT 2.5. Switching models resets that, and the Cemanahuac backlog is mostly kit and mechanism work.",
+   "GPT 2.5's photographic tells (even sharpness, HDR shadows, halos at 1:1) are minor. The prompt fixes the first two with f/4, a soft background, crushed shadows and a neutral grade."
+  ],
+  "verdicts": {
+   "gpt25": "KEEP as the production model",
+   "sd55": "HOLD: one rematch with references and the full canon prompt (most photographic; critical stepped blocks and signs when run text-only; 2,720 px is enough for single panels)",
+   "gpt26": "REJECT for this world: poncho (critical), stepped hill-town bank, teal-orange advertising grade, mottled upscale. Its lowest realism (6) here. It is in r156 only so that one model could serve all worlds if it improves with references.",
+   "nbpro": "REJECT for this world: pseudo-script plaque, colonial cornice and arched niches, a present-day Mexico City street, and a lock-step line of five identical women. It pulls hardest toward our world.",
+   "krea2": "REJECT: 1,376 px is not a source, and it drew a brick Xochimilco village plus an icon on a hem."
+  },
+  "cross_world_note": "The Longhouse keeper chose GPT 2.6 for his world. For Cemanahuac, 2.6 came last on rules. One model per world is acceptable: the batch builder already writes a model per job. Use one model for all worlds only if 2.6 passes the r156 rematch here."
+ },
+ "q2_prompt_vs_model": {
+  "ruling": "The photographer prompt was the bigger gain, by a wide margin.",
+  "evidence": "Same model (GPT 2.5): realism 4 to 7. Across models: 6 to 8. Rule-keeping fell from 9 to 5 for two reasons: the references were dropped, and 'wraps' replaced the named garments. The new wording did not cause the fall.",
+  "caveat": "Part of the realism came from our-world clutter the canon bans (balconies, aerials, dishes, plastic tanks, signs, brick, colonial mouldings). The prompt has to supply allowed clutter instead: patched stucco, rain streaks, dust, laundry, white stucco cisterns, solar panels, cloth awnings, crates, bicycles, grackles, ripples. That way the model has realism to draw that does not break canon."
+ },
+ "q3_prompt_next": {
+  "must_add": [
+   "References restored: reference 1 is the everyday wardrobe sheet (current_bible mexica.everyday), reference 2 is the ornament sheet. Add the city kit sheet as reference 3 once it is hosted. Never give a flawed or illustration-look photo as the only reference.",
+   "Named garments per person, from the people block: elder in a long cream huipil and red wrap skirt; young woman in a cropped turquoise quilted jacket over cream wrap trousers; man in a charcoal asymmetric wrap-front jacket with standing collar and jade brooch; teenager in a cream quilted jacket with turquoise chevron trim; one man in a plain Canton padded jacket (the H/N mix); two men among the five.",
+   "Boatman written positively: 'bare-headed with a folded indigo head cloth, indigo quilted coverall, rubber boots'.",
+   "Full T2 sentence written positively: 'a continuous wall of eight-storey courtyard blocks, each block one height and one straight face from quay to flat roof, lots of differing widths, deep square louvred windows, square-pier arcade along their quay, white stucco water cisterns'. Drop 'stepped or tiered' from the negations: those words get drawn (city kit section 1).",
+   "Tower base: add 'no ledge or cornice' and 'square stone niches' (Nano Banana drew a cornice and arched niches).",
+   "Canoe: 'composite, small closed motor housing at the stern' (2035 boats are electric). Mirror: 'handle-less round palm mirror'.",
+   "Camera: 'f/4, background slightly soft, neutral colour with no grade, people at staggered distances, two cut by the frame, nobody looking at the camera'.",
+   "NEVER line, nouns only: no text, signs, plaques, posters or flags; no shawls or fringed cloths, ponchos, hats, jeans, hoodies or button shirts; no balconies, satellite dishes, plastic tanks, brick or arches."
+  ],
+  "next_prompt_chars": 3177,
+  "next_prompt": "Reference image 1 is the wardrobe sheet: dress people from it, copy clothing only. Reference image 2 is the ornament sheet: it governs locally made ornament only; plain items carry none.\n\nDocumentary street photograph, Tenochtitlan 2035, eye height, 35 mm lens at f/4, late morning in the dry season. Hard sun through dusty haze, dark shadows under the arcade, sunlit stucco near clipping, neutral colour with no grade, mild grain, background slightly soft.\n\nA paved canal walk. On the left, the foot of a broad square residential tower: red tezontle stucco straight down to the paving, its lowest two floors darker rough tezontle flush with the wall above, no ledge or cornice, one thin white band, deep square windows with bronze louvres, a square doorway under a flat stone lintel, square stone niches with marigolds, an arcade of square piers carrying flat lintels, open shopfronts under plain cloth awnings. Across the canal, a continuous wall of eight-storey courtyard blocks: each block one height and one straight face from quay to flat roof, lots of differing widths, one stucco colour per lot, deep square louvred windows, a square-pier arcade along their quay; roof gardens with trees, solar panels, laundry and white stucco water cisterns. Patched stucco, rain streaks, dust. The water lies two metres below the quay, light ripples, a long narrow composite canoe with a small closed motor housing at the stern, loaded with crates of tomatoes and maize; one boatman poling, bare-headed with a folded indigo head cloth, indigo quilted coverall, rubber boots. A leaned bicycle, grackles on the parapet.\n\nFive passers-by at staggered distances, two partly cut by the frame, nobody looking at the camera, faces readable: an elder woman in a long cream huipil and red wrap skirt with one red-and-black hook band at the hem, turquoise ear spools; a young woman in a cropped turquoise quilted jacket over cream wrap trousers; a man in a charcoal asymmetric wrap-front jacket with standing collar and jade shoulder brooch, wide wrap-front trousers; a teenager in a cream quilted jacket with turquoise chevron trim, holding a handle-less round palm mirror on a cord; a man in a plain glossy padded jacket and cloth shoes.\n\nAll ages and builds, no two alike: cream, charcoal, indigo, red-ochre, turquoise or reed-green wrap-front jackets with standing collars, wrap skirts or wrap trousers, square-neck huipils, quilted vests or coveralls, mostly one plain hem band, worn, mended; nothing draped over the shoulders. Hair pinned up: high bun, two raised twists, topknot or crop; guests in their own dress. Phones: round palm mirrors on cords. Staffs plain or disc-topped; nothing hangs from poles. Towers: broad square blocks, straight walls to the ground, a flush darker stone base, red tezontle, some cream or turquoise, white bands, roof gardens, mixed heights; no stepped base, terraces or pyramid tiers. Trains straddle a visible beam or ride two rails, doors at platform level.\n\nNo text, letters, signs, plaques, posters or flags; no shawls or fringed cloths, ponchos, hats, jeans, hoodies or button shirts; no balconies, satellite dishes, plastic tanks, brick or arches.",
+  "r156_plan": "3 jobs: gpt25, gpt26 and sd55 (2,720x1,530) with this prompt and image_urls [everyday sheet, ornament sheet]. Grade each against the basis at A+."
+ },
+ "canon_rule_added": [
+  "canon/mexica/core_block.txt: 'wraps' replaced by 'wrap-front jackets with standing collars, wrap skirts or wrap trousers, square-neck huipils ... nothing draped over the shoulders'. 'Wraps' on its own draws the fringed rebozo, which is banned (docs/canon/mexica.md, Exchange). This is the same 'stock shawl' drift that spec.json already records.",
+  "docs/canon/mexica.md: photographic register rule (17 Nov 2026).",
+  "docs/08-prompt-lessons.md: Cemanahuac r155 lesson.",
+  "docs/02-decisions-log.md: model ruling."
+ ]
+}
