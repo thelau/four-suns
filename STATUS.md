@@ -366,4 +366,12 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 
 ## 17 Nov 2026: model decision
 - Laurent: rules stay the most important, models will improve, GPT Image 2.6 is the best on average. It becomes the default render model for all four worlds (krea-renderer, docs/03, docs/02, CLAUDE.md). Photographer-style prompt lessons kept (docs/08). Test PDF: work/r156_rematch/photorealism_test.pdf.
-- NEXT: the priority classification (fault severity x prominence, plus a realism score), when Laurent says go.
+- Priority classification: done 18 Nov (below).
+
+## 18 Nov 2026: render priority classes
+- The four world experts rated the severity of all 1,717 open jobs (serious / visible / minor; reviews/severity_<w>.json). Changed from the old register priority: Cemanahuac 192, Tawantinsuyu 127, Maya 171, Longhouse 164 (mostly wrong-tower skylines, our-world items and pseudo-text raised to serious; resolution-only jobs all minor).
+- image-qa scored the realism of the 1,552 rendered pictures on the site (1-10; the 52 code-drawn cells left out; reviews/realism_<w>.json). Means: Cemanahuac 6.0, Tawantinsuyu 6.4, Maya 6.3, Longhouse 6.8. Studio wardrobe plates score highest (7-8); HDR festival and interior plates lowest (about 5).
+- work/priority.py combines severity, place and realism into high / medium / low (reviews/priority_<w>.json); work/render_queue.py now sorts by class, then difficulty, then lowest realism.
+- Classes: Cemanahuac 167 high / 132 medium / 135 low; Tawantinsuyu 87 / 182 / 152; Maya 155 / 155 / 132; Longhouse 98 / 188 / 134.
+- Realism watch (prominent pictures, no open job, realism 5 or below; redo when a better model arrives): 6, all Cemanahuac Visual edition pictures (reviews/realism_watch.json).
+- NEXT: renders only when Laurent asks; `python3 work/render_queue.py --next <world>` gives the batch of ten.

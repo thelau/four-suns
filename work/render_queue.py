@@ -7,8 +7,9 @@ experts' difficulty grades (reviews/difficulty_<w>.json: easy | medium | hard), 
 "after", from the experts' flags).
 
 Rules:
-- Priority stays the first key (1, then 2, then 3; wave 11, resolution only, last). Within a priority: easy, then
-  medium, then by wave and register order.
+- Priority is the first key: high, then medium, then low (18 Nov 2026; work/priority.py: the expert's severity of
+  the fault, the picture's place on the site and its realism score). Within a class: easy, then medium, then the
+  least photographic picture first (realism score), then by wave and register order.
 - Hard jobs go to a separate hard track: at most ONE per batch of ten, and only when something new is tried (a drawn
   reference, a rewritten scene). Family keys (jobs others wait for) come first on it.
 - Two failed renders move a job up one level (easy to medium, medium to hard); a hard job that has failed seven
@@ -18,6 +19,8 @@ Rules:
 
 Writes reviews/render_queue.json. `--next <world>` prints the next batch of ten for that world."""
 import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import priority as P
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 WORLDS = ['mexica', 'inca', 'maya', 'haud']
 WAVES = {145: 6, 146: 7, 147: 8, 148: 9, 149: 10, 150: 11}
@@ -27,14 +30,12 @@ attempts = load('reviews/render_attempts.json', {})
 rules = load('reviews/render_queue_rules.json', {'park': {}, 'after': {}})
 
 
-def prio(j, wave):
-    if wave == 11: return 9
-    p = j.get('priority')
-    return p if isinstance(p, int) else 2  # "exchange" and missing: priority 2
+CLASSES = P.CLASSES
 
 
 def world_queue(w):
     g = load(f'reviews/difficulty_{w}.json', {}).get('jobs', {})
+    cls = P.world(w)[0]
     jobs, done, missing = [], set(), []
     for r, wave in WAVES.items():
         for i, j in enumerate(load(f'reviews/fixjobs_r{r}_{w}.json', {'jobs': []})['jobs']):
@@ -44,7 +45,8 @@ def world_queue(w):
             if not e: missing.append(j['id'])
             fails = attempts.get(f"{w}:{j['id']}", 0)
             d = LEVELS[min(2, LEVELS.index((e or {}).get('d', 'medium')) + fails // 2)]
-            jobs.append({'id': j['id'], 'register': f'r{r}', 'wave': wave, 'priority': prio(j, wave), 'd': d,
+            jobs.append({'id': j['id'], 'register': f'r{r}', 'wave': wave, 'priority': cls[j['id']]['class'], 'severity': cls[j['id']]['severity'],
+                         'place': cls[j['id']]['place'], 'realism': cls[j['id']]['realism'], 'd': d,
                          'why': (e or {}).get('why', 'not graded'), 'fails': fails, 'order': (r, i)})
     keys = {v.split(':', 1)[1] for k, v in rules['after'].items() if k.startswith(w + ':')}
     out = {'queue': [], 'hard': [], 'waiting': [], 'parked': [], 'ungraded': missing}
@@ -55,8 +57,8 @@ def world_queue(w):
         elif k in rules['after'] and rules['after'][k].split(':', 1)[1] not in done: out['waiting'].append({**x, 'after': rules['after'][k].split(':', 1)[1]})
         elif x['d'] == 'hard': out['hard'].append({**x, 'key': x['id'] in keys})
         else: out['queue'].append(x)
-    out['queue'].sort(key=lambda x: (x['priority'], LEVELS.index(x['d']), x['order']))
-    out['hard'].sort(key=lambda x: (not x['key'], x['priority'], x['order']))
+    out['queue'].sort(key=lambda x: (CLASSES.index(x['priority']), LEVELS.index(x['d']), x['realism'] or 10, x['order']))
+    out['hard'].sort(key=lambda x: (not x['key'], CLASSES.index(x['priority']), x['order']))
     for l in ('queue', 'hard', 'waiting', 'parked'):
         for x in out[l]: x.pop('order')
     return out
@@ -69,12 +71,12 @@ def next_batch(q, n=10):
 
 
 if __name__ == '__main__':
-    out = {'built': '16 Nov 2026', 'rules': __doc__.split('Rules:')[1].split('Writes')[0].strip(),
+    out = {'built': '18 Nov 2026', 'rules': __doc__.split('Rules:')[1].split('Writes')[0].strip(),
            'worlds': {w: world_queue(w) for w in WORLDS}}
     json.dump(out, open('reviews/render_queue.json', 'w'), ensure_ascii=False, indent=1)
     if len(sys.argv) > 2 and sys.argv[1] == '--next':
         for x in next_batch(out['worlds'][sys.argv[2]]):
-            print(f"{x['register']}:{x['id']:24} p{x['priority']} {x['d']:6} {x['why']}")
+            print(f"{x['register']}:{x['id']:24} {x['priority']:6} {x['d']:6} {x['why']}")
         sys.exit()
     for w, q in out['worlds'].items():
         c = {l: sum(1 for x in q['queue'] + q['hard'] if x['d'] == l) for l in LEVELS}
