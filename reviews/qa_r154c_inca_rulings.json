@@ -1,0 +1,130 @@
+{
+ "world": "inca",
+ "round": "r154c",
+ "job": "atlas_above_p1",
+ "image": "renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png",
+ "qa": "reviews/qa_r154c_inca.json",
+ "keeper": "Inca keeper",
+ "date": "2026-11-17",
+ "rulings": [
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png)",
+   "finding": "forensic/text: pseudo-script scrawl and cross mark on two tower parapets: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Rule 1: no marks of any kind. Qosqo parapets are plain dressed stone; record lives on cords and screens, never painted on a tower. A code retouch is not allowed (rule 6), so the marks alone bar installation.",
+   "corrected_scene_sentence_for_prompt": "plain level stone parapets, no marks"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png)",
+   "finding": "transport/journey: rails narrow to one slot, no platform, rails run on to the Qorikancha's back wall: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The core is walk-only and the Qorikancha is the one sacred zone; no track reaches its wall. Cause is my layout drawing: it drew the stop as a block across the avenue's end and a lane beyond it.",
+   "corrected_scene_sentence_for_prompt": "both pairs of rails end side by side at one long raised stone platform with people on it, under a long low flat bronze roof running along the tracks; past the platform end no rails, only a paved tree-lined walk"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png)",
+   "finding": "transport/stop canopy reads as a monumental gate across the avenue: FAIL (major)",
+   "ruling": "ADAPT",
+   "in_world_reason": "A Qosqo tram stop is a long low bronze roof plate on slim square stone posts along the platform, the length of one tram; a lintel across a way is the shape of a sacred threshold (and of a torii or triumphal gate to an outside eye), so no transit roof is ever set across a street.",
+   "corrected_scene_sentence_for_prompt": "a long thin bronze roof on slim square stone posts runs beside the rails over the platform, never across the avenue"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png)",
+   "finding": "transport/journey: valley rail piers 15-20 m, deck at mid-tower height: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "City-kit ruling r154: piers about two storeys; the deck runs below the court-block roofs.",
+   "corrected_scene_sentence_for_prompt": "the valley rail runs on flat beams over squat two-storey square piers, its deck lower than the court-block roofs"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png)",
+   "finding": "built/towers: masonry as a grid of square units, chamfered corners: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Machine-laid andesite keeps the imperial grammar: long level courses of differing height, sharp square corners.",
+   "corrected_scene_sentence_for_prompt": "walls of long level courses of differing heights, sharp square corners, never a grid of square blocks"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png)",
+   "finding": "built/towers read derelict: holed windows, ragged overgrown parapets, stained walls, no sky courts: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "A 4 M capital at its 2035 peak, maintained by mit'a crews; an overgrown read tells the reader the civilisation has fallen, the opposite of the premise. Root cause: the drawing's windowless massing plus a text with no signs of glazing or life; the model filled blank stone with holes and weeds.",
+   "corrected_scene_sentence_for_prompt": "every tower in good repair: deep trapezoid windows with bronze frames and glass catching the sky, curtains, a few lit panes; a clean level parapet with trimmed roof gardens held behind it, nothing hanging down the walls; an open double-height court every five floors with trees, people and laundry"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png)",
+   "finding": "built/towers: windows not trapezoid, broken rows: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Trapezoid openings in straight rows are the identity mark of an Inca wall at any distance; fourth try with this fault.",
+   "corrected_scene_sentence_for_prompt": "each tower one regular rhythm of deep trapezoid windows in straight rows on every floor, the rhythm different from tower to tower"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png)",
+   "finding": "built/Saqsaywaman: two rows of separate wedges, sawtooth in elevation: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The walls are continuous with level tops; the zigzag is in plan. My drawing drew separate wedge blocks, and the model copied them exactly.",
+   "corrected_scene_sentence_for_prompt": "three continuous walls one above another, each with one level top and no gaps, its line bending in plan into deep V points shown by alternating lit and shadowed faces, giant pale fitted boulders of mixed sizes"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png)",
+   "finding": "built/low core: middle core reads as an excavated ruin field: QUESTION (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The kancha core is the most lived-in part of the city. The drawing gave the core blocks no openings, so the middle ground came back windowless.",
+   "corrected_scene_sentence_for_prompt": "two-storey stone houses round small courts with doorways, windows and people in the lanes and courts, clean parapets, planted roofs"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png)",
+   "finding": "built/Qorikancha: court reads roofed (raised slab, dark gap), extra gold lines: QUESTION (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The Qorikancha court is open to the sky; it is where the Sun is seen. The drawing filled the court with dark slabs.",
+   "corrected_scene_sentence_for_prompt": "the Qorikancha's square court is open to the sky, pale paving with people in it; gold only as one thin band on the curved wall, nowhere else"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png)",
+   "finding": "material/ornament: gold beyond the one band (court lines, tower blob): FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Gold is the Sun's metal: one band on the Qorikancha's curved wall in this frame, none on housing.",
+   "corrected_scene_sentence_for_prompt": "no gold or yellow on any tower; gold only on the Qorikancha's curved wall"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png)",
+   "finding": "material/our-world items: four-pillar canopy reads as a European triumphal gate: QUESTION (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Same fault as the canopy ruling; fixed by the along-track stop roof.",
+   "corrected_scene_sentence_for_prompt": "(see stop sentence)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png)",
+   "finding": "nature/Ausangate: needle spires, not a broad glaciated massif: QUESTION (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Ausangate is the apu of the valley's horizon: one broad ice massif with heavy caps and one higher summit. Needle spires read as Patagonia or the Himalaya.",
+   "corrected_scene_sentence_for_prompt": "on the horizon, half hidden by nearer brown ranges, one broad heavily glaciated massif with long icy shoulders and one higher summit"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png)",
+   "finding": "nature/sun direction: shadows fall toward the camera: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Afternoon sun at 13.5 S stands north-west, behind the camera on this bearing.",
+   "corrected_scene_sentence_for_prompt": "long afternoon shadows fall away from the camera and to the right"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png)",
+   "finding": "nature/trees: conical cypress-like trees at the plaza and Qorikancha lane: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Native queuña, chachacomo and molle are round-crowned; no conifers in Qosqo planting.",
+   "corrected_scene_sentence_for_prompt": "round-crowned native trees only"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/83b611fb-6ea8-4914-a302-e49d9f96de19.png)",
+   "finding": "photo/texture and life: whole frame reads as an overgrown abandoned city: FAIL (major)",
+   "ruling": "ADAPT",
+   "in_world_reason": "Accept the defect, not the fix wording: naming ruins or abandonment puts them in the frame (docs/08). State the life positively.",
+   "corrected_scene_sentence_for_prompt": "a busy well-kept city: glass in every window, people on every street, trams moving, laundry in the sky courts, trimmed roof gardens"
+  }
+ ],
+ "interim_decision": "Try 2 (386e92fe, B+) stays the interim p1. Try 6 has the best valley and mass of six tries, but its towers and middle core read as an overgrown ruin (the civilisation looks fallen, the opposite of the premise), it carries a pseudo-script mark that rule 6 forbids retouching, and its stop is a monumental gate. Try 2 reads as a living city; its faults (window grid, ring roof, towers near the plaza) are layout faults a reader forgives in an opener.",
+ "canon_rule_added": [
+  "canon/inca/city_kit.md section 7: tram stop roofs run along the tracks, never across a street; aerial tower life cues; layout drawing v7 rules (continuous plan-zigzag walls, open court, along-track stop, tall tower massing, core openings).",
+  "docs/canon/inca.md VALLEY AERIALS line extended.",
+  "docs/08-prompt-lessons.md: try 6 lesson."
+ ],
+ "summary": "16 rulings: 14 accept, 2 adapt (stop roof along the tracks; life stated positively, never 'no ruins'). Every structural fault traces to my layout drawing (wedge walls, filled court, stop block across the lane, windowless massing); every facade fault to words that gave no glazing or life. Try 6 graded B-; try 2 stays the interim."
+}

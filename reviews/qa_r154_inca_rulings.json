@@ -1,0 +1,114 @@
+{
+ "world": "inca",
+ "round": "r154",
+ "job": "atlas_above_p1",
+ "image": "renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png",
+ "qa": "reviews/qa_r154_inca.json",
+ "keeper": "Inca keeper",
+ "date": "2026-11-17",
+ "rulings": [
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "finding": "forensic/upscale/sharpening: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Thin dry-season air rolls far towers off softly; crunch and haloes read as a processed render.",
+   "corrected_scene_sentence_for_prompt": "fine grain, soft contrast, haze thickening with distance, no sharpening halos"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "finding": "forensic/object integrity: tram at the end of the avenue: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "A half-tram, half-shelter pressed on the Qorikancha roof follows from the line dead-ending at the sacred zone; the layout fix removes it.",
+   "corrected_scene_sentence_for_prompt": "Each pale tram centred on its pair; at the core's edge they loop round one long raised stone platform under a flat bronze canopy."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "finding": "transport/journey: trams: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Kit rule (r153b): lines serving the walk-only core end at its edge in a loop round a raised stone stop. Root cause: try 2, the only reference, carries the dead-end against the Qorikancha and the model copied it over the text. The layout drawing now puts the stop at the core's edge, 1 km beyond the Qorikancha.",
+   "corrected_scene_sentence_for_prompt": "A tree-lined avenue runs down the valley: two straight pairs of rails in an ochre lane, each pale tram centred on its pair, no cars; at the core's edge they loop round one long raised stone platform under a flat bronze canopy."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "finding": "transport/mechanics: tram rails: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "One straight pair per direction, each tram on its pair; the drawing draws exactly two pairs and the loop.",
+   "corrected_scene_sentence_for_prompt": "two straight pairs of rails in an ochre lane, each pale tram centred on its pair"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "finding": "transport/mechanics: valley rail viaduct: QUESTION (minor)",
+   "ruling": "ADAPT",
+   "in_world_reason": "Flat lintel beams on square andesite piers is canon (city kit, Supports). In this world a trunk line does not cross the walk-only core or hug a slope foot: it runs under d1 (lines tunnel under the core, as they do under passes) and rises onto a low viaduct at the core's edge, down the right of the floor among the towers; piers about two storeys.",
+   "corrected_scene_sentence_for_prompt": "The valley rail runs down the right of the floor on flat stone beams over square piers two storeys high, no arches, no river.",
+   "canon_rule_added": "canon/inca/city_kit.md section 7 (valley rail in aerials: underground beneath the core, on a low viaduct from its edge)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "finding": "built/city kit: window grids (try-2 fault 1): FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Canon T1: deep trapezoid windows in regular rows, rhythm varied BETWEEN towers, clean stone, sky courts open with trees and laundry; glazed ribbon bands are office glass and banned. Two causes: try 2 as the only reference (its grid came from the v1 drawing) and try 4's own words 'identical ... in perfectly straight rows'. Try 5 has no facade in any reference and returns to try 2's tower sentence.",
+   "corrected_scene_sentence_for_prompt": "rows of deep trapezoid windows on every floor, each tower its own window spacing; every five floors an open double-height court with trees and laundry, never glazed",
+   "canon_rule_added": "canon/inca/city_kit.md section 8 (no facade in any aerial reference; towers from words)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "finding": "built/Saqsaywaman (try-2 fault 2): FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "L4 is three walls, each a continuous sawtooth of V salients of giant pillowed polygonal boulders. Text alone has failed four times; the layout drawing now draws the three sawtooths, with grass terraces behind them, on the lawn side of the hill.",
+   "corrected_scene_sentence_for_prompt": "Lower left: the green hill, an open lawn and three walls, each a continuous sawtooth of sharp V points of giant pale pillowed polygonal boulders."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "finding": "built/puma core depth (try-2 fault 3): FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "d1 is two storeys and about 2 km deep, with no towers. The reference photo carried the shallow core. The drawing places the tower line where geometry puts it (1 km beyond the Qorikancha, just above mid-frame at 15 degrees down) and draws only low courts below it.",
+   "corrected_scene_sentence_for_prompt": "The lower half of the frame is only the low puma core ... Towers begin where the core ends, just above mid-frame."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "finding": "built/Qorikancha (try-2 fault 4): FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "L1 kancha grammar: four separate halls round one open paved court, never a ring roof, never planted. The wording failed against the reference twice, so the drawing now shows open corner gaps closed by low plain walls, and the curved wall as one SHORT arc at the west (near) end, not a wrap: a wrapping curve is what reads as a racetrack.",
+   "corrected_scene_sentence_for_prompt": "the Qorikancha, four separate straight ashlar halls round one open paved square court, plain low walls at the corners, one short curved wall at its near end with one thin gold band, flat dark bronze roofs; never a ring roof.",
+   "canon_rule_added": "canon/inca/city_kit.md section 7 (Qorikancha from above: open corners, one short curved wall)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "finding": "built/Wanchaq cluster towers: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Status and height never change the tower type: d6 towers are the same broad fitted-stone T1 blocks, 18-20 storeys, at 1:1 to 2:1. 'Clearly taller' alone pulled the model to slim pale slabs.",
+   "corrected_scene_sentence_for_prompt": "Right of centre, 5 km off, twenty-storey towers: the same broad grey stone blocks, only taller."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "finding": "built/copy-paste: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Carried by the window fix (no reference grid to copy).",
+   "corrected_scene_sentence_for_prompt": "each tower its own window spacing"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "finding": "material/ornament and gold: QUESTION (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Canon: gold only as ONE thin band on the sacred zone; r153c fixed it on the curved wall only. Two rims are a drift.",
+   "corrected_scene_sentence_for_prompt": "one short curved wall at its near end with one thin gold band"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "finding": "nature/trees on slopes: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "No eucalyptus or pine was ever brought to this world (docs/canon/inca.md, Qosqo aerials); the slopes carry queñua, q'olle and molle.",
+   "corrected_scene_sentence_for_prompt": "scattered round-crowned native trees, no conifers"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "finding": "photo/texture and repetition: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The office-park read comes from the copied grid plus glazed sky courts; carried by the window and sky-court sentences.",
+   "corrected_scene_sentence_for_prompt": "every five floors an open double-height court with trees and laundry, never glazed"
+  }
+ ],
+ "root_cause": "With try 2 as the sole refs_last the model rebuilt try 2, faults included; a flawed photograph cannot be corrected by text. Layout faults need a reference that is right about layout and silent about facades.",
+ "summary": "14 findings ruled: 13 ACCEPT, 1 ADAPT (valley rail: under the core, on a low lintel viaduct from its edge). Try 4 (7b1c6f3c) grades B, below try 2 (B+): it copied all five try-2 layout faults and lost the trapezoid windows to glazed ribbons and slim Wanchaq slabs. Try 2 stays the interim p1. Try 5 drops every photograph and facade drawing: one code-drawn layout in the shot's own perspective (work/qosqo_core_refs/qosqo_core_layout.png) fixes the walls, the 2 km low core, the four-hall Qorikancha and the tram loop; the tower field is a plain grey band and the towers come from try 2's tower sentence in words. Built in work/r154b_inca (2,991 characters, one local reference). Canon: city kit sections 7-8, docs/08, docs/02."
+}

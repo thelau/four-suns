@@ -203,10 +203,33 @@ antique amphitheatres, stepped stone tiers, colosseum arcades or domes, and smal
   with a curved west wall and flat matte bronze roofs edged by one thin gold band". From above (aerials, rim views) add
   the plan, kancha grammar: "four separate long rectangular halls round one open paved square court, joined by plain
   walls, a curved wall at the west end only"; never one continuous roof round the court (it renders as a velodrome or
-  depot ring), never a planted or overgrown court (17 Nov 2026, r153b).
+  depot ring), never a planted or overgrown court (17 Nov 2026, r153b). The corners stay open gaps closed by plain low walls, and the curve is ONE SHORT
+  wall at the west end, never a curve wrapping the compound (r154: a wrapping curve reads as a racetrack). From 600 m
+  (r154b) loose halls on open paving read as market sheds round a roofed drum: write "four long halls of fitted grey ashlar
+  on the four sides of one square court inside one closed outer wall; its near side bows out in one short curved wall
+  with one thin gold band; flat smooth matte bronze roofs, no glass", and keep the core's courts close round it.
 - **Saqsaywaman** (aerials and V1): "three walls one above another, each a continuous sawtooth of many sharp angles like
   a saw blade, of giant pale pillowed polygonal boulders, nothing built on it" ("parallel zigzag walls" drew four or five
-  near-straight runs that read as farm terraces; "stacked" is banned).
+  near-straight runs that read as farm terraces; "stacked" is banned). The zigzag is in PLAN, never in elevation: "each
+  with a level top, its line bending in plan into deep V points, giant pale boulders of mixed sizes" ("sawtooth" alone
+  drew battlement teeth with sloped tops, r154b).
+- **Layout drawings for aerials** (r154b): a code-drawn layout in the shot's own camera is copied literally, terrain
+  included. Draw the Huatanay floor 2.5-4 km wide between steep slopes (about 35 degrees at the foot) rising 800 m to
+  ridges with spurs, and draw the tower field as plain windowless massing (broad blocks in varied grey, grey-pink and
+  ochre-topped tones, six-storey court blocks between) from slope foot to slope foot; an empty band or a flat floor
+  with gentle slopes gave a strip city on a plain. Ausangate is a long serrated ridge half hidden by nearer brown
+  ranges, never a single cone. Tram lines serving the walk-only core may end in a stub at a raised platform with a
+  crossover (double-ended trams); a loop is not required. Script: work/qosqo_core_refs/draw_valley_ref_t6.py.
+- **Tram stops** (r154c): a long low flat bronze roof on slim square stone posts runs ALONG the rails over a raised
+  platform, about one tram long; never a roof, lintel or gate across a street (a lintel across a way is a threshold form,
+  and from above it reads as a triumphal gate or torii). Rails end at the platform; nothing runs past it into the core.
+- **Life in aerials** (r154c): blank stone in a drawing or text comes back as holes and weeds (an overgrown, fallen
+  city). Every tower and core house carries glazing and life in words: "deep trapezoid windows with bronze frames and
+  glass catching the sky, curtains, a few lit panes; a clean level parapet with trimmed roof gardens held behind it;
+  people, laundry and trees in the sky courts". State life positively; never write "ruins" or "abandoned".
+- **Layout drawing v7** (r154c): draw Saqsaywaman's walls as continuous level-topped runs zigzagging in plan (never
+  separate wedges), the Qorikancha court as open pale paving (never filled), the stop as a thin bar along the rails,
+  towers as true towers on both sides of the floor, and door and window dots on core blocks.
 - **Core extent in aerials**: d1 is about 2 km deep; write "the first towers stand 1 km beyond the Qorikancha" (r153b
   drew towers 300 m from the plaza when only "1.5 km across" was given).
 - **Core extent in frame terms** (r153c): the model ignores distances; write "the lower half of the frame holds only
@@ -217,7 +240,8 @@ antique amphitheatres, stepped stone tiers, colosseum arcades or domes, and smal
 - **Huatanay and the valley rail** (r153c): "no open river; the Huatanay is a narrow straight stone-lined channel among
   the towers, crossed by flat stone footbridges"; "the valley rail runs down the floor on flat stone lintel beams over
   square stone piers, no arches". Placing the rail "along the slope foot" on a "low stone viaduct" drew a river gorge
-  and Roman aqueducts.
+  and Roman aqueducts. In whole-valley aerials the valley rail is not in the core: it runs beneath d1 and rises onto
+  its low viaduct (piers about two storeys) at the core's edge, down the right of the floor (r154).
 - **Ushnu**: "a knee-high square stone dais of two low steps with a basin" (never "stepped ushnu").
 - **New qollqa**: "long rows of small square stone storehouses, each under a flat bronze roof plate".
 - **Gondolas**: "cabins hang beneath one sagging haul rope carried by slim square stone-clad pylons".
@@ -248,3 +272,10 @@ v2 RETIRED for aerials (17 Nov 2026, r153c, C+): variation inside each facade pl
 estate. The next whole-valley try uses the best earlier try (r153b, 386e92fe) as the only refs_last, for layout, light,
 finish and tower form; a v3 drawing, if needed, keeps clean stone and ONE regular window rhythm per tower, all panes
 one dark bronze tone, no lit or coloured specks, no wear marks.
+Layout reference for V1 aerials (17 Nov 2026, r154): try 4 used try 2 as its only reference and copied try 2's layout
+faults over the text. A flawed earlier try is never the sole reference. `work/qosqo_core_refs/draw_core_ref.py` draws
+the shot's own perspective (640 m up, bearing 112, 15 degrees down, 60 degree field): terrain, the three sawtooth walls,
+the 2 km low core, Haukaypata, the Qorikancha (four halls, open corners, short curved west wall) and the tram loop at
+the core's edge. The tower field is a plain grey band: no tower facade in any aerial reference; towers come from the
+tower sentence in words. Attach it LAST with "copy its framing and the place, size and shape of everything drawn, as a
+real photograph, not its flat colours; its plain grey band is the tower field, built from the words".

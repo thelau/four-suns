@@ -1,0 +1,152 @@
+{
+ "world": "inca",
+ "round": "r154b",
+ "job": "atlas_above_p1",
+ "image": "renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png",
+ "qa": "reviews/qa_r154b_inca.json",
+ "keeper": "Inca keeper",
+ "date": "2026-11-17",
+ "rulings": [
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "forensic/upscale/sharpening: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Thin dry-season air rolls far stone off softly; crunch and haloes read as a processed render.",
+   "corrected_scene_sentence_for_prompt": "fine grain, soft contrast, haze thickening with distance, no sharpening halos"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "transport/mechanics: tram rails, central strip reads as a third track: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "One pair per direction; the strip between them is the planted verge every Qosqo avenue keeps for runoff and shade. Drawing now paints it green.",
+   "corrected_scene_sentence_for_prompt": "two straight pairs of rails in an ochre lane, grass between the pairs, pale trams, no cars"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "transport/journey: stub terminus, no loop: QUESTION (minor)",
+   "ruling": "REJECT",
+   "in_world_reason": "A stub at the walk-only core's edge with a crossover is how this world terminates double-ended trams (both cab ends visible); the loop was a means, not canon. Canopy must be matte bronze on stone pillars, not glazed panels.",
+   "corrected_scene_sentence_for_prompt": "at the core's edge they end at one long raised stone platform under a flat bronze roof on square stone pillars",
+   "canon_rule_added": "canon/inca/city_kit.md s7: stub terminus with crossover allowed for core-edge lines"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "transport/power: no overhead wire visible: QUESTION (minor)",
+   "ruling": "REJECT",
+   "in_world_reason": "Ground-level power on core-edge avenues (no wire clutter on sightline avenues) and a 15 mm wire is invisible at 640 m either way.",
+   "corrected_scene_sentence_for_prompt": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "transport/journey: valley rail through open fields, piers 5-6 storeys: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Fields appeared only because the drawing left the floor empty; the line runs among the right-hand towers at two-storey piers (kit, r154). Drawing redrawn with the deck at 7 m among tower massing.",
+   "corrected_scene_sentence_for_prompt": "The valley rail runs among the right-hand towers on flat beams over two-storey square piers."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "built/valley fill, city reads at ~4 M: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "4 M in a valley 30 km long needs the floor packed slope foot to slope foot; root cause is mine: the layout drawing had a flat 2.4 km floor, gentle slopes and an EMPTY tower band, and the model copied all three. Redrawn (draw_valley_ref_t6.py) with steep slopes and windowless tower massing wall to wall for 20 km.",
+   "corrected_scene_sentence_for_prompt": "The 3 km floor between steep slopes rising to bare tawny ridges is built wall to wall to both slope feet, no fields on it. Towers begin where the core ends, just above mid-frame: thousands packing the floor 30 km into haze.",
+   "canon_rule_added": "canon/inca/city_kit.md s7 'Layout drawings for aerials'; docs/canon/inca.md VALLEY AERIALS; docs/08 lesson"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "built/towers: precast panels vs fitted stone: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Qosqo towers are coursed andesite laid as mit'a work; precast slab is our world's housing estate and is banned in the tail.",
+   "corrected_scene_sentence_for_prompt": "vertical walls of clean coursed grey or grey-pink andesite, never panels or tiles"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "built/towers: square windows in broken rows: FAIL (major)",
+   "ruling": "ADAPT",
+   "in_world_reason": "Trapezoid shape cannot read at 640 m (a window is 2-3 px); what reads is one regular rhythm per tower. Keep trapezoid in words for the near towers, push rhythm and per-tower variety; no window drawn (drawn facades get copied as one grid).",
+   "corrected_scene_sentence_for_prompt": "rows of deep trapezoid windows on every floor, each tower its own spacing"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "built/Saqsaywaman: two walls, elevation sawtooth: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The real salients are in plan with level tops; 'sawtooth' alone drew battlement teeth. Drawing now spaces three walls 40 m apart with deep V salients and lit/shadow faces.",
+   "corrected_scene_sentence_for_prompt": "three terrace walls one above another, each with a level top, its line bending in plan into deep V points, giant pale boulders of mixed sizes",
+   "canon_rule_added": "canon/inca/city_kit.md s7 Saqsaywaman: zigzag in plan, never in elevation"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "built/low core read as ruin field: QUESTION (minor)",
+   "ruling": "ADAPT",
+   "in_world_reason": "The core is the most lived-in place in the capital; roofed houses round small courts, people in the lanes. Keep the try-5 depth; add the roofed, lived-in words.",
+   "corrected_scene_sentence_for_prompt": "two-storey roofed grey stone houses round small courts, tidy flat planted roofs, people in narrow lanes, the pale plaza"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "built/Qorikancha: four loose sheds, no closed court, ribbed roofs, glazed ends, roofed drum: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The one sacred zone is a kancha: halls inside one closed outer wall, the curved wall a short open bow in that wall, never a pavilion. Drawing redrawn: closed enclosure, bow unroofed, core courts tight round it.",
+   "corrected_scene_sentence_for_prompt": "the Qorikancha, four long halls of fitted grey ashlar on the four sides of one square court inside one closed outer wall; its near side bows out in one short curved wall with one thin gold band; flat smooth matte bronze roofs, no glass",
+   "canon_rule_added": "canon/inca/city_kit.md s7 Qorikancha from 600 m"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "built/slopes: contour rows came out as field walls: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Lower slopes are housing (d3 contour-row district), not pasture; drawing now draws three-storey row boxes along the contours.",
+   "corrected_scene_sentence_for_prompt": "Lower slopes: three-storey stone row houses with roof gardens along the contours"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "built/copy-paste repetition: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Covered: per-tower stone tone, spacing and plaster; core compounds of different sizes in the drawing.",
+   "corrected_scene_sentence_for_prompt": "each tower its own spacing; coursed grey or grey-pink andesite"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "nature/valley form: broad altiplano plain: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Same root cause as valley fill; the Huatanay is a narrow trough under steep slopes (canon Geography [A]).",
+   "corrected_scene_sentence_for_prompt": "looking east-south-east down the narrow Huatanay valley ... steep slopes rising to bare tawny ridges"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "nature/Ausangate reads as a single volcano: QUESTION (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Ausangate is a long serrated massif; a lone cone is a Chimborazo/Fuji read and breaks the three-second identity test. Drawing redrawn as a serrated ridge behind brown ranges.",
+   "corrected_scene_sentence_for_prompt": "On the horizon, half hidden by nearer brown ranges, one long jagged ridge of sharp ice summits, never a cone.",
+   "canon_rule_added": "canon/inca/city_kit.md s7; docs/canon/inca.md VALLEY AERIALS"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "nature/sun from the south: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "At 13.5 S the afternoon sun stands in the north-west, behind the camera's left shoulder on a bearing-112 view; drawing sun vector already WNW.",
+   "corrected_scene_sentence_for_prompt": "Dry-season afternoon, sun behind the camera's left shoulder"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "nature/eucalyptus on the left slope: QUESTION (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Eucalyptus came with our world's 1860s colonial forestry; this world plants q'euña, q'olle and chachacomo.",
+   "corrected_scene_sentence_for_prompt": "round-crowned native trees, no conifers or eucalyptus"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/408d5ec8-24b3-4807-b593-99a2a78ed582.png)",
+   "finding": "photo/texture repetition, no lit panes: FAIL (minor)",
+   "ruling": "ADAPT",
+   "in_world_reason": "Daylight aerial: lit panes are a night cue; variety comes from per-tower stone tone and plaster, already in the tower sentence.",
+   "corrected_scene_sentence_for_prompt": "each tower its own spacing; grey or grey-pink andesite; one in three with ochre or rust upper floors"
+  }
+ ],
+ "second_reference_decision": "Try 2 (386e92fe) NOT attached for try 6. The redrawn layout now carries valley shape and mass; try 2 would re-import the near-third faults the text could not override in try 4 (towers at the plaza, ring-roof Qorikancha, dead-end rails) and its own punched window grid, the facade fault this round flags. The photograph outranks a flat drawing when both are given.",
+ "try6": {
+  "batch": "work/r154c_inca/jobs.json",
+  "prompt_chars": 2993,
+  "refs": [
+   "work/qosqo_core_refs/qosqo_valley_layout_t6.png"
+  ],
+  "drawing_script": "work/qosqo_core_refs/draw_valley_ref_t6.py"
+ },
+ "summary": "18 rulings: 13 accept, 3 adapt, 2 reject (stub terminus allowed; no wire needed). Try 5 keeps the best near third of all tries but loses the job's purpose: the valley reads as a plain with a strip town, not 4 M in the Huatanay trough. The root cause was my layout drawing (flat floor, gentle slopes, empty tower band). Try 6 redraws the layout with steep slopes and windowless tower massing filling the floor, plan-V walls, the Qorikancha inside one closed wall with a short unroofed bow, a serrated Ausangate; words from try 2 for massing plus coursed andesite 'never panels'. No second reference. Interim if try 6 fails: try 2."
+}

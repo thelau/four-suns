@@ -1,0 +1,104 @@
+[
+ {
+  "panel": "arch_t2_p9 try 5 (17cb4fda)",
+  "finding": "built: near block and tram street run toward the camera, across the left cluster and the right block (major)",
+  "ruling": "accept",
+  "in_world_reason": "Kit H1: every block's long axis runs east-west; at 330 deg that lies nearly across the frame. The near block and its street are drawn north-south, the cross-lane direction, which carries no trams and no block fronts. The receding tram avenue was the leading line of try 5; the depth now comes from the furrow rows shrinking to dashes.",
+  "corrected_scene_sentence_for_prompt": "Every block, the nearest too, runs nearly straight across the frame, galleried long side to the camera, parallel like furrows; no street runs toward the camera.",
+  "canon_rule_added": "canon/haudenosaunee/city_kit.md V2 try 6 note; docs/08"
+ },
+ {
+  "panel": "arch_t2_p9 try 5 (17cb4fda)",
+  "finding": "built: Grand Council hall has one flat Quonset end (major)",
+  "ruling": "accept",
+  "in_world_reason": "H2 is an oval in plan, the old longhouse end carried over; a flat end wall makes it a hangar. 'Oval' plus 'both ends' still drew one flat end twice: name the shape (capsule) and say the east end, the one facing the sun and the camera.",
+  "corrected_scene_sentence_for_prompt": "one hall a quarter as wide as the nearest block, shaped like a capsule: low stone walls curve round both ends, the shingle roof curves down over the east end as over the west.",
+  "canon_rule_added": "city_kit V2 try 6 note"
+ },
+ {
+  "panel": "arch_t2_p9 try 5 (17cb4fda)",
+  "finding": "built: right block has a barn gable, windows in the arch, storeys out of step with the sides (major)",
+  "ruling": "accept",
+  "in_world_reason": "Kit H1 gable rule (r153b): a facade, not a barn end. The near centre gable passes, so the sentence works on some blocks; tie the gable windows to the floor count so the arch has nothing to hold.",
+  "corrected_scene_sentence_for_prompt": "Each gable end a narrow sliver of horizontal timber panels, windows only on the four floors, under a low louvred arch far flatter than a half circle."
+ },
+ {
+  "panel": "arch_t2_p9 try 5 (17cb4fda)",
+  "finding": "nature: pines read as spruce or fir (major, regression)",
+  "ruling": "accept",
+  "in_world_reason": "L1 is the one sacred zone and its species is the Tree of Peace, the eastern white pine; a spruce clump is a wrong tree in the one place that must be right. 'Dark' and 'blue-green needles in level tiers' drew dense spruce cones. Name the crown and trunk, not the colour.",
+  "corrected_scene_sentence_for_prompt": "a small clump of old eastern white pines: bare grey trunks, open ragged flat-topped crowns, level branch arms with sky between, two to three times as tall as the blocks beside them.",
+  "canon_rule_added": "city_kit V2 try 6 note; docs/08"
+ },
+ {
+  "panel": "arch_t2_p9 try 5 (17cb4fda)",
+  "finding": "nature: wooded island and back channel in the lake; no rows on the far shore (major)",
+  "ruling": "accept",
+  "in_world_reason": "Kit L9 and BAN list: Onondaga Lake has open water shore to shore, no islands, rows behind a park strip on every side. Positive wording only; naming the island would draw it.",
+  "corrected_scene_sentence_for_prompt": "one lake, a single sheet of bright open water from shore to shore, far wider than tall, rows behind a park strip on both shores."
+ },
+ {
+  "panel": "arch_t2_p9 try 5 (17cb4fda)",
+  "finding": "built: 3 storeys instead of 4 (minor)",
+  "ruling": "accept",
+  "in_world_reason": "Within the 3-5 cap, but South Hill is 4 storeys. Kept the FOUR sentence; the gable now repeats 'the four floors'.",
+  "corrected_scene_sentence_for_prompt": "Each long side: FOUR stacked rows of windows, one in the stone ground floor, three in the timber above, each timber floor with its own gallery rail."
+ },
+ {
+  "panel": "arch_t2_p9 try 5 (17cb4fda)",
+  "finding": "transport: no pantographs, wires over the footpath, telegraph-style poles (minor)",
+  "ruling": "adapt",
+  "in_world_reason": "Onondaga trams draw from one wire per track hung from slim glulam arms (kit L13); round utility poles with crossarms are our-world. Tie the pantograph to the wire over its own track.",
+  "corrected_scene_sentence_for_prompt": "Forest-green low-floor trams along the streets, dark windows, each pantograph raised to one wire over its track on slim timber arms."
+ },
+ {
+  "panel": "arch_t2_p9 try 5 (17cb4fda)",
+  "finding": "transport: uneven rail lines on the near bed (minor)",
+  "ruling": "accept",
+  "in_world_reason": "Follows from the toward-camera street; with streets across the frame the rails are short and foreshortened.",
+  "corrected_scene_sentence_for_prompt": "by turns a tram street (four rails in grass, elms, a footpath)"
+ },
+ {
+  "panel": "arch_t2_p9 try 5 (17cb4fda)",
+  "finding": "forensic: glyph-like dashes on the near tram's lit display (minor)",
+  "ruling": "accept",
+  "in_world_reason": "No text rule. 'Dark windows' kept; the display is a zoom-only mark.",
+  "corrected_scene_sentence_for_prompt": "dark windows"
+ },
+ {
+  "panel": "arch_t2_p9 try 5 (17cb4fda)",
+  "finding": "forensic: white post and a light column on the far horizon (minor)",
+  "ruling": "accept",
+  "in_world_reason": "Nothing pointed or vertical over the cap.",
+  "corrected_scene_sentence_for_prompt": "flat lowland in even haze, low hills far left, nothing pointed."
+ },
+ {
+  "panel": "arch_t2_p9 try 5 (17cb4fda)",
+  "finding": "forensic: cross-hatch dither in the far haze band (minor)",
+  "ruling": "accept",
+  "in_world_reason": "Render artefact, not visible at 1,280 px; re-render.",
+  "corrected_scene_sentence_for_prompt": "film grain"
+ },
+ {
+  "panel": "arch_t2_p9 try 5 (17cb4fda)",
+  "finding": "built: left cluster packed roof to roof (minor); photo: tiled repetition (minor)",
+  "ruling": "accept",
+  "in_world_reason": "Rows alternate tram streets and garden courts about a block wide; packed roofs read as a shed yard.",
+  "corrected_scene_sentence_for_prompt": "Between every two blocks, a block wide, by turns a tram street ... or a court of squash hills and corn drying gold."
+ },
+ {
+  "panel": "arch_t2_p9 try 5 (17cb4fda)",
+  "finding": "built QUESTION: ridge skylights as small raised boxes with smoke",
+  "ruling": "reject",
+  "in_world_reason": "Not a fault. The old longhouse smoke hole had a movable bark cover on props; a low hood over each hearth flue is that cover in 2035 timber. It is not a chimney stack (banned) as long as it stays under about a metre and sits on the ridge line.",
+  "corrected_scene_sentence_for_prompt": "low smoke-hole hoods on the ridge, thin smoke from a few",
+  "canon_rule_added": "city_kit H1 / V2 try 6 note"
+ },
+ {
+  "panel": "arch_t2_p9 try 5 (17cb4fda)",
+  "finding": "photo: hall twice a near gable's width, depth compressed (minor)",
+  "ruling": "accept",
+  "in_world_reason": "Kept the quarter-width share; the capsule wording should shrink the read. Minor at 1,280 px.",
+  "corrected_scene_sentence_for_prompt": "one hall a quarter as wide as the nearest block"
+ }
+]

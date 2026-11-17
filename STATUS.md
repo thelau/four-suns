@@ -344,3 +344,10 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - Canon and lessons written by the experts: Maya far-city marks and the old-core rule (city_kit §6); Inca tower and core rules; Longhouse V2 view without the tower, gable ends, one-direction rows (city kits, docs/canon, docs/08, docs/02). reviews/render_attempts.json +1 for the two open jobs.
 - Build and check PASS (1,951 pages); the three panels have full-size files up to 3,840 px.
 - NEXT: Laurent looks at the three openers (Maya /maya/visual/ second picture; Tawantinsuyu and Longhouse panels on their plate pages). Open: one more try for the Tawantinsuyu aerial and the Longhouse view when he next asks for renders.
+
+## 17 Nov 2026: batch r154 (Laurent: "yes" to one more round for the two interim openers)
+- Three more tries each (work/r154, r154b, r154c; 6 renders); QA reviews/qa_r154{,b,c}_<w>.json, rulings and grades beside them. Neither passes the A- bar.
+- Longhouse arch_t2_p9: B (4 storeys and galleries fixed, but laundry everywhere read as an estate), B+ (try 5: lived-in variety, pines 2-3x the rows; faults: one cross block, a flat hall end, one barn gable, spruce-like pines, an island), B- (try 6: hood and smoke wording turned the barrels into pitched roofs with chimneys). Try 5 (17cb4fda) replaces try 3 as the interim in panel 9 and the edition opener; job open. New rule: no hoods or smoke on distant roofs.
+- Tawantinsuyu atlas_above_p1: B (try 2 as the only reference was copied, faults included), B (code-drawn layout of the near third fixed the core, walls and Qorikancha, but its flat floor made a plain), B- (layout with steep slopes: best valley and mass of all, but towers and core read as a ruin, a gate across the avenue). Try 2 stays the interim. Next: redraw the layout (walls as V points from above) plus one clean facade sheet; never attach an earlier try.
+- Lessons (docs/08, city kits): a single photo reference gets copied with its faults; a code-drawn layout fixes structure; facade words decide kept-up versus derelict; distant roof details (hoods, smoke) change the roof type.
+- Build and check PASS.

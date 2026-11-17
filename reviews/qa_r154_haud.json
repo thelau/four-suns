@@ -1,0 +1,514 @@
+[
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "forensic",
+  "subject": "text, logos, flags, pseudo-script",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "No flags, banners, belts, signs or legible text anywhere (full frame plus nine native tiles). Try 3's tram fault is still there, at zoom only. (1) The near tram's front destination display (about 40 px wide at native) is pale with a row of red glyph-like marks at 16x. (2) The upper side panels of the near tram's middle and rear cars carry small dark and light lettering-like dashes (about 25 px at native). (3) The left tram's roof has a pale panel with glyph-like marks. None can be read at 1280.",
+  "bbox": [
+   960,
+   515,
+   1100,
+   555
+  ],
+  "correct": "A dark, unlit destination window and plain flush green sides with no marks.",
+  "fix": "retouch (blank the display and side marks); in a re-render keep 'dark windows, no lit display, plain flush sides'"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "forensic",
+  "subject": "horizon spike",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "On the lake's far shore, left of centre, there is a dark pointed tower silhouette about 25 px tall at native, a spire or chimney shape above the tree line. Try 3's spike was on the right; this one is in a new place. The kit allows nothing above the ridges but the one quay tower and the grove, and bans spire shapes.",
+  "bbox": [
+   628,
+   52,
+   640,
+   66
+  ],
+  "correct": "An unbroken wooded far shore.",
+  "fix": "retouch (tiny mark)"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "forensic",
+  "subject": "people and anatomy",
+  "verdict": "PASS",
+  "severity": null,
+  "what": "Walkers on the near footpaths and the tram street are 15-45 px at native. They are separate figures with plausible gait and shadows, with no clones or merged limbs.",
+  "bbox": [
+   0,
+   280,
+   1280,
+   600
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "forensic",
+  "subject": "physics: shadow direction",
+  "verdict": "PASS",
+  "severity": null,
+  "what": "The hall's shadow falls left onto the lawn. The trams' and walkers' shadows fall left and away. The near long sides are sunlit. All of this fits low sun behind the camera's right shoulder, and holds from try 3.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "forensic",
+  "subject": "grain, smearing, derelict read",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "The sky and foreground are clean, with no banding. Mid-ground rows left of the hall (and the far rows generally) show upscaler smearing at native. One row block left of the hall lawn has a ragged, broken roof edge and gaping dark openings, so it reads as derelict at zoom. The far rows at the right lose their arched roofs and read as pale flat-roofed slabs.",
+  "bbox": [
+   433,
+   190,
+   600,
+   245
+  ],
+  "correct": "Crisp distant rows, each with an intact low arched roof and level ridges.",
+  "fix": "accept at web size; re-render fixes it"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "transport",
+  "subject": "trams: rolling stock",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Two modern low-floor articulated trams with flush forest-green sides and dark windows: a double-ended three-section set on the near street and one on the cross street at left. No antique stock and no animal plaques. Only the display and side marks are faults (see forensic).",
+  "bbox": [
+   150,
+   345,
+   1100,
+   570
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "transport",
+  "subject": "trams: rails",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Cross street (left): two tracks in a grass bed with readable rail pairs ahead of the tram, though wires and their shadows add extra lines. Near street: five to six lines of uneven spacing run in front of the tram, and two of them converge at the pole. Four clean rails at constant gauge cannot be picked out, as in try 3. Rails are visible under the full length of both trams.",
+  "bbox": [
+   850,
+   505,
+   1140,
+   600
+  ],
+  "correct": "Two straight parallel tracks, four bright rail heads at constant gauge in the grass bed.",
+  "fix": "re-render panel: 'two straight parallel tram tracks, four bright rail heads at constant gauge in a grass bed'"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "transport",
+  "subject": "trams: contact wire and power",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Tall slim poles stand beside both beds, but no cantilever arms can be seen and no pantograph is raised on either tram's roof. The overhead wires cannot be told apart from the rails. Try 3's slack wire across the footpath is gone.",
+  "bbox": [
+   150,
+   300,
+   1140,
+   600
+  ],
+  "correct": "One thin contact wire centred over each track on short straight arms, and a raised pantograph touching it.",
+  "fix": "re-render panel: add 'a raised pantograph touching one thin wire over each track, held by short straight arms on slim timber poles'"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "transport",
+  "subject": "journey: trams",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Near tram: runs east-west along the near block's south footpath. Behind it the bed passes in front of the right-hand block's gable end, under trees. Ahead, it runs left behind the foreground trees. Cross-street tram: two tracks run from the near left (between the near block and the low left buildings) up-left to the far rows, continuing both ways. Footpaths reach both beds. Doubt: the tram street at left runs north-south between gable ends, where the kit puts trams on east-west streets and only narrow lanes north-south.",
+  "bbox": [
+   60,
+   280,
+   1140,
+   600
+  ],
+  "correct": "As is (expert to rule on the north-south tram street).",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "transport",
+  "subject": "mechanics: tram tracks and poles",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Traced both beds from the frame edges past each tram. Each bed keeps one width with no step or kink, and the poles stand in line. Faults: rail lines of uneven spacing on the near street, no visible arms or contact geometry, and a yellow painted line along the cross-street footpath (the prompt bans yellow lines).",
+  "bbox": [
+   200,
+   370,
+   1140,
+   600
+  ],
+  "correct": "Constant gauge, parallel rails, poles in line with straight arms, plain unmarked paths.",
+  "fix": "re-render panel (as above)"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "transport",
+  "subject": "water and cable transport",
+  "verdict": "n/a",
+  "severity": null,
+  "what": "No cables or piers. One tiny boat speck on the lake is too far away to judge.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "built",
+  "subject": "H1 blocks: storeys",
+  "verdict": "PASS",
+  "severity": null,
+  "what": "Fixed from try 3. The near block shows a grey stone ground floor plus THREE timber floors, each with a row of windows and its own gallery rail (counted on both ends at native). The right block's gable shows a window on each of the four floors. The mid-ground blocks read 4 storeys, and the far rows are too small to count.",
+  "bbox": [
+   358,
+   375,
+   998,
+   590
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "built",
+  "subject": "H1 blocks: galleries",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed from try 3. Continuous timber deck galleries with rails run on every upper floor of the long south face, on posts that stand on the stone ground floor. Laundry, chairs and plants sit on them. The north faces are not visible.",
+  "bbox": [
+   358,
+   375,
+   998,
+   590
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "built",
+  "subject": "H1 blocks: wall vs roof, arch",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "On the near block, the wall (about 340 px at native) is well over twice the arch rise, and the arch is much flatter than a half circle. The roof is a cap, with ridges level across the frame.",
+  "bbox": [
+   358,
+   375,
+   998,
+   470
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "built",
+  "subject": "H1 gable ends",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Gables are horizontal timber panels over a stone ground floor with windows on every floor, not barn ends. Kit departures: a window sits INSIDE the arch on the right block's gable (the kit asks for horizontal louvres there), and there is no end door and no thin bead line along the arch. Near gables face the camera broadly rather than as slanted slivers.",
+  "bbox": [
+   1105,
+   410,
+   1180,
+   530
+  ],
+  "correct": "A flat end wall with windows on each floor and only horizontal louvres under the low arch.",
+  "fix": "re-render panel; keep 'filled only with horizontal louvres, never a window in the arch'"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "built",
+  "subject": "low huts at near left",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Left of the cross street, two or three near buildings are 1.5 storeys high. Their gables show one timber floor with two windows and a small window in the arch, and the roof is as tall as the wall. They read as Quonset huts or barns, which the kit bans (one-storey huts; roofs taller than the walls on housing). They also lie along the cross street, so their long axis is not parallel to the rows. They are in the near third of the frame, plainly visible at 1280.",
+  "bbox": [
+   0,
+   280,
+   245,
+   500
+  ],
+  "correct": "Four-storey H1 blocks like the near block, lying the same way as every other row.",
+  "fix": "re-render panel: 'every block in frame, including those at the left edge, has the same four rows of windows and galleries and lies the same way'"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "built",
+  "subject": "H1 blocks: layout and length",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "The main rows lie parallel like furrows with their long galleried side to the camera, slanting gently up-left, and every ridge is at one height. The near block is about 8x as long as it is deep after foreshortening. The left-edge huts and the cross street break the pattern (see above).",
+  "bbox": [
+   0,
+   100,
+   1280,
+   600
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "built",
+  "subject": "H2 Grand Council hall: size and shape",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Size: PASS. It is about 280 px at native against the near block's 1,900 px (0.15). True geometry gives about 0.15 (110 m at 3.8 km against a 140 m block much nearer), so the hall's depth is now correct. It is no wider than one near gable end and sits alone on a mown lawn. Low grey stone walls carry a great shingle roof that is about 55-60 % of the height. Shape: the right (east) end is rounded in plan and the roof curves down over it, but the LEFT end has a sharp square wall corner with the roof hipped over it. It is half oval, half box. No doors visible (acceptable at this distance).",
+  "bbox": [
+   624,
+   195,
+   718,
+   230
+  ],
+  "correct": "Both ends rounded in plan, the roof curving down over each: an oval with no corners.",
+  "fix": "re-render panel; keep 'oval in plan, no corners, both ends rounded'"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "built",
+  "subject": "Gallery estate / barracks read",
+  "verdict": "QUESTION",
+  "severity": "major",
+  "what": "For the world expert, as an identity question. Every block now has three tiers of identical open galleries hung with laundry along their whole length. Laundry also hangs on lines in every garden court, the window rhythm repeats exactly, and the timber is uniform grey-brown. Together, at 1280, the rows read as a gallery-access mass housing estate: a labour-camp dormitory or old work-unit housing, Soviet-era or Chinese. They do not read as clan houses. Missing distinguishing cues: the bead line, clan plaques, firewood, braided corn and bikes on galleries, Three Sisters hills and children in the courts, elm greenway trees.",
+  "bbox": [
+   0,
+   100,
+   1280,
+   600
+  ],
+  "correct": "Galleries with mixed life on them (laundry on one in four or five bays, braided corn, firewood, bikes, plants), courts with Three Sisters hills and trees, and one thin bead line on each gable arch.",
+  "fix": "re-render panel: 'galleries carry braided corn, stacked firewood, bikes and plants, laundry only here and there; garden courts of knee-high Three Sisters hills with children and elm trees'"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "built",
+  "subject": "far city",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "The far rows run to the horizon on both sides, which is good. Faults: at the far right, many rows read as pale flat-roofed slabs. A pointed spire-like silhouette stands on the far shore (see forensic). The far shore of the lake is forest under a wooded ridge, with no rows on it.",
+  "bbox": [
+   700,
+   40,
+   1280,
+   190
+  ],
+  "correct": "Level arched rows to the haze on both lake shores; nothing pointed.",
+  "fix": "re-render panel or accept"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "material",
+  "subject": "people, dress, devices",
+  "verdict": "n/a",
+  "severity": null,
+  "what": "Figures are 15-45 px at native and garments cannot be read. No cars, slab phones, brands or our-world items are visible.",
+  "bbox": [
+   0,
+   280,
+   1280,
+   600
+  ],
+  "correct": "",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "material",
+  "subject": "sensitivity: flags, belts, sacred zone",
+  "verdict": "PASS",
+  "severity": null,
+  "what": "No flags, banners, pennants, wampum belts or bead bands anywhere, including the hall, gables, galleries and trams. Red laundry pieces are garments, not flags. Nobody is in or under the grove.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "material",
+  "subject": "laundry, corn and gardens",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Golden corn hangs drying on racks in the courts (good for autumn). But laundry is on nearly every gallery bay and on long lines in every court, while firewood, braided corn on galleries and bikes are absent. There are no Three Sisters hills; the courts are lawns, racks and paths. This feeds the barracks read above.",
+  "bbox": [
+   0,
+   330,
+   1280,
+   520
+  ],
+  "correct": "Mixed gallery life and Three Sisters hills.",
+  "fix": "re-render panel (see the barracks item)"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "nature",
+  "subject": "pine grove species",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Clearly closer to old eastern white pine than try 3. The trees have tall straight bare trunks, long level branch tiers with sky between them, irregular flat-ish tops, and no umbrella plates. The left tree has a dense conical lower crown that reads a little like spruce. The colour is dark green rather than soft blue-green.",
+  "bbox": [
+   745,
+   68,
+   915,
+   230
+  ],
+  "correct": "As is (blue-green tone would be better).",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "nature",
+  "subject": "pine grove height",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Not fixed, and worse than try 3. The grove is about 470 px tall at native against about 60-80 px for the rows at its depth: about 6-7x the rows, where the kit says 2-3x (45-50 m over 14-18 m ridges). The prompt's 'about as wide as the nearest block' and 'three times as high as the rows' did not hold. At 1280 the pines dominate like giant redwoods.",
+  "bbox": [
+   745,
+   68,
+   915,
+   230
+  ],
+  "correct": "Pines about two and a half times the height of the rows round them, their tops well below the lake band.",
+  "fix": "re-render panel: give the grove a frame share, 'the pine tops reach only about as high above the roofs as two more blocks stacked'; drop 'as wide as the nearest block'"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "nature",
+  "subject": "lake: one water, no ponds",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Fixed from try 3. One flat band of bright water, left of centre and far wider than tall, with no ponds or strips of water in the city. It spans about 35 % of the frame (the kit asks about a fifth). Doubts: a thin pale line beyond the lake's right end could be a water channel or a flat roof. The far shore is forest with no rows. A tiny boat speck is on the water.",
+  "bbox": [
+   140,
+   70,
+   750,
+   100
+  ],
+  "correct": "One band, rows on both shores.",
+  "fix": "none (accept); re-render: 'rows on the far shore too'"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "nature",
+  "subject": "season, crops, weather",
+  "verdict": "PASS",
+  "severity": null,
+  "what": "Clear autumn morning. Red and yellow maples, drying gold corn, a late-season lawn and a strong haze gradient agree.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "nature",
+  "subject": "horizon and hills",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "No mountains. But a continuous wooded ridge rises directly behind the lake's far shore across the left half. The kit wants flat lowland beyond the lake and only low hills far left. The ridge makes the lake read as a valley reservoir.",
+  "bbox": [
+   0,
+   15,
+   700,
+   80
+  ],
+  "correct": "Flat lowland beyond the lake, low hills only at the far left.",
+  "fix": "re-render panel: 'beyond the lake only flat lowland into haze'"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "photo",
+  "subject": "depth and scale",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Depth compression is fixed. The hall-to-near-block ratio (0.15) matches true geometry, and the rows shrink smoothly to dashes at the horizon. The nearest whole block is about 50 % of the frame width, not the fifth asked for, so the camera reads nearer or the lens longer. The grove's height is the only scale break left.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "photo",
+  "subject": "grade, haze, texture",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "A true-colour morning grade with convincing atmospheric perspective. The shingle has courses and patches, and the timber is weathered. The mid-ground is slightly painterly at native, and the foreground maple leaves are a little crisp and cut-out.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "photo",
+  "subject": "repetition and tiling",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Every block has the same four-storey section, the same gallery rhythm and the same laundry density, so the mid-ground reads as one block copied 40 times. Nothing differs between neighbours: no roof patches, no solar strips on the flanks, no varied gallery life. This is the main driver of the barracks read.",
+  "bbox": [
+   0,
+   100,
+   1280,
+   600
+  ],
+  "correct": "Same grammar with lived variety: solar strips on some roof flanks, repair patches, different gallery contents and greenery per block.",
+  "fix": "re-render panel: add 'solar strips on some roof flanks, varied gallery life from block to block'"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/a05c67e6-6d08-4c34-bb85-85f02498d4fe.png)",
+  "check": "photo",
+  "subject": "ranking: panels departing from the world baseline",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "1. arch_t2_p9, the only panel. Try 4 against try 3: storeys (now 4), galleries, depth, ponds and the slack wire are fixed. Pine species is improved. Still open, in order: (a) the barracks or gallery-estate read from uniform laundry-hung galleries and copy-paste blocks (QUESTION for the expert, major); (b) the pine grove about 6-7x the rows (major, worse); (c) 1.5-storey hut-like blocks at the near left (major); (d) the hall square-cornered at its west end; (e) a wooded ridge behind the lake and a spire on its far shore; (f) a window in the gable arch; (g) pseudo-script on the tram display and sides, no pantograph, uneven near rails.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "",
+  "fix": "re-render panel"
+ }
+]

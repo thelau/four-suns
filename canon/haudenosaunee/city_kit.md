@@ -59,6 +59,11 @@ Storeys at 3.3 m. Roof heights (ridge) per district from city_plan.json.
   wide at human scale, along the arch**, nothing else on the wall. Each clan house keeps one small rigid clan plaque and an
   elm-bark door-board by its door.
 - Colour: unpainted. Grey stone, grey-brown timber, dark brown-grey shingle. No paint on walls, roofs or gables.
+- Lived variety (17 Nov 2026, keeper, r154): one grammar, never one copy. Each floor is a clan house that furnishes its own
+  gallery, so blocks differ: timber honey-brown to silver-grey, lighter shingle patches, solar strips on some flanks only,
+  gallery life mixed (plants, firewood, bikes, braided corn), laundry on only a few bays, thin hearth smoke from a few ridge
+  skylights. Laundry on every bay plus identical sections read as a gallery-access estate or dormitory (banned; for this
+  world an institutional read is a sensitivity fault).
 - Variants (same grammar): hearth halls on the ground floor of a block; schools (3 storeys, taller windows); the
   House of Learning (4-storey blocks round lawn quads); hospital (5 storeys); record and tally houses (3 storeys, more
   stone); Salt Springs office and envoy blocks (5 storeys, a thin Two Row line on the gable instead of the house line);
@@ -196,6 +201,12 @@ shoulder. The House of Learning quads are not named (their courtyards drew cross
 *V2 try 4 (17 Nov 2026, keeper, r153c):* "4-storey blocks" drew 2 storeys (stone ground plus one timber floor) with no
 galleries, and the rows read as barracks. State storeys as stacked window rows plus one gallery rail per timber floor, and
 give far landmarks a frame share too (the hall no wider than one near gable end, the grove about a tenth of the frame).
+*V2 try 5 (17 Nov 2026, keeper, r154):* try 4 drew 4 storeys and true depth but an estate (see H1 lived variety); the
+grove grew to 6-7x the rows because it was sized by width ('as wide as the nearest block'). Size the grove by height only
+("a small clump ... only two to three times as tall as the blocks beside them"); every block at the frame edges lies the
+same way; trams only on the east-west streets, never on the north-south lanes (a north-south tram street laid huts across it).
+*V2 try 6 (17 Nov 2026, keeper, r154b):* try 5 read as a lived city, but a tram avenue ran toward the camera with its block (the north-south lane direction: no block fronts, no trams), so write every block, the nearest too, 'nearly straight across the frame' and 'no street runs toward the camera'. 'Oval' still drew one flat hall end: write 'shaped like a capsule', the roof curving down over the east end as over the west. 'Dark clump ... blue-green needles in level tiers' drew spruce: name white pines by bare grey trunks and open ragged flat-topped crowns with sky between the branch arms, never by colour. Water by positive wording only ('a single sheet of open water from shore to shore'). Low smoke-hole hoods on the ridge (the bark smoke-hole cover in timber, under about a metre) are allowed; chimney stacks stay banned.
+*V2 try 7 (17 Nov 2026, keeper, r154c):* the hood allowance above is withdrawn for distant views: 'low smoke-hole hoods on the ridge, thin smoke from a few' drew 3 m louvred cupolas with smoke and pitched the roofs under them (a 19th-century estate). In any view where a block is under a fifth of the frame, draw smooth unbroken barrel ridges, no hoods, no smoke; write 'roofs are low rounded barrels like halved logs, no chimneys, no cupolas'. Hoods belong to close street views only. Blocks may lie up to about 20 deg off square to the frame (the view is 330 deg) so their curved caps show; dead-across rows flatten the barrels.
 *V2 at true scale (17 Nov 2026, keeper, r153):* from 74 m above the water the lake runs straight away from the camera,
 so it is a flat band near the horizon, partly hidden by the Lake End roofs; never a "narrow strip" or "a tenth of the frame"
 (drawn as a 200 m river with a bridge). The tower (70 m at 7 km, about 1/60 of the frame height) and the interchange

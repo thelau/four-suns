@@ -1,0 +1,47 @@
+[
+ {
+  "key": "fj_inca_atlas_above_1",
+  "try": 6,
+  "verdict": "NEEDS RE-RENDER",
+  "grade": "B-",
+  "image_id": "83b611fb-6ea8-4914-a302-e49d9f96de19",
+  "refs_last": [
+   "work/qosqo_core_refs/qosqo_valley_layout_t6.png"
+  ],
+  "accuracy_evolution": "accuracy B (valley trough, wall-to-wall fill, core depth, contour rows, viaduct among towers, Ausangate as a ridge all right; walls, Qorikancha court and stop wrong because drawn wrong) / evolution C+ (the city reads as fallen and overgrown, not a 2035 capital at its peak)",
+  "faults": [
+   "text (major): pseudo-script scrawl and cross mark on two parapets; no retouch allowed",
+   "built/photo (major): towers and middle core read derelict: holed windows, weedy parapets, no glass, no sky courts",
+   "built (major): windows not trapezoid rows",
+   "built (major): Saqsaywaman two rows of separate wedges (drawn so)",
+   "transport (major): four-pillar gate across the avenue, no platform, rails on to the Qorikancha's back wall",
+   "built (major): Qorikancha court reads roofed; extra gold",
+   "minor: tile-grid masonry, tall viaduct piers, sun ahead, conical trees, needle-spire Ausangate"
+  ],
+  "gains_over_try2": "steep trough built slope foot to slope foot to the haze, lower half low core, no towers at the plaza, no ring roof, closed Qorikancha wall with one curved bow, Ausangate a ridge",
+  "urban_scale": {
+   "try6": {
+    "scale": 4,
+    "urbanity": 2,
+    "shot_design": 4
+   },
+   "try2": {
+    "scale": 3,
+    "urbanity": 4,
+    "shot_design": 4
+   },
+   "note": "Try 6 reads at 4 M by extent; the left floor is mostly six-storey blocks, few towers (the drawing's massing was short cubes). Try 2 reads alive but smaller."
+  },
+  "voices": {
+   "historian": "The Qorikancha finally sits in one closed wall with its curved bow, but its court is roofed and Saqsaywaman is a row of tombstones. Both are the drawing's errors, both fixable.",
+   "futurist": "A 2035 stone city with no glass, no light and weeds over every parapet is a post-collapse film set. This world won; its towers must look maintained.",
+   "urban planner": "Best extent of six tries; the trough is full. Urbanity collapses beyond the plaza: no street life, no openings. Weakest: the tower field's life, and too few towers on the left floor.",
+   "transport": "A lintel across the tracks is not a stop. Platform along the rails, roof along the platform, rails stop there.",
+   "production design": "The drawing is a contract both ways: structure it drew right came back right; structure it drew wrong (wedges, filled court, cross block) came back wrong; facades it left blank came back as holes.",
+   "continuity": "People specks (n/a). V1 in sync (first time). T1 form drift (short blocks on the left), T1 openings drift (holes). L4 drift (wedges). L1 partial (court roofed). Stop drift (gate)."
+  },
+  "vs_try2": "Try 2 stays the interim: it reads as a living capital; try 6 reads as a ruin, carries a text-class mark and a gate. Try 6 is the better layout source for try 7, never an attached reference.",
+  "replaces": "Not installed; try 2 (386e92fe, B+) stays the interim p1.",
+  "evolution": "try 1 C -> try 2 B+ -> try 3 C+ -> try 4 B -> try 5 B -> try 6 B-. Job stays open; try 7 plan in reviews/fixjobs_r147_inca.json next_try."
+ }
+]

@@ -1,0 +1,380 @@
+{
+ "world": "inca",
+ "round": "r154",
+ "image": "renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png",
+ "job": "atlas_above_p1",
+ "key": "fj_inca_atlas_above_1",
+ "verdict": "re-render. No critical; 0 text. It is near-identical to try 2 (its only reference), and none of the five try-2 faults is fixed. Gains: straighter rails, a taller Wanchaq cluster, a smoother sky, a square-pier viaduct. Losses: rectangular instead of trapezoid windows, glazed ribbon sky courts, a slim slab Wanchaq cluster. Grade at or below try 2 (B+). Lesson: with try 2 as the sole refs_last, its layout faults (core, Qorikancha, Saqsaywaman) were copied despite the text.",
+ "findings": [
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "forensic",
+   "subject": "text / signs / flags",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No letters, numbers, pseudo-script, logos or flags at native resolution, including on the trams, the stop canopy and the facades.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "As is.",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "forensic",
+   "subject": "anatomy / crowd",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Plaza people are specks with varied spacing and shadows that match the light. No merged figures. Pedestrians on the avenue pavements are slightly smeared blobs at 4K.",
+   "bbox": [
+    640,
+    620,
+    1000,
+    720
+   ],
+   "correct": "As is.",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "forensic",
+   "subject": "upscale / sharpening",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "There is crunchy over-sharpening on the mid-distance tower field and the Wanchaq cluster, and mild haloes on the tower edges. The haze and sky are smoother than in try 2 (PASS there).",
+   "bbox": [
+    250,
+    130,
+    1060,
+    460
+   ],
+   "correct": "Clean fine grain with soft tower edges in the haze.",
+   "fix": "re-render panel: keep 'fine grain, soft natural contrast, no sharpening halos'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "forensic",
+   "subject": "object integrity: tram at the end of the avenue",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "The last vehicle at the end of the lane is a bronze-roofed glass box pressed against the Qorikancha roof edge. It reads as half tram, half shelter.",
+   "bbox": [
+    815,
+    525,
+    850,
+    560
+   ],
+   "correct": "A pale tram like the others, standing at a raised stone platform.",
+   "fix": "re-render panel (carried by the tram line fix)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "transport",
+   "subject": "journey: trams",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The ochre tram lane runs straight from the horizon and ends against the Qorikancha's north roof edge. The prompt asked for a long raised stone platform with a bronze canopy. The only canopy is a small shelter about 120 m to the right, behind a row of trees and away from the rails, so a tram has no stop and no turning space. This is the same fault as try 2.",
+   "bbox": [
+    800,
+    470,
+    1000,
+    600
+   ],
+   "correct": "The rails end in a turning loop round one long raised stone platform under a flat bronze canopy, on open paving at the core's edge, well clear of the Qorikancha.",
+   "fix": "re-render panel: 'the tram rails end in a loop round one long raised stone platform with a flat bronze canopy, standing in open paving one block before the core; the Qorikancha stands alone across the plaza from it'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "transport",
+   "subject": "mechanics: tram rails",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Traced from about y 220 down to the core. The rails are now straight and parallel, a clear gain on try 2's wavy rails. But there are four or five rails with uneven spacing rather than two clean pairs, and the near trams sit to the left of the rails with no rail clearly under each body.",
+   "bbox": [
+    800,
+    380,
+    1000,
+    560
+   ],
+   "correct": "Two clean pairs of grooved rails, each tram centred on one pair.",
+   "fix": "carried by the tram re-render"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "transport",
+   "subject": "mechanics: valley rail viaduct",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Traced from the bottom-right edge to the far haze. It is one continuous deck on square piers with flat beams and no arches (PASS on form). Trains sit centred on the deck. But the piers are 20-25 m tall, smooth and concrete-looking, and the line runs along the slope foot rather than on the floor. A second line on the upper right slope runs on a long ledge or viaduct.",
+   "bbox": [
+    1080,
+    150,
+    1280,
+    600
+   ],
+   "correct": "A low line of flat stone lintel beams on square stone piers, on the valley floor.",
+   "fix": "world expert to rule; if re-rendered: 'low, piers no taller than two storeys, grey andesite'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "transport",
+   "subject": "gondolas / rack / water",
+   "verdict": "n/a",
+   "severity": "minor",
+   "what": "No gondola, rack line or boats in frame. None was asked for.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "n/a",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "built",
+   "subject": "city kit: window grids (try-2 fault 1)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Not fixed, and partly worse. The near and mid towers still share one rhythm of small dark punched holes on a square-tile stone grid. The windows are now plain rectangles, losing try 2's trapezoids, with no visible bronze frames. Only the far Wanchaq towers vary, and they vary toward ordinary housing slabs. The sky-court bands are now continuous dark glazed ribbon windows with no trees: office glass, which the kit bans.",
+   "bbox": [
+    250,
+    240,
+    1220,
+    600
+   ],
+   "correct": "Each tower has its own rhythm of deep trapezoid bronze-framed windows. Sky courts are open double-height courts with trees and laundry.",
+   "fix": "re-render panel: keep try 2's trapezoid openings and planted sky courts; 'sky courts are open voids with trees and laundry, never glazed'; draw the per-tower rhythm into the code reference itself"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "built",
+   "subject": "Saqsaywaman (try-2 fault 2)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Partly improved. Each run now has several offset jogs. But there are still five or six runs, not three, and the jogs are square steps like battlements, not V-shaped sawtooth points. The blocks are coursed near-rectangles, not giant pillowed polygons. Two runs end free in the lawn. From the air it still reads as farm-terrace or castle walls.",
+   "bbox": [
+    0,
+    480,
+    390,
+    720
+   ],
+   "correct": "Three walls one above another, each a continuous sawtooth of sharp V points of giant pillowed polygonal boulders.",
+   "fix": "re-render panel: 'exactly three walls'; add a code-drawn plan of three sawtooth walls to refs_last"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "built",
+   "subject": "puma core depth (try-2 fault 3)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Not fixed. The prompt said nothing taller than two storeys below the middle of the frame. Yet a 15-storey tower stands at the plaza's north-east corner, two more 12-15 storey towers stand at about y 330-500 directly behind the core, and 4-5 storey court blocks touch the plaza. The core is about three blocks deep, not 2 km. Since try 4 uses try 2 as its only reference, the layout was copied.",
+   "bbox": [
+    380,
+    330,
+    1160,
+    600
+   ],
+   "correct": "The lower half of the frame is only low two-storey courts. The first towers stand well past the Qorikancha, above mid-frame.",
+   "fix": "re-render panel: drop try 2 as the layout reference (it carries the shallow core), or add a code-drawn layout plate with the tower line marked"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "built",
+   "subject": "Qorikancha (try-2 fault 4)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Not fixed. It is still one continuous racetrack roof wrapping the court, with a rounded end to the east (right), not the west. The court is filled with overgrown trees. The thin gold line runs along both the outer and inner roof rims. There is no lane between it and the plaza. The 'four separate halls' wording had no effect against the reference.",
+   "bbox": [
+    690,
+    555,
+    975,
+    665
+   ],
+   "correct": "Four separate straight halls round one open paved court, joined by plain walls, with one curved wall at the west end only.",
+   "fix": "re-render panel without try 2 as a reference, or with a code-drawn Qorikancha plan reference"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "built",
+   "subject": "Wanchaq cluster towers",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The cluster is now clearly taller, so the height brief passes. But the towers are slim (height:width about 3:1 to 4:1, above the 2.5:1 cap). They are smooth pale beige-grey with fine punched grids and pinkish tops, and read as concrete or render residential slabs, not fitted stone. There are no sky courts or roof gardens on most of them. Seen from the city, they read as an our-world housing district.",
+   "bbox": [
+    840,
+    140,
+    1040,
+    280
+   ],
+   "correct": "Broad grey fitted-stone blocks, 1.5-2:1, with sky-court bands and roof gardens, simply taller than their neighbours.",
+   "fix": "re-render panel: 'the taller towers are the same broad grey stone blocks, only taller, never slim'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "built",
+   "subject": "viaduct / services / seams",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No pasted seams. The valley floor is dry built land and there is no open river. Avenues connect, and the core lanes are walk-only.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "As is.",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "built",
+   "subject": "copy-paste",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "No pixel clones, but the near towers repeat one design: the same tile grid, glazed ribbon band and rust top.",
+   "bbox": [
+    250,
+    240,
+    1220,
+    600
+   ],
+   "correct": "Variation between towers.",
+   "fix": "carried by the window fix"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "material",
+   "subject": "people",
+   "verdict": "n/a",
+   "severity": "minor",
+   "what": "People are specks; no garments are readable.",
+   "bbox": [
+    640,
+    620,
+    1000,
+    720
+   ],
+   "correct": "n/a",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "material",
+   "subject": "ornament / gold",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "No painted pattern or tocapu. The only gold is on the Qorikancha, but on both roof rims, not one band. The tops of the near towers are rust or ochre plaster, not gold (PASS).",
+   "bbox": [
+    690,
+    555,
+    975,
+    665
+   ],
+   "correct": "One thin gold band on the Qorikancha only.",
+   "fix": "world expert to rule"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "nature",
+   "subject": "trees on slopes",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Dense stands of dark conical conifers remain on the left and right slopes and along the avenue. They read as our-world pine and eucalyptus plantations.",
+   "bbox": [
+    0,
+    60,
+    560,
+    480
+   ],
+   "correct": "Scattered low native queñua, q'olle and molle.",
+   "fix": "re-render panel: 'scattered small broad native trees, no conifers'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "nature",
+   "subject": "valley, light, snow",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "The valley runs into haze with the glacier massif small on the horizon. Bare tawny ridges, consistent sun from the upper right with shadows falling left, and dry-season grass.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    330
+   ],
+   "correct": "As is.",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "nature",
+   "subject": "animals",
+   "verdict": "n/a",
+   "severity": "minor",
+   "what": "None visible.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "n/a",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "photo",
+   "subject": "texture / repetition",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The near and mid tower field reads as one punched-card estate in tile-grid stone. Glazed ribbon bands replace the planted courts, so the city looks more like an office park than try 2 did. There is no laundry and no lit or curtained panes.",
+   "bbox": [
+    250,
+    240,
+    1220,
+    600
+   ],
+   "correct": "Clean stone, with each tower's own window rhythm and planted sky courts with laundry.",
+   "fix": "re-render panel: 'sky courts open with trees and laundry; panes some catching the sky, some curtained'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "check": "photo",
+   "subject": "grade / haze",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "The grade, haze and atmospheric perspective match try 2. The sky is smoother.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    330
+   ],
+   "correct": "As is.",
+   "fix": "none"
+  }
+ ],
+ "ranked_departures_from_baseline": [
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/7b1c6f3c-d117-4dc7-a82b-04cb7de53969.png)",
+   "rank": 1,
+   "why": "Only panel. It departs through slim pale slab towers in the Wanchaq cluster and glazed ribbon sky courts (office-park read), on top of try 2's uniform punched grid."
+  }
+ ],
+ "comparison_with_try2": {
+  "identical window grid": "not fixed; trapezoids lost, sky courts glazed",
+  "Saqsaywaman walls": "partly improved (jogs) but 5-6 runs with square steps",
+  "core depth": "not fixed",
+  "Qorikancha closed court": "not fixed, still a ring roof",
+  "tram rails and stop": "rails straighter (minor) but still dead-end at the Qorikancha with no platform",
+  "Wanchaq towers": "taller but slim concrete/render slabs, not fitted stone",
+  "text": "none"
+ },
+ "qa_crops": "work/r154/qa/inca/",
+ "try": 4
+}
