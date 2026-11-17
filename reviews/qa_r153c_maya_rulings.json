@@ -1,0 +1,80 @@
+[
+ {
+  "panel": "fj_maya_atlas_above_2 try 3 (e15deb25)",
+  "finding": "forensic: two tiny pale scribbles on low parapets (minor)",
+  "ruling": "reject",
+  "in_world_reason": "Keeper checked a 2x crop: one faint squiggle on a courtyard parapet and two pale strokes on a roof edge, each under 20 px on a 3840 px frame, illegible, no letter shapes. The site shows the picture at about 1,920 px or less, so each is under 10 px and reads as stucco patching. Not text under rule 1; no retouch (code retouches are not allowed) and no re-render for this.",
+  "corrected_scene_sentence_for_prompt": "none (prompt already says: no murals, graffiti or banners)"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 3 (e15deb25)",
+  "finding": "forensic/material: frieze triangles irregular, some nested (minor)",
+  "ruling": "accept",
+  "in_world_reason": "Real, fourth try running. The r153b adaptation (colour band only at drone distance) was overridden by the renderer, which still drew triangles. At reading size the band reads as a turquoise and achiote Puuc frieze, which is what identity needs from 400 m. Minor; no re-render.",
+  "corrected_scene_sentence_for_prompt": "a storey-high turquoise and achiote frieze band under the roof (stepped triangles only in views within about 150 m)"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 3 (e15deb25)",
+  "finding": "forensic: two malformed specks at the near colonnade (minor)",
+  "ruling": "reject",
+  "in_world_reason": "Figures about 15 px tall at 4K; at reading size they are specks, which is what the scene asks for. No anatomy reads, so nothing reads wrong.",
+  "corrected_scene_sentence_for_prompt": "none"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 3 (e15deb25)",
+  "finding": "forensic/photo: far third soft, faint mosaic at 3-4x (minor)",
+  "ruling": "reject",
+  "in_world_reason": "Drought dust haze over 25 km; smooth at full frame. A re-render would not reliably fix it.",
+  "corrected_scene_sentence_for_prompt": "none"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 3 (e15deb25)",
+  "finding": "transport: no catenary (question)",
+  "ruling": "reject",
+  "in_world_reason": "Canon since 26 Oct 2026: Maya trains are wireless, power from a flush contact rail inside the parapet or batteries; no masts, wires or pantographs in any Maya frame. Correct as drawn.",
+  "corrected_scene_sentence_for_prompt": "none"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 3 (e15deb25)",
+  "finding": "transport: viaduct parapets as thin metal railings, not low solid stucco (minor)",
+  "ruling": "accept",
+  "in_world_reason": "Real departure from docs/canon/maya.md (low solid parapet carrying the stepped-triangle collar and the contact rail). At 450 m the deck reads as a white sakbej line and the train sits on it correctly; the railing is a hairline. Minor for this frame; the rule stays for every close or mid view.",
+  "corrected_scene_sentence_for_prompt": "low solid white stucco parapet about 1 m high, no metal railings"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 3 (e15deb25)",
+  "finding": "built: seven near towers, near-square plan, about 2.5:1 (minor)",
+  "ruling": "accept",
+  "in_world_reason": "Real but small. Kit asks about 2:1 against the long face; 2.5:1 is inside the squat family and far from the 3.5:1 needle failure. Straight walls, air court, hammock slice, screen and banded colonnade all hold. The count of eight was a composition hint, not canon.",
+  "corrected_scene_sentence_for_prompt": "none for this frame"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 3 (e15deb25)",
+  "finding": "built/material/photo: low fabric generic, dark blotches on facades (minor)",
+  "ruling": "accept",
+  "in_world_reason": "Real. Hollow-square courts, bare trees, solar roofs and laundry are right; banded colonnade street fronts are missing and the grunge leans derelict. Kanasín is poor but kept. Minor at reading size; the towers carry identity.",
+  "corrected_scene_sentence_for_prompt": "worn but kept: dust streaks and brighter stucco patches, no black stains; street fronts colonnades of banded square pillars"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 3 (e15deb25)",
+  "finding": "built: pink share about a third, not one in ten (minor)",
+  "ruling": "accept",
+  "in_world_reason": "Partly the warm first-light grade on cream stucco and partly real. Canon palette (city_kit: achiote pink about 10 %) is a share, not an identity mark; nothing reads as a solid turquoise block or a foreign palette. Minor.",
+  "corrected_scene_sentence_for_prompt": "none for this frame"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 3 (e15deb25)",
+  "finding": "built: old-core tower-free band not readable (question)",
+  "ruling": "reject",
+  "in_world_reason": "Geometry. From 450 m over Kanasín, T'Hó lies about 9 km west, 2.9 degrees below the horizon: a few pixels tall in the haze band, behind 70 m tower clusters. No drone frame below about 1 km altitude can show it. The kit lists it as part of the fabric, not as one of the five far-identity marks; it belongs in frames aimed at the centre within about 4 km.",
+  "corrected_scene_sentence_for_prompt": "none; drop the old-core band from low drone frames more than 5 km from the centre",
+  "canon_rule_added": "canon/maya/city_kit.md (Aerial order and distance) and docs/08-prompt-lessons.md: ask for the tower-free old-core band only when the camera is within about 4 km of T'Hó or above about 1 km"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 3 (e15deb25)",
+  "finding": "nature: a few leafy street trees and greenish near-left canopy (minor)",
+  "ruling": "accept",
+  "in_world_reason": "Real but small: a handful of trees on the tower plaza; the forest strips read straw and olive-brown. Ramón and some evergreens hold leaf in a drought; no re-render.",
+  "corrected_scene_sentence_for_prompt": "street trees bare grey in the drought"
+ }
+]

@@ -164,6 +164,30 @@ set back on top; the ballcourt on the right; low courtyard houses and civic colo
 temple only low flat roofs and pale sky; no tower in this frame (the civic halls 500 m behind hide the Itzimná clusters
 4 km off).
 
+**Far identity (17 Nov 2026, Maya keeper, r153).** "Every tower near or far" plus "fading into haze" renders the far city
+as an anonymous beige slab suburb: the renderer gets nothing it can draw at rice-grain size. Ichkaansiho' is recognised
+from a drone or a high roof by these marks; name them in every aerial or skyline scene: (1) broad squat blocks forming an
+even low skyline (the 86 m ceiling; nothing pokes up); (2) a dark horizontal stripe across the middle of each block (the
+hammock floor); (3) a turquoise line under a pale pierced roof screen; (4) from above, a dark square air-court hole in every
+roof; (5) cream, pale grey and ochre with one tower in ten faded achiote pink. The fabric between is hollow-square courtyard
+blocks round shaded courts with one bare tree each; a dark cenote with a pale rim lies by every cluster; the old core is a
+tower-free low band. Near towers get plan, storeys and ratio together ("a broad oblong block about 40 m long, 28 m deep,
+20 storeys, only twice as tall as its long face"); "roof 40 m across" alone rendered 20 m square shafts at 3.5:1. Ground
+under a viaduct is open ("paths passing under it"), or the renderer runs a footpath onto the deck.
+
+**Aerial order and distance (17 Nov 2026, Maya keeper, r153b).** A scene that describes a near cluster first and the
+fabric as "round them" renders tower estates on pads in scrub (failure mode d). In every aerial, write the light first,
+then the continuous courtyard carpet ("covers two thirds of the ground from the bottom edge to the horizon"), and only then
+the near towers "rising out of that carpet". If the sun is behind the camera, also write "out of frame: no sun disc, no
+flare". Detail by distance: beyond about 150 m the Puuc frieze is "a storey-high turquoise and achiote frieze band"
+(asking for triangles there gives nested sawtooth pyramids), and the hammock floor is "one dark open double-height floor
+cut straight across the full width of every face like a missing slice" (two floors were drawn as vertical slot stacks).
+Write height as "twenty window rows" and the viaduct deck as "four storeys up". Add "no murals, graffiti or banners" to
+poor districts: they are worn but kept, never derelict.
+The tower-free old-core band reads only when the camera is within about 4 km of T'Hó or above about 1 km; from
+450 m over Kanasín (9 km out) it sits 3 degrees under the horizon, a few pixels of haze, so leave it out of such frames
+(r153c, passed A-).
+
 ## 7. Other cities (same grammar, lower)
 - Chichén: low town of 2-6 storey G2 and G3; a few G1 of at most 12 storeys only outside the sacred zone's sightlines.
 - Kusamil: low island town of 3-6 storey stuccoed blocks; at most a few G1 of 8-12 storeys inland, never on the shrine

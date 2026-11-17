@@ -622,6 +622,13 @@ Core block: `canon/maya/core_block.txt` (649 chars). Audit: `reviews/citykit_aud
 (r147, section Architecture). Prompt text never uses terrace(d) for buildings, setback, slender, shaft (towers), crest,
 podium, stacked, tier, "garden tower", spire, pagoda, ziggurat, wedding-cake, loggia, balcony, and "pyramid"/"stepped" only
 for Chichén's K'uk'ulkan, the summit temple's base, other cities' sacred zones and "stepped triangles".
+- **Far identity (17 Nov 2026, r153):** every aerial or skyline scene names the five far marks of `canon/maya/city_kit.md`
+  section 6 (even low skyline of broad blocks; dark hammock stripe across each block; turquoise line under a pale roof
+  screen; dark air-court square in every roof; one tower in ten faded achiote pink), plus hollow-square courtyard fabric and a
+  cenote by every cluster. Trains are white with turquoise and red bands (never royal blue).
+- **Aerial order (17 Nov 2026, r153b):** light, then the continuous courtyard carpet, then the near towers "rising out of
+  that carpet"; past about 150 m the frieze is a colour band and the hammock floor is one horizontal slice (city_kit.md
+  section 6, "Aerial order and distance").
 
 ## Exchange and influence (1 Nov 2026; keeper ruling, binding; replaces the purity reading of this canon)
 

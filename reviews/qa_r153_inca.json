@@ -1,0 +1,418 @@
+{
+ "world": "inca",
+ "round": "r153",
+ "image": "renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png",
+ "job": "atlas_above_p1",
+ "key": "fj_inca_atlas_above_1",
+ "verdict": "re-render",
+ "findings": [
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "forensic",
+   "subject": "text",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No legible letters, numbers, logos or flags found at native zoom. The stadium's upper facade band carries a busy glyph-like relief that is illegible at this scale.",
+   "bbox": [
+    960,
+    265,
+    1120,
+    320
+   ],
+   "correct": "Plain bronze louvre plates with one band of a few large separate tocapu cells.",
+   "fix": "none; addressed by the stadium re-render line"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "forensic",
+   "subject": "upscale/sharpening",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The mid and far city (x 400-1100, y 180-330) is crunchy and over-sharpened, with halo ringing on tower edges and the stadium rim, and smeared mosaic-like texture where low fabric should be. It reads as upscaled at 4K.",
+   "bbox": [
+    400,
+    180,
+    1100,
+    330
+   ],
+   "correct": "Clean fine grain falling off into atmospheric haze, with no edge halos.",
+   "fix": "re-render panel: add 'fine film grain, soft natural haze, no sharpening halos'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "forensic",
+   "subject": "object integrity",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "A melted yellow blob, like a sculpture or crane fragment, sits on a court-block roof beside the near towers.",
+   "bbox": [
+    1005,
+    495,
+    1048,
+    520
+   ],
+   "correct": "A roof garden with beds, solar panels and a water tank.",
+   "fix": "retouch, or carried by the re-render"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "forensic",
+   "subject": "object integrity",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "The near white road vehicle is fused, with the cab split from the body, and the mid-avenue vehicles are deformed blobs.",
+   "bbox": [
+    925,
+    535,
+    1000,
+    595
+   ],
+   "correct": "One clean wireless tram on grooved rails in its own paved lane.",
+   "fix": "carried by the re-render"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "forensic",
+   "subject": "lake",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The 'reed lake' is a hard-edged dark rectangle with a straight western edge and a second lighter-blue lobe pasted beside it. It reads as a concrete reservoir or a paste seam, has no reeds, and city fabric continues beyond it.",
+   "bbox": [
+    600,
+    180,
+    770,
+    195
+   ],
+   "correct": "A small irregular reed-fringed lake at the far end of the city, where the built band stops.",
+   "fix": "re-render panel: 'at the far end the city stops at a small irregular reed-fringed lake with green-brown reed beds, open farmland beyond'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The central avenue carries a stream of car-shaped vehicles and a bus on plain asphalt with painted lane lines. No grooved rails, coloured tram lane or charging posts are visible. Canon says no private cars and wireless trams on grooved rails. The 'one thin pale rail line the length of the valley' is not legible in the near and mid ground.",
+   "bbox": [
+    700,
+    290,
+    1000,
+    600
+   ],
+   "correct": "Trams as pale dashes on grooved rails in a lane paved a different colour, beside a separate valley-rail line on a stone embankment or viaduct; no cars.",
+   "fix": "re-render panel: 'the central avenue carries a paired tram track in an ochre-paved lane with tiny pale trams, no cars; beside it the valley rail on a low stone viaduct runs the length of the valley'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "No gondola, viaduct or rack line is in frame. The scale rule asks for trams, gondolas and the rack railway to be visible at once. Only the avenue and a faint straight line toward the lake can be traced, and that line continues both ways.",
+   "bbox": [
+    930,
+    190,
+    1060,
+    240
+   ],
+   "correct": "At least one thin gondola line with slim stone pylons up a lesser hill below the 3,750 m line.",
+   "fix": "world expert to rule whether a 2 km aerial needs gondolas"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "built",
+   "subject": "city kit: towers",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "Near towers (bottom right) show coursed grey stone. But windows are scattered at random, with some round-topped, never in regular trapezoid rows. There are no sky courts and no tocapu band. The mid and far towers, and the tallest cluster (x 800-900, y 200-300), are slim 3-4:1 pale-grey prisms with square punched windows and a ribbed crown on one. They read as generic concrete slab housing, not fitted stone.",
+   "bbox": [
+    540,
+    200,
+    1280,
+    600
+   ],
+   "correct": "Broad 1:1-2:1 grey-stone blocks with regular rows of deep trapezoid windows on every floor and a tree court cut into one face every 4-6 floors, legible even in the distance.",
+   "fix": "re-render panel: paste the kit tower sentence and add 'regular rows of trapezoid windows on every floor; an open double-height court with trees cut into one face every five floors; towers broad, never slim'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "built",
+   "subject": "puma core",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The core round the plaza has 3-6 storey blocks with ruin-like punched windows and roofless enclosures. Towers of 8-12 storeys stand right at the plaza's north-east corner, and core blocks climb the hill flank. Kit: the core is 2 storeys, 8 m cap, no towers.",
+   "bbox": [
+    340,
+    330,
+    760,
+    560
+   ],
+   "correct": "A low, even two-storey core of fitted stone courts with planted roofs, with the first towers starting about 1 km out.",
+   "fix": "re-render panel: 'a 1.5 km ring of low two-storey courts round the plaza, no building in it taller than two storeys, towers only beyond it'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "built",
+   "subject": "Qorikancha",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "The building south of the plaza is a large warehouse with a dark grey low-hipped roof. It has thick chrome-yellow bands on two roof levels, blank concrete-like walls, no curved west wall and no ashlar halls round a court. It reads as a factory with a yellow trim, not the one sacred zone.",
+   "bbox": [
+    595,
+    555,
+    1015,
+    610
+   ],
+   "correct": "A 200 m walled compound of grey ashlar halls round an inner court, with a curved west wall, flat matte bronze roofs and ONE thin gold band, and maize terraces below.",
+   "fix": "re-render panel: paste the kit Qorikancha sentence and add 'its roofs flat and dark bronze, the gold band a single thin line, an inner court open in the middle'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "built",
+   "subject": "Saqsaywaman",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "No three zigzag walls are visible. The green hill left of the core carries long straight contour walls, roofless ruin-like enclosures and core buildings climbing its flank.",
+   "bbox": [
+    0,
+    330,
+    330,
+    560
+   ],
+   "correct": "Three stacked zigzag walls of huge boulders on the green hill directly above the core, an open lawn north of them, and no buildings on it.",
+   "fix": "re-render panel: 'directly above and left of the core, the green Saqsaywaman hill with three long parallel zigzag walls of huge pale boulders and an open lawn, nothing else built on it'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "built",
+   "subject": "stadium",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The oval stadium has a cream membrane ring roof, open centre and correct height below the towers, but its facade is a colosseum arcade: tall piers with round-arched openings in two storeys plus a relief frieze. There is no polygonal andesite foot, no trapezoid gateways and no bronze louvres. It stands in rubble-like low fabric. Canon bans colosseum arcades.",
+   "bbox": [
+    960,
+    265,
+    1120,
+    325
+   ],
+   "correct": "A broad, low bowl with an 8-12 m polygonal stone foot pierced by trapezoid gateways, vertical bronze louvre plates above, and a spoked-wheel cream membrane roof, among 18-20 storey towers.",
+   "fix": "re-render panel: paste the venue sentence: 'polygonal grey andesite foot with trapezoid gateways and matte bronze louvre plates above; never arches or arcades'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "built",
+   "subject": "valley fill / ridges",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Ridges and upper slopes are unbuilt: PASS. But the floor is not built wall to wall. On the right, at the mountain foot (x 1100-1280, y 230-330), the city thins into scattered low fabric and fields with lone towers. The far fabric beyond about 8 km is low small-grain sprawl, not towers. No contour-row buildings are legible on the left slope (only farm-terrace walls).",
+   "bbox": [
+    1100,
+    230,
+    1280,
+    330
+   ],
+   "correct": "Towers in continuous court-block fabric right up to both slope feet for the whole visible length. Thin grey contour-row buildings low on the slopes, bare tawny grass above.",
+   "fix": "re-render panel: 'the floor is built wall to wall to both slope feet for its whole length, never fields or lone towers; thin grey contour-row buildings low on the left slope'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "built",
+   "subject": "scale (4 M)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "About 500-800 towers are legible, and they stop densifying beyond about 8 km. The lake ends the visible city at about 12-15 km. It reads as a city of 1-2 million, not 4 million.",
+   "bbox": [
+    400,
+    180,
+    1280,
+    600
+   ],
+   "correct": "Towers carry on to 30 km, shrinking to a fine grey texture in the haze, with the lake only at the very end.",
+   "fix": "re-render panel: 'the tower field runs unbroken 30 km down the valley, shrinking to fine grey texture, the lake a small dark spot at the very end'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "built",
+   "subject": "copy-paste",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Mid-ground towers repeat a similar slim form and orange top, but there are no exact clones.",
+   "bbox": [
+    540,
+    200,
+    1100,
+    400
+   ],
+   "correct": "Mixed heights and widths.",
+   "fix": "carried by the tower re-render"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "material",
+   "subject": "people",
+   "verdict": "n/a",
+   "severity": "minor",
+   "what": "People are specks on the plaza; no garments are readable.",
+   "bbox": [
+    500,
+    500,
+    700,
+    560
+   ],
+   "correct": "n/a",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "material",
+   "subject": "ornament/identity",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "Three-second identity test fails. No trapezoid windows or tocapu are legible, and the sacred zone and Saqsaywaman are unreadable. Grey slim towers with orange tops in an arid mountain valley read as a Central Asian or Chinese microdistrict, or a Bolivian city, not Tawantinsuyu. Ochre top-floor bands are a uniform cornice on nearly every tower rather than one tower in three.",
+   "bbox": [
+    400,
+    180,
+    1280,
+    600
+   ],
+   "correct": "Broad stone blocks with trapezoid rows and tree courts, a gold-lined bronze Qorikancha and zigzag Saqsaywaman readable at a glance.",
+   "fix": "covered by the tower, Qorikancha and Saqsaywaman re-render lines"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "material",
+   "subject": "vehicles (no private cars)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The avenue is full of car-like vehicles. Canon: no private cars in Qosqo.",
+   "bbox": [
+    700,
+    290,
+    1000,
+    600
+   ],
+   "correct": "Trams, coaches and cycles only.",
+   "fix": "covered by the transport re-render line"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "nature",
+   "subject": "season/vegetation",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Dry-season mid-morning, but the left hill's terraces are lush green to the crest and dense pine- or eucalyptus-like woods cover the near hill. Irrigated terraces may be green, but introduced eucalyptus and pine would be a post-divergence import.",
+   "bbox": [
+    0,
+    50,
+    420,
+    560
+   ],
+   "correct": "Tawny dry-season slopes with green only on irrigated terraces; native queñua and q'olle in place of pine stands.",
+   "fix": "world expert to rule; in re-render say 'native queñua and q'olle trees, no pine or eucalyptus'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "nature",
+   "subject": "sun/shadow",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Camera-facing WSW tower faces are fully lit, which implies the sun is behind the camera (afternoon). A mid-morning sun in the dry season would sit ahead-left (NE) and backlight these faces.",
+   "bbox": [
+    540,
+    330,
+    1280,
+    600
+   ],
+   "correct": "Either an afternoon caption, or mid-morning light that rim-lights the towers.",
+   "fix": "say 'mid-afternoon' in the prompt, or accept"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "nature",
+   "subject": "mountains/snow",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No snow peak is in frame. The right mountain is bare brown, as prompted, and the ridges are bare tawny.",
+   "bbox": [
+    880,
+    40,
+    1280,
+    270
+   ],
+   "correct": "As is.",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "nature",
+   "subject": "water",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "The lake reads as a reservoir with no reed fringe (see forensic).",
+   "bbox": [
+    600,
+    180,
+    770,
+    195
+   ],
+   "correct": "A reed-fringed small lake.",
+   "fix": "covered by the lake re-render line"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "nature",
+   "subject": "animals",
+   "verdict": "n/a",
+   "severity": "minor",
+   "what": "No animals are visible.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "n/a",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "photo",
+   "subject": "grade/texture",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The grade is HDR-like and over-sharpened. Midtones are crunchy and the near towers look too clean and uniform, with no laundry, solar panels or tanks legible on the roofs. Atmospheric perspective is fine at the horizon but missing in the middle distance.",
+   "bbox": [
+    400,
+    180,
+    1280,
+    600
+   ],
+   "correct": "A documentary aerial with fine grain, a softer roll-off, and roof clutter: laundry, solar panels, tanks and trees.",
+   "fix": "re-render panel: add 'roof gardens with laundry, solar panels and water tanks, lived-in clutter; soft natural contrast, no HDR'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "check": "photo",
+   "subject": "altitude/parallax",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "The perspective fits a high oblique aerial. The foreground hill is large but plausible.",
+   "bbox": [
+    0,
+    330,
+    500,
+    720
+   ],
+   "correct": "As is.",
+   "fix": "none"
+  }
+ ],
+ "ranked_departures_from_baseline": [
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "rank": 1,
+   "why": "Slim concrete-looking towers, a warehouse Qorikancha with yellow trim, an arcade stadium, no Saqsaywaman and a reservoir lake: fails the identity test and the city kit"
+  }
+ ],
+ "qa_crops": "work/r153/qa/"
+}

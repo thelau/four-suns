@@ -52,6 +52,9 @@ Storeys at 3.3 m. Roof heights (ridge) per district from city_plan.json.
   flanks only. The roof is a cap: the walls are always taller than the roof. Never a vault starting at the ground or at
   the first floor, never a roof taller than the walls.
 - Ends: the gable end is a flat wall of plain weathered timber whose top follows the arch, timber-louvred under the arch;
+  it is a facade, never a barn end: smooth horizontal mass-timber panels (never vertical boards), windows on every floor
+  like the sides, the arch a low cap much flatter than a half circle filled with horizontal louvres, never a window in the
+  arch (r153b drew dairy barns from board siding, a half-circle arch and a loft window pair; 17 Nov 2026, keeper);
   a door at each end (the longhouse doors) plus stair doors along the sides; **one thin purple-and-white bead line, a hand
   wide at human scale, along the arch**, nothing else on the wall. Each clan house keeps one small rigid clan plaque and an
   elm-bark door-board by its door.
@@ -98,8 +101,8 @@ Storeys at 3.3 m. Roof heights (ridge) per district from city_plan.json.
   two-storey glazed room under a small rounded roof that echoes the city's roofs.** No legs, no open frame, no bracing
   or X, no balconies, no outside stair, no antenna, beacon or flag. The warning speaker sits hidden under the roof; at
   night only the glazed room is dimly lit (dark-sky rule).
-- It appears only in frames that look toward Lake End and only where the kit names it (V2, V3, the anchor, the 2030
-  opening, the tower reference panel); at most 2 of 9 panels in a grid; never as boilerplate, never "in the distance" as
+- It appears only in frames that look toward Lake End and only where the kit names it (V3, the anchor, the 2030
+  opening, the tower reference panel; not V2, see below); at most 2 of 9 panels in a grid; never as boilerplate, never "in the distance" as
   a filler. Frames taken FROM it (V1, the guide's tour) do not show it.
 
 **H5 Venues (added 1 Nov 2026, keeper; Laurent: arenas were too small and looked antique).** Full list, capacities and
@@ -179,11 +182,25 @@ low wooded hills. The lake is behind the camera. This is the dusk and night view
 **V2 From the South Hill top (185 m), looking north-west (about 320 deg); the day panorama.**
 Foreground: the House of Learning's 4-storey blocks round lawn quads (1.3 km). Right of centre and nearer (3 km) the dark
 crowns of the grove rising above 3-storey rows, the Grand Council hall's long low roof on its lawn just left of it
-(3.8 km). Centre (7 km): the near end of the lake with the long interchange vault and the tower standing on the quay as
-one thin closed square tower, the only vertical in the city. Beyond, the narrow lake stretching away north-west to the
-outlet (14 km), 5-storey Salt Springs blocks on its right shore (8 km), the rows along its left shore. Left: the Western
+(3.8 km). Centre (7 km), seen over the roofs: the lake as a wide flat band of bright water low in the haze, about a fifth of the
+frame wide and far wider than it is tall, stretching away north-west to the outlet (14 km), 5-storey Salt Springs blocks on its right shore (8 km), the rows along its left shore. Left: the Western
 Rows running west along the corridor into haze (10 km). Horizon: flat lowland beyond the lake, low wooded hills left.
 Morning light from behind the camera.
+*V2 try 3 geometry (17 Nov 2026, keeper, r153b):* from 75 m up the city cannot fill "the lower two thirds" with its
+nearest roofs at 1.3 km; it fills a thin band. Write the true frame: under the rock the wooded hill crown falls away, the
+South Hill rows begin about 0.6 km out (the nearest whole block about a fifth of the frame wide), long lens. Turn the
+camera to about 330 deg (north-north-west): the east-west rows then run nearly across the frame with their galleried
+south faces to the camera and the gable ends as narrow slanted slivers (at 320 deg the gables faced the camera and read
+as barns); the grove is just right of centre, the hall just left of it, the lake left of centre; sun behind the right
+shoulder. The House of Learning quads are not named (their courtyards drew cross blocks).
+*V2 try 4 (17 Nov 2026, keeper, r153c):* "4-storey blocks" drew 2 storeys (stone ground plus one timber floor) with no
+galleries, and the rows read as barracks. State storeys as stacked window rows plus one gallery rail per timber floor, and
+give far landmarks a frame share too (the hall no wider than one near gable end, the grove about a tenth of the frame).
+*V2 at true scale (17 Nov 2026, keeper, r153):* from 74 m above the water the lake runs straight away from the camera,
+so it is a flat band near the horizon, partly hidden by the Lake End roofs; never a "narrow strip" or "a tenth of the frame"
+(drawn as a 200 m river with a bridge). The tower (70 m at 7 km, about 1/60 of the frame height) and the interchange
+(a 4 px sliver) are too small to read and are left unnamed; named, they were drawn ten times too big (a stone lighthouse
+on a pier). Name only what is at least about 1/30 of the frame at its true distance.
 
 **V3 From a ferry in mid-lake, 2 km off Lake End, looking south-east (about 140 deg); the arrival view.**
 Centre (2.1 km): the tower on the quay, with the interchange vault just behind and right of it; left of centre the long
@@ -226,11 +243,15 @@ league games, and floodlight masts, video walls or ad boards at any venue (H5); 
   end".
 - **Interchange and stations**: "one long tall rounded vault on exposed curved glulam arches, open at both ends, dark
   shingle outside with a glazed ridge strip".
+- **Gable end** (when gables are near enough to read): "a flat end wall of smooth horizontal timber panels with windows on
+  every floor, under a low arch much flatter than a half circle, filled with horizontal louvres". Never "board", "plank",
+  "loft", "round-roof"; prefer a camera that shows the galleried long sides.
 - **Bead ornament on buildings**: "one thin purple-and-white bead line" (Two Row line, Hiawatha-belt line); never "band",
   "frieze", "beadwork" or "wampum band" for anything on a building.
 - **Hearth**: "a low square stone hearth set in the floor on the room's centre line, a small flame under a slim steel
   hood whose flue rises straight to the ridge skylight". Never a hearth "in the wall", never "glass guard".
-- **Carriages and trams**: "a modern low-floor tram with flush sides and wide dark windows"; corridor carriage interior:
+- **Carriages and trams**: "a modern low-floor tram with flush forest-green sides and wide dark windows" (wide views add
+  "under one thin contact wire on slim poles"; the TAIL ban alone drew clerestory streetcars, r153); corridor carriage interior:
   "an open modern carriage: pale elm-veneer walls, wide windows, grey felt seats in pairs, a flat lit ceiling strip,
   aluminium grab poles". Never "panelling", "reading lamps", "heritage", "vintage".
 - **Venue hall** (H5): "one long low rounded vault on exposed paired glulam arches spanning the whole hall, its floor sunk
@@ -241,6 +262,8 @@ league games, and floodlight masts, video walls or ad boards at any venue (H5); 
   on curved glulam ribs, the grass field open to the sky, a thin line of lamps along the canopy's inner edge". Never
   "stadium", "dome", "oval roof", "floodlight", "scoreboard", "jumbotron"; score = "a row of light-beads".
 - **Lake**: "one unbroken sheet of open grey water, the far shore 1.6 km away lined with the same rows behind a park".
+  Far view along the lake (V2): "a wide flat band of bright open water lying low in the haze, far wider than it is tall,
+  unbroken from shore to shore".
 - **Edge and horizon**: "the rows end abruptly at cooperative fields; low wooded hills on the horizon".
 - **Light**: name the weather positively (flat overcast, rain, snow squall, lake mist, harsh noon, blue dusk under low
   cloud); dusk and night skylines look east or north.

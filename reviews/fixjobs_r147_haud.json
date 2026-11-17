@@ -2252,6 +2252,45 @@
    "mix": "L8",
    "added": "2026-11-01 family and the life course (keeper)",
    "influence_note": "rite-adjacent: no EXCHANGE block; the ceremony-rung mix is cast in the scene"
+  },
+  {
+   "id": "arch_t2_p9",
+   "image": "arch_t2",
+   "panel": 9,
+   "priority": 1,
+   "scene": "From the South Hill top, 75 m above the city, looking north-north-west with a long lens on a clear autumn morning; low sun behind the camera's right shoulder, shadows falling away and to the left, haze deepening far off, film grain. Along the bottom edge a grey limestone outcrop and red and yellow maples, slightly soft; nobody on the hill. Below it the wooded hill falls away, and from 600 m out the city fills the frame to the horizon and past both sides, already small: the nearest whole block about a fifth of the frame wide, blocks at mid-frame short grey dashes. Thousands of 4-storey blocks, grey stone ground floor, timber floors with rows of windows, each capped by a low rounded barrel roof of dark elm-bark shingle with ridge skylights, walls always taller than the roof, every ridge at one height. Every block lies the same way, ten times as long as wide, parallel like furrows, its long galleried side facing the camera, so the rows run nearly across the frame, rising gently to the left into haze; no block ends on a street. Gable ends show only as narrow slanted slivers: smooth horizontal timber panels with windows on every floor, under a low arch much flatter than a half circle, filled with horizontal louvres. Between the blocks, by turns, a tram street (two straight tracks in a grass bed, a plain footpath beside) or a garden court with laundry and corn hills drying gold; all unpainted. Small modern low-floor trams with flush forest-green sides and wide dark windows under one thin contact wire per track on slim poles. Just right of centre at 3 km, a dark grove of old eastern white pines with broad flat-topped wind-swept crowns, sky between them, three times as high as the 3-storey rows round it; just left of it, alone on a wide mown lawn, one long low building, oval in plan, whose one great rounded shingle roof rises from low grey stone walls and curves down over both rounded ends. Left of centre, 7 km away, seen over the roofs: one single lake, a flat band of bright open water low in the haze, a fifth of the frame wide, far wider than tall, unbroken from shore to shore, the same rows on both shores, fading north-west into flat lowland. Low wooded hills on the left horizon. People are dark specks.",
+   "ref1": "none",
+   "why": "Opener of the Longhouse Visual edition; the picture exists only as a 1,280 px grid cell (26 Oct), soft full screen. Flagged (r145_haud_92, reviews/opus_haud.json, verified): lattice power pylons and white flat-roofed blocks on the far shore. Keeper look at the cell, 17 Nov 2026: wide purple bead friezes along eaves and gables (city kit section 6), vaults as tall as their 2-3 storey walls (hangars, not H1 blocks), a lake several km wide with a hilly far shore (Onondaga Lake is 1.6 km wide), a wooded spit in the water (reviews/haud_qa3.json). Rebuilt as the city kit V2 day view (South Hill, north-west) with camera height, distances and frame shares; people are specks, so no core block and no wardrobe sheet; no ornament sheet (it spreads friezes); the cell is not passed as a reference (its friezes and proportions would carry over). Supersedes r145_haud_92. Try 1 (r153, 17 Nov 2026, image 120b3a8b) graded C+ by the keeper (reviews/grades_r153_haud.json): stone lighthouse tower about ten times too big, the lake a 200 m river with a low bridge and spits, antique streetcars, a flat-ended hangar for the council hall, short blocks in a two-way courtyard grid, a spruce grove. Try 2: the tower and the interchange are left unnamed (at 7 km the 70 m tower is about 1/60 of the frame height, a pin whose square form cannot read; city kit V2 amended), the lake is described by its true frame shape (a flat band far wider than tall, seen over the roofs), every block lies one way like furrows, modern forest-green trams under wire, the kit's both-ends-rounded hall, white pines named by their crowns, morning shadows away from the viewer. Try 2 (r153b, 17 Nov 2026, image 208288c9) graded B- by the keeper (reviews/grades_r153b_haud.json): trams, oval hall, laundry, walls taller than roofs and level ridges all fixed, but the gable ends read as round-roof barns (vertical boards, near-semicircular arch, a window pair in the arch), a lower-left stack runs across the others, the lake splits into two waters with spits, and the near blocks sit at about 250 m. Try 3 (the last in this batch): camera turned to about 330 deg with a long lens so the galleried long sides face the camera and gable ends are narrow slanted slivers, the gable described as horizontal timber panels with windows under a low flat arch of louvres, the true geometry from 75 m (the wooded hill falls away, the city begins 600 m out, the nearest block a fifth of the frame), one lake left of centre with two plain shores, corn drying gold, broad-crowned pines, sun behind the right shoulder. No refs_last: try 2's near-camera layout and barn gables would carry over (city kit V2 amended).",
+   "influence": false,
+   "ornament": false,
+   "no_core": true,
+   "rung": "skyline",
+   "added": "2026-11-17 Visual edition opener, full-size render (Haudenosaunee keeper)",
+   "tries": [
+    {
+     "try": 1,
+     "wave": "r153",
+     "image": "120b3a8b-84ba-47f3-9097-c4430fa32703",
+     "grade": "C+",
+     "verdict": "NEEDS RE-RENDER"
+    },
+    {
+     "try": 2,
+     "wave": "r153b",
+     "image": "208288c9-abb4-4625-a7b5-9ec2a622ecee",
+     "grade": "B-",
+     "verdict": "NEEDS RE-RENDER"
+    },
+    {
+     "try": 3,
+     "wave": "r153c",
+     "image": "db00987c-6120-4cf2-adde-358ffd03d27c",
+     "grade": "B",
+     "verdict": "NEEDS RE-RENDER; installed as interim opener (replaces the C cell)"
+    }
+   ],
+   "interim_install": "db00987c-6120-4cf2-adde-358ffd03d27c (try 3, B, 17 Nov 2026): replaces the 1,280 px C cell; job stays open, priority 1",
+   "note_next": "Try 3 (r153c, B, reviews/grades_r153c_haud.json) fixed gables, furrow rows, the oval hall, morning light, gold corn and trams: keep those sentences word for word. Try 4 changes only: (1) storeys by count of window rows, never a numeral: 'each long side shows FOUR rows of windows stacked one above another, one in the grey stone ground floor and three in the timber above, each timber floor fronted by its own continuous deck gallery rail with laundry and firewood; the wall about three times as tall as the low rounded roof'; (2) frame shares for far landmarks: 'the Council hall a small long oval no wider than the end of one near block; the grove a small dark clump about a tenth of the frame wide, three times as high as the rows round it'; pines 'sparse soft blue-green tufted needles, irregular asymmetrical flat tops'; (3) 'no other water anywhere in the frame'; 'an unbroken haze horizon on the right'; 'under the arch only horizontal timber louvres, no window in the arch'; (4) trams 'wide dark windows, no lit destination display', 'four bright rail heads at constant gauge, short straight arms, nothing crossing the footpath'; roofs 'repair patches and solar strips on the flanks'. No refs_last (try 3 would carry its 2-storey section). Cut words from the tram and lake sentences to stay under 3,200 characters."
   }
  ],
  "retouch": [],

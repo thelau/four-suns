@@ -23,11 +23,13 @@ kancha towers, 6 to 20 storeys high, on straight sightline avenues, with the her
 are no private cars. Trams run the length of the valley floor, gondola lines climb to the terrace districts, and a rack
 railway crosses the north-west rim. This chapter shows the city from orbit, the air and the rim, by day and night.
 
-### 1. The Qosqo valley from orbit
-In a dry-season satellite view, the city is a grey-ochre band that fills the Huatanay valley floor between brown ridges.
-It ends at the small reed lake of Huacarpay at the south-eastern end. To the north-west lies the farm plain of Anta, and
-along the top of the frame runs the deep green canyon of the Willkamayu (Vilcanota-Urubamba), the Sacred Valley.
-Note: the valley, the lake, the Anta plain and the Willkamayu are ATTESTED geography; the extent of the 2035 city is INVENTED (fact board).
+### 1. The Huatanay valley from the air
+Seen in dry-season daylight from an aircraft high over the south-west rim, the city is a grey-ochre band that fills the
+Huatanay valley floor wall to wall between brown ridges: the low old core and the hill of Saqsaywaman at the near end,
+thousands of broad stone towers beyond, and the band narrowing for 30 kilometres into haze until it ends at the small reed
+lake of Huacarpay. The lower slopes carry contour rows and farm terraces; the ridges above are bare.
+Note: the valley and the lake are ATTESTED geography; the extent of the 2035 city is INVENTED (fact board). Changed from
+a satellite view on 17 Nov 2026 (the album opener needs a photograph, not a map).
 
 ### 2. The puma plan from the air
 The old core is laid out as a long body between two stone-lined streams, the Saphy and the Tullumayu. It tapers to a point

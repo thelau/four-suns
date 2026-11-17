@@ -4368,6 +4368,15 @@
      "fails": 0
     },
     {
+     "id": "atlas_above_p1",
+     "register": "r147",
+     "wave": 8,
+     "priority": 1,
+     "d": "medium",
+     "why": "not graded",
+     "fails": 1
+    },
+    {
      "id": "I9-009",
      "register": "r148",
      "wave": 9,
@@ -6517,16 +6526,6 @@
      "key": false
     },
     {
-     "id": "I6-009",
-     "register": "r145",
-     "wave": 6,
-     "priority": 1,
-     "d": "hard",
-     "why": "Whole valley city at stated size from orbit; failed twice",
-     "fails": 0,
-     "key": false
-    },
-    {
      "id": "I6-010",
      "register": "r145",
      "wave": 6,
@@ -7971,7 +7970,9 @@
      "reason": "city kit view: needs a code-drawn elevation or plan reference first"
     }
    ],
-   "ungraded": []
+   "ungraded": [
+    "atlas_above_p1"
+   ]
   },
   "maya": {
    "queue": [
@@ -12518,6 +12519,15 @@
      "fails": 0
     },
     {
+     "id": "arch_t2_p9",
+     "register": "r147",
+     "wave": 8,
+     "priority": 1,
+     "d": "medium",
+     "why": "not graded",
+     "fails": 1
+    },
+    {
      "id": "r148_haud_01",
      "register": "r148",
      "wave": 9,
@@ -15657,16 +15667,6 @@
      "key": false
     },
     {
-     "id": "r145_haud_92",
-     "register": "r145",
-     "wave": 6,
-     "priority": 3,
-     "d": "hard",
-     "why": "South Hill panorama at scale; no pylons",
-     "fails": 0,
-     "key": false
-    },
-    {
      "id": "r145_haud_94",
      "register": "r145",
      "wave": 6,
@@ -16010,7 +16010,9 @@
      "reason": "waits for the adviser (lacrosse: who plays; story-season custom)"
     }
    ],
-   "ungraded": []
+   "ungraded": [
+    "arch_t2_p9"
+   ]
   }
  }
 }

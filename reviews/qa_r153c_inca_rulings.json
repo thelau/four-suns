@@ -1,0 +1,193 @@
+{
+ "world": "inca",
+ "round": "r153c",
+ "job": "atlas_above_p1",
+ "image": "renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png",
+ "qa": "reviews/qa_r153c_inca.json",
+ "keeper": "Inca keeper",
+ "date": "2026-11-17",
+ "rulings": [
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "forensic/object integrity: tower facades: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Canon T1 bodies are coursed grey andesite in long horizontal courses with deep trapezoid windows in regular rows on every floor; the grid of square tiles is banned and a tower must read as inhabited. Root cause: the v2 drawing varied windows within each tower (multicolour specks) and the prompt asked for weathering, lichen, uneven courses and mixed ages; the model read decay.",
+   "corrected_scene_sentence_for_prompt": "Each tower has one regular rhythm of deep trapezoid bronze-framed windows in straight rows on every floor; only the rhythm changes from tower to tower; walls of long horizontal grey stone courses, clean and well kept.",
+   "canon_rule_added": "canon/inca/city_kit.md section 2 (Wear) and sections 7-8; docs/08-prompt-lessons.md"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "forensic/object integrity: avenue queue: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "No private cars and no carts on Qosqo avenues; carried by the tram sentence.",
+   "corrected_scene_sentence_for_prompt": "Each small pale tram centred on its pair, no cars, no other vehicles in the lanes."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "forensic/object integrity: figure blob: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "No horses in Tawantinsuyu 2035 cities and the d2 slope is garden; a smeared cluster is a render fault. Carried by the re-render.",
+   "corrected_scene_sentence_for_prompt": "none (re-render)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "forensic/upscale/sharpening: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "A documentary aerial rolls off softly into thin dry-season air; the crunch adds to the decay read.",
+   "corrected_scene_sentence_for_prompt": "fine grain, soft contrast, smooth even haze deepening with distance, no HDR, halos or sharpening"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "transport/journey: trams: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Kit rule (r153b): lines serving the walk-only core end at its edge in a loop round a raised stone stop with the charging post. The model drew rails into the plaza and a round grassed dais that is neither stop nor ushnu.",
+   "corrected_scene_sentence_for_prompt": "The avenue's two track pairs end at the core's edge in one loop round a long raised stone platform beside the rails; no rails in the core or the plaza."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "transport/mechanics: tram rails: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "One straight pair per direction on a sightline avenue; carried by the existing sentence.",
+   "corrected_scene_sentence_for_prompt": "two straight pairs of grooved rails in an ochre-paved lane, each small pale tram centred on its pair"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "transport/mechanics: near viaduct: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "A viaduct that starts at a blank wall and carries no track fails the journey test; there is no rail line along the core's edge.",
+   "corrected_scene_sentence_for_prompt": "Drop it; no viaduct near the core."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "transport/journey: valley rail (far viaduct): FAIL (minor)",
+   "ruling": "ADAPT",
+   "in_world_reason": "The valley rail is right in place but kit viaducts are flat lintel beams on corbelled andesite piers; 'low stone viaduct' summoned a Roman aqueduct. Try 2's 'down the floor on a low viaduct of stone piers' drew no arches.",
+   "corrected_scene_sentence_for_prompt": "The valley rail runs down the right of the floor on flat stone lintel beams over square stone piers, no arches.",
+   "canon_rule_added": "canon/inca/city_kit.md section 7 (viaduct and river wording); docs/08-prompt-lessons.md"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "built/city kit: tower facades and windows: FAIL (critical)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Critical. A thriving 4 M capital built by ayllu crews is maintained as a duty of mit'a; nothing in Qosqo reads abandoned. Same root cause as the facade finding.",
+   "corrected_scene_sentence_for_prompt": "Each tower has one regular rhythm of deep trapezoid bronze-framed windows in straight rows on every floor; only the rhythm changes from tower to tower; walls of long horizontal grey stone courses, clean and well kept; no gold or yellow on any tower.",
+   "canon_rule_added": "canon/inca/city_kit.md section 2 (Wear)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "built/city kit: sky courts: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Kit: one double-height court across one face every 4-6 floors, the block continuing above at the same width; a full-height slot reads as a collapsed bay. Try 2's 'a dark band across the tower' drew it right.",
+   "corrected_scene_sentence_for_prompt": "every five floors an open double-height court with trees and laundry cut across the full width of one face, a dark horizontal band across the tower"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "built/towers on Saqsaywaman slope / d2: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "d2 holds panaca courts of 3-5 storeys in gardens; towers never stand on a slope.",
+   "corrected_scene_sentence_for_prompt": "Behind and beside Saqsaywaman only low three-storey courts in gardens, no towers."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "built/puma core depth: FAIL (major)",
+   "ruling": "ADAPT",
+   "in_world_reason": "d1 is about 2 km deep. The geometry allows it (from 600 m at 20 degrees down, a core from 1 to 3 km out fills the band from about a quarter to two thirds of frame height), but the model ignores distances; say it in frame terms instead of tilting (a 35 degree tilt would lose Ausangate).",
+   "corrected_scene_sentence_for_prompt": "The lower half of the frame holds only the low two-storey core; no building taller than two storeys below the middle of the frame; the towers begin above it.",
+   "canon_rule_added": "canon/inca/city_kit.md section 7 (core extent in aerials, frame wording)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "built/Qorikancha: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "L1 is a kancha: separate halls round one open paved court, the curved wall at the west end, a lane between the compound and Haukaypata. Two tries drew it wrong (ring roof, then an L-range opening on the plaza).",
+   "corrected_scene_sentence_for_prompt": "the Qorikancha, a small square open paved court enclosed by four separate long halls, one on each side, the curved wall at its west end, a lane between it and the plaza"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "built/Saqsaywaman: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Saqsaywaman's identity from the air is its salients. Major, not blocking: three walls of pillowed boulders on an open lawn already name the place.",
+   "corrected_scene_sentence_for_prompt": "seen from above, each of the three walls zigzags in and out in deep sharp V-shaped points every few boulders, like the teeth of a saw"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "built/round-arched viaducts: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Round arches are on the kit BAN list; duplicate of the two viaduct findings.",
+   "corrected_scene_sentence_for_prompt": "on flat stone lintel beams over square stone piers, no arches"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "built/valley fill: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Valley rule: the floor is built wall to wall to both slope feet; carried by the river ruling.",
+   "corrected_scene_sentence_for_prompt": "The towers fill the valley floor wall to wall up to both slope feet."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "built/ushnu / round dais: QUESTION (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Neither canon object: the ushnu is a knee-high square dais of two low steps with a basin, and a mast in the plaza reads as a flagpole. Remove it; the ushnu is too small to name at this distance.",
+   "corrected_scene_sentence_for_prompt": "no round dais, no mast in the plaza"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "material/vehicles (no private cars): QUESTION (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "No private cars by canon; carried by the tram sentence.",
+   "corrected_scene_sentence_for_prompt": "no cars, no other vehicles in the lanes"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "material/identity (three-second test): FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The valley, glacier and Saqsaywaman still name the world, but half the frame reads post-disaster; the opener must read as a living capital. Carried by the facade sentence.",
+   "corrected_scene_sentence_for_prompt": "clean well-kept stone, crisp window rows, laundry and trees in the sky courts"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "material/ornament / gold: QUESTION (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Gold belongs to the Qorikancha's one thin band only. The flecks come from the drawing's coloured window specks plus 'lichen'; at 4K they read as gold leaf.",
+   "corrected_scene_sentence_for_prompt": "no yellow or gold on any tower; the curved wall's one thin gold band is the only gold in the city"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "nature/river / Huatanay (is it canon?): FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Not canon. The Huatanay runs in a straight stepped stone channel among the Rimaqpampa towers (d7), crossed by flat footbridges; it is never a wild river in a ravine. Naming the valley rail 'along the right slope foot' gave the model a gorge to fill.",
+   "corrected_scene_sentence_for_prompt": "No open river: the Huatanay is a narrow straight stone-lined channel among the towers, crossed by flat stone footbridges.",
+   "canon_rule_added": "canon/inca/city_kit.md section 7; docs/08-prompt-lessons.md"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "nature/trees: FAIL (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Repeat fault: conifer and eucalyptus stands read as our-world Cusco plantations; Tawantinsuyu planted queñua, q'olle and molle. Move the ban into the NEVER list rather than the scene.",
+   "corrected_scene_sentence_for_prompt": "scattered broad low round-crowned native trees; NEVER list: conifers, eucalyptus"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "nature/valley form: QUESTION (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The floor is flat and built; carried by the river ruling.",
+   "corrected_scene_sentence_for_prompt": "none (carried)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "finding": "photo/texture/weathering: FAIL (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Over-weathering is the cause of the critical. Wear in a maintained mit'a city is light and even.",
+   "corrected_scene_sentence_for_prompt": "Remove 'weathered', 'uneven courses', 'rain streaks', 'lichen', 'mixed ages'; add 'clean well-kept stone, crisp window rows'.",
+   "canon_rule_added": "canon/inca/city_kit.md section 2 (Wear), section 7 (tower sentence), section 8"
+  }
+ ],
+ "correlation": "Every major traces to two inputs: the v2 structure drawing plus weathering words (facades, gold flecks, identity) and the viaduct/rail placement wording (river gorge, arches, valley fill). Fixing the facades with 'clean well-kept' keeps the ochre/rust plaster towers and roof gardens; dropping the river keeps the Huatanay canon (d7 stone channel); lintel-beam viaducts match the kallanka grammar of stations. No wardrobe or economy consequence (people are specks; trams only).",
+ "decision": {
+  "install_try2_in_p1": "YES. Try 2 (386e92fe, B+) goes into panel 1 now; it beats the live eye-level street scene under an orbit caption. Job atlas_above_p1 stays open for an A-level try.",
+  "visual_edition_opener": "NO. The edition keeps opening on p3 (Ausangate dusk) until an aerial grades A- or better; try 2's near-third Qorikancha reads as a ring-roofed velodrome and its towers as one punched-card estate, too visible for the first picture. Try 2 stays out of the album (update the p1 exclusion reason).",
+  "p1_label": "The Huatanay valley from the air",
+  "p1_text": "From above the boulder walls of Saqsaywaman, the low stone courts of the old core give way to broad grey-stone towers with roof gardens, filling the floor of the Huatanay valley for some 30 km. About 4 million people live here, and far down the valley rise the glaciers of Apu Ausangate."
+ },
+ "summary": "Try 3 graded C+, below try 2 (B+). 24 findings ruled: 22 ACCEPT, 2 ADAPT (lintel viaduct, core depth in frame terms), none rejected. Cause: the v2 drawing's per-window variation and the weathering words drew a derelict estate; the rail-at-slope-foot wording drew a river gorge and aqueduct. Canon: Wear rule, tower sentence, reference line, viaduct and river wording, core-in-frame wording."
+}

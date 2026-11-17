@@ -294,3 +294,9 @@ Krea runs only when Laurent asks, ten pictures a batch, in this order: city kit 
 
 ## Wave 11 (r150, 14 Nov 2026): resolution only
 421 pictures that are approved but exist only inside their grid (about 1,280 px wide): mexica 89, inca 144, maya 95, haud 93 (reviews/fixjobs_r150_<w>.json, built by work/resolution_queue.py). Lowest priority, after waves 6 to 10. 161 scenes are empty: the world expert writes them before a build. Each new picture goes through QA and grading like any other. Queue total: 1,746.
+
+## Tawantinsuyu Visual edition opener (17 Nov 2026)
+work/r153b_inca/jobs.json: atlas_above_p1 (register r147), try 2 of the daylight aerial of the whole Huatanay valley (try 1, r153, graded C: reviews/grades_r153_inca.json). City-kit V1 camera behind Saqsaywaman; refs_last = the two code-drawn tower references in work/qosqo_tower_refs/ (local paths, the renderer uploads them). Render first in the next Inca batch; it supersedes r145 I6-009 (satellite plate).
+
+## Longhouse Confederacy Visual edition opener (17 Nov 2026)
+work/r153_haud/jobs.json: arch_t2_p9 (register r147), "Onondaga from the hills above the rows", full size, city kit V2 day view from the South Hill; text only, no references. Render first in the next Longhouse batch; it supersedes r145_haud_92 (removed from work/r145_haud_11).

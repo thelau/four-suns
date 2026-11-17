@@ -1,0 +1,30 @@
+[
+ {
+  "key": "fj_inca_atlas_above_1",
+  "try": 3,
+  "verdict": "NEEDS RE-RENDER",
+  "grade": "C+",
+  "image_id": "ad52c66c-851d-4f26-85d5-30eae31fca16",
+  "uses_elevation": false,
+  "accuracy_evolution": "accuracy C+ (derelict tower field, non-canon river gorge, arched viaducts, towers on the d2 slope; core and Qorikancha still off) / evolution C (half the frame reads as a ruined post-disaster estate, not a living 2035 capital)",
+  "faults": [
+   "built (critical): towers of square stone tiles with random holes, melted openings, gold flecks and full-height gash sky courts; reads derelict",
+   "nature (major): a wild braided river in a ravine along the right slope foot (canon: a straight stone channel in d7)",
+   "transport (major): two round-arched aqueduct viaducts, one starting at a blank wall; rails run into the plaza, no stop",
+   "built (major): six towers on the Saqsaywaman slope (d2); core still about 300 m deep; Qorikancha an L-range open to the plaza",
+   "built (major, not blocking): Saqsaywaman walls straight runs without salients",
+   "minor: round grassed dais with a mast, smeared vehicle string, brown blob, conifers and eucalyptus, crunch"
+  ],
+  "gains_over_try2": "three boulder walls on an open lawn, a taller Wanchaq cluster, one gold band on the curved wall only, laundry in the sky courts, clustered crowds, clean near tram pair",
+  "voices": {
+   "historian": "Saqsaywaman is better than try 2 (pillowed boulders, three walls), still without its saw teeth; the Qorikancha has lost its court, the one thing that makes it a kancha.",
+   "futurist": "A city of 4 million under a mit'a maintenance duty does not let its stone rot; this reads as our world's post-collapse imagery, which this world never had.",
+   "urban planner": "Scale 4/5 (hundreds of towers to the valley neck), urbanity 2/5 (laundry and trams present, but facades read uninhabited and a gorge cuts the floor), shot design 3/5 (V1 framing good; core squeezed into a strip, towers crowd the plaza). Weakest: the tower field.",
+   "transport": "Near tram pair now buildable; the line has no terminus, and both viaducts fail: one comes from nowhere, both are Roman arches.",
+   "production design": "The redrawn reference was the wrong lever: variation inside a facade reads as damage. Variation belongs between towers, finish stays clean.",
+   "continuity": "People specks (n/a). T1 form in sync; T1 body and openings drift (tile grid, random windows); T1 sky courts drift (vertical slots); T2 core drift (depth); L1 drift (no court); L4 drift (straight); d2 drift (towers); supports drift (arches)."
+  },
+  "replaces": "Not installed. Try 2 (386e92fe, B+) goes into renders/current/inca/atlas_above.jpg p1 instead, per the r153b fallback rule; the job stays open for an A-level try.",
+  "evolution": "try 1 C -> try 2 B+ -> try 3 C+. Next approach recorded in reviews/fixjobs_r147_inca.json (atlas_above_p1.next_try)."
+ }
+]

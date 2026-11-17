@@ -1,0 +1,137 @@
+{
+ "world": "inca",
+ "round": "r153b",
+ "job": "atlas_above_p1",
+ "image": "renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png",
+ "qa": "reviews/qa_r153b_inca.json",
+ "keeper": "Inca keeper",
+ "date": "2026-11-17",
+ "rulings": [
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png)",
+   "finding": "forensic/object: smeared dark and white blob queue in the upper tram lane (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "No private cars and no carts on Qosqo avenues; the lane holds trams only. Carried by the tram line.",
+   "corrected_scene_sentence_for_prompt": "Tree-lined avenues carry two straight pairs of grooved rails in an ochre-paved lane, each small pale tram centred on its pair, no cars"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png)",
+   "finding": "forensic/object: cream smear and pale tick mark on the Qorikancha roof (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The Qorikancha roof is plain matte bronze; gold is one thin band only. Carried by the Qorikancha sentence.",
+   "corrected_scene_sentence_for_prompt": "flat dark matte bronze roofs, one thin gold band on the curved wall"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png)",
+   "finding": "forensic/upscale: crunchy mid-ground, mottled haze round the glacier (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "A documentary aerial rolls off softly into thin dry-season air.",
+   "corrected_scene_sentence_for_prompt": "fine grain, soft contrast, smooth even haze deepening with distance, no HDR or halos"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png)",
+   "finding": "transport/journey: tram lane dead-ends at a kerb in front of the Qorikancha (major)",
+   "ruling": "ADAPT",
+   "in_world_reason": "The puma core is walk-only and trams are stop-charged without wires, so a line serving the core terminates at its edge in a loop round a raised stone stop with the charging post; it never runs into the core.",
+   "corrected_scene_sentence_for_prompt": "at the core's edge the tracks loop round a raised stone tram stop",
+   "canon_rule_added": "canon/inca/city_kit.md section 7 (tram ends), docs/canon/inca.md Qosqo aerials"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png)",
+   "finding": "transport/mechanics: 6-10 wavy, merging rails; trams across them (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Grooved rails are laid straight on Inca sightline avenues; one pair per direction.",
+   "corrected_scene_sentence_for_prompt": "two straight pairs of grooved rails in an ochre-paved lane, each small pale tram centred on its pair"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png)",
+   "finding": "transport/mechanics: viaduct a tall concrete deck on round columns (minor)",
+   "ruling": "ADAPT",
+   "in_world_reason": "Kit viaducts are low, stone-clad, flat beams on corbelled andesite piers; at the slope foot it is placed right. Prompt budget allows only 'low stone viaduct'; a residual concrete look will be tolerated as minor.",
+   "corrected_scene_sentence_for_prompt": "The valley rail runs along the right slope foot on a low stone viaduct."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png)",
+   "finding": "built: identical window grid on every tower, punched-card estate read (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Canon T1: regular rows within a tower, but bronze frames set deep, irregular course heights, wear and mixed ages; a 4 M city built over 80 years by ayllu mit'a crews never repeats one facade. Root cause: both code-drawn references carried one grid. Drawings redrawn with a rhythm per building; only the oblique attached.",
+   "corrected_scene_sentence_for_prompt": "Window size and spacing differ tower to tower: deep trapezoid bronze-framed panes, some catching the sky, some lit, some curtained; uneven courses, rain streaks, lichen, ochre or rust upper floors on one tower in three, mixed ages.",
+   "canon_rule_added": "work/qosqo_tower_refs/draw_refs.py v2; canon/inca/city_kit.md section 8; docs/08-prompt-lessons.md"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png)",
+   "finding": "built: even 12-15 storey plateau, no Wanchaq cluster (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Heights 6-20 by district; Wanchaq 18-20 is the tallest cluster and must read right of centre in V1.",
+   "corrected_scene_sentence_for_prompt": "Heights mix eight to sixteen storeys; right of centre, 5 km off, a close cluster of twenty-storey towers clearly taller."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png)",
+   "finding": "built: Saqsaywaman four or five near-straight walls reading as terraces (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Saqsaywaman is the one fortress echo in the valley; its identity is three walls of sharp salients of pillowed polygonal boulders.",
+   "corrected_scene_sentence_for_prompt": "three walls one above another, each a continuous sawtooth of many sharp angles like a saw blade, of giant pale pillowed polygonal boulders, nothing built on it",
+   "canon_rule_added": "canon/inca/city_kit.md section 7 (Saqsaywaman wording)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png)",
+   "finding": "built: core only 0.5 km, towers 300 m from the plaza (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "d1 (city_plan.json) is about 6 km2 and runs some 1.5 km south-east of Haukaypata; towers stand only beyond it, about 1 km past the Qorikancha. Towers at the plaza break the 1532-heights rule of the core.",
+   "corrected_scene_sentence_for_prompt": "Lower centre and right, the bottom third of the frame: the low puma core, 2 km deep ... Towers begin 1 km beyond the Qorikancha",
+   "canon_rule_added": "canon/inca/city_kit.md section 7 (core extent in aerials)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png)",
+   "finding": "built: Qorikancha as one racetrack ring roof round an overgrown court (QUESTION, major)",
+   "ruling": "ADAPT",
+   "in_world_reason": "The Qorikancha is kancha grammar: separate one-room halls round a paved court, linked by walls, the famous curved wall at the west end only. A continuous ring roof is a velodrome (Wanchaq has one) and confuses the one sacred zone with a venue.",
+   "corrected_scene_sentence_for_prompt": "the Qorikancha, four separate long ashlar halls round one open paved square court, joined by plain walls, a curved wall at the west end only, flat dark matte bronze roofs, one thin gold band on the curved wall",
+   "canon_rule_added": "canon/inca/city_kit.md section 7 (Qorikancha aerial plan), docs/canon/inca.md"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png)",
+   "finding": "built: one tower design repeated (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Carried by the window-variation line and the redrawn references.",
+   "corrected_scene_sentence_for_prompt": "(window sentence above)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png)",
+   "finding": "material/ornament: gold on both rims and a second roof plate; ochre solar rim (QUESTION)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Gold only as ONE thin band on the single sacred zone; placing it on the curved west wall names exactly where.",
+   "corrected_scene_sentence_for_prompt": "one thin gold band on the curved wall"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png)",
+   "finding": "nature: dark conifer stands on slopes and in the core (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "No pine or eucalyptus ever reached this Andes; slope trees are scattered native queñua, q'olle, aliso, molle, broad and round-crowned.",
+   "corrected_scene_sentence_for_prompt": "scattered round-crowned native trees"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png)",
+   "finding": "nature: steep slopes and V-shaped far valley (QUESTION)",
+   "ruling": "REJECT",
+   "in_world_reason": "From V1 the Huatanay floor is broad and built wall to wall; the flanks really rise 400-600 m within 2 km, and the far narrowing is the true valley neck toward Saylla. The lesson against gorges concerns the floor, which reads flat here.",
+   "corrected_scene_sentence_for_prompt": "(no change)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/386e92fe-e3d5-4224-8453-4dd7a93ee633.png)",
+   "finding": "photo/texture: clean uniform facades, pasted sky-court trees, evenly sprinkled plaza crowd (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Sky courts are lived-in kanchas (laundry, plants); crowds gather unevenly.",
+   "corrected_scene_sentence_for_prompt": "every five floors a double-height open court with trees and laundry cut into one face ... uneven clusters of tiny people"
+  }
+ ],
+ "correlation": "The tram loop sits at the core's edge, which is now also where the towers stop: one boundary carries walk-only core, transit end and height change, as in the kit. Window variation stays inside canon T1 (trapezoid rows on every floor; no blank walls, which would read as keeps). Gold confined to the curved wall keeps the one-sacred-zone rule legible from the air. No wardrobe in frame (people are specks), so the core block and sheets stay off.",
+ "canon_rules_added": [
+  "canon/inca/city_kit.md section 7: Qorikancha aerial plan, Saqsaywaman wording, core extent",
+  "canon/inca/city_kit.md section 8: structure references v2, oblique only for whole-valley aerials",
+  "docs/canon/inca.md: Qosqo aerials r153b additions",
+  "docs/08-prompt-lessons.md: r153b lesson",
+  "docs/02-decisions-log.md: 17 Nov r153b entry"
+ ],
+ "summary": "Try 2 graded B+: the tower kit, trams, no cars, landmark placement and scale now hold. Five majors stop a pass at the A+ bar: one window grid on every tower (traced to the code-drawn references, now redrawn with a rhythm per building), near-straight Saqsaywaman walls, towers at the plaza, a ring-roof Qorikancha and wavy rails dead-ending at the core. Try 3 (last in batch) built in work/r153c_inca (2,996 chars, oblique reference only). If try 3 grades below B+, install try 2."
+}

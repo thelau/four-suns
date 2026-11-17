@@ -1,0 +1,770 @@
+[
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "forensic",
+  "subject": "text / pseudo-script",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Hand-lettered-looking white banners with dark pseudo-letter blocks hung on a courtyard block parapet and court wall (native ~2800-3170, 1970-2130), plus graffiti-tag scribbles on the colonnade cornice bands of the front towers (native ~1740-2080, 1420-1560) and murals on court walls. Not legible; reads as protest banners and tags on zoom.",
+  "bbox": [
+   933,
+   657,
+   1057,
+   710
+  ],
+  "correct": "Plain laundry cloths and plain turquoise/achiote cornice bands, no marks.",
+  "fix": "re-render panel (fold in): 'laundry cloths are plain single colours; walls clean stucco, no graffiti, no banners'"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "forensic",
+  "subject": "physics / light",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Sun disc in frame top-left (native ~0-200, 20-200) while the camera-facing tower faces are warmly front-lit: light comes from behind the camera and from the sun in front at once. Also impossible at 'first light looking west'. The prompt's 'sun behind the camera' was ignored.",
+  "bbox": [
+   0,
+   0,
+   90,
+   75
+  ],
+  "correct": "Sun out of frame behind the camera, pale hazy sky without disc or flare.",
+  "fix": "re-render panel: Lead with extent: 'one continuous city: a pale carpet of 3-6 storey flat-roofed courtyard blocks fills two thirds of the ground from the camera to the horizon; tower clusters rise out of that carpet every kilometre; forest only as narrow bare grey strips 300-800 m wide between districts'; and light: 'camera faces west, the sun is low in the EAST behind the camera and out of frame; long shadows point away from the camera'."
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "forensic",
+  "subject": "anatomy / people",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "People are 3-10 px specks on plazas, streets and dirt paths; no merged or floating figures at native zoom.",
+  "bbox": [
+   180,
+   430,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "forensic",
+  "subject": "object integrity: frieze",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Frieze triangles under the roofs vary in size and spacing, contain a nested smaller triangle, and smear at corners (native 2230-2650, 1260-1380).",
+  "bbox": [
+   743,
+   420,
+   883,
+   460
+  ],
+  "correct": "A regular row of equal solid stepped triangles.",
+  "fix": "re-render panel (fold into material ornament fix)"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "forensic",
+  "subject": "object integrity: towers and roofs",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Mid-distance towers (native 1700-2600, 700-1000) show smeared, burnt-looking and missing window cells; a damaged smeared solar array on the front tower roof (native ~2330, 1290).",
+  "bbox": [
+   566,
+   233,
+   866,
+   333
+  ],
+  "correct": "Clean even window rows; intact panel arrays.",
+  "fix": "re-render panel (fold in)"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "forensic",
+  "subject": "upscale softness / posterisation",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Far third (native y 250-600) is soft, painterly mush at native size; sky gradient smooth, no banding.",
+  "bbox": [
+   0,
+   83,
+   1280,
+   200
+  ],
+  "correct": "Haze softening only, with readable roof lines.",
+  "fix": "none (accept as haze) or re-render"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "forensic",
+  "subject": "grid integrity",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "Single frame; no gutters or seams found.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "transport",
+  "subject": "support and guidance: near viaduct train",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Six-car white train with turquoise and red bands sits on the near track of a double-track deck, wheels on the rails, aligned; rails visible ahead of the cab.",
+  "bbox": [
+   25,
+   355,
+   460,
+   430
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "transport",
+  "subject": "support: yellow work car",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "A small yellow work/maintenance car sits on the near-viaduct deck behind the mid cluster (native ~2180-2250, 930-950), on the track.",
+  "bbox": [
+   727,
+   310,
+   750,
+   317
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "transport",
+  "subject": "continuity",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Near viaduct runs from the left frame edge to the right frame edge; far viaduct runs from behind a mid cluster (curving in near native 1700-1900, 400) to the right edge.",
+  "bbox": [
+   0,
+   140,
+   1280,
+   500
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "transport",
+  "subject": "power and control",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "what": "No catenary on either viaduct; third rail or embedded supply would fit but is not readable.",
+  "bbox": [
+   0,
+   230,
+   1280,
+   470
+  ],
+  "correct": "No wires (third rail) or one clean catenary.",
+  "fix": "expert ruling; no action if third rail is canon"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "transport",
+  "subject": "scale",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "what": "Piers read about 20-25 m tall against 1.7 m walkers (canon 12 m); spans about 60 m. Buildable as a box girder, but taller than canon.",
+  "bbox": [
+   30,
+   330,
+   560,
+   500
+  ],
+  "correct": "Deck about 12 m up, piers every 30-40 m.",
+  "fix": "expert ruling; fold in 'deck 12 m up, four storeys high'"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "transport",
+  "subject": "platform / interior / water / cable",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "No station, interior, water or cable transport in frame.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "transport",
+  "subject": "wear and context",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Viaduct deck and parapets are plain grey concrete; the canon white lime stucco and the stepped-triangle collar band on the parapet are missing (same as try 1).",
+  "bbox": [
+   0,
+   230,
+   1280,
+   470
+  ],
+  "correct": "White stucco deck with a thin turquoise-and-achiote stepped-triangle band on the parapet.",
+  "fix": "re-render panel (fold in)"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "transport",
+  "subject": "journey: train",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Comes in from the left edge across the cenote forest, continues right behind the near cluster to the right edge; can get there.",
+  "bbox": [
+   0,
+   230,
+   1280,
+   470
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "transport",
+  "subject": "journey: pedestrians",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Dirt paths pass under the near viaduct between piers (fixed since try 1); walkers reach the cluster plazas.",
+  "bbox": [
+   0,
+   420,
+   560,
+   560
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "transport",
+  "subject": "mechanics",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Near viaduct traced edge to edge: one deck depth, no kink or step at piers, a pier under every span, same bearing either side of the near cluster. Far viaduct traced from its curve behind the mid cluster to the right edge: continuous, regular piers. Slight waviness of the near parapet right of x 900 only on zoom.",
+  "bbox": [
+   0,
+   140,
+   1280,
+   500
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "built",
+  "subject": "scale (6 M) / continuous city",
+  "verdict": "FAIL",
+  "severity": "critical",
+  "what": "The city reads as separate tower towns in scrubland: each cluster of 6-10 towers sits on a small pad of low blocks inside unbroken grey-olive forest, with roughly 25 % of the ground built against the kit's 64 %. This is the kit's failure mode (d) ISOLATION; reads as satellite estates around a small town, not one city of six million.",
+  "bbox": [
+   0,
+   80,
+   1280,
+   720
+  ],
+  "correct": "A continuous pale carpet of courtyard blocks to the horizon, clusters rising out of it every kilometre, forest only as narrow corridors and cenote parks.",
+  "fix": "re-render panel: Lead with extent: 'one continuous city: a pale carpet of 3-6 storey flat-roofed courtyard blocks fills two thirds of the ground from the camera to the horizon; tower clusters rise out of that carpet every kilometre; forest only as narrow bare grey strips 300-800 m wide between districts'; and light: 'camera faces west, the sun is low in the EAST behind the camera and out of frame; long shadows point away from the camera'."
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "built",
+  "subject": "tower form: tiered / ledges",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Near and far towers have straight walls from street to roof; no setbacks, crowns, spires or podiums wider than the tower.",
+  "bbox": [
+   180,
+   140,
+   1230,
+   610
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "built",
+  "subject": "tower proportion and plan",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Near towers are broad (good, about 1.3-1.6:1 height to face, fixed since try 1) but near-square in plan (about 28 x 28 m, not 40 x 28) and only 12-14 storeys, below the Kanasín 20-25 band and the 20 asked.",
+  "bbox": [
+   555,
+   330,
+   1225,
+   610
+  ],
+  "correct": "Oblong blocks 40 m by 28 m, 20 storeys, still only twice as tall as the long face.",
+  "fix": "re-render panel: keep the plan/ratio sentence, add 'twenty window rows on every face'"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "built",
+  "subject": "roof air-court",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Every near tower roof shows a dark square central air-court hole (fixed since try 1).",
+  "bbox": [
+   580,
+   330,
+   1225,
+   440
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "built",
+  "subject": "roof screen",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Roof edge is a plain solid low parapet; no one-storey pierced lattice screen.",
+  "bbox": [
+   580,
+   330,
+   1225,
+   440
+  ],
+  "correct": "A one-storey pierced lattice screen round the roof edge, panels tilted behind it.",
+  "fix": "re-render panel (fold in)"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "built",
+  "subject": "hammock floors",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Hammock voids are drawn as a vertical column of dark glazed loggias up one side of a face (front tower, native 1950-2000, 1250-1700) or 3-4 short dark slots on part of a face (right towers); never one or two double-height floors cut across a whole face. Far towers show no hammock stripe at all.",
+  "bbox": [
+   580,
+   380,
+   1170,
+   590
+  ],
+  "correct": "One or two dark double-height open floors running the full width of a face, hammocks and laundry inside, wall continuing above at the same width.",
+  "fix": "re-render panel: 'two dark open horizontal floors each cut straight across the full width of every face, like a missing slice'"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "built",
+  "subject": "colonnaded ground floor",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Every near tower stands on a colonnade of turquoise-and-achiote banded square pillars inside its footprint (fixed since try 1).",
+  "bbox": [
+   555,
+   460,
+   1225,
+   610
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "built",
+  "subject": "windows",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Deep square windows in even rows on every face of the near towers.",
+  "bbox": [
+   580,
+   380,
+   1225,
+   590
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "built",
+  "subject": "low fabric (G2)",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Courtyard blocks are hollow squares with one bare tree and colonnaded fronts (better than try 1) but only 2 storeys (3-6 asked, Kanasín densest), and they form a thin ring round each cluster instead of a fabric.",
+  "bbox": [
+   130,
+   470,
+   1280,
+   720
+  ],
+  "correct": "3-6 storey hollow-square blocks filling every gap between and beyond the clusters.",
+  "fix": "re-render panel (fold into scale sentence)"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "built",
+  "subject": "far skyline identity",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Far clusters are generic beige/pink slab estates: no hammock stripe, turquoise line barely visible, no roof screens; several mid towers look burnt-out (black window holes). Even low skyline and colour mix pass.",
+  "bbox": [
+   0,
+   90,
+   1280,
+   300
+  ],
+  "correct": "Each far block shows a dark horizontal stripe across its middle and a turquoise line under a pale roof screen.",
+  "fix": "re-render panel (fold in)"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "built",
+  "subject": "dome and needle on the far plain",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "A white dome with a finial on the far plain (native ~2265-2345, 335-365; G3 'never a dome') and a slender needle/obelisk poking above the horizon (native ~1730-1745, 235-285; 'nothing pokes up').",
+  "bbox": [
+   575,
+   78,
+   785,
+   122
+  ],
+  "correct": "Only flat-roofed long low halls; nothing above the even skyline.",
+  "fix": "re-render panel: add 'no dome, no spire, no obelisk anywhere'"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "built",
+  "subject": "arches in old core",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "The long low buildings of the distant old-core band show rows of round-arched openings (native ~1680-2090, 360-385); round arches are banned.",
+  "bbox": [
+   560,
+   120,
+   697,
+   128
+  ],
+  "correct": "Square colonnades and stepped corbel arches.",
+  "fix": "re-render panel (fold in)"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "built",
+  "subject": "old core band",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "A wide low tower-free band reads in the centre distance as asked.",
+  "bbox": [
+   480,
+   95,
+   900,
+   140
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "built",
+  "subject": "clones / lone towers",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "No exact clones; no tower stands alone (but see scale: clusters stand alone).",
+  "bbox": [
+   0,
+   80,
+   1280,
+   610
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "built",
+  "subject": "cenotes",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "A cenote with a pale limestone rim by most clusters.",
+  "bbox": [
+   60,
+   240,
+   1280,
+   400
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "material",
+  "subject": "ornament: frieze triangles",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "The under-roof band is turquoise with achiote triangles, but they are plain sawtooth triangles, each with a smaller nested triangle inside (reads as little pyramids or a generic southwestern pattern), not solid STEPPED triangles; uneven size and spacing. Third try with the same fault.",
+  "bbox": [
+   580,
+   330,
+   1225,
+   470
+  ],
+  "correct": "A storey-high cream band with equal, evenly spaced solid stepped (staircase-edged) triangles alternating turquoise and achiote, no inner figure.",
+  "fix": "re-render panel: 'each triangle has staircase edges of four steps, solid one colour, no inner shape'; send the code-drawn ornament sheet as reference 2"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "material",
+  "subject": "ornament: colonnade bands",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Colonnade pillars are correctly banded, but the cornice band above them is covered in figurative graffiti-like murals and tags.",
+  "bbox": [
+   580,
+   470,
+   700,
+   520
+  ],
+  "correct": "Plain turquoise and achiote bands with the stepped-triangle frieze only.",
+  "fix": "re-render panel (fold in): 'no murals, no graffiti'"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "material",
+  "subject": "blight read",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Graffiti, banners, debris specks on every roof and court, burnt-looking windows in the mid cluster: the district reads as a neglected estate rather than a dense, cared-for low-income district.",
+  "bbox": [
+   130,
+   330,
+   1280,
+   720
+  ],
+  "correct": "Worn but kept: laundry, water jars, potted dry shrubs, patched stucco.",
+  "fix": "re-render panel (fold in)"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "material",
+  "subject": "people, laundry, hammocks",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Some laundry in courts and on roofs, water tanks, cistern lids, solar panels; people too small to judge dress; no crowd mix at this scale.",
+  "bbox": [
+   130,
+   470,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "material",
+  "subject": "our-world items / crosses",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "No crosses, cars, brands, flags or devices found at native zoom (try 1's cross is gone).",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "nature",
+  "subject": "terrain / horizon",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Dead-flat plain to a straight horizon; no hills.",
+  "bbox": [
+   0,
+   70,
+   1280,
+   110
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "nature",
+  "subject": "sun and shadow",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Sun disc in frame (upper left, i.e. west when looking west at first light, which is impossible); façade lighting comes from behind the camera, so the frame has two contradictory light sources.",
+  "bbox": [
+   0,
+   0,
+   90,
+   75
+  ],
+  "correct": "Sun low in the east behind the camera, out of frame; long shadows away from the camera.",
+  "fix": "re-render panel: Lead with extent: 'one continuous city: a pale carpet of 3-6 storey flat-roofed courtyard blocks fills two thirds of the ground from the camera to the horizon; tower clusters rise out of that carpet every kilometre; forest only as narrow bare grey strips 300-800 m wide between districts'; and light: 'camera faces west, the sun is low in the EAST behind the camera and out of frame; long shadows point away from the camera'."
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "nature",
+  "subject": "season / vegetation",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Forest mostly olive-brown and straw (good), but green patches in the near-left forest and a few leafy green street trees in the cluster (native ~3330, 2010) break 'no green' in the drought year.",
+  "bbox": [
+   0,
+   500,
+   480,
+   720
+  ],
+  "correct": "Bare grey and straw forest; leafless courtyard and street trees.",
+  "fix": "re-render panel (fold in)"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "nature",
+  "subject": "cenotes and water",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Cenotes with dark water a few metres down and pale rocky rims; read as shafts.",
+  "bbox": [
+   60,
+   350,
+   330,
+   400
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "nature",
+  "subject": "animals",
+  "verdict": "n/a",
+  "severity": "minor",
+  "what": "None identifiable (some dark specks on plazas could be birds).",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "photo",
+  "subject": "lens / grade / haze",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Warm backlit flare and sun bloom top-left plus front-lit buildings break the documentary drone look; otherwise fine grain, atmospheric perspective, natural saturation.",
+  "bbox": [
+   0,
+   0,
+   400,
+   90
+  ],
+  "correct": "Even pale haze with no sun bloom.",
+  "fix": "re-render panel: sun behind camera, 'no sun in frame, no flare'"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "photo",
+  "subject": "texture and wear",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Grunge overdone: graffiti, debris specks and burnt-window towers read as dereliction.",
+  "bbox": [
+   130,
+   330,
+   1280,
+   720
+  ],
+  "correct": "Credible wear: rain streaks, patched stucco, faded bands, laundry.",
+  "fix": "fold in"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "photo",
+  "subject": "crowd realism",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Scattered pedestrians of varied pose and spacing; no clone clusters.",
+  "bbox": [
+   180,
+   430,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "photo",
+  "subject": "aerial realism",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "Drone height and 30-degree down angle read correctly; parallax and atmospheric perspective consistent.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "photo",
+  "subject": "mid/far detail",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Far third dissolves into soft, repetitive slab blocks; reads generic.",
+  "bbox": [
+   0,
+   83,
+   1280,
+   200
+  ],
+  "correct": "Haze-soft far city that keeps its stripes and turquoise lines.",
+  "fix": "fold in"
+ },
+ {
+  "panel": "atlas_above_p2 try 2 (fj_maya_atlas_above_2, renders/full/70aea495-3c57-4b35-963a-a558e5267f0c.png)",
+  "check": "photo",
+  "subject": "baseline departure ranking",
+  "verdict": "QUESTION",
+  "severity": "critical",
+  "what": "One panel in this round. Departures from the Maya baseline, worst first: (1) isolated tower towns in scrub instead of one continuous 6 M city; (2) sun in frame with front-lit facades; (3) hammock floors as vertical loggia stacks; (4) frieze triangles plain, nested, unstepped; (5) dome and needle on the far plain; (6) graffiti, banners and blight; (7) towers square in plan and 12-14 storeys. Improved since try 1: broad proportions, air-court holes, banded colonnades, courtyard blocks, paths under the viaduct, train livery, no cross.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "See findings.",
+  "fix": "one re-render with the scale and light sentences first in the scene"
+ }
+]

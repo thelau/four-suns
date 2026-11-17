@@ -1,0 +1,114 @@
+[
+ {
+  "panel": "fj_maya_atlas_above_2 try 2 (70aea495)",
+  "finding": "built: scale / continuous city (critical)",
+  "ruling": "accept",
+  "in_world_reason": "Real blocker, kit failure mode (d) ISOLATION. Kanasín is the densest district of a 64 %-built city; clusters always rise out of continuous courtyard streets, never scrub. Cause: the scene led with a detailed near cluster and wrote the fabric as 'round them', so the renderer built estates on pads. Try 3 puts the carpet before the towers and adds try 1 as a density and layout reference.",
+  "corrected_scene_sentence_for_prompt": "One continuous city: a pale carpet of 3-6 storey flat-roofed courtyard blocks ... covers two thirds of the ground from the bottom edge to the horizon."
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 2 (70aea495)",
+  "finding": "forensic/nature/photo: sun disc in frame, faces front-lit",
+  "ruling": "accept",
+  "in_world_reason": "Physics: camera looks west at first light, so the sun is in the east behind the camera. Two light sources is a hard fail. Light goes first in the scene, with the disc and flare banned.",
+  "corrected_scene_sentence_for_prompt": "The sun is low in the east behind the camera, out of frame: no sun disc, no flare; faces toward the camera lit warm, long shadows falling away."
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 2 (70aea495)",
+  "finding": "built: hammock floors as vertical loggia stacks",
+  "ruling": "adapt",
+  "in_world_reason": "The hammock floor is canon and the strongest near mark, but 'two floors each cut across a face' was drawn as vertical column slots. Simplify to one floor halfway up, described as a missing horizontal slice. Far towers keep 'a dark stripe across its middle'.",
+  "corrected_scene_sentence_for_prompt": "halfway up one dark open double-height floor cut straight across the full width of every face like a missing slice, hammocks inside"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 2 (70aea495)",
+  "finding": "material/forensic: frieze triangles plain and nested, not stepped",
+  "ruling": "adapt",
+  "in_world_reason": "Three tries with the same fault. At 400 m the band is about 15-20 px tall at 4K and a four-step triangle cannot read; asking for triangles gets nested sawtooth 'pyramids'. At drone distance the frieze is written as a colour band only; stepped triangles stay for views within about 150 m.",
+  "corrected_scene_sentence_for_prompt": "a storey-high turquoise and achiote frieze band under the roof"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 2 (70aea495)",
+  "finding": "built: dome and needle on the far plain",
+  "ruling": "accept",
+  "in_world_reason": "G3 halls are never domed; nothing pokes above the 86 m even skyline. Banned by name.",
+  "corrected_scene_sentence_for_prompt": "Nothing above the skyline: no dome, spire or mast."
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 2 (70aea495)",
+  "finding": "built: round arches in old-core halls",
+  "ruling": "accept",
+  "in_world_reason": "Round arches are banned (TAIL 'Roman arches'). Too small to spend more words on; the TAIL ban stands and the old core is written as a low band only.",
+  "corrected_scene_sentence_for_prompt": "in the centre distance a low band of old core without towers"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 2 (70aea495)",
+  "finding": "forensic/material/photo: pseudo-letter banners, graffiti, murals, blight",
+  "ruling": "accept",
+  "in_world_reason": "The no-text rule and the world: Kanasín is poor but kept, not derelict. Ban marks by name and ask for patched stucco and plain laundry.",
+  "corrected_scene_sentence_for_prompt": "Worn but kept: patched stucco, no murals, graffiti or banners. ... plain laundry on the roofs"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 2 (70aea495)",
+  "finding": "built: towers square in plan, 12-14 storeys",
+  "ruling": "accept",
+  "in_world_reason": "Kanasín band is 20-25 storeys. 'twenty window rows' gives the renderer a countable height; plan and ratio stay together.",
+  "corrected_scene_sentence_for_prompt": "each a broad oblong block about 40 m long, 28 m deep, twenty window rows, only twice as tall as its long face"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 2 (70aea495)",
+  "finding": "built: roof screen a plain parapet",
+  "ruling": "accept",
+  "in_world_reason": "The pierced roof screen is far mark (3). Restated as a pale pierced screen round the roof edge with panels behind.",
+  "corrected_scene_sentence_for_prompt": "a pale pierced screen round the roof edge, solar panels behind it, a dark square air-court hole in the middle of every roof"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 2 (70aea495)",
+  "finding": "built: low fabric 2 storeys, thin ring",
+  "ruling": "accept",
+  "in_world_reason": "Folded into the carpet sentence (3-6 storeys, covering two thirds of the ground).",
+  "corrected_scene_sentence_for_prompt": "see scale"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 2 (70aea495)",
+  "finding": "built: far skyline generic, burnt windows",
+  "ruling": "accept",
+  "in_world_reason": "Far marks restated in one short clause; the carpet reference keeps the far city continuous.",
+  "corrected_scene_sentence_for_prompt": "each with a dark stripe across its middle and a turquoise line under its pale roof; an even low skyline, one tower in ten faded achiote pink"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 2 (70aea495)",
+  "finding": "transport: grey viaduct, no stucco or collar band",
+  "ruling": "adapt",
+  "in_world_reason": "White lime-stucco deck is canon; the collar band is invisible at 450 m and is not spent on.",
+  "corrected_scene_sentence_for_prompt": "Two straight white stucco viaducts on square piers"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 2 (70aea495)",
+  "finding": "transport: pier height 20-25 m (question)",
+  "ruling": "accept",
+  "in_world_reason": "Canon deck is about 12 m. Written as a storey count the renderer can scale.",
+  "corrected_scene_sentence_for_prompt": "deck four storeys up"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 2 (70aea495)",
+  "finding": "transport: no catenary (question)",
+  "ruling": "reject",
+  "in_world_reason": "Correct: League trains are wireless (26 Oct 2026), power from a flush contact rail.",
+  "corrected_scene_sentence_for_prompt": "as is"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 2 (70aea495)",
+  "finding": "nature: green patches and leafy street trees",
+  "ruling": "accept",
+  "in_world_reason": "Drought year: bare grey and straw forest, leafless trees.",
+  "corrected_scene_sentence_for_prompt": "No green leaves"
+ },
+ {
+  "panel": "fj_maya_atlas_above_2 try 2 (70aea495)",
+  "finding": "forensic: smeared far third / upscale softness",
+  "ruling": "accept",
+  "in_world_reason": "Mostly haze; the far-identity clause and the reference carry it. No separate fix.",
+  "corrected_scene_sentence_for_prompt": "fold in"
+ }
+]

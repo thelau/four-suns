@@ -534,6 +534,26 @@ skyline viewpoints, ban list, paste-ready wording); audit `reviews/citykit_audit
 - Prompt words withdrawn: battered, stacked (buildings), shaft, setback, tier, terraced (buildings), terrace gardens/district/
   station, lid, very low roof, glass infill, stepped ushnu; 'pyramid' never. Core block line: "Qosqo: broad square grey-stone
   blocks, vertical walls, trapezoid windows, flat roof gardens; bare upper slopes."
+- **Qosqo aerials (Inca keeper, 17 Nov 2026, r153).** Beyond about 1 km a trapezoid window is 1-2 px: tower identity
+  at distance is carried by proportion (as wide as tall or half as wide, 30-45 m across), the dark band of a double-height
+  sky court every five floors, flat roof gardens and grey stone, not by windows or tocapu. Put the city's markers in the
+  near third (Saqsaywaman's zigzag walls, the two-storey core, the Qorikancha's open court); a whole-valley aerial uses
+  city-kit V1 from about 600 m behind Saqsaywaman, never a 2,000 m cross-valley shot that leaves them at the edge. Until
+  the city_kit sheet passes, every Qosqo aerial or skyline job carries the code-drawn structure references
+  `work/qosqo_tower_refs/qosqo_tower_oblique.png` and `qosqo_tower_elevation.png` as refs_last. Whole-valley aerials ask
+  no venue (the word draws colosseum arcades) and no Huacarpay lake (31 km off and 300 m lower, it comes back as a
+  near reservoir); avenues are written with their tram lanes and "no cars". Slope trees are native queñua, q'olle, aliso
+  and molle, scattered, never a forest: eucalyptus and pine never reached the Andes in this world (no colonial
+  Australian trade; the water stewards keep thirsty trees off the springs). r153b additions: towers vary their window
+  rhythm, size and pane (sky-reflecting, lit, curtained) from one to the next, never one grid on every tower; the
+  Qorikancha from above is four separate halls round an open paved court with the curved wall at the west end only,
+  never a ring roof; Saqsaywaman is three sawtooth walls of pillowed boulders; towers start 1 km beyond the Qorikancha
+  (d1 is about 2 km deep); tram tracks are two straight pairs per lane and end in a loop round a raised stone stop at
+  the walk-only core's edge (wording in canon/inca/city_kit.md section 7). r153c corrections: towers are clean and
+  well kept, each with ONE regular window rhythm, the rhythm changing only between towers (variation inside a facade
+  and weathering words drew a ruined estate); no gold or yellow on any tower; no open river (the Huatanay is a straight
+  stone channel in d7); viaducts are flat lintel beams on square stone piers, never arches; the core is asked for in frame
+  terms (the lower half of the frame); no towers in d2 behind Saqsaywaman.
 
 ## Factbook and story engine, 26 Oct 2026
 Files: `canon/inca/factbook.md` (template section A, Levels 1 and 2, data table) and `canon/inca/story-engine.md` (section B). Binding numbers added: national area 2.4 M km2, density 38/km2 (corrected 31 Oct 2026 from 4.2 M and 21, see "World gazetteer"), urban share 61%; Rimaq 7.2 M (largest city), Kitu 3.1 M, Chukiwitu 2.6 M; Council of the Four Quarters 600 delegates (Chinchaysuyu 267, Qullasuyu 167, Kuntisuyu 113, Antisuyu 53), five-year term, elected at Qhapaq Raymi; 14.6 bn worked labour-days a year (state mit'a 14%); guest-cord rate 1 labour-day = about USD 70 (GDP-equivalent about USD 1.0 T); energy hydro 50, solar 22, gas 12, wind 7, geothermal 5, biomass 4. Story-engine secret (the unsaid, not public): the official storehouse stock is 24 months, the ministry's internal count is 14 months. Defence figures follow the Geopolitics section (180,000 professionals, 130,000 conscripts, 1.8% of labour-days).

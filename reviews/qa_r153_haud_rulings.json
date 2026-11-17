@@ -1,0 +1,142 @@
+[
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "H4 tower: form",
+  "finding": "Chunky stone shaft with an open colonnaded lantern under a dome-like cap; reads as a lighthouse (critical).",
+  "ruling": "adapt",
+  "in_world_reason": "Real defect: the H4 tower is solid shingled mass timber with a closed glazed room; open lanterns and stone are banned. But the cause is scale, not wording: at 7 km the 70 m by 10 m tower is about 1/60 of the frame height and a few pixels wide, so its square form cannot read at any size the renderer will honour. Onondaga does not need it in the day panorama: nothing else rises above the ridges, which already says 'capped city'. It stays in V3, the anchor and the tower reference panel.",
+  "corrected_scene_sentence_for_prompt": "(tower not named; the lake's near end is described only as water seen over the roofs)",
+  "canon_rule_added": "city_kit.md H4 and V2 (tower not in V2; name only what is at least about 1/30 of the frame at its true distance); docs/canon/haudenosaunee.md tower rule; docs/08 'Haudenosaunee V2 opener'"
+ },
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "H4 tower: scale and siting",
+  "finding": "Tower and hall on a pier platform in the water, about ten times too big for 7 km; shrinks the lake.",
+  "ruling": "accept",
+  "in_world_reason": "Physics: the oversized vertical sets the scale for the whole lake end and makes 1.6 km of water read as 200 m. Removed with the tower ruling above.",
+  "corrected_scene_sentence_for_prompt": "(see tower ruling)"
+ },
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "Lake End interchange",
+  "finding": "A 40 m shed on a pier with no tracks, not the 300 m vault on the quay.",
+  "ruling": "adapt",
+  "in_world_reason": "Real defect, same cause: at 7 km the 22 m vault is a 4 px sliver; naming it produced a pier shed. A rail interchange with no rails is worse than an unnamed one. Left unnamed in V2; it is the subject of the H3 kit panel and V1.",
+  "corrected_scene_sentence_for_prompt": "(interchange not named)",
+  "canon_rule_added": "city_kit.md V2 (interchange unnamed at true scale)"
+ },
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "Ferries vs bridge",
+  "finding": "A low footbridge on piers spans the lake; ferries could not pass; canon has no bridge.",
+  "ruling": "accept",
+  "in_world_reason": "Onondaga Lake has open water shore to shore; ferries run up the lake from the Lake End piers. The bridge was born of the river reading.",
+  "corrected_scene_sentence_for_prompt": "the lake ... unbroken from shore to shore, the same rows lining both shores behind a park strip"
+ },
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "Footbridges at Lake End",
+  "finding": "Left footbridge ends on a hall wall with no door.",
+  "ruling": "accept",
+  "in_world_reason": "Goes with the bridge; nothing at Lake End is named in try 2.",
+  "corrected_scene_sentence_for_prompt": "(see bridge ruling)"
+ },
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "Lake width and form",
+  "finding": "Reads as a 200 m river between embankments, narrowing between wooded spits.",
+  "ruling": "accept",
+  "in_world_reason": "Real defect, and my prompt caused it: 'a narrow strip, a tenth of the frame wide, running to the horizon' is the description of a river. From 74 m above the water, the lake runs straight away from the camera: it is a flat bright band near the horizon, about a fifth of the frame wide, far wider than it is tall, partly hidden by the Lake End roofs. Describing that shape cannot produce a channel with banks.",
+  "corrected_scene_sentence_for_prompt": "Centre, 7 km away, seen over the roofs: the lake, a wide flat band of bright open water lying low in the haze, about a fifth of the frame wide and far wider than it is tall, unbroken from shore to shore, the same rows lining both shores behind a park strip, fading north-west into flat lowland.",
+  "canon_rule_added": "city_kit.md section 7 Lake (far-view wording) and V2 note; docs/08"
+ },
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "Trams: rolling stock",
+  "finding": "Seven antique two-axle varnished-wood clerestory streetcars.",
+  "ruling": "accept",
+  "in_world_reason": "City-kit ban: Onondaga's trams are the 2035 low-floor fleet in the Confederacy's forest-green livery (vessels and trams share it). The TAIL ban alone did not hold; the tram must be named positively.",
+  "corrected_scene_sentence_for_prompt": "On the tram streets, small modern low-floor trams with flush forest-green sides and wide dark windows, under one thin contact wire on slim poles.",
+  "canon_rule_added": "city_kit.md section 7 Carriages and trams (livery and wire for wide views)"
+ },
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "Trams: contact wire",
+  "finding": "No contact wire visible over the tracks.",
+  "ruling": "accept",
+  "in_world_reason": "Canon: trams run under one contact wire on slim glulam poles. At 1.3 km+ it is a hairline, but naming it keeps the pantograph and avoids trolley poles.",
+  "corrected_scene_sentence_for_prompt": "(in the tram sentence above)"
+ },
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "H2 Grand Council hall",
+  "finding": "Drawn as a Quonset hangar with a flat arched end wall.",
+  "ruling": "accept",
+  "in_world_reason": "Real defect: the hall is the old longhouse enlarged, both ends rounded in plan with the roof curving down over them; flat arched ends are the venue-hall grammar (H5). My try-1 sentence dropped the ends clause.",
+  "corrected_scene_sentence_for_prompt": "just left of it, alone on a mown lawn, one long low building, oval in plan, whose single great rounded roof of dark elm-bark shingle rises from low grey stone walls and curves down over both rounded ends."
+ },
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "H1 blocks: layout",
+  "finding": "Short blocks in a two-way courtyard grid instead of parallel furrows.",
+  "ruling": "accept",
+  "in_world_reason": "Real defect against H1 placement: every block runs east-west, so from the South Hill looking north-west each shows its galleried south side and its east gable, and all ridges slant up to the left toward a vanishing point off the left edge. The 'lawn quads' clause seeded the courtyard grid; the House of Learning is kept as wide lawns between parallel blocks (the furrow read matters more on the edition's first image).",
+  "corrected_scene_sentence_for_prompt": "Every block, near and far, lies the same way: about ten times as long as wide, parallel to its neighbours 30 m apart like furrows, its galleried long side and one arched gable end toward the camera, so the whole city is long parallel ridge lines slanting up to the left into haze for 10 km and more. ... The nearest blocks, at 1.3 km, have wide lawns between them."
+ },
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "H1 blocks: barracks / flat-roof read",
+  "finding": "Cross blocks look flat-roofed with open galleries on every floor; uniform repetition.",
+  "ruling": "accept",
+  "in_world_reason": "The flat look is the cross blocks seen side-on; once every block lies one way the arch shows on every gable. Galleries on every upper floor are canon, but only on the south face, which is the face the camera sees; variety comes from laundry, repair patches, solar strips and the garden courts.",
+  "corrected_scene_sentence_for_prompt": "every roof visibly arched, with repair patches and solar strips on some flanks; ... a garden court with laundry and knee-high corn hills"
+ },
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "Grove rows",
+  "finding": "Rows beside the grove are 4-5 storeys, not 3.",
+  "ruling": "accept",
+  "in_world_reason": "Council Fire is the 3-storey district (kit section 3); minor at 3 km.",
+  "corrected_scene_sentence_for_prompt": "three times as high as the 3-storey rows round it"
+ },
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "Pine grove species",
+  "finding": "A wall of conical spruce/fir spires, not old eastern white pines.",
+  "ruling": "accept",
+  "in_world_reason": "The sacred zone is the old white-pine grove (the Tree of Peace species); a spruce wall reads Pacific north-west. White pines are known by open irregular crowns and long level branch tiers with sky between.",
+  "corrected_scene_sentence_for_prompt": "a dark grove of old eastern white pines with open irregular crowns in long level branch tiers, sky between them"
+ },
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "Sun and shadow",
+  "finding": "Shadows fall to the north-east (afternoon), not away from the camera.",
+  "ruling": "accept",
+  "in_world_reason": "An autumn morning at 43 N puts the sun in the south-east, directly behind a north-west camera; shadows fall away from the viewer.",
+  "corrected_scene_sentence_for_prompt": "low sun behind the camera, shadows falling away from the viewer"
+ },
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "Grain and sharpening",
+  "finding": "Foreground maples over-sharpened into brush-stroke leaves.",
+  "ruling": "accept",
+  "in_world_reason": "Minor photo fault; ask for soft foreground and film grain.",
+  "corrected_scene_sentence_for_prompt": "red and yellow maples, slightly soft; ... film grain"
+ },
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "Depth and scale",
+  "finding": "Nearest blocks read 0.4-0.5 km away; the oversized tower makes Lake End read 3-4 km; extent compressed.",
+  "ruling": "accept",
+  "in_world_reason": "The main compressor was the tower; with it gone and the lake a band at the horizon, the 7 km depth returns. Distances are kept as stated; people as specks.",
+  "corrected_scene_sentence_for_prompt": "(follows from the tower and lake rulings)"
+ },
+ {
+  "panel": "fj_haud_arch_t2_9",
+  "subject": "People: dark ring object",
+  "finding": "One walker carries a hoop-like object at native zoom.",
+  "ruling": "reject",
+  "in_world_reason": "Invisible at viewing size; a hoop or a coiled lacrosse-net bag is ordinary in a campus lawn. No action.",
+  "corrected_scene_sentence_for_prompt": "as is"
+ }
+]

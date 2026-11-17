@@ -1,0 +1,466 @@
+[
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "forensic",
+  "subject": "text, logos, flags, pseudo-script",
+  "verdict": "PASS",
+  "severity": null,
+  "what": "Whole frame read at 1280 px and every tile at native resolution; no letters, numbers, glyphs, logos, flags or banners anywhere (tower head, hall gables, trams, piers checked).",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "forensic",
+  "subject": "people and anatomy",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "People are 8-26 px at native; no merged or cloned figures. One figure on the lower lawn carries a dark ring-shaped object (hoop?) that reads oddly at zoom.",
+  "bbox": [
+   560,
+   500,
+   740,
+   570
+  ],
+  "correct": "Small walking figures with no unexplained props.",
+  "fix": "none (invisible at viewing size)"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "forensic",
+  "subject": "grain, banding, sharpening",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Foreground maple foliage is over-sharpened into painterly brush-stroke leaves (AI upscaler texture); sky gradient smooth, no banding.",
+  "bbox": [
+   0,
+   360,
+   1280,
+   720
+  ],
+  "correct": "Foreground leaves with soft natural defocus and photographic grain.",
+  "fix": "re-render panel: foreground maples slightly out of focus, natural film grain, no sharpening halos."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "forensic",
+  "subject": "physics: shadow direction",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Prompt asks for morning sun behind the camera (looking NW, sun in the SE); people and trees on the quad lawn cast shadows to the RIGHT (north-east), i.e. low sun from the south-west: an afternoon side light.",
+  "bbox": [
+   560,
+   500,
+   740,
+   570
+  ],
+  "correct": "Shadows falling away from the camera and slightly left (north-west).",
+  "fix": "re-render panel: keep 'sun low in the south-east behind the camera, shadows falling away from the viewer'."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "transport",
+  "subject": "trams: rolling stock",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "All seven trams on the left tram street are antique two-axle varnished-wood streetcars with clerestory roofs and a trolley fitting (city-kit BAN: heritage clerestory streetcars).",
+  "bbox": [
+   150,
+   170,
+   480,
+   650
+  ],
+  "correct": "Modern low-floor articulated trams with flush sides, wide dark windows and a pantograph.",
+  "fix": "re-render panel: 'on the tram street, modern low-floor trams with flush grey-green sides, wide dark windows and a small pantograph, three to five sections long'."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "transport",
+  "subject": "trams: rails and contact wire",
+  "verdict": "QUESTION",
+  "severity": "minor",
+  "what": "Two (in places three) tracks in a grass bed, rails continuous under every tram and to both frame edges; slim poles along the pavement but no contact wire is visible over either track at this distance, so the power source is not shown.",
+  "bbox": [
+   150,
+   170,
+   480,
+   650
+  ],
+  "correct": "One contact wire per track on slim glulam poles, faintly visible as hairlines over the grass bed.",
+  "fix": "re-render panel: add 'one thin contact wire over each track on slim glulam poles'."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "transport",
+  "subject": "journey: trams",
+  "verdict": "PASS",
+  "severity": null,
+  "what": "Traced every tram: each sits on its rails, the line runs from the foreground trees to the haze at the upper left; stops and pavements reachable.",
+  "bbox": [
+   150,
+   170,
+   480,
+   650
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "transport",
+  "subject": "journey: Lake End interchange",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "The 'interchange' is a short shed (about four tower-widths long, roughly 40 m against the 10 m tower; canon 300 x 60 m) standing on a pier in open water; no corridor track, viaduct or tram loop enters or leaves it, only two footbridges. A rail interchange with no rails.",
+  "bbox": [
+   668,
+   180,
+   740,
+   215
+  ],
+  "correct": "A 300 m glulam vault ON the quay with four corridor tracks entering both open ends and tram loops beside it.",
+  "fix": "re-render panel: 'at the lake's near end, on the shore quay, the long rounded glulam vault of the interchange, many times longer than the tower is tall, corridor tracks running into both open ends'."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "transport",
+  "subject": "journey: ferries vs bridge",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "A low footbridge on piers spans the whole lake from the interchange to the right shore, its deck only a few metres above the water (about 10 px at native against a 47 px = 10 m tower). The ferry piers project on the near side, so ferries to the north shore and outlet must pass under it: no air gap for a catamaran ferry. Canon has no bridge across the lake.",
+  "bbox": [
+   735,
+   188,
+   870,
+   204
+  ],
+  "correct": "Open water from shore to shore at Lake End; ferries leave the timber piers straight up the lake.",
+  "fix": "re-render panel: 'no bridge across the lake; long timber ferry piers off the quay with two small catamaran ferries'."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "transport",
+  "subject": "mechanics: tram tracks",
+  "verdict": "PASS",
+  "severity": null,
+  "what": "Followed both tracks bottom-centre to upper-left haze: rails parallel, no kink, step or width change at any tram; track runs off frame into trees at the bottom and into haze at the top.",
+  "bbox": [
+   150,
+   170,
+   480,
+   650
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "transport",
+  "subject": "mechanics: footbridges at Lake End",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Left footbridge ends at the hall's side wall at mid-height with no visible door; right bridge lands on the shore promenade. Pier spans are plausible.",
+  "bbox": [
+   540,
+   190,
+   740,
+   206
+  ],
+  "correct": "No bridges; a covered walk on land from the interchange to the piers.",
+  "fix": "re-render panel (same sentence as above)."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "built",
+  "subject": "H4 tower: form",
+  "verdict": "FAIL",
+  "severity": "critical",
+  "what": "The tower reads as a lighthouse / campanile: a chunky masonry shaft with stone-block texture (not shingle), about 4.8:1 not 7:1, crowned by an OPEN colonnaded lantern under a dome-like cap. Corners are soft, so at viewing size it reads round, like a lighthouse or chimney. Open head = open frame (BAN).",
+  "bbox": [
+   650,
+   122,
+   676,
+   205
+  ],
+  "correct": "A thin, sharp-cornered square shaft of grey shingle, a closed two-storey glazed room and a small low rounded roof.",
+  "fix": "re-render panel: on the quay, one thin closed SQUARE timber tower with sharp vertical corners, clad in grey shingle from the ground to the top, about seven times as tall as wide, a glazed room with solid glazed walls under a small rounded roof at its head, a hairline in the frame no thicker than a block's gable; never stone, never an open lantern, never a dome."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "built",
+  "subject": "H4 tower: scale and siting",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Tower and hall stand on a pier platform in the water, not on the quay; relative to the lake (about 19 tower-widths across) the tower is about ten times too big for its 7 km distance, which shrinks the lake (see nature).",
+  "bbox": [
+   640,
+   120,
+   745,
+   215
+  ],
+  "correct": "A thin vertical on the shore quay, a few pixels wide at 7 km.",
+  "fix": "re-render panel (tower sentence above, 'standing on the shore quay')."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "built",
+  "subject": "H2 Grand Council hall",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Left of the pines on a mown lawn (position and setting right) but drawn as a Quonset / aircraft hangar: a FLAT gable end wall with a semicircular arch, windows and a door, the vault ending in a cut. Canon: both ends rounded in plan with the roof curving down over them; about 110 m long (this looks about 60 m).",
+  "bbox": [
+   826,
+   280,
+   914,
+   316
+  ],
+  "correct": "One long low building whose great rounded shingle roof curves down over BOTH rounded ends, low grey stone walls, ridge smoke holes.",
+  "fix": "re-render panel: use the kit sentence verbatim: 'one long low building whose single great rounded roof of dark elm-bark shingle rises from low grey stone walls, both ends rounded with the roof curving down over them, ridge skylights, tall timber doors at each end'."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "built",
+  "subject": "H1 blocks: storeys, wall vs roof, cap",
+  "verdict": "PASS",
+  "severity": null,
+  "what": "Near blocks: grey stone ground floor + 3 timber floors = 4 storeys; low barrel roof, rise under one storey, walls clearly taller than roof; ridge skylights; nothing over 5 storeys anywhere to the horizon.",
+  "bbox": [
+   795,
+   488,
+   980,
+   668
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "built",
+  "subject": "H1 blocks: layout (parallel furrows)",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "Blocks are laid in a courtyard grid in two orientations (gable-on blocks running diagonally AND long blocks running across the frame) through the whole mid-ground, not parallel east-west rows 30 m apart; the ridges do not read as long parallel lines into haze. Many blocks are short (60-90 m, not 120-160 m).",
+  "bbox": [
+   0,
+   180,
+   1280,
+   560
+  ],
+  "correct": "All blocks parallel, 150 m long, ridges as long diagonal lines to the horizon; the lawn quads only in the nearest House of Learning blocks.",
+  "fix": "re-render panel: 'beyond the nearest quads EVERY block runs the same way, parallel like furrows, ridges as long diagonal lines into haze'."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "built",
+  "subject": "H1 blocks: barracks / flat-roof read",
+  "verdict": "QUESTION",
+  "severity": "major",
+  "what": "The cross-running blocks show nearly flat roofs with open access galleries on every floor (motel / barracks look, e.g. the quad block lower right: 3 open gallery floors, no stone base visible); together with uniform repetition the city reads as a barracks estate. Roofs are within the kit but almost flat on the cross blocks; the expert should rule on the barracks read.",
+  "bbox": [
+   700,
+   320,
+   1260,
+   580
+  ],
+  "correct": "Visibly rounded low barrel roofs on every block, stone ground floor everywhere, galleries only on the south face.",
+  "fix": "re-render panel: add 'every roof a visibly rounded low arch, grey stone ground floor on every block, deck galleries on the south faces only'."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "built",
+  "subject": "bead line on gables",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "No friezes, murals or belts on any facade; the thin bead line on the arches is not visible at this distance (acceptable).",
+  "bbox": [
+   795,
+   488,
+   980,
+   668
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "built",
+  "subject": "grove rows",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Rows beside the grove (Council Fire, canon 3 storeys) are 4-5 storeys like the rest.",
+  "bbox": [
+   1060,
+   330,
+   1280,
+   450
+  ],
+  "correct": "3-storey rows round the council ground.",
+  "fix": "re-render panel (kit: 'H1 at 3 storeys round the council ground')."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "material",
+  "subject": "people, dress, devices",
+  "verdict": "n/a",
+  "severity": null,
+  "what": "Figures are specks/small walkers; garments not readable; no flags, belts, banners, phones or our-world items seen.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "material",
+  "subject": "sensitivity: flags, belts, sacred zone",
+  "verdict": "PASS",
+  "severity": null,
+  "what": "No flags, no wampum belts or bands on buildings; nobody inside the pine grove; walkers on the council lawn stay on paths away from the trees.",
+  "bbox": [
+   826,
+   170,
+   1280,
+   340
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "nature",
+  "subject": "lake width and form",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "At the near end the lake is only about 19 tower-widths (about 200 m at the tower's scale) across between two parallel embankments: it reads as a RIVER with a bridge, not a 1.6 km lake. Further on it narrows between two wooded spits that read as islands/peninsulas, then opens again: not one sheet open to the horizon (kit bans wooded islands).",
+  "bbox": [
+   555,
+   128,
+   880,
+   235
+  ],
+  "correct": "One unbroken sheet of open grey water, far shore about 1.6 km away and many times wider than the interchange is long, no spits or islands, running to the horizon.",
+  "fix": "re-render panel: kit lake sentence: 'one unbroken sheet of open grey water, the far shore 1.6 km away lined with the same rows behind a park', and shrink the tower to a hairline."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "nature",
+  "subject": "pine grove species",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "The grove is a dense wall of narrow conical spruce/fir spires (Pacific north-west conifer forest), not old eastern white pines with open, irregular crowns and long level branch tiers.",
+  "bbox": [
+   905,
+   170,
+   1280,
+   340
+  ],
+  "correct": "Old eastern white pines: tall straight trunks, open flat-topped crowns, long horizontal branch tiers with sky between them.",
+  "fix": "re-render panel: 'a grove of old eastern white pines with open irregular crowns and long level branch tiers, sky showing between them'."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "nature",
+  "subject": "season, foliage, horizon",
+  "verdict": "PASS",
+  "severity": null,
+  "what": "Autumn consistent: red and yellow maples, gold and green street trees, grey limestone outcrop; low wooded hills left, flat lowland beyond the lake, no mountains.",
+  "bbox": [
+   0,
+   60,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "nature",
+  "subject": "sun and shadow",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Shadows fall right (north-east): afternoon light from the south-west, against 'morning, sun behind the camera'.",
+  "bbox": [
+   560,
+   500,
+   740,
+   570
+  ],
+  "correct": "Morning shadows falling away from the camera.",
+  "fix": "see forensic shadow fix."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "photo",
+  "subject": "depth and scale",
+  "verdict": "FAIL",
+  "severity": "major",
+  "what": "The nearest blocks are about 0.4-0.5 km away (people 15-26 px tall at native), not 1.3 km; with the oversized tower, the lake end reads 3-4 km away, so the 10 km+ extent is compressed and the city reads as a large estate rather than a 1.6 M metropolis.",
+  "bbox": [
+   0,
+   120,
+   1280,
+   720
+  ],
+  "correct": "Nearest roofs small at 1.3 km, the lake end a thin far band at 7 km, rows fading into haze for 10 km.",
+  "fix": "re-render panel: 'wide lens, high viewpoint; the nearest blocks small, people invisible except as specks; the tower a hairline'."
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "photo",
+  "subject": "grade, haze, texture",
+  "verdict": "PASS",
+  "severity": "minor",
+  "what": "True-colour grade, plausible aerial haze; foreground foliage over-sharpened (see forensic); weathering on timber good.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "As is.",
+  "fix": "none"
+ },
+ {
+  "panel": "arch_t2_p9 (fj_haud_arch_t2_9, renders/full/120b3a8b-84ba-47f3-9097-c4430fa32703.png)",
+  "check": "photo",
+  "subject": "repetition and tiling",
+  "verdict": "FAIL",
+  "severity": "minor",
+  "what": "Mid-ground blocks repeat at one length and one gallery rhythm; reads as copy-paste barracks rather than a city with variation.",
+  "bbox": [
+   0,
+   180,
+   1280,
+   560
+  ],
+  "correct": "Same grammar, varied lengths, weathering, laundry, roof patches and solar strips.",
+  "fix": "re-render panel: add 'laundry on the galleries, roof repair patches, solar strips on some flanks'."
+ },
+ {
+  "panel": "ranking",
+  "check": "photo",
+  "subject": "baseline departure ranking",
+  "verdict": "FAIL",
+  "severity": "critical",
+  "what": "Only one panel. Departures from the Onondaga baseline, worst first: (1) lighthouse-like stone tower with open lantern, oversized; (2) lake drawn as a 200 m river with a low bridge and wooded spits; (3) antique clerestory streetcars; (4) Grand Council hall as a flat-ended Quonset hangar; (5) courtyard grid of short blocks instead of parallel furrows, barracks read; (6) spruce grove instead of white pines; (7) compressed depth, afternoon light.",
+  "bbox": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "correct": "See individual findings.",
+  "fix": "re-render panel with the kit sentences verbatim (tower, Grand Council hall, lake, trams) and a hairline tower"
+ }
+]

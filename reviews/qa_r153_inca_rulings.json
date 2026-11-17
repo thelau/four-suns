@@ -1,0 +1,156 @@
+{
+ "world": "inca",
+ "round": "r153",
+ "job": "atlas_above_p1",
+ "image": "renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png",
+ "qa": "reviews/qa_r153_inca.json",
+ "keeper": "Inca keeper",
+ "date": "2026-11-17",
+ "rulings": [
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "forensic/upscale: mid and far city crunchy, halo ringing, mosaic texture (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "A documentary aerial has soft roll-off into haze; the HDR crunch is what makes the tower field read as a render.",
+   "corrected_scene_sentence_for_prompt": "Dry-season mid-afternoon, sun behind the camera, fine grain, soft natural contrast, haze thickening with distance, no HDR or sharpening halos."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "forensic: melted yellow blob on a court-block roof (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Roofs in Qosqo are working gardens; a gold-coloured lump is also gold off the Qorikancha, which canon forbids.",
+   "corrected_scene_sentence_for_prompt": "walls vertical from the street to a flat roof garden of beds, trees, solar panels and tanks"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "forensic: fused white road vehicle and deformed mid-avenue vehicles (minor)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "There are no private cars in Qosqo; the deformed vehicles are cars that should not exist. Carried by the transport line.",
+   "corrected_scene_sentence_for_prompt": "Tree-lined avenues carry paired tram tracks in ochre-paved lanes with small pale trams, no cars"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "forensic/nature: reed lake is a hard-edged reservoir rectangle with a pasted lobe; city continues beyond it (major)",
+   "ruling": "ADAPT",
+   "in_world_reason": "Huacarpay lies 31 km down-valley and 300 m lower, behind the Rumiqolqa neck; from any Qosqo viewpoint it is a sliver under haze, so asking for it forces the model to invent a nearer, larger water body. The city's end is told by the haze and the closing valley, not the lake.",
+   "corrected_scene_sentence_for_prompt": "they fill the 3 km valley floor wall to wall up to both slope feet and run unbroken 30 km down the valley, shrinking to fine grey texture in the haze.",
+   "canon_rule_added": "docs/canon/inca.md City kit, 'Qosqo aerials' bullet: down-valley aerials never ask for the Huacarpay lake."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "transport: cars and a bus on painted asphalt; no grooved rails or tram lane; valley rail illegible (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Canon: no private cars, wireless trams on grooved rails in their own paved lane, the valley rail as the express spine (canon/inca/factbook.md). The word 'avenue' alone fills with cars.",
+   "corrected_scene_sentence_for_prompt": "Tree-lined avenues carry paired tram tracks in ochre-paved lanes with small pale trams, no cars; the valley rail runs down the floor on a low viaduct of stone piers.",
+   "canon_rule_added": "docs/08-prompt-lessons.md 17 Nov line: aerial avenues are written with their tram lane and 'no cars'."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "transport: no gondola, viaduct or rack line in frame (question)",
+   "ruling": "REJECT",
+   "in_world_reason": "Nine gondola lines exist, but at aerial distance a haul rope is sub-pixel and pylons drift to lattice masts (banned); the frame already carries trams and the valley-rail viaduct, two transit layers. Gondolas belong to the near-scale panels (atlas_above 3/4).",
+   "corrected_scene_sentence_for_prompt": "(none; no gondola asked in this frame)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "built: towers read as slim concrete slab housing, scattered and round-topped windows, no sky courts, no tocapu (critical)",
+   "ruling": "ACCEPT (identity carried by ADAPTED means)",
+   "in_world_reason": "The towers are the city. At 2-5 km a trapezoid window is 1-2 px, so window shape cannot carry identity at aerial distance; what reads is proportion (broad, as wide as tall or half), the dark band of a double-height sky court every five floors, flat roof gardens and fitted grey stone. No passed Inca render shows kit-right towers (every live tower cell predates the 31 Oct kit; the city_kit grid is unrendered), so two code-drawn structure references were made (work/qosqo_tower_refs/) and go LAST. Tocapu bands are not asked: at this distance they become friezes on every parapet (docs/08, r151).",
+   "corrected_scene_sentence_for_prompt": "Every tower is a broad square block of fitted grey stone 30 to 45 m across, as wide as it is tall or half as wide, never slim; walls vertical from the street to a flat roof garden of beds, trees, solar panels and tanks; rows of deep trapezoid windows on every floor; every five floors an open double-height court with trees cut into one face, a dark band across the tower; one tower in three with its upper floors in ochre or rust plaster.",
+   "canon_rule_added": "docs/canon/inca.md City kit 'Qosqo aerials' bullet + canon/inca/city_kit.md section 8: until the city_kit sheet passes, every Qosqo skyline or aerial job carries work/qosqo_tower_refs/ as refs_last; identity at distance is carried by sky-court bands, proportion and roof gardens, not by windows."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "built: puma core has 3-6 storey ruin-like blocks and 8-12 storey towers at the plaza corner (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "District 1 is capped at two storeys (8 m); towers start only beyond the core. The low core against the tower wall is itself an identity cue.",
+   "corrected_scene_sentence_for_prompt": "Just beyond it, lower centre: the low puma core, 1.5 km across, of two-storey grey stone courts with flat planted roofs, nothing taller, round the open pale square of the great plaza, people tiny specks; ... Towers begin only beyond the core;"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "built: Qorikancha reads as a warehouse with a dark hipped roof and chrome-yellow bands (critical)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The one sacred zone is low (9 m) fitted ashlar halls round a court, flat matte bronze roofs, gold only as ONE thin line. Hipped roofs are banned on post-1900 buildings. At 4 km in try 1 it had no court and the gold grew to trim; the nearer camera puts it at about 2.5 km and the words now ask the open court and a 'thin gold line'.",
+   "corrected_scene_sentence_for_prompt": "at its far edge the Qorikancha, a long low walled compound of fitted grey ashlar halls round one open inner court, a curved end wall, flat dark matte bronze roofs edged by one thin gold line."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "built: Saqsaywaman has no zigzag walls; straight contour walls and ruin enclosures (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The three zigzag walls are the strongest Qosqo marker visible from the air; in try 1 the hill was at the frame edge and 4 km off. The camera now sits 1 km behind the hill (city-kit V1), so the walls are in the near third.",
+   "corrected_scene_sentence_for_prompt": "Lower left, 1 km off: the green Saqsaywaman hill with three long parallel zigzag walls of huge pale fitted boulders and an open lawn, nothing else built on it."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "built: stadium has a colosseum arcade and relief frieze (major)",
+   "ruling": "ADAPT (dropped)",
+   "in_world_reason": "Larapa's stadium is canon, but in an aerial the word 'stadium' draws arcades and stone tiers (docs/08, 1 Nov); it adds nothing to the valley's identity at this size. Venues appear only where they are the subject (atlas_leisure, festive_sport).",
+   "corrected_scene_sentence_for_prompt": "(stadium removed from the scene)",
+   "canon_rule_added": "docs/canon/inca.md City kit 'Qosqo aerials' bullet: no venue in a whole-valley aerial."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "built: valley floor thins to fields and lone towers at the right slope foot; far fabric low sprawl (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Valley rule: the floor is built wall to wall from Karmenqa to Saylla; towers never stand alone in fields (only the Tipón water gardens stay farmed, far off-frame).",
+   "corrected_scene_sentence_for_prompt": "they fill the 3 km valley floor wall to wall up to both slope feet and run unbroken 30 km down the valley"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "built: reads as 1-2 million (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Four million in a 3 km x 35 km trough needs an unbroken tower field into the haze; the down-valley V1 axis shows the full 30 km length in depth, where the try-1 cross-valley view cut it at the lake.",
+   "corrected_scene_sentence_for_prompt": "run unbroken 30 km down the valley, shrinking to fine grey texture in the haze"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "material: three-second identity test fails (critical)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Grey prisms in an arid valley are any highland city. Try 2 stacks the markers in reading order: zigzag walls (near), low stone core and Qorikancha (lower centre), sky-court towers (middle), a glacier massif down the gap (horizon, city-kit V1 Ausangate).",
+   "corrected_scene_sentence_for_prompt": "Small on the horizon down the valley gap, one white glacier massif."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "material: cars on the avenue (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "As transport finding: no private cars in Tawantinsuyu.",
+   "corrected_scene_sentence_for_prompt": "no cars"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "nature: lush green to the crest; pine- or eucalyptus-like woods on the near hill (question)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Eucalyptus came to the Andes in our world in the 1860s from Australia via the republic's colonial trade; Tawantinsuyu's Pacific partners never brought it, and the water stewards forbid thirsty trees above the springs. Slope trees are native queñua, q'olle, aliso and molle, scattered, never a forest; only irrigated terraces are green in the dry season.",
+   "corrected_scene_sentence_for_prompt": "Both lower slopes carry long low stone rows along the contours between green farm terraces and small native trees; above one level line the upper slopes and ridges are bare tawny grass.",
+   "canon_rule_added": "docs/canon/inca.md City kit 'Qosqo aerials' bullet (slope trees) + docs/08 17 Nov line."
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "nature: mid-morning caption but camera-facing faces fully lit (question)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "The try-2 camera looks east-south-east; a dry-season mid-afternoon sun stands north-west behind the camera and lights the faces we see, which also helps the sky-court bands read.",
+   "corrected_scene_sentence_for_prompt": "Dry-season mid-afternoon, sun behind the camera"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "photo: HDR, crunchy midtones, clean uniform roofs with no clutter (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Lived-in roofs are canon (potato and quinoa beds, solar, tanks, laundry) and the grain lesson stands.",
+   "corrected_scene_sentence_for_prompt": "a flat roof garden of beds, trees, solar panels and tanks; ... fine grain, soft natural contrast ... no HDR or sharpening halos"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/85798c95-a2b5-4540-8f38-e440a91c8e11.png)",
+   "finding": "photo: text, copy-paste, mountains/snow, altitude/parallax (PASS)",
+   "ruling": "ACCEPT (pass kept)",
+   "in_world_reason": "No legible text; no clones. The snow rule changes deliberately: V1 down-valley shows Ausangate small on the horizon (city_kit.md section 5).",
+   "corrected_scene_sentence_for_prompt": "(kept)"
+  }
+ ],
+ "correlation": "Moving the camera to city-kit V1 (down-valley from behind Saqsaywaman) changes four things at once: the snow rule (Ausangate enters, small), the sun (mid-afternoon so the faces toward the camera are lit), the stadium (out of the subject) and the lake (beyond the haze). Transport stays wireless trams in ochre lanes plus the valley rail viaduct, consistent with the kit's supports rule (flat lintel beams on stone piers). No people are legible, so no core block, wardrobe or ornament sheet (16 Nov scale lesson).",
+ "references_added": [
+  "work/qosqo_tower_refs/qosqo_tower_oblique.png",
+  "work/qosqo_tower_refs/qosqo_tower_elevation.png"
+ ],
+ "reference_search": "No A-grade kit-right tower picture exists: every live Inca tower cell (arch35, atlas_districts, atlas_above, scale_*) predates the 31 Oct 2026 city kit and shows tapering, stepped or keep towers; waves r145-r148 Inca are unrendered; content/panel_masters.json holds no Inca tower master. A render reference would have taught the banned forms, so the references are code-drawn (work/qosqo_tower_refs/draw_refs.py).",
+ "summary": "Try 1 is a C: the valley, terraces and bare ridges are right, but the city is a Central Asian microdistrict of slim slabs, the Qorikancha a yellow-trimmed warehouse, the stadium a colosseum, Saqsaywaman missing, cars on the avenues and a reservoir for a lake. Re-render. Try 2 moves the camera to city-kit V1, 600 m up behind Saqsaywaman looking down-valley, so the zigzag walls, the two-storey core and the Qorikancha's court sit in the near third and the tower field runs 30 km into haze toward a small Ausangate. Tower identity at distance is carried by proportion, sky-court bands and roof gardens, with two code-drawn structure references last (no passed Inca render has kit-right towers). Stadium and lake dropped; trams in ochre lanes, no cars; native slope trees. New canon: 'Qosqo aerials' bullet in docs/canon/inca.md, city_kit.md section 8, docs/08."
+}

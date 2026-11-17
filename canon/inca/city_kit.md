@@ -55,7 +55,10 @@ Storeys at 3.3 m. Shares are across a view, not per building.
   caps, spires, masts, domes or gold.
 - Ornament: one band of 6-8 separate tocapu cells at one level on about one tower in three; cumbi hangings only on bronze
   rails along the stone foot (first two floors), never down a tower face or on poles.
-- Wear: lichen, rain streaks, patched plaster, mixed ages.
+- Wear: light and even; Qosqo is kept up as a mit'a duty and never reads abandoned. Variation lives BETWEEN towers
+  (window rhythm, plaster colour, height), never inside one facade. In prompts write "clean well-kept stone, crisp
+  window rows"; never "weathered", "lichen", "uneven courses", "rain streaks" or "mixed ages" (r153c drew a
+  derelict estate of square tiles, random holes and gold flecks, 17 Nov 2026).
 - Placement: towers stand in continuous T2 fabric, 40-80 m apart along straight sightline avenues, with open gaps where
   a ceque line (bronze studs) passes; never alone on a slope, a ridge or in a field (except district 12 clusters).
 
@@ -190,14 +193,31 @@ antique amphitheatres, stepped stone tiers, colosseum arcades or domes, and smal
 - **Tower sentence** (any frame where towers are prominent, about 330 chars): "Every tower in view is a broad square
   block of fitted grey stone about half as wide as it is tall, walls vertical from the street to a flat roof garden;
   rows of deep trapezoid windows on every floor; an open court with trees cut into one face every few floors; some
-  upper floors in ochre or rust clay plaster; mixed heights and weathering."
+  upper floors in ochre or rust clay plaster; mixed heights; clean well-kept stone."
 - **Short form** in passing: "broad square grey-stone towers with flat roof gardens" (never "battered", "stacked",
   "shafts", "lids").
 - **Slopes** (any frame showing a hillside): "the lower slopes carry long low stone rows along the contours between
   green farm terraces; the upper slopes and ridges are bare tawny grass".
 - **Core**: "the low puma core of two-storey grey stone courts with flat planted roofs, no towers in it".
 - **Qorikancha** only in frames that contain it: "the Qorikancha, a long low walled compound of fitted grey ashlar halls
-  with a curved west wall and flat matte bronze roofs edged by one thin gold band".
+  with a curved west wall and flat matte bronze roofs edged by one thin gold band". From above (aerials, rim views) add
+  the plan, kancha grammar: "four separate long rectangular halls round one open paved square court, joined by plain
+  walls, a curved wall at the west end only"; never one continuous roof round the court (it renders as a velodrome or
+  depot ring), never a planted or overgrown court (17 Nov 2026, r153b).
+- **Saqsaywaman** (aerials and V1): "three walls one above another, each a continuous sawtooth of many sharp angles like
+  a saw blade, of giant pale pillowed polygonal boulders, nothing built on it" ("parallel zigzag walls" drew four or five
+  near-straight runs that read as farm terraces; "stacked" is banned).
+- **Core extent in aerials**: d1 is about 2 km deep; write "the first towers stand 1 km beyond the Qorikancha" (r153b
+  drew towers 300 m from the plaza when only "1.5 km across" was given).
+- **Core extent in frame terms** (r153c): the model ignores distances; write "the lower half of the frame holds only
+  the low two-storey core; no building taller than two storeys below the middle of the frame". Keep V1 at about 600 m
+  and 20 degrees down (a steeper tilt loses Ausangate).
+- **Windows in aerials** (r153c): "each tower has one regular rhythm of deep trapezoid bronze-framed windows in straight
+  rows on every floor; only the rhythm changes from tower to tower; no gold or yellow on any tower".
+- **Huatanay and the valley rail** (r153c): "no open river; the Huatanay is a narrow straight stone-lined channel among
+  the towers, crossed by flat stone footbridges"; "the valley rail runs down the floor on flat stone lintel beams over
+  square stone piers, no arches". Placing the rail "along the slope foot" on a "low stone viaduct" drew a river gorge
+  and Roman aqueducts.
 - **Ushnu**: "a knee-high square stone dais of two low steps with a basin" (never "stepped ushnu").
 - **New qollqa**: "long rows of small square stone storehouses, each under a flat bronze roof plate".
 - **Gondolas**: "cabins hang beneath one sagging haul rope carried by slim square stone-clad pylons".
@@ -216,3 +236,15 @@ antique amphitheatres, stepped stone tiers, colosseum arcades or domes, and smal
 sky court and roof garden, V3 Haukaypata (the low core), T2 kallanka hall (Wanchaq interchange), T3 contour rows, T4
 qollqa rows, V1 down-valley from Saqsaywaman, V2 from the southern rim. Once rendered and approved, attach it as an
 extra reference image to every Qosqo skyline prompt.
+Until then (17 Nov 2026): code-drawn structure references `work/qosqo_tower_refs/` (draw_refs.py: a tower district
+in true oblique, three towers square-on), attached LAST as refs_last to Qosqo aerial and skyline jobs, with the line "build
+the towers and court blocks to their form, proportions, sky courts and roof gardens as real well-kept stone buildings;
+take nothing else from them". No tocapu drawn: at aerial distance bands become friezes on every parapet.
+v2 (17 Nov 2026, r153b): try 2 copied the drawings' one window grid onto every tower (a punched-card estate read), so
+each tower and block now draws its own window pitch, size and pairing, mixed panes (dark, sky-reflecting, a few lit,
+red or cream curtains), stone tone, rain streaks, lichen and sky-court laundry. Whole-valley aerials attach the oblique
+only; the square-on elevation is for skyline and street-level frames.
+v2 RETIRED for aerials (17 Nov 2026, r153c, C+): variation inside each facade plus weathering words drew a derelict
+estate. The next whole-valley try uses the best earlier try (r153b, 386e92fe) as the only refs_last, for layout, light,
+finish and tower form; a v3 drawing, if needed, keeps clean stone and ONE regular window rhythm per tower, all panes
+one dark bronze tone, no lit or coloured specks, no wear marks.

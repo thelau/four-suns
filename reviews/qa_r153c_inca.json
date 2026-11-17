@@ -1,0 +1,612 @@
+{
+ "world": "inca",
+ "round": "r153c",
+ "try_": 3,
+ "image": "renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png",
+ "job": "atlas_above_p1",
+ "key": "fj_inca_atlas_above_1",
+ "verdict": "Re-render, or install try 2. One critical: the towers read as derelict (square-tile walls, scattered holes, no trapezoid rows). Majors: the river is not canon, round-arched viaducts (one starts at a wall), towers on the Saqsaywaman slope, the core still about 300 m deep, the Qorikancha with no enclosed court, Saqsaywaman walls straight with no saw teeth, tram tracks into the plaza with no stop, and identity. Gains over try 2: three boulder walls, a taller Wanchaq cluster, one gold band on the curved wall, laundry, clustered crowds, a clean near tram pair. Overall below try 2 (B+).",
+ "findings": [
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "forensic",
+   "subject": "text",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No letters, numbers, pseudo-script, logos or flags at native zoom. Checked tram fronts, the Qorikancha walls, the plaza, the round dais and its mast, and the facades. The mast on the round dais carries no flag.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "As is.",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "forensic",
+   "subject": "object integrity: tower facades",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "At native zoom the facades are a grid of near-square stone tiles. Windows of random size are scattered at random, with melted edges, round crater-like holes (on the towers above Saqsaywaman) and gold-glitter flecks across the stone. It reads as damage, not as fitted masonry.",
+   "bbox": [
+    150,
+    200,
+    1280,
+    560
+   ],
+   "correct": "Clean coursed stone with crisp openings in rows.",
+   "fix": "re-render panel (see built: windows)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "forensic",
+   "subject": "object integrity: avenue queue",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Up the main avenue, about 3 km out, a short string of smeared pale vehicles sits nose to tail beside a tram. It reads as melted cars or vans.",
+   "bbox": [
+    615,
+    245,
+    670,
+    300
+   ],
+   "correct": "One tram, or an empty ochre lane.",
+   "fix": "re-render panel (carried by the tram line); retouch if accepted"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "forensic",
+   "subject": "object integrity: figure blob",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Below the towers above Saqsaywaman, a smeared brown cluster on the path reads as merged people or an animal. Too vague to rule out a horse at a glance.",
+   "bbox": [
+    290,
+    425,
+    335,
+    447
+   ],
+   "correct": "Two or three walkers, or nothing.",
+   "fix": "retouch"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "forensic",
+   "subject": "upscale/sharpening",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "The mid-distance tower field is crunchy and over-sharpened. The far city, about 8 km and beyond, is mottled and painterly. The sky and the glacier are clean.",
+   "bbox": [
+    330,
+    50,
+    970,
+    240
+   ],
+   "correct": "Fine grain falling off into smooth haze.",
+   "fix": "re-render panel (keep 'smooth even haze, no HDR or halos')"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "forensic",
+   "subject": "anatomy/crowds",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "The plaza people are 10-15 px figures in uneven clusters, with varied poses and no clones.",
+   "bbox": [
+    520,
+    480,
+    1000,
+    600
+   ],
+   "correct": "As is.",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "transport",
+   "subject": "journey: trams",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Traced the avenue from about 6 km out down to the core. The tracks do not end at the core's edge. They run alongside the core courts to the bottom-right frame edge, and at the plaza one pair bends left and fades into the paving. The raised round stone thing at the plaza edge is a grassed dais with a mast, away from the rails. It is not a tram stop: there is no platform beside the track and no loop. Two trams stand side by side at the plaza with nowhere to go.",
+   "bbox": [
+    930,
+    500,
+    1133,
+    720
+   ],
+   "correct": "The tracks end in a turning loop round a long raised stone platform beside the rails, at the core's edge, short of the plaza.",
+   "fix": "re-render panel: 'the avenue's two track pairs end at the core's edge in one loop round a long raised stone platform beside the rails; no rails in the core or the plaza'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "transport",
+   "subject": "mechanics: tram rails",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Better than try 2. Near the plaza, two trams sit side by side, each centred on its own pair. Mid-avenue, about 1-3 km out, the lane carries five or six wobbly rails, and one tram sits between pairs. The trams are pale single cars about 12 m long, with no wires: PASS.",
+   "bbox": [
+    630,
+    240,
+    770,
+    520
+   ],
+   "correct": "Two straight parallel pairs the whole way.",
+   "fix": "re-render panel (same sentence as now)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "transport",
+   "subject": "mechanics: near viaduct",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Traced the viaduct at the bottom right. It begins at the blank back of a court block (nothing behind it), runs 300 m beside the tram avenue and leaves the bottom-right frame edge. The deck is a railed walkway with no track and no train. Its form is a round-arched Roman aqueduct. The journey test fails: no vehicle could come from anywhere.",
+   "bbox": [
+    983,
+    493,
+    1280,
+    720
+   ],
+   "correct": "No viaduct here, or the valley rail on flat lintel beams over square stone piers, reaching a station.",
+   "fix": "re-render panel: drop the near viaduct; 'the valley rail runs far right along the slope foot on flat stone lintel beams over square stone piers, no arches'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "transport",
+   "subject": "journey: valley rail (far viaduct)",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "A long round-arched viaduct runs along the river at the right slope foot, from behind the towers into the haze, with continuity both ways. There is no train on it and no station in view. The form fails under built (round arches).",
+   "bbox": [
+    1000,
+    240,
+    1280,
+    320
+   ],
+   "correct": "A low viaduct of flat lintel beams on square stone piers, with a train on it.",
+   "fix": "re-render panel (built line)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "transport",
+   "subject": "gondolas/rack",
+   "verdict": "n/a",
+   "severity": "minor",
+   "what": "No gondola or rack line in frame; none was asked for.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "n/a",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "built",
+   "subject": "city kit: tower facades and windows",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "Answer to 'fitted stone or derelict?': DERELICT. The towers read as war-damaged or abandoned blocks. The walls are a grid of square stone tiles, which the kit bans. The windows are square and rectangular, not trapezoid, and scattered with no rows. Some are missing, some are dark holes, and some are round pits. Patchy ochre and rust, gold glitter, and sky courts as ragged vertical gashes complete the read. The kit asks for trapezoid windows in regular rows on every floor, with variety only from tower to tower. Try 2's estate grid has been swapped for chaos. The prompt words 'uneven courses, rain streaks, lichen, mixed ages, some lit, some curtained' were taken as decay and spread within each facade.",
+   "bbox": [
+    150,
+    150,
+    1280,
+    560
+   ],
+   "correct": "Each tower is clean coursed grey stone with long horizontal courses and one regular grid of deep trapezoid bronze-framed windows. The pitch and size change only from one tower to the next. A few panes are lit or curtained.",
+   "fix": "re-render panel: 'each tower has ONE regular pattern of deep trapezoid bronze-framed windows in straight rows on every floor; the window size and spacing change only from one tower to the next; walls of long horizontal grey stone courses, clean and lived-in, never patched, holed or tiled'; drop 'uneven courses, lichen, mixed ages'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "built",
+   "subject": "city kit: sky courts",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Sky courts are drawn as one vertical slot running most of the tower's height on one face, with trees and laundry; they are not horizontal double-height bands every five floors. The laundry is right; the vertical gash adds to the collapsed-bay read.",
+   "bbox": [
+    300,
+    330,
+    620,
+    520
+   ],
+   "correct": "A dark horizontal band every five floors across one face, with trees and laundry.",
+   "fix": "re-render panel: 'every five floors one horizontal double-height open court across the full width of one face'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "built",
+   "subject": "towers on Saqsaywaman slope / d2",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Six 10-14 storey towers stand on the slope foot directly above and behind the Saqsaywaman walls, on the left. That is district d2, where the kit allows panaca courts of 3-5 storeys and no towers, and towers never stand on a slope.",
+   "bbox": [
+    150,
+    215,
+    470,
+    420
+   ],
+   "correct": "Low 3-5 storey courts in gardens behind Saqsaywaman; the first towers far beyond the Qorikancha.",
+   "fix": "re-render panel: 'behind Saqsaywaman only low three-storey courts in gardens, no towers'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "built",
+   "subject": "puma core depth",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Not fixed. The low core is one strip of about eight two-storey courts at the bottom edge, about 300 m deep, under the plaza. 12-16 storey towers rise about 100-200 m behind the Qorikancha and right beside the plaza. 'Towers begin 1 km beyond the Qorikancha' and '2 km deep' were ignored. With the camera 20 degrees down from 600 m, a 2 km core foreshortens into a thin strip anyway.",
+   "bbox": [
+    300,
+    420,
+    1100,
+    720
+   ],
+   "correct": "Two-storey courts fill the lower half of the frame round the plaza, and the towers begin only beyond them.",
+   "fix": "re-render panel: tilt to 35 degrees down and write 'the low two-storey core fills the whole lower half of the frame; no building taller than two storeys in the lower half'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "built",
+   "subject": "Qorikancha",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Improved but not right. Four or five long ashlar halls with flat dark roofs are joined in one continuous L-shaped range along the plaza's far side. There is no enclosed open paved court: the plaza itself serves as the court. A round drum with ONE gold band (PASS) stands at the south-east end, toward the camera's right, rather than at the west end. The far-right hall's roof shows low hipped bevels. The compound sits on the plaza edge, not 500 m south-east of it.",
+   "bbox": [
+    383,
+    433,
+    900,
+    590
+   ],
+   "correct": "Four separate halls framing a small square paved court, open to the sky, joined by plain walls, with the curved wall at the end nearest the camera, set apart from the plaza.",
+   "fix": "re-render panel: 'the Qorikancha, a small square open paved court enclosed by four separate long halls, one on each side, the curved wall at its near end, a lane between it and the plaza'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "built",
+   "subject": "Saqsaywaman",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Much better. There are three walls (PASS), of giant pale pillowed boulders on a green lawn, with nothing built on it (PASS). But each wall is still a straight run with two or three slight jogs, with no salients. Many blocks are tall rectangular slabs rather than polygons. From the air it reads as three terrace walls, not a saw blade.",
+   "bbox": [
+    0,
+    400,
+    520,
+    720
+   ],
+   "correct": "Each wall zigzags in and out in deep sharp salients every 10-20 m, seen from above as a saw edge.",
+   "fix": "re-render panel: 'seen from above, each wall zigzags in and out in deep sharp V-shaped points every few blocks, like the teeth of a saw'; or accept as is (expert)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "built",
+   "subject": "round-arched viaducts",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Both viaducts, the near one beside the tram avenue and the far one along the river, are round-arched Roman aqueducts. The kit bans round arches; viaducts are flat lintel beams on corbelled andesite piers. 'Low stone viaduct' summoned the aqueduct.",
+   "bbox": [
+    983,
+    240,
+    1280,
+    720
+   ],
+   "correct": "Flat stone lintel beams on square corbelled piers, with no arches.",
+   "fix": "re-render panel: 'on flat stone lintel beams over square stone piers, no arches'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "built",
+   "subject": "Wanchaq cluster / heights",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "The skyline now varies, with 8-16 storeys and a clearly taller close-set cluster of about 20 storeys right of centre. Two of those towers are slim, about 2.5-2.7:1, at or above the kit cap (QUESTION for the expert).",
+   "bbox": [
+    880,
+    160,
+    1060,
+    320
+   ],
+   "correct": "As is, with broader towers in the cluster.",
+   "fix": "none (expert may ask 'as wide as half their height')"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "built",
+   "subject": "contour rows / slopes",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "The right slope carries long low flat-roofed stone rows along the contours between green fields, with tawny grass above. The left slope has farm terraces and few rows. There are no brick houses and no towers on ridges.",
+   "bbox": [
+    0,
+    40,
+    1280,
+    330
+   ],
+   "correct": "As is.",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "built",
+   "subject": "valley fill",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "The left and centre floor is built to the slope foot. On the right, the river ravine with its scrub and arched viaduct leaves a 300-500 m unbuilt strip down the valley, so the floor is not filled wall to wall.",
+   "bbox": [
+    900,
+    40,
+    1280,
+    330
+   ],
+   "correct": "Towers to both slope feet, with the Huatanay as a stone channel among them.",
+   "fix": "re-render panel (river line)"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "built",
+   "subject": "scale (4 M)",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Several hundred towers recede 15-20 km into haze to the valley neck. It reads as a city of millions.",
+   "bbox": [
+    150,
+    40,
+    1280,
+    500
+   ],
+   "correct": "As is.",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "built",
+   "subject": "copy-paste",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No tower is repeated, and heights, plaster and widths vary. The variation has gone too far within each facade; see windows.",
+   "bbox": [
+    150,
+    150,
+    1280,
+    560
+   ],
+   "correct": "As is.",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "built",
+   "subject": "ushnu / round dais",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "At the plaza edge stands a raised round stone dais, about 1.5 m high, with a grassed top, a small inner ring and a tall mast. If it is meant as the ushnu, it breaks canon (a knee-high square dais of two low steps). If it is the tram stop, it is not one.",
+   "bbox": [
+    970,
+    535,
+    1080,
+    590
+   ],
+   "correct": "A knee-high square two-step ushnu in the plaza, or nothing.",
+   "fix": "world expert to rule"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "material",
+   "subject": "people",
+   "verdict": "n/a",
+   "severity": "minor",
+   "what": "People are specks in generic jackets and trousers; no garment is readable.",
+   "bbox": [
+    520,
+    480,
+    1000,
+    600
+   ],
+   "correct": "n/a",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "material",
+   "subject": "vehicles (no private cars)",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "The avenues carry pale trams only, except the smeared vehicle string 3 km up the avenue (forensic), which may read as cars.",
+   "bbox": [
+    615,
+    245,
+    670,
+    300
+   ],
+   "correct": "Trams only.",
+   "fix": "carried by the tram line"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "material",
+   "subject": "identity (three-second test)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The valley, the glacier and Saqsaywaman still name the world at once. But the tower field, half the frame, reads as a ruined or abandoned brutalist estate. A stranger reads 'post-disaster Andean city', not a thriving 2035 Tawantinsuyu capital. This is worse than try 2's tidy estate read.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "Clean inhabited trapezoid-window towers with roof gardens.",
+   "fix": "carried by the windows line"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "material",
+   "subject": "ornament / gold",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "There is no painted pattern and no tocapu. The Qorikancha drum carries one gold band, broad rather than thin. Gold-yellow flecks speckle many tower faces: if they are lichen they are allowed, but at 4K they read as gold leaf, and gold is banned off the Qorikancha.",
+   "bbox": [
+    150,
+    150,
+    1280,
+    590
+   ],
+   "correct": "One thin gold band on the Qorikancha, plain grey-brown stone elsewhere.",
+   "fix": "world expert to rule; 'no yellow or gold on any tower'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "nature",
+   "subject": "sun/shadow/season",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Afternoon sun from behind the camera, a little to the right. Shadows of trees, the dais and the trams fall consistently left and away. Dry-season tawny upper slopes.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "As is.",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "nature",
+   "subject": "river / Huatanay (is it canon?)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "NOT canon. A wide, wild, braided river with rapids and gravel banks, about 40-60 m across, winds down a ravine cut below the city along the right slope foot, through scrub woodland. Canon (city_plan.json water; city_kit d7): the Huatanay is a river in a straight stepped stone channel, lined by towers with flat stone footbridges, in Rimaqpampa about 3 km down-valley. The real stream is a few metres wide. The prompt never asked for a river: the renderer invented one.",
+   "bbox": [
+    880,
+    40,
+    1280,
+    330
+   ],
+   "correct": "A narrow, straight, stone-lined channel among towers, crossed by flat footbridges, level with the streets, or no water in view.",
+   "fix": "re-render panel: 'no open river; the Huatanay is a narrow straight stone-lined channel among the towers, crossed by flat stone footbridges'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "nature",
+   "subject": "trees",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Repeat of try 2. Dark conical and columnar conifers and eucalyptus-like stands cover the left slope, and columnar cypresses grow in the core and along the river. That reads as our-world Cusco plantations.",
+   "bbox": [
+    0,
+    40,
+    450,
+    420
+   ],
+   "correct": "Scattered broad, low, round-crowned q'olle, molle and queñua.",
+   "fix": "re-render panel: 'no conifers or eucalyptus; only scattered broad low round-crowned native trees'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "nature",
+   "subject": "Ausangate",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "One white glacier massif, small and hazy on the horizon left of centre in the valley gap, with nothing built or lit on it. Two further hazy ranges stand behind the valley; acceptable.",
+   "bbox": [
+    150,
+    0,
+    300,
+    40
+   ],
+   "correct": "As is.",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "nature",
+   "subject": "valley form",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "The right side of the floor drops into a ravine with steep eroded banks (the river cut), so the valley there reads as a terrace above a gorge. The rest of the floor is flat.",
+   "bbox": [
+    900,
+    60,
+    1280,
+    330
+   ],
+   "correct": "A flat floor to both slope feet.",
+   "fix": "carried by the river line"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "nature",
+   "subject": "animals",
+   "verdict": "n/a",
+   "severity": "minor",
+   "what": "None identifiable. One brown blob (forensic) is ambiguous.",
+   "bbox": [
+    290,
+    425,
+    335,
+    447
+   ],
+   "correct": "n/a",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "photo",
+   "subject": "grade/lens",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "A believable light-aircraft oblique: warm natural grade, soft contrast, haze rising with distance, no vignette or flare.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "As is.",
+   "fix": "none"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "photo",
+   "subject": "texture/weathering",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The weathering is overdone into decay: patchy tiles, holes, glitter and missing windows on every tower. The core courts and Saqsaywaman are photographic. Laundry in the sky courts is a gain.",
+   "bbox": [
+    150,
+    150,
+    1280,
+    560
+   ],
+   "correct": "Lived-in, clean stone with even rows of windows; wear limited to rain streaks at parapets.",
+   "fix": "re-render panel: remove 'uneven courses, lichen, mixed ages'; add 'clean well-kept stone, crisp window rows'"
+  },
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "check": "photo",
+   "subject": "composition",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Saqsaywaman at lower left, the plaza and Qorikancha at lower centre, the towers beyond, the glacier left of centre. A good V1 framing. The core is squeezed into a thin strip (built).",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "As is.",
+   "fix": "none"
+  }
+ ],
+ "ranked_departures_from_baseline": [
+  {
+   "panel": "atlas_above_p1 (fj_inca_atlas_above_1, renders/full/ad52c66c-851d-4f26-85d5-30eae31fca16.png)",
+   "rank": 1,
+   "why": "Only panel. It departs from the Qosqo baseline (try 2, the city kit and the oblique reference) through derelict-looking tower facades, an invented wild river and Roman-arched viaducts."
+  }
+ ],
+ "comparison_with_try2": "Fixed: Saqsaywaman now has three walls of giant boulders; the height mix and a taller cluster right of centre; one gold band, on the curved wall; laundry in the sky courts; clustered crowds; the near trams centred on their pairs. Regressed: tower facades from a uniform estate to derelict ruins (critical); a non-canon river ravine and arched viaducts; towers on the d2 slope. Unchanged: core depth, Qorikancha plan (now a range, not a ring), tram end at the core. Recommend installing try 2 per the r153b rulings rule (try 3 below B+).",
+ "qa_crops": "work/r153c/qa/inca/"
+}
