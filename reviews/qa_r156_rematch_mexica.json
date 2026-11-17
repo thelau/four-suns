@@ -1,0 +1,714 @@
+{
+ "round": "r156_rematch",
+ "world": "mexica",
+ "prompt": [
+  "work/r156_rematch/prompt_mexica.txt (gpt25, gpt26, refs: everyday sheet + ornament sheet)",
+  "work/r156_rematch/prompt_mexica_sd55.txt (sd55, everyday sheet as style image 0.25)"
+ ],
+ "renders": {
+  "gpt25": "renders/full/5b880c67-553d-4c1a-9a48-9aa1be7d0ec7.png",
+  "gpt26": "renders/full/f8bb7eb9-4635-4bc7-8f4c-7357e8a3866d.png",
+  "sd55": "renders/full/8adfaa98-6a2f-4998-a665-03799620683b.png"
+ },
+ "crops": "work/r156_rematch/qa/mexica/",
+ "compare_with": "reviews/qa_r155_phototest_mexica.json",
+ "scores": [
+  {
+   "model": "sd55",
+   "realism": 8.5,
+   "rule_keeping": 5,
+   "critical": 1,
+   "major": 2,
+   "minor": 4,
+   "resolution": "2720x1530 native; soft at 1:1; HD/1440p only, 4K needs upscale",
+   "text": "pseudo-script shop board, notices, round sign (not fixed)",
+   "ponchos": 0,
+   "brimmed_hats": 0,
+   "stepped_or_tiered": "yes: tenements stepping up behind the quay (not fixed)",
+   "our_world_mexico_city": "yes, critical: balconies, brick, plastic tanks, antennas, CCTV",
+   "garments_as_named": "yes, foreground all canon at low dose; background jeans walker",
+   "costume_plate": "no: dose 1-2, plain cloth",
+   "tells": "soft 1:1, smeared far figures"
+  },
+  {
+   "model": "gpt26",
+   "realism": 6.5,
+   "rule_keeping": 7,
+   "critical": 0,
+   "major": 1,
+   "minor": 6,
+   "resolution": "3840x2160; usable, slight painterly smoothing at 1:1",
+   "text": "faint carved marks on one pier (minor)",
+   "ponchos": "0 (elder huipil cut cape-wide: QUESTION)",
+   "brimmed_hats": 0,
+   "stepped_or_tiered": "no",
+   "our_world_mexico_city": "no",
+   "garments_as_named": "yes, but four buns not two twists, frets without hooks",
+   "costume_plate": "yes: dose 3 on three of five, sheet shorts copied",
+   "tells": "catwalk profile walk, pristine garments, even sun on faces"
+  },
+  {
+   "model": "gpt25",
+   "realism": 6.5,
+   "rule_keeping": 6.5,
+   "critical": 0,
+   "major": 2,
+   "minor": 6,
+   "resolution": "3840x2160; usable, clean 1:1, mild softness",
+   "text": "none",
+   "ponchos": 0,
+   "brimmed_hats": 0,
+   "stepped_or_tiered": "mild: set-back upper blocks on the far bank",
+   "our_world_mexico_city": "slight: ribbed white roof tanks",
+   "garments_as_named": "yes, but teen drawn as the sheet child, wave scroll for chevron, Greek-key yoke",
+   "costume_plate": "yes: dose 3 on four of six, two white puffers bookending",
+   "tells": "tidy row of backs, mirrored bookends, crisp new garments, stage-flat far bank"
+  }
+ ],
+ "answers": {
+  "q1_costume_plates": "Yes for both GPT models: with the everyday sheet as reference 1 they copied its plates almost literally (same turquoise-jacket woman, the sheet child in banded shorts standing in for the teenager, eye-disc and fret bands on every yoke, cuff and hem; dose 3 on 3-4 of 5-6 people). White padded jackets: the \"plain glossy padded jacket\" came out cream-white on both GPT renders, twice in GPT 2.5 (mirrored bookends), so name its colour. Seedream with the sheet only as a 0.25 style image did not turn costume: dose 1-2, plain worn cloth, closest to canon.",
+  "q2_r155_faults": "Fixed on all three: rebozos and peasant blouses gone, garments as named, no straw hats (head cloth on gpt26 and sd55; gpt25 bare-headed without the cloth), no ponchos, no button shirts in the foreground. Fixed on GPT only: balconies (gpt25) and stepped hill-town (gpt26) replaced by straight-faced blocks over square-pier arcades; teal-orange grade and upscale mottling much reduced. Not fixed on Seedream: our-world Mexico City opposite bank (stepping tenements, balconies, brick, plastic tanks) and the pseudo-script shop sign; jeans persist in the background on sd55 and gpt25."
+ },
+ "prompt_fixes": [
+  "GPT: keep reference 1 but write \"copy ONLY cut and colour from reference 1, never its trims or its people; at most one band per person, two of the five wear none\".",
+  "Name the padded jacket colour (olive, indigo or rust), never leave it to the cream palette.",
+  "Teen: \"about 15, long wrap trousers, thin turquoise chevron edge\"; fret: \"steps ending in a ROUND SPIRAL HOOK\".",
+  "Seedream: words cannot hold T2; give it a layout reference or render only foreground-dominant frames where the far bank is out of focus; add \"no signboards, notices or round signs; no jeans anywhere\"."
+ ],
+ "ranking_departs_from_world_baseline": [
+  "sd55 (photographic, but the far bank is our-world Mexico City and a shop sign carries pseudo-script)",
+  "gpt25 (costume parade, mirrored white puffers, Greek-key yoke)",
+  "gpt26 (costume dose on three people, catwalk walk; city on canon)"
+ ],
+ "findings": [
+  {
+   "panel": "gpt25",
+   "check": "forensic",
+   "subject": "text and marks",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "No text, signs, plaques or flags found at native size; hands and feet clean on all six walkers.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt25",
+   "check": "forensic",
+   "subject": "duplicate figure",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Two near-identical men in glossy white padded jackets and dark trousers bookend the frame left and right (mirror symmetry); six walkers drawn where five were asked.",
+   "bbox": [
+    0,
+    240,
+    140,
+    720
+   ],
+   "correct": "One padded jacket, in a darker colour, on one side only.",
+   "fix": "re-render panel: \"one man in a plain olive glossy padded jacket, at the right edge only\""
+  },
+  {
+   "panel": "gpt25",
+   "check": "forensic",
+   "subject": "resolution and texture",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "3840x2160; at 1:1 stucco and louvres are clean, mild softness, no strong halos (better than r155).",
+   "bbox": [
+    880,
+    140,
+    1080,
+    270
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt25",
+   "check": "transport",
+   "subject": "cargo canoe",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Long composite canoe, painted hull, small black stern motor housing, boatman poling from the stern deck, sensible draught; load of maize cobs.",
+   "bbox": [
+    600,
+    420,
+    890,
+    500
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt25",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Open canal both ways, no bridges; canoe can travel and reach the quay.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt25",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No cable, rail or beam.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt25",
+   "check": "built",
+   "subject": "near tower and arcade",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Red stucco body straight onto a flush dark stone base, square piers with flat lintels, cloth awnings, deep louvred windows: matches T1 base.",
+   "bbox": [
+    0,
+    0,
+    400,
+    540
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt25",
+   "check": "built",
+   "subject": "opposite blocks",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Arcade of square piers fixed (r155 balconies gone), but the roofline steps: upper blocks set back and stacked behind the quay faces, not \"one height, one straight face\"; roof tanks are ribbed white cylinders that read as plastic tanks, not stucco cisterns.",
+   "bbox": [
+    390,
+    20,
+    1280,
+    300
+   ],
+   "correct": "Eight-storey blocks of one height each, straight from quay to parapet, square white stucco cisterns.",
+   "fix": "re-render panel: \"each block one straight face from the arcade to its parapet, nothing set back above; square white stucco cisterns built into the parapet\""
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "costume-plate effect",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The wardrobe sheet was copied near literally: four of six figures at ornament dose 3 (yoke, cuff and hem bands of eye-discs and hook fret on every hem), the \"teenager\" became the sheet's small boy in quilted jacket and banded shorts, the young woman is the sheet's turquoise-jacket plate. Reads as a costume parade, not a street.",
+   "bbox": [
+    160,
+    300,
+    1040,
+    720
+   ],
+   "correct": "Dose 0-3 spread across people: elder one hem band, young woman one cuff band, teen plain jacket with thin chevron edge, men plain.",
+   "fix": "re-render panel: add \"copy ONLY cut and colour from reference 1, never its trims; at most one band per person, two of the five wear none\""
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "elder huipil yoke",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Yoke carries a square key-fret in red: reads as Greek key (lesson 34), and the hem hooks are separate curls that read letter-like.",
+   "bbox": [
+    170,
+    370,
+    290,
+    420
+   ],
+   "correct": "Square-neck huipil with one red-and-black stepped band whose steps end in a round spiral hook, at the hem only.",
+   "fix": "re-render panel: \"one red-and-black stepped band ending in round spiral hooks at the hem only; plain yoke\""
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "teen trim",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Turquoise trim drawn as a breaking-wave scroll (Greek running-wave), not chevrons; the figure is a child of about nine in shorts, not a teenager.",
+   "bbox": [
+    850,
+    560,
+    1040,
+    690
+   ],
+   "correct": "Teen of about 15 in a cream quilted jacket with a thin turquoise chevron edge and long wrap trousers.",
+   "fix": "re-render panel: \"a teenage boy of about 15, long cream wrap trousers, a thin turquoise chevron edge, no wave scroll\""
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "boatman",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Bare-headed, indigo quilted coverall, rubber boots: r155 straw hat fixed; the folded indigo head cloth is missing.",
+   "bbox": [
+    830,
+    365,
+    880,
+    450
+   ],
+   "correct": "Folded indigo head cloth on the crown.",
+   "fix": "none (carry into prompt)"
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "background walkers",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "In the arcade a figure in a grey hoodie and blue jeans (banned forms).",
+   "bbox": [
+    300,
+    380,
+    330,
+    470
+   ],
+   "correct": "Background figures in wrap trousers or coveralls.",
+   "fix": "re-render panel (\"no hoodies or jeans, background too\")"
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "man in charcoal",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Charcoal wrap-front jacket with standing collar and jade brooch, wide trousers: canon.",
+   "bbox": [
+    470,
+    290,
+    570,
+    570
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt25",
+   "check": "nature",
+   "subject": "light, season, animals",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Hard dry-season sun with haze, grackles on the far quay, rippled water, mountains faint at right (valley rim); consistent shadows.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt25",
+   "check": "photo",
+   "subject": "realism 6.5/10",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Real hard light, haze and water; tells: every walker seen from behind at the same pace in a tidy row, symmetrical white bookends, garments crisp and new-looking against weathered walls, opposite bank flat like a stage flat.",
+   "bbox": null,
+   "correct": "Overlapping walkers at irregular distances, worn and faded garments, depth in the far bank.",
+   "fix": "prompt: \"garments faded and creased from wear; walkers overlap, one turning, one stopped at a stall\""
+  },
+  {
+   "panel": "gpt26",
+   "check": "forensic",
+   "subject": "pier marks",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Faint carved glyph-like scratches on the top block of the near arcade pier (illegible pseudo-marks).",
+   "bbox": [
+    220,
+    175,
+    250,
+    215
+   ],
+   "correct": "Plain dressed stone.",
+   "fix": "re-render panel (\"plain uncarved piers\"); too small to justify a retouch alone"
+  },
+  {
+   "panel": "gpt26",
+   "check": "forensic",
+   "subject": "resolution and texture",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "3840x2160; background now soft as asked (f/4); slight painterly smoothing on stucco at 1:1, much less mottling than r155.",
+   "bbox": [
+    650,
+    190,
+    850,
+    320
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt26",
+   "check": "forensic",
+   "subject": "anatomy",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Hands, feet and faces clean; no clones.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt26",
+   "check": "transport",
+   "subject": "cargo canoe",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Long hull carries round yellow loads (reads as potatoes or bread more than maize) and a large blue box at the stern, much bigger than a \"small closed motor housing\"; it is unclear whether the stern section is the same hull or a second boat.",
+   "bbox": [
+    545,
+    415,
+    1135,
+    490
+   ],
+   "correct": "One continuous hull, maize cobs, a low closed housing at the stern.",
+   "fix": "re-render panel: \"maize cobs heaped, one continuous hull, a knee-high closed motor housing at the stern\""
+  },
+  {
+   "panel": "gpt26",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Open canal both ways; boat can travel.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt26",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No cable, rail or beam.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt26",
+   "check": "built",
+   "subject": "opposite blocks",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Continuous six- to seven-storey blocks of one height each, straight faces, square-pier arcade with flat lintels, louvres, solar and laundry on roofs, no balconies: r155 stepped hill-town fixed. Slightly low for eight storeys.",
+   "bbox": [
+    400,
+    30,
+    1280,
+    370
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt26",
+   "check": "built",
+   "subject": "near tower access",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "The tower arcade and its shops stand on a stone platform separated from the walk the people use by a strip of water; no bridge or step joins them.",
+   "bbox": [
+    0,
+    380,
+    510,
+    540
+   ],
+   "correct": "Shops opening directly onto the paved canal walk.",
+   "fix": "re-render panel: \"the arcade opens straight onto the paved walk\""
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "costume-plate effect",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Elder huipil carries six bands (stepped fret plus eye-disc band at yoke, both sleeves and hem); the boy's shorts copy the sheet's banded shorts; young woman's jacket edged on collar, front, hem and cuffs. Dose 3 on three of five: costume plate.",
+   "bbox": [
+    0,
+    250,
+    1020,
+    720
+   ],
+   "correct": "Elder one hem band; boy plain shorts or long trousers; woman one band.",
+   "fix": "re-render panel: as gpt25 (\"copy only cut and colour; at most one band per person\")"
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "elder huipil cut",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Very wide, cape-like huipil with huge dolman sleeves; at the frame edge it reads close to a poncho or blanket.",
+   "bbox": [
+    0,
+    250,
+    215,
+    720
+   ],
+   "correct": "Straight square-neck huipil, sleeves to the elbow.",
+   "fix": "re-render panel: \"a straight narrow huipil, elbow sleeves\""
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "fret form",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Bands are plain stepped frets without the round spiral hook (Andean or generic step), not the xicalcoliuhqui.",
+   "bbox": [
+    0,
+    480,
+    210,
+    650
+   ],
+   "correct": "Steps ending in round spiral hooks.",
+   "fix": "prompt: \"steps ending in a ROUND SPIRAL HOOK\""
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "hair and devices",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Young woman wears four small buns, not two raised twists; boy's palm mirror hangs like a medal.",
+   "bbox": [
+    330,
+    235,
+    400,
+    290
+   ],
+   "correct": "Two raised twists; handle-less palm mirror held or clipped.",
+   "fix": "prompt fix only"
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "boatman and men",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Boatman bare-headed with a folded indigo head cloth, indigo coverall, boots (r155 hat fixed); charcoal wrap jacket with jade brooch; right man in a cream glossy padded jacket (Canton form, allowed).",
+   "bbox": [
+    780,
+    320,
+    850,
+    470
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt26",
+   "check": "nature",
+   "subject": "light, animals",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Hard morning sun, haze, grackles on the parapet, consistent shadows.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "gpt26",
+   "check": "photo",
+   "subject": "realism 6.5/10",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Neutral grade now (teal-orange gone), faces convincing; tells: all five cross the frame in profile mid-stride like a catwalk, garments pristine-crisp, very even sun on every face.",
+   "bbox": null,
+   "correct": "Walkers overlapping, some static, worn garments.",
+   "fix": "prompt: \"one leaning on the rail, one at a stall, garments faded\""
+  },
+  {
+   "panel": "sd55",
+   "check": "forensic",
+   "subject": "shop sign",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Wooden board over the shop with pseudo-script lettering and a roundel; small paper notices and a red-ringed round sign on far arcade piers. Same fault as r155 (not fixed).",
+   "bbox": [
+    150,
+    260,
+    230,
+    310
+   ],
+   "correct": "Plain lintel, trade shown by awning colour and goods.",
+   "fix": "re-render panel: add \"no signboards, notices or round signs; the lintel plain stucco\""
+  },
+  {
+   "panel": "sd55",
+   "check": "forensic",
+   "subject": "resolution",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "2720x1530 native; soft at 1:1, far figures smeared; fine for HD and 1440p, needs an upscale for 4K.",
+   "bbox": [
+    700,
+    80,
+    980,
+    260
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "sd55",
+   "check": "forensic",
+   "subject": "anatomy",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Hands and feet clean; no clones.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "sd55",
+   "check": "transport",
+   "subject": "cargo canoe",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Small steel dinghy rather than a long composite canoe; no visible motor housing (only a bracket); maize cobs correct; boatman poling from stern, wake right.",
+   "bbox": [
+    745,
+    470,
+    1100,
+    590
+   ],
+   "correct": "Long composite canoe with a small closed stern motor housing.",
+   "fix": "prompt: \"a long narrow composite canoe, ten metres, a small closed motor housing at the stern\""
+  },
+  {
+   "panel": "sd55",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Open canal both ways; boat can travel.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "sd55",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No cable, rail or beam.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "opposite bank",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "Our-world Mexico City again: 2-6 storey tenements stepping up behind each other, iron-railed balconies, raw brick upper floors, black and white plastic water tanks, TV antennas, CCTV boxes, glazed casements, column capitals. Fails the identity test; r155 critical not fixed (the prompt's T2 words lose to the model's prior).",
+   "bbox": [
+    580,
+    20,
+    1280,
+    440
+   ],
+   "correct": "Eight-storey courtyard blocks wall to wall, one height and one straight stucco face each, deep louvred windows, square piers.",
+   "fix": "re-render panel, or accept only if this model gets a T2 layout reference; words alone failed twice"
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "near tower",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Red tezontle tower on a flush dark base: correct; but the neighbour pier has a moulded capital/cornice and the facade carries wall lamps and boxes.",
+   "bbox": [
+    0,
+    40,
+    140,
+    240
+   ],
+   "correct": "Plain square piers, flat lintels, no fittings.",
+   "fix": "prompt: \"plain square piers without capitals\""
+  },
+  {
+   "panel": "sd55",
+   "check": "material",
+   "subject": "named garments",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Closest to canon dose: elder huipil with a hook band and eye band, red wrap skirt, ear spools, bun; young woman turquoise cropped quilted jacket with one band over cream wrap trousers; charcoal wrap jacket with jade brooch; boy cream quilted jacket with a turquoise chevron edge. Palm mirror hangs on the boy's back.",
+   "bbox": [
+    0,
+    340,
+    410,
+    720
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "sd55",
+   "check": "material",
+   "subject": "background walker",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Man on the far walk in a black puffer jacket and blue jeans (jeans banned; our-world look).",
+   "bbox": [
+    565,
+    370,
+    615,
+    470
+   ],
+   "correct": "Plain Canton padded jacket with wrap trousers.",
+   "fix": "re-render panel (\"no jeans anywhere in frame\")"
+  },
+  {
+   "panel": "sd55",
+   "check": "material",
+   "subject": "boatman",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Indigo quilted coverall, boots, indigo head cloth tied with tails (reads a little as a bandana); no hat: r155 fault fixed.",
+   "bbox": [
+    1000,
+    385,
+    1065,
+    520
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "sd55",
+   "check": "nature",
+   "subject": "light and water",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Low backlit morning sun through haze, true reflections, algae line on the quay wall, grackles: very convincing.",
+   "bbox": null,
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "sd55",
+   "check": "photo",
+   "subject": "realism 8.5/10",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Most photographic: atmospheric haze, backlight, real reflections, worn surfaces, unposed walkers. Tells: soft 1:1 detail, smeared far crowd; the realism again rides on our-world clutter (balconies, tanks, brick).",
+   "bbox": null,
+   "correct": "-",
+   "fix": "prompt: keep; feed the city kit as a layout reference instead of words"
+  }
+ ]
+}

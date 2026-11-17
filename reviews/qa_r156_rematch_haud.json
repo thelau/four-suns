@@ -1,0 +1,717 @@
+{
+ "world": "haud",
+ "round": "r156_rematch",
+ "prompt": "work/r156_rematch/prompt_haud.txt",
+ "crops": "work/r156_rematch/qa/haud/",
+ "scores": [
+  {
+   "panel": "sd55",
+   "model": "Seedream 5.5",
+   "render_id": "15b1fe4a-a12c-42f8-9ab4-487cf58f5be7",
+   "realism": 7.5,
+   "realism_tells": "rigid one-point symmetry, raised camera, stiff tiny figures; real timber texture, haze and grade",
+   "rules": 5,
+   "critical": 0,
+   "major": 6,
+   "minor": 2,
+   "resolution": "2720x1530, usable at 1440p, soft at 4K",
+   "overall_rank": 1
+  },
+  {
+   "panel": "gpt26",
+   "model": "GPT Image 2.6",
+   "render_id": "aeb3631f-5c57-405b-8de7-aee3abd54ab2",
+   "realism": 6.5,
+   "realism_tells": "posed catalogue line facing camera, even dot flake overlay, HDR",
+   "rules": 4,
+   "critical": 1,
+   "major": 4,
+   "minor": 2,
+   "resolution": "3840x2160, usable full screen",
+   "overall_rank": 2
+  },
+  {
+   "panel": "gpt25",
+   "model": "GPT Image 2.5",
+   "render_id": "43309994-2e66-4746-adba-e391469d1b1b",
+   "realism": 6,
+   "realism_tells": "CG polish, HDR faces, uniform amber windows, even dot overlay (star flakes gone)",
+   "rules": 4,
+   "critical": 0,
+   "major": 5,
+   "minor": 5,
+   "resolution": "3840x2160, usable full screen",
+   "overall_rank": 3
+  }
+ ],
+ "baseline_departure_rank": [
+  "gpt26 (pitched roofs, brick-slip flats, posed lineup)",
+  "gpt25 (half-round gable sawtooth, brick-slip)",
+  "sd55 (point blocks, cars, symmetric)"
+ ],
+ "reference_effect": "Yes. GPT: the wardrobe sheet made dress richer and more posed (extra hem/cuff bands, beaded boots, fringed shawls); storeys rose from 2 to 4-5, but facades turned orange/red brick-slip with steel balconies (r155 was grey timber, closer to canon) and roofs regressed (gpt26 pitched, gpt25 half-round gables); ornament sheet did not fix the spruce. Seedream: the style image moved it from a Siberian village to clean grey timber 4-storey blocks with barrel caps, but brought cars and an LED sign.",
+ "note": "The GPT ornament reference is listed in jobs.json as a local path (canon/haudenosaunee/public/ornament_ref_public.png), not an uploaded URL; check it reached the model.",
+ "findings": [
+  {
+   "panel": "gpt25",
+   "check": "forensic",
+   "subject": "snowflakes",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Star crystals of r155 are gone; near flakes are now soft round blurs, but a crisp even dot layer of the same size still covers the whole frame from near to far.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "Flake size and blur graded with distance, no uniform overlay.",
+   "fix": "re-render panel: 'fine flakes fade into haze with distance; only a few large soft blurs near the lens'"
+  },
+  {
+   "panel": "gpt25",
+   "check": "forensic",
+   "subject": "text, logos, flags",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No letters, numbers, pseudo-script, logos or flags at native size; tram front has no destination display.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt25",
+   "check": "forensic",
+   "subject": "texture and grade",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "HDR micro-contrast on faces and quilting; every window lit the same warm amber.",
+   "bbox": [
+    200,
+    380,
+    600,
+    630
+   ],
+   "correct": "Flatter overcast contrast, mixed lit and dark windows.",
+   "fix": "re-render panel with 'flat low-contrast overcast, only some windows lit'"
+  },
+  {
+   "panel": "gpt25",
+   "check": "transport",
+   "subject": "tram vehicle",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Modern low-floor tram, forest green with oxblood stripe, on two rails in a grass bed; gauge fits the body.",
+   "bbox": [
+    720,
+    350,
+    860,
+    520
+   ],
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt25",
+   "check": "transport",
+   "subject": "mechanics (contact wire)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Traced the wire at native size: the pantograph head is raised on a tall mast and sits right of the single wire, which passes beside it to the cross-arm above; no contact. Second arm above carries nothing.",
+   "bbox": [
+    700,
+    180,
+    900,
+    360
+   ],
+   "correct": "Low pantograph centred under the one contact wire hung from each pole arm.",
+   "fix": "re-render panel: 'low pantograph head pressing up on the one contact wire, the wire hung from every pole arm'"
+  },
+  {
+   "panel": "gpt25",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Tram comes from the vanishing point on its track and continues toward the camera on the same two rails; people on the path beside the track, none on the rails.",
+   "bbox": [
+    600,
+    480,
+    1280,
+    720
+   ],
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt25",
+   "check": "transport",
+   "subject": "emblem",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Nose plaque is a conical spruce of stacked triangles, not a white pine (leaning trunk, flat ragged tiers). Ornament sheet did not fix it.",
+   "bbox": [
+    795,
+    465,
+    815,
+    490
+   ],
+   "correct": "Leaning white pine with three flat ragged tiers and a flat top.",
+   "fix": "re-render panel or composite the plaque in code from canon glyph"
+  },
+  {
+   "panel": "gpt25",
+   "check": "built",
+   "subject": "storeys",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Near left block shows a stone ground floor plus four timber rows (5 storeys, more than the 4 asked; still within the 5-storey cap). Big gain over r155 (2 storeys).",
+   "bbox": [
+    0,
+    0,
+    300,
+    470
+   ],
+   "correct": "Stone ground floor plus three timber floors.",
+   "fix": "prompt: keep 'FOUR stacked rows'; add 'no fifth row'"
+  },
+  {
+   "panel": "gpt25",
+   "check": "built",
+   "subject": "wall material",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Timber floors are orange, red and honey bands of narrow coursed slips that read as brick or brick-slip cladding (our-world new-build), not weathered grey-brown mass timber.",
+   "bbox": [
+    0,
+    0,
+    440,
+    480
+   ],
+   "correct": "Smooth weathered grey-brown horizontal mass-timber panels, unpainted.",
+   "fix": "re-render panel: 'unpainted silver-grey to grey-brown timber, no red or orange'"
+  },
+  {
+   "panel": "gpt25",
+   "check": "built",
+   "subject": "roof and gables",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The left row shows a sawtooth of tall half-round arched gables facing the street, each about a storey and a half high with windows inside the arch; the right row ends in pointed, pitched gables.",
+   "bbox": [
+    290,
+    0,
+    640,
+    330
+   ],
+   "correct": "Long blocks parallel to the street, the low barrel cap seen along its length, arch flatter than a half circle, louvres not windows.",
+   "fix": "re-render panel: 'blocks run along the street, each roof one long low barrel seen from the side; no gable faces the street'"
+  },
+  {
+   "panel": "gpt25",
+   "check": "built",
+   "subject": "copy-paste",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Blocks differ in colour and gallery; ridges level.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "wardrobe",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Knee-length quilted coats in the asked colours, plain dark parka present; but most coats carry hem, cuff, placket and brooch (more than one edge), and the indigo man's band crosses the chest like a bandolier sash.",
+   "bbox": [
+    200,
+    380,
+    600,
+    630
+   ],
+   "correct": "One narrow bead edge per coat on the wrap closure.",
+   "fix": "prompt: 'one narrow bead edge on the closure only, plain hems and cuffs'"
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "belts, foreign items",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No waist belts, no phones, no flags; caps, mittens, beaded boots fine.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "cars",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Small car-like shape at the far right kerb behind the tram.",
+   "bbox": [
+    860,
+    450,
+    900,
+    480
+   ],
+   "correct": "No vehicles but the tram.",
+   "fix": "retouch"
+  },
+  {
+   "panel": "gpt25",
+   "check": "nature",
+   "subject": "season and weather",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "January snow, bare elms, flat overcast, no shadows; slush only faint on the path.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt25",
+   "check": "photo",
+   "subject": "look",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Reads as a polished CG still: catalogue line of people all sharp, HDR, uniform amber windows, dot overlay. Better than r155 (no star flakes).",
+   "bbox": null,
+   "correct": "Candid, low-contrast street photo.",
+   "fix": "prompt: 'candid, people mid-stride at different distances, some out of focus'"
+  },
+  {
+   "panel": "gpt26",
+   "check": "forensic",
+   "subject": "snowflakes",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Crisp even dot layer over the frame plus a few blurs; better than r155 but still pasted-looking.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "Flakes graded by distance.",
+   "fix": "as gpt25"
+  },
+  {
+   "panel": "gpt26",
+   "check": "forensic",
+   "subject": "text, logos, flags",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "None at native size; tram front blank but for the plaque.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt26",
+   "check": "transport",
+   "subject": "tram vehicle",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Modern low-floor tram, green with oxblood stripe.",
+   "bbox": [
+    800,
+    200,
+    1070,
+    425
+   ],
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt26",
+   "check": "transport",
+   "subject": "mechanics (contact wire)",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Single-arm pantograph raised high (plausible at full extension) touching the one wire; a second wire above reads as a messenger. Traced from the far pole to the right frame edge.",
+   "bbox": [
+    900,
+    80,
+    1000,
+    200
+   ],
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt26",
+   "check": "transport",
+   "subject": "mechanics (rails)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Three evenly spaced rails: the tram straddles the right pair; a third rail runs alone along its left side with no partner.",
+   "bbox": [
+    760,
+    380,
+    1280,
+    720
+   ],
+   "correct": "One pair of rails under the tram, or two full pairs.",
+   "fix": "re-render panel: 'one track of two rails'"
+  },
+  {
+   "panel": "gpt26",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Tram arrives from the vanishing point and continues past camera right; people on the path beside, none on rails.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt26",
+   "check": "transport",
+   "subject": "emblem",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Conical spruce again, not a white pine.",
+   "bbox": [
+    990,
+    360,
+    1015,
+    385
+   ],
+   "correct": "White pine as canon glyph.",
+   "fix": "composite plaque in code"
+  },
+  {
+   "panel": "gpt26",
+   "check": "built",
+   "subject": "storeys",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Left block: stone ground floor plus three timber rows with gallery rails (4).",
+   "bbox": [
+    0,
+    0,
+    600,
+    400
+   ],
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt26",
+   "check": "built",
+   "subject": "roof",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "Right-hand blocks carry a straight pitched roof slope with skylights (mansard-like); the far left shows pointed gables and a chimney-like stack. No barrel cap visible anywhere.",
+   "bbox": [
+    980,
+    0,
+    1280,
+    200
+   ],
+   "correct": "Low rounded barrel cap like a halved log, ridges level.",
+   "fix": "re-render panel: 'every roof a low rounded barrel like a halved log seen from the side, no straight slopes'"
+  },
+  {
+   "panel": "gpt26",
+   "check": "built",
+   "subject": "wall material",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Red, orange and honey coursed bands with steel balcony railings read as brick-slip new-build flats.",
+   "bbox": [
+    0,
+    0,
+    600,
+    400
+   ],
+   "correct": "Unpainted grey-brown mass timber panels with timber gallery rails.",
+   "fix": "as gpt25"
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "wardrobe",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Six people, not five; no plain dark parka; two women wear fringed shawls over coats; coats carry hem, cuff and placket bands.",
+   "bbox": [
+    170,
+    260,
+    770,
+    580
+   ],
+   "correct": "Five walkers, one plain parka, one narrow edge each.",
+   "fix": "prompt as gpt25"
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "belts, foreign items",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No belts, flags or our-world items.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt26",
+   "check": "nature",
+   "subject": "season and weather",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Consistent snow and overcast.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "gpt26",
+   "check": "photo",
+   "subject": "composition and look",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "People posed in a row facing the camera at 8-12 m and large in frame (asked 15-40 m, small): a catalogue shot. Grain and depth falloff better than gpt25.",
+   "bbox": [
+    170,
+    260,
+    770,
+    580
+   ],
+   "correct": "Small candid walkers deep in frame.",
+   "fix": "prompt: 'people 25 m away, side-on, mid-stride, not looking at the camera'"
+  },
+  {
+   "panel": "sd55",
+   "check": "forensic",
+   "subject": "text",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Amber LED destination display above the windscreen shows illegible pseudo-text.",
+   "bbox": [
+    590,
+    465,
+    680,
+    480
+   ],
+   "correct": "Plain dark band with lamps only.",
+   "fix": "retouch the band to dark or re-render with 'tram front plain dark with lamps only'"
+  },
+  {
+   "panel": "sd55",
+   "check": "forensic",
+   "subject": "flags, logos",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No flags or logos.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "sd55",
+   "check": "forensic",
+   "subject": "snowflakes",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Sparse, varied, soft flakes; most natural of the three.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "sd55",
+   "check": "transport",
+   "subject": "tram vehicle",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Modern low-floor tram, green with oxblood stripe.",
+   "bbox": [
+    595,
+    465,
+    675,
+    565
+   ],
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "sd55",
+   "check": "transport",
+   "subject": "mechanics (wire)",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Diamond pantograph sits on a 2 m stalk to reach a cross-span; touches the wire.",
+   "bbox": [
+    610,
+    340,
+    660,
+    470
+   ],
+   "correct": "Low pantograph under a longitudinal wire.",
+   "fix": "prompt: 'low pantograph'"
+  },
+  {
+   "panel": "sd55",
+   "check": "transport",
+   "subject": "mechanics (rails)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Three rails: a centre rail runs between the two running rails under the tram.",
+   "bbox": [
+    510,
+    565,
+    780,
+    720
+   ],
+   "correct": "One pair of rails.",
+   "fix": "re-render panel: 'one track of two rails'"
+  },
+  {
+   "panel": "sd55",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Tram travels the straight track to the vanishing point; walkers outside the rails on the right.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "sd55",
+   "check": "transport",
+   "subject": "emblem",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Spruce again.",
+   "bbox": [
+    625,
+    525,
+    645,
+    548
+   ],
+   "correct": "White pine glyph.",
+   "fix": "composite plaque in code"
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "storeys",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Near blocks: stone ground floor plus three timber floors on the street face (4); low barrel cap; walls about four times the roof.",
+   "bbox": [
+    0,
+    40,
+    360,
+    620
+   ],
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "block form and gables",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Short point blocks, not 120-160 m rows; each shows a half-round arched end with a gallery stack and windows inside the arch facing the street axis.",
+   "bbox": [
+    0,
+    40,
+    360,
+    620
+   ],
+   "correct": "Long rows with galleried long sides to the street, flat arch with louvres.",
+   "fix": "re-render panel: 'long blocks run along the street, galleried long sides facing it'"
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "wall material",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Horizontal board siding rather than smooth mass-timber panels; no brick.",
+   "bbox": [
+    0,
+    40,
+    360,
+    620
+   ],
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "street",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Two car lanes with tyre ruts, parked cars and vans at the far kerbs, a red traffic signal and our-world back blocks.",
+   "bbox": [
+    520,
+    410,
+    780,
+    520
+   ],
+   "correct": "Greenway, cycle lane and tram in a grass bed, no cars.",
+   "fix": "re-render panel: 'no road; greenway path beside the track'"
+  },
+  {
+   "panel": "sd55",
+   "check": "material",
+   "subject": "wardrobe",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Five walkers in quilted wrap coats in plum, indigo, rust and sage, one narrow edge each, knit caps, child on wooden sled; no plain parka.",
+   "bbox": [
+    690,
+    520,
+    880,
+    670
+   ],
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "sd55",
+   "check": "material",
+   "subject": "belts, foreign items",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No belts or flags on people.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "sd55",
+   "check": "nature",
+   "subject": "season and weather",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Consistent snow and overcast.",
+   "bbox": null,
+   "correct": "",
+   "fix": ""
+  },
+  {
+   "panel": "sd55",
+   "check": "photo",
+   "subject": "composition",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Rigid one-point symmetry, camera about 3 m up (not eye level), people tiny and stiff; otherwise the most photographic texture and grade.",
+   "bbox": null,
+   "correct": "Eye-level, off-axis, candid.",
+   "fix": "prompt: 'camera at 1.6 m, well left of the track'"
+  }
+ ]
+}

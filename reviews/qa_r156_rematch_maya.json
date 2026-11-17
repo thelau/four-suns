@@ -1,0 +1,573 @@
+{
+ "round": "r156_rematch",
+ "world": "maya",
+ "date": "2026-11-17",
+ "prompt": "work/r156_rematch/prompt_maya.txt",
+ "crops": "work/r156_rematch/qa/maya/",
+ "method": "Each render read once at 1280 px, then 4-5 native crops each (towers, train and cenotes, far field, foreground fabric). Sky grain measured with the r155 method (values for r155 reproduce: 1.59, 1.19, 0.66); top-octave detail re-measured for all on one crop (lower-centre).",
+ "measurements": {
+  "sky_grain_rms": {
+   "r156_gpt25": 0.53,
+   "r156_gpt26": 0.75,
+   "r156_sd55": 0.83,
+   "r155_gpt25": 1.59,
+   "r155_gpt26": 1.19,
+   "r155_sd55": 0.63,
+   "base_e15deb25": 0.66
+  },
+  "top_octave_detail_lower_centre": {
+   "r156_gpt25": 7.1,
+   "r156_gpt26": 7.3,
+   "r156_sd55": 5.0,
+   "r155_gpt25": 4.6,
+   "r155_gpt26": 5.9,
+   "r155_sd55": 5.4,
+   "base_e15deb25": 6.5
+  },
+  "note": "Top-octave on this crop differs from r155's figures (different crop); compare within this table only."
+ },
+ "scores": [
+  {
+   "key": "sd55",
+   "model": "Seedream 5.5 (no refs)",
+   "realism": 8.5,
+   "rule_keeping": 4,
+   "faults": {
+    "critical": 0,
+    "major": 5,
+    "minor": 5
+   },
+   "resolution": "2720x1530, real native detail: full screen at 1080p/1440p, soft on 4K",
+   "tells": "pasted-on frieze bands, CG roof boxes, far-field smear",
+   "rule_faults": "3-3.5:1 slab towers with balconies; lattice penthouse box roofs; hammock floor a thin line; grey concrete 1-3 storey fabric with cars (our-world Karachi/Tehran); stained towers; glow ahead; green band; 9 cars"
+  },
+  {
+   "key": "gpt26",
+   "model": "GPT Image 2.6 (refs)",
+   "realism": 5.5,
+   "rule_keeping": 8.5,
+   "faults": {
+    "critical": 0,
+    "major": 0,
+    "minor": 4
+   },
+   "resolution": "3840x2160 native: full screen at 4K",
+   "tells": "copies reference 1's layout and illustration look; grain gone; clone towers; toy train",
+   "rule_faults": "9-car train, rails hidden; near towers one height; far towers in even pairs"
+  },
+  {
+   "key": "gpt25",
+   "model": "GPT Image 2.5 (refs)",
+   "realism": 5,
+   "rule_keeping": 8,
+   "faults": {
+    "critical": 0,
+    "major": 0,
+    "minor": 5
+   },
+   "resolution": "3840x2160 native: full screen at 4K",
+   "tells": "as gpt26 plus sun-glow wash top-left",
+   "rule_faults": "10-car train, rails hidden; near towers one height; far pairs; glow ahead; olive forest belt"
+  }
+ ],
+ "q1_references_pull_to_illustration": "Yes. Both GPT renders rebuilt reference 1 almost shot for shot (same eight-tower cluster, cenote pair, twin viaducts, far tower pairs) and its look: sky grain fell to the base level (gpt25 1.59 to 0.53, gpt26 1.19 to 0.75; base 0.66), the grade went airbrushed and even, towers became clones. 'For layout only, not its look' was ignored. Realism fell 6.5 to 5 and 7 to 5.5 while rule-keeping rose 6.5 to 8 and 5.5 to 8.5.",
+ "q2_new_prompt_fixed_r155_faults": "On GPT, yes, but mostly through the reference: towers now rise from the carpet (was dirt lots), are kept not derelict, about 2:1 (was 2.6-3:1), full-width hammock floors, stepped-triangle frieze, no graffiti, irregular cenotes; gpt26 lost the glow, gpt25 kept it. Seedream, with the same prompt and no reference, shows what the words alone do: cenotes fixed (sinkholes, not tanks), red tiles gone, but towers still 3:1+ slabs with balconies, roof boxes, a thin hammock line, and the fabric drifted to grey concrete with cars. The prompt fixed cenotes and tiles; tower form still needs a reference.",
+ "recommendation": "Next test: GPT 2.6 with the ornament sheet only (no photo reference) and this prompt plus 'no cars', 'no balconies', 'screen flush with the roof edge, nothing above', 'no sun glow'; or a code-drawn layout in place of e15deb25 (prompt lesson r154: a photo reference is rebuilt, look included). Seedream needs a tower reference to hold form.",
+ "ranking_realism": [
+  "sd55",
+  "gpt26",
+  "gpt25"
+ ],
+ "ranking_rule_keeping": [
+  "gpt26",
+  "gpt25",
+  "sd55"
+ ],
+ "departure_from_world_baseline": [
+  "sd55 (our-world concrete estate city with cars, slab towers)",
+  "gpt25 (illustration look, sun glow)",
+  "gpt26 (illustration look)"
+ ],
+ "findings": [
+  {
+   "panel": "rm_maya_gpt25 (GPT Image 2.5, refs e15deb25 + ornament sheet, 3840x2160, renders/full/38928953-f8de-4211-adf0-ebbdbd38bb20.png)",
+   "check": "forensic",
+   "subject": "whole frame",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No text, flags or pseudo-script at native resolution; no melted geometry. Window grids stamped identically on all eight near towers; stucco blotches look like an overlay texture.",
+   "bbox": [
+    650,
+    360,
+    1190,
+    720
+   ],
+   "correct": "Native detail with grain and wear that differs tower to tower.",
+   "fix": "none (look covered under photo)"
+  },
+  {
+   "panel": "rm_maya_gpt25 (GPT Image 2.5, refs e15deb25 + ornament sheet, 3840x2160, renders/full/38928953-f8de-4211-adf0-ebbdbd38bb20.png)",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Near viaduct runs from the left frame edge to the right edge; far viaduct from the left haze to the right edge; train has somewhere to go both ways.",
+   "bbox": [
+    0,
+    330,
+    1280,
+    470
+   ],
+   "correct": "Train on a deck that continues both ways.",
+   "fix": "none"
+  },
+  {
+   "panel": "rm_maya_gpt25 (GPT Image 2.5, refs e15deb25 + ornament sheet, 3840x2160, renders/full/38928953-f8de-4211-adf0-ebbdbd38bb20.png)",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Square piers under every span, deck depth constant, train centred; about 10 cars (canon 3-6) and the two rails are hidden by the parapet along the whole train (canon: rails always visible).",
+   "bbox": [
+    160,
+    370,
+    600,
+    420
+   ],
+   "correct": "A 4-6 car train with both rails showing ahead of and behind it.",
+   "fix": "re-render: 'a four-car train, both steel rails visible on the deck ahead of it'"
+  },
+  {
+   "panel": "rm_maya_gpt25 (GPT Image 2.5, refs e15deb25 + ornament sheet, 3840x2160, renders/full/38928953-f8de-4211-adf0-ebbdbd38bb20.png)",
+   "check": "built",
+   "subject": "tower kit",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Kit kept: broad oblong blocks about 2:1, full-width double-height hammock floor with hammocks and laundry, stepped-triangle frieze, thick pierced roof screen with dark square air-court, painted colonnade base, rising out of the courtyard carpet with a tree plaza. But all eight are one height and one cream-ochre finish (prompt: mixed heights; cream, grey, ochre).",
+   "bbox": [
+    650,
+    360,
+    1190,
+    720
+   ],
+   "correct": "Eight towers of three or four heights and three stucco colours.",
+   "fix": "re-render: 'heights 17, 19, 21 and 23 storeys; two pale grey, two ochre, the rest cream'"
+  },
+  {
+   "panel": "rm_maya_gpt25 (GPT Image 2.5, refs e15deb25 + ornament sheet, 3840x2160, renders/full/38928953-f8de-4211-adf0-ebbdbd38bb20.png)",
+   "check": "built",
+   "subject": "far clusters",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Far towers stand in evenly spaced identical pairs and triples on a regular grid, not 6-10 tower clusters of mixed height.",
+   "bbox": [
+    0,
+    60,
+    1280,
+    290
+   ],
+   "correct": "Clusters of 6-10 towers of mixed height, unevenly spaced.",
+   "fix": "re-render (same as tower kit fix)"
+  },
+  {
+   "panel": "rm_maya_gpt25 (GPT Image 2.5, refs e15deb25 + ornament sheet, 3840x2160, renders/full/38928953-f8de-4211-adf0-ebbdbd38bb20.png)",
+   "check": "material",
+   "subject": "people and things",
+   "verdict": "n/a",
+   "severity": "minor",
+   "what": "People are specks on the plaza; laundry, hammocks and solar panels plausible; no cars.",
+   "bbox": [
+    540,
+    560,
+    900,
+    720
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "rm_maya_gpt25 (GPT Image 2.5, refs e15deb25 + ornament sheet, 3840x2160, renders/full/38928953-f8de-4211-adf0-ebbdbd38bb20.png)",
+   "check": "nature",
+   "subject": "light",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Bright sun glow in the top-left corner (sun ahead-left), contradicting 'low sun behind the camera'; repeat of the r155 fault.",
+   "bbox": [
+    0,
+    0,
+    300,
+    120
+   ],
+   "correct": "Even pale haze across the top; light from behind the camera.",
+   "fix": "re-render: add 'out of frame: no sun disc, no glow in the sky'"
+  },
+  {
+   "panel": "rm_maya_gpt25 (GPT Image 2.5, refs e15deb25 + ornament sheet, 3840x2160, renders/full/38928953-f8de-4211-adf0-ebbdbd38bb20.png)",
+   "check": "nature",
+   "subject": "drought and cenotes",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Cenotes fixed: irregular sinkholes, broken pale rock ring, dark water metres down. Forest belt between the viaducts reads olive-green rather than bare grey and straw.",
+   "bbox": [
+    100,
+    430,
+    620,
+    580
+   ],
+   "correct": "Bare grey and straw drought forest.",
+   "fix": "re-render: 'leafless grey and straw forest'"
+  },
+  {
+   "panel": "rm_maya_gpt25 (GPT Image 2.5, refs e15deb25 + ornament sheet, 3840x2160, renders/full/38928953-f8de-4211-adf0-ebbdbd38bb20.png)",
+   "check": "photo",
+   "subject": "realism",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Realism 5 (r155: 6.5). Tells: composition and look copied from reference 1 (the passed illustration); sky grain 0.53 (r155 1.59, base 0.66); airbrushed even grade; eight clone towers; toy-like train; painted rock rings; far tower pairs on a grid; sun-glow wash.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "A drone photograph with sensor grain, uneven wear and irregular city.",
+   "fix": "re-render without reference 1 (ornament sheet only), or with a code-drawn layout in place of the photo"
+  },
+  {
+   "panel": "rm_maya_gpt26 (GPT Image 2.6, refs e15deb25 + ornament sheet, 3840x2160, renders/full/5f3bfe86-718f-470e-8f8f-a6915ffe6862.png)",
+   "check": "forensic",
+   "subject": "whole frame",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No text, flags or pseudo-script at native resolution; the r155 graffiti strip is gone. Stamped identical window grids on the near towers.",
+   "bbox": [
+    650,
+    360,
+    1190,
+    720
+   ],
+   "correct": "Native detail with grain and tower-to-tower variation.",
+   "fix": "none (look covered under photo)"
+  },
+  {
+   "panel": "rm_maya_gpt26 (GPT Image 2.6, refs e15deb25 + ornament sheet, 3840x2160, renders/full/5f3bfe86-718f-470e-8f8f-a6915ffe6862.png)",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Near viaduct frame edge to frame edge; far viaduct from the left haze to the right edge.",
+   "bbox": [
+    0,
+    330,
+    1280,
+    470
+   ],
+   "correct": "Train on a deck continuing both ways.",
+   "fix": "none"
+  },
+  {
+   "panel": "rm_maya_gpt26 (GPT Image 2.6, refs e15deb25 + ornament sheet, 3840x2160, renders/full/5f3bfe86-718f-470e-8f8f-a6915ffe6862.png)",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Square piers, constant deck, train centred; about 9 cars (canon 3-6); rails hidden by the parapet.",
+   "bbox": [
+    140,
+    370,
+    600,
+    425
+   ],
+   "correct": "A 4-6 car train with both rails visible.",
+   "fix": "re-render: 'a four-car train, both steel rails visible on the deck ahead of it'"
+  },
+  {
+   "panel": "rm_maya_gpt26 (GPT Image 2.6, refs e15deb25 + ornament sheet, 3840x2160, renders/full/5f3bfe86-718f-470e-8f8f-a6915ffe6862.png)",
+   "check": "built",
+   "subject": "tower kit",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Kit kept as in gpt25 (2:1 blocks, full-width hammock floor with hammocks, stepped-triangle frieze, pierced roof screen, air-court, colonnade base, rising from the carpet). Near eight are clones in one height and one finish.",
+   "bbox": [
+    650,
+    360,
+    1190,
+    720
+   ],
+   "correct": "Mixed heights and stucco colours within the cluster.",
+   "fix": "re-render: 'heights 17, 19, 21 and 23 storeys; two pale grey, two ochre, the rest cream'"
+  },
+  {
+   "panel": "rm_maya_gpt26 (GPT Image 2.6, refs e15deb25 + ornament sheet, 3840x2160, renders/full/5f3bfe86-718f-470e-8f8f-a6915ffe6862.png)",
+   "check": "built",
+   "subject": "far clusters",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Far towers in even pairs and triples on a grid; some achiote-pink variety (good) but no 6-10 tower clusters.",
+   "bbox": [
+    0,
+    60,
+    1280,
+    300
+   ],
+   "correct": "Clusters of 6-10 towers of mixed height, unevenly spaced.",
+   "fix": "re-render (as tower kit fix)"
+  },
+  {
+   "panel": "rm_maya_gpt26 (GPT Image 2.6, refs e15deb25 + ornament sheet, 3840x2160, renders/full/5f3bfe86-718f-470e-8f8f-a6915ffe6862.png)",
+   "check": "material",
+   "subject": "people and things",
+   "verdict": "n/a",
+   "severity": "minor",
+   "what": "People are specks on the plaza with long shadows; laundry and hammocks plausible; no cars.",
+   "bbox": [
+    540,
+    560,
+    900,
+    720
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "rm_maya_gpt26 (GPT Image 2.6, refs e15deb25 + ornament sheet, 3840x2160, renders/full/5f3bfe86-718f-470e-8f8f-a6915ffe6862.png)",
+   "check": "nature",
+   "subject": "light",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "r155 glow fixed: even pale haze across the top, long forward shadows; light reads from behind-left.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    120
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "rm_maya_gpt26 (GPT Image 2.6, refs e15deb25 + ornament sheet, 3840x2160, renders/full/5f3bfe86-718f-470e-8f8f-a6915ffe6862.png)",
+   "check": "nature",
+   "subject": "drought and cenotes",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Forest bare grey and straw; cenotes irregular, pale broken rock ring, dark water metres down.",
+   "bbox": [
+    80,
+    430,
+    640,
+    580
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "rm_maya_gpt26 (GPT Image 2.6, refs e15deb25 + ornament sheet, 3840x2160, renders/full/5f3bfe86-718f-470e-8f8f-a6915ffe6862.png)",
+   "check": "photo",
+   "subject": "realism",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Realism 5.5 (r155: 7). Same tells as gpt25 minus the glow: layout copied from reference 1, sky grain 0.75 (r155 1.19), airbrushed even grade, clone towers, toy train, grid of far pairs.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "A drone photograph with grain, uneven wear and irregular city.",
+   "fix": "re-render without reference 1 (ornament sheet only)"
+  },
+  {
+   "panel": "rm_maya_sd55 (Seedream 5.5, no refs, 2720x1530, renders/full/9da9babb-8401-4fb3-9670-b545a8781fc2.png)",
+   "check": "forensic",
+   "subject": "whole frame",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "No text, flags or pseudo-script found at native resolution. Far field slightly smeared by compression; frieze bands look pasted onto the stucco.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    240
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "rm_maya_sd55 (Seedream 5.5, no refs, 2720x1530, renders/full/9da9babb-8401-4fb3-9670-b545a8781fc2.png)",
+   "check": "transport",
+   "subject": "journey",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Viaduct runs from the left frame edge, curving into the haze at right; the train has a path both ways.",
+   "bbox": [
+    0,
+    200,
+    840,
+    440
+   ],
+   "correct": "-",
+   "fix": "none"
+  },
+  {
+   "panel": "rm_maya_sd55 (Seedream 5.5, no refs, 2720x1530, renders/full/9da9babb-8401-4fb3-9670-b545a8781fc2.png)",
+   "check": "transport",
+   "subject": "mechanics",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Piers under each span, deck constant; about 9 cars on a two-track deck (canon 3-6); rails not readable.",
+   "bbox": [
+    80,
+    280,
+    500,
+    400
+   ],
+   "correct": "A 4-6 car train with both rails visible.",
+   "fix": "re-render: 'a four-car train, both steel rails visible'"
+  },
+  {
+   "panel": "rm_maya_sd55 (Seedream 5.5, no refs, 2720x1530, renders/full/9da9babb-8401-4fb3-9670-b545a8781fc2.png)",
+   "check": "built",
+   "subject": "tower form",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Towers are slabs about 3-3.5:1 with rows of inset balconies (canon: about 2:1, no projecting balconies); reads as a 1980s housing estate.",
+   "bbox": [
+    540,
+    280,
+    1280,
+    720
+   ],
+   "correct": "Broad oblong blocks about 40 m long, twice as tall as the long face, deep square window openings, no balconies.",
+   "fix": "re-render: add 'no balconies, deep square window openings in plain rows'"
+  },
+  {
+   "panel": "rm_maya_sd55 (Seedream 5.5, no refs, 2720x1530, renders/full/9da9babb-8401-4fb3-9670-b545a8781fc2.png)",
+   "check": "built",
+   "subject": "roof",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Roof is a small lattice penthouse box set back on the roof (failure mode a), not a one-storey pierced screen round the roof edge.",
+   "bbox": [
+    560,
+    290,
+    1030,
+    360
+   ],
+   "correct": "A thick pierced screen wall flush round the roof edge, nothing above it.",
+   "fix": "re-render: 'a one-storey pierced stone screen flush with the roof edge on all four sides, nothing above it'"
+  },
+  {
+   "panel": "rm_maya_sd55 (Seedream 5.5, no refs, 2720x1530, renders/full/9da9babb-8401-4fb3-9670-b545a8781fc2.png)",
+   "check": "built",
+   "subject": "hammock floor",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Hammock floor is a thin dark line across the face, not a double-height void with hammocks.",
+   "bbox": [
+    560,
+    330,
+    1180,
+    560
+   ],
+   "correct": "One dark double-height floor across the full face like a missing slice, hammocks and laundry inside.",
+   "fix": "re-render (keep the prompt sentence; add 'two storeys tall, hammocks visible')"
+  },
+  {
+   "panel": "rm_maya_sd55 (Seedream 5.5, no refs, 2720x1530, renders/full/9da9babb-8401-4fb3-9670-b545a8781fc2.png)",
+   "check": "built",
+   "subject": "fabric identity",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Courtyard fabric is grey-brown concrete, 1-3 storeys, with car-filled streets: reads as our-world Karachi or Tehran, not pale lime stucco 3-6 storey blocks. r155's Lima tiles are gone but the drift to an our-world city stays.",
+   "bbox": [
+    0,
+    400,
+    640,
+    720
+   ],
+   "correct": "Pale lime-stucco hollow-square blocks of 3-6 storeys, laundry and solar panels on roofs.",
+   "fix": "re-render: 'pale cream lime stucco, 3-6 storeys, no concrete grey'"
+  },
+  {
+   "panel": "rm_maya_sd55 (Seedream 5.5, no refs, 2720x1530, renders/full/9da9babb-8401-4fb3-9670-b545a8781fc2.png)",
+   "check": "built",
+   "subject": "tower wear",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Heavy rain streaks and stains on every tower: borderline derelict (prompt: lived-in, never derelict).",
+   "bbox": [
+    540,
+    280,
+    1280,
+    720
+   ],
+   "correct": "Maintained stucco with faint dust streaks.",
+   "fix": "re-render: 'clean recently limewashed stucco'"
+  },
+  {
+   "panel": "rm_maya_sd55 (Seedream 5.5, no refs, 2720x1530, renders/full/9da9babb-8401-4fb3-9670-b545a8781fc2.png)",
+   "check": "material",
+   "subject": "cars",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Parked cars and car traffic on most streets and around the cenotes; canon: no private cars in the League.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "Streets with tricycles, buses and pedestrians only.",
+   "fix": "re-render: add 'no cars: streets hold tricycles, bicycles and people'"
+  },
+  {
+   "panel": "rm_maya_sd55 (Seedream 5.5, no refs, 2720x1530, renders/full/9da9babb-8401-4fb3-9670-b545a8781fc2.png)",
+   "check": "nature",
+   "subject": "cenotes",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "r155 tank fault fixed: two irregular sinkholes with broken pale rock rings and overhangs. They are very large (quarry scale) and no water shows in the black.",
+   "bbox": [
+    880,
+    240,
+    1280,
+    420
+   ],
+   "correct": "Cenotes about 40-120 m across with black water visible metres down.",
+   "fix": "none"
+  },
+  {
+   "panel": "rm_maya_sd55 (Seedream 5.5, no refs, 2720x1530, renders/full/9da9babb-8401-4fb3-9670-b545a8781fc2.png)",
+   "check": "nature",
+   "subject": "light and drought",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Bright glow top-left (sun ahead-left); a band of green trees right of centre in the haze.",
+   "bbox": [
+    0,
+    0,
+    400,
+    120
+   ],
+   "correct": "Even haze; bare grey and straw forest.",
+   "fix": "re-render: 'no sun disc, no glow; leafless grey forest'"
+  },
+  {
+   "panel": "rm_maya_sd55 (Seedream 5.5, no refs, 2720x1530, renders/full/9da9babb-8401-4fb3-9670-b545a8781fc2.png)",
+   "check": "photo",
+   "subject": "realism",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Realism 8.5. Real haze and atmospheric perspective, varied ordinary buildings, clutter, natural exposure; sky grain 0.83. Tells: frieze bands look pasted-on, roof boxes CG, compression smear in the far field.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "-",
+   "fix": "none"
+  }
+ ]
+}

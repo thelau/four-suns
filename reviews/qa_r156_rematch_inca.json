@@ -1,0 +1,674 @@
+{
+ "world": "inca",
+ "round": "r156_rematch",
+ "prompt": "work/r156_rematch/prompt_inca.txt",
+ "previous": "reviews/qa_r155_phototest_inca.json",
+ "crops": "work/r156_rematch/qa/inca/",
+ "scores": [
+  {
+   "panel": "sd55",
+   "model": "Seedream 5.5 (style images 0.35)",
+   "render_id": "8f905717-ca66-4776-a5ab-836185abea6a",
+   "realism": 7,
+   "realism_tells": "photographic look (natural lens fall-off, real skin, candid off-centre stance) but a cloned grandmother is an instant tell; soft video-still detail at 100 %, dusk light",
+   "rules": 3,
+   "critical": 1,
+   "major": 3,
+   "minor": 3,
+   "resolution": "2720x1530; usable at 1440p, soft on a 4K screen (needs 1.4x upscale)",
+   "overall_rank": 3
+  },
+  {
+   "panel": "gpt25",
+   "model": "GPT Image 2.5 (youth sheet + ornament sheet)",
+   "render_id": "e4552431-0964-48a2-9ce7-095fff3de450",
+   "realism": 6,
+   "realism_tells": "texture now real (pores, pilled weave, darned patch, no HDR halos) but staged: centred frontal lineup copied from the sheet, hands clasped, flat grey even grade",
+   "rules": 8,
+   "critical": 0,
+   "major": 0,
+   "minor": 5,
+   "resolution": "3840x2160; usable full screen",
+   "overall_rank": 1
+  },
+  {
+   "panel": "gpt26",
+   "model": "GPT Image 2.6 (youth sheet + ornament sheet)",
+   "render_id": "4e9e7a99-9008-44cf-85f7-6d49a8cc18b5",
+   "realism": 6,
+   "realism_tells": "same staged lineup as gpt25, slightly waxy skin, flat grade; HDR crunch gone; best fitted stone",
+   "rules": 7,
+   "critical": 0,
+   "major": 0,
+   "minor": 6,
+   "resolution": "3840x2160; usable full screen",
+   "overall_rank": 2
+  }
+ ],
+ "checks": {
+  "four_hem_squares": "gpt25 PASS (four motifs); gpt26 four squares but two diamond motifs (minor); sd55 four plain colour blocks, rectangles, no motifs (major)",
+  "seedream_plain_blocks": "yes: the style images at 0.35 turned the squares into plain colour blocks",
+  "duplicated_person": "sd55: grandmother cloned (critical); none in gpt25 or gpt26 (the two GPT renders share the same faces and layout with each other, from the reference)",
+  "fitted_stone": "gpt26 best (polygonal, pillowed); gpt25 fitted but coursed and near-rectangular (minor); sd55 rubble in upper-left (major)",
+  "head_cloth": "sd55 correct flat-folded; gpt25 and gpt26 draped hoods (minor)",
+  "present_day_cusco": "sd55 pitched clay-tile roof over yellow plaster (major); gpt25 timber door lining (minor); gpt26 sport sandals on the boy (question)"
+ },
+ "references_vs_r155": "No loss at texture level: the r155 HDR crunch (stippled freckles, halos) is mostly gone and the grade is softer. But the youth sheet drove the staging: both GPT renders are near-identical centred, frontal, hands-clasped lineups in flat grey light, a catalogue look. Net realism unchanged at 6; the gain moved from \"render crunch\" to \"posed reference sheet\". Rule-keeping held (8 and 7, no major).",
+ "baseline_departure_rank": [
+  "sd55 (cloned grandmother, tile roof, rubble, plain hem blocks)",
+  "gpt25 (staged lineup, coursed wall, timber door)",
+  "gpt26 (staged lineup, engraved disc)"
+ ],
+ "count_rule": "critical/major/minor in scores count rule faults (canon, kit, text, garments, clones); realism tells and the photo look are scored separately",
+ "findings": [
+  {
+   "panel": "gpt25",
+   "check": "forensic",
+   "subject": "anatomy, clones, text",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Hands (clasped, five fingers each), faces, braids and tassels intact at native size; no duplicated person; no letters, logos or pseudo-script; the plain bronze disc carries only a central boss.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt25",
+   "check": "forensic",
+   "subject": "texture",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "HDR crunch of r155 is much reduced: fine pores and freckles, soft halo-free hair edges; slight residual micro-contrast on the cheeks only.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt25",
+   "check": "transport",
+   "subject": "vehicles",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No transport in the panel.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt25",
+   "check": "built",
+   "subject": "courtyard wall",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Left and rear walls are large, near-rectangular coursed blocks with softly pillowed faces and fine joints: fitted, not rubble, but read as coursed ashlar rather than polygonal andesite.",
+   "bbox": [
+    0,
+    80,
+    210,
+    620
+   ],
+   "correct": "Polygonal blocks of varied outline, each a different shape, pillowed with sunken joints.",
+   "fix": "re-render panel: keep the prompt sentence and add \"no two blocks the same shape, five to seven corners each\"."
+  },
+  {
+   "panel": "gpt25",
+   "check": "built",
+   "subject": "doorway",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Doorway is a plain rectangle with a wooden lining and boarded door, not a double-jamb trapezoid; the timber frame reads as a present-day Cusco house door.",
+   "bbox": [
+    740,
+    230,
+    880,
+    540
+   ],
+   "correct": "Stone double-jamb doorway visibly narrower at the lintel, no timber frame.",
+   "fix": "re-render panel: \"doorway with stone jambs leaning inward, no wooden frame\"."
+  },
+  {
+   "panel": "gpt25",
+   "check": "built",
+   "subject": "upper storey and roof",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Fitted grey storey with two deep trapezoid windows, flat roof garden, laundry on wooden poles; no pitched roof, poles or wires.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "hem squares",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Exactly four separate woven squares, fully in frame, each with its own motif (diamond, stepped halves, checker cross, stepped diagonal), a near hand-width of black cloth between them, no other pattern.",
+   "bbox": [
+    490,
+    560,
+    780,
+    680
+   ],
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "dress and pin",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Dress, short set-in sleeves and braids with red tassels match; the disc sits over the left braid on the upper chest rather than at the shoulder seam.",
+   "bbox": [
+    675,
+    205,
+    715,
+    250
+   ],
+   "correct": "Disc pinning the cloth at the shoulder seam, braid falling beside it.",
+   "fix": "re-render panel (bundle with other fixes)."
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "grandmother head cloth",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Cream cloth draped and bunched over the head like a hood, peaked at the top; not laid flat-folded and square on the crown.",
+   "bbox": [
+    370,
+    160,
+    520,
+    290
+   ],
+   "correct": "A cloth folded flat into a square pad on the crown, edges hanging straight.",
+   "fix": "re-render panel: \"a cream cloth folded flat in four, laid on her crown like a square pad, its edges hanging straight down\"."
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "grandmother jacket",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Rust wool wrap jacket tied with a striped cord, a darned patch on the sleeve, dark skirt: as prompted.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "boy",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Knit chullo, plain sweater, wool trousers, strap sandals; nothing from our-world brands.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt25",
+   "check": "material",
+   "subject": "age",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "The young woman reads late twenties, not twenty (the youth sheet face copied at an older age).",
+   "bbox": [
+    575,
+    65,
+    705,
+    215
+   ],
+   "correct": "A woman of about twenty.",
+   "fix": "re-render panel: keep \"twenty\", add \"a girl just out of school\"."
+  },
+  {
+   "panel": "gpt25",
+   "check": "nature",
+   "subject": "plants and light",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Full open shade as asked; roof garden is red geranium-like flowers and yellow marigold-type plants rather than kantuta; geraniums need an exchange route, the expert rules.",
+   "bbox": [
+    240,
+    0,
+    880,
+    60
+   ],
+   "correct": "Red tubular kantuta and yellow mutuy.",
+   "fix": "re-render panel only if the expert rules against the geraniums."
+  },
+  {
+   "panel": "gpt25",
+   "check": "photo",
+   "subject": "look",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Reads as a staged catalogue portrait: centred frontal lineup copied from the youth sheet, both women square to camera with hands clasped, flat grey even grade, every wall plane equally lit; texture is now photographic (pilled weave, real knuckles) but the staging is not.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "Candid off-centre framing, subject turned or mid-gesture, natural depth and a grade with some warmth in the shade.",
+   "fix": "re-render panel: \"she is caught mid-step, turned three-quarters, glancing past the camera; the grandmother half a step behind, adjusting her cord; subject left of centre\"."
+  },
+  {
+   "panel": "gpt26",
+   "check": "forensic",
+   "subject": "anatomy, clones, text",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Hands, faces and braids intact; no duplicated person; darn stitches are plain cross-stitches, not letter-like; no text.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt26",
+   "check": "forensic",
+   "subject": "disc",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "The bronze disc is engraved with a radiating sun-ray pattern and a central boss; the prompt asked for a plain disc.",
+   "bbox": [
+    665,
+    215,
+    720,
+    262
+   ],
+   "correct": "Plain bronze disc.",
+   "fix": "re-render panel: \"a plain undecorated bronze disc\"."
+  },
+  {
+   "panel": "gpt26",
+   "check": "forensic",
+   "subject": "texture",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Skin slightly waxy and smoothed compared with gpt25; HDR halos of r155 are gone.",
+   "bbox": [
+    570,
+    55,
+    700,
+    205
+   ],
+   "correct": "Real pores with fine grain.",
+   "fix": "re-render panel: keep \"unretouched raw photograph\"; add \"no skin smoothing\"."
+  },
+  {
+   "panel": "gpt26",
+   "check": "transport",
+   "subject": "vehicles",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No transport in the panel.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt26",
+   "check": "built",
+   "subject": "courtyard wall",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Pillowed blocks of varied outline with sunken hairline joints, no mortar: the best fitted stone of the three.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt26",
+   "check": "built",
+   "subject": "doorway",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Rectangular doorway with stone jambs and a heavy lintel; no double jamb, no clear narrowing at the lintel.",
+   "bbox": [
+    740,
+    190,
+    900,
+    540
+   ],
+   "correct": "Double-jamb doorway visibly narrower at the lintel.",
+   "fix": "re-render panel: \"stone jambs leaning inward, a second inset jamb\"."
+  },
+  {
+   "panel": "gpt26",
+   "check": "built",
+   "subject": "upper storey and roof",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Fitted grey storey with deep trapezoid windows, flat planted roof edge, laundry on a line; no pitched roof, poles or wires.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "hem squares",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Exactly four separate squares, fully in frame, black gaps between them; but two carry diamond motifs (diamond-in-diamond and a single red diamond), so the cells are not all different motifs.",
+   "bbox": [
+    490,
+    580,
+    780,
+    680
+   ],
+   "correct": "Four squares with four clearly different motifs.",
+   "fix": "re-render panel: name the motifs (\"a diamond, a checkerboard, a stepped triangle, a cross\")."
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "dress and pin",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Dress, sleeves and tassels correct; disc sits over the braid on the chest, not at the shoulder seam (as in r155).",
+   "bbox": [
+    665,
+    215,
+    720,
+    262
+   ],
+   "correct": "Disc at the shoulder seam.",
+   "fix": "re-render panel (bundle)."
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "grandmother head cloth",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Cream cloth draped over the head in a soft peaked hood, edges falling to the shoulders; not flat-folded on the crown.",
+   "bbox": [
+    350,
+    120,
+    520,
+    270
+   ],
+   "correct": "Flat-folded square pad of cloth on the crown.",
+   "fix": "re-render panel: same sentence as gpt25."
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "grandmother jacket",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Rust wrap jacket, striped cord tie, visible darned sleeve, dark skirt.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "boy",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Chullo, plain sweater and trousers correct; strapped sport sandals with moulded soles read as present-day trekking sandals. Canon allows trainers; the expert rules.",
+   "bbox": [
+    920,
+    560,
+    1130,
+    660
+   ],
+   "correct": "Plain leather or rubber sandals.",
+   "fix": "none unless ruled."
+  },
+  {
+   "panel": "gpt26",
+   "check": "material",
+   "subject": "age",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Young woman reads mid to late twenties, not twenty.",
+   "bbox": [
+    570,
+    55,
+    700,
+    205
+   ],
+   "correct": "About twenty.",
+   "fix": "re-render panel."
+  },
+  {
+   "panel": "gpt26",
+   "check": "nature",
+   "subject": "plants and light",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Open shade correct; roof plants are red geranium-like and yellow daisy-type flowers rather than kantuta; expert rules.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    140
+   ],
+   "correct": "Kantuta and mutuy.",
+   "fix": "re-render only if ruled."
+  },
+  {
+   "panel": "gpt26",
+   "check": "photo",
+   "subject": "look",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Same staged frontal lineup as gpt25 (near-identical composition, faces and poses: the youth sheet drives the layout), flat grey grade, slightly waxy skin. Less clinical than r155 but still a catalogue frame.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "correct": "Candid off-centre framing with natural gesture.",
+   "fix": "re-render panel: same staging sentence as gpt25."
+  },
+  {
+   "panel": "sd55",
+   "check": "forensic",
+   "subject": "duplicated person",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "The grandmother appears twice: a second elder in the same flat-folded cream cloth and the same rust tied jacket stands directly in front of the first, a near-clone at a smaller scale. Four people where three were asked.",
+   "bbox": [
+    740,
+    220,
+    990,
+    720
+   ],
+   "correct": "One grandmother, half a step behind the young woman.",
+   "fix": "re-render panel: \"exactly three people: the young woman, ONE grandmother behind her left shoulder, and the boy far behind\"."
+  },
+  {
+   "panel": "sd55",
+   "check": "forensic",
+   "subject": "anatomy and text",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Hands and faces sound; no text, logos or flags; the disc is plain with a real pin through the cloth.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "sd55",
+   "check": "forensic",
+   "subject": "texture",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Slight video-still smoothing and soft fine detail at 100 %; low-light softness on the background.",
+   "bbox": null,
+   "correct": "Crisp eyes and weave with grain.",
+   "fix": "none (model trait)."
+  },
+  {
+   "panel": "sd55",
+   "check": "transport",
+   "subject": "vehicles",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No transport in the panel.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "courtyard wall",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Upper-left wall is rounded fieldstones with gaps and mortar-like joints (rubble), only the lower right section near the door is tightly fitted; same fault as r155, smaller.",
+   "bbox": [
+    0,
+    30,
+    340,
+    640
+   ],
+   "correct": "Every block fitted with hairline joints, pillowed faces, no gaps.",
+   "fix": "re-render panel: \"every stone cut to fit its neighbours, joints too fine for a knife blade, no rounded fieldstones, no mortar\"."
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "doorway",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "True double-jamb doorway with an inset second frame and a monolithic lintel; jambs lean slightly: the best doorway of the three.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "tile roof",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Top right: a pitched clay-tile roof over a yellow plastered wall, present-day Cusco town fabric (city kit: no pitched or tiled roofs).",
+   "bbox": [
+    860,
+    60,
+    1280,
+    180
+   ],
+   "correct": "Flat roof garden or flat bronze roof plate behind a parapet.",
+   "fix": "re-render panel: \"beyond the wall only flat roofs with gardens; no tiled or pitched roofs\"."
+  },
+  {
+   "panel": "sd55",
+   "check": "built",
+   "subject": "upper storey",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "The newer storey is a grid of uniform rectangular blocks that reads as concrete block; trapezoid windows are present.",
+   "bbox": [
+    0,
+    0,
+    860,
+    140
+   ],
+   "correct": "Fitted grey stone of varied block sizes with deep trapezoid windows.",
+   "fix": "re-render panel."
+  },
+  {
+   "panel": "sd55",
+   "check": "material",
+   "subject": "hem squares",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Four separate fields, but they are plain colour blocks (red, mustard, cream, indigo) with no motif, and tall rectangles rather than squares; the outer two run into the side seams. The ornament reference at 0.35 did not carry the motifs.",
+   "bbox": [
+    500,
+    590,
+    790,
+    700
+   ],
+   "correct": "Four separate squares, each with its own tocapu motif.",
+   "fix": "re-render panel: put the motifs back into the prompt in words (\"a diamond, a checkerboard, a stepped triangle, a cross, each woven inside its square\")."
+  },
+  {
+   "panel": "sd55",
+   "check": "material",
+   "subject": "dress and pin",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Straight black dress, short set-in sleeves, bronze disc with a pin at the shoulder seam, braids with red tassels: correct.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "sd55",
+   "check": "material",
+   "subject": "grandmother head cloth",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Cream cloth folded flat and laid square on the crown, edges hanging: the only render that gets it (on both copies of the clone).",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "sd55",
+   "check": "material",
+   "subject": "grandmother jacket",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Rust wool jacket tied at the throat with a cord, darned seams along the sleeve.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  },
+  {
+   "panel": "sd55",
+   "check": "material",
+   "subject": "boy",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Chullo and sweater correct, but a pale collared shirt shows at the neck (button-shirt cut).",
+   "bbox": [
+    960,
+    330,
+    1140,
+    450
+   ],
+   "correct": "Plain knit sweater, no shirt collar.",
+   "fix": "re-render panel: \"crew-neck sweater, no collar\"."
+  },
+  {
+   "panel": "sd55",
+   "check": "nature",
+   "subject": "plants and light",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Red tubular flowers close to kantuta (good); light is blue-hour dusk rather than late afternoon open shade, sky blown.",
+   "bbox": [
+    700,
+    0,
+    1280,
+    220
+   ],
+   "correct": "Late afternoon open shade.",
+   "fix": "re-render panel: \"two hours before sunset, courtyard in open shade\"."
+  },
+  {
+   "panel": "sd55",
+   "check": "photo",
+   "subject": "look",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Most photographic of the three: off-centre composition, natural lens fall-off, real skin, candid stance, muted grade. The clone and the tile roof are content faults, not look faults.",
+   "bbox": null,
+   "correct": null,
+   "fix": null
+  }
+ ]
+}
