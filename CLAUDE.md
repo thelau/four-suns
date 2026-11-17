@@ -57,6 +57,7 @@ compare views, no cross-civilisation comparisons in text. Travellers and the fil
 
 ## Rendering and cost (docs/06-cost-and-tools.md, docs/19-render-runbook.md)
 Render only through the Krea MCP (OAuth, workspace compute) with the `krea-renderer` agent and `scripts/fetch_results.py`.
+Model: GPT Image 2.6 (`openai/gpt-image-2.6-flare`) since 17 Nov 2026; rules come first, realism second (photorealism tests r155/r156).
 NEVER use `scripts/krea_render.py` / `KREA_API_TOKEN`. Everything waiting for Krea is in **docs/15-render-backlog.md**
 (keep it current: new images first, then fix waves). Renders are HELD until Laurent lifts the hold. At most 3–4 agents in
 parallel; short-lived agents with a narrow brief; keep the orchestrator light.

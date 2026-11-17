@@ -1,7 +1,7 @@
 # Production rules (apply to every prompt and every review)
 
 ## Model and format
-- Krea model `openai/gpt-image-2.5-flare`; input: prompt, aspect_ratio (16:9 default; 4:3 for single cells of 3x2 grids;
+- Krea model `openai/gpt-image-2.6-flare` since 17 Nov 2026 (was 2.5-flare; Laurent: rules first, 2.6 best on average in the r155/r156 tests); a job may name another model in its "model" field. Input: prompt, aspect_ratio (16:9 default; 4:3 for single cells of 3x2 grids;
   2:1 possible), resolution 4K, quality max, background opaque, image_urls (≤10 references).
 - Prompts are self-contained, ≤ 3,200 characters (≤ 3,000 for single panels since 1 Nov 2026, to fit the exchange block). Write positive, concrete descriptions;
   one compact NEVER line at the end. Long negative lists backfire.
