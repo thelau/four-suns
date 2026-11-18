@@ -1,0 +1,64 @@
+{
+ "round": "r158",
+ "world": "mexica",
+ "date": "2026-11-18",
+ "grader": "world-expert-mexica",
+ "bar": "A+",
+ "grades": [
+  {
+   "job": "fj_mexica_atlas_defence_2",
+   "image": "renders/full/3f4de3ee-1fd1-4f54-bd6f-b986419e69c0.png",
+   "grade": "A-",
+   "verdict": "APPROVED",
+   "accuracy_evolution": "A- / A-",
+   "replaced": "r157 C (squat windowless cubes over a suburb); r147 cell (towers on stepped plinths in a lake)",
+   "voices": {
+    "historian": "Jaguar kit right: diamond-quilted ichcahuipilli descendant in broken camouflage, brimless helmet, palm mirror, field glasses, no weapon.",
+    "urban_planner": "Scale 4/5, urbanity 4/5 (no transit layer visible), shot 4/5: carpet unbroken to the sierra, near cluster 30 storeys at about 3.5:1, Tlalpan fabric low as the kit says. Reads as a very large capital.",
+    "production_design": "Soldier photographic; valley a touch clean and warm in the mid-ground; two-tone faces and 3-4 floor dark bases are small kit slips."
+   },
+   "retry": null
+  },
+  {
+   "job": "fj_mexica_lake_water_1",
+   "image": "renders/full/5121cafe-8e0b-4fc9-88f6-c549e705b385.png",
+   "grade": "C+",
+   "verdict": "NEEDS RE-RENDER",
+   "accuracy_evolution": "C / B",
+   "replaced": "r157 C (lock along the crest, weeping willows, surf); towers, ahuejotes and salt stain now fixed",
+   "voices": {
+    "transport": "Critical, third time: chamber parallel to the crest, gates into the dike body, no step between waters, fixed footbridge.",
+    "historian": "Church spires and a dome in the haze put colonial Mexico City into a world that never built them.",
+    "urban_planner": "Scale 3/5, urbanity 4/5, shot 3/5: rowhouse terrace and one row of towers make a harbour town of a 30 M capital.",
+    "production_design": "Photographically on baseline; rowhouses too clean."
+   },
+   "retry": "work/r159/jobs.json (camera west across the dike, lock end-on, quay and city-block T2, clusters, flat skyline)"
+  },
+  {
+   "job": "fj_mexica_display_2_8",
+   "image": "renders/full/740b2109-d844-4ae0-bae6-6657117147b9.png",
+   "grade": "B",
+   "verdict": "NEEDS RE-RENDER",
+   "accuracy_evolution": "B / B+",
+   "replaced": "r157 D+ (kimono drift, train, sepia, clone constables); all fixed",
+   "voices": {
+    "textile": "Standing collars right, no sashes; but centre-front frog toggles on every black jacket make a Chinese padded-jacket crowd: canon closure, wrong dose.",
+    "historian": "Barrel drums struck with sticks are not the huehuetl; with the toggles the frame leans East Asian.",
+    "production_design": "Neutral documentary grade, faces strong; the portico piers read as fired brick at panel size."
+   },
+   "retry": "work/r159/jobs.json (stucco piers, wrap-front majority, standing huehuetl with palms, split trousers)"
+  }
+ ],
+ "approve": [
+  "fj_mexica_atlas_defence_2"
+ ],
+ "retry": [
+  "fj_mexica_lake_water_1",
+  "fj_mexica_display_2_8"
+ ],
+ "retry_batch": "work/r159/jobs.json",
+ "register_changes": {
+  "reviews/fixjobs_r146_mexica.json#lake_water_p1": "scene rewritten (camera west across the dike, lock end-on, quay T2, clusters); r159_note",
+  "reviews/fixjobs_r145_mexica.json#display_2_p8": "scene rewritten (stucco piers, closure dose, huehuetl, constables); r159_note"
+ }
+}

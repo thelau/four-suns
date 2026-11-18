@@ -1,0 +1,568 @@
+{
+ "round": "r159",
+ "world": "mexica",
+ "date": "2026-11-18",
+ "findings": [
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "forensic",
+   "subject": "whole frame, text, anatomy",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "No legible text, logos or flags; cyclists, tug, barge, gulls-free sky and water clean at native size; no seams.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "forensic",
+   "subject": "post sign by the left bridge ramp",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "A small white sign on a post beside the tree carries red pictogram-like marks (pseudo-signage), only at zoom.",
+   "bbox": [
+    508,
+    388,
+    520,
+    420
+   ],
+   "correct": "A plain post or nothing.",
+   "fix": "retouch (erase the sign plate)"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "forensic",
+   "subject": "dike workers (clones)",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Four workers walk in a file at even spacing with the same stride, height and build; the two green and the two indigo figures are near twins. Prompt asked different builds.",
+   "bbox": [
+    140,
+    340,
+    330,
+    390
+   ],
+   "correct": "Four workers of different builds, two standing at the raceway rail, one kneeling, one walking.",
+   "fix": "re-render panel only if re-rendered for other reasons: 'four dike workers of clearly different builds, one kneeling at the raceway rail, two talking, one walking'"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "transport",
+   "subject": "lock orientation (target fault)",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "FIXED. The chamber runs straight away from the camera THROUGH the dike: near mitre gates stand in the lake face, chamber walls run back to the bridge line and open onto the city canal.",
+   "bbox": [
+    530,
+    330,
+    850,
+    580
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "transport",
+   "subject": "journey (barge and pusher tug)",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Traced: lake -> lower gates (closed behind) -> filled chamber -> under the bridge -> city canal. Barge bow toward the city, tug pushing at the stern, wake trailing toward the camera; chamber water at canal level, so the move is the up-lock exit. Chamber wide enough for the barge with fender room.",
+   "bbox": [
+    600,
+    370,
+    730,
+    470
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "transport",
+   "subject": "upper gates",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "No upper gate leaves or recesses are visible; the chamber simply opens into the canal under the bridge. The gates may be open and hidden under the deck, but at a glance the lock reads as having one gate set.",
+   "bbox": [
+    540,
+    330,
+    840,
+    400
+   ],
+   "correct": "Upper mitre gates folded into wall recesses just beyond the bridge, gate machinery on the coping.",
+   "fix": "expert to rule; if re-rendered: 'its far steel gates stand open in recesses of the inland wall, just beyond the bridge'"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "transport",
+   "subject": "mechanics (bridge over the chamber)",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Traced the truss: piers on both chamber walls, ramps down to the crest cycleway at both ends on further piers, cyclists on the deck; clearance over the chamber water is several metres, more than the canvas barge needs. It is a FIXED high-level truss, not the bascule leaf of the r158 ruling; physically sound.",
+   "bbox": [
+    540,
+    330,
+    920,
+    400
+   ],
+   "correct": "Either is workable; the ruling asked for a bascule leaf.",
+   "fix": "expert to rule (fixed high truss acceptable?)"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "transport",
+   "subject": "mechanics (spirulina paddle wheels)",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Paddle wheels sit across raceway channels on axles at the water; plausible.",
+   "bbox": [
+    30,
+    255,
+    480,
+    320
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "built",
+   "subject": "towers (target: broad straight-walled, no spires)",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Three clusters (4, 3-4, 2) of straight square prisms about 3:1, window grid on every face, thin white bands, flat roofs; no spire, belfry or dome anywhere on the skyline at native zoom.",
+   "bbox": [
+    90,
+    35,
+    950,
+    145
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "built",
+   "subject": "tower count / cluster size",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Only about ten towers, clusters of 2-4 (kit: 6-10 per cluster), all red; the skyline reads as a mid-sized city rather than a 30 M capital.",
+   "bbox": [
+    90,
+    35,
+    950,
+    145
+   ],
+   "correct": "Clusters of six to ten towers each, mostly red, one or two cream or turquoise.",
+   "fix": "expert to rule; else 'separate clusters of six to ten tall square towers'"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "built",
+   "subject": "canal-front fabric (T2)",
+   "verdict": "QUESTION",
+   "severity": "major",
+   "what": "No rowhouses now: an 8-row continuous wall, but cut into 12-16-bay segments of alternating red/turquoise/cream plain stucco with bare punched windows, no tezontle base, no louvres, no frieze band. With the poplars and grey sky it reads as Eastern-bloc or Pyongyang panel housing rather than Tenochtitlan.",
+   "bbox": [
+    0,
+    140,
+    1280,
+    265
+   ],
+   "correct": "Courtyard blocks a full city block wide, red tezontle ground floors, bronze louvres at the windows, a thin xicalcoliuhqui band at the parapet, roof gardens.",
+   "fix": "expert to rule on identity; prompt fix: add 'dark rough tezontle lowest two floors, bronze louvres beside every window, a thin carved band under each flat parapet' to the block sentence"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "built",
+   "subject": "dike halls, quay, lake face",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Red tezontle halls with bronze louvres and flat solar roofs; straight stone quay with square bays at water level; stone lake face with a pale dry salt band above the waterline, no surf.",
+   "bbox": [
+    0,
+    190,
+    480,
+    250
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "material",
+   "subject": "workers' dress",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "All four wear peaked work caps (brimmed-cap read; canon workers go bare-headed, head cloth or plain helmet) and walk in uniform file, which adds to the drill/Pyongyang read.",
+   "bbox": [
+    140,
+    340,
+    330,
+    390
+   ],
+   "correct": "Bare-headed or head-cloth workers in reed-green and indigo quilted coveralls, rubber boots.",
+   "fix": "re-render panel line: 'bare-headed dike workers...' (or accept)"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "material",
+   "subject": "cyclists",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Plain rain jackets and trousers, no logos; plausible ordinary riders.",
+   "bbox": [
+    550,
+    320,
+    1210,
+    360
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "nature",
+   "subject": "ahuejotes (target: columnar)",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "FIXED/held: tall narrow columnar trees, branches swept upward; no drooping willows.",
+   "bbox": [
+    0,
+    170,
+    1280,
+    445
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "nature",
+   "subject": "water levels and reflections",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Canal and chamber stand at one level, visibly far above the lake (gate head about 5-7 m judged against the tug), more than the ~2 m of the r158 ruling. Tree reflections in the lake are geometrically possible from 90 m up. Lake calm, milky grey-green; rains overcast consistent; no gulls visible.",
+   "bbox": [
+    570,
+    440,
+    800,
+    580
+   ],
+   "correct": "A step of about 2 m: canal water a little below the crest, lower gates about half the lake-face height.",
+   "fix": "expert to rule on the step size; else accept"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "nature",
+   "subject": "hills, season",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Bare brown-green hill on the right horizon (north-west, Tepeyacac bearing plausible for a west-looking camera); overcast rains morning.",
+   "bbox": [
+    700,
+    50,
+    1280,
+    130
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "photo",
+   "subject": "grade, lens, realism",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Flat overcast, neutral grade, haze with distance, mild grain; believable drone photograph.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "check": "photo",
+   "subject": "symmetry and repetition",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Lock dead centre, trees at metronome spacing, workers evenly spaced, near-empty foreground lake (bottom fifth): staged, symmetrical composition.",
+   "bbox": [
+    0,
+    170,
+    1280,
+    720
+   ],
+   "correct": "Lock a little off centre, irregular tree spacing with one gap, a work boat or buoy line on the lake.",
+   "fix": "prompt: 'lock slightly left of centre; ahuejotes irregularly spaced, one missing; a small work boat moored at the lake face'"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "forensic",
+   "subject": "whole frame, text, anatomy",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "No text, banners, flags or logos; hands on drums, discs and conch have five fingers; every front disc held in a visible hand; no seams.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "forensic",
+   "subject": "drummers (near clones)",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "The two drummers share face type, tousled hair, jacket, cream skirt-trousers and pose (both palms flat on the head).",
+   "bbox": [
+    170,
+    170,
+    560,
+    620
+   ],
+   "correct": "Two different drummers: one older and heavier, one striking mid-beat with a raised palm.",
+   "fix": "re-render line: 'two different drummers, an older heavy man and a young woman, one palm raised mid-stroke'"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "forensic",
+   "subject": "crowd size",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "About 250 people, not eighty (r158 ruled this REJECT: scale reads fine).",
+   "bbox": [
+    0,
+    200,
+    1280,
+    480
+   ],
+   "correct": "As ruled.",
+   "fix": "none (ruled r158)"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "transport",
+   "subject": "vehicles",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No vehicle, guideway or train in frame (target: no train, met).",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "built",
+   "subject": "council hall piers (target: stucco not brick)",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "FIXED. Square piers in smooth red-ochre stucco, no courses; flat lintel band; square upper windows in cream stucco; dead-level flat roof line, trees beyond, then sky; no arches, balconies, towers or stepped platforms.",
+   "bbox": [
+    0,
+    30,
+    1280,
+    250
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "built",
+   "subject": "hall character",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "The hall is very plain and shabby (patched stucco, small bare windows): reads as a provincial school or barracks more than a Tlacopan council hall.",
+   "bbox": [
+    0,
+    30,
+    1280,
+    250
+   ],
+   "correct": "A long, well-kept civic portico with deeper lintels, bronze louvres at the upper windows, one carved band under the parapet.",
+   "fix": "expert to rule"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "material",
+   "subject": "black jackets: standing collar vs kimono wrap (target)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "PARTLY FIXED. The drummers and conch player have a low standing collar, but the front edge runs DIAGONALLY across the chest, and most seated black jackets in the crowd have flat crossed-V band collars and loose 3/4 sleeves: the samue/kimono read the canon warns about persists across the crowd.",
+   "bbox": [
+    0,
+    200,
+    1280,
+    600
+   ],
+   "correct": "A low collar band standing round the neck, the front edge dropping vertically from the collar at one side of the chest, narrow wrist-length set-in sleeves.",
+   "fix": "re-render panel: 'Most black jackets have a low collar band standing upright round the neck; the front edge drops straight down from the collar beside the breastbone (never diagonally across the chest), closed at the side with two plain cords; narrow wrist-length sleeves'"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "material",
+   "subject": "frog toggles (target: only a few)",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "No jacket carries a row of frog toggles; closures are side cords. Dose is now near zero rather than 'a few', acceptable.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "material",
+   "subject": "waist ties",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Two seated figures tie a cream sash at the waist (woman beside the conch player, man behind the right constable): 'nothing tied at the waist' broken; with the crossed collars it reads kimono-and-obi.",
+   "bbox": [
+    790,
+    380,
+    910,
+    560
+   ],
+   "correct": "No sash; jackets hang straight over the trousers.",
+   "fix": "re-render panel (as above)"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "material",
+   "subject": "huehuetl (target)",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "FIXED. Two tall upright wooden drums on cut-out carved feet, skin heads, played by standing drummers with bare palms, no sticks. Head sits at hip rather than chest height (minor, acceptable).",
+   "bbox": [
+    160,
+    360,
+    540,
+    630
+   ],
+   "correct": "As rendered (head a little higher would be ideal).",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "material",
+   "subject": "constables: two different (target)",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "FIXED. A heavy-set older woman with a high bun and a slim young man with a crop, bare-headed, red-ochre quilted vests tied at the side, black cloth shoes.",
+   "bbox": [
+    940,
+    140,
+    1280,
+    670
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "material",
+   "subject": "constables' staffs",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Both hold LONG black canes reaching the ground (about 1 m, walking-stick use); the prompt asked forearm-length staffs held low and 'long canes' is in the NEVER line; canon is a short black staff.",
+   "bbox": [
+    935,
+    430,
+    1130,
+    670
+   ],
+   "correct": "A black staff about 40 cm long, gripped at its middle in one hand at the hip, its tips well clear of the ground.",
+   "fix": "re-render panel: 'each holds a short black staff no longer than a forearm, gripped at its middle at the hip, both ends well above the ground'"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "material",
+   "subject": "constables' trousers and under-jackets",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Trousers still fall as one continuous wide skirt to the ankle (hakama read, no visible split); under-jackets have crossed-V collars with a pale under-collar. With the long staffs the pair reads Japanese.",
+   "bbox": [
+    960,
+    430,
+    1250,
+    650
+   ],
+   "correct": "Wide straight charcoal trousers whose two legs part visibly at the crotch and stance, hems above black cloth shoes; charcoal jacket with a low standing collar.",
+   "fix": "re-render panel: 'wide charcoal trousers, two separate legs clearly parted by the stance, feet apart'"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "material",
+   "subject": "dress mix, devices, gourds, conch",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Cream square-neck huipil tunics and quilted jackets, wrap skirts, wide trousers; high buns and twists, men cropped; matte black discs; double water gourds; a real conch blown by a seated player. Mostly Indigenous Mexican faces with a few East Asian or mixed.",
+   "bbox": [
+    0,
+    370,
+    920,
+    700
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "nature",
+   "subject": "light, season, shadows",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Hard late-morning sun through dusty haze, short shadows falling consistently; leafy trees behind the roof plausible for late dry season.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "photo",
+   "subject": "grade, lens, realism",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Neutral white balance, no sepia, real grain, depth falling off to the back; believable documentary photograph; skin textured, not plastic.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "check": "photo",
+   "subject": "crowd uniformity",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Rear crowd repeats one pose (disc raised beside the head) at even density; few overlaps, children or turned heads.",
+   "bbox": [
+    0,
+    200,
+    1280,
+    420
+   ],
+   "correct": "Varied poses: some discs in laps, people turning, children leaning on parents, gaps on the paving.",
+   "fix": "prompt: 'some hold discs in their laps, some raise them, a few turn to talk; uneven gaps on the paving'"
+  }
+ ],
+ "departures_from_baseline_ranked": [
+  {
+   "rank": 1,
+   "panel": "fj_mexica_lake_water_1 (renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png)",
+   "why": "photographically on baseline, but pastel panel blocks, poplars, capped workers in file and a symmetrical lock read Eastern-bloc / Pyongyang; few Mexica markers"
+  },
+  {
+   "rank": 2,
+   "panel": "fj_mexica_display_2_8 (renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png)",
+   "why": "on the neutral documentary baseline; wardrobe drifts Japanese (crossed collars, hakama trousers, long canes)"
+  }
+ ],
+ "target_fault_fixed": {
+  "lake_water_1": "yes: drone looking west across the dike, lock runs away from the camera through the dike with gates to the lake (and open to the canal), no spires or domes, columnar ahuejotes, broad straight-walled window-grid towers; questions: upper gates hidden, fixed truss not bascule, step larger than 2 m, Eastern-bloc read",
+  "display_2_8": "mostly: stucco piers, upright huehuetl played with palms, no frog-toggle overdose, two different constables, no train; NOT fully: crowd jackets still crossed-V kimono/samue wraps, constables carry long ground-length canes and skirt-like trousers"
+ },
+ "verdict_per_panel": {
+  "lake_water_1": "approve subject to expert ruling on the identity read (T2 blocks) and minor questions; retouch the post sign",
+  "display_2_8": "re-render advised: constables' long canes (NEVER item) and kimono-like crossed collars across the crowd"
+ }
+}

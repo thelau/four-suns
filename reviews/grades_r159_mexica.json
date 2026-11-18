@@ -1,0 +1,49 @@
+{
+ "round": "r159",
+ "world": "mexica",
+ "date": "2026-11-18",
+ "grader": "world-expert-mexica",
+ "bar": "A+",
+ "grades": [
+  {
+   "job": "fj_mexica_lake_water_1",
+   "image": "renders/full/21cdeb3c-ae88-4dc4-b6c1-f012d61016cc.png",
+   "grade": "B+",
+   "verdict": "NEEDS RE-RENDER",
+   "accuracy_evolution": "A- / B",
+   "replaced": "r158 C+ (lock along the crest, spires, rowhouses): all fixed; new picture, nothing on the site to replace",
+   "voices": {
+    "transport": "Solved after three failures: chamber end-on through the dike, gates to each water, barge bound for the city; far gates unseen and a fixed truss instead of a lift leaf, both acceptable or minor.",
+    "historian": "No colonial forms left; but nothing Mexica in the fabric either: plain stucco boxes with punched windows, no tezontle, louvres or hook band.",
+    "urban_planner": "Scale 3/5 (ten towers in clusters of 2-4), urbanity 4/5 (dike works, canal, quay, roof laundry), shot 4/5: the lock leads the eye into a city, but the skyline is too thin for 30 M.",
+    "production_design": "Photographically the best of four tries; the pastel panel blocks, poplar row, grey sky and capped workers in file read Pyongyang or Bucharest. Identity test fails: blocker."
+   },
+   "retry": "work/r160/jobs.json (camera and lock verbatim; T2 kit marks, clusters of six to ten, bare-headed varied workers, lock off centre, far gates in recesses)"
+  },
+  {
+   "job": "fj_mexica_display_2_8",
+   "image": "renders/full/4cad44b9-f38c-4f1c-9e45-f2fd3e238104.png",
+   "grade": "B",
+   "verdict": "NEEDS RE-RENDER",
+   "accuracy_evolution": "B / B+",
+   "replaced": "r158 B (frog toggles on everyone, barrel drums with sticks, brick-like piers): those fixed; installed display_2 panel 8 is the r145 cell with stepped platforms",
+   "voices": {
+    "textile": "Crossed V fronts on the drummers, conch player and most of the crowd, two waist sashes: a samue crowd. Our own wrap-front wording drew it; the retry writes the cut, not the style.",
+    "historian": "The huehuetl is right at last (upright, carved feet, palms) and the conch is real; the constables with floor-length canes and hakama-like trousers read as Japanese officials.",
+    "urban_planner": "Plaza scale fine; hall well framed, dead-level roof, no stepped platforms.",
+    "production_design": "Neutral documentary grade, strong faces, real dust; drummers are twins and the rear crowd repeats one pose."
+   },
+   "retry": "work/r160/jobs.json (try 4: closed band collar on the centre line, four toggles, huipil majority, forearm staffs, legged trousers, two different drummers)"
+  }
+ ],
+ "approve": [],
+ "retry": [
+  "fj_mexica_lake_water_1",
+  "fj_mexica_display_2_8"
+ ],
+ "retry_batch": "work/r160/jobs.json",
+ "register_changes": {
+  "reviews/fixjobs_r146_mexica.json#lake_water_p1": "scene rewritten; r160_note",
+  "reviews/fixjobs_r145_mexica.json#display_2_p8": "scene rewritten; r160_note"
+ }
+}

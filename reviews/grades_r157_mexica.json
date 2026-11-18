@@ -1,0 +1,94 @@
+{
+ "round": "r157",
+ "world": "mexica",
+ "date": "2026-11-18",
+ "grader": "world-expert-mexica",
+ "bar": "A+",
+ "grades": [
+  {
+   "job": "fj_mexica_atlas_defence_2",
+   "image": "renders/full/5e3fb539-7f7b-4f6e-b075-2fec3887ad1d.png",
+   "grade": "C",
+   "verdict": "NEEDS RE-RENDER",
+   "accuracy_evolution": "B / D",
+   "replaced": "r147 cell: towers on stepped plinths in a lake at pink sunrise; fixed (no plinths, no water, canon jaguar kit) but a new critical tower-form fault",
+   "voices": {
+    "historian": "Kit is right: quilted ichcahuipilli descendant in broken camouflage, brimless helmet, palm mirror, no weapon.",
+    "urban_planner": "Scale 2/5, urbanity 2/5, shot 3/5: squat cubes over a suburb make a 30 M capital read as a regional town.",
+    "production_design": "Soldier photographic; valley a painted backplate."
+   },
+   "retry": "work/r158 (far-view tower sentence, clusters, T2 counted in window rows, graded haze)"
+  },
+  {
+   "job": "fj_mexica_var_mex_var_region_9",
+   "image": "renders/full/946056a2-35b9-4910-9042-c72300705a99.png",
+   "grade": "A-",
+   "verdict": "APPROVED",
+   "accuracy_evolution": "A- / A-",
+   "replaced": "region sheet cell with reindeer/knitted motif; fixed",
+   "voices": {
+    "textile": "Solid drab ochre channel quilting, deerskin edging and knee patches, mended elbow: honest frontier workwear. Frog toggles are the Zacatecco Chinese lineage showing. Trousers gathered rather than wrap (minor).",
+    "historian": "Reads northern silver province, not our-world Mexico."
+   },
+   "retry": null
+  },
+  {
+   "job": "fj_mexica_var_mex_varx_school_7",
+   "image": "renders/full/f1dabe11-fb5c-4e8c-8cd7-c3cb5eb615b5.png",
+   "grade": "A-",
+   "verdict": "APPROVED",
+   "accuracy_evolution": "A / A-",
+   "replaced": "school sheet cell with a letter-like chest badge; fixed",
+   "voices": {
+    "textile": "Red-ochre diamond-quilted vest, one plain reflective stripe, cord-loop ties, grey wrap tunic with standing collar and red cuff stripe: federal livery done right. Vest at the waist, not the hip (minor).",
+    "transport": "Palm mirror and whistle on cords: conductor kit without a screen or badge."
+   },
+   "retry": null
+  },
+  {
+   "job": "fj_mexica_lake_water_1",
+   "image": "renders/full/4429916a-a07e-4391-b709-eecacfc63ed2.png",
+   "grade": "C",
+   "verdict": "NEEDS RE-RENDER",
+   "accuracy_evolution": "C / B",
+   "replaced": "r146 cell (open fresh water and chinampas on the city side); the two-waters dike now reads, but the lock fails its purpose",
+   "voices": {
+    "transport": "Critical: the lock runs along the crest and joins neither water; chamber 8-10 m deep.",
+    "nature": "Weeping willows are banned; ahuejotes are columnar. Surf where a dry salt stain belongs.",
+    "urban_planner": "Scale 3/5, urbanity 4/5, shot 4/5: good infrastructure layering, but slab towers and balconied fabric read our-world Mexico City.",
+    "production_design": "Photographically on baseline."
+   },
+   "retry": "work/r158 (lock across the dike with lift bridge, columnar ahuejotes, far-tower and T2 wording, calm lake with salt stain)"
+  },
+  {
+   "job": "fj_mexica_display_2_8",
+   "image": "renders/full/92fbe672-1716-436c-9f88-26a2d1e22568.png",
+   "grade": "D+",
+   "verdict": "NEEDS RE-RENDER",
+   "accuracy_evolution": "D / C",
+   "replaced": "r145 cell with stepped platforms behind the crowd; platforms gone, the T4 portico is right",
+   "voices": {
+    "textile": "Crossed V collars and waist sashes read Edo Japan; constables in breeches with long canes read samurai. Colour on sceptics breaks canon.",
+    "transport": "Unrequested train on a flat deck with no beam or rails.",
+    "production_design": "Sepia, painted cut-card finish; smeared back rows, floating discs, clone constables.",
+    "historian": "The portico hall itself is a good T4."
+   },
+   "retry": "work/r158 (core block dropped, crowd dressed in words, two different constables, facade past both frame edges, raw-photo grade)"
+  }
+ ],
+ "approve": [
+  "fj_mexica_var_mex_var_region_9",
+  "fj_mexica_var_mex_varx_school_7"
+ ],
+ "retry": [
+  "fj_mexica_lake_water_1",
+  "fj_mexica_display_2_8",
+  "fj_mexica_atlas_defence_2"
+ ],
+ "retry_batch": "work/r158/jobs.json",
+ "register_changes": {
+  "reviews/fixjobs_r147_mexica.json#atlas_defence_p2": "scene rewritten (far-view towers, clusters, T2 in window rows, haze gradient); r158_note",
+  "reviews/fixjobs_r146_mexica.json#lake_water_p1": "scene rewritten (lock across dike, ahuejote wording, T1/T2 wording, salt stain, flat solar roofs, plain coveralls); r158_note",
+  "reviews/fixjobs_r145_mexica.json#display_2_p8": "scene rewritten, core: false (crowd in words, constables cast, facade past frame edges, raw grade); r158_note"
+ }
+}

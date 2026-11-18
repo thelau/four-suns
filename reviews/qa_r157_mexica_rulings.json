@@ -1,0 +1,163 @@
+{
+ "round": "r157",
+ "world": "mexica",
+ "date": "2026-11-18",
+ "keeper": "world-expert-mexica",
+ "source": "reviews/qa_r157_mexica.json",
+ "rulings": [
+  {
+   "panel": "fj_mexica_atlas_defence_2",
+   "finding": "forensic: far city texture smeared, repeated boxes",
+   "ruling": "ACCEPT",
+   "in_world_reason": "A 30 M city seen from Ajusco must read as real fabric fading into haze; the mush is a render tell, not a design choice.",
+   "corrected_scene_sentence_for_prompt": "The city fills the valley floor seen through a thin brown haze that thickens steadily with distance, contrast and colour fading as it goes, the farthest districts a pale grey-blue blur under the sierra."
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2",
+   "finding": "built: towers are squat windowless cubes wider than tall (critical)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "City kit T1: 20-40 storeys, height:width 2:1 to 4:1, a regular window grid on every face; windowless towers are banned. Cause: 'broad square block' outweighed the ratio at 6-8 km.",
+   "corrected_scene_sentence_for_prompt": "Each tower is 25 to 35 storeys, about three times as tall as it is wide, a straight square prism, every face a regular grid of small square windows with bronze louvres, a thin white band every six floors, only the lowest two floors darker rough stone, a flat roof garden; no two towers alike.",
+   "canon_rule_added": "canon/mexica/city_kit.md s.7 far-view tower sentence; docs/08 r157 lesson"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2",
+   "finding": "built: evenly spaced copy towers, no clusters",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Calpolli stacks stand in clusters round transit nodes, about a kilometre apart, with low courtyard fabric between them (city kit).",
+   "corrected_scene_sentence_for_prompt": "Rising out of that carpet stand separate clusters of six to ten tall square towers, one cluster every kilometre or so with low fabric between them, the nearest cluster about 6 km away."
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2",
+   "finding": "built: carpet reads as 2-5 storey detached suburb",
+   "ruling": "ACCEPT",
+   "in_world_reason": "T2 fabric is continuous 6-12 storey perimeter blocks; detached houses are our-world Mexico City and shrink the capital to a town.",
+   "corrected_scene_sentence_for_prompt": "The ground is an unbroken carpet of flat-roofed perimeter courtyard blocks eight window rows tall, each as wide as a city block and wrapped round a planted court, continuous street walls; no detached houses, no small buildings."
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2",
+   "finding": "photo: valley reads as a painted backplate",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Documentary baseline needs one continuous aerial-perspective gradient from soldier to sierra.",
+   "corrected_scene_sentence_for_prompt": "(carried by the haze sentence above; 'heights, tones and weathering differ, no two towers alike')"
+  },
+  {
+   "panel": "fj_mexica_var_mex_var_region_9",
+   "finding": "material QUESTION: knotted frog toggles, Chinese padded-jacket read",
+   "ruling": "REJECT",
+   "in_world_reason": "Frog toggles are a canon Canton partner form (docs/canon/mexica.md silhouette rule, revised 1 Nov) and Zacatecco carries a 1540s Chinese smelter lineage; a frontier miner with Canton closures is the exchange rule working. Deerskin edging, gourd flask and the face keep it Mexica. Gathered quilted trousers instead of wrap trousers: minor, kept.",
+   "corrected_scene_sentence_for_prompt": "As rendered.",
+   "canon_rule_added": "docs/canon/mexica.md frog-toggle rule (18 Nov 2026)"
+  },
+  {
+   "panel": "fj_mexica_var_mex_varx_school_7",
+   "finding": "material QUESTION: frog closures on a federal rail vest; waist not hip length",
+   "ruling": "REJECT",
+   "in_world_reason": "The closures are tied cord loops, the asked form; frog toggles would also be canon (Canton-built rolling stock, Silver Route jacket is the business norm). Waist-length vest is a minor cut variance with no canon consequence.",
+   "corrected_scene_sentence_for_prompt": "As rendered."
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "forensic: pseudo-text print on a worker's back",
+   "ruling": "ACCEPT",
+   "in_world_reason": "No-text rule; carried by the re-render.",
+   "corrected_scene_sentence_for_prompt": "dike workers in plain reed-green and indigo quilted coveralls with nothing printed on them"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "transport: lock chamber runs along the crest, joins neither water (critical)",
+   "ruling": "ADAPT",
+   "in_world_reason": "The lock exists to pass barges between the city drainage canal and saline Texcoco; it must cross the dike at right angles, with the crest cycleway carried over it on a lift bridge so the dike path stays continuous.",
+   "corrected_scene_sentence_for_prompt": "In the lower third of the frame, near the camera, a stone lock chamber cuts straight ACROSS the dike from side to side, at right angles to the crest: its upper gate opens into the city canal on the left, its lower gate opens onto the lake on the right; a flat steel lift bridge carries the cycleway over it. Inside the chamber one barge under a plain canvas cover points across the dike from the canal toward the lake, a small electric tug behind it.",
+   "canon_rule_added": "canon/mexica/city_kit.md L4: locks cross the dike at right angles, lift bridge for the cycleway"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "transport: chamber water 8-10 m below both levels",
+   "ruling": "ACCEPT",
+   "in_world_reason": "A 2 m step between canal and lake gives a shallow lock; chamber water must sit between the two levels.",
+   "corrected_scene_sentence_for_prompt": "the chamber water stands between the canal level and the lake level"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "built: slab towers with blank walls, balconied 3-5 storey canal fabric",
+   "ruling": "ACCEPT",
+   "in_world_reason": "City kit T1/T2: window grid on every face, no balconies, 6-12 storey courtyard blocks; this read 1970s Mexico City housing.",
+   "corrected_scene_sentence_for_prompt": "a continuous wall of eight-storey courtyard blocks, flat stucco walls in red ochre, cream and turquoise with deep square windows and no balconies; further back, clusters of tall square red towers, each about three times as tall as it is wide, every face a regular grid of small square windows, thin white bands, roof gardens"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "nature: weeping willows on the crest",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Ahuejote (Salix bonplandiana) is columnar and upright; weeping willows are banned. Cause: the word 'willows' in the scene.",
+   "corrected_scene_sentence_for_prompt": "one row of tall narrow columnar ahuejote trees, branches swept straight upward like poplars, never drooping",
+   "canon_rule_added": "docs/canon/mexica.md trees line: never write 'willow' in prompts"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "nature QUESTION: salt band reads as surf/foam",
+   "ruling": "ADAPT",
+   "in_world_reason": "In the rains Texcoco is high and calm; the salt shows as a dry pale stain on the stone above the waterline, not foam.",
+   "corrected_scene_sentence_for_prompt": "the saline Lake Texcoco, calm, milky grey-green and opaque, lapping the plain grey stone lake face, a dry pale salt stain on the stone just above the waterline, no surf",
+   "canon_rule_added": "canon/mexica/city_kit.md L4 salt band wording"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "built (minor, PASS note): halls one storey with mono-pitched solar roofs",
+   "ruling": "ACCEPT",
+   "in_world_reason": "T4 halls have flat planted or solar roofs; pitched roofs are off-kit.",
+   "corrected_scene_sentence_for_prompt": "long low straight-walled red tezontle halls, two storeys, flat roofs with solar panels laid flat and bronze louvre vents"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "forensic: back rows smeared, discs float without hands",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Every disc is held; a lawful protest of about eighty is countable, not a mush of 300.",
+   "corrected_scene_sentence_for_prompt": "about eighty people in eight loose uneven rows, worn paving showing between groups; most hold up round matte black discs, each in a visible hand; the back rows soft with distance but whole, separate people"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "forensic: clone constables",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Never two alike (core rule).",
+   "corrected_scene_sentence_for_prompt": "two bare-headed constables standing differently, a heavy-set older woman with a high bun and a slim young man with a short crop"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "transport: unrequested train on a beamless deck",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Trains straddle a visible beam on paired square piers; this one has neither, and the frame wants sky only. Cause: the core block's train line. Core block dropped for this frame (crowd dressed in words).",
+   "corrected_scene_sentence_for_prompt": "Above the roof line only empty pale hazy sky."
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "built: end blocks rise above a one-storey hall",
+   "ruling": "ACCEPT",
+   "in_world_reason": "T4 hall is a level two-storey facade; tall end blocks read as towers framing a stage. Solved by letting the facade run past both frame edges.",
+   "corrected_scene_sentence_for_prompt": "the long plain two-storey council hall, one straight facade running past both edges of the frame, a deep portico of square red tezontle piers carrying flat stone lintels, a row of square upper windows"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "material: kimono drift (crossed V collars, obi sashes, breeches, long canes)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Kimono-with-obi is a kept ban; Mexica wraps have standing collars and close at one side. Constables carry short black staffs, held low.",
+   "corrected_scene_sentence_for_prompt": "cropped quilted jackets and wrap-front jackets, every one with a low standing collar and a straight front edge closing at one side with cord loops, narrow set-in sleeves, nothing tied at the waist; wide straight wrap trousers to the ankle",
+   "canon_rule_added": "docs/canon/mexica.md frog-toggle rule (what reads Japanese); docs/08 r157 lesson"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "material: colour on dark-mirror sceptics, ~300 people",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Dark-mirror sceptics wear undyed or black, no ornament (canon); the core block's turquoise/red palette pulled colour in.",
+   "corrected_scene_sentence_for_prompt": "They dress plainly in undyed cream and black only, no other colour and no ornament on anyone; Indigenous Mexican faces, one in eight East Asian or mixed."
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "photo: sepia illustrated grade",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Off the documentary baseline (GPT cut-card look).",
+   "corrected_scene_sentence_for_prompt": "unretouched raw photograph at ISO 400, neutral white balance, no sepia or warm cast, no painterly finish, no clarity or HDR, real grain, focus falling off softly toward the back"
+  }
+ ],
+ "summary": "Two studio plates approved: frog toggles are a canon Canton closure, not drift. Three retries in work/r158/jobs.json. atlas_defence_p2: the 'broad square block' wording drew squat windowless cubes at 6-8 km; a new far-view tower sentence leads with height and the window grid. lake_water_p1: lock re-axed across the dike with a lift bridge; 'willow' dropped for columnar ahuejotes; calm lake with a dry salt stain. display_2_p8: core block dropped (its train and tower lines drew a train and tall end blocks; its palette coloured the cream-and-black sceptics); crowd dressed in words against kimono drift; two different constables; raw-photo grade. Canon added: city kit far-view tower sentence and L4 lock/salt wording, mexica.md frog-toggle and ahuejote wording, docs/08 lesson, decisions log."
+}

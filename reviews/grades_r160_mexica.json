@@ -1,0 +1,64 @@
+{
+ "round": "r160",
+ "world": "mexica",
+ "date": "2026-11-18",
+ "grader": "world-expert-mexica",
+ "bar": "A+",
+ "rule": "approve at A- or better; lake_water_1 (four tries) interim at B+ without a core-rule breach",
+ "grades": [
+  {
+   "job": "fj_mexica_lake_water_1",
+   "image": "renders/full/4b1233a4-ddfb-4dee-995a-33db88150bdc.png",
+   "grade": "B+",
+   "verdict": "APPROVED AS INTERIM (NEEDS RE-RENDER; job stays open)",
+   "decision": "interim",
+   "accuracy_evolution": "B+ / A-",
+   "replaced": "r159 B+ (21cdeb3c: pastel panel blocks, capped workers in file, towers in pairs): foreground identity fixed; nothing on the site to replace (new image)",
+   "core_rule_breach": "none (no text beyond a tiny kiosk mark, no our-world landmark, no antique or stepped forms)",
+   "voices": {
+    "transport": "Lock is right: chamber end-on through the dike, near leaves in the lake face, far leaves open in recesses; truss on square piers sound. Flaw: a low footbridge right behind the upper gates where a barge must clear it.",
+    "historian": "Dark tezontle bases, bronze louvres, one stucco per block, roof maize: the canal front now reads Tenochtitlan. The distance does not.",
+    "urban_planner": "Scale 3/5: towers singly spread over a 2-4 storey suburb make a mid-size provincial city, not 30 M; urbanity 4/5 (dike works, lock traffic, quay arcade, roof gardens, cyclists); shot 4/5: the lock leads the eye in, no foreground onlookers.",
+    "production_design": "Best of five tries as a photograph; grey sky plus poplars plus singleton red towers still whispers Almaty. Crunchy halos on the trees.",
+    "textile": "Workers bare-headed in reed-green and indigo, varied builds and actions: in sync."
+   },
+   "continuity": "Workers: in sync. Canal-front T2: in sync (six rows, in range). Far towers: form in sync, placement drift (singletons, low fabric). Ahuejotes: in sync. Quay: drift (kiosk).",
+   "next_try": "reviews/fixjobs_r146_mexica.json#lake_water_p1 scene rewritten (r161_note); not batched"
+  },
+  {
+   "job": "fj_mexica_display_2_8",
+   "image": "renders/full/8160dc14-1ea1-46a8-b7f1-9d11f994750a.png",
+   "grade": "A-",
+   "verdict": "APPROVED",
+   "decision": "approve",
+   "accuracy_evolution": "A- / A-",
+   "replaced": "installed display_2 panel 8 (r145 cell with stepped platforms behind the crowd) and r159 B (crossed-V samue fronts, long canes)",
+   "voices": {
+    "textile": "Closed upright band collars, edges meeting on the centre line, four toggles, narrow sleeves, no sashes: the jacket is ours at last; cream square-neck huipil majority. Oxford shoes on the constables are a fair Atlantic borrowing.",
+    "historian": "Upright huehuetl on three feet played with palms, conch, gourd: correct instruments; the carved band is a maze meander, not a step-fret (minor).",
+    "urban_planner": "Plaza and hall read civic: smooth red-ochre piers, flat lintels, dead-level roof, facade past both edges; no towers or train to compete.",
+    "production_design": "Strong documentary realism, real faces, dust and falloff; front-row children differ; warm but not sepia."
+   },
+   "continuity": "Crowd: in sync (sceptics in cream and black, no ornament). Constables: in sync (minor shoes). Drummers: in sync. Hall: in sync (T4). Drum ornament: minor drift (meander).",
+   "install": "display_2 panel 8 single picture from 8160dc14"
+  }
+ ],
+ "approve": [
+  "fj_mexica_display_2_8"
+ ],
+ "interim": [
+  "fj_mexica_lake_water_1"
+ ],
+ "retry": [],
+ "retry_batch": null,
+ "register_changes": {
+  "reviews/fixjobs_r146_mexica.json#lake_water_p1": "scene rewritten for the next try; interim and r161_note added",
+  "reviews/fixjobs_r145_mexica.json#display_2_p8": "done: passed r160 A-"
+ },
+ "canon_changes": [
+  "canon/mexica/city_kit.md s.3 trees line, s.7 far-view placement sentence",
+  "docs/canon/mexica.md huehuetl carving and city trees (r160)",
+  "docs/08-prompt-lessons.md r160",
+  "docs/02-decisions-log.md r160"
+ ]
+}

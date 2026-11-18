@@ -1,0 +1,133 @@
+{
+ "round": "r159",
+ "world": "mexica",
+ "date": "2026-11-18",
+ "keeper": "world-expert-mexica",
+ "source": "reviews/qa_r159_mexica.json",
+ "rulings": [
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "forensic: pseudo-sign plate on a post by the left ramp",
+   "ruling": "ACCEPT",
+   "in_world_reason": "No text or sign-like marks (rule 1); code retouches were rejected, so the retry removes it in words.",
+   "corrected_scene_sentence_for_prompt": "... no signs on posts (NEVER line)."
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "forensic + material: four near-twin workers in peaked caps walking in file",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Dike crews go bare-headed (canon work dress: bare head, head cloth or plain helmet); a file of capped twins is half of the drill/Pyongyang read.",
+   "corrected_scene_sentence_for_prompt": "four bare-headed dike workers of clearly different builds in plain reed-green or indigo quilted coveralls, one kneeling at the raceway rail, two talking, one walking"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "transport: lock orientation and barge journey (target)",
+   "ruling": "ACCEPT (pass)",
+   "in_world_reason": "Checked myself: chamber runs end-on through the dike, near gates in the lake face, barge bound for the city canal. Camera and lock sentences are kept word for word in the retry.",
+   "corrected_scene_sentence_for_prompt": "(unchanged r159 sentences)"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "transport: upper gates not visible",
+   "ruling": "ADAPT",
+   "in_world_reason": "A lock has two gate pairs; open far leaves fold into wall recesses beside the bridge piers. Seen end-on they must be named or the chamber reads as a cut.",
+   "corrected_scene_sentence_for_prompt": "its far steel gates standing open in recesses of the inland wall, opening onto the city canal"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "transport: fixed high truss instead of the bascule leaf",
+   "ruling": "REJECT",
+   "in_world_reason": "The canal fleet is low (canvas barges and tugs, no masts: every city bridge is low), so a fixed truss high over the chamber with ramps to the crest is a sound in-world choice; the bascule was a means, not canon. City kit L4 amended: lift bridge or fixed high truss.",
+   "corrected_scene_sentence_for_prompt": "A plain steel truss bridge on square piers carries the cycleway high over the chamber.",
+   "canon_rule_added": "canon/mexica/city_kit.md L4 (bridge either form)"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "nature: step between canal and lake larger than ~2 m",
+   "ruling": "ADAPT",
+   "in_world_reason": "Canon step is about 2 m (2,238 vs 2,236 m); the gate height is the lake-face height (flood freeboard), not the step. Minor; state the number.",
+   "corrected_scene_sentence_for_prompt": "the city canal, whose water is about two metres higher than the lake"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "built: towers in clusters of 2-4, about ten in all",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Kit places clusters of six to ten; ten towers make a mid-sized city of a 30 M capital (scale 3/5).",
+   "corrected_scene_sentence_for_prompt": "separate clusters of six to ten tall square towers ... one cluster every kilometre or so with low fabric between them (far-view tower sentence pasted)"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "built: plain pastel panel blocks read Eastern-bloc (identity)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Canon colours, but with none of the T2 marks (dark tezontle base, bronze louvres, hook-step parapet band, dense roof gardens) plus poplars and grey sky, a stranger names Pyongyang or Bucharest, not Tenochtitlan: the three-second identity test fails. This is the blocker.",
+   "corrected_scene_sentence_for_prompt": "courtyard blocks eight window rows tall, each as wide as a city block: the two lowest floors dark rough red tezontle stone, the floors above one colour of lime stucco, red ochre, cream or turquoise; deep window openings with bronze louvre shutters; a thin dark band of hook-ended steps under every flat parapet; dense roof gardens with trees and maize",
+   "canon_rule_added": "canon/mexica/city_kit.md T2 (identity marks always written); docs/08 r159 lesson"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "photo: symmetric staged composition",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Centred lock, metronome trees and empty foreground add to the staged read; lock off centre and irregular trees cost nothing to the axis.",
+   "corrected_scene_sentence_for_prompt": "A little left of centre one stone lock ...; ahuejotes unevenly spaced with one gap; a small work boat moored at the lake face"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "forensic: drummers near clones",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Two drummers of one calpolli still differ in age, build and stroke.",
+   "corrected_scene_sentence_for_prompt": "two different drummers ...: an older heavy-set man with both palms on the head, a young woman with one palm raised mid-stroke; no sticks"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "forensic: crowd about 250, not eighty",
+   "ruling": "REJECT",
+   "in_world_reason": "Ruled in r158: the scale reads right for a council-hall plaza.",
+   "corrected_scene_sentence_for_prompt": "(none)"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "built: hall plain and shabby",
+   "ruling": "ADAPT",
+   "in_world_reason": "A T4 council hall is maintained civic fabric: bronze louvres and a cream band (kit) without losing the plain dark-mirror mood.",
+   "corrected_scene_sentence_for_prompt": "square upper windows with bronze louvres, cream stucco wall, one thin cream band under a dead-level flat roof line; well kept"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "material: crossed-V collars across the crowd (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Checked myself: drummers, conch player and most seated jackets show a diagonal front edge and V band: samue/kimono read, third try. Cause is the r158 wording itself (\"wrap-front, overlapping to the wearer's right\"): the renderer draws a style word, so write the construction. Huipil tunics become the majority so the crowd reads Mexica first.",
+   "corrected_scene_sentence_for_prompt": "a closed low band collar standing upright all round the neck; the front opening runs straight down the centre line from the collar to the hem, the two front edges meeting edge to edge without overlap, closed by four small round black toggles in a vertical row; narrow set-in sleeves to the wrist; nothing tied at the waist",
+   "canon_rule_added": "docs/canon/mexica.md frog-toggle rule (crowd construction sentence); docs/08 r159 lesson"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "material: waist sashes on two seated figures",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Robe rule: no sash over a crossed front (obi read).",
+   "corrected_scene_sentence_for_prompt": "the jacket hangs straight, nothing tied at the waist (NEVER: waist sashes)"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "material: constables hold ground-length canes (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Canon constable staff is short and black; a cane to the ground is the NEVER item and reads as a walking stick. \"Forearm-length ... held low\" was read as a cane; state length against body parts and forbid ground contact.",
+   "corrected_scene_sentence_for_prompt": "Each holds a short black staff no longer than a forearm, gripped at its middle at the hip, both ends far above the knee, never touching the ground.",
+   "canon_rule_added": "docs/canon/mexica.md (staff length rule)"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "material: constables in skirt-like trousers and crossed under-jackets (major)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Canon trousers are wide and straight but legged; one ankle-length wide fall reads hakama. Show the legs by stance and moderate width.",
+   "corrected_scene_sentence_for_prompt": "charcoal trousers with two clearly separate legs, straight and only moderately wide, feet planted apart so paving shows between the legs, hems at the ankle above black cloth shoes; charcoal jacket with the same closed band collar"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "photo: uniform crowd pose",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Seated vigils are not drill; vary hands, laps, talkers, children.",
+   "corrected_scene_sentence_for_prompt": "some raised, some resting in laps, a few people turned to talk, children leaning on parents; uneven gaps of worn paving"
+  }
+ ],
+ "summary": "Both renders fixed their r158 targets but fall short of A-. lake_water_1 B+: the lock is right at last (kept verbatim), but plain pastel blocks, a poplar row and capped workers in file read as an Eastern-bloc new town; T2 identity marks, kit-sized clusters and varied bare-headed workers go into the retry; fixed high truss accepted. display_2_8 B: crossed-V collars, sashes, ground canes and skirt-trousers keep a Japanese read; the retry writes the garment construction (closed band collar, centre opening, edges meeting, four toggles), a huipil majority, forearm staffs clear of the knee and legged trousers. Both in work/r160/jobs.json."
+}

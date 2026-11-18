@@ -1,0 +1,192 @@
+{
+ "round": "r158",
+ "world": "mexica",
+ "date": "2026-11-18",
+ "keeper": "world-expert-mexica",
+ "source": "reviews/qa_r158_mexica.json",
+ "rulings": [
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "forensic: twin workers, small red/yellow chest patches",
+   "ruling": "ACCEPT",
+   "in_world_reason": "No badge or patch on any uniform (canon 18 Nov); four workers of one crew differ in build and gait.",
+   "corrected_scene_sentence_for_prompt": "four dike workers of different builds in plain reed-green or indigo quilted coveralls"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "transport: lock runs ALONG the dike (critical)",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Checked myself: the chamber walls and the barge run north-south, parallel to the crest; the bridge spans it east-west on the crest line, so the north gates open into the dike body. Water lies either side of the chamber only beyond its side walls, which joins nothing: a lock must pass THROUGH the dike from canal to lake (city kit L4). Third failure with a camera looking along the dike: the view itself, not the words, decides the axis.",
+   "corrected_scene_sentence_for_prompt": "Drone over Lake Texcoco about 200 m east of the dike's northern stretch, looking due WEST straight across the dike; in the centre one stone lock runs straight AWAY from the camera THROUGH the dike: its near steel gates stand in the lake face, its far gates in the inland wall open onto the city canal, whose water is visibly a step higher than the lake; a barge in the chamber points away toward the city.",
+   "canon_rule_added": "canon/mexica/city_kit.md L4 (frame locks looking across the dike); docs/08 r158 lesson"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "transport: barge journey reaches neither water",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Follows from the axis fault; the barge carries salt and spirulina meal from the lake works to the city canal.",
+   "corrected_scene_sentence_for_prompt": "(carried by the lock sentence above; tug behind the barge)"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "transport: no level step, fixed footbridge not a lift bridge",
+   "ruling": "ADAPT",
+   "in_world_reason": "The canal stands about 2 m above the saline lake (canal kept fresh); seen end-on the step reads at the far gates. A bascule leaf is the dike's standard: it lifts for a barge without tall lift towers that would read as spires in haze.",
+   "corrected_scene_sentence_for_prompt": "A steel bascule bridge carries the cycleway left to right over the chamber; the canal water is visibly a step higher than the lake."
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "built: towers straight-walled tezontle (target)",
+   "ruling": "ACCEPT (pass)",
+   "in_world_reason": "Far-view tower sentence works.",
+   "corrected_scene_sentence_for_prompt": "as r158"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "built: towers in one evenly spaced row, all red",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Calpolli stacks cluster round transit nodes about 1 km apart, 60 % red, the rest cream or turquoise.",
+   "corrected_scene_sentence_for_prompt": "Behind them two or three separate clusters of tall square towers fade into the haze, one tone per tower, mostly red; low flat roofs between clusters."
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "built: church spires and a dome in the far haze",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Real fault, not a viewpoint issue: Tenochtitlan has no churches, belfries or domes (guest faiths worship in house-halls; kept NEVER list). GPT fills an unstated hazy horizon with our-world Mexico City; 'spired or domed tops' in the NEVER line was read as tower tops only.",
+   "corrected_scene_sentence_for_prompt": "every roof on the skyline flat (NEVER: churches, belfries, spires or domes on the skyline)",
+   "canon_rule_added": "city_kit.md s.6 BAN wording; docs/08 r158"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "built: canal front of narrow painted 4-5 storey rowhouses",
+   "ruling": "ACCEPT",
+   "in_world_reason": "T2 is continuous 6-12 storey perimeter blocks, each a city block wide, on stone quays with square-pier arcades; the rowhouse terrace shrinks a 30 M capital to a harbour town.",
+   "corrected_scene_sentence_for_prompt": "the canal along its inner foot, a straight stone quay with an arcade of square piers, and a continuous wall of courtyard blocks eight window rows tall, each as wide as a city block and one colour of stucco",
+   "canon_rule_added": "city_kit.md T2 (city-block wide, one colour)"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "built: halls, raceways, crest",
+   "ruling": "ACCEPT (pass)",
+   "in_world_reason": "Kit T4 in the dike.",
+   "corrected_scene_sentence_for_prompt": "as r158, shortened"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "nature: ahuejotes columnar (target)",
+   "ruling": "ACCEPT (pass)",
+   "in_world_reason": "Wording holds.",
+   "corrected_scene_sentence_for_prompt": "as r158"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "nature QUESTION: canal-lake step not legible",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Covered by the end-on lock.",
+   "corrected_scene_sentence_for_prompt": "(lock sentence)"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "viewpoint (director's question): is the drone view a fault?",
+   "ruling": "REJECT",
+   "in_world_reason": "A named drone height is canon for documentary aerials; the fault is the bearing (along the dike), so the retry keeps the drone and turns it west.",
+   "corrected_scene_sentence_for_prompt": "(lock sentence)"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "forensic: back-row floating discs, repeated heads",
+   "ruling": "REJECT",
+   "in_world_reason": "Only at zoom; the panel reads clean at site size.",
+   "corrected_scene_sentence_for_prompt": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "built: portico piers read as fired brick",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Brick is on the kept NEVER list; at eye height 'red tezontle piers' draws regular thin courses. Council-hall piers are rendered in red-ochre lime stucco.",
+   "corrected_scene_sentence_for_prompt": "a deep portico of square piers in smooth red-ochre lime stucco with no visible courses, carrying flat stone lintels",
+   "canon_rule_added": "docs/canon/mexica.md near-piers rule; docs/08 r158"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "material QUESTION: frog toggles on every black jacket",
+   "ruling": "ADAPT",
+   "in_world_reason": "Frog toggles are canon (Canton borrowing, my r157 rule), so not a fault in kind; at 100 % of a uniform crowd they are a fault of dose: about one Mexica garment in ten carries a Canton closure, and the sceptics' black is the Mexica wrap jacket.",
+   "corrected_scene_sentence_for_prompt": "Most black jackets are wrap-front: the edge runs straight down from a low standing collar and overlaps to the wearer's right, tied at the side with two plain cords; only a few close down the centre with knotted frog toggles.",
+   "canon_rule_added": "docs/canon/mexica.md frog-toggle rule, dose clause"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "material QUESTION: low drums struck with sticks",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Canon names huehuetl and conch for the dark-mirror protest; the huehuetl is tall, on carved feet, played standing with the palms. Low barrel drums with sticks read taiko or Chinese drum and add to the East Asian lean of the frame.",
+   "corrected_scene_sentence_for_prompt": "At the front two drummers STAND at tall upright wooden huehuetl drums on three carved feet, the skin head at chest height, struck with bare palms, no sticks.",
+   "canon_rule_added": "docs/canon/mexica.md huehuetl rule"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "material QUESTION: constables' trousers fall like skirts",
+   "ruling": "ADAPT",
+   "in_world_reason": "Wide straight trousers are canon; make the split legible since the panel is being re-rendered anyway.",
+   "corrected_scene_sentence_for_prompt": "wide charcoal trousers clearly split between the legs, ending above black cloth shoes"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "material: about 250 people, not eighty",
+   "ruling": "REJECT",
+   "in_world_reason": "A larger seated protest is plausible in a 30 M city and reads as scale; the prompt keeps 'about eighty' with loose rows.",
+   "corrected_scene_sentence_for_prompt": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "targets: collars, constables, train, hall, grade",
+   "ruling": "ACCEPT (pass)",
+   "in_world_reason": "All r157 faults fixed.",
+   "corrected_scene_sentence_for_prompt": "kept"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2",
+   "finding": "forensic: far fabric becomes repeated small boxes",
+   "ruling": "REJECT",
+   "in_world_reason": "Beyond 5 km in haze; acceptable at the site's panel size and much improved.",
+   "corrected_scene_sentence_for_prompt": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2",
+   "finding": "built QUESTION: dark base 3-4 floors; two-tone tower faces",
+   "ruling": "ACCEPT (minor, no re-render)",
+   "in_world_reason": "Kit says two dark floors; one tone per tower is now written into the kit for future prompts. Neither reads as a fault at panel size.",
+   "corrected_scene_sentence_for_prompt": "one tone per tower (for future far views)",
+   "canon_rule_added": "city_kit.md T1 one tone per tower"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2",
+   "finding": "built: towers peppered beyond the near cluster, some grey",
+   "ruling": "REJECT",
+   "in_world_reason": "From the Ajusco slope the clusters lie 3-25 km out; at that depth kilometre gaps foreshorten to nothing (city kit V1: far clusters read as one continuous wall). Grey and blue-grey is aerial perspective on cream and turquoise stucco, not glass slabs.",
+   "corrected_scene_sentence_for_prompt": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2",
+   "finding": "built: foreground blocks 3-4 window rows, mid-ground 2-4 storeys",
+   "ruling": "REJECT",
+   "in_world_reason": "The foreground is district 12, Tlalpan-Ajusco, where the kit sets T2 at 4-8 storeys on the foothills, and Coyohuacan's university halls are 4-8 on lava; the 8-row carpet belongs to the valley floor further out. Low near fabric plus tall clustered towers beyond is exactly the kit's height gradient from this viewpoint, and the carpet runs unbroken to the sierra: the city reads large.",
+   "corrected_scene_sentence_for_prompt": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2",
+   "finding": "nature QUESTION: city reaches the slope foot, nearest cluster 1-2 km",
+   "ruling": "REJECT",
+   "in_world_reason": "Tlalpan is built up to the water-forest line (district 12); the lookout sits in the protected forest just above it. The near cluster at the Tlalpan-Coyohuacan edge is within the kit.",
+   "corrected_scene_sentence_for_prompt": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2",
+   "finding": "photo: mid-ground slightly clean CG",
+   "ruling": "ACCEPT (minor, no re-render)",
+   "in_world_reason": "Real but small; noted for the realism queue.",
+   "corrected_scene_sentence_for_prompt": "for any future re-render: 'weathered stucco, laundry, uneven roof clutter'"
+  }
+ ],
+ "summary": "atlas_defence_p2 approved (A-): the far-view tower sentence worked; low foreground fabric is canon for Tlalpan-Ajusco and the far towers merge by foreshortening. lake_water_p1 retried (C+): the lock still runs along the crest, confirmed on the image (bridge on the crest line, gates into the dike body); spires and rowhouses are real faults; camera turned to look west across the dike. display_2_p8 retried (B): brick-reading piers, frog toggles on every jacket, drums with sticks. Batch: work/r159/jobs.json. Canon added: lock framing, one tone per tower, T2 block width, skyline churches wording, frog-toggle dose, huehuetl, near piers in stucco."
+}

@@ -1,0 +1,111 @@
+{
+ "round": "r160",
+ "world": "mexica",
+ "date": "2026-11-18",
+ "keeper": "world-expert-mexica",
+ "source": "reviews/qa_r160_mexica.json",
+ "rulings": [
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "forensic: white kiosk/poster board with red-grey marks on the far quay past the upper gates",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Checked at native size: a small board with picture-like marks, sign-class under rule 1 though tiny. Quays are bare stone with arcades; no retouch (code retouches were rejected), so the next try removes it in words.",
+   "corrected_scene_sentence_for_prompt": "a bare stone quay with an arcade of square piers ... NEVER: kiosks or posters on the quays"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "forensic: smeared far fabric, crunchy sharpening halos on poplars and facades",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Photographic defect, not canon; minor at site size.",
+   "corrected_scene_sentence_for_prompt": "neutral colour, natural soft contrast, mild grain, no HDR look"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "transport: barge direction and footbridge clearance just past the upper gates",
+   "ruling": "ADAPT",
+   "in_world_reason": "The boat at the city end reads as the tug towing the barge out toward the city, a valid reading of a bound-for-city barge (direction question rejected). The footbridge right behind the gates is a real flaw: city kit s.2 asks every bridge over a navigable canal to clear 3.5 m with a hump; a lock approach needs a clear barge length before it.",
+   "corrected_scene_sentence_for_prompt": "past them the canal runs clear for a barge length to a humped stone footbridge high above the barge roof"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "built: about 25 single towers spread evenly over a low 2-4 storey suburban carpet; post-Soviet read in the distance",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Breaches city kit s.3 placement (towers rise out of continuous T2 fabric in clusters 60-120 m apart). The cause is our own far-view wording 'with low fabric between them', which GPT drew literally. The far towers themselves are on kit (straight prisms, white bands every six floors, flat roofs, one tone each, no spires), so this is a placement and scale fault, not a core-rule breach (no text, our-world landmark, antique or stepped form).",
+   "corrected_scene_sentence_for_prompt": "Behind them the same courtyard-block carpet, eight window rows tall, runs unbroken into the haze, no low houses; out of it rise tight clusters of six to ten tall square towers, 60 to 120 m apart within a cluster, a cluster every kilometre or so, never single towers spread evenly",
+   "canon_rule_added": "canon/mexica/city_kit.md s.7 far-view placement sentence corrected (no 'low fabric' between clusters); docs/08 r160 lesson"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "built: dike crest narrow right of the lock, inner canal almost level with the cycleway",
+   "ruling": "ACCEPT",
+   "in_world_reason": "Kit L4: crest 50 m, the inner canal at its foot about 2 m above the lake and well below the crest. Minor; the left half (halls, raceways) shows the width correctly.",
+   "corrected_scene_sentence_for_prompt": "Beyond the dike: the canal at its inner foot, its water well below the crest"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "built: T2 canal-front blocks six window rows, hook band reads as a dotted strip",
+   "ruling": "REJECT",
+   "in_world_reason": "T2 is 6-12 storeys; six rows is in range and the dark tezontle base, louvres, one stucco per block and roof gardens carry identity. The far-view sentence keeps 'eight window rows'.",
+   "corrected_scene_sentence_for_prompt": "(unchanged)"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1",
+   "finding": "nature: no gulls",
+   "ruling": "REJECT",
+   "in_world_reason": "Optional; 'gulls' dropped from the next try to save characters.",
+   "corrected_scene_sentence_for_prompt": "(dropped)"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "forensic: two front-row girls and some young women near twins",
+   "ruling": "ACCEPT (no action)",
+   "in_world_reason": "Seen: the two girls differ in hair (bun vs loose tie) and pose; the rear twins only show on study. Below the A- bar threshold of harm.",
+   "corrected_scene_sentence_for_prompt": "(none; approved)"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "forensic: both drummers women, scene asked for an older man",
+   "ruling": "REJECT",
+   "in_world_reason": "An older heavy-set grey-haired woman at the huehuetl is fully in-world (women drum in cuicacalli and at public assemblies); the fault fixed was the clone pair, and it is fixed.",
+   "corrected_scene_sentence_for_prompt": "(none)"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "material: huehuetl band is a maze meander close to a Greek key",
+   "ruling": "ACCEPT (minor, approved)",
+   "in_world_reason": "Checked at native size: interlocking rectilinear maze blocks, no hooks; not a xicalcoliuhqui. Not glyph-like or text-like, half-hidden behind the seated man; ornament drift too small to block. 'Greek key' in the NEVER line did not stop its cousin, so the rule is now written positively.",
+   "corrected_scene_sentence_for_prompt": "tall upright wooden huehuetl drums on three carved feet, carved with one band of hooked step-frets (xicalcoliuhqui) rising from one base line, never a key or maze meander",
+   "canon_rule_added": "docs/canon/mexica.md 'Huehuetl carving and city trees' (r160); docs/08 r160 lesson"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "material: background man in a point-collar shirt",
+   "ruling": "ACCEPT (no action)",
+   "in_world_reason": "Tiny at the back, cream, reads as one more tunic at site size; Atlantic-partner shirts exist in the capital in any case.",
+   "corrected_scene_sentence_for_prompt": "(none)"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "material: constables' vests open at front, leather oxfords, creased trousers",
+   "ruling": "ACCEPT (no action)",
+   "in_world_reason": "Leather shoes on a federal constable are a plausible Atlantic-partner borrowing; open vest is minor. Staffs, legs and collars (the r159 faults) are right.",
+   "corrected_scene_sentence_for_prompt": "(none)"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "nature: roof-garden trees read as eucalyptus",
+   "ruling": "REJECT for this image, canon rule added",
+   "in_world_reason": "Seen: soft, cropped at the top edge, not identifiable as eucalyptus (could be pirul or mesquite). But the canon named no roof-garden species: eucalyptus is Australian, no partner on the Federation's map brought it, and it is the signature tree of our-world Mexico City, so it is banned and the trees are named in future prompts.",
+   "corrected_scene_sentence_for_prompt": "roof-garden trees: tejocote, capulin and mesquite",
+   "canon_rule_added": "canon/mexica/city_kit.md s.3 trees line; docs/canon/mexica.md r160"
+  },
+  {
+   "panel": "fj_mexica_display_2_8",
+   "finding": "photo: warm grade, front row as tableau",
+   "ruling": "REJECT",
+   "in_world_reason": "Grade within neutral documentary range; several front-row people look sideways and a child sleeps on her mother. Strong realism.",
+   "corrected_scene_sentence_for_prompt": "(none)"
+  }
+ ],
+ "summary": "display_2_p8 approved A-: the fourth try finally reads Mexica (closed band collars on the centre line, Canton toggles as a partner form, huipil majority, forearm staffs, hand-played huehuetl, stucco hall); minors accepted. lake_water_p1 B+ interim: the lock, dike works, workers, ahuejotes and canal-front T2 are right; the far skyline is evenly spread single towers over a low suburb, drawn from our own kit wording. No core-rule breach, so it installs now and the job stays open with a rewritten scene (unbroken T2 carpet with tight clusters, humped bridge above the barge, canal below the crest, no kiosk, soft contrast). Canon: far-view placement sentence fixed, native or partner trees only (no eucalyptus), huehuetl band written positively."
+}

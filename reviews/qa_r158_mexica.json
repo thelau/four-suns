@@ -1,0 +1,596 @@
+{
+ "round": "r158",
+ "world": "mexica",
+ "date": "2026-11-18",
+ "findings": [
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/5121cafe-8e0b-4fc9-88f6-c549e705b385.png)",
+   "check": "forensic",
+   "subject": "whole frame, text, anatomy",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "No legible text or logos; cyclists and workers whole; water, gulls and wet paving clean at native size.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/5121cafe-8e0b-4fc9-88f6-c549e705b385.png)",
+   "check": "forensic",
+   "subject": "dike workers (clones, chest marks)",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "The two green-coverall workers are near twins (same build, stride, cap) and carry small red/yellow chest patches; the indigo pair is also a matched twin pair.",
+   "bbox": [
+    690,
+    350,
+    740,
+    400
+   ],
+   "correct": "Four different workers, different builds and gaits, plain coveralls with nothing on the chest.",
+   "fix": "retouch (patches) or accept; fixed by the panel re-render"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/5121cafe-8e0b-4fc9-88f6-c549e705b385.png)",
+   "check": "transport",
+   "subject": "lock orientation (target fault)",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "NOT FIXED. The lock chamber again runs ALONG the dike (parallel to the crest and to the city canal), barge pointing north along it; its gates at the bridge line open onto the dike body under the cycleway, not onto the city canal and the lake. The prompt's 'cuts straight ACROSS the dike ... at right angles to the crest' was ignored a second time in this camera set-up.",
+   "bbox": [
+    180,
+    430,
+    1060,
+    720
+   ],
+   "correct": "A chamber at right angles to the crest, upper gate in the canal-side wall, lower gate in the lake face.",
+   "fix": "re-render panel: turn the camera so the lock runs toward it: 'Drone 120 m up over the lake, about 200 m east of the dike, looking WEST straight across it; the dike crest with its cycleway and ahuejote row runs left to right across the middle of the frame; one stone lock chamber runs from the lake in the foreground straight away from the camera THROUGH the dike to the city canal behind it, its lower gate standing in the lake face, its upper gate in the canal-side wall; a steel lift bridge carries the cycleway left to right over the chamber; a covered barge in the chamber points away from the camera toward the city.'"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/5121cafe-8e0b-4fc9-88f6-c549e705b385.png)",
+   "check": "transport",
+   "subject": "journey (barge and tug)",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "Traced the barge: south end runs out of frame toward the camera, north end meets closed gates under the bridge with the paved crest behind. It cannot reach either the city canal (left, behind a wall) or the lake (right, behind the hall plinth). The tug sits beside the barge, not behind it (acceptable).",
+   "bbox": [
+    440,
+    500,
+    720,
+    670
+   ],
+   "correct": "Barge in a chamber that visibly connects canal to lake.",
+   "fix": "re-render panel: turn the camera so the lock runs toward it: 'Drone 120 m up over the lake, about 200 m east of the dike, looking WEST straight across it; the dike crest with its cycleway and ahuejote row runs left to right across the middle of the frame; one stone lock chamber runs from the lake in the foreground straight away from the camera THROUGH the dike to the city canal behind it, its lower gate standing in the lake face, its upper gate in the canal-side wall; a steel lift bridge carries the cycleway left to right over the chamber; a covered barge in the chamber points away from the camera toward the city.'"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/5121cafe-8e0b-4fc9-88f6-c549e705b385.png)",
+   "check": "transport",
+   "subject": "mechanics (chamber, gates, bridge)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Chamber water is level with the water on both sides (bottom-left basin and lake) so no step between canal and lake is visible; gate leaves are flat panels recessed at the bridge line; the 'lift bridge' is a fixed footbridge with no lift frame or counterweight.",
+   "bbox": [
+    240,
+    430,
+    840,
+    500
+   ],
+   "correct": "Chamber water between the two levels, mitre or flat gates against sills at each end, a bascule or vertical-lift span with visible machinery.",
+   "fix": "re-render panel: turn the camera so the lock runs toward it: 'Drone 120 m up over the lake, about 200 m east of the dike, looking WEST straight across it; the dike crest with its cycleway and ahuejote row runs left to right across the middle of the frame; one stone lock chamber runs from the lake in the foreground straight away from the camera THROUGH the dike to the city canal behind it, its lower gate standing in the lake face, its upper gate in the canal-side wall; a steel lift bridge carries the cycleway left to right over the chamber; a covered barge in the chamber points away from the camera toward the city.'"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/5121cafe-8e0b-4fc9-88f6-c549e705b385.png)",
+   "check": "built",
+   "subject": "towers (target fault)",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Fixed: broad straight-walled red tezontle towers with a regular window grid, thin white bands and roof gardens, no setbacks; about 2.5-3:1 visible above the fabric.",
+   "bbox": [
+    120,
+    0,
+    560,
+    150
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/5121cafe-8e0b-4fc9-88f6-c549e705b385.png)",
+   "check": "built",
+   "subject": "tower placement",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Six towers stand in one evenly spaced row of singletons along the canal, all the same red, rather than clusters 60-120 m apart with mixed cream/turquoise.",
+   "bbox": [
+    120,
+    0,
+    560,
+    150
+   ],
+   "correct": "Two or three clusters of differing heights and tones fading into haze.",
+   "fix": "fixed by the re-render: 'clusters of six to ten tall square towers, one cluster every kilometre or so'"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/5121cafe-8e0b-4fc9-88f6-c549e705b385.png)",
+   "check": "built",
+   "subject": "far skyline: church spires and domes",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "In the haze behind the towers stand Gothic church spires and a dome (x 165-200 and x 400-440 at y 75-125; x 0-40 at y 80-120), and one far tower carries a spiky pinnacled crown: our-world colonial cathedrals and a BAN (spired or domed tops).",
+   "bbox": [
+    0,
+    70,
+    460,
+    130
+   ],
+   "correct": "Only flat-topped T1 towers and T2 fabric fading into haze.",
+   "fix": "re-render panel (add 'no church spires, belfries or domes anywhere on the skyline')"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/5121cafe-8e0b-4fc9-88f6-c549e705b385.png)",
+   "check": "built",
+   "subject": "canal-side fabric (T2)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The city side is a row of narrow 4-5 storey rowhouses in alternating paint colours backing onto a rough rubble bank, with 1-2 storey sheds behind: our-world harbour-town terrace (Burano/Cinque Terre read), not continuous eight-storey perimeter courtyard blocks on a stone quay. No quay walk; city reads as a small town.",
+   "bbox": [
+    0,
+    150,
+    530,
+    440
+   ],
+   "correct": "A continuous wall of eight-window-row courtyard blocks in ochre, cream and turquoise stucco on a straight stone quay with an arcade of square piers.",
+   "fix": "re-render panel ('courtyard blocks eight window rows tall, each as wide as a city block, standing on a straight stone quay')"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/5121cafe-8e0b-4fc9-88f6-c549e705b385.png)",
+   "check": "built",
+   "subject": "dike halls, raceways, crest",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Low two-storey red halls with flat solar roofs and bronze louvre vents on a stone plinth; rectangular spirulina raceways with paddle wheels; straight stone-faced crest about the right width. Coherent load paths.",
+   "bbox": [
+    700,
+    140,
+    1180,
+    460
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/5121cafe-8e0b-4fc9-88f6-c549e705b385.png)",
+   "check": "material",
+   "subject": "workers and cyclists",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Plain coveralls in reed-green and indigo, cyclists in varied jackets; nothing our-world beyond the small chest patches noted under forensic. Not quilted, acceptable at this distance.",
+   "bbox": [
+    490,
+    190,
+    740,
+    430
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/5121cafe-8e0b-4fc9-88f6-c549e705b385.png)",
+   "check": "nature",
+   "subject": "ahuejote row (target fault)",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Fixed: tall narrow columnar trees with upswept branches along the crest, no drooping.",
+   "bbox": [
+    520,
+    120,
+    680,
+    390
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/5121cafe-8e0b-4fc9-88f6-c549e705b385.png)",
+   "check": "nature",
+   "subject": "weather, lake, water levels",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Overcast rainy morning, wet paving, calm opaque milky lake, no surf: consistent. Canal and lake appear at about the same level; the scene's 2 m step (canal higher) is not legible.",
+   "bbox": [
+    0,
+    230,
+    1280,
+    720
+   ],
+   "correct": "Lake visibly a metre or two below the canal surface at the dike.",
+   "fix": "fixed by the re-render (lock seen end-on shows the step)"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/5121cafe-8e0b-4fc9-88f6-c549e705b385.png)",
+   "check": "photo",
+   "subject": "grade and realism",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "On baseline: documentary drone look, flat overcast light, aerial perspective, mild grain, believable wear and puddles. Painted rowhouses are slightly too clean and evenly coloured.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/740b2109-d844-4ae0-bae6-6657117147b9.png)",
+   "check": "forensic",
+   "subject": "faces, hands, discs, instruments",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Front and mid rows clean at native size: hands on drumsticks, conch and discs correct, faces varied, child proportions right; no text, banners or logos.",
+   "bbox": [
+    0,
+    230,
+    1000,
+    720
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/740b2109-d844-4ae0-bae6-6657117147b9.png)",
+   "check": "forensic",
+   "subject": "back rows",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Back rows soft and a few discs at the very back float without a visible hand; heads repeat in places. Only on zoom.",
+   "bbox": [
+    0,
+    230,
+    1000,
+    330
+   ],
+   "correct": "Back rows soft but every disc in a hand.",
+   "fix": "accept"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/740b2109-d844-4ae0-bae6-6657117147b9.png)",
+   "check": "forensic",
+   "subject": "constables (target fault: clones)",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Fixed: a heavy-set older woman with a high bun and a slim young man with a short crop, different stances; short black forearm staffs held low in one hand.",
+   "bbox": [
+    985,
+    150,
+    1280,
+    600
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/740b2109-d844-4ae0-bae6-6657117147b9.png)",
+   "check": "transport",
+   "subject": "train (target fault)",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "Fixed: no train, viaduct or vehicle in frame; only trees above the flat roof line.",
+   "bbox": null,
+   "correct": "",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/740b2109-d844-4ae0-bae6-6657117147b9.png)",
+   "check": "built",
+   "subject": "council hall",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Fixed: one long two-storey hall running past both edges, deep portico, square upper windows, dead-level flat roof, trees above; no towers, no pyramid platforms, no arches or balconies.",
+   "bbox": [
+    0,
+    60,
+    1280,
+    250
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/740b2109-d844-4ae0-bae6-6657117147b9.png)",
+   "check": "built",
+   "subject": "portico piers read as brick",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The square red piers show fine regular horizontal courses at native size and read as fired brick at panel size (BAN: never brick; prompt asked for tezontle).",
+   "bbox": [
+    45,
+    165,
+    1145,
+    255
+   ],
+   "correct": "Square piers of porous dark-red tezontle in irregular stone blocks, or red-ochre stucco, under flat stone lintels.",
+   "fix": "re-render panel or expert accepts as minor (only the piers)"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/740b2109-d844-4ae0-bae6-6657117147b9.png)",
+   "check": "material",
+   "subject": "collars, sashes (target fault)",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Fixed: every jacket and vest has a low standing collar; no sashes or obi; no kimono V-wraps; square-neck cream huipils; cream and black only, no colour or ornament on the crowd.",
+   "bbox": [
+    0,
+    330,
+    960,
+    720
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/740b2109-d844-4ae0-bae6-6657117147b9.png)",
+   "check": "material",
+   "subject": "Chinese drift: frog toggles on every black jacket",
+   "verdict": "QUESTION",
+   "severity": "major",
+   "what": "The 'straight front edge closing at one side with cord loops' was drawn as a centre-front mandarin jacket with five or six frog toggles on nearly every black jacket and on the woman constable's vest. Canton frogs are an allowed borrowing (~10 % of garments), but at 100 % of the black jackets the crowd reads Chinese padded jacket rather than Mexica wrap-front. Expert to rule.",
+   "bbox": [
+    0,
+    440,
+    820,
+    640
+   ],
+   "correct": "Most black jackets wrap-front closing at one side with plain cord ties; frog toggles on one or two people only.",
+   "fix": "re-render panel with 'wrap-front jackets overlapping to the wearer's right side, closed with two plain cord ties at the side, no frog toggles or knotted buttons' (or expert accepts)"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/740b2109-d844-4ae0-bae6-6657117147b9.png)",
+   "check": "material",
+   "subject": "drums played with sticks",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Low barrel drums struck with wooden sticks; the Mexica huehuetl is an upright tall drum played with the hands (sticks belong to the teponaztli).",
+   "bbox": [
+    60,
+    600,
+    580,
+    720
+   ],
+   "correct": "Tall upright huehuetl on carved feet played with the palms.",
+   "fix": "expert to rule; else re-render with 'upright huehuetl drums played with bare hands'"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/740b2109-d844-4ae0-bae6-6657117147b9.png)",
+   "check": "material",
+   "subject": "constables' trousers",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "The constables' wide charcoal trousers fall like long skirts to the shoes; readable as wide trousers only on close look.",
+   "bbox": [
+    990,
+    350,
+    1250,
+    580
+   ],
+   "correct": "Wide straight trousers with a visible split between the legs.",
+   "fix": "accept"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/740b2109-d844-4ae0-bae6-6657117147b9.png)",
+   "check": "material",
+   "subject": "crowd size",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "About 250 people in tight even rows rather than about eighty in loose uneven rows with paving between groups.",
+   "bbox": [
+    0,
+    230,
+    1000,
+    560
+   ],
+   "correct": "About eighty people, gaps of paving between groups.",
+   "fix": "accept or re-render"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/740b2109-d844-4ae0-bae6-6657117147b9.png)",
+   "check": "nature",
+   "subject": "season and light",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Dry-season dusty haze, consistent light from upper left across the plaza; trees in leaf plausible for the irrigated city. Shadows soft rather than crisp; acceptable.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_display_2_8 (renders/full/740b2109-d844-4ae0-bae6-6657117147b9.png)",
+   "check": "photo",
+   "subject": "grade (target fault: sepia)",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Fixed: neutral white balance, real-looking skin and cloth, mild haze; no painted or sepia finish. Slight milky lift in the blacks.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2 (renders/full/3f4de3ee-1fd1-4f54-bd6f-b986419e69c0.png)",
+   "check": "forensic",
+   "subject": "soldier, hands, kit, text",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Face, hair knot, chin strap, mirror on cord, hand on field glasses all clean at native size; no badge, patch, text or weapon.",
+   "bbox": [
+    130,
+    40,
+    420,
+    720
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2 (renders/full/3f4de3ee-1fd1-4f54-bd6f-b986419e69c0.png)",
+   "check": "forensic",
+   "subject": "far city texture",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Beyond about 5 km the fabric becomes a repeated grid of little boxes with a slightly painted, upscaled softness; much improved on r157.",
+   "bbox": [
+    420,
+    110,
+    1280,
+    260
+   ],
+   "correct": "Distant fabric dissolving into haze with graded detail.",
+   "fix": "accept"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2 (renders/full/3f4de3ee-1fd1-4f54-bd6f-b986419e69c0.png)",
+   "check": "transport",
+   "subject": "journey / mechanics",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No vehicle, rail, cable or boat in frame.",
+   "bbox": null,
+   "correct": "",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2 (renders/full/3f4de3ee-1fd1-4f54-bd6f-b986419e69c0.png)",
+   "check": "built",
+   "subject": "tower form (target fault)",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Fixed: near cluster towers about 3.5:1 height:width, roughly 28-32 window rows, regular window grid, thin white bands, dark stone base, flat roof gardens, walls straight to the ground; mixed red, cream and turquoise.",
+   "bbox": [
+    790,
+    210,
+    975,
+    500
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2 (renders/full/3f4de3ee-1fd1-4f54-bd6f-b986419e69c0.png)",
+   "check": "built",
+   "subject": "dark base height and two-tone faces",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "The dark rough stone base is about three to four floors (kit: two); several towers have one face turquoise and the next red, which reads as patchwork. Expert to rule.",
+   "bbox": [
+    880,
+    440,
+    1090,
+    500
+   ],
+   "correct": "Two-floor dark base; one stucco tone per tower.",
+   "fix": "accept"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2 (renders/full/3f4de3ee-1fd1-4f54-bd6f-b986419e69c0.png)",
+   "check": "built",
+   "subject": "cluster placement (target fault)",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Partly fixed: one near cluster of four towers reads, but beyond it towers are peppered evenly across the whole valley as singletons with no low gaps between groups; the distant ones read as generic our-world apartment high-rises (pale grey and blue-grey) like a present-day Latin American capital.",
+   "bbox": [
+    420,
+    140,
+    1280,
+    330
+   ],
+   "correct": "Distinct clusters of six to ten towers, one every kilometre, low fabric visibly between them, all tezontle or stucco.",
+   "fix": "re-render panel with 'between clusters only low courtyard roofs, no towers at all'"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2 (renders/full/3f4de3ee-1fd1-4f54-bd6f-b986419e69c0.png)",
+   "check": "built",
+   "subject": "courtyard-block carpet height",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Foreground perimeter blocks show three to four window rows, not eight; mid-ground is a mix of small 2-4 storey boxes. The 30 M city reads as a mid-size city.",
+   "bbox": [
+    560,
+    400,
+    1280,
+    720
+   ],
+   "correct": "Perimeter courtyard blocks eight window rows tall, as wide as a city block, unbroken to the haze.",
+   "fix": "re-render panel ('every courtyard block is eight window rows tall; count the rows')"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2 (renders/full/3f4de3ee-1fd1-4f54-bd6f-b986419e69c0.png)",
+   "check": "material",
+   "subject": "jaguar-order soldier (target fault)",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Fixed: quilted diamond-stitched vest in ochre/tan/dark-brown broken pattern, brown field shirt, matching trousers, brimless rounded helmet with chin strap, palm mirror on cord, field glasses, no weapon. Helmet reads slightly soft, like felt.",
+   "bbox": [
+    130,
+    40,
+    420,
+    720
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2 (renders/full/3f4de3ee-1fd1-4f54-bd6f-b986419e69c0.png)",
+   "check": "nature",
+   "subject": "geography and light",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Low sun from the right, consistent shadows, pine forest and grey rock fit Ajusco. But the city reaches the foot of the slope a few hundred metres below the lookout, and the nearest cluster is 1-2 km, not 6 km: the view reads as a hill park inside the city rather than the high slopes of Ajusco. No open water: correct.",
+   "bbox": [
+    400,
+    330,
+    1280,
+    720
+   ],
+   "correct": "Lookout several hundred metres above the valley floor, the fabric starting kilometres below.",
+   "fix": "expert to rule; accept"
+  },
+  {
+   "panel": "fj_mexica_atlas_defence_2 (renders/full/3f4de3ee-1fd1-4f54-bd6f-b986419e69c0.png)",
+   "check": "photo",
+   "subject": "grade and backplate match",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Foreground soldier is photographic; the valley now has aerial perspective but a slightly warm, clean CG look in the mid-ground (uniform tower texture, little wear). Much improved on r157.",
+   "bbox": [
+    420,
+    110,
+    1280,
+    500
+   ],
+   "correct": "Valley with dust, laundry and uneven weathering at the same grain as the foreground.",
+   "fix": "accept or add 'weathered stucco, laundry, uneven roof clutter' on re-render"
+  }
+ ],
+ "departures_from_baseline_ranked": [
+  {
+   "rank": 1,
+   "panel": "fj_mexica_atlas_defence_2 (renders/full/3f4de3ee-1fd1-4f54-bd6f-b986419e69c0.png)",
+   "why": "mid-ground towers and fabric slightly clean CG, warm; reads as a generic present-day capital"
+  },
+  {
+   "rank": 2,
+   "panel": "fj_mexica_lake_water_1 (renders/full/5121cafe-8e0b-4fc9-88f6-c549e705b385.png)",
+   "why": "photographically on baseline, but harbour-town rowhouses and cathedral spires break the world's look"
+  },
+  {
+   "rank": 3,
+   "panel": "fj_mexica_display_2_8 (renders/full/740b2109-d844-4ae0-bae6-6657117147b9.png)",
+   "why": "on baseline (neutral documentary)"
+  }
+ ],
+ "target_fault_fixed": {
+  "lake_water_1": "partly: ahuejotes columnar and towers broad straight-walled; the lock still runs ALONG the dike (critical), not across",
+  "display_2_8": "yes: standing collars, no sashes, two different constables, no train, neutral grade, no pyramid platforms; new questions: frog toggles on every black jacket, brick-like piers",
+  "atlas_defence_2": "mostly: towers 25-35 storeys, ~3.5:1, window grid, soldier in kit; clusters only near, carpet 3-4 storeys"
+ },
+ "verdict_per_panel": {
+  "lake_water_1": "re-render (camera looking west across the dike)",
+  "display_2_8": "approve subject to expert ruling on frog toggles and brick-like piers",
+  "atlas_defence_2": "expert to rule; re-render advised for carpet height and cluster gaps"
+ }
+}

@@ -42,9 +42,10 @@ Proportions in storeys at 3.3 m. Colour shares are across a view, not per tower.
   (stepped hooks rising from one unbroken base line, never a row of separate icons, which reads as glyphs; r151 f,
   15 Nov 2026); roof garden trees, stucco water cisterns (never black plastic tanks), solar panels, laundry. Nothing
   above tree height. No merlons, crenellations, flared caps, lattices, spires or shrines.
+- One tone per tower: all four faces share one skin (red, cream or turquoise); never a different colour per face (r158, 18 Nov 2026).
 - Wear: patched brighter stucco, dust and rain streaks, mixed ages, repairs.
 
-**T2 Courtyard block (the fabric).** 6-12 storeys (Island old core 3-5). Perimeter blocks round a planted court,
+**T2 Courtyard block (the fabric).** 6-12 storeys (Island old core 3-5). Each block is as wide as a city block and one colour; never a row of narrow painted rowhouses (r158). Always write its marks (r159): plain one-colour stucco boxes with bare punched windows read as an Eastern-bloc new town; give "the two lowest floors dark rough red tezontle, bronze louvre shutters, a thin dark band of hook-ended steps under every flat parapet, dense roof gardens". Perimeter blocks round a planted court,
 continuous street walls, flat roof gardens with solar panels and laundry; mixed red ochre, cream and turquoise stucco on
 tezontle; ground-floor arcades of square piers with flat lintels on canal walks; no setbacks, no balconies.
 
@@ -82,6 +83,7 @@ water-bus passes under; never a deck at water level. Cable cars always run stati
 | 12 Tlalpan-Ajusco | T2 4-8 on the foothills; water forest above, unbuilt. |
 Placement: towers always rise out of continuous T2 fabric, 60-120 m apart within a cluster, clusters about 1 km apart;
 never standing in open water, on an islet or alone against sky, park or lake.
+Roof-garden and street trees: native or partner species only (ahuehuete, ahuejote, tejocote, capulin, mesquite; mango and citrus via the Silver Route); never eucalyptus, which no partner brought and which reads as our-world Mexico City; name the trees in roof-garden close-ups (r160, 18 Nov 2026).
 
 ## 4. Landmarks (fixed positions; km from the Templo Mayor, x east, y north)
 | # | Landmark | Position | Form |
@@ -89,7 +91,7 @@ never standing in open water, on an islet or alone against sky, park or lake.
 | L1 | Templo Mayor precinct (the ONE sacred zone) | 0, 0 | Walled square ~350 m; ONE broad white stepped platform on the east side facing west, TWO parallel stairs, blue-white Tlaloc shrine north/left, red-white Huitzilopochtli south/right from the west plaza; round Ehecatl temple in the plaza facing it; serpent wall; calmecac colonnade. Only stepped form in the city. |
 | L2 | Tlatelolco market and merchant cluster | 0, +2.5 | Low great-market hall; T3 cluster round it. |
 | L3 | Nonoalco interchange | -1.5, +2.5 | Long low tezontle T4 hall, three trunk-rail viaducts curving in, water-bus basin, cable-car terminus on its planted roof; no road forecourt. |
-| L4 | Texcoco dike | straight N-S line at x = +3, from y -8 to +8 | Stone-faced, flat-topped, cycleway and ahuejote row on the crest; locks, pump halls, low straight-walled AI halls with solar roofs, spirulina raceways; pale salt band on the lake face. On the city side a canal runs along its inner foot (drainage and lock approach), the quays and roofs right up to it (15 Nov 2026). |
+| L4 | Texcoco dike | straight N-S line at x = +3, from y -8 to +8 | Stone-faced, flat-topped, cycleway and ahuejote row on the crest; locks, pump halls, low straight-walled AI halls with solar roofs, spirulina raceways; pale salt band on the lake face (a dry stain above the waterline, never surf or foam). Locks cut ACROSS the dike at right angles to the crest, upper gate on the city canal, lower gate on the lake, a lift bridge or a fixed steel truss high over the chamber carrying the cycleway (18 Nov 2026; the canal fleet has no masts, so either works, r159). Name both gate pairs: open far gates stand in recesses of the inland wall. Frame a lock from the lake or the city looking ACROSS the dike, so the chamber runs toward or away from the camera; a camera looking along the dike draws the chamber along the crest whatever the words say (r157, r158). On the city side a canal runs along its inner foot (drainage and lock approach), the quays and roofs right up to it (15 Nov 2026). |
 | L5 | Tetzcoco causeway | +3, 0 straight east to Tetzcoco (+25, 0) | Stone dike with cycleway, ahuejote ditch and the straddle maglev beam on paired piers in the lake. The twin beams run level about 12 m over the water, pass over the Texcoco dike crest on a pier pair standing on the cycleway (cyclists pass beneath) and enter the upper floor of the Island-end station, a long low red T4 hall right behind the dike; they never climb to or stop at the crest (15 Nov 2026). |
 | L6 | Three 1519 causeways | north to Tepeyacac, west to Tlacopan, south to Iztapalapa | Inside the city: straight canal avenues with causeway trams (rails flush, no wires). |
 | L7 | Chapoltepec hill and aqueduct | -5, -1.5 | Rocky wooded hill, ahuehuete groves; twin aqueduct channels on a low solid wall along the Tlacopan causeway, flat lintel bridges, never arcades. |
@@ -133,6 +135,9 @@ curtain walls and grey glass slabs; brick; lattice pylons and masts; cranes, chi
 (port gantries only inside port views); towers on the Island; towers standing in open water or alone; multicoloured
 hill towns of stepped terraces; arches and arcades of arches; church, basilica, pagoda, gopuram, Kremlin or cathedral
 shapes; volcanoes behind the Templo Mayor or north of the city.
+Churches, belfries, spires and domes in the far haze of any skyline: GPT fills an unstated hazy horizon with our-world
+Mexico City's colonial churches; write "every roof on the skyline flat" in the scene and "churches, belfries, spires or
+domes on the skyline" in the NEVER line (r158, 18 Nov 2026).
 Painted ornament friezes on building walls (hook, step-fret, zigzag or eye bands across a facade, a dike face or a
 precinct wall): the only building ornament is the one hook band on a T1 parapet; every other wall is plain stucco or stone
 with thin plain bands (r151, 14 Nov 2026: the ornament sheet attached as a reference spread friezes over p2, p4, p6-p8).
@@ -147,6 +152,7 @@ Windowless towers: every tower wall, near or far, shows its regular grid of smal
   with the rest; red tezontle, a few cream or turquoise; thin white bands, bronze louvres, a flat roof garden; mixed
   heights and weathering; no stepped base, terraces or pyramid tiers, no spires, domes or glass slabs."
 - **Short form** in passing: "broad square red towers" (never "shafts").
+- **Far-view tower sentence** (towers beyond about 2 km: mountain, drone and skyline views; 18 Nov 2026, r157: the scene sentence's "broad square block ... a third as wide as it is tall" drew squat windowless cubes wider than tall): "Each tower is 25 to 35 storeys, about three times as tall as it is wide, a straight square prism with walls straight to the ground: red tezontle, a few cream or turquoise; every face a regular grid of small square windows with bronze louvres, a thin white band every six floors, only the lowest two floors darker rough stone, a flat roof garden; heights, tones and weathering differ, no two towers alike." Place them as "the same courtyard-block carpet, eight window rows tall, runs unbroken into the haze, no low houses; out of it rise tight clusters of six to ten tall square towers, 60 to 120 m apart within a cluster, a cluster every kilometre or so, never single towers spread evenly" (r160, 18 Nov 2026: the old "with low fabric between them" drew about 25 single towers spread evenly over a 2-4 storey suburban carpet, a post-Soviet read; the carpet between clusters is T2, never low); count the T2 carpet in window rows ("courtyard blocks eight window rows tall, each as wide as a city block"), never in storeys alone.
 - **Island**: "the low Island of three- to five-storey courtyard blocks" (never towers on it).
 - **Templo Mayor** only in frames about it or when it sits in a V1/V2 view; never as boilerplate ("one sacred zone
   only" is a canon rule for reviewers, not prompt text).
