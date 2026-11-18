@@ -375,3 +375,8 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - Classes: Cemanahuac 167 high / 132 medium / 135 low; Tawantinsuyu 87 / 182 / 152; Maya 155 / 155 / 132; Longhouse 98 / 188 / 134.
 - Realism watch (prominent pictures, no open job, realism 5 or below; redo when a better model arrives): 6, all Cemanahuac Visual edition pictures (reviews/realism_watch.json).
 - NEXT: renders only when Laurent asks; `python3 work/render_queue.py --next <world>` gives the batch of ten.
+
+## 18 Nov 2026: first five-picture batch (Cemanahuac)
+- Installed (A-): atlas_defence panel 2 (2 tries), var_region panel 9 (1 try), var_school panel 7 (1 try), display_2 panel 8 (4 tries). All GPT Image 2.6.
+- lake_water panel 1 (4 tries): approved interim B+ (renders/full/4b1233a4-ddfb-4dee-995a-33db88150bdc.png); not installed because the lake_water grid is not on the site yet. Job stays open.
+- Lessons are in the experts' canon notes. Site rebuilt, check run.
