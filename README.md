@@ -1,29 +1,62 @@
-# Four Suns — production repo
+# Four Suns
 
-Anthology mockumentary: four parallel universes in 2035 where one Indigenous civilisation was never conquered
-(Mexica, Inca, Maya, Haudenosaunee). This repo holds the canon, prompts, reviews, renders, maps and the Visual Bible.
+**Civilisation design for four parallel worlds.**
 
-## First run on the Mac
+Four parallel universes, each seen in 2035. In each, exactly one Indigenous civilisation was never conquered, because of one
+turning point; everything else follows from that single change. The universes never coexist: each has its own world map.
+
+| World | Universe | Turning point |
+|---|---|---|
+| Mexica | Cemanahuac | 1520: Cortés dies at Otumba; smallpox arrives late |
+| Inca | Tawantinsuyu | 1532: Atahualpa refuses to meet Pizarro at Cajamarca |
+| Maya | The Maya League | The conquest of the Yucatán fails |
+| Haudenosaunee | The Longhouse Confederacy | The 1600s epidemics never come; colonies stay coastal |
+
+A personal project by [thelau](https://github.com/thelau). Readers meet one civilisation at a time.
+
+## What is in this repo
+
+One content source, three outputs.
+
+| Folder | What it is |
+|---|---|
+| `content/` | The structured source (JSON and Markdown). Rules: `content/README.md`, `content/EDITING.md`. |
+| `site/` | The static website (Astro), with a static API for bots, `llms.txt`, and the atlas. |
+| `atlas/` | The atlas data: our own GeoJSON, drawn per world. |
+| `mcp/` | A read-only MCP server over the content. |
+| `ebook/` | One EPUB per civilisation, a whole-book EPUB and a print PDF. |
+| `canon/`, `docs/canon/` | The canon, the source of truth: core blocks, city kits, gazetteers, factbooks, timelines. |
+| `renders/` | The pictures in use (`renders/current/<world>/`) and the history of every round. |
+| `maps/`, `scripts/` | Code-drawn maps, plates and the build tools. |
+| `reviews/` | Quality reviews, grades and render registers. |
+| `OPEN-QUESTIONS.md`, `open-questions/` | Questions for community contributors and advisers. |
+
+The old Visual Bible (`bible/`) is frozen; it remains a source for the content exporter.
+
+## Build and check
+
 ```bash
-# 1. Put the repo OUTSIDE iCloud Drive (git + iCloud corrupts .git):
-mkdir -p ~/Projects && mv ~/Downloads/four-suns ~/Projects/ && cd ~/Projects/four-suns
-# 2. Python deps
-python3 -m pip install pillow numpy opencv-python shapely matplotlib playwright && python3 -m playwright install chromium
-# 3. Git + LFS (images go to LFS; see .gitattributes)
-brew install git-lfs && git lfs install
-git init && git add . && git commit -m "Four Suns: handover from claude.ai session, 24 Oct 2026"
-# optional backup: gh repo create four-suns --private --source . --push   (check your LFS storage quota)
-# 4. Lossless PNG masters (optional; ~15 MB each)
-python3 scripts/download_renders.py --current      # what the Bible uses now
-# 5. Start Claude Code in this folder
-claude          # then type: /status
+cd site
+npm install
+npm run build      # images, glyphs, terrain, skill zip, site, search index
+npm run check      # link, API and content checks
+npm run preview    # serve the build on http://localhost:4321
 ```
-For iCloud, sync an exported copy (bible/four-suns-visual-bible.html + renders/current), not the repo itself.
 
-## Where things are
-Start with CLAUDE.md (project memory) and STATUS.md (where we are + next actions).
-- Visual Bible: bible/four-suns-visual-bible.html (open in a browser; self-contained) — published copy:
-  https://claude.ai/artifact/7JHkSgwNJEtGvPZkzMFvcL
-- Every image the Bible uses now: renders/current/<world>/<slot>.jpg (4K) and <slot>_captioned.jpg
-- Canon per world: docs/canon/<world>.md
-- Renders history: renders/manifest.json (ids by round; all hosted on Krea)
+The ebooks are built with `python3 scripts/build_ebook.py`. Python dependencies: pillow, numpy, opencv-python, shapely,
+matplotlib. Images are stored with Git LFS (see `.gitattributes`): run `git lfs install` before cloning.
+
+## Where things stand
+
+The live state is never written here, so this file does not go stale: see **`STATUS.md`** (read its end) and
+`docs/02-decisions-log.md`. Production rules are in `docs/03-production-rules.md`; the render queue is
+`docs/15-render-backlog.md`. `CLAUDE.md` is the project memory for the coding agent that works in this repo.
+
+## Contributing and licence
+
+Read `CONTRIBUTING.md` and `CLA.md`. Sensitivity comes first for the Haudenosaunee world: see `OPEN-QUESTIONS.md`.
+
+- The civilisations (texts, canon, images, maps): CC BY-NC-SA 4.0.
+- The code (`site/`, `scripts/`, `mcp/`): Apache 2.0.
+
+Details: `LICENSE.md` and `NOTICE.md`.

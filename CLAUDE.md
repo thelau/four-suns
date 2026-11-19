@@ -36,6 +36,9 @@ compare views, no cross-civilisation comparisons in text. Travellers and the fil
 - Look at the images yourself before reporting. Grade honestly at an A+ bar; do not hand off half-checked work.
 - Concise progress reports: what is done, what is production-ready, what is open.
 - Commit and push to thelau/four-suns after each round, unasked.
+- **Docs are never adrift (19 Nov).** Each round, before committing, check that README.md, CLAUDE.md and the end of STATUS.md still
+  match the repo (folders, commands, deliverables, rules). README.md holds stable facts only and points to STATUS.md for live
+  state; fix any drift in the same commit.
 - Public text names no tool, vendor or model, and no site used as inspiration.
 
 ## Production rules (full list: docs/03-production-rules.md)
