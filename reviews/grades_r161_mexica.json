@@ -1,0 +1,144 @@
+{
+ "round": "r161",
+ "world": "mexica",
+ "date": "2026-11-19",
+ "grader": "world-expert-mexica",
+ "bar": "A+",
+ "rule": "approve at A- or better with no core-rule breach; below that, a try that beats the INSTALLED picture replaces it as an interim and the job stays open (CLAUDE.md, 18 Nov 2026)",
+ "model": "openai/gpt-image-2.6-flare",
+ "grades": [
+  {
+   "job": "fj_mexica_lake_water_1",
+   "image": "renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png",
+   "grade": "C+",
+   "verdict": "NEEDS RE-RENDER (not installed; r160 interim kept)",
+   "decision": "reject_keep_interim",
+   "accuracy_evolution": "C / B-",
+   "replaced": "r160 interim B+ (4b1233a4: lock correct, near pair closed, truss carrying the cycleway; far skyline of single towers over a low suburb). r161 does not beat it.",
+   "beats_installed": "no",
+   "core_rule_breach": "physics (both lock gate pairs open across a 6 m step between the city canal and the lake); arch footbridge (kit ban)",
+   "voices": {
+    "transport": "The lock is the picture, and this one cannot work: near leaves folded open in the lake face, no closed pair anywhere, the chamber one open channel from the lake up to a canal 6 m higher. The city would drain into the saline lake. The truss stands beside the cycleway on steel legs; cyclists dead-end at railings.",
+    "historian": "The albarradon's whole point is to keep fresh water above salt water; a picture that shows the two joined says the opposite of the caption.",
+    "urban_planner": "Scale 3/5: clusters of two to four are better than r160's even scatter, but under them is again a 2-4 storey suburb, and the far haze is grey generic slabs. Urbanity 3/5: the dike halls and raceways were dropped from the prompt, so the 50 m crest reads 15 m and the works layer is gone. Shot 4/5: the across-the-dike camera still works.",
+    "production_design": "Brick-read red towers with framed windows plus a poplar row under a grey sky: Almaty or Beijing 1978. Clarity halos on every tree.",
+    "textile": "Workers bare-headed, reed-green and indigo, doing different things: in sync."
+   },
+   "continuity": "Workers: in sync. Ahuejotes: in sync. Canal-front T2: drift (4-5 rows, one brick block, medallion parapet band). Far towers: form in sync, material drift (brick), placement better than r160 but thin. Fabric: drift (low houses, grey slabs). Lock: drift (physics). Bridge: drift (arch).",
+   "next_try": "reviews/fixjobs_r146_mexica.json#lake_water_p1, scene rewritten 19 Nov (r162_note); prompt 3,111 characters. Keep camera, workers and cluster sentences; near gates CLOSED with heights; cycleway on the truss; dike halls back; footbridge dropped; EIGHT rows above the arcade; carpet 'at the same height', towers 'no courses or joints', 'none grey'; ISO 800 raw wording."
+  },
+  {
+   "job": "fj_mexica_arch_t1_2",
+   "image": "renders/full/c74b0348-b933-497a-aafa-077e8da49651.png",
+   "grade": "C+",
+   "verdict": "APPROVED AS INTERIM (NEEDS RE-RENDER; job stays open)",
+   "decision": "interim",
+   "accuracy_evolution": "C+ / C",
+   "replaced": "installed arch_t1 panel 2 (r147 cell): a white gate with two crenellated merlon towers, a European castle gate, and hanging braids",
+   "beats_installed": "yes: the gate itself is now right (flat roof, post and lintel, red tezontle and white stucco, flat lintel, guard rooms, hook frieze); the installed merlon towers are a centre-frame European fort",
+   "core_rule_breach": "small: a tiered white tower at the left edge across the lake (stepped form outside the precinct) over a Mediterranean town; far smaller than the installed picture's merlon towers",
+   "voices": {
+    "historian": "Gatehouse on brief. The people read 1519, not 1580s: no iron, no porcelain, no Chinese cloth, no plated quilt. Porters on shoulder poles are wrong for Mesoamerica, where everything moved on the tumpline and frame. The guard's fringed rose shawl is the mantón de Manila, our colonial Mexico.",
+    "textile": "Huipil yokes crowded with curl-and-block shapes that read as glyphs; two front women cloned down to the gold hair rings; gladiator sandals laced up the shin, not cactli tied at the ankle.",
+    "urban_planner": "The far shore is someone else's city: white blocks, red tile, a gopuram-like tower. The 1580s lake city is low flat-roofed courtyard houses.",
+    "production_design": "A costume-drama poster: symmetric axis, everyone walking at the lens, HDR, saturated sky, spotless cloth."
+   },
+   "continuity": "Gatehouse: in sync. Frieze: in sync. Porters: drift (pole carry, clone faces). Women: drift (clones, glyph-like yokes; two buns accepted for two raised twists). Guards: drift (rose shawl, spears). Background: drift (tiered tower, Mediterranean town).",
+   "install": "arch_t1 panel 2 single picture from c74b0348 (interim)",
+   "next_try": "reviews/fixjobs_r147_mexica.json#arch_t1_p2, scene rewritten (r162_note), ornament false (no ornament sheet), ref1 ward_t1 kept; prompt about 2,190 characters."
+  },
+  {
+   "job": "fj_mexica_arch_t1_3",
+   "image": "renders/full/c56eb0b7-888e-4c20-aa67-60d40f87e748.png",
+   "grade": "C+",
+   "verdict": "APPROVED AS INTERIM (NEEDS RE-RENDER; job stays open)",
+   "decision": "interim",
+   "accuracy_evolution": "B- / B-",
+   "replaced": "installed arch_t1 panel 3 (r147 cell): a crenellated white fortress with Italian cypresses, a colonial or Mediterranean building",
+   "beats_installed": "yes: long flat-roofed court buildings, deep square-pier colonnade with flat lintels, garden court with a water channel, ahuejotes; the plated quilt and a Chinese-cut quilted suit show 1600s evolution",
+   "core_rule_breach": "small: a fringed cabbage-rose shawl (rebozo / mantón de Manila, banned our-world colonial form) on one woman; no text, no stepped form",
+   "voices": {
+    "historian": "Architecture and the plated quilt are right for a tecpan of the 1600s. The scribe's 'screenfold' is three hinged picture frames: the 2035 device or a photo album, not an amoxtli of folded amate. The rose shawl is our-world Mexico.",
+    "textile": "The top frieze is a row of separate black spiral icons, read as script (kit r151f); mantle bands carry letter-like curls. All men share one fringed bob and gladiator sandals.",
+    "urban_planner": "Not a city frame; the court and colonnade read civic and palatial at the right scale.",
+    "production_design": "Furthest from documentary in the batch: seven people standing in a spaced line facing the lens, a casting call."
+   },
+   "continuity": "Palace: in sync (minor set-back attic, frieze too large). Frieze: drift (glyph row). Officials: in sync on dress, drift on hair and sandals. Scribe: drift (framed screenfold). Women: one drift (rose shawl).",
+   "install": "arch_t1 panel 3 single picture from c56eb0b7 (interim)",
+   "next_try": "reviews/fixjobs_r147_mexica.json#arch_t1_p3, scene rewritten (r162_note), ornament false, ref1 ward_t1 kept; prompt about 1,890 characters."
+  },
+  {
+   "job": "fj_mexica_atlas_health_7",
+   "image": "renders/full/aa095e35-a893-423a-84e5-106a78587188.png",
+   "grade": "B-",
+   "verdict": "APPROVED AS INTERIM (NEEDS RE-RENDER; job stays open)",
+   "decision": "interim",
+   "accuracy_evolution": "B- / B",
+   "replaced": "installed atlas_health panel 7 (r145 cell): twin Gothic spires and stepped towers behind round columns with letter-like bands",
+   "beats_installed": "yes: square red stucco piers with one cream band, a believable drill, frog toggles and a Canton padded jacket in the mix, no spires",
+   "core_rule_breach": "none (no text, no our-world landmark, no stepped form); the windowless chimney-like tower and the beamless train are kit drift",
+   "voices": {
+    "historian": "A telpochcalli quake drill is exactly what this school does; the portico is right.",
+    "textile": "The teacher's quilted robe crosses in a V over a shirt collar: the samue drift for the fourth time. The navy Canton jacket carries a hook band at the hem, which an import never does. The rain-shell girl wears a toggled jacket and banded skirt. Trainers are fine (Canton plain basics).",
+    "transport": "No train was asked for; the core block's train line put a metro on a flat deck with no beam or rails visible.",
+    "urban_planner": "Background towers are windowless two-tone stacks; the centre one reads as a brick chimney and seems to stand on the viaduct. Scale 2/5 for the glimpse; it is a people frame, so the fix is two clean towers or none.",
+    "production_design": "Closest to the documentary baseline in the batch: natural poses, overcast, real faces; slight crunch on faces."
+   },
+   "continuity": "Children: in sync with the school sheet (minor clone pair). Teacher: drift (crossed V). Canton jacket: drift (band). Portico: in sync. Towers: drift (windowless, two-tone, chimney). Train: drift (unrequested, beamless).",
+   "install": "atlas_health panel 7 single picture from aa095e35 (interim)",
+   "next_try": "reviews/fixjobs_r145_mexica.json#atlas_health_p7, scene rewritten (r162_note); core block with the new tower line and no train line; prompt about 3,155 characters."
+  },
+  {
+   "job": "fj_mexica_atlas_districts_5",
+   "image": "renders/full/0ca7cd9a-bd52-4eef-9c07-2240975c59b2.png",
+   "grade": "C+",
+   "verdict": "APPROVED AS INTERIM (NEEDS RE-RENDER; job stays open)",
+   "decision": "interim",
+   "accuracy_evolution": "C / B",
+   "replaced": "installed atlas_districts panel 5 (r144 cell): a white stepped pyramid on the port skyline (a second sacred zone) and stepped towers with smoke",
+   "beats_installed": "yes: the second sacred zone is gone; port content, casting and the wet-dusk light are right",
+   "core_rule_breach": "none at the core level (no text, no pyramid); the towers break the kit four ways (squat, windowless, two-tone, one set back)",
+   "voices": {
+    "transport": "Barges and tug fine, but the dark coaster with mast and white wheelhouse is a sea ship; nothing seagoing reaches an inland port at 2,240 m, and the canal fleet has no masts. The gantry is a tall braced lattice, not low and plain. The metro was never asked for.",
+    "textile": "Right garments (rust coveralls with reflective stripes, glossy black Canton jacket, undyed vest, rubber boots), but every figure wears the same hook-and-eye hem band, including the Maynila crane hand (fret on a foreigner) and the imported Canton jacket's cuffs.",
+    "urban_planner": "Scale 2/5: the towers are squat cubes rising straight from the quay, which also contradicts the district: Azcapotzalco is sawtooth halls and 6-10 storey courtyard blocks with few towers (kit s.3). Urbanity 3/5: quays, cranes, rail, crates and lamps make a working port. Shot 3/5: a line of figures across the foreground closes the view.",
+    "production_design": "Glossy HDR rain, towers saturated instead of greyed by drizzle; figures spread in a line toward the lens."
+   },
+   "continuity": "Stevedores: garments in sync, ornament dose drift (6 of 6 banded), foreigner in host fret (drift). Canton jacket: drift (banded cuffs). Towers: drift (critical). Vessels: drift (coaster). Crane: drift (lattice). Train: drift (unrequested).",
+   "install": "atlas_districts panel 5 single picture from 0ca7cd9a (interim)",
+   "next_try": "reviews/fixjobs_r145_mexica.json#atlas_districts_p5, scene rewritten (r162_note): district skyline per kit (sawtooth halls, six-row courtyard blocks, one far tower cluster in the rain), flat barges without masts, box-girder gantries, two of four banded, foreigner plain; prompt about 3,176 characters."
+  }
+ ],
+ "approve": [],
+ "interim": [
+  "fj_mexica_arch_t1_2",
+  "fj_mexica_arch_t1_3",
+  "fj_mexica_atlas_health_7",
+  "fj_mexica_atlas_districts_5"
+ ],
+ "keep_interim": {
+  "fj_mexica_lake_water_1": "r160 4b1233a4 stays installed; r161 b8e47fb5 kept in renders/full as a record only"
+ },
+ "retry": [
+  "lake_water_p1",
+  "arch_t1_p2",
+  "arch_t1_p3",
+  "atlas_health_p7",
+  "atlas_districts_p5"
+ ],
+ "retry_batch": null,
+ "register_changes": {
+  "reviews/fixjobs_r146_mexica.json#lake_water_p1": "scene rewritten, r162_note; interim unchanged (r160)",
+  "reviews/fixjobs_r147_mexica.json#arch_t1_p2": "scene rewritten, ornament false, r162_note, interim r161 c74b0348",
+  "reviews/fixjobs_r147_mexica.json#arch_t1_p3": "scene rewritten, ornament false, r162_note, interim r161 c56eb0b7",
+  "reviews/fixjobs_r145_mexica.json#atlas_health_p7": "scene rewritten, r162_note, interim r161 aa095e35",
+  "reviews/fixjobs_r145_mexica.json#atlas_districts_p5": "scene rewritten, r162_note, interim r161 0ca7cd9a"
+ },
+ "canon_changes": [
+  "canon/mexica/core_block.txt: tower line rewritten (proportion, one tone, window grid first); train line removed",
+  "canon/mexica/city_kit.md: L4 dike heights and the closed-gate rule; s.7 core block tower line; s.3 Azcapotzalco frame note",
+  "docs/canon/mexica.md: 'Historical panels (r161)' (amoxtli, tumpline, plated quilt guards, no fringed shawls, 1580s markers, far shore, candid staging)",
+  "docs/08-prompt-lessons.md r161",
+  "docs/02-decisions-log.md r161"
+ ]
+}

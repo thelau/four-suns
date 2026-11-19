@@ -300,3 +300,6 @@ work/r154c_inca/jobs.json: atlas_above_p1 (register r147), try 6, the LAST try o
 
 ## Longhouse Confederacy Visual edition opener (17 Nov 2026)
 work/r153_haud/jobs.json: arch_t2_p9 (register r147), "Onondaga from the hills above the rows", full size, city kit V2 day view from the South Hill; text only, no references. Render first in the next Longhouse batch; it supersedes r145_haud_92 (removed from work/r145_haud_11).
+
+## Batch r161, Cemanahuac (19 Nov 2026)
+Five jobs (GPT Image 2.6; lake_water p1 its fifth try, the other four their first; reviews/qa_r161_mexica.json, ruling_r161_mexica.json, grades_r161_mexica.json). None reaches A-. Four beat the installed panel and are installed as interims, jobs open: arch_t1 p2 (C+, c74b0348), arch_t1 p3 (C+, c56eb0b7), atlas_health p7 (B-, aa095e35), atlas_districts p5 (C+, 0ca7cd9a). lake_water p1 (C+, b8e47fb5: both lock gate pairs open) does not beat the r160 interim (B+, 4b1233a4), which stays. All five stay at the head of reviews/render_queue.json; the expert's rewritten scenes for the next try are already in the registers (`r162_note` in reviews/fixjobs_r145/r146/r147_mexica.json). Build them with work/fixjobs_tool.py, which now writes the photographer head ("One single 16:9 photograph, no caption.") itself.

@@ -35,6 +35,11 @@ if mode=='build':
     head=re.sub(r'2035, [^.]*\.','2035.',p[:p.index('WORLD:')] if 'WORLD:' in p else p[:p.index('PEOPLE')],count=1)
     head=head.replace('plaques show a plain turtle never antlers','vehicle plaques show the white pine only, never a turtle, never antlers')
     if 'CLOTHING RULE:' in head: head=head[:head.index('CLOTHING RULE:')]
+    # 19 Nov 2026 (docs/08 r155, work/r160-r161): photographer-style head, never "hyper-realistic" or a camera brand;
+    # "The Mexica Federation 2035." becomes "The Mexica Federation, 2035." (historic jobs still drop that sentence below)
+    head=re.sub(r'^Hyper-realistic documentary photograph, one single 16:9 frame, no caption\.\s*[^.]*Alexa 35 look\.\s*','One single 16:9 photograph, no caption. ',head)
+    head=re.sub(r'(\w) 2035\.',r'\1, 2035.',head,count=1)
+    assert head.startswith('One single 16:9 photograph, no caption. ') and 'yper-real' not in head and 'Alexa' not in head, head[:160]
     CORE=open(f'canon/{folder}/core_block.txt').read().strip() if os.path.exists(f'canon/{folder}/core_block.txt') else ''
     # evolution and exchange (1 Nov 2026): the ornament sheet governs locally made ornament only; foreigners keep their own patterns
     head=head.replace('Reference image 2 is the ornament sheet: every pattern, border and livery uses only these motifs and colours.','Reference image 2 is the ornament sheet: it governs locally made ornament only; imported and plain items carry none, and foreign residents and guests wear their own patterns, never these motifs.')

@@ -1,0 +1,982 @@
+{
+ "round": "r161",
+ "world": "mexica",
+ "date": "2026-11-19",
+ "model": "openai/gpt-image-2.6-flare",
+ "findings": [
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png)",
+   "check": "forensic",
+   "subject": "whole frame: text, logos, flags, anatomy",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "No letters, numbers, logos or flags at native size (work boat life ring plain, laundry plain). Four workers and three cyclists clean; no seams.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png)",
+   "check": "forensic",
+   "subject": "texture and upscaling",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Crunchy over-sharpened halos on the poplars, towers and canal-front facades; the low fabric behind the canal-front wall is smeared into a painterly mush.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    380
+   ],
+   "correct": "Even fine grain, soft but intact detail into the haze.",
+   "fix": "re-render panel: keep '... mild grain, unretouched raw photograph at ISO 800, no sharpening, no clarity or HDR, no halos'"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png)",
+   "check": "transport",
+   "subject": "lock: gates and water levels",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Near gate leaves stand OPEN against the chamber walls at the lake face, and no closed far gate is visible: the chamber water runs on unbroken under the truss into the dike-foot canal. That canal lies only about 1 m under the crest while the lake lies about 7-8 m under it (lake face wall about 150 px tall against 1.7 m people about 25 px). An open channel between two waters 6 m apart is impossible; canon has the canal about 2 m over the lake. r160 had the near gates correctly closed.",
+   "bbox": [
+    320,
+    330,
+    570,
+    610
+   ],
+   "correct": "Near gate pair closed in the lake face, barge in the chamber at lake level; or near gates open with the far pair closed; the inner canal visibly a few metres down below the crest, only about 2 m above the lake.",
+   "fix": "re-render panel: 'the near steel gates stand CLOSED in the lake face; the far gates stand open in recesses of the inland wall; the chamber water level with the city canal, about two metres above the lake; the canal water lies well below the crest behind a sloping stone inner wall'"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png)",
+   "check": "transport",
+   "subject": "journey: canvas barge and tug",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Barge points away toward the city with the small tug behind it; past the truss it enters the wide dike-foot canal and can turn left under the humped bridge into a side canal (clearance about 4-5 m against the barge roof).",
+   "bbox": [
+    410,
+    330,
+    500,
+    520
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png)",
+   "check": "transport",
+   "subject": "mechanics: steel truss over the chamber",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "The truss stands on steel legs at the INNER edge of the crest, higher than the cycleway; the cycleway at the lake edge stops at railings on both sides of the chamber. Cyclists must cross on the truss, but no ramp or link from the cycleway to the truss deck is visible. Prompt asked 'square piers'; the legs are open steel.",
+   "bbox": [
+    320,
+    340,
+    565,
+    460
+   ],
+   "correct": "The cycleway itself runs straight onto the truss deck at crest level, the truss on square stone piers either side of the chamber (as in r160).",
+   "fix": "re-render panel: 'the cycleway runs straight across the chamber on a plain steel truss at crest level, its ends on square stone piers'"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png)",
+   "check": "transport",
+   "subject": "journey: work boat",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Moored at the lake face on lines; open lake ahead and behind.",
+   "bbox": [
+    700,
+    560,
+    895,
+    620
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png)",
+   "check": "built",
+   "subject": "far towers: material read",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "At native size the red towers show a mottled brick-like skin with white-framed punched windows; with the poplars and grey sky they read as 1970s brick apartment slabs (Beijing / Eastern-bloc). No bronze louvres readable; the turquoise and cream ones read as tiled panel blocks.",
+   "bbox": [
+    175,
+    5,
+    1160,
+    170
+   ],
+   "correct": "Smooth porous red tezontle and red-ochre lime stucco with no visible courses, deep square openings filled with bronze louvres, thin white bands every six floors.",
+   "fix": "re-render panel: add 'smooth red-ochre lime stucco and porous tezontle with no visible courses or joints; deep square openings filled flush with bronze louvres, no glass in view'; NEVER: 'brick, tiled or panel facades'"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png)",
+   "check": "built",
+   "subject": "far towers: form and placement",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Ten towers, straight square prisms, flat roofs with trees, one tone each, no steps, spires or domes; grouped in three loose clusters (2, 3, 4) instead of r160's even scatter. Clusters still thin (two to four, not six to ten).",
+   "bbox": [
+    175,
+    5,
+    1160,
+    170
+   ],
+   "correct": "Clusters of six to ten towers 60-120 m apart.",
+   "fix": "none (expert may ask for denser clusters)"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png)",
+   "check": "built",
+   "subject": "fabric between towers and far haze",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Behind the canal-front wall the carpet is again 2-4 storey houses with small roofs and gardens ('no low houses' ignored); the far haze is filled with generic grey high-rise slabs, not kit towers.",
+   "bbox": [
+    0,
+    100,
+    1280,
+    210
+   ],
+   "correct": "An unbroken carpet of courtyard blocks eight window rows tall to the haze, every far tower red, cream or turquoise.",
+   "fix": "re-render panel: frame-share wording, e.g. 'the band between the canal-front wall and the horizon is ONE continuous sea of flat courtyard-block roofs, all at the same height as the canal-front blocks'"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png)",
+   "check": "built",
+   "subject": "canal-front T2 blocks",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Arcade, dark tezontle lower floor, louvres, roof maize, laundry and solar are right, but the blocks are 4-5 window rows, not 8; one block reads as red brick at native size; the hook-step parapet band is a row of round medallions on the left block and a plain line on the right.",
+   "bbox": [
+    25,
+    200,
+    1230,
+    370
+   ],
+   "correct": "Eight window rows over the arcade, smooth stucco, thin dark band of hook-ended steps under each parapet.",
+   "fix": "re-render panel: count rows 'EIGHT rows of windows stacked above the arcade'"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png)",
+   "check": "built",
+   "subject": "humped footbridge",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Footbridge is a stone segmental ARCH with a voussoir ring; city kit bans arches and asks a gently humped deck on square abutments. Clearance is fine.",
+   "bbox": [
+    320,
+    285,
+    490,
+    330
+   ],
+   "correct": "A gently humped stone deck on square abutments, about 4 m clear.",
+   "fix": "expert to rule; else re-render wording 'flat-soffit humped deck on square abutments, no arch ring'"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png)",
+   "check": "material",
+   "subject": "workers and cyclists",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Four bare-headed workers in reed-green and indigo coveralls doing different things (one kneeling, two talking, one walking); cyclists in plain work clothes.",
+   "bbox": [
+    620,
+    400,
+    920,
+    455
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png)",
+   "check": "nature",
+   "subject": "lake, salt band, trees, weather",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Milky grey-green lake, pale dry salt stain above the waterline, overcast rainy-season light, columnar ahuejotes unevenly spaced with gaps, no eucalyptus. Shadows absent (overcast) and consistent.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png)",
+   "check": "nature",
+   "subject": "inner canal level",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "See transport: the city canal sits nearly at crest height, 6 m above the lake; the dike reads as a narrow wall between two very different waters, and the crest reads about 15 m wide, not 50 m.",
+   "bbox": [
+    0,
+    365,
+    1280,
+    460
+   ],
+   "correct": "Canal water well below the crest, about 2 m above the lake.",
+   "fix": "re-render panel (same sentence as the lock fix)"
+  },
+  {
+   "panel": "fj_mexica_lake_water_1 (renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png)",
+   "check": "photo",
+   "subject": "grade and optics",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Documentary drone look kept (overcast, haze, neutral); but sharpening halos, flat grey-green grade and the poplar row give an Eastern-bloc mood. Towers at frame edges lean outward (true for 25 degree tilt, acceptable).",
+   "bbox": null,
+   "correct": "Neutral overcast with soft natural detail and a little warmth in the stucco.",
+   "fix": "re-render panel: 'no sharpening halos'; keep the camera sentence"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_2 (renders/full/c74b0348-b933-497a-aafa-077e8da49651.png)",
+   "check": "forensic",
+   "subject": "text and pseudo-script",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Huipil yokes of both front women carry dense black curl-and-block shapes that read as pseudo-glyphs at native size; attic frieze itself is a clean xicalcoliuhqui (stepped band ending in a spiral hook).",
+   "bbox": [
+    260,
+    280,
+    520,
+    330
+   ],
+   "correct": "Yoke carries one plain chevron or eye band.",
+   "fix": "re-render panel: 'yokes plain or one chevron band, no letter-like marks'"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_2 (renders/full/c74b0348-b933-497a-aafa-077e8da49651.png)",
+   "check": "forensic",
+   "subject": "clones",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The two women at front left are clones: same face shape, same huipil, same red fringed sash, same two buns with gold rings, same egg basket; the porters behind repeat one young male face and haircut.",
+   "bbox": [
+    255,
+    200,
+    560,
+    670
+   ],
+   "correct": "Each woman a different age, build, huipil colour and carried load.",
+   "fix": "re-render panel: name each figure ('a grey-haired woman of 60 in an indigo huipil carrying a jar on her head; a girl of 15 ...')"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_2 (renders/full/c74b0348-b933-497a-aafa-077e8da49651.png)",
+   "check": "forensic",
+   "subject": "anatomy and objects",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Hands and feet clean. The front porter also grips a loose short stick in his left hand (second pole fragment) that serves nothing.",
+   "bbox": [
+    905,
+    480,
+    950,
+    540
+   ],
+   "correct": "Free hand empty or on the tumpline.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_2 (renders/full/c74b0348-b933-497a-aafa-077e8da49651.png)",
+   "check": "transport",
+   "subject": "dugout canoes",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Dugouts afloat along the causeway, loaded with cotton bales; plausible for the 1580s.",
+   "bbox": [
+    0,
+    480,
+    1280,
+    700
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_2 (renders/full/c74b0348-b933-497a-aafa-077e8da49651.png)",
+   "check": "built",
+   "subject": "gatehouse form",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Flat-roofed post-and-lintel gate, red tezontle and white stucco, one flat lintel over the passage, guard rooms with square doors either side, low plain stone base, painted red-and-black hook frieze on the attic; no merlons, towers or arches (the installed panel's merlon fortress is gone).",
+   "bbox": [
+    80,
+    0,
+    1200,
+    450
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_2 (renders/full/c74b0348-b933-497a-aafa-077e8da49651.png)",
+   "check": "built",
+   "subject": "background city",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Across the lake at left stands a white stepped, tiered tower with a crenellated top (reads as an Indian or Mediterranean temple tower; a stepped form outside the precinct), over a white Mediterranean harbour town; right background white blocks with red roofs and a white tower read Spanish or Greek coast.",
+   "bbox": [
+    0,
+    220,
+    80,
+    330
+   ],
+   "correct": "A low lake city of flat-roofed white-stucco and red-tezontle courtyard houses, with at most the distant Templo Mayor in its true place.",
+   "fix": "re-render panel: 'across the water a low city of flat-roofed white and red courtyard houses, every roof flat, no towers'; NEVER: 'white towers, domes, red tile roofs'"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_2 (renders/full/c74b0348-b933-497a-aafa-077e8da49651.png)",
+   "check": "material",
+   "subject": "porters' carrying method",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Prompt asked porters with tumplines; every porter carries a huge bale lashed to a wooden pole over one shoulder. The tumpline (mecapalli) on the forehead, with a frame (cacaxtli), is the attested Mesoamerican carry; the pole-carry reads as Asian or generic.",
+   "bbox": [
+    680,
+    150,
+    990,
+    720
+   ],
+   "correct": "Bale on the back on a wooden frame, held by a broad strap across the forehead, hands free or steadying the strap.",
+   "fix": "re-render panel: 'each porter carries a bale on a light wooden back-frame held by a broad cloth strap across his forehead, head bent slightly forward; no poles'"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_2 (renders/full/c74b0348-b933-497a-aafa-077e8da49651.png)",
+   "check": "material",
+   "subject": "guards: floral fringed shawl and spears",
+   "verdict": "QUESTION",
+   "severity": "major",
+   "what": "Right guard (male face, female two-bun hair) wears a fringed shawl with big cabbage-rose medallions, an our-world Mexican rebozo / mantón de Manila read; both guards hold iron-tipped spears (prompt asked no guards). In this world Chinese embroidered silk is plausible by the 1580s, but this reads as our colonial Mexico.",
+   "bbox": [
+    1030,
+    230,
+    1150,
+    460
+   ],
+   "correct": "Guards in quilted cotton with a plain staff; no floral fringed shawls.",
+   "fix": "expert to rule; else re-render: 'two guards in plain quilted cotton tunics holding plain staffs; no floral or fringed shawls'"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_2 (renders/full/c74b0348-b933-497a-aafa-077e8da49651.png)",
+   "check": "material",
+   "subject": "1580s dress and period markers",
+   "verdict": "QUESTION",
+   "severity": "major",
+   "what": "Men: shoulder-length hair with fringe, cream mantle knotted at one shoulder (good) but knee-length tunics and Roman-gladiator laced sandals. Women: huipil with a fringed red sash; two buns (accepted reading of two raised twists). Nothing shows 60 years of exchange (no Chinese silk, iron, junk-rigged boat): the scene reads as a 1519 reconstruction, i.e. a 1500s original.",
+   "bbox": null,
+   "correct": "One or two 1580s markers in plain sight: a Chinese silk bale or blue-and-white jar among the cotton, an iron-shod digging stick, a junk-rigged lake boat in the distance.",
+   "fix": "re-render panel: add 'among the cargo a few bales wrapped in Chinese blue cloth and a blue-and-white porcelain jar; far out on the lake one small junk-rigged boat with a battened sail'"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_2 (renders/full/c74b0348-b933-497a-aafa-077e8da49651.png)",
+   "check": "nature",
+   "subject": "lake, sky, mountains",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Clear dry-season sky over the lake and the western sierra; shadows consistent (sun high, slightly right). Saturated blue sky.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_2 (renders/full/c74b0348-b933-497a-aafa-077e8da49651.png)",
+   "check": "photo",
+   "subject": "period medium and staging",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Medium is a photograph as asked, not a painting, but a staged hyper-real costume-drama still: posed figures walking at the lens in a symmetric axis, HDR crunch, saturated sky, spotless costumes. Reads as a modern reenactment, not a documentary moment.",
+   "bbox": null,
+   "correct": "An off-axis candid moment on the causeway, mixed loads and ages, dust and wear, softer contrast.",
+   "fix": "re-render panel: 'candid off-axis photograph from beside the causeway, people at work not looking at the camera, dusty worn cloth, natural soft contrast, no HDR'"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_3 (renders/full/c56eb0b7-888e-4c20-aa67-60d40f87e748.png)",
+   "check": "forensic",
+   "subject": "frieze reads as a glyph row",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Top frieze row is a line of SEPARATE dark spiral icons (musical-note or 'J' shapes) between colour steps; city kit r151f: separate icons read as glyphs. The lower band (continuous red and turquoise hook-steps) is fine.",
+   "bbox": [
+    0,
+    0,
+    620,
+    90
+   ],
+   "correct": "One continuous running hook fret rising from one unbroken base line.",
+   "fix": "re-render panel: 'one continuous running hook band, steps and hooks joined on one unbroken base line, never separate icons'"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_3 (renders/full/c56eb0b7-888e-4c20-aa67-60d40f87e748.png)",
+   "check": "forensic",
+   "subject": "pseudo-text on hems",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Mantle bands on the standing official and the scribe carry curls that read as letters ('G', 'e', 'S') at native size.",
+   "bbox": [
+    230,
+    190,
+    390,
+    470
+   ],
+   "correct": "Chevron and eye bands only.",
+   "fix": "re-render panel: 'hem bands only chevrons and round eyes, no letter-like marks'"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_3 (renders/full/c56eb0b7-888e-4c20-aa67-60d40f87e748.png)",
+   "check": "forensic",
+   "subject": "anatomy",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Hands and feet clean; no merged figures.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_3 (renders/full/c56eb0b7-888e-4c20-aa67-60d40f87e748.png)",
+   "check": "transport",
+   "subject": "transport",
+   "verdict": "n/a",
+   "severity": null,
+   "what": "No vehicles in frame.",
+   "bbox": null,
+   "correct": "",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_3 (renders/full/c56eb0b7-888e-4c20-aa67-60d40f87e748.png)",
+   "check": "built",
+   "subject": "tecpan palace form",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Long flat-roofed court buildings, deep colonnade of square piers with flat lintels, red base, white stucco, garden court with a water channel; no merlons, towers, arches or cypress (the installed panel's crenellated fortress is gone). Top-left wing shows a small set-back attic, and the painted frieze covers most of the upper wall on both wings.",
+   "bbox": [
+    0,
+    0,
+    1280,
+    400
+   ],
+   "correct": "Same, with the frieze as one band and no set-back attic.",
+   "fix": "none (minor)"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_3 (renders/full/c56eb0b7-888e-4c20-aa67-60d40f87e748.png)",
+   "check": "material",
+   "subject": "scribe's screenfold",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The 'screenfold' is three rigid wooden picture frames hinged together, held like a book; reads as a folding frame or album, not an amate or hide screenfold.",
+   "bbox": [
+    860,
+    400,
+    980,
+    490
+   ],
+   "correct": "A long strip of white-gessoed amate folded zig-zag, open across both hands, painted pages, no frames.",
+   "fix": "re-render panel: 'a long zig-zag folded strip of white-gessoed bark paper, several narrow pages open across his lap, no frames, no covers'"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_3 (renders/full/c56eb0b7-888e-4c20-aa67-60d40f87e748.png)",
+   "check": "material",
+   "subject": "floral fringed shawl",
+   "verdict": "QUESTION",
+   "severity": "major",
+   "what": "Right woman wears a fringed shawl with big cabbage-rose medallions (mantón de Manila / rebozo read, our-world colonial Mexico), the same object as in arch_t1_2. A Chinese silk peony shawl could arrive by 1600 in this world, but this reads as our timeline.",
+   "bbox": [
+    1060,
+    160,
+    1220,
+    550
+   ],
+   "correct": "Cotton mantle or huipil with the world's own bands; if Chinese silk, a plain-cut silk jacket.",
+   "fix": "expert to rule; else re-render: 'no floral or fringed shawls'"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_3 (renders/full/c56eb0b7-888e-4c20-aa67-60d40f87e748.png)",
+   "check": "material",
+   "subject": "period markers (1600s)",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Evolution is visible: a quilted cotton tunic plated with metal (canon plated quilt of the 1580s), a quilted jacket and trousers of Chinese cut with a metal buckle, a fibre cape and carrying frame on a porter. All men share one fringed bob and all wear Roman-gladiator laced sandals.",
+   "bbox": [
+    40,
+    180,
+    900,
+    620
+   ],
+   "correct": "Same markers; varied hair (older men, a topknot) and plain tie sandals.",
+   "fix": "none (minor)"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_3 (renders/full/c56eb0b7-888e-4c20-aa67-60d40f87e748.png)",
+   "check": "nature",
+   "subject": "light, trees, garden",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Clear dry light, consistent shadows; tall upright ahuejote-like trees; water channel and shrubs plausible.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_arch_t1_3 (renders/full/c56eb0b7-888e-4c20-aa67-60d40f87e748.png)",
+   "check": "photo",
+   "subject": "staging",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Seven figures stand in a spaced line facing the camera, like a costume catalogue or casting call; nobody does anything except the scribe; saturated, crisp, HDR look.",
+   "bbox": null,
+   "correct": "Officials in conversation walking the colonnade, the scribe painting for one of them, others crossing the court, nobody looking at the lens.",
+   "fix": "re-render panel: 'candid photograph, officials in conversation under the colonnade, a scribe painting at a low stand for an official, nobody facing the camera'"
+  },
+  {
+   "panel": "fj_mexica_atlas_health_7 (renders/full/aa095e35-a893-423a-84e5-106a78587188.png)",
+   "check": "forensic",
+   "subject": "text and pseudo-script",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "First-aid case plain white, no cross (PASS). Hem bands on the seated turquoise-and-cream girl read as a row of letter 'C's at native size.",
+   "bbox": [
+    0,
+    560,
+    110,
+    620
+   ],
+   "correct": "Hook-step and eye band with no letter-like marks.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": "fj_mexica_atlas_health_7 (renders/full/aa095e35-a893-423a-84e5-106a78587188.png)",
+   "check": "forensic",
+   "subject": "clones",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "The two carrying girls (cream left, grey right) share one face and one bun; seated boys repeat one face.",
+   "bbox": [
+    355,
+    140,
+    1130,
+    700
+   ],
+   "correct": "Four children of clearly different faces and builds.",
+   "fix": "re-render panel: name builds and faces"
+  },
+  {
+   "panel": "fj_mexica_atlas_health_7 (renders/full/aa095e35-a893-423a-84e5-106a78587188.png)",
+   "check": "transport",
+   "subject": "elevated train (support and guidance)",
+   "verdict": "QUESTION",
+   "severity": "major",
+   "what": "The core block put a train in a frame that did not ask for one: a metro sits on a flat concrete viaduct deck behind a parapet; no straddle beam or rails visible along its length; single round piers, not paired square tezontle-clad piers.",
+   "bbox": [
+    630,
+    110,
+    1280,
+    290
+   ],
+   "correct": "No train (not in the scene) or a straddle car wrapping a visible beam on paired square piers.",
+   "fix": "re-render panel: drop the core block's train line (r157 lesson) or 'no train or viaduct in view'"
+  },
+  {
+   "panel": "fj_mexica_atlas_health_7 (renders/full/aa095e35-a893-423a-84e5-106a78587188.png)",
+   "check": "transport",
+   "subject": "journey: train",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Viaduct runs out of frame right and behind the portico roof left; no dead end visible.",
+   "bbox": [
+    630,
+    110,
+    1280,
+    290
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_health_7 (renders/full/aa095e35-a893-423a-84e5-106a78587188.png)",
+   "check": "transport",
+   "subject": "mechanics: viaduct and red tower",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Below the viaduct the red tower continues as a narrower red pier, so the tower appears to stand on (or be pierced by) the viaduct.",
+   "bbox": [
+    930,
+    0,
+    1075,
+    330
+   ],
+   "correct": "Tower stands clear behind the viaduct with its full width to the ground.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": "fj_mexica_atlas_health_7 (renders/full/aa095e35-a893-423a-84e5-106a78587188.png)",
+   "check": "built",
+   "subject": "towers",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "All background towers are windowless (one or two slits at most), two-tone (turquoise top floors on red bodies, turquoise bands on cream) and brick-textured; the centre red one reads as a brick chimney. Breaks the kit: every tower wall shows its window grid; one tone per tower.",
+   "bbox": [
+    640,
+    0,
+    1280,
+    260
+   ],
+   "correct": "Broad square towers, one tone each, every face a regular grid of small square windows with bronze louvres, white bands.",
+   "fix": "re-render panel: add 'every tower wall, near or far, shows its regular grid of small square windows; one tone per tower'"
+  },
+  {
+   "panel": "fj_mexica_atlas_health_7 (renders/full/aa095e35-a893-423a-84e5-106a78587188.png)",
+   "check": "built",
+   "subject": "portico and school",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Deep flat-roofed portico of square red tezontle piers with one cream band; low stucco classrooms beyond. Piers clean (the installed panel's letter-like pier bands are gone).",
+   "bbox": [
+    0,
+    0,
+    640,
+    400
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_health_7 (renders/full/aa095e35-a893-423a-84e5-106a78587188.png)",
+   "check": "material",
+   "subject": "casting against the prompt",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Thin boy reed-green with frog toggles (PASS); girl left cream quilted with two buns (PASS). Heavy boy is average build and his navy jacket carries a wide hook band at the hem, not plain; grey girl wears a toggled jacket, not a rain shell, with a banded skirt; white athletic sneakers on the left girl, not Canton cloth shoes. One pole, not two.",
+   "bbox": [
+    355,
+    140,
+    1130,
+    700
+   ],
+   "correct": "As cast in the prompt.",
+   "fix": "re-render panel"
+  },
+  {
+   "panel": "fj_mexica_atlas_health_7 (renders/full/aa095e35-a893-423a-84e5-106a78587188.png)",
+   "check": "material",
+   "subject": "teacher's jacket",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Teacher wears a quilted robe with a crossed V collar over a white shirt collar: the kimono / samue drift flagged in r157 and r159, not a standing-collar wrap jacket.",
+   "bbox": [
+    110,
+    240,
+    310,
+    590
+   ],
+   "correct": "Charcoal jacket with a closed standing band collar, opening on the centre line with small toggles.",
+   "fix": "re-render panel: 'closed band collar, opening on the centre line, edges meeting without overlap, four small toggles'"
+  },
+  {
+   "panel": "fj_mexica_atlas_health_7 (renders/full/aa095e35-a893-423a-84e5-106a78587188.png)",
+   "check": "nature",
+   "subject": "overcast light, trees",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Overcast light consistent; broadleaf trees, no eucalyptus.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_health_7 (renders/full/aa095e35-a893-423a-84e5-106a78587188.png)",
+   "check": "photo",
+   "subject": "realism",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Believable documentary moment, natural poses, varied ages; slight HDR crunch on faces.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_districts_5 (renders/full/0ca7cd9a-bd52-4eef-9c07-2240975c59b2.png)",
+   "check": "forensic",
+   "subject": "text, logos, flags",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "No letters, numbers, logos or flags on crates, tarps, crane, ship or train at native size.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_districts_5 (renders/full/0ca7cd9a-bd52-4eef-9c07-2240975c59b2.png)",
+   "check": "forensic",
+   "subject": "rain physics",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Rain streaks, wet sheen and lamp reflections agree; faces lit warm from front-left by an unseen source, a little HDR.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_districts_5 (renders/full/0ca7cd9a-bd52-4eef-9c07-2240975c59b2.png)",
+   "check": "transport",
+   "subject": "elevated train (support and guidance)",
+   "verdict": "QUESTION",
+   "severity": "major",
+   "what": "A metro car rides on a flat viaduct deck behind a parapet; no straddle beam or rails visible; single piers, not paired square tezontle-clad piers.",
+   "bbox": [
+    920,
+    105,
+    1200,
+    165
+   ],
+   "correct": "A straddle car wrapping a visible beam on paired square piers, or two rails visible under the car.",
+   "fix": "re-render panel: 'the train straddles a visible concrete beam on paired square red stone piers' or leave it out"
+  },
+  {
+   "panel": "fj_mexica_atlas_districts_5 (renders/full/0ca7cd9a-bd52-4eef-9c07-2240975c59b2.png)",
+   "check": "transport",
+   "subject": "journey: train and viaduct",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Viaduct runs out of frame right and on behind the crane at left.",
+   "bbox": [
+    480,
+    120,
+    1280,
+    280
+   ],
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_districts_5 (renders/full/0ca7cd9a-bd52-4eef-9c07-2240975c59b2.png)",
+   "check": "transport",
+   "subject": "gantry crane",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "A tall diagonal-braced steel gantry running out of the top of the frame, not 'low plain grey'; load hung on a hook, plausible.",
+   "bbox": [
+    60,
+    0,
+    500,
+    260
+   ],
+   "correct": "Low plain grey box-girder gantry, its top inside the frame.",
+   "fix": "re-render panel: 'low box-girder gantry cranes, their tops well inside the frame'"
+  },
+  {
+   "panel": "fj_mexica_atlas_districts_5 (renders/full/0ca7cd9a-bd52-4eef-9c07-2240975c59b2.png)",
+   "check": "transport",
+   "subject": "vessels",
+   "verdict": "QUESTION",
+   "severity": "minor",
+   "what": "Dark-hulled ship with a white wheelhouse and a light mast reads as a conventional diesel coaster; no electric or composite cue.",
+   "bbox": [
+    975,
+    170,
+    1280,
+    380
+   ],
+   "correct": "Electric barge with a low composite hull and solar roof.",
+   "fix": "expert to rule"
+  },
+  {
+   "panel": "fj_mexica_atlas_districts_5 (renders/full/0ca7cd9a-bd52-4eef-9c07-2240975c59b2.png)",
+   "check": "built",
+   "subject": "towers",
+   "verdict": "FAIL",
+   "severity": "critical",
+   "what": "Squat cubes as wide as tall, windowless, brick-textured and two-tone (turquoise block on red block); the left one's turquoise upper block is set back from its red base, a stepped/tiered read; they rise straight from the port with no courtyard fabric. Breaks the kit on window grid, proportion, one tone and stepped base at once.",
+   "bbox": [
+    540,
+    0,
+    1240,
+    280
+   ],
+   "correct": "Broad square towers about three times as tall as wide, one tone each, window grid with louvres on every face, rising out of courtyard blocks behind the port, softened by rain haze.",
+   "fix": "re-render panel: paste the far-view tower sentence and 'one tone per tower'; 'fading into rain haze behind six-storey courtyard blocks'"
+  },
+  {
+   "panel": "fj_mexica_atlas_districts_5 (renders/full/0ca7cd9a-bd52-4eef-9c07-2240975c59b2.png)",
+   "check": "material",
+   "subject": "foreign crane hand in host ornament",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "The Maynila crane hand (rain shell, brimless cap) wears trousers with the Mexica hook-step and eye hem band: a foreigner in the host's ornament (docs/03).",
+   "bbox": [
+    735,
+    180,
+    915,
+    640
+   ],
+   "correct": "Plain work trousers or a Maynila woven-border pattern.",
+   "fix": "re-render panel: 'the Maynila crane hand in plain grey work trousers, no bands'"
+  },
+  {
+   "panel": "fj_mexica_atlas_districts_5 (renders/full/0ca7cd9a-bd52-4eef-9c07-2240975c59b2.png)",
+   "check": "material",
+   "subject": "ornament dose",
+   "verdict": "FAIL",
+   "severity": "major",
+   "what": "Every foreground figure (6 of 6, including the 'plain undyed vest' man and the PPE coveralls) carries the same hook-step-and-eye hem band; canon asks many things plain (at least 30 % dose 0).",
+   "bbox": [
+    50,
+    160,
+    1170,
+    690
+   ],
+   "correct": "Half the figures in plain work clothes, one band on two or three.",
+   "fix": "re-render panel: give a share ('only two of the five wear a hem band')"
+  },
+  {
+   "panel": "fj_mexica_atlas_districts_5 (renders/full/0ca7cd9a-bd52-4eef-9c07-2240975c59b2.png)",
+   "check": "material",
+   "subject": "casting and props",
+   "verdict": "PASS",
+   "severity": "minor",
+   "what": "Heavy man rust coveralls with reflective stripes (L), woman with high bun in glossy black padded jacket over indigo coveralls with palm mirror (H), old man in undyed vest and rubber boots (N), woman with blue-and-white porcelain basket; rice sacks, porcelain crates under tarps, rope coils in puddles. The old man's disc-topped staff reads like a round road-sign paddle on a quay.",
+   "bbox": [
+    60,
+    40,
+    230,
+    630
+   ],
+   "correct": "As rendered; staff plain at a port.",
+   "fix": "none (minor)"
+  },
+  {
+   "panel": "fj_mexica_atlas_districts_5 (renders/full/0ca7cd9a-bd52-4eef-9c07-2240975c59b2.png)",
+   "check": "nature",
+   "subject": "drizzle at dusk",
+   "verdict": "PASS",
+   "severity": null,
+   "what": "Wet dusk, light rain, sodium lamps; consistent.",
+   "bbox": null,
+   "correct": "As rendered.",
+   "fix": "none"
+  },
+  {
+   "panel": "fj_mexica_atlas_districts_5 (renders/full/0ca7cd9a-bd52-4eef-9c07-2240975c59b2.png)",
+   "check": "photo",
+   "subject": "staging and grade",
+   "verdict": "FAIL",
+   "severity": "minor",
+   "what": "Five figures spread in a line toward the camera, glossy HDR wet look, saturated towers not hazed by the rain.",
+   "bbox": null,
+   "correct": "Stevedores at work, some backs to camera, towers softened in the drizzle.",
+   "fix": "re-render panel: 'candid, stevedores working, towers grey-soft in the rain'"
+  }
+ ],
+ "scores": {
+  "lake_water_1": {
+   "realism": 6.5,
+   "rules": 5,
+   "note": "Skyline clustering better than r160; lock now physically wrong (open gates, canal 6 m over the lake), towers still read brick, low fabric and grey haze slabs."
+  },
+  "arch_t1_2": {
+   "realism": 6,
+   "rules": 5,
+   "note": "Gatehouse itself on brief; Mediterranean background with a tiered white tower, pole carry not tumpline, cloned women, reads as a 1519 reconstruction."
+  },
+  "arch_t1_3": {
+   "realism": 5.5,
+   "rules": 6,
+   "note": "Palace architecture on brief; glyph-like frieze row, framed-panel screenfold, rose shawl, catalogue line-up."
+  },
+  "atlas_health_7": {
+   "realism": 7,
+   "rules": 5,
+   "note": "Good drill moment; windowless two-tone brick towers, unrequested train on a deck, teacher in crossed-V robe."
+  },
+  "atlas_districts_5": {
+   "realism": 6,
+   "rules": 4,
+   "note": "Port content right; towers squat windowless two-tone cubes with a step, foreigner in host ornament, everyone banded."
+  }
+ },
+ "period_reading": {
+  "arch_t1_2": "Photograph (as prompted), not painted or illustrated; a staged costume-drama still. Content reads as a 1519 reconstruction: no visible post-1520 marker except iron spear points.",
+  "arch_t1_3": "Photograph, staged catalogue line-up. Shows some 1600s evolution (plated quilt, Chinese-cut quilted jacket and trousers, buckle, peony shawl), so it does not read purely as a 1500s original."
+ },
+ "better_than_installed": {
+  "arch_t1_2": "yes (installed p2 has merlon towers on the gate)",
+  "arch_t1_3": "yes (installed p3 is a crenellated fortress)",
+  "atlas_health_7": "yes (installed p7 has spires, stepped towers and letter-like pier bands)",
+  "atlas_districts_5": "yes (installed p5 has a white stepped pyramid and stepped towers)",
+  "lake_water_1": "mixed against the r160 interim: better skyline clustering, worse lock physics (r160 near gates closed, truss carried the cycleway); expert to choose"
+ },
+ "departures_from_baseline_ranked": [
+  {
+   "rank": 1,
+   "panel": "fj_mexica_arch_t1_3 (renders/full/c56eb0b7-888e-4c20-aa67-60d40f87e748.png)",
+   "why": "catalogue line-up of posed figures, crisp saturated HDR; furthest from the neutral documentary baseline"
+  },
+  {
+   "rank": 2,
+   "panel": "fj_mexica_arch_t1_2 (renders/full/c74b0348-b933-497a-aafa-077e8da49651.png)",
+   "why": "symmetric costume-drama staging, saturated sky, HDR crunch"
+  },
+  {
+   "rank": 3,
+   "panel": "fj_mexica_atlas_districts_5 (renders/full/0ca7cd9a-bd52-4eef-9c07-2240975c59b2.png)",
+   "why": "glossy HDR wet-dusk look, saturated towers not hazed by rain"
+  },
+  {
+   "rank": 4,
+   "panel": "fj_mexica_lake_water_1 (renders/full/b8e47fb5-1815-465f-9536-e974fb698b3f.png)",
+   "why": "on the documentary baseline but with sharpening halos and an Eastern-bloc grey mood"
+  },
+  {
+   "rank": 5,
+   "panel": "fj_mexica_atlas_health_7 (renders/full/aa095e35-a893-423a-84e5-106a78587188.png)",
+   "why": "closest to baseline; slight face crunch"
+  }
+ ],
+ "verdict_per_panel": {
+  "lake_water_1": "re-render (lock gates and canal level major; brick-read towers and low fabric major); expert may keep r160 as interim",
+  "arch_t1_2": "install as interim (beats installed); re-render for tumplines, background city, clones",
+  "arch_t1_3": "install as interim; re-render for glyph-row frieze, screenfold, staging; expert to rule on the rose shawl",
+  "atlas_health_7": "install as interim; re-render for towers (windows, one tone), drop train, teacher collar",
+  "atlas_districts_5": "install as interim; re-render for towers (critical), foreigner ornament, ornament dose"
+ },
+ "counts_per_check": {
+  "forensic": {
+   "PASS": 5,
+   "FAIL": 7,
+   "QUESTION": 0,
+   "n/a": 0
+  },
+  "transport": {
+   "PASS": 5,
+   "FAIL": 2,
+   "QUESTION": 5,
+   "n/a": 1
+  },
+  "built": {
+   "PASS": 4,
+   "FAIL": 6,
+   "QUESTION": 1,
+   "n/a": 0
+  },
+  "material": {
+   "PASS": 3,
+   "FAIL": 6,
+   "QUESTION": 3,
+   "n/a": 0
+  },
+  "nature": {
+   "PASS": 5,
+   "FAIL": 1,
+   "QUESTION": 0,
+   "n/a": 0
+  },
+  "photo": {
+   "PASS": 1,
+   "FAIL": 4,
+   "QUESTION": 0,
+   "n/a": 0
+  }
+ }
+}

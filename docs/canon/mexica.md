@@ -871,3 +871,14 @@ Every 2035 photograph is a documentary photograph: eye height or a named drone h
 
 ## Uniform marks and the jaguar kit (18 Nov 2026, Mexica keeper, r157) [I]
 No uniform carries a badge, patch, name tape or printed mark (NO TEXT; rank and role show by vest colour, one plain stripe and the staff). Jaguar order in pictures: a thick quilted cotton armour vest with diamond stitching in an irregular broken camouflage of ochre, tan and dark-brown patches (never rosettes or a printed animal skin), closed to the collar, no trim; dark-brown field shirt; field trousers in the same camouflage; a smooth matte dark-brown brimless helmet shaped like a rounded cap with a short chin strap; hair in a low knot; no weapon in view. Posts above the capital stand in the Ajusco pine forest (a lookout, not a base: no bases in the capital).
+
+## Historical panels (19 Nov 2026, Mexica keeper, r161) [A attested, I invented]
+Binding for the architecture and wardrobe timelines (arch_t1, arch_t2, ward_t1, ward_t2) and any pre-1900 frame.
+- **Books:** the period book (amoxtli) is a long strip of white-gessoed amate or deerskin folded zig-zag like a fan, read open across a lap or a low stand [A]; printed screenfolds from the 1580s keep that form [I]. Never write "screenfold" alone in a pre-1900 prompt: it draws the 2035 device (hinged leaves) or framed panels.
+- **Carrying:** porters carry on a wooden back-frame (cacaxtli) held by a broad strap across the forehead (mecapalli) [A]; never shoulder poles (an Asian read). Describe the construction; the word "tumpline" alone was not drawn.
+- **Guards of the 1580s-1600s:** quilted cotton armour sewn with small iron plates (the plated quilt, canon 1580s) and a plain staff at ceremonial gates [I].
+- **Markers by date** (identity test: nothing reads as a 1500s original): from the 1540s Chinese iron tools and blue-and-white porcelain; 1580s plated quilts, Chinese indigo cloth in the cargo, junk rigs on ocean ships only (the lake keeps canoes); 1650s China-trade silk cut as mantles. Never a fringed floral shawl (rebozo / mantón de Manila, our colonial Mexico), at any date.
+- **Dress details:** men in loincloth and mantle knotted at one shoulder; flat sandals tied at the ankle, never laced up the shin; hair varied by age (fringed bob, grey topknot).
+- **Far shore:** the lake city before 1700 is low, flat-roofed white and red courtyard houses; say so, or GPT fills the far shore with a Mediterranean town and a tiered white tower.
+- **Staging:** a candid documentary moment, camera off axis, people working and not facing the lens, dust and wear; never a line-up or a symmetric costume-drama still.
+- **References:** historical architecture panels go without the ornament sheet ("ornament": false, as r151); the one painted band is written in words as a continuous fret on one base line.
