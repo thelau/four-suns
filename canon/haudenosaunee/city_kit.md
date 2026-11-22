@@ -73,6 +73,21 @@ Storeys at 3.3 m. Roof heights (ridge) per district from city_plan.json.
   a garden court (knee-high Three Sisters hills, laundry, children). Narrow north-south lanes cross every 150 m. All
   ridges in a district stand at one height; from any height the city reads as long parallel lines of rounded ridges to
   the horizon.
+- **ROW FIELDS: the rows do NOT fill the city (density rule; confirmed by Laurent 22 Nov 2026).** The 30 m street and
+  court grammar above holds only INSIDE a row field. Rows stand in **row fields of about 6 to 9 parallel rows** (46 m
+  from one row to the next: a 16 m block plus a 30 m gap), and row fields are separated by **east-west clan-field
+  strips** about 3 to 6 row-pitches wide (140-280 m): orchards, garden fields, playing fields, woodlots. Everything runs
+  one direction (east-west), so from any height the far city still reads as level ridges to the haze; from above, the
+  strips read as long green bands between the fields, never as a patchwork or as farmland round scattered blocks.
+  Numbers: 1.6 M people on 180 km2 (8,900/km2) live in about 26,000 clan houses (about 60 people each, one per
+  floor above the stone ground floor; a long block of two longhouses end to end holds two per floor); with about 8,000
+  more upper floors of offices, schools and workshops (about a quarter) that is **about 9,600 blocks**, about a fifth
+  of them long (240-320 m), about 1,480 km of block in all (the confirmed layout count was 9,562; the drone pass of
+  22 Nov closed one over-wide South Hill strip, 9,664). Rows 46 m apart over every district would mean about 22,600 blocks and over 5 M people.
+  **Each district's share of its land in row fields follows its population:** Council Fire all it can hold; Long Market
+  about two thirds; Lake End, Salt Springs and South Hill about 60 %; Eastern, Western and Creek Valley Rows about half;
+  West Shore Works and Outlet Rows about 40 %. Never write "rows 30 m apart to the horizon" or "block after block" for
+  a whole district; write "row fields of long parallel blocks between green clan-field strips, all running one way".
 
 **H2 The Grand Council hall (the Council fire house; one building).**
 - About 110 m long, 26 m wide, 14 m to the ridge, on the council ground at about +0.2, -0.2 km (section 4).
@@ -220,6 +235,22 @@ blocks with level ridges, rising gently toward the South Hill on the horizon (9 
 (5.5-6.4 km) the dark crowns of the grove above the roofs; far left the edge of the Long Market rows; right, the Western
 Rows along the south-west shore. Open water everywhere in the foreground. Overcast, or afternoon light from the right.
 
+**V4 Drone length view (22 Nov 2026, keeper; confirmed viewpoint request by Laurent 22 Nov): 300 m over the South
+Hill rows at about +2.6, -2.05 km, looking west-north-west (293 deg), 11 deg down, 52 deg horizontal field (about a
+35 mm lens), level horizon about 17 % down the frame; the Visual edition opener candidate.** It looks ALONG the
+one-direction rows, so the length shows: the nearest row field fills the lower left and the bottom, its rows (about
+0.6-1 km out) showing the stone ground floor, three timber window rows and three gallery rails; the rows run away to a
+vanishing point left of centre and on to the haze, row fields and green clan-field strips alternating to the horizon.
+Right of centre at about 2.1 km the white-pine grove: a dark closed mass of under-canopy with old pines standing out of
+it in uneven groups; just beyond it and above it in the frame the Grand Council hall alone on the mown council ground
+(about 3 km, a long low capsule roof, about a fortieth of the frame wide); top right the lake band (4.6-12 km) with rows
+on both shores and no island; the corridor greenway crossing the frame in the middle distance. The tower is NOT in
+frame and is never named; no ridge hoods, smoke or chimneys at this distance (V2 try 7 rule). Sun from about 125 deg
+behind the camera's left shoulder. Sensitivity: the drone keeps off the grove and the council ground (at least about
+1.7 km from the grove's edge here), never flies over them and never looks down into the clearing; the grove's own
+crowns close the clearing off from this height (a camera nearer than about 1.4 km from the grove centre at 300 m would
+see into it: not allowed). Layout: work/haud_aerial_ref/haud_drone_length.png.
+
 **Street level (S): an east-west tram street.** Blocks run lengthwise along the street, their long walls and galleries
 facing it; the street recedes to a vanishing point of the same blocks and ridges; trees of the greenway, the tram on its
 rails, lantern posts. From a cross lane the rounded gable ends repeat in a rhythm, one bead line each.
@@ -298,7 +329,8 @@ the full dimension table). Binding for pictures; city_plan.json numbers are unch
   city_plan's 16-17 m for South Hill, Creek Valley and Outlet Rows are rounded map values (a 4-storey wall with a 4 m
   rise cannot ridge at 16 m). Window rows: one per storey (4 storeys = four rows); gallery rails: one per timber floor
   (4 storeys = three rails over the stone floor).
-- **Row fields (density).** 1.6 M in 26,000 clan houses at 8,900/km2 on 180 km2 cannot fill every district with rows
+- **Row fields (density)** — now the binding H1 rule above (confirmed by Laurent 22 Nov 2026). 1.6 M in 26,000 clan
+  houses at 8,900/km2 on 180 km2 cannot fill every district with rows
   46 m apart (that grammar gives about 22,600 blocks, over 5 M people). Rows therefore stand in ROW FIELDS of about six
   to nine parallel rows, separated by east-west CLAN-FIELD strips (orchards, garden fields, playing fields, woodlots) of
   three to six row-pitches; everything runs one direction, so from any height the far city still reads as level

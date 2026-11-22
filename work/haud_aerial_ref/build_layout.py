@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Code-painted reference layout for the Longhouse Confederacy job arch_t2_p9 (22 Nov 2026).
+"""Code-painted reference layouts for the Longhouse Confederacy job arch_t2_p9 (22 Nov 2026): two views.
+
+  v2_south_hill -> haud_v2_south_hill.png  (city kit V2, the canon day view from the South Hill brink)
+  drone_length  -> haud_drone_length.png   (city kit V4, a drone 300 m over the South Hill rows looking along them;
+                                            the Visual edition opener candidate; see DRONE below)
 
 "2035, Onondaga from the hills above the rows" (the Visual edition's opener; city kit V2, the day view from the South
 Hill). docs/08 "Technique on the shelf: code-painted geometry". A matte study of masses and heights only, to go LAST in
@@ -38,11 +42,12 @@ docs/02-decisions-log.md)
 |                              | centre door; the arch (a segment, 4 m high over 16 m) filled with horizontal louvres, never |||
 |                              | a window in it; the hand-wide bead line is below resolution and not drawn                   |||
 | row spacing                  | 46 m pitch: block 16 + gap 30; gaps alternate tram street / garden court (kit s.2)          |||
-| row fields               [R] | rows stand in fields of about 6-9 rows between east-west clan-field strips (orchards,      |||
+| row fields  [R, confirmed]  | rows stand in fields of about 6-9 rows between east-west clan-field strips (orchards,      |||
 |                              | garden fields, playing fields, woodlots); share of rows per district from its population   |||
 |                              | (FRAC below); a third of blocks are long blocks, two cells end to end (11 Nov ruling).     |||
-|                              | Result: 9,562 blocks, about 1,470 km of block, about 31,300 clan-house floors (canon        |||
-|                              | 26,000 clan houses plus about a fifth offices, schools, workshops)                          |||
+|                              | Result: 9,664 blocks (9,562 before the drone-pass strip fix), about 1,490 km of block,     |||
+|                              | about 34,000 upper floors counting a long block as two per floor (canon 26,000 clan houses |||
+|                              | plus about 8,000 floors of offices, schools, workshops); confirmed by Laurent 22 Nov 2026   |||
 | tram street (30 m gap)       | path 3, elm strip 5, cycle lane 4, grass tram bed 8 with two tracks, path 4, planting 3,    |||
 |                              | gallery-front paving 3; elms 12 m tall on the strip by the street's south edge              |||
 | the one rail line [R]        | the corridor, on grade through the city: a 24 m ballast bed of four tracks, its stations    |||
@@ -85,8 +90,33 @@ ten degrees under the horizon. The first rows at the escarpment foot show all fo
 each row behind shows its roof plus a falling sliver of its top floor (about 3.5 m at 0.5 km, 1 m at 2 km), so the far
 city reads as level barrel ridges to the haze. The lake, seen along its length from its south-east end, is a thin
 bright band low on the left, far wider than tall. The grove's crowns rise above the rows right of centre; the hall's
-long low roof lies on its lawn at the centre. Usage: python build_layout.py [view ...] [--ss 2] [--scale 1.0]
-Needs numpy and Pillow only. Writes haud_<view>.png (3840 x 2160 at scale 1).
+long low roof lies on its lawn at the centre.
+
+DRONE (view drone_length; keeper, 22 Nov 2026, Laurent's request for a view that shows the city's LENGTH)
+| camera       | 300 m over the ground at (2600, -2050) in the South Hill row field (eye about 428 m a.s.l.), looking 293 deg |
+|              | (WNW, 23 deg off the row axis), pitch -11 deg, horizontal field 52 deg (about 35 mm), principal point centred |
+| why there    | looking along the rows the hall is seen end-on; from the south-east it is seen 35 deg off its axis (about     |
+|              | 105 px wide at 3 km). The grove (2.1 km) then stands in front of the hall, which shows ABOVE the crowns on its |
+|              | open lawn, the lake band beyond it (4.6-12 km). The nearest row field fills the bottom (four storeys read at   |
+|              | 0.6-1 km). Further east the hall shrinks under 60 px; further west the grove fills half the frame or the       |
+|              | camera looks into its clearing (not allowed, city kit V4)                                                    |
+| row-field fix| the first drone pass showed an 11-pitch (500 m) empty band in South Hill: the V2 hall-clearing strip sat     |
+|          [R] | beside the district's own strip. It now REPLACES it (rows kept at -1760..-1540), so no strip is wider than six |
+|              | pitches (city kit H1 row fields). Block count 9,562 -> 9,664. V2 re-run: same frame, foreground courts differ |
+| drone style  | street elms one low flattened matte crown each, overlapping into a plain canopy line (no lumpy balls);       |
+|              | woodlot strips as real low autumn canopy to 3 km; courts as east-west beds; clan-field strips one use per    |
+|              | 650 m segment (orchard tree rows, garden beds, mown playing fields, woodlots), never a quilt; the council     |
+|              | lawn mown with a stone kerb; the grove a closed dark under-canopy (hemlock and young pine, 11-24 m) with old   |
+|              | pines 30-46 m standing out of it in loose groups, all crown above 20 m: 4-6 ragged flat tiers pushed to one    |
+|              | side, a tier or two missing, some heads with a bare spike. The V2 grammar (bare trunks with sky between) seen  |
+|              | from above read as a plantation of sticks                                                                    |
+| haze         | 1/e at 8 km                                                                                                  |
+| not drawn    | the tower (out of frame and never named), ridge hoods, smoke, chimneys, skylights, people, laundry, wires     |
+Tuning: --drone x,y,az,pitch,hfov overrides the camera (the committed view is the one above).
+
+Usage: python build_layout.py [view ...] [--ss 2] [--scale 1.0] [--out DIR] [--suffix S]
+Needs numpy and Pillow only. Writes haud_<view>.png (3840 x 2160 at scale 1); v2_south_hill about 90 s, drone_length
+about 70 s.
 """
 import argparse
 import json
@@ -162,6 +192,7 @@ TRUNK = C(112, 104, 94)
 TRAM = C(40, 82, 56)
 TRAM_ROOF = C(130, 134, 130)
 ELM = [C(156, 152, 72), C(140, 146, 74), C(170, 150, 66), C(118, 130, 70)]
+ELM_MATTE = [C(150, 144, 88), C(136, 138, 90), C(156, 140, 84), C(122, 126, 84)]   # drone: muted, one low mass
 MAPLE = [C(186, 64, 40), C(204, 104, 40), C(214, 160, 52), C(168, 48, 36), C(196, 140, 48)]
 HAZE = C(206, 210, 212)
 SKY_TOP = C(150, 176, 204)
@@ -224,6 +255,11 @@ XOFF[1] = XOFF[4] = 20.0
 MARKET_Y, MARKET_X0, MARKET_X1 = 600.0, 500.0, 4000.0
 
 CAM_XY = (2200.0, -3400.0)
+# drone length view: 300 m over the South Hill rows, looking west-north-west along the rows
+DRONE_XY = (2600.0, -2050.0)
+DRONE_AGL = 300.0
+DRONE_AZ, DRONE_PITCH, DRONE_HFOV = 293.0, -11.0, 52.0
+STYLE = {"drone": False}   # set per view in render(); the drone view paints courts and clan fields in more detail
 HILL_TOP = 185.5
 HILL_C = (CAM_XY[0] + 150 * math.sin(math.radians(146)), CAM_XY[1] + 150 * math.cos(math.radians(146)))
 PLATEAU_R, ESC_L = 153.0, 320.0
@@ -353,6 +389,9 @@ def terrain(x, y):
     return z
 
 
+DRONE_Z = float(terrain(np.array([DRONE_XY[0]]), np.array([DRONE_XY[1]]))[0]) + DRONE_AGL
+
+
 # Row fields [R]: canon holds 1.6 M in 26,000 clan houses (6,500 blocks, about 1,200 km of block) on 180 km2 at
 # 8,900/km2, while the kit's grammar (rows 46 m apart) fills every district at about 35,000/km2 net. So rows stand in
 # ROW FIELDS of parallel rows separated by east-west CLAN-FIELD strips (orchards, garden fields, playing fields,
@@ -382,10 +421,26 @@ def row_in_field(ri, k):
     nr = np.round(fr * FIELD_P + (h01(q, k, 88) - 0.5) * 2.0)
     out = (np.mod(ri - ph, FIELD_P) < nr) | (fr >= 1.0)
     # South Hill: rows at the escarpment foot; a clan-field strip south of the council ground, so the Grand Council
-    # hall's roof clears the rows from the hill (V2 shows it "on its lawn")
+    # hall's roof clears the rows from the hill (V2 shows it "on its lawn"). That strip REPLACES the district's own
+    # strip there (rows kept from -1760 to -1540), so no strip is wider than six row-pitches (city kit H1 row fields;
+    # the first build left an 11-pitch, 500 m gap here, visible from the drone view)
     yr = YOFF[5] + ri * PITCH_Y
-    out = np.where(k == 5, (out | (yr < -2850.0)) & ~((yr > -1540.0) & (yr < -1250.0)), out)
+    out = np.where(k == 5, (out | (yr < -2850.0) | ((yr >= -1760.0) & (yr <= -1540.0)))
+                   & ~((yr > -1540.0) & (yr < -1250.0)), out)
     return out
+
+
+def clan_strip_use(x, y):
+    """Drone style: which built ground lies in a clan-field strip, and its use value ch (orchard < 0.35, garden field
+    < 0.62, playing field < 0.8, woodlot above). The same rule as shade_ground, so trees and ground agree."""
+    lu, di = lu_at(x, y)
+    dib = di.astype(np.int64)
+    yo = np.array([YOFF.get(i, 0.0) for i in range(12)])[dib]
+    r = np.floor((y - yo) / PITCH_Y).astype(np.int64)
+    strip = (lu == BUILT) & ~row_in_field(r, dib)
+    seg = np.floor((x + 300.0 * h01(np.floor(y / 184.0), dib, 305)) / 650.0)
+    ch = h01(seg, np.floor(y / 184.0), dib + 300)
+    return strip, ch
 
 
 # ------------------------------------------------------------------ blocks
@@ -629,6 +684,46 @@ def add_pine(S, x, y, rng):
     S.add(plates, PINE, Scene.K_PLAIN)
 
 
+def add_pine_ragged(S, x, y, rng, hmax):
+    """Drone view: an old white pine standing out of the grove's under-canopy. Above the canopy (about 20 m) it is
+    all crown: 4-6 broad flat ragged tiers, pushed to one side, one or two tiers missing so sky shows between, a
+    flat irregular head, some heads broken by a bare spike. Never a bare pole with a pad on top."""
+    zg = float(terrain(np.array([x]), np.array([y]))[0])
+    H = min(46.0, max(28.0, hmax + rng.uniform(-5.0, 3.0)))
+    base = rng.uniform(20.0, 24.0)
+    tw = 0.55 + 0.25 * (H / 45.0)
+    top = H + (rng.uniform(1.5, 3.5) if rng.random() < 0.25 else -1.2)
+    tris = [q for qq in box_quads(x - tw, x + tw, y - tw, y + tw, zg - 1, zg + top)
+            for q in ([qq[0], qq[1], qq[2]], [qq[0], qq[2], qq[3]])]
+    S.add(tris, TRUNK * 0.7, Scene.K_PLAIN)
+    lean = rng.uniform(0, 6.283)
+    push = rng.uniform(0.5, 3.5)
+    n = rng.randint(4, 6)
+    plates = []
+    skipped = 0
+    for i in range(n):
+        if 0 < i < n - 1 and skipped < 2 and rng.random() < 0.25:
+            skipped += 1
+            continue                               # a missing tier: sky through the crown
+        f = i / max(n - 1, 1)
+        z = zg + base + (H - base) * f
+        r = rng.uniform(5.5, 10.0) * (1.0 - 0.4 * f)
+        if i == n - 1:
+            r = rng.uniform(3.0, 6.0)
+        side = push * rng.uniform(0.4, 1.4)
+        ox = side * math.cos(lean) + rng.uniform(-2.0, 2.0)
+        oy = side * math.sin(lean) + rng.uniform(-2.0, 2.0)
+        th = rng.uniform(1.6, 2.8)
+        wob = [rng.uniform(-0.55, 0.3) for _ in range(7)]
+        plates += hexplate(x + ox, y + oy, z - th, z, r, rng.uniform(0, 6.28), wob)
+    S.add(plates, PINE * rng.uniform(0.82, 1.08), Scene.K_PLAIN)
+
+
+def add_street_crown(S, x, y, zg, hgt, rad, col):
+    """Drone view: one low flattened matte crown; neighbours overlap into a plain canopy line along the street."""
+    add_crown(S, x, y, zg + hgt - rad * 0.55, rad * 1.15, rad * 1.15, rad * 0.55, col, 1)
+
+
 def capsule_hall(S):
     x, y, L, Wd, wall, ridge = HALL["x"], HALL["y"], HALL["L"], HALL["Wd"], HALL["wall"], HALL["ridge"]
     zg = float(terrain(np.array([x]), np.array([y]))[0])
@@ -763,10 +858,11 @@ def build_scene(v):
         if in_view(cam, az, hfov, sx, sy, 80)[0] and math.hypot(sx - INTERCHANGE[0], sy - INTERCHANGE[1]) > 200:
             vault_hall(S, sx, sy, 150.0, 30.0, 14.0, 3.0, nseg=12)
     market_vault(S, cam, az, hfov)
+    drone = v.get("kind") == "drone"
     # the white-pine grove
     npine = 0
     sp = 19.0
-    for gx in np.arange(GROVE_C[0] - GROVE_R, GROVE_C[0] + GROVE_R, sp):
+    for gx in (np.arange(GROVE_C[0] - GROVE_R, GROVE_C[0] + GROVE_R, sp) if not drone else []):
         for gy in np.arange(GROVE_C[1] - GROVE_R, GROVE_C[1] + GROVE_R, sp):
             x = gx + rng.uniform(-5, 5)
             y = gy + rng.uniform(-5, 5)
@@ -775,6 +871,39 @@ def build_scene(v):
                 continue
             add_pine(S, x, y, rng)
             npine += 1
+    if drone:
+        # The drone looks DOWN into the stand, so the V2 grammar (bare trunks with sky between the tiers) reads as a
+        # crowded plantation of sticks. An old white-pine grove from above is a closed dark under-canopy of hemlock
+        # and younger pine (16-24 m) with the old pines standing out of it in loose, uneven groups, their flat ragged
+        # tiers above the canopy. The clearing of the ceremonial longhouse stays closed off by its own crowns.
+        und = [C(52, 66, 52), C(60, 72, 54), C(46, 58, 48), C(66, 74, 58)]
+        for gx in np.arange(GROVE_C[0] - GROVE_R, GROVE_C[0] + GROVE_R, 8.0):
+            for gy in np.arange(GROVE_C[1] - GROVE_R, GROVE_C[1] + GROVE_R, 8.0):
+                x = gx + rng.uniform(-3, 3)
+                y = gy + rng.uniform(-3, 3)
+                th = math.atan2(y - GROVE_C[1], x - GROVE_C[0])
+                redge = GROVE_R * (0.975 + 0.02 * math.sin(3 * th + 1.0) + 0.01 * math.sin(7 * th + 2.0))
+                rr = math.hypot(x - GROVE_C[0], y - GROVE_C[1])
+                if rr > redge or rr < 55.0:
+                    continue
+                zg = float(terrain(np.array([x]), np.array([y]))[0])
+                hu = rng.uniform(16.0, 24.0) - (5.0 if rr > redge - 20 else 0.0)
+                add_crown(S, x, y, zg + hu - 3.0, rng.uniform(4.6, 5.8), rng.uniform(4.6, 5.8), 3.6,
+                          und[rng.randrange(len(und))] * rng.uniform(0.9, 1.06), 1)
+                npine += 1
+        for gx in np.arange(GROVE_C[0] - GROVE_R, GROVE_C[0] + GROVE_R, 17.0):
+            for gy in np.arange(GROVE_C[1] - GROVE_R, GROVE_C[1] + GROVE_R, 17.0):
+                x = gx + rng.uniform(-7, 7)
+                y = gy + rng.uniform(-7, 7)
+                rr = math.hypot(x - GROVE_C[0], y - GROVE_C[1])
+                if rr > GROVE_R - 18 or rr < 60.0:
+                    continue
+                grp = float(vnoise(np.array([x]), np.array([y]), 80.0, 41)[0])   # loose groups of old pines
+                if rng.random() > 0.15 + 0.75 * max(0.0, grp - 0.3) / 0.7:
+                    continue
+                hn = float(vnoise(np.array([x]), np.array([y]), 95.0, 43)[0])
+                add_pine_ragged(S, x, y, rng, 32.0 + 14.0 * hn)
+                npine += 1
     # elms on the south edge of each tram street, trams on the beds (near rows only)
     nelm = ntram = 0
     for b in BLOCKS:
@@ -786,12 +915,16 @@ def build_scene(v):
             continue                      # the gap north of an even row is a street
         ys = y0 + BW + 5.5
         lvl = 1 if d < 1500 else 0
-        for xe in np.arange(x0 + 4, x1 - 2, 13.0):
+        for xe in np.arange(x0 + 4, x1 - 2, 13.0 if not drone else 9.5):
             xe += rng.uniform(-2.5, 2.5)
             zg = float(terrain(np.array([xe]), np.array([ys]))[0])
             hgt = rng.uniform(10.5, 12.5)
-            add_tree(S, rng, xe, ys + rng.uniform(-0.8, 0.8), zg, hgt, rng.uniform(3.8, 4.8),
-                     ELM[rng.randrange(len(ELM))], lvl, lumps=4)
+            if drone:
+                col = ELM_MATTE[rng.randrange(len(ELM_MATTE))] * rng.uniform(0.94, 1.04)
+                add_street_crown(S, xe, ys + rng.uniform(-0.6, 0.6), zg, hgt - 1.5, rng.uniform(4.4, 5.2), col)
+            else:
+                add_tree(S, rng, xe, ys + rng.uniform(-0.8, 0.8), zg, hgt, rng.uniform(3.8, 4.8),
+                         ELM[rng.randrange(len(ELM))], lvl, lumps=4)
             nelm += 1
         if d < 3000 and rng.random() < 0.22:
             xt = rng.uniform(x0, x1 - 30)
@@ -799,11 +932,33 @@ def build_scene(v):
             zg = float(terrain(np.array([xt + 15]), np.array([yt]))[0])
             S.quads(box_quads(xt, xt + 30, yt - 1.32, yt + 1.32, zg + 0.35, zg + 3.4), TRAM, Scene.K_PLAIN)
             ntram += 1
+    # drone: the woodlot strips as real low canopy (flattened matte crowns, autumn tones), out to 3 km
+    nwood = 0
+    if drone:
+        a0, a1 = math.radians(az - hfov / 2 - 8), math.radians(az + hfov / 2 + 8)
+        gx, gy = np.meshgrid(np.arange(cam[0] - 3000, cam[0] + 3000, 8.5), np.arange(cam[1] - 3000, cam[1] + 3000, 8.5))
+        gx = gx.ravel() + (h01(np.arange(gx.size), 1, 501) - 0.5) * 5.0
+        gy = gy.ravel() + (h01(np.arange(gy.size), 2, 502) - 0.5) * 5.0
+        dd = np.hypot(gx - cam[0], gy - cam[1])
+        ang = (np.degrees(np.arctan2(gx - cam[0], gy - cam[1])) - az + 180) % 360 - 180
+        keep = (dd < 3000) & (dd > 200) & (np.abs(ang) < hfov / 2 + 8)
+        gx, gy = gx[keep], gy[keep]
+        strip, ch = clan_strip_use(gx, gy)
+        wood = strip & (ch >= 0.8)
+        wood_cols = [C(132, 112, 76), C(124, 120, 80), C(136, 106, 74), C(110, 110, 76), C(120, 104, 74)]
+        for x, y in zip(gx[wood], gy[wood]):
+            zg = float(terrain(np.array([x]), np.array([y]))[0])
+            col = wood_cols[rng.randrange(len(wood_cols))] * rng.uniform(0.95, 1.03)
+            rad = rng.uniform(5.4, 6.4)
+            hgt = rng.uniform(13.0, 16.0)
+            lvl = 2 if math.hypot(x - cam[0], y - cam[1]) < 1500 else 1
+            add_crown(S, x, y, zg + hgt - rad * 0.55, rad * 1.1, rad * 1.1, rad * 0.5, col, lvl)
+            nwood += 1
     # maples at the frame's bottom corners, on the brink either side of the rock
     # the wooded escarpment: autumn maples and oaks down the slope, every crown kept under the sight line to the
     # first rows at its foot (10.4 degrees down), so the canopy fills the slope and never covers a row
     slope_cols = MAPLE + [C(150, 120, 60), C(120, 112, 62), C(134, 96, 56)]
-    for i in range(1400):
+    for i in range(1400 if not drone else 0):
         ang = az + rng.uniform(-27.0, 27.0)
         r = rng.uniform(55.0, 330.0)
         x = cam[0] + r * math.sin(math.radians(ang))
@@ -820,7 +975,8 @@ def build_scene(v):
         add_tree(S, rng, x, y, zg, hgt, rad, slope_cols[rng.randrange(len(slope_cols))], 2 if r < 160 else 1,
                  lumps=7)
     # (the outcrop itself lies under the frame: the ground drops at the brink 3 m ahead of the eye)
-    print(f"  scene: {nb} blocks, {npine} pines, {nelm} elms, {ntram} trams, {nterr} terrain tris", flush=True)
+    print(f"  scene: {nb} blocks, {npine} pines, {nelm} elms, {nwood} woodlot crowns, {ntram} trams, {nterr} terrain "
+          f"tris", flush=True)
     return S
 
 
@@ -1091,8 +1247,19 @@ def shade_ground(P, pxm):
     fp = fade(16.0, pxm)[:, None]
     pk = pk * fp + (PARK[None] * 0.58 + PARK_T[None] * 0.42) * (1 - fp)
     col = np.where((lu == PARKU)[:, None], pk, col)
-    col = np.where((lu == LAWNU)[:, None], LAWN[None], col)
-    col = np.where((lu == GROVE)[:, None], GROVE_FLOOR[None], col)
+    if STYLE["drone"]:
+        lx0, lx1, ly0, ly1 = LAWN_BOX
+        kerb = (lu == LAWNU) & ((np.abs(x - lx0) < 2.0) | (np.abs(x - lx1) < 2.0) | (np.abs(y - ly0) < 2.0)
+                                | (np.abs(y - ly1) < 2.0))
+        mow = np.where(stripe(x, 30.0, 0.0, 15.0)[:, None], LAWN[None] * 1.05, LAWN[None] * 0.95)
+        fm = fade(15.0, pxm)[:, None]
+        mow = mow * fm + LAWN[None] * (1 - fm)
+        col = np.where((lu == LAWNU)[:, None], mow, col)
+        col = np.where(kerb[:, None], STONE[None], col)
+        col = np.where((lu == GROVE)[:, None], GROVE_FLOOR[None] * 0.6, col)
+    else:
+        col = np.where((lu == LAWNU)[:, None], LAWN[None], col)
+        col = np.where((lu == GROVE)[:, None], GROVE_FLOOR[None], col)
     col = np.where((lu == OPEN)[:, None], PLAZA[None], col)
     tb = (lu == TRACK)
     col = np.where(tb[:, None], BALLAST[None], col)
@@ -1124,7 +1291,15 @@ def shade_ground(P, pxm):
         gcol = np.stack(GARDEN)[np.minimum((gh * len(GARDEN)).astype(int), len(GARDEN) - 1)]
         fg = fade(5.0, pxm[b])[:, None]
         gcol = gcol * fg + np.mean(np.stack(GARDEN), 0)[None] * (1 - fg)
-        campus = (dib == 5) & (np.hypot(xb - CAMPUS[0], yb - CAMPUS[1]) < 420)
+        if STYLE["drone"]:
+            # garden courts as east-west beds 1.6-2.6 m wide (Three Sisters hills, squash, drying corn), not a mottle
+            bed = np.floor((loc - BW) / 2.1)
+            bh = h01(bed, np.floor(xb / 23.0), dib + 70)
+            bcol = np.stack(GARDEN)[np.minimum((bh * len(GARDEN)).astype(int), len(GARDEN) - 1)] * 0.55 + \
+                np.mean(np.stack(GARDEN), 0)[None] * 0.45
+            fb = fade(2.1, pb)[:, None]
+            gcol = bcol * fb + np.mean(np.stack(GARDEN), 0)[None] * (1 - fb)
+        campus = (dib == 5) & (np.abs(xb - CAMPUS[0]) < 450) & (np.abs(yb - CAMPUS[1]) < 280)
         gcol = np.where(campus[:, None], LAWN[None], gcol)
         # tram street cross-section (g from the street's south edge)
         sc = np.zeros_like(gcol)
@@ -1144,9 +1319,37 @@ def shade_ground(P, pxm):
         bc = np.where((~under & inlane & ~street)[:, None], PATH[None] * 0.5 + gcol * 0.5, bc)
         # clan-field strips between row fields: orchards, garden fields, playing fields, woodlots (150 x 92 m cells)
         ch = h01(np.floor(xb / 150.0), np.floor(yb / 92.0), dib + 300)
+        if STYLE["drone"]:
+            # one use per strip segment (about 450-900 m long, the strip's full width), so a strip reads as an
+            # orchard, a garden field, a playing field or a woodlot between row fields, never a patchwork quilt
+            seg = np.floor((xb + 300.0 * h01(np.floor(yb / 184.0), dib, 305)) / 650.0)
+            ch = h01(seg, np.floor(yb / 184.0), dib + 300)
         orch = PARK_T * 0.6 + GARDEN[0] * 0.4
         cf = np.where((ch < 0.35)[:, None], orch[None], np.where((ch < 0.62)[:, None], gcol,
                       np.where((ch < 0.8)[:, None], LAWN[None], np.stack(WOODS)[3][None])))
+        if STYLE["drone"]:
+            # orchards: tree rows every 6 m (dark crowns on grass); garden fields: long east-west beds; playing
+            # fields: mown stripes; woodlots: broken dark canopy
+            u6 = np.mod(xb, 6.0) - 3.0
+            v6 = np.mod(yb, 6.0) - 3.0
+            dot = (u6 * u6 + v6 * v6) < 5.0
+            fo = fade(6.0, pb)[:, None]
+            oc = np.where(dot[:, None], PARK_T[None] * 0.85, GRASS[None])
+            oc = oc * fo + orch[None] * (1 - fo)
+            gb = h01(np.floor(yb / 3.2), np.floor(xb / 60.0), dib + 310)
+            gf = np.stack(GARDEN)[np.minimum((gb * len(GARDEN)).astype(int), len(GARDEN) - 1)] * 0.5 + \
+                (GARDEN[3] * 0.5 + GARDEN[0] * 0.5)[None] * 0.5
+            fg2 = fade(3.2, pb)[:, None]
+            gf = gf * fg2 + np.mean(np.stack(GARDEN), 0)[None] * (1 - fg2)
+            ms = np.where(stripe(xb, 24.0, 0.0, 12.0)[:, None], LAWN[None] * 1.06, LAWN[None] * 0.94)
+            fm = fade(12.0, pb)[:, None]
+            ms = ms * fm + LAWN[None] * (1 - fm)
+            wn = vnoise(xb, yb, 4.0, 330) * 0.7 + vnoise(xb, yb, 1.5, 331) * 0.3
+            wl = WOODS[3][None] * (1 - wn)[:, None] + (WOODS[0] * 0.8 + WOODS[1] * 0.2)[None] * wn[:, None]
+            fw = fade(4.0, pb)[:, None]
+            wl = (wl * fw + (WOODS[3] * 0.6 + WOODS[0] * 0.4)[None] * (1 - fw)) * 0.85
+            cf = np.where((ch < 0.35)[:, None], oc, np.where((ch < 0.62)[:, None], gf,
+                          np.where((ch < 0.8)[:, None], ms, wl)))
         bc = np.where((~infield)[:, None], cf, bc)
         col[b] = bc
     return col
@@ -1173,12 +1376,13 @@ def curve(T, cam):
 
 def render(view, out_path, ss=2, scale=1.0):
     t0 = time.time()
+    STYLE["drone"] = view.get("kind") == "drone"
     W1, H1 = int(3840 * scale), int(2160 * scale)
     W, H = W1 * ss, H1 * ss
     S = build_scene(view)
     T, COL, KIND, PAR, N = S.arrays()
     T = curve(T, view["pos"])
-    cam = Camera(view["pos"], view["az"], 0.0, view["hfov"], W, H, view["horizon"])
+    cam = Camera(view["pos"], view["az"], view.get("pitch", 0.0), view["hfov"], W, H, view["horizon"])
     s = sun_vec()
     print(f"  {len(T)} triangles ({time.time() - t0:.1f}s)", flush=True)
     Pc = np.stack([(T - cam.C) @ cam.r, (T - cam.C) @ cam.u, (T - cam.C) @ cam.f], axis=-1)
@@ -1191,7 +1395,9 @@ def render(view, out_path, ss=2, scale=1.0):
     raster(X, Y, inv, idx.astype(np.int32), zb, ib)
     print(f"  camera pass {time.time() - t0:.1f}s", flush=True)
     fwd = np.array([cam.f[0], cam.f[1], 0.0])
-    fine = shadow_map(T, cam.C * np.array([1, 1, 0]) + fwd * 1300 + np.array([0, 0, 140.0]), 1500.0, 8192, s)
+    fwd /= np.linalg.norm(fwd)
+    fd, fh = view.get("fine_shadow", (1300.0, 1500.0))
+    fine = shadow_map(T, cam.C * np.array([1, 1, 0]) + fwd * fd + np.array([0, 0, 140.0]), fh, 8192, s)
     coarse = shadow_map(T, cam.C * np.array([1, 1, 0]) + fwd * 9000 + np.array([0, 0, 130.0]), 11000.0, 8192, s)
     print(f"  shadow pass {time.time() - t0:.1f}s", flush=True)
     keys = ["x0", "x1", "y0", "yc", "zg", "n", "wh", "hv", "gal", "R", "zc"]
@@ -1273,6 +1479,9 @@ def render(view, out_path, ss=2, scale=1.0):
             lit = np.where(in_f, lit_f, lit_c)
             amb = 0.50 + 0.10 * nrm[:, 2]
             shade = amb + 0.62 * lam * lit
+            if view.get("kind") == "drone":
+                mc2 = kind == Scene.K_CROWN       # matte street crowns: flat light, little modelling
+                shade = np.where(mc2, 0.74 + 0.30 * lam * lit, shade)
             c = base * shade[:, None]
             # the lake: a sky-lit sheet, no sun shading
             wl = (kind == Scene.K_GROUND) & (np.abs(Pw[:, 2] - Z_LAKE) < 0.05)
@@ -1294,6 +1503,9 @@ def render(view, out_path, ss=2, scale=1.0):
 VIEWS = {
     # V2: the South Hill brink, eye 187.6 (76.6 m over the lake), 326 deg, 40 deg field, horizon 30 % down
     "v2_south_hill": dict(pos=(CAM_XY[0], CAM_XY[1], 187.6), az=326.0, hfov=40.0, horizon=0.30, haze=6500.0),
+    # the drone length view (22 Nov 2026): see DRONE in the docstring
+    "drone_length": dict(kind="drone", pos=(DRONE_XY[0], DRONE_XY[1], DRONE_Z), az=DRONE_AZ, pitch=DRONE_PITCH,
+                         hfov=DRONE_HFOV, horizon=0.5, haze=8000.0, fine_shadow=(1900.0, 2100.0)),
 }
 
 
@@ -1304,7 +1516,12 @@ def main():
     ap.add_argument("--scale", type=float, default=1.0)
     ap.add_argument("--out", default=HERE)
     ap.add_argument("--suffix", default="")
+    ap.add_argument("--drone", default="", help="override the drone camera: x,y,az,pitch,hfov (tuning only)")
     a = ap.parse_args()
+    if a.drone:
+        x, y, az, pt, hf = [float(t) for t in a.drone.split(",")]
+        z = float(terrain(np.array([x]), np.array([y]))[0]) + DRONE_AGL
+        VIEWS["drone_length"].update(pos=(x, y, z), az=az, pitch=pt, hfov=hf)
     print(f"{len(BLOCKS)} blocks in the city", flush=True)
     for name in a.views:
         BPAR.clear()

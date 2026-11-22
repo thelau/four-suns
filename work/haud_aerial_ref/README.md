@@ -1,8 +1,11 @@
-# Longhouse Confederacy code-drawn reference: Onondaga from the South Hill (22 Nov 2026)
+# Longhouse Confederacy code-drawn references: Onondaga from the South Hill, and the drone length view (22 Nov 2026)
 
-## File
-`haud_v2_south_hill.png` (3840 x 2160) is made by `build_layout.py` (numpy and Pillow only; `python build_layout.py
-[--ss 2] [--scale 1]`, about 95 s). It is a matte layout of masses and heights, drawn with:
+Two layouts from one script and one city plan. `python build_layout.py [v2_south_hill] [drone_length] [--ss 2]
+[--scale 1]` (numpy and Pillow only). The drone view is described in its own section at the end.
+
+## File 1: the South Hill view (V2)
+`haud_v2_south_hill.png` (3840 x 2160) is made by `build_layout.py v2_south_hill` (about 90 s). It is a matte layout
+of masses and heights, drawn with:
 - a real pinhole camera: level, with a lens shift and a true horizon;
 - earth curvature with refraction;
 - a z-buffer;
@@ -98,3 +101,83 @@ dimension table in the script's docstring.
   long blocks, and missing cells as orchards. Variety between blocks is in tone, patches and solar strips only.
 - **The far city is less hazy than the scene asks.** The haze is a plain distance haze (1/e at 6.5 km); the scene's
   "deep haze" should be stated in words.
+
+## File 2: the drone length view (V4; Visual edition opener candidate)
+`haud_drone_length.png` (3840 x 2160) is made by `build_layout.py drone_length` (about 70 s). Same city, same plan,
+same sun and haze rules as V2; the camera and a few drone-only styles differ (dimension table: the script's docstring,
+section DRONE; camera canon: city kit section 5, V4).
+
+**Why a second view.** Laurent (22 Nov 2026) kept the South Hill view as its own picture and asked for a drone view
+that shows the city's LENGTH. From the hill (76 m over the lake) the city is a telephoto sea of ridges; from 300 m it
+reads as row fields running one way to the haze.
+
+**Camera.** 300 m over the ground at (+2.6, -2.05 km) in the South Hill row field (eye about 428 m a.s.l.), looking
+293 deg (west-north-west, 23 deg off the row axis), 11 deg down, 52 deg horizontal field (about a 35 mm lens), horizon
+about 17 % down the frame. Sun from 125 deg, 26 deg up, behind the left shoulder: south faces and east gables lit.
+
+**What it shows.**
+- **Bottom and lower left: the nearest row field** (0.6-1 km). Long 4-storey blocks run away from the camera to a
+  vanishing point left of centre. Each block shows the stone ground floor, three timber window rows and three gallery
+  rails on its south face, a flat timber gable end, and a low barrel roof with patches and solar strips on some. Tram
+  streets with elms (one low, matte canopy line, no lumpy balls) alternate with garden courts in east-west beds.
+- **Right foreground: a clan-field strip** (orchard rows, mown playing field, a woodlot as low autumn canopy).
+- **Middle: row fields and green clan-field strips alternating, all one way,** out to the corridor greenway crossing the
+  frame and on to the haze (the length of the band: the Western and Creek Valley Rows run to about 14 km).
+- **Right of centre, 2.1 km: the white-pine grove.** A dark closed under-canopy with old pines standing out of it in
+  loose uneven groups, ragged flat tiers above about 20 m. The clearing is closed off by its own crowns.
+- **Just beyond the grove, above it in the frame, about 3 km: the Grand Council hall** alone on the mown council
+  ground, a long low capsule roof (about 105 x 30 px; about a fortieth of the frame wide).
+- **Centre left: the South Hill Field House** (H5 venue, 160 x 90 m, ridge 18 m over its sunk floor).
+- **Top right: Onondaga Lake** (4.6-12 km) as one bright band seen along its length, rows on both shores, no island.
+- **Not drawn:** the tower (out of frame; never name it), ridge hoods, smoke, chimneys, ridge skylights, people,
+  laundry, wires, the bead lines.
+
+**Job served.** `arch_t2_p9` "2035, Onondaga from the hills above the rows" as the Visual edition opener (register
+reviews/fixjobs_r147_haud.json), if the director picks the drone view over V2; the job's wording must then change from
+"from the hills" to "from a drone 300 m above the South Hill rows" (a survey drone of the House of Learning; canon
+allows unarmed survey drones). Also any later Onondaga aerial that must show the length of the band.
+
+**How to attach.**
+- Put it LAST in `image_urls`. Write in the scene: "The last reference is a layout of masses and heights only; paint it
+  as a photograph."
+- Never attach an earlier render with it (docs/08, r154: the photograph wins); never attach the V2 layout with it.
+- No core block, wardrobe or ornament sheet: people are specks.
+- Upload at build time (renders are paused). Log the use in reviews/render_attempts.json and in the job's note.
+
+**Words the scene must carry.**
+- "a documentary drone photograph from 300 m, looking along the rows to the haze";
+- "the nearest rows four storeys: a grey stone ground floor, three timber floors of windows, a deck gallery on each";
+- "row fields of long parallel blocks between green clan-field strips (orchards, garden fields, playing fields,
+  woodlots), all running one way" (city kit H1 row fields; never "block after block to the horizon");
+- "roofs are low rounded barrels like halved logs with smooth unbroken ridges, no chimneys, no cupolas";
+- the grove: "an old white-pine grove, a dark mass of crowns with the old pines standing out of it in uneven groups,
+  ragged flat tiers with sky between, two to three times as tall as the rows beside it"; size it by height, never width;
+- the hall: "just beyond the grove, alone on a wide mown lawn, the Grand Council hall: one long low building, its single
+  great rounded roof curving down over both rounded ends";
+- the lake: "a single sheet of open water from shore to shore, a bright band near the horizon";
+- autumn trees in the woodlot strips, forest-green trams on the tram beds, corn drying gold in a few courts.
+
+**Known weaknesses (honest).**
+- **The hall is small.** About 105 x 30 px at 3 km. Looking along the rows means looking along the hall's own axis;
+  the camera sits south-east so the hall shows 35 deg off its axis, which puts the grove in front of it. The hall is
+  findable (the only building on a 1 km lawn, just past the pines) but it needs its sentence; a closer camera sees into
+  the grove's clearing (not allowed).
+- **The grove is big and central-right.** At 2.1 km the 40 ha grove is about a third of the frame wide (seen across its 714 m diameter): true size. Its
+  emergent pines are still a little even in spacing; ask for "uneven groups" in words.
+- **The middle distance reads part rural.** Row fields at 40-68 % of the land (the confirmed density) leave wide green
+  strips; from 300 m the right half shows more strip than rows. That is the rule, not a fault, but the scene must say
+  "a city of 1.6 million" and name the strips as clan fields inside the city.
+- **The near rows are seen along their length**, so the south faces are oblique on the left and the flat gable ends face
+  the camera in a long rhythm: the barn risk of r153b. The layout draws flat timber gables with louvred low arches;
+  the scene must keep the H1 gable wording.
+- **The Field House** (centre left) is a plain grey vault on a paved apron and may read as a hangar; name it "a sunken
+  sports hall under one low vault" or leave it unnamed.
+- **The lake** seen end-on from 300 m is an oval band; the renderer may round it into a pond. Keep "far wider than tall".
+- **Plain textures:** courts and clan fields are flat painted beds and stripes; woodlot crowns are low ellipsoids.
+
+## Re-running note (22 Nov 2026)
+The drone pass changed the shared city: one South Hill clan-field strip was 11 row-pitches wide (500 m) and now keeps
+its rows between y -1760 and -1540, and the House of Learning lawn is a rectangle on the row grid instead of a disc.
+Re-running `v2_south_hill` therefore gives a slightly different V2 (same camera and composition, foreground courts and
+hidden rows differ, about 5 % of pixels). The `haud_v2_south_hill.png` in this folder is the confirmed canon picture
+from the first build and was NOT replaced; regenerate it only if the director wants the two layouts byte-consistent.

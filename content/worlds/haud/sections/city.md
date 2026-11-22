@@ -45,16 +45,16 @@ specs:
     - "One band 32 km long along the east-west corridor, read as one longhouse: Western Rows, the council fire at the lake's south-east end, Eastern Rows"
   -
     - "Districts"
-    - "Ten census districts; 26,000 clan houses in 6,500 blocks (a long block is two longhouses end to end under one roof, with two clan houses on each floor); districts differ by use, not income (no property market, luxury district or slum)"
+    - "Ten census districts; 26,000 clan houses in about 9,600 blocks, with offices, schools and workshops on the other floors (a long block is two longhouses end to end under one roof, with two clan houses on each floor); districts differ by use, not income (no property market, luxury district or slum)"
   -
     - "Height bands"
-    - "Council Fire 3 storeys (14 m); Lake End 5 (20 m); Salt Springs 5 (22 m); the Rows, Long Market and South Hill 4 (16-18 m); West Shore Works up to 3"
+    - "Council Fire 3 storeys (14 m); Lake End 5 (20 m); Salt Springs 5 (22 m); the Rows, Long Market and South Hill 4 (17.5 m); West Shore Works up to 3"
   -
     - "Sacred zone"
-    - "One: the 40 ha white-pine grove east of the council ground (pines 45-50 m) with its one-storey bark ceremonial longhouse; visitors never enter"
+    - "One: the 40 ha white-pine grove east of the council ground (pines 36-45 m) with its one-storey bark ceremonial longhouse; visitors never enter"
   -
     - "Street pattern"
-    - "Blocks in parallel rows about 30 m apart: an east-west tram street with greenway alternates with a garden court of Three Sisters hills; lanes every 150 m"
+    - "Blocks stand in row fields of 6 to 9 parallel rows, about 30 m apart, separated by east-west strips of orchards, gardens, playing fields and woodlots; within a row field an east-west tram street with greenway alternates with a garden court of Three Sisters hills; lanes every 150 m"
   -
     - "Lake and edges"
     - "Onondaga Lake, 7.6 by 1.6 km, no islands, the whole shore a public park; the rows end abruptly at cooperative fields, orchards and sugar bush"

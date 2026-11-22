@@ -318,3 +318,5 @@ Three code-drawn layouts (main aerial over Kanasín, T'Hó platform with the hor
 
 ## Qosqo valley aerial layout (22 Nov 2026)
 atlas_above_p1 (register r147, try 7 when renders resume): attach work/inca_aerial_ref/qosqo_valley_aerial.png LAST (and optionally qosqo_tower_facades.png just before it), never with an earlier render; how-to and weaknesses in work/inca_aerial_ref/README.md.
+
+arch_t2_p9 drone option (Onondaga length view, city kit V4, 22 Nov 2026): code-drawn layout work/haud_aerial_ref/haud_drone_length.png, the Visual edition opener candidate; attach LAST ("a layout of masses and heights only; paint it as a photograph"), never with an earlier render or the V2 layout; scene words in work/haud_aerial_ref/README.md.
