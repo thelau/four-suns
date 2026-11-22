@@ -11,7 +11,8 @@ read from `canon/maya/city_plan.json`. The numbers canon had left open were rule
 `canon/maya/city_kit.md` section 11.
 
 ## Which file to use: prefer the `_v2` files (22 Nov 2026)
-Use `maya_city_v1_high_v2.png`, `maya_tho_platform_v2.png` and `maya_tho_platform_p8_v2.png`. They have the same cameras,
+Use `maya_city_v1_high_v2.png`, `maya_tho_platform_v2.png` and `maya_tho_platform_p8_v2.png` (regenerated 22 Nov with
+the city layers, section "City layers" below). They have the same cameras,
 canon geometry and dimension table as the originals. They are made by `python build_layout.py --v2`, which writes the
 `_v2` names. Without `--v2` the script rebuilds the originals bit for bit (checked by md5). The originals stay for
 comparison only. Why v2: the originals were sterile. The streets were empty, the forest was a flat texture, each cenote
@@ -71,6 +72,40 @@ pre-dawn tanker convoys and tap queues are mostly over.
 Write in the prompt: "the small marks are buses, tricycles, bicycles, handcarts, water tankers, trains, market awnings,
 water queues and people as specks; keep them small, uneven and few".
 
+## City layers (v2, 22 Nov 2026; canon: city kit section 12)
+`--v2` now also draws the city's eras (`--v2 --no-layers` rebuilds the previous v2 bit for bit, and no flag
+rebuilds the originals bit for bit; both checked by md5 on 22 Nov). The irregularity comes from
+the ERA of each piece of ground, not from noise: each era has its own grain, height band, palette, roof age and wear.
+- **Lineage courts** round the sacred zone (within about 400 m of its paving line): separate 2-3 storey lime-white
+  ranges round big courts with two or three large old bare trees.
+- **Old T'Hó**, to the ring avenue at 2.8 km: lanes 5-8 m that bend and stop, blocks of small 2-4 storey courtyard
+  houses of uneven frontage round small patios, one tone per house (cream, faded turquoise, faded achiote, maize,
+  lime-white), a bare tree in about half the patios. About three blocks in ten are 1900s raises, 3-6 storeys.
+- **The old sakbej**: ten straight pale lime streets, 12 m wide, radiating from the civic district edge, one per
+  district bearing; across a forest band, a low white causeway.
+- **Causeway wards** along each sakbe (a band 220-420 m wide): deep narrow plots facing it, slanting cross lanes that do
+  not line up across the sakbe, 2-4 storeys, warmer older paving.
+- **Absorbed villages**, one pocket about 760 m square on each sakbe: a plaza beside the sakbe with the old cenote and
+  its stone well-house, the old market arcade (a long low hall of pillars, solar roof), old trees, a morning market.
+- **Gas-era wards**, from the ring avenue to 4-6 km: the survey grid with each cell cut into four 4-5 storey blocks by
+  service lanes; more ochre and grey.
+- **Garden-city carpet** everywhere else: one courtyard ring per cell (unchanged), mostly cream.
+- **Tower clusters** only in the gas-era wards and the carpet; never in old T'Hó, a causeway band or a village.
+- About one survey cell in ten near a causeway band (one in twelve in the gas-era wards) is a **kept block of old patio
+  houses**, ringed by newer blocks.
+
+**Words a prompt can use (name at most two layers per frame; the layout carries the rest).**
+- Old T'Hó: "lanes of small two- to four-storey courtyard houses that bend and stop, each house its own faded turquoise,
+  achiote, maize or cream lime-wash, a bare tree in some patios".
+- Lineage courts: "lime-white two- and three-storey courts round big courtyards with large old bare trees".
+- Old sakbe and causeway wards: "a straight pale old sakbe street lined with narrow two- to four-storey old houses, the
+  lanes off it slanting".
+- Village: "an old village plaza on the sakbe: a dark cenote with a small stone well-house, a long low pillared market
+  arcade, cloth awnings".
+- Gas-era wards: "older four- and five-storey ochre, cream and grey blocks on narrow service lanes".
+- Carpet: the existing wording ("a pale carpet of three- to six-storey courtyard blocks").
+- Kept old block: "here and there a block of small older courtyard houses kept among the newer blocks".
+
 ## How to attach
 Put the layout **LAST** in `image_urls`, after reference 1 and the ornament sheet if the job uses them. Write this
 sentence in the scene: "The last reference is a layout of masses and heights only; paint it as a photograph." **Never
@@ -85,6 +120,19 @@ kit's order: light first, then the carpet, then the towers rising out of it. Use
 section 6. Count heights in window rows ("twenty window rows").
 
 ## Files
+
+**Layers in each `_v2` frame (name at most two in the prompt).**
+- `maya_city_v1_high_v2.png`: the garden-city carpet and its clusters from the bottom edge; about 4.4 km ahead, near
+  the centre, the absorbed Kanasín village (a pocket of finer, lower, more coloured old houses at the
+  viaduct junction) with its straight old sakbe running on through the forest band toward T'Hó. Name: the carpet, and
+  "an old village of small courtyard houses on a straight pale old sakbe, lower and finer than the blocks round it".
+  The village plaza, cenote and arcade are too small to read from here; old T'Hó and the gas-era wards are in the haze.
+- `maya_tho_platform_v2.png`: lime-white lineage courts round the zone, then old T'Hó's bending lanes of coloured
+  patio houses; three or four old sakbej leave the civic district as straight bands of narrow houses toward the
+  north; beyond the ring avenue, the gas-era wards and the first clusters in the haze. Name: old T'Hó and the old sakbej
+  (or the lineage courts, if the platform's surroundings matter most).
+- `maya_tho_platform_p8_v2.png`: lineage courts in the foreground (separate ranges, passages, big old trees in the
+  courts), old T'Hó beyond, a sakbe band at the top left. Name: the lineage courts and old T'Hó.
 
 | File | Camera | What it shows | Jobs |
 |---|---|---|---|
@@ -142,11 +190,16 @@ section 6. Count heights in window rows ("twenty window rows").
 - These layouts are reference, never output: rule 1 and the ban on code retouches stand.
 
 ## Known limits of v2
-- The fabric is still one grid act. v2 adds variety inside a block, not between eras. The words of the "grid is too
-  regular" note above still apply.
+- (Closed 22 Nov by the city layers above: the fabric is no longer one grid act. The "grid is too regular" note above
+  now applies only to the garden-city carpet, which is regular by law.)
 - The life layer is sparse on purpose, and in the six-million aerial a person is about one pixel. Vehicles carry the life
   there, and the avenues still look quiet: about one vehicle every 50-70 m. If more bustle is wanted, write it ("busy
   avenues of tricycles and bicycles"). The marks have no wheels, faces or livery triangles. Write those in words.
+- City layers (22 Nov): the old lattices are warped rectangles, so lanes bend in steps of one block and every block is
+  still a rectangle; real old lanes also narrow and widen along their length. Seams between two old lattices are cut
+  back block by block, which leaves a few slightly wide lanes and small triangular squares. The village plazas, wells
+  and arcades read only within about 1.5 km. The gas-era wards are only in the haze of these three frames. The 1986
+  viaduct stub at T'Hó south is canon but not drawn (no frame sees it).
 - The forest canopy is painted on the ground plane, so it has no silhouette or parallax at its edges. Only the cast shadow
   gives its height. The court trees are real 3D clumps.
 - The meander and the junction rerouting change the forest raster and three regional routes. Tower count and forest

@@ -95,6 +95,25 @@ recorded in canon/maya/city_kit.md section 11 and docs/02-decisions-log.md)
 | G3 / G4 landmarks in view        | Itzimná hall 420 x 70; K'iwik market halls 140 x 40; | 14; 9; 34; 52; 14; 16           |
 |                                  | Mat Arena 170 x 120; League Stadium 260 x 200;       |                                 |
 |                                  | Xoclán velodrome 250 x 90; Umán works halls 220 x 70 |                                 |
+| CITY LAYERS (--v2, 22 Nov 2026, | era raster ERAR and lattice owner OWN (10 m)         |                                 |
+|  city kit s.12)                  |                                                      |                                 |
+|   lineage courts 1546-1690s      | < 400 m from the paving line; half are courts of     | 2-3 storeys, lime-white         |
+|                                  | separate 14-18 m ranges round a big court, 2-3 trees |                                 |
+|   old T'Ho 1600s-1890s           | cardinal lattice, pitch 50-68, lanes 5-8 (1 in 5     | 2-4 storeys, one faded tone per |
+|                                  | 9-11), warp 13 m / 260 m, some lanes stop (merges)   | house; 3 in 10 blocks 1900s     |
+|                                  |                                                      | raises of 3-6                   |
+|   old sakbej                     | 10 straight radial streets 12 m wide on the district | 0.3 (pale lime)                 |
+|                                  | bearings, from the civic-district edge to the village|                                 |
+|   causeway wards 1700s-1930s     | band |v| < 130 in T'Ho, survey lines bracketing      | 2-4 storeys, plots 9-17 m       |
+|                                  | |v| <= 110 outside; a lattice per side of the sakbe  |                                 |
+|   villages                       | pocket +-380 m (survey lines) round a 100 x 70 plaza:| arcade 6.8, well-house 4.3      |
+|                                  | cenote r 9-12.5 (park 0), well-house, arcade, trees  |                                 |
+|   gas-era wards 1920s-1970s      | 2.8 km to 4-6 km: survey cell cut into 2 x 2 blocks  | 4-5 storeys (K'iwik, Cholul     |
+|                                  | by 6.5-8 m lanes, rings 10-12 m                      | 4-6)                            |
+|   garden-city carpet 1984-       | unchanged (G2 carpet row above)                      |                                 |
+|   kept old blocks                | a survey cell drawn as patio houses: 10 % near a     |                                 |
+|                                  | band, +5 % in gas-era wards, 0.4 % elsewhere         |                                 |
+|   towers                         | only on era 4-5 survey cells                         |                                 |
 
 Views (3840 x 2160, 16:9):
   city_v1_high   THE SIX-MILLION AERIAL. 620 m over Kanasín, 1.6 km behind the Kanasín cluster nearest (9.3, -5.6) km
@@ -110,11 +129,12 @@ Views (3840 x 2160, 16:9):
   tho_platform_p8  The same scene from 300 m up and 23 deg down: no horizon, no tower anywhere in the frame (the
                  atlas_above_p8 job's "no tower anywhere in the frame").
 
-Usage: python build_layout.py [view ...] [--ss 2] [--out DIR] [--v2]
+Usage: python build_layout.py [view ...] [--ss 2] [--out DIR] [--v2 [--no-layers]]
   --v2 (22 Nov 2026) writes maya_<view>_v2.png: the same canon geometry with controlled irregularity (street widths
   +-4 %, each ring side its own depth inside 12-14 m, uneven lot splits, court trees off-centre with 9-13 m crowns),
   the dry forest as a lit canopy, broken drought cenotes, tonal wear and dust, the junction rule on the viaducts, a long
-  meander on the forest corridors (clusters unmoved), and a sparse life layer (README). Without --v2 the original
+  meander on the forest corridors (clusters unmoved), and a sparse life layer (README). With --v2 the city layers
+  (city kit s.12, CITY LAYERS rows above) are drawn too; --no-layers gives the previous v2. Without --v2 the original
   files are rebuilt bit for bit.
 Needs numpy and Pillow only. Writes maya_<view>.png. About 1 minute for the city rasters, then about 1 minute a view
 at --ss 2 (vectorised z-buffer; back faces culled, every solid wound outward).
@@ -148,6 +168,9 @@ STOREY = 3.3
 # The architecture stays precise (widths and tones jitter a few percent inside the ruled ranges; no wobbly geometry);
 # the realism comes from the dry forest canopy, broken cenote rims, wear and dust, and the life layer (README).
 V2 = False
+# --v2 also draws the city layers (22 Nov 2026, city kit s.12) unless --no-layers: eras of fabric (old T'Ho, the old
+# sakbej and their causeway wards, the absorbed villages, the gas-era wards, the garden-city carpet, the clusters)
+LAYERS = False
 
 # ------------------------------------------------------------------ colours (lit base tones, matte)
 CREAMS = [(234, 222, 198), (228, 216, 190), (238, 228, 208), (226, 212, 184)]
@@ -206,6 +229,22 @@ TRAIN = (238, 234, 222)
 TRAINROOF = (200, 200, 196)
 WOOD = (176, 150, 112)
 SKY_TOP = (178, 190, 202)
+# v2 city layers (22 Nov 2026, city kit s.12): one tone per building; era shows in palette, roof age and grain
+ERA_PAL = {
+    1: ([(238, 232, 218), (232, 224, 206), (226, 214, 188)], [50, 30, 20]),             # lineage courts: lime-white
+    2: ([(232, 220, 198), (236, 230, 216), (192, 208, 198), (216, 178, 158), (222, 200, 152), (212, 208, 198)],
+        [44, 12, 12, 12, 14, 6]),                                                       # old T'Ho: faded turquoise, achiote
+    3: ([(230, 218, 194), (222, 200, 152), (216, 176, 154), (194, 208, 198), (236, 230, 216), (210, 206, 196)],
+        [44, 20, 14, 8, 8, 6]),                                                         # causeway wards and villages
+    4: ([(228, 216, 192), (216, 190, 138), (214, 178, 160), (210, 208, 200), (188, 204, 196)],
+        [38, 24, 14, 16, 8]),                                                           # gas-era wards: ochre, grey
+}
+OLD_ROOF = (212, 202, 184)      # old lime roofs, patched
+MID_ROOF = (218, 210, 194)
+OLD_SAKBE = (230, 224, 208)     # the old sakbe street: pale lime paving, kerbed, worn
+WELLHOUSE = (204, 196, 180)     # the old corbel-vaulted well-house over a village cenote
+# era codes: 1 lineage courts, 2 old T'Ho, 3 causeway wards and villages, 4 gas-era wards, 5 garden-city carpet,
+# 6 a kept old patio-house block inside era 4 or 5, 7 a raised 1900s block inside T'Ho
 
 
 def jitter(col, rng, amt=0.035):
@@ -674,6 +713,9 @@ class City:
                 disc(cd, px_, py_, 1.8 * r + 4, len(self.cenotes))
                 disc(pd, px_, py_, park_r, 255)
         forest |= (np.array(pimg) > 0) & inside
+        if LAYERS:
+            # city layers (city kit s.12): the absorbed village on each old sakbe, with its well-house cenote
+            self._villages(forest, inside, lambda x, y, r: disc(cd, x, y, r, len(self.cenotes)))
         self.CEN = np.array(cen_img, dtype=np.int32)
         print(f"  top-up clusters {added}", flush=True)
         self.forest_share = forest.sum() / tot
@@ -714,6 +756,57 @@ class City:
             self.PARK = np.array(pk, dtype=np.int32)
         print(f"  forest and cenote-park share {100 * self.forest_share:.1f} % of {tot * RES * RES / 1e6:.0f} km2 "
               f"(band half-width {bw:.3f})", flush=True)
+
+    # ---- v2 city layers: villages and old sakbej (city kit s.12)
+    VILLAGE_R = {"d02": 4000, "d03": 4100, "d04": 3600, "d05": 8000, "d06": 8200, "d07": 7600, "d08": 7000,
+                 "d09": 12000, "d10": 12500, "d11": 16000}
+
+    def _villages(self, forest, inside, cen_disc):
+        """one absorbed village per old radial sakbe (the bearing of its district from T'Ho): its plaza on the sakbe,
+        the old well-house cenote in the plaza, the old market arcade on the plaza's far side. Placed near the real
+        village distance, slid along the sakbe to stand on built land and clear of the station-cluster centres."""
+        rng = random.Random(1546)
+        self.villages = []
+        cl = np.array([(c["x"], c["y"]) for c in self.clusters if not c.get("park_only")])
+        for did, R in self.VILLAGE_R.items():
+            d = self.byid[did]
+            th = d["th"]
+            c, s = math.cos(th), math.sin(th)
+            if did == "d02":      # K'iwik: the old market arcades of the east sakbe are the K'iwik halls
+                kx, ky = ll2xy(*next((l["lon"], l["lat"]) for l in PLAN["landmarks"] if l["name"] == "K'iwik market halls"))
+                u = kx * c + ky * s
+                self.villages.append(dict(d=did, th=th, u=u, x=u * c, y=u * s, plaza=None))
+                continue
+            best = None
+            for f in np.linspace(0.85, 1.15, 31):
+                u = R * f
+                if u < 3300:      # the village pocket (+-380 m) stays clear of the old-core ring avenue
+                    continue
+                x, y = u * c, u * s
+                q = np.linspace(0, 2 * np.pi, 16, endpoint=False)
+                ok = 0
+                for rr in (150.0, 300.0, 420.0):
+                    px, py = x + rr * np.cos(q), y + rr * np.sin(q)
+                    ok += np.sum(lookup(inside, px, py) & ~lookup(forest, px, py))
+                built = ok / 48.0
+                dcl = np.min(np.hypot(cl[:, 0] - x, cl[:, 1] - y)) if len(cl) else 1e9
+                sc = (2.0 if built > 0.85 else 0.0) + built + min(dcl, 900.0) / 900.0 - abs(f - 1.0)
+                if best is None or sc > best[0]:
+                    best = (sc, u)
+            u = best[1]
+            x, y = u * c, u * s
+            side = rng.choice((-1, 1))
+            # plaza 100 x 70 m on one side of the sakbe street (spine 12 m wide): (cx, cy, hu, hv, th)
+            pv = side * (6.0 + 2.0 + 35.0)
+            plaza = (x - pv * s, y + pv * c, 50.0, 35.0, th)
+            # the old cenote in the plaza, its well-house at the apron edge (park 0: no forest ring, no pump queue)
+            r = rng.uniform(9.0, 12.5)
+            cx_, cy_ = x - (pv + side * 4.0) * s + rng.uniform(-14, 14) * c, y + (pv + side * 4.0) * c + rng.uniform(-14, 14) * s
+            self.cenotes.append((cx_, cy_, r, rng.uniform(7.0, 9.0), False, 1.8 * r))
+            self.cen_meta.append((0, None))
+            cen_disc(cx_, cy_, 1.8 * r + 4)
+            self.villages.append(dict(d=did, th=th, u=u, x=x, y=y, side=side, plaza=plaza, cen=(cx_, cy_, r)))
+        print("  villages: " + ", ".join(f"{v['d']} {v['u']:.0f} m" for v in self.villages), flush=True)
 
     def _cluster_centres(self):
         tower_ds = [d for d in self.districts if d["tw"]]
@@ -798,6 +891,10 @@ class City:
                 sp.append((cx, cy, 118.0, 42.0, th))
         self.aguada = (-8600.0, -6000.0, 160.0, 100.0, th)
         sp.append((-8600.0, -6000.0, 175.0, 115.0, th))
+        if LAYERS:
+            for vg in self.villages:
+                if vg.get("plaza"):
+                    sp.append(vg["plaza"])
 
     # ---- street grid cells per district
     def _cells(self):
@@ -845,10 +942,300 @@ class City:
             rows.append(np.stack([xc[ok], yc[ok], hu[ok], hv[ok], np.full(n, th), np.full(n, d["k"]),
                                   I[ok], J[ok]], 1))
         C = np.concatenate(rows)
+        if LAYERS:
+            C = self._eras_v2(C)
         self.cells = C
         self.cell_type = np.zeros(len(C), np.int8)    # 0 G2, 1 tower
         self.tower_par = {}
         print(f"  {len(C)} street-grid cells", flush=True)
+
+    # ---- v2 city layers (city kit s.12): which era owns the ground, the organic lattices of the old fabric
+    def _win(self, xmin, xmax, ymin, ymax):
+        i0 = int(np.clip((xmin - X0) // RES, 0, NX - 1)); i1 = int(np.clip((xmax - X0) // RES + 1, 1, NX))
+        j0 = int(np.clip((Y1 - ymax) // RES, 0, NY - 1)); j1 = int(np.clip((Y1 - ymin) // RES + 1, 1, NY))
+        xs = X0 + (np.arange(i0, i1) + 0.5) * RES
+        ys = Y1 - (np.arange(j0, j1) + 0.5) * RES
+        XX, YY = np.meshgrid(xs.astype(np.float32), ys.astype(np.float32))
+        return (slice(j0, j1), slice(i0, i1)), XX, YY
+
+    def _lattice(self, owner, th, ulin, vlin, A_u, A_v, scale, seed, merge_p, side=0):
+        """an organic block lattice in a frame through the origin at angle th: lane centre lines ulin / vlin as
+        (position, width, fixed); interior lines bend (smooth warp, correlated slant), fixed lines stay straight (they
+        are district streets, the old sakbe or the edge of a pocket); some lanes stop (merged blocks: T-junctions and
+        dead ends). Returns cell rows (x, y, hu, hv, th, k, I, J) and lane segments (x0, y0, x1, y1, width)."""
+        rng = random.Random(seed)
+        uu = np.array([a for a, _, _ in ulin]); uw = np.array([b for _, b, _ in ulin]); uf = np.array([f for _, _, f in ulin])
+        vv = np.array([a for a, _, _ in vlin]); vw = np.array([b for _, b, _ in vlin]); vf = np.array([f for _, _, f in vlin])
+        nu, nv = len(uu), len(vv)
+        if nu < 2 or nv < 2:
+            return np.zeros((0, 8)), []
+        UU, VV = np.meshgrid(uu, vv, indexing="ij")
+        sl = 0.20 * (vnoise(np.arange(nu) * 0.37 + seed % 97, np.zeros(nu), 1.0, seed + 3) - 0.5)
+        du = A_u * (2 * vnoise(UU, VV, scale, seed + 5) - 1) + sl[:, None] * (VV - VV.mean())
+        dv = A_v * (2 * vnoise(UU + 7919.0, VV, scale, seed + 6) - 1)
+        du[uf, :] = 0.0
+        dv[:, vf] = 0.0
+        U, V = UU + du, VV + dv
+        c, s = math.cos(th), math.sin(th)
+        # merges: some lanes stop
+        free = np.ones((nu - 1, nv - 1), bool)
+        blocks, gone = [], set()
+        order = [(k, l) for k in range(nu - 1) for l in range(nv - 1)]
+        rng.shuffle(order)
+        for k, l in order:
+            if not free[k, l]:
+                continue
+            free[k, l] = False
+            pm = merge_p(U[k, l], V[k, l]) if callable(merge_p) else merge_p
+            r_ = rng.random()
+            if r_ < pm and k + 2 < nu and not uf[k + 1] and free[k + 1, l]:
+                free[k + 1, l] = False
+                blocks.append((k, k + 2, l, l + 1)); gone.add(("u", k + 1, l))
+            elif r_ < pm * 1.4 and l + 2 < nv and not vf[l + 1] and free[k, l + 1]:
+                free[k, l + 1] = False
+                blocks.append((k, k + 1, l, l + 2)); gone.add(("v", k, l + 1))
+            else:
+                blocks.append((k, k + 1, l, l + 1))
+        B_ = np.array(blocks)
+        k0, k1, l0, l1 = B_.T
+        P00 = np.stack([U[k0, l0], V[k0, l0]], 1); P10 = np.stack([U[k1, l0], V[k1, l0]], 1)
+        P01 = np.stack([U[k0, l1], V[k0, l1]], 1); P11 = np.stack([U[k1, l1], V[k1, l1]], 1)
+        e = (P10 - P00) + (P11 - P01)
+        a = np.arctan2(e[:, 1], e[:, 0])
+        ca, sa = np.cos(a), np.sin(a)
+
+        def loc(P):
+            return P[:, 0] * ca + P[:, 1] * sa, -P[:, 0] * sa + P[:, 1] * ca
+        x00, y00 = loc(P00); x10, y10 = loc(P10); x01, y01 = loc(P01); x11, y11 = loc(P11)
+        left = np.maximum(x00, x01) + uw[k0] / 2 + 0.4
+        right = np.minimum(x10, x11) - uw[k1] / 2 - 0.4
+        bot = np.maximum(y00, y10) + vw[l0] / 2 + 0.4
+        top = np.minimum(y01, y11) - vw[l1] / 2 - 0.4
+        hu, hv = (right - left) / 2, (top - bot) / 2
+        lx, ly = (left + right) / 2, (bot + top) / 2
+        fu, fv = lx * ca - ly * sa, lx * sa + ly * ca
+        X, Y = fu * c - fv * s, fu * s + fv * c
+        T = th + a
+        ok = (hu >= 5.0) & (hv >= 5.0)
+        ct, st_ = np.cos(T), np.sin(T)
+        n_own = np.zeros(len(X), int)
+        for p_, q_ in ((0, 0), (-0.9, -0.9), (0.9, -0.9), (0.9, 0.9), (-0.9, 0.9), (0, 0.9), (0, -0.9), (0.9, 0), (-0.9, 0)):
+            px = X + p_ * hu * ct - q_ * hv * st_
+            py = Y + p_ * hu * st_ + q_ * hv * ct
+            mine = lookup(self.OWN, px, py) == owner
+            n_own += mine
+            ok &= mine & (lookup(self.LU, px, py) == 1)
+        # seams: a block that crosses into another lattice, a plaza, a forest edge or a viaduct strip is cut back
+        # from that side (never dropped whole), so old fabric meets its neighbours along a lane, not an empty band
+        bad = ~ok & (hu >= 5.0) & (hv >= 5.0) & (n_own >= 2)
+        if bad.any():
+            ib = np.nonzero(bad)[0]
+            for frac in (0.1, 0.2, 0.3, 0.45, 0.6):       # share of the block's length cut away from one side
+                for sd in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                    if not len(ib):
+                        break
+                    nhu = hu[ib] * (1 - frac) if sd[0] else hu[ib]
+                    nhv = hv[ib] * (1 - frac) if sd[1] else hv[ib]
+                    su_, sv_ = -sd[0] * (hu[ib] - nhu), -sd[1] * (hv[ib] - nhv)
+                    nX = X[ib] + su_ * ct[ib] - sv_ * st_[ib]
+                    nY = Y[ib] + su_ * st_[ib] + sv_ * ct[ib]
+                    good = (nhu >= 5.0) & (nhv >= 5.0)
+                    for p_, q_ in ((0, 0), (-0.9, -0.9), (0.9, -0.9), (0.9, 0.9), (-0.9, 0.9), (0, 0.9), (0, -0.9),
+                                   (0.9, 0), (-0.9, 0)):
+                        px = nX + p_ * nhu * ct[ib] - q_ * nhv * st_[ib]
+                        py = nY + p_ * nhu * st_[ib] + q_ * nhv * ct[ib]
+                        good &= (lookup(self.OWN, px, py) == owner) & (lookup(self.LU, px, py) == 1)
+                    g = ib[good]
+                    X[g], Y[g], hu[g], hv[g] = nX[good], nY[good], nhu[good], nhv[good]
+                    ok[g] = True
+                    ib = ib[~good]
+        K = lookup(self.DIST, X, Y)
+        ok &= K > 0
+        n = int(ok.sum())
+        rows = np.stack([X[ok], Y[ok], hu[ok], hv[ok], T[ok], K[ok].astype(float),
+                         (owner * 1000 + side * 500 + k0[ok]).astype(float), (20000 + l0[ok]).astype(float)], 1) if n else np.zeros((0, 8))
+        # lanes: the interior lines between lattice points, unless a merge removed them
+        segs = []
+        WX, WY = U * c - V * s, U * s + V * c
+        for k in range(nu):
+            for l in range(nv - 1):
+                if ("u", k, l) not in gone:
+                    segs.append((WX[k, l], WY[k, l], WX[k, l + 1], WY[k, l + 1], uw[k]))
+        for l in range(nv):
+            for k in range(nu - 1):
+                if ("v", k, l) not in gone:
+                    segs.append((WX[k, l], WY[k, l], WX[k + 1, l], WY[k + 1, l], vw[l]))
+        if segs:
+            S_ = np.array(segs)
+            mx, my = (S_[:, 0] + S_[:, 2]) / 2, (S_[:, 1] + S_[:, 3]) / 2
+            keep = (lookup(self.OWN, mx, my) == owner) & (lookup(self.LU, mx, my) == 1)
+            segs = [tuple(r) for r in S_[keep]]
+        return rows, segs
+
+    @staticmethod
+    def _gen_lines(lo, hi, pitch, rng, fixed, wlane=(5.0, 8.0), wstreet=(9.0, 11.0), every=5, clear=22.0):
+        """lane centre lines from lo to hi at an irregular pitch, the fixed lines (position, width) kept straight"""
+        out = [(p, w, True) for p, w in fixed]
+        x, k = lo, 0
+        while x < hi:
+            if all(abs(x - p) > clear for p, _ in fixed):
+                w = rng.uniform(*wstreet) if k % every == 0 else rng.uniform(*wlane)
+                out.append((x, w, False))
+                k += 1
+            x += rng.uniform(*pitch)
+        out.sort()
+        return out
+
+    def _eras_v2(self, C):
+        t0 = time.time()
+        R_THO = 2790.0
+        rng = random.Random(1697)
+        self.OWN = np.zeros((NY, NX), np.uint8)    # 0 the surveyed district grid, 1 T'Ho's old lattice, 2+ an old sakbe
+        self.ERAR = np.zeros((NY, NX), np.uint8)
+        self.ERAR[self.DIST > 0] = 5
+        sl, XX, YY = self._win(-R_THO - 20, R_THO + 20, -R_THO - 20, R_THO + 20)
+        rr = np.hypot(XX, YY)
+        self.OWN[sl][rr < R_THO] = 1
+        AXV = np.full(XX.shape, 1e4, np.float32)     # |v| to the nearest sakbe inside T'Ho (where bands converge)
+        streets = {st["k"]: st for st in self.streets}
+        self.spines = []
+        for j, vg in enumerate(self.villages):
+            d = self.byid[vg["d"]]
+            th = vg["th"]
+            c, s = math.cos(th), math.sin(th)
+            st = streets[d["k"]]
+            gu, su, gv, sv = st["gu"], st["su"], st["gv"], st["sv"]
+
+            def clear(u):
+                x, y = u * c, u * s
+                for (cx, cy, hu, hv, t) in self.specials[:7]:    # sacred zone, civic plaza, the five civic halls
+                    du_, dv_ = x - cx, y - cy
+                    if abs(du_ * math.cos(t) + dv_ * math.sin(t)) < hu + 60 and abs(-du_ * math.sin(t) + dv_ * math.cos(t)) < hv + 60:
+                        return False
+                return True
+            u0 = 650.0
+            while not all(clear(u0 + q * 20) for q in range(11)):
+                u0 += 20
+            ia = np.nonzero(gv <= -110)[0].max(); ib = np.nonzero(gv >= 110)[0].min()
+            uv = vg["u"]
+            iu0 = np.nonzero(gu <= uv - 380)[0].max(); iu1 = np.nonzero(gu >= uv + 380)[0].min()
+            iv0 = np.nonzero(gv <= -380)[0].max(); iv1 = np.nonzero(gv >= 380)[0].min()
+            sp = dict(j=j, d=vg["d"], k=d["k"], th=th, u0=u0, u1=gu[iu1], va=gv[ia], vb=gv[ib], pu0=gu[iu0],
+                      pu1=gu[iu1], pv0=gv[iv0], pv1=gv[iv1], wa=sv[ia], wb=sv[ib], wpu0=su[iu0], wpu1=su[iu1],
+                      wpv0=sv[iv0], wpv1=sv[iv1], vg=vg)
+            self.spines.append(sp)
+            owner = 2 + j
+            ends = [(u0 * c, u0 * s), (sp["u1"] * c, sp["u1"] * s)]
+            ex = [p[0] for p in ends]; ey = [p[1] for p in ends]
+            pad = 420.0
+            sl2, X2, Y2 = self._win(min(ex) - pad, max(ex) + pad, min(ey) - pad, max(ey) + pad)
+            U2 = X2 * c + Y2 * s
+            V2_ = -X2 * s + Y2 * c
+            r2 = np.hypot(X2, Y2)
+            inT = r2 < R_THO
+            m = (inT & (U2 > u0) & (np.abs(V2_) < 130)) | \
+                (~inT & (U2 > u0) & (U2 <= sp["u1"]) & (V2_ >= sp["va"]) & (V2_ <= sp["vb"])) | \
+                ((U2 >= sp["pu0"]) & (U2 <= sp["pu1"]) & (V2_ >= sp["pv0"]) & (V2_ <= sp["pv1"]))
+            m &= self.DIST[sl2] > 0
+            # inside T'Ho, where two bands converge the nearer sakbe owns the ground
+            jy0, jx0 = sl[0].start, sl[1].start
+            ys_ = np.arange(sl2[0].start, sl2[0].stop); xs_ = np.arange(sl2[1].start, sl2[1].stop)
+            iy = ys_ - jy0; ix = xs_ - jx0
+            vy = (iy >= 0) & (iy < AXV.shape[0]); vx = (ix >= 0) & (ix < AXV.shape[1])
+            if vy.any() and vx.any():
+                sub = np.ix_(np.nonzero(vy)[0], np.nonzero(vx)[0])
+                axs = AXV[np.ix_(iy[vy], ix[vx])]
+                av = np.abs(V2_[sub])
+                near = av < axs
+                mm = m[sub]
+                m[sub] = mm & near
+                axs = np.where(mm & near, av, axs)
+                AXV[np.ix_(iy[vy], ix[vx])] = axs
+            own = self.OWN[sl2]
+            own[m] = owner
+            self.OWN[sl2] = own
+        # eras: lineage courts round the zone, old T'Ho, causeway wards and villages, gas-era wards, the carpet
+        sl, XX, YY = self._win(-7200, 7200, -7200, 7200)
+        rr = np.hypot(XX, YY)
+        own = self.OWN[sl]
+        er = self.ERAR[sl]
+        ang = np.arctan2(YY, XX)
+        R4 = 5000.0 + 1000.0 * (2 * vnoise(np.cos(ang) * 3000.0, np.sin(ang) * 3000.0, 2500.0, 611) - 1)
+        er[(own == 0) & (rr >= R_THO) & (rr < R4) & (er > 0)] = 4
+        er[(own >= 2) & (rr >= R_THO)] = 3
+        er[(own >= 1) & (rr < R_THO)] = 2
+        dz = np.hypot(np.maximum(np.abs(XX) - 300, 0), np.maximum(np.abs(YY) - 220, 0))
+        er[(own == 1) & (dz < 420)] = 1
+        self.ERAR[sl] = er
+        for sp in self.spines:
+            ow = 2 + sp["j"]
+            self.ERAR[(self.OWN == ow) & (self.ERAR != 2)] = 3
+        # the surveyed district grid keeps only the ground no old lattice owns
+        ok = np.ones(len(C), bool)
+        th = C[:, 4]
+        for a, b in ((0, 0), (-0.95, -0.95), (0.95, -0.95), (0.95, 0.95), (-0.95, 0.95), (0, 0.95), (0, -0.95), (0.95, 0), (-0.95, 0)):
+            px = C[:, 0] + a * C[:, 2] * np.cos(th) - b * C[:, 3] * np.sin(th)
+            py = C[:, 1] + a * C[:, 2] * np.sin(th) + b * C[:, 3] * np.cos(th)
+            ok &= lookup(self.OWN, px, py) == 0
+        Cd = C[ok]
+        era_d = lookup(self.ERAR, Cd[:, 0], Cd[:, 1]).astype(np.int8)
+        era_d[era_d < 4] = 5
+        # a kept old patio-house block among the newer fabric, most often near an old sakbe
+        A = np.array([(sp["u0"] * math.cos(sp["th"]), sp["u0"] * math.sin(sp["th"]),
+                       sp["u1"] * math.cos(sp["th"]), sp["u1"] * math.sin(sp["th"])) for sp in self.spines])
+        dsp = np.full(len(Cd), 1e9)
+        for a0 in range(0, len(Cd), 20000):
+            dsp[a0:a0 + 20000] = seg_dist(Cd[a0:a0 + 20000, 0], Cd[a0:a0 + 20000, 1], A[:, 0], A[:, 1], A[:, 2], A[:, 3]).min(1)
+        hr = random.Random(1821)
+        pk = 0.10 * np.exp(-np.maximum(dsp - 250.0, 0) / 300.0) + 0.004 + 0.05 * (era_d == 4)
+        for i in range(len(Cd)):
+            if hr.random() < pk[i] and min(Cd[i, 2], Cd[i, 3]) > 14:
+                era_d[i] = 6
+        # the organic lattices
+        rows, eras, lanes = [Cd], [era_d], []
+        lr = random.Random(1542)
+        tl = self._gen_lines(-R_THO - 60, R_THO + 60, (50, 68), lr, [])
+        tl2 = self._gen_lines(-R_THO - 60, R_THO + 60, (50, 68), lr, [])
+
+        def mp_tho(u, v):
+            return 0.5 if math.hypot(max(abs(u) - 300, 0), max(abs(v) - 220, 0)) < 420 else 0.13
+        rws, sg = self._lattice(1, 0.0, tl, tl2, 13.0, 13.0, 260.0, 4001, mp_tho)
+        e_ = lookup(self.ERAR, rws[:, 0], rws[:, 1]).astype(np.int8) if len(rws) else np.zeros(0, np.int8)
+        e_[(e_ != 1)] = 2
+        rows.append(rws); eras.append(e_); lanes += [(*q, 1) for q in sg]
+        for sp in self.spines:
+            ow = 2 + sp["j"]
+            for side in (1, -1):
+                lr = random.Random(5000 + 10 * sp["j"] + side)
+                ul = self._gen_lines(sp["u0"] - 40, sp["u1"], (38, 64), lr,
+                                     [(sp["pu0"], sp["wpu0"]), (sp["pu1"], sp["wpu1"])], wlane=(4.5, 7.5),
+                                     wstreet=(8.0, 9.5), every=6)
+                if side > 0:
+                    fv = [(0.0, 12.0), (sp["vb"], sp["wb"]), (sp["pv1"], sp["wpv1"])]
+                    vl = self._gen_lines(0.0, sp["pv1"], (44, 78), lr, fv, every=99)
+                    vl = [q for q in vl if q[0] >= -1e-6]
+                else:
+                    fv = [(0.0, 12.0), (sp["va"], sp["wa"]), (sp["pv0"], sp["wpv0"])]
+                    vl = self._gen_lines(sp["pv0"], 0.0, (44, 78), lr, fv, every=99)
+                    vl = [q for q in vl if q[0] <= 1e-6]
+                rws, sg = self._lattice(ow, sp["th"], ul, vl, 11.0, 7.0, 180.0, 6000 + 10 * sp["j"] + side, 0.16, side=(side > 0))
+                if len(rws):
+                    e_ = lookup(self.ERAR, rws[:, 0], rws[:, 1]).astype(np.int8)
+                    e_[e_ != 2] = 3
+                    rows.append(rws); eras.append(e_)
+                lanes += [(*q, 3 if math.hypot((q[0] + q[2]) / 2, (q[1] + q[3]) / 2) >= R_THO else 2) for q in sg]
+        C2 = np.concatenate(rows)
+        E2 = np.concatenate(eras)
+        # about three blocks in ten in T'Ho are 1900s raises, 3-6 storey blocks (city kit s.11; fewer by the zone)
+        rr_ = random.Random(1900)
+        for i in np.nonzero((E2 == 1) | (E2 == 2))[0]:
+            if E2[i] == 2 and rr_.random() < 0.30 and min(C2[i, 2], C2[i, 3]) > 9:
+                E2[i] = 7
+        self.cell_era = E2
+        self.lanes = np.array([q for q in lanes], np.float64) if lanes else np.zeros((0, 6))
+        cnt = {k: int((E2 == k).sum()) for k in range(1, 8)}
+        print(f"  city layers: cells by era {cnt}; lanes {len(self.lanes)} ({time.time() - t0:.1f}s)", flush=True)
+        return C2
 
     def _towers(self):
         rng = random.Random(42)
@@ -880,6 +1267,8 @@ class City:
             for idx in order:
                 if len(placed) >= want:
                     break
+                if LAYERS and self.cell_era[idx] not in (4, 5):
+                    continue
                 x, y = C[idx, 0], C[idx, 1]
                 if any(math.hypot(x - a, y - b) < d["sep"] for a, b in placed):
                     continue
@@ -1034,6 +1423,187 @@ def build_view(S, city, view):
     crowns, rims, lids, squares = [], [], [], []
     LB = Boxes()                     # v2 small objects (roof furniture, court laundry)
     n_tw = 0
+
+    # ---- v2 city layers (city kit s.12): the older fabric, block by block
+    def era_col(e, r):
+        cols, w = ERA_PAL[e]
+        return jitter(r.choices(cols, w)[0], r, 0.025)
+
+    def lots_ring(cx, cy, shu, shv, th, dp, base, lo_s, hi_s, col, roof, rng, rv, Lo, solar_p):
+        """a perimeter block cut into lots (each at most one storey off the block), one tone, roof furniture"""
+        c, s = math.cos(th), math.sin(th)
+        if min(shu, shv) - dp < 3.5:
+            parts = [(0.0, 0.0, shu, shv)]
+        else:
+            parts = ring_parts(shu, shv, dp)
+        for pu, pv, phu, phv in parts:
+            if Lo == 0:
+                long_u = phu >= phv
+                ln = 2 * (phu if long_u else phv)
+                nl = max(1, min(4, int(ln // 22)))
+                cuts = [0.0] + sorted((q + rv.uniform(-0.14, 0.14)) / nl for q in range(1, nl)) + [1.0] if nl > 1 else [0.0, 1.0]
+            else:
+                long_u, cuts = True, [0.0, 1.0]
+            for k in range(len(cuts) - 1):
+                f0, f1 = cuts[k], cuts[k + 1]
+                if long_u:
+                    lcu, lcv, lhu_, lhv_ = pu - phu + phu * (f0 + f1), pv, phu * (f1 - f0), phv
+                else:
+                    lcu, lcv, lhu_, lhv_ = pu, pv - phv + phv * (f0 + f1), phu, phv * (f1 - f0)
+                st = min(hi_s, max(lo_s, base + rng.choice([-1, 0, 0, 0, 1]))) if Lo == 0 else base
+                h = st * STOREY + 1.0
+                wx, wy = cx + lcu * c - lcv * s, cy + lcu * s + lcv * c
+                B(wx, wy, lhu_, lhv_, th, 0, h, roof, jitter(col, rng, 0.012))
+                if Lo <= 1:
+                    hs = rng.random() < solar_p and lhu_ > 5 and lhv_ > 4
+                    if hs:
+                        solar.append((wx, wy, lhu_ * 0.6, lhv_ * 0.5, th, h + 0.35))
+                    roof_life(LB, rims, lids, rv, wx, wy, lhu_, lhv_, th, h, roof, hs)
+
+    def patio_block(x, y, hu, hv, th, pe, era, rng, rv, Lo):
+        """a block of old courtyard houses: lots of uneven frontage in one or two rows, each house its own height and
+        tone round a small patio (front range on the lane, a back range, one side wing), a bare tree in some patios"""
+        c, s = math.cos(th), math.sin(th)
+        roof = jitter(OLD_ROOF, rng, 0.03)
+        if Lo >= 3:
+            B(x, y, hu, hv, th, 0, rng.choice([2, 3, 3]) * STOREY + 0.8, roof, era_col(pe, rng))
+            return
+        long_u = hu >= hv
+        L_, D_ = (hu, hv) if long_u else (hv, hu)
+        nrow = 2 if D_ >= 16 else 1
+        fr = (9.0, 17.0) if era in (3, 6) else (11.0, 21.0)
+        wts = {1: [3, 4, 1], 2: [3, 4, 2], 3: [4, 4, 1], 6: [4, 4, 1]}[era if era in (1, 2, 3, 6) else 2]
+        for r_ in range(nrow):
+            cuts, t = [0.0], 0.0
+            while True:
+                w = rng.uniform(*fr)
+                if t + w > 2 * L_ - fr[0] * 0.6:
+                    break
+                t += w
+                cuts.append(t)
+            cuts.append(2 * L_)
+            d0 = -D_ + r_ * (2 * D_ / nrow)
+            d1 = d0 + 2 * D_ / nrow
+            front = -1 if r_ == 0 else 1          # the lane side of this row (one-row blocks: both sides)
+            for q in range(len(cuts) - 1):
+                a0, a1 = -L_ + cuts[q], -L_ + cuts[q + 1]
+                la, ld = (a1 - a0) / 2 - 0.12, (d1 - d0) / 2 - 0.12
+                ca_, cd_ = (a0 + a1) / 2, (d0 + d1) / 2
+                if long_u:
+                    lu, lv, lhu, lhv = ca_, cd_, la, ld
+                else:
+                    lu, lv, lhu, lhv = cd_, ca_, ld, la
+                wx, wy = x + lu * c - lv * s, y + lu * s + lv * c
+                st = rng.choices([2, 3, 4], wts)[0]
+                h = st * STOREY + 0.8
+                col = era_col(pe, rng)
+                if Lo == 2 or min(la, ld) < 6.0:
+                    B(wx, wy, lhu, lhv, th, 0, h, roof, col)
+                    if Lo <= 1:
+                        roof_life(LB, rims, lids, rv, wx, wy, lhu, lhv, th, h, roof, False)
+                    continue
+                # depths in the lot frame: along the row (wings) and across it (front range on the lane, back range)
+                dfront, dback = rv.uniform(7.5, 10.0), rv.uniform(5.0, 7.0)
+                wing1, wing2 = rv.uniform(3.5, 5.0), (rv.uniform(3.5, 5.0) if rv.random() < 0.5 else 0.0)
+                if nrow == 1:
+                    dback = dfront
+                lo_d, hi_d = (dfront, dback) if front < 0 else (dback, dfront)
+                if long_u:      # rows run along u: across the row is v
+                    dt, db, dr, dl = hi_d, lo_d, wing1, wing2
+                else:
+                    dt, db, dr, dl = wing1, wing2, hi_d, lo_d
+                if lhu * 2 - dr - dl < 4.0 or lhv * 2 - dt - db < 4.0:
+                    B(wx, wy, lhu, lhv, th, 0, h, roof, col)
+                    roof_life(LB, rims, lids, rv, wx, wy, lhu, lhv, th, h, roof, False)
+                    continue
+                hb = h - STOREY if (st > 2 and rv.random() < 0.3) else h      # the back range a storey lower
+                for k_, (pu, pv, phu, phv) in enumerate(ring_parts4(lhu, lhv, dt, db, dr, dl)):
+                    if phu < 0.6 or phv < 0.6:
+                        continue
+                    is_back = (k_ == (0 if front < 0 else 1)) if long_u else (k_ == (2 if front < 0 else 3))
+                    hh = hb if is_back else h
+                    B(wx + pu * c - pv * s, wy + pu * s + pv * c, phu, phv, th, 0, hh, roof, col)
+                    if Lo == 0:
+                        roof_life(LB, rims, lids, rv, wx + pu * c - pv * s, wy + pu * s + pv * c, phu, phv, th, hh,
+                                  roof, False)
+                if rv.random() < 0.12 and Lo <= 1:
+                    solar.append((wx, wy, lhu * 0.5, lhv * 0.3, th, h + 0.35))
+                # a bare tree in some patios
+                cu_, cv_ = (dl - dr) / 2, (db - dt) / 2
+                chu, chv = lhu - (dl + dr) / 2, lhv - (dt + db) / 2
+                if min(chu, chv) > 2.4 and rv.random() < 0.45 and Lo <= 1:
+                    cr_ = min(rv.uniform(2.4, 3.8), min(chu, chv) + 1.0)
+                    crowns.append((wx + cu_ * c - cv_ * s, wy + cu_ * s + cv_ * c, cr_, rv.uniform(6.5, 9.5)))
+
+    def draw_old(i, x, y, hu, hv, th, dk, era, rng, rv, Lo, dist):
+        c, s = math.cos(th), math.sin(th)
+        if era in (2, 3) and rv.random() < 0.035:
+            # a small irregular square with one old tree (a market in some)
+            if Lo <= 1:
+                crowns.append((x + rv.uniform(-0.2, 0.2) * hu, y + rv.uniform(-0.2, 0.2) * hv, rv.uniform(5.0, 7.0),
+                               rv.uniform(11.0, 14.0)))
+                squares.append((x, y, hu, hv, th, int(i) * 7 + 3))
+            return
+        if era == 1 and min(hu, hv) >= 22 and rng.random() < 0.55:
+            # a lineage court: deep 2-3 storey ranges round a big court with two or three old trees
+            col = era_col(1, rng)
+            roof = jitter(OLD_ROOF, rng, 0.03)
+            if Lo >= 2:
+                B(x, y, hu, hv, th, 0, rng.choice([2, 3]) * STOREY + 0.9, roof, col)
+                return
+            d4 = [rv.uniform(14.0, 18.0) for _ in range(4)]
+            if 2 * hu - d4[2] - d4[3] < 12 or 2 * hv - d4[0] - d4[1] < 12:
+                d4 = [min(q, 0.3 * min(hu, hv) * 2) for q in d4]
+            for pu, pv, phu, phv in ring_parts4(hu, hv, *d4):
+                long_u = phu >= phv
+                nseg = max(1, int(2 * max(phu, phv) // 17))      # separate ranges, passages between some
+                for q in range(nseg):
+                    f0, f1 = q / nseg, (q + 1) / nseg
+                    gap = 1.2 if (q < nseg - 1 and rv.random() < 0.35) else 0.1
+                    if long_u:
+                        lcu, lcv, lhu_, lhv_ = pu - phu + phu * (f0 + f1), pv, phu / nseg - gap, phv
+                    else:
+                        lcu, lcv, lhu_, lhv_ = pu, pv - phv + phv * (f0 + f1), phu, phv / nseg - gap
+                    h = rng.choice([2, 2, 3]) * STOREY + 0.9
+                    wx, wy = x + lcu * c - lcv * s, y + lcu * s + lcv * c
+                    B(wx, wy, lhu_, lhv_, th, 0, h, roof, col)
+                    roof_life(LB, rims, lids, rv, wx, wy, lhu_, lhv_, th, h, roof, False)
+            chu, chv = hu - (d4[2] + d4[3]) / 2, hv - (d4[0] + d4[1]) / 2
+            cu_, cv_ = (d4[3] - d4[2]) / 2, (d4[1] - d4[0]) / 2
+            for _ in range(rv.randint(2, 3)):
+                cr_ = min(rv.uniform(5.0, 7.5), min(chu, chv) - 1.0)
+                if cr_ < 2.5:
+                    break
+                tu = cu_ + rv.uniform(-1, 1) * max(chu - cr_ - 1, 0)
+                tv = cv_ + rv.uniform(-1, 1) * max(chv - cr_ - 1, 0)
+                crowns.append((x + tu * c - tv * s, y + tu * s + tv * c, cr_, rv.uniform(12.5, 16.5)))
+            return
+        if era in (1, 2, 3, 6):
+            patio_block(x, y, hu, hv, th, {1: 1, 2: 2, 3: 3, 6: 3}[era], era, rng, rv, Lo)
+            return
+        # era 4 (the gas-era wards) and 7 (a 1900s raise inside T'Ho)
+        roof = jitter(MID_ROOF, rng, 0.03)
+        lo_s, hi_s = (3, 6) if era == 7 else ((4, 6) if dist["g2"][0] >= 4 else (4, 5))
+        if era == 7:
+            subs = [(0.0, 0.0, hu, hv)]
+        else:
+            nu_ = 2 if hu >= 30 else 1
+            nv_ = 2 if hv >= 30 else 1
+            lane = rv.uniform(6.5, 8.0)
+            shu, shv = (2 * hu - (nu_ - 1) * lane) / nu_ / 2, (2 * hv - (nv_ - 1) * lane) / nv_ / 2
+            subs = [(-hu + shu + a * (2 * shu + lane), -hv + shv + b * (2 * shv + lane), shu, shv)
+                    for a in range(nu_) for b in range(nv_)]
+        for su_, sv_, shu, shv in subs:
+            col = era_col(4, rng)
+            base = rng.choices(list(range(lo_s, hi_s + 1)), [1, 3, 3, 1][:hi_s - lo_s + 1])[0]
+            cx, cy = x + su_ * c - sv_ * s, y + su_ * s + sv_ * c
+            if Lo >= 3:
+                B(cx, cy, shu, shv, th, 0, base * STOREY + 1.0, tuple(v * 0.92 for v in roof), col)
+                continue
+            dp = rv.uniform(10.0, 12.0)
+            lots_ring(cx, cy, shu, shv, th, dp, base, lo_s, hi_s, col, roof, rng, rv, Lo, 0.3)
+            if Lo <= 1 and min(shu, shv) - dp > 4.0 and rv.random() < 0.5:
+                crowns.append((cx, cy, min(rv.uniform(3.0, 4.5), min(shu, shv) - dp - 0.5), rv.uniform(7.0, 10.0)))
     for i in idx:
         x, y, hu, hv, th, dk, I, J = C[i]
         dk = int(dk)
@@ -1045,6 +1615,9 @@ def build_view(S, city, view):
         if city.cell_type[i] == 1:
             tower_geom(S, x, y, th, city.tower_par[i], Lo, seed=int(i), mpp=float(mpp[i]))
             n_tw += 1
+            continue
+        if LAYERS and int(city.cell_era[i]) != 5:
+            draw_old(i, x, y, hu, hv, th, dk, int(city.cell_era[i]), rng, rv, Lo, dist)
             continue
         lo_s, hi_s = dist["g2"]
         col = g2_colour(rng)
@@ -1198,7 +1771,47 @@ def build_view(S, city, view):
     add_viaducts(S, city, cam, fa, half, max_d, fpx2)
     add_landmarks(S, city, cam, fpx2)
     if V2:
+        if LAYERS:
+            add_layers(S, city, cam, max_d)
         life_layer(S, city, cam, fa, half, fpx2, squares)
+
+
+def add_layers(S, city, cam, max_d):
+    """v2 city layers: the old sakbe streets (pale lime paving, kerbed, straight from T'Ho to each village and on
+    across forest bands as a low white causeway) and each village plaza: the old market arcade re-roofed with solar,
+    the corbel-vaulted well-house at the old cenote, two or three old trees"""
+    crowns = []
+    for sp in city.spines:
+        th = sp["th"]
+        c, s = math.cos(th), math.sin(th)
+        L = sp["u1"] - sp["u0"]
+        n = int(L // 50)
+        us = sp["u0"] + (np.arange(n) + 0.5) * (L / n)
+        mx, my = us * c, us * s
+        ok = np.hypot(mx - cam[0], my - cam[1]) < max_d
+        ok &= (lookup(city.LU, mx, my) != 4) & (lookup(city.CEN, mx, my) == 0)
+        if ok.any():
+            S.obox(mx[ok], my[ok], L / n / 2 + 0.2, 5.7, th, 0.0, 0.3, OLD_SAKBE, (214, 206, 188))
+    for vg in city.villages:
+        if not vg.get("plaza") or math.hypot(vg["x"] - cam[0], vg["y"] - cam[1]) > max_d:
+            continue
+        r = random.Random(int(abs(vg["x"]) + abs(vg["y"])))
+        px, py, phu, phv, th = vg["plaza"]
+        c, s = math.cos(th), math.sin(th)
+        side = vg["side"]
+        ax, ay = px - side * (phv - 7.0) * s, py + side * (phv - 7.0) * c
+        g3_hall(S, ax, ay, phu - 6.0, 5.5, th, 6.8)
+        cx, cy, rc = vg["cen"]
+        an = math.atan2(vg["y"] - cy, vg["x"] - cx)
+        wx, wy = cx + math.cos(an) * (1.8 * rc + 3.0), cy + math.sin(an) * (1.8 * rc + 3.0)
+        S.obox(wx, wy, 4.5, 3.2, an, 0, 3.6, ROOF, WELLHOUSE)
+        S.obox(wx, wy, 4.8, 3.5, an, 3.6, 4.3, ROOF, (190, 182, 166))
+        for q in range(r.randint(2, 3)):
+            u_ = r.choice((-1, 1)) * r.uniform(0.55, 0.85) * phu
+            v_ = r.uniform(-0.5, 0.2) * phv * side
+            crowns.append((px + u_ * c - v_ * s, py + u_ * s + v_ * c, r.uniform(5.5, 7.5), r.uniform(12.0, 15.5)))
+    if crowns:
+        crown_mesh(S, np.array(crowns))
 
 
 def pt_seg(px, py, q):
@@ -1740,6 +2353,8 @@ def life_layer(S, city, cam, fa, half, fpx2, squares):
                     continue
                 xw, yw, ww, m = xw[ok], yw[ok], ww[ok], m[ok]
                 ok = (lookup(city.DIST, xw, yw) == st["k"]) & (lookup(city.LU, xw, yw) == 1)
+                if LAYERS:
+                    ok &= lookup(city.OWN, xw, yw) == 0      # the old fabric has its own lanes (below)
                 nx_, ny_ = (c, s) if axis == 0 else (-s, c)
                 for sg in (1, -1):
                     ok &= lookup(city.LU, xw + sg * nx_ * (ww / 2 + 3), yw + sg * ny_ * (ww / 2 + 3)) == 1
@@ -1774,6 +2389,71 @@ def life_layer(S, city, cam, fa, half, fpx2, squares):
                         vehicle(kind, x0 + dx_ * pos + nx_ * lat, y0 + dy_ * pos + ny_ * lat,
                                 hd + (0 if lane > 0 else math.pi))
                         pos += LEN[kind] + rng.uniform(3, 11)
+
+    # ---- the lanes of the old fabric and the old sakbe streets: people on foot, bicycles, handcarts, cargo and taxi
+    #      tricycles; no buses in the lanes (city kit s.12)
+    LN = getattr(city, "lanes", np.zeros((0, 6)))
+    if len(LN):
+        mxl, myl = (LN[:, 0] + LN[:, 2]) / 2, (LN[:, 1] + LN[:, 3]) / 2
+        sel = np.nonzero(np.hypot(mxl - camx, myl - camy) < 6500)[0]
+        if len(sel):
+            okv, mv = view_mpp(mxl[sel], myl[sel])
+            sel = sel[okv & (mv < G_SMALL)]
+        if len(sel):
+            itn = inten(mxl[sel], myl[sel])
+            for q, it in zip(sel, itn):
+                x0, y0, x1, y1, w, er = LN[q]
+                L = math.hypot(x1 - x0, y1 - y0)
+                if L < 4:
+                    continue
+                hd = math.atan2(y1 - y0, x1 - x0)
+                dx_, dy_ = (x1 - x0) / L, (y1 - y0) / L
+                spine = abs(w - 12.0) < 1e-6
+                f_ = (0.5 if spine else 1.0) * min(max(it, 0.4), 2.2)
+                for _ in range(nr.poisson(f_ * L / (40.0 if spine else 60.0))):
+                    t_ = rng.uniform(0, L)
+                    lat = rng.uniform(-1, 1) * (w / 2 - 0.8)
+                    px, py = x0 + dx_ * t_ - dy_ * lat, y0 + dy_ * t_ + dx_ * lat
+                    m0 = view_mpp(px, py)[1]
+                    if m0 > G_PERSON or not open_ground(px, py, 0.3):
+                        continue
+                    for _k in range(rng.choice((1, 1, 2, 2, 3))):
+                        person(px + rng.uniform(-1.2, 1.2), py + rng.uniform(-1.2, 1.2))
+                if w < 4.8:
+                    continue
+                for _ in range(nr.poisson(f_ * L / (38.0 if spine else 140.0))):
+                    t_ = rng.uniform(0, L)
+                    lane = rng.choice((-1, 1))
+                    lat = lane * min(w / 4, 2.5)
+                    px, py = x0 + dx_ * t_ - dy_ * lat, y0 + dy_ * t_ + dx_ * lat
+                    if not open_ground(px, py, 1.0):
+                        continue
+                    kind = rng.choices(["bicycle", "cart", "cargo", "trike"],
+                                       [25, 20, 25, 30] if spine else [42, 26, 20, 12])[0]
+                    if view_mpp(px, py)[1] > G_SMALL:
+                        continue
+                    vehicle(kind, px, py, hd + (0 if lane > 0 else math.pi))
+
+    # ---- the village plazas: a morning market under cloth awnings, people at the well-house and the arcade
+    for vg in getattr(city, "villages", []):
+        if not vg.get("plaza"):
+            continue
+        px, py, phu, phv, th = vg["plaza"]
+        ok, m = view_mpp(px, py)
+        if not ok or m > G_AWN:
+            continue
+        r2 = random.Random(int(abs(px)) * 3 + 11)
+        c, s = math.cos(th), math.sin(th)
+        for _ in range(r2.randint(10, 18)):
+            u, v = r2.uniform(-phu + 4, phu - 4), r2.uniform(-phv + 4, phv - 16) * vg["side"]
+            ax_, ay_ = px + u * c - v * s, py + u * s + v * c
+            if lookup(city.CEN, np.array([ax_]), np.array([ay_]))[0] == 0:
+                LB.add(ax_, ay_, r2.uniform(1.4, 2.4), r2.uniform(1.1, 1.8), th + r2.uniform(-0.06, 0.06), 2.6, 2.75,
+                       awn(r2))
+                cnt["awnings"] += 1
+                crowd(ax_, ay_, r2.randint(1, 4), 2.5)
+        cx, cy, rc = vg["cen"]
+        crowd(cx + 2.4 * rc, cy, r2.randint(3, 8), 3.0)
 
     # ---- the causeway roads: buses, tankers, tricycles (one road per corridor)
     for (cx, cy, th, hl) in getattr(city, "cw_drawn", []):
@@ -2076,11 +2756,16 @@ def cenote_v2(city, Pg, d_all, gb, gn, self_lit, s, has, cid, foot):
     self_lit[hh] = ((Pn[:, 2] + t3 * s[2]) >= -0.01).astype(np.float32)
 
 
-def wear(P, n, foot):
+def wear(P, n, foot, city=None):
     """tonal wear on built surfaces: low-frequency patches (patched and older stucco), faint rain and dust streaks on
-    walls where they can be resolved, dust at the wall foot, stains on roofs. Tone only, a few percent."""
+    walls where they can be resolved, dust at the wall foot, stains on roofs. Tone only, a few percent. The older the
+    layer, the more patched (city kit s.12): old T'Ho and the causeway wards most, the gas-era wards less."""
     x, y, z = P[:, 0], P[:, 1], P[:, 2]
-    f = 1 + 0.04 * (fbm(x + 0.37 * z, y + 0.61 * z, 40.0, 91, oct=2) - 0.5)
+    amp = 0.04
+    if city is not None and hasattr(city, "ERAR"):
+        e = lookup(city.ERAR, x, y)
+        amp = np.where((e >= 1) & (e <= 3), 0.075, np.where(e == 4, 0.055, 0.04))
+    f = 1 + amp * (fbm(x + 0.37 * z, y + 0.61 * z, 40.0, 91, oct=2) - 0.5)
     vert = np.abs(n[:, 2]) < 0.5
     f[vert & (z < 1.4)] *= 0.965
     roof = n[:, 2] > 0.5
@@ -2275,6 +2960,10 @@ def ground_colour(city, x, y, info=None):
         out *= (1 + 0.07 * (dn - 0.5) + 0.03 * (vnoise(x, y, 35.0, 82) - 0.5))[:, None].astype(np.float32)
         dw = np.clip((fbm(x, y, 700.0, 83, oct=2) - 0.52) * 3.0, 0, 0.35).astype(np.float32)
         out = out * (1 - dw[:, None]) + np.array(DUST, np.float32)[None, :] * dw[:, None]
+        # the lanes of the old fabric: older, warmer limestone paving
+        old_ = lookup(city.OWN, x, y) > 0 if hasattr(city, "OWN") else np.zeros(len(x), bool)
+        if old_.any():
+            out[old_] *= np.array([0.985, 0.972, 0.95], np.float32)[None, :]
     # outside the city: milpa, henequen and dry forest patches on rotated 140 m fields
     out_m = ~inside
     if out_m.any():
@@ -2390,7 +3079,7 @@ def render(view, city, scene, out_path, ss=2, W1=3840, H1=2160):
         nrm[hit] = N[ii[hit]]
         if V2 and hit.any():
             dh = np.linalg.norm(P[hit] - cam.C, axis=1)
-            base[hit] *= wear(P[hit], nrm[hit], dh / cam.fpx)[:, None].astype(np.float32)
+            base[hit] *= wear(P[hit], nrm[hit], dh / cam.fpx, city)[:, None].astype(np.float32)
         g_ = (~hit) & (dirs[:, 2] < -1e-7)
         tg = -cam.C[2] / dirs[g_, 2]
         Pg = cam.C + dirs[g_] * tg[:, None]
@@ -2513,9 +3202,11 @@ def main():
     ap.add_argument("--ss", type=int, default=2)
     ap.add_argument("--out", default=HERE)
     ap.add_argument("--v2", action="store_true", help="controlled irregularity and the life layer; writes *_v2.png")
+    ap.add_argument("--no-layers", action="store_true", help="with --v2: the previous v2 without the city layers")
     a = ap.parse_args()
-    global V2
+    global V2, LAYERS
     V2 = a.v2
+    LAYERS = a.v2 and not a.no_layers
     city = City()
     for name in a.views:
         v = dict(VIEWS[name])
