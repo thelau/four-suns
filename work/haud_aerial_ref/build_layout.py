@@ -1,0 +1,1317 @@
+#!/usr/bin/env python3
+"""Code-painted reference layout for the Longhouse Confederacy job arch_t2_p9 (22 Nov 2026).
+
+"2035, Onondaga from the hills above the rows" (the Visual edition's opener; city kit V2, the day view from the South
+Hill). docs/08 "Technique on the shelf: code-painted geometry". A matte study of masses and heights only, to go LAST in
+the job's references with the sentence "a layout of masses and heights only; paint it as a photograph". Real pinhole
+camera with a true horizon (pitch 0 plus a lens shift, so verticals stay vertical), earth curvature with refraction, a
+z-buffer over planar triangles, ONE sun vector (Lambert shading and cast shadows from two shadow maps), exponential haze
+by distance, rendered at 2x and shrunk with Lanczos. No ink lines, no text, no people, no smoke, no hoods or chimneys,
+no ridge skylights, no painterly effects. Window rows, gallery rails, louvres, shingle patches, solar strips, streets
+and courts are painted procedurally on the faces and fade to their mean tone where they fall under about 2.5 px.
+
+World frame: metres, x east, y north, z = height above sea level; origin = the council fire (43.05 N, 76.15 W), the
+same frame as canon/haudenosaunee/city_plan.json and city kit section 4. Plans (districts, lake, creek, greenways,
+stations, landmarks) are read from city_plan.json at run time.
+
+DIMENSION TABLE (sources: canon/haudenosaunee/city_kit.md s.2-5, city_plan.json, docs/canon/haudenosaunee.md;
+[R] = ruled 22 Nov 2026 by the Haudenosaunee keeper while building this layout, recorded in city_kit.md and
+docs/02-decisions-log.md)
+
+| Element                      | Plan (m)                                         | Height (m)                              |
+|------------------------------|--------------------------------------------------|-----------------------------------------|
+| Datum                        | lake 111 a.s.l.; council ground 125; South Hill top 185 (kit s.3)                          |||
+| H1 row block                 | 16 wide (kit 15-18), 116-138 long, long axis due east-west; one block per 150 m cell,       |||
+|                              | north-south lane 12-34 m between block ends                                                |||
+| storeys, floor to floor  [R] | stone ground floor 3.6 (shops, hearth halls); each timber floor 3.3 (kit "storeys at 3.3")  |||
+| window rows per long face    | ONE row per storey: stone floor shopfronts 2.8 x 2.4 every 5.2 m; timber floors tall        |||
+|                              | windows 1.1 x 1.95 (sill 0.8) every 2.6 m. 4 storeys = FOUR window rows                    |||
+| gallery rails (south face)   | one deck per timber floor, 1.8 deep, at each upper floor level; rail 1.1 high on its edge.  |||
+|                              | 4 storeys = THREE decks and THREE rails over the stone floor; north face plain               |||
+| wall height              [R] | 3 st 10.2 / 4 st 13.5 / 5 st 16.8 (3.6 + 3.3 per timber floor)                              |||
+| barrel roof              [R] | circular arc, rise 4.0 over the 16 m width (a quarter, kit), eaves 0.6 out, 0.5 past gables |||
+| ridge (all ridges in a       | 3 st 14.2 (Council Fire, West Shore Works) / 4 st 17.5 (the Rows, South Hill, Long Market   |||
+|   district level)        [R] | flanks excepted) / 5 st 20.8 (Lake End, Salt Springs, the hospital). city_plan's 16-17 m    |||
+|                              | for d5, d7, d10 are rounded map values; a 4-storey ridge is 17.5 everywhere                 |||
+| wall : roof              | 13.5 : 4.0, the wall about 3.4 times the roof rise (kit "walls always taller than the roof") |||
+| gable end                    | flat; stone ground floor, smooth horizontal timber panels above, 3 windows per floor and a  |||
+|                              | centre door; the arch (a segment, 4 m high over 16 m) filled with horizontal louvres, never |||
+|                              | a window in it; the hand-wide bead line is below resolution and not drawn                   |||
+| row spacing                  | 46 m pitch: block 16 + gap 30; gaps alternate tram street / garden court (kit s.2)          |||
+| row fields               [R] | rows stand in fields of about 6-9 rows between east-west clan-field strips (orchards,      |||
+|                              | garden fields, playing fields, woodlots); share of rows per district from its population   |||
+|                              | (FRAC below); a third of blocks are long blocks, two cells end to end (11 Nov ruling).     |||
+|                              | Result: 9,562 blocks, about 1,470 km of block, about 31,300 clan-house floors (canon        |||
+|                              | 26,000 clan houses plus about a fifth offices, schools, workshops)                          |||
+| tram street (30 m gap)       | path 3, elm strip 5, cycle lane 4, grass tram bed 8 with two tracks, path 4, planting 3,    |||
+|                              | gallery-front paving 3; elms 12 m tall on the strip by the street's south edge              |||
+| the one rail line [R]        | the corridor, on grade through the city: a 24 m ballast bed of four tracks, its stations    |||
+|                              | glulam vaults 150 x 30 x 14 over the tracks (L13); the 60 m corridor greenway beside it      |||
+| trams                        | forest-green low-floor cars 30 x 2.65 x 3.4 on the street tram beds, never on the lanes     |||
+| Long Market                  | covered street 30 wide at y = 600 from x 500 to 4000; vault springs from the 3-storey walls |||
+|                              | (10.2) to a 16.2 ridge, between two 3-storey rows (kit H3)                                  |||
+| Grand Council hall (H2)      | capsule 110 x 26 at (200, -200), both ends rounded in plan; stone walls 3.5; ridge 14       |||
+| council ground               | mown lawn x -350..650, y -1150..80, the hall alone on it                                    |||
+| white-pine grove (L1)    [R] | 40 ha disc, r 357, centre (950, -700); old eastern white pines 36-45 m (about three times  |||
+|                              | the 14.2 m Council Fire ridges, 2-2.6 times the 17.5 m rows); kit "45-50 m" replaced:      |||
+|                              | 50 m would be 3.5 times the rows beside them. Form: bare grey trunk to 45-55 % of height,   |||
+|                              | then 4-6 flat, ragged, level branch plates offset round the trunk with sky between,         |||
+|                              | a flat-topped irregular head; never a cone, never a spruce spire                           |||
+| venues (H5), sunk floors     | Field House 160 x 90 at (1000, -1600), ridge 18; Old Box 120 x 75 at (1900, 0), ridge 18;   |||
+|                              | Lake End Arena 150 x 110 at (-3000, 500), ridge 22; long axes east-west                     |||
+| Lake End interchange (H3)    | 300 x 60 at (-2350, 1350), 22 high (unnamed in V2; drawn because it is there)               |||
+| the tower (H4)               | 70 m at (-2750, 1750): NOT drawn (canon: V2 does not show the tower; at 7.1 km it is 0.6     |||
+|                              | degrees, a pin that the renderer enlarges into a lighthouse, r153)                          |||
+| Onondaga Lake                | city_plan polygon, 7.6 x 1.6 km, no islands; 100 m public shore park round it               |||
+| lowland                      | 111.5 at the shore rising to 125 at the council ground and 128 at the South Hill foot       |||
+| South Hill escarpment    [R] | the hill top (185, at 2200, -3400) is the brink of a north-facing limestone escarpment     |||
+|                              | (the Onondaga limestone): a bare rock shelf, then 57 m of fall over 320 m, steepest at the  |||
+|                              | top (about 21 degrees), flattening to the foot at 128. The rows of South Hill (district d5) |||
+|                              | begin at the foot, about 0.33 km out (kit V2 said 0.6 km; at 0.6 km a 75 m eye sees the    |||
+|                              | first row hide the next dozen and the slope fills half the frame). The upper slope wooded   |||
+|                              | (maples, oaks), every crown kept under the sight line to the first rows (10.4 deg down)     |||
+| horizon                      | flat lowland north beyond the lake and the band; low wooded hills far left (west, 20-30 km, |||
+|                              | up to 110 m over the plain); nothing pointed                                                |||
+| camera (V2)              [R] | on the rock at the brink, eye 187.6 (76.6 m over the lake), looking 326 deg (the kit's     |||
+|                              | "about 330"; 326 puts the lake left of centre, the hall at the centre, the grove right of  |||
+|                              | it), level, horizontal field 40 deg (a 50 mm lens on full frame; kit "long lens" read as    |||
+|                              | "not wide"), lens shift so the horizon sits 30 % down the frame                            |||
+| sun                          | from 125 deg (ESE), 26 deg up: an October morning, behind the camera's right shoulder,      |||
+|                              | shadows falling away and to the left; south faces and east gables lit                       |||
+| haze                         | exponential, 1/e at 6.5 km (the kit's "deep haze"; state it in words too)                  |||
+
+What the true geometry gives (why the frame looks as it does): from 76 m over the lake the whole city lies within about
+ten degrees under the horizon. The first rows at the escarpment foot show all four window rows and three gallery rails;
+each row behind shows its roof plus a falling sliver of its top floor (about 3.5 m at 0.5 km, 1 m at 2 km), so the far
+city reads as level barrel ridges to the haze. The lake, seen along its length from its south-east end, is a thin
+bright band low on the left, far wider than tall. The grove's crowns rise above the rows right of centre; the hall's
+long low roof lies on its lawn at the centre. Usage: python build_layout.py [view ...] [--ss 2] [--scale 1.0]
+Needs numpy and Pillow only. Writes haud_<view>.png (3840 x 2160 at scale 1).
+"""
+import argparse
+import json
+import math
+import os
+import time
+
+import numpy as np
+from PIL import Image, ImageDraw
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
+PLAN = os.path.join(ROOT, "canon", "haudenosaunee", "city_plan.json")
+
+LAT0, LON0 = 43.05, -76.15
+KX = math.cos(math.radians(LAT0)) * 111320.0
+KY = 111130.0
+R_EFF = 7.43e6            # earth radius x 7/6 (standard refraction)
+
+# ------------------------------------------------------------------ heights (dimension table)
+GF = 3.6                  # stone ground floor
+FL = 3.3                  # timber floor
+BW = 16.0                 # block width
+RISE = 4.0                # roof rise
+EAVE = 0.6
+PITCH_Y = 46.0            # row pitch (block 16 + gap 30)
+CELL_X = 150.0            # lane spacing
+Z_LAKE = 111.0
+
+
+def wall_h(n):
+    return GF + (n - 1) * FL
+
+
+# ------------------------------------------------------------------ colours (lit base tones, matte)
+def C(*v):
+    return np.array(v, np.float32)
+
+
+STONE = C(168, 165, 156)
+TIMBER_A = C(150, 120, 84)     # honey-brown
+TIMBER_B = C(138, 134, 126)    # weathered silver-grey
+GLASS = C(52, 60, 68)
+GLASS_SKY = C(118, 130, 140)
+DOOR = C(74, 60, 48)
+LOUVRE = C(98, 88, 76)
+LOUVRE_D = C(66, 58, 50)
+DECK = C(170, 146, 112)
+RAIL = C(182, 160, 126)
+SHINGLE = C(84, 76, 68)
+SHINGLE_P = C(112, 102, 88)
+SOLAR = C(46, 54, 66)
+LAKE = C(186, 198, 204)
+CREEK = C(120, 140, 140)
+PATH = C(168, 164, 154)
+GRASS = C(108, 124, 74)
+TRAMBED = C(100, 118, 70)
+RAILC = C(84, 88, 80)
+CYCLE = C(132, 128, 120)
+LAWN = C(122, 142, 84)
+PARK = C(104, 122, 72)
+PARK_T = C(80, 94, 58)
+GARDEN = [C(108, 114, 68), C(150, 132, 82), C(186, 158, 86), C(126, 104, 80), C(96, 108, 66)]
+FIELDS = [C(178, 158, 110), C(130, 108, 86), C(118, 128, 82), C(104, 110, 70), C(92, 86, 62), C(160, 146, 104)]
+WOODS = [C(150, 98, 58), C(178, 144, 66), C(112, 104, 62), C(88, 92, 60), C(160, 70, 48)]
+SLOPE = [C(132, 124, 82), C(116, 112, 72), C(146, 128, 86), C(124, 120, 104)]
+ROCK = C(156, 154, 146)
+BALLAST = C(150, 146, 138)
+PLAZA = C(172, 168, 158)
+GROVE_FLOOR = C(76, 74, 60)
+PINE = C(58, 72, 56)
+TRUNK = C(112, 104, 94)
+TRAM = C(40, 82, 56)
+TRAM_ROOF = C(130, 134, 130)
+ELM = [C(156, 152, 72), C(140, 146, 74), C(170, 150, 66), C(118, 130, 70)]
+MAPLE = [C(186, 64, 40), C(204, 104, 40), C(214, 160, 52), C(168, 48, 36), C(196, 140, 48)]
+HAZE = C(206, 210, 212)
+SKY_TOP = C(150, 176, 204)
+
+SUN_AZ, SUN_EL = 125.0, 26.0
+
+
+def sun_vec():
+    a, e = math.radians(SUN_AZ), math.radians(SUN_EL)
+    return np.array([math.sin(a) * math.cos(e), math.cos(a) * math.cos(e), math.sin(e)])
+
+
+# ------------------------------------------------------------------ hashing
+M32 = np.uint64(0xFFFFFFFF)
+
+
+def h01(*args):
+    """Deterministic hash of integer arrays -> float in [0, 1)."""
+    h = np.uint64(2166136261)
+    for i, a in enumerate(args):
+        a = np.asarray(a).astype(np.int64).astype(np.uint64)
+        h = (h ^ ((a + np.uint64(0x9E3779B9 * (i + 1))) & M32)) * np.uint64(16777619) & M32
+        h = h ^ (h >> np.uint64(13))
+        h = (h * np.uint64(0x5BD1E995)) & M32
+        h = h ^ (h >> np.uint64(15))
+    return (h & np.uint64(0xFFFFFF)).astype(np.float64) / float(0x1000000)
+
+
+def vnoise(x, y, cell, seed):
+    """Smooth value noise in [0, 1): bilinear between hashed lattice values."""
+    gx, gy = x / cell, y / cell
+    ix, iy = np.floor(gx), np.floor(gy)
+    fx, fy = gx - ix, gy - iy
+    fx, fy = fx * fx * (3 - 2 * fx), fy * fy * (3 - 2 * fy)
+    a = h01(ix, iy, seed); b = h01(ix + 1, iy, seed)
+    c = h01(ix, iy + 1, seed); d = h01(ix + 1, iy + 1, seed)
+    return (a * (1 - fx) + b * fx) * (1 - fy) + (c * (1 - fx) + d * fx) * fy
+
+
+# ------------------------------------------------------------------ plan
+def ll(p):
+    return ((p[0] - LON0) * KX, (p[1] - LAT0) * KY)
+
+
+PLAN_D = json.load(open(PLAN))
+DISTRICTS = {}
+for d in PLAN_D["districts"]:
+    DISTRICTS[int(d["id"][1:])] = dict(key=d["key"], ring=[ll(p) for p in d["ring"]], storeys=d["storeys"])
+LAKE_RING = [ll(p) for p in PLAN_D["water"][0]["ring"]]
+CREEK_RING = [ll(p) for p in PLAN_D["water"][1]["ring"]]
+GREENWAYS = {g["name"]: [ll(p) for p in g["path"]] for g in PLAN_D["greenways"]}
+STATIONS = [ll((s["lon"], s["lat"])) for s in PLAN_D["transit"]["lines"][0]["stations"]]
+
+STOREYS = {1: 3, 2: 5, 3: 5, 4: 4, 5: 4, 6: 4, 7: 4, 8: 4, 9: 3, 10: 4}
+# row-grid offsets per district; d1 and d4 share theirs so the Long Market street (y = 600) is one gap through both
+YOFF = {d: (d * 17.3) % PITCH_Y for d in DISTRICTS}
+XOFF = {d: (d * 53.7) % CELL_X for d in DISTRICTS}
+YOFF[1] = YOFF[4] = (600.0 - 31.0) % PITCH_Y
+XOFF[1] = XOFF[4] = 20.0
+MARKET_Y, MARKET_X0, MARKET_X1 = 600.0, 500.0, 4000.0
+
+CAM_XY = (2200.0, -3400.0)
+HILL_TOP = 185.5
+HILL_C = (CAM_XY[0] + 150 * math.sin(math.radians(146)), CAM_XY[1] + 150 * math.cos(math.radians(146)))
+PLATEAU_R, ESC_L = 153.0, 320.0
+GROVE_C, GROVE_R = (950.0, -700.0), 357.0
+LAWN_BOX = (-350.0, 650.0, -1150.0, 80.0)
+HALL = dict(x=200.0, y=-200.0, L=110.0, Wd=26.0, wall=3.5, ridge=14.0)
+VENUES = [  # x, y, length E-W, width N-S, ridge over ground, spring height
+    (1000.0, -1600.0, 160.0, 90.0, 18.0, 2.0),
+    (1900.0, 0.0, 120.0, 75.0, 18.0, 2.0),
+    (-3000.0, 500.0, 150.0, 110.0, 22.0, 2.0),
+]
+INTERCHANGE = (-2350.0, 1350.0, 300.0, 60.0, 22.0, 3.0)
+HOSPITAL = (2600.0, -2000.0)
+CAMPUS = (1600.0, -2300.0)
+
+# ------------------------------------------------------------------ land use raster (10 m)
+LU_X0, LU_Y0, LU_RES = -40000.0, -12000.0, 10.0
+LU_NX, LU_NY = 6400, 5000
+FIELD, BUILT, WATER, PARKU, LAWNU, WOOD, TRACK, OPEN, GROVE, SLOPEU, ROCKU, CREEKU = range(12)
+
+
+def lu_px(pts):
+    return [((x - LU_X0) / LU_RES, (y - LU_Y0) / LU_RES) for x, y in pts]
+
+
+def polyline_offset(path, off):
+    out = []
+    for i, (x, y) in enumerate(path):
+        a = path[max(i - 1, 0)]
+        b = path[min(i + 1, len(path) - 1)]
+        dx, dy = b[0] - a[0], b[1] - a[1]
+        n = math.hypot(dx, dy) or 1.0
+        out.append((x - dy / n * off, y + dx / n * off))
+    return out
+
+
+def corridor_track():
+    """The corridor's track line: through its stations, west to east."""
+    return sorted(STATIONS, key=lambda p: p[0])
+
+
+def build_landuse():
+    lu = Image.new("L", (LU_NX, LU_NY), FIELD)
+    di = Image.new("L", (LU_NX, LU_NY), 0)
+    dl = ImageDraw.Draw(lu)
+    dd = ImageDraw.Draw(di)
+    for k, d in DISTRICTS.items():
+        dl.polygon(lu_px(d["ring"]), fill=BUILT)
+        dd.polygon(lu_px(d["ring"]), fill=k)
+
+    def line(path, width_m, val):
+        pts = lu_px(path)
+        w = max(1, int(round(width_m / LU_RES)))
+        dl.line(pts, fill=val, width=w)
+        r = w / 2
+        for x, y in pts:
+            dl.ellipse((x - r, y - r, x + r, y + r), fill=val)
+
+    def disc(c, r, val):
+        x, y = (c[0] - LU_X0) / LU_RES, (c[1] - LU_Y0) / LU_RES
+        rr = r / LU_RES
+        dl.ellipse((x - rr, y - rr, x + rr, y + rr), fill=val)
+
+    def box(x0, x1, y0, y1, val):
+        dl.rectangle(lu_px([(x0, y0), (x1, y1)]), fill=val)
+
+    line(GREENWAYS["Onondaga Creek greenway"], 300.0, PARKU)
+    line(GREENWAYS["Corridor greenway"], 60.0, PARKU)
+    line(LAKE_RING + [LAKE_RING[0]], 200.0, PARKU)      # 100 m shore park
+    dl.polygon(lu_px(LAKE_RING), fill=WATER)
+    line(corridor_track(), 24.0, TRACK)
+    box(*LAWN_BOX, LAWNU)
+    disc(GROVE_C, GROVE_R, GROVE)
+    # the South Hill: wooded crown and escarpment
+    disc(HILL_C, PLATEAU_R + ESC_L + 20.0, SLOPEU)
+    disc(HILL_C, PLATEAU_R + 4.0, ROCKU)
+    for (x, y, L, Wd, *_r) in VENUES + [INTERCHANGE]:
+        box(x - L / 2 - 25, x + L / 2 + 25, y - Wd / 2 - 25, y + Wd / 2 + 25, OPEN)
+    for (sx, sy) in STATIONS:
+        box(sx - 95, sx + 95, sy - 30, sy + 30, OPEN)
+    # Onondaga Creek water line (12 m) last
+    cr = CREEK_RING
+    half = len(cr) // 2
+    pts = lu_px(cr[:half])
+    dl.line(pts, fill=CREEKU, width=2)
+    return np.array(lu, np.uint8), np.array(di, np.uint8)
+
+
+LU, DI = build_landuse()
+
+
+def lu_at(x, y):
+    ix = np.clip(((np.asarray(x) - LU_X0) / LU_RES).astype(np.int64), 0, LU_NX - 1)
+    iy = np.clip(((np.asarray(y) - LU_Y0) / LU_RES).astype(np.int64), 0, LU_NY - 1)
+    return LU[iy, ix], DI[iy, ix]
+
+
+# ------------------------------------------------------------------ terrain
+LAKE_AXIS = ((-2000.0, 1300.0), (-7400.0, 6600.0))
+
+
+def z_low(x, y):
+    (ax, ay), (bx, by) = LAKE_AXIS
+    vx, vy = bx - ax, by - ay
+    t = np.clip(((x - ax) * vx + (y - ay) * vy) / (vx * vx + vy * vy), 0, 1)
+    d = np.hypot(x - (ax + t * vx), y - (ay + t * vy)) - 800.0
+    d = np.maximum(d, 0.0)
+    z = 111.5 + 16.5 * np.clip(d / 3400.0, 0, 1) ** 0.75
+    # low wooded hills far west (20-30 km out on the left of the V2 frame)
+    wx = np.clip((-15000.0 - x) / 9000.0, 0, 1)
+    wy = np.clip((14000.0 - y) / 10000.0, 0, 1)
+    ripple = 0.65 + 0.35 * np.sin(x / 2300.0 + 1.3) * np.cos(y / 3100.0)
+    z = z + 110.0 * (wx ** 1.4) * wy * ripple
+    return z
+
+
+def terrain(x, y):
+    x = np.asarray(x, np.float64)
+    y = np.asarray(y, np.float64)
+    z = z_low(x, y)
+    r = np.hypot(x - HILL_C[0], y - HILL_C[1])
+    t = np.clip((r - PLATEAU_R) / ESC_L, 0, 1)
+    hill = HILL_TOP - z
+    z = np.where(r < PLATEAU_R + ESC_L, z + hill * (1 - t) ** 2, z)  # concave escarpment, steepest at the brink
+    lu, _ = lu_at(x, y)
+    z = np.where(lu == WATER, Z_LAKE, z)
+    return z
+
+
+# Row fields [R]: canon holds 1.6 M in 26,000 clan houses (6,500 blocks, about 1,200 km of block) on 180 km2 at
+# 8,900/km2, while the kit's grammar (rows 46 m apart) fills every district at about 35,000/km2 net. So rows stand in
+# ROW FIELDS of parallel rows separated by east-west CLAN-FIELD strips (orchards, garden fields, playing fields,
+# woodlots), all one direction; the share of rows per district follows its population (pop / (60 x residential
+# floors), plus a quarter for schools, offices, workshops). Council Fire keeps every row it has room for.
+FRAC = {1: 1.0, 2: 0.6, 3: 0.62, 4: 0.68, 5: 0.62, 6: 0.5, 7: 0.5, 8: 0.5, 9: 0.4, 10: 0.4}
+FIELD_P = 12                                   # rows per row-field + clan-field period (552 m)
+PHASE = {}
+
+
+def _set_phase():
+    for k in DISTRICTS:
+        PHASE[k] = int(h01(k, 77) * FIELD_P)
+    # South Hill: the rows at the escarpment foot open a row field (the near rows are rows, not a strip)
+    PHASE[5] = int(round((-3130.0 - YOFF[5]) / PITCH_Y)) - 1
+
+
+_set_phase()
+
+
+def row_in_field(ri, k):
+    ri = np.asarray(ri, np.int64)
+    k = np.asarray(k, np.int64)
+    fr = np.array([FRAC.get(i, 1.0) for i in range(12)])[k]
+    ph = np.array([PHASE.get(i, 0) for i in range(12)])[k]
+    q = np.floor_divide(ri - ph, FIELD_P)
+    nr = np.round(fr * FIELD_P + (h01(q, k, 88) - 0.5) * 2.0)
+    out = (np.mod(ri - ph, FIELD_P) < nr) | (fr >= 1.0)
+    # South Hill: rows at the escarpment foot; a clan-field strip south of the council ground, so the Grand Council
+    # hall's roof clears the rows from the hill (V2 shows it "on its lawn")
+    yr = YOFF[5] + ri * PITCH_Y
+    out = np.where(k == 5, (out | (yr < -2850.0)) & ~((yr > -1540.0) & (yr < -1250.0)), out)
+    return out
+
+
+# ------------------------------------------------------------------ blocks
+def make_blocks():
+    """Every H1 block inside the districts: one per 150 m cell per row, fully on BUILT land."""
+    blocks = []
+    for k, d in DISTRICTS.items():
+        xs = [p[0] for p in d["ring"]]
+        ys = [p[1] for p in d["ring"]]
+        y0 = math.floor((min(ys) - YOFF[k]) / PITCH_Y) * PITCH_Y + YOFF[k]
+        x0 = math.floor((min(xs) - XOFF[k]) / CELL_X) * CELL_X + XOFF[k]
+        rows = np.arange(y0, max(ys), PITCH_Y)
+        cols = np.arange(x0, max(xs), CELL_X)
+        RY, CX = np.meshgrid(rows, cols, indexing="ij")
+        RY, CX = RY.ravel(), CX.ravel()
+        ri = np.round((RY - YOFF[k]) / PITCH_Y).astype(np.int64)
+        ci = np.round((CX - XOFF[k]) / CELL_X).astype(np.int64)
+        lane = 12.0 + 22.0 * h01(ri, ci, k)
+        jit = (h01(ci, ri, k + 50) - 0.5) * 6.0
+        bx0 = CX + lane / 2 + jit
+        bx1 = CX + CELL_X - lane / 2 + jit
+        ok = np.ones(RY.shape, bool)
+        for fx in (0.0, 0.5, 1.0):
+            for fy in (0.0, 0.5, 1.0):
+                lu, di = lu_at(bx0 + (bx1 - bx0) * fx, RY + BW * fy)
+                ok &= (lu == BUILT) & (di == k)
+        ok &= h01(ri, ci, k + 99) > 0.03          # a few cells left as orchard courts
+        ok &= row_in_field(ri, np.full(ri.shape, k))
+        cam_d = np.hypot((bx0 + bx1) / 2 - CAM_XY[0], RY + 8 - CAM_XY[1])
+        ok &= cam_d > 300.0
+        # long blocks (11 Nov 2026 ruling): about a third are two longhouses end to end, 240-320 m, no lane between
+        okset = {(int(ri[i]), int(ci[i])): i for i in np.nonzero(ok)[0]}
+        merged = set()
+        for (r_, c_), i in list(okset.items()):
+            if c_ % 2 == 0 and (r_, c_ + 1) in okset and h01(r_, c_ // 2, k + 200) < 0.33:
+                j = okset[(r_, c_ + 1)]
+                bx1[i] = bx1[j]
+                merged.add(j)
+        for i in np.nonzero(ok)[0]:
+            if i in merged:
+                continue
+            n = STOREYS[k]
+            cx, cy = (bx0[i] + bx1[i]) / 2, RY[i] + 8
+            if k == 5 and math.hypot(cx - HOSPITAL[0], cy - HOSPITAL[1]) < 160:
+                n = 5
+            if k in (1, 4) and abs(cy - MARKET_Y) < 40 and MARKET_X0 - 80 < cx < MARKET_X1 + 80:
+                n = 3                                 # the Long Market's own 3-storey galleries
+            blocks.append((bx0[i], bx1[i], RY[i], n, k, ri[i], ci[i]))
+    return blocks
+
+
+BLOCKS = make_blocks()
+
+
+# ------------------------------------------------------------------ scene
+class Scene:
+    """Triangles with a kind and a parameter index per triangle."""
+    K_PLAIN, K_WALLS, K_WALLN, K_GABLE, K_ROOF, K_GROUND, K_CROWN, K_RAIL = range(8)
+
+    def __init__(self):
+        self.T = []
+        self.col = []
+        self.kind = []
+        self.par = []
+
+    def add(self, tris, col, kind, par=-1):
+        tris = np.asarray(tris, np.float64).reshape(-1, 3, 3)
+        self.T.append(tris)
+        n = len(tris)
+        self.col.append(np.repeat(np.asarray(col, np.float32)[None], n, 0))
+        self.kind.append(np.full(n, kind, np.int16))
+        self.par.append(np.full(n, par, np.int32))
+
+    def quads(self, Q, col, kind, par=-1):
+        Q = np.asarray(Q, np.float64).reshape(-1, 4, 3)
+        t = np.concatenate([Q[:, [0, 1, 2]], Q[:, [0, 2, 3]]], 0)
+        self.add(t, col, kind, par)
+
+    def arrays(self):
+        T = np.concatenate(self.T)
+        col = np.concatenate(self.col)
+        kind = np.concatenate(self.kind)
+        par = np.concatenate(self.par)
+        n = np.cross(T[:, 1] - T[:, 0], T[:, 2] - T[:, 0])
+        ln = np.linalg.norm(n, axis=1, keepdims=True)
+        ok = ln[:, 0] > 1e-9
+        return T[ok], col[ok], kind[ok], par[ok], n[ok] / ln[ok]
+
+
+def box_quads(x0, x1, y0, y1, z0, z1):
+    return [
+        [(x0, y0, z1), (x1, y0, z1), (x1, y1, z1), (x0, y1, z1)],
+        [(x0, y0, z0), (x1, y0, z0), (x1, y0, z1), (x0, y0, z1)],
+        [(x0, y1, z0), (x1, y1, z0), (x1, y1, z1), (x0, y1, z1)],
+        [(x0, y0, z0), (x0, y1, z0), (x0, y1, z1), (x0, y0, z1)],
+        [(x1, y0, z0), (x1, y1, z0), (x1, y1, z1), (x1, y0, z1)],
+    ]
+
+
+def arc_profile(half, rise, n):
+    """Circular segment over a chord of 2*half rising 'rise': returns (R, zc_offset, list of (y, z))."""
+    R = (half * half + rise * rise) / (2 * rise)
+    zc = rise - R
+    a = math.asin(half / R)
+    pts = []
+    for i in range(n + 1):
+        t = -a + 2 * a * i / n
+        pts.append((R * math.sin(t), zc + R * math.cos(t)))
+    return R, zc, pts
+
+
+BPAR = []   # per-block parameters for the shader
+
+
+def add_block(S, b, dist, view_az):
+    x0, x1, y0, n, k, ri, ci = b
+    y1 = y0 + BW
+    yc = y0 + BW / 2
+    zg = float(np.min(terrain(np.array([x0, x1, x0, x1, (x0 + x1) / 2]), np.array([y0, y0, y1, y1, yc]))))
+    wh = wall_h(n)
+    zt = zg + wh
+    zb = zg - 2.0
+    near = dist < 1600
+    mid = dist < 4500
+    nseg = 20 if near else (10 if mid else 5)
+    hv = h01(ri, ci, k + 7)
+    pid = len(BPAR)
+    gal_geo = dist < 3200 and n > 1
+    BPAR.append(dict(x0=x0, x1=x1, y0=y0, yc=yc, zg=zg, n=n, wh=wh, hv=float(hv), gal=gal_geo))
+    # long faces
+    S.quads([[(x0, y0, zb), (x1, y0, zb), (x1, y0, zt), (x0, y0, zt)]], (0, 0, 0), Scene.K_WALLS, pid)
+    S.quads([[(x0, y1, zb), (x1, y1, zb), (x1, y1, zt), (x0, y1, zt)]], (0, 0, 0), Scene.K_WALLN, pid)
+    # roof arc
+    R, zc, prof = arc_profile(BW / 2 + EAVE, RISE + 0.12, nseg)
+    BPAR[-1].update(R=R, zc=zt - 0.12 + zc + 0.0, )
+    rx0, rx1 = x0 - 0.5, x1 + 0.5
+    Q = []
+    for (ya, za), (yb, zb_) in zip(prof[:-1], prof[1:]):
+        za_, zb2 = zt - 0.12 + za, zt - 0.12 + zb_
+        Q.append([(rx0, yc + ya, za_), (rx1, yc + ya, za_), (rx1, yc + yb, zb2), (rx0, yc + yb, zb2)])
+    S.quads(Q, (0, 0, 0), Scene.K_ROOF, pid)
+    # gable ends: wall rectangle + arch segment (both ends; only the camera-facing one shows)
+    _, zc2, prof2 = arc_profile(BW / 2, RISE, nseg)
+    for xe in (x0, x1):
+        S.quads([[(xe, y0, zb), (xe, y1, zb), (xe, y1, zt), (xe, y0, zt)]], (0, 0, 0), Scene.K_GABLE, pid)
+        fan = []
+        for (ya, za), (yb, zb_) in zip(prof2[:-1], prof2[1:]):
+            fan.append([(xe, yc, zt), (xe, yc + ya, zt + za), (xe, yc + yb, zt + zb_)])
+        S.add(fan, (0, 0, 0), Scene.K_GABLE, pid)
+    # galleries on the south face: one deck and one rail per timber floor
+    if gal_geo:
+        for f in range(1, n):
+            zf = zg + GF + (f - 1) * FL
+            S.quads(box_quads(x0 + 1.0, x1 - 1.0, y0 - 1.8, y0, zf - 0.28, zf), DECK, Scene.K_PLAIN)
+            S.quads([[(x0 + 1.0, y0 - 1.8, zf), (x1 - 1.0, y0 - 1.8, zf), (x1 - 1.0, y0 - 1.8, zf + 1.1),
+                      (x0 + 1.0, y0 - 1.8, zf + 1.1)]], RAIL, Scene.K_RAIL, pid)
+            if near:   # posts every 6 m carry the decks
+                px = np.arange(x0 + 1.2, x1 - 1.0, 6.0)
+                top = zf + FL - 0.28 if f < n - 1 else zf + 1.1
+                for p in px:
+                    S.quads(box_quads(p, p + 0.22, y0 - 1.8, y0 - 1.58, zf, top), RAIL, Scene.K_PLAIN)
+
+
+# ellipsoid mesh (unit), subdivided octahedron
+def _ico(level):
+    v = [np.array(p, float) for p in [(1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1)]]
+    f = [(0, 2, 4), (2, 1, 4), (1, 3, 4), (3, 0, 4), (2, 0, 5), (1, 2, 5), (3, 1, 5), (0, 3, 5)]
+    tris = [[v[a], v[b], v[c]] for a, b, c in f]
+    for _ in range(level):
+        nt = []
+        for a, b, c in tris:
+            ab, bc, ca = [(p + q) / np.linalg.norm(p + q) for p, q in ((a, b), (b, c), (c, a))]
+            nt += [[a, ab, ca], [ab, b, bc], [ca, bc, c], [ab, bc, ca]]
+        tris = nt
+    return np.array(tris)
+
+
+ICO = {0: _ico(0), 1: _ico(1), 2: _ico(2)}
+BLOB = []   # (cx, cy, cz, ax, ay, az) for analytic crown normals
+
+
+def add_tree(S, rng, x, y, zg, hgt, rad, col, level, lumps=4):
+    """A broadleaf crown as a cluster of overlapping lumps (never one ball)."""
+    if level == 0:
+        add_crown(S, x, y, zg + hgt - rad * 0.8, rad, rad, rad * 0.8, col, 0)
+        return
+    for i in range(lumps):
+        a = rng.uniform(0, 6.283)
+        rr = rad * rng.uniform(0.25, 0.6)
+        rl = rad * rng.uniform(0.45, 0.65)
+        zc = zg + hgt - rad * rng.uniform(0.5, 1.1)
+        cv = np.asarray(col) * rng.uniform(0.88, 1.08)
+        add_crown(S, x + rr * math.cos(a), y + rr * math.sin(a), zc, rl, rl, rl * 0.8, cv, level)
+
+
+def add_crown(S, cx, cy, cz, ax, ay, az, col, level):
+    pid = len(BLOB)
+    BLOB.append((cx, cy, cz, ax, ay, az))
+    t = ICO[level] * np.array([ax, ay, az]) + np.array([cx, cy, cz])
+    S.add(t, col, Scene.K_CROWN, pid)
+
+
+def hexplate(cx, cy, z0, z1, r, rot, wob):
+    pts = []
+    for i in range(7):
+        a = rot + 2 * math.pi * i / 7
+        rr = r * (1 + wob[i % len(wob)])
+        pts.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
+    tris = []
+    for i in range(7):
+        j = (i + 1) % 7
+        tris.append([(cx, cy, z1), pts[i] + (z1,), pts[j] + (z1,)])
+        tris.append([(cx, cy, z0), pts[j] + (z0,), pts[i] + (z0,)])
+        tris.append([pts[i] + (z0,), pts[j] + (z0,), pts[j] + (z1,)])
+        tris.append([pts[i] + (z0,), pts[j] + (z1,), pts[i] + (z1,)])
+    return tris
+
+
+def add_pine(S, x, y, rng):
+    """Old eastern white pine: bare trunk, 4-6 flat ragged level plates offset round it, flat-topped head."""
+    zg = float(terrain(np.array([x]), np.array([y]))[0])
+    H = rng.uniform(36.0, 45.0) if rng.random() < 0.55 else rng.uniform(24.0, 34.0)
+    base = H * rng.uniform(0.45, 0.55)
+    tris = []
+    tw = 0.55
+    tris += [q for qq in box_quads(x - tw, x + tw, y - tw, y + tw, zg - 1, zg + H - 1.5)
+             for q in ([qq[0], qq[1], qq[2]], [qq[0], qq[2], qq[3]])]
+    S.add(tris, TRUNK, Scene.K_PLAIN)
+    n = rng.randint(4, 6)
+    plates = []
+    for i in range(n):
+        f = i / (n - 1)
+        z = zg + base + (H - base) * f
+        r = rng.uniform(4.0, 7.5) * (1.0 - 0.3 * f)
+        if i == n - 1:
+            r = rng.uniform(3.0, 4.8)      # flat-topped head
+        ox, oy = rng.uniform(-2.6, 2.6), rng.uniform(-2.6, 2.6)
+        th = rng.uniform(1.1, 1.8)
+        wob = [rng.uniform(-0.35, 0.25) for _ in range(7)]
+        plates += hexplate(x + ox, y + oy, z - th, z, r, rng.uniform(0, 6.28), wob)
+    S.add(plates, PINE, Scene.K_PLAIN)
+
+
+def capsule_hall(S):
+    x, y, L, Wd, wall, ridge = HALL["x"], HALL["y"], HALL["L"], HALL["Wd"], HALL["wall"], HALL["ridge"]
+    zg = float(terrain(np.array([x]), np.array([y]))[0])
+    r = Wd / 2
+    xa, xb = x - L / 2 + r, x + L / 2 - r
+    nang, nprof = 28, 14
+    prof = [(r * math.cos(math.pi / 2 * i / nprof), wall + (ridge - wall) * math.sin(math.pi / 2 * i / nprof))
+            for i in range(nprof + 1)]
+    Q = []
+    for (ra, za), (rb, zb) in zip(prof[:-1], prof[1:]):
+        for s in (-1, 1):
+            Q.append([(xa, y + s * ra, zg + za), (xb, y + s * ra, zg + za), (xb, y + s * rb, zg + zb),
+                      (xa, y + s * rb, zg + zb)])
+    S.quads(Q, SHINGLE, Scene.K_PLAIN)
+    # rounded ends: the roof curves down over both ends (revolved profile)
+    tris = []
+    for xc, a0 in ((xb, -math.pi / 2), (xa, math.pi / 2)):
+        for i in range(nang):
+            t0 = a0 + math.pi * i / nang
+            t1 = a0 + math.pi * (i + 1) / nang
+            for (ra, za), (rb, zb) in zip(prof[:-1], prof[1:]):
+                p00 = (xc + ra * math.cos(t0), y + ra * math.sin(t0), zg + za)
+                p01 = (xc + ra * math.cos(t1), y + ra * math.sin(t1), zg + za)
+                p10 = (xc + rb * math.cos(t0), y + rb * math.sin(t0), zg + zb)
+                p11 = (xc + rb * math.cos(t1), y + rb * math.sin(t1), zg + zb)
+                tris += [[p00, p01, p11], [p00, p11, p10]]
+    S.add(tris, SHINGLE, Scene.K_PLAIN)
+    # low dressed-stone walls round the capsule
+    Q = [[(xa, y - r, zg - 1), (xb, y - r, zg - 1), (xb, y - r, zg + wall), (xa, y - r, zg + wall)],
+         [(xa, y + r, zg - 1), (xb, y + r, zg - 1), (xb, y + r, zg + wall), (xa, y + r, zg + wall)]]
+    for xc, a0 in ((xb, -math.pi / 2), (xa, math.pi / 2)):
+        for i in range(nang):
+            t0 = a0 + math.pi * i / nang
+            t1 = a0 + math.pi * (i + 1) / nang
+            p0 = (xc + r * math.cos(t0), y + r * math.sin(t0))
+            p1 = (xc + r * math.cos(t1), y + r * math.sin(t1))
+            Q.append([p0 + (zg - 1,), p1 + (zg - 1,), p1 + (zg + wall,), p0 + (zg + wall,)])
+    S.quads(Q, STONE, Scene.K_PLAIN)
+
+
+def vault_hall(S, x, y, L, Wd, ridge, spring, nseg=16, col=SHINGLE, end_col=None):
+    """Long rounded vault (venue, station, interchange), long axis east-west; flat arched ends."""
+    zg = float(terrain(np.array([x]), np.array([y]))[0])
+    R, zc, prof = arc_profile(Wd / 2, ridge - spring, nseg)
+    x0, x1 = x - L / 2, x + L / 2
+    Q = []
+    for (ya, za), (yb, zb) in zip(prof[:-1], prof[1:]):
+        Q.append([(x0, y + ya, zg + spring + za), (x1, y + ya, zg + spring + za), (x1, y + yb, zg + spring + zb),
+                  (x0, y + yb, zg + spring + zb)])
+    S.quads(Q, col, Scene.K_PLAIN)
+    S.quads([[(x0, y - Wd / 2, zg - 1), (x1, y - Wd / 2, zg - 1), (x1, y - Wd / 2, zg + spring),
+              (x0, y - Wd / 2, zg + spring)],
+             [(x0, y + Wd / 2, zg - 1), (x1, y + Wd / 2, zg - 1), (x1, y + Wd / 2, zg + spring),
+              (x0, y + Wd / 2, zg + spring)]], STONE, Scene.K_PLAIN)
+    for xe in (x0, x1):
+        fan = [[(xe, y - Wd / 2, zg - 1), (xe, y + Wd / 2, zg - 1), (xe, y + Wd / 2, zg + spring)],
+               [(xe, y - Wd / 2, zg - 1), (xe, y + Wd / 2, zg + spring), (xe, y - Wd / 2, zg + spring)]]
+        for (ya, za), (yb, zb) in zip(prof[:-1], prof[1:]):
+            fan.append([(xe, y, zg + spring), (xe, y + ya, zg + spring + za), (xe, y + yb, zg + spring + zb)])
+        S.add(fan, end_col if end_col is not None else LOUVRE, Scene.K_PLAIN)
+
+
+def market_vault(S, cam, fwd_az, hfov):
+    # the Long Market: one glulam vault over the 30 m street, springing from the 3-storey walls
+    y = MARKET_Y
+    for xa in np.arange(MARKET_X0, MARKET_X1, 250.0):
+        xb = min(xa + 250.0, MARKET_X1)
+        xm = (xa + xb) / 2
+        if not in_view(cam, fwd_az, hfov, xm, y, 200.0)[0]:
+            continue
+        zg = float(terrain(np.array([xm]), np.array([y]))[0])
+        R, zc, prof = arc_profile(15.0, 6.0, 10)
+        Q = []
+        for (ya, za), (yb, zb) in zip(prof[:-1], prof[1:]):
+            Q.append([(xa, y + ya, zg + 10.2 + za), (xb, y + ya, zg + 10.2 + za), (xb, y + yb, zg + 10.2 + zb),
+                      (xa, y + yb, zg + 10.2 + zb)])
+        S.quads(Q, SHINGLE, Scene.K_PLAIN)
+
+
+def in_view(cam, fwd_az, hfov, x, y, rad, margin=6.0):
+    dx, dy = x - cam[0], y - cam[1]
+    d = math.hypot(dx, dy)
+    if d < rad + 50:
+        return True, d
+    ang = math.degrees(math.atan2(dx, dy)) - fwd_az
+    ang = (ang + 180) % 360 - 180
+    return abs(ang) <= hfov / 2 + margin + math.degrees(math.atan2(rad, d)), d
+
+
+def add_terrain(S, cam, fwd_az, hfov, rmax=42000.0):
+    a0 = fwd_az - hfov / 2 - 9.0
+    a1 = fwd_az + hfov / 2 + 9.0
+    na = int((a1 - a0) / 0.22) + 1
+    angs = np.radians(np.linspace(a0, a1, na))
+    rs = [4.0]
+    while rs[-1] < rmax:
+        rs.append(rs[-1] * 1.0125 + 0.6)
+    rs = np.array(rs)
+    A, Rr = np.meshgrid(angs, rs, indexing="ij")
+    X = cam[0] + Rr * np.sin(A)
+    Y = cam[1] + Rr * np.cos(A)
+    Z = terrain(X, Y)
+    V = np.stack([X, Y, Z], -1)
+    p00, p01, p10, p11 = V[:-1, :-1], V[:-1, 1:], V[1:, :-1], V[1:, 1:]
+    t1 = np.stack([p00, p01, p11], 2).reshape(-1, 3, 3)
+    t2 = np.stack([p00, p11, p10], 2).reshape(-1, 3, 3)
+    S.add(np.concatenate([t1, t2]), (0, 0, 0), Scene.K_GROUND)
+    # a small ring behind/around the camera (rock shelf) so shadows and the frame foot are closed
+    return len(t1) * 2
+
+
+def build_scene(v):
+    import random
+    rng = random.Random(11)
+    S = Scene()
+    cam, az, hfov = v["pos"], v["az"], v["hfov"]
+    nterr = add_terrain(S, cam, az, hfov)
+    nb = 0
+    for b in BLOCKS:
+        x0, x1, y0 = b[0], b[1], b[2]
+        ok, d = in_view(cam, az, hfov, (x0 + x1) / 2, y0 + 8, 75.0)
+        if ok and d < 30000:
+            add_block(S, b, d, az)
+            nb += 1
+    capsule_hall(S)
+    for (x, y, L, Wd, ridge, spring) in VENUES:
+        if in_view(cam, az, hfov, x, y, L)[0]:
+            vault_hall(S, x, y, L, Wd, ridge, spring, nseg=20)
+    x, y, L, Wd, ridge, spring = INTERCHANGE
+    vault_hall(S, x, y, L, Wd, ridge, spring, nseg=16)
+    for (sx, sy) in STATIONS:
+        if in_view(cam, az, hfov, sx, sy, 80)[0] and math.hypot(sx - INTERCHANGE[0], sy - INTERCHANGE[1]) > 200:
+            vault_hall(S, sx, sy, 150.0, 30.0, 14.0, 3.0, nseg=12)
+    market_vault(S, cam, az, hfov)
+    # the white-pine grove
+    npine = 0
+    sp = 19.0
+    for gx in np.arange(GROVE_C[0] - GROVE_R, GROVE_C[0] + GROVE_R, sp):
+        for gy in np.arange(GROVE_C[1] - GROVE_R, GROVE_C[1] + GROVE_R, sp):
+            x = gx + rng.uniform(-5, 5)
+            y = gy + rng.uniform(-5, 5)
+            rr = math.hypot(x - GROVE_C[0], y - GROVE_C[1])
+            if rr > GROVE_R - 6 or rr < 70.0 or rng.random() < 0.12:
+                continue
+            add_pine(S, x, y, rng)
+            npine += 1
+    # elms on the south edge of each tram street, trams on the beds (near rows only)
+    nelm = ntram = 0
+    for b in BLOCKS:
+        x0, x1, y0, n, k, ri, ci = b
+        ok, d = in_view(cam, az, hfov, (x0 + x1) / 2, y0 + 8, 75.0)
+        if not ok or d > 4200:
+            continue
+        if ri % 2 != 0:
+            continue                      # the gap north of an even row is a street
+        ys = y0 + BW + 5.5
+        lvl = 1 if d < 1500 else 0
+        for xe in np.arange(x0 + 4, x1 - 2, 13.0):
+            xe += rng.uniform(-2.5, 2.5)
+            zg = float(terrain(np.array([xe]), np.array([ys]))[0])
+            hgt = rng.uniform(10.5, 12.5)
+            add_tree(S, rng, xe, ys + rng.uniform(-0.8, 0.8), zg, hgt, rng.uniform(3.8, 4.8),
+                     ELM[rng.randrange(len(ELM))], lvl, lumps=4)
+            nelm += 1
+        if d < 3000 and rng.random() < 0.22:
+            xt = rng.uniform(x0, x1 - 30)
+            yt = y0 + BW + (14.15 if rng.random() < 0.5 else 17.85)
+            zg = float(terrain(np.array([xt + 15]), np.array([yt]))[0])
+            S.quads(box_quads(xt, xt + 30, yt - 1.32, yt + 1.32, zg + 0.35, zg + 3.4), TRAM, Scene.K_PLAIN)
+            ntram += 1
+    # maples at the frame's bottom corners, on the brink either side of the rock
+    # the wooded escarpment: autumn maples and oaks down the slope, every crown kept under the sight line to the
+    # first rows at its foot (10.4 degrees down), so the canopy fills the slope and never covers a row
+    slope_cols = MAPLE + [C(150, 120, 60), C(120, 112, 62), C(134, 96, 56)]
+    for i in range(1400):
+        ang = az + rng.uniform(-27.0, 27.0)
+        r = rng.uniform(55.0, 330.0)
+        x = cam[0] + r * math.sin(math.radians(ang))
+        y = cam[1] + r * math.cos(math.radians(ang))
+        lu_here, _ = lu_at(np.array([x]), np.array([y]))
+        if lu_here[0] != SLOPEU:
+            continue
+        zg = float(terrain(np.array([x]), np.array([y]))[0])
+        cap = 187.6 - r * math.tan(math.radians(10.4)) - zg
+        hgt = min(rng.uniform(6.0, 13.0), cap)
+        if hgt < 1.8:
+            continue
+        rad = min(rng.uniform(2.6, 4.4), hgt * 0.5)
+        add_tree(S, rng, x, y, zg, hgt, rad, slope_cols[rng.randrange(len(slope_cols))], 2 if r < 160 else 1,
+                 lumps=7)
+    # (the outcrop itself lies under the frame: the ground drops at the brink 3 m ahead of the eye)
+    print(f"  scene: {nb} blocks, {npine} pines, {nelm} elms, {ntram} trams, {nterr} terrain tris", flush=True)
+    return S
+
+
+# ------------------------------------------------------------------ rasteriser (vectorised for small triangles)
+def raster(X, Y, D, ids, zb, ib, eps=1e-7):
+    H, W = zb.shape
+    zf = zb.reshape(-1)
+    if_ = ib.reshape(-1)
+    xmin = np.maximum(np.ceil(X.min(1) - 0.5), 0).astype(np.int64)
+    xmax = np.minimum(np.floor(X.max(1) - 0.5), W - 1).astype(np.int64)
+    ymin = np.maximum(np.ceil(Y.min(1) - 0.5), 0).astype(np.int64)
+    ymax = np.minimum(np.floor(Y.max(1) - 0.5), H - 1).astype(np.int64)
+    valid = (xmin <= xmax) & (ymin <= ymax)
+    x0, x1, x2 = X[:, 0], X[:, 1], X[:, 2]
+    y0, y1, y2 = Y[:, 0], Y[:, 1], Y[:, 2]
+    area = (x1 - x0) * (y2 - y0) - (x2 - x0) * (y1 - y0)
+    valid &= np.abs(area) > 1e-12
+    area = np.where(np.abs(area) > 1e-12, area, 1.0)
+    b0x, b0y, b0c = (y1 - y2) / area, (x2 - x1) / area, (x1 * y2 - x2 * y1) / area
+    b1x, b1y, b1c = (y2 - y0) / area, (x0 - x2) / area, (x2 * y0 - x0 * y2) / area
+    size = np.maximum(xmax - xmin + 1, ymax - ymin + 1)
+
+    def commit(pix, dep, tid):
+        if pix.size == 0:
+            return
+        order = np.lexsort((dep, pix))
+        p = pix[order]
+        last = np.r_[p[1:] != p[:-1], True]
+        sel = order[last]
+        p, d, t = pix[sel], dep[sel], tid[sel]
+        upd = d > zf[p]
+        zf[p[upd]] = d[upd]
+        if_[p[upd]] = t[upd]
+
+    prev = 0
+    for Sz in (1, 2, 4, 8, 16, 32, 64):
+        g = np.nonzero(valid & (size <= Sz) & (size > prev))[0]
+        prev = Sz
+        if g.size == 0:
+            continue
+        chunk = max(1, int(4_000_000 // (Sz * Sz)))
+        off = np.arange(Sz)
+        for c0 in range(0, g.size, chunk):
+            gi = g[c0:c0 + chunk]
+            px = xmin[gi, None, None] + off[None, None, :]
+            py = ymin[gi, None, None] + off[None, :, None]
+            fx, fy = px + 0.5, py + 0.5
+            w0 = b0c[gi, None, None] + b0x[gi, None, None] * fx + b0y[gi, None, None] * fy
+            w1 = b1c[gi, None, None] + b1x[gi, None, None] * fx + b1y[gi, None, None] * fy
+            w2 = 1.0 - w0 - w1
+            m = (w0 >= -eps) & (w1 >= -eps) & (w2 >= -eps) & (px <= xmax[gi, None, None]) & (py <= ymax[gi, None, None])
+            if not m.any():
+                continue
+            dep = w0 * D[gi, 0, None, None] + w1 * D[gi, 1, None, None] + w2 * D[gi, 2, None, None]
+            tid = np.broadcast_to(ids[gi, None, None], m.shape)
+            commit((py * W + px)[m], dep[m], tid[m])
+    for t in np.nonzero(valid & (size > 64))[0]:
+        xs = np.arange(xmin[t], xmax[t] + 1) + 0.5
+        for r0 in range(ymin[t], ymax[t] + 1, 256):
+            r1 = min(ymax[t] + 1, r0 + 256)
+            ys = (np.arange(r0, r1) + 0.5)[:, None]
+            w0 = b0c[t] + b0x[t] * xs[None, :] + b0y[t] * ys
+            w1 = b1c[t] + b1x[t] * xs[None, :] + b1y[t] * ys
+            w2 = 1.0 - w0 - w1
+            m = (w0 >= -eps) & (w1 >= -eps) & (w2 >= -eps)
+            if not m.any():
+                continue
+            dep = w0 * D[t, 0] + w1 * D[t, 1] + w2 * D[t, 2]
+            sz = zb[r0:r1, xmin[t]:xmax[t] + 1]
+            si = ib[r0:r1, xmin[t]:xmax[t] + 1]
+            upd = m & (dep > sz)
+            sz[upd] = dep[upd]
+            si[upd] = ids[t]
+
+
+def clip_near(Pc, near):
+    z = Pc[:, :, 2]
+    allin = (z >= near).all(1)
+    anyin = (z >= near).any(1)
+    outT, outI = [Pc[allin]], [np.nonzero(allin)[0]]
+    ex, ei = [], []
+    for t in np.nonzero(anyin & ~allin)[0]:
+        poly = list(Pc[t])
+        res = []
+        for i in range(3):
+            a, b = poly[i], poly[(i + 1) % 3]
+            ain, bin_ = a[2] >= near, b[2] >= near
+            if ain:
+                res.append(a)
+            if ain != bin_:
+                k = (near - a[2]) / (b[2] - a[2])
+                res.append(a + (b - a) * k)
+        for i in range(1, len(res) - 1):
+            ex.append([res[0], res[i], res[i + 1]])
+            ei.append(t)
+    if ex:
+        outT.append(np.array(ex))
+        outI.append(np.array(ei))
+    return np.concatenate(outT), np.concatenate(outI)
+
+
+def shadow_map(T, center, half, res, s):
+    lr = np.cross(s, [0, 0, 1.0])
+    lr /= np.linalg.norm(lr)
+    lu = np.cross(lr, s)
+    A = (T @ lr - (center @ lr) + half) / (2 * half) * res
+    B = (T @ lu - (center @ lu) + half) / (2 * half) * res
+    Dd = T @ s
+    near = (A.max(1) >= 0) & (A.min(1) < res) & (B.max(1) >= 0) & (B.min(1) < res)
+    zb = np.full((res, res), -1e12, dtype=np.float64)
+    ib = np.zeros((res, res), dtype=np.int32)
+    idx = np.nonzero(near)[0]
+    raster(A[idx], B[idx], Dd[idx], idx.astype(np.int32), zb, ib)
+    return dict(zb=zb, lr=lr, lu=lu, c=center, half=half, res=res)
+
+
+def shadow_lookup(sm, P, s):
+    a = (P @ sm["lr"] - sm["c"] @ sm["lr"] + sm["half"]) / (2 * sm["half"]) * sm["res"] - 0.5
+    b = (P @ sm["lu"] - sm["c"] @ sm["lu"] + sm["half"]) / (2 * sm["half"]) * sm["res"] - 0.5
+    d = P @ s
+    res = sm["res"]
+    inside = (a >= 0) & (a < res - 1) & (b >= 0) & (b < res - 1)
+    lit = np.ones(P.shape[0], dtype=np.float32)
+    if not inside.any():
+        return lit, inside
+    ai, bi = a[inside], b[inside]
+    i0, j0 = np.floor(ai).astype(np.int64), np.floor(bi).astype(np.int64)
+    fa, fb = ai - i0, bi - j0
+    texel = 2 * sm["half"] / res
+    bias = 0.08 + 2.0 * texel
+    dd = d[inside]
+    zb = sm["zb"]
+    acc = np.zeros(ai.shape[0], dtype=np.float64)
+    for di, dj, wt in [(0, 0, (1 - fa) * (1 - fb)), (1, 0, fa * (1 - fb)), (0, 1, (1 - fa) * fb), (1, 1, fa * fb)]:
+        acc += wt * (dd >= zb[j0 + dj, i0 + di] - bias)
+    lit[inside] = acc
+    return lit, inside
+
+
+# ------------------------------------------------------------------ procedural surfaces
+def fade(period_m, pxm, lo=2.0, span=2.5):
+    """1 where a pattern of this period spans many pixels, 0 where it would alias."""
+    return np.clip((period_m / pxm - lo) / span, 0, 1)
+
+
+def stripe(v, period, a, b):
+    m = np.mod(v, period)
+    return (m >= a) & (m < b)
+
+
+def shade_walls(P, bp, pxm, south):
+    n = P.shape[0]
+    x0 = bp["x0"]; x1 = bp["x1"]; zg = bp["zg"]; ns = bp["n"]; hv = bp["hv"]; gal = bp["gal"]
+    u = P[:, 0] - x0
+    L = x1 - x0
+    h = P[:, 2] - zg
+    timber = (TIMBER_A[None] * (1 - hv)[:, None] + TIMBER_B[None] * hv[:, None]).astype(np.float32)  # honey -> silver-grey
+    timber = timber * (0.97 + 0.06 * h01((u // 9.0), bp["pid"])[:, None])
+    base = np.where((h < GF)[:, None], STONE[None], timber)
+    # window rows: one per storey
+    k = np.floor((h - GF) / FL)
+    hh = (h - GF) - k * FL
+    upper = (h >= GF) & (k < ns - 1)
+    winv = upper & (hh > 0.8) & (hh < 2.75)
+    winh = stripe(u, 2.6, 0.75, 1.85) & (u > 2.0) & (u < L - 2.0)
+    gfw = (h < GF) & (h > 0.35) & (h < 2.75) & stripe(u, 5.2, 0.9, 3.7) & (u > 2.0) & (u < L - 2.0)
+    if not south:
+        winh = stripe(u, 3.4, 1.2, 2.1) & (u > 2.0) & (u < L - 2.0)
+    refl = h01(np.floor(u / 2.6), k, bp["pid"]) < 0.22
+    glass = np.where(refl[:, None], GLASS_SKY[None], GLASS[None])
+    f_up = fade(1.1, pxm)[:, None]
+    f_gf = fade(2.4, pxm)[:, None]
+    up_mean = base * (1 - 0.27) + glass * 0.27
+    gf_mean = base * (1 - 0.33) + glass * 0.33
+    wcol = np.where((winv & winh)[:, None], glass, base)
+    wcol = np.where(upper[:, None], wcol * f_up + up_mean * (1 - f_up), wcol)
+    gcol = np.where(gfw[:, None], glass, base)
+    gcol = gcol * f_gf + gf_mean * (1 - f_gf)
+    col = np.where((h < GF)[:, None], gcol, wcol)
+    # far blocks without gallery geometry: the rails as light bands, decks as a dark line under them
+    if south:
+        nogal = ~gal
+        railb = upper & (hh >= 0.0) & (hh < 1.1) & (k >= 0)
+        deckb = upper & (hh >= -0.3) & (hh < 0.0)
+        fr = fade(1.1, pxm, lo=1.2, span=1.5)[:, None]
+        rc = np.where(railb[:, None], RAIL[None] * 0.95, np.where(deckb[:, None], col * 0.6, col))
+        rail_mean = col * (1 - 0.33) + RAIL[None] * 0.33
+        rc = np.where(upper[:, None], rc * fr + rail_mean * (1 - fr), rc)
+        col = np.where(nogal[:, None], rc, col)
+    # a light darkening at the foot (ground contact)
+    col = col * (0.82 + 0.18 * np.clip(h / 3.0, 0, 1))[:, None]
+    return col
+
+
+def shade_gable(P, bp, pxm):
+    zg = bp["zg"]; wh = bp["wh"]; y0 = bp["y0"]; ns = bp["n"]; hv = bp["hv"]
+    v = P[:, 1] - y0
+    h = P[:, 2] - zg
+    timber = (TIMBER_A[None] * (1 - hv)[:, None] + TIMBER_B[None] * hv[:, None]).astype(np.float32)
+    base = np.where((h < GF)[:, None], STONE[None], timber)
+    seam = stripe(h - GF, 1.2, 0.0, 0.07) & (h > GF) & (h < wh)
+    fs = fade(1.2, pxm, lo=3.0)[:, None]
+    base = np.where(seam[:, None], base * (1 - 0.12 * fs), base)
+    k = np.floor((h - GF) / FL)
+    hh = (h - GF) - k * FL
+    upper = (h >= GF) & (h < wh)
+    winv = upper & (hh > 0.8) & (hh < 2.75)
+    winh = (np.abs(v - 8.0 + 4.6) < 0.55) | (np.abs(v - 8.0) < 0.55) | (np.abs(v - 8.0 - 4.6) < 0.55)
+    door = (h < 2.7) & (np.abs(v - 8.0) < 1.1)
+    gw = (h > 0.6) & (h < 2.6) & ((np.abs(v - 3.2) < 0.7) | (np.abs(v - 12.8) < 0.7))
+    col = np.where((winv & winh)[:, None], GLASS[None], base)
+    col = np.where(door[:, None], DOOR[None], col)
+    col = np.where(gw[:, None], GLASS[None], col)
+    fw = fade(1.1, pxm)[:, None]
+    mean = base * 0.85 + GLASS[None] * 0.15
+    col = col * fw + mean * (1 - fw)
+    arch = h >= wh
+    lv = stripe(h - wh, 0.32, 0.0, 0.14)
+    fl = fade(0.32, pxm, lo=2.0)[:, None]
+    lc = np.where(lv[:, None], LOUVRE_D[None], LOUVRE[None])
+    lc = lc * fl + (LOUVRE[None] * 0.6 + LOUVRE_D[None] * 0.4) * (1 - fl)
+    col = np.where(arch[:, None], lc, col)
+    col = col * (0.82 + 0.18 * np.clip(h / 3.0, 0, 1))[:, None]
+    return col
+
+
+def shade_roof(P, bp, pxm):
+    hv = bp["hv"]; x0 = bp["x0"]; x1 = bp["x1"]; yc = bp["yc"]; pid = bp["pid"]
+    u = (P[:, 0] - x0) / np.maximum(x1 - x0, 1)
+    side = P[:, 1] - yc
+    tone = 0.92 + 0.16 * h01(pid, 3)
+    col = SHINGLE[None] * tone[:, None] * (0.95 + 0.1 * vnoise(P[:, 0], side + pid * 31.0, 3.5, 17))[:, None]
+    # lighter repair patches (0-2 per roof)
+    for j in range(2):
+        a = h01(pid, 20 + j)
+        ln = 0.06 + 0.12 * h01(pid, 30 + j)
+        sd = np.where(h01(pid, 40 + j) < 0.5, -1.0, 1.0)
+        has = h01(pid, 50 + j) < 0.55
+        m = has & (u > a) & (u < a + ln) & (side * sd > 0.8) & (side * sd < 7.5)
+        col = np.where(m[:, None], SHINGLE_P[None] * tone[:, None], col)
+    # solar strips on the south flank of about a third of the roofs
+    has = h01(pid, 60) < 0.28
+    a = 0.1 + 0.4 * h01(pid, 61)
+    ln = 0.25 + 0.3 * h01(pid, 62)
+    m = has & (u > a) & (u < a + ln) & (side < -1.6) & (side > -7.4)
+    col = np.where(m[:, None], SOLAR[None], col)
+    return col
+
+
+def shade_ground(P, pxm):
+    x, y = P[:, 0], P[:, 1]
+    lu, di = lu_at(x, y)
+    n = P.shape[0]
+    col = np.zeros((n, 3), np.float32)
+    # fields: patches 220 x 380 m
+    fi = np.floor(x / 220.0)
+    fj = np.floor(y / 380.0)
+    fh = h01(fi, fj, 5)
+    fcol = np.stack(FIELDS)[np.minimum((fh * len(FIELDS)).astype(int), len(FIELDS) - 1)]
+    hilly = z_low(x, y) > 150
+    wcol = np.stack(WOODS)[np.minimum((h01(np.floor(x / 60), np.floor(y / 60), 9) * len(WOODS)).astype(int), len(WOODS) - 1)]
+    fcol = np.where((hilly & (fh < 0.7))[:, None] | (fh > 0.86)[:, None], wcol, fcol)
+    col[:] = fcol
+    col = np.where((lu == WATER)[:, None], LAKE[None], col)
+    col = np.where((lu == CREEKU)[:, None], CREEK[None], col)
+    pm = h01(np.floor(x / 16), np.floor(y / 16), 4) < 0.42
+    pk = np.where(pm[:, None], PARK_T[None], PARK[None])
+    fp = fade(16.0, pxm)[:, None]
+    pk = pk * fp + (PARK[None] * 0.58 + PARK_T[None] * 0.42) * (1 - fp)
+    col = np.where((lu == PARKU)[:, None], pk, col)
+    col = np.where((lu == LAWNU)[:, None], LAWN[None], col)
+    col = np.where((lu == GROVE)[:, None], GROVE_FLOOR[None], col)
+    col = np.where((lu == OPEN)[:, None], PLAZA[None], col)
+    tb = (lu == TRACK)
+    col = np.where(tb[:, None], BALLAST[None], col)
+    nz = vnoise(x, y, 9.0, 12) * 0.6 + vnoise(x, y, 31.0, 14) * 0.4
+    sl = (SLOPE[0][None] * (1 - nz)[:, None] + SLOPE[2][None] * nz[:, None])   # leaf litter and rough grass
+    sl = sl * (0.94 + 0.1 * vnoise(x, y, 2.5, 15))[:, None]
+    col = np.where((lu == SLOPEU)[:, None], sl, col)
+    rk = ROCK[None] * (0.84 + 0.12 * vnoise(x, y, 0.9, 13) + 0.1 * vnoise(x, y, 3.1, 16))[:, None]
+    col = np.where((lu == ROCKU)[:, None], rk, col)
+    # built ground: rows, streets, courts, lanes
+    b = (lu == BUILT)
+    if b.any():
+        xb, yb, dib, pb = x[b], y[b], di[b].astype(int), pxm[b]
+        yo = np.array([YOFF.get(i, 0.0) for i in range(11)])[dib]
+        xo = np.array([XOFF.get(i, 0.0) for i in range(11)])[dib]
+        r = np.floor((yb - yo) / PITCH_Y)
+        loc = yb - yo - r * PITCH_Y
+        g = loc - BW
+        c = np.floor((xb - xo) / CELL_X)
+        cu = xb - xo - c * CELL_X
+        lane = 12.0 + 22.0 * h01(r, c, dib)
+        jit = (h01(c, r, dib + 50) - 0.5) * 6.0
+        inlane = (cu < lane / 2 + jit) | (cu > CELL_X - lane / 2 + jit)
+        street = (r % 2 == 0)
+        infield = row_in_field(r.astype(np.int64), dib)
+        bc = np.zeros((xb.size, 3), np.float32)
+        # garden court
+        gh = np.clip(vnoise(xb, yb, 6.0, 21) * 0.7 + vnoise(xb, yb, 2.2, 22) * 0.3, 0, 0.999)
+        gcol = np.stack(GARDEN)[np.minimum((gh * len(GARDEN)).astype(int), len(GARDEN) - 1)]
+        fg = fade(5.0, pxm[b])[:, None]
+        gcol = gcol * fg + np.mean(np.stack(GARDEN), 0)[None] * (1 - fg)
+        campus = (dib == 5) & (np.hypot(xb - CAMPUS[0], yb - CAMPUS[1]) < 420)
+        gcol = np.where(campus[:, None], LAWN[None], gcol)
+        # tram street cross-section (g from the street's south edge)
+        sc = np.zeros_like(gcol)
+        sc[:] = PATH
+        sc = np.where(((g >= 3) & (g < 8))[:, None], GRASS[None], sc)
+        sc = np.where(((g >= 8) & (g < 12))[:, None], CYCLE[None], sc)
+        sc = np.where(((g >= 12) & (g < 20))[:, None], TRAMBED[None], sc)
+        rails = ((np.abs(g - 14.15) < 0.85) | (np.abs(g - 17.85) < 0.85))
+        sc = np.where(rails[:, None], RAILC[None], sc)
+        sc = np.where(((g >= 24) & (g < 27))[:, None], GRASS[None], sc)
+        fs = fade(4.0, pb)[:, None]
+        smean = PATH * 0.35 + GRASS * 0.2 + TRAMBED * 0.3 + CYCLE * 0.15
+        sc = sc * fs + smean[None] * (1 - fs)
+        bc[:] = np.where(street[:, None], sc, gcol)
+        under = loc < BW
+        bc = np.where((under & inlane)[:, None], PATH[None], np.where(under[:, None], gcol, bc))
+        bc = np.where((~under & inlane & ~street)[:, None], PATH[None] * 0.5 + gcol * 0.5, bc)
+        # clan-field strips between row fields: orchards, garden fields, playing fields, woodlots (150 x 92 m cells)
+        ch = h01(np.floor(xb / 150.0), np.floor(yb / 92.0), dib + 300)
+        orch = PARK_T * 0.6 + GARDEN[0] * 0.4
+        cf = np.where((ch < 0.35)[:, None], orch[None], np.where((ch < 0.62)[:, None], gcol,
+                      np.where((ch < 0.8)[:, None], LAWN[None], np.stack(WOODS)[3][None])))
+        bc = np.where((~infield)[:, None], cf, bc)
+        col[b] = bc
+    return col
+
+
+# ------------------------------------------------------------------ rendering
+class Camera:
+    def __init__(self, pos, az, pitch, hfov, w, h, horizon):
+        self.C = np.array(pos, dtype=np.float64)
+        a, p = math.radians(az), math.radians(pitch)
+        self.f = np.array([math.sin(a) * math.cos(p), math.cos(a) * math.cos(p), math.sin(p)])
+        self.r = np.array([math.cos(a), -math.sin(a), 0.0])
+        self.u = np.cross(self.r, self.f)
+        self.fpx = (w / 2) / math.tan(math.radians(hfov / 2))
+        self.cy = h * horizon
+
+
+def curve(T, cam):
+    d2 = (T[..., 0] - cam[0]) ** 2 + (T[..., 1] - cam[1]) ** 2
+    T = T.copy()
+    T[..., 2] -= d2 / (2 * R_EFF)
+    return T
+
+
+def render(view, out_path, ss=2, scale=1.0):
+    t0 = time.time()
+    W1, H1 = int(3840 * scale), int(2160 * scale)
+    W, H = W1 * ss, H1 * ss
+    S = build_scene(view)
+    T, COL, KIND, PAR, N = S.arrays()
+    T = curve(T, view["pos"])
+    cam = Camera(view["pos"], view["az"], 0.0, view["hfov"], W, H, view["horizon"])
+    s = sun_vec()
+    print(f"  {len(T)} triangles ({time.time() - t0:.1f}s)", flush=True)
+    Pc = np.stack([(T - cam.C) @ cam.r, (T - cam.C) @ cam.u, (T - cam.C) @ cam.f], axis=-1)
+    Pc, idx = clip_near(Pc, 0.5)
+    X = W / 2 + cam.fpx * Pc[:, :, 0] / Pc[:, :, 2]
+    Y = cam.cy - cam.fpx * Pc[:, :, 1] / Pc[:, :, 2]
+    inv = 1.0 / Pc[:, :, 2]
+    zb = np.zeros((H, W), dtype=np.float64)
+    ib = np.full((H, W), -1, dtype=np.int32)
+    raster(X, Y, inv, idx.astype(np.int32), zb, ib)
+    print(f"  camera pass {time.time() - t0:.1f}s", flush=True)
+    fwd = np.array([cam.f[0], cam.f[1], 0.0])
+    fine = shadow_map(T, cam.C * np.array([1, 1, 0]) + fwd * 1300 + np.array([0, 0, 140.0]), 1500.0, 8192, s)
+    coarse = shadow_map(T, cam.C * np.array([1, 1, 0]) + fwd * 9000 + np.array([0, 0, 130.0]), 11000.0, 8192, s)
+    print(f"  shadow pass {time.time() - t0:.1f}s", flush=True)
+    keys = ["x0", "x1", "y0", "yc", "zg", "n", "wh", "hv", "gal", "R", "zc"]
+    BP = {k_: np.array([b[k_] for b in BPAR], np.float64) for k_ in keys}
+    BP["gal"] = BP["gal"].astype(bool)
+    BP["pid"] = np.arange(len(BPAR), dtype=np.float64)
+    BL = np.array(BLOB, np.float64) if BLOB else np.zeros((1, 6))
+    img = np.zeros((H, W, 3), dtype=np.uint8)
+    hz = HAZE
+    for r0 in range(0, H, 192):
+        r1 = min(H, r0 + 192)
+        rows = np.arange(r0, r1) + 0.5
+        cols = np.arange(W) + 0.5
+        xn = (cols[None, :] - W / 2) / cam.fpx
+        yn = (cam.cy - rows[:, None]) / cam.fpx
+        dirs = cam.f[None, None, :] + cam.r[None, None, :] * xn[..., None] + cam.u[None, None, :] * yn[..., None]
+        dirs = dirs.reshape(-1, 3)
+        zi = zb[r0:r1].reshape(-1)
+        ii = ib[r0:r1].reshape(-1)
+        hit = ii >= 0
+        out = np.zeros((dirs.shape[0], 3), np.float32)
+        if hit.any():
+            dh = dirs[hit]
+            P = cam.C + dh / zi[hit, None]
+            tid = ii[hit]
+            kind = KIND[tid]
+            par = PAR[tid]
+            dist = np.linalg.norm(P - cam.C, axis=1)
+            pxm = dist / (cam.fpx / ss) / np.maximum(np.einsum("ij,j->i", dh / np.linalg.norm(dh, axis=1)[:, None], cam.f), 0.2)
+            pxm = dist / (cam.fpx / ss)   # metres per final pixel
+            # un-curve for plan lookups (x, y are unchanged; z gets back the drop)
+            Pw = P.copy()
+            Pw[:, 2] += ((P[:, 0] - cam.C[0]) ** 2 + (P[:, 1] - cam.C[1]) ** 2) / (2 * R_EFF)
+            base = COL[tid].copy()
+            nrm = N[tid].copy()
+            for kk, fn in ((Scene.K_WALLS, "ws"), (Scene.K_WALLN, "wn"), (Scene.K_GABLE, "g"), (Scene.K_ROOF, "r"),
+                           (Scene.K_RAIL, "rail")):
+                m = kind == kk
+                if not m.any():
+                    continue
+                pp = par[m]
+                bp = {k_: BP[k_][pp] for k_ in BP}
+                if fn == "ws":
+                    base[m] = shade_walls(Pw[m], bp, pxm[m], True)
+                elif fn == "wn":
+                    base[m] = shade_walls(Pw[m], bp, pxm[m], False)
+                elif fn == "g":
+                    base[m] = shade_gable(Pw[m], bp, pxm[m])
+                elif fn == "r":
+                    base[m] = shade_roof(Pw[m], bp, pxm[m])
+                    ny = Pw[m, 1] - bp["yc"]
+                    nz = Pw[m, 2] - (bp["zc"])
+                    nn = np.stack([np.zeros_like(ny), ny, nz], 1)
+                    nrm[m] = nn / np.maximum(np.linalg.norm(nn, axis=1, keepdims=True), 1e-6)
+                elif fn == "rail":
+                    # posts and gaps: a rail reads as rail, not a parapet wall, when near
+                    u = Pw[m, 0] - bp["x0"]
+                    hh = Pw[m, 2] - (bp["zg"] + GF + np.floor((Pw[m, 2] - bp["zg"] - GF) / FL) * FL)
+                    bar = (hh > 0.92) | stripe(u, 0.9, 0.0, 0.12)
+                    fr = fade(0.9, pxm[m], lo=2.0)[:, None]
+                    rc = np.where(bar[:, None], RAIL[None], RAIL[None] * 0.55 + GLASS[None] * 0.15)
+                    base[m] = rc * fr + RAIL[None] * 0.8 * (1 - fr)
+            mg = kind == Scene.K_GROUND
+            if mg.any():
+                base[mg] = shade_ground(Pw[mg], pxm[mg])
+            mc = kind == Scene.K_CROWN
+            if mc.any():
+                bl = BL[par[mc]]
+                q = (Pw[mc] - bl[:, :3]) / (bl[:, 3:] ** 2)
+                nrm[mc] = q / np.maximum(np.linalg.norm(q, axis=1, keepdims=True), 1e-9)
+            flip = np.einsum("ij,ij->i", nrm, cam.C - P) < 0
+            flip &= kind != Scene.K_ROOF
+            flip &= kind != Scene.K_CROWN
+            nrm[flip] *= -1
+            lam = np.clip(nrm @ s, 0, None)
+            Ps = P + nrm * 0.15
+            lit_f, in_f = shadow_lookup(fine, Ps, s)
+            lit_c, _ = shadow_lookup(coarse, Ps, s)
+            lit = np.where(in_f, lit_f, lit_c)
+            amb = 0.50 + 0.10 * nrm[:, 2]
+            shade = amb + 0.62 * lam * lit
+            c = base * shade[:, None]
+            # the lake: a sky-lit sheet, no sun shading
+            wl = (kind == Scene.K_GROUND) & (np.abs(Pw[:, 2] - Z_LAKE) < 0.05)
+            c = np.where(wl[:, None], LAKE[None] * 1.02, c)
+            f = (1 - np.exp(-dist / view["haze"])).astype(np.float32)[:, None]
+            c = c * (1 - f) + hz[None] * f
+            out[hit] = c
+        sk = ~hit
+        if sk.any():
+            el = dirs[sk, 2] / np.linalg.norm(dirs[sk], axis=1)
+            k = np.clip(el / 0.30, 0, 1) ** 0.65
+            out[sk] = hz[None] * (1 - k[:, None]) + SKY_TOP[None] * k[:, None]
+        img[r0:r1] = np.clip(out.reshape(r1 - r0, W, 3) + 0.5, 0, 255).astype(np.uint8)
+    im = Image.fromarray(img).resize((W1, H1), Image.LANCZOS)
+    im.save(out_path, optimize=True)
+    print(f"  wrote {out_path} ({time.time() - t0:.1f}s)", flush=True)
+
+
+VIEWS = {
+    # V2: the South Hill brink, eye 187.6 (76.6 m over the lake), 326 deg, 40 deg field, horizon 30 % down
+    "v2_south_hill": dict(pos=(CAM_XY[0], CAM_XY[1], 187.6), az=326.0, hfov=40.0, horizon=0.30, haze=6500.0),
+}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("views", nargs="*", default=list(VIEWS))
+    ap.add_argument("--ss", type=int, default=2)
+    ap.add_argument("--scale", type=float, default=1.0)
+    ap.add_argument("--out", default=HERE)
+    ap.add_argument("--suffix", default="")
+    a = ap.parse_args()
+    print(f"{len(BLOCKS)} blocks in the city", flush=True)
+    for name in a.views:
+        BPAR.clear()
+        BLOB.clear()
+        print(name, flush=True)
+        render(VIEWS[name], os.path.join(a.out, f"haud_{name}{a.suffix}.png"), ss=a.ss, scale=a.scale)
+
+
+if __name__ == "__main__":
+    main()

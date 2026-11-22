@@ -371,3 +371,10 @@ Good candidates: the Tawantinsuyu valley aerial (walls as V points, steep slopes
 - Keep layouts plain and matte: no gouache or ink effects, which the model would copy as an illustration look.
 - Never attach an earlier render with it (r154: a single photo reference is copied with its faults).
 - Log each use in reviews/render_attempts.json and in the job's note.
+- Longhouse V2 layout (22 Nov 2026, Haudenosaunee keeper): from a 76 m hill over a flat city, only the first rows show their full height; every row behind shows its roof and a sliver of its top floor, and a gentle convex hill crown hides the near city entirely. Earlier tries drew the view from about 250 m because the words never met this geometry. The layout puts the camera at an escarpment brink with the rows at its foot (city kit section 9). Write storeys for the FIRST rows only ("the nearest rows show four window rows and three gallery rails; behind them, level barrel ridges to the haze") and never ask every row to show four storeys.
+
+## Maya aerial layouts (22 Nov 2026, Maya keeper; code-drawn, no render)
+- Build a layout from the canon counts and it shows what words hid. The Maya canon's 6,400 towers on 1,000 km2 are about six per km2: from 1,150 m they are specks over a low suburb. A six-million aerial needs a camera of about 600 m with a cluster in the lower third. The old-core band is then too low to read, so give it its own frame.
+- A recess cut into all four faces of a tower draws a waist in outline: stacked boxes, one step from a pagoda. Cut the hammock floor into the long faces only and run the end walls through it ("the short end walls run straight up through it").
+- Forest bands tuned only to a share (36 %) wrap clusters into islands: tower estates in scrub, failure mode d. Keep forest out of cluster cores, put the cenote park at the cluster's edge, turn enclosed built islands into forest, and push the extra forest to the outer districts. Ruled corridors read as airfields, so their edges must waver.
+- A dark solid solar sheet on a hall roof reads as a pool from the air. Draw solar panels as rows with walkways between, and in words "rows of solar panels".

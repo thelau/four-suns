@@ -289,3 +289,35 @@ whole, H1 ground floor and tram street, H1 roofs and gable line from roof height
 ground with the grove, H3 Lake End interchange, H4 the tower, V1 east from the tower at dusk, V2 north-west from the South
 Hill, V3 Lake End from the ferry. Once rendered and approved, attach it as an extra reference image to every Onondaga
 skyline prompt.
+
+## 9. Rulings from the V2 reference layout (22 Nov 2026, Haudenosaunee keeper)
+Found while building the code-drawn layout for arch_t2_p9 (work/haud_aerial_ref/build_layout.py, whose docstring holds
+the full dimension table). Binding for pictures; city_plan.json numbers are unchanged.
+- **Storeys and ridges.** Stone ground floor 3.6 m, each timber floor 3.3 m; walls 10.2 / 13.5 / 16.8 m for 3 / 4 / 5
+  storeys; roof rise 4.0 m over the 16 m width; ridges 14.2 / 17.5 / 20.8 m. Every 4-storey row ridges at about 17.5 m:
+  city_plan's 16-17 m for South Hill, Creek Valley and Outlet Rows are rounded map values (a 4-storey wall with a 4 m
+  rise cannot ridge at 16 m). Window rows: one per storey (4 storeys = four rows); gallery rails: one per timber floor
+  (4 storeys = three rails over the stone floor).
+- **Row fields (density).** 1.6 M in 26,000 clan houses at 8,900/km2 on 180 km2 cannot fill every district with rows
+  46 m apart (that grammar gives about 22,600 blocks, over 5 M people). Rows therefore stand in ROW FIELDS of about six
+  to nine parallel rows, separated by east-west CLAN-FIELD strips (orchards, garden fields, playing fields, woodlots) of
+  three to six row-pitches; everything runs one direction, so from any height the far city still reads as level
+  ridges to the haze (the strips hide behind the rows in front). Share of rows by district: Council Fire all it can
+  hold; Long Market about two thirds; Lake End, Salt Springs, South Hill about 60 %; the Eastern, Western and Creek
+  Valley Rows about half; West Shore Works and Outlet Rows about 40 %. About a third of blocks are long blocks (two
+  longhouses end to end, 240-320 m; 11 Nov ruling). Street-level grammar (section 2) is unchanged.
+- **Grove pines 36-45 m** (was 45-50): about three times the 14.2 m Council Fire ridges and 2-2.6 times the 17.5 m
+  rows. The 40 ha grove seen from the South Hill at 3 km is about a third of a 40-degree frame wide; that is its true
+  size. Keep sizing it by height in words ("two to three times as tall as the blocks beside them"), never by width.
+- **South Hill escarpment.** The hill top (185 m) is the brink of a north-facing Onondaga-limestone escarpment: a bare
+  rock shelf, then about 57 m of fall over about 320 m, steepest at the top, to the lowland at about 128 m. The South
+  Hill rows begin at its foot, about 0.33 km from the brink (V2 notes above said 0.6 km). The upper slope is wooded
+  (maples, oaks).
+- **V2 camera.** On the rock 3 m behind the brink, eye 187.6 m (about 76 m over the lake), looking 326 degrees,
+  level, horizontal field 40 degrees (about a 50 mm lens; "long lens" above means "not wide"), horizon 30 % down the
+  frame; sun from about 125 degrees, 26 degrees up. True geometry from there: the first rows at the escarpment foot
+  show all four window rows and three rails; each row behind shows its roof and a sliver of its top floor; the hall is
+  a long low rounded roof on its lawn at the centre, just left of the grove; the lake is a thin bright band low on the
+  left. A clan-field strip lies south of the council ground so the hall clears the rows.
+- **Corridor inside the city:** on grade (L13's "viaducts or grade track"), four tracks in a 24 m ballast bed beside
+  the 60 m corridor greenway, glulam station vaults over the tracks.

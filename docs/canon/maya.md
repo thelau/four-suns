@@ -632,6 +632,9 @@ for Chichén's K'uk'ulkan, the summit temple's base, other cities' sacred zones 
   section 6 (even low skyline of broad blocks; dark hammock stripe across each block; turquoise line under a pale roof
   screen; dark air-court square in every roof; one tower in ten faded achiote pink), plus hollow-square courtyard fabric and a
   cenote by every cluster. Trains are white with turquoise and red bands (never royal blue).
+- **Aerial layout dimensions (22 Nov 2026):** carpet, T'Hó, tower-detail, cluster, cenote, viaduct and sacred-zone
+  sizes, and the six-million aerial camera, are in `canon/maya/city_kit.md` section 11; code-drawn layouts in
+  `work/maya_aerial_ref/` (attach LAST, never with an earlier render).
 - **Aerial order (17 Nov 2026, r153b):** light, then the continuous courtyard carpet, then the near towers "rising out of
   that carpet"; past about 150 m the frieze is a colour band and the hammock floor is one horizontal slice (city_kit.md
   section 6, "Aerial order and distance").

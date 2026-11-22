@@ -230,6 +230,32 @@ antique amphitheatres, stepped stone tiers, colosseum arcades or domes, and smal
 - **Layout drawing v7** (r154c): draw Saqsaywaman's walls as continuous level-topped runs zigzagging in plan (never
   separate wedges), the Qorikancha court as open pale paving (never filled), the stop as a thin bar along the rails,
   towers as true towers on both sides of the floor, and door and window dots on core blocks.
+- **Valley aerial dimension table** (22 Nov 2026, Inca keeper; ruled where canon was open or in conflict; the full
+  table is the docstring of work/inca_aerial_ref/build_layout.py). Heights over the Haukaypata datum (3,399 m).
+  *Floor:* falls to Pumaqchupan -79 (a 0.95 km down-valley), Wanchaq -89, Rumiqolqa -299, Huacarpay -369 (factboard
+  tile H), so the core lies on a fan falling about 8 % toward Pumaqchupan and its compounds, the Qorikancha included,
+  step with the ground. *Width* slope foot to slope foot: 2.55 km at the core's edge, 3.25 at Wanchaq, 4.0 at
+  Larapa-Qayra, 1.4 at the Rumiqolqa neck; the foot lines run through the gazetteer points, so the valley bends about 13
+  degrees left after Wanchaq (Larapa on the north bank, Qayra's lesser hill and the Defence House spur just outside the
+  south foot). *Rims (conflict ruled):* the kit's "rising 800 m" is the NORTH rim (800 over the datum, 4,200 m, 880-900
+  down-valley); the SOUTH rim near Qosqo is 450-470 (3,850-3,870 m) so that Wanakawri (3,900 m) stands on it as a knob,
+  rising to 650-750 down-valley; profile 35 degrees at the foot, 28 degrees 600 m out, ridge about 2.3 km from the foot.
+  *Saqsaywaman:* lawn 3,649 m; THREE continuous walls 360 m long, 24 m apart, each with 15 V points (pitch 24 m, depth
+  12 m) pointing up-valley, level tops, heights 8, 7 and 6 m; the knob behind at 3,701 m (canon summit).
+  *Qorikancha:* one outer wall 200 x 150 m, 7 m; four halls 20 m deep, 9 m high, 56 m long on the four sides of one
+  72 m open court (open corners); one curved bow on the near (west) side, radius 34 m, standing 22 m out, the one gold
+  band 0.8 m along its top only; the Saphy channel runs on the far (south-west) side of the maize garden, never through
+  the compound. *Field grid:* the avenue, the Huatanay channel (330 m right of the avenue) and the valley rail (738 m
+  right, 1,044 m after the Wanchaq interchange, passing between the venues) are parallel straight lines on one grid at
+  bearing 107; lots 112 x 102 m with 12 m streets, a 36 m cross avenue every sixth row; one tower per lot on about three
+  lots in four (nine in ten in Wanchaq and Larapa), the rest kallanka halls and small parks; ceque lines leave a straight
+  row of tower-free lots. *Towers in valley aerials* take the upper part of their district band (Rimaqpampa 13-14,
+  Wanchaq and Larapa 19-20) with sides 29-36 m (height at least 1.45 times the side) and the court blocks between them
+  stay at 3-5 storeys, or the field reads as cubes on a carpet (preview, 22 Nov). *Camera V1 aerial:* 640 m over the
+  datum, 1,550 m up-valley of the plaza and 300 m left of the line through it, bearing 113 (Pachatusan just off the left
+  edge), 15 degrees down, 60 degree field (31 mm full frame); the walls then sit whole in the lower left, the plaza at
+  two thirds across, the tower line at 45 % from the top, Ausangate on the horizon just left of centre. *Sun:* June,
+  14:00 at 13.5 S: azimuth 321, 43 degrees up (behind the left shoulder). Layout: work/inca_aerial_ref/.
 - **Core extent in aerials**: d1 is about 2 km deep; write "the first towers stand 1 km beyond the Qorikancha" (r153b
   drew towers 300 m from the plaza when only "1.5 km across" was given).
 - **Core extent in frame terms** (r153c): the model ignores distances; write "the lower half of the frame holds only
@@ -279,3 +305,8 @@ the 2 km low core, Haukaypata, the Qorikancha (four halls, open corners, short c
 the core's edge. The tower field is a plain grey band: no tower facade in any aerial reference; towers come from the
 tower sentence in words. Attach it LAST with "copy its framing and the place, size and shape of everything drawn, as a
 real photograph, not its flat colours; its plain grey band is the tower field, built from the words".
+Layout reference v8 (22 Nov 2026): `work/inca_aerial_ref/build_layout.py` replaces draw_valley_ref_t6.py for
+atlas_above_p1: a real pinhole camera, z-buffer, one sun with cast shadows and haze, built from the dimension table in
+section 7. It draws the full tower massing (true towers with sky-court slots and roof gardens, court blocks, avenue,
+channel, rail) and a facade-grammar study of the same district (`qosqo_tower_facades.png`, windows in one rhythm per
+tower). How to attach: work/inca_aerial_ref/README.md.

@@ -309,3 +309,12 @@ Batch r162 (work/r162, six jobs: lake_water_p1 tries A and B with a code-drawn l
 
 ## Templo Mayor camera layouts (22 Nov 2026)
 Six code-drawn layouts for the Templo Mayor family jobs, one per camera (11 of the 13 served; atlas_above_p7 and vehicles_p9 not): work/templo_mayor_refs/README.md (files, jobs, how to attach LAST, weaknesses).
+
+## 22 Nov 2026: Longhouse opener layout
+arch_t2_p9 (Onondaga from the South Hill, V2): code-drawn layout work/haud_aerial_ref/haud_v2_south_hill.png, attach LAST when renders resume; see work/haud_aerial_ref/README.md.
+
+## Maya six-million aerial and T'Hó platform layouts (22 Nov 2026)
+Three code-drawn layouts (main aerial over Kanasín, T'Hó platform with the horizon, T'Hó platform for atlas_above_p8): work/maya_aerial_ref/README.md (files, jobs served, how to attach LAST, weaknesses).
+
+## Qosqo valley aerial layout (22 Nov 2026)
+atlas_above_p1 (register r147, try 7 when renders resume): attach work/inca_aerial_ref/qosqo_valley_aerial.png LAST (and optionally qosqo_tower_facades.png just before it), never with an earlier render; how-to and weaknesses in work/inca_aerial_ref/README.md.

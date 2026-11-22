@@ -232,3 +232,42 @@ for the 2035 league (G4 only; the rain-match court is the one ritual court).
 `city_kit` (9 panels, r147, new image, section Architecture, title "City kit"): G1 whole, G1 base, G1 hammock floor and
 roof, G2 courtyard block, G3 colonnaded hall, a cluster in its fabric from the air, V3 sacred zone, V1 anchor view, V2 dusk
 skyline. Once rendered and approved, attach it as an extra reference image to every capital skyline prompt.
+
+## 11. Aerial layout dimensions (22 Nov 2026, Maya keeper; ruled while building the code-drawn layouts)
+Numbers the kit left open, fixed for work/maya_aerial_ref/build_layout.py (dimension table in its docstring) and for every
+aerial or skyline prompt from now on. Datum: street and plaza = 0 = 9 m above sea level (city_plan "centre").
+- **Old conflict closed.** "Summit temple roof about 30 m" (atlas ch. 1-4, docs/canon/maya.md) is metres ABOVE SEA LEVEL;
+  it is 21 m above the plaza (city_plan sacred_zone and landmarks). Write 21 m (or "about twice the old-core roofs") in prompts.
+- **G2 carpet.** Street-grid cells of 66-96 m (Kanasín 70-90, Temozón 80-110); streets 11 m, every fifth an avenue of 20 m;
+  perimeter ring 12-14 m deep round a court 30-58 m across with one bare tree; lots step at most one storey inside a block;
+  about one cell in 25 is a small paved square with one tree, one in 25 a long low G3 hall. Each district's grid runs along
+  its radial sakbe (the bearing of the district from T'Hó); T'Hó is cardinal. Grid seams fall in forest corridors or in a
+  40 m ring avenue at the old-core edge (about 2.8 km out).
+- **T'Hó.** Cells 50-68 m; seven in ten are split into four to six courtyard houses of 2-4 storeys round patios of 8-14 m,
+  the rest are 3-6 storey blocks. No tower inside 2.8 km of the platform.
+- **G1 tower details.** Air court square, side one third of the short face (7-10 m). Hammock floor recessed 4 m into BOTH
+  long faces for their full width; the short end walls run straight through it, so the outline never narrows (a recess on all
+  four faces reads as a waist, then as stacked boxes). One hammock floor at about 55 % of the height; a second at about 80 %
+  from 18 storeys. Layout margin against slender reads: long face at least H/1.9, short face at least H/2.6 where the plot
+  allows (canon limits 2x and 3x stand).
+- **Clusters and forest.** Cluster centres on a jittered grid about 0.92 km apart; no forest corridor within 280 m of a
+  cluster centre; each cluster's cenote park (disc r 100-150 m) sits 400-470 m from its centre, at the edge of the cluster,
+  never inside it. A built patch under 2 km2 enclosed by forest becomes forest (no tower estate on an island). Forest bands
+  grow with distance from T'Hó: about 27 % forest within 10 km, the rest of the canon 36 % in the outer districts (Tecoh and
+  the Komchén corridor most). Corridors 300-800 m wide with wavering edges (a ruled strip reads as an airfield).
+- **Cenotes in 2035.** Shaft radius 18-60 m; water 5-10 m below the rim (named ones from city_plan water); pale limestone
+  apron to about 1.8 shaft radii; about one cluster cenote in six dry to a rubble floor.
+- **Sakbej.** Rail level 12 m, deck slab 10.3-12 m, deck 11 m wide, parapets to 13.1 m, square piers 2.6 m every 32 m;
+  stations are halls 150 x 26 m on the deck, roof 19 m. The raised causeway road (white, 16 m wide, 0.9 m high) runs 22 m to
+  the right of each viaduct axis; an 80 m strip along each line carries no building. Nearest viaduct to the summit temple:
+  713 m (clear of the 500 m rule).
+- **Sacred zone L1.** Paving line 600 x 440 m (city_plan polygon), a pale line 2 m wide at its edge. Platform 300 x 260 m
+  (x -150..150, y -150..110 from the zone centre), 8 m, 1 m batter. Colonnaded hall ON the platform top along its south edge,
+  240 x 22 m, square pillars 1.4 m every 6 m in achiote, cream and turquoise bands, roof 14 m above the plaza (the city_plan
+  landmark height); a stair 30 m wide in front of it. Summit temple base set back north (centre +40, +45), three 3 m stages
+  from 48 x 40 to 32 x 24 m, stair 8 m wide on its south face; temple house 18 x 8 m, achiote walls, turquoise frieze, flat
+  roof at 21 m. Ballcourt east (centre +200, -100): two sloped walls 46 m long, 7 m high, alley 10 m.
+- **The six-million aerial (camera ruled).** An elevated V1: 620 m above Kanasín, about 11 km east-south-east of T'Hó,
+  looking WNW (287 degrees), 12.5 degrees down, 60 degree field; a Kanasín cluster 1.6 km ahead in the lower third, the
+  carpet from the bottom edge, the city to the haze. Sun from 100 degrees, 34 degrees up, behind the left shoulder. From this
+  height the old-core band is too low to read (section 6 rule); the T'Hó views carry it.
