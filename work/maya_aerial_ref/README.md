@@ -10,6 +10,67 @@ All sizes come from one dimension table in the script's docstring. The districts
 read from `canon/maya/city_plan.json`. The numbers canon had left open were ruled on 22 Nov 2026 and written into
 `canon/maya/city_kit.md` section 11.
 
+## Which file to use: prefer the `_v2` files (22 Nov 2026)
+Use `maya_city_v1_high_v2.png`, `maya_tho_platform_v2.png` and `maya_tho_platform_p8_v2.png`. They have the same cameras,
+canon geometry and dimension table as the originals. They are made by `python build_layout.py --v2`, which writes the
+`_v2` names. Without `--v2` the script rebuilds the originals bit for bit (checked by md5). The originals stay for
+comparison only. Why v2: the originals were sterile. The streets were empty, the forest was a flat texture, each cenote
+was a black disc with a halo, and the colour bands were flat, so a model could copy them as a model railway or as painted
+stripes. The architecture stays precise. The realism comes from wear, weather tone and a sparse life layer.
+
+**What v2 varies (inside the ruled ranges, a few percent, no wobbly geometry).**
+- Street and avenue widths vary by 4 % either way around 11 m and 20 m.
+- Each side of a courtyard ring has its own depth within 12-14 m, so courts sit slightly off-centre.
+- Lots in a block split unevenly.
+- The one court tree stands off-centre. Its crown is 9-13 m across, a light clump of lobes, never a drum.
+- Building tones vary within the canon palette.
+
+**What v2 fixes.**
+- The dry forest is now a lit canopy with crown-scale relief, grey, silver and straw mottling, darker patches, shadows
+  from the next crown, and canopy shadows on the paving at its edge. It is never green.
+- Cenotes: the opening is broken and its lip overhangs. The pale rock apron is broken and stays within 1.8 r, with no
+  halo. The shaft walls are streaked, with roots near the top, one ledge, and a bleached band of old water levels above
+  the low dark water. About half show a rubble cone. Dry cenotes have a rubble and cracked-mud floor.
+- Towers: the hammock floor is a real 4 m recess, with a lit floor and a shaded back wall, so it reads as a void and not
+  a stripe. A thinner band runs at each hammock floor (city kit section 2). The frieze is set 0.15 m into the wall, in
+  tone (triangles on cream), and is less saturated. Near towers have colonnade pillars and shop bays, and a pierced
+  roof screen where its openings are several pixels wide.
+- Wear is tone only: patches a few percent strong and dust at the wall foot. Paving has low-frequency drought dust.
+- Viaducts follow the new junction rule. In `maya_tho_platform` the regional line R2 now runs on the L1 deck to T'Hó
+  south, so the long V of two decks and two roads is gone. Each corridor has one causeway road, and the track bed is
+  pale. Each station has a stair-and-lift house at both ends.
+- Forest corridors have a long meander, so the corridor that pointed at the camera now bends. Clusters did not move, and
+  the 280 m clearance round each cluster centre holds.
+
+**Life layer (v2): name these marks in the prompt so the model paints them as life, not as noise.** All are plain matte
+blocks at the size the camera can see. They are uneven, and they cluster where life clusters: stations, the colonnades
+of towers in clusters, water points, small squares, and the edge of the sacred zone. The time is 08:30-08:45 in May. The
+pre-dawn tanker convoys and tap queues are mostly over.
+- White box with a turquoise or red base band: an electric bus. These run on avenues and causeways.
+- Plain white two-part box: a water tanker, with no marks. Tankers run on the causeways and stand at cenote pump houses.
+- Small box under a cream, maize, red or turquoise hood: a tricycle taxi under a woven hood.
+- Small box with a load (sacks, jars, crates): a cargo tricycle.
+- Thin dark stroke with a dot: a bicycle and its rider.
+- Wooden box with a dot behind it: a handcart.
+- Cream cars with a turquoise or red base, 3-6 in a row, centred on the deck: a train. There is one about every 1.6 km
+  of line, never on a shared or missing deck.
+- Tiny coloured specks: people. They are drawn only where a person is at least about a pixel wide. They gather in loose
+  groups at stair houses, in ragged queues at tap walls, by tower colonnades, at the foot of the south stair, on the
+  platform behind the hall, and on the civic plaza. Elsewhere there are a few.
+- Thin flat cloth rectangles about 2.7 m up: market awnings, mostly undyed and maize. They stand in some small squares
+  and beside stations, and outside the sacred-zone paving line. None stand inside it: canon says the awnings stop at the
+  line.
+- Small pale box at a cenote apron, with a footpath of tanker width through the park: the pump house. The short pale
+  wall at the park edge, with a queue beside it, is the metered tap wall.
+- On roofs: pale cubes are water tanks, never black drums. Small grey squares are chultun cistern lids. Rows of coloured
+  dots are laundry lines. A slightly paler rim round each lot is the low parapet.
+- In hammock floors: coloured slivers are hung hammocks, plus red-brown water jars, dry potted shrubs and laundry.
+- In some courts: a laundry line of coloured dots.
+- Weather is tone only: the drought haze, warm dust patches on the paving, dust at wall feet. There are no clouds or sun
+  disc.
+Write in the prompt: "the small marks are buses, tricycles, bicycles, handcarts, water tankers, trains, market awnings,
+water queues and people as specks; keep them small, uneven and few".
+
 ## How to attach
 Put the layout **LAST** in `image_urls`, after reference 1 and the ornament sheet if the job uses them. Write this
 sentence in the scene: "The last reference is a layout of masses and heights only; paint it as a photograph." **Never
@@ -45,7 +106,7 @@ section 6. Count heights in window rows ("twenty window rows").
 - Platform, hall, temple, ballcourt and sacred-zone sizes.
 - The camera of the six-million aerial.
 
-## Known weaknesses
+## Known weaknesses (originals; see the v2 notes after this list)
 - **The old core is not in the main aerial.** From 620 m it sits a few degrees under the horizon at 7-13 km, so it does
   not read (city kit section 6 rule). The T'Hó views carry it. A higher camera (1,150 m, tried first) showed the band but
   shrank the towers into specks, and the city read as a low suburb.
@@ -79,3 +140,16 @@ section 6. Count heights in window rows ("twenty window rows").
   The station halls on the viaducts are simple boxes. In `maya_tho_platform` several lines meet near the right edge and can
   read as a rail yard. Crop or say "two viaducts crossing".
 - These layouts are reference, never output: rule 1 and the ban on code retouches stand.
+
+## Known limits of v2
+- The fabric is still one grid act. v2 adds variety inside a block, not between eras. The words of the "grid is too
+  regular" note above still apply.
+- The life layer is sparse on purpose, and in the six-million aerial a person is about one pixel. Vehicles carry the life
+  there, and the avenues still look quiet: about one vehicle every 50-70 m. If more bustle is wanted, write it ("busy
+  avenues of tricycles and bicycles"). The marks have no wheels, faces or livery triangles. Write those in words.
+- The forest canopy is painted on the ground plane, so it has no silhouette or parallax at its edges. Only the cast shadow
+  gives its height. The court trees are real 3D clumps.
+- The meander and the junction rerouting change the forest raster and three regional routes. Tower count and forest
+  share move slightly (739 clusters and about 5,500 towers; 36.1 % forest and parks; 28 % within 10 km). The camera
+  and its anchor cluster are unchanged.
+- Faces carry only tone, as before: no windows, lattice or frieze triangles. Give facades in words.
