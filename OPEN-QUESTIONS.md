@@ -9,7 +9,7 @@ matters and the **working answer** the project uses for now. Working answers are
 |---|---|---|
 | Cemanahuac (Mexica) | 73 | [content/open_questions/mexica.md](content/open_questions/mexica.md) |
 | Tawantinsuyu (Inca) | 65 | [content/open_questions/inca.md](content/open_questions/inca.md) |
-| The Maya League | 62 | [content/open_questions/maya.md](content/open_questions/maya.md) |
+| The Maya League | 64 | [content/open_questions/maya.md](content/open_questions/maya.md) |
 | The Longhouse Confederacy (Haudenosaunee) | 57 | [content/open_questions/haud.md](content/open_questions/haud.md) |
 
 ## How to answer one

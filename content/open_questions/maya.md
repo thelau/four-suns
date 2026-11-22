@@ -101,4 +101,11 @@ Who: **C** community member (Yucatec, K'iche', Kaqchikel, Q'eqchi', Itza, Achi o
 | 61 | How do Chichén families feel about dressing more traditionally at work for visitors, and may living rites (Ch'a Chaak, the ajq'ij's seed reading, a j-men with sastun) be pictured at all? | C | tourism, religion | Text softened; the rite pictures stay marked for practitioners' review |
 | 62 | Is the list of modern Yucatec spellings right (reviews/maya_orthography_r1.md: 24 changed terms such as j-men, jéets' méek', Janal Pixan, jalach wíinik, jo'olpop, Jolkan, sakbej, ja', píib, ka'put sijil), and how should the low-confidence forms and the invented personal names be written? | L, C | every Maya page, glossary, image labels, plates | Provisional modern forms as in the list; low-confidence forms and names unchanged |
 
-Count: 62 open questions.
+## From the keeper's ruling of 22 November 2026
+
+| # | Question | Who | Where it matters | Working answer |
+|---|---|---|---|---|
+| 63 | Should the day and month names mark the glottalised b' wherever it falls (Ak'b'al, Eb', B'en, Kib', Kab'an, Etz'nab', K'ayab', Wayeb', haab'), as epigraphers and the Guatemalan alphabet write them, or follow the modern Yucatec alphabet's plain b (Ak'bal, Eb, Ben, Kib, Kaban, Etz'nab, K'ayab, Wayeb), as the League writes its other Yucatec words? | L, E, C | script board, calendar plate, year strips, every dated scene | b' marked on all calendar names (ruled 10 Nov, made consistent 22 Nov); month of white is Sak, no glottal stop |
+| 64 | Do Yucatec farmers name the nortes season from November to the end of February, and what do they call it and the hot dry months that follow? | C (Yucatec), L | Seasons plate and year strip, seasonal dress | Nortes 1 Nov to end of February (the peninsula's three-season convention); English "nortes" in reader text, no Yucatec term coined |
+
+Count: 64 open questions.

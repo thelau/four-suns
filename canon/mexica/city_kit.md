@@ -91,7 +91,7 @@ Roof-garden and street trees: native or partner species only (ahuehuete, ahuejot
 | L1 | Templo Mayor precinct (the ONE sacred zone) | 0, 0 | Walled square ~350 m; ONE broad white stepped platform on the east side facing west, TWO parallel stairs, blue-white Tlaloc shrine north/left, red-white Huitzilopochtli south/right from the west plaza; round Ehecatl temple in the plaza facing it; serpent wall; calmecac colonnade. Only stepped form in the city. |
 | L2 | Tlatelolco market and merchant cluster | 0, +2.5 | Low great-market hall; T3 cluster round it. |
 | L3 | Nonoalco interchange | -1.5, +2.5 | Long low tezontle T4 hall, three trunk-rail viaducts curving in, water-bus basin, cable-car terminus on its planted roof; no road forecourt. |
-| L4 | Texcoco dike | straight N-S line at x = +3, from y -8 to +8 | Stone-faced, flat-topped, cycleway and ahuejote row on the crest; locks, pump halls, low straight-walled AI halls with solar roofs, spirulina raceways; pale salt band on the lake face (a dry stain above the waterline, never surf or foam). Locks cut ACROSS the dike at right angles to the crest, upper gate on the city canal, lower gate on the lake, a lift bridge or a fixed steel truss high over the chamber carrying the cycleway (18 Nov 2026; the canal fleet has no masts, so either works, r159). Name both gate pairs: open far gates stand in recesses of the inland wall. Heights (19 Nov 2026, r161): the lake face rises about 4 m from the lake to the crest; the city canal at the inner foot lies 2 m above the lake and 2 m below the crest (canals 2,238 m, lake 2,236 m). A lock between the two is never open end to end: one gate pair is always CLOSED; write which pair is closed and the chamber level ('near gates CLOSED in the lake face, the chamber water two metres higher than the lake'); 'gates standing in the lake face' was drawn open. The cycleway itself crosses the chamber on the truss at crest level. Frame a lock from the lake or the city looking ACROSS the dike, so the chamber runs toward or away from the camera; a camera looking along the dike draws the chamber along the crest whatever the words say (r157, r158). On the city side a canal runs along its inner foot (drainage and lock approach), the quays and roofs right up to it (15 Nov 2026). |
+| L4 | Texcoco dike | straight N-S line at x = +3, from y -8 to +8 | Stone-faced, flat-topped, cycleway and ahuejote row on the crest; locks, pump halls, low straight-walled AI halls with solar roofs, spirulina raceways; pale salt band on the lake face (a dry stain above the waterline, never surf or foam). Locks cut ACROSS the dike at right angles to the crest, upper gate on the city canal, lower gate on the lake, a FIXED steel through truss carrying the cycleway over the chamber at crest level, never a lift or bascule bridge (22 Nov 2026; heights, clearance and gate states in **Texcoco dike lock** below this table). Name both gate pairs: open far gates stand in recesses of the inland wall. Heights (22 Nov 2026, replacing the 19 Nov 'crest about 4 m'): the lake face rises about 6 m from the lake to the crest (2,242 m, factbook); the city canal at the inner foot lies 2 m above the lake and 4 m below the crest; the city streets and quays lie 2 m above the canal and 2 m below the crest. A lock between the two is never open end to end: one gate pair is always CLOSED; write which pair is closed and the chamber level ('near gates CLOSED in the lake face, the chamber water two metres higher than the lake'); 'gates standing in the lake face' was drawn open. The cycleway itself crosses the chamber on the truss deck at crest level, with no ramp. Frame a lock from the lake or the city looking ACROSS the dike, so the chamber runs toward or away from the camera; a camera looking along the dike draws the chamber along the crest whatever the words say (r157, r158). On the city side a canal runs along its inner foot (drainage and lock approach), the quays and roofs right up to it (15 Nov 2026). |
 | L5 | Tetzcoco causeway | +3, 0 straight east to Tetzcoco (+25, 0) | Stone dike with cycleway, ahuejote ditch and the straddle maglev beam on paired piers in the lake. The twin beams run level about 12 m over the water, pass over the Texcoco dike crest on a pier pair standing on the cycleway (cyclists pass beneath) and enter the upper floor of the Island-end station, a long low red T4 hall right behind the dike; they never climb to or stop at the crest (15 Nov 2026). |
 | L6 | Three 1519 causeways | north to Tepeyacac, west to Tlacopan, south to Iztapalapa | Inside the city: straight canal avenues with causeway trams (rails flush, no wires). |
 | L7 | Chapoltepec hill and aqueduct | -5, -1.5 | Rocky wooded hill, ahuehuete groves; twin aqueduct channels on a low solid wall along the Tlacopan causeway, flat lintel bridges, never arcades. |
@@ -102,6 +102,36 @@ Roof-garden and street trees: native or partner species only (ahuehuete, ahuejot
 | L12 | Volcanoes | Iztaccihuatl bearing ~119°, Popocatepetl ~131° from L1, 60-70 km | Izta: long snowy ridge, always LEFT of (north of) Popo when both face you; Popo: cone with a thin plume. South-east rim only. |
 | L13 | Ajusco and the water forest | about -10, -30 | Dark fir-and-pine mountain on the south-south-west horizon. |
 | L14 | Coyohuacan university | about -6, -12 | T4 colonnaded halls on black lava. |
+
+**Texcoco dike lock (22 Nov 2026, Mexica keeper; ends the 'high over the chamber' vs 'at crest level' conflict).** One
+datum for every dike picture, layout and caption (factbook levels, docs/canon/mexica.md):
+
+| Element | Level | Over the lake (mean) |
+|---|---|---|
+| Lake Texcoco (lower pool) | 2,236.0 m, seasonal 2,235.6-2,236.4; record flood 2,237.6 | 0 |
+| City canals (upper pool) | 2,238.0 m, held within 10 cm by the pump halls | +2 |
+| City streets and quays (datum) | 2,240.0 m | +4 |
+| Dike crest, cycleway, hall floors | 2,242.0 m (2 m over the city it guards: the 1449 rule, plus seiche and wind reserve) | +6 |
+| Lock chamber | 14 m wide, about 48 m between the gate pairs (the dike is 50 m wide), floor 2,233.5 m; chamber walls rise to the crest | floor -2.5 |
+| Chamber working water | 2,235.6 (lake low) to 2,238.1 (canal high); lift 1.6-2.5 m, normally 2 m | 0 to +2 |
+| Gate leaves (both pairs) | steel mitre leaves, sill 2,233.5 m, top 2,239.0 m: 1 m over the upper pool, 3 m under the crest, so each pair sits in a notch of the wall, its top about halfway up the face | top +3 |
+| Truss | fixed steel through truss (two Warren walls 3 m tall either side of the deck), span about 17 m, ends on square stone piers on the chamber walls; deck = cycleway at 2,242.0, deck structure 0.4 m | deck +6, top chord +9 |
+| Clearance under the deck | underside 2,241.6 m: 3.5 m over the upper pool (the canal footbridge rule, s.2), 5.2-6.0 m over the lake level | |
+| Fleet air draft | every barge, water-bus and tug at most 3.2 m from water to the top of its canvas or solar roof (no masts) | |
+
+Gate states (the head always falls from city to lake, even at the record flood, so the mitre leaves always point INLAND,
+the V's apex toward the city; stop-log slots in the lake mouth are a reserve and are never drawn in use):
+- **A, chamber up** (the default state in pictures): lake pair CLOSED, chamber at canal level, two metres over the lake,
+  city pair open and folded into recesses of the chamber walls at the inland end. A barge passes under the truss
+  between canal and chamber with about 0.3 m or more over its roof.
+- **B, levelling:** both pairs closed; the chamber fills from the canal or empties to the lake through culverts in the
+  chamber walls (no water over the gates, no white water in a picture).
+- **C, chamber down:** city pair CLOSED, its wet steel face showing 2 m above the chamber water, chamber at lake level,
+  lake pair open in recesses of the lake mouth.
+- Never both pairs open. Prompt sentences: "its near steel gates stand CLOSED in a notch of the lake face, their tops about
+  halfway up it, the chamber water behind them two metres higher than the lake; its far gates stand open in recesses of
+  the inland wall" and "The cycleway crosses the chamber at crest level on a plain steel through truss, its deck a storey
+  above the chamber water, its ends on square stone piers."
 
 ## 5. The skyline from three fixed viewpoints
 Every skyline frame of the capital is one of these or lies between two of them; elements keep their order.

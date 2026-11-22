@@ -259,3 +259,12 @@ Rulings: docs/canon/maya.md and docs/canon/haudenosaunee.md, "Rulings, 1 Nov 202
 - Glossary: 32 Maya and 28 Haudenosaunee terms, including a pronunciation entry for each.
 
 Re-caption list (labels drawn into the images): Maya language groups panel 6 "Tzotzil man" and panel 7 "Tzeltal woman" should read "Tsotsil man" and "Tseltal woman" (spelling ruling); the texts already use the new spelling.
+
+## 22 Nov 2026: panel-text drift, Cemanahuac (Mexica keeper)
+
+Four panel texts differed between content/panels/mexica.json and the figure files; each was ruled against the installed
+picture and canon, and both files now carry the same text. From above and afar #1: the orbit view (installed since 14 Nov),
+shortened to 220 characters, no longer pending re-render. Dress in daily life #7: the picture shows an alley court with stone
+rings and fans on the wall tops, no modern stand. Screens in public #4 and #6: "ulama" (glossary term) replaces
+"ullamaliztli"; the Great Court is not named, because neither picture shows it (no roof over the match on #4; an oval bowl
+on #6 where the Great Court is a long rectangle).

@@ -258,6 +258,7 @@ captions `work/r80/caption.json`. Not rendered. Tags: [A] attested, **[INVENTED]
   families in mixed dress, the quarter marked only by red lacquered gateways.
 - **Lake and height [INVENTED levels, A geography]:** city datum 2,240 m; Lake Texcoco mean 2,236 m (seasonal swing 80 cm);
   Xochimilco-Chalco 2,239 m; city canals 2,238 m; dike crest 2,242 m; subsidence at most 2 cm a year (our Mexico City: up to ~40 cm).
+  Lock heights, truss clearance and gate states: canon/mexica/city_kit.md L4, 'Texcoco dike lock' (22 Nov 2026; crest 6 m over the lake, 4 m over the canals, 2 m over the streets; fixed through truss with its deck at the crest, 3.5 m clear over the canal-level chamber; one gate pair always closed).
 - **Climate [basis A, adjustments INVENTED]:** about 839 mm of rain a year, 81 % from late May to mid-October; highs 22-27 °C, lows 7-13 °C;
   about 6 frost nights a year at the edges, none on the Island. The board charts it by the 18 veintenas of 10 Acatl.
 - **Numerals on the fact board (proposed script extension, pending the script historian):** flag-pouch = 160,000 and feather-pouch =

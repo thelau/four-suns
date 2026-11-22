@@ -39,7 +39,7 @@ Aj Tz'unun Ramírez did not dispute the line. He said the cistern also holds roo
 ### Findings
 
 1. Since the tap walls of Kanasín, a private cistern counts in the pressure rota: it may not be filled while Kanasín and Caucel wait for the pre-dawn hours.
-2. By the court's own dip-rod log, its roofs caught at most 140 cubic metres since the last rains of Sak'. Less these, 1,840 cubic metres were taken from the lens.
+2. By the court's own dip-rod log, its roofs caught at most 140 cubic metres since the last rains of Sak. Less these, 1,840 cubic metres were taken from the lens.
 3. The water went to the garden beds and the cistern's reserve, not to drinking. Shade is a good. It is not bought with the city's lens.
 4. The line was hidden. Under the hotel wells, a hidden draw is repaid twice.
 5. The households did not vote for the line, but they watered from it. The court as a body repays; the keeper of works answers for the hiding.

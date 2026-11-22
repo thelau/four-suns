@@ -91,7 +91,7 @@ Note: INVENTED (canon heat hours and night building).
 
 Northern Yucatán has two seasons. The dry season runs from November to May and ends in the hottest weeks of the year. The
 rains run from June to October and bring about four-fifths of the year's rain, which falls in afternoon storms, with
-hurricanes possible from June to November. In winter, cold fronts called nortes bring cloud, wind and cool days. In a
+hurricanes possible from June to November. From November to February, cold fronts called nortes bring cloud, wind and cool days. In a
 normal year the forest turns green within weeks of the first rains. In 2035 the rains come five weeks late and the year
 gets 53 % of its normal rain, so the forest stays grey and olive almost all year and the cenotes never recover their
 pale rings. The Maya calendar frames the year as well: the equinox, the five closed days of the Wayeb', the new year of

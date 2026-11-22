@@ -25,7 +25,7 @@ DAYS = ["Imix", "Ik'", "Ak'b'al", "K'an", "Chikchan", "Kimi", "Manik'", "Lamat",
 DAY_FILE = ['day_01_imix', 'day_02_ik', 'day_03_akbal', 'day_04_kan', 'day_05_chikchan', 'day_06_kimi', 'day_07_manik',
             'day_08_lamat', 'day_09_muluk', 'day_10_ok', 'day_11_chuwen', 'day_12_eb', 'day_13_ben', 'day_14_ix',
             'day_15_men', 'day_16_kib', 'day_17_kaban', 'day_18_etznab', 'day_19_kawak', 'day_20_ajaw']
-MONTHS = ["Pop", "Wo'", "Sip", "Sotz'", "Sek", "Xul", "Yaxk'in", "Mol", "Ch'en", "Yax", "Sak'", "Keh", "Mak",
+MONTHS = ["Pop", "Wo'", "Sip", "Sotz'", "Sek", "Xul", "Yaxk'in", "Mol", "Ch'en", "Yax", "Sak", "Keh", "Mak",
           "K'ank'in", "Muwan", "Pax", "K'ayab'", "Kumk'u", "Wayeb'"]
 
 

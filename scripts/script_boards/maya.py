@@ -184,7 +184,7 @@ def sign(sid, kind, reading, meaning, construction):
 
 # ---------------------------------------------------------------- day-sign interiors (20)
 DAYS = [('imix', "Imix", 'water lily, earth-water'), ('ik', "Ik'", 'wind, breath'),
-        ('akbal', "Ak'bal", 'night, darkness'), ('kan', "K'an", 'ripe maize, yellow'),
+        ('akbal', "Ak'b'al", 'night, darkness'), ('kan', "K'an", 'ripe maize, yellow'),
         ('chikchan', 'Chikchan', 'serpent'), ('kimi', 'Kimi', 'death'), ('manik', "Manik'", 'deer, hand'),
         ('lamat', 'Lamat', 'Venus, star'), ('muluk', 'Muluk', 'jade, rain water'), ('ok', 'Ok', 'dog'),
         ('chuwen', 'Chuwen', 'monkey, craftsman'), ('eb', "Eb'", 'tooth, road'), ('ben', "B'en", 'green maize stalk'),
@@ -606,7 +606,7 @@ MONTHS = [('pop', 'Pop', 'mat (authority)'), ('wo', "Wo'", 'black conjunction'),
           ('yaxkin', "Yaxk'in", 'new sun'), ('mol', 'Mol', 'gathering (of water)'), ('chen', "Ch'en", 'well, cave'),
           ('yax', 'Yax', 'green, new'), ('sak', 'Sak', 'white'), ('keh', 'Keh', 'deer, red'), ('mak', 'Mak', 'cover, enclosure'),
           ('kankin', "K'ank'in", 'yellow sun'), ('muwan', 'Muwan', 'owl, cloud'), ('pax', 'Pax', 'drum'),
-          ('kayab', "K'ayab", 'turtle'), ('kumku', "Kumk'u", 'granary'), ('wayeb', "Wayeb'", 'the five closed days')]
+          ('kayab', "K'ayab'", 'turtle'), ('kumku', "Kumk'u", 'granary'), ('wayeb', "Wayeb'", 'the five closed days')]
 
 
 def m_pop(g):
