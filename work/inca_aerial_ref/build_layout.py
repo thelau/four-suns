@@ -733,6 +733,10 @@ def roof_bed(S_, cx, cy, ux, uy, l, w, z, furniture=True):
         if pl > 1.5:
             ox_, oy_ = (ux * po, uy * po) if along_u else (vx * po, vy * po)
             S_.box(cx + ox_, cy + oy_, ux, uy, pl if along_u else pw, pw if along_u else pl, z + 2.3, z + 2.45, BRONZE)
+            for sp in (-1, 1):       # its two slim posts
+                o2 = sp * (pl / 2 - 0.3)
+                px_, py_ = (ux * o2, uy * o2) if along_u else (vx * o2, vy * o2)
+                S_.box(cx + ox_ + px_, cy + oy_ + py_, ux, uy, 0.25, 0.25, z, z + 2.3, ASHLAR)
     else:
         n = JR.randint(2, 5)
         for k in range(n):
@@ -1337,7 +1341,7 @@ def add_tower(S_, rng, cx, cy, ux, uy, side, storeys, zg, lod, face=None, pat=No
         # a faint window rhythm on the faces the camera sees: one pane tone a little darker than the wall, each
         # tower its own pitch and grouping (the aerial towers stop reading as blank grey boxes)
         cam = FIELD_OPTS["cam"]
-        if math.hypot(cx - cam[0], cy - cam[1]) < 4800:
+        if math.hypot(cx - cam[0], cy - cam[1]) < 6500:
             pat_f = JR.choice(((2.6, 1, 1.3), (3.2, 1, 1.7), (2.1, 2, 1.0), (2.0, 3, 0.95), (2.8, 2, 1.4), (3.6, 1, 2.0)))
             dirs4 = [(ux, uy), (vx, vy), (-ux, -uy), (-vx, -vy)]
             seen = tuple(fi for fi, (nx, ny) in enumerate(dirs4) if nx * (cam[0] - cx) + ny * (cam[1] - cy) > 0)
@@ -1899,7 +1903,7 @@ def terrain_colour_v2(a, b, z, nz, dist):
     col = col * (1 - sh) + np.array(SHRUB, np.float32) * (1 + 0.06 * v3)[..., None] * sh
     rag = vnoise(a / 7 + 1.3, b / 7 - 2.1)
     rocky = (((nz < 0.84) & (fbm(a / 38 + 9, b / 38 - 2, 2) > 0.46)) | ((nz < 0.72) & (v3 > 0.38))) & (rag > -0.25)
-    col = np.where(rocky[..., None], col * 0.35 + np.array(OUTCROP, np.float32) * 0.65 * (1 + 0.05 * v3 + 0.05 * vt)[..., None], col)
+    col = np.where(rocky[..., None], col * 0.5 + np.array(OUTCROP, np.float32) * 0.5 * (1 + 0.05 * v3 + 0.05 * vt)[..., None], col)
     # lower slopes: terrace fields as plots; each plot spans three terrace steps and 90-210 m along the slope
     line = 351 + 10 * vnoise(a / 300, b / 300)
     lower = (z < line) & (rel > 1.2)
@@ -1945,10 +1949,11 @@ def terrain_colour_v2(a, b, z, nz, dist):
     gC = np.array((160, 152, 110), np.float32)
     grass = np.where(hm_ < 0.5, gA * (1 - 2 * hm_) + gB * 2 * hm_, gB * (2 - 2 * hm_) + gC * (2 * hm_ - 1))
     grass = grass * (1 + 0.05 * v2 + 0.04 * v3 + 0.06 * vt)[..., None]
-    out_ = hill & (a > -690) & (fbm(a / 70 + 4, b / 70 + 2, 2) > 0.47) & (rag > -0.3)
+    out_ = hill & (a > -690) & (fbm(a / 70 + 4, b / 70 + 2, 2) > 0.52)
     col = np.where(hill[..., None], grass, col)
-    col = np.where(out_[..., None], grass * 0.3 + np.array(DIORITE, np.float32) * 0.62 * (1 + 0.04 * v3 + 0.05 * vt)[..., None], col)
-    col = np.where(lawn[..., None], np.array(LAWN, np.float32) * (1 + 0.025 * v2 + 0.03 * fbm(a / 300, b / 300, 2))[..., None], col)
+    col = np.where(out_[..., None], grass * 0.5 + np.array((150, 146, 140), np.float32) * 0.5 * (1 + 0.05 * v3 + 0.06 * vt)[..., None], col)
+    col = np.where(lawn[..., None], np.array(LAWN, np.float32) * (1 + 0.025 * v2 + 0.045 * fbm(a / 220, b / 220, 2)
+                                                                  + 0.02 * vt)[..., None], col)
     # far ranges: brown-grey
     far = np.clip((dist - 20000) / 25000, 0, 1)[..., None]
     col = col * (1 - far) + np.array(FAR_BROWN, np.float32) * far
