@@ -306,3 +306,6 @@ Five jobs (GPT Image 2.6; lake_water p1 its fifth try, the other four their firs
 
 ## Renders paused (22 Nov 2026)
 Batch r162 (work/r162, six jobs: lake_water_p1 tries A and B with a code-drawn lock layout, atlas_districts_p5, atlas_health_p7, arch_t1_p2, arch_t1_p3) was built and checked but NOT rendered: Krea returned INSUFFICIENT_BALANCE (about 49 units left, about 127 needed per render; Enterprise plan, top-up only through the account manager). Laurent (22 Nov): image-model renders are paused until Krea access (or another generator) is restored; code-drawn maps and plates and all other work continue. The whole queue is parked, not dropped; open jobs stay open, with the experts' r162 notes in the registers. The batch is ready to submit unchanged if rendering resumes (work/r162/jobs.json, lock layout work/r162/lock_layout.png, already uploaded).
+
+## Templo Mayor camera layouts (22 Nov 2026)
+Six code-drawn layouts for the Templo Mayor family jobs, one per camera (11 of the 13 served; atlas_above_p7 and vehicles_p9 not): work/templo_mayor_refs/README.md (files, jobs, how to attach LAST, weaknesses).
