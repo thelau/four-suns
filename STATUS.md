@@ -389,8 +389,8 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - work/fixjobs_tool.py build used to write the old head ("Hyper-realistic documentary photograph ... ARRI Alexa 35 look"); r160/r161 swapped it by hand. It now writes "One single 16:9 photograph, no caption." itself (all four worlds; historic jobs still drop the 2035 sentence). The NEVER tail is still the world default: per-job NEVER lines (as in work/r160/build.py) remain a hand step.
 - Site rebuilt (npm run build) and checked: check PASS (205,175 links, 1,977 API files).
 
-## 22 Nov 2026: renders stopped
-- r162 (retry of the five r161 jobs plus a lock-layout test) built, not rendered: Krea out of compute (about 49 units; about 127 per render). Laurent: no more Krea. Queue parked; installed pictures unchanged (four r161 interims, lake_water on the r160 interim).
+## 22 Nov 2026: renders paused
+- r162 (retry of the five r161 jobs plus a lock-layout test) built, not rendered: Krea out of compute (about 49 units; about 127 per render). Laurent: image-model renders are on pause until new Krea access (or other generators); code-drawn maps and everything else carry on. Queue parked; installed pictures unchanged (four r161 interims, lake_water on the r160 interim).
 - Built and kept: work/r162/jobs.json (six jobs), work/r162/build.py, work/r162/lock_layout.png and its script build_lock_layout.py (code-drawn layout; weaknesses: lock small in frame, regular block grid, truss clearance conflict to be ruled by the Mexica expert).
 - Docs: README rewritten (19 Nov, stable facts only); code-painted geometry technique on the shelf (docs/08, last section).
-- NEXT: no renders. Work that needs no Krea: content, site, ebook, canon, open questions.
+- NEXT: no image-model renders until Laurent restores access (he will sort it out). Not paused: code-drawn maps and plates, content, site, ebook, canon, open questions.
