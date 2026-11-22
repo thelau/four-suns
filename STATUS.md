@@ -388,3 +388,9 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - Canon (Mexica expert): canon/mexica/core_block.txt drops the train line (it put unrequested metros on beamless decks in health p7 and districts p5) and rewrites the tower line (tall square prisms about three times as tall as wide, one tone each, a grid of small louvred windows on every face); city kit L4 dike heights and closed-gate rule; historical-panel rules in docs/canon/mexica.md. Next-try scenes for all five jobs are in the registers (r162_note).
 - work/fixjobs_tool.py build used to write the old head ("Hyper-realistic documentary photograph ... ARRI Alexa 35 look"); r160/r161 swapped it by hand. It now writes "One single 16:9 photograph, no caption." itself (all four worlds; historic jobs still drop the 2035 sentence). The NEVER tail is still the world default: per-job NEVER lines (as in work/r160/build.py) remain a hand step.
 - Site rebuilt (npm run build) and checked: check PASS (205,175 links, 1,977 API files).
+
+## 22 Nov 2026: renders stopped
+- r162 (retry of the five r161 jobs plus a lock-layout test) built, not rendered: Krea out of compute (about 49 units; about 127 per render). Laurent: no more Krea. Queue parked; installed pictures unchanged (four r161 interims, lake_water on the r160 interim).
+- Built and kept: work/r162/jobs.json (six jobs), work/r162/build.py, work/r162/lock_layout.png and its script build_lock_layout.py (code-drawn layout; weaknesses: lock small in frame, regular block grid, truss clearance conflict to be ruled by the Mexica expert).
+- Docs: README rewritten (19 Nov, stable facts only); code-painted geometry technique on the shelf (docs/08, last section).
+- NEXT: no renders. Work that needs no Krea: content, site, ebook, canon, open questions.
