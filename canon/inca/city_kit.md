@@ -64,7 +64,8 @@ Storeys at 3.3 m. Shares are across a view, not per building.
 
 **T2 Kancha and kallanka (the low fabric).**
 - *The 1532 core (district 1, the puma):* two storeys, never above 8 m. Long kancha compounds of fitted polygonal and
-  ashlar walls (Hatun Rumiyoq), trapezoid double-jamb gateways, narrow walk-only lanes with stone water channels. 2035
+  ashlar walls (Hatun Rumiyoq), trapezoid double-jamb gateways, narrow walk-only lanes with stone water channels (the
+  puma body; the kancha town round it, also d1 and also two storeys, is clay plaster over a fitted base: section 9). 2035
   roofs are flat and planted behind a low parapet; steep straw thatch appears only in pre-1900 panels. No towers, glass
   or concrete anywhere in the core.
 - *Court blocks (the fabric between towers):* 3-8 storeys, perimeter blocks round a planted court, continuous street
@@ -339,7 +340,9 @@ red tile or whitewash. Colonial Cusco never existed here, and the skyline is col
   big old molle and q'olle; dry-season dust lies on the paving. Never write "weathered", "lichen", "crumbling" or "mixed
   ages" (r153c).
 - In words, name at most two layers per frame; the layout drawing carries the rest. Never call core plaster "white" or
-  "whitewashed", and never write "old town" or "historic centre": those words draw our world's colonial Cusco.
+  "whitewashed", and never write "old town" or "historic centre": those words draw our world's colonial Cusco. The
+  fieldstone under L1 plaster is never named either ("fieldstone", "rubble" and "adobe" draw today's pirka walls, r155):
+  write "clay plaster over a dark stone base course".
 
 | Layer | Era | Where | Plan and streets | Height | Materials and palette | Wear and age |
 |---|---|---|---|---|---|---|
@@ -351,7 +354,7 @@ red tile or whitewash. Colonial Cusco never existed here, and the skyline is col
 | L4b New valley towers | 2000s-2030s | Wanchaq (d6), Larapa (d8), Qayra (d9, beside its 1880s freight yards), the down-valley clusters (d11-d12); the Larapa stadium of 2026-2030 | a tower on nine lots in ten (Wanchaq, Larapa); court blocks on one cornice line | towers 18-20 (Wanchaq, Larapa), 10-12 (Qayra); court blocks 5 storeys | crisp pale andesite, a few grey-pink; plaster on about one tower in six; solar on most roofs | crispest; young trees |
 | Heritage pockets | pre-1532 to the 1800s: the valley ayllu villages (Wanchaq, Larapa, Qayra, Kachipampa, Sucsu and Aucaylli) | single lots in L3 and L4 (see the rules) | two to four kancha compounds on 4.5-6 m lanes in one lot | 2 storeys | fitted stone, or clay plaster over a fitted base; one big old molle or q'olle | old, kept |
 | Farm terraces | 1440s on, still farmed | the lower slopes up to the 3,750 m line | stone risers on the contours | - | - | a June patchwork of irrigated, stubble and fallow plots |
-| T3 contour rows | first rows 1900s-1950s low on the slope; later rows 1980s-2030s up to the 3,750 m line | lesser hills, between the farm terraces | separate rows along the contours | first rows 2-3 storeys; later rows 3-4 | first rows darker fieldstone; later rows crisp pale stone | - |
+| T3 contour rows | first rows 1900s-1950s low on the slope; later rows 1980s-2030s up to the 3,750 m line | lesser hills, between the farm terraces | separate rows along the contours | first rows 2-3 storeys; later rows 3-4 | first rows darker, older coursed stone; later rows crisp pale stone | - |
 | Carved halls | the first in the 1600s; 1930s Deco halls; the first wire-saw cut in 2027 | lesser hills | trapezoid portals in a clean rock face | - | - | - |
 
 **In the V1 valley aerial** (atlas_above_p1, work/inca_aerial_ref/ v2 files), from near to far: Saqsaywaman and the L0

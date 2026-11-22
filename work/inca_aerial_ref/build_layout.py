@@ -65,7 +65,10 @@ Views (3840 x 2160):
 
 Usage: python build_layout.py [aerial] [facades] [--ss 2] [--out DIR] [--scale 1.0] [--v2]   (default: aerial only)
   --v2 writes qosqo_valley_aerial_v2.png / qosqo_tower_facades_v2.png: the same layout with small controlled irregularity
-  and a sparse life layer (see README "v2"); without it the v1 files come out unchanged.
+  and a sparse life layer (see README "v2"), and since 22 Nov the CITY LAYERS of canon/inca/city_kit.md s.9: the fabric
+  shows its era (L0 puma core of fitted stone, L1 clay-plastered kancha town, L2 rail ring and spine, L3 mid-century
+  court blocks with the first towers, L4 new towers, enclosed ayllu kancha pockets, two generations of contour rows) on
+  the unchanged v1 layout; without it the v1 files come out unchanged.
 Needs numpy and Pillow only.
 """
 import argparse
@@ -410,6 +413,68 @@ CAR_BODY = (224, 220, 210)
 CAR_GLASS = (92, 96, 100)
 HAIR = (44, 38, 34)
 LEGS = (66, 62, 60)
+
+# --v2 CITY LAYERS (22 Nov 2026, canon/inca/city_kit.md s.9 "City layers"): the fabric shows its ERA (plan, height band,
+# stone or plaster, age), never noise. Each building keeps ONE tone; era shows in stone cut, plaster and age.
+OLD_STONE = ((166, 160, 150), (160, 155, 147), (170, 163, 152), (164, 157, 146))   # L0 fitted andesite, oldest, darkest
+#                       (never darker: blank dark stone came back as holes and weeds, r154c)
+KT_PLASTER = ((206, 192, 166), (208, 186, 150), (198, 174, 152), (200, 192, 176))  # L1 clay plaster (buff, pale ochre,
+#                                                     pale red clay, pale grey) over fieldstone; never white lime-wash
+RAIL_STONE = ((168, 166, 160), (164, 160, 154), (172, 168, 160))   # L2 coursed rectangular ashlar (steel-tool cut), dark
+MID_PLASTER = ((206, 176, 132), (198, 158, 126), (204, 188, 160), (192, 152, 130))  # L3 clay plaster over a stone floor
+MID_STONE = ((186, 182, 174), (182, 178, 170), (190, 184, 174))
+NEW_STONE = ((206, 202, 194), (202, 196, 190), (200, 198, 192), (206, 198, 190))   # L4 crisp pale andesite, grey-pink
+BRONZE_OLD = (130, 112, 92)          # the flat matte bronze roof plates of the re-used rail-era halls
+
+
+def core_top(tone):
+    """v2 layers: a kancha's parapet and roof margin are its own wall material (old stone or clay plaster), so the era
+    reads from above; v1 keeps the one pale roof tone"""
+    if not V2:
+        return CORE_ROOF
+    return tuple(int(min(255, 0.55 * t * 1.08 + 0.45 * c)) for t, c in zip(tone, CORE_ROOF))
+
+
+class NullScene:
+    """swallows draws: a lot whose era replaces its v1 fabric still runs the v1 code here, so the rng stream (and every
+    later lot, tower and height) stays the v1 layout"""
+    gfa = 0.0
+
+    def box(self, *a, **k):
+        pass
+
+    box_ab = tree = rock = quad = box
+
+
+NULL = NullScene()
+
+
+def tullumayu_b(a):
+    """the left (north-east) edge of the puma body: the Tullumayu, which meets the Saphy at Pumaqchupan"""
+    return float(np.interp(a, [-800.0, -200.0, 500.0, 950.0], [520.0, 450.0, 300.0, 100.0]))
+
+
+def core_era(a, b):
+    """L0 = the 1438-1532 puma body between the Saphy and the Tullumayu, with Kusipata across the Saphy (fitted stone);
+    L1 = the rest of d1, the kancha town that grew 1533-1860 under the same two-storey cap (clay plaster on fieldstone)"""
+    if -720.0 < a < 950.0 and b < tullumayu_b(a) and b > (-330.0 if a < 330.0 else -240.0):
+        return "L0"
+    return "L1"
+
+
+def field_era(sm, q0, q1, rq, dname):
+    """L2 rail = the 1860s-1900s ring at the station (first five rows of the grid, which the rail surveyors laid) and the
+    lots fronting the avenue (the Qullasuyu road, straightened in the 1860s) and the rail in Rimaqpampa;
+    L3 mid = 1920s-1970s court blocks (mostly rebuilt after the 1950 quake) with the first towers (1960s-1990s);
+    L4 new = 2000s-2030s Wanchaq, Larapa and the down-valley districts"""
+    if sm < 560.0:
+        return "rail"
+    if dname not in ("d6", "d8", "d9", "d11", "d12") and sm < 2400.0 and (
+            abs(q0 - 24.0) < 1 or abs(q1 + 24.0) < 1 or abs(q0 - rq) < 1 or abs(q1 - rq) < 1):
+        return "rail"
+    if dname in ("d6", "d8", "d9", "d11", "d12"):
+        return "new"
+    return "mid"
 
 SUN_AZ, SUN_EL = 321.0, 43.0
 
@@ -813,13 +878,14 @@ def core_excluded(a, b):
 CORE_TONES = ((190, 184, 172), (184, 180, 172), (196, 188, 174), (188, 180, 170), (180, 176, 168), (194, 186, 176))
 
 
-def add_kancha(S_, rng, ca, cb, l_, w_, z0, zbase, tone, test=None):
-    """one kancha: ranges 9-11 deep round an open court (sometimes open on one side to a garden), two storeys"""
+def add_kancha(S_, rng, ca, cb, l_, w_, z0, zbase, tone, test=None, base=None):
+    """one kancha: ranges 9-11 deep round an open court (sometimes open on one side to a garden), two storeys;
+    base = (colour, height): v2 layers, an older fitted-stone course kept under the clay plaster (L1)"""
     dep = rng.choice((9.0, 10.0, 11.0))
     tl_, tw_ = test or (l_, w_)          # v2: decide on the v1 size so the rng stream is the v1 stream
     if tl_ < 2 * dep + 8 or tw_ < 2 * dep + 8:
         h = rng.choice((6.6, 7.4))
-        S_.box_ab(ca, cb, 1, 0, l_, w_, z0, zbase + h, tone, top=CORE_ROOF)
+        S_.box_ab(ca, cb, 1, 0, l_, w_, z0, zbase + h, tone, top=core_top(tone))
         S_.box_ab(ca, cb, 1, 0, l_ - 3, w_ - 3, zbase + h, zbase + h + 0.5, BED)
         S_.gfa += l_ * w_ * 2
         return
@@ -830,7 +896,11 @@ def add_kancha(S_, rng, ca, cb, l_, w_, z0, zbase, tone, test=None):
     roofmode = rng.random()
     for (oa, ob, ll, ww) in sides:
         hh = rng.choice((6.6, 7.0, 7.4, 8.0))
-        S_.box_ab(ca + oa, cb + ob, 1, 0, ll, ww, z0, zbase + hh, tone, top=CORE_ROOF)
+        if base is not None:
+            S_.box_ab(ca + oa, cb + ob, 1, 0, ll, ww, z0, zbase + base[1], base[0])
+            S_.box_ab(ca + oa, cb + ob, 1, 0, ll, ww, zbase + base[1], zbase + hh, tone, top=core_top(tone))
+        else:
+            S_.box_ab(ca + oa, cb + ob, 1, 0, ll, ww, z0, zbase + hh, tone, top=core_top(tone))
         if ll > 10 and ww > 7 and V2:
             if roofmode < 0.80:
                 xx, yy = ab2xy(ca + oa, cb + ob)
@@ -873,17 +943,33 @@ def add_core(S_, rng, cam_xy):
                 zbase = sum(zs) / 4
                 tone = shade_col(rng.choice(CORE_TONES), 1.0 + rng.uniform(-0.03, 0.03))
                 la0c, lb0c = la, lb
+                base = None
                 if V2:      # lane widths vary by a metre or two: blocks shrink up to 3 % and sit off centre
                     ja, jb = la * JR.uniform(0, 0.03), lb * JR.uniform(0, 0.03)
                     am += JR.uniform(-ja / 2, ja / 2)
                     bm += JR.uniform(-jb / 2, jb / 2)
                     la -= ja
                     lb -= jb
+                    # city layers: L0 the puma body keeps narrow walk-only lanes (4-5 m) and the darkest fitted stone;
+                    # L1 the kancha town round it has 8 m lanes, clay plaster over a fitted-stone base course
+                    if core_era(am, bm) == "L0":
+                        la += ja + 1.5
+                        lb += jb + 1.5
+                        tone = shade_col(JR.choice(OLD_STONE), JR.uniform(0.98, 1.02))
+                    else:
+                        la -= 2.0
+                        lb -= 2.0
+                        tone = shade_col(JR.choice(KT_PLASTER), JR.uniform(0.98, 1.02))
+                        base = (shade_col(JR.choice(OLD_STONE), JR.uniform(0.97, 1.02)), JR.uniform(1.4, 2.2))
                 kind = rng.random()
                 if kind < 0.10 and la0c > 40:
                     # a long kallanka hall with a planted roof
                     h = rng.choice((7.4, 8.0))
-                    S_.box_ab(am, bm, 1, 0, la, min(lb, 26.0), z0, zbase + h, tone, top=CORE_ROOF)
+                    if base is not None:
+                        S_.box_ab(am, bm, 1, 0, la, min(lb, 26.0), z0, zbase + base[1], base[0])
+                        S_.box_ab(am, bm, 1, 0, la, min(lb, 26.0), zbase + base[1], zbase + h, tone, top=core_top(tone))
+                    else:
+                        S_.box_ab(am, bm, 1, 0, la, min(lb, 26.0), z0, zbase + h, tone, top=core_top(tone))
                     S_.box_ab(am, bm, 1, 0, la - 4, min(lb, 26.0) - 4, zbase + h, zbase + h + 0.5, BED)
                     S_.gfa += la * min(lb, 26.0) * 2
                 else:
@@ -897,7 +983,7 @@ def add_core(S_, rng, cam_xy):
                     else:
                         parts.append((am, bm, la, lb, (la0c, lb0c)))
                     for (ca, cb, l_, w_, t0_) in parts:
-                        add_kancha(S_, rng, ca, cb, l_, w_, z0, zbase, tone, test=t0_)
+                        add_kancha(S_, rng, ca, cb, l_, w_, z0, zbase, tone, test=t0_, base=base)
             b += pb
         a += pa
     # paving under the core lanes is the terrain floor colour (PAVE); plazas and the Saphy channel
@@ -1168,7 +1254,7 @@ def add_windows(S_, cx, cy, ux, uy, side, f0, f1, zg, pat, faces=(0, 1, 2, 3), s
                     S_.quad(*p, col=col)
 
 
-def add_tower(S_, rng, cx, cy, ux, uy, side, storeys, zg, lod, face=None, pat=None, plaster=None, tone=None):
+def add_tower(S_, rng, cx, cy, ux, uy, side, storeys, zg, lod, face=None, pat=None, plaster=None, tone=None, era=None):
     """one sky kancha tower: vertical prism, sky courts on ONE face, plaster on the upper floors of one in three,
     roof garden behind a clean margin"""
     vx, vy = -uy, ux
@@ -1189,6 +1275,17 @@ def add_tower(S_, rng, cx, cy, ux, uy, side, storeys, zg, lod, face=None, pat=No
             plaster = shade_col(plaster, JR.uniform(0.97, 1.03))
         wh = JR.uniform(1.75, 2.05)
     pfrom = int(storeys * rng.uniform(0.5, 0.7)) if plaster else 999
+    if V2 and era in ("rail", "mid"):
+        # first towers (1960s-1990s): stone a shade darker and warmer, plaster upper floors on about one in two
+        tone = shade_col((tone[0] * 1.012, tone[1], tone[2] * 0.988), 0.965)
+        if not plaster and JR.random() < 0.18:
+            plaster = shade_col(JR.choice(PLASTERS), JR.uniform(0.97, 1.0))
+            pfrom = int(storeys * JR.uniform(0.5, 0.7))
+    elif V2 and era == "new":
+        # new towers (2000s-2030s): crisp pale andesite, a few grey-pink, plaster on about one in six
+        tone = shade_col((tone[0] * 0.995, tone[1], tone[2] * 1.008), 1.035)
+        if plaster and JR.random() < 0.5:
+            plaster, pfrom = None, 999
     face = rng.randrange(4) if face is None else face
     k = rng.choice((4, 5, 5, 6))
     h = storeys * 3.3
@@ -1363,6 +1460,9 @@ def add_tower(S_, rng, cx, cy, ux, uy, side, storeys, zg, lod, face=None, pat=No
         if rng.random() < 0.45:
             off = rng.choice((-1, 1)) * (side / 2 - m - 3.5)
             S_.box(cx + ux * off, cy + uy * off, ux, uy, 5.0, side - 2 * m - 2, zg + h + 0.6, zg + h + 1.0, SOLAR)
+        elif V2 and era == "new" and JR.random() < 0.7:
+            off = JR.choice((-1, 1)) * (side / 2 - m - 3.5)
+            S_.box(cx + ux * off, cy + uy * off, ux, uy, 5.0, side - 2 * m - 2, zg + h + 0.6, zg + h + 1.0, SOLAR)
         if lod == "near" and rng.random() < 0.6:
             S_.tree(cx + rng.uniform(-side / 5, side / 5), cy + rng.uniform(-side / 5, side / 5), zg + h + 2.6, 2.6, 2.0)
 
@@ -1389,7 +1489,76 @@ def katu(S_, x, y, ux, uy, length, width, z, fine, people=(5, 14)):
         person(S_, x + ux * o2 + vx * off, y + uy * o2 + vy * off, z, fine)
 
 
-def add_field(S_, rng, cam_xy, cam_bear):
+def rail_hall(S_, x, y, ux, uy, la, lb, zg, side, fine, lod):
+    """L2 (v2 layers): the 1860s terminus and rail-works halls beside the deck, re-used as katu market halls: long and
+    low, dark coursed ashlar, flat bronze roof plates; a paved yard with stalls and old molle between them"""
+    vx, vy = -uy, ux
+    S_.quad(*[(x + ux * s1 * la / 2 + vx * s2 * lb / 2, y + uy * s1 * la / 2 + vy * s2 * lb / 2, zg + 0.2)
+              for s1, s2 in ((-1, -1), (1, -1), (1, 1), (-1, 1))], col=COURT_PAVE)
+    tone = shade_col(JR.choice(RAIL_STONE), JR.uniform(0.97, 1.0))
+    w1, w2 = 30.0, 16.0
+    o1 = side * (lb / 2 - w1 / 2 - 3)
+    o2 = -side * (lb / 2 - w2 / 2 - 3)
+    S_.box(x + vx * o1, y + vy * o1, ux, uy, la - 6, w1, zg - 1, zg + 11.5, tone, top=BRONZE_OLD)
+    S_.box(x + vx * o2, y + vy * o2, ux, uy, la * 0.7, w2, zg - 1, zg + 8.0, tone, top=BRONZE_OLD)
+    S_.gfa += (la - 6) * w1 * 2 + la * 0.7 * w2
+    e1, e2 = o1 - side * w1 / 2, o2 + side * w2 / 2
+    ym, yw = (e1 + e2) / 2, abs(e1 - e2)
+    if lod != "far" and yw > 12:
+        katu(S_, x + vx * ym, y + vy * ym, ux, uy, la - 16, min(yw - 6, 14.0), zg + 0.2, fine, people=(10, 22))
+        for _k in range(3):
+            o = JR.uniform(-la / 2 + 6, la / 2 - 6)
+            oq = ym + JR.choice((-1, 1)) * (yw / 2 - 3.0)
+            S_.tree(x + ux * o + vx * oq, y + uy * o + vy * oq, zg + 6.0, 5.5)
+
+
+def ayllu_kancha(S_, x, y, ux, uy, la, lb, zg, fine, lod):
+    """heritage pocket (v2 layers): the kancha of an old valley ayllu village (Wanchaq, Larapa, Qayra, Kachipampa),
+    pre-1532 to the 1800s, kept on one lot among the towers: two-storey compounds of fitted stone, or clay plaster over
+    a fitted base course, round paved or planted courts, 4.5-6 m lanes, one big old molle or q'olle"""
+    vx, vy = -uy, ux
+    na = 2 if la > 70 else 1
+    nb = 2 if (lb > 70 and JR.random() < 0.6) else 1
+    lane = JR.uniform(4.5, 6.0)
+    cl, cw = (la - (na - 1) * lane) / na, (lb - (nb - 1) * lane) / nb
+    big = JR.randrange(na * nb)
+    for i in range(na):
+        for j in range(nb):
+            ox, oy = -la / 2 + cl / 2 + i * (cl + lane), -lb / 2 + cw / 2 + j * (cw + lane)
+            cx_, cy_ = x + ux * ox + vx * oy, y + uy * ox + vy * oy
+            dep = JR.choice((9.0, 10.0, 11.0))
+            old = JR.random() < 0.55
+            tone = shade_col(JR.choice(OLD_STONE if old else KT_PLASTER), JR.uniform(0.98, 1.02))
+            basec = None if old else shade_col(JR.choice(OLD_STONE), 0.98)
+            sides = [(0, (cw - dep) / 2, cl, dep), (0, -(cw - dep) / 2, cl, dep),
+                     ((cl - dep) / 2, 0, dep, cw - 2 * dep), (-(cl - dep) / 2, 0, dep, cw - 2 * dep)]
+            if JR.random() < 0.2:
+                sides.pop(JR.randrange(4))
+            for (oa, ob, ll, ww) in sides:
+                hh = JR.choice((6.6, 7.0, 7.4, 8.0))
+                px, py = cx_ + ux * oa + vx * ob, cy_ + uy * oa + vy * ob
+                if basec is not None:
+                    S_.box(px, py, ux, uy, ll, ww, zg - 1, zg + 1.8, basec)
+                    S_.box(px, py, ux, uy, ll, ww, zg + 1.8, zg + hh, tone, top=core_top(tone))
+                else:
+                    S_.box(px, py, ux, uy, ll, ww, zg - 1, zg + hh, tone, top=core_top(tone))
+                if lod != "far" and ll > 10 and ww > 7:
+                    roof_bed(S_, px, py, ux, uy, ll, ww, zg + hh)
+                S_.gfa += ll * ww * 2
+            cc = shade_col(COURT_PAVE if JR.random() < 0.6 else GARDEN, JR.uniform(0.97, 1.03))
+            hl_, hw_ = cl / 2 - dep, cw / 2 - dep
+            if hl_ > 2 and hw_ > 2:
+                S_.quad(*[(cx_ + ux * s1 * hl_ + vx * s2 * hw_, cy_ + uy * s1 * hl_ + vy * s2 * hw_, zg + 0.2)
+                          for s1, s2 in ((-1, -1), (1, -1), (1, 1), (-1, 1))], col=cc)
+                if i * nb + j == big:
+                    S_.tree(cx_, cy_, zg + 7.0, min(6.5, hl_ + 2.0, hw_ + 2.0))
+                if fine:
+                    for _k in range(JR.randint(1, 5)):
+                        person(S_, cx_ + ux * JR.uniform(-hl_ + 1, hl_ - 1) + vx * JR.uniform(-hw_ + 1, hw_ - 1),
+                               cy_ + uy * JR.uniform(-hl_ + 1, hl_ - 1) + vy * JR.uniform(-hw_ + 1, hw_ - 1), zg + 0.2, True)
+
+
+def add_field(S0, rng, cam_xy, cam_bear):
     """lots on the straight field grid, slope foot to slope foot, from the tower line (a 1,500) down the valley;
     ONE tower per lot on most lots, at a random corner, so towers stand 40-80 m apart"""
     counts = {"towers": 0, "lots": 0}
@@ -1397,8 +1566,11 @@ def add_field(S_, rng, cam_xy, cam_bear):
     qcells = [(24.0 + k * PQ, 24.0 + (k + 1) * PQ) for k in range(70)]
     qcells += [(-24.0 - (k + 1) * PQ, -24.0 - k * PQ) for k in range(70)]
     sv0 = -300.0
+    heritage = set()
+    S_ = S0
     while sv0 < 36000:
         for (q0, q1) in qcells:
+            S_ = S0          # v2 layers: a lot whose era replaces its fabric points S_ at NULL for the v1 code below
             sm, qm = sv0 + PS / 2, (q0 + q1) / 2
             am, bm = grid2ab(sm, qm)
             if am < A_TOWER - 20:
@@ -1494,20 +1666,50 @@ def add_field(S_, rng, cam_xy, cam_bear):
                         o = JR.uniform(-lb / 3, lb / 3)
                         S_.box(x + ux * (la / 2 + 9) + vx * o, y + uy * (la / 2 + 9) + vy * o, vx, vy, 12.0, 2.6,
                                zg + 0.3, zg + 3.4, COACH, top=(206, 204, 198))
+            era = None
+            if V2:
+                # city layers (canon/inca/city_kit.md s.9): the lot's era; two eras replace the lot's v1 fabric (drawn
+                # here into S0 with JR only; the v1 code below then runs into NULL so the rng stream stays the v1 one)
+                era = field_era(sm, q0, q1, rq, dname)
+                hk = (row, int(round(q0 / PQ)))
+                over = None
+                forced = any(math.hypot(am - ha_, bm - hb_) < hr_ for (ha_, hb_, hr_) in FIELD_OPTS.get("heritage_at", ()))
+                if forced:      # a pocket placed in view (it may take a facade-study lot: its spec tower then runs into NULL)
+                    over = "ayllu"
+                elif not in_detail:
+                    if era == "rail" and sm < 700 and (abs(q0 - rq) < 1 or abs(q1 - rq) < 1):
+                        over = "terminus"
+                    elif (era in ("mid", "new") and not fields and not ceque and am < 12000
+                          and not FIELD_OPTS.get("heritage_at") and JR.random() < 0.06
+                          and not any((hk[0] + d1_, hk[1] + d2_) in heritage for d1_ in (-1, 0, 1) for d2_ in (-1, 0, 1))):
+                        over = "ayllu"
+                if over == "terminus":
+                    rail_hall(S0, x, y, ux, uy, la, lb, zg, -1 if abs(q0 - rq) < 1 else 1, fine, lod)
+                    S_ = NULL
+                elif over == "ayllu":
+                    heritage.add(hk)
+                    ayllu_kancha(S0, x, y, ux, uy, la, lb, zg, fine, lod)
+                    counts["heritage"] = counts.get("heritage", 0) + 1
+                    S_ = NULL
             if r < 0.15 and dname not in ("d6", "d8"):
                 # a kallanka hall in a paved yard (market, school, works)
                 S_.quad(*[(*ab2xy(*c), zg + 0.2) for c in cs], col=COURT_PAVE)
                 tone = rng.choice(BLOCK_TONES)
                 if V2:
                     tone = shade_col(tone, JR.uniform(0.97, 1.03))
+                    if era == "rail":       # rail-era works and depot halls, re-used: dark coursed ashlar, bronze plates
+                        tone = shade_col(JR.choice(RAIL_STONE), JR.uniform(0.98, 1.02))
+                        if JR.random() < 0.5:
+                            era = "rail_planted"     # this hall pair got a planted roof (the era stays L2)
                 for sg in (-1, 1):
                     hh = rng.choice((8.0, 10.0, 12.0))
                     off = sg * (lb / 4 + 2)
                     hx, hy = x + vx * off, y + vy * off
-                    S_.box(hx, hy, ux, uy, la - 4, lb / 2 - 8, zg - 1, zg + hh, tone, top=HALL_ROOF)
-                    if lod != "far" and V2:
+                    S_.box(hx, hy, ux, uy, la - 4, lb / 2 - 8, zg - 1, zg + hh, tone,
+                           top=(BRONZE_OLD if era == "rail" else HALL_ROOF))
+                    if lod != "far" and V2 and era != "rail":
                         roof_bed(S_, hx, hy, ux, uy, la - 4, lb / 2 - 8, zg + hh, furniture=False)
-                    elif lod != "far":
+                    elif lod != "far" and not V2:
                         S_.box(hx, hy, ux, uy, la - 10, lb / 2 - 13, zg + hh, zg + hh + 0.5, BED)
                     S_.gfa += (la - 4) * (lb / 2 - 8) * 2
                 if V2 and dist < (5500 if not fine else 1300) and JR.random() < 0.45:
@@ -1523,11 +1725,23 @@ def add_field(S_, rng, cam_xy, cam_bear):
             # court block ring (3-5 storeys) round a planted court
             dep = 12.0
             bt = rng.choice(BLOCK_TONES)
+            bbase = None
             if V2:
                 dep = JR.choice((11.0, 12.0, 12.0, 13.0))
                 if bt == (200, 172, 128) and JR.random() < 0.5:
                     bt = JR.choice(TOWER_GREYS)        # warm walls back to about one in ten blocks
                 bt = shade_col(bt, JR.uniform(0.97, 1.03))
+                if era == "rail":       # L2: coursed dark ashlar over an older base course
+                    bt = shade_col(JR.choice(RAIL_STONE), JR.uniform(0.98, 1.02))
+                    bbase = shade_col(bt, 0.92)
+                elif era == "mid":      # L3: grey coursed stone, or clay plaster over a grey stone ground floor
+                    if JR.random() < 0.3:
+                        bt = shade_col(JR.choice(MID_PLASTER), JR.uniform(0.98, 1.02))
+                        bbase = shade_col(FOOT, JR.uniform(0.98, 1.03))
+                    else:
+                        bt = shade_col(JR.choice(MID_STONE), JR.uniform(0.98, 1.02))
+                elif era == "new":      # L4: crisp pale andesite
+                    bt = shade_col(JR.choice(NEW_STONE), JR.uniform(0.985, 1.015))
             mk = FIELD_OPTS.get("market")
             if V2 and mk and math.hypot(am - mk[0], bm - mk[1]) < mk[2]:
                 # the district's market square: paving, katu stalls under plain cloth in uneven rows, people.
@@ -1554,6 +1768,12 @@ def add_field(S_, rng, cam_xy, cam_bear):
                             y + uy * JR.uniform(-la / 2.3, la / 2.3) + vy * JR.choice((-1, 1)) * (lb / 2 - 2), zg + 3.6, 3.4)
                 continue
             ring_st = [rng.choice((3, 4, 4, 5)) for _ in range(6)]
+            if era == "rail":           # L2 three storeys, a few four
+                ring_st = [4 if s_ == 5 else 3 for s_ in ring_st]
+            elif era == "mid":          # L3 four and five
+                ring_st = [max(4, s_) for s_ in ring_st]
+            elif era == "new":          # L4 one cornice line: five storeys
+                ring_st = [5] * 6
             if lod == "far":
                 st = ring_st[0]
                 S_.box(x, y, ux, uy, la, lb, zg - 1, zg + st * 3.3, bt, top=(178, 180, 160))
@@ -1568,7 +1788,11 @@ def add_field(S_, rng, cam_xy, cam_bear):
                     px = x + ux * os_ + vx * oq
                     py = y + uy * os_ + vy * oq
                     zt = zg + ring_st[q] * 3.3
-                    S_.box(px, py, ux, uy, l_, w_, zg - 1, zt, bt, top=ROOF)
+                    if bbase is not None and lod == "near":
+                        S_.box(px, py, ux, uy, l_, w_, zg - 1, zg + 3.3, bbase)
+                        S_.box(px, py, ux, uy, l_, w_, zg + 3.3, zt, bt, top=ROOF)
+                    else:
+                        S_.box(px, py, ux, uy, l_, w_, zg - 1, zt, bt, top=ROOF)
                     da_ = FIELD_OPTS.get("detail_all")
                     p0x = x0_ + ux * parts0[q][0] + vx * parts0[q][1]
                     p0y = y0_ + uy * parts0[q][0] + vy * parts0[q][1]
@@ -1577,6 +1801,9 @@ def add_field(S_, rng, cam_xy, cam_bear):
                                     ext=(l_, w_))
                     if lod == "near" and l_ > 10 and w_ > 8 and V2:
                         roof_bed(S_, px, py, ux, uy, l_, w_, zt)
+                        if JR.random() < {"new": 0.6, "mid": 0.2}.get(era, 0.0):
+                            lu = l_ >= w_
+                            S_.box(px, py, ux, uy, l_ * 0.6 if lu else 2.4, 2.4 if lu else w_ * 0.6, zt + 0.5, zt + 0.9, SOLAR)
                     elif lod == "near" and l_ > 10 and w_ > 8:
                         S_.box(px, py, ux, uy, l_ - 3.0, w_ - 3.0, zt, zt + 0.5, BED)
                     S_.gfa += l_ * w_ * ring_st[q]
@@ -1594,7 +1821,8 @@ def add_field(S_, rng, cam_xy, cam_bear):
                 if lod == "near":
                     for _k in range(rng.randint(1, 3)):
                         o1, o2 = rng.uniform(-la / 2 + dep + 4, la / 2 - dep - 4), rng.uniform(-lb / 2 + dep + 4, lb / 2 - dep - 4)
-                        S_.tree(x + ux * o1 + vx * o2, y + uy * o1 + vy * o2, zg + 4.2, rng.uniform(3.0, 4.2))
+                        tsc = {"rail": 1.3, "new": 0.8}.get(era, 1.0) if V2 else 1.0     # old courts, old trees
+                        S_.tree(x + ux * o1 + vx * o2, y + uy * o1 + vy * o2, zg + 4.2 * tsc, rng.uniform(3.0, 4.2) * tsc)
             # the tower
             p_tower = 0.92 if dname in ("d6", "d8") else 0.74
             dz_ = FIELD_OPTS.get("detail")
@@ -1606,7 +1834,7 @@ def add_field(S_, rng, cam_xy, cam_bear):
                 tcx = x + ux * s1 * (la / 2 - side / 2) + vx * s2 * (lb / 2 - side / 2)
                 tcy = y + uy * s1 * (la / 2 - side / 2) + vy * s2 * (lb / 2 - side / 2)
                 add_tower(S_, rng, tcx, tcy, ux, uy, side, stor, zg, "detail", face=face, pat=pat, plaster=plaster, tone=tone)
-                counts["towers"] += 1
+                counts["towers"] += int(S_ is S0)
                 continue
             if any(math.hypot(am - za_, bm - zb_) < zr_ for (za_, zb_, zr_) in FIELD_OPTS.get("notower", ())):
                 continue
@@ -1631,8 +1859,10 @@ def add_field(S_, rng, cam_xy, cam_bear):
                 if da_ and math.hypot(t0x - da_[0], t0y - da_[1]) < da_[2]:
                     tl = "detail"
                     pat_ = rng.choice(((2.6, 1, 1.3), (3.2, 1, 1.7), (2.1, 2, 1.0), (2.0, 3, 0.95), (2.8, 2, 1.4), (3.6, 1, 2.0)))
-                add_tower(S_, rng, tcx, tcy, ux, uy, side, stor, zg, tl, face=(1 if tl == "detail" and rng.random() < 0.6 else None), pat=pat_)
-                counts["towers"] += 1
+                tgt = NULL if (V2 and era == "rail" and S_ is S0 and JR.random() < 0.35) else S_   # L2 keeps more old fabric
+                add_tower(tgt, rng, tcx, tcy, ux, uy, side, stor, zg, tl, face=(1 if tl == "detail" and rng.random() < 0.6 else None),
+                          pat=pat_, era=era)
+                counts["towers"] += int(tgt is S0)
         sv0 += PS
     return counts
 
@@ -1744,8 +1974,13 @@ def add_contour_rows(S_, rng, cam_xy, cam_bear):
                         if abs(ang) < 42:
                             st = rng.choice((2, 3, 3, 3, 4))
                             zfront = min(zlev, tz(a0, b0), tz(a1, b1)) - 1.0
-                            S_.box(cx, cy, ux, uy, Lx, dep, zfront - 2.0, zfront + st * 3.3 + 1.0,
-                                   shade_col(CORE_STONE, 1.0 + rng.uniform(-0.04, 0.04)), top=ROOF)
+                            rc = shade_col(CORE_STONE, 1.0 + rng.uniform(-0.04, 0.04))
+                            if V2:      # city layers: first rows (1900s-1950s) low on the slope, later rows higher up
+                                if zlev - fl[i] < 130:
+                                    st, rc = min(st, 3), shade_col((rc[0] * 1.01, rc[1], rc[2] * 0.98), 0.93)
+                                else:
+                                    st, rc = max(st, 3), shade_col(rc, 1.035)
+                            S_.box(cx, cy, ux, uy, Lx, dep, zfront - 2.0, zfront + st * 3.3 + 1.0, rc, top=ROOF)
                             if V2:
                                 roof_bed(S_, cx, cy, ux, uy, Lx, dep, zfront + st * 3.3 + 1.0)
                             else:
@@ -2468,6 +2703,9 @@ def build_facades(seed=7):
         # close-camera life marks; the market-square option (FIELD_OPTS market=(a, b, r)) is not used here: the only
         # in-frame lot it could take carries a facade-study tower, so katu stalls appear in the kallanka yards instead
         FIELD_OPTS.update(fine=True)
+        # city layers: two old ayllu kancha pockets placed in view (the random ones are off in this view)
+        # (grid lots s 1,660 q +381: near, right of centre, among the study's towers; s 1,548 q +75: far right)
+        FIELD_OPTS.update(heritage_at=[(*grid2ab(1660.0, 381.0), 30.0), (*grid2ab(1548.0, 75.0), 30.0)])
     S_ = Scene()
     add_terrain(S_, pos[:2], az, half_deg=36.0, step_deg=0.06, r0=60.0)
     add_avenue(S_, rng)

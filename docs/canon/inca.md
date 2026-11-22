@@ -527,6 +527,10 @@ skyline viewpoints, ban list, paste-ready wording); audit `reviews/citykit_audit
   core, 3-8 storey court blocks and long kallanka halls (civic, transit, market). **T3** contour rows: long low stone rows on
   the lesser hills below 3,750 m between farm terraces, rock-cut halls. **T4** qollqa rows: heritage round with thatch, new
   square with flat bronze roof plates.
+- **City layers (22 Nov 2026):** the fabric shows its era, not noise: L0 the fitted-stone puma body, L1 the clay-plastered
+  kancha town round it (same two-storey cap), L2 the 1860s rail ring and spine, L3 the 1920s-70s court blocks (rebuilt
+  after the 1950 quake), L4 the first (1960s-90s) and new (2000s-2030s) towers, enclosed ayllu kancha pockets; table and
+  rules in city kit section 9.
 - Heights by district (city_plan.json): core 2 storeys, Qolqampata 3-5, Toqokachi 6-10, Karmenqa 6-12, Kayaukachi 8-14,
   Wanchaq and Larapa 18-20 (tallest), Rimaqpampa 10-14, Qayra 6-12, Huancaro 8-14, Tipón 10-14, Huacarpay 6-14 clusters.
 - Skyline views: V1 down-valley from Saqsaywaman (Ausangate on the horizon left of centre), V2 across from the southern

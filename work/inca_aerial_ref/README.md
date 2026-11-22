@@ -9,7 +9,8 @@ from the dimension table in the script's docstring (summary: canon/inca/city_kit
 This replaces work/qosqo_core_refs/qosqo_valley_layout_t6.png for this job.
 
 **Prefer the `_v2` files** (`qosqo_valley_aerial_v2.png`, `qosqo_tower_facades_v2.png`): same layout, same camera, same
-attachment rules, plus kept-up irregularity and a sparse life layer (section "v2" below). The v1 files stay for comparison.
+attachment rules, plus kept-up irregularity, a sparse life layer (section "v2" below) and the city layers, eras of
+fabric from the Inca core to the newest towers (section "v2 city layers", canon/inca/city_kit.md s.9). The v1 files stay for comparison.
 
 | File | What it is | Serves |
 |---|---|---|
@@ -121,3 +122,52 @@ camelid herds on the high grass, thin cloud shadows; everything clean and kept u
   yards. Upper slopes keep some long smooth swells far away (above the 3,750 m line the land is canon-bare).
 - The near lots' rows and the tower field are still a straight grid: that is canon (straight sightline avenues), and v2
   only lets widths and tones vary by a few percent.
+
+## v2 city layers (22 Nov 2026, later the same day): eras, not noise
+
+Laurent's principle: real cities are centuries of layered planning, so their irregularity comes from ERAS, each with its own
+street pattern, height band, materials and wear. Canon: canon/inca/city_kit.md section 9 "City layers" (table and rules).
+The same `--v2` command now draws the layers on the unchanged v1 layout. Tower places, heights and sides and the lots are
+the v1 ones (a lot whose era replaces its fabric runs the v1 code into a null scene, so the random stream does not move).
+The v1 files still rebuild unchanged.
+
+| Layer | How the drawing shows it | Where in the aerial | Where in the facade study |
+|---|---|---|---|
+| L0 puma core, 1438-1532 | two-storey kancha in mid grey fitted stone (a shade darker than before, never dark: r154c), parapets in the same stone, lanes narrowed to 4-5 m | lower right round Haukaypata, Kusipata and the Qorikancha, between the Saphy and the Tullumayu | - |
+| L1 kancha town, 1533-1860 | the same two storeys in buff, pale ochre, pale red-clay or pale grey clay plaster over a darker fitted base course (1.4-2.2 m), lanes 8 m | the right-hand core blocks across the Saphy and the fan from Pumaqchupan to the tram stop | - |
+| L2 rail ring and spine, 1860s-1900s | three-storey court blocks (a few four) in dark coursed ashlar over a darker base course, big court trees; the terminus and rail-works halls beside the deck under flat matte bronze plates with katu stalls in their yard; about one tower in three of the v1 towers is left out here | the first five grid rows at the field's head, and the lots along the avenue and the rail through Rimaqpampa | the lots along the avenue |
+| L3 mid-century court blocks, 1920s-1970s | four and five storeys; grey coursed stone, or clay plaster (ochre, rust, buff) over a grey stone ground floor on about three blocks in ten | Rimaqpampa and the right slope foot (d5), up to Wanchaq | most of the frame up to Wanchaq |
+| L4a first towers, 1960s-1990s | the v1 towers, a shade darker and warmer; plaster upper floors on a little under one in two | standing in L2 and L3 | the near and middle towers |
+| L4b new towers, 2000s-2030s | the v1 towers, paler and crisper, plaster on about one in six, solar strips on most roofs; court blocks all five storeys on one cornice line | Wanchaq (right of centre), Larapa (left), Qayra, down-valley | the far side of the frame (Wanchaq) |
+| Heritage pockets | one lot of two to four two-storey kancha compounds (fitted stone, or plaster over a fitted base) on 4.5-6 m lanes round courts, one big old tree; never two side by side | about one lot in sixteen in L3 and L4 within 12 km (140 lots in the drawn field) | two placed on chosen lots: one in the near foreground at the bottom centre (a grey fitted-stone compound and a buff plastered one, partly cut by the frame edge), one at the far right edge (mostly hidden by towers) |
+| T3 contour rows | the first rows low on the slope are two to three storeys and darker; the later rows higher up are three to four storeys and paler | both slopes | the north slope behind |
+
+**Words a prompt can use (name at most two layers per frame; the drawing carries the rest).**
+- Aerial (atlas_above_p1): L0 + L1, because the core is the near third. "the low two-storey core: its oldest courts in
+  dark fitted grey stone with narrow lanes, the two-storey kancha round them in buff and pale ochre clay plaster over a
+  dark stone base course, all with flat planted roofs".
+- Facade study, or any Rimaqpampa street or district frame: L3 + a heritage pocket. "four- and five-storey court blocks of
+  grey coursed stone, a few in ochre or rust clay plaster over a grey stone ground floor, round planted courts; between
+  them, one older two-storey kancha compound of fitted stone round a paved court with a big old molle tree".
+- Station quarter (any frame at the core's edge): L2. "three-storey court blocks of dark rectangular ashlar in even
+  courses; the long old rail halls beside the viaduct, now a market, under flat matte bronze roof plates".
+- Wanchaq or Larapa frames: L4b. "the newest towers, crisp pale grey stone, solar panels on the roof gardens, five-storey
+  court blocks on one cornice line".
+- Never write "white", "whitewashed", "old town", "historic centre", "weathered", "mixed ages" or "colonial" (city kit
+  s.9 and s.7).
+
+**Layer limits (honest).**
+- At the aerial's distances the eras read mainly as tone and height: L0 against L1 is a grey against a warm buff core, and
+  L2 is a darker, lower band with a few bronze-roofed halls. The stone cut (polygonal, even ashlar, uneven courses) is not
+  drawn at all; it must come from words, at most two layers' worth.
+- The base course under L1 and L2 walls is a 1.4-3.3 m band; from 640 m it is a hairline, so it is there for the model's
+  sense of the walls rather than to be read.
+- Era boundaries follow canon districts and grid rows, so they are straight lines (the d7/d6 line at Wanchaq is a hard
+  edge between L3 and L4b court blocks). Real cities blur such edges; here, heritage pockets and the first towers inside
+  L2 do some of that work.
+- Floor area: L3 and L4b blocks take the top of the 3-5 storey band, so the drawn floor area rose from 185 to 193 km2
+  (4.6 to 4.8 M people at 40 m2 each; canon 4.0 M, about 0.8 M of it out of frame), although 139 towers (3.5 %) were
+  left out in the L2 band and the heritage pockets. The drawing was already about a third denser than canon, and that
+  was accepted.
+- In the facade study the near heritage compound's court falls in deep shadow and can read as a pit; words must give
+  "a paved court with a big old molle tree". Its old tree stands below the frame edge.
