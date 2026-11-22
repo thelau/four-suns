@@ -1,5 +1,58 @@
 # Templo Mayor code-drawn references
 
+## Version 2 layouts (22 Nov 2026): prefer the `_v2` files
+`python build_layout.py --v2 [view ...]` writes `tm_<view>_v2.png` next to each v1 file, about 2.5 minutes for all six.
+The v1 files are unchanged, and the script without `--v2` still rebuilds them byte for byte. **Attach the `_v2` file of
+the job's camera**, with the same rules as below (last reference, "a layout of masses and heights only; paint it as a
+photograph"). Why: the v1 layouts are a sterile model-railway city (one height per ring, empty plaza, bare roofs, no
+trees), and a render model copies a reference's look as well as its layout (r154, r156).
+
+What v2 keeps exact: the temple, its four stages turning every corner, the two stairs with all 100 treads, the
+balustrades, the shrines, the Ehecatl, the serpent wall, the precinct wall, the gates, the colonnades and every height
+in the dimension table. These surfaces carry no tone at all; the temple pixels are identical to v1 except where a
+visitor stands in front of the stair foot. Flat roofs everywhere, no towers on the Island, and one sacred zone.
+
+What v2 adds, all plain and matte (no outlines, no text, no flags):
+- **Eras** (canon/mexica/city_kit.md section 9, table B). The heritage courts face the ring street and fill the band
+  beside the precinct (within about 150 m of the wall): 2-3 storeys, lime-white, pale cream and pale ochre, 3-4 lots
+  per side, big old court trees. Beyond them come the 1700s-1800s courtyard houses at 3-4 storeys in red ochre, cream
+  and turquoise. Scattered 1923-2035 rebuilds are whole-block 5-storey courts, crisper and with more turquoise, about
+  one in eight near the precinct and one in four beyond 600 m. Tlatelolco and the mainland keep their v1 bands.
+- **Small jitter**: block widths ±3 %, street widths 9.5-11.5 m (the precinct ring edges stay exact), the band cuts
+  beside the precinct ±1.5 m, and each block's colour ±3 % within the canon palette.
+- **Life layer** (name these in the prompt, so the painter turns the marks into real things):
+  - visitors in small uneven groups: offering at the foot of each stair, at the Ehecatl's east door, walking in from
+    the west gate, a guided group, a few under the colonnades and in the ring street. Nobody stands on the stairs,
+    because visitors offer at the foot and never climb (canon);
+  - flower offerings on the paving at the stair foot: small marigold, yellow, red and cream patches;
+  - cargo trikes on the ring street, and undyed stall awnings with one trade band at the heritage porticoes either
+    side of the west gate;
+  - canoes, flat electric barges and the odd water-bus moored along the Island canals;
+  - court trees, roof-garden beds of different sizes, stucco cisterns, solar rows and laundry lines on the near roofs.
+  People are drawn only beyond 60 m of an eye-level camera, where they are specks. There are none in `north_far`,
+  where a viewer 2 km away sees no people.
+- **Tone only**: soft low-frequency variation on the paving, a faintly lighter worn path from the west gate past the
+  Ehecatl to the stair foot, damp-dark wall feet, stucco age on the facades, and variation in the water and the greens.
+  The light is the same dry SSW sun as v1, with no wet ground.
+
+Per view: `drone_wsw_v2` shows the eras best (the pale heritage ring round the wall). `plaza_sw_v2`, `plaza_nw_v2` and
+`roof_wsw_v2` show the visitors at the stair foot and the Ehecatl. `stair_foot_v2` shows only the flower offerings,
+because the people there would be within 60 m of the camera; give them in words. `north_far_v2` shows the pale heritage
+patch round the white temple and the varied Island roofs.
+
+Honest limits of v2:
+- The people are plain two-tone prisms, and the trees are low-poly crowns. Up close they could be copied as bollards,
+  mannequins or toy trees, so write "real people in the wardrobe" and name the tree species in the scene. If a first
+  try copies them, go back to the v1 file.
+- The canals are still flush strips at street level, so the boats on them sit at street level. Write "canal water
+  about two metres below the quays".
+- There is no paving-slab pattern: slab tones without joint lines read as faceted ground at eye level, so the slabs
+  must be given in words.
+- The 1519 causeway avenues (Tlacopan, Tepeyacac, Iztapalapa) and the Huey Tecpan palace south-east of the precinct
+  are not drawn. Their exact lines near the precinct are not ruled finely enough in city_plan.json.
+- The stair treads keep v1's moire at a distance.
+
+## Version 1 layouts
 ## Camera layouts (22 Nov 2026), for the 13 Templo Mayor family jobs
 
 Six matte layouts of masses, stairs and heights, made by `build_layout.py` (numpy + Pillow; `python build_layout.py

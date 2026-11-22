@@ -1,7 +1,86 @@
 # Longhouse Confederacy code-drawn references: Onondaga from the South Hill, and the drone length view (22 Nov 2026)
 
-Two layouts from one script and one city plan. `python build_layout.py [v2_south_hill] [drone_length] [--ss 2]
-[--scale 1]` (numpy and Pillow only). The drone view is described in its own section at the end.
+Two layouts from one script and one city plan. `python build_layout.py [v2_south_hill] [drone_length] [--v2]
+[--ss 2] [--scale 1]` (numpy and Pillow only). The drone view is described in its own section at the end.
+
+## Which file to prefer (22 Nov 2026, the v2 pass)
+**Attach the `_v2` files** (`haud_v2_south_hill_v2.png`, `haud_drone_length_v2.png`), made by
+`python build_layout.py v2_south_hill drone_length --v2` (about 2.5 min for both). The originals stay in the folder,
+untouched, for comparison and as the record of the confirmed geometry.
+
+Why: a render model copies a reference for its look as well as its layout (r154, r156). The originals are exact but
+sterile: empty streets, camouflage courts, a perfect dot grid of orchard trees, and a wall of round balls along the
+foot of the South Hill view. That invites a model-railway or housing-estate read. Laurent's ruling for the pass:
+modern architecture is precise, and that is fine; what makes a picture real is the small artefacts in and around the
+streets, the weather, the wear and the people. So `_v2` keeps the architecture precise and adds a sparse life layer.
+
+**Unchanged (every canon rule and the dimension table):** one-direction rows; storeys read by window rows and gallery
+rails (four window rows and three rails on the first rows); low barrel roofs with flat louvred gable ends, ridges level
+in a district; row fields of 6-9 rows between clan-field strips, with the same block count and density; the grove, the
+hall and the lake where they were; no tower, no hoods, no smoke, no cross block; no text, flags or ceremony.
+
+**Small jitter on the architecture (never wobbly):**
+- block width 16 m, plus or minus 3 %;
+- each block set 0.6 m north or south of its row line at most;
+- each floor (one clan house) has its own timber tone, plus or minus 3 %;
+- about 15 % of windows are warm-toned (curtains);
+- gable ends keep three windows a floor and the centre door, and gain a plain elm-bark door-board with the small clan
+  plaque above it beside the door; some ends show a wide shop window or a stair door on the ground floor;
+- roofs carry slow weathering, a lighter sun-side flank, and a second solar strip on some;
+- the ground has a slow tonal drift (wear, damp, mowing).
+
+**Weather, as tone only:** softer October morning light, a little low mist over the lake and low ground, dew-cooled
+grass in the shade.
+
+**Trees:**
+- South Hill escarpment: the crowns now start 95 m out instead of 55 m, are smaller, matte and muted, built of many
+  small lumps, with a few bare trees; still under the sight line to the first rows.
+- The South Hill grove is a broken dark under-canopy, with the old pines in loose groups and some heads ragged or
+  broken.
+- Drone woodlots: crowns of varied size, about one in seven an evergreen, and gaps in the canopy.
+- Street elms: uneven spacing, a gap here and there, some young trees.
+
+**Ground:**
+- Courts: each garden court has its own state (stalks, soil, squash, cover crop, straw) in east-west beds of uneven
+  length, instead of a camouflage patchwork.
+- Lane crossings in the courts: a paved path with grass on either side.
+- Orchards: trees in rows, jittered and gapped.
+- Playing fields: 110 x 60 m pitches with worn goal creases, in rough grass.
+
+### The life layer (name these marks in the prompt; all plain matte shapes)
+| Mark in the layout | What it is (words for the scene) |
+|---|---|
+| 30 m three-section cars on the rails, forest green, rust-and-cream or indigo-and-cream (one livery per line), a raised pantograph | "modern low-floor trams in their cooperative liveries on two rails in a grass bed, under one thin contact wire" (city kit wording; the wire is below resolution) |
+| thin brown posts every 40 m on the south edge of each tram bed, a short arm over the tracks | "slim glulam contact-wire poles" |
+| short pale platforms either side of the bed, staggered, with a small dark roof and a timber back panel, a few figures behind the edge | "tram stops: pale level platforms with a glulam shelter, a few people waiting" |
+| dark bars with a rider on the cycle lane; a few with a coloured box in front | "cyclists and cargo trikes on the cycle lane" |
+| single figures and pairs on the paths | "people walking" |
+| rows of thin dark bars at the gallery fronts | "bicycles parked at the gallery fronts" |
+| small light and coloured cloths between rail and deck on 1-3 bays of one floor, on about one block in seven (one on the first South Hill row) | "laundry on only a few bays" (never more: r153b, r154) |
+| dark brown stacks against the wall, green planter boxes on the rails, small gold hangings | "gallery life: firewood, plants, braided corn" |
+| worn bare patches in some courts, children nearby, a log swing frame | "children playing in a garden court" |
+| gold racks near the gallery fronts; low orange heaps | "corn drying gold on racks; squash heaps" |
+| a two-post line of cloths in one court in twenty | "a washing line in a court" |
+| low green or oxblood boxes with a dark top in the garden fields, people beside them | "low solar field robots (no cab, no boom) and women picking" (canon: farm AI, women-led fields) |
+| rows of light crates in orchards; orange heaps with crates in fields | "apple crates; squash heaps with ash baskets" |
+| pale boxes at both ends of a pitch, worn creases | "lacrosse goals on a playing field" (no players drawn) |
+
+People appear only where a viewer at that distance would see a speck (within 1.5 km from the hill, 1.25 km from the
+drone), few and uneven, clustered at stops and in courts. They are public everyday scenes only. The ghost cells near
+the hill camera (gaps whose south row is not drawn) carry street life too, so the foreground street is not empty.
+
+**Honest limits of the v2 pass:**
+- Life is small by nature. From the hill, everything north of the first row hides behind roofs, so only the first row's
+  galleries, the foreground street and court, and the lanes show life. From the drone it is a scatter of specks. The
+  scene must still say it in words.
+- The escarpment crowns are still clusters of small rounded lumps: better than the old balls, but not leaves. Name the
+  crown form in words.
+- No wires, no lamps, no on-call vans: all below resolution or left out.
+- The trams are boxes: no rounded cab. Say "rounded cab".
+- Laundry placement uses a fixed seed, chosen so that the first South Hill row shows exactly one laundry bay group and
+  the drone's near rows show a few. This is composition, not a rule.
+- The `_v2` files come from the current plan, which includes the drone-pass strip fix, so `haud_v2_south_hill_v2.png`
+  differs from the original V2 in its hidden rows (see the re-running note below).
 
 ## File 1: the South Hill view (V2)
 `haud_v2_south_hill.png` (3840 x 2160) is made by `build_layout.py v2_south_hill` (about 90 s). It is a matte layout

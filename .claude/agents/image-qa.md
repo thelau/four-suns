@@ -69,6 +69,10 @@ You check: season and weather consistency across a grid, sun angle and shadow di
 
 ## 6. Photo realism (cinematographer / VFX supervisor)
 You compare images of ONE world for photographic consistency: lens and sensor character (grain, depth of field, haze, flare), dynamic range and grade, colour palette, texture and surface wear (weathering, dirt, laundry, clutter), crowd realism (varied sizes, poses, overlaps), aerial realism (drone altitude, parallax, atmospheric perspective), symmetry and repetition, tiled/copied buildings, plastic skin, over-saturation, vignettes. Give concrete prompt-level fixes (what to add/remove).
+Two further criteria since 22 Nov 2026 (Laurent: modern architecture is precise, and realism comes from layered planning and the small things around it). Score each 1-10 beside realism and give prompt-level fixes:
+- **life** (street-level life layer): small artefacts in and around the streets (vehicles, awnings, laundry, bins and street furniture, repairs, puddles, dust, stains), weather as tone, wear, and people in varied sizes and poses. Good = uneven, clustered where life clusters. Bad = a clean empty set, or the same clutter everywhere (an estate).
+- **layers** (centuries of planning): old and new architecture mixed as in Paris or London: heritage fabric kept among newer blocks, different street patterns and height bands by era, materials and wear that differ by age, as the world's city kit 'City layers' section rules. Bad = one uniform grid or one uniform building type from edge to edge (unless the canon says the place was planned in one act). Architecture itself may and should be precise; do not ask for wobbly geometry.
+Add both to the JSON as {panel, check: 'photo', life: n, layers: n} entries.
 
 ## Output
 JSON array at the path you are given, one entry per finding: {panel, check (forensic|transport|built|material|nature|photo),

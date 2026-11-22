@@ -114,7 +114,37 @@ DRONE (view drone_length; keeper, 22 Nov 2026, Laurent's request for a view that
 | not drawn    | the tower (out of frame and never named), ridge hoods, smoke, chimneys, skylights, people, laundry, wires     |
 Tuning: --drone x,y,az,pitch,hfov overrides the camera (the committed view is the one above).
 
-Usage: python build_layout.py [view ...] [--ss 2] [--scale 1.0] [--out DIR] [--suffix S]
+V2 OPTION (--v2, 22 Nov 2026; Laurent: "modern architecture is precise, and that is fine; what makes pictures real is
+the small artefacts in and around the streets, the weather, the wear and the people"). Writes haud_<view>_v2.png and
+never touches the originals. Every rule above holds unchanged (one-direction rows, storeys by window rows and rails,
+barrel roofs with flat gable ends, row fields of 6-9 rows between clan-field strips, density, grove and hall, no tower,
+no hoods or smoke, no cross block). Precise architecture, small jitter only:
+| block width     | 16 m +-3 % (15.5-16.5, inside the kit's 15-18); the roof rise stays 4.0 so all ridges stay level      |
+| setback         | each block +-0.6 m north-south off its row line (rows stay one direction)                             |
+| timber          | each floor (one clan house) its own tone +-3 %, a soft 22 m tonal drift along the wall; 15 % of windows |
+|                 | warm (curtains) instead of dark glass                                                                 |
+| gable end       | canon 3 windows a floor and the centre door kept; a dark elm-bark door-board with the small clan       |
+|                 | plaque above it beside the door (side varies; plain, no text); ground-floor windows vary (a wide shop  |
+|                 | window or a stair door on some ends)                                                                  |
+| roofs           | 380 m tonal weathering +-4 %, the sun-side flank a shade lighter, a second solar strip on some roofs    |
+| ground          | 85 m and 330 m tonal drift +-6 % (not on water, plazas, ballast); dew-cooled grass in shade             |
+| courts          | east-west beds of uneven length in October tones; worn play patches (30 %), desire paths (45 %)         |
+| clan fields     | segment cuts lean a little; orchard trees jittered, sized and gapped; playing fields as 110 x 60 m      |
+|                 | pitches with worn goal creases in rough grass                                                         |
+| trees           | escarpment crowns from 95 m out (was 55), small, muted, of many small lumps, a few bare; street elms  |
+|                 | uneven (gaps, young trees); the V2 grove a broken                                                   |
+|                 | under-canopy with ragged old pines in loose groups; drone woodlots with varied crowns and evergreens   |
+| light           | softer (ambient 0.54, sun 0.56) and a little low mist over the lake and low ground                    |
+LIFE LAYER (plain matte boxes; people only under 1.5 km (V2) / 1.25 km (drone), objects under 1.7 km): trams in the
+cooperative liveries (forest green; rust and cream; indigo and cream; one livery per line) ON the rails with a raised
+pantograph; glulam contact-wire poles every 40 m with a short arm; tram stops (staggered pale platforms, a glulam
+shelter, a few people 1 m behind the edge); cyclists and cargo trikes on the cycle lanes; walkers on the paths;
+parked bikes at gallery fronts; gallery life (laundry on 1-3 bays of one floor on about one block in seven, firewood,
+plants, braided corn, a bike); court life (children on worn patches, log swing frames, corn racks, squash heaps,
+someone at the beds, a laundry line in one court in twenty); clan fields (low solar field robots with pickers,
+squash heaps with ash baskets, orchard crates, lacrosse goals). Not drawn: smoke, hoods, flags, text, wires, vans.
+
+Usage: python build_layout.py [view ...] [--v2] [--ss 2] [--scale 1.0] [--out DIR] [--suffix S]
 Needs numpy and Pillow only. Writes haud_<view>.png (3840 x 2160 at scale 1); v2_south_hill about 90 s, drone_length
 about 70 s.
 """
@@ -260,6 +290,7 @@ DRONE_XY = (2600.0, -2050.0)
 DRONE_AGL = 300.0
 DRONE_AZ, DRONE_PITCH, DRONE_HFOV = 293.0, -11.0, 52.0
 STYLE = {"drone": False}   # set per view in render(); the drone view paints courts and clan fields in more detail
+IRR = {"on": False}        # --v2: precise architecture with small jitter, plus the life layer (see V2 OPTION)
 HILL_TOP = 185.5
 HILL_C = (CAM_XY[0] + 150 * math.sin(math.radians(146)), CAM_XY[1] + 150 * math.cos(math.radians(146)))
 PLATEAU_R, ESC_L = 153.0, 320.0
@@ -438,9 +469,7 @@ def clan_strip_use(x, y):
     yo = np.array([YOFF.get(i, 0.0) for i in range(12)])[dib]
     r = np.floor((y - yo) / PITCH_Y).astype(np.int64)
     strip = (lu == BUILT) & ~row_in_field(r, dib)
-    seg = np.floor((x + 300.0 * h01(np.floor(y / 184.0), dib, 305)) / 650.0)
-    ch = h01(seg, np.floor(y / 184.0), dib + 300)
-    return strip, ch
+    return strip, strip_ch(x, y, dib)
 
 
 # ------------------------------------------------------------------ blocks
@@ -470,6 +499,12 @@ def make_blocks():
         ok &= h01(ri, ci, k + 99) > 0.03          # a few cells left as orchard courts
         ok &= row_in_field(ri, np.full(ri.shape, k))
         cam_d = np.hypot((bx0 + bx1) / 2 - CAM_XY[0], RY + 8 - CAM_XY[1])
+        if IRR["on"]:     # --v2: gaps near the hill camera whose south row is not drawn still get street life
+            lg, dg = lu_at((bx0 + bx1) / 2, RY + BW + 15.0)
+            gh = (lg == BUILT) & (dg == k) & row_in_field(ri, np.full(ri.shape, k)) & (cam_d < 700.0) & \
+                ~(ok & (cam_d > 300.0))
+            for i in np.nonzero(gh)[0]:
+                GHOSTS.append((bx0[i], bx1[i], RY[i], STOREYS[k], k, ri[i], ci[i], BW, RY[i], True))
         ok &= cam_d > 300.0
         # long blocks (11 Nov 2026 ruling): about a third are two longhouses end to end, 240-320 m, no lane between
         okset = {(int(ri[i]), int(ci[i])): i for i in np.nonzero(ok)[0]}
@@ -488,11 +523,16 @@ def make_blocks():
                 n = 5
             if k in (1, 4) and abs(cy - MARKET_Y) < 40 and MARKET_X0 - 80 < cx < MARKET_X1 + 80:
                 n = 3                                 # the Long Market's own 3-storey galleries
-            blocks.append((bx0[i], bx1[i], RY[i], n, k, ri[i], ci[i]))
+            bw, yb = BW, RY[i]
+            if IRR["on"]:
+                bw = BW * (1.0 + 0.03 * (2.0 * float(h01(ri[i], ci[i], k + 610)) - 1.0))
+                yb = RY[i] + (float(h01(ri[i], ci[i], k + 611)) - 0.5) * 1.2
+            blocks.append((bx0[i], bx1[i], yb, n, k, ri[i], ci[i], bw, RY[i]))
     return blocks
 
 
-BLOCKS = make_blocks()
+BLOCKS = []   # filled in main(), after --v2 is read
+GHOSTS = []   # --v2: street and court gaps without a drawn south row (life only)
 
 
 # ------------------------------------------------------------------ scene
@@ -556,9 +596,10 @@ BPAR = []   # per-block parameters for the shader
 
 
 def add_block(S, b, dist, view_az):
-    x0, x1, y0, n, k, ri, ci = b
-    y1 = y0 + BW
-    yc = y0 + BW / 2
+    x0, x1, y0, n, k, ri, ci = b[:7]
+    bw = b[7] if len(b) > 7 else BW
+    y1 = y0 + bw
+    yc = y0 + bw / 2
     zg = float(np.min(terrain(np.array([x0, x1, x0, x1, (x0 + x1) / 2]), np.array([y0, y0, y1, y1, yc]))))
     wh = wall_h(n)
     zt = zg + wh
@@ -569,12 +610,12 @@ def add_block(S, b, dist, view_az):
     hv = h01(ri, ci, k + 7)
     pid = len(BPAR)
     gal_geo = dist < 3200 and n > 1
-    BPAR.append(dict(x0=x0, x1=x1, y0=y0, yc=yc, zg=zg, n=n, wh=wh, hv=float(hv), gal=gal_geo))
+    BPAR.append(dict(x0=x0, x1=x1, y0=y0, yc=yc, zg=zg, n=n, wh=wh, hv=float(hv), gal=gal_geo, bw=bw))
     # long faces
     S.quads([[(x0, y0, zb), (x1, y0, zb), (x1, y0, zt), (x0, y0, zt)]], (0, 0, 0), Scene.K_WALLS, pid)
     S.quads([[(x0, y1, zb), (x1, y1, zb), (x1, y1, zt), (x0, y1, zt)]], (0, 0, 0), Scene.K_WALLN, pid)
     # roof arc
-    R, zc, prof = arc_profile(BW / 2 + EAVE, RISE + 0.12, nseg)
+    R, zc, prof = arc_profile(bw / 2 + EAVE, RISE + 0.12, nseg)
     BPAR[-1].update(R=R, zc=zt - 0.12 + zc + 0.0, )
     rx0, rx1 = x0 - 0.5, x1 + 0.5
     Q = []
@@ -583,7 +624,7 @@ def add_block(S, b, dist, view_az):
         Q.append([(rx0, yc + ya, za_), (rx1, yc + ya, za_), (rx1, yc + yb, zb2), (rx0, yc + yb, zb2)])
     S.quads(Q, (0, 0, 0), Scene.K_ROOF, pid)
     # gable ends: wall rectangle + arch segment (both ends; only the camera-facing one shows)
-    _, zc2, prof2 = arc_profile(BW / 2, RISE, nseg)
+    _, zc2, prof2 = arc_profile(bw / 2, RISE, nseg)
     for xe in (x0, x1):
         S.quads([[(xe, y0, zb), (xe, y1, zb), (xe, y1, zt), (xe, y0, zt)]], (0, 0, 0), Scene.K_GABLE, pid)
         fan = []
@@ -862,7 +903,9 @@ def build_scene(v):
     # the white-pine grove
     npine = 0
     sp = 19.0
-    for gx in (np.arange(GROVE_C[0] - GROVE_R, GROVE_C[0] + GROVE_R, sp) if not drone else []):
+    if IRR["on"] and not drone:
+        npine = add_grove_irr(S, rng)
+    for gx in (np.arange(GROVE_C[0] - GROVE_R, GROVE_C[0] + GROVE_R, sp) if not drone and not IRR["on"] else []):
         for gy in np.arange(GROVE_C[1] - GROVE_R, GROVE_C[1] + GROVE_R, sp):
             x = gx + rng.uniform(-5, 5)
             y = gy + rng.uniform(-5, 5)
@@ -906,8 +949,11 @@ def build_scene(v):
                 npine += 1
     # elms on the south edge of each tram street, trams on the beds (near rows only)
     nelm = ntram = 0
-    for b in BLOCKS:
-        x0, x1, y0, n, k, ri, ci = b
+    if IRR["on"]:
+        life = add_life(S, cam, az, hfov, drone, rng)
+        nelm, ntram = life["elm"], life["tram"]
+    for b in (BLOCKS if not IRR["on"] else []):
+        x0, x1, y0, n, k, ri, ci = b[:7]
         ok, d = in_view(cam, az, hfov, (x0 + x1) / 2, y0 + 8, 75.0)
         if not ok or d > 4200:
             continue
@@ -952,13 +998,28 @@ def build_scene(v):
             rad = rng.uniform(5.4, 6.4)
             hgt = rng.uniform(13.0, 16.0)
             lvl = 2 if math.hypot(x - cam[0], y - cam[1]) < 1500 else 1
+            if IRR["on"]:
+                if rng.random() < 0.07:
+                    continue                       # a gap in the canopy
+                if rng.random() < 0.14:            # hemlock and white pine among the hardwoods
+                    rad = rng.uniform(2.6, 3.6)
+                    hgt = rng.uniform(12.0, 19.0)
+                    add_crown(S, x, y, zg + hgt - rad * 1.2, rad, rad, rad * 1.3,
+                              C(62, 78, 58) * rng.uniform(0.9, 1.08), lvl)
+                    nwood += 1
+                    continue
+                rad = rng.uniform(3.8, 7.2)
+                hgt = rng.uniform(9.5, 18.5)
+                col = mute(col, 0.1) * rng.uniform(0.92, 1.06)
             add_crown(S, x, y, zg + hgt - rad * 0.55, rad * 1.1, rad * 1.1, rad * 0.5, col, lvl)
             nwood += 1
     # maples at the frame's bottom corners, on the brink either side of the rock
     # the wooded escarpment: autumn maples and oaks down the slope, every crown kept under the sight line to the
     # first rows at its foot (10.4 degrees down), so the canopy fills the slope and never covers a row
     slope_cols = MAPLE + [C(150, 120, 60), C(120, 112, 62), C(134, 96, 56)]
-    for i in range(1400 if not drone else 0):
+    if IRR["on"] and not drone:
+        add_escarpment_irr(S, rng, cam, az)
+    for i in range(1400 if not drone and not IRR["on"] else 0):
         ang = az + rng.uniform(-27.0, 27.0)
         r = rng.uniform(55.0, 330.0)
         x = cam[0] + r * math.sin(math.radians(ang))
@@ -978,6 +1039,554 @@ def build_scene(v):
     print(f"  scene: {nb} blocks, {npine} pines, {nelm} elms, {nwood} woodlot crowns, {ntram} trams, {nterr} terrain "
           f"tris", flush=True)
     return S
+
+
+# ------------------------------------------------------------------ the --v2 option: precise architecture, a sparse life layer
+# Laurent, 22 Nov 2026: modern architecture is precise, and that is fine; what makes a picture real is the small
+# artefacts in and around the streets, the weather, the wear and the people. So under --v2 the blocks keep the canon
+# grammar with only small jitter (width +-3 % inside the kit's 15-18 m, setback +-0.6 m, clan-house floor tones,
+# a door-board and plaque beside each gable door, roof weathering), and a LIFE LAYER of plain matte marks is added
+# at the scale the camera can see them: trams in their cooperative liveries on the rails, contact-wire poles, tram
+# stops with a few people, cyclists and cargo trikes on the cycle lanes, walkers, parked bikes, gallery life (laundry
+# on few bays of few blocks, firewood, plants, braided corn), court play patches, desire paths, corn racks, squash
+# heaps, field robots, harvest crates and pickers in the clan fields, lacrosse goals on playing fields. Weather is tone
+# only: softer light, a little low mist, dew-cooled shade. Never drawn: smoke, hoods, flags, text, ceremony.
+COURT_OCT = [C(124, 102, 78), C(170, 150, 102), C(112, 118, 70), C(100, 120, 68), C(182, 166, 118), C(104, 88, 70)]
+WORN = C(158, 140, 106)
+GLASS_WARM = C(104, 92, 80)
+CLOTH = [C(58, 66, 104), C(150, 78, 52), C(124, 136, 108), C(102, 64, 84), C(180, 140, 66), C(206, 196, 172),
+         C(58, 66, 104), C(150, 78, 52), C(124, 136, 108), C(62, 62, 64)]
+HAIR = C(44, 38, 34)
+LINEN = [C(216, 210, 194), C(206, 196, 172), C(222, 220, 212), C(58, 66, 104), C(150, 78, 52), C(124, 136, 108),
+         C(180, 140, 66), C(102, 64, 84)]
+LIVERY = {"green": (C(40, 82, 56), C(40, 82, 56)), "rust": (C(150, 74, 48), C(206, 196, 170)),
+          "indigo": (C(56, 64, 100), C(206, 196, 170))}
+POLE = C(132, 104, 72)
+PLATFORM = C(190, 186, 176)
+BIKE = C(56, 56, 54)
+TRIKE_BOX = [C(196, 184, 156), C(176, 152, 110), C(52, 90, 64), C(150, 78, 52)]
+ROBOT = [C(46, 86, 60), C(110, 44, 44)]
+CRATE = C(170, 146, 108)
+SQUASH = [C(200, 124, 52), C(184, 150, 78), C(168, 104, 48)]
+CORN_GOLD = C(198, 156, 72)
+FIREWOOD = C(112, 90, 68)
+POTS = [C(96, 118, 72), C(112, 126, 80), C(150, 104, 56), C(88, 104, 66)]
+GOAL = C(196, 190, 180)
+
+
+def mute(c, k=0.28):
+    return c * (1 - k) + C(126, 108, 78) * k
+
+
+def block_zg(x0, x1, y0, bw):
+    yc = y0 + bw / 2
+    return float(np.min(terrain(np.array([x0, x1, x0, x1, (x0 + x1) / 2]), np.array([y0, y0, y0 + bw, y0 + bw, yc]))))
+
+
+def zg_at(x, y):
+    return float(terrain(np.array([x]), np.array([y]))[0])
+
+
+def court_feats(r, c, k):
+    """The play patch and the desire path of one garden court (gap north of row r, lane cell c, district k). The
+    ground shader and the life layer read the same numbers, so children stand on their worn patch."""
+    play = h01(r, c, k, 74) < 0.3
+    pu = 30.0 + 90.0 * h01(r, c, k, 75)          # along the court from the cell's west edge
+    pg = 10.0 + 10.0 * h01(r, c, k, 76)          # across, from the court's south edge
+    pa = 4.0 + 3.5 * h01(r, c, k, 78)
+    pb = 2.8 + 2.0 * h01(r, c, k, 79)
+    path = h01(r, c, k, 77) < 0.45
+    u0 = 18.0 + 40.0 * h01(r, c, k, 80)
+    u1 = 70.0 + 60.0 * h01(r, c, k, 81)
+    return play, pu, pg, pa, pb, path, u0, u1
+
+
+def court_irr(loc, cu, r, c, k, pxm):
+    """Garden court ground: east-west beds of uneven length in October tones (stalks, soil, squash, cover crop,
+    straw), a worn play patch in some courts, a worn desire path across others."""
+    gq = loc - BW
+    bed = np.floor(gq / 2.1)
+    sl = 12.0 + 26.0 * h01(bed, c, k, 71)
+    seg = np.floor((cu + 40.0 * h01(bed, c, k, 72)) / sl)
+    pal = np.stack(COURT_OCT)
+    dom = pal[np.minimum((h01(r, c, k, 70) * len(pal)).astype(int), len(pal) - 1)]   # the court's own state
+    alt = pal[np.minimum((h01(bed, seg, c, k + 73) * len(pal)).astype(int), len(pal) - 1)]
+    mix = np.where(h01(bed, seg, c, k + 69) < 0.22, 0.45, 0.0)[:, None]
+    bcol = (dom * (1 - mix) + alt * mix) * (0.93 + 0.12 * h01(bed, c, k, 68))[:, None]
+    mean = dom
+    fb = fade(2.1, pxm)[:, None]
+    col = bcol * fb + mean * (1 - fb)
+    play, pu, pg, pa, pbb, path, u0, u1 = court_feats(r, c, k)
+    e = ((cu - pu) / pa) ** 2 + ((gq - pg) / pbb) ** 2
+    col = np.where((play & (e < 1.0))[:, None], WORN[None], col)
+    t = np.clip(gq / 30.0, 0, 1)
+    du = np.abs(cu - (u0 + (u1 - u0) * t)) * 30.0 / np.hypot(30.0, u1 - u0)
+    pm = path & (du < 0.7) & (gq > 0.0) & (gq < 28.0)
+    fp = fade(1.4, pxm)[:, None]
+    col = np.where(pm[:, None], col * (1 - 0.65 * fp) + WORN[None] * 0.65 * fp, col)
+    return col
+
+
+def strip_ch(x, y, dib):
+    """Clan-field strip use per segment (orchard < 0.35, garden field < 0.62, playing field < 0.8, woodlot); under
+    --v2 the segment cuts lean a little, as real field edges do."""
+    sy = np.floor(y / 184.0)
+    sk = (h01(sy, dib, 306) - 0.5) * 0.6 if IRR["on"] else 0.0
+    seg = np.floor((x + 300.0 * h01(sy, dib, 305) + sk * (y - sy * 184.0)) / 650.0)
+    return h01(seg, sy, dib + 300)
+
+
+def pitch_local(x, y, dib):
+    """Playing fields: one 110 x 60 m field every 150 m along a two-pitch band that lies wholly in a strip."""
+    dib = np.asarray(dib, np.int64)
+    yo = np.array([YOFF.get(i, 0.0) for i in range(12)])[dib]
+    r = np.floor((y - yo) / PITCH_Y).astype(np.int64)
+    r2 = r - np.mod(r, 2)
+    fy = y - yo - r2 * PITCH_Y
+    off = 150.0 * h01(r2, dib, 408)
+    fx = np.mod(x + off, 150.0)
+    fok = ~row_in_field(r2, dib) & ~row_in_field(r2 + 1, dib)
+    return fx, fy, fok
+
+
+class Batch:
+    """Life-layer boxes grouped by colour (plain matte K_PLAIN quads)."""
+
+    def __init__(self):
+        self.q = {}
+        self.n = 0
+
+    def box(self, x0, x1, y0, y1, z0, z1, col):
+        key = tuple(int(round(float(v))) for v in col)
+        self.q.setdefault(key, []).extend(box_quads(x0, x1, y0, y1, z0, z1))
+        self.n += 1
+
+    def flush(self, S):
+        for key, qs in self.q.items():
+            S.quads(qs, C(*key), Scene.K_PLAIN)
+        self.q = {}
+
+
+def person(B, rng, x, y, zg, child=False, col=None):
+    col = col if col is not None else CLOTH[rng.randrange(len(CLOTH))] * rng.uniform(0.9, 1.06)
+    hb = rng.uniform(0.85, 1.05) if child else rng.uniform(1.33, 1.5)
+    w = 0.34 if child else 0.46
+    dx, dy = (w / 2, 0.15) if rng.random() < 0.5 else (0.15, w / 2)
+    B.box(x - dx, x + dx, y - dy, y + dy, zg, zg + hb, col)
+    hd = 0.1 if child else 0.11
+    B.box(x - hd, x + hd, y - hd, y + hd, zg + hb, zg + hb + 0.24, HAIR)
+
+
+def cyclist(B, rng, x, y, zg, trike=False):
+    if trike:      # cargo trike: a box on two front wheels, the rider behind it
+        tc = TRIKE_BOX[rng.randrange(len(TRIKE_BOX))] * rng.uniform(0.92, 1.05)
+        B.box(x, x + 1.0, y - 0.48, y + 0.48, zg + 0.3, zg + 1.15, tc)
+        B.box(x + 1.0, x + 2.3, y - 0.12, y + 0.12, zg + 0.15, zg + 0.9, BIKE)
+        rx = x + 1.7
+    else:
+        B.box(x, x + 1.75, y - 0.1, y + 0.1, zg + 0.1, zg + 0.95, BIKE)
+        rx = x + 1.0
+    col = CLOTH[rng.randrange(len(CLOTH))] * rng.uniform(0.9, 1.06)
+    B.box(rx - 0.2, rx + 0.2, y - 0.2, y + 0.2, zg + 0.85, zg + 1.55, col)
+    B.box(rx - 0.1, rx + 0.12, y - 0.1, y + 0.1, zg + 1.55, zg + 1.78, HAIR)
+
+
+def tram(B, x, y, zg, liv):
+    """A modern low-floor tram, three sections, 30 m, ON its rails: livery below and above a wide dark window band,
+    a light roof, one raised pantograph to wire height (the wire itself is below resolution)."""
+    lo, hi = LIVERY[liv]
+    for a, b in ((0.0, 9.6), (10.1, 19.9), (20.4, 30.0)):
+        x0, x1 = x + a, x + b
+        B.box(x0, x1, y - 1.32, y + 1.32, zg + 0.35, zg + 1.15, lo)
+        B.box(x0, x1, y - 1.32, y + 1.32, zg + 1.15, zg + 2.5, GLASS)
+        B.box(x0, x1, y - 1.32, y + 1.32, zg + 2.5, zg + 3.1, hi)
+        B.box(x0 + 0.3, x1 - 0.3, y - 1.2, y + 1.2, zg + 3.1, zg + 3.4, TRAM_ROOF)
+    for a in (9.6, 19.9):
+        B.box(x + a, x + a + 0.5, y - 1.1, y + 1.1, zg + 0.5, zg + 3.0, C(52, 52, 52))
+    B.box(x + 14.2, x + 15.8, y - 0.8, y + 0.8, zg + 3.4, zg + 3.56, C(72, 74, 76))
+    B.box(x + 14.92, x + 15.08, y - 0.06, y + 0.06, zg + 3.56, zg + 5.9, C(72, 74, 76))
+    B.box(x + 14.6, x + 15.4, y - 0.7, y + 0.7, zg + 5.9, zg + 6.0, C(72, 74, 76))
+
+
+def add_tree_irr(S, rng, x, y, zg, hgt, rad, col, level, bare=False):
+    """A broadleaf crown of many small lumps (an uneven outline, no balls), muted; bare trees are a sparse grey-brown
+    mass. Nothing rises above zg + hgt."""
+    hz = rad * rng.uniform(0.65, 0.95)
+    zc0 = zg + hgt - hz
+    n = rng.randint(6, 9) if bare else rng.randint(16, 22)
+    for _ in range(n):
+        rl = rad * (rng.uniform(0.16, 0.26) if bare else rng.uniform(0.17, 0.3))
+        ox = rng.uniform(-0.7, 0.7) * rad
+        oy = rng.uniform(-0.7, 0.7) * rad
+        oz = rng.uniform(-0.6, 0.45) * hz
+        cz = min(zc0 + oz, zg + hgt - rl * 0.8)
+        depth = 0.78 + 0.3 * (oz / hz + 0.6) / 1.05
+        cv = col * rng.uniform(0.88, 1.08) * min(depth, 1.06)
+        add_crown(S, x + ox, y + oy, cz, rl, rl * rng.uniform(0.85, 1.15), rl * 0.8, cv, level)
+
+
+def add_pine_irr(S, x, y, rng):
+    """V2 grove under --v2: an old white pine with its tiers pushed to one side, ragged, sometimes a tier missing,
+    a few broken heads with a bare spike; heights as canon (36-45 m for most old pines)."""
+    zg = zg_at(x, y)
+    H = rng.uniform(36.0, 45.0) if rng.random() < 0.55 else rng.uniform(24.0, 34.0)
+    base = H * rng.uniform(0.45, 0.55)
+    tw = rng.uniform(0.45, 0.7)
+    top = H + (rng.uniform(2.0, 4.0) if rng.random() < 0.1 else -1.5)
+    tris = [q for qq in box_quads(x - tw, x + tw, y - tw, y + tw, zg - 1, zg + top)
+            for q in ([qq[0], qq[1], qq[2]], [qq[0], qq[2], qq[3]])]
+    S.add(tris, TRUNK * rng.uniform(0.8, 1.0), Scene.K_PLAIN)
+    lean = rng.uniform(0, 6.283)
+    push = rng.uniform(0.4, 3.0)
+    n = rng.randint(4, 6)
+    plates = []
+    skipped = 0
+    for i in range(n):
+        if 0 < i < n - 1 and skipped < 1 and rng.random() < 0.22:
+            skipped += 1
+            continue
+        f = i / (n - 1)
+        z = zg + base + (H - base) * f
+        r = rng.uniform(4.0, 8.0) * (1.0 - 0.3 * f)
+        if i == n - 1:
+            r = rng.uniform(2.6, 5.0)
+        side = push * rng.uniform(0.3, 1.3)
+        ox = side * math.cos(lean) + rng.uniform(-1.8, 1.8)
+        oy = side * math.sin(lean) + rng.uniform(-1.8, 1.8)
+        th = rng.uniform(1.1, 2.2)
+        wob = [rng.uniform(-0.6, 0.3) for _ in range(7)]
+        plates += hexplate(x + ox, y + oy, z - th, z, r, rng.uniform(0, 6.28), wob)
+    S.add(plates, PINE * rng.uniform(0.85, 1.08), Scene.K_PLAIN)
+
+
+def add_grove_irr(S, rng):
+    """V2 grove under --v2: a broken dark under-canopy (hemlock, young pine, a few oaks) and the old pines in loose,
+    uneven groups with gaps between, never an even plantation. The clearing (r < 70 m) stays closed and unseen."""
+    und = [C(52, 66, 52), C(60, 72, 54), C(46, 58, 48), C(66, 74, 58), C(92, 84, 58)]
+    n = 0
+    for gx in np.arange(GROVE_C[0] - GROVE_R, GROVE_C[0] + GROVE_R, 9.0):
+        for gy in np.arange(GROVE_C[1] - GROVE_R, GROVE_C[1] + GROVE_R, 9.0):
+            x = gx + rng.uniform(-3.5, 3.5)
+            y = gy + rng.uniform(-3.5, 3.5)
+            rr = math.hypot(x - GROVE_C[0], y - GROVE_C[1])
+            if rr > GROVE_R - 4 or rr < 62.0 or rng.random() < 0.2:
+                continue
+            hu = rng.uniform(11.0, 20.0) - (4.0 if rr > GROVE_R - 25 else 0.0)
+            add_crown(S, x, y, zg_at(x, y) + hu - 3.0, rng.uniform(3.4, 5.0), rng.uniform(3.4, 5.0), 3.2,
+                      und[rng.randrange(len(und))] * rng.uniform(0.9, 1.06), 1)
+            n += 1
+    for gx in np.arange(GROVE_C[0] - GROVE_R, GROVE_C[0] + GROVE_R, 14.0):
+        for gy in np.arange(GROVE_C[1] - GROVE_R, GROVE_C[1] + GROVE_R, 14.0):
+            x = gx + rng.uniform(-6, 6)
+            y = gy + rng.uniform(-6, 6)
+            rr = math.hypot(x - GROVE_C[0], y - GROVE_C[1])
+            if rr > GROVE_R - 6 or rr < 70.0:
+                continue
+            grp = float(vnoise(np.array([x]), np.array([y]), 75.0, 41)[0])
+            if rng.random() > 0.1 + 0.85 * max(0.0, grp - 0.3) / 0.7:
+                continue
+            add_pine_irr(S, x, y, rng)
+            n += 1
+    return n
+
+
+def add_escarpment_irr(S, rng, cam, az):
+    """The wooded escarpment under --v2: smaller, muted crowns of many small lumps, mixed species and a few bare
+    trees; every crown still under the sight line to the first rows (10.4 degrees down)."""
+    cols = [mute(c, 0.42) for c in MAPLE] + [C(146, 120, 66), C(118, 112, 66), C(130, 98, 62), C(108, 100, 70),
+                                            C(96, 98, 64), C(124, 106, 70), C(138, 126, 74)]
+    bare = C(124, 108, 90)
+    n = 0
+    for _ in range(2600):
+        ang = az + rng.uniform(-27.0, 27.0)
+        r = rng.uniform(95.0, 330.0)        # from 95 m out: the nearest crowns no longer fill the frame foot
+        x = cam[0] + r * math.sin(math.radians(ang))
+        y = cam[1] + r * math.cos(math.radians(ang))
+        lu_here, _ = lu_at(np.array([x]), np.array([y]))
+        if lu_here[0] != SLOPEU:
+            continue
+        zg = zg_at(x, y)
+        cap = 187.6 - r * math.tan(math.radians(10.4)) - zg
+        hgt = min(rng.uniform(5.0, 12.0), cap)
+        if hgt < 1.8:
+            continue
+        rad = min(rng.uniform(1.6, 3.2), hgt * 0.45)
+        isbare = rng.random() < 0.06
+        col = bare * rng.uniform(0.9, 1.08) if isbare else cols[rng.randrange(len(cols))]
+        add_tree_irr(S, rng, x, y, zg, hgt, rad, col, 2 if r < 120 else 1, bare=isbare)
+        n += 1
+    return n
+
+
+def add_life(S, cam, az, hfov, drone, rng):
+    """Street trees, trams, poles, stops, traffic, people, gallery and court life, clan-field work (--v2 only)."""
+    B = Batch()
+    LIFE_D = 1700.0
+    PEOPLE_D = 1250.0 if drone else 1500.0
+    keys = {(b[4], b[5], b[6]) for b in BLOCKS}
+    cnt = dict(elm=0, tram=0, stop=0, people=0, cyc=0, laundry=0, items=0, field=0)
+
+    def ppl_ok(d):
+        return d < PEOPLE_D
+
+    for b in BLOCKS + GHOSTS:
+        x0, x1, y0, n, k, ri, ci = b[:7]
+        bw, gy = b[7], b[8]
+        ghost = len(b) > 9
+        ok, d = in_view(cam, az, hfov, (x0 + x1) / 2, y0 + 8, 75.0)
+        if not ok or d > 4200:
+            continue
+        cells = [ci] if x1 - x0 < 200 else [ci, ci + 1]
+        # --- street trees (south edge of each tram street), always drawn to 4.2 km as before
+        if ri % 2 == 0:
+            ys = gy + BW + 5.5
+            lvl = 1 if d < 1500 else 0
+            for xe in np.arange(x0 + 4, x1 - 2, 13.0 if not drone else 9.5):
+                xe += rng.uniform(-3.5, 3.5)
+                if rng.random() < 0.08:
+                    continue                          # a gap where an old elm came down
+                young = rng.random() < 0.15
+                zg = zg_at(xe, ys)
+                hgt = rng.uniform(6.0, 8.0) if young else rng.uniform(10.0, 13.0)
+                rad = rng.uniform(2.4, 3.0) if young else rng.uniform(3.6, 4.8)
+                if drone:
+                    col = ELM_MATTE[rng.randrange(len(ELM_MATTE))] * rng.uniform(0.94, 1.04)
+                    add_street_crown(S, xe, ys + rng.uniform(-0.6, 0.6), zg, hgt - 1.5, rad, col)
+                elif lvl == 0:
+                    add_tree(S, rng, xe, ys, zg, hgt, rad, mute(ELM[rng.randrange(len(ELM))], 0.2), 0)
+                else:
+                    add_tree_irr(S, rng, xe, ys + rng.uniform(-0.8, 0.8), zg, hgt, rad,
+                                 mute(ELM[rng.randrange(len(ELM))], 0.2), 1)
+                cnt["elm"] += 1
+        if d > LIFE_D and not (ri % 2 == 0 and d < 3000):
+            continue
+        # --- tram street north of an even row
+        if ri % 2 == 0:
+            g0 = gy + BW                               # the street's south edge
+            hl = h01(ri, k, 140)
+            liv = "green" if hl < 0.5 else ("rust" if hl < 0.75 else "indigo")
+            if rng.random() < 0.25:
+                xt = rng.uniform(x0, x1 - 30)
+                yt = g0 + (14.15 if rng.random() < 0.5 else 17.85)
+                tram(B, xt, yt, zg_at(xt + 15, yt), liv)
+                cnt["tram"] += 1
+            if d > LIFE_D:
+                continue
+            # a stop on about two cells in five, staggered platforms either side of the bed
+            stop = None
+            if h01(ri, ci // 3, k, 121) * 3 // 1 == ci % 3 and h01(ri, ci, k, 122) > 0.2:
+                xs = x0 + 20 + (x1 - x0 - 90) * h01(ri, ci, k, 123)
+                stop = (xs, xs + 70)
+                for (pa, pb_, gp0, gp1, back) in ((xs, xs + 40, 10.0, 12.6, 10.0), (xs + 30, xs + 70, 19.6, 22.2, 22.1)):
+                    zp = zg_at((pa + pb_) / 2, g0 + gp0)
+                    B.box(pa, pb_, g0 + gp0, g0 + gp1, zp - 0.5, zp + 0.3, PLATFORM)
+                    sx = pa + 8 + 18 * rng.random()
+                    B.box(sx, sx + 9, g0 + gp0 + 0.2, g0 + gp1 - 0.3, zp + 2.7, zp + 2.9, C(100, 86, 70))
+                    B.box(sx, sx + 9, g0 + back, g0 + back + 0.12, zp + 0.3, zp + 2.7, C(150, 124, 90))
+                    if ppl_ok(d):
+                        npp = rng.choice([0, 1, 1, 2, 2, 3, 3, 4, 5, 6])
+                        ctr = sx + rng.uniform(-2, 11)
+                        for _ in range(npp):
+                            px = ctr + rng.gauss(0, 2.2)
+                            py = g0 + (rng.uniform(10.2, 11.4) if gp0 < 15 else rng.uniform(20.8, 21.9))
+                            person(B, rng, px, py, zp + 0.3, child=rng.random() < 0.12)
+                            cnt["people"] += 1
+                cnt["stop"] += 1
+            # contact-wire poles every 40 m on the bed's south edge, a short arm over both tracks
+            if d < 1600:
+                ph = 40.0 * h01(ri, k, 141)
+                for xp in np.arange(x0 - ((x0 - ph) % 40.0) + 40.0, x1, 40.0):
+                    if stop and stop[0] - 2 < xp < stop[0] + 42:
+                        continue
+                    zp = zg_at(xp, g0 + 11.9)
+                    B.box(xp - 0.13, xp + 0.13, g0 + 11.77, g0 + 12.03, zp, zp + 7.0, POLE)
+                    B.box(xp - 0.08, xp + 0.08, g0 + 11.9, g0 + 18.6, zp + 6.55, zp + 6.75, POLE)
+            # cyclists and cargo trikes on the cycle lane, walkers on the paths, parked bikes at the gallery front
+            for _ in range(rng.choice([0, 0, 1, 1, 1, 2, 3])):
+                xc = rng.uniform(x0, x1 - 3)
+                cyclist(B, rng, xc, g0 + rng.choice([9.0, 11.0]), zg_at(xc, g0 + 10), trike=rng.random() < 0.28)
+                cnt["cyc"] += 1
+            if ppl_ok(d):
+                for _ in range(rng.choice([0, 0, 0, 1, 1, 2, 3])):
+                    xw = rng.uniform(x0, x1)
+                    yw = g0 + rng.choice([1.2, 1.9, 21.0, 22.6, 23.2])
+                    person(B, rng, xw, yw, zg_at(xw, yw))
+                    cnt["people"] += 1
+                    if rng.random() < 0.35:
+                        person(B, rng, xw + rng.uniform(0.6, 1.0), yw + rng.uniform(-0.3, 0.3), zg_at(xw, yw),
+                               child=rng.random() < 0.4)
+                        cnt["people"] += 1
+            if (k, ri + 1, ci) in keys:
+                for _ in range(rng.choice([0, 0, 1, 1, 2])):
+                    xb0 = rng.uniform(x0 + 5, x1 - 10)
+                    zb0 = zg_at(xb0, g0 + 27)
+                    for j in range(rng.randint(2, 6)):
+                        xx = xb0 + j * rng.uniform(0.6, 0.8)
+                        B.box(xx, xx + 0.14, g0 + 26.2, g0 + 27.9, zb0, zb0 + 1.0, BIKE)
+                        cnt["items"] += 1
+        else:
+            # --- garden court north of an odd row
+            if d > LIFE_D:
+                continue
+            g0 = gy + BW
+            for cc in cells:
+                xw = XOFF[k] + cc * CELL_X
+                play, pu, pg, pa, pbb, path, u0, u1 = court_feats(np.int64(ri), np.int64(cc), np.int64(k))
+                if bool(play):
+                    px, py = xw + float(pu), g0 + float(pg)
+                    zp = zg_at(px, py)
+                    if rng.random() < 0.4:              # a log swing frame on the worn patch
+                        fx = px + rng.uniform(-2, 1)
+                        B.box(fx, fx + 0.22, py - 0.11, py + 0.11, zp, zp + 2.3, POLE)
+                        B.box(fx + 3.0, fx + 3.22, py - 0.11, py + 0.11, zp, zp + 2.3, POLE)
+                        B.box(fx, fx + 3.22, py - 0.12, py + 0.12, zp + 2.3, zp + 2.5, POLE)
+                    if ppl_ok(d) and rng.random() < 0.65:
+                        for _ in range(rng.randint(2, 5)):
+                            person(B, rng, px + rng.gauss(0, float(pa) * 0.45), py + rng.gauss(0, float(pbb) * 0.45),
+                                   zp, child=True)
+                            cnt["people"] += 1
+                        if rng.random() < 0.6:
+                            person(B, rng, px + float(pa) + rng.uniform(0.5, 2.5), py + rng.uniform(-1, 1), zp)
+                            cnt["people"] += 1
+                if rng.random() < 0.18:                 # braided corn drying on a rack near the gallery front
+                    rx = xw + rng.uniform(20, 120)
+                    for j in range(rng.randint(1, 3)):
+                        zr = zg_at(rx, g0 + 24)
+                        B.box(rx + j * 4.5, rx + j * 4.5 + 3.6, g0 + 23.6, g0 + 24.2, zr + 0.6, zr + 2.0, CORN_GOLD)
+                        B.box(rx + j * 4.5, rx + j * 4.5 + 0.15, g0 + 23.8, g0 + 24.0, zr, zr + 2.2, POLE)
+                        B.box(rx + j * 4.5 + 3.45, rx + j * 4.5 + 3.6, g0 + 23.8, g0 + 24.0, zr, zr + 2.2, POLE)
+                        cnt["items"] += 1
+                if rng.random() < 0.1:                  # a squash heap at the end of a bed
+                    sx, sy = xw + rng.uniform(20, 120), g0 + rng.uniform(4, 20)
+                    zs = zg_at(sx, sy)
+                    B.box(sx, sx + rng.uniform(1.2, 2.2), sy, sy + rng.uniform(0.9, 1.5), zs, zs + 0.5,
+                          SQUASH[rng.randrange(len(SQUASH))])
+                    cnt["items"] += 1
+                if ppl_ok(d) and rng.random() < 0.3:    # someone working the beds
+                    sx, sy = xw + rng.uniform(15, 130), g0 + rng.uniform(4, 22)
+                    person(B, rng, sx, sy, zg_at(sx, sy))
+                    cnt["people"] += 1
+                if rng.random() < 0.05:                 # a laundry line in the court (few)
+                    lx, ly = xw + rng.uniform(20, 110), g0 + rng.uniform(5, 12)
+                    zl = zg_at(lx, ly)
+                    B.box(lx, lx + 0.12, ly - 0.06, ly + 0.06, zl, zl + 2.0, POLE)
+                    B.box(lx + 9.0, lx + 9.12, ly - 0.06, ly + 0.06, zl, zl + 2.0, POLE)
+                    xx = lx + 0.5
+                    while xx < lx + 8.4:
+                        wdt = rng.uniform(0.45, 0.95)
+                        if rng.random() < 0.75:
+                            B.box(xx, xx + wdt, ly - 0.03, ly + 0.03, zl + 1.95 - rng.uniform(0.5, 0.9), zl + 1.95,
+                                  LINEN[rng.randrange(len(LINEN))])
+                        xx += wdt + rng.uniform(0.08, 0.4)
+                    cnt["laundry"] += 1
+        # --- gallery life on the south face (decks drawn under 3.2 km; life under LIFE_D)
+        if d < LIFE_D and n > 1 and d < 3200 and not ghost:
+            laundry_block = h01(ri, ci, k, 142) < 0.15     # seed picked so the first V2 row shows one
+            lfloor = 1 + int(h01(ri, ci, k, 132) * (n - 1))
+            nbays = int((x1 - x0 - 2.2) // 6.0)
+            lb0 = int(h01(ri, ci, k, 133) * max(nbays - 3, 1))
+            lbn = 1 + int(h01(ri, ci, k, 134) * 3)
+            zb_ = block_zg(x0, x1, y0, bw)
+            for f in range(1, n):
+                zf = zb_ + GF + (f - 1) * FL
+                busy = 0.3 + 1.4 * h01(ri, ci, k, f, 130)    # each floor is a clan house with its own habits
+                for j in range(nbays):
+                    bx = x0 + 1.2 + 6.0 * j
+                    if laundry_block and f == lfloor and lb0 <= j < lb0 + lbn:
+                        xx = bx + 0.4
+                        while xx < bx + 5.4:
+                            wdt = rng.uniform(0.4, 0.9)
+                            if rng.random() < 0.8:
+                                B.box(xx, xx + wdt, y0 - 1.56, y0 - 1.5, zf + FL - 0.4 - rng.uniform(0.55, 1.0),
+                                      zf + FL - 0.4, LINEN[rng.randrange(len(LINEN))])
+                            xx += wdt + rng.uniform(0.06, 0.35)
+                        cnt["laundry"] += 1
+                        continue
+                    u = rng.random()
+                    if u < 0.05 * busy:
+                        ln = rng.uniform(1.5, 4.0)
+                        B.box(bx + 0.5, bx + 0.5 + ln, y0 - 0.6, y0 - 0.05, zf, zf + rng.uniform(1.2, 1.9),
+                              FIREWOOD * rng.uniform(0.85, 1.1))
+                        cnt["items"] += 1
+                    elif u < 0.15 * busy:
+                        if rng.random() < 0.5:     # a planter box hung on the rail, its plants over the rail top
+                            px = bx + rng.uniform(0.4, 3.6)
+                            ln = rng.uniform(0.8, 2.0)
+                            B.box(px, px + ln, y0 - 1.98, y0 - 1.8, zf + 0.75, zf + 1.1, C(128, 104, 76))
+                            B.box(px + 0.05, px + ln - 0.05, y0 - 1.96, y0 - 1.82, zf + 1.1,
+                                  zf + rng.uniform(1.35, 1.7), POTS[rng.randrange(len(POTS))])
+                        else:
+                            for _ in range(rng.randint(1, 3)):
+                                px = bx + rng.uniform(0.5, 5.2)
+                                B.box(px, px + 0.5, y0 - 1.72, y0 - 1.22, zf, zf + rng.uniform(0.6, 1.6),
+                                      POTS[rng.randrange(len(POTS))])
+                        cnt["items"] += 1
+                    elif u < 0.19 * busy:
+                        for jj in range(rng.randint(2, 4)):
+                            px = bx + 0.8 + jj * 0.45
+                            B.box(px, px + 0.18, y0 - 1.62, y0 - 1.44, zf + FL - 1.15, zf + FL - 0.35, CORN_GOLD)
+                        cnt["items"] += 1
+                    elif u < 0.22 * busy:
+                        B.box(bx + 1.0, bx + 2.7, y0 - 0.45, y0 - 0.15, zf, zf + 1.0, BIKE)
+                        cnt["items"] += 1
+                    if d < 900 and rng.random() < 0.012:
+                        person(B, rng, bx + rng.uniform(0.5, 5), y0 - rng.uniform(0.6, 1.3), zf)
+                        cnt["people"] += 1
+    # --- clan-field strips: field robots, pickers and harvest heaps, orchard crates, lacrosse goals
+    fields = set()
+    d0 = 260.0
+    for _ in range(9000):
+        dd = math.sqrt(rng.uniform(d0 * d0, LIFE_D * LIFE_D))
+        ang = math.radians(az + rng.uniform(-hfov / 2 - 3, hfov / 2 + 3))
+        x, y = cam[0] + dd * math.sin(ang), cam[1] + dd * math.cos(ang)
+        strip, ch = clan_strip_use(np.array([x]), np.array([y]))
+        if not strip[0]:
+            continue
+        ch = float(ch[0])
+        zg = zg_at(x, y)
+        u = rng.random()
+        if ch < 0.35 and u < 0.012:                       # orchard: a row of apple crates, a picker or two
+            for j in range(rng.randint(2, 5)):
+                B.box(x + j * 1.5, x + j * 1.5 + 1.2, y, y + 1.2, zg, zg + 0.8, CRATE * rng.uniform(0.9, 1.06))
+            if dd < PEOPLE_D:
+                for _ in range(rng.randint(0, 3)):
+                    person(B, rng, x + rng.uniform(-6, 10), y + rng.uniform(-4, 4), zg)
+                    cnt["people"] += 1
+            cnt["field"] += 1
+        elif 0.35 <= ch < 0.62 and u < 0.007:           # garden field: a low solar field robot (no cab, no boom)
+            rc = ROBOT[rng.randrange(len(ROBOT))]
+            B.box(x, x + 2.4, y - 0.75, y + 0.75, zg + 0.35, zg + 0.95, rc)
+            B.box(x - 0.1, x + 2.5, y - 0.85, y + 0.85, zg + 0.95, zg + 1.02, SOLAR)
+            if dd < PEOPLE_D and rng.random() < 0.6:
+                for _ in range(rng.randint(2, 4)):
+                    person(B, rng, x + rng.uniform(-8, 8), y + rng.uniform(-5, 5), zg)
+                    cnt["people"] += 1
+            cnt["field"] += 1
+        elif 0.35 <= ch < 0.62 and u < 0.017:           # a harvest heap: squash and the ash baskets beside it
+            B.box(x, x + rng.uniform(2.0, 4.0), y, y + rng.uniform(1.5, 2.5), zg, zg + rng.uniform(0.5, 0.9),
+                  SQUASH[rng.randrange(len(SQUASH))])
+            for j in range(rng.randint(0, 4)):
+                B.box(x - 1.0 - j * 0.8, x - 0.4 - j * 0.8, y, y + 0.6, zg, zg + 0.5, CRATE)
+            cnt["field"] += 1
+        elif 0.62 <= ch < 0.8:
+            fx, fy, fok = pitch_local(np.array([x]), np.array([y]), np.array([lu_at(x, y)[1]]))
+            if fok[0]:
+                yo = YOFF.get(int(lu_at(x, y)[1]), 0.0)
+                r2 = math.floor((y - yo) / PITCH_Y)
+                r2 -= r2 % 2
+                fields.add((round(x - float(fx[0]), 1), yo + r2 * PITCH_Y + 46.0))
+    for (fx0, fy0) in fields:
+        gst, gch = clan_strip_use(np.array([fx0 + 12.0, fx0 + 98.0]), np.array([fy0, fy0]))
+        if not (gst.all() and ((gch >= 0.62) & (gch < 0.8)).all()):
+            continue
+        for gxp in (fx0 + 12.0, fx0 + 98.0):
+            zg = zg_at(gxp, fy0)
+            sgn = -1.0 if gxp < fx0 + 50 else 1.0
+            B.box(min(gxp, gxp + sgn * 1.1), max(gxp, gxp + sgn * 1.1), fy0 - 0.92, fy0 + 0.92, zg, zg + 1.83, GOAL)
+        cnt["field"] += 1
+    B.flush(S)
+    print(f"  life layer: {cnt}", flush=True)
+    return cnt
 
 
 # ------------------------------------------------------------------ rasteriser (vectorised for small triangles)
@@ -1135,6 +1744,10 @@ def shade_walls(P, bp, pxm, south):
     h = P[:, 2] - zg
     timber = (TIMBER_A[None] * (1 - hv)[:, None] + TIMBER_B[None] * hv[:, None]).astype(np.float32)  # honey -> silver-grey
     timber = timber * (0.97 + 0.06 * h01((u // 9.0), bp["pid"])[:, None])
+    if IRR["on"]:     # each floor is a clan house: its own tone, and a soft drift along the wall
+        kf = np.floor((h - GF) / FL)
+        timber = timber * (0.97 + 0.06 * h01(bp["pid"], kf, 71))[:, None] * \
+            (0.975 + 0.05 * vnoise(u, bp["pid"] * 7.0, 22.0, 72))[:, None]
     base = np.where((h < GF)[:, None], STONE[None], timber)
     # window rows: one per storey
     k = np.floor((h - GF) / FL)
@@ -1147,6 +1760,9 @@ def shade_walls(P, bp, pxm, south):
         winh = stripe(u, 3.4, 1.2, 2.1) & (u > 2.0) & (u < L - 2.0)
     refl = h01(np.floor(u / 2.6), k, bp["pid"]) < 0.22
     glass = np.where(refl[:, None], GLASS_SKY[None], GLASS[None])
+    if IRR["on"]:
+        warm = h01(np.floor(u / 2.6), k, bp["pid"], 73) < 0.15
+        glass = np.where((warm & ~refl)[:, None], GLASS_WARM[None], glass)
     f_up = fade(1.1, pxm)[:, None]
     f_gf = fade(2.4, pxm)[:, None]
     up_mean = base * (1 - 0.27) + glass * 0.27
@@ -1184,12 +1800,29 @@ def shade_gable(P, bp, pxm):
     hh = (h - GF) - k * FL
     upper = (h >= GF) & (h < wh)
     winv = upper & (hh > 0.8) & (hh < 2.75)
-    winh = (np.abs(v - 8.0 + 4.6) < 0.55) | (np.abs(v - 8.0) < 0.55) | (np.abs(v - 8.0 - 4.6) < 0.55)
-    door = (h < 2.7) & (np.abs(v - 8.0) < 1.1)
-    gw = (h > 0.6) & (h < 2.6) & ((np.abs(v - 3.2) < 0.7) | (np.abs(v - 12.8) < 0.7))
+    hw = bp["bw"] / 2
+    winh = (np.abs(v - hw + 4.6) < 0.55) | (np.abs(v - hw) < 0.55) | (np.abs(v - hw - 4.6) < 0.55)
+    door = (h < 2.7) & (np.abs(v - hw) < 1.1)
+    gw = (h > 0.6) & (h < 2.6) & ((np.abs(v - hw + 4.8) < 0.7) | (np.abs(v - hw - 4.8) < 0.7))
+    sdoor = np.zeros_like(gw)
+    if IRR["on"]:
+        e = (np.abs(P[:, 0] - bp["x1"]) < np.abs(P[:, 0] - bp["x0"])).astype(np.int64)
+        lay = h01(bp["pid"], e, 82)
+        s2 = np.where(h01(bp["pid"], e, 83) < 0.5, -1.0, 1.0)
+        wide = (lay < 0.33) & (h > 0.6) & (h < 2.6) & (np.abs(v - hw - s2 * 4.6) < 1.6)
+        sdoor = (lay >= 0.33) & (lay < 0.5) & (h < 2.5) & (np.abs(v - hw - s2 * 4.8) < 0.6)
+        gw = (gw & ~((lay < 0.5) & (np.sign(v - hw) == s2))) | wide
     col = np.where((winv & winh)[:, None], GLASS[None], base)
     col = np.where(door[:, None], DOOR[None], col)
     col = np.where(gw[:, None], GLASS[None], col)
+    col = np.where(sdoor[:, None], DOOR[None], col)
+    if IRR["on"]:     # the elm-bark door-board and the small clan plaque above it, beside the door (plain)
+        sb = np.where(h01(bp["pid"], e, 81) < 0.5, -1.0, 1.0)
+        vb = v - hw - sb * 1.75
+        board = (np.abs(vb) < 0.32) & (h > 0.9) & (h < 2.0)
+        plaque = (np.abs(vb) < 0.22) & (h > 2.15) & (h < 2.55)
+        col = np.where(board[:, None], C(92, 78, 62)[None], col)
+        col = np.where(plaque[:, None], C(176, 158, 124)[None], col)
     fw = fade(1.1, pxm)[:, None]
     mean = base * 0.85 + GLASS[None] * 0.15
     col = col * fw + mean * (1 - fw)
@@ -1209,6 +1842,9 @@ def shade_roof(P, bp, pxm):
     side = P[:, 1] - yc
     tone = 0.92 + 0.16 * h01(pid, 3)
     col = SHINGLE[None] * tone[:, None] * (0.95 + 0.1 * vnoise(P[:, 0], side + pid * 31.0, 3.5, 17))[:, None]
+    if IRR["on"]:     # slow weathering across the city, the sun-side flank a shade lighter
+        wf = (0.96 + 0.08 * vnoise(P[:, 0], P[:, 1], 380.0, 91)) * np.where(side < 0, 1.03, 0.985)
+        col = col * wf[:, None]
     # lighter repair patches (0-2 per roof)
     for j in range(2):
         a = h01(pid, 20 + j)
@@ -1222,6 +1858,9 @@ def shade_roof(P, bp, pxm):
     a = 0.1 + 0.4 * h01(pid, 61)
     ln = 0.25 + 0.3 * h01(pid, 62)
     m = has & (u > a) & (u < a + ln) & (side < -1.6) & (side > -7.4)
+    if IRR["on"]:     # a second, shorter strip on some roofs
+        a2 = a + ln + 0.04 + 0.1 * h01(pid, 64)
+        m |= has & (h01(pid, 63) < 0.35) & (u > a2) & (u < a2 + 0.08 + 0.12 * h01(pid, 65)) & (side < -2.4) & (side > -7.4)
     col = np.where(m[:, None], SOLAR[None], col)
     return col
 
@@ -1299,6 +1938,8 @@ def shade_ground(P, pxm):
                 np.mean(np.stack(GARDEN), 0)[None] * 0.45
             fb = fade(2.1, pb)[:, None]
             gcol = bcol * fb + np.mean(np.stack(GARDEN), 0)[None] * (1 - fb)
+        if IRR["on"]:
+            gcol = court_irr(loc, cu, r, c, dib, pb)
         campus = (dib == 5) & (np.abs(xb - CAMPUS[0]) < 450) & (np.abs(yb - CAMPUS[1]) < 280)
         gcol = np.where(campus[:, None], LAWN[None], gcol)
         # tram street cross-section (g from the street's south edge)
@@ -1316,18 +1957,22 @@ def shade_ground(P, pxm):
         bc[:] = np.where(street[:, None], sc, gcol)
         under = loc < BW
         bc = np.where((under & inlane)[:, None], PATH[None], np.where(under[:, None], gcol, bc))
-        bc = np.where((~under & inlane & ~street)[:, None], PATH[None] * 0.5 + gcol * 0.5, bc)
+        if IRR["on"]:
+            dl = np.minimum(np.abs(cu - jit), np.minimum(np.abs(cu - CELL_X - jit), np.abs(cu + CELL_X - jit)))
+            lp = np.where((dl < 1.8)[:, None], PATH[None] * 0.94, GRASS[None] * 1.04)
+            bc = np.where((~under & inlane & ~street)[:, None], lp, bc)
+        else:
+            bc = np.where((~under & inlane & ~street)[:, None], PATH[None] * 0.5 + gcol * 0.5, bc)
         # clan-field strips between row fields: orchards, garden fields, playing fields, woodlots (150 x 92 m cells)
         ch = h01(np.floor(xb / 150.0), np.floor(yb / 92.0), dib + 300)
-        if STYLE["drone"]:
+        if STYLE["drone"] or IRR["on"]:
             # one use per strip segment (about 450-900 m long, the strip's full width), so a strip reads as an
             # orchard, a garden field, a playing field or a woodlot between row fields, never a patchwork quilt
-            seg = np.floor((xb + 300.0 * h01(np.floor(yb / 184.0), dib, 305)) / 650.0)
-            ch = h01(seg, np.floor(yb / 184.0), dib + 300)
+            ch = strip_ch(xb, yb, dib)
         orch = PARK_T * 0.6 + GARDEN[0] * 0.4
         cf = np.where((ch < 0.35)[:, None], orch[None], np.where((ch < 0.62)[:, None], gcol,
                       np.where((ch < 0.8)[:, None], LAWN[None], np.stack(WOODS)[3][None])))
-        if STYLE["drone"]:
+        if STYLE["drone"] or IRR["on"]:
             # orchards: tree rows every 6 m (dark crowns on grass); garden fields: long east-west beds; playing
             # fields: mown stripes; woodlots: broken dark canopy
             u6 = np.mod(xb, 6.0) - 3.0
@@ -1335,6 +1980,17 @@ def shade_ground(P, pxm):
             dot = (u6 * u6 + v6 * v6) < 5.0
             fo = fade(6.0, pb)[:, None]
             oc = np.where(dot[:, None], PARK_T[None] * 0.85, GRASS[None])
+            if IRR["on"]:   # orchard trees jittered, sized and gapped (replants, a dead tree taken out)
+                oi, oj = np.floor(xb / 4.5), np.floor(yb / 6.5)
+                ox = (h01(oi, oj, 401) - 0.5) * 1.4
+                oy = (h01(oi, oj, 402) - 0.5) * 1.0
+                orr = 1.9 * (0.65 + 0.5 * h01(oi, oj, 403))
+                u6 = xb - oi * 4.5 - 2.25 - ox * 0.5
+                v6 = yb - oj * 6.5 - 3.25 - oy
+                dot = ((u6 * u6 + v6 * v6) < orr * orr) & (h01(oi, oj, 404) > 0.09)
+                otone = (0.85 + 0.25 * h01(oi, oj, 405))[:, None]
+                oc = np.where(dot[:, None], PARK_T[None] * 0.85 * otone,
+                              GRASS[None] * (0.95 + 0.08 * vnoise(xb, yb, 20.0, 406))[:, None])
             oc = oc * fo + orch[None] * (1 - fo)
             gb = h01(np.floor(yb / 3.2), np.floor(xb / 60.0), dib + 310)
             gf = np.stack(GARDEN)[np.minimum((gb * len(GARDEN)).astype(int), len(GARDEN) - 1)] * 0.5 + \
@@ -1344,6 +2000,14 @@ def shade_ground(P, pxm):
             ms = np.where(stripe(xb, 24.0, 0.0, 12.0)[:, None], LAWN[None] * 1.06, LAWN[None] * 0.94)
             fm = fade(12.0, pb)[:, None]
             ms = ms * fm + LAWN[None] * (1 - fm)
+            if IRR["on"]:   # 110 x 60 m pitches with worn goal creases, rough grass around them
+                pfx, pfy, pok = pitch_local(xb, yb, dib)
+                inp = pok & (pfx < 110.0) & (pfy > 16.0) & (pfy < 76.0)
+                rough = (GRASS * 0.7 + PARK * 0.3)[None] * (0.93 + 0.1 * vnoise(xb, yb, 14.0, 407))[:, None]
+                ms = np.where(inp[:, None], ms, rough)
+                crease = inp & ((((pfx - 12.0) ** 2 + (pfy - 46.0) ** 2) < 9.0) |
+                                (((pfx - 98.0) ** 2 + (pfy - 46.0) ** 2) < 9.0))
+                ms = np.where(crease[:, None], WORN[None], ms)
             wn = vnoise(xb, yb, 4.0, 330) * 0.7 + vnoise(xb, yb, 1.5, 331) * 0.3
             wl = WOODS[3][None] * (1 - wn)[:, None] + (WOODS[0] * 0.8 + WOODS[1] * 0.2)[None] * wn[:, None]
             fw = fade(4.0, pb)[:, None]
@@ -1352,6 +2016,10 @@ def shade_ground(P, pxm):
                           np.where((ch < 0.8)[:, None], ms, wl)))
         bc = np.where((~infield)[:, None], cf, bc)
         col[b] = bc
+    if IRR["on"]:     # slow tonal drift over all land (wear, damp, mowing), never on water, plazas or ballast
+        lf = 0.95 + 0.07 * vnoise(x, y, 85.0, 701) + 0.05 * vnoise(x, y, 330.0, 702) - 0.01
+        keep = (lu != WATER) & (lu != OPEN) & (lu != TRACK) & (lu != CREEKU)
+        col = np.where(keep[:, None], col * lf[:, None], col)
     return col
 
 
@@ -1400,7 +2068,7 @@ def render(view, out_path, ss=2, scale=1.0):
     fine = shadow_map(T, cam.C * np.array([1, 1, 0]) + fwd * fd + np.array([0, 0, 140.0]), fh, 8192, s)
     coarse = shadow_map(T, cam.C * np.array([1, 1, 0]) + fwd * 9000 + np.array([0, 0, 130.0]), 11000.0, 8192, s)
     print(f"  shadow pass {time.time() - t0:.1f}s", flush=True)
-    keys = ["x0", "x1", "y0", "yc", "zg", "n", "wh", "hv", "gal", "R", "zc"]
+    keys = ["x0", "x1", "y0", "yc", "zg", "n", "wh", "hv", "gal", "R", "zc", "bw"]
     BP = {k_: np.array([b[k_] for b in BPAR], np.float64) for k_ in keys}
     BP["gal"] = BP["gal"].astype(bool)
     BP["pid"] = np.arange(len(BPAR), dtype=np.float64)
@@ -1479,6 +2147,19 @@ def render(view, out_path, ss=2, scale=1.0):
             lit = np.where(in_f, lit_f, lit_c)
             amb = 0.50 + 0.10 * nrm[:, 2]
             shade = amb + 0.62 * lam * lit
+            if IRR["on"]:     # softer morning light; dew-cooled grass and beds in the shade
+                shade = 0.54 + 0.10 * nrm[:, 2] + 0.56 * lam * lit
+                dew = (kind == Scene.K_GROUND) & (base[:, 1] > base[:, 0] * 0.95) & (lit < 0.5) & (dist < 4000)
+                base[dew] = base[dew] * 0.9 + C(150, 160, 166)[None] * 0.1
+                if view.get("kind") != "drone":
+                    mcr = kind == Scene.K_CROWN
+                    shade = np.where(mcr, 0.76 + 0.24 * lam * lit, shade)
+                    if mcr.any():   # a soft leaf-cluster tone on the crowns (tonal, matte)
+                        qx = Pw[mcr, 0] + 0.7 * Pw[mcr, 2]
+                        qy = Pw[mcr, 1] - 0.5 * Pw[mcr, 2]
+                        dap = 0.5 * vnoise(qx, qy, 0.3, 511) + 0.5 * vnoise(qx, qy, 1.1, 512)
+                        amp = fade(0.3, pxm[mcr], lo=2.0, span=3.0)
+                        base[mcr] = base[mcr] * (1.0 + 0.22 * amp * (dap - 0.5))[:, None]
             if view.get("kind") == "drone":
                 mc2 = kind == Scene.K_CROWN       # matte street crowns: flat light, little modelling
                 shade = np.where(mc2, 0.74 + 0.30 * lam * lit, shade)
@@ -1487,6 +2168,9 @@ def render(view, out_path, ss=2, scale=1.0):
             wl = (kind == Scene.K_GROUND) & (np.abs(Pw[:, 2] - Z_LAKE) < 0.05)
             c = np.where(wl[:, None], LAKE[None] * 1.02, c)
             f = (1 - np.exp(-dist / view["haze"])).astype(np.float32)[:, None]
+            if IRR["on"]:     # a little low mist: low ground (lake, shore, creek) a touch hazier
+                mist = 1.0 + 0.5 * np.exp(-np.maximum(Pw[:, 2] - Z_LAKE, 0.0) / 14.0)
+                f = (1 - np.exp(-dist * mist / view["haze"])).astype(np.float32)[:, None]
             c = c * (1 - f) + hz[None] * f
             out[hit] = c
         sk = ~hit
@@ -1516,12 +2200,19 @@ def main():
     ap.add_argument("--scale", type=float, default=1.0)
     ap.add_argument("--out", default=HERE)
     ap.add_argument("--suffix", default="")
+    ap.add_argument("--v2", action="store_true", help="precise architecture with small jitter plus the life layer; "
+                    "writes *_v2.png unless --suffix is given")
     ap.add_argument("--drone", default="", help="override the drone camera: x,y,az,pitch,hfov (tuning only)")
     a = ap.parse_args()
     if a.drone:
         x, y, az, pt, hf = [float(t) for t in a.drone.split(",")]
         z = float(terrain(np.array([x]), np.array([y]))[0]) + DRONE_AGL
         VIEWS["drone_length"].update(pos=(x, y, z), az=az, pitch=pt, hfov=hf)
+    if a.v2:
+        IRR["on"] = True
+        if not a.suffix:
+            a.suffix = "_v2"
+    BLOCKS[:] = make_blocks()
     print(f"{len(BLOCKS)} blocks in the city", flush=True)
     for name in a.views:
         BPAR.clear()

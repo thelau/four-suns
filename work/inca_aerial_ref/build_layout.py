@@ -63,7 +63,9 @@ Views (3840 x 2160):
   aerial    qosqo_valley_aerial.png    the job's camera (above)
   facades   qosqo_tower_facades.png    facade-grammar study of Rimaqpampa from a contour-row roof (optional 2nd ref)
 
-Usage: python build_layout.py [aerial] [facades] [--ss 2] [--out DIR] [--scale 1.0]   (default: aerial only)
+Usage: python build_layout.py [aerial] [facades] [--ss 2] [--out DIR] [--scale 1.0] [--v2]   (default: aerial only)
+  --v2 writes qosqo_valley_aerial_v2.png / qosqo_tower_facades_v2.png: the same layout with small controlled irregularity
+  and a sparse life layer (see README "v2"); without it the v1 files come out unchanged.
 Needs numpy and Pillow only.
 """
 import argparse
@@ -76,6 +78,13 @@ import numpy as np
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+# --v2 (22 Nov 2026): the same layout with small controlled irregularity (a few percent on non-canon widths and tones,
+# never wobbly geometry), three fixes (a less smooth Saqsaywaman hill, less dune-like slopes, a faint window rhythm on
+# the aerial towers) and a sparse LIFE LAYER of plain matte marks (people specks, trams, valley-train cars, coaches,
+# cargo trikes, katu stalls under cloth, laundry, roof furniture, terrace paths, camelid herds, thin cloud shadow).
+# Every v2 draw comes from JR, so the v1 layout (rng) stays the same underneath; without --v2 the output is unchanged.
+V2 = False
+JR = random.Random(0)
 
 # ------------------------------------------------------------------ valley frame
 AX = np.array([math.sin(math.radians(120.0)), math.cos(math.radians(120.0))])
@@ -171,6 +180,13 @@ def vnoise(x, y):
     j1 = (j0 + 1) & 1023
     v = (_NG[j0, i0] * (1 - fx) + _NG[j0, i1] * fx) * (1 - fy) + (_NG[j1, i0] * (1 - fx) + _NG[j1, i1] * fx) * fy
     return 2 * v - 1
+
+
+def cellv(i, j):
+    """a hash in [0, 1) per integer cell (i, j); the index map is a bijection mod 1024"""
+    i = np.asarray(i).astype(np.int64)
+    j = np.asarray(j).astype(np.int64)
+    return _NG[(13 * i + 7 * j + 5) & 1023, (4 * i + 11 * j + 977) & 1023]
 
 
 def fbm(x, y, octaves=3):
@@ -272,8 +288,25 @@ def zf(a, b):
         Hr = np.maximum(Habs - fl, 150.0)
         zs = Hr * np.tanh(up / (Hr / 0.70))
         ramp = S(up / 350)
-        zs = zs + Hr * 0.10 * np.sin(2 * np.pi * a / 1700 + up / 1300 + ph) * ramp
-        zs = zs + Hr * 0.06 * np.sin(2 * np.pi * a / 640 + up / 700 + 2 * ph) * ramp * S((up - 300) / 600)
+        if V2:
+            # spurs whose amplitude and phase wander (not parallel dune crests), gullies down the fall line and some
+            # mid-scale relief; the foot line, the 35 deg foot and the rim heights stay as v1
+            z1_ = zs + Hr * 0.10 * np.sin(2 * np.pi * a / 1700 + up / 1300 + ph) * ramp
+            z1_ = z1_ + Hr * 0.06 * np.sin(2 * np.pi * a / 640 + up / 700 + 2 * ph) * ramp * S((up - 300) / 600)
+            wob = 1.3 * vnoise(a / 2600 + ph, up / 2600 + 4.0)
+            amp = 0.75 + 0.35 * vnoise(a / 2100 + 7 + ph, up / 1800)
+            zs = zs + Hr * 0.10 * amp * np.sin(2 * np.pi * a / 1700 + up / 1300 + ph + wob) * ramp
+            zs = zs + Hr * 0.05 * np.sin(2 * np.pi * a / 640 + up / 700 + 2 * ph + 1.7 * wob) * ramp * S((up - 300) / 600)
+            gul = (1 - np.abs(vnoise(a / 240 + 31 * side, up / 1500 + 2.0))) ** 5
+            zs = zs - Hr * 0.04 * gul * S((up - 40) / 300)
+            zs = zs + Hr * 0.018 * fbm(a / 330 + 13 + ph, up / 330, 2) * ramp
+            rill = (1 - np.abs(vnoise(a / 95 + 57 * side, up / 520 + 6.0))) ** 4
+            zs = zs - 9.0 * rill * S((up - 60) / 200)
+            zs = zs + 5.0 * fbm(a / 120 + 21 + ph, up / 120 - 4, 2) * ramp
+            zs = z1_ + (zs - z1_) * S((up - 40) / 120)
+        else:
+            zs = zs + Hr * 0.10 * np.sin(2 * np.pi * a / 1700 + up / 1300 + ph) * ramp
+            zs = zs + Hr * 0.06 * np.sin(2 * np.pi * a / 640 + up / 700 + 2 * ph) * ramp * S((up - 300) / 600)
         zs = zs + Hr * 0.09 * fbm(a / 1100 + ph, up / 1100, 3) * ramp
         zs = zs + 260 * fbm(a / 4000 + ph, up / 4000, 2) * S((up - 1800) / 1800)
         zs = zs + 420 * S((up - 3500) / 6000)
@@ -281,6 +314,10 @@ def zf(a, b):
     # Saqsaywaman hill
     hm = hill_mask(a, b) * (1 - S((b - 1400) / 600))
     z = np.maximum(z, fl + hm * (hill_profile(a) - fl))
+    if V2:
+        # the knob behind the walls: low swells and hollows of a few metres (the summit stays at about 302)
+        knob = hm * S((a + 690) / 60) * S((hm - 0.15) / 0.2) * S((hm * (hill_profile(a) - fl) - 8) / 15)
+        z = z + knob * (4.5 * fbm(a / 150 + 3.3, b / 150 + 1.1, 3) + 3.0 * vnoise(a / 420, b / 420 + 8))
     # the Defence House spur, a low ridge reaching out from the south slope
     sp = 35 * np.exp(-((a - DEF_A) / 230) ** 2) * S((foot_right(a) + 350 - b) / 300)
     z = np.maximum(z, fl + sp)
@@ -349,6 +386,31 @@ HALL_ROOF = (186, 182, 170)
 SKY_TOP = (112, 152, 204)
 HAZE = (212, 220, 228)
 
+# v2 tones: native trees (aliso dark green, molle bright, q'olle grey-olive, queñua dark brown-olive); ichu straw;
+# June terrace fields (green irrigated plots, harvested stubble, fallow); roof beds; life-layer cloth and animals
+TREE_V2 = ((66, 90, 52), (80, 104, 58), (88, 110, 60), (86, 98, 70), (92, 102, 76), (60, 80, 50), (74, 82, 56))
+TAWNY_V2 = (176, 158, 116)
+TAWNY2_V2 = (146, 134, 102)
+ICHU_GREY = (150, 146, 118)
+SHRUB = (112, 118, 82)
+OUTCROP = (142, 136, 126)
+DIORITE = (168, 164, 156)
+FIELD_V2 = ((124, 146, 84), (114, 138, 78), (172, 160, 110), (154, 140, 104), (140, 150, 92), (182, 168, 118),
+            (132, 146, 88))
+BEDS_V2 = ((118, 146, 86), (110, 140, 80), (126, 148, 90), (120, 140, 88))
+PATH_C = (178, 170, 152)
+CLOTH = ((150, 58, 50), (62, 70, 104), (196, 160, 86), (226, 220, 204), (98, 112, 74), (120, 66, 62), (70, 64, 60),
+         (176, 98, 66))
+MARKET_CLOTH = ((226, 218, 200), (214, 204, 182), (198, 186, 160), (222, 214, 196), (150, 74, 60), (84, 88, 112),
+                (176, 140, 90), (220, 212, 192))
+CAMELID = ((128, 96, 66), (214, 204, 186), (70, 58, 48), (160, 128, 92), (196, 182, 160))
+TRIKE = ((150, 60, 48), (70, 110, 70), (190, 150, 80), (50, 60, 90), (220, 214, 200))
+COACH = (226, 224, 216)
+CAR_BODY = (224, 220, 210)
+CAR_GLASS = (92, 96, 100)
+HAIR = (44, 38, 34)
+LEGS = (66, 62, 60)
+
 SUN_AZ, SUN_EL = 321.0, 43.0
 
 
@@ -383,7 +445,17 @@ class Scene:
         self.box(x, y, ux, uy, l, w, z0, z1, col, top, faces)
 
     def tree(self, x, y, z, r, rz=None, col=None):
-        self.octs.append((x, y, z, r, rz or r * 0.9, col or random.choice(TREE_C)))
+        if V2:
+            k = JR.uniform(0.82, 1.2)
+            r2 = r * k
+            rz2 = (rz or r * 0.9) * k * JR.uniform(0.85, 1.15)
+            c = shade_col(col or JR.choice(TREE_V2), JR.uniform(0.94, 1.06))
+            self.octs.append((x, y, z + (rz2 - (rz or r * 0.9)) * 0.6, r2, rz2, c, JR.uniform(0, 6.2832)))
+            return
+        self.octs.append((x, y, z, r, rz or r * 0.9, col or random.choice(TREE_C), 0.2))
+
+    def rock(self, x, y, z, r, rz, col):
+        self.octs.append((x, y, z, r, rz, col, JR.uniform(0, 6.2832)))
 
     def quad(self, p0, p1, p2, p3, col, closed=False):
         self.quads.append((p0, p1, p2, p3, col, closed))
@@ -424,14 +496,15 @@ class Scene:
         if self.octs:
             O = np.array([o[:5] for o in self.octs], float)
             OC = np.array([o[5] for o in self.octs], float)
+            ROT = np.array([o[6] for o in self.octs], float)
             cx, cy, cz, r, rz = [O[:, i] for i in range(5)]
             c = np.stack([cx, cy, cz], 1)
             top = np.stack([cx, cy, cz + rz], 1)
             bot = np.stack([cx, cy, cz - rz * 0.8], 1)
-            up = [np.stack([cx + 0.95 * r * math.cos(t), cy + 0.95 * r * math.sin(t), cz + 0.35 * rz], 1)
-                  for t in (0.2 + 2 * np.pi * k / 5 for k in range(5))]
-            lo = [np.stack([cx + 0.9 * r * math.cos(t), cy + 0.9 * r * math.sin(t), cz - 0.35 * rz], 1)
-                  for t in (0.2 + np.pi / 5 + 2 * np.pi * k / 5 for k in range(5))]
+            up = [np.stack([cx + 0.95 * r * np.cos(t + ROT), cy + 0.95 * r * np.sin(t + ROT), cz + 0.35 * rz], 1)
+                  for t in (2 * np.pi * k / 5 for k in range(5))]
+            lo = [np.stack([cx + 0.9 * r * np.cos(t + ROT), cy + 0.9 * r * np.sin(t + ROT), cz - 0.35 * rz], 1)
+                  for t in (np.pi / 5 + 2 * np.pi * k / 5 for k in range(5))]
             tris = []
             for k in range(5):
                 k1 = (k + 1) % 5
@@ -595,15 +668,124 @@ def add_saqsaywaman(S_, rng):
         z = tz(a, b)
         if z - float(floor_z(np.array([a]))[0]) < 6:
             continue
+        grove = float(fbm(a / 230 + 6, b / 230 - 3, 2)) if V2 else 1.0
+        keep = grove > -0.3 or JR.random() < 0.2
         for _k in range(rng.randint(1, 4)):
             aa, bbb = a + rng.gauss(0, 9), b + rng.gauss(0, 9)
             x, y = ab2xy(aa, bbb)
             r = rng.uniform(3.0, 5.0)
-            S_.tree(x, y, tz(aa, bbb) + r * 0.9, r)
+            if keep:
+                S_.tree(x, y, tz(aa, bbb) + r * 0.9, r)
+        if V2 and keep and grove > 0.1:
+            for _k in range(JR.randint(2, 5)):        # groves thicken in the hollows
+                aa, bbb = a + JR.gauss(0, 14), b + JR.gauss(0, 14)
+                x, y = ab2xy(aa, bbb)
+                r = JR.uniform(2.6, 5.4)
+                S_.tree(x, y, tz(aa, bbb) + r * 0.9, r)
+    if V2:
+        # grey diorite outcrops on the knob (the polished rock behind the walls): clusters of low rounded boulders,
+        # matching the outcrop tone patches in terrain_colour_v2
+        for _ in range(500):
+            a = JR.uniform(-690, -120)
+            b = JR.uniform(260, 1300)
+            if hill_mask(a, b) < 0.4 or float(fbm(a / 70 + 4, b / 70 + 2, 2)) < 0.52:
+                continue
+            for _k in range(JR.randint(1, 3)):
+                aa, bbb = a + JR.gauss(0, 5), b + JR.gauss(0, 5)
+                x, y = ab2xy(aa, bbb)
+                r = JR.uniform(2.2, 4.5)
+                S_.rock(x, y, tz(aa, bbb) - r * 0.05, r, r * JR.uniform(0.32, 0.48),
+                        shade_col((150, 146, 140), JR.uniform(0.94, 1.04)))
 
 
 def shade_col(c, k):
     return tuple(max(0, min(255, int(round(v * k)))) for v in c)
+
+
+# ------------------------------------------------------------------ v2 helpers: roofs and life-layer marks
+def roof_bed(S_, cx, cy, ux, uy, l, w, z, furniture=True):
+    """v2 roof: trimmed planted beds inside a clean pale margin in one of a few kept-up layouts (one bed, two beds
+    with a paved path between, a bed and a paved terrace under a bronze shade plate, planters on a paved roof), with
+    sparse roof furniture (a short line of laundry)"""
+    vx, vy = -uy, ux
+    m = JR.uniform(1.4, 3.0)
+    L, Wd = l - 2 * m, w - 2 * m
+    if L < 3 or Wd < 3:
+        return
+    bed = shade_col(JR.choice(BEDS_V2), JR.uniform(0.95, 1.05))
+    along_u = L >= Wd
+    Lm, Wm = (L, Wd) if along_u else (Wd, L)
+    mode = JR.random()
+    beds = []          # (offset along the long axis, length) of beds covering the full short width
+    if mode < 0.42:
+        beds = [(0.0, Lm)]
+    elif mode < 0.68 and Lm > 10:
+        p = JR.uniform(1.2, 2.2)
+        s = JR.uniform(-Lm / 5, Lm / 5)
+        beds = [((-Lm / 2 + s - p / 2) / 2, s - p / 2 + Lm / 2), ((s + p / 2 + Lm / 2) / 2, Lm / 2 - s - p / 2)]
+    elif mode < 0.86 and Lm > 12:
+        f = JR.uniform(0.5, 0.72)
+        sg = JR.choice((-1, 1))
+        beds = [(sg * (Lm / 2 - f * Lm / 2), f * Lm)]
+        # a flat matte bronze shade plate on two posts over the paved end
+        po = -sg * (Lm / 2 - (1 - f) * Lm / 2)
+        pl, pw = min(5.0, (1 - f) * Lm - 1.0), min(3.5, Wm - 1.0)
+        if pl > 1.5:
+            ox_, oy_ = (ux * po, uy * po) if along_u else (vx * po, vy * po)
+            S_.box(cx + ox_, cy + oy_, ux, uy, pl if along_u else pw, pw if along_u else pl, z + 2.3, z + 2.45, BRONZE)
+    else:
+        n = JR.randint(2, 5)
+        for k in range(n):
+            o = -Lm / 2 + (k + 0.5) * Lm / n + JR.uniform(-0.3, 0.3) * Lm / n
+            pl_, pw_ = JR.uniform(1.0, 2.4), min(JR.uniform(1.6, 4.0), Wm - 1)
+            ow = JR.uniform(-(Wm - 1 - pw_) / 2, (Wm - 1 - pw_) / 2) if Wm - 1 > pw_ else 0.0
+            ox_, oy_ = (ux * o + vx * ow, uy * o + vy * ow) if along_u else (vx * o + ux * ow, vy * o + uy * ow)
+            S_.box(cx + ox_, cy + oy_, ux, uy, pl_ if along_u else pw_, pw_ if along_u else pl_, z, z + 0.6, bed)
+    for (o, ln) in beds:
+        if ln < 1.0:
+            continue
+        ox_, oy_ = (ux * o, uy * o) if along_u else (vx * o, vy * o)
+        S_.box(cx + ox_, cy + oy_, ux, uy, ln if along_u else Wm, Wm if along_u else ln, z, z + 0.5, bed)
+    if furniture and JR.random() < 0.10:
+        laundry(S_, cx + vx * (Wd / 2 - 0.6), cy + vy * (Wd / 2 - 0.6), ux, uy, min(L * 0.6, 8.0), z)
+
+
+def laundry(S_, x, y, tx, ty, span, z):
+    """a short line of hanging cloth: small matte quads in plain cloth tones"""
+    n = max(2, int(span / 1.3))
+    for k in range(n):
+        if JR.random() < 0.25:
+            continue
+        o = -span / 2 + (k + 0.5) * span / n
+        hw = JR.uniform(0.3, 0.55)
+        hh = JR.uniform(0.6, 1.1)
+        px, py = x + tx * o, y + ty * o
+        col = JR.choice(CLOTH)
+        S_.quad((px - tx * hw, py - ty * hw, z + 1.8 - hh), (px + tx * hw, py + ty * hw, z + 1.8 - hh),
+                (px + tx * hw, py + ty * hw, z + 1.8), (px - tx * hw, py - ty * hw, z + 1.8), col)
+
+
+def person(S_, x, y, z, fine=False):
+    """a person as a plain matte mark: a speck far away, a three-block figure when the camera is close"""
+    c = JR.choice(CLOTH)
+    if not fine:
+        S_.box(x, y, 1.0, 0.0, 0.55, 0.5, z, z + 1.7, c)
+        return
+    th = JR.uniform(0, 6.2832)
+    ux, uy = math.cos(th), math.sin(th)
+    S_.box(x, y, ux, uy, 0.34, 0.28, z, z + 0.82, LEGS if JR.random() < 0.7 else c)
+    S_.box(x, y, ux, uy, 0.5, 0.32, z + 0.82, z + 1.45, c)
+    S_.box(x, y, ux, uy, 0.24, 0.24, z + 1.45, z + 1.7, HAIR)
+
+
+def crowd(S_, a, b, n, spread, fine=False, zfun=None):
+    """n people round (a, b) in a few uneven knots (never a grid)"""
+    knots = [(a + JR.gauss(0, spread), b + JR.gauss(0, spread), JR.uniform(1.5, 6.0)) for _ in range(max(1, n // 6))]
+    for _ in range(n):
+        ka, kb, ks = JR.choice(knots)
+        pa, pb = ka + JR.gauss(0, ks), kb + JR.gauss(0, ks)
+        x, y = ab2xy(pa, pb)
+        person(S_, x, y, (zfun or tz)(pa, pb), fine)
 
 
 # ------------------------------------------------------------------ the puma core
@@ -627,10 +809,11 @@ def core_excluded(a, b):
 CORE_TONES = ((190, 184, 172), (184, 180, 172), (196, 188, 174), (188, 180, 170), (180, 176, 168), (194, 186, 176))
 
 
-def add_kancha(S_, rng, ca, cb, l_, w_, z0, zbase, tone):
+def add_kancha(S_, rng, ca, cb, l_, w_, z0, zbase, tone, test=None):
     """one kancha: ranges 9-11 deep round an open court (sometimes open on one side to a garden), two storeys"""
     dep = rng.choice((9.0, 10.0, 11.0))
-    if l_ < 2 * dep + 8 or w_ < 2 * dep + 8:
+    tl_, tw_ = test or (l_, w_)          # v2: decide on the v1 size so the rng stream is the v1 stream
+    if tl_ < 2 * dep + 8 or tw_ < 2 * dep + 8:
         h = rng.choice((6.6, 7.4))
         S_.box_ab(ca, cb, 1, 0, l_, w_, z0, zbase + h, tone, top=CORE_ROOF)
         S_.box_ab(ca, cb, 1, 0, l_ - 3, w_ - 3, zbase + h, zbase + h + 0.5, BED)
@@ -644,7 +827,11 @@ def add_kancha(S_, rng, ca, cb, l_, w_, z0, zbase, tone):
     for (oa, ob, ll, ww) in sides:
         hh = rng.choice((6.6, 7.0, 7.4, 8.0))
         S_.box_ab(ca + oa, cb + ob, 1, 0, ll, ww, z0, zbase + hh, tone, top=CORE_ROOF)
-        if ll > 10 and ww > 7:
+        if ll > 10 and ww > 7 and V2:
+            if roofmode < 0.80:
+                xx, yy = ab2xy(ca + oa, cb + ob)
+                roof_bed(S_, xx, yy, *xy_dir(1, 0), ll, ww, zbase + hh)
+        elif ll > 10 and ww > 7:
             if roofmode < 0.55:
                 S_.box_ab(ca + oa, cb + ob, 1, 0, ll - 3.0, ww - 3.0, zbase + hh, zbase + hh + 0.5, BED)
             elif roofmode < 0.80:
@@ -652,7 +839,10 @@ def add_kancha(S_, rng, ca, cb, l_, w_, z0, zbase, tone):
         S_.gfa += ll * ww * 2
     ci = [(ca - l_ / 2 + dep, cb - w_ / 2 + dep), (ca + l_ / 2 - dep, cb - w_ / 2 + dep),
           (ca + l_ / 2 - dep, cb + w_ / 2 - dep), (ca - l_ / 2 + dep, cb + w_ / 2 - dep)]
-    S_.quad(*[(*ab2xy(qa, qb), zbase + 0.15) for (qa, qb) in ci], col=COURT_PAVE if rng.random() < 0.65 else GARDEN)
+    ccol = COURT_PAVE if rng.random() < 0.65 else GARDEN
+    if V2:
+        ccol = shade_col(ccol, JR.uniform(0.96, 1.04))
+    S_.quad(*[(*ab2xy(qa, qb), zbase + 0.15) for (qa, qb) in ci], col=ccol)
     for _k in range(rng.choice((0, 1, 1, 2))):
         x, y = ab2xy(ca + rng.uniform(-l_ / 5, l_ / 5), cb + rng.uniform(-w_ / 5, w_ / 5))
         r = rng.uniform(3.0, 4.2)
@@ -678,8 +868,15 @@ def add_core(S_, rng, cam_xy):
                 z0 = min(zs) - 0.6
                 zbase = sum(zs) / 4
                 tone = shade_col(rng.choice(CORE_TONES), 1.0 + rng.uniform(-0.03, 0.03))
+                la0c, lb0c = la, lb
+                if V2:      # lane widths vary by a metre or two: blocks shrink up to 3 % and sit off centre
+                    ja, jb = la * JR.uniform(0, 0.03), lb * JR.uniform(0, 0.03)
+                    am += JR.uniform(-ja / 2, ja / 2)
+                    bm += JR.uniform(-jb / 2, jb / 2)
+                    la -= ja
+                    lb -= jb
                 kind = rng.random()
-                if kind < 0.10 and la > 40:
+                if kind < 0.10 and la0c > 40:
                     # a long kallanka hall with a planted roof
                     h = rng.choice((7.4, 8.0))
                     S_.box_ab(am, bm, 1, 0, la, min(lb, 26.0), z0, zbase + h, tone, top=CORE_ROOF)
@@ -687,16 +884,16 @@ def add_core(S_, rng, cam_xy):
                     S_.gfa += la * min(lb, 26.0) * 2
                 else:
                     parts = []
-                    if la > 80 and kind < 0.45:
-                        parts.append((a + la / 4, bm, la / 2 - 1, lb))
-                        parts.append((a + 3 * la / 4, bm, la / 2 - 1, lb))
-                    elif lb > 90 and kind < 0.65:
-                        parts.append((am, b + lb / 4, la, lb / 2 - 1))
-                        parts.append((am, b + 3 * lb / 4, la, lb / 2 - 1))
+                    if la0c > 80 and kind < 0.45:
+                        parts.append((a + la / 4, bm, la / 2 - 1, lb, (la0c / 2 - 1, lb0c)))
+                        parts.append((a + 3 * la / 4, bm, la / 2 - 1, lb, (la0c / 2 - 1, lb0c)))
+                    elif lb0c > 90 and kind < 0.65:
+                        parts.append((am, b + lb / 4, la, lb / 2 - 1, (la0c, lb0c / 2 - 1)))
+                        parts.append((am, b + 3 * lb / 4, la, lb / 2 - 1, (la0c, lb0c / 2 - 1)))
                     else:
-                        parts.append((am, bm, la, lb))
-                    for (ca, cb, l_, w_) in parts:
-                        add_kancha(S_, rng, ca, cb, l_, w_, z0, zbase, tone)
+                        parts.append((am, bm, la, lb, (la0c, lb0c)))
+                    for (ca, cb, l_, w_, t0_) in parts:
+                        add_kancha(S_, rng, ca, cb, l_, w_, z0, zbase, tone, test=t0_)
             b += pb
         a += pa
     # paving under the core lanes is the terrain floor colour (PAVE); plazas and the Saphy channel
@@ -824,6 +1021,22 @@ def add_avenue(S_, rng, s_far=S_END):
     for (sv, sg) in ((28.0, -1), (800, 1), (2000, -1), (3400, 1), (5000, -1), (6900, 1)):
         z = tz(*grid2ab(sv, sg * 6.5))
         gbox(S_, sv, sg * 6.5, 30.0, 2.6, z + 0.35, z + 3.6, TRAM)
+    if V2:
+        for (sv, sg) in ((1350.0, -1), (4300.0, 1), (8800.0, -1), (11200.0, 1)):
+            z = tz(*grid2ab(sv, sg * 6.5))
+            gbox(S_, sv, sg * 6.5, 30.0, 2.6, z + 0.35, z + 3.6, TRAM)
+        # people: a knot on the island platform by the waiting tram's doors, more in the forecourt, few along the avenue
+        zp = tz(*grid2ab(40.0, 0.0)) + 0.35
+        for _ in range(JR.randint(9, 15)):
+            a, b = grid2ab(JR.uniform(18, 62) if JR.random() < 0.7 else JR.uniform(12, 30), JR.uniform(-1.8, 1.8))
+            person(S_, *ab2xy(a, b), zp, FIELD_OPTS.get("fine", False))
+        a, b = grid2ab(-60.0, 18.0)
+        crowd(S_, a, b, JR.randint(18, 30), 26.0, FIELD_OPTS.get("fine", False))
+        for _ in range(60):
+            sv = JR.uniform(100, 2500) if JR.random() < 0.5 else JR.uniform(100, 9000)
+            a, b = grid2ab(sv, JR.choice((-1, 1)) * JR.uniform(15.5, 22.5))
+            for _k in range(JR.choice((1, 1, 2, 3))):
+                person(S_, *ab2xy(a + JR.gauss(0, 2), b + JR.gauss(0, 1)), tz(a, b) + 0.22, FIELD_OPTS.get("fine", False))
 
 
 def xy_dir(ta, tb):
@@ -869,6 +1082,16 @@ def add_rail(S_, s0=230.0, s_end=S_END - 1500):
                 S_.box_ab(a, b, ta, tb, 3.0, 3.0, z - 0.5, z + h, (176, 170, 160))
         prev = (a, b, z)
         sv += 30.0
+    if V2:
+        # valley trains on the deck (wireless: no masts, no wire), pale cars with a dark window band
+        for (s_head, ncar) in ((1180.0, 6), (5600.0, 5), (9800.0, 6)):
+            for k in range(ncar):
+                svc = s_head - k * 25.5
+                qv = float(rail_q(svc))
+                a, b = grid2ab(svc, qv)
+                zt = float(floor_z(np.array([a]))[0]) + h
+                gbox(S_, svc, qv, 24.6, 3.0, zt + 0.25, zt + 4.0, CAR_BODY, top=(212, 208, 200))
+                gbox(S_, svc, qv, 23.4, 3.08, zt + 2.0, zt + 3.1, CAR_GLASS)
 
 
 def district_of(a, b):
@@ -893,7 +1116,8 @@ FRAME = (150, 124, 94)
 FOOT = (168, 164, 156)
 
 
-def add_windows(S_, cx, cy, ux, uy, side, f0, f1, zg, pat, faces=(0, 1, 2, 3), skip_face=None, col_fn=None, ext=None):
+def add_windows(S_, cx, cy, ux, uy, side, f0, f1, zg, pat, faces=(0, 1, 2, 3), skip_face=None, col_fn=None, ext=None,
+                wh=1.9):
     """deep trapezoid windows (narrower at the top) in ONE regular rhythm per tower: every pane one dark bronze-glass
     tone in a bronze frame; pat = (pitch, group, pane width)"""
     pitch, group, pw = pat
@@ -921,7 +1145,15 @@ def add_windows(S_, cx, cy, ux, uy, side, f0, f1, zg, pat, faces=(0, 1, 2, 3), s
                 xs.append(start + u * unit + g * pitch + pitch / 2)
         for f in range(f0, f1):
             z0 = zg + f * 3.3 + 0.9
-            z1 = z0 + 1.9
+            z1 = z0 + wh
+            if col_fn is not None:
+                # v2 aerial: ONE faint pane tone per window (no frame), a rhythm rather than a punched grid
+                fc = col_fn(f)
+                for x in xs:
+                    p = [(ox + tx * (x - pw / 2), oy + ty * (x - pw / 2), z0), (ox + tx * (x + pw / 2), oy + ty * (x + pw / 2), z0),
+                         (ox + tx * (x + pw * 0.41), oy + ty * (x + pw * 0.41), z1), (ox + tx * (x - pw * 0.41), oy + ty * (x - pw * 0.41), z1)]
+                    S_.quad(*p, col=fc)
+                continue
             for x in xs:
                 for (w0, w1, za, zb, col, off) in ((pw + 0.3, pw * 0.82 + 0.3, z0 - 0.15, z1 + 0.15, FRAME, 0.0),
                                                    (pw, pw * 0.82, z0, z1, GLASS, 0.03)):
@@ -944,6 +1176,14 @@ def add_tower(S_, rng, cx, cy, ux, uy, side, storeys, zg, lod, face=None, pat=No
         plaster = rng.choice(PLASTERS) if rng.random() < 0.30 else None
     elif plaster is False:
         plaster = None
+    wh = 1.9
+    if V2:      # tone variety within the canon palette: +-3 % light, a slight warm or cool lean; pane height per tower
+        w_ = JR.uniform(-0.012, 0.012)
+        k_ = JR.uniform(0.97, 1.03)
+        tone = shade_col((tone[0] * (1 + w_), tone[1], tone[2] * (1 - w_)), k_)
+        if plaster:
+            plaster = shade_col(plaster, JR.uniform(0.97, 1.03))
+        wh = JR.uniform(1.75, 2.05)
     pfrom = int(storeys * rng.uniform(0.5, 0.7)) if plaster else 999
     face = rng.randrange(4) if face is None else face
     k = rng.choice((4, 5, 5, 6))
@@ -1034,6 +1274,14 @@ def add_tower(S_, rng, cx, cy, ux, uy, side, storeys, zg, lod, face=None, pat=No
                     tx = fx + pdir[0] * s * side * 0.22
                     ty = fy + pdir[1] * s * side * 0.22
                     S_.tree(tx, ty, z0 + 2.4, 2.3)
+                if V2 and JR.random() < (0.55 if detail else 0.35):
+                    # laundry in the sky court (canon), on a line across the slot behind the parapet
+                    laundry(S_, fx - fdir[0] * 2.5, fy - fdir[1] * 2.5, pdir[0], pdir[1], side * 0.35, z0 + 0.15)
+                if V2 and detail:
+                    for _k in range(JR.choice((0, 1, 1, 2, 3))):
+                        o = JR.uniform(-side / 2 + 5, side / 2 - 5)
+                        person(S_, fx + pdir[0] * o + fdir[0] * JR.uniform(-2, 2), fy + pdir[1] * o + fdir[1] * JR.uniform(-2, 2),
+                               z0 + 0.15, True)
     if detail:
         # faint level stone courses of irregular height (tone bands only: no joints, no wear); plaster floors smooth,
         # with one thin stone band where the plaster starts
@@ -1066,9 +1314,9 @@ def add_tower(S_, rng, cx, cy, ux, uy, side, storeys, zg, lod, face=None, pat=No
         # the foot: two floors of polygonal andesite with a trapezoid gateway
         for kind, f0, f1 in runs:
             if kind == "s":
-                add_windows(S_, cx, cy, ux, uy, side, max(f0, 2), f1, zg, pat)
+                add_windows(S_, cx, cy, ux, uy, side, max(f0, 2), f1, zg, pat, wh=wh)
             else:
-                add_windows(S_, cx, cy, ux, uy, side, f0, f1, zg, pat, skip_face=face)
+                add_windows(S_, cx, cy, ux, uy, side, f0, f1, zg, pat, skip_face=face, wh=wh)
         for fi, (nx, ny) in enumerate([(ux, uy), (vx, vy), (-ux, -uy), (-vx, -vy)]):
             tx, ty = -ny, nx
             ox, oy = cx + nx * (side / 2 + 0.03), cy + ny * (side / 2 + 0.03)
@@ -1085,10 +1333,29 @@ def add_tower(S_, rng, cx, cy, ux, uy, side, storeys, zg, lod, face=None, pat=No
             gx, gy = ox + nx * 0.05, oy + ny * 0.05
             S_.quad((gx - tx * gw0 / 2, gy - ty * gw0 / 2, zg), (gx + tx * gw0 / 2, gy + ty * gw0 / 2, zg),
                     (gx + tx * gw1 / 2, gy + ty * gw1 / 2, zg + 4.6), (gx - tx * gw1 / 2, gy - ty * gw1 / 2, zg + 4.6), GLASS)
+    if V2 and lod == "near" and not detail and FIELD_OPTS.get("cam") is not None:
+        # a faint window rhythm on the faces the camera sees: one pane tone a little darker than the wall, each
+        # tower its own pitch and grouping (the aerial towers stop reading as blank grey boxes)
+        cam = FIELD_OPTS["cam"]
+        if math.hypot(cx - cam[0], cy - cam[1]) < 4800:
+            pat_f = JR.choice(((2.6, 1, 1.3), (3.2, 1, 1.7), (2.1, 2, 1.0), (2.0, 3, 0.95), (2.8, 2, 1.4), (3.6, 1, 2.0)))
+            dirs4 = [(ux, uy), (vx, vy), (-ux, -uy), (-vx, -vy)]
+            seen = tuple(fi for fi, (nx, ny) in enumerate(dirs4) if nx * (cam[0] - cx) + ny * (cam[1] - cy) > 0)
+
+            def fcol(fl_):
+                return shade_col(col_at(fl_), 0.78)
+            for kind, f0, f1 in runs:
+                if kind == "s":
+                    add_windows(S_, cx, cy, ux, uy, side, max(f0, 1), f1, zg, pat_f, faces=seen, col_fn=fcol, wh=wh)
+                else:
+                    add_windows(S_, cx, cy, ux, uy, side, f0, f1, zg, pat_f, faces=seen, skip_face=face, col_fn=fcol, wh=wh)
     # roof garden: trimmed bed inside a clean pale margin; solar strip on some; a tree or two
     if lod != "far":
         m = rng.uniform(2.0, 3.0)
-        S_.box(cx, cy, ux, uy, side - 2 * m, side - 2 * m, zg + h, zg + h + 0.6, BED)
+        if V2:
+            roof_bed(S_, cx, cy, ux, uy, side, side, zg + h)
+        else:
+            S_.box(cx, cy, ux, uy, side - 2 * m, side - 2 * m, zg + h, zg + h + 0.6, BED)
         if rng.random() < 0.45:
             off = rng.choice((-1, 1)) * (side / 2 - m - 3.5)
             S_.box(cx + ux * off, cy + uy * off, ux, uy, 5.0, side - 2 * m - 2, zg + h + 0.6, zg + h + 1.0, SOLAR)
@@ -1097,6 +1364,25 @@ def add_tower(S_, rng, cx, cy, ux, uy, side, storeys, zg, lod, face=None, pat=No
 
 
 FIELD_OPTS = {}
+
+
+def katu(S_, x, y, ux, uy, length, width, z, fine, people=(5, 14)):
+    """a katu fair in a yard: low stalls under flat plain cloth in a broken row (goods on cloth, canon), people"""
+    vx, vy = -uy, ux
+    o = -length / 2 + JR.uniform(0, 2)
+    while o < length / 2 - 3:
+        sl = JR.uniform(2.6, 4.0)
+        if JR.random() < 0.82:
+            off = JR.uniform(-width / 2 + 1.8, width / 2 - 1.8)
+            px, py = x + ux * (o + sl / 2) + vx * off, y + uy * (o + sl / 2) + vy * off
+            col = shade_col(JR.choice(MARKET_CLOTH), JR.uniform(0.95, 1.04))
+            S_.box(px, py, ux, uy, sl, 2.6, z + 2.15 + JR.uniform(-0.1, 0.15), z + 2.3, col)   # the cloth on its frame
+            S_.box(px, py, ux, uy, sl - 0.6, 2.0, z, z + 0.75, shade_col(col, 0.8))   # the goods table under it
+        o += sl + JR.uniform(0.6, 3.0)
+    n = JR.randint(*people)
+    for _ in range(n):
+        o2, off = JR.uniform(-length / 2, length / 2), JR.uniform(-width / 2 - 2, width / 2 + 2)
+        person(S_, x + ux * o2 + vx * off, y + uy * o2 + vy * off, z, fine)
 
 
 def add_field(S_, rng, cam_xy, cam_bear):
@@ -1165,18 +1451,63 @@ def add_field(S_, rng, cam_xy, cam_bear):
             fields = dname in ("d11", "d12")
             if fields and rng.random() < (0.35 if dname == "d11" else 0.5):
                 continue        # ayllu fields between the clusters (terrain colour)
+            fine = FIELD_OPTS.get("fine", False)
+            x0_, y0_, la0_, lb0_ = x, y, la, lb      # the v1 lot: every test that draws from rng uses it
+            if V2:
+                # street widths vary by a few metres: the built footprint shrinks up to 3 % and sits off centre;
+                # the street life of the lot (people, cargo trikes, a coach on the cross avenues)
+                ja, jb = la * JR.uniform(0, 0.03), lb * JR.uniform(0, 0.03)
+                jx, jy = JR.uniform(-ja / 2, ja / 2), JR.uniform(-jb / 2, jb / 2)
+                la -= ja
+                lb -= jb
+                x += ux * jx + vx * jy
+                y += uy * jx + vy * jy
+                life_r = 6000 if not fine else 900
+                if dist < life_r:
+                    sx, sy = x + ux * (PS / 2 - jx), y + uy * (PS / 2 - jx)      # the street beyond the lot
+                    if JR.random() < (0.30 if not fine else 0.6):
+                        o = JR.uniform(-lb / 2, lb / 2)
+                        tc = JR.choice(TRIKE)
+                        S_.box(sx + vx * o + ux * JR.uniform(-3, 3), sy + vy * o + uy * JR.uniform(-3, 3), vx, vy,
+                               2.1, 1.0, zg + 0.05, zg + 1.45, tc)
+                    if JR.random() < (0.35 if not fine else 0.8):
+                        o = JR.uniform(-lb / 2, lb / 2)
+                        for _k in range(JR.choice((1, 1, 2, 3, 4))):
+                            person(S_, sx + vx * (o + JR.gauss(0, 2.5)) + ux * JR.choice((-1, 1)) * JR.uniform(3.5, 5.5),
+                                   sy + vy * (o + JR.gauss(0, 2.5)) + uy * JR.choice((-1, 1)) * JR.uniform(3.5, 5.5), zg + 0.05, fine)
+                    if fine:
+                        qx, qy = x + vx * (PQ / 2 - jy), y + vy * (PQ / 2 - jy)   # the street along the lot's side
+                        for _g in range(JR.choice((0, 1, 1, 2))):
+                            o = JR.uniform(-la / 2, la / 2)
+                            for _k in range(JR.choice((1, 1, 2, 3, 5))):
+                                person(S_, qx + ux * (o + JR.gauss(0, 2.0)) + vx * JR.choice((-1, 1)) * JR.uniform(2.5, 5.5),
+                                       qy + uy * (o + JR.gauss(0, 2.0)) + vy * JR.choice((-1, 1)) * JR.uniform(2.5, 5.5), zg + 0.05, True)
+                        if JR.random() < 0.3:
+                            o = JR.uniform(-la / 2, la / 2)
+                            S_.box(qx + ux * o + vx * JR.uniform(-3, 3), qy + uy * o + vy * JR.uniform(-3, 3), ux, uy,
+                                   1.8, 0.6, zg + 0.05, zg + 1.1, JR.choice(TRIKE))          # a bicycle
+                    if row % 6 == 0 and JR.random() < 0.10:
+                        o = JR.uniform(-lb / 3, lb / 3)
+                        S_.box(x + ux * (la / 2 + 9) + vx * o, y + uy * (la / 2 + 9) + vy * o, vx, vy, 12.0, 2.6,
+                               zg + 0.3, zg + 3.4, COACH, top=(206, 204, 198))
             if r < 0.15 and dname not in ("d6", "d8"):
                 # a kallanka hall in a paved yard (market, school, works)
                 S_.quad(*[(*ab2xy(*c), zg + 0.2) for c in cs], col=COURT_PAVE)
                 tone = rng.choice(BLOCK_TONES)
+                if V2:
+                    tone = shade_col(tone, JR.uniform(0.97, 1.03))
                 for sg in (-1, 1):
                     hh = rng.choice((8.0, 10.0, 12.0))
                     off = sg * (lb / 4 + 2)
                     hx, hy = x + vx * off, y + vy * off
                     S_.box(hx, hy, ux, uy, la - 4, lb / 2 - 8, zg - 1, zg + hh, tone, top=HALL_ROOF)
-                    if lod != "far":
+                    if lod != "far" and V2:
+                        roof_bed(S_, hx, hy, ux, uy, la - 4, lb / 2 - 8, zg + hh, furniture=False)
+                    elif lod != "far":
                         S_.box(hx, hy, ux, uy, la - 10, lb / 2 - 13, zg + hh, zg + hh + 0.5, BED)
                     S_.gfa += (la - 4) * (lb / 2 - 8) * 2
+                if V2 and dist < (5500 if not fine else 1300) and JR.random() < 0.45:
+                    katu(S_, x, y, ux, uy, la - 8, 9.0, zg + 0.2, fine)
                 continue
             if r < 0.20 and dname not in ("d6", "d8"):
                 # a small park
@@ -1188,6 +1519,36 @@ def add_field(S_, rng, cam_xy, cam_bear):
             # court block ring (3-5 storeys) round a planted court
             dep = 12.0
             bt = rng.choice(BLOCK_TONES)
+            if V2:
+                dep = JR.choice((11.0, 12.0, 12.0, 13.0))
+                if bt == (200, 172, 128) and JR.random() < 0.5:
+                    bt = JR.choice(TOWER_GREYS)        # warm walls back to about one in ten blocks
+                bt = shade_col(bt, JR.uniform(0.97, 1.03))
+            mk = FIELD_OPTS.get("market")
+            if V2 and mk and math.hypot(am - mk[0], bm - mk[1]) < mk[2]:
+                # the district's market square: paving, katu stalls under plain cloth in uneven rows, people.
+                # First consume the v1 draws of this lot (ring storeys, court trees; it is a no-tower lot) so every
+                # later lot keeps its v1 layout
+                [rng.choice((3, 4, 4, 5)) for _ in range(6)]
+                da_ = FIELD_OPTS.get("detail_all")
+                for (os0, oq0) in ((-la0_ / 4, lb0_ / 2 - 6), (la0_ / 4, lb0_ / 2 - 6), (-la0_ / 4, -lb0_ / 2 + 6),
+                                   (la0_ / 4, -lb0_ / 2 + 6), (la0_ / 2 - 6, 0), (-la0_ / 2 + 6, 0)):
+                    if da_ and math.hypot(x0_ + ux * os0 + vx * oq0 - da_[0], y0_ + uy * os0 + vy * oq0 - da_[1]) < 900:
+                        rng.choice(((2.8, 1, 1.4), (3.3, 1, 1.8), (2.2, 2, 1.0)))
+                if lod == "near":
+                    for _k in range(rng.randint(1, 3)):
+                        rng.uniform(0, 1), rng.uniform(0, 1), rng.uniform(0, 1)
+                S_.quad(*[(*ab2xy(*c), zg + 0.2) for c in cs], col=PLAZA_C)
+                nrow = 6
+                for k in range(nrow):
+                    off = -lb / 2 + 10 + k * (lb - 20) / (nrow - 1) + JR.uniform(-1.5, 1.5)
+                    ln = (la - 14) * JR.uniform(0.6, 0.95)
+                    so = JR.uniform(-(la - 14 - ln) / 2, (la - 14 - ln) / 2)
+                    katu(S_, x + vx * off + ux * so, y + vy * off + uy * so, ux, uy, ln, 7.0, zg + 0.2, fine, people=(8, 20))
+                for _k in range(JR.randint(2, 4)):
+                    S_.tree(x + ux * JR.uniform(-la / 2.3, la / 2.3) + vx * JR.choice((-1, 1)) * (lb / 2 - 2),
+                            y + uy * JR.uniform(-la / 2.3, la / 2.3) + vy * JR.choice((-1, 1)) * (lb / 2 - 2), zg + 3.6, 3.4)
+                continue
             ring_st = [rng.choice((3, 4, 4, 5)) for _ in range(6)]
             if lod == "far":
                 st = ring_st[0]
@@ -1197,21 +1558,35 @@ def add_field(S_, rng, cam_xy, cam_bear):
                 parts = [(-la / 4, lb / 2 - dep / 2, la / 2, dep), (la / 4, lb / 2 - dep / 2, la / 2, dep),
                          (-la / 4, -lb / 2 + dep / 2, la / 2, dep), (la / 4, -lb / 2 + dep / 2, la / 2, dep),
                          (la / 2 - dep / 2, 0, dep, lb - 2 * dep), (-la / 2 + dep / 2, 0, dep, lb - 2 * dep)]
+                parts0 = [(-la0_ / 4, lb0_ / 2 - 6), (la0_ / 4, lb0_ / 2 - 6), (-la0_ / 4, -lb0_ / 2 + 6),
+                          (la0_ / 4, -lb0_ / 2 + 6), (la0_ / 2 - 6, 0), (-la0_ / 2 + 6, 0)]
                 for q, (os_, oq, l_, w_) in enumerate(parts):
                     px = x + ux * os_ + vx * oq
                     py = y + uy * os_ + vy * oq
                     zt = zg + ring_st[q] * 3.3
                     S_.box(px, py, ux, uy, l_, w_, zg - 1, zt, bt, top=ROOF)
                     da_ = FIELD_OPTS.get("detail_all")
-                    if da_ and math.hypot(px - da_[0], py - da_[1]) < 900:
+                    p0x = x0_ + ux * parts0[q][0] + vx * parts0[q][1]
+                    p0y = y0_ + uy * parts0[q][0] + vy * parts0[q][1]
+                    if da_ and math.hypot(p0x - da_[0], p0y - da_[1]) < 900:
                         add_windows(S_, px, py, ux, uy, 0, 0, ring_st[q], zg, rng.choice(((2.8, 1, 1.4), (3.3, 1, 1.8), (2.2, 2, 1.0))),
                                     ext=(l_, w_))
-                    if lod == "near" and l_ > 10 and w_ > 8:
+                    if lod == "near" and l_ > 10 and w_ > 8 and V2:
+                        roof_bed(S_, px, py, ux, uy, l_, w_, zt)
+                    elif lod == "near" and l_ > 10 and w_ > 8:
                         S_.box(px, py, ux, uy, l_ - 3.0, w_ - 3.0, zt, zt + 0.5, BED)
                     S_.gfa += l_ * w_ * ring_st[q]
                 cpts = [(x + ux * s1 * (la / 2 - dep) + vx * s2 * (lb / 2 - dep), y + uy * s1 * (la / 2 - dep) + vy * s2 * (lb / 2 - dep), zg + 0.2)
                         for s1, s2 in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
-                S_.quad(*cpts, col=GARDEN)
+                gcol = GARDEN
+                if V2:
+                    gcol = shade_col(GARDEN, JR.uniform(0.93, 1.06)) if JR.random() < 0.75 else shade_col(COURT_PAVE, JR.uniform(0.97, 1.02))
+                    if fine and JR.random() < 0.6:
+                        for _k in range(JR.randint(1, 4)):
+                            person(S_, x + ux * JR.uniform(-la / 2 + dep + 3, la / 2 - dep - 3) + vx * JR.uniform(-lb / 2 + dep + 3, lb / 2 - dep - 3),
+                                   y + uy * JR.uniform(-la / 2 + dep + 3, la / 2 - dep - 3) + vy * JR.uniform(-lb / 2 + dep + 3, lb / 2 - dep - 3),
+                                   zg + 0.2, True)
+                S_.quad(*cpts, col=gcol)
                 if lod == "near":
                     for _k in range(rng.randint(1, 3)):
                         o1, o2 = rng.uniform(-la / 2 + dep + 4, la / 2 - dep - 4), rng.uniform(-lb / 2 + dep + 4, lb / 2 - dep - 4)
@@ -1238,7 +1613,7 @@ def add_field(S_, rng, cam_xy, cam_bear):
                 stor = rng.randint(lo, hi)
                 h = stor * 3.3
                 side = rng.uniform(29.0, 32.0) if stor < 16 else rng.uniform(32.0, 36.0)
-                side = max(28.0, min(side, h / 1.45, la - 4, lb - 4))
+                side = max(28.0, min(side, h / 1.45, la0_ - 4, lb0_ - 4))
                 s1 = rng.choice((-1, 1))
                 s2 = rng.choice((-1, 1))
                 ins = rng.uniform(0.0, 4.0)
@@ -1247,7 +1622,9 @@ def add_field(S_, rng, cam_xy, cam_bear):
                 tl = lod
                 pat_ = None
                 da_ = FIELD_OPTS.get("detail_all")
-                if da_ and math.hypot(tcx - da_[0], tcy - da_[1]) < da_[2]:
+                t0x = x0_ + ux * s1 * (la0_ / 2 - side / 2 - ins) + vx * s2 * (lb0_ / 2 - side / 2 - ins)
+                t0y = y0_ + uy * s1 * (la0_ / 2 - side / 2 - ins) + vy * s2 * (lb0_ / 2 - side / 2 - ins)
+                if da_ and math.hypot(t0x - da_[0], t0y - da_[1]) < da_[2]:
                     tl = "detail"
                     pat_ = rng.choice(((2.6, 1, 1.3), (3.2, 1, 1.7), (2.1, 2, 1.0), (2.0, 3, 0.95), (2.8, 2, 1.4), (3.6, 1, 2.0)))
                 add_tower(S_, rng, tcx, tcy, ux, uy, side, stor, zg, tl, face=(1 if tl == "detail" and rng.random() < 0.6 else None), pat=pat_)
@@ -1355,7 +1732,7 @@ def add_contour_rows(S_, rng, cam_xy, cam_bear):
                         upx, upy = ab2xy(0, side)
                         if vx * upx + vy * upy < 0:
                             vx, vy = -vx, -vy
-                        dep = 12.0
+                        dep = JR.choice((10.0, 11.0, 12.0, 12.0, 13.0, 14.0)) if V2 else 12.0
                         cx = (x0 + x1) / 2 + vx * dep / 2
                         cy = (y0 + y1) / 2 + vy * dep / 2
                         dx, dy = cx - cam_xy[0], cy - cam_xy[1]
@@ -1365,7 +1742,10 @@ def add_contour_rows(S_, rng, cam_xy, cam_bear):
                             zfront = min(zlev, tz(a0, b0), tz(a1, b1)) - 1.0
                             S_.box(cx, cy, ux, uy, Lx, dep, zfront - 2.0, zfront + st * 3.3 + 1.0,
                                    shade_col(CORE_STONE, 1.0 + rng.uniform(-0.04, 0.04)), top=ROOF)
-                            S_.box(cx, cy, ux, uy, Lx - 3, dep - 3, zfront + st * 3.3 + 1.0, zfront + st * 3.3 + 1.5, BED)
+                            if V2:
+                                roof_bed(S_, cx, cy, ux, uy, Lx, dep, zfront + st * 3.3 + 1.0)
+                            else:
+                                S_.box(cx, cy, ux, uy, Lx - 3, dep - 3, zfront + st * 3.3 + 1.0, zfront + st * 3.3 + 1.5, BED)
                             S_.gfa += Lx * dep * st
                 i = j + max(1, int(rng.uniform(20, 60) / 8.0))
 
@@ -1480,6 +1860,174 @@ def terrain_colour(a, b, z, nz, dist):
     col = np.where(snow[..., None], np.array(SNOW, np.float32), col)
     col = np.where(rock[..., None], np.array(ROCK, np.float32), col)
     return col
+
+
+def _gully(a, b, n):
+    """the gully field of zf's v2 slopes, for the colour pass (shrubby creases)"""
+    fl_ = foot_left(a) + 110 * vnoise(a / 900 + 3.1, 7.7)
+    fr_ = foot_right(a) - 110 * vnoise(a / 900 + 9.2, 1.3)
+    upl = np.maximum(b - fl_, 0.0)
+    upr = np.maximum(fr_ - b, 0.0)
+    gl = (1 - np.abs(vnoise(a / 240 + 31, upl / 1500 + 2.0))) ** 5 * S((upl - 40) / 300)
+    gr = (1 - np.abs(vnoise(a / 240 - 31, upr / 1500 + 2.0))) ** 5 * S((upr - 40) / 300)
+    return np.where(n > 0, gl, gr)
+
+
+def terrain_colour_v2(a, b, z, nz, dist):
+    """v2 terrain colour: the v1 zones with tonal variation where real ground has it: ichu bunchgrass from straw to
+    grey-olive with shrub lines in the gullies and small rock outcrops (never sand), terrace fields as a patchwork of
+    June plots (green irrigated, harvested stubble, fallow) whose walls end at the plot edges, stone stair paths down
+    the terraces, dry-season dust on the paving, a hill of mixed grass with grey diorite outcrops, a mown lawn"""
+    fl = floor_z(a)
+    n = b - b_c(a)
+    rel = z - fl
+    nz = np.clip(nz, 0, 1)
+    v1 = fbm(a / 700, b / 700, 3)
+    v2 = fbm(a / 160, b / 160, 2)
+    v3 = fbm(a / 55, b / 55, 2)
+    near = np.clip((3500 - dist) / 2500, 0, 1)
+    vt = fbm(a / 16 + 3, b / 16 - 7, 2) * near
+    col = np.empty(a.shape + (3,), np.float32)
+    # upper slopes: ichu grass, straw to grey-olive, shrub lines in the gullies, small outcrops on the steep parts
+    t = np.clip(0.5 + 0.6 * v1, 0, 1)[..., None]
+    col[:] = np.array(TAWNY_V2, np.float32) * (1 - t) + np.array(TAWNY2_V2, np.float32) * t
+    gt = np.clip(0.5 + 0.9 * fbm(a / 1300 + 9, b / 1300 - 4, 2), 0, 1)[..., None] * 0.35
+    col = col * (1 - gt) + np.array(ICHU_GREY, np.float32) * gt
+    col *= (1.0 + 0.05 * v2 + 0.04 * v3 + 0.06 * vt)[..., None]
+    gul = _gully(a, b, n)
+    sh = (0.65 * S((gul - 0.3) / 0.45))[..., None]
+    col = col * (1 - sh) + np.array(SHRUB, np.float32) * (1 + 0.06 * v3)[..., None] * sh
+    rag = vnoise(a / 7 + 1.3, b / 7 - 2.1)
+    rocky = (((nz < 0.84) & (fbm(a / 38 + 9, b / 38 - 2, 2) > 0.46)) | ((nz < 0.72) & (v3 > 0.38))) & (rag > -0.25)
+    col = np.where(rocky[..., None], col * 0.35 + np.array(OUTCROP, np.float32) * 0.65 * (1 + 0.05 * v3 + 0.05 * vt)[..., None], col)
+    # lower slopes: terrace fields as plots; each plot spans three terrace steps and 90-210 m along the slope
+    line = 351 + 10 * vnoise(a / 300, b / 300)
+    lower = (z < line) & (rel > 1.2)
+    terr = lower & (fbm(a / 500 + 5, b / 500, 2) > -0.45)
+    row = np.floor(z / 9.6)
+    aw = a + 90 * vnoise(a / 500, row * 0.37 + 2)
+    pos = aw / 150.0 + 0.9 * cellv(row, 7)
+    ci = np.floor(pos)
+    key = cellv(ci, row)
+    pal = np.array(FIELD_V2, np.float32)
+    pc = pal[np.minimum((key * len(FIELD_V2)).astype(np.int64), len(FIELD_V2) - 1)]
+    g = (0.3 * np.array(TERR_G, np.float32) + 0.7 * pc) * (1 + 0.05 * v2 + 0.04 * vt)[..., None]
+    phase = cellv(ci, row + 50) * 3.2
+    band = np.mod(z + phase, 3.2) / 3.2
+    rfrac = 0.13 + 0.06 * cellv(ci, row + 90)
+    fade = np.clip((4500 - dist) / 2500, 0, 1)
+    riser = (band < rfrac).astype(np.float32) * fade
+    r_ = np.array(TERR_R, np.float32)
+    tc = g * (1 - riser[..., None]) + r_ * riser[..., None]
+    col = np.where(terr[..., None], tc, col)
+    scrub = lower & ~terr
+    col = np.where(scrub[..., None], (np.array((150, 150, 104), np.float32) * (1 + 0.05 * v2 + 0.05 * vt)[..., None]), col)
+    # stone stair paths down the terraces (winding a little, every ~260 m), only where the camera can resolve them
+    aw2 = a + 30 * vnoise(a / 300 + 2, z / 45) + 12 * vnoise(a / 90, z / 20 + 5)
+    pw = np.mod(aw2, 260.0)
+    path = lower & (pw < 2.4) & (dist < 5000) & (cellv(np.floor(aw2 / 260), np.floor(z / 28)) < 0.45)
+    col = np.where(path[..., None], col * 0.45 + np.array(PATH_C, np.float32) * 0.55, col)
+    # the valley floor: paving with dry-season dust in broad soft drifts; ayllu fields beyond Saylla as plots
+    flo = rel <= 1.2
+    dust = (0.35 * S((fbm(a / 900 + 3, b / 900 - 1, 2) - 0.1) / 0.5))[..., None]
+    pave = np.array(PAVE, np.float32) * (1 + 0.02 * fbm(a / 500 + 1, b / 500, 2) + 0.012 * v2)[..., None]
+    pave = pave * (1 - dust) + np.array((206, 194, 172), np.float32) * dust
+    fk = cellv(np.floor(a / 220 + 0.5 * vnoise(b / 300, 1)), np.floor(b / 170))
+    fcol = pal[np.minimum((fk * len(FIELD_V2)).astype(np.int64), len(FIELD_V2) - 1)] * (1 + 0.04 * v2)[..., None]
+    floor_col = np.where((a > 17500)[..., None], fcol, pave)
+    col = np.where(flo[..., None], floor_col, col)
+    # the Saqsaywaman hill: mixed grass (irrigated green, dry June green, tawny), grey diorite outcrops on the knob
+    hill = (hill_mask(a, b) > 0.3) & (a < -60) & (rel > 1.2)
+    lawn = hill & (a < -805) & (b > 200) & (b < 900)
+    hm_ = np.clip(0.5 + 0.9 * fbm(a / 260 + 1, b / 260 + 5, 3), 0, 1)[..., None]
+    gA = np.array((126, 148, 86), np.float32)
+    gB = np.array((148, 150, 100), np.float32)
+    gC = np.array((160, 152, 110), np.float32)
+    grass = np.where(hm_ < 0.5, gA * (1 - 2 * hm_) + gB * 2 * hm_, gB * (2 - 2 * hm_) + gC * (2 * hm_ - 1))
+    grass = grass * (1 + 0.05 * v2 + 0.04 * v3 + 0.06 * vt)[..., None]
+    out_ = hill & (a > -690) & (fbm(a / 70 + 4, b / 70 + 2, 2) > 0.47) & (rag > -0.3)
+    col = np.where(hill[..., None], grass, col)
+    col = np.where(out_[..., None], grass * 0.3 + np.array(DIORITE, np.float32) * 0.62 * (1 + 0.04 * v3 + 0.05 * vt)[..., None], col)
+    col = np.where(lawn[..., None], np.array(LAWN, np.float32) * (1 + 0.025 * v2 + 0.03 * fbm(a / 300, b / 300, 2))[..., None], col)
+    # far ranges: brown-grey
+    far = np.clip((dist - 20000) / 25000, 0, 1)[..., None]
+    col = col * (1 - far) + np.array(FAR_BROWN, np.float32) * far
+    # the glacier
+    snow = (z > 1600 + 80 * v1) & (dist > 60000)
+    rock = snow & (nz < 0.38) & (vnoise(a / 260, b / 260) > 0.1)
+    col = np.where(snow[..., None], np.array(SNOW, np.float32), col)
+    col = np.where(rock[..., None], np.array(ROCK, np.float32), col)
+    return col
+
+
+def cloud(x, y):
+    """thin scattered dry-season cloud (density 0..1) on a layer 1,700 m over the datum"""
+    return S((fbm(x / 2400 + 5.5, y / 2400 - 3.2, 3) - 0.30) / 0.25)
+
+
+def add_life_v2(S_, cam_xy, cam_bear, aerial=True):
+    """the sparse life layer beyond the streets: people in the plazas and the Qorikancha court (aerial), terrace
+    workers in small knots, camelid herds with a herder on the puna grass above the terrace line"""
+    def in_view(x, y, rmax):
+        dx, dy = x - cam_xy[0], y - cam_xy[1]
+        ang = (math.degrees(math.atan2(dx, dy)) - cam_bear + 180) % 360 - 180
+        return abs(ang) < 40 and math.hypot(dx, dy) < rmax
+
+    if aerial:
+        # Haukaypata: uneven knots (by the ushnu, the Kasana side, the corners) and a thin scatter; Kusipata thinner
+        for (a, b, nn, sp) in ((10, 8, 18, 6), (-92, 22, 14, 8), (104, -76, 9, 6), (64, 74, 7, 6)):
+            crowd(S_, a, b, nn, sp)
+        for _ in range(22):
+            a, b = JR.uniform(PLAZA[0] + 4, PLAZA[1] - 4), JR.uniform(PLAZA[2] + 4, PLAZA[3] - 4)
+            person(S_, *ab2xy(a, b), tz(a, b) + 0.25)
+        crowd(S_, -95, -190, 10, 10)
+        z_c = tz(QORI_A, QORI_B) + 0.35
+        crowd(S_, QORI_A - 8, QORI_B + 5, 12, 12, zfun=lambda pa, pb: z_c)
+    # terrace workers: few, in knots of two to five
+    placed = 0
+    for _ in range(4000):
+        if placed >= 34:
+            break
+        side = JR.choice((1, -1))
+        a = JR.uniform(0, 9000)
+        zl = JR.uniform(-40, 330)
+        if zl < float(floor_z(np.array([a]))[0]) + 18:
+            continue
+        b = float(contour_b(np.array([a]), zl, side)[0])
+        if side > 0 and a < 1100 and b < 1300:
+            continue
+        x, y = ab2xy(a, b)
+        if not in_view(x, y, 5200):
+            continue
+        for _k in range(JR.randint(2, 5)):
+            aa, bb = a + JR.gauss(0, 4), b + JR.gauss(0, 2)
+            person(S_, *ab2xy(aa, bb), tz(aa, bb))
+        placed += 1
+    # camelid herds on the bare puna grass above the 3,750 m line (canon: camelids only), each with its herder
+    placed = 0
+    for _ in range(4000):
+        if placed >= 9:
+            break
+        side = JR.choice((1, -1))
+        a = JR.uniform(-500, 12000)
+        zl = JR.uniform(380, 720)
+        b = float(contour_b(np.array([a]), zl, side)[0])
+        if abs(tz(a, b) - zl) > 6:
+            continue
+        x, y = ab2xy(a, b)
+        if not in_view(x, y, 6500):
+            continue
+        n = JR.randint(8, 28)
+        hc = JR.random()
+        for _k in range(n):
+            aa, bb = a + JR.gauss(0, 14), b + JR.gauss(0, 7)
+            xx, yy = ab2xy(aa, bb)
+            th = JR.uniform(0, 6.2832)
+            c = JR.choice(CAMELID[:3] if hc < 0.5 else CAMELID[2:])
+            zz = tz(aa, bb)
+            S_.box(xx, yy, math.cos(th), math.sin(th), 1.5, 0.55, zz + 0.1, zz + 1.15, c)
+        person(S_, *ab2xy(a + JR.gauss(0, 20), b + JR.gauss(0, 10)), tz(a, b))
+        placed += 1
 
 
 # ------------------------------------------------------------------ rasteriser (batched, numpy)
@@ -1729,7 +2277,12 @@ def render(view, scene, out_path, ss=2, W1=3840, H1=2160):
                 nn = np.stack([-(zx - zc) / e, -(zy - zc) / e, np.ones_like(zc)], 1)
                 nn /= np.linalg.norm(nn, axis=1, keepdims=True)
                 nrm[ter] = nn
-                base[ter] = terrain_colour(a, b, zc, nn[:, 2], dist[ter])
+                base[ter] = (terrain_colour_v2 if V2 else terrain_colour)(a, b, zc, nn[:, 2], dist[ter])
+            if V2 and (~ter).any():
+                # tonal, not painterly: +-2.5 % low-frequency drift across buildings and paving (world space)
+                Pb = P[~ter]
+                base[~ter] *= (1 + 0.025 * fbm((Pb[:, 0] + 0.35 * Pb[:, 2]) / 320, (Pb[:, 1] - 0.2 * Pb[:, 2]) / 320, 2)
+                               )[:, None].astype(np.float32)
             flip = np.einsum("ij,ij->i", nrm, cam.C - P) < 0
             nrm[flip & ~ter] *= -1
             lam = np.clip(nrm @ s, 0, None)
@@ -1741,6 +2294,9 @@ def render(view, scene, out_path, ss=2, W1=3840, H1=2160):
                 use = inside & ~done
                 lit[use] = l_[use]
                 done |= inside
+            if V2:      # thin cloud shadow: the cloud layer projected along the sun
+                tcl = (1700.0 - P[:, 2]) / s[2]
+                lit = lit * (1 - 0.55 * cloud(P[:, 0] + s[0] * tcl, P[:, 1] + s[1] * tcl)).astype(np.float32)
             amb = 0.50 + 0.10 * nrm[:, 2]
             dif = np.full(P.shape[0], 0.56)
             amb[ter] = 0.40 + 0.08 * nrm[ter, 2]
@@ -1765,6 +2321,15 @@ def render(view, scene, out_path, ss=2, W1=3840, H1=2160):
             el = dirs[sk, 2] / np.linalg.norm(dirs[sk], axis=1)
             k = np.clip((el + 0.004) / 0.07, 0, 1) ** 0.75
             out[sk] = hz * (1 - k[:, None]) + sky_top * k[:, None]
+            if V2:      # the same thin cloud seen in the sky, fading into the haze with distance
+                ds = dirs[sk] / np.linalg.norm(dirs[sk], axis=1, keepdims=True)
+                up_ = ds[:, 2] > 0.004
+                if up_.any():
+                    tt = (1700.0 - cam.C[2]) / ds[up_, 2]
+                    cd = cloud(cam.C[0] + ds[up_, 0] * tt, cam.C[1] + ds[up_, 1] * tt) * np.exp(-tt / 45000.0)
+                    o_ = out[sk]
+                    o_[up_] = o_[up_] * (1 - 0.6 * cd[:, None]) + np.array((246, 247, 250), np.float32) * 0.6 * cd[:, None]
+                    out[sk] = o_
         img[r0:r1] = out.reshape(r1 - r0, W, 3)
     im = Image.fromarray(np.clip(img + 0.5, 0, 255).astype(np.uint8))
     if ss != 1 or im.size != (W1, H1):
@@ -1805,7 +2370,11 @@ def build_aerial(seed=7):
     add_channel(S_)
     add_rail(S_)
     print(f"  core and landmarks {time.time() - t0:.1f}s", flush=True)
+    FIELD_OPTS.clear()
+    if V2:
+        FIELD_OPTS["cam"] = cam_xy
     counts = add_field(S_, rng, cam_xy, BEAR)
+    FIELD_OPTS.clear()
     gfa_field = S_.gfa - gfa_core
     add_landmarks_far(S_)
     add_yachaywasi(S_, rng)
@@ -1813,6 +2382,8 @@ def build_aerial(seed=7):
     add_contour_rows(S_, rng, cam_xy, BEAR)
     gfa_rows = S_.gfa - g0
     add_slope_trees(S_, rng, cam_xy, BEAR)
+    if V2:
+        add_life_v2(S_, cam_xy, BEAR, aerial=True)
     print(f"  field {counts} {time.time() - t0:.1f}s", flush=True)
     print(f"  floor area (km2): core {gfa_core / 1e6:.1f}, tower field {gfa_field / 1e6:.1f}, contour rows "
           f"{gfa_rows / 1e6:.1f}, total {S_.gfa / 1e6:.1f} -> {S_.gfa / 40 / 1e6:.2f} M people at 40 m2 each", flush=True)
@@ -1859,6 +2430,15 @@ FAC_SPECS = [  # storeys, side, (pitch, group, pane width), plaster, tone, corne
 
 
 def facade_camera():
+    global V2
+    v2_, V2 = V2, False          # the camera is computed on the v1 ground so v2 never moves it
+    try:
+        return _facade_camera()
+    finally:
+        V2 = v2_
+
+
+def _facade_camera():
     bear_cam = math.radians(10.0)            # from the cluster toward the camera
     da, db = xy2ab(math.sin(bear_cam), math.cos(bear_cam))
     ca, cb = FAC_C[0] + 340 * da, FAC_C[1] + 340 * db
@@ -1879,6 +2459,10 @@ def build_facades(seed=7):
     FIELD_OPTS.clear()
     FIELD_OPTS.update(detail=(FAC_C[0], FAC_C[1], 190.0), specs=FAC_SPECS,
                       notower=[(cab[0], cab[1], 190.0), (mid[0], mid[1], 110.0)], detail_all=(pos[0], pos[1], 1300.0))
+    if V2:
+        # close-camera life marks; the market-square option (FIELD_OPTS market=(a, b, r)) is not used here: the only
+        # in-frame lot it could take carries a facade-study tower, so katu stalls appear in the kallanka yards instead
+        FIELD_OPTS.update(fine=True)
     S_ = Scene()
     add_terrain(S_, pos[:2], az, half_deg=36.0, step_deg=0.06, r0=60.0)
     add_avenue(S_, rng)
@@ -1888,6 +2472,8 @@ def build_facades(seed=7):
     add_landmarks_far(S_)
     add_contour_rows(S_, rng, pos[:2], az)
     add_slope_trees(S_, rng, pos[:2], az)
+    if V2:
+        add_life_v2(S_, pos[:2], az, aerial=False)
     FIELD_OPTS.clear()
     print(f"  field {counts}", flush=True)
     return S_, pos, az, pitch
@@ -1900,7 +2486,12 @@ def main():
     ap.add_argument("--scale", type=float, default=1.0)
     ap.add_argument("--out", default=HERE)
     ap.add_argument("--seed", type=int, default=7)
+    ap.add_argument("--v2", action="store_true", help="controlled irregularity and the life layer; writes *_v2.png")
     a = ap.parse_args()
+    global V2
+    V2 = a.v2
+    JR.seed(a.seed + 1000)
+    suffix = "_v2" if V2 else ""
     W1, H1 = int(3840 * a.scale), int(2160 * a.scale)
     for name in a.views:
         print(name, flush=True)
@@ -1912,14 +2503,14 @@ def main():
             c2 = np.array([*ab2xy(4200.0, 600.0), 0.0])
             view = dict(pos=pos, az=BEAR, pitch=PITCH, hfov=HFOV,
                         shadow_maps=[(c1, 1700.0, 8192), (c2, 5600.0, 8192)])
-            cam = render(view, S_, os.path.join(a.out, VIEWS[name]["file"]), ss=a.ss, W1=W1, H1=H1)
+            cam = render(view, S_, os.path.join(a.out, VIEWS[name]["file"].replace(".png", suffix + ".png")), ss=a.ss, W1=W1, H1=H1)
             report_frame(cam)
         elif name == "facades":
             S_, pos, az, pitch = build_facades(a.seed)
             c1 = np.array([*ab2xy(*FAC_C), 0.0])
             view = dict(pos=pos, az=az, pitch=pitch, hfov=44.0,
                         shadow_maps=[(c1, 420.0, 8192), (np.array([*ab2xy(4200.0, 600.0), 0.0]), 5600.0, 8192)])
-            render(view, S_, os.path.join(a.out, VIEWS[name]["file"]), ss=a.ss, W1=W1, H1=H1)
+            render(view, S_, os.path.join(a.out, VIEWS[name]["file"].replace(".png", suffix + ".png")), ss=a.ss, W1=W1, H1=H1)
             print("  camera", [round(v) for v in pos], "bearing", round(az, 1), "pitch", round(pitch, 1))
 
 

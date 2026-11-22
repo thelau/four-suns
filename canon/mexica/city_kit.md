@@ -199,3 +199,55 @@ Windowless towers: every tower wall, near or far, shows its regular grid of smal
 `city_kit` (9 panels, r147, new image, section Architecture, title "City kit"): T1 whole, T1 base, T1 sky garden and
 crown, T2 courtyard block, T3 merchant cluster, T4 civic hall, Island old core with the precinct, V1 lake view, V2 north
 view. Once rendered and approved, attach it as an extra reference image to every capital skyline prompt.
+
+## 9. City layers (22 Nov 2026, Mexica keeper; Laurent: "irregularity comes from eras, not noise")
+Tenochtitlan was planned in one act (1325, the precinct as origin, canal-and-street pairs on one orthogonal grid), so its
+regularity is authentic and stays: every layer below keeps the grid, flat roofs, square-headed openings and the kit's types.
+What varies is the ERA of each block. An era shows as its own cell size and lane width, height band, stucco age and wear.
+Old and new mix inside every district. Heritage blocks are kept in place among newer ones, and old halls are re-used.
+Variation goes BETWEEN buildings; each building stays clean and kept up (docs/08, r153c). Nothing from our world's
+post-divergence history (no colonial church, no Porfirian or modernist slab), no stepped tower, no arch.
+
+**Rules for every layered frame.**
+- Heritage pockets are ENCLOSED: a pocket of low fabric is always ringed by full-height T2. It is about one block in eight,
+  never a low suburb between tower clusters (r160: "low fabric between them" drew a post-Soviet suburb).
+- A planned front is uniform on purpose: one cornice line and one row count, varied only by bay rhythm and colour block by block.
+- One tone per building, as always. Era shows in stucco age, not in a second colour: old lime-wash is softer and paler
+  over darker, older tezontle, and the newest stucco is the crispest and has the most turquoise.
+- In words, name at most two layers per frame ("a few lower, older four-storey courtyard houses kept among the eight-row
+  blocks"). The layout drawing carries the rest.
+
+**A. Tlatelolco dike frontage (the lock at the dike's northern stretch, about 3 km north of the precinct; lake_water_p1).**
+Seen from the lake looking west, from near to far:
+
+| Layer | Era | Where | Plan and streets | Height | Materials and palette | Wear |
+|---|---|---|---|---|---|---|
+| Dike and lock | 1449 albarradon line, faced in stone in the 1720s; gates and truss 20th century, renewed 2020s | the crest and the lock | straight N-S | crest +6 | grey ashlar lake face, paler patched coping, pale salt stain; steel | darkest and most patched layer; damp line at the water |
+| Crest halls | 1860s steam pump halls, re-used since the 2010s as pump and AI halls | crest, south of the lock | long T4 bars along the crest | 2 storeys (about 7 m over the crest) | red stucco, portico of square piers; solar roofs added | old red, faded and patched |
+| Dike-foot canal and the Lock Canal | 1720s reclamation | the canal along the inner foot, and one straight canal running inland on the lock's axis (14 m of water, 5 m walks) | stone-banked, 2 m under the quays | water +2 | grey stone quay walls | damp-dark at the water line |
+| Old bridges | 1720s-1800s | where the quay crosses the Lock Canal, and street crossings inland | flat stone lintel deck on square abutments, 3.5 m clear over the water | deck about +5.8 | grey stone | worn smooth |
+| Dike Quarter (heritage) | 1720s-1860s, the first fabric on the reclaimed strip | pockets behind the quay front, along the Lock Canal, and along the old shore canal about 1.4 km inland (the 1519 east shore of Tlatelolco) | small cells (40-56 m) cut by 6-8 m lanes | 4 storeys (ground arcade + 3 window rows, about 15.5 m) | faded lime-wash cream, pale ochre or soft red over old dark tezontle, one tone each; big old court trees | softest, most patched stucco |
+| Lock-keepers' Hall (heritage) | 1720s | the ONE heritage building in the quay front, beside the Lock Canal mouth | T4 bar, deep portico of square piers | 2 storeys (about 10 m) | cream lime stucco on a dark plinth, cream band | old, kept up |
+| Federation Deco infill | 1923-1960s | the bulk of the inland carpet | 70-120 m blocks, 10-16 m streets | 6-7 window rows (26-29 m) | red ochre and cream, few turquoise; taller windows | mid: patched stucco, dust |
+| The Quay Front (planned) | 1986-1999, rebuilt in one act after the 1985 quake on base isolators | the whole row along the dike-foot canal | perimeter blocks, quay arcade of square piers | EIGHT window rows over the arcade, one cornice (32.3 m); the rule for lake-front blocks | red ochre, cream, at most one turquoise per three blocks; bays differ block by block | clean |
+| Quake replacements | 2017-2035, after the 2017 quake | about one inland block in eight, scattered | whole-block T2 | 9-10 window rows (36-39 m), never above 12 storeys | freshest stucco, most turquoise, solar roofs | crisp |
+| Merchant towers (T3) | 1990s steel-and-tezontle | ONE cluster of 10-15 round the great-market hall, about 3.1 km out, left of centre from this camera | free-standing in the carpet, 60-125 m apart | 25-35 storeys | plain dark red-brown tezontle, no bands | even |
+| Calpolli stacks (T1) | 1960s-2030s | beyond Tlatelolco, from about 5.5 km out (Tlacopan, Azcapotzalco), in haze; never on the Island's north-west strip | clusters about 1 km apart | 25-35 storeys | red, a few cream or turquoise, white bands | mixed |
+
+Consequence for lake_water_p1: there is NO T1 cluster within 5.5 km of this camera. The r162 layout (lock_layout.png) put
+a mixed-colour cluster 1.2 km out; that is a T1 cluster inside Tlatelolco and breaks section 3. lock_layout_v2.png follows
+this table. The job's skyline sentence becomes: "Behind the eight-row quay front the same courtyard-block carpet runs on,
+mostly eight window rows, a few blocks a storey or two lower or higher, with small pockets of older four-storey courtyard
+houses kept among them; a straight canal runs inland from the lock. Left of centre, about three kilometres off, one
+tight cluster of twelve plain dark red-brown towers with no bands rises round the market; far beyond, clusters of tall
+square red, cream and turquoise towers fade into the haze."
+
+**B. The Island round the precinct (Templo Mayor frames).** The precinct itself is exact and never layered.
+
+| Layer | Era | Where | Plan | Height | Palette and wear |
+|---|---|---|---|---|---|
+| Heritage courts | 1500s-1700s palace and calpolli courts, kept | the blocks facing the ring street and the band beside the precinct (within about 150 m of the wall) | 56 m blocks cut into 3-4 lots; deep porticoes of square piers on the ring street; big old court trees | 2-3 storeys (11-12.5 m) | lime-white, pale cream and pale ochre over old tezontle; softest wear |
+| Island courtyard houses | 1700s-1800s, the engineered-lake city | the bulk, from about 150 m outward | 56 m blocks on 10 m streets, canals in some streets | 3-4 storeys (12.5-15.5 m) | red ochre, cream, turquoise; mixed wear |
+| Island rebuilds | 1923-2035 (Deco, the 1985 and 2017 quakes) | scattered, about one block in eight near the precinct and one in four beyond 600 m | one whole-block court, sometimes two blocks merged | 5 storeys (17 m), the Island cap | freshest stucco, more turquoise, full solar roofs |
+
+No towers on the Island (section 3), whatever the era.

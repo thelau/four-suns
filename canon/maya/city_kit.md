@@ -256,11 +256,19 @@ aerial or skyline prompt from now on. Datum: street and plaza = 0 = 9 m above se
   grow with distance from T'Hó: about 27 % forest within 10 km, the rest of the canon 36 % in the outer districts (Tecoh and
   the Komchén corridor most). Corridors 300-800 m wide with wavering edges (a ruled strip reads as an airfield).
 - **Cenotes in 2035.** Shaft radius 18-60 m; water 5-10 m below the rim (named ones from city_plan water); pale limestone
-  apron to about 1.8 shaft radii; about one cluster cenote in six dry to a rubble floor.
+  apron to about 1.8 shaft radii; about one cluster cenote in six dry to a rubble floor. In the drought (22 Nov 2026, layout
+  v2): the opening is broken, never a clean disc, and its lip may overhang the shaft; the apron is broken pale rock (1.8 r
+  is its outer limit, never a smooth halo); a pale bleached band of old water levels runs 2-4 m above the low dark water;
+  a rubble cone shows in about half. Each cluster cenote has a pump house at the apron edge, a footpath of tanker width
+  through the park, and a metered tap wall where the path meets the street.
 - **Sakbej.** Rail level 12 m, deck slab 10.3-12 m, deck 11 m wide, parapets to 13.1 m, square piers 2.6 m every 32 m;
   stations are halls 150 x 26 m on the deck, roof 19 m. The raised causeway road (white, 16 m wide, 0.9 m high) runs 22 m to
   the right of each viaduct axis; an 80 m strip along each line carries no building. Nearest viaduct to the summit temple:
-  713 m (clear of the 500 m rule).
+  713 m (clear of the 500 m rule). Junctions (22 Nov 2026): a line that leaves a station within about 15 degrees of another
+  line runs through on that line's deck to its next station and branches there (R2 runs on the L1 deck from T'Hó civic
+  to T'Hó south, then turns for Tecoh gate); one causeway road serves a shared corridor. Two decks and roads side by side
+  in a long V read as a rail yard. Each station has a stair-and-lift house at both ends, beside the deck
+  on the side away from the causeway, 12 m high, under the hall roof line.
 - **Sacred zone L1.** Paving line 600 x 440 m (city_plan polygon), a pale line 2 m wide at its edge. Platform 300 x 260 m
   (x -150..150, y -150..110 from the zone centre), 8 m, 1 m batter. Colonnaded hall ON the platform top along its south edge,
   240 x 22 m, square pillars 1.4 m every 6 m in achiote, cream and turquoise bands, roof 14 m above the plaza (the city_plan
