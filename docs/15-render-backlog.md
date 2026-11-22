@@ -312,6 +312,7 @@ Six code-drawn layouts for the Templo Mayor family jobs, one per camera (11 of t
 
 ## 22 Nov 2026: Longhouse opener layout
 arch_t2_p9 (Onondaga from the South Hill, V2): code-drawn layout work/haud_aerial_ref/haud_v2_south_hill.png, attach LAST when renders resume; see work/haud_aerial_ref/README.md.
+City layers pass (22 Nov 2026, city kit s.10): attach the layered `_v2` files (haud_v2_south_hill_v2.png, haud_drone_length_v2.png) instead of the originals, and name at most two layers in the scene (words in the README, "City layers").
 
 ## Maya six-million aerial and T'Hó platform layouts (22 Nov 2026)
 Three code-drawn layouts (main aerial over Kanasín, T'Hó platform with the horizon, T'Hó platform for atlas_above_p8): work/maya_aerial_ref/README.md (files, jobs served, how to attach LAST, weaknesses).

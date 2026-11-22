@@ -5,8 +5,9 @@ Two layouts from one script and one city plan. `python build_layout.py [v2_south
 
 ## Which file to prefer (22 Nov 2026, the v2 pass)
 **Attach the `_v2` files** (`haud_v2_south_hill_v2.png`, `haud_drone_length_v2.png`), made by
-`python build_layout.py v2_south_hill drone_length --v2` (about 2.5 min for both). The originals stay in the folder,
-untouched, for comparison and as the record of the confirmed geometry.
+`python build_layout.py v2_south_hill drone_length --v2` (about 3 min for both). Since the layers pass (22 Nov 2026,
+section "City layers" below) the `_v2` files also carry the city's eras; `--v2 --no-layers` rebuilds the earlier v2 look.
+The originals stay in the folder, untouched, for comparison and as the record of the confirmed geometry.
 
 Why: a render model copies a reference for its look as well as its layout (r154, r156). The originals are exact but
 sterile: empty streets, camouflage courts, a perfect dot grid of orchard trees, and a wall of round balls along the
@@ -81,6 +82,59 @@ the hill camera (gaps whose south row is not drawn) carry street life too, so th
   the drone's near rows show a few. This is composition, not a rule.
 - The `_v2` files come from the current plan, which includes the drone-pass strip fix, so `haud_v2_south_hill_v2.png`
   differs from the original V2 in its hidden rows (see the re-running note below).
+
+## City layers (22 Nov 2026, the layers pass; city kit section 10)
+Laurent's principle: real cities are centuries of layered planning, like Paris and London mixing old and new; the
+irregularity must come from ERAS, each with its own street pattern, height band, materials and wear, not from noise.
+`--v2` now draws Onondaga's six layers (`--v2 --no-layers` gives the earlier v2 look for comparison). The precise
+architecture and the life layer above are unchanged. Every era keeps one direction, the barrel roof, the flat louvred
+gable, unpainted materials and the 3-5 storey cap. Each row field, or a 0.6-1.2 km stretch of one, is one era, so ridges
+stay level inside a field.
+
+| Layer | Era | What the layout draws |
+|---|---|---|
+| Fire Town (heritage) | 1690s-1820s | Two enclosed pockets: north-west of the council ground, and the creek terrace (out of frame). Short blocks (68-106 m) on old lots, 14 m wide, setbacks uneven, three storeys. Darkest timber, coursed stone, small windows, the darkest patched shingle, no solar. Flagstone lanes instead of tram streets, wide old trees kept under the eaves, and the Old Trail lane crossing at up to 30 deg and cutting the blocks it meets |
+| Canal rows | 1828-1890s | TWO storeys of coursed limestone, tall narrow windows, dark patched shingle, 110-126 m blocks. The Quarry Rows at the South Hill escarpment foot (V2 foreground, left); Council Fire; Lake End round the station; the Long Market's rows |
+| Tram rows | 1900s-1950s | The canon H1 block: silver-grey timber, one stone storey, solar on about a quarter of roofs. The bulk of South Hill and Creek Valley |
+| Concrete-age rows | 1955-1985 | Pale concrete ground floor, grey-brown timber, wide windows, mostly long blocks (far left of both frames, in haze) |
+| Glulam rows | 1986-2015 | Light timber, crisp stone, solar on most roofs: Lake End, Salt Springs, the hospital side |
+| New rows | 2016-2035 | Honey-brown timber, crisp pale stone, warmer new shingle with no patches, solar panels (6 m runs, a walkway between two rows) along the whole south flank, young street trees. The South Hill field on a former clan field, and about one rebuilt block in eleven in older fields |
+| Old Station | 1870s | The kept railway hall beside Council Fire station: a stone-walled timber vault, 120 x 24 m (far and small in both frames) |
+
+**Where the eras sit in each frame.**
+- **V2 (South Hill).** The nearest row shows three eras side by side. On the left are the Quarry Rows, with two storeys of
+  stone. At the centre is the hero block of the Tram rows, silver-grey. On the right edge is one rebuilt New block,
+  honey-brown with solar panels along its whole south flank. Behind them the Tram rows run on, and the honey New field crosses at about 1.6 km.
+  Fire Town is far off beyond the hall, at roof level only.
+- **Drone (V4).** The nearest row field is Tram rows. Across the middle right, between the near field and the woodlot
+  strip, lies the New field, rows of solar panels on every roof. Beyond the council lawn, above the grove, lies the Fire Town
+  pocket of short, dark blocks among wide old trees.
+
+**Words for the prompt (at most two layers named per frame; the drawing carries the rest).**
+- V2: "the nearest rows are older: silver-grey timber with dark, patched roofs; those on the left have two storeys of dark
+  weathered limestone under the timber floors; one new honey-brown block rebuilt among them on the right, rows of
+  solar panels along its roof".
+- Drone: "a newer row field of honey-brown timber and crisp pale stone, rows of solar panels along every roof, beside older
+  silver-grey rows; beyond the council lawn a pocket of the oldest three-storey rows, shorter and darker, set unevenly
+  among wide old trees and ringed by later rows".
+- Never name the Old Trail, the Old Station or old town sites in these frames: they are too small to read, and old town
+  sites are never named anywhere (city kit section 10).
+
+**Honest limits of the layers pass.**
+- Era shows on walls only in the first rows (V2 foreground, the drone's nearest field). Farther out, eras differ only in
+  roof tone, repair patches, solar panels and block length, which is subtle by nature.
+- The Fire Town pocket lies 3.6-4.5 km from both cameras. From the drone it reads as a darker, broken band of short blocks
+  among old trees beyond the council lawn; from the hill, as roofs only. The Old Trail lane is not legible at that
+  distance, and the Old Station is a small grey vault.
+- Not in either frame: the creek-terrace pocket, the Salt Springs salt rows, Lake End's canal town walls, and the
+  Concrete-age rows (far left, in haze).
+- Composition by hand: FORCE_REBUILT places the one rebuilt block on the V2 right edge, and FORCE_KEPT keeps the hash from
+  rebuilding blocks in the Quarry pocket. These are composition choices, not rules.
+- The layers pass changes the random sequence of the life layer, so trams, people and items sit in other places than in
+  the pre-layers v2. The rules and densities are unchanged; the laundry placement (hash-based) is unchanged.
+- Block count 9,650 (was 9,664): Fire Town's short lots, the Old Trail cuts and the Old Station's ground.
+  About a quarter of all blocks date from 2016-2035 when the rebuilt blocks are counted. That is high, but consistent
+  with a capital still growing.
 
 ## File 1: the South Hill view (V2)
 `haud_v2_south_hill.png` (3840 x 2160) is made by `build_layout.py v2_south_hill` (about 90 s). It is a matte layout

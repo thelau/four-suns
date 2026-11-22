@@ -310,3 +310,54 @@ atlas_above_p1: a real pinhole camera, z-buffer, one sun with cast shadows and h
 section 7. It draws the full tower massing (true towers with sky-court slots and roof gardens, court blocks, avenue,
 channel, rail) and a facade-grammar study of the same district (`qosqo_tower_facades.png`, windows in one rhythm per
 tower). How to attach: work/inca_aerial_ref/README.md.
+
+## 9. City layers (22 Nov 2026, Inca keeper; Laurent: "irregularity comes from eras, not noise")
+Qosqo was laid out twice, each time in one act. Pachacuti's 1438 puma is the core, Saqsaywaman, the Qorikancha and the two
+plazas: authentically regular and ancient. The 1860s rail survey laid the straight field grid on the Qullasuyu road of the
+Qhapaq Ñan (the avenue, channel, rail and lots of section 7). Around and after those two acts the city grew for 500 years,
+from about 130,000 in 1532 to 4 M. Three things set its eras. The 1650 and 1950 earthquakes: the fitted walls stood, the
+fieldstone, clay and early plaster did not, so each quake left a rebuild generation. The 1860s railway. The 1960s kancha
+housing blocks, the first towers, built to the Yachaywasi shake-table rules. Every layer keeps the kit (vertical walls,
+flat roofs, trapezoid openings, flat lintels) and the section 6 bans. An era shows as its plan and lane width, height band,
+stone cut or plaster, tree size and age. Variation goes BETWEEN buildings: each building has one tone and is kept up as a
+mit'a duty (r153c). Nothing from our world's post-divergence history: no colonial church, belfry, arcade, wooden balcony,
+red tile or whitewash. Colonial Cusco never existed here, and the skyline is colonial-free.
+
+**Rules for every layered frame.**
+- The precincts are exact and never layered: Saqsaywaman's three V-point walls, the Qorikancha plan, Haukaypata with its
+  ushnu, and Kusipata.
+- The old stays under the new. L1 and L2 buildings stand on an older fitted-stone base course, 1.4-2.2 m high, kept from
+  what stood there before. Mid-century plaster blocks stand on a grey stone ground floor, and towers on their two-storey
+  polygonal foot. Read it as a darker base band under a lighter body.
+- Stone tells the era. L0 is polygonal and pillowed, the darkest and smoothest. L2 is rectangular ashlar in even courses
+  (steel tools). L3 and L4 are coursed grey andesite in uneven course heights (the T1 body). L4 is the palest and crispest.
+  Plaster: L1 is clay plaster in buff, pale ochre or pale red clay (never white); L3 is ochre, rust or buff on about three
+  blocks in ten; L4 has little.
+- Heritage pockets are ENCLOSED. An old ayllu kancha fills one lot ringed by court blocks and towers: about one lot in
+  sixteen within 12 km of the plaza, never two side by side, never a low suburb (the r160 lesson, Mexica city kit s.9).
+- Wear is age, never decay. Older stone is darker and softer-jointed, older plaster a little paler, and old courts have
+  big old molle and q'olle; dry-season dust lies on the paving. Never write "weathered", "lichen", "crumbling" or "mixed
+  ages" (r153c).
+- In words, name at most two layers per frame; the layout drawing carries the rest. Never call core plaster "white" or
+  "whitewashed", and never write "old town" or "historic centre": those words draw our world's colonial Cusco.
+
+| Layer | Era | Where | Plan and streets | Height | Materials and palette | Wear and age |
+|---|---|---|---|---|---|---|
+| L0 Puma core (planned) | 1438-1532; re-roofed flat in the 1900s | d1 between the Saphy and the Tullumayu, from below Saqsaywaman to Pumaqchupan (their confluence, about 1 km down-valley of the plaza); Kusipata and the blocks round it; the Hatun Rumiyoq lane | long kancha compounds 50-110 m on a near-regular grid of walk-only lanes 4-5 m wide with stone water channels; double-jamb trapezoid gateways | 2 storeys (6.6-8 m, cap 8); Kasana and Hatunkancha 9-10 m | fitted polygonal and coursed grey andesite, no plaster; flat planted roofs behind a low parapet | darkest, smoothest stone, softened joints; kept clean |
+| L1 Kancha town | 1533-1860; much of it rebuilt after the 1650 quake | the rest of d1: across the Saphy (the Kayaukachi side), beyond the Tullumayu (lower Toqokachi), and the fan from Pumaqchupan to the core's edge at the tram stop | larger compounds on 8 m lanes, a few 10-12 m streets, on the puma's orientation | 2 storeys (cap 8) | fieldstone under clay plaster in buff, pale ochre, pale red clay or pale grey, one tone per compound, over a fitted base course; andesite door frames; flat planted roofs | plaster faintly faded, kept even |
+| L2 Rail ring and spine | 1860s-1900s | the station quarter at the core's edge (the first five grid rows, about 0.5 km deep); the lots fronting the avenue and the rail through Rimaqpampa | the straight field grid starts here: 112 x 102 m lots, 12 m streets, the 48 m avenue | court blocks 3 storeys, a few 4; halls 8-12 m | rectangular dark grey ashlar in even courses over a darker base course. The 1860s terminus and rail-works halls beside the deck are re-used as katu market halls under flat matte bronze roof plates (their thatch replaced in the 1900s) | darkest of the grid layers, kept; the biggest court trees |
+| L3 Mid-century court blocks | 1920s-1970s, mostly rebuilt after the 1950 quake | the bulk of Rimaqpampa (d7) and Kayaukachi-Chakillchaka (d5) | perimeter court blocks with planted courts; 1930s carved halls with tocapu reliefs on kallanka lots | 4-5 storeys (canon 3-8; 3-5 in valley aerials) | grey coursed stone, or clay plaster (ochre, rust, buff) over a grey stone ground floor on about three blocks in ten | mid: plaster a little faded, dry-season dust |
+| L4a First towers | 1960s-1990s (the kancha housing blocks) | in the L2 and L3 lots: Rimaqpampa 13-14 storeys, d5 12-14; one L2 lot in two | one tower per lot at a corner, 40-80 m apart | district band (section 3) | stone a shade darker and warmer than L4b; ochre, rust or red clay upper floors on about one tower in two | mature roof trees, even |
+| L4b New valley towers | 2000s-2030s | Wanchaq (d6), Larapa (d8), Qayra (d9, beside its 1880s freight yards), the down-valley clusters (d11-d12); the Larapa stadium of 2026-2030 | a tower on nine lots in ten (Wanchaq, Larapa); court blocks on one cornice line | towers 18-20 (Wanchaq, Larapa), 10-12 (Qayra); court blocks 5 storeys | crisp pale andesite, a few grey-pink; plaster on about one tower in six; solar on most roofs | crispest; young trees |
+| Heritage pockets | pre-1532 to the 1800s: the valley ayllu villages (Wanchaq, Larapa, Qayra, Kachipampa, Sucsu and Aucaylli) | single lots in L3 and L4 (see the rules) | two to four kancha compounds on 4.5-6 m lanes in one lot | 2 storeys | fitted stone, or clay plaster over a fitted base; one big old molle or q'olle | old, kept |
+| Farm terraces | 1440s on, still farmed | the lower slopes up to the 3,750 m line | stone risers on the contours | - | - | a June patchwork of irrigated, stubble and fallow plots |
+| T3 contour rows | first rows 1900s-1950s low on the slope; later rows 1980s-2030s up to the 3,750 m line | lesser hills, between the farm terraces | separate rows along the contours | first rows 2-3 storeys; later rows 3-4 | first rows darker fieldstone; later rows crisp pale stone | - |
+| Carved halls | the first in the 1600s; 1930s Deco halls; the first wire-saw cut in 2027 | lesser hills | trapezoid portals in a clean rock face | - | - | - |
+
+**In the V1 valley aerial** (atlas_above_p1, work/inca_aerial_ref/ v2 files), from near to far: Saqsaywaman and the L0
+core lower right, with L1 round it (the right-hand blocks across the Saphy and the fan to the stop). Next the L2 station
+quarter at the field's head: dark three-storey ashlar, the bronze-roofed halls beside the rail, fewer towers. Then L3
+Rimaqpampa with its L4a towers, and the L4b Wanchaq and Larapa clusters right and left of centre. The contour rows are
+darker and lower near the slope foot, paler higher up. The words name L0 and L1 only: "the low two-storey core: its
+oldest courts in dark fitted stone with narrow lanes, the two-storey kancha round them in buff and pale ochre clay plaster
+over a dark stone base course, flat planted roofs".

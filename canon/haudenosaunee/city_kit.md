@@ -353,3 +353,73 @@ the full dimension table). Binding for pictures; city_plan.json numbers are unch
   left. A clan-field strip lies south of the council ground so the hall clears the rows.
 - **Corridor inside the city:** on grade (L13's "viaducts or grade track"), four tracks in a 24 m ballast bed beside
   the 60 m corridor greenway, glulam station vaults over the tracks.
+
+## 10. City layers (22 Nov 2026, Haudenosaunee keeper; Laurent: "irregularity comes from eras, not noise")
+Onondaga is a designed linear city, so its regularity is authentic and stays: every layer keeps one direction (long
+axes east-west), the barrel roof with flat louvred gable ends, unpainted stone and timber, the 3-5 storey cap and the
+row-field density rule (H1; confirmed by Laurent 22 Nov 2026). What varies is the ERA of each row field. The council
+fire is centuries older (canon pins no date for the Great Law); the fixed city round it has grown for about 340 years.
+Each row field (or a 0.6-1.2 km stretch of one) was built in one era. An era shows in block length and width, lot pattern, stone storeys, timber tone, window grid, roof tone, repair patches,
+solar strips and street trees. It never shows in paint, roof shape, ornament or a second colour. Variation goes between
+blocks: each block is kept up and lived in (H1 lived variety); old never means derelict. Sensitivity first: the council
+ground, the Grand Council hall and the grove are never layered, dated or looked into.
+
+**The layers** (km from the council fire, x east, y north; drawn in work/haud_aerial_ref/build_layout.py, ERA_ZONES):
+
+| Layer | Era | Where | Plan and streets | Height | Materials and palette | Wear |
+|---|---|---|---|---|---|---|
+| Fire Town (heritage) | 1690s-1820s: the council fire's town stops moving and plank-on-stone clan houses replace bark ones [INVENTED on the attested practice of moving towns] | ONLY two pockets. (1) Council Fire, north-west of the council ground, between the creek greenway and the Long Market's west end (-0.5 to +0.5, +0.1 to +1.0), round the record and tally houses. (2) The creek terrace on Onondaga Creek's west bank in Creek Valley (-1.35 to -0.6, -2.4 to -1.85) | short blocks 68-106 m set anywhere in their 150 m lots, 13.8-14.4 m wide, setbacks varying by up to 1.5 m; the 46 m row pitch and one direction kept; no trams: each street gap is an old flagstone lane between grass verges; the Old Trail lane crosses the pocket | 3 storeys, one below the district in 4-5 storey districts, never below 3 | thickest coursed limestone ground floor, darker at the foot; timber re-clad board by board for three centuries, the darkest silver-grey; small windows set wide apart | darkest shingle, the most repair patches (some mossy-dark), no solar strips; wide old court trees (butternut, apple, elm) kept under the eaves |
+| Canal rows | 1828-1890s: the Oswego-Seneca canal (1828), the first corridor rail (1830s), salt and limestone trade [dates ATTESTED, use INVENTED] | Council Fire outside Fire Town; Lake End's canal town round Council Fire station (-2.0 to +0.3, -0.3 to +1.5); the salt rows round the Salt Springs well-house (-4.3 to -3.3, +4.8 to +5.8); the Long Market's own rows (+1.5 to +2.6, +0.2 to +1.0; 1850s galleries); the Quarry Rows at the South Hill escarpment foot (+1.44 to +1.93, -3.2 to -2.84), where the stone of every ground floor was cut | blocks 110-126 m, 15 m wide, lanes 24-38 m; few long blocks | the district's height (3 in Council Fire; 4 at the Quarry Rows and the Long Market; 5 at Lake End and Salt Springs) | TWO storeys of coursed limestone (ground and first floor) under timber; tall narrow windows; a gallery on every upper floor, the first-floor deck on the stone | dark patched shingle, a few solar strips; stone dark at the foot |
+| Tram rows | 1900s-1950s: electric trams; the row-field plan with clan-field strips was first laid out in this era | Creek Valley north of -3 km, the inner Eastern Rows to +8.5, the inner Western Rows to the Great Field (dug 1931, -5.7), most of South Hill and the House of Learning's first quads, the Long Market behind its own rows | the canon grammar (H1): 16 m blocks 116-138 m long, tram street and garden court alternating, lanes 12-34 m, about a quarter long blocks | the district's height (4) | one limestone storey; heavy old-growth timber weathered silver-grey; tall windows every 2.6 m | mid-dark shingle with patches; solar strips (2010s retrofits) on about a quarter of roofs; mature street elms |
+| Concrete-age rows | 1955-1985 (the 1960s board-marked concrete long hall of the architecture timeline) | the middle Eastern Rows (+8.5 to +12), the middle Western Rows (-6 to -9.5), Creek Valley south of -3 km, West Shore Works; a few stretches inside the Tram belts | most blocks long (two longhouses end to end, 240-320 m): the long block begins here | the district's height | a pale board-marked concrete ground floor in place of limestone; sawn grey-brown timber above; wider, lower windows and wide shopfronts; the roof is still a shingled barrel (its shell is concrete) | even mid shingle; solar on about a third; concrete streaked under the decks |
+| Glulam rows | 1986-2015 | Lake End's 5-storey quay rows round the interchange; the Salt Springs office and envoy blocks; the South Hill hospital side (east of +2.2); the outer Eastern (+12 to +14.5) and Western (-9.5 to -12) Rows; the Long Market vault over its 1850s street | 16.5 m wide, about a third long blocks | the district's height | crisp limestone ground floor, light grey-brown cross-laminated timber, larger windows | lighter shingle, solar on most roofs; well-grown street trees |
+| New rows | 2016-2035 | the Outlet Rows (section 3: "the newest rows"); the Eastern Rows' end to Limestone Creek (beyond +14.5) and the Western Rows' end to Nine Mile Creek (beyond -12); the South Hill field built on a former clan field (-1.77 to -1.53); vault housing at West Shore Works; and REBUILT blocks: about one in eleven in the Tram and Concrete-age fields, fewer in the Canal rows (one in seventeen), the Glulam rows (one in twenty) and Fire Town (one in twenty-five) | 17 m wide, nearly half long blocks; a rebuilt block keeps its field's storeys and lot | the district's height | fresh honey-brown timber, crisp pale limestone, the tallest windows | new shingle a shade warmer and lighter (it darkens in about fifteen years), no patches, a solar strip along the whole south flank; young street trees |
+
+**Kept and re-used** (old among new):
+- **The Old Station**: the 1870s timber railway hall of the architecture timeline (part 1, panel 8), kept beside Council Fire
+  station at about -0.52, +1.34: about 120 x 24 m, limestone walls 5 m high under a shingled timber vault 12.5 m to the ridge,
+  open louvred ends. Now a covered produce and bicycle hall; the corridor runs through the newer station vault beside it.
+- **The Long Market**: 1850s galleries on the line of the Old Trail, roofed with the glulam vault in the 1990s (H3).
+- **The Old Trail lane** [ADAPTED; the attested Great Trail ran east-west through Onondaga country]: the trail of the
+  moving-town centuries, kept as a 7 m flagstone lane under old trees through Fire Town, from the creek ford (about
+  -0.47, +0.15) to the Long Market's west end (+0.48, +0.56). It is the one line in the city that does not run with the rows
+  (it crosses them at up to about 30 degrees), and the blocks it crosses are cut by it. It is a public street, not a sacred way.
+- **The record house and the tally house** (L4) are Fire Town houses: 3 storeys, more stone.
+- **Venues of their eras** (already canon): Greenway Fields (1890s), the Great Field (dug 1931, rebuilt 2024-27), the Old
+  Box (1954), the Lake End Arena (2021), the Long Ice (2031).
+- **Old town sites** of the moving-town centuries (before the 1690s) are never built on. They lie inside woodlots and
+  orchards of the clan-field strips, which is why a few strips are wider or uneven. Pictures show only the trees: no
+  marker, mound, rebuilt palisade, dig or label, and no frame names them (burials may lie there).
+- **No colonial building survives or is rebuilt.** The 1656-58 mission at the salt springs is a site only: the stone
+  well-house of the salt spring is the one structure shown there. No church, chapel, fort or blockhouse.
+
+**Rules for every layered frame.**
+- A row field (or a 0.6-1.2 km stretch of one) is one era. Ridges are level within a field. This refines H1 "all ridges in a
+  district stand at one height": each district is level except its Fire Town pockets, which stand one storey lower. Far
+  views still read as level ridges, because a pocket hides behind the rows in front of it.
+- Heritage pockets are ENCLOSED: Fire Town is ringed by later rows, the council lawn or the creek greenway. It never lies at
+  the city's edge and is never a village between fields. It never holds a one-storey or bark house: the ceremonial longhouse in the grove stays the only one-storey bark longhouse, and the "kept
+  old longhouse" of any scene is a 3-storey Fire Town clan house.
+- Rebuilt blocks are scattered (about one in eleven in the Tram and Concrete-age fields, fewer in older ones); they keep
+  the field's height and lot. A whole field is never cleared.
+- Old is lived in: Fire Town and the Canal rows have the same gallery life, laundry rule and clean windows as new rows.
+- The concrete age is only a ground-floor material under the same timber and barrel roof, never a concrete slab block.
+  Nothing from our world's post-divergence history appears: no church, terrace house, red brick, brownstone, mill chimney or
+  steel tower.
+- In words, name at most two layers per frame; the layout drawing carries the rest. Words: Tram rows "older rows of
+  silver-grey timber with dark, patched roofs"; Fire Town "a pocket of the oldest three-storey rows, shorter and darker,
+  set unevenly along flagstone lanes under wide old trees, ringed by later rows"; Canal rows "older rows with two storeys of
+  dark weathered limestone under the timber floors"; Concrete-age rows "long rows on a pale concrete ground floor"; Glulam
+  rows "lighter grey-brown rows with solar strips on most roofs"; New rows "a newer row field of honey-brown timber and
+  crisp pale stone, rows of solar panels along every roof" (never "solar strip" or "sheet": docs/08, a dark sheet
+  reads as a pool from the air); a rebuilt block "one new honey-brown block rebuilt among them".
+
+**Layers in the two reference layouts** (work/haud_aerial_ref, the `_v2` files; README "City layers"):
+- V2 (South Hill): the nearest row at the escarpment foot shows three eras side by side. On the left are the Quarry Rows
+  (Canal), with two storeys of stone. At the centre are the Tram rows, silver-grey: the hero block. On the right edge is one
+  rebuilt New block, honey-brown, solar panels along its whole south flank. Beyond them the South Hill Tram rows run on, with the New field on
+  the former clan field at about 1.6 km. Fire Town lies far off, beyond the hall. Name two layers: the Quarry Rows and the
+  rebuilt block.
+- V4 (drone): the nearest row field is Tram rows. Across the middle right lies the New field (honey timber, rows of solar
+  panels on every roof). Beyond the council lawn, above the grove, lies the Fire Town pocket: short, dark blocks among wide old
+  trees. The Old Station is far off and small. Name two layers: the New field and Fire Town.

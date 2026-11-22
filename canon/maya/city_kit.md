@@ -279,3 +279,53 @@ aerial or skyline prompt from now on. Datum: street and plaza = 0 = 9 m above se
   looking WNW (287 degrees), 12.5 degrees down, 60 degree field; a Kanasín cluster 1.6 km ahead in the lower third, the
   carpet from the bottom edge, the city to the haze. Sun from 100 degrees, 34 degrees up, behind the left shoulder. From this
   height the old-core band is too low to read (section 6 rule); the T'Hó views carry it.
+
+## 12. City layers (22 Nov 2026, Maya keeper; Laurent: "irregularity comes from eras, not noise")
+Ichkaansiho' was never planned in one act. The multepal met at T'Hó from 1546. The town then grew outward along the
+radial sakbej to the Maya villages on them. Surveyors laid the district grids along those same sakbej in the 1920s, and
+the garden-city law of 1984 filled the survey with the courtyard carpet, forest corridors and cenote parks. So the
+organic fabric near T'Hó and along the old sakbej is authentic, and the ruled carpet is the newest big layer. Each era
+shows as its own grain (block size, lane width), height band, palette, roof age and wear. Variation goes BETWEEN
+buildings; every building stays clean, kept up and one tone (section 2, docs/08 r153c). Rules that do not change: no
+tower in T'Hó, K'iwik or Cholul, nothing over the summit temple within 500 m, flat roofs, square pillars, corbel and
+stepped-triangle arches only, no pagoda or stepped tower, the cluster and cenote-park rules, the 36 % forest share and
+the junction rule (sections 3, 4, 8, 11). The sacred zone L1 itself is exact and never layered.
+
+| Layer | Era | Where | Plan and streets | Height | Materials and palette | Wear |
+|---|---|---|---|---|---|---|
+| Lineage courts (heritage) | 1546-1690s, the council town: the courts of the five founding houses (Pech, Xiu, Cocom, Chel, Cupul) where the multepal lodged; now ward halls, schools and guest courts | round the sacred zone, within about 400 m of its paving line (the civic district stays G3 halls) | cardinal, lanes 5-8 m bending gently; about half are courts of 100-136 m: separate 2-3 storey ranges 14-18 m deep, passages between some, round one big court with two or three old ceiba or ramón | 2-3 storeys (7.6-10.8 m) | lime-white, pale cream or pale ochre over a darker old limestone plinth | the softest, most patched stucco; the biggest old trees in the city |
+| Old T'Hó (patio-house town) | 1600s-1890s, inside the dry-stone town wall of the raider decades (Mayapán precedent); the wall came down in the 1890s and its line is the 40 m ring avenue at 2.8 km | the whole old core to the ring avenue | cardinal on average, every lane bending: cells 50-68 m before the bends (section 11), lanes 5-8 m, one line in five an old street of 9-11 m; some lanes stop (T-junctions, dead ends); small irregular squares with one old tree where lattices meet; blocks of 4-6 houses of uneven frontage (11-21 m), each round a patio 4-14 m, a front range on the lane, a lower back range, one side wing | 2-4 storeys, most 2-3 | one tone per house: cream, faded turquoise wash, faded achiote, maize, lime-white; a turquoise or achiote dado | patched lime-wash, chultun lids in patios, a bare tree in about half the patios, the warmest old paving |
+| The old sakbej | pre-1546 causeways, re-laid in lime through the 1700s | ten straight radial lines from T'Hó, one per district on its bearing (city_plan; the district grids already run along them), from the edge of the civic district to the village | a straight pale lime street 12 m wide, low kerbs, never a bend; across a forest band it runs on as a low white causeway; the metro viaducts do not follow it (they have their own lines) | street level | pale lime paving | worn, dusty, patched |
+| Causeway wards | 1700s-1930s, ribbon growth along each sakbe | a band 220-420 m wide centred on the sakbe, inside T'Hó and out to the village; outside T'Hó its long edges are survey streets | deep narrow plots (9-17 m frontage) in rows 44-78 m deep facing the sakbe; cross lanes 4.5-8 m that slant, bend and do not line up across the sakbe; block depth and lane line change on each side | 2-4 storeys, most 2-3 | cream, maize ochre, faded achiote, a few turquoise | as old T'Hó, a little less patched |
+| Absorbed villages | pre-1546 Maya towns, each round its own cenote, swallowed between the 1850s and the 1960s | one per sakbe near its real distance: Itzimná about 3.6 km, Chuburná 3.9, K'iwik 4 (its market halls), Cholul 7.1, Kanasín 8, Temozón 8, Caucel 8.7, Umán 11.3, the Tecoh-road village 11.8, Komchén 17.4 | a pocket about 760 m square of causeway-ward fabric round a plaza 100 x 70 m beside the sakbe; in the plaza the old cenote (shaft 9-13 m) with its corbel-vaulted stone well-house (now the pump house; offerings on the rim only), the old market arcade (a long low G3 hall of banded square pillars, re-roofed with solar) on the far side, two or three old trees, a morning market under cloth awnings | 2-4 storeys; the arcade 7 m, the well-house 4 m | as the causeway wards | as the causeway wards; the plaza paving the most worn |
+| 1900s raises | 1890s-1960s | about three blocks in ten in old T'Hó (none among the lineage courts) | one whole block, a perimeter ring 10-12 m deep | 3-6 storeys (section 11) | gas-era palette | mid |
+| Gas-era wards | 1920s-1970s, sea trade, salt and the first gas money: the surveyed grids along the sakbej | a ring from the ring avenue (2.8 km) to 4-6 km, between the causeway bands (Chuburná, Itzimná, K'iwik and the near parts of Caucel, Umán, Kanasín and Tecoh) | the survey grid of section 11 (66-96 m, 11 m streets, 20 m every fifth), each cell cut into four (or two) blocks by service lanes of 6.5-8 m; each block a ring of 10-12 m round a small court | 4-5 storeys (K'iwik and Cholul 4-6) | one tone per block: cream, maize ochre, faded achiote pink, pale grey, a little turquoise | mid: dust, patches; solar on about a third of roofs |
+| Garden-city carpet | 1984-2030s, the garden-city law (forest corridors and cenote parks for recharge; enlarged with the Aquifer Commission in the 2000s) | everywhere else, from 4-6 km to the edge | the survey grid with ONE block per cell: perimeter ring 12-14 m round a court 30-58 m with one bare tree (section 11) | 3-6 storeys | cream (about 84 %), solar on most roofs | crisp; drought dust only |
+| Tower clusters (G1) | 1996-2035 (first at Itzimná and Chuburná with the metro, most after 2005) | at stations beside cenote parks, only on whole survey cells in the gas-era wards and the carpet; never in old T'Hó, a causeway band, a village pocket, K'iwik or Cholul | section 2 and 4 | 10-25 storeys | section 2 | the 1990s-2000s towers more faded and patched; the 2030s crispest |
+| Viaducts | 1986-2030s | their own straight lines between stations (section 11) | section 2 and 11 | deck 12 m | white lime stucco | even |
+
+**Kept and re-used (the old among the new).** About one survey cell in ten within 250 m of a causeway band, one in
+twelve in the gas-era wards and one in 250 elsewhere is a kept block of old patio houses, ringed by newer full-height
+blocks (a heritage pocket is enclosed: never a low suburb between clusters; Mexica r160 lesson). The village market
+arcades and the K'iwik market halls are old arcades re-roofed with solar. Each village cenote keeps its old well-house
+as the pump house. One older viaduct stub: from T'Hó south station 240 m of the 1986 first deck runs on north-west and
+ends at a stair-and-lift house; the council stopped the line there to keep decks out of the old core (the root of the
+713 m clearance); the deck is a shaded walk and a lane market sits between its piers (not in the layouts).
+
+**Rules for every layered frame.**
+- The old sakbe and the survey streets are straight; only the lanes of the old fabric bend. Old fabric is low and
+  fine-grained and never holds a tower; towers stand at least one survey street away from a causeway band.
+- Seams: where the old lattice meets the survey grid, a straight survey street; where two old lattices meet (a sakbe band
+  crossing old T'Hó), kinked lanes and small triangular squares; never an empty band.
+- Era shows in grain, height and stucco age, never in ornament or a second colour on one building. Old palettes are
+  softer and more varied (faded turquoise, achiote, maize); the carpet is mostly cream; the gas-era wards carry the ochre
+  and grey.
+- In words, name at most two layers per frame (for example "lanes of small two- to four-storey courtyard houses that bend
+  and stop, each house its own faded colour" and "a straight pale old sakbe street lined with narrow old houses"). The
+  layout drawing carries the rest.
+- Nothing from our world's post-divergence history: no Spanish square grid of 100 m blocks, plaza mayor, church, casona
+  with iron grilles or round-arched portal, no henequen-boom mansions or boulevard, no 20th-century Mexican slab or
+  estate of identical one-storey houses. The Spanish camp of 1542-46 left nothing standing.
+- Refines section 11: "T'Hó is cardinal" now reads "T'Hó's old lattice is cardinal on average and every lane bends; each
+  old sakbe runs straight through it with its own fabric"; grid seams also fall on the straight edge of a causeway band.
+  The drawn layouts follow this table (work/maya_aerial_ref/build_layout.py --v2; --no-layers gives the previous v2).

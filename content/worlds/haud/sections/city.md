@@ -54,7 +54,7 @@ specs:
     - "One: the 40 ha white-pine grove east of the council ground (pines 36-45 m) with its one-storey bark ceremonial longhouse; visitors never enter"
   -
     - "Street pattern"
-    - "Blocks stand in row fields of 6 to 9 parallel rows, about 30 m apart, separated by east-west strips of orchards, gardens, playing fields and woodlots; within a row field an east-west tram street with greenway alternates with a garden court of Three Sisters hills; lanes every 150 m"
+    - "Blocks stand in row fields of 6 to 9 parallel rows, about 30 m apart, separated by east-west strips of orchards, gardens, playing fields and woodlots; within a row field an east-west tram street with greenway (except in the oldest pockets round the council ground, where flagstone lanes take the trams' place) alternates with a garden court of Three Sisters hills; lanes every 150 m"
   -
     - "Lake and edges"
     - "Onondaga Lake, 7.6 by 1.6 km, no islands, the whole shore a public park; the rows end abruptly at cooperative fields, orchards and sugar bush"

@@ -144,7 +144,28 @@ plants, braided corn, a bike); court life (children on worn patches, log swing f
 someone at the beds, a laundry line in one court in twenty); clan fields (low solar field robots with pickers,
 squash heaps with ash baskets, orchard crates, lacrosse goals). Not drawn: smoke, hoods, flags, text, wires, vans.
 
-Usage: python build_layout.py [view ...] [--v2] [--ss 2] [--scale 1.0] [--out DIR] [--suffix S]
+CITY LAYERS (--v2, 22 Nov 2026; Laurent: "irregularity comes from eras, not noise"; city kit section 10). Each row
+field, or a 0.6-1.2 km stretch of one (ERA_ZONES, era_field), is built in one era; ridges stay level in a field.
+| era              | where (km)                                  | plan                                   | look                                              |
+| 1 Fire Town      | Council Fire -0.5..+0.5, +0.1..+1.0; creek   | 68-106 m blocks on old lots, 13.8-14.4 | 3 storeys (district - 1, min 3), darkest timber,  |
+|   1690s-1820s    | terrace -1.35..-0.6, -2.4..-1.85             | wide, setbacks +-1.5; flagstone lanes, | coursed stone, small windows, darkest patched     |
+|                  |                                              | no trams; the Old Trail lane cuts them | shingle, no solar; wide old trees under the eaves |
+| 2 Canal rows     | Council Fire; Lake End round the station;    | 110-126 m, 15 wide, lanes 24-38        | TWO coursed limestone storeys, tall narrow        |
+|   1828-1890s     | Salt Springs well-house; Long Market rows;   |                                        | windows, dark patched shingle, few solar          |
+|                  | Quarry Rows at the escarpment foot           |                                        |                                                   |
+| 3 Tram rows      | Creek Valley N, inner Eastern/Western Rows,  | canon H1 grammar                       | silver-grey timber, solar on a quarter            |
+|   1900s-1950s    | South Hill, Long Market behind its rows      |                                        |                                                   |
+| 4 Concrete age   | middle Eastern/Western Rows, Creek Valley S, | most blocks long (240-320 m)           | pale concrete ground floor, grey-brown timber,    |
+|   1955-1985      | West Shore Works                             |                                        | wide windows and shopfronts                       |
+| 5 Glulam rows    | Lake End, Salt Springs, hospital side, outer | 16.5 wide                              | crisp stone, light timber, solar on most          |
+|   1986-2015      | Eastern/Western Rows                         |                                        |                                                   |
+| 6 New rows       | Outlet Rows, band ends, the South Hill field | 17 wide; rebuilt blocks (1 in 11 in    | honey timber, crisp pale stone, new warmer        |
+|   2016-2035      | at -1.77..-1.53; rebuilt blocks              | older fields) keep storeys and lot     | shingle, solar along the whole south flank        |
+Also: the 1870s Old Station hall (120 x 24, stone walls 5 m, ridge 12.5) beside Council Fire station; FORCE_REBUILT and
+FORCE_KEPT fix the rebuilt-block hash where the V2 foreground sees it (composition, not a rule). --no-layers with --v2
+draws the pre-layers v2 look.
+
+Usage: python build_layout.py [view ...] [--v2 [--no-layers]] [--ss 2] [--scale 1.0] [--out DIR] [--suffix S]
 Needs numpy and Pillow only. Writes haud_<view>.png (3840 x 2160 at scale 1); v2_south_hill about 90 s, drone_length
 about 70 s.
 """
@@ -371,6 +392,9 @@ def build_landuse():
         box(x - L / 2 - 25, x + L / 2 + 25, y - Wd / 2 - 25, y + Wd / 2 + 25, OPEN)
     for (sx, sy) in STATIONS:
         box(sx - 95, sx + 95, sy - 30, sy + 30, OPEN)
+    if LAYERS_AT_LOAD:
+        ox, oy, oL, oW = OLD_STATION_LU
+        box(ox - oL / 2 - 20, ox + oL / 2 + 20, oy - oW / 2 - 4, oy + oW / 2 + 20, OPEN)
     # Onondaga Creek water line (12 m) last
     cr = CREEK_RING
     half = len(cr) // 2
@@ -379,6 +403,9 @@ def build_landuse():
     return np.array(lu, np.uint8), np.array(di, np.uint8)
 
 
+import sys as _sys
+LAYERS_AT_LOAD = "--v2" in _sys.argv and "--no-layers" not in _sys.argv
+OLD_STATION_LU = (-523.0, 1343.0, 120.0, 24.0)     # the same hall as OLD_STATION below
 LU, DI = build_landuse()
 
 
@@ -472,6 +499,139 @@ def clan_strip_use(x, y):
     return strip, strip_ch(x, y, dib)
 
 
+# ------------------------------------------------------------------ city layers (--v2; city kit section 10)
+# Laurent, 22 Nov 2026: real cities are centuries of layered planning; irregularity comes from ERAS, each with its own
+# street pattern, height band, materials and wear, not from noise. Onondaga's eras (canon/haudenosaunee/city_kit.md
+# section 10, "City layers"): 1 Fire Town (1690s-1820s), 2 Canal rows (1828-1890s), 3 Tram rows (1900s-1950s),
+# 4 Concrete-age rows (1955-1985), 5 Glulam rows (1986-2015), 6 New rows (2016-2035; also about one block in eleven
+# rebuilt in older fields). Each row field (or a 600-1,200 m stretch of one) was built in one era, so ridges stay
+# level inside a field; Fire Town pockets stand one storey under their district (never under 3). The council ground,
+# the hall and the grove are never layered.
+LAYERS = {"on": False}
+ERA_ZONES = [   # (district, x0, x1, y0, y1, era); the first match wins
+    (1, -480.0, 480.0, 90.0, 1000.0, 1),        # Fire Town: the first fixed town above the council ground
+    (7, -1350.0, -620.0, -2400.0, -1850.0, 1),  # the creek-terrace pocket on Onondaga Creek's west bank
+    (5, 1440.0, 1925.0, -3200.0, -2835.0, 2),   # Quarry Rows at the escarpment foot (the stone of every ground floor)
+    (5, -400.0, 5000.0, -1765.0, -1530.0, 6),   # South Hill: new rows on a former clan field (2020s)
+    (5, 2215.0, 5000.0, -3200.0, -600.0, 5),    # South Hill east: the hospital side (1990s-2000s)
+    (2, -2000.0, 300.0, -300.0, 1500.0, 2),     # Lake End's canal town, round the 1870s station hall
+    (3, -4300.0, -3300.0, 4800.0, 5800.0, 2),   # Salt Springs: the salt rows round the well-house
+    (4, 1500.0, 2600.0, 200.0, 1000.0, 2),      # the Long Market's own rows (1850s galleries)
+]
+# per-era look: timber, stone, stone storeys, shingle tone, repair patches, solar share, window grid
+#   window grid: (spacing, open from, open to, sill, head) on the timber floors; shopfronts (spacing, from, to, top)
+ERA_LOOK = {
+    1: dict(stone=C(146, 142, 133), sto=1, sh=0.84, patch=4, solar=0.0, deck=0.78, rail=0.8,
+            win=(3.3, 1.05, 2.0, 0.95, 2.4), shop=(6.0, 1.6, 3.6, 2.3)),
+    2: dict(stone=C(162, 159, 150), sto=2, sh=0.9, patch=3, solar=0.1, deck=0.86, rail=0.86,
+            win=(2.8, 0.95, 1.85, 0.7, 2.8), shop=(5.2, 1.3, 3.5, 2.6)),
+    3: dict(stone=STONE * 0.97, sto=1, sh=0.97, patch=2, solar=0.25, deck=0.95, rail=0.95,
+            win=(2.6, 0.75, 1.85, 0.8, 2.75), shop=(5.2, 0.9, 3.7, 2.75)),
+    4: dict(stone=C(184, 182, 174), sto=1, sh=1.0, patch=2, solar=0.3, deck=0.95, rail=0.95,
+            win=(3.2, 0.5, 2.45, 0.95, 2.45), shop=(6.4, 0.6, 5.6, 2.9)),
+    5: dict(stone=STONE * 1.02, sto=1, sh=1.05, patch=1, solar=0.6, deck=1.0, rail=1.0,
+            win=(2.6, 0.6, 1.95, 0.7, 2.8), shop=(5.2, 0.7, 4.1, 2.9)),
+    6: dict(stone=C(186, 182, 172), sto=1, sh=1.0, patch=0, solar=1.0, deck=1.06, rail=1.05,
+            win=(2.4, 0.45, 1.95, 0.45, 2.9), shop=(5.2, 0.5, 4.5, 3.0)),
+}
+SHINGLE_NEW = C(104, 90, 74)       # new shingle: a shade warmer and lighter; it darkens over about fifteen years
+TIMBER_OLD = C(108, 103, 95)      # Fire Town: re-clad board by board for three centuries, darkest silver-grey
+TIMBER_CANAL = C(116, 111, 102)
+TIMBER_CONC = C(144, 128, 106)     # sawn grey-brown of the concrete age
+TIMBER_NEW = C(160, 129, 92)       # fresh honey-brown
+# the Old Trail lane: the east-west trail of the moving-town centuries, kept as a flagstone lane through Fire Town
+# from the creek ford to the Long Market's west end (attested: the Great Trail ran east-west through Onondaga country)
+TRAIL = [(-470.0, 150.0), (-260.0, 232.0), (-40.0, 300.0), (200.0, 400.0), (480.0, 560.0)]
+TRAILC = C(150, 143, 130)
+OLD_STATION = (-523.0, 1343.0, 120.0, 24.0, 12.5, 5.0)   # the 1870s railway hall beside Council Fire station
+
+
+def era_base(k, x, y):
+    """Field era from the district default and the explicit zones (vectorised). Returns (era, explicit)."""
+    k = np.asarray(k, np.int64)
+    x = np.asarray(x, np.float64)
+    y = np.asarray(y, np.float64)
+    e = np.full(np.broadcast(k, x, y).shape, 3, np.int64)
+    e = np.where(k == 1, 2, e)
+    e = np.where((k == 2) | (k == 3), 5, e)
+    e = np.where(k == 4, np.where(x < 3500.0, 3, 4), e)
+    e = np.where(k == 6, np.select([x < 8500.0, x < 12000.0, x < 14500.0], [3, 4, 5], 6), e)
+    e = np.where(k == 7, np.where(y > -3000.0, 3, 4), e)
+    e = np.where(k == 8, np.select([x > -6000.0, x > -9500.0, x > -12000.0], [3, 4, 5], 6), e)
+    e = np.where(k == 9, 4, e)
+    e = np.where(k == 10, 6, e)
+    ex = np.zeros(e.shape, bool)
+    for (kk, x0, x1, y0, y1, ee) in reversed(ERA_ZONES):
+        m = (k == kk) & (x >= x0) & (x < x1) & (y >= y0) & (y < y1)
+        e = np.where(m, ee, e)
+        ex |= m
+    return e, ex
+
+
+def era_field(k, ri, x, y):
+    """Era of a row field stretch: the base era, with about one stretch in five of the Tram, Concrete and Glulam
+    belts built one era earlier or later (fields 600-1,200 m long are each one era)."""
+    e, ex = era_base(k, x, y)
+    k = np.asarray(k, np.int64)
+    ri = np.asarray(ri, np.int64)
+    ph = np.array([PHASE.get(i, 0) for i in range(12)])[k]
+    q = np.floor_divide(ri - ph, FIELD_P)
+    seg = np.floor((np.asarray(x, np.float64) + 900.0 * h01(q, k, 903)) / (600.0 + 600.0 * h01(q, k, 904)))
+    h = h01(q, seg, k, 901)
+    mix = ~ex & (e >= 3) & (e <= 5)
+    e = np.where(mix & (h < 0.1), np.maximum(e - 1, 3), np.where(mix & (h < 0.2), np.minimum(e + 1, 6), e))
+    return e
+
+
+def era_cell_vec(k, r, c):
+    """Field era of a row cell (district k, row r, lane cell c), from the cell centre; ground and blocks agree."""
+    k = np.asarray(k, np.int64)
+    yo = np.array([YOFF.get(i, 0.0) for i in range(12)])[k]
+    xo = np.array([XOFF.get(i, 0.0) for i in range(12)])[k]
+    return era_field(k, r, xo + (np.asarray(c) + 0.5) * CELL_X, yo + np.asarray(r) * PITCH_Y + 8.0)
+
+
+def e1_span(k, r, c):
+    """Fire Town block in its 150 m cell: 68-106 m long, set anywhere in the cell (old lots), 13.8-14.4 m wide."""
+    L = 68.0 + 38.0 * h01(r, c, k, 911)
+    u0 = 6.0 + (CELL_X - L - 12.0) * h01(r, c, k, 912)
+    return u0, L
+
+
+def trail_y(x):
+    xs = np.array([p[0] for p in TRAIL])
+    ys = np.array([p[1] for p in TRAIL])
+    return np.interp(x, xs, ys, left=np.nan, right=np.nan)
+
+
+def trail_dist(x, y):
+    d = np.full(np.shape(x), 1e9)
+    for (ax, ay), (bx, by) in zip(TRAIL[:-1], TRAIL[1:]):
+        vx, vy = bx - ax, by - ay
+        t = np.clip(((x - ax) * vx + (y - ay) * vy) / (vx * vx + vy * vy), 0, 1)
+        d = np.minimum(d, np.hypot(x - (ax + t * vx), y - (ay + t * vy)))
+    return d
+
+
+def cut_by_trail(bx0, bx1, yb, bw, half=6.0):
+    """Split a Fire Town block where the Old Trail lane crosses its row; keep parts over 24 m."""
+    xs = np.arange(bx0, bx1 + 0.5, 1.0)
+    ty = trail_y(xs)
+    hit = np.isfinite(ty) & (ty > yb - half) & (ty < yb + bw + half)
+    if not hit.any():
+        return [(bx0, bx1)]
+    parts, start = [], None
+    for x, hh in zip(xs, hit):
+        if not hh and start is None:
+            start = x
+        if hh and start is not None:
+            parts.append((start, x))
+            start = None
+    if start is not None:
+        parts.append((start, bx1))
+    return [(a, b) for a, b in parts if b - a > 24.0]
+
+
 # ------------------------------------------------------------------ blocks
 def make_blocks():
     """Every H1 block inside the districts: one per 150 m cell per row, fully on BUILT land."""
@@ -503,20 +663,43 @@ def make_blocks():
             lg, dg = lu_at((bx0 + bx1) / 2, RY + BW + 15.0)
             gh = (lg == BUILT) & (dg == k) & row_in_field(ri, np.full(ri.shape, k)) & (cam_d < 700.0) & \
                 ~(ok & (cam_d > 300.0))
+            eg = era_field(np.full(ri.shape, k), ri, CX + CELL_X / 2, RY + 8.0) if LAYERS["on"] else \
+                np.zeros(ri.shape, np.int64)
             for i in np.nonzero(gh)[0]:
-                GHOSTS.append((bx0[i], bx1[i], RY[i], STOREYS[k], k, ri[i], ci[i], BW, RY[i], True))
+                GHOSTS.append((bx0[i], bx1[i], RY[i], STOREYS[k], k, ri[i], ci[i], BW, RY[i], True, int(eg[i]),
+                               int(eg[i])))
         ok &= cam_d > 300.0
+        if LAYERS["on"]:
+            era = era_field(np.full(ri.shape, k), ri, CX + CELL_X / 2, RY + 8.0)
+            # one block in about eleven rebuilt as a new block in older fields (one in twenty in Fire Town and the
+            # Glulam rows); the rebuilt block keeps its field's storeys, width and lot
+            rep_p = np.select([era == 1, era == 2, era <= 4, era == 5], [0.04, 0.06, 0.09, 0.05], 0.0)
+            rebuilt = h01(ri, ci, k, 902) < rep_p
+            for (fk, fr, fc) in FORCE_REBUILT:
+                rebuilt |= (k == fk) & (ri == fr) & (ci == fc)
+            for (fk, fr, fc) in FORCE_KEPT:
+                rebuilt &= ~((k == fk) & (ri == fr) & (ci == fc))
+            # long blocks by era: none in Fire Town, few in the Canal rows, most in the Concrete age
+            p_long = np.array([0.33, 0.0, 0.1, 0.25, 0.62, 0.33, 0.45])[era]
+        else:
+            era = np.zeros(ri.shape, np.int64)
+            rebuilt = np.zeros(ri.shape, bool)
+            p_long = np.full(ri.shape, 0.33)
         # long blocks (11 Nov 2026 ruling): about a third are two longhouses end to end, 240-320 m, no lane between
         okset = {(int(ri[i]), int(ci[i])): i for i in np.nonzero(ok)[0]}
         merged = set()
         for (r_, c_), i in list(okset.items()):
-            if c_ % 2 == 0 and (r_, c_ + 1) in okset and h01(r_, c_ // 2, k + 200) < 0.33:
+            j_ = okset.get((r_, c_ + 1))
+            if j_ is not None and LAYERS["on"] and (era[i] != era[j_] or rebuilt[i] != rebuilt[j_]):
+                continue
+            if c_ % 2 == 0 and (r_, c_ + 1) in okset and h01(r_, c_ // 2, k + 200) < p_long[i]:
                 j = okset[(r_, c_ + 1)]
                 bx1[i] = bx1[j]
                 merged.add(j)
         for i in np.nonzero(ok)[0]:
             if i in merged:
                 continue
+            x0, x1 = bx0[i], bx1[i]
             n = STOREYS[k]
             cx, cy = (bx0[i] + bx1[i]) / 2, RY[i] + 8
             if k == 5 and math.hypot(cx - HOSPITAL[0], cy - HOSPITAL[1]) < 160:
@@ -527,10 +710,33 @@ def make_blocks():
             if IRR["on"]:
                 bw = BW * (1.0 + 0.03 * (2.0 * float(h01(ri[i], ci[i], k + 610)) - 1.0))
                 yb = RY[i] + (float(h01(ri[i], ci[i], k + 611)) - 0.5) * 1.2
-            blocks.append((bx0[i], bx1[i], yb, n, k, ri[i], ci[i], bw, RY[i]))
+            e = int(era[i])
+            ev = 6 if rebuilt[i] else e
+            spans = [(bx0[i], bx1[i])]
+            if LAYERS["on"]:
+                # era widths: Fire Town 13.8-14.4, Canal 15, Tram and Concrete 16, Glulam 16.5, New 17 (kit 15-18;
+                # Fire Town is the heritage exception), centred on the row line
+                bw = {1: 13.8 + 0.6 * float(h01(ri[i], ci[i], k, 913)), 2: 15.0, 3: bw, 4: bw, 5: 16.5,
+                      6: 17.0}[e]
+                yb = RY[i] + (BW - bw) / 2 + (yb - RY[i])
+                if e == 1:
+                    n = max(3, n - 1)                 # one storey under the district, never under three
+                    u0, L = e1_span(k, ri[i], ci[i])
+                    yb += (float(h01(ri[i], ci[i], k, 914)) - 0.5) * 3.0     # old lots: setbacks differ
+                    spans = cut_by_trail(CX[i] + u0, CX[i] + u0 + L, yb, bw)
+                elif e == 2:
+                    lane2 = 24.0 + 14.0 * float(h01(ri[i], ci[i], k, 915))
+                    if x1 - x0 < 200:
+                        spans = [(CX[i] + lane2 / 2, CX[i] + CELL_X - lane2 / 2)]
+            for (sa, sb) in spans:
+                blocks.append((sa, sb, yb, n, k, ri[i], ci[i], bw, RY[i], False, e, ev))
     return blocks
 
 
+# V2 foreground: one new block rebuilt among the Tram rows at the escarpment foot (right of the hero block), so the
+# nearest row shows the mix (Quarry Rows left, Tram rows centre, one new block right)
+FORCE_REBUILT = [(5, -66, 13)]
+FORCE_KEPT = [(5, -69, 9), (5, -68, 10), (5, -66, 10), (5, -65, 8), (5, -63, 11)]   # the V2 pocket and first rows
 BLOCKS = []   # filled in main(), after --v2 is read
 GHOSTS = []   # --v2: street and court gaps without a drawn south row (life only)
 
@@ -610,7 +816,9 @@ def add_block(S, b, dist, view_az):
     hv = h01(ri, ci, k + 7)
     pid = len(BPAR)
     gal_geo = dist < 3200 and n > 1
-    BPAR.append(dict(x0=x0, x1=x1, y0=y0, yc=yc, zg=zg, n=n, wh=wh, hv=float(hv), gal=gal_geo, bw=bw))
+    ev = b[11] if len(b) > 11 else 0
+    BPAR.append(dict(x0=x0, x1=x1, y0=y0, yc=yc, zg=zg, n=n, wh=wh, hv=float(hv), gal=gal_geo, bw=bw, era=ev))
+    deck = DECK * (ERA_LOOK[ev]["deck"] if ev else 1.0)
     # long faces
     S.quads([[(x0, y0, zb), (x1, y0, zb), (x1, y0, zt), (x0, y0, zt)]], (0, 0, 0), Scene.K_WALLS, pid)
     S.quads([[(x0, y1, zb), (x1, y1, zb), (x1, y1, zt), (x0, y1, zt)]], (0, 0, 0), Scene.K_WALLN, pid)
@@ -635,7 +843,7 @@ def add_block(S, b, dist, view_az):
     if gal_geo:
         for f in range(1, n):
             zf = zg + GF + (f - 1) * FL
-            S.quads(box_quads(x0 + 1.0, x1 - 1.0, y0 - 1.8, y0, zf - 0.28, zf), DECK, Scene.K_PLAIN)
+            S.quads(box_quads(x0 + 1.0, x1 - 1.0, y0 - 1.8, y0, zf - 0.28, zf), deck, Scene.K_PLAIN)
             S.quads([[(x0 + 1.0, y0 - 1.8, zf), (x1 - 1.0, y0 - 1.8, zf), (x1 - 1.0, y0 - 1.8, zf + 1.1),
                       (x0 + 1.0, y0 - 1.8, zf + 1.1)]], RAIL, Scene.K_RAIL, pid)
             if near:   # posts every 6 m carry the decks
@@ -900,6 +1108,11 @@ def build_scene(v):
             vault_hall(S, sx, sy, 150.0, 30.0, 14.0, 3.0, nseg=12)
     market_vault(S, cam, az, hfov)
     drone = v.get("kind") == "drone"
+    if LAYERS["on"]:
+        ox, oy, oL, oW, orid, ospr = OLD_STATION
+        if in_view(cam, az, hfov, ox, oy, oL)[0]:
+            vault_hall(S, ox, oy, oL, oW, orid, ospr, nseg=14, col=SHINGLE * 0.82, end_col=LOUVRE_D)
+        add_old_trees(S, cam, az, hfov, drone, rng)
     # the white-pine grove
     npine = 0
     sp = 19.0
@@ -1318,6 +1531,68 @@ def add_escarpment_irr(S, rng, cam, az):
     return n
 
 
+def add_old_trees(S, cam, az, hfov, drone, rng):
+    """Fire Town (--v2 with layers): wide old court trees (butternut, apple, elm) and the trees of the Old Trail lane,
+    kept under the eaves height of the three-storey rows (canon: nothing but the tower and the grove pines rises over
+    the ridges), drawn to 6 km."""
+    cols = [mute(c, 0.25) for c in ELM] + [C(150, 120, 62), C(128, 110, 66), C(160, 104, 56)]
+    n = 0
+    cells = {}
+    for b in BLOCKS:
+        if len(b) > 10 and b[10] == 1:
+            cells.setdefault((b[4], b[5], b[6]), b)
+    for (k, ri, ci), b in cells.items():
+        xw = XOFF[k] + ci * CELL_X
+        ok, d = in_view(cam, az, hfov, xw + 75.0, b[8] + 30.0, 120.0)
+        if not ok or d > 6000:
+            continue
+        g0 = b[8] + BW
+        lvl = 1 if d < 1800 else 0
+        for _ in range(rng.randint(1, 3) if ri % 2 else rng.randint(2, 4)):
+            x = xw + rng.uniform(8, CELL_X - 8)
+            y = g0 + (rng.uniform(4.0, 10.0) if ri % 2 == 0 else rng.uniform(6.0, 24.0))
+            if trail_dist(np.array([x]), np.array([y]))[0] < 6.0:
+                continue
+            zg = zg_at(x, y)
+            hgt = rng.uniform(9.0, 13.2)
+            rad = rng.uniform(5.0, 7.5)
+            col = cols[rng.randrange(len(cols))] * rng.uniform(0.9, 1.05)
+            if drone:
+                add_crown(S, x, y, zg + hgt - rad * 0.5, rad * 1.1, rad, rad * 0.5, col, 1)
+            elif lvl:
+                add_tree_irr(S, rng, x, y, zg, hgt, rad, col, 1)
+            else:
+                add_tree(S, rng, x, y, zg, hgt, rad, col, 0)
+            n += 1
+    # the Old Trail lane: an uneven double line of old trees
+    pts = []
+    for (ax, ay), (bx, by) in zip(TRAIL[:-1], TRAIL[1:]):
+        L = math.hypot(bx - ax, by - ay)
+        nx, ny = -(by - ay) / L, (bx - ax) / L
+        for t in np.arange(0.0, L, 15.0):
+            for sd in (-1.0, 1.0):
+                if rng.random() < 0.25:
+                    continue
+                f = (t + rng.uniform(-3, 3)) / L
+                pts.append((ax + (bx - ax) * f + sd * nx * 6.5, ay + (by - ay) * f + sd * ny * 6.5))
+    for (x, y) in pts:
+        ok, d = in_view(cam, az, hfov, x, y, 10.0)
+        if not ok or d > 6000:
+            continue
+        lu_here, _ = lu_at(np.array([x]), np.array([y]))
+        zg = zg_at(x, y)
+        hgt = rng.uniform(10.0, 13.2)
+        rad = rng.uniform(4.5, 6.5)
+        col = cols[rng.randrange(len(cols))] * rng.uniform(0.9, 1.05)
+        if drone:
+            add_crown(S, x, y, zg + hgt - rad * 0.5, rad * 1.1, rad, rad * 0.5, col, 1)
+        else:
+            add_tree(S, rng, x, y, zg, hgt, rad, col, 0 if d > 1800 else 1)
+        n += 1
+    print(f"  old trees: {n}", flush=True)
+    return n
+
+
 def add_life(S, cam, az, hfov, drone, rng):
     """Street trees, trams, poles, stops, traffic, people, gallery and court life, clan-field work (--v2 only)."""
     B = Batch()
@@ -1332,20 +1607,22 @@ def add_life(S, cam, az, hfov, drone, rng):
     for b in BLOCKS + GHOSTS:
         x0, x1, y0, n, k, ri, ci = b[:7]
         bw, gy = b[7], b[8]
-        ghost = len(b) > 9
+        ghost = bool(b[9])
+        efield = b[10] if len(b) > 10 else 0
+        oldlane = LAYERS["on"] and efield == 1
         ok, d = in_view(cam, az, hfov, (x0 + x1) / 2, y0 + 8, 75.0)
         if not ok or d > 4200:
             continue
         cells = [ci] if x1 - x0 < 200 else [ci, ci + 1]
         # --- street trees (south edge of each tram street), always drawn to 4.2 km as before
-        if ri % 2 == 0:
+        if ri % 2 == 0 and not oldlane:
             ys = gy + BW + 5.5
             lvl = 1 if d < 1500 else 0
             for xe in np.arange(x0 + 4, x1 - 2, 13.0 if not drone else 9.5):
                 xe += rng.uniform(-3.5, 3.5)
                 if rng.random() < 0.08:
                     continue                          # a gap where an old elm came down
-                young = rng.random() < 0.15
+                young = rng.random() < (0.8 if (LAYERS["on"] and efield == 6) else 0.15)
                 zg = zg_at(xe, ys)
                 hgt = rng.uniform(6.0, 8.0) if young else rng.uniform(10.0, 13.0)
                 rad = rng.uniform(2.4, 3.0) if young else rng.uniform(3.6, 4.8)
@@ -1358,10 +1635,25 @@ def add_life(S, cam, az, hfov, drone, rng):
                     add_tree_irr(S, rng, xe, ys + rng.uniform(-0.8, 0.8), zg, hgt, rad,
                                  mute(ELM[rng.randrange(len(ELM))], 0.2), 1)
                 cnt["elm"] += 1
-        if d > LIFE_D and not (ri % 2 == 0 and d < 3000):
+        if d > LIFE_D and not (ri % 2 == 0 and d < 3000 and not oldlane):
             continue
+        # --- Fire Town lane: no tram, no poles, no stops; walkers and a few bikes on the flagstones
+        if ri % 2 == 0 and oldlane:
+            if d > LIFE_D:
+                continue
+            g0 = gy + BW
+            if ppl_ok(d):
+                for _ in range(rng.choice([0, 1, 1, 2, 3])):
+                    xw = rng.uniform(x0 - 10, x1 + 10)
+                    yw = g0 + rng.uniform(11.5, 17.0)
+                    person(B, rng, xw, yw, zg_at(xw, yw))
+                    cnt["people"] += 1
+            for _ in range(rng.choice([0, 0, 1])):
+                xc = rng.uniform(x0, x1 - 3)
+                cyclist(B, rng, xc, g0 + 14.2, zg_at(xc, g0 + 14), trike=rng.random() < 0.4)
+                cnt["cyc"] += 1
         # --- tram street north of an even row
-        if ri % 2 == 0:
+        elif ri % 2 == 0:
             g0 = gy + BW                               # the street's south edge
             hl = h01(ri, k, 140)
             liv = "green" if hl < 0.5 else ("rust" if hl < 0.75 else "indigo")
@@ -1736,6 +2028,83 @@ def stripe(v, period, a, b):
     return (m >= a) & (m < b)
 
 
+def era_wall(bp, u, h, hv):
+    """Per-era timber, stone, stone storeys, window grid and shopfront grid (vectorised over points)."""
+    era = bp["era"].astype(int)
+    n = era.size
+    tA = TIMBER_A[None] * (1 - hv)[:, None] + TIMBER_B[None] * hv[:, None]
+    hv1 = h01(bp["pid"], 920)[:, None]
+    t = np.select([(era == 1)[:, None], (era == 2)[:, None], (era == 3)[:, None], (era == 4)[:, None],
+                   (era == 5)[:, None], (era == 6)[:, None]],
+                  [TIMBER_OLD[None] * (0.95 + 0.08 * hv1),
+                   TIMBER_CANAL[None] * (0.95 + 0.08 * hv1),
+                   TIMBER_A[None] * (0.45 - 0.35 * hv1) + TIMBER_B[None] * (0.55 + 0.35 * hv1),
+                   TIMBER_CONC[None] * (0.7 + 0.3 * hv1) + TIMBER_B[None] * (0.3 - 0.3 * hv1),
+                   TIMBER_A[None] * (0.75 - 0.3 * hv1) + TIMBER_B[None] * (0.25 + 0.3 * hv1),
+                   TIMBER_NEW[None] * (0.96 + 0.06 * hv1)], tA).astype(np.float32)
+    if IRR["on"]:     # each floor is a clan house: its own tone, and a soft drift along the wall
+        kf = np.floor((h - GF) / FL)
+        t = t * (0.97 + 0.06 * h01(bp["pid"], kf, 71))[:, None] * \
+            (0.975 + 0.05 * vnoise(u, bp["pid"] * 7.0, 22.0, 72))[:, None]
+    look = [ERA_LOOK.get(e_, ERA_LOOK[3]) for e_ in range(7)]
+    stone = np.stack([l_["stone"] for l_ in look])[era]
+    sto = np.array([l_["sto"] for l_ in look])[era]
+    W_ = [np.array([l_["win"][j] for l_ in look])[era] for j in range(5)]
+    G_ = [np.array([l_["shop"][j] for l_ in look])[era] for j in range(4)]
+    return t, stone, sto, W_, G_
+
+
+def coursed(stone, u, h, bp, pxm):
+    """Coursed limestone: a joint every 0.55 m, each course and stone its own tone, older eras darker at the foot."""
+    crs = np.floor(h / 0.55)
+    st = np.floor((u + 0.6 * np.mod(crs, 2)) / 1.2)
+    t = 0.94 + 0.1 * h01(crs, st, bp["pid"], 941)
+    jt = stripe(h, 0.55, 0.0, 0.06)
+    f = fade(0.55, pxm, lo=2.0)
+    t = 1.0 + (t * np.where(jt, 0.86, 1.0) - 1.0) * f
+    old = (bp["era"] <= 2).astype(np.float64)
+    foot = 1.0 - old * 0.12 * np.clip(1.0 - h / 1.6, 0, 1)
+    return stone * (t * foot)[:, None]
+
+
+def roof_layers(P, bp, u, side, tone, col, pxm):
+    """Roof by era: Fire Town darkest with the most repair patches and no solar; Canal and Tram rows dark with
+    patches and some solar; Glulam rows lighter with solar on most; New rows warmer new shingle, no patches, a solar
+    strip along the whole south flank."""
+    era = bp["era"].astype(int)
+    pid = bp["pid"]
+    look = [ERA_LOOK.get(e_, ERA_LOOK[3]) for e_ in range(7)]
+    sh = np.array([l_["sh"] for l_ in look])[era]
+    col = col * sh[:, None]
+    col = np.where((era == 6)[:, None], col / SHINGLE[None] * SHINGLE_NEW[None], col)
+    npatch = np.array([l_["patch"] for l_ in look])[era]
+    for j in range(4):
+        a = h01(pid, 20 + j)
+        ln = 0.05 + 0.1 * h01(pid, 30 + j)
+        sd = np.where(h01(pid, 40 + j) < 0.5, -1.0, 1.0)
+        has = (j < npatch) & (h01(pid, 50 + j) < 0.8)
+        dark = h01(pid, 55 + j) < 0.35            # old roofs: some patches darker (moss, damp), most lighter
+        m = has & (u > a) & (u < a + ln) & (side * sd > 0.8) & (side * sd < 7.5)
+        pc = np.where(dark[:, None], SHINGLE[None] * 0.78 * tone[:, None], SHINGLE_P[None] * tone[:, None])
+        col = np.where(m[:, None], pc * sh[:, None], col)
+    sol = np.array([l_["solar"] for l_ in look])[era]
+    has = h01(pid, 60) < sol
+    full = era == 6
+    a = np.where(full, 0.04, 0.1 + 0.4 * h01(pid, 61))
+    ln = np.where(full, 0.92, 0.25 + 0.3 * h01(pid, 62))
+    m = has & (u > a) & (u < a + ln) & (side < -1.6) & (side > -7.4)
+    a2 = a + ln + 0.04 + 0.1 * h01(pid, 64)
+    m |= has & ~full & (h01(pid, 63) < 0.35) & (u > a2) & (u < a2 + 0.08 + 0.12 * h01(pid, 65)) & \
+        (side < -2.4) & (side > -7.4)
+    # panels, never one dark sheet (docs/08: a solid solar sheet reads as a pool from the air): modules in 6 m runs
+    # with a 0.45 m gap, two rows with a 0.4 m walkway between; the gaps fade to a lighter mean when under a pixel
+    gap = stripe(P[:, 0], 6.0, 5.55, 6.0) | ((side < -4.15) & (side > -4.55))
+    fg = fade(0.9, pxm, lo=1.0, span=2.0)
+    sc = np.where(gap[:, None], col, SOLAR[None])
+    sc = sc * fg[:, None] + (SOLAR[None] * 0.86 + col * 0.14) * (1 - fg)[:, None]
+    return np.where(m[:, None], sc, col)
+
+
 def shade_walls(P, bp, pxm, south):
     n = P.shape[0]
     x0 = bp["x0"]; x1 = bp["x1"]; zg = bp["zg"]; ns = bp["n"]; hv = bp["hv"]; gal = bp["gal"]
@@ -1758,6 +2127,21 @@ def shade_walls(P, bp, pxm, south):
     gfw = (h < GF) & (h > 0.35) & (h < 2.75) & stripe(u, 5.2, 0.9, 3.7) & (u > 2.0) & (u < L - 2.0)
     if not south:
         winh = stripe(u, 3.4, 1.2, 2.1) & (u > 2.0) & (u < L - 2.0)
+    gfrac = None
+    if LAYERS["on"]:
+        timber, stone, sto, W_, G_ = era_wall(bp, u, h, hv)
+        stone = coursed(stone, u, h, bp, pxm)
+        base = np.where((h < GF + (sto - 1) * FL)[:, None], stone, timber)
+        sp, wa, wb, s0, s1 = W_
+        winv = upper & (hh > s0) & (hh < s1)
+        winh = np.mod(u, sp)
+        winh = (winh >= wa) & (winh < wb) & (u > 2.0) & (u < L - 2.0)
+        gs, ga, gb, gt = G_
+        gm = np.mod(u, gs)
+        gfw = (h < GF) & (h > 0.35) & (h < gt) & (gm >= ga) & (gm < gb) & (u > 2.0) & (u < L - 2.0)
+        if not south:
+            winh = stripe(u, 3.4, 1.2, 2.1) & (u > 2.0) & (u < L - 2.0)
+        gfrac = np.clip((wb - wa) / sp * (s1 - s0) / FL, 0.12, 0.45)
     refl = h01(np.floor(u / 2.6), k, bp["pid"]) < 0.22
     glass = np.where(refl[:, None], GLASS_SKY[None], GLASS[None])
     if IRR["on"]:
@@ -1766,6 +2150,8 @@ def shade_walls(P, bp, pxm, south):
     f_up = fade(1.1, pxm)[:, None]
     f_gf = fade(2.4, pxm)[:, None]
     up_mean = base * (1 - 0.27) + glass * 0.27
+    if gfrac is not None:
+        up_mean = base * (1 - gfrac)[:, None] + glass * gfrac[:, None]
     gf_mean = base * (1 - 0.33) + glass * 0.33
     wcol = np.where((winv & winh)[:, None], glass, base)
     wcol = np.where(upper[:, None], wcol * f_up + up_mean * (1 - f_up), wcol)
@@ -1793,6 +2179,10 @@ def shade_gable(P, bp, pxm):
     h = P[:, 2] - zg
     timber = (TIMBER_A[None] * (1 - hv)[:, None] + TIMBER_B[None] * hv[:, None]).astype(np.float32)
     base = np.where((h < GF)[:, None], STONE[None], timber)
+    if LAYERS["on"]:
+        timber, stone, sto, _w, _g = era_wall(bp, v * 0.0, h, hv)
+        stone = coursed(stone, v, h, bp, pxm)
+        base = np.where((h < GF + (sto - 1) * FL)[:, None], stone, timber)
     seam = stripe(h - GF, 1.2, 0.0, 0.07) & (h > GF) & (h < wh)
     fs = fade(1.2, pxm, lo=3.0)[:, None]
     base = np.where(seam[:, None], base * (1 - 0.12 * fs), base)
@@ -1845,6 +2235,8 @@ def shade_roof(P, bp, pxm):
     if IRR["on"]:     # slow weathering across the city, the sun-side flank a shade lighter
         wf = (0.96 + 0.08 * vnoise(P[:, 0], P[:, 1], 380.0, 91)) * np.where(side < 0, 1.03, 0.985)
         col = col * wf[:, None]
+    if LAYERS["on"]:
+        return roof_layers(P, bp, u, side, tone, col, pxm)
     # lighter repair patches (0-2 per roof)
     for j in range(2):
         a = h01(pid, 20 + j)
@@ -2015,6 +2407,29 @@ def shade_ground(P, pxm):
             cf = np.where((ch < 0.35)[:, None], oc, np.where((ch < 0.62)[:, None], gf,
                           np.where((ch < 0.8)[:, None], ms, wl)))
         bc = np.where((~infield)[:, None], cf, bc)
+        if LAYERS["on"]:
+            # Fire Town: no tram; each street gap is an old lane (flagstones between grass verges under wide old
+            # court trees); the ground round the short old blocks is worn yard; the Old Trail lane crosses it all
+            e1 = infield & (era_cell_vec(dib, r, c) == 1)
+            if e1.any():
+                lanec = TRAILC[None] * (0.94 + 0.08 * vnoise(xb, yb, 3.0, 931))[:, None]
+                verge = GRASS[None] * (0.92 + 0.1 * vnoise(xb, yb, 7.0, 932))[:, None]
+                oldst = np.where(((g >= 11.0) & (g < 17.5))[:, None], lanec,
+                                 np.where(((g < 3.0) | (g >= 26.5))[:, None], PATH[None] * 0.92, verge))
+                fl = fade(3.0, pb)[:, None]
+                oldst = oldst * fl + (TRAILC * 0.3 + GRASS * 0.5 + PATH * 0.2)[None] * (1 - fl)
+                u0, L = e1_span(dib, r, c)
+                yard = under & ((cu < u0 - 1.0) | (cu > u0 + L + 1.0))
+                yc_ = WORN[None] * 0.55 + PATH[None] * 0.45
+                e1c = np.where((street & ~under)[:, None], oldst, bc)
+                e1c = np.where(yard[:, None], yc_, e1c)
+                bc = np.where(e1[:, None], e1c, bc)
+            td = trail_dist(xb, yb)
+            tr = (td < 3.6) & (di[b] == 1)
+            if tr.any():
+                tc = TRAILC[None] * (0.9 + 0.12 * vnoise(xb, yb, 1.6, 933))[:, None]
+                bc = np.where(tr[:, None], tc, np.where(((td < 5.5) & (di[b] == 1))[:, None],
+                                                        bc * 0.85 + WORN[None] * 0.15, bc))
         col[b] = bc
     if IRR["on"]:     # slow tonal drift over all land (wear, damp, mowing), never on water, plazas or ballast
         lf = 0.95 + 0.07 * vnoise(x, y, 85.0, 701) + 0.05 * vnoise(x, y, 330.0, 702) - 0.01
@@ -2068,7 +2483,7 @@ def render(view, out_path, ss=2, scale=1.0):
     fine = shadow_map(T, cam.C * np.array([1, 1, 0]) + fwd * fd + np.array([0, 0, 140.0]), fh, 8192, s)
     coarse = shadow_map(T, cam.C * np.array([1, 1, 0]) + fwd * 9000 + np.array([0, 0, 130.0]), 11000.0, 8192, s)
     print(f"  shadow pass {time.time() - t0:.1f}s", flush=True)
-    keys = ["x0", "x1", "y0", "yc", "zg", "n", "wh", "hv", "gal", "R", "zc", "bw"]
+    keys = ["x0", "x1", "y0", "yc", "zg", "n", "wh", "hv", "gal", "R", "zc", "bw", "era"]
     BP = {k_: np.array([b[k_] for b in BPAR], np.float64) for k_ in keys}
     BP["gal"] = BP["gal"].astype(bool)
     BP["pid"] = np.arange(len(BPAR), dtype=np.float64)
@@ -2128,6 +2543,9 @@ def render(view, out_path, ss=2, scale=1.0):
                     fr = fade(0.9, pxm[m], lo=2.0)[:, None]
                     rc = np.where(bar[:, None], RAIL[None], RAIL[None] * 0.55 + GLASS[None] * 0.15)
                     base[m] = rc * fr + RAIL[None] * 0.8 * (1 - fr)
+                    if LAYERS["on"]:
+                        rt = np.array([1.0] + [ERA_LOOK[e_]["rail"] for e_ in range(1, 7)])[bp["era"].astype(int)]
+                        base[m] = base[m] * rt[:, None]
             mg = kind == Scene.K_GROUND
             if mg.any():
                 base[mg] = shade_ground(Pw[mg], pxm[mg])
@@ -2202,6 +2620,8 @@ def main():
     ap.add_argument("--suffix", default="")
     ap.add_argument("--v2", action="store_true", help="precise architecture with small jitter plus the life layer; "
                     "writes *_v2.png unless --suffix is given")
+    ap.add_argument("--no-layers", action="store_true", help="with --v2: draw without the city layers (the "
+                    "pre-layers v2 look, for comparison)")
     ap.add_argument("--drone", default="", help="override the drone camera: x,y,az,pitch,hfov (tuning only)")
     a = ap.parse_args()
     if a.drone:
@@ -2210,6 +2630,7 @@ def main():
         VIEWS["drone_length"].update(pos=(x, y, z), az=az, pitch=pt, hfov=hf)
     if a.v2:
         IRR["on"] = True
+        LAYERS["on"] = not a.no_layers
         if not a.suffix:
             a.suffix = "_v2"
     BLOCKS[:] = make_blocks()
