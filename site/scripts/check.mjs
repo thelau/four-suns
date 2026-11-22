@@ -8,6 +8,7 @@ import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import { join, resolve, dirname, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import Ajv2020 from "ajv/dist/2020.js";
+import { spawnSync } from "node:child_process";
 
 const SITE = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = join(SITE, "dist.nosync");
@@ -118,6 +119,12 @@ for (const f of files.filter((f) => f.startsWith(join(DIST, "api")) && /\.(geo)?
   perRoute[r.p] = (perRoute[r.p] || 0) + 1;
 }
 for (const r of routes) if (!perRoute[r.p]) fail(r.p, "no generated file for this path");
+
+// ---------- docs never adrift: README.md and CLAUDE.md must match the repo ----------
+{
+  const r = spawnSync("python3", [resolve(dirname(fileURLToPath(import.meta.url)), "../../scripts/check_docs.py")], { encoding: "utf8" });
+  if (r.status !== 0) for (const l of (r.stdout || r.stderr || "docs check failed").trim().split("\n")) problems.push("docs: " + l.trim());
+}
 
 // ---------- report ----------
 console.log(`links: ${nLinks} internal references checked in ${html.length} pages and the text/JSON exports`);

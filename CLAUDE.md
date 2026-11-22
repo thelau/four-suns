@@ -38,7 +38,7 @@ compare views, no cross-civilisation comparisons in text. Travellers and the fil
 - Commit and push to thelau/four-suns after each round, unasked.
 - **Docs are never adrift (19 Nov).** Each round, before committing, check that README.md, CLAUDE.md and the end of STATUS.md still
   match the repo (folders, commands, deliverables, rules). README.md holds stable facts only and points to STATUS.md for live
-  state; fix any drift in the same commit.
+  state; fix any drift in the same commit. `npm run check` (site/) runs scripts/check_docs.py and fails on missing paths.
 - Public text names no tool, vendor or model, and no site used as inspiration.
 
 ## Production rules (full list: docs/03-production-rules.md)
@@ -74,6 +74,6 @@ parallel; short-lived agents with a narrow brief; keep the orchestrator light.
 - `work/` — round folders, built render batches, tools (fixjobs_tool.py, install_*.py, fix_caption.py, readers/).
 - `scripts/` — export_content.py, check_content_parity.py, build_ebook.py, caption.py, script_boards/ (code-drawn plates).
 - `renders/current/<world>/` — every image in use (4K). `maps/` — code-drawn maps.
-- `OPEN-QUESTIONS.md`, `open-questions/` — questions for community contributors. `LICENSE.md`, `NOTICE.md`, `CLA.md`.
+- `OPEN-QUESTIONS.md`, `content/open_questions/` — questions for community contributors. `LICENSE.md`, `NOTICE.md`, `CLA.md`.
 - `.claude/agents/` — nine agents (11 Nov 2026): `image-qa` (Opus, six checklists in one pass), four `world-expert-<w>` (rule on QA,
   grade, write prompts, continuity, urban scale), `believability-guardian`, `presentation-guardian`, `cartographer`, `krea-renderer`.

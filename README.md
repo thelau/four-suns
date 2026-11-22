@@ -29,7 +29,7 @@ One content source, three outputs.
 | `renders/` | The pictures in use (`renders/current/<world>/`) and the history of every round. |
 | `maps/`, `scripts/` | Code-drawn maps, plates and the build tools. |
 | `reviews/` | Quality reviews, grades and render registers. |
-| `OPEN-QUESTIONS.md`, `open-questions/` | Questions for community contributors and advisers. |
+| `OPEN-QUESTIONS.md`, `content/open_questions/` | Questions for community contributors and advisers. |
 
 The old Visual Bible (`bible/`) is frozen; it remains a source for the content exporter.
 
