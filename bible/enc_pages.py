@@ -25,7 +25,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '&family=Alegreya+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">')
 CREDITS = [
     ["Film", "Four Suns is an anthology film and mockumentary by Laurent. This encyclopedia is its visual bible: what each world looks like in 2035."],
-    ["Images", "Rendered with GPT Image through Krea from the written canon of each world, then checked by expert panels and forensic image QA. "
+    ["Images", "Rendered with an image model from the written canon of each world, then checked by expert panels and forensic image QA. "
                "No render contains writing: every caption, label, sign and script is drawn in code."],
     ["Maps", "Drawn in code from Natural Earth data (public domain) with shapely and matplotlib."],
     ["Fact boards and script boards", "Drawn in code from the canon figures of each world."],

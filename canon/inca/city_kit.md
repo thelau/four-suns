@@ -18,7 +18,7 @@ digital_2 1/3/5/6/7, geo_1 7, geo_2 3. Five drift forms, with the words that cau
    atlas_above 8, districts 2/5/6, digital_2). Words: **"battered"** (a 5-degree wall lean on a 60 m block is a taper, so
    every tower becomes an obelisk or a truncated pyramid), **"stacked kancha" / "kancha stacks" / "stacked courts"**
    (boxes piled smaller and smaller), **"terrace gardens on the setbacks", "stepped courts", "terraced"** (wedding cakes
-   and hill towns), **"shafts"**, and the r145 Opus line "a broad squat block with three setbacks".
+   and hill towns), **"shafts"**, and the r145 review line "a broad squat block with three setbacks".
 2. **Fortress keeps** (windowless stone towers, flat crenellated tops, people on parapets: the anchor, arch35 4, context 4,
    vehicles 8, display_1, atlas_daynight 2/4, atlas_leisure 3). Words: "fitted andesite" + "towers" with no windows named,
    "huge fitted boulders" and "zigzag" leaking from Saqsaywaman into the city, "Defence House"-style walls.

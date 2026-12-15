@@ -258,16 +258,16 @@ Tags: [A] attested, **[INVENTED]**. Runa Simi names of invented institutions are
 
 | Slot | Source | Notes |
 |---|---|---|
-| City anchor | Krea `ef95a8b2-d488-456f-820d-3bd5cf785f51` | |
-| Architecture timeline part 1 | Krea `fb33c1bb-0284-4ab3-b995-f28c07913dfa` | |
-| Architecture timeline part 2 | Krea `db5c5218-7db0-4cf7-a54d-1bd528fc8bf9` | |
-| Architecture 2035 by building type | Krea `1b146225-7380-4337-970e-be5ba84cac0d` | |
-| Wardrobe timeline part 1 | Krea `be755276-71e4-49e2-9f40-ec2d70c40e58` | |
-| Wardrobe timeline part 2 | Krea `f38486ec-2f93-4722-b678-c62840cd01ed` | |
-| Wardrobe 2035 everyday (MASTER REFERENCE) | Krea `a44add20-da70-4697-9f75-9ff3272e9498` | |
-| Wardrobe 2035 occasions | Krea `156ad42c-0221-4a26-af85-24bc038ff1d1` | |
+| City anchor | render id `ef95a8b2-d488-456f-820d-3bd5cf785f51` | |
+| Architecture timeline part 1 | render id `fb33c1bb-0284-4ab3-b995-f28c07913dfa` | |
+| Architecture timeline part 2 | render id `db5c5218-7db0-4cf7-a54d-1bd528fc8bf9` | |
+| Architecture 2035 by building type | render id `1b146225-7380-4337-970e-be5ba84cac0d` | |
+| Wardrobe timeline part 1 | render id `be755276-71e4-49e2-9f40-ec2d70c40e58` | |
+| Wardrobe timeline part 2 | render id `f38486ec-2f93-4722-b678-c62840cd01ed` | |
+| Wardrobe 2035 everyday (MASTER REFERENCE) | render id `a44add20-da70-4697-9f75-9ff3272e9498` | |
+| Wardrobe 2035 occasions | render id `156ad42c-0221-4a26-af85-24bc038ff1d1` | |
 | 2035 in context (street grid) | composite `renders/current/inca/context.jpg` | |
-| Cities | Krea `74efedff-d235-4748-87bd-501100501785` | |
+| Cities | render id `74efedff-d235-4748-87bd-501100501785` | |
 | Vehicles | composite `renders/current/inca/vehicles.jpg` | |
 | Food | composite `renders/current/inca/food.jpg` | |
 
@@ -564,7 +564,7 @@ skyline viewpoints, ban list, paste-ready wording); audit `reviews/citykit_audit
 Files: `canon/inca/factbook.md` (template section A, Levels 1 and 2, data table) and `canon/inca/story-engine.md` (section B). Binding numbers added: national area 2.4 M km2, density 38/km2 (corrected 31 Oct 2026 from 4.2 M and 21, see "World gazetteer"), urban share 61%; Rimaq 7.2 M (largest city), Kitu 3.1 M, Chukiwitu 2.6 M; Council of the Four Quarters 600 delegates (Chinchaysuyu 267, Qullasuyu 167, Kuntisuyu 113, Antisuyu 53), five-year term, elected at Qhapaq Raymi; 14.6 bn worked labour-days a year (state mit'a 14%); guest-cord rate 1 labour-day = about USD 70 (GDP-equivalent about USD 1.0 T); energy hydro 50, solar 22, gas 12, wind 7, geothermal 5, biomass 4. Story-engine secret (the unsaid, not public): the official storehouse stock is 24 months, the ministry's internal count is 14 months. Defence figures follow the Geopolitics section (180,000 professionals, 130,000 conscripts, 1.8% of labour-days).
 
 
-## Ruling 26 Oct 2026 (Opus review): no overhead wires on any Inca rail
+## Ruling 26 Oct 2026 (expert review): no overhead wires on any Inca rail
 Trams, valley trains and rack trains are wireless (batteries and a flush ground contact strip): no masts, catenary or pantographs in any Inca frame. Gondola cabins still hang from their haul rope between towers. Supersedes any earlier line about tram contact wires.
 
 ## The negotiated mountain: energy and mining (keeper ruling 31 Oct 2026; binding)

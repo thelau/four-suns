@@ -335,16 +335,16 @@ Tags: [A] attested, [E] evolved, **[INVENTED]**.
 
 | Slot | Source | Notes |
 |---|---|---|
-| City anchor | Krea `7f301093-1012-477b-a536-53ea7e2ed037` | |
+| City anchor | render id `7f301093-1012-477b-a536-53ea7e2ed037` | |
 | Architecture timeline part 1 | composite `renders/current/maya/arch_t1.jpg` | |
-| Architecture timeline part 2 | Krea `7268bfba-5de3-4623-9188-63a67f6e8901` | |
-| Architecture 2035 by building type | Krea `b52c46b4-6e6a-45f9-a934-33e92338db7f` | |
-| Wardrobe timeline part 1 | Krea `6e7f1aea-1b30-4c40-9027-a0bee8adb800` | |
-| Wardrobe timeline part 2 | Krea `4fa217a3-662b-4835-8ab7-704d5dbfd80b` | |
-| Wardrobe 2035 everyday (MASTER REFERENCE) | Krea `ba333ec5-801c-4edb-9c3c-b071375a33ca` | |
-| Wardrobe 2035 occasions | Krea `ed72053f-7ed1-4558-9172-0a856a0b85e1` | |
+| Architecture timeline part 2 | render id `7268bfba-5de3-4623-9188-63a67f6e8901` | |
+| Architecture 2035 by building type | render id `b52c46b4-6e6a-45f9-a934-33e92338db7f` | |
+| Wardrobe timeline part 1 | render id `6e7f1aea-1b30-4c40-9027-a0bee8adb800` | |
+| Wardrobe timeline part 2 | render id `4fa217a3-662b-4835-8ab7-704d5dbfd80b` | |
+| Wardrobe 2035 everyday (MASTER REFERENCE) | render id `ba333ec5-801c-4edb-9c3c-b071375a33ca` | |
+| Wardrobe 2035 occasions | render id `ed72053f-7ed1-4558-9172-0a856a0b85e1` | |
 | 2035 in context (street grid) | composite `renders/current/maya/context.jpg` | |
-| Cities | Krea `97961941-9c16-46b4-ba14-78ae92a42d95` | |
+| Cities | render id `97961941-9c16-46b4-ba14-78ae92a42d95` | |
 | Vehicles | composite `renders/current/maya/vehicles.jpg` | |
 | Food | composite `renders/current/maya/food.jpg` | |
 
@@ -921,4 +921,4 @@ Reader reports: `work/readers/maya_r1_{itzel,priya,mateus}/`; text and caption c
 - Wear: towers and courtyard blocks are kept by the stucco cooperatives. They show drought dust streaks and a few freshly limewashed faces, and are never peeling, blotched or derelict. Prompts say "lived-in, never derelict" and never "patched".
 - Cenotes in the drought year: irregular natural sinkholes with black water metres down inside a broken pale rock ring. They are never a round tank, a pool, or turquoise water at ground level.
 - Roofs: the fabric has flat roofs only (solar, water tanks, laundry, rain catch for the chultuns) and no clay roof tiles. Each cluster stands in courtyard blocks, never on a dirt or lawn pad.
-- Production model for aerials and skylines: Seedream 5.5 (rematch r156), with a faithful upscale before install. Close scenes with people stay on GPT Image 2.6 until tested. Ruling: reviews/phototest_r155_maya_ruling.json.
+- Production model for aerials and skylines: a second image model (rematch r156), with a faithful upscale before install. Close scenes with people stay on the image model until tested. Ruling: reviews/phototest_r155_maya_ruling.json.

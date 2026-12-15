@@ -165,19 +165,19 @@ Interiors:
 
 | Slot | Source | Notes |
 |---|---|---|
-| City anchor | Krea `c9a2feb7-3cd3-430a-9855-ccd849ce49fa` | |
-| Architecture timeline part 1 | Krea `26bf04dc-e5a2-48bc-b115-67e6fb946531` | |
-| Architecture timeline part 2 | Krea `4b6c64fc-c843-4521-b7b4-11270d97c846` | |
-| Architecture 2035 by building type | Krea `13f386f8-77f7-422f-8746-61633faddc75` | |
-| Wardrobe timeline part 1 | Krea `9aa8451c-4ee5-49a2-8f9f-e6a176303cbb` | |
-| Wardrobe timeline part 2 | Krea `6bf6b99e-ceaf-419f-bda8-fb66e7cd598b` | |
-| Wardrobe 2035 everyday (MASTER REFERENCE) | Krea `30fa30e0-821e-49e0-b376-2aa9244e76c5` | |
-| Wardrobe 2035 occasions | Krea `8687db60-9217-4f17-944f-caca731c7264` | |
-| 2035 in context (street grid) | Krea `d84d4a6c-2f44-48a4-9d38-a16db8d177e0` | |
-| Cities | Krea `5f66e256-6eb6-4bae-b593-67ff8880d706` | |
-| Vehicles | Krea `5ce54fba-fcc8-450e-a187-c11eff966076` | |
-| Food | Krea `d54a56a8-dc8c-490f-abce-de8c2083fb7e` | |
-| Traveller arrival key frame | Krea `175761c4-1bef-4501-b114-0f3d28c12d52` | |
+| City anchor | render id `c9a2feb7-3cd3-430a-9855-ccd849ce49fa` | |
+| Architecture timeline part 1 | render id `26bf04dc-e5a2-48bc-b115-67e6fb946531` | |
+| Architecture timeline part 2 | render id `4b6c64fc-c843-4521-b7b4-11270d97c846` | |
+| Architecture 2035 by building type | render id `13f386f8-77f7-422f-8746-61633faddc75` | |
+| Wardrobe timeline part 1 | render id `9aa8451c-4ee5-49a2-8f9f-e6a176303cbb` | |
+| Wardrobe timeline part 2 | render id `6bf6b99e-ceaf-419f-bda8-fb66e7cd598b` | |
+| Wardrobe 2035 everyday (MASTER REFERENCE) | render id `30fa30e0-821e-49e0-b376-2aa9244e76c5` | |
+| Wardrobe 2035 occasions | render id `8687db60-9217-4f17-944f-caca731c7264` | |
+| 2035 in context (street grid) | render id `d84d4a6c-2f44-48a4-9d38-a16db8d177e0` | |
+| Cities | render id `5f66e256-6eb6-4bae-b593-67ff8880d706` | |
+| Vehicles | render id `5ce54fba-fcc8-450e-a187-c11eff966076` | |
+| Food | render id `d54a56a8-dc8c-490f-abce-de8c2083fb7e` | |
+| Traveller arrival key frame | render id `175761c4-1bef-4501-b114-0f3d28c12d52` | |
 
 Grid captions are added in code (scripts/caption.py) from the label lists in canon/mexica/fixpass.json, bible/caption_spec_*.json and canon/mexica/spec.json (labels, labels_canon).
 
@@ -868,7 +868,7 @@ Facts added to the reader pages (content/worlds/mexica/sections/) to answer read
 - **Script board:** the Chinese second line now uses full characters (地震預警, 大神廟站), as canon requires; scripts/script_boards/mexica.py re-run 10 Nov 2026.
 
 ## Photographic register (17 Nov 2026, Mexica keeper, r155) [I]
-Every 2035 photograph is a documentary photograph: eye height or a named drone height, 35 mm at f/4, background slightly soft, neutral colour with no grade, mild grain, hard dry-season sun through dust haze or rainy-season overcast, people at staggered distances and not posed. Realism comes from the clutter the canon allows: patched brighter stucco, rain streaks, dust, laundry, white stucco cisterns, solar panels, cloth awnings over open shopfronts, crates, bicycles, grackles, ripples on the canals. Never from our-world clutter: balconies, satellite dishes, black plastic tanks, AC boxes, signboards, brick, colonial mouldings. Garments are always named (the core block names them since 17 Nov 2026); 'wraps' alone is not used. Production model: GPT Image 2.5, pending the r156 rematch (reviews/phototest_r155_mexica_ruling.json).
+Every 2035 photograph is a documentary photograph: eye height or a named drone height, 35 mm at f/4, background slightly soft, neutral colour with no grade, mild grain, hard dry-season sun through dust haze or rainy-season overcast, people at staggered distances and not posed. Realism comes from the clutter the canon allows: patched brighter stucco, rain streaks, dust, laundry, white stucco cisterns, solar panels, cloth awnings over open shopfronts, crates, bicycles, grackles, ripples on the canals. Never from our-world clutter: balconies, satellite dishes, black plastic tanks, AC boxes, signboards, brick, colonial mouldings. Garments are always named (the core block names them since 17 Nov 2026); 'wraps' alone is not used. Production model: the image model, pending the r156 rematch (reviews/phototest_r155_mexica_ruling.json).
 
 ## Uniform marks and the jaguar kit (18 Nov 2026, Mexica keeper, r157) [I]
 No uniform carries a badge, patch, name tape or printed mark (NO TEXT; rank and role show by vest colour, one plain stripe and the staff). Jaguar order in pictures: a thick quilted cotton armour vest with diamond stitching in an irregular broken camouflage of ochre, tan and dark-brown patches (never rosettes or a printed animal skin), closed to the collar, no trim; dark-brown field shirt; field trousers in the same camouflage; a smooth matte dark-brown brimless helmet shaped like a rounded cap with a short chin strap; hair in a low knot; no weapon in view. Posts above the capital stand in the Ajusco pine forest (a lookout, not a base: no bases in the capital).

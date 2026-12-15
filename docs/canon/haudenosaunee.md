@@ -227,18 +227,18 @@ Jobs: `work/r63/jobs.json` (`hau_eco_grid`, `hau_int_grid`), captions `work/r63/
 
 | Slot | Source | Notes |
 |---|---|---|
-| City anchor | Krea `77ad91a1-961d-48aa-bdde-ed832d2e4288` | |
+| City anchor | render id `77ad91a1-961d-48aa-bdde-ed832d2e4288` | |
 | Architecture timeline part 1 | composite `renders/current/haudenosaunee/arch_t1.jpg` | |
 | Architecture timeline part 2 | composite `renders/current/haudenosaunee/arch_t2.jpg` | |
 | Architecture 2035 by building type | composite `renders/current/haudenosaunee/arch35.jpg` | |
 | Wardrobe timeline part 1 | composite `renders/current/haudenosaunee/ward_t1.jpg` | |
 | Wardrobe timeline part 2 | composite `renders/current/haudenosaunee/ward_t2.jpg` | |
-| Wardrobe 2035 everyday (MASTER REFERENCE) | Krea `d3404067-8fa4-40d6-8fab-4c73f79f8dc4` | |
-| Wardrobe 2035 occasions | Krea `ce8f849d-ca82-482f-8e5e-ccc5b8c7b6f5` | |
-| 2035 in context (street grid) | Krea `934005fe-2551-43c4-873e-c60e40056551` | |
+| Wardrobe 2035 everyday (MASTER REFERENCE) | render id `d3404067-8fa4-40d6-8fab-4c73f79f8dc4` | |
+| Wardrobe 2035 occasions | render id `ce8f849d-ca82-482f-8e5e-ccc5b8c7b6f5` | |
+| 2035 in context (street grid) | render id `934005fe-2551-43c4-873e-c60e40056551` | |
 | Cities | composite `renders/current/haudenosaunee/cities.jpg` | |
 | Vehicles | composite `renders/current/haudenosaunee/vehicles.jpg` | |
-| Food | Krea `842a2fe8-f745-4516-bca4-3821c4488b50` | |
+| Food | render id `842a2fe8-f745-4516-bca4-3821c4488b50` | |
 
 Grid captions are added in code (scripts/caption.py) from the label lists in canon/haudenosaunee/fixpass.json, bible/caption_spec_*.json and canon/haudenosaunee/spec.json (labels, labels_canon).
 

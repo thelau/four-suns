@@ -50,7 +50,7 @@ matplotlib. Images are stored with Git LFS (see `.gitattributes`): run `git lfs 
 
 The live state is never written here, so this file does not go stale: see **`STATUS.md`** (read its end) and
 `docs/02-decisions-log.md`. Production rules are in `docs/03-production-rules.md`; the render queue is
-`docs/15-render-backlog.md`. `CLAUDE.md` is the project memory for the coding agent that works in this repo.
+`docs/15-render-backlog.md`. Agent instructions sit in the repo root.
 
 ## Contributing and licence
 

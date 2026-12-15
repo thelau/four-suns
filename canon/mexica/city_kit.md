@@ -17,7 +17,7 @@ the words that made the renderer draw pyramids do not. Ruling logged in docs/02-
   4. **"shaft"** with no proportion: chimney or pencil towers (8-12 x taller than wide); the renderer then adds a broad
      stepped podium to make them stand.
   5. **"pyramid" / "stepped" in negations and the r144 boilerplate "one sacred white pyramid zone only"**: the word is
-     drawn even when banned (Opus found 11 white pyramids introduced by that boilerplate).
+     drawn even when banned (the review found 11 white pyramids introduced by that boilerplate).
 - Other drift, same cells: towers rising alone out of open water or off island podiums; red towers ON the Island next to
   the Templo Mayor (contradicts the fact board: the Island is 3-5 storey courtyard houses); crowns with merlons, flared
   caps, lattice tufts; all towers the same red; cable-car supports drawn as lattice pylons; volcanoes placed behind the
