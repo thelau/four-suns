@@ -4,8 +4,8 @@ Read this file fully, then the END of `STATUS.md` (from §2s on; the older secti
 is already done. Continue from the latest "Next" lines in `STATUS.md`.
 
 ## What this is
-"Four Suns" is a personal civilisation-design project by **Laurent** (GitHub: thelau; Singapore, UTC+8). No organisation
-or employer is involved: never refer to one. Reader-facing name: **Four Suns**, "Civilisation design for four parallel
+"Four Suns" is a personal civilisation-design project by **Laurent** (GitHub: thelau; Singapore, UTC+8). It is a personal
+project with no organisation behind it: never refer to one. Reader-facing name: **Four Suns**, "Civilisation design for four parallel
 worlds" (never "encyclopedia" in reader text). Four **parallel universes**, each seen in **2035**. In each universe
 exactly ONE Indigenous civilisation was never conquered, because of ONE turning point; everything else follows from that
 single change. The universes never coexist: each has its own world map. Readers meet ONE civilisation at a time: no

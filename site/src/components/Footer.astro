@@ -4,6 +4,7 @@ import { worldUrl } from "../lib/urls";
 const S = site();
 /** the JSON twin of the current page */
 const { api } = Astro.props as { api: string };
+const fix = `https://github.com/thelau/four-suns/issues/new?title=${encodeURIComponent("Correction: " + Astro.url.pathname)}&body=${encodeURIComponent("Page: " + Astro.url.pathname + "\n\nWhat should change, and why (a source helps):\n")}`;
 ---
 <footer class="site" data-pagefind-ignore="all">
   <div class="wrap">
@@ -16,6 +17,7 @@ const { api } = Astro.props as { api: string };
         <li>Switch civilisation from the top menu: you stay on the same topic.</li>
         <li>Most plates are grids of nine panels; open one to zoom panel by panel.</li>
       </ul>
+      <p class="f-fix">Found a mistake or have a better source? <a href={fix} rel="noopener">Suggest a correction</a> (opens a GitHub issue; pull requests are welcome too).</p>
       <p class="f-agents">For AI agents: <a href={api}>this page as JSON</a> · <a href="/llms.txt">llms.txt</a> · <a href="/agents/">API, MCP server and skill</a></p>
       {S.licence && <p>© 2026 {S.licence.holder}. The civilisations: <a href="/use/">{S.licence.content.name}</a>, non-commercial. Commercial use by permission only.</p>}
     </div>

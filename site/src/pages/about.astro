@@ -18,6 +18,7 @@ const credits = S.credits.filter((c) => !["Project", "Sources"].includes(c.name)
       <dl class="deflist">
         <div id="made-h"><dt>How it is made</dt><dd>The method, the team and the review: <a href={makingUrl()}>Making of</a>.</dd></div>
         {L && <div id="licence"><dt>Licence</dt><dd>The civilisations are under <a href={L.content.url}>{L.content.name}</a>, the code under <a href={L.code.url}>{L.code.name}</a>; commercial use needs written permission. What you may make and how to credit it: <a href="/use/">Use Four Suns</a>. Contact: <span class="mono">{L.contact}</span></dd></div>}
+        <div id="pictures"><dt>The pictures</dt><dd>The pictures are AI-generated, from the written canon of each world, then reviewed and corrected. They are illustrations of an invented history, not photographs of real events or places.</dd></div>
         {L && <div><dt>AI</dt><dd>{L.ai}</dd></div>}
         <div id="api"><dt>Data</dt><dd>Everything on this site is also published as JSON, with an MCP server and a skill for AI agents: <a href="/agents/">For agents</a>.</dd></div>
       </dl>
