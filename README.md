@@ -37,6 +37,8 @@ The old Visual Bible (`bible/`) is frozen; it remains a source for the content e
 
 ## Build and check
 
+A plain clone has no pictures or atlas data (they are in Git LFS): run `git lfs pull` first, then the commands below. Without LFS you can still read the content, canon, scripts and the MCP server.
+
 ```bash
 cd site
 npm install
@@ -46,10 +48,9 @@ npm run preview    # serve the build on http://localhost:4321
 ```
 
 Published at https://four-suns.pages.dev (Cloudflare Pages, direct upload), with the pictures on a second project,
-https://four-suns-img.pages.dev (one project holds at most 20,000 files). To publish: build with
-`SITE_URL=https://four-suns.pages.dev PUBLIC_INDEXING=true PUBLIC_IMG_BASE=https://four-suns-img.pages.dev`, run
-`node scripts/prepare-pages.mjs`, then deploy `dist-pages.nosync` to `four-suns` and `dist-img.nosync` to `four-suns-img`
-with `wrangler pages deploy` (run it from outside `site/`). Then run `node scripts/qa-prod.mjs <url> <folder>` and look at the screenshots.
+https://four-suns-img.pages.dev (one project holds at most 20,000 files), and the MCP server as a Worker (`mcp/`).
+To publish, run `site/scripts/deploy-prod.sh` (add `--mcp` for the Worker): it builds, runs the checks, uploads both projects and
+then tests the live site (`site/scripts/qa-prod.mjs`). Run `npx wrangler login` once first.
 
 The ebooks are built with `python3 scripts/build_ebook.py`. Python dependencies: pillow, numpy, opencv-python, shapely,
 matplotlib. Images are stored with Git LFS (see `.gitattributes`): run `git lfs install` before cloning. If a clone stops on an LFS quota error, clone without the pictures (`GIT_LFS_SKIP_SMUDGE=1 git clone ...`) and fetch them later with `git lfs pull`.

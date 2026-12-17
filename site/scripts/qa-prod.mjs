@@ -4,11 +4,22 @@
 // (desktop dark, desktop light, phone) and record console errors, failed requests, broken images, overflow, screenshots.
 import { createRequire } from "node:module";
 import { mkdirSync, writeFileSync } from "node:fs";
-const require = createRequire("/Users/laurentthevenet/Documents/four-suns/site/package.json");
+const require = createRequire(import.meta.url.replace("/scripts/qa-prod.mjs", "/package.json"));
 const { chromium } = require("playwright");
 const BASE = process.argv[2] || "https://four-suns.pages.dev";
 const OUT = process.argv[3];
-const EXE = process.env.HOME + "/Library/Caches/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-mac-arm64/chrome-headless-shell";
+import { readdirSync, existsSync } from "node:fs";
+import { homedir } from "node:os";
+// an installed headless Chromium (set QA_CHROMIUM to choose one); otherwise Playwright's own
+function findChromium() {
+  if (process.env.QA_CHROMIUM) return process.env.QA_CHROMIUM;
+  const root = `${homedir()}/Library/Caches/ms-playwright`, alt = `${homedir()}/.cache/ms-playwright`;
+  for (const r of [root, alt]) { if (!existsSync(r)) continue;
+    for (const d of readdirSync(r).filter((x) => x.startsWith("chromium_headless_shell-")).sort().reverse()) {
+      for (const sub of readdirSync(`${r}/${d}`)) { const f = `${r}/${d}/${sub}/chrome-headless-shell`; if (existsSync(f)) return f; } } }
+  return undefined;
+}
+const EXE = findChromium();
 mkdirSync(OUT, { recursive: true });
 const report = { base: BASE, crawl: {}, browser: [] };
 
@@ -54,7 +65,7 @@ for (const w of ["mexica", "inca", "maya", "haud"]) {
   const s = pick(new RegExp(`^/${w}/(?!figures|visual|atlas|glossary|canon|documents)[a-z0-9-]+/$`)); const vis = `/${w}/visual/`; if (!pages.includes(vis)) pages.push(vis); const f = pick(new RegExp(`^/${w}/figures/[a-z0-9-]+/$`)); const pn = pick(new RegExp(`^/${w}/figures/[a-z0-9-]+/\\d+/$`));
   for (const x of [s, f, pn]) if (x && !pages.includes(x)) pages.push(x);
 }
-const browser = await chromium.launch({ executablePath: EXE });
+const browser = await chromium.launch(EXE ? { executablePath: EXE } : {});
 const modes = [["desk-dark", { width: 1440, height: 900 }, "dark"], ["desk-light", { width: 1440, height: 900 }, "light"], ["phone", { width: 390, height: 844 }, "dark"]];
 for (const [mname, vp, scheme] of modes) {
   const ctx = await browser.newContext({ viewport: vp, colorScheme: scheme, deviceScaleFactor: 1, isMobile: mname === "phone" });

@@ -1,0 +1,13 @@
+name: Correction or better source
+description: Something on a page is wrong, or you know a better source.
+title: "Correction: "
+labels: [correction]
+body:
+  - type: input
+    id: page
+    attributes: { label: Page, description: The address of the page, placeholder: "https://four-suns.pages.dev/..." }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What should change, and why, description: A source helps. }
+    validations: { required: true }

@@ -1,7 +1,11 @@
 // The interactive atlas: MapLibre GL drawing only this world's own GeoJSON, label glyphs made on this site and relief
 // resampled from the cartographer's elevation cache. No outside tiles, fonts or services.
 // State (layers, colouring, blocs, height scale, projection, camera, selection) lives in the URL hash.
-import maplibregl, { type Map as MLMap, type MapGeoJSONFeature, type StyleSpecification, type LayerSpecification } from "maplibre-gl";
+import * as maplibregl from "maplibre-gl";
+// MapLibre 6 loads its worker from a separate file: let the bundler emit it and tell the library where it is
+import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
+maplibregl.setWorkerUrl(workerUrl);
+import type { Map as MLMap, MapGeoJSONFeature, StyleSpecification, LayerSpecification } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { palette, currentTheme, RELATIONS, REL_LABEL, type Pal } from "./palette";
 import { local, type Atlas } from "./boot";

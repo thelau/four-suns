@@ -1,0 +1,11 @@
+# Python tools (code-drawn plates, maps, ebook build, checks). Python 3.12+.
+# pillow and fonttools are pinned to the versions the build is tested with; the rest are lower bounds.
+pillow==12.3.0
+fonttools==4.63.0
+numpy>=2
+matplotlib>=3.9
+shapely>=2.0
+opencv-python>=4.9
+markdown>=3.6
+pypdf>=5
+pyyaml>=6

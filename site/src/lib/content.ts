@@ -234,9 +234,6 @@ export function neighbours<T>(list: T[], i: number) {
   return { prev: i > 0 ? list[i - 1] : null, next: i < list.length - 1 ? list[i + 1] : null };
 }
 
-/** the turning-point year as shown (the year, or the label when there is none) */
-export const yearLabel = (w: World) => (w.turning_point.year != null ? String(w.turning_point.year) : "Turning point");
-
 /** short capital name: "Qosqo (Cusco), 4 million, in its valley ..." -> "Qosqo (Cusco)" */
 export function capitalName(w: World) {
   const row = w.infobox.find(([k]) => k === "Capital");

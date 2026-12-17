@@ -1,10 +1,10 @@
 ---
 import { site, worlds } from "../lib/content";
-import { worldUrl } from "../lib/urls";
+import { worldUrl, abs } from "../lib/urls";
 const S = site();
 /** the JSON twin of the current page */
 const { api } = Astro.props as { api: string };
-const fix = `https://github.com/thelau/four-suns/issues/new?title=${encodeURIComponent("Correction: " + Astro.url.pathname)}&body=${encodeURIComponent("Page: " + Astro.url.pathname + "\n\nWhat should change, and why (a source helps):\n")}`;
+const fix = `https://github.com/thelau/four-suns/issues/new?template=correction.yml&title=${encodeURIComponent("Correction: " + Astro.url.pathname)}&page=${encodeURIComponent(abs(Astro.url.pathname))}`;
 ---
 <footer class="site" data-pagefind-ignore="all">
   <div class="wrap">

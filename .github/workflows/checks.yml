@@ -1,0 +1,51 @@
+# Cheap checks on every push and pull request. The site build needs the atlas data and the 4K pictures (Git LFS, a
+# 1 GB/month free quota), so it is run locally before each deploy (see README); CI checks what does not need them.
+name: checks
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions: { contents: read }
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { lfs: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: README, CLAUDE.md and the repo agree
+        run: python3 scripts/check_docs.py
+      - name: Every JSON file under content/ parses
+        run: |
+          python3 - <<'PY'
+          import glob, json, sys
+          bad = []
+          for f in glob.glob("content/**/*.json", recursive=True) + glob.glob("canon/**/*.json", recursive=True) + glob.glob("mcp/*.json") + glob.glob("site/src/**/*.json", recursive=True):
+              try: json.load(open(f, encoding="utf8"))
+              except Exception as e: bad.append((f, str(e)[:80]))
+          print("bad JSON files:", bad)
+          sys.exit(1 if bad else 0)
+          PY
+  mcp:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: mcp } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { lfs: false }
+      - uses: actions/setup-node@v4
+        with: { node-version-file: .nvmrc }
+      - run: npm ci
+      - run: node --check core.mjs && node --check server.mjs && node --check worker.mjs
+      - name: Known vulnerabilities in the dependencies that ship
+        run: npm audit --omit=dev --audit-level=high
+  site:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: site } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { lfs: false }
+      - uses: actions/setup-node@v4
+        with: { node-version-file: .nvmrc }
+      - run: npm ci
+      - name: Known vulnerabilities in the dependencies that ship
+        run: npm audit --omit=dev --audit-level=critical
