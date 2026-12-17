@@ -37,7 +37,7 @@ const share = panelUrl(f, n);
         <a class="pp-pic" href={figureUrl(f)} aria-label={`${c.label}: view full screen`}
           data-lb={lightbox(f, { n, box: [c.x, c.y, c.w, c.h], kicker: `Plate ${plateNo(f)} · ${f.title}`, title: c.label, text: c.text, href: figureUrl(f), go: "See the whole plate" })}>
           <Picture fig={f} cell={n} sizes="(max-width: 1240px) calc(100vw - 32px), 1200px" eager priority alt={`${c.label}. ${c.text ?? ""}`} />
-          {c.pending_rerender && <b class="rq" data-pagefind-ignore>Rated incorrect · queued for re-rendering</b>}
+          {c.pending_rerender && <b class="rq" data-pagefind-ignore>Work in progress · picture being redone</b>}
         </a>
         <PromptInfo fig={f} cell={n} />
       </div>

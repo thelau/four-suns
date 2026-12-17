@@ -32,11 +32,11 @@ function pic(it: AlbumItem) {
   const p = it.n ? panelSizes(f, it.n) : null;
   if (it.n && p) {
     return { f, w: p.width, h: p.height, set: (ext: string) => panelSrcset(f, it.n!, ext), href: panelUrl(f, it.n), full: p.full,
-      fallback: panelImgUrl(f.id, it.n, p.sizes[Math.min(2, p.sizes.length - 1)].w, "jpg") };
+      fallback: panelImgUrl(f.id, it.n, p.sizes[Math.min(2, p.sizes.length - 1)].w, "webp") };
   }
   const s = sizesOf(f);
   return { f, w: s.width, h: s.height, set: (ext: string) => srcset(f, ext), href: figureUrl(f), full: true,
-    fallback: imgUrl(f.id, s.sizes[Math.min(2, s.sizes.length - 1)].w, "jpg") };
+    fallback: imgUrl(f.id, s.sizes[Math.min(2, s.sizes.length - 1)].w, "webp") };
 }
 const first = slides.find((s) => s.t === "pic") as Extract<Slide, { t: "pic" }> | undefined;
 const og = first ? (() => { const p = pic(first.it); return { url: p.fallback, w: 1280, h: Math.round((1280 * p.h) / p.w), alt: first.it.title }; })() : undefined;
@@ -78,7 +78,7 @@ const og = first ? (() => { const p = pic(first.it); return { url: p.fallback, w
         return (
           <section class={`ve-s ve-pic k-${s.it.kind}`} id={`s${i}`} data-i={i} data-ch={s.ch} data-no={s.no} aria-label={s.it.title}>
             <picture>
-              {FORMATS.map((F) => <source type={F.type} srcset={p.set(F.ext)} sizes="100vw" />)}
+              {FORMATS.slice(0, 2).map((F) => <source type={F.type} srcset={p.set(F.ext)} sizes="100vw" />)}
               <img src={p.fallback} width={p.w} height={p.h} alt={`${s.it.title}. ${s.it.caption}`} loading={s.no <= 2 ? "eager" : "lazy"} decoding="async" />
             </picture>
             <div class="ve-cap">

@@ -88,10 +88,10 @@ const rset = (id: string, sizes: { w: number }[], ext: string) => sizes.map(({ w
             const top = r.sizes[r.sizes.length - 1];
             return (
               <article class="cc-item" id={`ref-${r.id}`}>
-                <a href={refImgUrl(wid, r.id, top.w, "jpg")} aria-label={`${r.title}: open full size`}>
+                <a href={refImgUrl(wid, r.id, top.w, "webp")} aria-label={`${r.title}: open full size`}>
                   <picture>
-                    {FORMATS.map((f) => <source type={f.type} srcset={rset(r.id, r.sizes, f.ext)} sizes="(max-width: 700px) calc(100vw - 32px), 420px" />)}
-                    <img src={refImgUrl(wid, r.id, r.sizes[0].w, "jpg")} width={r.width} height={r.height} alt={r.title} loading="lazy" decoding="async" />
+                    {FORMATS.slice(0, 2).map((f) => <source type={f.type} srcset={rset(r.id, r.sizes, f.ext)} sizes="(max-width: 700px) calc(100vw - 32px), 420px" />)}
+                    <img src={refImgUrl(wid, r.id, r.sizes[0].w, "webp")} width={r.width} height={r.height} alt={r.title} loading="lazy" decoding="async" />
                   </picture>
                 </a>
                 <b>{r.title}</b><span class="who">{r.kind === "ornament" ? "Pattern and colour" : "Form, drawn in code"}</span><p>{r.text}</p>

@@ -878,7 +878,7 @@ html.zoom-fs { overflow: hidden; }
 .mk-list span:last-child { font-size: 0.92rem; color: var(--ink-2); }
 .mk-list a:hover b { text-decoration: underline; }
 .mk-body { max-width: 72ch; padding-top: 24px; }
-pre.code { margin: 0; overflow-x: auto; background: var(--ink); color: var(--paper); border-radius: var(--radius); padding: 14px 16px; font: 0.82rem/1.6 var(--mono); }
+pre.code { margin: 0; overflow-x: auto; background: var(--sunk); color: var(--ink); border: 1px solid var(--rule); border-radius: var(--radius); padding: 14px 16px; font: 0.82rem/1.6 var(--mono); }
 .cc-const li { align-content: start; }
 
 /* the (i) on a picture: its prompt, over the picture */
@@ -1282,3 +1282,22 @@ dialog .toast { position: fixed; }
 /* Essentials: the reference sheets (flat drawings on their own light ground, so no dark-theme inversion) */
 .cc-grid.refsheets { grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
 .refsheets img { display: block; width: 100%; height: auto; max-height: 420px; object-fit: contain; background: #d6d4d0; }
+
+/* Loading: a full-screen start screen (only with scripts, never longer than 7 s), a top bar while another page loads, and a
+   soft shimmer on each picture until it has arrived. */
+#fs-boot { position: fixed; inset: 0; z-index: 1000; display: none; place-items: center; background: var(--paper); color: var(--ink); }
+html.fs-boot #fs-boot { display: grid; animation: fs-out .4s ease 6.6s forwards; }
+.fs-boot-in { display: grid; justify-items: center; gap: 14px; font: 500 22px/1 var(--display, "Newsreader", serif); letter-spacing: .01em; }
+.fs-boot-in svg { animation: fs-spin 14s linear infinite; }
+.fs-boot-bar { display: block; width: 140px; height: 2px; background: var(--rule); overflow: hidden; position: relative; }
+.fs-boot-bar::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 40%; background: currentColor; animation: fs-slide 1.2s ease-in-out infinite; }
+#fs-nav { position: fixed; left: 0; top: 0; height: 3px; width: 100%; z-index: 1001; background: currentColor; color: var(--ink); transform: scaleX(0); transform-origin: 0 50%; opacity: 0; pointer-events: none; }
+html.fs-go #fs-nav { opacity: 1; animation: fs-bar 8s cubic-bezier(.1,.6,.2,1) forwards; }
+picture.ph { position: relative; }
+picture.ph:not(.is-loaded)::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(100deg, transparent 30%, color-mix(in srgb, var(--paper) 45%, transparent) 50%, transparent 70%); background-size: 250% 100%; animation: fs-shimmer 1.6s linear infinite; }
+@keyframes fs-slide { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+@keyframes fs-spin { to { transform: rotate(360deg); } }
+@keyframes fs-bar { to { transform: scaleX(.92); } }
+@keyframes fs-shimmer { from { background-position: 150% 0; } to { background-position: -100% 0; } }
+@keyframes fs-out { to { opacity: 0; visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { .fs-boot-bar::after, .fs-boot-in svg { animation: none !important; } .fs-boot-bar::after { width: 100%; } }

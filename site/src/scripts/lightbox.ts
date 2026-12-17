@@ -44,7 +44,7 @@ export function initLightbox() {
 
   const data = (el: HTMLElement) => JSON.parse(el.dataset.lb!) as Item;
   const key = (it: Item) => `${it.id}#${it.n ?? 0}`;
-  const url = (it: Item, w: number, ext: string) => `/img/${it.id}/${it.pre || ""}${w}.${ext}`;
+  const url = (it: Item, w: number, ext: string) => `${(import.meta.env.PUBLIC_IMG_BASE || "").replace(/\/$/, "")}/img/${it.id}/${it.pre || ""}${w}.${ext}`;
   const set = (it: Item, ext: string) => it.ws.map((w) => `${url(it, w, ext)} ${w}w`).join(", ");
   const sizes = () => `${Math.round((cw / box(cur!)[2]) * s)}px`;
   const resize = () => pic.querySelectorAll("source, img").forEach((e) => e.setAttribute("sizes", sizes()));
@@ -116,7 +116,7 @@ export function initLightbox() {
   function show(k: number) {
     i = (k + items.length) % items.length;
     cur = data(items[i]);
-    pic.innerHTML = EXT.map(([e, t]) => `<source type="${t}" srcset="${set(cur!, e)}">`).join("") + `<img srcset="${set(cur, "jpg")}" src="${url(cur, cur.ws[0], "jpg")}" alt="" draggable="false">`;
+    pic.innerHTML = EXT.map(([e, t]) => `<source type="${t}" srcset="${set(cur!, e)}">`).join("") + `<img srcset="${set(cur, "webp")}" src="${url(cur, cur.ws[0], "webp")}" alt="" draggable="false">`;
     const img = pic.querySelector("img")!;
     img.alt = cur.alt;
     fig.style.setProperty("--ph", getComputedStyle(items[i]).getPropertyValue("--ph") || "");

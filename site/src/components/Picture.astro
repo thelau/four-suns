@@ -53,8 +53,8 @@ const omid = own ? own.sizes.find((x) => x.w === 1280) || own.sizes[own.sizes.le
   {FORMATS.slice(0, 2).map((f) => <source type={f.type} srcset={panelSrcset(fig, pn, f.ext)} sizes={sz} />)}
   <img
     class={imgClass || undefined}
-    src={panelImgUrl(fig.id, pn, omid.w, "jpg")}
-    srcset={panelSrcset(fig, pn, "jpg")}
+    src={panelImgUrl(fig.id, pn, omid.w, "webp")}
+    srcset={panelSrcset(fig, pn, "webp")}
     sizes={sz}
     width={omid.w}
     height={omid.h}
@@ -69,8 +69,8 @@ const omid = own ? own.sizes.find((x) => x.w === 1280) || own.sizes[own.sizes.le
   {FORMATS.slice(0, 2).map((f) => <source type={f.type} srcset={srcset(fig, f.ext)} sizes={sizes} />)}
   <img
     class={imgClass || undefined}
-    src={imgUrl(fig.id, mid.w, "jpg")}
-    srcset={srcset(fig, "jpg")}
+    src={imgUrl(fig.id, mid.w, "webp")}
+    srcset={srcset(fig, "webp")}
     sizes={sizes}
     width={mid.w}
     height={mid.h}

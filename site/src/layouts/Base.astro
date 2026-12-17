@@ -75,6 +75,7 @@ const api = apiFor(Astro.url.pathname, worlds().map((w) => w.id));
     {ogImage?.alt && <meta property="og:image:alt" content={ogImage.alt} />}
     <meta name="twitter:card" content={ogImage ? "summary_large_image" : "summary"} />
     {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+    <script is:inline>document.documentElement.classList.add("fs-boot");</script>
     <script is:inline>
       (function () {
         var d = document.documentElement, t = null;
@@ -86,6 +87,35 @@ const api = apiFor(Astro.url.pathname, worlds().map((w) => w.id));
     </script>
   </head>
   <body class:list={[{ bare }]}>
+    <div id="fs-boot" aria-hidden="true"><div class="fs-boot-in"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="24" r="8"/><path d="M24 4v8M24 36v8M4 24h8M36 24h8M10 10l6 6M32 32l6 6M38 10l-6 6M16 32l-6 6"/></svg><b>Four Suns</b><span class="fs-boot-bar"></span></div></div>
+    <div id="fs-nav" aria-hidden="true"></div>
+    <script is:inline>
+      (function () {
+        var d = document.documentElement;
+        function done() { d.classList.remove("fs-boot"); d.classList.remove("fs-go"); }
+        if (document.readyState === "complete") done(); else { addEventListener("load", done); setTimeout(done, 7000); }
+        addEventListener("pageshow", done);
+        // a link to another page of the site: show the progress bar until the new page replaces this one
+        document.addEventListener("click", function (e) {
+          var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+          if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+          if (a.target && a.target !== "_self" || a.hasAttribute("download") || a.origin !== location.origin) return;
+          if (a.pathname === location.pathname && a.search === location.search) return;
+          d.classList.add("fs-go");
+          setTimeout(done, 15000);
+        });
+        // pictures: a soft shimmer until each one has arrived
+        function mark(img) { var p = img.closest("picture.ph"); if (p) p.classList.add("is-loaded"); }
+        function scan() {
+          var im = document.querySelectorAll("picture.ph > img:not([data-s])");
+          for (var i = 0; i < im.length; i++) {
+            var x = im[i]; x.setAttribute("data-s", "1");
+            if (x.complete && x.naturalWidth) mark(x); else { x.addEventListener("load", function () { mark(this); }); x.addEventListener("error", function () { mark(this); }); }
+          }
+        }
+        document.addEventListener("DOMContentLoaded", scan); addEventListener("load", scan);
+      })();
+    </script>
     {bare ? <slot /> : <>
     <a class="skip" href={`#${skipTo}`}>Skip to content</a>
     <Header world={world} current={current} sid={sid} />

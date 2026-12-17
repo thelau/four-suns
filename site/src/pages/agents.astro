@@ -6,7 +6,8 @@ import { API, SITE_URL } from "../lib/urls";
 const W = worlds();
 // the site's own address; before a public address is set, the script below fills in the one the page is served from
 const ORIGIN = SITE_URL || "https://<this site>";
-const setup = `cd four-suns/mcp && npm install @modelcontextprotocol/sdk@1.32.1 zod@4.1.12
+const setup = `git clone https://github.com/thelau/four-suns
+cd four-suns/mcp && npm install @modelcontextprotocol/sdk@1.32.1 zod@4.1.12
 
 # stdio: add this to your MCP client's configuration
 {"mcpServers": {"four-suns": {"command": "node", "args": ["/path/to/four-suns/mcp/server.mjs"],
@@ -58,7 +59,7 @@ const endpoints = [
 
       <section aria-labelledby="a2">
         <h2 id="a2">2. The MCP server</h2>
-        <p class="prose" style="margin-bottom:14px">A small read-only server that serves this site's data as MCP tools. There is no hosted server yet: it ships in the skill (folder <code>mcp/</code>), you run it yourself with Node next to your agent, and <code>FOUR_SUNS_URL</code> is the address of this site{SITE_URL ? <> (<code>{SITE_URL}</code>)</> : ""}.</p>
+        <p class="prose" style="margin-bottom:14px">A small read-only server that serves this site's data as MCP tools. There is no hosted server yet: the code is the folder <code>mcp/</code> of the <a href="https://github.com/thelau/four-suns">GitHub repository</a> (it also ships in the skill), you run it yourself with Node next to your agent, and <code>FOUR_SUNS_URL</code> is the address of this site{SITE_URL ? <> (<code>{SITE_URL}</code>)</> : ""}.</p>
         <pre class="code"><code data-origin={SITE_URL ? undefined : ""}>{setup}</code></pre>
         <dl class="deflist" style="margin-top:16px">{tools.map(([n, d]) => <div><dt><code>{n}</code></dt><dd>{d}</dd></div>)}</dl>
       </section>

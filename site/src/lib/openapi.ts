@@ -42,7 +42,7 @@ const schemas = {
     panel_api: { type: ["string", "null"], description: "Template of the per-panel files ({n} = panel number); null when the image has no panels." },
     licence: ref("Licence"), cite: { type: "string", description: "A ready-to-paste citation." },
     master: obj(["width", "height"], { width: int, height: int }),
-    images: obj(["avif", "webp", "jpeg"], { avif: arr(ref("ImageSize")), webp: arr(ref("ImageSize")), jpeg: arr(ref("ImageSize")) }, { description: "Derivatives at 640, 1280, 1920 and 2880 px wide." }),
+    images: obj(["avif", "webp"], { avif: arr(ref("ImageSize")), webp: arr(ref("ImageSize")) }, { description: "Derivatives at 640, 1280, 1920 and 2880 px wide." }),
     url: uri,
     links: obj(["world", "section"], { world: uri, section: uriN }),
   }),

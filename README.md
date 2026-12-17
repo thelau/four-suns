@@ -43,9 +43,11 @@ npm run check      # link, API and content checks
 npm run preview    # serve the build on http://localhost:4321
 ```
 
-Published at https://four-suns.pages.dev (Cloudflare Pages, direct upload). To publish: build with
-`SITE_URL=https://four-suns.pages.dev PUBLIC_INDEXING=true`, run `node scripts/prepare-pages.mjs` (keeps the upload under
-Pages' 20,000-file limit), then `wrangler pages deploy site/dist-pages.nosync --project-name four-suns` from outside `site/`.
+Published at https://four-suns.pages.dev (Cloudflare Pages, direct upload), with the pictures on a second project,
+https://four-suns-img.pages.dev (one project holds at most 20,000 files). To publish: build with
+`SITE_URL=https://four-suns.pages.dev PUBLIC_INDEXING=true PUBLIC_IMG_BASE=https://four-suns-img.pages.dev`, run
+`node scripts/prepare-pages.mjs`, then deploy `dist-pages.nosync` to `four-suns` and `dist-img.nosync` to `four-suns-img`
+with `wrangler pages deploy` (run it from outside `site/`). Then run `node scripts/qa-prod.mjs <url> <folder>` and look at the screenshots.
 
 The ebooks are built with `python3 scripts/build_ebook.py`. Python dependencies: pillow, numpy, opencv-python, shapely,
 matplotlib. Images are stored with Git LFS (see `.gitattributes`): run `git lfs install` before cloning.

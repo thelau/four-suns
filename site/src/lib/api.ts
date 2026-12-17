@@ -37,7 +37,7 @@ const status = (f: Figure) => {
 export function images(f: Figure) {
   const s = sizesOf(f);
   const out: Record<string, { width: number; height: number; url: string }[]> = {};
-  for (const fm of FORMATS) out[FMT_KEY[fm.ext]] = s.sizes.map(({ w, h }) => ({ width: w, height: h, url: abs(imgUrl(f.id, w, fm.ext)) }));
+  for (const fm of FORMATS.filter((x) => x.ext !== "jpg")) out[FMT_KEY[fm.ext]] = s.sizes.map(({ w, h }) => ({ width: w, height: h, url: abs(imgUrl(f.id, w, fm.ext)) }));
   return out;
 }
 
@@ -49,7 +49,7 @@ export function figureSummary(f: Figure) {
     form: f.form,
     panels: f.cells.length,
     queued: queueOf(f).any,
-    thumbnail: abs(imgUrl(f.id, 640, "jpg")),
+    thumbnail: abs(imgUrl(f.id, 640, "webp")),
     url: abs(figureUrl(f)),
     api: abs(apiFigure(f.id)),
   };
@@ -109,8 +109,8 @@ export function panelJson(f: Figure, n: number) {
     text: c.text ?? null,
     status: c.pending_rerender ? "Queued to be remade after review; the caption describes the picture shown now." : "final",
     box: { x: +c.x.toFixed(6), y: +c.y.toFixed(6), w: +c.w.toFixed(6), h: +c.h.toFixed(6) },
-    image: { url: abs(imgUrl(f.id, largest.w, "jpg")), width: largest.w, height: largest.h, note: "The whole plate; the panel is its box (fractions of the width and height)." },
-    picture: (() => { const p = panelSizes(f, n); const l = p?.sizes.at(-1); return p && l ? { url: abs(panelImgUrl(f.id, n, l.w, "jpg")), width: l.w, height: l.h, full_size: p.full, note: "This panel as its own picture, at its largest size." } : null; })(),
+    image: { url: abs(imgUrl(f.id, largest.w, "webp")), width: largest.w, height: largest.h, note: "The whole plate; the panel is its box (fractions of the width and height)." },
+    picture: (() => { const p = panelSizes(f, n); const l = p?.sizes.at(-1); return p && l ? { url: abs(panelImgUrl(f.id, n, l.w, "webp")), width: l.w, height: l.h, full_size: p.full, note: "This panel as its own picture, at its largest size." } : null; })(),
     url: abs(panelUrl(f, n)),
     plate_api: abs(apiFigure(f.id)),
     licence: licence(),
@@ -293,7 +293,7 @@ export function canonJson(wid: string) {
     looks: card.looks.map((l) => ({ ...l, plate: l.figure && hasFigure(l.figure) ? abs(apiFigure(l.figure)) : null })),
     reference_sheets: (references(wid)?.items ?? []).map((r) => ({
       id: r.id, kind: r.kind, title: r.title, text: r.text, width: r.width, height: r.height,
-      image: abs(refImgUrl(wid, r.id, r.sizes[r.sizes.length - 1].w, "jpg")),
+      image: abs(refImgUrl(wid, r.id, r.sizes[r.sizes.length - 1].w, "webp")),
       use: r.kind === "ornament" ? "Attach as a reference for any locally made pattern; foreigners wear their own." : "Attach as the last reference when the picture shows this structure; it fixes form only, render real things.",
     })),
     url: abs(`/${wid}/canon/`),

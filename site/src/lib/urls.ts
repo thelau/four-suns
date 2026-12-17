@@ -12,7 +12,10 @@ export const API = "/api/v1";
 export const PUBLIC_INDEXING = process.env.PUBLIC_INDEXING === "true";
 
 /** a site path as published: absolute when SITE_URL is set, root-relative otherwise */
-export const abs = (path: string) => SITE_URL + (path || "/");
+export const abs = (path: string) => (/^https?:\/\//.test(path) ? path : SITE_URL + (path || "/"));
+
+/** Origin that serves /img (a second Pages project, because one project holds at most 20,000 files). Empty: same host. */
+export const IMG_BASE = (process.env.PUBLIC_IMG_BASE || "").replace(/\/$/, "");
 
 export const worldUrl = (wid: string) => `/${wid}/`;
 export const sectionUrl = (wid: string, sid: string) => `/${wid}/${sid}/`;
@@ -63,9 +66,9 @@ export const FORMATS = [
   { ext: "jpg", type: "image/jpeg" },
 ] as const;
 
-export const imgUrl = (fid: string, w: number, ext: string) => `/img/${fid}/${w}.${ext}`;
+export const imgUrl = (fid: string, w: number, ext: string) => `${IMG_BASE}/img/${fid}/${w}.${ext}`;
 /** a reference sheet's image file (scripts/build-images.mjs, content/references/<wid>.json) */
-export const refImgUrl = (wid: string, id: string, w: number, ext: string) => `/img/ref-${wid}-${id}/${w}.${ext}`;
+export const refImgUrl = (wid: string, id: string, w: number, ext: string) => `${IMG_BASE}/img/ref-${wid}-${id}/${w}.${ext}`;
 
 /** derivative sizes for a figure: from the image manifest, or the standard ladder computed from the master */
 export function sizesOf(f: Figure) {
@@ -80,7 +83,7 @@ export function sizesOf(f: Figure) {
 export function panelSizes(f: Figure, n: number) {
   return images()[f.id]?.panels?.[String(n)] ?? null;
 }
-export const panelImgUrl = (fid: string, n: number, w: number, ext: string) => `/img/${fid}/p${n}-${w}.${ext}`;
+export const panelImgUrl = (fid: string, n: number, w: number, ext: string) => `${IMG_BASE}/img/${fid}/p${n}-${w}.${ext}`;
 export function panelSrcset(f: Figure, n: number, ext: string) {
   return (panelSizes(f, n)?.sizes ?? []).map(({ w }) => `${panelImgUrl(f.id, n, w, ext)} ${w}w`).join(", ");
 }
@@ -106,10 +109,10 @@ export function lightbox(f: Figure, o: { n?: number; box?: number[]; kicker: str
   return JSON.stringify({ id: f.id, ws: s.sizes.map((x) => x.w), w: s.width, h: s.height, cols: f.cols, rows: f.rows, n: o.n, form: f.form, alt: o.n ? o.title : f.alt, ...o });
 }
 
-/** the small JPEG that stands for a figure in search results (a grid: its first picture) */
+/** the small WebP that stands for a figure in search results (a grid: its first picture) */
 export function thumbUrl(f: Figure) {
   const n = firstPanel(f);
-  return n && panelSizes(f, n) ? panelImgUrl(f.id, n, 640, "jpg") : imgUrl(f.id, 640, "jpg");
+  return n && panelSizes(f, n) ? panelImgUrl(f.id, n, 640, "webp") : imgUrl(f.id, 640, "webp");
 }
 
 /** a mid-size JPEG for Open Graph and search thumbnails */
