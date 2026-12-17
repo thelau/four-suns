@@ -2,6 +2,8 @@
 
 **Civilisation design for four parallel worlds.**
 
+**Read it: https://four-suns.pages.dev** · MCP server for AI agents: `https://four-suns-mcp.four-suns-mcp.workers.dev/mcp` · Data: [`/api/v1/`](https://four-suns.pages.dev/api/v1/index.json), [`llms.txt`](https://four-suns.pages.dev/llms.txt)
+
 Four parallel universes, each seen in 2035. In each, exactly one Indigenous civilisation was never conquered, because of one
 turning point; everything else follows from that single change. The universes never coexist: each has its own world map.
 

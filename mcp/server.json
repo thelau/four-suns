@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.thelau/four-suns",
+  "title": "Four Suns",
+  "description": "Read-only canon, topics and plates of four alternate-history 2035 worlds, for writers and agents.",
+  "repository": {
+    "url": "https://github.com/thelau/four-suns",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "version": "0.1.0",
+  "websiteUrl": "https://four-suns.pages.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://four-suns-mcp.four-suns-mcp.workers.dev/mcp"
+    }
+  ]
+}
