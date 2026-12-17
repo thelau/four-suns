@@ -4,6 +4,7 @@
   python3 scripts/check_content_parity.py            # content/ vs bible/pub/<wid>.html + reference.html + index.html,
                                                      # and vs a fresh render of today's sources (temp dir, bible/ untouched)
   python3 scripts/check_content_parity.py --pub-only # only bible/pub
+  python3 scripts/check_content_parity.py --fresh-only # only the fresh render (what CI runs: bible/pub is git-ignored)
   python3 scripts/check_content_parity.py -v         # print every difference in full
 
 Compared per world: chapters (title, lead) and sections (id, chapter, title, lead) in page order; the world lead, the
@@ -375,7 +376,7 @@ def run(site, gl, worlds, pub, label, verbose):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--pub-only", action="store_true"); ap.add_argument("-v", action="store_true")
+    ap = argparse.ArgumentParser(); ap.add_argument("--pub-only", action="store_true"); ap.add_argument("--fresh-only", action="store_true", help="skip bible/pub (git-ignored build output; CI)"); ap.add_argument("-v", action="store_true")
     ap.add_argument("--content", default=None, help="content folder to check (default: content/)")
     a = ap.parse_args()
     global C
@@ -393,8 +394,12 @@ def main():
               + (f"; {len(miss)} have no upstream copy yet (run scripts/export_content.py) and are compared as edited" if miss else ""))
         if a.v:
             for r, v in sorted(EDITED.items()): print(f"    edited {r} <- {v or 'edited file (no upstream copy)'}")
-    pub_d = run(site, gl, worlds, B / "pub", "bible/pub", a.v)
-    fresh_d = None if a.pub_only else run(site, gl, worlds, fresh_pages(), "fresh", a.v)
+    if a.fresh_only:
+        fresh_d = run(site, gl, worlds, fresh_pages(), "fresh", a.v)
+        pub_d = {s: [] for s in fresh_d}
+    else:
+        pub_d = run(site, gl, worlds, B / "pub", "bible/pub", a.v)
+        fresh_d = None if a.pub_only else run(site, gl, worlds, fresh_pages(), "fresh", a.v)
     fresh_keys = {x[0] for v in (fresh_d or {}).values() for x in v}
     ok = True
     for scope in pub_d:

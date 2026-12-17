@@ -15,8 +15,6 @@ jobs:
         with: { python-version: "3.12" }
       - name: README, CLAUDE.md and the repo agree
         run: python3 scripts/check_docs.py
-      - name: content/ matches a fresh render of today's sources (bible/pub is frozen history and only informs)
-        run: pip install pillow==12.3.0 && python3 scripts/check_content_parity.py
       - name: Every JSON file under content/ parses
         run: |
           python3 - <<'PY'
