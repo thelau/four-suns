@@ -50,7 +50,7 @@ https://four-suns-img.pages.dev (one project holds at most 20,000 files). To pub
 with `wrangler pages deploy` (run it from outside `site/`). Then run `node scripts/qa-prod.mjs <url> <folder>` and look at the screenshots.
 
 The ebooks are built with `python3 scripts/build_ebook.py`. Python dependencies: pillow, numpy, opencv-python, shapely,
-matplotlib. Images are stored with Git LFS (see `.gitattributes`): run `git lfs install` before cloning.
+matplotlib. Images are stored with Git LFS (see `.gitattributes`): run `git lfs install` before cloning. If a clone stops on an LFS quota error, clone without the pictures (`GIT_LFS_SKIP_SMUDGE=1 git clone ...`) and fetch them later with `git lfs pull`.
 
 ## Where things stand
 

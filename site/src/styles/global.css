@@ -198,7 +198,9 @@ footer.site h2 { font: 500 0.7rem/1.3 var(--mono); letter-spacing: 0.12em; text-
 footer.site ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 footer.site a { color: var(--ink-2); text-decoration: none; }
 footer.site a:hover { color: var(--ink); text-decoration: underline; }
-footer.site .colophon { color: var(--muted); font-size: 0.92rem; max-width: 46ch; display: grid; gap: 10px; }
+footer.site .colophon { color: var(--muted); font-size: 0.92rem; max-width: 46ch; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+footer.site .colophon p { margin: 0; }
+footer.site .colophon p:last-child { margin-top: auto; padding-top: 18px; }
 footer.site .colophon b { font: italic 400 1.4rem/1 var(--display); color: var(--ink); }
 footer.site .colophon h2 { margin: 6px 0 -4px; }
 .f-howto { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
