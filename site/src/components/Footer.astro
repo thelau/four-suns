@@ -10,7 +10,7 @@ const fix = `https://github.com/thelau/four-suns/issues/new?title=${encodeURICom
   <div class="wrap">
     <div class="colophon">
       <b>Four Suns</b>
-      <p>A world-building project by thelau.</p>
+      <p>A world-building project by <a href="https://x.com/thelau" rel="noopener">thelau</a>.</p>
       <h2>How to read it</h2>
       <ul class="f-howto">
         <li>Each civilisation's contents page lists its topics, chapter by chapter.</li>
@@ -19,7 +19,7 @@ const fix = `https://github.com/thelau/four-suns/issues/new?title=${encodeURICom
       </ul>
       <p class="f-fix">Found a mistake? <a href={fix} rel="noopener">Suggest a correction</a>.</p>
       <p class="f-agents">For AI agents: <a href={api}>this page as JSON</a> · <a href="/llms.txt">llms.txt</a></p>
-      {S.licence && <p>© 2026 {S.licence.holder}. <a href="/use/">{S.licence.content.name}</a>, non-commercial; commercial use by permission.</p>}
+      {S.licence && <p><a href="/use/">{S.licence.content.name}</a>, non-commercial; commercial use by permission.</p>}
     </div>
     <nav aria-label="Civilisations">
       <h2>Civilisations</h2>
