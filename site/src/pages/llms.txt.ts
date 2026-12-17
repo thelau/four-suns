@@ -1,6 +1,6 @@
 // llms.txt (https://llmstxt.org): a short index of Four Suns with links.
 import { site, worlds, readingOrder, glossary, figures } from "../lib/content";
-import { abs, worldUrl, sectionUrl, apiWorld, API, SITE_URL } from "../lib/urls";
+import { abs, worldUrl, sectionUrl, apiWorld, API, SITE_URL, MCP_URL } from "../lib/urls";
 import { oneLine } from "../lib/markdown";
 
 export const GET = () => {
@@ -28,7 +28,7 @@ export const GET = () => {
   L.push(`- [API index](${abs(`${API}/index.json`)}): worlds, chapters, sections and endpoints as JSON`);
   for (const w of worlds()) L.push(`- [${w.name} as JSON](${abs(apiWorld(w.id))})`);
   L.push(`- [Glossary as JSON](${abs(`${API}/glossary.json`)})`);
-  L.push(`- [OpenAPI description](${abs("/openapi.json")})`, "");
+  L.push(`- [OpenAPI description](${abs("/openapi.json")})`, `- MCP server (Streamable HTTP, read-only, 60 requests a minute): ${MCP_URL}`, "");
   L.push("## Optional", "");
   L.push(`- [Full text](${abs("/llms-full.txt")}): all the prose of Four Suns as plain text, in reading order`);
   L.push(`- [Glossary](${abs("/glossary/")})`, `- [About, how it is made, licence](${abs("/about/")})`, "");

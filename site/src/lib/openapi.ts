@@ -106,6 +106,7 @@ const schemas = {
     endpoints: { type: "object", additionalProperties: str },
   }),
   Term: obj(["id", "term", "world", "definition", "see_also", "url"], { id: str, term: str, world: strN, definition: str, see_also: arr(str), url: uri }),
+  SearchIndex: obj(["schema", "count", "entries"], { schema: str, count: int, entries: arr(obj(["civilisation", "topic", "title", "lead", "url", "text"], { civilisation: str, topic: str, title: str, lead: str, url: str, text: str })) }),
   Glossary: obj(["schema", "count", "terms"], { schema: str, count: int, terms: arr(ref("Term")) }),
   WorldStates: obj(["universe", "year", "states"], {
     universe: str, year: int, keeper: {}, conventions: { type: "object" },
@@ -181,6 +182,7 @@ export function openapi() {
       [`${API}/figures/{figure}.json`]: get("One plate (figure)", "Figure", [p("figure", "Figure id, e.g. mexica-vehicles")]),
       [`${API}/figures/{figure}/{n}.json`]: get("One panel of a grid plate", "Panel", [p("figure", "Figure id"), p("n", "Panel number, 1-9")]),
       [`${API}/glossary.json`]: get("All glossary terms", "Glossary"),
+      [`${API}/search-index.json`]: get("Every topic as one searchable record (for clients that search all civilisations at once)", "SearchIndex"),
       [`${API}/geo/{world}/world_states.json`]: get("World map data of a world", "WorldStates", [p("world", "World id")]),
       [`${API}/geo/{world}/city_plan.json`]: get("Plan of a world's capital", "CityPlan", [p("world", "World id")]),
       [`${API}/geo/{world}/atlas.json`]: get("Atlas manifest of a world", "AtlasIndex", [p("world", "World id")]),

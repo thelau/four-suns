@@ -1,0 +1,8 @@
+{
+  "name": "four-suns-mcp",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": { "FOUR_SUNS_URL": "https://four-suns.pages.dev" },
+  "ratelimits": [{ "name": "RATE", "namespace_id": "4001", "simple": { "limit": 60, "period": 60 } }]
+}

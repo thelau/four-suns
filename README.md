@@ -23,7 +23,7 @@ One content source, three outputs.
 | `content/` | The structured source (JSON and Markdown). Rules: `content/README.md`, `content/EDITING.md`. |
 | `site/` | The static website (Astro), with a static API for bots, `llms.txt`, and the atlas. |
 | `atlas/` | The atlas data: our own GeoJSON, drawn per world. |
-| `mcp/` | A read-only MCP server over the content. |
+| `mcp/` | A read-only MCP server over the content: runs locally (`server.mjs`) or as a Cloudflare Worker (`worker.mjs`, `npx wrangler deploy`; address on the For agents page). |
 | `ebook/` | One EPUB per civilisation, a whole-book EPUB and a print PDF. |
 | `canon/`, `docs/canon/` | The canon, the source of truth: core blocks, city kits, gazetteers, factbooks, timelines. |
 | `renders/` | The pictures in use (`renders/current/<world>/`) and the history of every round. |

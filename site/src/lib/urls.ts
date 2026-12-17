@@ -8,6 +8,8 @@ import { images, type Figure } from "./content";
  */
 export const SITE_URL = (process.env.SITE_URL || "").replace(/\/$/, "");
 export const API = "/api/v1";
+/** the hosted MCP server (a Cloudflare Worker in mcp/, rate-limited to 60 requests a minute per visitor) */
+export const MCP_URL = "https://four-suns-mcp.four-suns-mcp.workers.dev/mcp";
 /** Search engines and bots: closed until Laurent decides access (docs/17-web-encyclopedia.md, open decision 1). */
 export const PUBLIC_INDEXING = process.env.PUBLIC_INDEXING === "true";
 

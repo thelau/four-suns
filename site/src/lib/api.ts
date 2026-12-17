@@ -312,3 +312,13 @@ export function openQuestionsJson(wid: string) {
 export function makingJson() {
   return { schema: API_SCHEMA, pages: makingOf().map((p) => ({ id: p.id, title: p.title, lead: p.lead, markdown: p.body, url: abs(`/making-of/${p.id}/`) })) };
 }
+
+/** every topic as one searchable record, so a client (the hosted MCP server) can search all civilisations with one request */
+export function searchIndexJson() {
+  const entries = worlds().flatMap((w) => sections(w.id).map((s) => {
+    const j = sectionJson(w.id, s.id) as any;
+    const text = [j.title, j.lead.text, ...j.specs.map((x: any) => `${x.label} ${x.value}`), ...j.groups.flatMap((g: any) => g.figures.map((f: any) => `${f.title} ${f.caption}`))].join(" ");
+    return { civilisation: w.id, topic: s.id, title: j.title, lead: String(j.lead.text).slice(0, 240), url: j.url, text };
+  }));
+  return { schema: API_SCHEMA, count: entries.length, entries };
+}

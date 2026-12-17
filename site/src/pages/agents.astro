@@ -2,7 +2,7 @@
 // For agents: how an AI agent connects to Four Suns (MCP server, skill, API, llms.txt) and what it should do first.
 import Base from "../layouts/Base.astro";
 import { worlds, canonCard } from "../lib/content";
-import { API, SITE_URL } from "../lib/urls";
+import { API, SITE_URL, MCP_URL } from "../lib/urls";
 const W = worlds();
 // the site's own address; before a public address is set, the script below fills in the one the page is served from
 const ORIGIN = SITE_URL || "https://<this site>";
@@ -59,7 +59,13 @@ const endpoints = [
 
       <section aria-labelledby="a2">
         <h2 id="a2">2. The MCP server</h2>
-        <p class="prose" style="margin-bottom:14px">A small read-only server that serves this site's data as MCP tools. There is no hosted server yet: the code is the folder <code>mcp/</code> of the <a href="https://github.com/thelau/four-suns">GitHub repository</a> (it also ships in the skill), you run it yourself with Node next to your agent, and <code>FOUR_SUNS_URL</code> is the address of this site{SITE_URL ? <> (<code>{SITE_URL}</code>)</> : ""}.</p>
+        <p class="prose" style="margin-bottom:14px">A hosted, read-only server, free to use, with nothing to install. Add this address to any MCP client that supports Streamable HTTP (limit: 60 requests a minute per visitor).</p>
+        <pre class="code"><code>{MCP_URL}
+
+# in an MCP client's configuration
+{`{"mcpServers": {"four-suns": {"url": "${MCP_URL}"}}}`}</code></pre>
+        <h3 style="margin:22px 0 8px">Or run it yourself</h3>
+        <p class="prose" style="margin-bottom:14px">A small read-only server that serves this site's data as MCP tools. The code is the folder <code>mcp/</code> of the <a href="https://github.com/thelau/four-suns">GitHub repository</a> (it also ships in the skill), you run it yourself with Node next to your agent, and <code>FOUR_SUNS_URL</code> is the address of this site{SITE_URL ? <> (<code>{SITE_URL}</code>)</> : ""}.</p>
         <pre class="code"><code data-origin={SITE_URL ? undefined : ""}>{setup}</code></pre>
         <dl class="deflist" style="margin-top:16px">{tools.map(([n, d]) => <div><dt><code>{n}</code></dt><dd>{d}</dd></div>)}</dl>
       </section>
