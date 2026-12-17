@@ -26,7 +26,7 @@ One content source, three outputs.
 | `site/` | The static website (Astro), with a static API for bots, `llms.txt`, and the atlas. |
 | `atlas/` | The atlas data: our own GeoJSON, drawn per world. |
 | `mcp/` | A read-only MCP server over the content: runs locally (`server.mjs`) or as a Cloudflare Worker (`worker.mjs`, `npx wrangler deploy`; address on the For agents page). |
-| `ebook/` | One EPUB per civilisation, a whole-book EPUB and a print PDF. |
+| `ebook/` | Build output, not committed: one EPUB per civilisation, a whole-book EPUB and a print PDF, made by `scripts/build_ebook.py`. |
 | `canon/`, `docs/canon/` | The canon, the source of truth: core blocks, city kits, gazetteers, factbooks, timelines. |
 | `renders/` | The pictures in use (`renders/current/<world>/`) and the history of every round. |
 | `maps/`, `scripts/` | Code-drawn maps, plates and the build tools. |

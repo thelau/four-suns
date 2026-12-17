@@ -19,15 +19,17 @@ def paths_in(md):
     return out
 
 TOP = {d.name for d in ROOT.iterdir()}
+# build output that is git-ignored (for example ebook/) is documented but absent from a fresh clone
+IGNORED = {l.strip().rstrip('/') for l in (ROOT / '.gitignore').read_text().splitlines() if l.strip().endswith('/') and '/' not in l.strip().rstrip('/') and not l.startswith(('#', '!'))}
 for doc in ('README.md', 'CLAUDE.md'):
     text = (ROOT / doc).read_text()
     for m in re.finditer(r'`([^`\n]+)`', text):          # a folder named alone, with a trailing slash, must exist
         s = m.group(1).strip()
-        if re.fullmatch(r'[A-Za-z0-9_.-]+/', s) and s.rstrip('/') not in TOP and not s.startswith('.'):
+        if re.fullmatch(r'[A-Za-z0-9_.-]+/', s) and s.rstrip('/') not in TOP and s.rstrip('/') not in IGNORED and not s.startswith('.'):
             problems.append(f'{doc}: folder `{s}` does not exist')
     for p in sorted(set(paths_in(text))):
         base = p.split('#')[0]
-        if base.split('/')[0] in TOP and '/' in base and not any(c in base for c in '<>*') and not (ROOT / base).exists():
+        if base.split('/')[0] in TOP and base.split('/')[0] not in IGNORED and '/' in base and not any(c in base for c in '<>*') and not (ROOT / base).exists():
             problems.append(f'{doc}: `{p}` does not exist')
 
 readme = (ROOT / 'README.md').read_text()
