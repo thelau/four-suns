@@ -8,12 +8,21 @@
     "source": "github",
     "subfolder": "mcp"
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://four-suns.pages.dev",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://four-suns-mcp.four-suns-mcp.workers.dev/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://four-suns.pages.dev/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
     }
   ]
 }

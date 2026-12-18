@@ -24,6 +24,8 @@ const fail = (e) => ({ content: [{ type: "text", text: `Error: ${e.message}` }],
 const wrap = (fn) => async (args) => { try { return text(await fn(args)); } catch (e) { return fail(e); } };
 
 /** the licence block repeats in every file; get_use returns it once, so tool answers carry a one-line pointer instead */
+/** every tool only reads the Four Suns site: nothing is written, deleted or sent anywhere else */
+const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 const LICENCE_NOTE = "CC BY-NC-SA 4.0, non-commercial; call get_use for the terms.";
 const lean = (o, drop = []) => { if (!o || typeof o !== "object" || Array.isArray(o)) return o; const c = { ...o }; for (const k of ["licence", ...drop]) delete c[k]; c.licence_note = LICENCE_NOTE; return c; };
 async function civs() {
@@ -44,13 +46,14 @@ async function resolveCiv(q) {
 
 function build() {
   const server = new McpServer(
-    { name: "four-suns", version: "0.1.0" },
+    { name: "four-suns", title: "Four Suns", version: "0.1.1", websiteUrl: "https://four-suns.pages.dev", icons: [{ src: "https://four-suns.pages.dev/favicon.svg", mimeType: "image/svg+xml", sizes: ["any"] }] },
     { instructions: "Four Suns is a civilisation design: parallel universes in which one Indigenous civilisation was never conquered, each seen in 2035. Call get_canon for a civilisation before making anything set in it. One civilisation at a time: never mix them. No writing inside pictures. Licence: CC BY-NC-SA 4.0 for the civilisations; commercial use needs permission (see get_use)." },
   );
   const civ = z.string().describe("Civilisation: id (mexica, inca, maya, haud), name, universe or popular name (e.g. Aztecs, Iroquois)");
 
   server.registerTool("list_civilisations", {
     title: "List civilisations",
+    annotations: READ_ONLY,
     description: "Every civilisation with its universe, popular name, turning point and capital.",
     inputSchema: {},
   }, wrap(async () => {
@@ -63,12 +66,14 @@ function build() {
 
   server.registerTool("get_canon", {
     title: "Get a civilisation's canon card",
+    annotations: READ_ONLY,
     description: "Call this first before making anything set in a civilisation: what never changes, the words to paste when describing a scene, the world at four scales, key looks, the mix of local and borrowed culture, the never-list and what is handled with care.",
     inputSchema: { civilisation: civ, include_reference_sheets: z.boolean().optional().describe("Also list the code-drawn reference sheets (image files for picture work; default false)") },
   }, wrap(async ({ civilisation, include_reference_sheets }) => lean(await get(`worlds/${await resolveCiv(civilisation)}/canon.json`), include_reference_sheets ? [] : ["reference_sheets"])));
 
   server.registerTool("get_overview", {
     title: "Get a civilisation's overview",
+    annotations: READ_ONLY,
     description: "Key facts, lead, turning point and the list of topics (chapters and sections) of one civilisation.",
     inputSchema: { civilisation: civ },
   }, wrap(async ({ civilisation }) => {
@@ -78,6 +83,7 @@ function build() {
 
   server.registerTool("get_topic", {
     title: "Get one topic",
+    annotations: READ_ONLY,
     description: "One topic of a civilisation (e.g. transport, food, justice, arts, notables): lead, key facts, plates with their panel captions, and attached long texts.",
     inputSchema: { civilisation: civ, topic: z.string().describe("Topic id, e.g. transport"), include_long_texts: z.boolean().optional().describe("Include the long texts in full (default false: titles and leads only)") },
   }, wrap(async ({ civilisation, topic, include_long_texts }) => {
@@ -87,6 +93,7 @@ function build() {
 
   server.registerTool("search", {
     title: "Search",
+    annotations: READ_ONLY,
     description: "Find topics and plates whose text matches every word of the query, in one civilisation or all of them.",
     inputSchema: { query: z.string(), civilisation: civ.optional(), limit: z.number().int().min(1).max(50).optional() },
   }, wrap(async ({ query, civilisation, limit = 12 }) => {
@@ -105,18 +112,21 @@ function build() {
 
   server.registerTool("get_plate", {
     title: "Get a plate",
+    annotations: READ_ONLY,
     description: "One plate (image): title, caption, panels with captions and positions, regeneration status, and image URLs by size.",
     inputSchema: { id: z.string().describe("Plate (figure) id, from get_topic or search"), include_prompts: z.boolean().optional().describe("Also return the picture prompts of every panel (large, about 17 KB; default false)") },
   }, wrap(async ({ id, include_prompts }) => lean(await get(`figures/${id}.json`), include_prompts ? [] : ["prompts"])));
 
   server.registerTool("get_documents", {
     title: "Get documents from inside a civilisation",
+    annotations: READ_ONLY,
     description: "Texts written by the civilisation's own people in 2035 (notices, school readers, news, records). Useful as voice references.",
     inputSchema: { civilisation: civ },
   }, wrap(async ({ civilisation }) => lean(await get(`worlds/${await resolveCiv(civilisation)}/documents.json`))));
 
   server.registerTool("get_glossary", {
     title: "Get glossary",
+    annotations: READ_ONLY,
     description: "Glossary terms of one civilisation (and the general terms), with definitions. Definitions are cut to 200 characters unless full_definitions is true; use query to look up one term.",
     inputSchema: { civilisation: civ.optional(), query: z.string().optional().describe("Only terms whose name or definition contains this text"), full_definitions: z.boolean().optional().describe("Return complete definitions (default false: first 200 characters)") },
   }, wrap(async ({ civilisation, query, full_definitions }) => {
@@ -131,12 +141,14 @@ function build() {
 
   server.registerTool("get_open_questions", {
     title: "Get open questions",
+    annotations: READ_ONLY,
     description: "Questions only members of the culture, speakers of its languages or specialists can answer, with the working answer used for now. Check these before treating a working answer as settled.",
     inputSchema: { civilisation: civ },
   }, wrap(async ({ civilisation }) => (await get(`worlds/${await resolveCiv(civilisation)}/open_questions.json`)).markdown));
 
   server.registerTool("get_making_of", {
     title: "How Four Suns is made",
+    annotations: READ_ONLY,
     description: "The method: canon first, consistency kits and the identity test, no writing in pictures, evolution and exchange, review and regeneration, maps.",
     inputSchema: { page: z.string().optional().describe("Page id (canon-first, consistency, no-text, exchange, review, maps); omit for all") },
   }, wrap(async ({ page }) => {
@@ -146,12 +158,14 @@ function build() {
 
   server.registerTool("get_use", {
     title: "Licence and use",
+    annotations: READ_ONLY,
     description: "What you may make with Four Suns, how to credit it, canon levels, and what needs permission.",
     inputSchema: {},
   }, wrap(async () => (await get("index.json")).licence));
 
   server.registerTool("scene_brief", {
     title: "Brief for a new scene",
+    annotations: READ_ONLY,
     description: "Compose a brief for writing or picturing a new scene in one civilisation, from its canon card: the words to paste, the constants that apply, the mix, and the never-list. Tool-neutral: use it to write a picture prompt, a story passage or a game description.",
     inputSchema: { civilisation: civ, subject: z.string().describe("What the scene shows, e.g. 'a night market by a canal' or 'two judges hearing a water case'"), distance: z.enum(["wide", "close"]).optional().describe("wide for cities and landscapes, close for people (default close)") },
   }, wrap(async ({ civilisation, subject, distance = "close" }) => {
