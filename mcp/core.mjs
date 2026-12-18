@@ -23,6 +23,9 @@ const text = (v) => ({ content: [{ type: "text", text: typeof v === "string" ? v
 const fail = (e) => ({ content: [{ type: "text", text: `Error: ${e.message}` }], isError: true });
 const wrap = (fn) => async (args) => { try { return text(await fn(args)); } catch (e) { return fail(e); } };
 
+/** the licence block repeats in every file; get_use returns it once, so tool answers carry a one-line pointer instead */
+const LICENCE_NOTE = "CC BY-NC-SA 4.0, non-commercial; call get_use for the terms.";
+const lean = (o, drop = []) => { if (!o || typeof o !== "object" || Array.isArray(o)) return o; const c = { ...o }; for (const k of ["licence", ...drop]) delete c[k]; c.licence_note = LICENCE_NOTE; return c; };
 async function civs() {
   const ix = await get("index.json");
   return ix.worlds;
@@ -61,8 +64,8 @@ function build() {
   server.registerTool("get_canon", {
     title: "Get a civilisation's canon card",
     description: "Call this first before making anything set in a civilisation: what never changes, the words to paste when describing a scene, the world at four scales, key looks, the mix of local and borrowed culture, the never-list and what is handled with care.",
-    inputSchema: { civilisation: civ },
-  }, wrap(async ({ civilisation }) => get(`worlds/${await resolveCiv(civilisation)}/canon.json`)));
+    inputSchema: { civilisation: civ, include_reference_sheets: z.boolean().optional().describe("Also list the code-drawn reference sheets (image files for picture work; default false)") },
+  }, wrap(async ({ civilisation, include_reference_sheets }) => lean(await get(`worlds/${await resolveCiv(civilisation)}/canon.json`), include_reference_sheets ? [] : ["reference_sheets"])));
 
   server.registerTool("get_overview", {
     title: "Get a civilisation's overview",
@@ -70,7 +73,7 @@ function build() {
     inputSchema: { civilisation: civ },
   }, wrap(async ({ civilisation }) => {
     const w = await get(`worlds/${await resolveCiv(civilisation)}.json`);
-    return { id: w.id, name: w.name, universe: w.universe, known_as: w.known_as, turning_point: w.turning_point, lead: w.lead, core: w.core, tension: w.tension, infobox: w.infobox, canon_notes: w.canon_notes, chapters: w.chapters.map((c) => ({ title: c.title, topics: c.sections.map((s) => ({ id: s.id, title: s.title, lead: s.lead })) })) };
+    return { id: w.id, name: w.name, universe: w.universe, known_as: w.known_as, turning_point: w.turning_point, lead: w.lead, core: w.core, tension: w.tension, infobox: w.infobox, canon_notes: w.canon_notes, chapters: w.chapters.map((c) => ({ title: c.title, topics: c.sections.map((s) => ({ id: s.id, title: s.title, lead: String(s.lead || "").slice(0, 140) })) })), licence_note: LICENCE_NOTE };
   }));
 
   server.registerTool("get_topic", {
@@ -79,7 +82,7 @@ function build() {
     inputSchema: { civilisation: civ, topic: z.string().describe("Topic id, e.g. transport"), include_long_texts: z.boolean().optional().describe("Include the long texts in full (default false: titles and leads only)") },
   }, wrap(async ({ civilisation, topic, include_long_texts }) => {
     const s = await get(`worlds/${await resolveCiv(civilisation)}/sections/${topic}.json`);
-    return { ...s, longform: s.longform.map((l) => (include_long_texts ? l : { id: l.id, title: l.title, lead: l.lead, url: l.url })) };
+    return lean({ ...s, longform: s.longform.map((l) => (include_long_texts ? l : { id: l.id, title: l.title, lead: l.lead, url: l.url })) });
   }));
 
   server.registerTool("search", {
@@ -103,23 +106,27 @@ function build() {
   server.registerTool("get_plate", {
     title: "Get a plate",
     description: "One plate (image): title, caption, panels with captions and positions, regeneration status, and image URLs by size.",
-    inputSchema: { id: z.string().describe("Plate (figure) id, from get_topic or search") },
-  }, wrap(async ({ id }) => get(`figures/${id}.json`)));
+    inputSchema: { id: z.string().describe("Plate (figure) id, from get_topic or search"), include_prompts: z.boolean().optional().describe("Also return the picture prompts of every panel (large, about 17 KB; default false)") },
+  }, wrap(async ({ id, include_prompts }) => lean(await get(`figures/${id}.json`), include_prompts ? [] : ["prompts"])));
 
   server.registerTool("get_documents", {
     title: "Get documents from inside a civilisation",
     description: "Texts written by the civilisation's own people in 2035 (notices, school readers, news, records). Useful as voice references.",
     inputSchema: { civilisation: civ },
-  }, wrap(async ({ civilisation }) => get(`worlds/${await resolveCiv(civilisation)}/documents.json`)));
+  }, wrap(async ({ civilisation }) => lean(await get(`worlds/${await resolveCiv(civilisation)}/documents.json`))));
 
   server.registerTool("get_glossary", {
     title: "Get glossary",
-    description: "Glossary terms of one civilisation (and the general terms), with definitions.",
-    inputSchema: { civilisation: civ.optional() },
-  }, wrap(async ({ civilisation }) => {
+    description: "Glossary terms of one civilisation (and the general terms), with definitions. Definitions are cut to 200 characters unless full_definitions is true; use query to look up one term.",
+    inputSchema: { civilisation: civ.optional(), query: z.string().optional().describe("Only terms whose name or definition contains this text"), full_definitions: z.boolean().optional().describe("Return complete definitions (default false: first 200 characters)") },
+  }, wrap(async ({ civilisation, query, full_definitions }) => {
     const g = await get("glossary.json");
     const wid = civilisation ? await resolveCiv(civilisation) : null;
-    return g.terms.filter((t) => !wid || t.world === wid || !t.world).map(({ id, term, world, definition }) => ({ id, term, world, definition }));
+    const q = query ? query.toLowerCase() : "";
+    return g.terms
+      .filter((t) => !wid || t.world === wid || !t.world)
+      .filter((t) => !q || `${t.term} ${t.definition}`.toLowerCase().includes(q))
+      .map(({ id, term, world, definition }) => ({ id, term, world, definition: full_definitions || String(definition).length <= 200 ? definition : String(definition).slice(0, 200).trimEnd() + "…" }));
   }));
 
   server.registerTool("get_open_questions", {
