@@ -1,12 +1,13 @@
-# Weekly dependency updates; security advisories open pull requests straight away.
+# Dependency updates, kept quiet: one grouped pull request per ecosystem, monthly.
+# Security advisories still open their own pull requests straight away (GitHub's security updates are separate).
 version: 2
 updates:
   - package-ecosystem: npm
     directory: /site
-    schedule: { interval: weekly }
-    open-pull-requests-limit: 5
+    schedule: { interval: monthly }
+    open-pull-requests-limit: 2
     groups:
-      minor-and-patch: { update-types: [minor, patch] }
+      all: { patterns: ["*"] }
     ignore:
       # playwright is tied to the browsers installed for the production test; sharp changes the bytes of every picture
       # (14,000 files to upload again); opentype.js 2 changes some map lettering. Update these by hand, with a test.
@@ -15,8 +16,10 @@ updates:
       - dependency-name: opentype.js
   - package-ecosystem: npm
     directory: /mcp
-    schedule: { interval: weekly }
-    open-pull-requests-limit: 5
+    schedule: { interval: monthly }
+    open-pull-requests-limit: 2
+    groups:
+      all: { patterns: ["*"] }
   - package-ecosystem: pip          # requirements.txt holds lower bounds: only security updates, no version bumps
     directory: /
     schedule: { interval: monthly }
@@ -24,3 +27,5 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: monthly }
+    groups:
+      all: { patterns: ["*"] }
