@@ -405,3 +405,5 @@ Laurent: "make sure all are graded A+, except what you can't grade yet"; "don't 
 - **Mine, waiting for a go:** decide whether panel pages join the sitemap (1,578 are left out); Dependabot pull requests monthly.
 - **Known risks:** Git LFS free quota (1 GiB storage and downloads a month; the repo holds ~1.5 GB): clones may hit it (README gives the workaround); CI cannot build the site or run the parity check (both need LFS), so the local gates are deploy-prod.sh and scripts/check_content_parity.py.
 - **Paused / older queue:** image-model renders (r162 ready in work/r162/jobs.json, six jobs, submit unchanged when access returns, then the A/B/soft layout test); wire a life-and-layers block into each world's prompt builder (awaiting Laurent's yes); candidate code-drawn layouts (Tawantinsuyu stadium aerials, Mexica canoe); open-questions-as-experience (design in docs/20, not built).
+
+- 20 Dec: process hardening done (deny/ask rules, scripts/check.sh as Stop hook and CI gate, CLAUDE.md refreshed, CODEOWNERS, branch protection on main: outside PRs need checks content/mcp/site and the owner's review; the owner can push directly).
