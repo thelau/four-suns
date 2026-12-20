@@ -13,7 +13,7 @@ jobs:
         with: { lfs: false }
       - uses: actions/setup-python@v7
         with: { python-version: "3.12" }
-      - name: The fast gate (docs, JSON, syntax, secrets): the same script the Stop hook runs
+      - name: The fast gate (docs, JSON, syntax, secrets), the same script the Stop hook runs
         run: bash scripts/check.sh
   mcp:
     runs-on: ubuntu-latest
