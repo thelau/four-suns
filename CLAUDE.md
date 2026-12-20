@@ -23,8 +23,8 @@ compare views, no cross-civilisation comparisons in text. Travellers and the fil
   `edited: true` are hand-edited and are never overwritten by `scripts/export_content.py`.
 - `site/` — Astro static website, design Direction B "The Index" (`npm run build`, `npm run check` in site/), with the
   static API for bots, llms.txt, the atlas (MapLibre, our own GeoJSON in `atlas/`), a read-only MCP server (`mcp/`) and
-  a skill zip. Runs locally; hosting and domain are open decisions.
-- `ebook/` — EPUB per civilisation, whole-book EPUB and print PDF (`scripts/build_ebook.py`).
+  a skill zip. Live at https://four-suns.pages.dev (pictures on four-suns-img.pages.dev, the MCP server as a Cloudflare Worker, the repo public). Publish with `site/scripts/deploy-prod.sh`.
+- `ebook/` — build output, not committed: EPUB per civilisation, whole-book EPUB and print PDF (`scripts/build_ebook.py`).
 - The old claude.ai Artifact (Visual Bible / encyclopedia v64) is frozen; `bible/` is kept as a source for the exporter.
 - Project doc (Claude Docs): project `2c714825-4e53-4f20-adf9-d5e89aaed6d8`, "Expert review" tab body node
   `e9896e19-c185`. Each round appends a dated section; without the connector, write it into docs/05-review-history.md.
@@ -34,6 +34,7 @@ compare views, no cross-civilisation comparisons in text. Travellers and the fil
   go to him. Review and grading agents run on Opus (Sonnet missed cell-level blockers).
 - **One question at a time**, each with a recommendation.
 - Look at the images yourself before reporting. Grade honestly at an A+ bar; do not hand off half-checked work.
+- **Test what you ship.** It is a side project, but it must work: after every deploy run the live test (`site/scripts/qa-prod.mjs`, which `deploy-prod.sh` does) and look at a few screenshots before saying it is done. Test a hosted service with a real client, not only curl.
 - Concise progress reports: what is done, what is production-ready, what is open.
 - Commit and push to thelau/four-suns after each round, unasked.
 - **Docs are never adrift (19 Nov).** Each round, before committing, check that README.md, CLAUDE.md and the end of STATUS.md still
@@ -42,7 +43,7 @@ compare views, no cross-civilisation comparisons in text. Travellers and the fil
 - Public text names no tool, vendor or model, and no site used as inspiration.
 
 ## Production rules (full list: docs/03-production-rules.md)
-1. **NO TEXT** in renders (no letters, numbers, pseudo-script, logos, flags). Captions and plates are drawn in code.
+1. No text in renders (no letters, numbers, pseudo-script, logos, flags): image models garble it, so captions and plates are drawn in code.
 2. **Evolution and exchange** (1 Nov): heritage survives as rules, proportions, materials and ornament on 2035 density
    and technology; each world mixes local, hybrid and borrowed culture from the partners on ITS OWN map. Identity test:
    a stranger names the world in three seconds; nothing from our world's post-divergence history; nothing reads as a
@@ -61,19 +62,17 @@ compare views, no cross-civilisation comparisons in text. Travellers and the fil
 ## Rendering and cost (docs/06-cost-and-tools.md, docs/19-render-runbook.md)
 Render only through the Krea MCP (OAuth, workspace compute) with the `krea-renderer` agent and `scripts/fetch_results.py`.
 Model: GPT Image 2.6 (`openai/gpt-image-2.6-flare`) since 17 Nov 2026; rules come first, realism second (photorealism tests r155/r156).
-NEVER use `scripts/krea_render.py` / `KREA_API_TOKEN`. Everything waiting for Krea is in **docs/15-render-backlog.md**
+Do not use `scripts/krea_render.py` / `KREA_API_TOKEN`: it draws a separate paid API balance, not the workspace compute. Everything waiting for Krea is in **docs/15-render-backlog.md**
 (keep it current: new images first, then fix waves). Renders are HELD until Laurent lifts the hold. At most 3–4 agents in
 parallel; short-lived agents with a narrow brief; keep the orchestrator light.
 
-## Map of the repo
-- `STATUS.md` (state; read the end) · `docs/02-decisions-log.md` (every decision, dated) · `docs/05-review-history.md`.
-- `docs/canon/<world>.md` and `canon/<folder>/` — canon, the source of truth (core blocks, city kit, gazetteer,
-  factbook, timeline, registers of invented institutions).
-- `content/`, `site/`, `ebook/`, `atlas/`, `mcp/` — the deliverables above.
-- `reviews/` — grades, QA, reader and content tests, render registers (`fixjobs_r14x_<w>.json`).
-- `work/` — round folders, built render batches, tools (fixjobs_tool.py, install_*.py, fix_caption.py, readers/).
-- `scripts/` — export_content.py, check_content_parity.py, build_ebook.py, caption.py, script_boards/ (code-drawn plates).
-- `renders/current/<world>/` — every image in use (4K). `maps/` — code-drawn maps.
-- `OPEN-QUESTIONS.md`, `content/open_questions/` — questions for community contributors. `LICENSE.md`, `NOTICE.md`, `CLA.md`.
-- `.claude/agents/` — nine agents (11 Nov 2026): `image-qa` (Opus, six checklists in one pass), four `world-expert-<w>` (rule on QA,
-  grade, write prompts, continuity, urban scale), `believability-guardian`, `presentation-guardian`, `cartographer`, `krea-renderer`.
+## Where to look, and what not to lose
+- `STATUS.md` (live state; read the end) · `docs/02-decisions-log.md` (every decision, dated) · `docs/05-review-history.md`. The folder table is in `README.md`.
+- Canon is the source of truth: `docs/canon/<world>.md` and `canon/<folder>/` (core blocks, city kit, gazetteer, factbook, timeline). `reviews/` holds grades, QA and render registers; `work/` the round folders and tools.
+- `.claude/agents/`: `image-qa` (Opus, six checklists in one pass), four `world-expert-<w>` (rule on QA, grade, write prompts, continuity, urban scale), `believability-guardian`, `presentation-guardian`, `cartographer`, `krea-renderer`.
+- **`renders/full` is the only copy of the 4K masters** (about 19 GB, git-ignored, mostly iCloud placeholders). Never delete, move or overwrite it; a deny rule enforces this.
+
+## Checks and safety
+- `scripts/check.sh` is the fast gate (docs, JSON, syntax, secrets, masters still present). A Stop hook (`.claude/hooks/on-stop.sh`) runs it before a session may finish: exit 2 means fix it and try again. CI runs the same script. Slow checks stay out of it: `npm run check` in `site/`, `scripts/check_content_parity.py`, the live test.
+- `.claude/settings.json` denies what cannot be undone (deleting the masters, `git reset --hard`, force-push, reading `.env`) and asks before outward actions (publishing to the MCP Registry, changing repo settings, merging). A rule in this file is a request; the deny rules and the hook are what make it hold. Start Claude Code from the repo root so they load.
+- The repo is public: no secrets, no employer, no tool or vendor names in shipped text.

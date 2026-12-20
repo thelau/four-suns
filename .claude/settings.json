@@ -1,0 +1,57 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Bash(rm *renders/full*)",
+      "Bash(mv *renders/full*)",
+      "Bash(rsync *--delete*renders/full*)",
+      "Bash(find *renders/full* -delete*)",
+      "Bash(find *renders/full* -exec rm*)",
+      "Bash(git reset --hard*)",
+      "Bash(git clean *)",
+      "Bash(git checkout -- *)",
+      "Bash(git restore *)",
+      "Bash(git stash drop*)",
+      "Bash(git stash clear*)",
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(git push * --force*)",
+      "Bash(git push * -f)",
+      "Bash(git branch -D*)",
+      "Bash(gh repo delete*)"
+    ],
+    "ask": [
+      "Bash(mcp-publisher publish*)",
+      "Bash(gh repo edit*)",
+      "Bash(gh pr merge*)",
+      "Bash(gh api *merge*)",
+      "Bash(*wrangler delete*)",
+      "Bash(*wrangler pages project delete*)",
+      "Edit(/.claude/settings*.json)",
+      "Edit(/.claude/hooks/**)",
+      "Edit(/scripts/check.sh)",
+      "Write(/.claude/settings*.json)",
+      "Write(/.claude/hooks/**)",
+      "Write(/scripts/check.sh)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.claude/hooks/on-stop.sh"
+            ],
+            "timeout": 180
+          }
+        ]
+      }
+    ]
+  }
+}

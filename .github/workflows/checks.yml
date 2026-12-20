@@ -13,19 +13,8 @@ jobs:
         with: { lfs: false }
       - uses: actions/setup-python@v7
         with: { python-version: "3.12" }
-      - name: README, CLAUDE.md and the repo agree
-        run: python3 scripts/check_docs.py
-      - name: Every JSON file under content/ parses
-        run: |
-          python3 - <<'PY'
-          import glob, json, sys
-          bad = []
-          for f in glob.glob("content/**/*.json", recursive=True) + glob.glob("canon/**/*.json", recursive=True) + glob.glob("mcp/*.json") + glob.glob("site/src/**/*.json", recursive=True):
-              try: json.load(open(f, encoding="utf8"))
-              except Exception as e: bad.append((f, str(e)[:80]))
-          print("bad JSON files:", bad)
-          sys.exit(1 if bad else 0)
-          PY
+      - name: The fast gate (docs, JSON, syntax, secrets): the same script the Stop hook runs
+        run: bash scripts/check.sh
   mcp:
     runs-on: ubuntu-latest
     defaults: { run: { working-directory: mcp } }
